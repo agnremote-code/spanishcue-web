@@ -1,0 +1,278 @@
+{
+ "verb": "terminar",
+ "meaning": "to finish, to end",
+ "level": "A1",
+ "title": "Spanish Verb Terminar Practice: Conjugation, Uses and Quiz",
+ "description": "Practice the Spanish verb terminar: present and preterite forms, terminar de + infinitive, ten questions that explain each answer and a short reading.",
+ "h1": "Spanish verb terminar: practice",
+ "intro": "Terminar is a regular -ar verb that means to finish or to end. Learn its forms, the useful pattern terminar de + infinitive, and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb terminar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To finish something",
+   "example": "Termino la tarea a las nueve.",
+   "meaning": "I finish my homework at nine."
+  },
+  {
+   "use": "To end (a class, a movie)",
+   "example": "La película termina tarde.",
+   "meaning": "The movie ends late."
+  },
+  {
+   "use": "Terminar de + infinitive: to finish doing",
+   "example": "Terminamos de cenar y salimos.",
+   "meaning": "We finished eating dinner and went out."
+  },
+  {
+   "use": "Terminar con alguien: to break up",
+   "example": "Ana terminó con su novio.",
+   "meaning": "Ana broke up with her boyfriend."
+  },
+  {
+   "use": "Terminar en: to end in",
+   "example": "La palabra termina en -ción.",
+   "meaning": "The word ends in -ción."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "termino"
+  ],
+  [
+   "tú",
+   "terminas"
+  ],
+  [
+   "él / ella / usted",
+   "termina"
+  ],
+  [
+   "nosotros / nosotras",
+   "terminamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "terminan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "terminé"
+  ],
+  [
+   "tú",
+   "terminaste"
+  ],
+  [
+   "él / ella / usted",
+   "terminó"
+  ],
+  [
+   "nosotros / nosotras",
+   "terminamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "terminaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo siempre ",
+   "after": " el examen antes que mis amigos.",
+   "options": [
+    "termino",
+    "termina",
+    "terminé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: termino."
+  },
+  {
+   "before": "¿A qué hora ",
+   "after": " el concierto de esta noche?",
+   "options": [
+    "termina",
+    "terminas",
+    "termino"
+   ],
+   "answer": 0,
+   "why": "The concert ends: termina."
+  },
+  {
+   "before": "Tú ",
+   "after": " el trabajo muy rápido.",
+   "options": [
+    "terminas",
+    "termines",
+    "terminan"
+   ],
+   "answer": 0,
+   "why": "Present tú: terminas."
+  },
+  {
+   "before": "Las vacaciones de invierno ",
+   "after": " en enero.",
+   "options": [
+    "terminan",
+    "termina",
+    "terminamos"
+   ],
+   "answer": 0,
+   "why": "Plural subject: terminan."
+  },
+  {
+   "before": "Cuando termino ",
+   "after": " comer, lavo mi plato.",
+   "options": [
+    "de",
+    "a",
+    "con"
+   ],
+   "answer": 0,
+   "why": "Terminar de + infinitive."
+  },
+  {
+   "before": "Ayer ",
+   "after": " el libro en dos horas.",
+   "options": [
+    "terminé",
+    "termine",
+    "terminó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: terminé, with an accent."
+  },
+  {
+   "before": "¿Ya ",
+   "after": " el proyecto de historia?",
+   "options": [
+    "terminaste",
+    "terminastes",
+    "terminabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: terminaste."
+  },
+  {
+   "before": "El partido ",
+   "after": " empatado, dos a dos.",
+   "options": [
+    "terminó",
+    "termino",
+    "terminé"
+   ],
+   "answer": 0,
+   "why": "Preterite él: terminó."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " la mudanza el domingo pasado.",
+   "options": [
+    "terminamos",
+    "terminemos",
+    "terminábamos el domingo"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: terminamos."
+  },
+  {
+   "before": "Los obreros ",
+   "after": " el puente en 2020.",
+   "options": [
+    "terminaron",
+    "terminó",
+    "terminaran"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: terminaron."
+  }
+ ],
+ "reading": {
+  "titleEs": "La maratón de Paula",
+  "paragraphs": [
+   "Paula tiene cincuenta años y trabaja en una oficina en San Diego. Hace un año, empezó a correr con un grupo del barrio. Al principio no terminaba ni dos kilómetros sin parar, pero cada sábado corría un poco más.",
+   "En octubre corrió su primera maratón. Muchos corredores terminaron en tres o cuatro horas; Paula terminó en cinco horas y media, casi al final. Cuando terminó de cruzar la meta, sus hijos la estaban esperando con un cartel. Paula dice que no terminó primera, pero terminó feliz, y ya piensa en la próxima."
+  ],
+  "comprehension": [
+   {
+    "before": "Paula empezó a correr con ",
+    "after": ".",
+    "options": [
+     "un grupo del barrio",
+     "sus hijos",
+     "su jefe"
+    ],
+    "answer": 0,
+    "why": "With a neighborhood group."
+   },
+   {
+    "before": "Al principio, Paula no terminaba ",
+    "after": ".",
+    "options": [
+     "ni dos kilómetros",
+     "una maratón",
+     "su trabajo"
+    ],
+    "answer": 0,
+    "why": "Not even two kilometers."
+   },
+   {
+    "before": "Paula terminó la maratón en ",
+    "after": ".",
+    "options": [
+     "cinco horas y media",
+     "tres horas",
+     "cuatro horas"
+    ],
+    "answer": 0,
+    "why": "Five and a half hours."
+   },
+   {
+    "before": "En la meta la esperaban ",
+    "after": ".",
+    "options": [
+     "sus hijos",
+     "sus compañeros",
+     "los otros corredores"
+    ],
+    "answer": 0,
+    "why": "Her children were waiting."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Terminé a leer el libro.",
+   "right": "Terminé de leer el libro.",
+   "why": "To finish doing something: terminar de + infinitive."
+  },
+  {
+   "wrong": "La clase termina a las tres en punto ayer.",
+   "right": "La clase terminó a las tres en punto ayer.",
+   "why": "A finished event in the past needs the preterite."
+  },
+  {
+   "wrong": "Termino mi tarea ya.",
+   "right": "Ya terminé mi tarea.",
+   "why": "For something already done, use the preterite with ya."
+  },
+  {
+   "wrong": "Terminastes temprano.",
+   "right": "Terminaste temprano.",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "Many heritage speakers use «acabar» at home, as in «ya acabé»; it means the same as terminar and both are correct. In writing, keep the accent in «terminé» and «terminó», and avoid «terminastes».",
+ "teacher": "Ask pairs to compare their evening routines with ¿A qué hora terminas la tarea? and then report one difference using terminar de + infinitive.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb terminar». People ask how to conjugate it and how to use it, so the page shows the forms next to the patterns students actually need.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

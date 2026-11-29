@@ -1,0 +1,278 @@
+{
+ "verb": "traducir",
+ "meaning": "to translate",
+ "level": "A2",
+ "title": "Spanish Verb Traducir Practice: Traduzco, Traduje and Quiz",
+ "description": "Practice the Spanish verb traducir: traduzco, the irregular preterite traduje, traducir al español and ten questions with explanations. Free, no account.",
+ "h1": "Spanish verb traducir: practice",
+ "intro": "Traducir means to translate. Like conducir, it has traduzco in the present and a j preterite: traduje, tradujeron. It also shows how Spanish says into a language: traducir al inglés. Practice it here.",
+ "demand": {
+  "query": "spanish verb traducir",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To translate",
+   "example": "Traduzco cartas para mis abuelos.",
+   "meaning": "I translate letters for my grandparents."
+  },
+  {
+   "use": "Traducir al + language: into",
+   "example": "Tradujimos el texto al inglés.",
+   "meaning": "We translated the text into English."
+  },
+  {
+   "use": "Traducir del + language: from",
+   "example": "Traduce del francés al español.",
+   "meaning": "She translates from French into Spanish."
+  },
+  {
+   "use": "Traducirse en: to result in",
+   "example": "El esfuerzo se tradujo en buenas notas.",
+   "meaning": "The effort turned into good grades."
+  },
+  {
+   "use": "El traductor / la traductora",
+   "example": "Mi tía es traductora en un hospital.",
+   "meaning": "My aunt is a translator at a hospital."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "traduzco"
+  ],
+  [
+   "tú",
+   "traduces"
+  ],
+  [
+   "él / ella / usted",
+   "traduce"
+  ],
+  [
+   "nosotros / nosotras",
+   "traducimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "traducen"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "traduje"
+  ],
+  [
+   "tú",
+   "tradujiste"
+  ],
+  [
+   "él / ella / usted",
+   "tradujo"
+  ],
+  [
+   "nosotros / nosotras",
+   "tradujimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "tradujeron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "En el banco, yo ",
+   "after": " para mi papá.",
+   "options": [
+    "traduzco",
+    "traduco",
+    "traducía mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: traduzco."
+  },
+  {
+   "before": "Esta aplicación ",
+   "after": " cien idiomas.",
+   "options": [
+    "traduce",
+    "traduzco",
+    "traducen"
+   ],
+   "answer": 0,
+   "why": "Present ella: traduce."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " canciones para aprender inglés?",
+   "options": [
+    "traduces",
+    "traduzcas",
+    "traducis"
+   ],
+   "answer": 0,
+   "why": "Present tú: traduces."
+  },
+  {
+   "before": "Traducimos el menú ",
+   "after": " inglés para los turistas.",
+   "options": [
+    "al",
+    "en",
+    "a la"
+   ],
+   "answer": 0,
+   "why": "Into a language: al inglés."
+  },
+  {
+   "before": "La semana pasada ",
+   "after": " una receta de mi abuela.",
+   "options": [
+    "traduje",
+    "traduzco ayer",
+    "tradujé"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: traduje."
+  },
+  {
+   "before": "¿",
+   "after": " tú el correo del profesor?",
+   "options": [
+    "Tradujiste",
+    "Traduciste",
+    "Tradujistes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: tradujiste."
+  },
+  {
+   "before": "Gregory Rabassa ",
+   "after": " Cien años de soledad al inglés.",
+   "options": [
+    "tradujo",
+    "tradució",
+    "traduje"
+   ],
+   "answer": 0,
+   "why": "Preterite él: tradujo."
+  },
+  {
+   "before": "En clase nosotros ",
+   "after": " un poema de Neruda.",
+   "options": [
+    "tradujimos",
+    "traducimos ayer",
+    "tradujemos"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: tradujimos."
+  },
+  {
+   "before": "Los voluntarios ",
+   "after": " los documentos en una noche.",
+   "options": [
+    "tradujeron",
+    "tradujieron",
+    "traducieron"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: tradujeron."
+  },
+  {
+   "before": "El libro se traduce ",
+   "after": " japonés al español.",
+   "options": [
+    "del",
+    "de la",
+    "en"
+   ],
+   "answer": 0,
+   "why": "From a language: del japonés."
+  }
+ ],
+ "reading": {
+  "titleEs": "La traductora de la familia",
+  "paragraphs": [
+   "Desde los nueve años, Karina traduce para su familia en Chicago. Traduce en el médico, en la escuela de su hermano y en el banco. Al principio tenía miedo de cometer errores, pero poco a poco aprendió palabras difíciles, como «seguro médico» y «recibo».",
+   "El año pasado, la escuela de Karina buscó estudiantes bilingües para un proyecto. Los estudiantes tradujeron al español los avisos de la escuela para las familias. Karina tradujo más de veinte avisos. Ahora estudia para ser intérprete profesional. «Traduje gratis toda mi vida», dice riendo, «ahora quiero que me paguen»."
+  ],
+  "comprehension": [
+   {
+    "before": "Karina traduce para su familia desde ",
+    "after": ".",
+    "options": [
+     "los nueve años",
+     "el año pasado",
+     "la universidad"
+    ],
+    "answer": 0,
+    "why": "Since she was nine."
+   },
+   {
+    "before": "Al principio, Karina tenía miedo de ",
+    "after": ".",
+    "options": [
+     "cometer errores",
+     "hablar inglés",
+     "ir al banco"
+    ],
+    "answer": 0,
+    "why": "Afraid of making mistakes."
+   },
+   {
+    "before": "En el proyecto, los estudiantes tradujeron ",
+    "after": ".",
+    "options": [
+     "avisos de la escuela",
+     "libros",
+     "canciones"
+    ],
+    "answer": 0,
+    "why": "School notices."
+   },
+   {
+    "before": "Ahora Karina estudia para ser ",
+    "after": ".",
+    "options": [
+     "intérprete profesional",
+     "maestra",
+     "médica"
+    ],
+    "answer": 0,
+    "why": "A professional interpreter."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo traduco la carta.",
+   "right": "Yo traduzco la carta.",
+   "why": "The yo present adds z: traduzco."
+  },
+  {
+   "wrong": "Mi hermano tradució el texto.",
+   "right": "Mi hermano tradujo el texto.",
+   "why": "The preterite stem is traduj-: tradujo."
+  },
+  {
+   "wrong": "Lo traducimos en inglés.",
+   "right": "Lo traducimos al inglés.",
+   "why": "Into a language is al, not en."
+  },
+  {
+   "wrong": "Ellos tradujieron el libro.",
+   "right": "Ellos tradujeron el libro.",
+   "why": "After j, the ending is -eron."
+  }
+ ],
+ "heritage": "Heritage speakers who translate for their families already have real practice; watch the regularized form «tradució», which you may hear but which is not standard: use «tradujo». Spanish also distinguishes «traducir» (written) from «interpretar» (spoken).",
+ "teacher": "Give pairs a short public sign in English and have them translate it into Spanish, then explain one choice they made using traduje or tradujimos.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 8 searches to people in the United States who typed «spanish verb traducir». One search links traducir with conducir, so the page shows the shared pattern: traduzco, traduje, like conduzco, conduje.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

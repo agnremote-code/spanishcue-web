@@ -255,6 +255,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "conducir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb conducir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "conocer",
   "level": "A1",
   "theme": "",
@@ -437,6 +444,20 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "oír",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb oír: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "parecer",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb parecer: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "pasar",
   "level": "A2",
   "theme": "",
@@ -507,6 +528,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "terminar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb terminar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "tomar",
   "level": "A1",
   "theme": "",
@@ -518,6 +546,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb trabajar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "traducir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb traducir: practice"
  },
  {
   "family": "verbs",
