@@ -276,6 +276,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "costar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb costar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "creer",
   "level": "A2",
   "theme": "",
@@ -444,6 +451,20 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "mostrar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mostrar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "mover",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mover: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "oír",
   "level": "A2",
   "theme": "",
@@ -486,6 +507,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "preferir",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb preferir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "quedar",
   "level": "A2",
   "theme": "",
@@ -497,6 +525,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb querer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "recordar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb recordar: practice"
  },
  {
   "family": "verbs",

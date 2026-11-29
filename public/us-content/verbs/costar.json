@@ -1,0 +1,278 @@
+{
+ "verb": "costar",
+ "meaning": "to cost",
+ "level": "A1",
+ "title": "Spanish Verb Costar Practice: Cuesta, Cuestan, Costó and Quiz",
+ "description": "Practice the Spanish verb costar: cuesta and cuestan for prices, costó in the past, costar trabajo and ten questions that explain each answer. Free, no login.",
+ "h1": "Spanish verb costar: practice",
+ "intro": "Costar means to cost. You will use it most in two forms, cuesta and cuestan, to ask and give prices. It changes o to ue and also means to be hard for someone: me cuesta. Practice it here.",
+ "demand": {
+  "query": "spanish verb costar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "Asking a price: ¿cuánto cuesta?",
+   "example": "¿Cuánto cuesta esta camisa?",
+   "meaning": "How much is this shirt?"
+  },
+  {
+   "use": "Plural prices: cuestan",
+   "example": "Los tacos cuestan dos dólares.",
+   "meaning": "The tacos cost two dollars."
+  },
+  {
+   "use": "A past price: costó",
+   "example": "El viaje costó mucho.",
+   "meaning": "The trip cost a lot."
+  },
+  {
+   "use": "To be hard: me cuesta + infinitive",
+   "example": "Me cuesta levantarme temprano.",
+   "meaning": "It's hard for me to get up early."
+  },
+  {
+   "use": "Cueste lo que cueste: no matter what",
+   "example": "Voy a terminar, cueste lo que cueste.",
+   "meaning": "I'll finish, no matter what."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "cuesto"
+  ],
+  [
+   "tú",
+   "cuestas"
+  ],
+  [
+   "él / ella / usted",
+   "cuesta"
+  ],
+  [
+   "nosotros / nosotras",
+   "costamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cuestan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "costé"
+  ],
+  [
+   "tú",
+   "costaste"
+  ],
+  [
+   "él / ella / usted",
+   "costó"
+  ],
+  [
+   "nosotros / nosotras",
+   "costamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "costaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "¿Cuánto ",
+   "after": " el boleto de autobús?",
+   "options": [
+    "cuesta",
+    "cuestan",
+    "costa"
+   ],
+   "answer": 0,
+   "why": "One thing: cuesta."
+  },
+  {
+   "before": "¿Cuánto ",
+   "after": " estos zapatos?",
+   "options": [
+    "cuestan",
+    "cuesta",
+    "costan"
+   ],
+   "answer": 0,
+   "why": "Plural thing: cuestan."
+  },
+  {
+   "before": "La entrada al museo ",
+   "after": " veinte dólares.",
+   "options": [
+    "cuesta",
+    "costa",
+    "cuestan"
+   ],
+   "answer": 0,
+   "why": "Stem change: cuesta."
+  },
+  {
+   "before": "Las clases de guitarra ",
+   "after": " mucho en mi ciudad.",
+   "options": [
+    "cuestan",
+    "costan",
+    "cuesta"
+   ],
+   "answer": 0,
+   "why": "Plural subject: cuestan."
+  },
+  {
+   "before": "Mi primer carro ",
+   "after": " tres mil dólares.",
+   "options": [
+    "costó",
+    "cuestó",
+    "costé"
+   ],
+   "answer": 0,
+   "why": "Preterite: costó, no stem change."
+  },
+  {
+   "before": "Los libros del semestre ",
+   "after": " más de doscientos dólares.",
+   "options": [
+    "costaron",
+    "cuestaron",
+    "costó"
+   ],
+   "answer": 0,
+   "why": "Preterite plural: costaron."
+  },
+  {
+   "before": "A mi hermano le ",
+   "after": " mucho hablar en público.",
+   "options": [
+    "cuesta",
+    "cuestan",
+    "cuesto"
+   ],
+   "answer": 0,
+   "why": "It is hard for him: le cuesta."
+  },
+  {
+   "before": "Me ",
+   "after": " entender los números rápidos en español.",
+   "options": [
+    "cuesta",
+    "cuesto",
+    "cuestan"
+   ],
+   "answer": 0,
+   "why": "Me cuesta + infinitive."
+  },
+  {
+   "before": "¿Te ",
+   "after": " trabajo aprender los verbos irregulares?",
+   "options": [
+    "costó",
+    "costaste",
+    "cuestó"
+   ],
+   "answer": 0,
+   "why": "It was hard for you: te costó."
+  },
+  {
+   "before": "Voy a ganar el campeonato, cueste lo que ",
+   "after": ".",
+   "options": [
+    "cueste",
+    "cuesta",
+    "costó"
+   ],
+   "answer": 0,
+   "why": "Fixed phrase: cueste lo que cueste."
+  }
+ ],
+ "reading": {
+  "titleEs": "El mercado de los sábados",
+  "paragraphs": [
+   "Los sábados, Rosa y su hija Elena van al mercado de agricultores en Sacramento. Elena está aprendiendo español, así que su mamá le pide preguntar los precios. «¿Cuánto cuestan los aguacates?», pregunta Elena. «Tres por cinco dólares», contesta el vendedor.",
+   "Después compran fresas, que cuestan cuatro dólares la caja, y un pan de elote. Al principio, a Elena le costaba mucho entender los números, sobre todo cuando los vendedores hablaban rápido. Ahora ya no le cuesta. Al volver a casa, suman todo: la compra costó veintidós dólares. «Barato», dice Rosa, «y además fue tu clase de español»."
+  ],
+  "comprehension": [
+   {
+    "before": "Rosa y Elena van al mercado ",
+    "after": ".",
+    "options": [
+     "los sábados",
+     "los domingos",
+     "todos los días"
+    ],
+    "answer": 0,
+    "why": "On Saturdays."
+   },
+   {
+    "before": "Tres aguacates cuestan ",
+    "after": ".",
+    "options": [
+     "cinco dólares",
+     "tres dólares",
+     "cuatro dólares"
+    ],
+    "answer": 0,
+    "why": "Three for five dollars."
+   },
+   {
+    "before": "Al principio, a Elena le costaba ",
+    "after": ".",
+    "options": [
+     "entender los números",
+     "caminar tanto",
+     "elegir fruta"
+    ],
+    "answer": 0,
+    "why": "Understanding numbers."
+   },
+   {
+    "before": "En total, la compra costó ",
+    "after": ".",
+    "options": [
+     "veintidós dólares",
+     "cinco dólares",
+     "cuarenta dólares"
+    ],
+    "answer": 0,
+    "why": "Twenty-two dollars."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "¿Cuánto costa el pan?",
+   "right": "¿Cuánto cuesta el pan?",
+   "why": "Costar changes o to ue: cuesta."
+  },
+  {
+   "wrong": "¿Cuánto cuesta los libros?",
+   "right": "¿Cuánto cuestan los libros?",
+   "why": "The verb agrees with the thing: plural, cuestan."
+  },
+  {
+   "wrong": "Yo cuesto aprender inglés.",
+   "right": "Me cuesta aprender inglés.",
+   "why": "To be hard for someone works like gustar: me cuesta."
+  },
+  {
+   "wrong": "El regalo cuestó mucho.",
+   "right": "El regalo costó mucho.",
+   "why": "The preterite has no stem change: costó."
+  }
+ ],
+ "heritage": "Heritage speakers usually say «¿cuánto cuesta?» naturally, but «¿a cómo está?» or «¿a cuánto?» are also common at markets. In writing, watch «costó» with an accent and no ue: the stem change is only in the present.",
+ "teacher": "Set up a classroom market with price tags in dollars and have students ask ¿Cuánto cuesta? and ¿Cuánto cuestan? before buying three items.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 8 searches to people in the United States who typed «spanish verb costar». Searches pair costar with querer and other stem-changers, so the page shows the o to ue pattern with prices, where students use it most.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
