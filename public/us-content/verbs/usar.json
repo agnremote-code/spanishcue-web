@@ -1,0 +1,278 @@
+{
+ "verb": "usar",
+ "meaning": "to use, to wear",
+ "level": "A1",
+ "title": "Spanish Verb Usar Practice: Conjugation, Usar vs Llevar and Quiz",
+ "description": "Practice the Spanish verb usar: present and preterite forms, usar for using and for wearing, usar vs llevar and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb usar: practice",
+ "intro": "Usar means to use, and in Latin America it also means to wear (uso lentes). It is a regular -ar verb. Learn its uses, how it compares with llevar, and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb usar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To use",
+   "example": "Uso la computadora para estudiar.",
+   "meaning": "I use the computer to study."
+  },
+  {
+   "use": "To wear (Latin America)",
+   "example": "Mi papá usa sombrero.",
+   "meaning": "My dad wears a hat."
+  },
+  {
+   "use": "Usar para: use for",
+   "example": "Usamos esta caja para los juguetes.",
+   "meaning": "We use this box for toys."
+  },
+  {
+   "use": "Usado / usada: used, second-hand",
+   "example": "Compré un carro usado.",
+   "meaning": "I bought a used car."
+  },
+  {
+   "use": "El uso: the use",
+   "example": "El uso del celular está prohibido.",
+   "meaning": "Cell phone use is forbidden."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "uso"
+  ],
+  [
+   "tú",
+   "usas"
+  ],
+  [
+   "él / ella / usted",
+   "usa"
+  ],
+  [
+   "nosotros / nosotras",
+   "usamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "usan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "usé"
+  ],
+  [
+   "tú",
+   "usaste"
+  ],
+  [
+   "él / ella / usted",
+   "usó"
+  ],
+  [
+   "nosotros / nosotras",
+   "usamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "usaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " el diccionario en línea todos los días.",
+   "options": [
+    "uso",
+    "usa",
+    "usé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: uso."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " lentes para leer?",
+   "options": [
+    "usas",
+    "uses",
+    "usan"
+   ],
+   "answer": 0,
+   "why": "Present tú: usas."
+  },
+  {
+   "before": "Mi abuelo ",
+   "after": " un bastón para caminar.",
+   "options": [
+    "usa",
+    "uso",
+    "usan"
+   ],
+   "answer": 0,
+   "why": "Present él: usa."
+  },
+  {
+   "before": "En clase nosotros ",
+   "after": " tabletas.",
+   "options": [
+    "usamos",
+    "usemos",
+    "usan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: usamos."
+  },
+  {
+   "before": "Los médicos ",
+   "after": " batas blancas.",
+   "options": [
+    "usan",
+    "usa",
+    "usamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: usan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " el horno por primera vez.",
+   "options": [
+    "usé",
+    "use",
+    "usó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: usé."
+  },
+  {
+   "before": "¿Qué aplicación ",
+   "after": " para el proyecto?",
+   "options": [
+    "usaste",
+    "usastes",
+    "usabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: usaste."
+  },
+  {
+   "before": "Mi hermana ",
+   "after": " mi chaqueta sin permiso.",
+   "options": [
+    "usó",
+    "uso",
+    "usé"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: usó."
+  },
+  {
+   "before": "Los mayas ",
+   "after": " el cacao como dinero.",
+   "options": [
+    "usaron",
+    "usó",
+    "usamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: usaron."
+  },
+  {
+   "before": "Compramos una bicicleta ",
+   "after": " porque es más barata.",
+   "options": [
+    "usada",
+    "usando",
+    "uso"
+   ],
+   "answer": 0,
+   "why": "Second-hand: usada."
+  }
+ ],
+ "reading": {
+  "titleEs": "Un día sin teléfono",
+  "paragraphs": [
+   "La clase de la profesora Ruiz, en Portland, hizo un experimento: durante un día, nadie podía usar el teléfono. Al día siguiente, cada estudiante escribió cómo usó su tiempo. Muchos dijeron que usan el teléfono más de seis horas al día.",
+   "Emma usó la tarde para leer un libro y hacer galletas con su papá. Marcos dijo que fue muy difícil: usó el reloj de la cocina para saber la hora y un mapa de papel para ir al parque. «Estaba perdido sin el teléfono», escribió. Al final, toda la clase votó: la mayoría quiere usar menos el teléfono, pero nadie quiere repetir el experimento pronto."
+  ],
+  "comprehension": [
+   {
+    "before": "Durante el experimento, nadie podía usar ",
+    "after": ".",
+    "options": [
+     "el teléfono",
+     "la computadora",
+     "el carro"
+    ],
+    "answer": 0,
+    "why": "The phone."
+   },
+   {
+    "before": "Muchos estudiantes usan el teléfono ",
+    "after": ".",
+    "options": [
+     "más de seis horas al día",
+     "una hora al día",
+     "solo los fines de semana"
+    ],
+    "answer": 0,
+    "why": "More than six hours a day."
+   },
+   {
+    "before": "Emma usó la tarde para ",
+    "after": ".",
+    "options": [
+     "leer y hacer galletas",
+     "dormir",
+     "ir al parque"
+    ],
+    "answer": 0,
+    "why": "Reading and baking cookies."
+   },
+   {
+    "before": "Marcos usó un mapa de papel para ",
+    "after": ".",
+    "options": [
+     "ir al parque",
+     "estudiar",
+     "jugar"
+    ],
+    "answer": 0,
+    "why": "To get to the park."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo usa el metro.",
+   "right": "Yo uso el metro.",
+   "why": "The yo form ends in -o: uso."
+  },
+  {
+   "wrong": "Ayer use tu lápiz.",
+   "right": "Ayer usé tu lápiz.",
+   "why": "Without the accent, use is the subjunctive."
+  },
+  {
+   "wrong": "Usé a mi computadora.",
+   "right": "Usé mi computadora.",
+   "why": "Things take no personal a."
+  },
+  {
+   "wrong": "Usastes mi chaqueta.",
+   "right": "Usaste mi chaqueta.",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "For clothes, Latin American Spanish says «usar» and «llevar»; Spain prefers «llevar»: llevo gafas. Heritage speakers may hear «usar lentes» at home, which is completely standard. Watch the accents in «usé» and «usó».",
+ "teacher": "Ask students to list five things they use every day and two things they wore yesterday, using uso and usé, then compare with a partner.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 7 searches to people in the United States who typed «spanish verb usar». Searches ask for the word and the conjugation, so the page covers the two meanings, use and wear, that learners meet first.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

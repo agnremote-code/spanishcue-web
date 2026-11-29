@@ -234,6 +234,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "ayudar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb ayudar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "bailar",
   "level": "A1",
   "theme": "",
@@ -378,6 +385,20 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb encontrar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "escuchar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb escuchar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "esperar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb esperar: practice"
  },
  {
   "family": "verbs",
@@ -528,6 +549,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "necesitar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb necesitar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "oír",
   "level": "A2",
   "theme": "",
@@ -665,6 +693,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb traer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "usar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb usar: practice"
  },
  {
   "family": "verbs",

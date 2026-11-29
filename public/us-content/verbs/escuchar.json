@@ -1,0 +1,278 @@
+{
+ "verb": "escuchar",
+ "meaning": "to listen (to)",
+ "level": "A1",
+ "title": "Spanish Verb Escuchar Practice: Conjugation, Escuchar vs Oír, Quiz",
+ "description": "Practice the Spanish verb escuchar: present and preterite forms, escuchar without a, escuchar vs oír and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb escuchar: practice",
+ "intro": "Escuchar means to listen to. Like buscar, it already includes the English preposition: escucho música, not «escucho a la música» (except with people). Learn its forms and how it differs from oír.",
+ "demand": {
+  "query": "spanish verb escuchar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To listen to something",
+   "example": "Escucho podcasts en el autobús.",
+   "meaning": "I listen to podcasts on the bus."
+  },
+  {
+   "use": "To listen to a person: escuchar a",
+   "example": "Escucha a tu maestra.",
+   "meaning": "Listen to your teacher."
+  },
+  {
+   "use": "Escuchar vs oír",
+   "example": "Oigo un ruido, pero no escucho la radio.",
+   "meaning": "I hear a noise, but I'm not listening to the radio."
+  },
+  {
+   "use": "Paying attention",
+   "example": "¿Me estás escuchando?",
+   "meaning": "Are you listening to me?"
+  },
+  {
+   "use": "Escuchar con atención",
+   "example": "Escuchamos con atención el discurso.",
+   "meaning": "We listened carefully to the speech."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "escucho"
+  ],
+  [
+   "tú",
+   "escuchas"
+  ],
+  [
+   "él / ella / usted",
+   "escucha"
+  ],
+  [
+   "nosotros / nosotras",
+   "escuchamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "escuchan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "escuché"
+  ],
+  [
+   "tú",
+   "escuchaste"
+  ],
+  [
+   "él / ella / usted",
+   "escuchó"
+  ],
+  [
+   "nosotros / nosotras",
+   "escuchamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "escucharon"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " música mientras hago la tarea.",
+   "options": [
+    "escucho",
+    "escucha",
+    "escuché mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: escucho."
+  },
+  {
+   "before": "¿Qué tipo de música ",
+   "after": "?",
+   "options": [
+    "escuchas",
+    "escuches",
+    "escuchan"
+   ],
+   "answer": 0,
+   "why": "Present tú: escuchas."
+  },
+  {
+   "before": "Mi papá ",
+   "after": " las noticias en la radio cada mañana.",
+   "options": [
+    "escucha",
+    "escucho",
+    "escuchan"
+   ],
+   "answer": 0,
+   "why": "Present él: escucha."
+  },
+  {
+   "before": "En clase nosotros ",
+   "after": " audios de distintos países.",
+   "options": [
+    "escuchamos",
+    "escuchemos",
+    "escuchan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: escuchamos."
+  },
+  {
+   "before": "Los adolescentes ",
+   "after": " mucho reguetón.",
+   "options": [
+    "escuchan",
+    "escucha",
+    "escuchamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: escuchan."
+  },
+  {
+   "before": "Anoche ",
+   "after": " el nuevo álbum de Karol G.",
+   "options": [
+    "escuché",
+    "escuche",
+    "escuchó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: escuché."
+  },
+  {
+   "before": "¿",
+   "after": " el discurso del presidente?",
+   "options": [
+    "Escuchaste",
+    "Escuchastes",
+    "Escuchabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: escuchaste."
+  },
+  {
+   "before": "Nadie ",
+   "after": " la alarma de incendios.",
+   "options": [
+    "escuchó",
+    "escucho",
+    "escuché"
+   ],
+   "answer": 0,
+   "why": "Preterite: escuchó."
+  },
+  {
+   "before": "Los niños no escuchan ",
+   "after": " sus padres.",
+   "options": [
+    "a",
+    "para",
+    "de"
+   ],
+   "answer": 0,
+   "why": "With people: escuchar a."
+  },
+  {
+   "before": "Me gusta escuchar ",
+   "after": " lluvia antes de dormir.",
+   "options": [
+    "la",
+    "a la",
+    "para la"
+   ],
+   "answer": 0,
+   "why": "With things: no a."
+  }
+ ],
+ "reading": {
+  "titleEs": "El podcast de la clase",
+  "paragraphs": [
+   "La profesora Medina, de una escuela de Seattle, tuvo una idea: cada grupo de estudiantes iba a grabar un podcast en español. Antes de empezar, los estudiantes escucharon tres podcasts reales de México, Colombia y Argentina para escuchar acentos diferentes.",
+   "El grupo de Jayden grabó un episodio sobre la comida de su barrio. Cuando lo escucharon por primera vez, se rieron mucho: Jayden hablaba demasiado rápido. Lo grabaron otra vez. Al final, la clase escuchó todos los episodios y votó por el mejor. Ganó el de Jayden. «Escuché mi voz en español y no lo podía creer», dijo él. Ahora su abuela escucha el episodio todos los días."
+  ],
+  "comprehension": [
+   {
+    "before": "Los estudiantes escucharon podcasts de ",
+    "after": ".",
+    "options": [
+     "México, Colombia y Argentina",
+     "España y Chile",
+     "Estados Unidos"
+    ],
+    "answer": 0,
+    "why": "Mexico, Colombia and Argentina."
+   },
+   {
+    "before": "El episodio del grupo de Jayden era sobre ",
+    "after": ".",
+    "options": [
+     "la comida de su barrio",
+     "fútbol",
+     "música"
+    ],
+    "answer": 0,
+    "why": "Food in his neighborhood."
+   },
+   {
+    "before": "La primera vez, Jayden hablaba ",
+    "after": ".",
+    "options": [
+     "demasiado rápido",
+     "muy bajo",
+     "en inglés"
+    ],
+    "answer": 0,
+    "why": "He talked too fast."
+   },
+   {
+    "before": "Ahora escucha el episodio todos los días ",
+    "after": ".",
+    "options": [
+     "su abuela",
+     "su profesora",
+     "su hermano"
+    ],
+    "answer": 0,
+    "why": "His grandmother listens daily."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Escucho a la radio.",
+   "right": "Escucho la radio.",
+   "why": "With things, escuchar takes no a."
+  },
+  {
+   "wrong": "Escucho para la música.",
+   "right": "Escucho la música.",
+   "why": "Escuchar already means to listen to."
+  },
+  {
+   "wrong": "Oigo la clase con atención.",
+   "right": "Escucho la clase con atención.",
+   "why": "Paying attention is escuchar."
+  },
+  {
+   "wrong": "Ayer escuche un ruido.",
+   "right": "Ayer escuché un ruido.",
+   "why": "Without the accent, escuche is the subjunctive."
+  }
+ ],
+ "heritage": "Many heritage speakers use «oír» and «escuchar» almost the same way, and in everyday speech that is common: «¿me escuchas?» on the phone means can you hear me. In writing, use «escuchar» for paying attention and «oír» for hearing a sound.",
+ "teacher": "Play a one-minute audio twice: first students say what they heard with oí, then what they understood after listening carefully with escuché.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb escuchar». Searches ask for the word and the conjugation, so the page adds the two points learners mix up: no preposition, and escuchar vs oír.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
