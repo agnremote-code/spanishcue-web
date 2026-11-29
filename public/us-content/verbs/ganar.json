@@ -1,0 +1,278 @@
+{
+ "verb": "ganar",
+ "meaning": "to win, to earn",
+ "level": "A1",
+ "title": "Spanish Verb Ganar Practice: Win, Earn and Quiz",
+ "description": "Practice the Spanish verb ganar: winning and earning money, ganarse la vida, present and preterite forms and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb ganar: practice",
+ "intro": "Ganar covers two English verbs: to win (a game, a prize) and to earn (money). It is a regular -ar verb. Learn both meanings, the expression ganarse la vida and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb ganar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To win a game or prize",
+   "example": "Mi equipo ganó el partido.",
+   "meaning": "My team won the game."
+  },
+  {
+   "use": "To earn money",
+   "example": "Gano quince dólares la hora.",
+   "meaning": "I earn fifteen dollars an hour."
+  },
+  {
+   "use": "Ganarse la vida: to make a living",
+   "example": "Se gana la vida como fotógrafa.",
+   "meaning": "She makes a living as a photographer."
+  },
+  {
+   "use": "Ganar a alguien: to beat someone",
+   "example": "Le gané a mi papá al ajedrez.",
+   "meaning": "I beat my dad at chess."
+  },
+  {
+   "use": "Ganar peso / tiempo",
+   "example": "Ganamos tiempo con el atajo.",
+   "meaning": "We saved time with the shortcut."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "gano"
+  ],
+  [
+   "tú",
+   "ganas"
+  ],
+  [
+   "él / ella / usted",
+   "gana"
+  ],
+  [
+   "nosotros / nosotras",
+   "ganamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "ganan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "gané"
+  ],
+  [
+   "tú",
+   "ganaste"
+  ],
+  [
+   "él / ella / usted",
+   "ganó"
+  ],
+  [
+   "nosotros / nosotras",
+   "ganamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "ganaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " dinero cuidando niños los sábados.",
+   "options": [
+    "gano",
+    "gana",
+    "gané mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: gano."
+  },
+  {
+   "before": "¿Cuánto ",
+   "after": " en tu nuevo trabajo?",
+   "options": [
+    "ganas",
+    "ganes",
+    "ganan"
+   ],
+   "answer": 0,
+   "why": "Present tú: ganas."
+  },
+  {
+   "before": "Mi hermana siempre ",
+   "after": " cuando jugamos a las cartas.",
+   "options": [
+    "gana",
+    "gano",
+    "ganan"
+   ],
+   "answer": 0,
+   "why": "Present ella: gana."
+  },
+  {
+   "before": "Nosotros casi nunca ",
+   "after": " los partidos de visitante.",
+   "options": [
+    "ganamos",
+    "ganemos",
+    "ganan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: ganamos."
+  },
+  {
+   "before": "Los médicos ",
+   "after": " bien en este país.",
+   "options": [
+    "ganan",
+    "gana",
+    "ganamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: ganan."
+  },
+  {
+   "before": "El año pasado ",
+   "after": " el concurso de ortografía.",
+   "options": [
+    "gané",
+    "gane",
+    "ganó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: gané."
+  },
+  {
+   "before": "¿",
+   "after": " algo en la rifa de la escuela?",
+   "options": [
+    "Ganaste",
+    "Ganastes",
+    "Ganabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: ganaste."
+  },
+  {
+   "before": "Argentina ",
+   "after": " el Mundial de fútbol en 2022.",
+   "options": [
+    "ganó",
+    "gano",
+    "gané"
+   ],
+   "answer": 0,
+   "why": "Preterite: ganó."
+  },
+  {
+   "before": "Mi tío se gana ",
+   "after": " vida como carpintero.",
+   "options": [
+    "la",
+    "su",
+    "una"
+   ],
+   "answer": 0,
+   "why": "Fixed expression: ganarse la vida."
+  },
+  {
+   "before": "Ayer le gané ",
+   "after": " mi primo al ajedrez.",
+   "options": [
+    "a",
+    "de",
+    "contra a"
+   ],
+   "answer": 0,
+   "why": "Beating someone: ganar a alguien."
+  }
+ ],
+ "reading": {
+  "titleEs": "El torneo de ajedrez",
+  "paragraphs": [
+   "Carlos tiene trece años y juega al ajedrez desde los ocho. Aprendió con su abuelo, que le ganaba todas las partidas. Durante años, Carlos no le ganó ni una vez, pero cada derrota le enseñaba algo nuevo.",
+   "Este otoño participó en el torneo escolar de Nueva Jersey. Ganó las tres primeras partidas y perdió la cuarta contra una chica de Newark. En la final ganó con una jugada que aprendió de su abuelo. Ganó un trofeo y cien dólares. Con el dinero le compró a su abuelo un tablero nuevo. Esa noche jugaron una partida y, por primera vez, Carlos le ganó. El abuelo sonrió: «Ahora sí ganaste de verdad»."
+  ],
+  "comprehension": [
+   {
+    "before": "Carlos aprendió a jugar al ajedrez con ",
+    "after": ".",
+    "options": [
+     "su abuelo",
+     "su padre",
+     "un profesor"
+    ],
+    "answer": 0,
+    "why": "With his grandfather."
+   },
+   {
+    "before": "En el torneo, Carlos perdió ",
+    "after": ".",
+    "options": [
+     "la cuarta partida",
+     "la final",
+     "la primera partida"
+    ],
+    "answer": 0,
+    "why": "He lost the fourth game."
+   },
+   {
+    "before": "Además del trofeo, Carlos ganó ",
+    "after": ".",
+    "options": [
+     "cien dólares",
+     "un tablero",
+     "un viaje"
+    ],
+    "answer": 0,
+    "why": "A hundred dollars."
+   },
+   {
+    "before": "Con el dinero, Carlos le compró a su abuelo ",
+    "after": ".",
+    "options": [
+     "un tablero nuevo",
+     "un libro",
+     "un reloj"
+    ],
+    "answer": 0,
+    "why": "A new chessboard."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo gana el partido.",
+   "right": "Yo gano el partido.",
+   "why": "The yo form ends in -o: gano."
+  },
+  {
+   "wrong": "Ayer gane el premio.",
+   "right": "Ayer gané el premio.",
+   "why": "Without the accent, gane is the subjunctive."
+  },
+  {
+   "wrong": "Gané mi hermano al tenis.",
+   "right": "Le gané a mi hermano al tenis.",
+   "why": "Beating someone takes a and usually le."
+  },
+  {
+   "wrong": "Tengo ganar de comer.",
+   "right": "Tengo ganas de comer.",
+   "why": "Feeling like doing something is tener ganas de, a different word."
+  }
+ ],
+ "heritage": "Don't mix «ganar» with «las ganas», as in «tengo ganas de bailar» (I feel like dancing); the noun comes from a different root. Heritage speakers often say «le gané» naturally; in writing, keep the accent in «gané» and «ganó».",
+ "teacher": "Run a quick class game and have students report results with gané, ganaste and ganó, then ask each other how much a teenager can earn in their town.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 6 searches to people in the United States who typed «spanish verb ganar». Searches ask for the word and the conjugation, so the page separates the two meanings English splits into win and earn.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

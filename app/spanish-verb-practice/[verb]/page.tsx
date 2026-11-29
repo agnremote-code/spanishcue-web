@@ -8,6 +8,8 @@ import { canonicalUrl } from "../../seo";
 import { loadUsContent } from "../../us-content/load";
 import type { UsVerbPage } from "../../us-content/types";
 import { VERB_PRACTICE_PATH, practiceVerbs, verbPracticePath } from "../paths";
+import { verbFromParam } from "../../conjugacion/verbos";
+import { verbPathEn } from "../../conjugacion/verbos-en";
 import styles from "../../growth/growth.module.css";
 
 type Props = { params: Promise<{ verb: string }> };
@@ -43,6 +45,8 @@ export default async function VerbPracticePage({ params }: Props) {
   const { entry, page } = found;
   const path = verbPracticePath(entry.slug);
   const next = practiceVerbs[(practiceVerbs.indexOf(entry) + 1) % practiceVerbs.length];
+  // The full chart for the same verb (reflexive pages point to the base verb); null when the conjugator lacks it.
+  const chartVerb = verbFromParam(page.verb) ?? (page.verb.endsWith("se") ? verbFromParam(page.verb.slice(0, -2)) : undefined);
   return (
     <>
       <main className={styles.page} lang="en">
@@ -113,6 +117,7 @@ export default async function VerbPracticePage({ params }: Props) {
           <Section title="Keep going">
             <div className={styles.prose}>
               <ul>
+                {chartVerb ? <li>Every tense: <Link className={styles.textLink} href={verbPathEn(chartVerb)}>{chartVerb.charAt(0).toUpperCase() + chartVerb.slice(1)} conjugation</Link>.</li> : null}
                 {next && next !== entry ? <li>Next verb: <Link className={styles.textLink} href={verbPracticePath(next.slug)}>{next.title}</Link>.</li> : null}
                 <li>All verbs: <Link className={styles.textLink} href={VERB_PRACTICE_PATH}>Spanish verb practice</Link>.</li>
                 <li>Grammar contrasts: <Link className={styles.textLink} href="/spanish-grammar-practice">Spanish grammar practice</Link>.</li>

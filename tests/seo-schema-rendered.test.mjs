@@ -235,6 +235,9 @@ test('Spanish verb practice pages render from assets and are chained',async()=>{
   assert.equal(page.documentElement.lang,'en',`${p}: English chrome`);
   assert.ok(main.querySelector(`a[href="${verbs[(i+1)%verbs.length]}"]`)&&main.querySelector('a[href="/spanish-verb-practice"]'),`${p} chain`);
  }
+ for(const [p,chart] of [['/spanish-verb-practice/tener','/spanish-verbs/tener'],['/spanish-verb-practice/levantarse','/spanish-verbs/levantar']]){
+  assert.ok((await doc(p)).querySelector(`main a[href="${chart}"]`),`${p} links its conjugation chart`);
+ }
  assert.equal((await fetch(origin+'/spanish-verb-practice/not-a-verb')).status,404);
 });
 

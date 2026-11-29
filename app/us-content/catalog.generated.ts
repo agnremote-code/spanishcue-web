@@ -437,6 +437,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "ganar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb ganar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "gustar",
   "level": "A1",
   "theme": "",
@@ -588,13 +595,6 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb necesitar: practice"
- },
- {
-  "family": "verbs",
-  "slug": "oír",
-  "level": "A2",
-  "theme": "",
-  "title": "Spanish verb oír: practice"
  },
  {
   "family": "verbs",
