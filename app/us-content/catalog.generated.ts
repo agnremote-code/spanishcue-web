@@ -234,6 +234,20 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "bailar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb bailar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "buscar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb buscar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "caer",
   "level": "A2",
   "theme": "",
@@ -241,10 +255,24 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "cantar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb cantar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "cerrar",
   "level": "A2",
   "theme": "",
   "title": "Spanish verb cerrar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "cocinar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb cocinar: practice"
  },
  {
   "family": "verbs",
@@ -504,6 +532,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb oír: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "pagar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb pagar: practice"
  },
  {
   "family": "verbs",

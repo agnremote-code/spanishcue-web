@@ -1,0 +1,278 @@
+{
+ "verb": "buscar",
+ "meaning": "to look for, to search",
+ "level": "A1",
+ "title": "Spanish Verb Buscar Practice: Busco, Busqué and Quiz",
+ "description": "Practice the Spanish verb buscar: buscar without para, the spelling change in busqué, buscar en internet and ten questions that explain each answer. Free.",
+ "h1": "Spanish verb buscar: practice",
+ "intro": "Buscar means to look for or to search. Two things trip learners up: it never takes «for» (busco mis llaves) and the yo preterite is spelled busqué. Practice both here with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb buscar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To look for (no preposition)",
+   "example": "Busco mis llaves.",
+   "meaning": "I'm looking for my keys."
+  },
+  {
+   "use": "Looking for a person: buscar a",
+   "example": "Busco a mi hermano.",
+   "meaning": "I'm looking for my brother."
+  },
+  {
+   "use": "Buscar en internet",
+   "example": "Lo busqué en Google.",
+   "meaning": "I searched for it on Google."
+  },
+  {
+   "use": "Buscar trabajo / casa",
+   "example": "Mi tía busca trabajo.",
+   "meaning": "My aunt is looking for a job."
+  },
+  {
+   "use": "Ir a buscar: to pick up",
+   "example": "Voy a buscar a los niños a la escuela.",
+   "meaning": "I'm going to pick up the kids from school."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "busco"
+  ],
+  [
+   "tú",
+   "buscas"
+  ],
+  [
+   "él / ella / usted",
+   "busca"
+  ],
+  [
+   "nosotros / nosotras",
+   "buscamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "buscan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "busqué"
+  ],
+  [
+   "tú",
+   "buscaste"
+  ],
+  [
+   "él / ella / usted",
+   "buscó"
+  ],
+  [
+   "nosotros / nosotras",
+   "buscamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "buscaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " un regalo para mi mamá.",
+   "options": [
+    "busco",
+    "busca",
+    "busqué mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: busco."
+  },
+  {
+   "before": "¿Qué ",
+   "after": " en tu mochila?",
+   "options": [
+    "buscas",
+    "busques",
+    "buscan"
+   ],
+   "answer": 0,
+   "why": "Present tú: buscas."
+  },
+  {
+   "before": "La policía ",
+   "after": " al ladrón.",
+   "options": [
+    "busca",
+    "busco",
+    "buscan"
+   ],
+   "answer": 0,
+   "why": "Present ella: busca."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " un apartamento cerca de la universidad.",
+   "options": [
+    "buscamos",
+    "busquemos",
+    "buscan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: buscamos."
+  },
+  {
+   "before": "Muchas empresas ",
+   "after": " personas bilingües.",
+   "options": [
+    "buscan",
+    "busca",
+    "buscamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: buscan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " la palabra en el diccionario.",
+   "options": [
+    "busqué",
+    "buscé",
+    "buscó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: busqué, with qu."
+  },
+  {
+   "before": "¿",
+   "after": " tu pasaporte en el carro?",
+   "options": [
+    "Buscaste",
+    "Buscastes",
+    "Busquaste"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: buscaste."
+  },
+  {
+   "before": "Mi abuelo ",
+   "after": " sus lentes durante una hora.",
+   "options": [
+    "buscó",
+    "busco",
+    "busqué"
+   ],
+   "answer": 0,
+   "why": "Preterite él: buscó."
+  },
+  {
+   "before": "Estoy buscando ",
+   "after": " mi profesora; ¿la viste?",
+   "options": [
+    "a",
+    "para",
+    "por"
+   ],
+   "answer": 0,
+   "why": "A person takes a: buscar a."
+  },
+  {
+   "before": "Mis padres ",
+   "after": " casa durante seis meses.",
+   "options": [
+    "buscaron",
+    "buscó",
+    "busquemos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: buscaron."
+  }
+ ],
+ "reading": {
+  "titleEs": "El perro perdido",
+  "paragraphs": [
+   "Un domingo por la tarde, la familia Torres, de San Antonio, no encontraba a su perro Chispa. Lo buscaron en la casa, en el patio y debajo de los carros. Nada. La hija menor, Ana, empezó a llorar.",
+   "Su hermano Luis buscó en internet cómo encontrar mascotas perdidas. Publicaron una foto de Chispa en el grupo del barrio y salieron a buscarlo con una linterna. Ana buscó en el parque y gritó su nombre. A las nueve de la noche, una vecina escribió: «¡Creo que tengo a su perro!». Chispa estaba en su jardín, jugando con su gata. Desde ese día, Chispa lleva un collar con el número de teléfono de Ana."
+  ],
+  "comprehension": [
+   {
+    "before": "El perro de la familia Torres se llama ",
+    "after": ".",
+    "options": [
+     "Chispa",
+     "Luis",
+     "Ana"
+    ],
+    "answer": 0,
+    "why": "His name is Chispa."
+   },
+   {
+    "before": "Primero, la familia buscó al perro ",
+    "after": ".",
+    "options": [
+     "en la casa y el patio",
+     "en el parque",
+     "en el veterinario"
+    ],
+    "answer": 0,
+    "why": "In the house and yard."
+   },
+   {
+    "before": "Luis buscó en internet ",
+    "after": ".",
+    "options": [
+     "cómo encontrar mascotas perdidas",
+     "un perro nuevo",
+     "el número de la vecina"
+    ],
+    "answer": 0,
+    "why": "How to find lost pets."
+   },
+   {
+    "before": "Chispa estaba ",
+    "after": ".",
+    "options": [
+     "en el jardín de una vecina",
+     "en el parque",
+     "debajo de un carro"
+    ],
+    "answer": 0,
+    "why": "In a neighbor's garden."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Busco para mis llaves.",
+   "right": "Busco mis llaves.",
+   "why": "Buscar already means to look for: no para, no por."
+  },
+  {
+   "wrong": "Ayer buscé el libro.",
+   "right": "Ayer busqué el libro.",
+   "why": "The yo preterite is spelled busqué to keep the k sound."
+  },
+  {
+   "wrong": "Busco mi hermano.",
+   "right": "Busco a mi hermano.",
+   "why": "A specific person takes the personal a."
+  },
+  {
+   "wrong": "Buscastes en el cuarto.",
+   "right": "Buscaste en el cuarto.",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "English «look for» makes many learners add «para» or «por»; in Spanish, «buscar» alone is enough. In some countries «ir a buscar» means to pick someone up («te voy a buscar a las ocho»), which heritage speakers often use at home.",
+ "teacher": "Hide five classroom objects and give clues in Spanish; students ask ¿Qué buscas? and report afterwards where each person looked with buscó and busqué.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb buscar». Searches ask for the conjugation and the word, so the page focuses on the two common traps: no para, and busqué.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
