@@ -1,0 +1,278 @@
+{
+ "verb": "caminar",
+ "meaning": "to walk",
+ "level": "A1",
+ "title": "Spanish Verb Caminar Practice: Conjugation, Uses and Quiz",
+ "description": "Practice the Spanish verb caminar: present and preterite forms, caminar vs andar and ir a pie, walking phrases and ten questions that correct themselves.",
+ "h1": "Spanish verb caminar: practice",
+ "intro": "Caminar means to walk. It is a regular -ar verb, so it is a good model for the endings. Learn its forms, how it compares with andar and ir a pie, and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb caminar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To walk",
+   "example": "Camino a la escuela todos los días.",
+   "meaning": "I walk to school every day."
+  },
+  {
+   "use": "Salir a caminar: to go for a walk",
+   "example": "Salimos a caminar después de cenar.",
+   "meaning": "We go for a walk after dinner."
+  },
+  {
+   "use": "Distance or time",
+   "example": "Caminé cinco kilómetros.",
+   "meaning": "I walked five kilometers."
+  },
+  {
+   "use": "Ir a pie: on foot",
+   "example": "Voy a pie porque está cerca.",
+   "meaning": "I go on foot because it's close."
+  },
+  {
+   "use": "La caminata: the walk, the hike",
+   "example": "Hicimos una caminata por el bosque.",
+   "meaning": "We went on a hike through the woods."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "camino"
+  ],
+  [
+   "tú",
+   "caminas"
+  ],
+  [
+   "él / ella / usted",
+   "camina"
+  ],
+  [
+   "nosotros / nosotras",
+   "caminamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "caminan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "caminé"
+  ],
+  [
+   "tú",
+   "caminaste"
+  ],
+  [
+   "él / ella / usted",
+   "caminó"
+  ],
+  [
+   "nosotros / nosotras",
+   "caminamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "caminaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " con mi perro cada mañana.",
+   "options": [
+    "camino",
+    "camina",
+    "caminé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: camino."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " o tomas el autobús?",
+   "options": [
+    "caminas",
+    "camines",
+    "caminan"
+   ],
+   "answer": 0,
+   "why": "Present tú: caminas."
+  },
+  {
+   "before": "Mi abuela ",
+   "after": " una hora al día por su salud.",
+   "options": [
+    "camina",
+    "camino",
+    "caminan"
+   ],
+   "answer": 0,
+   "why": "Present ella: camina."
+  },
+  {
+   "before": "Los domingos nosotros ",
+   "after": " por la playa.",
+   "options": [
+    "caminamos",
+    "caminemos",
+    "caminan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: caminamos."
+  },
+  {
+   "before": "Los turistas ",
+   "after": " por el centro histórico.",
+   "options": [
+    "caminan",
+    "camina",
+    "caminamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: caminan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " diez mil pasos.",
+   "options": [
+    "caminé",
+    "camine",
+    "caminó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: caminé."
+  },
+  {
+   "before": "¿Cuánto ",
+   "after": " en la excursión?",
+   "options": [
+    "caminaste",
+    "caminastes",
+    "caminabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: caminaste."
+  },
+  {
+   "before": "Neil Armstrong ",
+   "after": " sobre la Luna en 1969.",
+   "options": [
+    "caminó",
+    "camino",
+    "caminé"
+   ],
+   "answer": 0,
+   "why": "Preterite él: caminó."
+  },
+  {
+   "before": "Después del almuerzo salimos ",
+   "after": " caminar por el parque.",
+   "options": [
+    "a",
+    "de",
+    "para"
+   ],
+   "answer": 0,
+   "why": "Salir a + infinitive."
+  },
+  {
+   "before": "Mis amigos y yo ",
+   "after": " hasta el lago el sábado.",
+   "options": [
+    "caminamos",
+    "caminemos",
+    "caminaron"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: caminamos."
+  }
+ ],
+ "reading": {
+  "titleEs": "El reto de los diez mil pasos",
+  "paragraphs": [
+   "En una oficina de Austin, los empleados empezaron un reto: caminar diez mil pasos al día durante un mes. Cada persona usaba una aplicación para contar sus pasos. Al principio, muchos caminaban solo tres o cuatro mil.",
+   "Rosa, la contadora, empezó a caminar a la hora del almuerzo con dos compañeras. Su jefe, el señor Patel, dejó el carro en casa y caminó al trabajo varios días. Al final del mes, Rosa caminó más que nadie: casi trescientos cincuenta mil pasos. Su premio fue un par de zapatos deportivos. «Ahora no camino porque hay un reto», dice, «camino porque me gusta»."
+  ],
+  "comprehension": [
+   {
+    "before": "El reto era caminar ",
+    "after": ".",
+    "options": [
+     "diez mil pasos al día",
+     "cinco kilómetros",
+     "una hora al día"
+    ],
+    "answer": 0,
+    "why": "Ten thousand steps a day."
+   },
+   {
+    "before": "Rosa caminaba ",
+    "after": ".",
+    "options": [
+     "a la hora del almuerzo",
+     "por la noche",
+     "los domingos"
+    ],
+    "answer": 0,
+    "why": "At lunchtime."
+   },
+   {
+    "before": "El señor Patel dejó ",
+    "after": " en casa algunos días.",
+    "options": [
+     "el carro",
+     "el teléfono",
+     "la bicicleta"
+    ],
+    "answer": 0,
+    "why": "He left the car at home."
+   },
+   {
+    "before": "El premio de Rosa fue ",
+    "after": ".",
+    "options": [
+     "un par de zapatos deportivos",
+     "dinero",
+     "un día libre"
+    ],
+    "answer": 0,
+    "why": "A pair of sneakers."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo camina mucho.",
+   "right": "Yo camino mucho.",
+   "why": "The yo form ends in -o: camino."
+  },
+  {
+   "wrong": "Ayer camine al parque.",
+   "right": "Ayer caminé al parque.",
+   "why": "Without the accent, camine is the subjunctive."
+  },
+  {
+   "wrong": "Voy a la escuela en pie.",
+   "right": "Voy a la escuela a pie.",
+   "why": "On foot is a pie."
+  },
+  {
+   "wrong": "Caminé mañana.",
+   "right": "Voy a caminar mañana.",
+   "why": "For the future, use ir a + infinitive."
+  }
+ ],
+ "heritage": "In Mexico and the US people say «caminar»; in Spain «andar» is just as common for to walk. Heritage speakers may hear «dar una vuelta» or «dar un paseo» for going for a walk. Watch the accents in «caminé» and «caminó».",
+ "teacher": "Have students track their steps for a day and report in Spanish with caminé and caminamos, then compare who walked the most and where.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 7 searches to people in the United States who typed «spanish verb caminar». Searches ask for the word and the conjugation, so the page uses caminar as a regular model and compares it with andar and ir a pie.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

@@ -234,6 +234,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "andar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb andar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "ayudar",
   "level": "A1",
   "theme": "",
@@ -259,6 +266,20 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb caer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "cambiar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb cambiar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "caminar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb caminar: practice"
  },
  {
   "family": "verbs",
@@ -479,6 +500,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "limpiar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb limpiar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "llamar",
   "level": "A1",
   "theme": "",
@@ -497,6 +525,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb llevar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "manejar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb manejar: practice"
  },
  {
   "family": "verbs",
