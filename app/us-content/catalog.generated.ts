@@ -283,6 +283,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "crecer",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb crecer: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "creer",
   "level": "A2",
   "theme": "",
@@ -444,10 +451,24 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "mentir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mentir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "mirar",
   "level": "A1",
   "theme": "",
   "title": "Spanish verb mirar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "morir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb morir: practice"
  },
  {
   "family": "verbs",
@@ -462,6 +483,20 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb mover: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "nacer",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb nacer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "nadar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb nadar: practice"
  },
  {
   "family": "verbs",

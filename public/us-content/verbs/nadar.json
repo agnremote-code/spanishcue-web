@@ -1,0 +1,278 @@
+{
+ "verb": "nadar",
+ "meaning": "to swim",
+ "level": "A1",
+ "title": "Spanish Verb Nadar Practice: Conjugation, Uses and Quiz",
+ "description": "Practice the Spanish verb nadar: present and preterite forms, nadar vs bañarse, swimming words and ten questions that correct themselves. Free, no login.",
+ "h1": "Spanish verb nadar: practice",
+ "intro": "Nadar means to swim. It is a regular -ar verb, so it is a good model for practicing endings. Learn its forms, the words that go with it and the difference between nadar and bañarse.",
+ "demand": {
+  "query": "spanish verb nadar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To swim",
+   "example": "Nado en la piscina los lunes.",
+   "meaning": "I swim in the pool on Mondays."
+  },
+  {
+   "use": "Saber nadar: to know how to swim",
+   "example": "¿Sabes nadar?",
+   "meaning": "Can you swim?"
+  },
+  {
+   "use": "Swimming styles",
+   "example": "Mi hermana nada estilo libre.",
+   "meaning": "My sister swims freestyle."
+  },
+  {
+   "use": "Bañarse en el mar: to go in the sea",
+   "example": "Nos bañamos en el mar.",
+   "meaning": "We went into the sea."
+  },
+  {
+   "use": "Nadar en la abundancia: to be very rich",
+   "example": "Esa familia nada en la abundancia.",
+   "meaning": "That family is rolling in money."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "nado"
+  ],
+  [
+   "tú",
+   "nadas"
+  ],
+  [
+   "él / ella / usted",
+   "nada"
+  ],
+  [
+   "nosotros / nosotras",
+   "nadamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "nadan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "nadé"
+  ],
+  [
+   "tú",
+   "nadaste"
+  ],
+  [
+   "él / ella / usted",
+   "nadó"
+  ],
+  [
+   "nosotros / nosotras",
+   "nadamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "nadaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " treinta minutos cada mañana.",
+   "options": [
+    "nado",
+    "nada",
+    "nadé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: nado."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " en el lago o en la piscina?",
+   "options": [
+    "nadas",
+    "nades",
+    "nadan"
+   ],
+   "answer": 0,
+   "why": "Present tú: nadas."
+  },
+  {
+   "before": "Mi primo ",
+   "after": " en el equipo de la escuela.",
+   "options": [
+    "nada",
+    "nado",
+    "nadan"
+   ],
+   "answer": 0,
+   "why": "Present él: nada."
+  },
+  {
+   "before": "Los delfines ",
+   "after": " muy rápido.",
+   "options": [
+    "nadan",
+    "nada",
+    "nadamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: nadan."
+  },
+  {
+   "before": "Mi hermanita no sabe ",
+   "after": " todavía.",
+   "options": [
+    "nadar",
+    "nada",
+    "nadando"
+   ],
+   "answer": 0,
+   "why": "Saber + infinitive."
+  },
+  {
+   "before": "El verano pasado ",
+   "after": " en el mar Caribe por primera vez.",
+   "options": [
+    "nadé",
+    "nade",
+    "nadó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: nadé."
+  },
+  {
+   "before": "¿",
+   "after": " mucho en las vacaciones?",
+   "options": [
+    "Nadaste",
+    "Nadastes",
+    "Nadabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: nadaste."
+  },
+  {
+   "before": "La campeona ",
+   "after": " cien metros en un minuto.",
+   "options": [
+    "nadó",
+    "nado",
+    "nadé"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: nadó."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " hasta la isla y volvimos.",
+   "options": [
+    "nadamos",
+    "nademos",
+    "nadaron"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: nadamos."
+  },
+  {
+   "before": "No nadamos, solo nos ",
+   "after": " un rato en la playa.",
+   "options": [
+    "bañamos",
+    "nadamos",
+    "lavamos"
+   ],
+   "answer": 0,
+   "why": "Just going in the water: bañarse."
+  }
+ ],
+ "reading": {
+  "titleEs": "La nadadora de Puerto Rico",
+  "paragraphs": [
+   "Valeria tiene quince años y vive en Orlando. Nada desde los seis años, cuando su papá la llevó a una clase en la piscina del barrio. Al principio tenía miedo del agua, pero pronto nadaba mejor que todos sus compañeros.",
+   "Ahora nada en el equipo de su escuela. Entrena cinco días a la semana: los lunes y los miércoles nada estilo libre, y los martes y jueves, espalda. El mes pasado nadó en un campeonato en Miami y ganó una medalla de plata. Su sueño es nadar para Puerto Rico, el país de sus abuelos, en los Juegos Centroamericanos."
+  ],
+  "comprehension": [
+   {
+    "before": "Valeria nada desde ",
+    "after": ".",
+    "options": [
+     "los seis años",
+     "los quince años",
+     "el mes pasado"
+    ],
+    "answer": 0,
+    "why": "Since she was six."
+   },
+   {
+    "before": "Al principio, Valeria ",
+    "after": ".",
+    "options": [
+     "tenía miedo del agua",
+     "nadaba muy bien",
+     "no quería clases"
+    ],
+    "answer": 0,
+    "why": "She was afraid of the water."
+   },
+   {
+    "before": "En el campeonato de Miami ganó ",
+    "after": ".",
+    "options": [
+     "una medalla de plata",
+     "una medalla de oro",
+     "nada"
+    ],
+    "answer": 0,
+    "why": "A silver medal."
+   },
+   {
+    "before": "Su sueño es nadar para ",
+    "after": ".",
+    "options": [
+     "Puerto Rico",
+     "Estados Unidos",
+     "su escuela"
+    ],
+    "answer": 0,
+    "why": "For Puerto Rico."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo nada en el lago.",
+   "right": "Yo nado en el lago.",
+   "why": "The yo form ends in -o: nado."
+  },
+  {
+   "wrong": "¿Puedes nadar? (meaning do you know how)",
+   "right": "¿Sabes nadar?",
+   "why": "For a skill, Spanish uses saber + infinitive."
+  },
+  {
+   "wrong": "Ayer nade en la playa.",
+   "right": "Ayer nadé en la playa.",
+   "why": "Without the accent, nade is the subjunctive."
+  },
+  {
+   "wrong": "Nadamos en la ducha.",
+   "right": "Nos bañamos / nos duchamos.",
+   "why": "Nadar is swimming, not washing."
+  }
+ ],
+ "heritage": "Watch the double meaning of «nada»: it is the verb (she swims) and the word nothing. «No nada nada» means she doesn't swim at all. Heritage speakers also use «la alberca» (Mexico) or «la pileta» (Argentina) for the pool.",
+ "teacher": "Have students survey the class with ¿Sabes nadar? and ¿Dónde nadaste el verano pasado?, then make a quick bar chart in Spanish.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 7 searches to people in the United States who typed «spanish verb nadar». Searches ask for the conjugation and the word, so the page uses nadar as a regular model and adds the swimming vocabulary around it.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

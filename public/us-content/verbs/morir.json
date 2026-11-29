@@ -1,0 +1,278 @@
+{
+ "verb": "morir",
+ "meaning": "to die",
+ "level": "A2",
+ "title": "Spanish Verb Morir Practice: Muero, Murió, Morirse de and Quiz",
+ "description": "Practice the Spanish verb morir: the o to ue stem change, the preterite murió and murieron, morirse de hambre or risa and ten questions with explanations.",
+ "h1": "Spanish verb morir: practice",
+ "intro": "Morir means to die. It changes o to ue in the present (muero, mueres) and o to u in the third-person preterite (murió, murieron). It also appears in everyday expressions like morirse de risa. Practice it with care here.",
+ "demand": {
+  "query": "spanish verb morir",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To die",
+   "example": "Mi abuelo murió en 2019.",
+   "meaning": "My grandfather died in 2019."
+  },
+  {
+   "use": "Morir de: to die of",
+   "example": "Murió de un ataque al corazón.",
+   "meaning": "He died of a heart attack."
+  },
+  {
+   "use": "Morirse de hambre: to be starving",
+   "example": "¡Me muero de hambre!",
+   "meaning": "I'm starving!"
+  },
+  {
+   "use": "Morirse de risa: to crack up",
+   "example": "Nos morimos de risa con el video.",
+   "meaning": "We cracked up at the video."
+  },
+  {
+   "use": "Morirse por: to be dying to",
+   "example": "Me muero por verte.",
+   "meaning": "I'm dying to see you."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "muero"
+  ],
+  [
+   "tú",
+   "mueres"
+  ],
+  [
+   "él / ella / usted",
+   "muere"
+  ],
+  [
+   "nosotros / nosotras",
+   "morimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "mueren"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "morí"
+  ],
+  [
+   "tú",
+   "moriste"
+  ],
+  [
+   "él / ella / usted",
+   "murió"
+  ],
+  [
+   "nosotros / nosotras",
+   "morimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "murieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "¡Me ",
+   "after": " de hambre! ¿Cuándo comemos?",
+   "options": [
+    "muero",
+    "moro",
+    "muere"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: me muero."
+  },
+  {
+   "before": "Tú te ",
+   "after": " de risa con ese programa.",
+   "options": [
+    "mueres",
+    "mores",
+    "mueras"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: te mueres."
+  },
+  {
+   "before": "En otoño, las hojas cambian de color y la planta ",
+   "after": " poco a poco.",
+   "options": [
+    "muere",
+    "more",
+    "mueren"
+   ],
+   "answer": 0,
+   "why": "Present: muere."
+  },
+  {
+   "before": "Nosotros nos ",
+   "after": " de ganas de ir al concierto.",
+   "options": [
+    "morimos",
+    "muerimos",
+    "mueren"
+   ],
+   "answer": 0,
+   "why": "Nosotros keeps the o: morimos."
+  },
+  {
+   "before": "Sin agua, las flores ",
+   "after": " en pocos días.",
+   "options": [
+    "mueren",
+    "moren",
+    "muere"
+   ],
+   "answer": 0,
+   "why": "Stem change in ellos: mueren."
+  },
+  {
+   "before": "Gabriel García Márquez ",
+   "after": " en la Ciudad de México en 2014.",
+   "options": [
+    "murió",
+    "morió",
+    "muerió"
+   ],
+   "answer": 0,
+   "why": "Third person preterite: murió."
+  },
+  {
+   "before": "Muchos soldados ",
+   "after": " en esa batalla.",
+   "options": [
+    "murieron",
+    "morieron",
+    "murió"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: murieron."
+  },
+  {
+   "before": "Ayer casi me ",
+   "after": " de vergüenza en la presentación.",
+   "options": [
+    "morí",
+    "murí",
+    "muero ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: morí, no change."
+  },
+  {
+   "before": "Mi abuela murió ",
+   "after": " cáncer.",
+   "options": [
+    "de",
+    "por",
+    "con"
+   ],
+   "answer": 0,
+   "why": "Cause of death: morir de."
+  },
+  {
+   "before": "Me muero ",
+   "after": " probar la comida peruana.",
+   "options": [
+    "por",
+    "de",
+    "a"
+   ],
+   "answer": 0,
+   "why": "Dying to: morirse por."
+  }
+ ],
+ "reading": {
+  "titleEs": "El altar de la familia Reyes",
+  "paragraphs": [
+   "Cada año, a finales de octubre, la familia Reyes prepara un altar en su casa de Tucson para el Día de Muertos. Ponen fotos de los familiares que murieron: el bisabuelo Ernesto, que murió en México en 1990, y la tía Lupe, que murió hace tres años.",
+   "En el altar hay flores de cempasúchil, velas, pan de muerto y la comida favorita de cada persona. Para la familia no es un día triste. Los abuelos cuentan historias y todos se mueren de risa con las anécdotas del bisabuelo, que era muy bromista. Como dice la abuela: «Una persona muere de verdad cuando nadie la recuerda»."
+  ],
+  "comprehension": [
+   {
+    "before": "La familia Reyes prepara el altar ",
+    "after": ".",
+    "options": [
+     "a finales de octubre",
+     "en Navidad",
+     "en su cumpleaños"
+    ],
+    "answer": 0,
+    "why": "At the end of October."
+   },
+   {
+    "before": "El bisabuelo Ernesto murió en ",
+    "after": ".",
+    "options": [
+     "México",
+     "Tucson",
+     "España"
+    ],
+    "answer": 0,
+    "why": "He died in Mexico."
+   },
+   {
+    "before": "En el altar hay flores de ",
+    "after": ".",
+    "options": [
+     "cempasúchil",
+     "rosas",
+     "tulipanes"
+    ],
+    "answer": 0,
+    "why": "Marigolds: cempasúchil."
+   },
+   {
+    "before": "Según la abuela, una persona muere de verdad cuando ",
+    "after": ".",
+    "options": [
+     "nadie la recuerda",
+     "es vieja",
+     "se va lejos"
+    ],
+    "answer": 0,
+    "why": "When no one remembers them."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Él morió en 1990.",
+   "right": "Él murió en 1990.",
+   "why": "In the third-person preterite, o becomes u: murió."
+  },
+  {
+   "wrong": "Yo moro de hambre.",
+   "right": "Me muero de hambre.",
+   "why": "Morir changes o to ue, and the expression is reflexive: me muero."
+  },
+  {
+   "wrong": "Murió por una enfermedad.",
+   "right": "Murió de una enfermedad.",
+   "why": "The cause of death takes de."
+  },
+  {
+   "wrong": "Está muerto en 2010.",
+   "right": "Murió en 2010.",
+   "why": "For the event, use murió; muerto describes a state."
+  }
+ ],
+ "heritage": "Heritage speakers often use the expressions «me muero de hambre» or «me muero de sueño» at home; they are natural, not dramatic. For the event of dying, Spanish speakers also say «falleció», a softer, more formal word used in news and condolences.",
+ "teacher": "Connect the verb to Día de Muertos: students write three sentences about a famous Hispanic figure who died, with murió and morir de, then present the figure's legacy.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 7 searches to people in the United States who typed «spanish verb morir». Searches ask for the conjugation, so the page shows the two stem changes, ue in the present and u in murió, with respectful examples.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
