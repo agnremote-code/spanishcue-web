@@ -1,0 +1,2044 @@
+{
+  "game": "tatuajes",
+  "level": "B1",
+  "items": [
+    {
+      "id": "abuela",
+      "title": "Un secreto de 1965",
+      "place": "La sala de espera",
+      "context": "La clienta más mayor del día habla con la dueña antes de pasar a la camilla.",
+      "speakers": [
+        {
+          "name": "Remedios",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Cuando me las hice, en 1965, me temblaban las piernas. Me las hizo un marinero en el puerto, con una aguja de coser y tinta china. Si mi padre se hubiera enterado, me encierra en casa un año."
+        },
+        {
+          "s": 1,
+          "text": "¿Y nunca le contó a nadie lo que significan?"
+        },
+        {
+          "s": 0,
+          "text": "A nadie. Me casé con otro hombre, un hombre bueno, y fuimos felices cuarenta años. Pero estas dos letras eran mías. Las escondí debajo del reloj toda la vida."
+        },
+        {
+          "s": 1,
+          "text": "Le propongo algo: la golondrina vuela desde las letras hacia la mano. Así las letras no se tapan; se van de viaje."
+        },
+        {
+          "s": 0,
+          "text": "Qué bonito. Pero ponla pequeña, que a mi edad la piel no da para mucho. Y si viene mi hija, tú no sabes nada."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con qué le hicieron las letras en 1965?",
+          "options": [
+            "Con una máquina",
+            "Con una aguja de coser",
+            "Con un bolígrafo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué habría hecho su padre?",
+          "options": [
+            "Encerrarla en casa un año",
+            "Llevarla al médico",
+            "Mandarla al campo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo fue su matrimonio?",
+          "options": [
+            "Corto y difícil",
+            "Feliz",
+            "Bastante aburrido, aunque tranquilo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué propone Mónica con la golondrina?",
+          "options": [
+            "Que tape las letras por completo",
+            "Que sea muy grande",
+            "Que salga de las letras"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué secreto guardó alguien de tu familia durante años?",
+          "model": "Mi abuelo tocaba en una banda de rock y nadie lo sabía."
+        },
+        {
+          "q": "¿Qué te habrían dicho tus padres si hubieras hecho algo atrevido a los diecinueve?",
+          "model": "Me habrían quitado la paga un mes."
+        },
+        {
+          "q": "¿Cómo le aconsejarías a una persona mayor que quiere un tatuaje?",
+          "model": "Le diría que lo haga pequeño y en un sitio que le guste mirar."
+        }
+      ],
+      "gaps": "Le propongo algo: la [golondrina] vuela desde las letras hacia la [mano]. Así las letras no se [tapan]; se van de [viaje].",
+      "glossary": [
+        {
+          "word": "tinta china",
+          "meaning": "tinta negra muy fuerte para dibujar"
+        },
+        {
+          "word": "enterado",
+          "meaning": "llegar a saber algo"
+        },
+        {
+          "word": "temblaban",
+          "meaning": "moverse sin querer, por miedo o frío"
+        }
+      ]
+    },
+    {
+      "id": "huella",
+      "title": "Un compañero de quince años",
+      "place": "La acera",
+      "context": "Un jubilado espera fuera del local porque su perro se niega a cruzar la puerta.",
+      "speakers": [
+        {
+          "name": "Fermín",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lo encontré hace quince años en una caja de zapatos, al lado de un contenedor. Cabía en una mano. Mi mujer había muerto ese invierno y yo no salía de casa."
+        },
+        {
+          "s": 1,
+          "text": "Y él le obligó a salir."
+        },
+        {
+          "s": 0,
+          "text": "Tres veces al día, con lluvia o con sol. Ahora el veterinario dice que le quedan unos meses. Quiero llevarlo conmigo cuando él ya no esté."
+        },
+        {
+          "s": 1,
+          "text": "Le aconsejo que no copiemos una huella cualquiera de internet. Vamos a tomar la suya, con tinta de sellos, aquí mismo en la acera. Así cada línea es de Tango."
+        },
+        {
+          "s": 0,
+          "text": "¿Y si se mueve?"
+        },
+        {
+          "s": 1,
+          "text": "Si se mueve, repetimos. Tenemos toda la tarde. Y una bolsa de galletas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde encontró Fermín al perro?",
+          "options": [
+            "En la playa, en verano",
+            "Junto a un contenedor",
+            "En una tienda de animales"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pasaba a Fermín ese invierno?",
+          "options": [
+            "Estaba de viaje",
+            "No salía de casa",
+            "Trabajaba muchas horas en el puerto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué aconseja Yoli?",
+          "options": [
+            "Tomar la huella real de Tango",
+            "Buscar una huella en internet",
+            "Esperar a que el perro duerma"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pasa si el perro se mueve?",
+          "options": [
+            "Lo repiten",
+            "Lo dejan para otro día",
+            "Usan una foto antigua del perro"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué animal o persona te sacó de casa en un mal momento?",
+          "model": "Mi vecina me llevaba a caminar cada mañana."
+        },
+        {
+          "q": "¿Qué recuerdo físico guardas de alguien que quieres?",
+          "model": "Guardo una bufanda que tejió mi abuela."
+        },
+        {
+          "q": "¿Qué le aconsejarías a alguien que tiene un animal muy mayor?",
+          "model": "Que disfrute cada paseo y no piense tanto en el final."
+        }
+      ],
+      "gaps": "Le aconsejo que no copiemos una [huella] cualquiera de internet. Vamos a tomar la suya, con tinta de [sellos], aquí mismo en la [acera]. Así cada [línea] es de Tango.",
+      "glossary": [
+        {
+          "word": "contenedor",
+          "meaning": "recipiente grande para la basura"
+        },
+        {
+          "word": "cabía",
+          "meaning": "tener espacio suficiente dentro de algo"
+        },
+        {
+          "word": "obligó",
+          "meaning": "hacer que alguien haga algo sin elegir"
+        }
+      ]
+    },
+    {
+      "id": "pareja",
+      "title": "Amor de karaoke",
+      "place": "El mostrador",
+      "context": "Dos jóvenes muy enamorados piden tatuarse el nombre del otro.",
+      "speakers": [
+        {
+          "name": "Kevin",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Naiara",
+          "country": "Puerto Rico",
+          "voice": "es-PR-KarinaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lo tenemos decidido: su nombre en mi cuello y el mío en su brazo."
+        },
+        {
+          "s": 2,
+          "text": "Antes de reservar, déjenme contarles algo. En treinta años he tapado unos doscientos nombres. Casi todos de parejas que llevaban menos de un año."
+        },
+        {
+          "s": 1,
+          "text": "Pero lo nuestro es diferente. Nos conocimos hace tres semanas en un karaoke y él cantó una balada tan mal que me pasé la noche riendo."
+        },
+        {
+          "s": 2,
+          "text": "Precisamente por eso. Si les sale bien, en diez años se reirán de este día. Si les sale mal, me pagarán otra vez para taparlo."
+        },
+        {
+          "s": 0,
+          "text": "¿Entonces qué nos recomienda?"
+        },
+        {
+          "s": 2,
+          "text": "Algo que cuente su historia sin firmar un contrato: dos micrófonos pequeños. Y si dentro de un año siguen juntos, vuelven y les escribo los nombres gratis."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos nombres ha tapado Mónica?",
+          "options": [
+            "Unos doscientos",
+            "Unos veinte, más o menos",
+            "Más de mil"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hizo Naiara en el karaoke?",
+          "options": [
+            "Cantó una balada",
+            "Se fue a casa temprano porque estaba aburrida",
+            "Se rió toda la noche"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué les recomienda Mónica?",
+          "options": [
+            "Las iniciales",
+            "Esperar un año",
+            "Dos micrófonos pequeños"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué promete Mónica si siguen juntos en un año?",
+          "options": [
+            "Escribir los nombres gratis",
+            "Invitarlos a cenar",
+            "Un descuento pequeño"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué decisión tomaste demasiado rápido por amor?",
+          "model": "Me mudé de ciudad después de dos meses de relación."
+        },
+        {
+          "q": "¿Qué le aconsejarías a una pareja que quiere tatuarse los nombres?",
+          "model": "Que esperen al menos un año y luego decidan."
+        },
+        {
+          "q": "¿Qué te hace reír cuando recuerdas cómo conociste a alguien?",
+          "model": "Que le tiré el café encima el primer día."
+        }
+      ],
+      "gaps": "Si les sale bien, en diez años se [reirán] de este día. Si les sale [mal], me pagarán otra vez para [taparlo]. ¿Entonces qué nos [recomienda]?",
+      "glossary": [
+        {
+          "word": "reservar",
+          "meaning": "pedir una hora o un sitio antes"
+        },
+        {
+          "word": "balada",
+          "meaning": "canción lenta y romántica"
+        },
+        {
+          "word": "contrato",
+          "meaning": "acuerdo firmado y obligatorio"
+        }
+      ]
+    },
+    {
+      "id": "menor",
+      "title": "Diecisiete y medio",
+      "place": "El mostrador",
+      "context": "Un adolescente con un documento ajeno insiste en el mostrador del estudio.",
+      "speakers": [
+        {
+          "name": "Thiago",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Liliana",
+          "country": "Paraguay",
+          "voice": "es-PY-TaniaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Mira, Thiago, la ley es clara: hasta los dieciocho, no. Y menos con el carné de tu hermano Iván."
+        },
+        {
+          "s": 0,
+          "text": "Pero es por mi madre. Quiero escribir «Mamá» con una rosa, porque ella sacó adelante la casa sola cuando mi padre se fue."
+        },
+        {
+          "s": 2,
+          "text": "Y tu madre está aquí."
+        },
+        {
+          "s": 0,
+          "text": "¡Mamá! ¿No estabas en el café de enfrente?"
+        },
+        {
+          "s": 2,
+          "text": "Estaba. Te vi entrar con la chaqueta de tu hermano y supe todo. Thiago, me encanta la idea. Pero si te tatúas a escondidas, el regalo me duele a mí."
+        },
+        {
+          "s": 1,
+          "text": "Les propongo algo: hoy diseño la rosa con él, y en marzo, cuando cumpla dieciocho, viene con su madre y la hacemos juntos."
+        },
+        {
+          "s": 2,
+          "text": "Y yo me hago otra igual. Pero en la mía pone «Thiago»."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué quiere Thiago el tatuaje?",
+          "options": [
+            "Para homenajear a su madre",
+            "Para parecer mayor",
+            "Porque su hermano Iván tiene uno igual en el brazo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo supo la madre lo que pasaba?",
+          "options": [
+            "Lo vio con la chaqueta del hermano",
+            "Iván se lo contó",
+            "Mónica la llamó por teléfono"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué propone Mónica?",
+          "options": [
+            "Tatuar solo la rosa hoy",
+            "Diseñar hoy y tatuar en marzo",
+            "Olvidar la idea para siempre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué decide hacer la madre?",
+          "options": [
+            "Castigarlo un mes",
+            "Pagar el tatuaje de su hijo",
+            "Tatuarse el nombre de su hijo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hiciste a escondidas de adolescente?",
+          "model": "Fui a un concierto diciendo que estaba estudiando."
+        },
+        {
+          "q": "¿Qué persona de tu familia sacó adelante la casa?",
+          "model": "Mi abuela, que trabajaba en el mercado."
+        },
+        {
+          "q": "¿Qué le aconsejarías a un chico de diecisiete que quiere tatuarse ya?",
+          "model": "Que diseñe ahora y espere unos meses."
+        }
+      ],
+      "gaps": "Les propongo algo: hoy [diseño] la rosa con él, y en marzo, cuando [cumpla] dieciocho, viene con su [madre] y la hacemos [juntos].",
+      "glossary": [
+        {
+          "word": "a escondidas",
+          "meaning": "en secreto, sin que nadie lo vea"
+        },
+        {
+          "word": "sacó adelante",
+          "meaning": "conseguir que algo funcione con esfuerzo"
+        },
+        {
+          "word": "ley",
+          "meaning": "regla oficial de un país"
+        }
+      ]
+    },
+    {
+      "id": "vecina",
+      "title": "La vecina del primer piso",
+      "place": "El mostrador",
+      "context": "Una señora del edificio baja en zapatillas para hablar con la tatuadora.",
+      "speakers": [
+        {
+          "name": "Encarna",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Llevo treinta y cinco años escuchando sus máquinas. Cuando abrieron, en el noventa y uno, puse una queja en el ayuntamiento. Dos, en realidad."
+        },
+        {
+          "s": 1,
+          "text": "Lo sé. Mónica todavía guarda la carta."
+        },
+        {
+          "s": 0,
+          "text": "Pues que la tire. Con los años me acostumbré. Mi marido roncaba y ustedes zumbaban; entre los dos no dormía nadie. Él ya no está, y ahora el zumbido me acompaña."
+        },
+        {
+          "s": 1,
+          "text": "Esta mañana fui a verla porque no bajó por el periódico."
+        },
+        {
+          "s": 0,
+          "text": "Me quedé dormida. ¡Por primera vez en años! Y me desperté asustada porque no oía nada."
+        },
+        {
+          "s": 1,
+          "text": "¿Sabe qué le recomiendo? Que baje a vernos trabajar alguna tarde. Café gratis y conversación."
+        },
+        {
+          "s": 0,
+          "text": "Hecho. Y si me gusta, me haré algo pequeño. Una abeja, por ejemplo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas quejas puso Encarna?",
+          "options": [
+            "Una",
+            "Dos",
+            "Cuatro, todas el mismo año"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hacía el marido de Encarna?",
+          "options": [
+            "Roncaba",
+            "Trabajaba de noche en una fábrica",
+            "Arreglaba relojes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué subió Yoli a verla?",
+          "options": [
+            "Escuchó un ruido raro arriba",
+            "No había bajado por el periódico",
+            "Mónica se lo pidió"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tatuaje imagina Encarna?",
+          "options": [
+            "Una abeja",
+            "Una golondrina como la de Remedios",
+            "Un gato"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ruido te molestaba y ahora te acompaña?",
+          "model": "El tren de la noche; ahora me ayuda a dormir."
+        },
+        {
+          "q": "¿Qué persona de tu edificio te sorprendió con el tiempo?",
+          "model": "El señor serio del cuarto, que resultó ser muy divertido."
+        },
+        {
+          "q": "¿Qué costumbre tienes para saber que todo está bien en casa?",
+          "model": "Riego las plantas cada mañana a la misma hora."
+        }
+      ],
+      "gaps": "Mi marido [roncaba] y ustedes [zumbaban]; entre los dos no dormía [nadie]. Él ya no está, y ahora el zumbido me [acompaña].",
+      "glossary": [
+        {
+          "word": "queja",
+          "meaning": "protesta formal por algo que molesta"
+        },
+        {
+          "word": "roncaba",
+          "meaning": "hacer ruido al dormir"
+        },
+        {
+          "word": "acostumbré",
+          "meaning": "dejar de notar algo por la repetición"
+        }
+      ]
+    },
+    {
+      "id": "marinero",
+      "title": "Rosa no era una mujer",
+      "place": "El puesto de Yoli",
+      "context": "Un marinero jubilado sin camisa espera en la silla de la tatuadora tradicional.",
+      "speakers": [
+        {
+          "name": "Baltasar",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Estos tatuajes son de los buenos, de los antiguos. ¿Quién se los hizo?"
+        },
+        {
+          "s": 0,
+          "text": "Cada uno en un puerto distinto. La golondrina, en Lisboa, cuando crucé el Atlántico por primera vez. El ancla vieja, en Veracruz. Nueve en total."
+        },
+        {
+          "s": 1,
+          "text": "¿Y el corazón de «Rosa»? Seguro que hay una historia de amor detrás."
+        },
+        {
+          "s": 0,
+          "text": "La hay, pero no la que piensas. Rosa fue mi primer barco, en 1979. Mi mujer, Carmen, tardó años en creérselo. Durante una época dormía en el sofá cada vez que hablaba de Rosa."
+        },
+        {
+          "s": 1,
+          "text": "Le aconsejo una cosa: hoy, al lado del corazón, un pequeño barco con su nombre en la vela. Así Carmen tiene pruebas."
+        },
+        {
+          "s": 0,
+          "text": "Mejor un ancla con una C. Ya no navego, y mi último puerto es ella."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde se hizo la golondrina?",
+          "options": [
+            "En Veracruz",
+            "En Lisboa",
+            "En Cádiz, cuando volvió de Cuba"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hacía Baltasar cuando hablaba de Rosa?",
+          "options": [
+            "Cambiaba de tema rápido",
+            "Se ponía muy triste y salía a caminar",
+            "Dormía en el sofá"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué aconseja Yoli?",
+          "options": [
+            "Un barco con su nombre en la vela",
+            "Borrar el corazón",
+            "Un retrato de Carmen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué prefiere Baltasar al final?",
+          "options": [
+            "Un barco grande con velas",
+            "Un ancla con una C",
+            "Nada, solo mirar"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué malentendido tuviste con tu pareja o tu familia?",
+          "model": "Mi madre pensó que «Max» era un novio; era mi profesor de piano."
+        },
+        {
+          "q": "¿Qué viaje marcó un antes y un después en tu vida?",
+          "model": "Mi primer viaje a México, a los veinte años."
+        },
+        {
+          "q": "¿Qué prueba le darías a alguien que no te cree?",
+          "model": "Le enseñaría las fotos y los billetes."
+        }
+      ],
+      "gaps": "Le aconsejo una cosa: hoy, al lado del [corazón], un pequeño barco con su nombre en la [vela]. Así Carmen tiene [pruebas]. Mejor un ancla con una [C].",
+      "glossary": [
+        {
+          "word": "crucé",
+          "meaning": "fui de un lado al otro"
+        },
+        {
+          "word": "vela",
+          "meaning": "tela que mueve un barco con el viento"
+        },
+        {
+          "word": "pruebas",
+          "meaning": "cosas que demuestran algo"
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "title": "Pollo frito para siempre",
+      "place": "El puesto de Bruno",
+      "context": "Un joven deportista llega con una imagen impresa y mucha seguridad.",
+      "speakers": [
+        {
+          "name": "Jonás",
+          "country": "Honduras",
+          "voice": "es-HN-CarlosNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lo encontré en una web de símbolos orientales. Significa «fuerza». Lo quiero grande, en el antebrazo, para el gimnasio."
+        },
+        {
+          "s": 1,
+          "text": "Jonás, yo estuve dos años en Osaka antes de dedicarme a esto. Siento decírtelo, pero esto no es «fuerza»."
+        },
+        {
+          "s": 0,
+          "text": "¿Cómo que no? Ya se lo enseñé a medio gimnasio."
+        },
+        {
+          "s": 1,
+          "text": "Es la carta de un restaurante. Dice «pollo frito». Si te lo hago, cada vez que vayas a un restaurante japonés, el camarero se va a reír."
+        },
+        {
+          "s": 0,
+          "text": "Pues mira, a lo mejor me lo hago igual. Me encanta el pollo frito."
+        },
+        {
+          "s": 1,
+          "text": "Te aconsejo pensarlo una semana. Si en siete días todavía quieres pollo frito, te lo hago con la mejor letra de mi vida."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Para qué quiere Jonás el tatuaje?",
+          "options": [
+            "Para una novia",
+            "Para el gimnasio",
+            "Para recordar un viaje a Japón con su familia"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuánto tiempo vivió Bruno en Osaka?",
+          "options": [
+            "Seis meses, con una beca",
+            "Diez años",
+            "Dos años"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasará en los restaurantes japoneses, según Bruno?",
+          "options": [
+            "El camarero se reirá",
+            "Le harán un descuento",
+            "No lo dejarán entrar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le aconseja Bruno?",
+          "options": [
+            "Hacérselo hoy",
+            "Estudiar japonés",
+            "Pensarlo una semana"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cosa compraste o hiciste sin informarte bien?",
+          "model": "Compré un sofá enorme que no cabía por la puerta."
+        },
+        {
+          "q": "¿Qué error tuyo terminó gustándote?",
+          "model": "Me corté mal el flequillo y al final me quedó bien."
+        },
+        {
+          "q": "¿Qué le aconsejarías a alguien que quiere tatuarse en un idioma que no habla?",
+          "model": "Que lo consulte con alguien nativo antes."
+        }
+      ],
+      "gaps": "Si te lo hago, cada vez que vayas a un [restaurante] japonés, el [camarero] se va a [reír]. Pues mira, a lo mejor me lo hago [igual].",
+      "glossary": [
+        {
+          "word": "antebrazo",
+          "meaning": "parte del brazo entre la mano y el codo"
+        },
+        {
+          "word": "carta",
+          "meaning": "aquí, lista de platos de un restaurante"
+        },
+        {
+          "word": "dedicarme",
+          "meaning": "tener algo como trabajo"
+        }
+      ]
+    },
+    {
+      "id": "tapar",
+      "title": "Una ese de más",
+      "place": "El puesto de Yoli",
+      "context": "Un cliente de treinta y tantos enseña un nombre antiguo en el antebrazo.",
+      "speakers": [
+        {
+          "name": "Ulises",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "En 2015 me tatué «Vanessa». Estuvimos juntos cuatro años y se fue a vivir a Canadá con un profesor de surf."
+        },
+        {
+          "s": 1,
+          "text": "Clásico. ¿Y ahora qué quieres? ¿Una pantera encima?"
+        },
+        {
+          "s": 0,
+          "text": "Ahí está el problema. Mi novia actual se llama Vanesa, pero con una ese. Cuando lo vio, se rió. Ahora dice que no se ríe tanto."
+        },
+        {
+          "s": 1,
+          "text": "Mira, tienes dos opciones. La rápida: tapo una ese con una estrella y ya está. La honesta: lo cubrimos entero con algo tuyo, que no sea de ninguna Vanesa."
+        },
+        {
+          "s": 0,
+          "text": "¿Y cuál me aconsejas?"
+        },
+        {
+          "s": 1,
+          "text": "La honesta. Si la estrella sale mal, vas a tener a las dos Vanesas en el brazo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A dónde se fue la exnovia?",
+          "options": [
+            "A Australia con una amiga",
+            "A Canadá",
+            "A México"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo reaccionó la novia actual al principio?",
+          "options": [
+            "Se enfadó muchísimo y se fue",
+            "Lloró",
+            "Se rió"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es la opción rápida?",
+          "options": [
+            "Borrar todo con láser",
+            "Escribir otro nombre encima",
+            "Tapar una ese con una estrella"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué opción aconseja Yoli?",
+          "options": [
+            "La honesta",
+            "La rápida",
+            "Ninguna; esperar unos meses y luego decidir"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cosa de una relación pasada todavía conservas?",
+          "model": "Una taza con un dibujo que me regaló."
+        },
+        {
+          "q": "¿Cuándo elegiste la opción honesta aunque era más difícil?",
+          "model": "Cuando dije en el trabajo que el error era mío."
+        },
+        {
+          "q": "¿Qué consejo le darías a alguien que tiene el nombre de su ex en la piel?",
+          "model": "Que lo transforme en un dibujo que le guste de verdad."
+        }
+      ],
+      "gaps": "La rápida: tapo una ese con una [estrella] y ya está. La [honesta]: lo cubrimos [entero] con algo tuyo, que no sea de ninguna [Vanesa].",
+      "glossary": [
+        {
+          "word": "cubrimos",
+          "meaning": "tapar por completo"
+        },
+        {
+          "word": "honesta",
+          "meaning": "sincera, sin trampas"
+        },
+        {
+          "word": "pantera",
+          "meaning": "felino grande y negro"
+        }
+      ]
+    },
+    {
+      "id": "cirujana",
+      "title": "Una coma bajo el guante",
+      "place": "La cabina privada",
+      "context": "Una médica de cuarenta y cuatro años pide intimidad y se sienta detrás de la cortina.",
+      "speakers": [
+        {
+          "name": "Elena",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Te lo digo antes de empezar: soy cirujana cardiaca, opero corazones desde hace quince años y no me tiembla la mano. Pero si veo una aguja acercándose a mí, me desmayo."
+        },
+        {
+          "s": 1,
+          "text": "Entonces no la verá. ¿Qué quiere?"
+        },
+        {
+          "s": 0,
+          "text": "Una coma. Diminuta, en el dedo anular, donde antes llevaba el anillo. Bajo el guante nadie la verá en el quirófano."
+        },
+        {
+          "s": 1,
+          "text": "¿Por qué una coma?"
+        },
+        {
+          "s": 0,
+          "text": "Porque cuando me divorcié pensé que era un punto final. Y no lo era. La vida continuó, y mejor."
+        },
+        {
+          "s": 1,
+          "text": "Le recomiendo mirar esa lámina de la pared y contarme una operación difícil. Cuando termine la historia, habremos terminado nosotros."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tipo de cirujana es Elena?",
+          "options": [
+            "Plástica, de cara",
+            "De huesos",
+            "Cardiaca"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué llevaba antes en el dedo anular?",
+          "options": [
+            "Una cicatriz pequeña",
+            "Un anillo",
+            "Un reloj inteligente en la muñeca"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pensó Elena cuando se divorció?",
+          "options": [
+            "Que era un punto final",
+            "Que era una coma",
+            "Que tenía que cambiar de ciudad y de trabajo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le recomienda Bruno?",
+          "options": [
+            "Cerrar los ojos",
+            "Contar una operación difícil",
+            "Tomar un vaso de agua con azúcar"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué te da miedo aunque en otras cosas tienes mucho valor?",
+          "model": "Hablo en público sin problema, pero me dan miedo los ascensores."
+        },
+        {
+          "q": "¿Qué final resultó ser un comienzo en tu vida?",
+          "model": "Dejar mi primera carrera me llevó a la que me gusta."
+        },
+        {
+          "q": "¿Qué le recomiendas a alguien para distraerse del dolor?",
+          "model": "Que cuente una historia larga o que cante."
+        }
+      ],
+      "gaps": "Porque cuando me [divorcié] pensé que era un punto [final]. Y no lo era. La vida [continuó], y [mejor].",
+      "glossary": [
+        {
+          "word": "quirófano",
+          "meaning": "sala donde se opera"
+        },
+        {
+          "word": "desmayo",
+          "meaning": "perder el conocimiento un momento"
+        },
+        {
+          "word": "lámina",
+          "meaning": "dibujo o imagen impresa en papel"
+        }
+      ]
+    },
+    {
+      "id": "retrato",
+      "title": "Setenta y dos años sin arrugas",
+      "place": "El puesto de Dante",
+      "context": "Una hija y una señora mayor discuten con el retratista sobre una foto.",
+      "speakers": [
+        {
+          "name": "Patricia",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        },
+        {
+          "name": "Chabela",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        },
+        {
+          "name": "Dante",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Dante, quiero a mi madre en el brazo ahora que la tengo conmigo, no cuando ya no esté."
+        },
+        {
+          "s": 1,
+          "text": "Y yo encantada, pero que use la foto de mi boda, de 1975. Estaba guapísima."
+        },
+        {
+          "s": 2,
+          "text": "Doña Chabela, si uso esa foto, el tatuaje será de una mujer de veinticinco años que su hija no conoció."
+        },
+        {
+          "s": 1,
+          "text": "Pues que me conozca ahora. ¿Tú sabes cuánto me costaron estas arrugas?"
+        },
+        {
+          "s": 0,
+          "text": "Por eso las quiero. Esta de la frente es de cuando me escapé a un concierto a los quince años. Te la gané yo."
+        },
+        {
+          "s": 2,
+          "text": "Les propongo algo: hago la cara de hoy, con sus arrugas, pero con el peinado de la boda. Y tardaré seis horas, así que les recomiendo traer comida."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué quiere Patricia el retrato ahora?",
+          "options": [
+            "Porque su madre está viva",
+            "Porque es su cumpleaños",
+            "Porque se va a vivir a otro país el mes que viene"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De qué año es la foto de la boda?",
+          "options": [
+            "De 1985",
+            "De 1957, en el pueblo",
+            "De 1975"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué es la arruga de la frente?",
+          "options": [
+            "Del sol de la playa",
+            "De una escapada a un concierto",
+            "De preocuparse por dinero"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué propone Dante?",
+          "options": [
+            "Usar la foto de la boda",
+            "Hacer dos retratos",
+            "Mezclar las dos épocas"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A quién le harías un homenaje mientras está vivo?",
+          "model": "A mi profesora de primaria, que me enseñó a leer."
+        },
+        {
+          "q": "¿Qué arruga o cicatriz tuya tiene la culpa de otra persona?",
+          "model": "Una cicatriz en la rodilla por una carrera con mi primo."
+        },
+        {
+          "q": "¿Qué foto tuya del pasado elegirías para un retrato?",
+          "model": "Una de mis veinte años, riéndome en la playa."
+        }
+      ],
+      "gaps": "Por eso las [quiero]. Esta de la frente es de cuando me [escapé] a un [concierto] a los quince años. Te la gané [yo].",
+      "glossary": [
+        {
+          "word": "guapísima",
+          "meaning": "muy, muy guapa"
+        },
+        {
+          "word": "escapé",
+          "meaning": "irse sin permiso"
+        },
+        {
+          "word": "peinado",
+          "meaning": "forma de llevar el pelo"
+        }
+      ]
+    },
+    {
+      "id": "jefa",
+      "title": "La silla de al lado",
+      "place": "El salón de tatuaje",
+      "context": "Un contador muy formal descubre quién está en la camilla de enfrente.",
+      "speakers": [
+        {
+          "name": "Gonzalo",
+          "country": "Colombia",
+          "voice": "es-CO-GonzaloNeural"
+        },
+        {
+          "name": "Leonor",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Gonzalo, qué sorpresa. El hombre de las corbatas grises, en un estudio de tatuajes."
+        },
+        {
+          "s": 0,
+          "text": "Doña Leonor… Le juro que nunca había hecho nada así. Tengo treinta y ocho años y mi vida es una hoja de cálculo."
+        },
+        {
+          "s": 1,
+          "text": "Yo voy por el quinto. Me hice el primero a tu edad, la semana que me ascendieron. Fue mi manera de decirme: también eres tú, no solo el cargo."
+        },
+        {
+          "s": 0,
+          "text": "¿Y nunca ha tenido problemas en la empresa?"
+        },
+        {
+          "s": 1,
+          "text": "La directora general tiene una serpiente en la espalda. Te lo cuento porque eres discreto."
+        },
+        {
+          "s": 0,
+          "text": "Entonces me atrevo. Quería una calculadora pequeña, pero ahora no sé."
+        },
+        {
+          "s": 1,
+          "text": "Te aconsejo algo que no tenga que ver con el trabajo. La oficina ya se queda con cuarenta horas de tu semana."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo describe Gonzalo su vida?",
+          "options": [
+            "Como una hoja de cálculo",
+            "Como una aventura",
+            "Como un viaje largo sin destino claro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuándo se hizo Leonor el primer tatuaje?",
+          "options": [
+            "Al terminar la carrera",
+            "El día de su boda",
+            "La semana que la ascendieron"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene la directora general?",
+          "options": [
+            "Una serpiente en la espalda",
+            "Cinco tatuajes",
+            "Una rosa en el tobillo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le aconseja Leonor a Gonzalo?",
+          "options": [
+            "Una calculadora",
+            "Algo sin relación con el trabajo",
+            "No hacerse nada todavía"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de tu vida no tiene nada que ver con tu trabajo?",
+          "model": "Los domingos toco la batería con unos vecinos."
+        },
+        {
+          "q": "¿Qué descubriste sobre una persona de tu trabajo que te sorprendió?",
+          "model": "Que mi jefe había sido bailarín profesional."
+        },
+        {
+          "q": "¿Qué le aconsejarías a alguien muy formal que quiere cambiar algo?",
+          "model": "Que empiece por un detalle pequeño, como unos calcetines de colores."
+        }
+      ],
+      "gaps": "Me hice el primero a tu edad, la semana que me [ascendieron]. Fue mi manera de decirme: también eres tú, no solo el [cargo]. ¿Y nunca ha tenido [problemas] en la [empresa]?",
+      "glossary": [
+        {
+          "word": "hoja de cálculo",
+          "meaning": "programa con tablas de números"
+        },
+        {
+          "word": "ascendieron",
+          "meaning": "subir a un puesto superior"
+        },
+        {
+          "word": "discreto",
+          "meaning": "que no cuenta los secretos"
+        }
+      ]
+    },
+    {
+      "id": "laser",
+      "title": "El tribal de 1999",
+      "place": "La sala del láser",
+      "context": "Una clienta de cuarenta y siete años se prepara para su segunda sesión.",
+      "speakers": [
+        {
+          "name": "Roxana",
+          "country": "El Salvador",
+          "voice": "es-SV-LorenaNeural"
+        },
+        {
+          "name": "Dante",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me lo hice en 1999, con veintiún años. Era la moda: todas mis amigas tenían un tribal o un delfín. Yo me quedé con el tribal porque me parecía más rebelde."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué quiere borrarlo ahora?"
+        },
+        {
+          "s": 0,
+          "text": "Porque cada vez que me pongo un vestido escotado, alguien me pregunta si fui a muchas fiestas en los noventa. Y sí, fui. Pero no quiero que la espalda lo cuente por mí."
+        },
+        {
+          "s": 1,
+          "text": "Le advierto que serán unas diez sesiones y que duele más que hacerlo."
+        },
+        {
+          "s": 0,
+          "text": "Lo gracioso es que mi hija, que tiene diecinueve, quiere el mismo dibujo. Dice que es retro."
+        },
+        {
+          "s": 1,
+          "text": "Mi consejo: déjela. Dentro de veinte años vendrá a verme a mí. Y usted podrá decirle: te lo dije."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué eligió Roxana el tribal?",
+          "options": [
+            "Era más barato",
+            "Su novio de entonces se lo pidió como regalo",
+            "Le parecía más rebelde"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le preguntan cuando lleva escote?",
+          "options": [
+            "Si fue a muchas fiestas",
+            "Si le dolió",
+            "Dónde se lo hizo y cuánto le costó"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le advierte Dante?",
+          "options": [
+            "Que es muy caro",
+            "Que no se borra",
+            "Que el láser duele más"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué aconseja Dante sobre la hija?",
+          "options": [
+            "Prohibírselo",
+            "Dejarla",
+            "Convencerla de elegir otro dibujo más moderno"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué moda de otra década te parece que vuelve sin razón?",
+          "model": "Los pantalones de campana, que vuelven cada diez años."
+        },
+        {
+          "q": "¿Qué decisión de tu juventud cuenta tu cuerpo por ti?",
+          "model": "Un agujero en la oreja de un piercing que me quité."
+        },
+        {
+          "q": "¿Qué le dirías a alguien joven que quiere copiar una moda de tus tiempos?",
+          "model": "Le diría que lo disfrute y que se haga fotos."
+        }
+      ],
+      "gaps": "Lo gracioso es que mi [hija], que tiene diecinueve, quiere el mismo [dibujo]. Dice que es [retro]. Mi [consejo]: déjela.",
+      "glossary": [
+        {
+          "word": "escotado",
+          "meaning": "que deja ver el cuello y la espalda"
+        },
+        {
+          "word": "rebelde",
+          "meaning": "que no acepta las normas"
+        },
+        {
+          "word": "advierto",
+          "meaning": "avisar de un peligro"
+        }
+      ]
+    },
+    {
+      "id": "cicatriz",
+      "title": "Azahar sobre la piel",
+      "place": "El puesto de Mónica",
+      "context": "Una madre de cuarenta y seis años trae un dibujo hecho por su hijo adolescente.",
+      "speakers": [
+        {
+          "name": "Mariela",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hace un año me quitaron un pecho. Los médicos fueron maravillosos, pero esta cicatriz… Durante meses me duché con la luz apagada."
+        },
+        {
+          "s": 1,
+          "text": "Gracias por confiar en mí. ¿Qué ha pensado?"
+        },
+        {
+          "s": 0,
+          "text": "Mi hijo Lucas, de quince años, dibujó esta rama de azahar. Me dijo: «Mamá, donde hay una herida puede crecer un árbol». Yo no sabía que pensaba en eso."
+        },
+        {
+          "s": 1,
+          "text": "Es un dibujo precioso. Y aquí, entre las flores, hay un dinosaurio escondido."
+        },
+        {
+          "s": 0,
+          "text": "Desde los cuatro años esconde uno en todos sus dibujos. Si quiere, lo quitamos."
+        },
+        {
+          "s": 1,
+          "text": "De ninguna manera. Le aconsejo que lo dejemos justo ahí, donde solo usted sabe que está. Cuando se mire al espejo, va a sonreír."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hacía Mariela durante meses?",
+          "options": [
+            "Se duchaba con la luz apagada",
+            "Lloraba cada noche",
+            "Iba al médico cada semana"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le dijo Lucas?",
+          "options": [
+            "Que no se preocupara",
+            "Que era un regalo de cumpleaños",
+            "Que en una herida puede crecer un árbol"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Desde cuándo esconde Lucas dinosaurios?",
+          "options": [
+            "Desde los cuatro años",
+            "Desde el año pasado",
+            "Desde la operación de su madre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué aconseja Mónica sobre el dinosaurio?",
+          "options": [
+            "Dejarlo",
+            "Quitarlo",
+            "Hacerlo más grande y de colores"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué frase de un niño o una niña te hizo pensar mucho?",
+          "model": "Mi sobrina me preguntó por qué los adultos no juegan."
+        },
+        {
+          "q": "¿Qué te ayudó a aceptar un cambio en tu cuerpo?",
+          "model": "Hacer deporte con un grupo de amigas."
+        },
+        {
+          "q": "¿Qué detalle escondido te hace sonreír en tu casa?",
+          "model": "Una nota de mi hijo detrás de un cuadro."
+        }
+      ],
+      "gaps": "Mi hijo Lucas, de quince años, dibujó esta [rama] de azahar. Me dijo: «Mamá, donde hay una [herida] puede [crecer] un [árbol]».",
+      "glossary": [
+        {
+          "word": "herida",
+          "meaning": "daño en la piel o en el cuerpo"
+        },
+        {
+          "word": "azahar",
+          "meaning": "flor blanca del naranjo"
+        },
+        {
+          "word": "confiar",
+          "meaning": "creer en alguien"
+        }
+      ]
+    },
+    {
+      "id": "seguidores",
+      "title": "Trescientos doce fans",
+      "place": "El rincón del espejo",
+      "context": "Una joven quiere negociar con el aprendiz mientras se graba.",
+      "speakers": [
+        {
+          "name": "Daniela",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola, comunidad! Hoy estoy en Tinta Brava. Bruno, si me haces el tatuaje gratis, te etiqueto. Tengo trescientos doce seguidores."
+        },
+        {
+          "s": 1,
+          "text": "Con todo respeto, mi primo tiene más seguidores y su cuenta es de fotos de tornillos."
+        },
+        {
+          "s": 0,
+          "text": "Pero los míos comentan. Mi abuela, por ejemplo, comenta todo. Ayer puso: «Hija, ese pantalón tiene agujeros, te lo coso»."
+        },
+        {
+          "s": 1,
+          "text": "Tu abuela es la mejor seguidora de internet. Mira, te recomiendo algo: paga el tatuaje como todo el mundo, y yo saludo a tu abuela en el video."
+        },
+        {
+          "s": 0,
+          "text": "¿Y un descuento?"
+        },
+        {
+          "s": 1,
+          "text": "Un diez por ciento. Y si tu abuela viene un día, a ella le invito a un café."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ofrece Daniela a Bruno?",
+          "options": [
+            "Pagarle el doble",
+            "Etiquetarlo en sus redes",
+            "Traer a sus amigas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De qué son las fotos del primo de Bruno?",
+          "options": [
+            "De gatos",
+            "De tornillos",
+            "De comida casera que prepara su madre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué comentó la abuela ayer?",
+          "options": [
+            "Que estaba muy guapa",
+            "Que no se tatuara",
+            "Que le cosería el pantalón"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ofrece Bruno a la abuela?",
+          "options": [
+            "Un café",
+            "Un tatuaje gratis",
+            "Un descuento especial para toda la familia"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué comentario de un familiar en internet te dio vergüenza?",
+          "model": "Mi padre escribió «¿Quién es ese chico?» en una foto."
+        },
+        {
+          "q": "¿Qué negociaste alguna vez a cambio de publicidad o un favor?",
+          "model": "Hice el cartel de un bar a cambio de cenas."
+        },
+        {
+          "q": "¿Qué le recomendarías a alguien que quiere vivir de las redes?",
+          "model": "Que tenga otro trabajo mientras crece."
+        }
+      ],
+      "gaps": "Pero los míos [comentan]. Mi abuela, por ejemplo, comenta [todo]. Ayer puso: «Hija, ese pantalón tiene [agujeros], te lo [coso]».",
+      "glossary": [
+        {
+          "word": "etiqueto",
+          "meaning": "poner el nombre de alguien en una publicación"
+        },
+        {
+          "word": "agujeros",
+          "meaning": "abertura en una tela"
+        },
+        {
+          "word": "coso",
+          "meaning": "unir telas con aguja e hilo"
+        }
+      ]
+    },
+    {
+      "id": "apuesta",
+      "title": "El pato con botas",
+      "place": "El puesto de Yoli",
+      "context": "Dos aficionados rivales llegan juntos después del partido del sábado.",
+      "speakers": [
+        {
+          "name": "Fede",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "Nicaragua",
+          "voice": "es-NI-FedericoNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Yoli, este señor dijo el jueves: «Si gana el Deportivo Norte, me tatúo el escudo del Racing del Sur». Y ganó el Norte tres a cero."
+        },
+        {
+          "s": 0,
+          "text": "Un momento. Yo dije eso con cuatro cervezas. No cuenta."
+        },
+        {
+          "s": 1,
+          "text": "Lo grabé. ¿Quieres verlo?"
+        },
+        {
+          "s": 0,
+          "text": "No hace falta. Pero el escudo es un pato rojo con botas, el más feo de la liga. Y mi novia es del Norte."
+        },
+        {
+          "s": 2,
+          "text": "Les propongo algo justo: el pato, sí, pero pequeño y en la planta del pie, que se borra con los años. Y nada de colores."
+        },
+        {
+          "s": 1,
+          "text": "Me parece poco castigo."
+        },
+        {
+          "s": 2,
+          "text": "Pues ven aquí, que a ti también te toca algo por grabar a tu compañero borracho."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo hicieron la apuesta?",
+          "options": [
+            "Ayer por la noche, después de cenar",
+            "El domingo",
+            "El jueves"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué dice Fede que no cuenta?",
+          "options": [
+            "No había testigos",
+            "Había bebido cuatro cervezas",
+            "No lo dijo en serio, era una broma"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué prueba tiene Matías?",
+          "options": [
+            "Un papel firmado",
+            "Un mensaje que le mandó la novia de Fede",
+            "Un video"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué propone Yoli?",
+          "options": [
+            "El escudo en grande y en color",
+            "Un pato pequeño en la planta del pie",
+            "Olvidar la apuesta para siempre"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué apuesta hiciste sin pensar y luego te arrepentiste?",
+          "model": "Aposté que corría diez kilómetros y apenas llegué a cinco."
+        },
+        {
+          "q": "¿Qué prueba guardas de algo que alguien prometió?",
+          "model": "Un audio de mi hermano prometiendo invitarme a cenar."
+        },
+        {
+          "q": "¿Qué castigo justo le darías a alguien que pierde una apuesta?",
+          "model": "Que cocine para todos el domingo."
+        }
+      ],
+      "gaps": "Les propongo algo [justo]: el pato, sí, pero [pequeño] y en la planta del pie, que se [borra] con los años. Y nada de [colores].",
+      "glossary": [
+        {
+          "word": "escudo",
+          "meaning": "símbolo de un equipo"
+        },
+        {
+          "word": "liga",
+          "meaning": "competición entre varios equipos"
+        },
+        {
+          "word": "castigo",
+          "meaning": "pena por hacer algo mal"
+        }
+      ]
+    },
+    {
+      "id": "inspector",
+      "title": "Sorpréndeme",
+      "place": "El puesto de Bruno",
+      "context": "Un cliente serio de traje no explica qué dibujo quiere.",
+      "speakers": [
+        {
+          "name": "Leandro",
+          "country": "Guinea Ecuatorial",
+          "voice": "es-GQ-JavierNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas noches. Hágame un tatuaje. El que usted quiera. Sorpréndame."
+        },
+        {
+          "s": 1,
+          "text": "¡Por fin alguien con confianza! A ver, ¿qué le gusta? ¿Barcos, animales, flores?"
+        },
+        {
+          "s": 0,
+          "text": "Me gustan las cosas bien hechas. Por eso, antes, una pregunta: ¿dónde guardan las agujas usadas?"
+        },
+        {
+          "s": 1,
+          "text": "En ese contenedor amarillo, que recoge una empresa especial cada martes. Y las nuevas, en bolsas selladas con fecha."
+        },
+        {
+          "s": 0,
+          "text": "¿Y el registro del esterilizador? Soy inspector de sanidad. Esto es una visita sin avisar."
+        },
+        {
+          "s": 1,
+          "text": "Está en el despacho. Mónica lo firma cada semana desde 1991."
+        },
+        {
+          "s": 0,
+          "text": "Perfecto. Le aconsejo que lo cuelguen en la pared; da confianza al cliente. Y ahora sí: sorpréndame. Pero que sea pequeño."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde guardan las agujas usadas?",
+          "options": [
+            "En una caja de metal",
+            "En un contenedor amarillo",
+            "En la basura"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo están las agujas nuevas?",
+          "options": [
+            "En un cajón con llave",
+            "Sueltas en una caja",
+            "En bolsas selladas con fecha"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién firma el registro cada semana?",
+          "options": [
+            "Mónica",
+            "Bruno",
+            "Un técnico del ayuntamiento que viene los lunes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué aconseja el inspector?",
+          "options": [
+            "Cambiar el esterilizador",
+            "Colgar el registro en la pared",
+            "Cerrar antes los sábados"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué le revisas a un lugar antes de confiar en él?",
+          "model": "Miro si los baños están limpios."
+        },
+        {
+          "q": "¿Qué decisión dejarías en manos de otra persona sin miedo?",
+          "model": "Que mi hermana elija el restaurante de mi cumpleaños."
+        },
+        {
+          "q": "¿Qué consejo le darías a un negocio pequeño para dar confianza?",
+          "model": "Que enseñe sus precios y sus permisos a la vista."
+        }
+      ],
+      "gaps": "¿Y el [registro] del esterilizador? Soy [inspector] de sanidad. Esto es una [visita] sin [avisar].",
+      "glossary": [
+        {
+          "word": "registro",
+          "meaning": "libro o papel donde se apunta algo"
+        },
+        {
+          "word": "selladas",
+          "meaning": "cerrado sin aire"
+        },
+        {
+          "word": "avisar",
+          "meaning": "decir algo antes de que pase"
+        }
+      ]
+    },
+    {
+      "id": "despedida",
+      "title": "Rayos para la novia",
+      "place": "La sala de espera",
+      "context": "Una futura esposa celebra con su grupo de siempre en la sala de espera.",
+      "speakers": [
+        {
+          "name": "Marisol",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me caso en dos semanas y queremos cinco rayos iguales, en el tobillo, con la fecha de la boda debajo."
+        },
+        {
+          "s": 1,
+          "text": "¿Por qué rayos?"
+        },
+        {
+          "s": 0,
+          "text": "Nos conocimos a los doce años, el día de una tormenta. Se fue la luz en el colegio y pasamos tres horas contándonos secretos en el gimnasio. Desde entonces somos inseparables."
+        },
+        {
+          "s": 1,
+          "text": "Es una historia preciosa. Por eso te aconsejo una cosa: quita la fecha de la boda."
+        },
+        {
+          "s": 0,
+          "text": "¿Por qué? Es el día más importante."
+        },
+        {
+          "s": 1,
+          "text": "Tu boda es tuya. La tormenta es de las cinco. Si pones la fecha de la boda, en el tobillo de tus amigas siempre estará tu día, no el de ellas."
+        },
+        {
+          "s": 0,
+          "text": "Tienes razón. Pondremos la fecha de la tormenta."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué edad se conocieron?",
+          "options": [
+            "A los dieciocho, en la universidad",
+            "A los seis",
+            "A los doce años"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto tiempo pasaron en el gimnasio?",
+          "options": [
+            "Toda la noche",
+            "Tres horas",
+            "Media hora, hasta que llegaron sus padres"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué aconseja Mónica?",
+          "options": [
+            "Hacer rayos diferentes",
+            "Esperar a la boda",
+            "Quitar la fecha de la boda"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué fecha pondrán al final?",
+          "options": [
+            "La de la tormenta",
+            "La de la boda",
+            "Ninguna; solo los rayos y sus nombres"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Dónde y cómo conociste a tu mejor amistad?",
+          "model": "En un campamento, compartiendo tienda de campaña."
+        },
+        {
+          "q": "¿Qué día compartido es más importante que una fecha oficial?",
+          "model": "El día que vimos nevar por primera vez en la playa."
+        },
+        {
+          "q": "¿Qué le aconsejarías a un grupo que quiere un tatuaje igual?",
+          "model": "Que elijan algo de su historia, no de una sola persona."
+        }
+      ],
+      "gaps": "Tu boda es [tuya]. La tormenta es de las [cinco]. Si pones la fecha de la boda, en el [tobillo] de tus amigas siempre estará tu [día], no el de ellas.",
+      "glossary": [
+        {
+          "word": "inseparables",
+          "meaning": "que siempre está con otra persona"
+        },
+        {
+          "word": "tormenta",
+          "meaning": "lluvia fuerte con truenos y rayos"
+        },
+        {
+          "word": "tobillo",
+          "meaning": "unión entre el pie y la pierna"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "El libro de citas",
+      "place": "El despacho",
+      "context": "Con la persiana bajada, la dueña y su socia hacen cuentas en el despacho.",
+      "speakers": [
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Las once. Hora de pagar. Si han salido menos de diez personas con tinta nueva, la cena la pagas tú. Ese fue el trato."
+        },
+        {
+          "s": 0,
+          "text": "Antes de contar, déjame recordar el día. Una señora de ochenta años con un secreto de 1965. Un perro que firmó con la pata. Un inspector que pidió una lupa."
+        },
+        {
+          "s": 1,
+          "text": "Y una cirujana que se desmayó dos veces."
+        },
+        {
+          "s": 0,
+          "text": "Una. La segunda fue de risa. Cuando fundé esto con La Vieja, en el noventa y uno, pensaba que hacíamos dibujos. Ahora sé que guardamos historias."
+        },
+        {
+          "s": 1,
+          "text": "Muy poético. Pero cuenta."
+        },
+        {
+          "s": 0,
+          "text": "Cuento. Y si pierdo, te invito al mejor restaurante del barrio. Si gano, me invitas tú a churros."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué pidió el inspector?",
+          "options": [
+            "Un barco",
+            "Una lupa",
+            "Un dibujo de su perro, que se llama Tango"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas veces se desmayó la cirujana, según Mónica?",
+          "options": [
+            "Una",
+            "Dos",
+            "Ninguna, aunque estuvo a punto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué piensa ahora Mónica de su trabajo?",
+          "options": [
+            "Que hace dibujos",
+            "Que es demasiado cansado para su edad",
+            "Que guarda historias"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué paga Yoli si gana Mónica?",
+          "options": [
+            "El mejor restaurante del barrio",
+            "Una noche de karaoke",
+            "Churros"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué momento de tu semana te gustaría recordar antes de olvidarlo?",
+          "model": "La conversación con un señor en la parada del autobús."
+        },
+        {
+          "q": "¿Qué descubriste sobre tu trabajo o tus estudios con los años?",
+          "model": "Que lo importante es la gente, no las tareas."
+        },
+        {
+          "q": "¿Qué apuesta amistosa harías con tus compañeros esta semana?",
+          "model": "Quién aguanta más días sin pedir comida a domicilio."
+        }
+      ],
+      "gaps": "Cuando [fundé] esto con La Vieja, en el noventa y uno, pensaba que hacíamos [dibujos]. Ahora sé que guardamos [historias]. Muy [poético].",
+      "glossary": [
+        {
+          "word": "trato",
+          "meaning": "acuerdo entre dos personas"
+        },
+        {
+          "word": "churros",
+          "meaning": "masa frita y dulce"
+        },
+        {
+          "word": "fundé",
+          "meaning": "creé un negocio"
+        }
+      ]
+    }
+  ]
+}
