@@ -418,8 +418,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué olor te recuerda tu infancia?",
-     "model": "El olor de la sopa de mi abuela."
+     "q": "¿Qué olor del campo te gusta?",
+     "model": "El olor de la hierba mojada."
     },
     {
      "q": "¿Qué sentido usas más en tu trabajo?",
@@ -1187,8 +1187,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué persona mayor te da buenos consejos?",
-     "model": "Mi abuela Rosa."
+     "q": "¿Quién te da consejos sobre el trabajo?",
+     "model": "Mi hermana mayor."
     },
     {
      "q": "¿Qué cosa vieja te gusta más que una moderna?",
@@ -1413,8 +1413,8 @@
      "model": "Leer todo con calma."
     },
     {
-     "q": "¿Qué cosa no quieres cambiar en tu vida?",
-     "model": "Mis paseos de los domingos."
+     "q": "¿Qué cosa de tu barrio quieres guardar igual?",
+     "model": "El mercado de los sábados."
     }
    ],
    "gaps": "Gabriela, dile a Inés que [lea] bien el [contrato]. Toda la [letra] [pequeña].",
@@ -1623,8 +1623,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué te enseñó una persona mayor que tú?",
-     "model": "Mi jefe me enseñó a hablar en público."
+     "q": "¿Qué aprendes de la gente de tu trabajo?",
+     "model": "Aprendo a tener paciencia."
     },
     {
      "q": "¿Qué te importa más en un trabajo?",

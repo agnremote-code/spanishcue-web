@@ -741,9 +741,9 @@
      "model": "Está prohibido fumar."
     },
     {
-     "q": "¿Qué haces con tu abuela o tu abuelo?",
-     "qEn": "What do you do with your grandma or grandpa?",
-     "model": "Cocino con mi abuela."
+     "q": "¿Qué planta hay en tu casa?",
+     "qEn": "What plant is there in your home?",
+     "model": "Hay una planta verde en la cocina."
     }
    ],
    "gaps": "Pero tengo los [pies] limpios. Muy [limpios]. ¿Cuántas [veces]? Tres veces con [jabón].",
@@ -1366,9 +1366,9 @@
      "model": "Ana, desde la escuela."
     },
     {
-     "q": "¿Qué persona mayor es importante para ti?",
-     "qEn": "What older person is important to you?",
-     "model": "Mi abuelo Luis."
+     "q": "¿Qué persona de tu familia tiene más años?",
+     "qEn": "Who in your family is the oldest?",
+     "model": "Mi bisabuela Ana."
     }
    ],
    "gaps": "Es de 1898. Más [vieja] que yo. Tiene [pocas] uvas. Pocas, pero muy [buenas]. Como los [amigos].",

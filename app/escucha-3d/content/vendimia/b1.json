@@ -1,0 +1,2133 @@
+{
+ "game": "vendimia",
+ "level": "B1",
+ "items": [
+  {
+   "id": "amanecer",
+   "title": "El primer corte de 1956",
+   "place": "El patio de la bodega",
+   "context": "Al amanecer, el viejo dueño le cuenta a la capataz cómo empezó todo.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Marisol, ¿sabes cuándo corté mi primer racimo? En 1956. Tenía catorce años y me temblaban las manos."
+    },
+    {
+     "s": 1,
+     "text": "Y desde entonces no ha faltado ni un solo otoño, Don Fermín. Eso lo sabe todo el valle."
+    },
+    {
+     "s": 0,
+     "text": "Ni uno. Pero los últimos cincuenta años el primer racimo lo cortaba Carmen. Decía que traía suerte."
+    },
+    {
+     "s": 1,
+     "text": "Lo recuerdo. Siempre cantaba la misma canción antes de cortar."
+    },
+    {
+     "s": 0,
+     "text": "Hoy quiero que la cantes tú. Yo ya no tengo voz para eso."
+    },
+    {
+     "s": 1,
+     "text": "¿Yo? Hace quince años que vengo y nunca me he atrevido."
+    },
+    {
+     "s": 0,
+     "text": "Por eso. Una tradición que no cambia de manos se muere con quien la tiene."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántos años tenía Fermín cuando cortó su primer racimo?",
+     "options": [
+      "Catorce",
+      "Veinte, recién casado",
+      "Ocho, como Mateo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué cortaba Carmen el primer racimo?",
+     "options": [
+      "Porque decía que traía suerte",
+      "Porque Fermín viajaba mucho",
+      "Porque ella era la dueña"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le pide Fermín a Marisol?",
+     "options": [
+      "Que cante la canción de Carmen",
+      "Que corte ella el racimo",
+      "Que vuelva pronto a casa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué piensa Fermín de las tradiciones?",
+     "options": [
+      "Que hay que olvidarlas al morir alguien",
+      "Que cuestan demasiado",
+      "Que deben pasar a otras manos"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué costumbre de tu familia te gustaría heredar?",
+     "model": "Me gustaría seguir con la comida de los domingos en casa de mi abuela."
+    },
+    {
+     "q": "¿Qué ritual tienes antes de empezar algo importante?",
+     "model": "Siempre ordeno mi mesa antes de un examen."
+    },
+    {
+     "q": "¿Quién te pasó una responsabilidad que antes era suya?",
+     "model": "Mi madre me pasó la organización de los cumpleaños familiares."
+    }
+   ],
+   "gaps": "Una [tradición] que no [cambia] de [manos] se muere con quien la [tiene].",
+   "glossary": [
+    {
+     "word": "me temblaban",
+     "meaning": "se movían sin control"
+    },
+    {
+     "word": "me he atrevido",
+     "meaning": "he tenido el valor"
+    },
+    {
+     "word": "tradición",
+     "meaning": "costumbre que pasa de padres a hijos"
+    }
+   ]
+  },
+  {
+   "id": "tijeras",
+   "title": "Tijeras eléctricas",
+   "place": "Las hileras de abajo",
+   "context": "En las hileras de abajo, el tractorista trae una caja con aparatos que nadie ha pedido.",
+   "speakers": [
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Nicanor",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Marisol, mira lo que mandó la empresa como regalo: veinte tijeras eléctricas. Con batería."
+    },
+    {
+     "s": 0,
+     "text": "¿Regalo? Eso no es un regalo, Nicanor. Es una carta de presentación."
+    },
+    {
+     "s": 1,
+     "text": "Dicen que con esto se corta el doble de rápido."
+    },
+    {
+     "s": 0,
+     "text": "Y el triple de mal. Cortan el racimo, la hoja y el dedo, si te descuidas. Yo enseño a cortar con la mano."
+    },
+    {
+     "s": 1,
+     "text": "Los chicos jóvenes las quieren probar."
+    },
+    {
+     "s": 0,
+     "text": "Que las prueben en la hilera dieciséis, que es la que peor está. Si Kevin corta más que yo con eso, me compro una."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si corta más?"
+    },
+    {
+     "s": 0,
+     "text": "Entonces le invito a cenar y me jubilo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas tijeras eléctricas mandó la empresa?",
+     "options": [
+      "Cuarenta, una por persona",
+      "Veinte",
+      "Dos de prueba"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué piensa Marisol del regalo?",
+     "options": [
+      "Que es un regalo muy generoso",
+      "Que no sirve para nada",
+      "Que es una forma de presentarse"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde pueden probar las tijeras los jóvenes?",
+     "options": [
+      "En las hileras de arriba",
+      "Junto a la báscula",
+      "En la hilera dieciséis"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hará Marisol si Kevin corta más?",
+     "options": [
+      "Pedirá una tijera a la empresa",
+      "Dejará de hablarle",
+      "Lo invitará a cenar y se jubilará"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué herramienta nueva cambió tu manera de trabajar?",
+     "model": "Una aplicación para organizar tareas me ahorra mucho tiempo."
+    },
+    {
+     "q": "¿Qué cosa prefieres seguir haciendo a mano?",
+     "model": "Prefiero escribir mis listas en papel."
+    },
+    {
+     "q": "¿Qué regalo de una empresa te pareció sospechoso?",
+     "model": "Un viaje gratis que al final era para vender casas."
+    }
+   ],
+   "gaps": "Cortan el [racimo], la [hoja] y el [dedo], si te [descuidas].",
+   "glossary": [
+    {
+     "word": "batería",
+     "meaning": "pila que se carga con electricidad"
+    },
+    {
+     "word": "si te descuidas",
+     "meaning": "si no prestas atención"
+    },
+    {
+     "word": "me jubilo",
+     "meaning": "dejo de trabajar"
+    }
+   ]
+  },
+  {
+   "id": "videollamada",
+   "title": "Once otoños lejos de casa",
+   "place": "Las casetas de los temporeros",
+   "context": "A media mañana, una vendimiadora nicaragüense le pide permiso a la capataz.",
+   "speakers": [
+    {
+     "name": "Yolanda",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Marisol, perdona que te moleste con esto. Mi hija Daniela se gradúa de enfermera a mediodía."
+    },
+    {
+     "s": 1,
+     "text": "¿Hoy? ¿Y por qué no me lo dijiste antes?"
+    },
+    {
+     "s": 0,
+     "text": "Porque es el último día y sé que la uva no espera. Durante once años he estado aquí cada otoño. No estuve en sus cumpleaños, ni en su primera comunión, ni en nada."
+    },
+    {
+     "s": 1,
+     "text": "Yolanda, ¿cuánto dura la ceremonia?"
+    },
+    {
+     "s": 0,
+     "text": "Una hora, más o menos. Pero solo quiero ver el momento en que dicen su nombre."
+    },
+    {
+     "s": 1,
+     "text": "Pues ese momento lo vas a ver sentada, con un café, y nadie te va a descontar ni una caja."
+    },
+    {
+     "s": 0,
+     "text": "No sé cómo agradecértelo."
+    },
+    {
+     "s": 1,
+     "text": "Trayendo una foto de Daniela para la pared de la cocina."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De qué se gradúa Daniela?",
+     "options": [
+      "De enfermera",
+      "De maestra de primaria",
+      "De abogada laboral"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué no avisó Yolanda antes?",
+     "options": [
+      "Porque no sabía la fecha",
+      "Porque es el último día de vendimia",
+      "Porque le daba vergüenza pedirlo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere ver Yolanda de la ceremonia?",
+     "options": [
+      "Toda la fiesta, de principio a fin",
+      "El discurso del director",
+      "El momento en que dicen su nombre"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pide Marisol a cambio?",
+     "options": [
+      "Una foto de Daniela",
+      "Dos horas más de trabajo",
+      "Un café para todos"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué momento importante de un familiar te perdiste por trabajo o estudios?",
+     "model": "No fui a la boda de mi primo porque tenía un examen."
+    },
+    {
+     "q": "¿Qué sacrificio hizo tu familia para que estudiaras?",
+     "model": "Mis padres trabajaron los fines de semana durante años."
+    },
+    {
+     "q": "¿Qué foto pondrías en la pared de tu lugar de trabajo?",
+     "model": "Una foto de mis sobrinos en la playa."
+    }
+   ],
+   "gaps": "Durante once [años] he estado aquí cada [otoño]. No estuve en sus [cumpleaños], ni en su primera [comunión], ni en nada.",
+   "glossary": [
+    {
+     "word": "se gradúa",
+     "meaning": "termina sus estudios oficialmente"
+    },
+    {
+     "word": "descontar",
+     "meaning": "restar del total"
+    },
+    {
+     "word": "ceremonia",
+     "meaning": "acto formal"
+    }
+   ]
+  },
+  {
+   "id": "nariz",
+   "title": "La nariz que se fue de viaje",
+   "place": "La sala de catas",
+   "context": "Junto a la sala de catas, el sumiller se encuentra con la antigua dueña de la viña vecina.",
+   "speakers": [
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Lola",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Leandro, te noto raro. Antes olías una copa y sabías hasta el año de la lluvia."
+    },
+    {
+     "s": 0,
+     "text": "Antes, Lola. En marzo tuve una gripe terrible y el olfato se me fue. Todavía no ha vuelto."
+    },
+    {
+     "s": 1,
+     "text": "¿Y lo sabe alguien?"
+    },
+    {
+     "s": 0,
+     "text": "Nadie. Si la gente se entera, ¿quién va a querer un sumiller sin nariz? Sería como un pianista sordo."
+    },
+    {
+     "s": 1,
+     "text": "Mira, cuando mi marido perdió la vista, siguió podando las cepas de memoria. Las conocía una por una."
+    },
+    {
+     "s": 0,
+     "text": "Eso es diferente."
+    },
+    {
+     "s": 1,
+     "text": "No tanto. Tú conoces estos vinos desde hace veinte años. La nariz se fue de viaje, pero la memoria se quedó contigo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo perdió Leandro el olfato?",
+     "options": [
+      "Hace veinte años",
+      "Ayer por la tarde",
+      "En marzo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con quién se compara Leandro?",
+     "options": [
+      "Con un pianista sordo",
+      "Con un pintor que no ve colores",
+      "Con un cocinero sin manos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué hacía el marido de Lola sin vista?",
+     "options": [
+      "Podaba las cepas de memoria",
+      "Escuchaba la radio en casa",
+      "Vendía su vino en el mercado"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le queda a Leandro, según Lola?",
+     "options": [
+      "Su puesto en la bodega",
+      "El gusto por el vino",
+      "La memoria"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué habilidad tuya sería difícil de reemplazar?",
+     "model": "Mi paciencia con los niños pequeños."
+    },
+    {
+     "q": "¿Qué secreto profesional guardarías por miedo a perder tu trabajo?",
+     "model": "Que no entiendo bien las hojas de cálculo."
+    },
+    {
+     "q": "¿Qué sabes hacer tan bien que podrías hacerlo con los ojos cerrados?",
+     "model": "Puedo preparar un café sin mirar."
+    }
+   ],
+   "gaps": "La [nariz] se fue de [viaje], pero la [memoria] se quedó [contigo].",
+   "glossary": [
+    {
+     "word": "olfato",
+     "meaning": "sentido para notar olores"
+    },
+    {
+     "word": "sordo",
+     "meaning": "que no oye"
+    },
+    {
+     "word": "podando",
+     "meaning": "cortando ramas de las plantas"
+    }
+   ]
+  },
+  {
+   "id": "prensa",
+   "title": "Una pieza que ya no existe",
+   "place": "El lagar",
+   "context": "En el lagar, la enóloga encuentra al encargado de la prensa con una pieza rota en la mano.",
+   "speakers": [
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    },
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Baltasar, ¿qué es eso que tiene en la mano? Parece un hueso de metal."
+    },
+    {
+     "s": 0,
+     "text": "Una pieza de Remedios. Se rompió hace una hora. La fabricaron en 1952 y ya no existe en ningún catálogo."
+    },
+    {
+     "s": 1,
+     "text": "Podemos pedir una prensa moderna. Norvid tiene diez en su fábrica."
+    },
+    {
+     "s": 0,
+     "text": "Gabriela, llevo con esta máquina desde 1979. Mi padre la arreglaba antes que yo. Si ella se va, me voy yo también."
+    },
+    {
+     "s": 1,
+     "text": "Entonces hay que encontrar a alguien que haga la pieza."
+    },
+    {
+     "s": 0,
+     "text": "El herrero del pueblo murió el invierno pasado. Su nieta tiene el taller cerrado."
+    },
+    {
+     "s": 1,
+     "text": "Pues voy a llamarla ahora mismo. Si no tiene su número, lo busco yo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo llegó Baltasar a trabajar con la prensa?",
+     "options": [
+      "En 1979",
+      "Cuando murió el herrero",
+      "El año del granizo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué propone Gabriela al principio?",
+     "options": [
+      "Cerrar el lagar hasta el lunes",
+      "Pedir una prensa moderna",
+      "Llamar enseguida a Inés"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Quién arreglaba la prensa antes que Baltasar?",
+     "options": [
+      "El herrero del pueblo",
+      "Su padre",
+      "Don Fermín Olmedo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A quién va a llamar Gabriela?",
+     "options": [
+      "A la fábrica de Norvid",
+      "A la nieta del herrero",
+      "A un mecánico de la ciudad"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto antiguo de tu familia todavía funciona?",
+     "model": "La máquina de coser de mi bisabuela."
+    },
+    {
+     "q": "¿Qué oficio tradicional está desapareciendo en tu región?",
+     "model": "Los zapateros que arreglan zapatos."
+    },
+    {
+     "q": "¿Qué arreglarías tú en lugar de comprar algo nuevo?",
+     "model": "Arreglaría mi bicicleta, aunque tarde más."
+    }
+   ],
+   "gaps": "Si [ella] se va, me [voy] yo [también]. Entonces hay que [encontrar] a alguien que haga la pieza.",
+   "glossary": [
+    {
+     "word": "herrero",
+     "meaning": "persona que trabaja el hierro"
+    },
+    {
+     "word": "catálogo",
+     "meaning": "lista de productos para comprar"
+    },
+    {
+     "word": "taller",
+     "meaning": "lugar donde se arreglan o fabrican cosas"
+    }
+   ]
+  },
+  {
+   "id": "pisar",
+   "title": "Una prohibición de 2019",
+   "place": "Las tinas de pisar",
+   "context": "El nieto de la cocinera se atreve a hablar con la dueña junto a las tinas.",
+   "speakers": [
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Inés, ¿por qué prohibiste pisar la uva?"
+    },
+    {
+     "s": 1,
+     "text": "Porque en 2019 vino una inspección y nos dijeron que no era higiénico. Desde entonces usamos la despalilladora."
+    },
+    {
+     "s": 0,
+     "text": "Mi abuela dice que el mejor vino de Tres Lunas se hizo con los pies."
+    },
+    {
+     "s": 1,
+     "text": "Tu abuela dice muchas cosas. Algunas son verdad."
+    },
+    {
+     "s": 0,
+     "text": "Solo quiero probar una tina pequeña. Me lavo los pies tres veces. Con jabón."
+    },
+    {
+     "s": 1,
+     "text": "Mateo, ¿sabes qué hacía yo a tu edad en la vendimia? Exactamente eso. Y mi madre me regañaba."
+    },
+    {
+     "s": 0,
+     "text": "¿Y le hacías caso?"
+    },
+    {
+     "s": 1,
+     "text": "Nunca. Ve a buscar a tu abuela. Si ella te vigila, una tina pequeña. Para nosotros, no para vender."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué se prohibió pisar la uva?",
+     "options": [
+      "Porque un niño se cayó en una tina",
+      "Por falta de gente",
+      "Por una inspección de higiene"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué dice la abuela de Mateo?",
+     "options": [
+      "Que la máquina hace mejor vino",
+      "Que Inés tiene mal carácter",
+      "Que el mejor vino se hizo con los pies"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hacía Inés de niña en la vendimia?",
+     "options": [
+      "Ayudaba en la cocina",
+      "Dormía la siesta en el patio",
+      "Pisaba la uva"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para quién será el vino de la tina pequeña?",
+     "options": [
+      "Para vender a Norvid",
+      "Para la familia",
+      "Para la fiesta del pueblo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué regla de tu infancia te parecía injusta?",
+     "model": "No poder ver la tele entre semana."
+    },
+    {
+     "q": "¿Qué norma moderna te parece exagerada?",
+     "model": "Algunas normas de seguridad en los parques infantiles."
+    },
+    {
+     "q": "¿Qué hacías a escondidas en tu infancia?",
+     "model": "Leía con una linterna debajo de las sábanas."
+    }
+   ],
+   "gaps": "Si ella te [vigila], una tina [pequeña]. Para [nosotros], no para [vender].",
+   "glossary": [
+    {
+     "word": "higiénico",
+     "meaning": "limpio, sin bacterias"
+    },
+    {
+     "word": "me regañaba",
+     "meaning": "me decía con enfado que estaba mal"
+    },
+    {
+     "word": "vigila",
+     "meaning": "mira con atención"
+    }
+   ]
+  },
+  {
+   "id": "tractor",
+   "title": "Dos viejos en la loma",
+   "place": "El cobertizo de los tractores",
+   "context": "El tractorista sube a la loma a buscar al pastor. Tiene una noticia.",
+   "speakers": [
+    {
+     "name": "Nicanor",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Amadeo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Amadeo, si Inés vende, traen una máquina que vendimia sola. Ni tractor, ni cajas, ni personas."
+    },
+    {
+     "s": 1,
+     "text": "¿Y tú qué harás entonces, sin tractor y sin cajas?"
+    },
+    {
+     "s": 0,
+     "text": "No sé. Llevo cuarenta y cuatro años con La Pepa. La compré de segunda mano en 1980, con el dinero de mi boda."
+    },
+    {
+     "s": 1,
+     "text": "Yo tenía trescientas ovejas cuando llegaste. Ahora tengo cuarenta. El mundo cambia, Nicanor."
+    },
+    {
+     "s": 0,
+     "text": "¿Y no te da pena?"
+    },
+    {
+     "s": 1,
+     "text": "Claro que sí. Pero he aprendido una cosa: el que no cambia, se queda solo en la loma."
+    },
+    {
+     "s": 0,
+     "text": "Pues me quedo contigo en la loma."
+    },
+    {
+     "s": 1,
+     "text": "Hombre, con dos ya no es estar solo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace la máquina que traería la empresa?",
+     "options": [
+      "Lleva las cajas a la báscula",
+      "Pisa la uva en el lagar",
+      "Vendimia sola"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con qué dinero compró Nicanor el tractor?",
+     "options": [
+      "Con un préstamo de Fermín",
+      "Con el dinero de su boda",
+      "Con su primer sueldo del campo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas ovejas tiene Amadeo ahora?",
+     "options": [
+      "Trescientas, como antes",
+      "Unas pocas",
+      "Cuarenta"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué aprendió Amadeo?",
+     "options": [
+      "Que las máquinas no sirven",
+      "Que siempre hay que vender",
+      "Que quien no cambia se queda solo"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cambio de tu barrio o tu pueblo te da pena?",
+     "model": "Que cerró la librería de toda la vida."
+    },
+    {
+     "q": "¿Qué compraste con un dinero muy especial?",
+     "model": "Con mi primer sueldo compré una guitarra."
+    },
+    {
+     "q": "¿Qué trabajo podría desaparecer pronto por la tecnología?",
+     "model": "El de cajero de supermercado."
+    }
+   ],
+   "gaps": "Pero he [aprendido] una [cosa]: el que no [cambia], se queda [solo] en la loma.",
+   "glossary": [
+    {
+     "word": "de segunda mano",
+     "meaning": "usado antes por otra persona"
+    },
+    {
+     "word": "pena",
+     "meaning": "tristeza"
+    },
+    {
+     "word": "loma",
+     "meaning": "monte pequeño"
+    }
+   ]
+  },
+  {
+   "id": "anillo",
+   "title": "Un plan con demasiados pasos",
+   "place": "La ladera",
+   "context": "En la ladera, Javier le explica su plan secreto al vendimiador más rápido.",
+   "speakers": [
+    {
+     "name": "Javier",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Teodoro, necesito tu ayuda. Escondí un anillo en una caja con una cinta azul. Quiero que Lucía lo encuentre a las doce."
+    },
+    {
+     "s": 1,
+     "text": "¿En una caja de uva? ¿Por qué no se lo das en una cena, como la gente normal?"
+    },
+    {
+     "s": 0,
+     "text": "Porque nos conocimos aquí, en esta hilera, hace exactamente un año."
+    },
+    {
+     "s": 1,
+     "text": "Muy romántico. ¿Y dónde está la caja?"
+    },
+    {
+     "s": 0,
+     "text": "Ese es el problema. Esta mañana había veinte cajas aquí. Ahora no hay ninguna."
+    },
+    {
+     "s": 1,
+     "text": "Javier, son las once y media. Las cajas ya están en la báscula. Seguramente vaciaron la tuya hace un rato."
+    },
+    {
+     "s": 0,
+     "text": "¿Vaciaron? ¿En la despalilladora?"
+    },
+    {
+     "s": 1,
+     "text": "Corre. Yo te cubro con Marisol."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué hora quería Javier que Lucía encontrara el anillo?",
+     "options": [
+      "A las once y media",
+      "Por la noche, en la cena",
+      "A las doce"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué eligió Javier una caja de uva?",
+     "options": [
+      "Porque no tenía dinero",
+      "Porque perdió una apuesta con Teodoro",
+      "Porque se conocieron en esa hilera"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas cajas había esta mañana?",
+     "options": [
+      "Una sola",
+      "Veinte",
+      "Cien o más"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hará Teodoro?",
+     "options": [
+      "Buscar la caja con él",
+      "Cubrirlo con Marisol",
+      "Llamar a Lucía por teléfono"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué plan romántico o sorpresa te salió mal?",
+     "model": "Organicé una cena en el parque y empezó a llover."
+    },
+    {
+     "q": "¿Dónde te gustaría que te hicieran una propuesta importante?",
+     "model": "En el lugar donde crecí."
+    },
+    {
+     "q": "¿Qué lugar tiene un significado especial para ti y para alguien más?",
+     "model": "El café donde conocí a mi mejor amiga."
+    }
+   ],
+   "gaps": "Porque nos [conocimos] aquí, en esta [hilera], hace [exactamente] un [año].",
+   "glossary": [
+    {
+     "word": "escondí",
+     "meaning": "puse en un lugar secreto"
+    },
+    {
+     "word": "vaciaron",
+     "meaning": "sacaron todo lo de dentro"
+    },
+    {
+     "word": "te cubro",
+     "meaning": "explico tu ausencia por ti"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "Un problema de cuarenta platos",
+   "place": "La cocina de campo",
+   "context": "El señor de la empresa entra en la cocina de campo buscando a Inés y encuentra a la cocinera.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    },
+    {
+     "name": "Álvaro",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Usted es el de Norvid, ¿verdad? Pues ya que está aquí, pele cebollas."
+    },
+    {
+     "s": 1,
+     "text": "Señora, yo vine a hablar con Inés."
+    },
+    {
+     "s": 0,
+     "text": "Inés está cortando uva. Y yo tengo cuarenta personas que comen a la una y media y un cordero que no ha llegado."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué pasó con el cordero?"
+    },
+    {
+     "s": 0,
+     "text": "El camión se quedó en el puerto de montaña. Haré un guiso de papas, con lo que hay."
+    },
+    {
+     "s": 1,
+     "text": "Mi madre hacía un guiso así. Le ponía pimentón y un poco de vino."
+    },
+    {
+     "s": 0,
+     "text": "Entonces ya sabe hacerlo. Ahí tiene un cuchillo."
+    },
+    {
+     "s": 1,
+     "text": "Hace treinta años que no pelo una cebolla."
+    },
+    {
+     "s": 0,
+     "text": "Pues hoy vuelve a empezar."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué le pide Pilar a Álvaro?",
+     "options": [
+      "Que se vaya de la cocina",
+      "Que pele cebollas",
+      "Que pague la comida de todos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A qué hora come la gente?",
+     "options": [
+      "A la una y media",
+      "A las dos en punto",
+      "A mediodía"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le ponía al guiso la madre de Álvaro?",
+     "options": [
+      "Tomillo, ajo y laurel",
+      "Pimentón y un poco de vino",
+      "Carne de cordero"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuánto tiempo hace que Álvaro no pela una cebolla?",
+     "options": [
+      "Desde la semana pasada",
+      "Treinta años",
+      "No lo ha hecho nunca"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué plato de tu madre o tu padre sabes preparar?",
+     "model": "Sé preparar la sopa de lentejas de mi padre."
+    },
+    {
+     "q": "¿Qué haces cuando falta un ingrediente importante?",
+     "model": "Busco algo parecido en la nevera."
+    },
+    {
+     "q": "¿Cuándo te pusieron a trabajar sin preguntarte?",
+     "model": "En la boda de mi hermana me pusieron a servir mesas."
+    }
+   ],
+   "gaps": "Le ponía [pimentón] y un [poco] de [vino]. Entonces ya sabe [hacerlo].",
+   "glossary": [
+    {
+     "word": "pele",
+     "meaning": "quite la piel"
+    },
+    {
+     "word": "puerto de montaña",
+     "meaning": "paso alto entre montañas"
+    },
+    {
+     "word": "pimentón",
+     "meaning": "polvo rojo de pimiento seco"
+    }
+   ]
+  },
+  {
+   "id": "comida",
+   "title": "Una conversación entre platos",
+   "place": "La mesa larga",
+   "context": "En la mesa larga, Lucía se sienta al lado de la dueña de la bodega.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Inés, perdona la pregunta, pero en la cuadrilla todos hablan de lo mismo. ¿Vas a vender?"
+    },
+    {
+     "s": 0,
+     "text": "No lo sé, Lucía. Hace dos años el granizo destruyó la mitad de la cosecha. Desde entonces tenemos deudas."
+    },
+    {
+     "s": 1,
+     "text": "¿Y tu padre qué opina?"
+    },
+    {
+     "s": 0,
+     "text": "Mi padre dice que la tierra no se vende, que se hereda. Pero él no habla con el banco cada mes."
+    },
+    {
+     "s": 1,
+     "text": "Yo crecí en un pueblo donde todas las fincas se vendieron. Ahora hay casas de verano vacías once meses al año."
+    },
+    {
+     "s": 0,
+     "text": "¿Y la gente?"
+    },
+    {
+     "s": 1,
+     "text": "Se fue a la ciudad. Yo también. Por eso vuelvo aquí cada otoño: es lo más parecido a casa que tengo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué pasó hace dos años?",
+     "options": [
+      "El granizo destruyó media cosecha",
+      "Murió la madre de Inés",
+      "Norvid compró la bodega vecina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué opina Fermín de la tierra?",
+     "options": [
+      "Que se hereda, no se vende",
+      "Que hay que venderla rápido",
+      "Que vale demasiado dinero"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué hay ahora en el pueblo de Lucía?",
+     "options": [
+      "Una fábrica nueva de vino",
+      "Casas de verano vacías",
+      "Solo campos de trigo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué vuelve Lucía cada otoño?",
+     "options": [
+      "Porque es lo más parecido a casa",
+      "Porque le pagan mejor",
+      "Para ver a Javier"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué pasó con las tierras o las casas de tus abuelos?",
+     "model": "La casa de mis abuelos se vendió y ahora es un hotel."
+    },
+    {
+     "q": "¿Qué lugar sientes como tu casa aunque no vivas allí?",
+     "model": "El pueblo de mi madre, en la costa."
+    },
+    {
+     "q": "¿Qué tema se comenta en tu trabajo aunque nadie lo dice en voz alta?",
+     "model": "Si van a cambiar a la directora."
+    }
+   ],
+   "gaps": "Mi padre dice que la [tierra] no se [vende], que se [hereda]. Pero él no habla con el [banco] cada mes.",
+   "glossary": [
+    {
+     "word": "granizo",
+     "meaning": "lluvia de bolitas de hielo"
+    },
+    {
+     "word": "deudas",
+     "meaning": "dinero que se debe"
+    },
+    {
+     "word": "se hereda",
+     "meaning": "pasa a los hijos cuando los padres mueren"
+    }
+   ]
+  },
+  {
+   "id": "abuela",
+   "title": "La cepa que llegó en tren",
+   "place": "La viña vieja",
+   "context": "El chico de California encuentra al viejo dueño cuidando una cepa retorcida.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Kevin, te presento a la Abuela. La plantó el padre de Aurelio Olmedo en 1898. Llegó en un tren desde el sur, envuelta en un saco mojado."
+    },
+    {
+     "s": 1,
+     "text": "¿Y sigue dando uva después de tantos años?"
+    },
+    {
+     "s": 0,
+     "text": "Poca, pero la mejor. Sus raíces bajan doce metros. Cuando hay sequía, las cepas jóvenes sufren. Ella no."
+    },
+    {
+     "s": 1,
+     "text": "En California arrancan las viñas cuando tienen treinta años porque producen menos."
+    },
+    {
+     "s": 0,
+     "text": "Aquí también quieren hacer eso. Por eso no quiero vender. Una empresa no espera ciento veinte años por un racimo."
+    },
+    {
+     "s": 1,
+     "text": "Mi bisabuelo trabajó en esta tierra. Quizás tocó esta misma cepa."
+    },
+    {
+     "s": 0,
+     "text": "Seguro que sí. Toca tú también. Así ya son cuatro generaciones."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo llegó la Abuela al valle?",
+     "options": [
+      "En tren, envuelta en un saco",
+      "En barco desde Francia",
+      "En el carro de un vecino"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Hasta dónde bajan sus raíces?",
+     "options": [
+      "Doce metros",
+      "Tres metros, como las demás",
+      "Un metro y medio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué hacen en California con las viñas de treinta años?",
+     "options": [
+      "Las venden a otras bodegas",
+      "Las riegan el doble",
+      "Las arrancan"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pide Fermín a Kevin al final?",
+     "options": [
+      "Que toque la cepa",
+      "Que se quede el año que viene",
+      "Que pruebe un racimo"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto o lugar une a varias generaciones de tu familia?",
+     "model": "Una mesa de madera donde comieron mis bisabuelos."
+    },
+    {
+     "q": "¿Qué cosa antigua vale más para ti que una moderna?",
+     "model": "Mi chaqueta de cuero de segunda mano."
+    },
+    {
+     "q": "¿Qué producto de tu región se hace todavía de forma lenta?",
+     "model": "El queso de oveja de la sierra."
+    }
+   ],
+   "gaps": "Una [empresa] no [espera] ciento veinte [años] por un [racimo].",
+   "glossary": [
+    {
+     "word": "envuelta",
+     "meaning": "cubierta con tela o papel"
+    },
+    {
+     "word": "sequía",
+     "meaning": "mucho tiempo sin lluvia"
+    },
+    {
+     "word": "generaciones",
+     "meaning": "padres, hijos, nietos..."
+    }
+   ]
+  },
+  {
+   "id": "bascula",
+   "title": "Los números de la báscula",
+   "place": "La báscula",
+   "context": "Por la tarde, la mujer de la báscula enseña a una vendimiadora su cuaderno de cuentas.",
+   "speakers": [
+    {
+     "name": "Rosaura",
+     "country": "Cuba",
+     "voice": "es-CU-BelkysNeural"
+    },
+    {
+     "name": "Yolanda",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Yolanda, mira. Este año llevamos treinta y ocho mil kilos. El año del granizo no llegamos a veinte mil."
+    },
+    {
+     "s": 1,
+     "text": "¿Y eso es bueno para Inés? Ella tiene cara de preocupada desde hace días."
+    },
+    {
+     "s": 0,
+     "text": "Es bueno, pero no suficiente. Para pagar las deudas harían falta tres cosechas como esta seguidas."
+    },
+    {
+     "s": 1,
+     "text": "Entonces va a vender."
+    },
+    {
+     "s": 0,
+     "text": "No lo sé. Llevo veinte años pesando uva aquí. Mi madre pesaba antes que yo, con una báscula de hierro."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si vende, qué pasará contigo?"
+    },
+    {
+     "s": 0,
+     "text": "La empresa trae básculas automáticas. Hablan solas y mandan los datos a la ciudad. No necesitan a Rosaura."
+    },
+    {
+     "s": 1,
+     "text": "Pero no saben quién llora cuando su caja pesa poco."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántos kilos llevan este año?",
+     "options": [
+      "Veinte mil",
+      "Unos cien mil",
+      "Treinta y ocho mil"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas cosechas así necesitaría Inés?",
+     "options": [
+      "Tres seguidas",
+      "Una más, la del año que viene",
+      "Diez o doce"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Quién pesaba antes que Rosaura?",
+     "options": [
+      "Don Fermín, de joven",
+      "Su madre",
+      "Inés, cuando era niña"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hacen las básculas automáticas?",
+     "options": [
+      "Mandan los datos a la ciudad",
+      "Cantan cuando llega una caja",
+      "Pesan dos cajas a la vez"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tarea de tu día a día dejarías a un robot sin dudar?",
+     "model": "Planchar la ropa, sin ninguna duda."
+    },
+    {
+     "q": "¿Qué trabajo hacía tu madre o tu padre que ya casi no existe?",
+     "model": "Mi padre era operador de telégrafos."
+    },
+    {
+     "q": "¿Qué detalle humano no puede notar una máquina?",
+     "model": "Que alguien está triste aunque sonría."
+    }
+   ],
+   "gaps": "Hablan [solas] y mandan los [datos] a la [ciudad]. No necesitan a [Rosaura].",
+   "glossary": [
+    {
+     "word": "cosechas",
+     "meaning": "lo que se recoge del campo cada año"
+    },
+    {
+     "word": "seguidas",
+     "meaning": "una después de otra"
+    },
+    {
+     "word": "automáticas",
+     "meaning": "que funcionan sin personas"
+    }
+   ]
+  },
+  {
+   "id": "vecina",
+   "title": "Dos viejos amigos y una cerca",
+   "place": "La cerca de Los Almendros",
+   "context": "Junto a la cerca de Los Almendros, el viejo dueño se encuentra con su antigua vecina.",
+   "speakers": [
+    {
+     "name": "Lola",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Lola, hace dos años que no te veo por aquí."
+    },
+    {
+     "s": 0,
+     "text": "Porque me daba vergüenza, Fermín. Le di Los Almendros a Norvid… bueno, ya lo sabes. Firmé un martes y el jueves ya estaban las máquinas."
+    },
+    {
+     "s": 1,
+     "text": "¿Y las cepas viejas de tu padre?"
+    },
+    {
+     "s": 0,
+     "text": "Las arrancaron en una semana. Ahora hay cepas de un clon francés, todas iguales. Dan el doble de uva y la mitad de sabor."
+    },
+    {
+     "s": 1,
+     "text": "Inés tiene el contrato de Norvid en el despacho."
+    },
+    {
+     "s": 0,
+     "text": "Lo sé. Por eso vine. Quiero que lea las tres frases que yo no leí."
+    },
+    {
+     "s": 1,
+     "text": "Dáselas tú. A mí no me escucha."
+    },
+    {
+     "s": 0,
+     "text": "A ti te escucha más de lo que crees. Solo que no te lo dice."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué no venía Lola a Tres Lunas?",
+     "options": [
+      "Porque estaba enferma en la ciudad",
+      "Porque le daba vergüenza",
+      "Porque vivía lejos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuándo llegaron las máquinas a Los Almendros?",
+     "options": [
+      "Dos días después de firmar",
+      "Un año después de la venta",
+      "La semana pasada"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo es la uva de las cepas nuevas?",
+     "options": [
+      "Es más dulce y más cara",
+      "Es toda de uva blanca",
+      "Hay más, pero con menos sabor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué piensa Lola de Inés y Fermín?",
+     "options": [
+      "Que no se hablan desde hace años",
+      "Que ella lo escucha más de lo que él cree",
+      "Que discuten por todo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué decisión tomaste con prisa y luego lamentaste?",
+     "model": "Dejé un curso a la mitad porque no tenía tiempo."
+    },
+    {
+     "q": "¿Qué cambio viste en un lugar que conocías muy bien?",
+     "model": "El parque de mi infancia ahora es un aparcamiento."
+    },
+    {
+     "q": "¿Qué consejo le darías a alguien que va a vender algo muy suyo?",
+     "model": "Que espere una semana antes de firmar."
+    }
+   ],
+   "gaps": "Dan el [doble] de uva y la [mitad] de [sabor]. Inés tiene el [contrato] de Norvid en el despacho.",
+   "glossary": [
+    {
+     "word": "vergüenza",
+     "meaning": "sentimiento de incomodidad por algo hecho"
+    },
+    {
+     "word": "clon",
+     "meaning": "copia exacta de una planta"
+    },
+    {
+     "word": "arrancaron",
+     "meaning": "sacaron de la tierra"
+    }
+   ]
+  },
+  {
+   "id": "nubes",
+   "title": "Una aplicación contra una rodilla",
+   "place": "La loma del pastor",
+   "context": "En la loma, el chico de California discute con el pastor sobre el tiempo.",
+   "speakers": [
+    {
+     "name": "Amadeo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Amadeo, mi aplicación dice que la tormenta llega a las ocho y cuarto."
+    },
+    {
+     "s": 0,
+     "text": "Tu aplicación vive en un satélite. Mi rodilla vive aquí. Y mi rodilla dice siete y media."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuántas veces ha acertado su rodilla?"
+    },
+    {
+     "s": 0,
+     "text": "Desde 1963, se ha equivocado dos veces. Y las dos estaba borracho."
+    },
+    {
+     "s": 1,
+     "text": "Mi bisabuelo decía cosas así. Que las golondrinas volaban bajo antes de la lluvia."
+    },
+    {
+     "s": 0,
+     "text": "Tu bisabuelo era listo, más listo que tu teléfono. Mira hacia arriba, encima de la viña."
+    },
+    {
+     "s": 1,
+     "text": "Es verdad. Están volando muy bajo, casi tocan las cepas."
+    },
+    {
+     "s": 0,
+     "text": "Pues baja y díselo a Marisol. Y deja la aplicación para cuando estés en California."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué hora llega la tormenta según la aplicación?",
+     "options": [
+      "A las ocho y cuarto",
+      "A las siete y media",
+      "Mañana temprano"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas veces se equivocó la rodilla?",
+     "options": [
+      "Ninguna en toda su vida",
+      "Dos veces",
+      "Muchísimas veces"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué decía el bisabuelo de Kevin?",
+     "options": [
+      "Que las ovejas se esconden con viento",
+      "Que las golondrinas vuelan bajo antes de llover",
+      "Que el frío llega con la luna"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tiene que hacer Kevin?",
+     "options": [
+      "Avisar a Marisol",
+      "Llamar a su familia en California",
+      "Guardar las ovejas"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿En qué señal de la naturaleza confías más que en una aplicación?",
+     "model": "En el olor del aire antes de la lluvia."
+    },
+    {
+     "q": "¿Qué dicho sobre el tiempo se usa en tu familia?",
+     "model": "Cielo rojo por la tarde, buen tiempo mañana."
+    },
+    {
+     "q": "¿Qué sabiduría antigua usas todavía?",
+     "model": "Pongo ajo en la comida cuando estoy resfriado."
+    }
+   ],
+   "gaps": "Desde [1963], se ha [equivocado] dos [veces]. Y las dos estaba [borracho].",
+   "glossary": [
+    {
+     "word": "acertado",
+     "meaning": "dado la respuesta correcta"
+    },
+    {
+     "word": "golondrinas",
+     "meaning": "pájaros pequeños que vuelan muy rápido"
+    },
+    {
+     "word": "borracho",
+     "meaning": "con demasiado alcohol"
+    }
+   ]
+  },
+  {
+   "id": "enologa",
+   "title": "El doble del sueldo",
+   "place": "La nave de las barricas",
+   "context": "En la nave de las barricas, la enóloga le cuenta una oferta al sumiller.",
+   "speakers": [
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Leandro, Norvid me ofrece el doble de sueldo. Y un laboratorio con todo lo que siempre he soñado."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué te frena? Esa oferta no llega dos veces en la vida."
+    },
+    {
+     "s": 0,
+     "text": "Don Fermín. Llegué aquí con veinticinco años sin saber distinguir un tinto de un rosado. Él me enseñó todo."
+    },
+    {
+     "s": 1,
+     "text": "Gabriela, los maestros enseñan para que sus alumnos se vayan. Si no, no son maestros, son carceleros."
+    },
+    {
+     "s": 0,
+     "text": "¿Y si me voy y la bodega cierra?"
+    },
+    {
+     "s": 1,
+     "text": "Entonces habrás perdido una bodega. Si te quedas por culpa, habrás perdido otra cosa."
+    },
+    {
+     "s": 0,
+     "text": "¿Qué cosa?"
+    },
+    {
+     "s": 1,
+     "text": "Las ganas de hacer vino. Y eso, créeme, se nota en la copa."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué le ofrece Norvid a Gabriela?",
+     "options": [
+      "Un viaje a Francia y una casa",
+      "Un coche y más vacaciones",
+      "El doble de sueldo y un laboratorio"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué no sabía Gabriela al llegar?",
+     "options": [
+      "Conducir el tractor de Nicanor",
+      "Leer un contrato",
+      "Distinguir un tinto de un rosado"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para qué enseñan los maestros, según Leandro?",
+     "options": [
+      "Para que sus alumnos se vayan",
+      "Para tener ayuda gratis",
+      "Para ganar más dinero"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué se nota en la copa?",
+     "options": [
+      "El precio de la botella",
+      "El año de la cosecha",
+      "Las ganas de hacer vino"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué maestro o jefe te enseñó algo decisivo?",
+     "model": "Una profesora de historia me enseñó a pensar con calma."
+    },
+    {
+     "q": "¿Qué te frena cuando piensas en un cambio grande?",
+     "model": "El miedo a perder a mis amigos."
+    },
+    {
+     "q": "¿Qué se nota en tu trabajo cuando lo haces con ganas?",
+     "model": "Mis clientes se van más contentos."
+    }
+   ],
+   "gaps": "Gabriela, los [maestros] enseñan para que sus [alumnos] se [vayan]. Si no, no son maestros, son [carceleros].",
+   "glossary": [
+    {
+     "word": "te frena",
+     "meaning": "te impide avanzar"
+    },
+    {
+     "word": "distinguir",
+     "meaning": "ver la diferencia"
+    },
+    {
+     "word": "carceleros",
+     "meaning": "personas que cuidan una cárcel"
+    }
+   ]
+  },
+  {
+   "id": "ultimas",
+   "title": "Una hora de canciones",
+   "place": "Las hileras de arriba",
+   "context": "En las hileras de arriba, la cuadrilla está agotada y queda una hora de luz.",
+   "speakers": [
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Teodoro, la gente no puede más. Llevan doce horas cortando."
+    },
+    {
+     "s": 1,
+     "text": "Y yo llevo ciento quince cajas. Me faltan cinco para mi récord."
+    },
+    {
+     "s": 0,
+     "text": "Olvídate del récord. Necesito que hagas lo que mejor sabes hacer."
+    },
+    {
+     "s": 1,
+     "text": "¿Comer uva? Eso lo hago muy bien, todo el mundo lo sabe."
+    },
+    {
+     "s": 0,
+     "text": "Cantar. Mi abuelo decía que una cuadrilla que canta corta el doble. Empieza tú, que tienes buena voz y nada de vergüenza."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué canto? Somos de seis países y cada uno conoce canciones distintas."
+    },
+    {
+     "s": 0,
+     "text": "Canta una de cada país. Primero la de Yolanda, luego la de los chicos de Paraguay, y al final la de Kevin, aunque sea en inglés."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas horas lleva cortando la gente?",
+     "options": [
+      "Ocho, desde el desayuno",
+      "Tres o cuatro",
+      "Doce"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pide Marisol a Teodoro?",
+     "options": [
+      "Que corte más rápido",
+      "Que cante",
+      "Que descanse un rato"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué decía el abuelo de Marisol?",
+     "options": [
+      "Que la música distrae a la gente",
+      "Que una cuadrilla que canta corta el doble",
+      "Que hay que dormir la siesta"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿De cuántos países es la cuadrilla?",
+     "options": [
+      "De seis",
+      "De dos países vecinos",
+      "De diez o más"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué canción te despierta cuando ya no te queda energía?",
+     "model": "Una canción de salsa que bailaba mi abuela."
+    },
+    {
+     "q": "¿Qué haces para animar a un grupo agotado?",
+     "model": "Propongo una pausa y saco algo de comer."
+    },
+    {
+     "q": "¿Qué canción de tu país enseñarías a gente de otros países?",
+     "model": "Una canción popular que se canta en las bodas."
+    }
+   ],
+   "gaps": "Mi [abuelo] decía que una [cuadrilla] que [canta] corta el [doble].",
+   "glossary": [
+    {
+     "word": "olvídate",
+     "meaning": "no pienses más en eso"
+    },
+    {
+     "word": "récord",
+     "meaning": "mejor resultado personal"
+    },
+    {
+     "word": "vergüenza",
+     "meaning": "miedo a quedar mal delante de otros"
+    }
+   ]
+  },
+  {
+   "id": "contrato",
+   "title": "La marca y la tierra",
+   "place": "El despacho",
+   "context": "En el despacho, el comprador espera mientras la dueña lee el contrato.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Álvaro",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Inés, ¿ha tenido tiempo de leerlo con calma?"
+    },
+    {
+     "s": 0,
+     "text": "Tres veces. Y tengo una pregunta. Aquí dice que la marca Tres Lunas pasa a Norvid. ¿Qué significa eso?"
+    },
+    {
+     "s": 1,
+     "text": "Que podemos usar el nombre en otros vinos. Es lo normal."
+    },
+    {
+     "s": 0,
+     "text": "¿En vinos hechos con uva de otros valles?"
+    },
+    {
+     "s": 1,
+     "text": "Si el mercado lo pide, sí. Pero la bodega seguiría aquí."
+    },
+    {
+     "s": 0,
+     "text": "Álvaro, usted vendimió aquí de niño. ¿Querría ver el nombre de esta bodega en un vino que no conoce esta tierra?"
+    },
+    {
+     "s": 1,
+     "text": "Lo que yo quiera no importa. Le doy hasta las nueve, como dijimos."
+    },
+    {
+     "s": 0,
+     "text": "Entonces le contesto a las nueve. Ni un minuto antes."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas veces ha leído Inés el contrato?",
+     "options": [
+      "Una sola vez",
+      "Ninguna todavía",
+      "Tres"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasa con la marca Tres Lunas?",
+     "options": [
+      "Desaparece de las botellas",
+      "Se queda con Inés",
+      "Pasa a ser de Norvid"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con qué uva podría hacerse el vino?",
+     "options": [
+      "Con uva de otros valles",
+      "Solo con uva de la Abuela",
+      "Con uva blanca de Francia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Hasta cuándo tiene Inés para contestar?",
+     "options": [
+      "Hasta mañana por la tarde",
+      "Hasta las nueve",
+      "Hasta el lunes que viene"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué letra pequeña de un contrato te sorprendió?",
+     "model": "Que mi gimnasio cobraba un año entero aunque me fuera."
+    },
+    {
+     "q": "¿Qué nombre o marca local cambió al venderse?",
+     "model": "Una panadería de mi barrio que ahora es una cadena."
+    },
+    {
+     "q": "¿Qué pregunta harías antes de firmar un contrato importante?",
+     "model": "Preguntaría qué pasa si quiero cancelarlo."
+    }
+   ],
+   "gaps": "Que podemos [usar] el [nombre] en otros [vinos]. Es lo [normal].",
+   "glossary": [
+    {
+     "word": "marca",
+     "meaning": "nombre comercial de un producto"
+    },
+    {
+     "word": "mercado",
+     "meaning": "compradores y vendedores"
+    },
+    {
+     "word": "contesto",
+     "meaning": "doy una respuesta"
+    }
+   ]
+  },
+  {
+   "id": "tormenta",
+   "title": "Decidir entre todos",
+   "place": "El lagar, la última caja",
+   "context": "Son las ocho. Llueve con fuerza y en el lagar se juntan tres personas alrededor de la prensa.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Baltasar, aquí está la última caja. Es de la Abuela."
+    },
+    {
+     "s": 2,
+     "text": "Póngala aquí, Don Fermín. Remedios aguanta una más."
+    },
+    {
+     "s": 0,
+     "text": "Papá, todavía no he firmado."
+    },
+    {
+     "s": 1,
+     "text": "Ya lo sé, hija. Llevo toda la tarde esperando que bajes."
+    },
+    {
+     "s": 0,
+     "text": "Hoy he visto a Pilar cocinar para cuarenta sin cordero, a Gabriela dudar, a Teodoro cantar en seis idiomas. No sé si eso se puede vender."
+    },
+    {
+     "s": 2,
+     "text": "Todo se puede vender, Inés. Lo que no se puede es volver a comprarlo."
+    },
+    {
+     "s": 1,
+     "text": "Escúchalo. Lleva aquí más años que tú y que yo juntos en esta bodega."
+    },
+    {
+     "s": 0,
+     "text": "Entonces quiero que lo decidamos juntos. Los tres. Y Gabriela. Y Marisol."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De quién es la última caja?",
+     "options": [
+      "De los chicos de Paraguay",
+      "De la Abuela",
+      "De la propia Inés"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué ha hecho Fermín toda la tarde?",
+     "options": [
+      "Cortar uva con la cuadrilla",
+      "Esperar que su hija bajara",
+      "Dormir en su casa"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué no se puede hacer, según Baltasar?",
+     "options": [
+      "Volver a comprar lo vendido",
+      "Vender una bodega en un día",
+      "Parar una tormenta"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo quiere decidir Inés?",
+     "options": [
+      "Sola, en el despacho",
+      "Junto con otras personas",
+      "Lanzando una moneda al aire"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué decisión importante tomaste junto con otras personas?",
+     "model": "En familia decidimos cuidar a nuestra madre en casa."
+    },
+    {
+     "q": "¿Qué cosa vendida no se puede volver a comprar?",
+     "model": "La casa donde nací."
+    },
+    {
+     "q": "¿Qué día de trabajo terminó mejor de lo que empezó?",
+     "model": "Un día de mudanza que terminó con pizza y risas."
+    }
+   ],
+   "gaps": "Todo se puede [vender], Inés. Lo que no se puede es [volver] a [comprarlo]. [Escúchalo].",
+   "glossary": [
+    {
+     "word": "aguanta",
+     "meaning": "puede soportar"
+    },
+    {
+     "word": "dudar",
+     "meaning": "no estar seguro"
+    },
+    {
+     "word": "idiomas",
+     "meaning": "lenguas"
+    }
+   ]
+  }
+ ]
+}

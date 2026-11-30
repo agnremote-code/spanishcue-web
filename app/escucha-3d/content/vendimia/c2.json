@@ -1,0 +1,2118 @@
+{
+ "game": "vendimia",
+ "level": "C2",
+ "items": [
+  {
+   "id": "amanecer",
+   "title": "Primera anotación del día",
+   "place": "El patio de la bodega",
+   "context": "Antes de bajar al patio, el viejo dueño escribe en el libro de la bodega y lo lee en voz alta, como hacía su padre.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Último día de vendimia. Cielo limpio sobre la sierra de Arcón, aunque Amadeo jura que por la tarde se nos echará encima una tormenta de las que no se olvidan. Treinta y dos vendimiadores, cuatro hectáreas por cortar y una hija que no ha dormido. Yo tampoco, pero a mi edad el insomnio ya no cuenta como noticia."
+    },
+    {
+     "s": 0,
+     "text": "Anoto, para quien venga detrás, que es la primera vendimia en sesenta y ocho años en la que el primer racimo no lo cortará Carmen. Lo cortaré yo con sus tijeras rojas, que pesan más de lo que recordaba. No lo hago por superstición, aunque en esta casa nadie se ha atrevido nunca a saltarse la costumbre. Lo hago porque una tradición que se interrumpe un solo año deja de ser tradición y se convierte en recuerdo, y los recuerdos, por mucho que se quieran, no cortan uva."
+    },
+    {
+     "s": 0,
+     "text": "Anoto también que a las nueve de la noche mi hija tiene que firmar o no firmar un papel que convierte noventa años de trabajo en una cifra con muchos ceros. No escribiré aquí lo que pienso de esa cifra. Este libro ha sobrevivido a una guerra, a dos sequías y a mi padre, y no pienso estropearlo con palabras que luego tendría que tachar."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué sugiere Fermín al decir que el insomnio «ya no cuenta como noticia»?",
+     "infer": true,
+     "options": [
+      "Que dormir mal es habitual a su edad",
+      "Que nadie en la bodega se preocupa por él",
+      "Que prefiere no hablar de su salud con Inés"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué decide cortar él el primer racimo?",
+     "options": [
+      "Para que la costumbre no se interrumpa",
+      "Porque cree que da buena suerte a la cosecha",
+      "Porque nadie más sabe usar esas tijeras"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué distinción hace entre tradición y recuerdo?",
+     "options": [
+      "Una se practica; el otro solo se guarda",
+      "La tradición es familiar; el recuerdo es personal",
+      "La tradición es antigua; el recuerdo es reciente"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué revela su negativa a escribir lo que piensa de la cifra?",
+     "infer": true,
+     "options": [
+      "Que desconoce el importe exacto de la oferta",
+      "Que aprueba en secreto la venta de la bodega",
+      "Una contención deliberada ante un tema doloroso"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué distingue una tradición viva de un simple recuerdo familiar que se conserva por nostalgia?",
+     "model": "Que la tradición viva se adapta y se practica; el recuerdo solo se contempla."
+    },
+    {
+     "q": "¿Qué sentido tiene dejar constancia escrita de un día corriente para quien venga después?",
+     "model": "Permite que otros entiendan cómo se vivía, no solo lo que se decidía."
+    },
+    {
+     "q": "¿Cuándo has preferido callar una opinión para no dejarla fijada para siempre?",
+     "model": "En una carta de despedida a un compañero, donde omití mis reproches."
+    }
+   ],
+   "gaps": "Lo hago porque una [tradición] que se [interrumpe] un solo año deja de ser tradición y se convierte en [recuerdo], y los recuerdos, por mucho que se quieran, no cortan [uva].",
+   "glossary": [
+    {
+     "word": "insomnio",
+     "meaning": "dificultad para dormir"
+    },
+    {
+     "word": "superstición",
+     "meaning": "creencia sin base racional"
+    },
+    {
+     "word": "tachar",
+     "meaning": "borrar con una línea"
+    }
+   ]
+  },
+  {
+   "id": "tijeras",
+   "title": "Una página con manchas de mosto",
+   "place": "Las hileras de abajo",
+   "context": "La capataz encuentra en el libro una anotación antigua sobre un vendimiador que comía uva, y se la lee al más rápido de la cuadrilla.",
+   "speakers": [
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Teodoro, escucha esto. Octubre de 1974, letra de Aurelio Olmedo: «El chico de los Herrera corta como un rayo y come como una plaga. Si se le prohíbe probar, corta peor. Lo dejo estar»."
+    },
+    {
+     "s": 1,
+     "text": "¿Ves? Hasta el fundador me da la razón, y eso que no me conocía."
+    },
+    {
+     "s": 0,
+     "text": "No te emociones. Sigue: «A final de temporada me avisó de que la parcela del arroyo tenía un sabor raro. Nadie le hizo caso. Perdimos tres barricas por podredumbre». O sea, que a aquel chico tampoco lo escucharon."
+    },
+    {
+     "s": 1,
+     "text": "Pues fíjate lo que te digo: la historia de esta bodega está llena de gente que sabía cosas y a la que nadie preguntó. Pasa lo mismo ahora. Gabriela tiene un medidor de azúcar carísimo y yo tengo una lengua gratis. Adivina a quién creen en una reunión."
+    },
+    {
+     "s": 0,
+     "text": "A ninguno de los dos. Creen al que trae el dinero."
+    },
+    {
+     "s": 1,
+     "text": "Entonces, ¿para qué apuntaba Aurelio todo esto?"
+    },
+    {
+     "s": 0,
+     "text": "Supongo que para que alguien, cincuenta años después, lo leyera en voz alta en mitad de una hilera y se sintiera un poco menos tonto. Venga, corta, que se nos echa la noche encima. Y si notas algo raro en la hilera doce, me lo dices a mí, no a la reunión."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué decisión tomó Aurelio Olmedo con el vendimiador que comía uva?",
+     "options": [
+      "Prohibirle probar la uva bajo amenaza de despido",
+      "Tolerar la costumbre porque mejoraba su trabajo",
+      "Ponerlo a pesar cajas en la báscula"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué paralelismo establece Teodoro entre el pasado y el presente?",
+     "infer": true,
+     "options": [
+      "Que los dueños de antes eran más justos",
+      "Que la podredumbre ataca siempre la misma parcela",
+      "Que se sigue ignorando el saber de quien trabaja"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tono tiene la respuesta «Creen al que trae el dinero»?",
+     "infer": true,
+     "options": [
+      "Esperanzado y conciliador",
+      "Indiferente y distraído",
+      "Desencantado y lúcido"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pide Marisol al final?",
+     "options": [
+      "Que escriba él en el libro",
+      "Que hable en la próxima reunión",
+      "Que le avise a ella directamente"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué saber práctico de tu entorno suele ignorarse porque no viene acompañado de un título o de un aparato?",
+     "model": "El de los conserjes, que saben qué falla en el edificio antes que nadie."
+    },
+    {
+     "q": "¿Qué te produce leer las anotaciones de alguien que vivió una situación parecida a la tuya hace décadas?",
+     "model": "Una mezcla de consuelo y de vértigo, porque parece que nada cambia."
+    },
+    {
+     "q": "¿En qué casos conviene tolerar una mala costumbre porque va unida a una virtud?",
+     "model": "Cuando el desorden de un creativo es el precio de sus buenas ideas."
+    }
+   ],
+   "gaps": "Gabriela tiene un [medidor] de azúcar [carísimo] y yo tengo una [lengua] [gratis].",
+   "glossary": [
+    {
+     "word": "plaga",
+     "meaning": "gran cantidad de insectos que destruye cultivos"
+    },
+    {
+     "word": "parcela",
+     "meaning": "trozo de terreno"
+    },
+    {
+     "word": "medidor",
+     "meaning": "aparato que mide algo"
+    }
+   ]
+  },
+  {
+   "id": "videollamada",
+   "title": "Once nombres en la columna de los temporeros",
+   "place": "Las casetas de los temporeros",
+   "context": "La dueña busca en el libro los nombres de quienes han vendimiado en Tres Lunas durante más años, y se encuentra con la vendimiadora nicaragüense.",
+   "speakers": [
+    {
+     "name": "Yolanda",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Yolanda, estaba mirando el libro. Tu nombre aparece once años seguidos. Eres la temporera con más otoños en esta casa después de Marisol."
+    },
+    {
+     "s": 0,
+     "text": "Once otoños y ningún cumpleaños de mi hija. También eso debería estar apuntado en alguna parte, ¿no le parece?"
+    },
+    {
+     "s": 1,
+     "text": "Tienes razón. El libro anota kilos, lluvias y precios. Nunca anota lo que cuesta venir."
+    },
+    {
+     "s": 0,
+     "text": "Hoy, por ejemplo, Daniela se gradúa de enfermera en Managua. A mediodía. Yo estaré en la hilera veinte con las tijeras, y ella me dirá por teléfono que no pasa nada, como me dice siempre."
+    },
+    {
+     "s": 1,
+     "text": "¿Y pasa?"
+    },
+    {
+     "s": 0,
+     "text": "Claro que pasa. Pero si se lo digo, se siente culpable de que yo esté aquí. Y si no se lo digo, la culpable soy yo. En mi familia llevamos tres generaciones de mujeres repartiéndonos la culpa por teléfono."
+    },
+    {
+     "s": 1,
+     "text": "Pues hoy vamos a romper la costumbre. A las doce menos cuarto te sientas en la loma, con cobertura y sin tijeras, y la miras. Y yo escribiré en el libro, en la columna de las incidencias: «Yolanda Torres, una hora de ausencia justificada. Motivo: su hija se convierte en enfermera». Que lo lea quien venga detrás."
+    },
+    {
+     "s": 0,
+     "text": "Va a ser la primera vez que ese libro diga algo de nosotros que no sea un número."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué crítica implícita hace Yolanda al libro?",
+     "infer": true,
+     "options": [
+      "Que solo registra lo productivo y omite lo humano",
+      "Que contiene errores en el número de cajas",
+      "Que Inés lo usa para controlar a los temporeros"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dilema describe Yolanda al hablar de la culpa?",
+     "infer": true,
+     "options": [
+      "Que su hija le reprocha haberse ido a trabajar",
+      "Que decir la verdad o callarla genera culpa igualmente",
+      "Que su madre nunca le perdonó la emigración"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué propone Inés para el mediodía?",
+     "options": [
+      "Que toda la cuadrilla pare una hora",
+      "Que Daniela venga a la bodega en verano",
+      "Que la vea desde la loma"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué escribirá Inés en el libro?",
+     "options": [
+      "Una ausencia justificada y su motivo",
+      "El número de cajas que perderá Yolanda",
+      "Una felicitación oficial de la bodega"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué costes invisibles del trabajo nunca aparecen en ningún registro oficial?",
+     "model": "El tiempo que no pasas con tu familia o el desgaste de los desplazamientos."
+    },
+    {
+     "q": "¿Cómo se transmite la culpa entre generaciones en las familias separadas por la migración?",
+     "model": "Cada generación siente que debe compensar lo que la anterior sacrificó."
+    },
+    {
+     "q": "¿Qué cambiaría si los documentos de una empresa registraran también los motivos personales de sus trabajadores?",
+     "model": "Probablemente se tomarían decisiones más humanas, aunque menos rápidas."
+    }
+   ],
+   "gaps": "En mi familia llevamos tres [generaciones] de [mujeres] repartiéndonos la [culpa] por [teléfono].",
+   "glossary": [
+    {
+     "word": "temporera",
+     "meaning": "trabajadora contratada solo una temporada"
+    },
+    {
+     "word": "incidencias",
+     "meaning": "hechos que alteran lo normal"
+    },
+    {
+     "word": "ausencia justificada",
+     "meaning": "falta al trabajo con un motivo aceptado"
+    }
+   ]
+  },
+  {
+   "id": "nariz",
+   "title": "Notas de cata de un hombre sin olfato",
+   "place": "La sala de catas",
+   "context": "En la sala de catas, el sumiller confiesa al viejo dueño un secreto y le muestra lo que ha escrito en el libro durante el verano.",
+   "speakers": [
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Don Fermín, antes de que lo descubra otro, prefiero decírselo yo. Desde marzo no huelo nada. Una gripe me dejó la nariz como una habitación vacía. Todas las notas de cata que he escrito este verano en el libro son de memoria."
+    },
+    {
+     "s": 1,
+     "text": "Léeme una."
+    },
+    {
+     "s": 0,
+     "text": "«Barrica catorce: fruta negra madura, un recuerdo de violeta, final de almendra amarga». Es exactamente lo que olía esa barrica el año pasado. No sé si este año huele igual."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué crees que diría el señor de Norvid si lo supiera?"
+    },
+    {
+     "s": 0,
+     "text": "Que mi informe no vale nada. Y tendría razón desde un punto de vista técnico."
+    },
+    {
+     "s": 1,
+     "text": "Mira, Leandro, mi padre escribía en este libro cosas como «el vino de este año tiene carácter de mula vieja». Ningún químico le habría aprobado esa nota. Y sin embargo, cuando la leo, sé perfectamente cómo era aquel vino. Lo que tú has escrito no es un análisis: es un retrato hecho de memoria. A veces los retratos se parecen más que las fotografías."
+    },
+    {
+     "s": 0,
+     "text": "¿Me está diciendo que no lo cuente?"
+    },
+    {
+     "s": 1,
+     "text": "Te estoy diciendo que lo escribas. Al final de la página. «El sumiller que firma estas notas no olía nada. Las escribió con veinte años de memoria». Y que cada cual decida lo que valen."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué imagen usa Leandro para describir su falta de olfato?",
+     "options": [
+      "Una puerta cerrada con llave",
+      "Una copa sin vino",
+      "Una habitación vacía"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué concede Leandro sobre la opinión de Norvid?",
+     "options": [
+      "Que técnicamente tendrían razón",
+      "Que nunca leerían su informe",
+      "Que pagarían por su experiencia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pretende Fermín con la anécdota de su padre?",
+     "infer": true,
+     "options": [
+      "Reivindicar la descripción subjetiva",
+      "Burlarse de la forma de escribir de antes",
+      "Demostrar que su padre sabía de química"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué solución propone Fermín finalmente?",
+     "infer": true,
+     "options": [
+      "Ocultar el problema hasta que termine la venta",
+      "Pedir a Gabriela que rehaga todas las notas",
+      "Confesar la verdad por escrito y dejar juzgar a otros"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Puede una descripción subjetiva ser más fiel a la realidad que una medición objetiva?",
+     "model": "Sí, cuando capta la experiencia completa y no solo los datos aislados."
+    },
+    {
+     "q": "¿Qué ventajas tiene confesar una limitación por escrito en lugar de ocultarla?",
+     "model": "Que el lector puede valorar el trabajo con honestidad y tú dejas de cargar con el secreto."
+    },
+    {
+     "q": "¿Qué retrato hecho de memoria conservas de alguien que ya no está?",
+     "model": "El modo en que mi abuelo silbaba cuando arreglaba algo en el garaje."
+    }
+   ],
+   "gaps": "Lo que tú has escrito no es un [análisis]: es un [retrato] hecho de [memoria]. A veces los retratos se parecen más que las [fotografías].",
+   "glossary": [
+    {
+     "word": "notas de cata",
+     "meaning": "descripciones escritas de un vino"
+    },
+    {
+     "word": "retrato",
+     "meaning": "imagen de una persona o cosa"
+    },
+    {
+     "word": "carácter",
+     "meaning": "personalidad fuerte"
+    }
+   ]
+  },
+  {
+   "id": "prensa",
+   "title": "Las averías de Remedios",
+   "place": "El lagar",
+   "context": "En el lagar, el encargado de la prensa le enseña al nieto de la cocinera las páginas del libro donde se anotan las averías.",
+   "speakers": [
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    },
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mira, Mateo. Cada vez que Remedios se ha roto desde 1952, alguien lo ha apuntado aquí. Esta letra tan apretada es de mi padre."
+    },
+    {
+     "s": 1,
+     "text": "¿Se ha roto muchas veces?"
+    },
+    {
+     "s": 0,
+     "text": "Cuarenta y tres. La primera, el día que llegó, porque el camión la dejó caer al bajarla. La última, esta mañana, porque yo tenía prisa y no la escuché."
+    },
+    {
+     "s": 1,
+     "text": "¿Las máquinas se oyen?"
+    },
+    {
+     "s": 0,
+     "text": "Todas. Lo que pasa es que hablan bajito y la gente no tiene paciencia. Remedios chirría un poco antes de enfadarse, como mi mujer. Si la escuchas a tiempo, le pones aceite y se le pasa. Si no la escuchas, se rompe, y luego tienes que pedirle perdón con una llave inglesa."
+    },
+    {
+     "s": 1,
+     "text": "El señor de los zapatos blancos dice que hay prensas nuevas que no se rompen nunca."
+    },
+    {
+     "s": 0,
+     "text": "Eso dicen de todo lo nuevo, hasta que se rompe. Y cuando se rompa, no habrá nadie que sepa escucharla, porque habrán despedido a los que escuchaban."
+    },
+    {
+     "s": 1,
+     "text": "¿Puedo apuntar yo la avería de hoy?"
+    },
+    {
+     "s": 0,
+     "text": "Con tu mejor letra. Pon la fecha, la pieza y el motivo. Y en el motivo escribe la verdad: «Baltasar no le dio los buenos días». Así aprenderá el que venga detrás que con las máquinas viejas también hay que tener educación."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué causó la primera avería de la prensa?",
+     "options": [
+      "Una caída al descargarla del camión",
+      "Un exceso de uva en su primera vendimia",
+      "La falta de aceite durante el invierno"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere decir Baltasar con que las máquinas «hablan bajito»?",
+     "infer": true,
+     "options": [
+      "Que las modernas hacen menos ruido",
+      "Que avisan de sus fallos de forma sutil",
+      "Que solo él entiende su funcionamiento"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué critica Baltasar de las prensas modernas?",
+     "options": [
+      "Que son mucho más caras de mantener",
+      "Que nadie sabrá repararlas",
+      "Que estropean el sabor del vino"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué intención tiene al pedir que se escriba el verdadero motivo?",
+     "infer": true,
+     "options": [
+      "Castigarse públicamente por su descuido",
+      "Transmitir con humor una lección de cuidado",
+      "Engañar al comprador sobre la avería"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué señales previas suelen ignorarse antes de que algo se rompa, en una máquina o en una relación?",
+     "model": "Pequeños silencios o ruidos que se repiten y a los que uno se acostumbra."
+    },
+    {
+     "q": "¿Qué se pierde cuando una empresa sustituye a los técnicos veteranos por equipos que no necesitan reparación?",
+     "model": "Se pierde la capacidad de entender por qué falla algo cuando por fin falla."
+    },
+    {
+     "q": "¿Qué tarea delicada confiarías a un niño para que se sienta parte de algo importante?",
+     "model": "Escribir la fecha en el álbum familiar de fotos."
+    }
+   ],
+   "gaps": "Si la [escuchas] a tiempo, le pones [aceite] y se le [pasa]. Si no la escuchas, se [rompe]",
+   "glossary": [
+    {
+     "word": "educación",
+     "meaning": "buenos modales"
+    },
+    {
+     "word": "chirría",
+     "meaning": "hace un ruido agudo y desagradable"
+    },
+    {
+     "word": "llave inglesa",
+     "meaning": "herramienta para apretar tuercas"
+    }
+   ]
+  },
+  {
+   "id": "pisar",
+   "title": "Lo que el libro no dice de 1987",
+   "place": "Las tinas de pisar",
+   "context": "En la cocina, la cocinera lee a su nieto una anotación sobre la última vez que se pisó la uva de forma oficial, y añade lo que falta.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "A ver, Mateo, escucha lo que dice el libro de la vendimia de 1987, con la letra de Don Fermín: «Última pisa tradicional en las tinas de piedra. Rendimiento bajo, calidad excepcional. Se recomienda mecanizar el proceso a partir del año próximo». Eso es todo. Tres frases."
+    },
+    {
+     "s": 0,
+     "text": "Pues te voy a contar lo que no dice. No dice que pisamos durante toda la noche, que la tina estaba tan fría que se nos dormían los pies y que la única forma de aguantar era cantar. No dice que tu bisabuela trajo una olla de chocolate caliente a las tres de la madrugada, ni que Baltasar, que entonces era joven y presumido, se resbaló y salió morado de la cabeza a los pies. Tampoco dice que yo conocí a tu abuelo esa noche, dentro de la tina, con el agua por las rodillas."
+    },
+    {
+     "s": 0,
+     "text": "El libro dice «rendimiento bajo». Y es verdad: hicimos pocas botellas. Pero de esas pocas botellas salió una familia. Eso ningún enólogo lo mide."
+    },
+    {
+     "s": 0,
+     "text": "Así que hoy, si Inés te deja pisar una tina pequeña, te lavas los pies tres veces, cantas aunque te dé vergüenza y luego vienes y me lo cuentas. Yo lo escribiré al lado de la anotación de 1987, para que el libro, por una vez, no se quede solo con los números."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué recomendaba la anotación de 1987?",
+     "options": [
+      "Repetir la pisa en las tinas de madera",
+      "Vender aquella cosecha a otra bodega",
+      "Mecanizar el proceso al año siguiente"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué contraste subraya Pilar entre el libro y su recuerdo?",
+     "infer": true,
+     "options": [
+      "La precisión de los números frente a sus errores de memoria",
+      "La opinión de Fermín frente a la de su bisabuela",
+      "La sequedad del registro frente a la riqueza de lo vivido"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasó esa noche en la vida de Pilar?",
+     "options": [
+      "Decidió que sería cocinera de la bodega",
+      "Se peleó con Baltasar por una canción",
+      "Conoció a su marido dentro de la tina"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué juego de palabras hace Pilar con «rendimiento bajo»?",
+     "infer": true,
+     "options": [
+      "Que la uva de aquel año era de mala calidad",
+      "Que de pocas botellas salió algo más valioso",
+      "Que los vendimiadores trabajaron muy poco"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué se pierde cuando la historia oficial de un lugar recoge solo datos y resultados?",
+     "model": "Se pierde el ambiente, las relaciones y las razones por las que la gente se quedaba."
+    },
+    {
+     "q": "¿Qué episodio familiar contado mil veces merecería quedar por escrito tal como lo cuentan?",
+     "model": "La noche en que mis padres se perdieron en Lisboa y acabaron en una boda ajena."
+    },
+    {
+     "q": "¿Qué actividad tradicional tenía un valor social que su sustituto mecánico no puede ofrecer?",
+     "model": "Las vendimias o las matanzas, que reunían a todo el pueblo."
+    }
+   ],
+   "gaps": "No dice que [pisamos] durante toda la [noche], que la tina estaba tan [fría] que se nos dormían los [pies]",
+   "glossary": [
+    {
+     "word": "rendimiento",
+     "meaning": "cantidad que se produce"
+    },
+    {
+     "word": "mecanizar",
+     "meaning": "hacer con máquinas"
+    },
+    {
+     "word": "presumido",
+     "meaning": "que se cree más guapo o importante"
+    }
+   ]
+  },
+  {
+   "id": "tractor",
+   "title": "El año en que llegó La Pepa",
+   "place": "El cobertizo de los tractores",
+   "context": "En el cobertizo, el tractorista lee al chico de California la anotación de 1980 sobre su tractor rojo.",
+   "speakers": [
+    {
+     "name": "Nicanor",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Kevin, mira lo que escribió Don Aurelio cuando llegó La Pepa: «Nicanor Ruiz trae un tractor de segunda mano pagado con el dinero de su boda. Su mujer no ha venido a la vendimia. Se entiende»."
+    },
+    {
+     "s": 1,
+     "text": "¿Su mujer se enfadó mucho con usted?"
+    },
+    {
+     "s": 0,
+     "text": "Tres meses sin hablarme. Luego se le pasó, porque con La Pepa dejamos de cargar las cajas a la espalda y yo dejé de llegar a casa con la espalda rota. A veces lo que parece un capricho es una forma de cuidarse."
+    },
+    {
+     "s": 1,
+     "text": "En California, mi padre cambió el tractor por una vendimiadora automática hace diez años. Despidió a doce personas. Dice que fue la mejor decisión de su vida."
+    },
+    {
+     "s": 0,
+     "text": "¿Y tú qué dices?"
+    },
+    {
+     "s": 1,
+     "text": "Que la viña de mi padre produce el triple y que ya nadie de la familia sabe cortar un racimo. Por eso estoy aquí, aprendiendo lo que mi bisabuelo sabía y mi padre olvidó."
+    },
+    {
+     "s": 0,
+     "text": "Pues apúntalo en el libro, debajo de lo de La Pepa. Que quede claro que en 1980 una máquina nos liberó la espalda y en 2026 otra máquina nos quitó las manos. Las dos cosas son verdad, y quien lea esto dentro de cincuenta años tendrá que decidir cuál pesa más."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué insinúa la frase «Se entiende» de Don Aurelio?",
+     "infer": true,
+     "options": [
+      "Que la mujer estaba enferma ese otoño",
+      "Que la boda había sido un error",
+      "Que el enfado de la mujer estaba justificado"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué ventaja trajo el tractor a la vida de Nicanor?",
+     "options": [
+      "Ganó más dinero que el resto de la cuadrilla",
+      "Dejó de cargar cajas a la espalda",
+      "Pudo trabajar en otras bodegas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué consecuencia lamenta Kevin de la decisión de su padre?",
+     "options": [
+      "Que la viña produce menos que antes",
+      "Que su padre trabaja ahora el doble",
+      "Que se perdió el oficio"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué postura adopta Nicanor al final?",
+     "infer": true,
+     "options": [
+      "Rechaza cualquier tipo de máquina en el campo",
+      "Defiende la venta de la bodega a Norvid",
+      "Reconoce la ambivalencia de la tecnología"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué compra que tu entorno consideró un capricho resultó ser una inversión en bienestar?",
+     "model": "Una buena silla de oficina que mi pareja consideraba un lujo."
+    },
+    {
+     "q": "¿Qué habilidad familiar se ha perdido en tu familia en una sola generación?",
+     "model": "Hacer conservas de verduras para todo el invierno."
+    },
+    {
+     "q": "¿Cómo pesarías los beneficios y las pérdidas de una tecnología que te libera de un esfuerzo pero te quita un oficio?",
+     "model": "Valoraría si el tiempo liberado se usa en algo mejor o simplemente se pierde."
+    }
+   ],
+   "gaps": "Que quede claro que en 1980 una [máquina] nos liberó la [espalda] y en 2026 otra máquina nos quitó las [manos]. Las dos cosas son [verdad]",
+   "glossary": [
+    {
+     "word": "capricho",
+     "meaning": "deseo sin necesidad real"
+    },
+    {
+     "word": "vendimiadora automática",
+     "meaning": "máquina que recoge la uva sola"
+    },
+    {
+     "word": "liberó",
+     "meaning": "quitó una carga"
+    }
+   ]
+  },
+  {
+   "id": "anillo",
+   "title": "Una línea en la columna de incidencias",
+   "place": "La ladera",
+   "context": "En la báscula, la mujer de las pesadas entrega una caja con cinta azul a la pareja y busca algo en el libro.",
+   "speakers": [
+    {
+     "name": "Javier",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Rosaura",
+     "country": "Cuba",
+     "voice": "es-CU-BelkysNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 2,
+     "text": "Aquí tienen la caja. Veintiún kilos. La he apartado antes de que la vaciaran. Y antes de que me lo pregunten: no la he abierto."
+    },
+    {
+     "s": 1,
+     "text": "Javier, ¿qué hay dentro?"
+    },
+    {
+     "s": 0,
+     "text": "Lucía, hace un año, en la hilera catorce, me dijiste que nunca te casarías con alguien que no supiera vendimiar. Llevo un año aprendiendo. Dentro de esa caja hay uva, una piedra para que pesara más y un anillo."
+    },
+    {
+     "s": 1,
+     "text": "¿Una piedra?"
+    },
+    {
+     "s": 0,
+     "text": "Para encontrarla entre doscientas cajas iguales. Fue una idea pésima. Casi acaba en la despalilladora, y yo detrás, corriendo como un loco por media ladera."
+    },
+    {
+     "s": 1,
+     "text": "Por eso te he visto toda la mañana pálido, sin comer y preguntando a todo el mundo por el color de las cintas."
+    },
+    {
+     "s": 2,
+     "text": "Esperen, que esto hay que apuntarlo. Mi madre anotó aquí en 1968 una boda que salió de una vendimia, y desde entonces ninguna. Columna de incidencias: «Caja de veintiún kilos, un kilo de más por motivos sentimentales»."
+    },
+    {
+     "s": 1,
+     "text": "Rosaura, todavía no he dicho que sí."
+    },
+    {
+     "s": 2,
+     "text": "Hija, llevo veinte años pesando cajas. Sé distinguir una que viene llena de dudas de una que viene llena de ganas. Y esta pesa lo que tiene que pesar, ni un gramo más."
+    },
+    {
+     "s": 1,
+     "text": "Entonces apúntelo bien: la respuesta es sí, pero el próximo anillo, si lo pierde, me lo trae sin piedra."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué menciona Javier que ha pasado un año aprendiendo?",
+     "infer": true,
+     "options": [
+      "Para justificar que el anillo sea barato",
+      "Para quejarse del trabajo en la viña",
+      "Para demostrar su compromiso"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para qué sirvió la piedra?",
+     "options": [
+      "Para proteger el anillo de los golpes",
+      "Para que la caja no se volcara",
+      "Para identificar la caja por su peso"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué registró la madre de Rosaura en 1968?",
+     "options": [
+      "La compra de la báscula de hierro",
+      "Una boda surgida de una vendimia",
+      "Una pelea entre dos vendimiadores"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tono tiene la respuesta final de Lucía?",
+     "infer": true,
+     "options": [
+      "Dubitativo y algo distante",
+      "Afectuoso con un toque de humor",
+      "Solemne y muy formal"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué gesto romántico te parece más valioso cuanto más torpe es su ejecución?",
+     "model": "Una canción mal cantada pero escrita para una persona concreta."
+    },
+    {
+     "q": "¿Qué condición puesta medio en broma acabó tomándose alguien muy en serio en tu entorno?",
+     "model": "Una amiga dijo que solo saldría con alguien que cocinara, y su pareja hizo un curso."
+    },
+    {
+     "q": "¿Qué acontecimientos personales merecen aparecer en la historia de un lugar de trabajo?",
+     "model": "Los que muestran que allí también se vive, no solo se produce."
+    }
+   ],
+   "gaps": "Sé distinguir una que viene llena de [dudas] de una que viene llena de [ganas]. Y esta [pesa] lo que tiene que [pesar], ni un gramo más.",
+   "glossary": [
+    {
+     "word": "pésima",
+     "meaning": "muy mala"
+    },
+    {
+     "word": "despalilladora",
+     "meaning": "máquina que separa la uva del racimo"
+    },
+    {
+     "word": "sentimentales",
+     "meaning": "relacionados con los sentimientos"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "Recetas en el margen",
+   "place": "La cocina de campo",
+   "context": "La vecina de Los Almendros llega a la cocina de campo con una olla y descubre que Pilar escribe recetas en los márgenes del libro.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    },
+    {
+     "name": "Lola",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Pilar, te traigo lentejas para veinte. Me enteré de que el camión del cordero no ha pasado el puerto."
+    },
+    {
+     "s": 0,
+     "text": "Lola, eres un ángel con mala suerte. Siéntate, que te enseño una cosa. Mira el margen de esta página: «Guiso de emergencia, 1999, granizada. Papas, chorizo, pimentón, un vaso de tinto». Lo apunté yo misma, aquel otoño. Es la receta de hoy."
+    },
+    {
+     "s": 1,
+     "text": "¿Escribes recetas en el libro de la bodega? Fermín te mataría."
+    },
+    {
+     "s": 0,
+     "text": "Fermín lo sabe y hace como que no. Llevo dieciocho años anotando en los márgenes lo que se ha comido cada vendimia. Al principio era para no repetirme. Ahora es otra cosa."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué cosa?"
+    },
+    {
+     "s": 0,
+     "text": "Es la historia del valle contada por el estómago. Si lees los márgenes, sabes qué años hubo dinero, porque hay cordero, y qué años hubo miedo, porque hay lentejas. El año que tu marido murió, Lola, hubo sopa de ajo tres días seguidos. Nadie tenía ganas de nada."
+    },
+    {
+     "s": 1,
+     "text": "No lo sabía."
+    },
+    {
+     "s": 0,
+     "text": "Pues ahora lo sabes. Y hoy voy a escribir: «Lentejas de Lola, la de Los Almendros, que volvió». Para que quien lea esto sepa que hubo un año en que una vecina que lo había perdido todo vino a dar de comer a cuarenta personas."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué actitud tiene Fermín ante las recetas en el libro?",
+     "options": [
+      "Las prohíbe de forma tajante",
+      "Las tolera fingiendo no saberlo",
+      "Las corrige con su propia letra"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere decir Pilar con «la historia del valle contada por el estómago»?",
+     "infer": true,
+     "options": [
+      "Que la comida refleja la situación de cada año",
+      "Que en el valle se come mejor que en otros sitios",
+      "Que la historia más importante es la de la cocina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué revela el detalle de la sopa de ajo?",
+     "infer": true,
+     "options": [
+      "La pobreza extrema de aquel año",
+      "Un duelo compartido",
+      "Un error de Pilar en la compra"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué destacará Pilar en su anotación de hoy?",
+     "options": [
+      "El retraso del camión del cordero",
+      "El regreso solidario de Lola",
+      "El precio de las lentejas"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué platos asocias a épocas concretas de tu vida, buenas o malas?",
+     "model": "La sopa de fideos me recuerda los inviernos de estudiante sin dinero."
+    },
+    {
+     "q": "¿Qué tipo de historia informal de un lugar te parece más reveladora que la oficial?",
+     "model": "Los menús de un bar de barrio a lo largo de los años."
+    },
+    {
+     "q": "¿Qué gesto de alguien que había perdido mucho te ha conmovido especialmente?",
+     "model": "Un vecino que, tras quedarse sin trabajo, organizó una colecta para otra familia."
+    }
+   ],
+   "gaps": "Si lees los [márgenes], sabes qué años hubo [dinero], porque hay [cordero], y qué años hubo [miedo]",
+   "glossary": [
+    {
+     "word": "margen",
+     "meaning": "espacio en blanco al borde de una página"
+    },
+    {
+     "word": "granizada",
+     "meaning": "caída fuerte de granizo"
+    },
+    {
+     "word": "de emergencia",
+     "meaning": "para una situación urgente"
+    }
+   ]
+  },
+  {
+   "id": "comida",
+   "title": "La página de 1986",
+   "place": "La mesa larga",
+   "context": "En la mesa larga, el comprador pide a la dueña que busque en el libro el año en que él vendimió allí de niño.",
+   "speakers": [
+    {
+     "name": "Álvaro",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Inés, antes de hablar de números, ¿me haría un favor? Busque en el libro la vendimia de 1986. Yo tenía diez años y vine con mi padre."
+    },
+    {
+     "s": 1,
+     "text": "Aquí está. «Rey, padre e hijo. El padre, lento. El hijo corta más que el padre y pide quedarse a dormir en el pajar». ¿Era usted?"
+    },
+    {
+     "s": 0,
+     "text": "Era yo. Pasé la noche en el pajar con otros tres chicos y no he vuelto a dormir tan bien en mi vida. Esa noche supe que me dedicaría al vino."
+    },
+    {
+     "s": 1,
+     "text": "¿Y ahora viene a comprar el pajar?"
+    },
+    {
+     "s": 0,
+     "text": "Vengo a comprar algo que se está muriendo para que no se muera del todo. Con nosotros, la marca llegará a treinta países."
+    },
+    {
+     "s": 1,
+     "text": "Con ustedes, la marca llegará a treinta países y el pajar será una sala de catas con aire acondicionado. Álvaro, usted no quiere salvar Tres Lunas. Quiere comprar a aquel niño de diez años y ponerlo en una estantería."
+    },
+    {
+     "s": 0,
+     "text": "Eso es injusto."
+    },
+    {
+     "s": 1,
+     "text": "Puede que sí. Pero lea la última línea de la página: «Pagado el jornal. El niño se lleva una navaja de regalo». Mi padre le regaló una navaja porque usted trabajó. Hoy usted me ofrece dos millones y medio porque yo no puedo más. No es lo mismo, aunque los dos sean regalos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué decisión tomó Álvaro aquella noche de 1986?",
+     "options": [
+      "Dedicarse al vino",
+      "Volver cada año a vendimiar",
+      "Comprar algún día la bodega"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo presenta Álvaro su oferta?",
+     "options": [
+      "Como una forma de salvar algo moribundo",
+      "Como un negocio sin implicación personal",
+      "Como un favor que le debe a Fermín"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le reprocha Inés con la imagen de la estantería?",
+     "infer": true,
+     "options": [
+      "Coleccionar bodegas pequeñas por todo el país",
+      "Querer poseer su nostalgia en lugar de cuidar la bodega",
+      "Haber olvidado lo que vivió de niño"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué diferencia establece Inés entre los dos «regalos»?",
+     "infer": true,
+     "options": [
+      "Uno premiaba un esfuerzo; el otro aprovecha una debilidad",
+      "Uno era pequeño y el otro es enorme",
+      "Uno se hizo en público y el otro en secreto"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Hasta qué punto la nostalgia de un comprador puede ser una amenaza para lo que dice querer proteger?",
+     "model": "Mucho, porque quiere conservar una imagen, no la realidad que evoluciona."
+    },
+    {
+     "q": "¿Qué experiencia de tu infancia determinó una decisión profesional posterior?",
+     "model": "Un verano en el taller de mi tío me empujó a estudiar ingeniería."
+    },
+    {
+     "q": "¿Cuándo una oferta generosa deja de ser un regalo y se convierte en presión?",
+     "model": "Cuando quien la recibe no está en condiciones de rechazarla."
+    }
+   ],
+   "gaps": "Mi padre le regaló una [navaja] porque usted [trabajó]. Hoy usted me ofrece dos millones y medio porque yo no puedo [más]. No es lo [mismo]",
+   "glossary": [
+    {
+     "word": "pajar",
+     "meaning": "lugar donde se guarda la paja"
+    },
+    {
+     "word": "jornal",
+     "meaning": "pago por un día de trabajo"
+    },
+    {
+     "word": "estantería",
+     "meaning": "mueble con baldas para colocar cosas"
+    }
+   ]
+  },
+  {
+   "id": "abuela",
+   "title": "Ciento veintiocho vendimias en una sola cepa",
+   "place": "La viña vieja",
+   "context": "Frente a la cepa más antigua, el viejo dueño lee a la enóloga lo que el libro dice de la Abuela desde 1898.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Gabriela, la primera vez que la Abuela aparece en el libro es en 1898: «Plantada cepa traída del sur, envuelta en saco mojado. Dudo que prenda». Lo escribió el padre de Aurelio. Se equivocó por ciento veintiocho años."
+    },
+    {
+     "s": 1,
+     "text": "Y desde entonces, ¿cada año?"
+    },
+    {
+     "s": 0,
+     "text": "Cada año. En 1936 escribieron: «La Abuela da uva aunque nadie la corte; los hombres están en el frente». En 1963: «La helada mata las jóvenes; la Abuela, ni se entera». En 2024, con el granizo, lo apunté yo con mi peor letra: «La Abuela pierde la mitad. Inés llora en el despacho. Yo, en la viña, donde no me ve»."
+    },
+    {
+     "s": 1,
+     "text": "Don Fermín…"
+    },
+    {
+     "s": 0,
+     "text": "Déjame terminar. Hoy quiero que cortes tú sus racimos, porque yo ya no distingo un racimo maduro de uno verde. Y quiero que lo escribas tú en el libro, con tu letra."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si Inés vende? ¿Y si Norvid la arranca?"
+    },
+    {
+     "s": 0,
+     "text": "Entonces escribirás también eso. Este libro no está para contar solo lo que nos gusta. La Abuela ha visto guerras, heladas y granizo. Si tiene que ver una empresa, que al menos alguien lo apunte con letra honesta. Pero te digo una cosa: en ciento veintiocho años, nadie que haya cortado sus racimos ha querido arrancarla después."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué ironía encierra la primera anotación sobre la Abuela?",
+     "infer": true,
+     "options": [
+      "Que quien dudó se equivocó durante un siglo",
+      "Que la planta llegó del sur y era de otro valle",
+      "Que la escribió alguien que no sabía de viñas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué revela la anotación de 2024 sobre Fermín?",
+     "options": [
+      "Que oculta su dolor para no mostrarlo a su hija",
+      "Que culpa a Inés de la pérdida de la cosecha",
+      "Que dejó de escribir en el libro aquel año"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué pide Fermín que Gabriela corte los racimos?",
+     "options": [
+      "Porque quiere que ella se quede en Tres Lunas",
+      "Porque es tradición que lo haga la enóloga",
+      "Porque ya no ve bien"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué estrategia sugiere la última frase de Fermín?",
+     "infer": true,
+     "options": [
+      "Que cortar la Abuela crea un vínculo que protege",
+      "Que hay que impedir que Norvid entre en la viña",
+      "Que la cepa morirá sola si nadie la cuida"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué valor tiene registrar también lo que no nos gusta en la historia de una familia o una institución?",
+     "model": "Evita construir una versión idealizada y permite aprender de los errores."
+    },
+    {
+     "q": "¿Cuándo has escondido tu dolor para proteger a alguien cercano?",
+     "model": "Cuando murió mi perro, para que mi hijo no se angustiara más."
+    },
+    {
+     "q": "¿Por qué el contacto directo con algo cambia nuestra disposición a destruirlo?",
+     "model": "Porque deja de ser una abstracción y se convierte en algo con lo que tenemos un vínculo."
+    }
+   ],
+   "gaps": "Este libro no está para contar solo lo que nos [gusta]. La Abuela ha visto [guerras], [heladas] y [granizo].",
+   "glossary": [
+    {
+     "word": "prenda",
+     "meaning": "arraigue, empiece a crecer"
+    },
+    {
+     "word": "el frente",
+     "meaning": "lugar donde se combate en una guerra"
+    },
+    {
+     "word": "helada",
+     "meaning": "temperatura bajo cero que congela"
+    }
+   ]
+  },
+  {
+   "id": "bascula",
+   "title": "Ramón Salgado, nueve cajas",
+   "place": "La báscula",
+   "context": "En la báscula, la mujer de las pesadas encuentra en el libro de 1951 el nombre del bisabuelo del chico de California.",
+   "speakers": [
+    {
+     "name": "Rosaura",
+     "country": "Cuba",
+     "voice": "es-CU-BelkysNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Kevin, aquí está. Octubre de 1951, columna de jornaleros. «Salgado, Ramón. Lunes doce cajas, martes catorce, miércoles nueve». Y una nota al margen, con la letra de mi madre: «Se marchó a las cuatro. Dice que le espera un barco en el puerto. Que no le guardemos el jornal»."
+    },
+    {
+     "s": 1,
+     "text": "¿No cobró su último día?"
+    },
+    {
+     "s": 0,
+     "text": "Eso parece. Dejó nueve cajas y se fue sin cobrar. Mi madre añadió: «Buen trabajador. Lástima»."
+    },
+    {
+     "s": 1,
+     "text": "En mi familia contamos que se fue con lo puesto y un racimo en el bolsillo. Mi abuela decía que plantó las semillas en California y que de ahí salió la primera viña de la familia."
+    },
+    {
+     "s": 0,
+     "text": "Qué historia tan bonita. Seguramente falsa, pero bonita. Las semillas de uva no dan la misma uva que la planta madre."
+    },
+    {
+     "s": 1,
+     "text": "Ya lo sé. Mi padre, que es enólogo, se ríe cada vez que la abuela la cuenta. Pero a mí me da igual si es verdad. Me importa que alguien la contara durante setenta y cinco años."
+    },
+    {
+     "s": 0,
+     "text": "Tienes razón. A veces una familia necesita más una buena historia que un dato exacto. Mira, vamos a hacer una cosa: llena una caja de veinte kilos. Yo la apunto con el nombre de Ramón Salgado y le pago a tu bisabuelo su último jornal, con setenta y cinco años de retraso."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué indica la nota «Que no le guardemos el jornal»?",
+     "options": [
+      "Que ya había cobrado por adelantado",
+      "Que la bodega le debía varios meses",
+      "Que renunció a cobrar su último día"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué matiz añade la palabra «Lástima» de la madre de Rosaura?",
+     "infer": true,
+     "options": [
+      "Pesar por perder a un buen trabajador",
+      "Desprecio por quien abandona el trabajo",
+      "Alivio por quitarse un problema de encima"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué duda Rosaura de la historia de las semillas?",
+     "options": [
+      "Porque en California no se cultiva la vid",
+      "Porque la semilla no copia a la planta",
+      "Porque Ramón nunca llegó a emigrar"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué valora Kevin por encima de la veracidad del relato?",
+     "infer": true,
+     "options": [
+      "Su transmisión a lo largo de generaciones",
+      "Su utilidad para vender el vino familiar",
+      "Su capacidad para hacer reír a su padre"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué relato familiar defenderías aunque sepas que probablemente no es cierto?",
+     "model": "La historia de que mi bisabuelo ganó la casa jugando a las cartas."
+    },
+    {
+     "q": "¿Qué necesidad cubren los mitos familiares que los datos no pueden cubrir?",
+     "model": "Dan identidad y sentido de continuidad, aunque no sean exactos."
+    },
+    {
+     "q": "¿Qué deuda simbólica con tus antepasados te gustaría saldar?",
+     "model": "Visitar el pueblo del que emigraron mis abuelos y que nunca pudieron volver a ver."
+    }
+   ],
+   "gaps": "A veces una [familia] necesita más una buena [historia] que un dato [exacto]. Mira, vamos a hacer una [cosa]",
+   "glossary": [
+    {
+     "word": "jornaleros",
+     "meaning": "trabajadores pagados por día"
+    },
+    {
+     "word": "con lo puesto",
+     "meaning": "sin nada más que la ropa que llevaba"
+    },
+    {
+     "word": "retraso",
+     "meaning": "tiempo de demora"
+    }
+   ]
+  },
+  {
+   "id": "vecina",
+   "title": "Carta de una vecina que firmó",
+   "place": "La cerca de Los Almendros",
+   "context": "Junto a la cerca, la antigua dueña de Los Almendros lee en voz alta la carta que quiere dejar dentro del libro de Tres Lunas.",
+   "speakers": [
+    {
+     "name": "Lola",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Querida Inés: no sé escribir bonito, así que lo haré claro. Hace dos años firmé un contrato con Norvid un martes por la tarde, con prisa, porque el banco me llamaba todas las semanas y estaba cansada de tener miedo. El jueves llegaron las excavadoras. En una semana arrancaron las cepas que plantó mi padre en 1944. No me dejaron guardar ni un esqueje."
+    },
+    {
+     "s": 0,
+     "text": "Ahora, al otro lado de esta cerca, hay cepas jóvenes de un clon francés, todas iguales, todas obedientes. Dan el doble de uva. El vino que hacen se llama «Almendros Selección» y lleva mi apellido en letra pequeña, como si les diera vergüenza. Lo he probado una vez. Es correcto. Es limpio. No se parece a nada."
+    },
+    {
+     "s": 0,
+     "text": "No te escribo para decirte que no vendas. No tengo derecho. Te escribo para que leas tres frases que yo no leí: la que habla de reestructurar el viñedo, la que permite usar tu marca con uva de otros sitios y la que te deja sin voz en las decisiones futuras. Si después de leerlas sigues queriendo firmar, firma. Pero que sea una decisión, no un cansancio."
+    },
+    {
+     "s": 0,
+     "text": "Guarda esta carta en el libro de tu bodega. En el mío ya no hay sitio: lo tiene Norvid en una vitrina, en su oficina de la ciudad. Tu vecina, Lola."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué motivo real llevó a Lola a firmar con prisa?",
+     "options": [
+      "Una oferta que caducaba ese mismo día",
+      "El agotamiento ante el banco",
+      "El deseo de mudarse a la ciudad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué critica Lola al describir las cepas nuevas como «obedientes»?",
+     "infer": true,
+     "options": [
+      "Su uniformidad sin carácter",
+      "Su escasa producción de uva",
+      "Su resistencia a las plagas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué distingue Lola entre «una decisión» y «un cansancio»?",
+     "infer": true,
+     "options": [
+      "Firmar sola frente a firmar acompañada",
+      "Vender rápido frente a vender a buen precio",
+      "Elegir con conciencia frente a ceder por agotamiento"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está ahora el libro de Los Almendros?",
+     "options": [
+      "En casa de Lola, junto a la cerca",
+      "En una vitrina de Norvid",
+      "En el archivo del ayuntamiento"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué diferencia hay entre tomar una decisión y rendirse por agotamiento?",
+     "model": "En la primera eliges entre opciones; en la segunda solo dejas de resistir."
+    },
+    {
+     "q": "¿Qué ocurre con la memoria de un lugar cuando su archivo pasa a manos de quien lo compró?",
+     "model": "Se convierte en decoración o en argumento de venta, y deja de pertenecer a quien la vivió."
+    },
+    {
+     "q": "¿Qué consejo darías por escrito a alguien que está a punto de repetir un error tuyo?",
+     "model": "Que no decida un día en que se sienta acorralado."
+    }
+   ],
+   "gaps": "Si después de leerlas sigues queriendo [firmar], firma. Pero que sea una [decisión], no un [cansancio]. Guarda esta [carta]",
+   "glossary": [
+    {
+     "word": "excavadoras",
+     "meaning": "máquinas que remueven tierra"
+    },
+    {
+     "word": "clon",
+     "meaning": "copia genética exacta de una planta"
+    },
+    {
+     "word": "vitrina",
+     "meaning": "mueble con cristal para exponer objetos"
+    }
+   ]
+  },
+  {
+   "id": "nubes",
+   "title": "Tormentas en el libro desde 1931",
+   "place": "La loma del pastor",
+   "context": "En la loma, el pastor y la capataz comparan la predicción de la radio con lo que el libro dice de las tormentas de otros años.",
+   "speakers": [
+    {
+     "name": "Amadeo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Amadeo, he contado en el libro todas las tormentas de vendimia desde 1931. Diecinueve. En catorce de ellas, alguien escribió que había llegado antes de lo previsto."
+    },
+    {
+     "s": 0,
+     "text": "¿Y en cuántas lo había avisado algún viejo con una rodilla?"
+    },
+    {
+     "s": 1,
+     "text": "En once aparece algo así: «Lo dijo el pastor», «lo dijeron las golondrinas», «lo dijo la mula». En ninguna aparece la radio."
+    },
+    {
+     "s": 0,
+     "text": "Porque la radio no tiene rodillas. Escucha, Marisol: el viento entra por el collado de Arcón y baja primero por las hileras de arriba. Las de abajo, las de la Abuela, aguantan media hora más. Siempre ha sido así. Tu predecesora lo sabía, y la de antes también."
+    },
+    {
+     "s": 1,
+     "text": "Entonces cambio el orden: arriba primero, la Abuela al final."
+    },
+    {
+     "s": 0,
+     "text": "Y apúntalo. Pero no escribas «lo dijo el pastor». Escribe mi nombre entero, Amadeo Cuesta Luengo. Llevo setenta y siete años en esta loma y en ese libro solo aparezco como «el pastor». Como si fuera un fenómeno del tiempo."
+    },
+    {
+     "s": 1,
+     "text": "Lo escribiré con letra grande, en la primera línea de la página de hoy, antes que la lluvia. ¿Algo más?"
+    },
+    {
+     "s": 0,
+     "text": "Que guarden un vaso del vino de la Abuela para el pastor. Ah, no: para Amadeo Cuesta Luengo. Que se note la diferencia."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué conclusión sugieren los datos que ha contado Marisol?",
+     "infer": true,
+     "options": [
+      "Que el saber local acierta más que la predicción oficial",
+      "Que las tormentas son cada vez más frecuentes",
+      "Que la radio se equivoca solo en vendimia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué orden de trabajo propone Marisol tras escuchar a Amadeo?",
+     "options": [
+      "Cortar primero la Abuela y luego el resto",
+      "Arriba primero, la Abuela al final",
+      "Dividir la cuadrilla entre arriba y abajo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le molesta a Amadeo de cómo aparece en el libro?",
+     "infer": true,
+     "options": [
+      "Que sus predicciones no se hayan apuntado nunca",
+      "Que se le nombre por su función",
+      "Que su nombre esté mal escrito desde siempre"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos años lleva Amadeo en la loma?",
+     "options": [
+      "Setenta y siete",
+      "Diecinueve, desde la última tormenta",
+      "Desde 1931"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A quién de tu entorno se le reconoce por su función y casi nunca por su nombre?",
+     "model": "A la señora de la limpieza de mi oficina, que lleva allí más años que nadie."
+    },
+    {
+     "q": "¿Qué valor tienen los registros históricos para contrastar las predicciones modernas?",
+     "model": "Revelan patrones que los modelos generales pasan por alto en lugares concretos."
+    },
+    {
+     "q": "¿Qué significa para una persona mayor que su nombre quede escrito en la historia de un lugar?",
+     "model": "Que su vida no fue un paisaje de fondo, sino parte de lo que ocurrió."
+    }
+   ],
+   "gaps": "Las de abajo, las de la [Abuela], aguantan media hora [más]. Siempre ha sido [así]. Tu [predecesora] lo sabía",
+   "glossary": [
+    {
+     "word": "predecesora",
+     "meaning": "mujer que ocupó un puesto antes"
+    },
+    {
+     "word": "collado",
+     "meaning": "paso bajo entre montañas"
+    },
+    {
+     "word": "fenómeno",
+     "meaning": "hecho natural que se observa"
+    }
+   ]
+  },
+  {
+   "id": "enologa",
+   "title": "Dos firmas en una etiqueta",
+   "place": "La nave de las barricas",
+   "context": "En la nave de las barricas, la enóloga y el sumiller hablan de la oferta de Norvid y de una página del libro que ella acaba de leer.",
+   "speakers": [
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Leandro, ¿sabes qué he encontrado en el libro? En 2016, el año que llegué, Don Fermín escribió: «Contratada enóloga joven. No distingue un clarete de un tinto. Tiene buena nariz y mejor cabeza. Paciencia»."
+    },
+    {
+     "s": 1,
+     "text": "Pues fíjate qué ironía: ahora el que no distingue nada soy yo, y la que tiene la mejor nariz del valle eres tú."
+    },
+    {
+     "s": 0,
+     "text": "Norvid me ofrece el doble y un laboratorio con todo lo que he soñado. Y lo único en lo que pienso es en esa palabra: «paciencia». Me la tuvo durante diez años."
+    },
+    {
+     "s": 1,
+     "text": "Gabriela, la paciencia no es una deuda. Si te quedas para pagarla, harás vino agradecido, y el vino agradecido es tan aburrido como el vino de supermercado."
+    },
+    {
+     "s": 0,
+     "text": "¿Y si me voy y la bodega se vende y arrancan la Abuela?"
+    },
+    {
+     "s": 1,
+     "text": "Entonces no será culpa tuya. Será culpa del banco, del granizo y de un mercado que prefiere lo previsible. Tú no eres responsable del mundo, solo de lo que hagas con tus manos."
+    },
+    {
+     "s": 0,
+     "text": "Hay una tercera opción. Quedarme, pero con condiciones. Mi nombre en la etiqueta, al lado del suyo. Y la Abuela fuera de cualquier contrato."
+    },
+    {
+     "s": 1,
+     "text": "Eso ya no es gratitud. Eso es una propuesta. Y las propuestas, a diferencia de las deudas, se negocian. Escríbela en el libro antes de las nueve, para que nadie pueda decir luego que no la hiciste."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué ironía señala Leandro?",
+     "infer": true,
+     "options": [
+      "Que Fermín se equivocó al contratarla",
+      "Que Norvid valora más la nariz que la cabeza",
+      "Que los papeles de ambos se han invertido"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué rechaza Leandro la idea de quedarse por gratitud?",
+     "options": [
+      "Porque Fermín no merece tanta lealtad",
+      "Porque Norvid paga mucho mejor",
+      "Porque saldría un vino sin alma"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué condiciones plantea Gabriela?",
+     "options": [
+      "Compartir la etiqueta y proteger la Abuela",
+      "Duplicar su sueldo y dirigir un laboratorio",
+      "Comprar parte de la bodega a plazos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué diferencia establece Leandro entre una deuda y una propuesta?",
+     "infer": true,
+     "options": [
+      "La deuda es privada; la propuesta es pública",
+      "La propuesta caduca; la deuda permanece",
+      "La propuesta se negocia; la deuda solo se paga"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿En qué momento la gratitud hacia un mentor puede convertirse en un obstáculo para el propio desarrollo?",
+     "model": "Cuando se toman decisiones para no decepcionarle en lugar de para crecer."
+    },
+    {
+     "q": "¿Qué condiciones pondrías para quedarte en un proyecto que amas pero que no te ofrece lo mismo que otro?",
+     "model": "Autonomía para decidir y reconocimiento visible de mi trabajo."
+    },
+    {
+     "q": "¿Hasta qué punto somos responsables de lo que ocurre en un lugar después de marcharnos?",
+     "model": "Solo de lo que dejamos hecho o deshecho, no de lo que otros decidan después."
+    }
+   ],
+   "gaps": "Tú no eres [responsable] del [mundo], solo de lo que hagas con tus [manos]. Hay una tercera [opción].",
+   "glossary": [
+    {
+     "word": "clarete",
+     "meaning": "vino tinto claro"
+    },
+    {
+     "word": "previsible",
+     "meaning": "que se puede prever"
+    },
+    {
+     "word": "gratitud",
+     "meaning": "agradecimiento"
+    }
+   ]
+  },
+  {
+   "id": "ultimas",
+   "title": "Treinta y dos nombres para una botella",
+   "place": "Las hileras de arriba",
+   "context": "En las hileras de arriba, la dueña corta uva por primera vez en treinta años y habla con el vendimiador más rápido mientras oscurece.",
+   "speakers": [
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Teodoro, ¿cuántas llevas? Yo he perdido la cuenta, y eso que solo llevo unas pocas."
+    },
+    {
+     "s": 0,
+     "text": "Ciento dieciocho, jefa. Me faltan dos para el récord. Y usted lleva cuatro, pero con mucha dignidad."
+    },
+    {
+     "s": 1,
+     "text": "Gracias por la parte de la dignidad. Oye, estaba pensando en el libro. Desde 1931 apunta quién corta, cuánto y a qué precio. Pero nunca quién se queda hasta el final cuando nadie le obliga."
+    },
+    {
+     "s": 0,
+     "text": "Eso no se apunta porque no se paga."
+    },
+    {
+     "s": 1,
+     "text": "Precisamente. Por eso quiero hacer otra cosa. Una botella de esta cosecha con los treinta y dos nombres de la cuadrilla en la etiqueta. Uno por uno. Sin «y colaboradores». Sin «equipo de vendimia»."
+    },
+    {
+     "s": 0,
+     "text": "¿Y Norvid le dejará hacer eso si compra?"
+    },
+    {
+     "s": 1,
+     "text": "No lo sé. Por eso quiero hacerla antes de las nueve. Al menos esa botella existirá, firme lo que firme."
+    },
+    {
+     "s": 0,
+     "text": "Pues ponga mi nombre en grande. Y al lado, entre paréntesis: «ciento veinte cajas, récord, a pesar de comerse una uva por racimo»."
+    },
+    {
+     "s": 1,
+     "text": "Si llegas a ciento veinte antes de la lluvia, te pongo hasta una foto. Y escribo en el libro, con mi letra, que la dueña de Tres Lunas cortó cuatro cajas y que fueron las más difíciles de su vida."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué ironía hay en el comentario de Teodoro sobre la «dignidad»?",
+     "infer": true,
+     "options": [
+      "Critica en serio que Inés no sepa cortar",
+      "Se burla de que la jefa no quiera trabajar",
+      "Elogia con humor un rendimiento muy escaso"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué carencia del libro señala Inés?",
+     "options": [
+      "Que no recoge los precios de cada año",
+      "Que ignora el compromiso no pagado",
+      "Que omite los nombres de los dueños"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué rechaza Inés al decir «sin equipo de vendimia»?",
+     "options": [
+      "La idea de trabajar en grupo",
+      "El anonimato colectivo",
+      "El uso de etiquetas en las botellas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué sugiere Inés al decir que esas cuatro cajas fueron las más difíciles de su vida?",
+     "infer": true,
+     "options": [
+      "Que su dificultad fue más emocional que física",
+      "Que la uva de arriba es la más dura de cortar",
+      "Que no está acostumbrada a usar tijeras"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué esfuerzo voluntario en tu trabajo merecería un reconocimiento que nunca llega?",
+     "model": "Quedarse a ayudar a un compañero nuevo cuando ya ha terminado la jornada."
+    },
+    {
+     "q": "¿Qué efecto tiene en un grupo que se nombre a cada persona en lugar de hablar del equipo en abstracto?",
+     "model": "Cada uno siente que su trabajo es visible y que importa."
+    },
+    {
+     "q": "¿Qué acto simbólico harías antes de una decisión que podría cambiar un lugar para siempre?",
+     "model": "Reunir a quienes lo han hecho posible y escribir sus nombres en algún sitio."
+    }
+   ],
+   "gaps": "Una botella de esta [cosecha] con los treinta y dos [nombres] de la [cuadrilla] en la [etiqueta].",
+   "glossary": [
+    {
+     "word": "dignidad",
+     "meaning": "respeto que merece una persona"
+    },
+    {
+     "word": "entre paréntesis",
+     "meaning": "entre los signos ( )"
+    },
+    {
+     "word": "colaboradores",
+     "meaning": "personas que ayudan en un trabajo"
+    }
+   ]
+  },
+  {
+   "id": "contrato",
+   "title": "Una página en blanco antes de las nueve",
+   "place": "El despacho",
+   "context": "Sola en el despacho, la dueña escribe en el libro de la bodega en lugar de firmar el contrato, y lee lo que escribe.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Son las ocho y diez. Tengo el contrato de Norvid encima de la mesa y el libro de la bodega abierto al lado. Escribo esto porque no sé qué hacer con el bolígrafo."
+    },
+    {
+     "s": 0,
+     "text": "Anoto los hechos. Debemos más de lo que vale esta cosecha. El banco llama cada semana. Mi padre tiene ochenta y cuatro años y cataratas, y esta mañana cortó un racimo verde delante de todos. Gabriela tiene una oferta que doblaría su sueldo. Lola me ha traído tres frases subrayadas en rojo que dicen exactamente lo que temía."
+    },
+    {
+     "s": 0,
+     "text": "Anoto también lo que no son hechos, pero pesan igual. Hoy he visto a Pilar alimentar a cuarenta personas sin cordero. He visto a Yolanda ver graduarse a su hija desde la loma. He visto a Teodoro cantar en seis idiomas. He cortado cuatro cajas y me duelen las manos como no me dolían desde niña."
+    },
+    {
+     "s": 0,
+     "text": "No voy a firmar este contrato tal como está. Tampoco voy a romperlo. Voy a escribir mis condiciones al margen: la Abuela fuera de cualquier venta, el nombre Tres Lunas solo para uva de este valle, Baltasar y Nicanor hasta que ellos quieran irse, y Gabriela con su nombre en la etiqueta. Si Norvid acepta, firmaré. Si no, buscaremos otra manera, aunque todavía no sé cuál."
+    },
+    {
+     "s": 0,
+     "text": "Mi padre dirá que esto es una cobardía elegante. Puede ser. Pero por primera vez en dos años, la decisión es mía y no del miedo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué escribe Inés en el libro en lugar de firmar?",
+     "options": [
+      "Para dejar constancia legal de la venta",
+      "Para que su padre lea sus motivos",
+      "Para ordenar sus ideas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué distinción establece entre dos tipos de anotaciones?",
+     "infer": true,
+     "options": [
+      "Entre deudas antiguas y deudas recientes",
+      "Entre lo que dice el banco y lo que dice Lola",
+      "Entre hechos objetivos y vivencias que pesan igual"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué solución adopta finalmente Inés?",
+     "options": [
+      "Plantear condiciones antes de decidir",
+      "Rechazar la oferta de forma definitiva",
+      "Firmar sin cambios para salvar la bodega"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué revela la expresión «cobardía elegante» que atribuye a su padre?",
+     "infer": true,
+     "options": [
+      "Que su padre aprueba en secreto la venta",
+      "Que anticipa su crítica y la acepta en parte",
+      "Que ella misma se considera muy valiente"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué ventajas tiene poner por escrito los hechos y los sentimientos antes de una decisión difícil?",
+     "model": "Permite separar lo que es medible de lo que es importante, y ver ambos con claridad."
+    },
+    {
+     "q": "¿Cuándo una decisión intermedia es sensatez y cuándo es una forma de evitar el riesgo?",
+     "model": "Es sensatez cuando tiene condiciones claras y plazo; si no, es evasión."
+    },
+    {
+     "q": "¿Qué condiciones innegociables pondrías antes de ceder algo que has heredado?",
+     "model": "Que se respete su uso original y que no se borre su historia."
+    }
+   ],
+   "gaps": "Pero por primera vez en dos [años], la [decisión] es [mía] y no del [miedo].",
+   "glossary": [
+    {
+     "word": "al margen",
+     "meaning": "en el borde de la página"
+    },
+    {
+     "word": "cobardía",
+     "meaning": "falta de valor"
+    },
+    {
+     "word": "cataratas",
+     "meaning": "enfermedad de los ojos que nubla la vista"
+    }
+   ]
+  },
+  {
+   "id": "tormenta",
+   "title": "Última anotación de la vendimia",
+   "place": "El lagar, la última caja",
+   "context": "Llueve sobre el lagar. Mientras la prensa aprieta la última caja, padre e hija escriben juntos en el libro y el encargado de la prensa escucha.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Escribe tú, Inés. Yo ya no veo las líneas."
+    },
+    {
+     "s": 1,
+     "text": "Veinte horas. Tormenta según lo previsto por Amadeo Cuesta Luengo, no por la radio. Última caja: la Abuela. La cortó Gabriela. Cuarenta personas en el lagar, ninguna se ha ido a casa aunque llueve desde hace media hora."
+    },
+    {
+     "s": 2,
+     "text": "Pon también que Remedios ha aguantado catorce horas sin quejarse. Casi un récord."
+    },
+    {
+     "s": 1,
+     "text": "Anotado. Contrato con Norvid: no firmado. Devuelto con cinco condiciones escritas al margen."
+    },
+    {
+     "s": 0,
+     "text": "¿Cinco? Creí que eran cuatro."
+    },
+    {
+     "s": 1,
+     "text": "La quinta la he añadido hace un minuto, bajando la escalera: que el libro de la bodega no salga nunca de esta casa, se venda lo que se venda."
+    },
+    {
+     "s": 0,
+     "text": "Hija, eso es lo más sensato que se ha escrito en este libro desde que tu madre apuntó la receta de las rosquillas en 1979."
+    },
+    {
+     "s": 2,
+     "text": "¿Y si dicen que no?"
+    },
+    {
+     "s": 1,
+     "text": "Entonces escribiremos que dijeron que no, y al día siguiente seguiremos escribiendo. Este libro ha visto guerras, heladas y granizo. Un no de una empresa de la ciudad no lo va a cerrar."
+    },
+    {
+     "s": 0,
+     "text": "Firma tú la página. Debajo de la mía. Ya va siendo hora de que la última anotación de la vendimia no la firme un Olmedo de ochenta y cuatro años."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué menciona Inés el nombre completo de Amadeo?",
+     "infer": true,
+     "options": [
+      "Porque es un requisito legal del libro",
+      "Porque atiende a su petición",
+      "Porque hay otro pastor con el mismo nombre"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuál es la quinta condición de Inés?",
+     "options": [
+      "Que la cuadrilla cobre el doble cada año",
+      "Que el libro no salga nunca de la casa",
+      "Que la prensa no se sustituya nunca"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hará Inés si Norvid rechaza las condiciones?",
+     "options": [
+      "Seguir adelante y dejarlo escrito",
+      "Aceptar la oferta original sin cambios",
+      "Vender la bodega a otro comprador"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué significado tiene que Fermín le pida firmar la página?",
+     "infer": true,
+     "options": [
+      "Le reprocha haber rechazado la oferta",
+      "Le cede simbólicamente la continuidad de la casa",
+      "Le pide que asuma la culpa si todo sale mal"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué gesto simbólico marca para ti el verdadero traspaso de una responsabilidad familiar?",
+     "model": "El día que mi madre me dio las llaves de la casa del pueblo sin decir nada."
+    },
+    {
+     "q": "¿Por qué algunos objetos deberían quedar fuera de cualquier transacción, aunque todo lo demás se venda?",
+     "model": "Porque su valor está en la continuidad de quien los guarda, no en el precio."
+    },
+    {
+     "q": "¿Qué te enseña la historia acumulada de un lugar sobre cómo afrontar una negativa?",
+     "model": "Que casi todo ha sobrevivido antes a golpes peores, y que se puede seguir."
+    }
+   ],
+   "gaps": "Este libro ha visto [guerras], heladas y [granizo]. Un no de una [empresa] de la ciudad no lo va a [cerrar].",
+   "glossary": [
+    {
+     "word": "condiciones",
+     "meaning": "requisitos para aceptar algo"
+    },
+    {
+     "word": "sensato",
+     "meaning": "prudente, razonable"
+    },
+    {
+     "word": "rosquillas",
+     "meaning": "dulces con forma de anillo"
+    }
+   ]
+  }
+ ]
+}
