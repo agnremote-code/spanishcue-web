@@ -170,7 +170,7 @@ export const FURNITURE = [
   F('abuela', -40, -67.2, 1.6, 1.6),
   ...[[-46, -60], [-43, -60], [-37, -60], [-34, -60], [-46, -64], [-34, -64], [-46, -70], [-43, -72], [-37, -72], [-34, -70], [-46, -75], [-40, -75.6], [-34, -75]].map(([x, z]) => F('goblet', x, z, 0.8, 0.8)),
   // The shepherd's hill: Amadeo's stone, his sheep and an old oak.
-  F('oak', 50, -72, 1.4, 1.4), F('stone', 43, -71.4, 1.4, 1.0),
+  F('crate', -10.5, -53.4, 0.56, 0.4), F('oak', 50, -72, 1.4, 1.4), F('stone', 43, -71.4, 1.4, 1.0),
   ...[[36, -72], [38.4, -74.4], [34.2, -69.6], [46.4, -66.6], [48.6, -63], [33, -75.4]].map(([x, z], i) => F('sheep', x, z, 0.7, 1.2, i % 2)),
   // Los Almendros: a camera on a pole above the drip lines.
   F('camerapole', -55, -36, 0.3, 0.3),
@@ -321,7 +321,7 @@ export const rowBox = (r) => box(r.x - 0.25, r.z0, r.x + 0.25, r.z1);
 const NOT_SOLID = new Set(['washline']);
 const TALL = new Set(['cabin', 'press', 'vat', 'barrels', 'tractor', 'olive', 'oak', 'archive', 'shelf']);
 // How high you stand after jumping onto something (Space).
-const TOPS = { boxes: 0.6, cart: 1.0, barrel: 0.95, tonel: 0.95, tasting: 0.92, spittoon: 0.6, desk: 0.76, chair: 0.46, stonetub: 0.75, smalltub: 0.5, scale: 0.16, scaledesk: 0.8, marble: 0.9, stoves: 0.92, woodpile: 0.8, longtable: 0.76, bench: 0.45, well: 0.85, stone: 0.5, trailer: 1.0, sheep: 0.8, goblet: 1.1 };
+const TOPS = { boxes: 0.6, crate: 0.44, cart: 1.0, barrel: 0.95, tonel: 0.95, tasting: 0.92, spittoon: 0.6, desk: 0.76, chair: 0.46, stonetub: 0.75, smalltub: 0.5, scale: 0.16, scaledesk: 0.8, marble: 0.9, stoves: 0.92, woodpile: 0.8, longtable: 0.76, bench: 0.45, well: 0.85, stone: 0.5, trailer: 1.0, sheep: 0.8, goblet: 1.1 };
 export function topOf(item) { return TOPS[item.type] ?? null; }
 
 export function cameraBlockers() {

@@ -424,6 +424,8 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
         for (let k = 0; k < n; k++) for (let y = 0; y < 2; y++) { add(g, B(0.56, 0.28, d * 0.9), k % 2 ? plasticRed : plastic, -w / 2 + 0.3 + k * 0.6, 0.14 + y * 0.3, 0); }
         break;
       }
+      // One grape box turned upside down: a seat at the end of a row.
+      case 'crate': add(g, B(w, 0.42, d), plastic, 0, 0.21, 0); break;
       case 'cart': {
         const inner = new THREE.Group(); inner.rotation.y = face; g.add(inner);
         add(inner, B(item.w, 0.08, item.d), wood, 0, 0.6, 0); add(inner, B(item.w, 0.4, 0.06), wood, 0, 0.82, item.d / 2); add(inner, B(item.w, 0.4, 0.06), wood, 0, 0.82, -item.d / 2);

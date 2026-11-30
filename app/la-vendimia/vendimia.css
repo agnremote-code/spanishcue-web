@@ -14,7 +14,7 @@
 
 /* Title */
 .vd-title { position: absolute; inset: 0; display: grid; align-items: center; justify-items: start; padding: 4vh 5vw; background: linear-gradient(90deg, rgba(26,14,16,.9) 0%, rgba(26,14,16,.6) 45%, rgba(26,14,16,0) 78%); z-index: 5; overflow-y: auto; color: #eef2f3; }
-.vd-titvd-card { max-width: 580px; }
+.vd-title-card { max-width: 580px; }
 .vd-kicker { display: inline-flex; gap: .5rem; align-items: center; margin: 0 0 .9rem; padding: .3rem .6rem; background: var(--red); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; border-radius: 3px; }
 .vd-title h1 { margin: 0; font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: .95; letter-spacing: -.02em; color: #fff; }
 .vd-tagline { margin: .7rem 0 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); font-style: italic; color: #f0d8a0; }

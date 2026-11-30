@@ -1,0 +1,3602 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-11-30): «La vendimia» (ID 287), a new A0–C2 3D conversation and listening class on the last day of the grape harvest at a small family winery in an invented valley, with a storm coming at dusk, whose A0 level is fully bilingual (conversation, people at the winery, choices, the book of the winery and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "The last day of the grape harvest at a family winery in 3D, with a storm on the way: work, family and hard choices, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Inés and her father talk in the courtyard. It is seven in the morning."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Dad, the radio says storm."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "At what time?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "At eight in the evening."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "OK. There is time. First, a coffee."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Dad! There are four hectares left."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A small coffee, then."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "At what time does the storm arrive?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Fermín want first?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many hectares are left?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the coffee like in the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you drink at seven in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who wakes you up on Mondays?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you do at home on a stormy day?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "storm"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "there are … left"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "hectares"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "In the lower rows, Marisol watches Teodoro."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Teodoro, what are you eating?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A grape. It is to taste."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "One grape from each bunch?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Yes. That way I know if it is sweet."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Your mouth is purple!"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "And the box full."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is Teodoro eating?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Teodoro have at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Why does Teodoro eat the grape?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What color is Teodoro’s mouth?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What fruit do you eat in autumn?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What sweet food do you like most?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you taste before buying?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "bunch"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "to taste"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "purple"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Yolanda has the phone in her hand. She talks with Marisol."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Marisol, today is an important day."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Why?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "My daughter Daniela is a nurse. Today is her graduation."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "In Managua, at twelve. I am here, in the vineyard."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "There is a phone here too, Yolanda."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is Daniela?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "At what time is the graduation?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where is Yolanda?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What idea does Marisol have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What important day do you have this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who do you video call?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What job does someone in your family have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "graduation"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "nurse"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "vineyard"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Leandro has a glass in his hand. Gabriela comes in."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Leandro, what does this wine smell like?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Uh… fruit. Red fruit."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Sure? It is a white wine."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Ah. White fruit, then."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Leandro, are you OK?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What wine does Leandro have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Leandro say first?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What color is the fruit at the end, according to Leandro?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Gabriela ask at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What smell from your kitchen do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What smell do you not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What drink do you order in a restaurant?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "smells"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "wine"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "sure"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Baltasar is next to the press. Inés arrives in a hurry."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Baltasar, does the press work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Remedios is tired."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Remedios?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "The press. Her name is Remedios. She is from 1952."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "There is a new press in the village."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "No. Remedios is my partner."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the press called?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What year is the press from?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where is there a new press?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Don Baltasar want?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What old thing do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What machine do you use every day?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What thing of yours has a name?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "press"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "partner"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Mateo, eight years old, talks with his grandmother Pilar next to the tubs."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Grandma, I want to stomp the grapes."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Mateo, it is not allowed."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "But my feet are clean. Very clean."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many times?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Three times with soap."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Oh, Mateo."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Mateo want to do?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How are Mateo’s feet?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many times does Mateo wash his feet?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does grandma say first?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What did you like to do as a child?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is not allowed in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What plant is there in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "to stomp"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "not allowed"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "soap"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Nicanor is in the shed. Teodoro comes in."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Nicanor, and the tractor?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "La Pepa does not start today."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Is she very old?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "She is from 1974. Like me, a bit old."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does she need?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A song. Always a song."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the tractor called?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What year is the tractor from?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does the tractor need, according to Nicanor?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Teodoro ask about first?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What song do you sing in the car?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What vehicle do you have or want?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you do when something does not work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "starts"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "tractor"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "song"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Javier looks at the ground among the vines on the slope. Lucía arrives."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Javier, what are you looking for?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Me? Nothing. A box."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "There are a hundred boxes here."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "It is a special box. With a small thing."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What thing?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "It is… a surprise."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is Javier looking for?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many boxes are there, according to Lucía?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the thing in the box like?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Javier say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What surprise do you prepare for a birthday?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where do you look for your keys?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What small gift do you give your friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "you are looking for"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "special"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "surprise"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "In the outdoor kitchen, Doña Pilar looks at her phone."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Mateo, the lamb truck is not coming."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "And the lunch?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "We are forty. I have potatoes, rice and onions."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I like potatoes!"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Well, today, potatoes for everyone."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is not coming?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many people eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Pilar have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does everyone eat today?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you cook for many people?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What vegetable do you eat every week?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who cooks on Sundays in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "truck"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "lamb"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "potatoes"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A man in a suit arrives at the long table. Inés greets him."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Good afternoon, Álvaro."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Good afternoon, Inés. And the contract?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "First, lunch. Sit down."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "My shoes are white. There is a lot of dirt here."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "It is a vineyard, Álvaro."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Álvaro ask about?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What color are Álvaro’s shoes?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Inés want first?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is there a lot of in the vineyard?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What clothes do you wear for work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What color are your favorite shoes?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you eat at one in the afternoon?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "contract"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "sit down"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "dirt, soil"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Fermín is in front of a very old vine. Gabriela is with him."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Gabriela, this is the Abuela."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How old is she?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "She is from 1898. Older than me."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "She has few grapes."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Few, but very good. Like friends."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What year is the vine from?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the vine called?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many grapes does the vine have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Fermín compare the grapes to?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What plant do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who is your oldest friend?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who in your family is the oldest?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "grandmother"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "old"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "few"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Kevin puts his box on the scale. Rosaura reads the number."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Eleven kilos."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Only eleven?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A full box has twenty kilos, dear."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "My great-grandfather worked here. In 1951."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "And did he fill the boxes?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Yes. I do not."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many kilos does Kevin’s box have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How many kilos does a full box have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who worked here before?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "In what year did he work here?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Which person in your family worked a lot?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What heavy thing do you carry sometimes?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What job is hard for you?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "kilos"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "full"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Lola, a neighbour, talks to herself in the field."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "This was my vineyard. It is called Los Almendros."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Two years ago, a big company bought my vineyard."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Now there are no old vines. Everything is different."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I have money. But I look at the fence every day."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is Lola’s vineyard called?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "When did Lola sell the vineyard?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is there not now?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Lola look at every day?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What thing do you no longer have and now want?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you look at from your window?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What place from your childhood is different now?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "bought"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "company"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "fence"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "On the hill, Don Amadeo looks at the mountains. Marisol comes up."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Don Amadeo, the radio says rain at eight."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "My knee says wind at half past seven."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Your knee?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "My knee is seventy-seven years old. It never lies."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does the radio say?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What part of the body tells the weather?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "At what time does the wind arrive, according to Amadeo?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How old is the knee?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What weather do you like for a walk?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What part of your body hurts in the cold?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where do you check tomorrow’s weather?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "knee"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "wind"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "lies"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "In the barrel hall, Gabriela has a letter. Leandro looks at her."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Gabriela, what is that letter?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A job offer. From a big company."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "A lot of money?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Double. But my teacher, Don Fermín, is here."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Difficult."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Gabriela have?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How much money do they offer?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who is Gabriela’s teacher?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Leandro say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What person teaches you things at work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What job do you want in the future?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What important letter did you get?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "offer"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "double"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "teacher"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Teodoro talks with Marisol in the upper rows. The sky is grey."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Marisol, we are tired."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I know. One hour to go."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "One more hour, and the pay?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I am going to talk to Inés."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "And we want music, please."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How is the crew?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How much time is left?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who is Marisol going to talk to?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What else does Teodoro want?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What music do you put on to work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you do when your day is very long?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you do in the last hour of work?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "there is … to go"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "pay"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Inés is alone in the office. She is talking on the phone."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Hi, son. Yes, I am at the winery."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I have the contract here, on the desk."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "I have the pen in my hand."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "One question, son: do you want the winery?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who is Inés talking to?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where is the contract?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Inés have in her hand?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What does Inés ask?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What important paper did you sign?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who do you call for a hard decision?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you have on your desk now?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "pen"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "winery"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "It is eight. At the press are Fermín, Inés and Don Baltasar."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "The last box!"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "It is raining! The first drops."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "All the grapes are inside, Dad."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Then, the book. Daughter, you read."
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What arrives at the press?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What is the weather like?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Where are the grapes?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "Who reads the book?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What do you do when it starts to rain?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "What book do you read out loud?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "How do you celebrate the end of a job?"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "drops"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "last"
+    },
+    {
+      "path": "app/escucha-3d/content/vendimia/a0.json",
+      "text": "inside"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Carries empty boxes from the patio to the track"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I carry empty boxes to the vines. Each box weighs one kilo empty and twenty full. Today I am carrying two hundred."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What physical job do you do at home every week?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Journalist from a wine magazine, at the gate"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am a journalist. I write about wine. Today I am taking photos of the last box of the harvest."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What photo from this year do you really like?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Cellar worker; looks after the barrels in the hall"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I work in the hall. There are three hundred oak barrels here. It is cold and it smells of wine."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What smell reminds you of your childhood?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Press-house helper; unloads the boxes"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I empty the boxes into the press. My hands are purple. The grapes are very sweet this year."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What fruit do you eat when it is hot?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Stomped grapes here as a girl; now she looks at the empty tubs"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "As a girl I used to stomp grapes in these tubs. Now they are empty. I laugh when I remember it."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What game from your childhood no longer exists?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Helps Doña Pilar in the field kitchen"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am peeling potatoes for forty people. I have already done three sacks. Doña Pilar sings while she cooks."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Who cooks in your family on holidays?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Retired neighbour; tasting last year’s wine"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am eighty years old. I live next to the winery. This wine is from last year and it is very good."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What do you drink at a celebration meal?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Inés’s cousin; came from the city for the last box"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am Inés’s cousin. I live in the city. I come to the harvest every year, but I can’t cut very well."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Which relative do you see only once a year?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Mechanic; trying to fix La Pepa"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am a mechanic. I am from Mexico. The red tractor is very old, but I like it a lot."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Which machine in your house is very old?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Seasonal picker from Senegal; resting by the cabins"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am from Senegal. I work in the grape harvest and then in the olive harvest. I sleep in this cabin with two friends."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Who do you share a house or a room with?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Student; carries full boxes to the track"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am a student. I work in the harvest to pay for university. My arms hurt."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What job did you do when you were a student?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Honduran picker; cutting in a lower row"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I have been cutting grapes since seven. I have done forty boxes. My record is sixty in a day."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "How many hours do you work on a normal day?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Engineer on a sabbatical year; cuts slowly"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am an engineer. This year I am not working in the office. Today I am cutting grapes and I am very happy."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What would you do in a year without work?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Worked at Los Almendros until Norvid arrived"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I used to work in that vineyard, on the other side of the fence. Now I work here. I am a bit angry."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What makes you angry at work?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Picker; cuts in silence in the upper rows"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I cut grapes in silence. I like the silence of the vineyard. In the city there is a lot of noise."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What quiet place do you like to visit?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Botanist; studies the old vines"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am a botanist. I study old vines. The Abuela is more than a hundred years old. It’s amazing!"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Where do you buy fruit in your neighbourhood?"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "Don Amadeo’s nephew; learning to be a shepherd"
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "I am a shepherd, like my uncle. We have forty sheep. My uncle knows when it is going to rain."
+    },
+    {
+      "path": "app/la-vendimia/invitados.mjs",
+      "text": "What animal do you really like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The red scissors"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "It is seven in the morning. Today is the last day of the grape harvest. You are helping at the Tres Lunas winery."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Dad, there is a storm at eight. We are in a hurry."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I know. But the first bunch is Carmen's. These are her red scissors."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My hands are not well today."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Fermín has the scissors. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Fermín, I will help you. My hand with your hand."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Thank you. Like this, slowly. Done!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You cut the bunch together. Don Fermín smiles."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés, you too. Father and daughter."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Me? Well… yes. Come on, Dad."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Father and daughter cut the bunch. They do not talk. It is not necessary."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who is Carmen?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My wife. She always cuts the first bunch… she used to. Fifty years."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Fermín talks about Carmen. Nobody looks at the clock."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What time do you leave home on Mondays?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What object of your mother's or father's do you have?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you drink before going out in the morning?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What fruit do you eat in autumn?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What colour are your scissors?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the bunch"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the scissors"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the storm"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the hurry"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "One grape for me"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the lower rows. There are many boxes. Teodoro cuts very fast."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Teodoro! Your box is empty. Why?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I cut a bunch and I eat one grape. To know if it is sweet."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "One grape from every bunch!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Marisol looks at you. What do you suggest?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Teodoro, cut and do not eat. Fast, as always."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "OK, OK. No eating… Look!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Teodoro fills his box in eight minutes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Teodoro is the official taster. One grape, one note."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Official taster! I like my new job."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Teodoro eats grapes and says: «This one, yes. This one, no»."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Marisol, how do you cut well?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Hand below, scissors above. Like this."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The whole crew cuts like Marisol: hand below, scissors above."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you eat when you work?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What sweet fruit do you like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do very fast?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do very slowly?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who works very fast in your family?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the box"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "empty"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "sweet"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the crew"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A daughter in Managua"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yolanda is next to the huts. She has the phone in her hand. She looks at the time."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My daughter Daniela is a nurse. Today, at twelve, is the graduation. In Managua."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "But I am here. One hour without cutting is money."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yolanda is sad. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "At twelve, we all clap for Daniela."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Everyone? Here, in the vineyard?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "At twelve, the crew claps among the vines."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Watch the graduation. One hour. It is fine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "And the boxes? … Thank you. Thank you."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yolanda watches her daughter. Nobody takes boxes from her pay."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Record a message for her. With the valley behind."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How lovely! Daniela, look: this is Tres Lunas."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yolanda records a message. Behind her there are mountains and grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What city do your parents live in?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you send photos to on your phone?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What holiday do you spend far from home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What jobs do the people in your family have?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How many hours of travel are there to your family?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the nurse"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the graduation"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the phone"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the money"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A nose without smell"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "In the tasting room there are glasses and bottles. Leandro is the sommelier."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I have a secret. I do not smell anything. Not the wine, not the coffee."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Today I have to write about the new wine. How?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Leandro is afraid. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Tell everyone. There are forty noses here."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Forty noses? Ha… it's true."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Leandro tells his secret. Everyone smells the wine with him."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Taste with your mouth. You know this wine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "With my mouth… Yes. It is black fruit. That's right!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Leandro tastes the wine. His mouth and his memory work well."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I smell and you write."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes? What does it smell of?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You say: «flowers, fruit, rain». Leandro writes a poem."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What smell do you like in the morning?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Do you like the smell of bread in the morning?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you tell a secret to?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What flower has a nice smell?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What food smells very strong?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the nose"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the smell"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the wine glass"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the secret"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Remedios does not work"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the press house. There is an old, big machine: the press. Its name is Remedios."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Remedios is seventy-four. I am seventy-one."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Today it does not work. And there are a lot of grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Baltasar is worried. What do you do?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Good morning, Remedios. Here is some oil."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Ha! You talk to her? Look… she's moving!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Remedios works again. With oil and a nice word."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Baltasar, show me the machine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Good. This opens, this closes. You can too."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Baltasar teaches the press. Now two people know."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You and Remedios are a team."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes. She and I, together. Always."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Baltasar touches the machine. Remedios works. They are still together."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Do you use a radio at home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How old is your favourite thing?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What object do you talk to?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What appliance in your kitchen is many years old?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you make a good team with?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the press"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the machine"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "old"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the oil"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo's feet"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo is eight years old. He is next to the tubs. He has no shoes on."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I want to tread the grapes! With my feet."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "No, Mateo. It is forbidden. It is Inés's rule."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "But you tread the grapes as a girl, grandma."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo looks at you. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A small tub. Clean feet, three times."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes! Water, soap, water… ready!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo treads the grapes in a small tub. He is very happy."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Doña Pilar, you and Mateo, together."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Me? Oh… OK. For the family wine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Grandma and grandson tread the grapes. The wine is for the family."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo, you are the guardian of the tubs."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The guardian? Yes! Nobody touches my tubs."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Mateo looks after the tubs with a cap and a stick. He is very serious."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What game do you really like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What rule is there in your home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do without shoes in summer?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Where do you walk without shoes?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you look after at home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "to tread"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the feet"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the tub"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "forbidden"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "clean"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "La Pepa does not go"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the shed. There is an old red tractor. Its name is La Pepa."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "La Pepa does not go. And there are boxes in the vineyard."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "If they sell the winery, a new machine comes. No tractor. No Nicanor."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Nicanor is sad. What do you do?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Sing a song to La Pepa!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A polka? Well… la la la… She goes!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "La Pepa starts with a polka. Don Nicanor sings louder."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I push. And Mateo. And more people."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Six people and a child? Let's go!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Six people and a child push. La Pepa goes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Write a letter to the new machine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A letter? «Dear machine: look after the vineyard»."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Nicanor writes a letter. He keeps it in the tractor."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What song do you sing in the car?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What car or bike do you have?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you write letters or messages to?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What old vehicle do you like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What old thing do you like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the tractor"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "red"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the shed"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A ring in a box"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are on the slope. Javier is looking for something. Lucía knows nothing."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "There is a ring in a box of grapes. And it is not here!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Today is our day. One year together."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Javier, what are you looking for?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Javier does not have the ring. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Javier, it does not matter. Take this bunch."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lucía… will you marry me? With grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lucía says yes. The bunch is her ring today."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lucía, are you going to the scale? There is a special box."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Special? … A ring! Javier!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lucía finds the ring at the scale. Among twenty kilos of grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "We all look. Box by box."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Everyone? Well… Lucía, help us."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Javier and Lucía look box by box. They laugh a lot."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What special day do you celebrate?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Where do you look for your keys?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What small present makes you very happy?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What jewellery do you wear?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you sometimes lose?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the ring"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the slope"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "to look for"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the scale"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "There is no lamb"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the field kitchen. There are big pots. Doña Pilar cooks for forty people."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The lamb is not coming! The truck is in the mountains."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I have potatoes, onions, rice… and forty hungry people."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Doña Pilar does not know what to do. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A potato stew. I peel the potatoes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Good idea! Take a knife."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The potato stew is a success. Everyone asks for more."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The neighbours have food. We call the neighbours."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The neighbours? Yes… Lola has lentils!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The neighbours bring dishes. The table is full."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "And your mother's rice?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My mother's rice? Oh… yes. Today, yes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Doña Pilar cooks her mother's rice. She cries a little and sings."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What food do you cook for many people?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What dish of your mother's do you like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What vegetable do you eat a lot?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who makes lunch at the weekend?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What food do you make in a big pot?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the kitchen"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the potatoes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the lamb"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "hunger"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the stew"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A man in white shoes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "It is half past one. Forty people eat at the long table. There is a man in a suit."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I am Álvaro, from Norvid. A very big company. I want to buy the winery."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "At nine at night, I sign or I do not sign."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Álvaro is next to you. What do you say to him?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Álvaro, cut grapes for an hour with us."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "With these shoes? Well… one hour."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Álvaro cuts grapes. His white shoes are not white anymore."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés, you decide at nine. Not before."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes. At nine. Not a minute before."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés looks at Álvaro and eats calmly."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Álvaro, do you know this valley?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes… as a boy. I cut grapes here, with my father."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The table is silent. Álvaro looks at the mountains."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What clothes do you wear to work?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you eat with at a big table?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you wear to an important lunch?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What time do you have lunch on Saturdays?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What place from your childhood do you like?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the table"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the shoes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "to buy"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "to sign"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The Grandmother"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "There is a very old, twisted vine. Its name is the Grandmother. It is more than a hundred years old."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "This is the Grandmother. Few grapes, but very good ones."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My eyes do not see well. Today I cut a green bunch."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Fermín looks at the vine. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Talk to her, Don Fermín. She is your friend."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Hello, Grandmother. Today is the last day. I love you."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Fermín talks to the Grandmother. The vine listens."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I cut, you watch."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Good. This bunch, yes. That one, no. Slowly."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You cut the Grandmother's bunches. Don Fermín tells you which ones."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The Grandmother's grapes, for Carmen."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "For Carmen… A barrel with her name."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The Grandmother's grapes go into a barrel. It is called Carmen."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What old tree is there in your neighbourhood?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What person in your neighbourhood is very old?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What flower do you buy for your home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do very well with your hands?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What old thing is good?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the vine"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "twisted"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the eyes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the barrel"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Twelve kilos"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are at the scale. Rosaura weighs the boxes. Kevin is from California."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin, your box has twelve kilos. A good box has twenty."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My great-grandfather, Ramón Salgado, cuts grapes here in 1951. I am not very good."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin looks at his box. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin, one more box. Twenty kilos. You can do it."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Twenty? OK. I'm going!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin fills a twenty-kilo box. Rosaura weighs it twice."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Rosaura, is there a book from 1951?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes. Here… Salgado, Ramón! Twelve boxes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin sees his great-grandfather's name. He does not talk. He smiles."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin, you weigh the boxes with Rosaura."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Weigh? I like numbers. Yes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Kevin leaves the scissors. He weighs the grapes with Rosaura."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Where are your grandparents from?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How many kilos does your backpack weigh?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How many kilos does your suitcase weigh?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do well with numbers?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you know about your great-grandparents?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the kilo"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the great-grandfather"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "to weigh"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "On the other side"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are next to the fence. On the other side there is another vineyard. Lola looks at the vineyard."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "This vineyard belongs to a company. Before, it is mine. Now it is not."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My old vines are not here. Everything is different and everything is the same."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola is sad. What do you do?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola, come. Cut grapes here, with us."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Me? At Tres Lunas? … Yes. Thank you."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola cuts Tres Lunas grapes, on the other side of the fence."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola, and the company's contract?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Here it is. Three sentences in red. For Inés."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola gives the contract to Inés. Inés reads the red sentences."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola, take a piece of the Grandmother. For your garden."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "From the Grandmother? Oh… Thank you."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Lola keeps a piece of the vine in her bag. She is going to plant it."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who lives next to your home?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What is there in your garden or balcony?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What thing in your street is always the same?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What place is yours and nobody else's?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What is on the other side of your street?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the fence"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the vineyard"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the same"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the contract"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Amadeo's knee"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are on the hill. Don Amadeo is a shepherd. He has sheep. The sky is grey."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The radio says: rain at eight. My knee says: wind at half past seven."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My knee does not lie."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Amadeo looks at you. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I believe the knee. We start earlier."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Very good! Half an hour earlier."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The crew starts half an hour earlier. The knee is happy."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Amadeo, do you help in the vineyard?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Me? With the sheep? Let's go!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Don Amadeo comes down from the hill with his sheep. He cuts grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The radio or the knee… Who wins?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The knee. The knee always wins."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The radio and the knee talk all afternoon. The knee wins."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What is the weather like in your city in October?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do at home on stormy days?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Do you prefer sheep, cows or horses?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "How do you know tomorrow's weather?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What hurts after a lot of work?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the knee"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the shepherd"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the sheep"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the wind"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the rain"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Double"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the barrel hall. Gabriela is the winemaker. She makes the wine."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A company offers me a job. It pays double."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "But Don Fermín is my teacher. Tonight I answer."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Gabriela does not know what to do. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Gabriela, your wine is here. Say no."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "No? … Yes. One more harvest here."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Gabriela says no to the company. And yes to Tres Lunas."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Accept. And come back every autumn."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Every autumn? Yes. To tread grapes."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Gabriela accepts the job. Every autumn she comes back to Tres Lunas."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Your name on a bottle, next to Don Fermín."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My name? … I like it! I am going to ask."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Gabriela talks to Don Fermín. She wants her name on a label."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who teaches you a lot?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What job do you like more than yours?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do in autumn?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What word do you use to say no kindly?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What is important in a job?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the winemaker"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "double"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the teacher"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the label"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "One more hour"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "You are in the upper rows. There are black clouds. One hour is left."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I have one hundred and fifteen boxes. Five more and it is my record!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "People are tired. Very tired."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Double pay and music. We all sing."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Double pay! Music, Teodoro!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The crew cuts the last row and sings. Nobody says «no»."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés, you too. Some scissors for you."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Me? Well… Teodoro, how do you cut?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés cuts grapes next to Teodoro. It is her first time in thirty years."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A bottle for each person. With their name."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "With my name? Come on, one more hour!"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Each person has a bottle with their name written by hand."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What music gives you energy?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do when you have no energy?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What is your personal record?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you write by hand?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do in the last hour of the day?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the clouds"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the record"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "tired"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the bottle"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "A pen and a paper"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "It is seven in the evening. Inés is in the office. She has a contract and a pen."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Two hours. I sign and there are no more debts. But there is no more Tres Lunas."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "I am afraid."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés looks at you. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Leave the pen. Come to the press house."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Now? … Yes. Let's go."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés leaves the pen on the table. She goes down to the press house."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Call your son. What does he want?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My son? I never ask him… Hi, darling."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés talks to her son. At last she asks him what he wants."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Write your conditions on the paper."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "My conditions? One: nobody touches the Grandmother."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés writes on the last page of the contract. She writes a lot."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What important paper do you sign?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What important paper are you signing this year?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Who do you call when you are afraid?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What thing do you never sell?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you write in your diary?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the office"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the pen"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the debts"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "fear"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The last box"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "It is eight o'clock. It is raining a lot. Everyone is in the press house. The last box arrives."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The last box. From the Grandmother."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Remedios, one more."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Dad, here is the contract. And here is the winery's book."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Everyone looks at Inés. What do you say?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés, do not sell. You and your father, together."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Together… Dad, the winery belongs to both of us."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés does not sell. Father and daughter write together in the book."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Sell, but with conditions. The Grandmother and the name stay."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Yes. I sell, but nobody touches the Grandmother."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Inés sells with conditions. The Grandmother and the name Tres Lunas stay."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "The winery for Gabriela and the crew. All together."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "For everyone? … Gabriela, do you want to?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "Tres Lunas belongs to Gabriela and the crew. A winery for everyone."
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do when there is a storm?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you do with all your family?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What do you write in your journal?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What place belongs to everyone in your city?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "What work day is your favourite?"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "it is raining"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the press house"
+    },
+    {
+      "path": "app/la-vendimia/levels/a0.mjs",
+      "text": "the book"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the courtyard"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the scissors"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the bunch of grapes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "they shake (my hands)"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "luck"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the rows"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the foreperson"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "sweet"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the taster"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the crew"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the huts"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the seasonal workers"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the nurse"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the graduation"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to clap"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the tasting room"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the sommelier"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "I smell"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the nose"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "he gets it right"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the press house"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the press"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the noise"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the trailers"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the oil"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the grandson"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the tubs"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to tread"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "forbidden"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the guardian"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the shed"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the tractor"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "it starts"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to push"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the slope"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the ring"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the ribbon"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the anniversary"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to marry"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the pots"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the lamb"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the potatoes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the apron"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the stew"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the long table"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the suit"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to buy"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to answer"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "picks grapes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the vine"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "twisted"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the eyes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the barrel"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the wood"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the scale"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "weighs"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the great-grandfather"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the book"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "full"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the fence"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "wood"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the owner"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the contract"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the vine cutting"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the hill"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the shepherd"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the sheep"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the knee"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the walking stick"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the hall"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the barrels"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the winemaker"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "double"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the label"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the mountain range"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the record"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the pay"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the bottle"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the office"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the pen"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the debts"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "to sign"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the conditions"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "it rains"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "wet"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the last box"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "the winery's book"
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Fermín cut the first bunch with his own hand and with someone else’s."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Father and daughter cut the first bunch together, without saying a word."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Fermín told why the first bunch was Carmen’s, and nobody looked at the clock."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Teodoro learned to cut without eating and filled his box in eight minutes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Teodoro kept tasting one grape from each bunch, now as official taster."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The crew learned to cut with Marisol’s technique: hand below, shears above."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "At twelve, the whole crew applauded a nurse in Managua from among the vines."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Yolanda watched her daughter’s graduation and nobody took a single box off her pay."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Yolanda recorded a message for Daniela with the whole valley behind her."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Leandro confessed that he smells nothing, and the winery lent him forty noses."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Leandro tasted the must with his tongue and his memory, and he got it right."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Someone described the smells to Leandro, and he wrote them down like poetry."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Remedios, the 1952 press, turned again with a kind word and a bit of oil."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Baltasar taught someone else to work the press, in case one day he is not there."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Remedios and Don Baltasar are still together: she is seventy-four, he is seventy-one."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Mateo stomped grapes in a small tub, with feet washed three times."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Mateo and his grandmother stomped the grapes together for the family wine."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Mateo is the official guardian of the tubs until next year."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "La Pepa started when Don Nicanor sang her a polka."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "La Pepa started pushed by six people and a child."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Nicanor wrote a letter to the machine that might come next year."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Javier proposed to Lucía without a ring, with a bunch of grapes in his hand, and she said yes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Lucía found the ring at the scale, among twenty kilos of grapes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Javier and Lucía look for the ring together, box by box, and they laugh."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Without the lamb, Doña Pilar made a potato stew that the valley still talks about."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The neighbours brought what they had, and the long table filled up with different dishes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Doña Pilar cooked her mother’s rice for the first time in eighteen harvests."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Álvaro Rey took off his tie and picked grapes for an hour in white shoes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Inés told Álvaro she will sign, or not, at nine, and not before."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Álvaro told how he picked grapes in this valley as a boy, and the table went quiet."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Fermín talked to the Abuela, the 1898 vine, like an old friend."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Fermín confessed he can no longer see the grapes well, and left the Abuela to someone else."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The Abuela’s bunches go into a barrel of their own, with Carmen’s name."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Kevin finally filled a twenty-kilo box and Rosaura weighed it twice."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Rosaura found the name Ramón Salgado in the book from 1951."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Kevin put down the shears and learned to weigh the grapes with Rosaura."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Lola cut grapes from Tres Lunas again, on the other side of her old fence."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Lola gave Inés a copy of her contract, with three sentences underlined."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Lola kept a cutting from the Abuela to plant in her garden."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The crew believed Don Amadeo’s knee and started half an hour early."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Don Amadeo came down from the hill with his sheep to pick grapes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The radio and the knee argued all afternoon; the knee won."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Gabriela said no to Grupo Norvid and yes to another harvest at Tres Lunas."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Gabriela accepted the offer and promised to come back every autumn to stomp grapes."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Gabriela asked Don Fermín for her name on a label, next to his."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "The crew cut the last row singing, on double pay and without a complaint."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Inés cut grapes for the first time in thirty years, next to Teodoro."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Each picker took home a bottle with their name written by hand."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Inés left the pen on the contract without opening it, and went down to the press."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Inés called her son and finally asked him what he wants."
+    },
+    {
+      "path": "app/la-vendimia/story.mjs",
+      "text": "Inés wrote her own conditions on the last page of the contract."
+    }
+  ]
+}
