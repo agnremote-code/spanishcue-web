@@ -7701,6 +7701,96 @@
    "seconds": 73.53,
    "src": "/audio/escucha-3d/tatuajes-c1-vecina.mp3"
   },
+  "tatuajes/c2-abuela": {
+   "hash": "ec2742c27bff5a8850a9",
+   "seconds": 71.46,
+   "src": "/audio/escucha-3d/tatuajes-c2-abuela.mp3"
+  },
+  "tatuajes/c2-apuesta": {
+   "hash": "fc16daae3e6f6e2426c4",
+   "seconds": 90.68,
+   "src": "/audio/escucha-3d/tatuajes-c2-apuesta.mp3"
+  },
+  "tatuajes/c2-cicatriz": {
+   "hash": "3b460558529665311c4c",
+   "seconds": 88.89,
+   "src": "/audio/escucha-3d/tatuajes-c2-cicatriz.mp3"
+  },
+  "tatuajes/c2-cierre": {
+   "hash": "9e2c24d9972a9c433d12",
+   "seconds": 86.15,
+   "src": "/audio/escucha-3d/tatuajes-c2-cierre.mp3"
+  },
+  "tatuajes/c2-cirujana": {
+   "hash": "bec93af90c37983d69de",
+   "seconds": 86.61,
+   "src": "/audio/escucha-3d/tatuajes-c2-cirujana.mp3"
+  },
+  "tatuajes/c2-despedida": {
+   "hash": "2c2361dfbdb2a9717c7c",
+   "seconds": 80.09,
+   "src": "/audio/escucha-3d/tatuajes-c2-despedida.mp3"
+  },
+  "tatuajes/c2-huella": {
+   "hash": "75f9f320608c0f7f671f",
+   "seconds": 75.98,
+   "src": "/audio/escucha-3d/tatuajes-c2-huella.mp3"
+  },
+  "tatuajes/c2-inspector": {
+   "hash": "a82bba6143122d10cd48",
+   "seconds": 96.52,
+   "src": "/audio/escucha-3d/tatuajes-c2-inspector.mp3"
+  },
+  "tatuajes/c2-jefa": {
+   "hash": "03cae0c07d783ad93f43",
+   "seconds": 85.22,
+   "src": "/audio/escucha-3d/tatuajes-c2-jefa.mp3"
+  },
+  "tatuajes/c2-kanji": {
+   "hash": "5c8f673536067f42ea69",
+   "seconds": 78.5,
+   "src": "/audio/escucha-3d/tatuajes-c2-kanji.mp3"
+  },
+  "tatuajes/c2-laser": {
+   "hash": "1e4edf18bb9c01685c7c",
+   "seconds": 87.21,
+   "src": "/audio/escucha-3d/tatuajes-c2-laser.mp3"
+  },
+  "tatuajes/c2-marinero": {
+   "hash": "2238fd1ba0566c2e1f68",
+   "seconds": 79.26,
+   "src": "/audio/escucha-3d/tatuajes-c2-marinero.mp3"
+  },
+  "tatuajes/c2-menor": {
+   "hash": "4e5c91ffad1c63dc02fb",
+   "seconds": 78.01,
+   "src": "/audio/escucha-3d/tatuajes-c2-menor.mp3"
+  },
+  "tatuajes/c2-pareja": {
+   "hash": "baff6d7af2e12b0800f5",
+   "seconds": 81.14,
+   "src": "/audio/escucha-3d/tatuajes-c2-pareja.mp3"
+  },
+  "tatuajes/c2-retrato": {
+   "hash": "cc88e931f1f1c54b7d95",
+   "seconds": 82.62,
+   "src": "/audio/escucha-3d/tatuajes-c2-retrato.mp3"
+  },
+  "tatuajes/c2-seguidores": {
+   "hash": "a0c39acff51b73b0fb9d",
+   "seconds": 87.33,
+   "src": "/audio/escucha-3d/tatuajes-c2-seguidores.mp3"
+  },
+  "tatuajes/c2-tapar": {
+   "hash": "b4159d3b843d3fd0d1b1",
+   "seconds": 87.33,
+   "src": "/audio/escucha-3d/tatuajes-c2-tapar.mp3"
+  },
+  "tatuajes/c2-vecina": {
+   "hash": "e4b73534766ec3271c26",
+   "seconds": 76.29,
+   "src": "/audio/escucha-3d/tatuajes-c2-vecina.mp3"
+  },
   "tren/a0-amanecer": {
    "hash": "7ec65be163fdb5f87ff3",
    "seconds": 22.0,
