@@ -111,7 +111,7 @@
     },
     {
       "id": "huella",
-      "title": "Un compañero de quince años",
+      "title": "Tres paseos al día",
       "place": "La acera",
       "context": "Un jubilado espera fuera del local porque su perro se niega a cruzar la puerta.",
       "speakers": [
@@ -795,7 +795,7 @@
     },
     {
       "id": "tapar",
-      "title": "Una ese de más",
+      "title": "Cuatro años con Vanessa",
       "place": "El puesto de Yoli",
       "context": "Un cliente de treinta y tantos enseña un nombre antiguo en el antebrazo.",
       "speakers": [
@@ -906,7 +906,7 @@
     },
     {
       "id": "cirujana",
-      "title": "Una coma bajo el guante",
+      "title": "Miedo detrás de la cortina",
       "place": "La cabina privada",
       "context": "Una médica de cuarenta y cuatro años pide intimidad y se sienta detrás de la cortina.",
       "speakers": [
@@ -1017,7 +1017,7 @@
     },
     {
       "id": "retrato",
-      "title": "Setenta y dos años sin arrugas",
+      "title": "Una arruga de los quince",
       "place": "El puesto de Dante",
       "context": "Una hija y una señora mayor discuten con el retratista sobre una foto.",
       "speakers": [
@@ -1133,7 +1133,7 @@
     },
     {
       "id": "jefa",
-      "title": "La silla de al lado",
+      "title": "El hombre de las corbatas grises",
       "place": "El salón de tatuaje",
       "context": "Un contador muy formal descubre quién está en la camilla de enfrente.",
       "speakers": [
@@ -1701,7 +1701,7 @@
     },
     {
       "id": "inspector",
-      "title": "Sorpréndeme",
+      "title": "Una visita al final del día",
       "place": "El puesto de Bruno",
       "context": "Un cliente serio de traje no explica qué dibujo quiere.",
       "speakers": [
@@ -1816,7 +1816,7 @@
     },
     {
       "id": "despedida",
-      "title": "Rayos para la novia",
+      "title": "Amigas desde el colegio",
       "place": "La sala de espera",
       "context": "Una futura esposa celebra con su grupo de siempre en la sala de espera.",
       "speakers": [
