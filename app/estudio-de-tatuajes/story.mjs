@@ -80,7 +80,7 @@ export const STUDIO = {
   goal: 10,
   facts: {
     horario: 'el sábado el estudio abre a las once de la mañana y cierra a las once de la noche',
-    apuesta: 'Yoli apostó una cena con Mónica a que hoy salen menos de diez personas con un tatuaje nuevo',
+    cena: 'Yoli apostó una cena con Mónica a que hoy salen menos de diez personas con un tatuaje nuevo',
     alumno: 'el alumno trabaja hoy en la recepción: recibe, escucha, aconseja y apunta en el libro de citas',
     monica: '58 años; abrió Tinta Brava en 1991; su primera máquina, «La Vieja», está jubilada en una vitrina del despacho',
     yoli: '41 años; tatúa estilo tradicional desde hace veinte años; habla claro y sin anestesia',
