@@ -60,3 +60,9 @@ Prioridad: 1 = encaje alto y canal claro; 3 = encaje dudoso o canal débil.
 4. sameAs ya publicado en el schema: LinkedIn, YouTube y Pinterest (06_SCHEMA/LEEME.md).
 
 Se mide con K7 de 08_KPIS.md (búsquedas de marca en Search Console).
+
+## Respuestas a periodistas (Source of Sources)
+
+| Fecha | Medio | Tema | Estado |
+|---|---|---|---|
+| 30/11/2026 | Business Insight | Líderes educativos: alumnos que no encajan en el molde | enviado |
