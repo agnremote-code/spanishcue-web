@@ -402,7 +402,7 @@ export default {
     title: "Lo que el libro tiene que contar",
     line: "A las ocho en punto se abre el cielo sobre el valle de Peñaclara y cae una lluvia espesa y ruidosa. La última caja ha entrado en el lagar a tiempo. Cuarenta personas, mojadas hasta los huesos, se apretujan entre las tinas y la prensa. Don Fermín ha abierto sobre un barril el libro de la bodega, donde cada año, desde 1898, alguien escribe lo que pasó en la vendimia. Esta noche la página está en blanco, y la pluma espera.",
     dialogue: [
-      ["fermin", "Mi abuelo escribió la primera página. Mi padre, treinta y dos. Yo, sesenta y ocho. No sé quién escribirá la siguiente."],
+      ["fermin", "Mi abuelo escribió las primeras veintiocho páginas. Mi padre, treinta y dos. Yo, sesenta y ocho. No sé quién escribirá la siguiente."],
       ["ines", "Papá, no he firmado. Todavía no. Quería que lo decidiéramos aquí, con todos delante."],
       ["baltasar", "Remedios ha aguantado catorce horas. Si la vieja aguanta, los demás también podemos aguantar una conversación."],
       ["fermin", "Pues hablemos. Pero que hable primero quien no tiene nada que ganar."],
