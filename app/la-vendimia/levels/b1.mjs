@@ -228,7 +228,7 @@ export default {
     talk: [
       "¿Cómo reaccionas cuando alguien te presiona para decidir algo rápido?",
       "¿Qué lugar de tu infancia has vuelto a visitar como adulto?",
-      "¿De qué temas se habla en las comidas largas de tu familia?",
+      "¿Qué conversación de sobremesa recuerdas porque terminó de una forma inesperada?",
       "¿Qué tipo de persona te parece difícil de leer en una primera conversación?",
       "¿Qué te dice de alguien la ropa que lleva a una comida de trabajo?",
     ],
@@ -252,7 +252,7 @@ export default {
       "¿A quién le pasarías una tarea que llevas haciendo muchos años?",
       "¿Qué noticia sobre tu salud te costó aceptar?",
       "¿Qué lugar de la naturaleza tiene para ti un valor familiar?",
-      "¿Qué silencio te ha dolido más que una crítica directa?",
+      "¿Cuándo has preferido callarte un problema en el trabajo para no preocupar a nadie?",
       "¿Qué te gustaría que llevara tu nombre dentro de cincuenta años?",
     ],
     words: ["retorcida", "las cataratas", "el tronco", "la barrica", "la tiza"],
