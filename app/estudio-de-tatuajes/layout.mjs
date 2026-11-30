@@ -110,10 +110,11 @@ const F = (type, x, z, w, d, rot = 0, extra = {}) => ({ type, x, z, w, d, rot, .
 // Someone seated sits this far from the seat's centre towards its front edge.
 export const SEAT = 0.31;
 const front = (rot) => [[0, 1], [1, 0], [0, -1], [-1, 0]][rot];
-export const seatOn = (x, z, rot, dx = 0) => {
+export const seatOn = (x, z, rot, dx = 0, depth = SEAT) => {
   const [fx, fz] = front(rot);
-  // dx slides along the seat (to the person's left when looking out of it).
-  return { x: x + fx * SEAT + fz * dx, z: z + fz * SEAT - fx * dx, heading: (rot * Math.PI) / 2 };
+  // dx slides along the seat (to the person's left when looking out of it);
+  // depth is how far towards the front edge the root goes (half the seat's depth at least).
+  return { x: x + fx * depth + fz * dx, z: z + fz * depth - fx * dx, heading: (rot * Math.PI) / 2 };
 };
 // The four tattoo chairs (an upright seat with a tilted back) and the sofas.
 export const CHAIRS = { yoli: { x: -5.6, z: -0.4, rot: 1 }, dante: { x: -5.6, z: -9.0, rot: 1 }, bruno: { x: 4.6, z: -0.4, rot: 3 }, monica: { x: 4.6, z: -9.0, rot: 3 } };
@@ -163,14 +164,15 @@ export const LOOKS = {
   bruno: L('#e8c0a0', 'young', 'm', 'curly', '#3a2416', 'hoodie', '#3a3a42', 'jeans', '#24304a', [], { seed: 14 }),
 };
 const face = (from, to) => Math.atan2(to.x - from.x, to.z - from.z);
-const sitIn = (c, dx = 0) => ({ ...seatOn(c.x, c.z, c.rot, dx), seat: true });
+// Sofas are 0.9 m deep: whoever sits on one goes to its front edge.
+const sitIn = (c, dx = 0) => ({ ...seatOn(c.x, c.z, c.rot, dx, c.w ? 0.46 : SEAT), seat: true });
 
 const PLACES = {
   abuela: { spot: { x: 3.0, z: 6.4 }, npc: { x: 3.0, z: 9.7 }, pose: 'stand', mood: 'smile', look: L('#f0d6c0', 'elderly', 'f', 'bun', '#f0f0f0', 'coat', '#7a3a5a', 'pants', '#2a2a30', ['glasses', 'earrings'], { seed: 21 }),
     extras: [{ x: 5.4, z: 6.2, heading: 0.4, pose: 'arms', mood: 'smile', look: LOOKS.monica }] },
   huella: { spot: { x: -5.6, z: 16.4 }, npc: { x: -3.4, z: 16.2 }, pose: 'stand', mood: 'sad', look: L('#e8c0a0', 'old', 'm', 'short', '#d8d8d8', 'shirt', '#f4f2ec', 'pants', '#3a3028', ['glasses'], { seed: 31 }) },
   pareja: { spot: { x: -12, z: 8.6 }, npc: sitIn(SOFAS.front, 0.7), pose: 'sit', mood: 'smitten', look: L('#a8724e', 'young', 'm', 'short', '#120d0b', 'tshirt', '#e83a3a', 'jeans', '#24304a', [], { seed: 41 }),
-    extras: [{ ...sitIn(SOFAS.front, -0.7), pose: 'sit', mood: 'love', look: L('#c48f69', 'young', 'f', 'long', '#2a1a12', 'dress', '#f0a020', null, null, ['earrings'], { seed: 42 }) }] },
+    extras: [{ ...sitIn(SOFAS.front, -0.7), pose: 'sit', mood: 'love', look: L('#c48f69', 'young', 'f', 'long', '#2a1a12', 'shirt', '#f0a020', 'jeans', '#2a2a30', ['earrings'], { seed: 42 }) }] },
   menor: { spot: { x: -0.4, z: 10.0 }, npc: { x: -0.4, z: 7.4 }, pose: 'arms', mood: 'worried', look: L('#c99468', 'teen', 'm', 'cap', '#120d0b', 'hoodie', '#2a6a8a', 'jeans', '#24304a', [], { seed: 51 }),
     extras: [{ ...sitIn({ x: -9, z: 25.4, rot: 0 }), pose: 'sit', mood: 'smile', look: L('#c99468', 'adult', 'f', 'bob', '#2a1a12', 'coat', '#3a6a3a', 'pants', '#2a2a30', ['earrings'], { seed: 52 }) }] },
   vecina: { spot: { x: 11.0, z: 16.6 }, npc: { x: 13.0, z: 15.0 }, pose: 'arms', mood: 'angry', look: L('#f0d6c0', 'elderly', 'f', 'curly', '#e8e0d8', 'sweater', '#c8a040', 'pants', '#3a3028', ['glasses'], { seed: 61 }) },
@@ -374,7 +376,7 @@ export const LANDMARKS = [
   { id: 'flash', x: -12.0, z: 6.0, r: 1.0, title: 'La pared del flash', intro: 'Doscientos dibujos listos para tatuar: golondrinas, anclas, rosas, calaveras y un gato con sombrero.', themes: ['arte', 'persona'] },
   { id: 'escaparate', x: -10.4, z: 16.4, r: 1.0, title: 'El escaparate de Tinta Brava', intro: 'Letras doradas en el cristal: «Tinta Brava, desde 1991». Debajo, alguien dibujó un corazón con el dedo.', themes: ['calle', 'historia'] },
   { id: 'brujula', x: -6.5, z: 26.5, r: 1.0, title: 'El Café Brújula', intro: 'El café de enfrente. Aquí espera media ciudad antes de entrar al estudio, y la otra media después.', themes: ['comida', 'calle'] },
-  { id: 'joyas', x: -2.0, z: 6.7, r: 0.9, title: 'La vitrina de las joyas', intro: 'Aros, pendientes de titanio y un anillo de plata que nadie se atreve a probar.', themes: ['moda', 'regalos'] },
+  { id: 'joyas', x: -2.0, z: 6.7, r: 0.9, title: 'La vitrina de las joyas', intro: 'Aros, pendientes de titanio y un anillo de plata que nadie se atreve a probar.', themes: ['arte', 'dinero'] },
   { id: 'vieja', x: 14.2, z: -7.2, r: 0.9, title: 'La Vieja, en su vitrina', intro: 'La primera máquina de Mónica, de 1991. Ya no tatúa, pero todavía brilla.', themes: ['historia', 'trabajo'] },
   { id: 'limonero', x: -11.8, z: -19.4, r: 1.1, title: 'El limonero del patio', intro: 'Lo plantó Mónica el día que abrió el estudio. Da limones en invierno y sombra en verano.', themes: ['naturaleza', 'tiempo'] },
 ];
