@@ -8261,6 +8261,366 @@
    "seconds": 49.67,
    "src": "/audio/escucha-3d/vendimia-a2-videollamada.mp3"
   },
+  "vendimia/b1-abuela": {
+   "hash": "845504ba3f481833154c",
+   "seconds": 56.37,
+   "src": "/audio/escucha-3d/vendimia-b1-abuela.mp3"
+  },
+  "vendimia/b1-amanecer": {
+   "hash": "6293f600718570faee46",
+   "seconds": 51.33,
+   "src": "/audio/escucha-3d/vendimia-b1-amanecer.mp3"
+  },
+  "vendimia/b1-anillo": {
+   "hash": "84b609a3a6299c1aa1e9",
+   "seconds": 53.46,
+   "src": "/audio/escucha-3d/vendimia-b1-anillo.mp3"
+  },
+  "vendimia/b1-bascula": {
+   "hash": "b0a348d4b25c7fb0d36d",
+   "seconds": 54.87,
+   "src": "/audio/escucha-3d/vendimia-b1-bascula.mp3"
+  },
+  "vendimia/b1-cocina": {
+   "hash": "ef43758b8bf4627d767b",
+   "seconds": 47.52,
+   "src": "/audio/escucha-3d/vendimia-b1-cocina.mp3"
+  },
+  "vendimia/b1-comida": {
+   "hash": "8a3bc27cfd67cc12170c",
+   "seconds": 48.66,
+   "src": "/audio/escucha-3d/vendimia-b1-comida.mp3"
+  },
+  "vendimia/b1-contrato": {
+   "hash": "af06ffbaf62d1e7583f0",
+   "seconds": 51.01,
+   "src": "/audio/escucha-3d/vendimia-b1-contrato.mp3"
+  },
+  "vendimia/b1-enologa": {
+   "hash": "1ae6ebafed1ca17f2e75",
+   "seconds": 52.64,
+   "src": "/audio/escucha-3d/vendimia-b1-enologa.mp3"
+  },
+  "vendimia/b1-nariz": {
+   "hash": "546469e39628cc862954",
+   "seconds": 49.67,
+   "src": "/audio/escucha-3d/vendimia-b1-nariz.mp3"
+  },
+  "vendimia/b1-nubes": {
+   "hash": "509d09573bc4261bec49",
+   "seconds": 53.72,
+   "src": "/audio/escucha-3d/vendimia-b1-nubes.mp3"
+  },
+  "vendimia/b1-pisar": {
+   "hash": "15369fdc81f821d63ecb",
+   "seconds": 53.84,
+   "src": "/audio/escucha-3d/vendimia-b1-pisar.mp3"
+  },
+  "vendimia/b1-prensa": {
+   "hash": "4e44438fcd5aff851fdb",
+   "seconds": 52.96,
+   "src": "/audio/escucha-3d/vendimia-b1-prensa.mp3"
+  },
+  "vendimia/b1-tijeras": {
+   "hash": "603721d3eff574221d0e",
+   "seconds": 48.95,
+   "src": "/audio/escucha-3d/vendimia-b1-tijeras.mp3"
+  },
+  "vendimia/b1-tormenta": {
+   "hash": "afda2e2a3ee2ed1c18de",
+   "seconds": 53.36,
+   "src": "/audio/escucha-3d/vendimia-b1-tormenta.mp3"
+  },
+  "vendimia/b1-tractor": {
+   "hash": "a82cd58faa47664587a5",
+   "seconds": 50.07,
+   "src": "/audio/escucha-3d/vendimia-b1-tractor.mp3"
+  },
+  "vendimia/b1-ultimas": {
+   "hash": "93528e4b97a4f8911f08",
+   "seconds": 52.26,
+   "src": "/audio/escucha-3d/vendimia-b1-ultimas.mp3"
+  },
+  "vendimia/b1-vecina": {
+   "hash": "11939e9150fabbc4964f",
+   "seconds": 51.27,
+   "src": "/audio/escucha-3d/vendimia-b1-vecina.mp3"
+  },
+  "vendimia/b1-videollamada": {
+   "hash": "c5d91269a7c0624b9ce0",
+   "seconds": 51.11,
+   "src": "/audio/escucha-3d/vendimia-b1-videollamada.mp3"
+  },
+  "vendimia/b2-abuela": {
+   "hash": "d421cc2a33833d30c764",
+   "seconds": 68.0,
+   "src": "/audio/escucha-3d/vendimia-b2-abuela.mp3"
+  },
+  "vendimia/b2-amanecer": {
+   "hash": "6bdb7b1a86a5ebff5fcb",
+   "seconds": 71.58,
+   "src": "/audio/escucha-3d/vendimia-b2-amanecer.mp3"
+  },
+  "vendimia/b2-anillo": {
+   "hash": "939485b09c0c5e9efd6d",
+   "seconds": 68.67,
+   "src": "/audio/escucha-3d/vendimia-b2-anillo.mp3"
+  },
+  "vendimia/b2-bascula": {
+   "hash": "8f6bd1ef3f11981d2874",
+   "seconds": 72.24,
+   "src": "/audio/escucha-3d/vendimia-b2-bascula.mp3"
+  },
+  "vendimia/b2-cocina": {
+   "hash": "ccc9d93445f2764facf5",
+   "seconds": 66.32,
+   "src": "/audio/escucha-3d/vendimia-b2-cocina.mp3"
+  },
+  "vendimia/b2-comida": {
+   "hash": "fcab43f9fabd30160a75",
+   "seconds": 66.9,
+   "src": "/audio/escucha-3d/vendimia-b2-comida.mp3"
+  },
+  "vendimia/b2-contrato": {
+   "hash": "6fbba96dbd19eae4a51e",
+   "seconds": 68.19,
+   "src": "/audio/escucha-3d/vendimia-b2-contrato.mp3"
+  },
+  "vendimia/b2-enologa": {
+   "hash": "b16bc9f08d86ab06023c",
+   "seconds": 67.32,
+   "src": "/audio/escucha-3d/vendimia-b2-enologa.mp3"
+  },
+  "vendimia/b2-nariz": {
+   "hash": "3a1b6faf769ba52329c0",
+   "seconds": 66.2,
+   "src": "/audio/escucha-3d/vendimia-b2-nariz.mp3"
+  },
+  "vendimia/b2-nubes": {
+   "hash": "3f2ad4976f2f5141924e",
+   "seconds": 64.81,
+   "src": "/audio/escucha-3d/vendimia-b2-nubes.mp3"
+  },
+  "vendimia/b2-pisar": {
+   "hash": "d90b75ed21e333504807",
+   "seconds": 69.06,
+   "src": "/audio/escucha-3d/vendimia-b2-pisar.mp3"
+  },
+  "vendimia/b2-prensa": {
+   "hash": "9a4881e8da58b8f5a682",
+   "seconds": 70.49,
+   "src": "/audio/escucha-3d/vendimia-b2-prensa.mp3"
+  },
+  "vendimia/b2-tijeras": {
+   "hash": "4f582d2f3c802203199b",
+   "seconds": 62.8,
+   "src": "/audio/escucha-3d/vendimia-b2-tijeras.mp3"
+  },
+  "vendimia/b2-tormenta": {
+   "hash": "f2b123b81920a49ae401",
+   "seconds": 64.78,
+   "src": "/audio/escucha-3d/vendimia-b2-tormenta.mp3"
+  },
+  "vendimia/b2-tractor": {
+   "hash": "80228b918a7ef0b707ee",
+   "seconds": 63.47,
+   "src": "/audio/escucha-3d/vendimia-b2-tractor.mp3"
+  },
+  "vendimia/b2-ultimas": {
+   "hash": "d6c17cee4caaabd77d5a",
+   "seconds": 62.38,
+   "src": "/audio/escucha-3d/vendimia-b2-ultimas.mp3"
+  },
+  "vendimia/b2-vecina": {
+   "hash": "01027869655616f527fd",
+   "seconds": 63.27,
+   "src": "/audio/escucha-3d/vendimia-b2-vecina.mp3"
+  },
+  "vendimia/b2-videollamada": {
+   "hash": "a8bed7ebce09d68987db",
+   "seconds": 63.18,
+   "src": "/audio/escucha-3d/vendimia-b2-videollamada.mp3"
+  },
+  "vendimia/c1-abuela": {
+   "hash": "03f8093571e260eca638",
+   "seconds": 75.46,
+   "src": "/audio/escucha-3d/vendimia-c1-abuela.mp3"
+  },
+  "vendimia/c1-amanecer": {
+   "hash": "c555402fb78b281366ad",
+   "seconds": 70.81,
+   "src": "/audio/escucha-3d/vendimia-c1-amanecer.mp3"
+  },
+  "vendimia/c1-anillo": {
+   "hash": "5515a78166a4b6c0b628",
+   "seconds": 81.87,
+   "src": "/audio/escucha-3d/vendimia-c1-anillo.mp3"
+  },
+  "vendimia/c1-bascula": {
+   "hash": "36e4c85106a7026d4dc0",
+   "seconds": 86.0,
+   "src": "/audio/escucha-3d/vendimia-c1-bascula.mp3"
+  },
+  "vendimia/c1-cocina": {
+   "hash": "d10b8d42106b8f23bf85",
+   "seconds": 72.37,
+   "src": "/audio/escucha-3d/vendimia-c1-cocina.mp3"
+  },
+  "vendimia/c1-comida": {
+   "hash": "5e2297fecbc656ddf1d5",
+   "seconds": 81.06,
+   "src": "/audio/escucha-3d/vendimia-c1-comida.mp3"
+  },
+  "vendimia/c1-contrato": {
+   "hash": "1d060faf93e30cd207bb",
+   "seconds": 86.38,
+   "src": "/audio/escucha-3d/vendimia-c1-contrato.mp3"
+  },
+  "vendimia/c1-enologa": {
+   "hash": "470f2f1aa7fd335c925d",
+   "seconds": 73.07,
+   "src": "/audio/escucha-3d/vendimia-c1-enologa.mp3"
+  },
+  "vendimia/c1-nariz": {
+   "hash": "bfb596949dc813dcabf2",
+   "seconds": 76.02,
+   "src": "/audio/escucha-3d/vendimia-c1-nariz.mp3"
+  },
+  "vendimia/c1-nubes": {
+   "hash": "c8b26fc1a76795600904",
+   "seconds": 76.59,
+   "src": "/audio/escucha-3d/vendimia-c1-nubes.mp3"
+  },
+  "vendimia/c1-pisar": {
+   "hash": "9cee93ec69d4a57857a4",
+   "seconds": 75.27,
+   "src": "/audio/escucha-3d/vendimia-c1-pisar.mp3"
+  },
+  "vendimia/c1-prensa": {
+   "hash": "4b61a7ff1a58fccf012b",
+   "seconds": 79.91,
+   "src": "/audio/escucha-3d/vendimia-c1-prensa.mp3"
+  },
+  "vendimia/c1-tijeras": {
+   "hash": "3f11926bc0cd10f8b0c2",
+   "seconds": 77.37,
+   "src": "/audio/escucha-3d/vendimia-c1-tijeras.mp3"
+  },
+  "vendimia/c1-tormenta": {
+   "hash": "5149d790e7371fb9c1f1",
+   "seconds": 81.68,
+   "src": "/audio/escucha-3d/vendimia-c1-tormenta.mp3"
+  },
+  "vendimia/c1-tractor": {
+   "hash": "cac66aefd92a2a8ad594",
+   "seconds": 73.14,
+   "src": "/audio/escucha-3d/vendimia-c1-tractor.mp3"
+  },
+  "vendimia/c1-ultimas": {
+   "hash": "88dbed510cfd61ae138d",
+   "seconds": 76.16,
+   "src": "/audio/escucha-3d/vendimia-c1-ultimas.mp3"
+  },
+  "vendimia/c1-vecina": {
+   "hash": "4d97bd7f4a35dcf703f7",
+   "seconds": 88.16,
+   "src": "/audio/escucha-3d/vendimia-c1-vecina.mp3"
+  },
+  "vendimia/c1-videollamada": {
+   "hash": "3920ca2993ef8afbff67",
+   "seconds": 75.2,
+   "src": "/audio/escucha-3d/vendimia-c1-videollamada.mp3"
+  },
+  "vendimia/c2-abuela": {
+   "hash": "5c6f94268fbe07e32b72",
+   "seconds": 88.67,
+   "src": "/audio/escucha-3d/vendimia-c2-abuela.mp3"
+  },
+  "vendimia/c2-amanecer": {
+   "hash": "b69e92f127a613f011c2",
+   "seconds": 69.71,
+   "src": "/audio/escucha-3d/vendimia-c2-amanecer.mp3"
+  },
+  "vendimia/c2-anillo": {
+   "hash": "05957c62e7b627967078",
+   "seconds": 90.91,
+   "src": "/audio/escucha-3d/vendimia-c2-anillo.mp3"
+  },
+  "vendimia/c2-bascula": {
+   "hash": "1c9a7c94167fd226072d",
+   "seconds": 89.54,
+   "src": "/audio/escucha-3d/vendimia-c2-bascula.mp3"
+  },
+  "vendimia/c2-cocina": {
+   "hash": "83fa442afdf92ad5af29",
+   "seconds": 86.96,
+   "src": "/audio/escucha-3d/vendimia-c2-cocina.mp3"
+  },
+  "vendimia/c2-comida": {
+   "hash": "e8ba371f5a18f7a33ada",
+   "seconds": 84.11,
+   "src": "/audio/escucha-3d/vendimia-c2-comida.mp3"
+  },
+  "vendimia/c2-contrato": {
+   "hash": "3cfc459d242a28c7051d",
+   "seconds": 88.82,
+   "src": "/audio/escucha-3d/vendimia-c2-contrato.mp3"
+  },
+  "vendimia/c2-enologa": {
+   "hash": "0852672bb7b47ae1ff70",
+   "seconds": 91.23,
+   "src": "/audio/escucha-3d/vendimia-c2-enologa.mp3"
+  },
+  "vendimia/c2-nariz": {
+   "hash": "c9748c6d502dd52a72d5",
+   "seconds": 84.13,
+   "src": "/audio/escucha-3d/vendimia-c2-nariz.mp3"
+  },
+  "vendimia/c2-nubes": {
+   "hash": "b9aa7e34b295aa3009c3",
+   "seconds": 85.62,
+   "src": "/audio/escucha-3d/vendimia-c2-nubes.mp3"
+  },
+  "vendimia/c2-pisar": {
+   "hash": "a12b037545bb30372902",
+   "seconds": 79.17,
+   "src": "/audio/escucha-3d/vendimia-c2-pisar.mp3"
+  },
+  "vendimia/c2-prensa": {
+   "hash": "09b668e9818fe6572063",
+   "seconds": 83.81,
+   "src": "/audio/escucha-3d/vendimia-c2-prensa.mp3"
+  },
+  "vendimia/c2-tijeras": {
+   "hash": "a4d46d345d891aff96c1",
+   "seconds": 82.98,
+   "src": "/audio/escucha-3d/vendimia-c2-tijeras.mp3"
+  },
+  "vendimia/c2-tormenta": {
+   "hash": "b62e01784b610b97038e",
+   "seconds": 84.81,
+   "src": "/audio/escucha-3d/vendimia-c2-tormenta.mp3"
+  },
+  "vendimia/c2-tractor": {
+   "hash": "4217f248e75b5d2f1aa2",
+   "seconds": 74.51,
+   "src": "/audio/escucha-3d/vendimia-c2-tractor.mp3"
+  },
+  "vendimia/c2-ultimas": {
+   "hash": "91ee94d6e8ef64447976",
+   "seconds": 84.99,
+   "src": "/audio/escucha-3d/vendimia-c2-ultimas.mp3"
+  },
+  "vendimia/c2-vecina": {
+   "hash": "41c7cddfd161202a62b9",
+   "seconds": 83.22,
+   "src": "/audio/escucha-3d/vendimia-c2-vecina.mp3"
+  },
+  "vendimia/c2-videollamada": {
+   "hash": "5f2af36bb3609512f1c5",
+   "seconds": 85.45,
+   "src": "/audio/escucha-3d/vendimia-c2-videollamada.mp3"
+  },
   "voces/ar-f": {
    "hash": "fe4a856214b41f97c126",
    "seconds": 4.64,
