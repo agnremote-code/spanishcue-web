@@ -7,7 +7,7 @@ export default {
     title: "Una deuda bajo la correa",
     line: "Once en punto. Desde la vitrina del despacho, La Vieja ve entrar a una octogenaria con bastón de nogal, labios pintados y un reloj de hombre que no se quita ni para dormir.",
     dialogue: [
-      ["*La Vieja", "Yo zumbaba ya cuando esta señora tenía cincuenta y tantos. Si me hubiera traído entonces su muñeca, me habría ahorrado tres décadas de curiosidad. Dos letras escondidas bajo una correa de cuero: eso, en mi oficio, se llama una deuda."],
+      ["*La Vieja", "Yo zumbaba ya cuando esta señora tenía cuarenta y tantos. Si me hubiera traído entonces su muñeca, me habría ahorrado tres décadas de curiosidad. Dos letras escondidas bajo una correa de cuero: eso, en mi oficio, se llama una deuda."],
       ["remedios", "J. M. Joaquín Mora. Lo conocí en unas verbenas de 1963 y se embarcó para Venezuela sin despedirse. Mi marido murió convencido de que debajo del reloj solo había piel."],
       ["monica", "¿Y qué quiere que haga la golondrina con esa piel?"],
       ["remedios", "Eso venía a preguntárselo a quien me atiende. Yo pongo la muñeca; las conclusiones, que las saque otro."],
@@ -32,7 +32,7 @@ export default {
     line: "Mediodía. Un jubilado de gabardina remolonea en la acera con un chucho anciano que se ha tumbado en el felpudo como quien ocupa un escaño. La Vieja reconoce la escena: hay clientes que tardan más en entrar que en marcharse.",
     dialogue: [
       ["*La Vieja", "De animales sé poco, pero de despedidas anticipadas, muchísimo. En los noventa me pedían a diario el nombre de una madre enferma o la fecha de un parto que aún no había llegado. La gente se adelanta a la pena para que no la sorprenda."],
-      ["fermin", "Tango ya no sube escaleras. El veterinario habla de semanas, no de meses. Y mi hija sigue insistiendo en que un perro no es motivo para marcarse la piel."],
+      ["fermin", "Tango ya no sube escaleras. El veterinario habla de pocos meses, no de años. Y mi hija sigue insistiendo en que un perro no es motivo para marcarse la piel."],
       ["yoli", "Su hija no ha visto a este señor sacarle a usted de la cama cada mañana durante un invierno entero."],
       ["fermin", "Ni ella ni nadie. Por eso no quiero un perro cualquiera, sino algo que sea él y solo él."],
     ],
@@ -52,8 +52,8 @@ export default {
     words: ["el tampón", "la almohadilla", "rebatir", "el escaño", "anticipadas"],
   },
   pareja: {
-    title: "Tres meses de karaoke",
-    line: "A las doce y media, una pareja que se conoció hace tres meses en un karaoke irrumpe en recepción con la euforia de quien ha decidido algo a las cuatro de la madrugada. La Vieja los observa con la paciencia de una abuela que ha visto demasiados flechazos.",
+    title: "Tres semanas de karaoke",
+    line: "A las doce y media, una pareja que se conoció hace tres semanas en un karaoke irrumpe en recepción con la euforia de quien ha decidido algo a las cuatro de la madrugada. La Vieja los observa con la paciencia de una abuela que ha visto demasiados flechazos.",
     dialogue: [
       ["*La Vieja", "Corazones con iniciales, nombres en una cinta, fechas de aniversario: en mis años activos sellé más juramentos que un cura de pueblo. Y luego, con el mismo motor, ayudé a enterrarlos bajo panteras y rosas negras."],
       ["kevin", "Esta vez es distinto. Naiara y yo nos entendimos cantando a dúo una canción horrible. Eso no le pasa a cualquiera."],
@@ -64,7 +64,7 @@ export default {
     options: [
       { say: "¿Y si en lugar de nombres llevan lo que los unió? Un micrófono pequeño en cada muñeca cuenta la misma historia sin firmar contratos.", reply: "¡Un micrófono! Así, si algún día cantamos con otras personas, por lo menos habrá coherencia.", end: "Dos micrófonos minúsculos brillan en sus muñecas. Se marchan entonando a gritos la misma canción espantosa.", mood: "laugh" },
       { say: "Si lo tienen claro, adelante, pero deletreen cada nombre en voz alta. Una errata en la piel es peor que una ruptura.", reply: "¿Naiara con i latina? Pues claro… Con la griega no, ¿verdad?", end: "Tras dos borradores fallidos, los nombres quedan impecables. Mónica no pronuncia ni media palabra.", mood: "surprised" },
-      { say: "Les propongo un vale con fecha dentro de un año. Si entonces siguen cantando a dúo, la casa invita.", reply: "Un vale con caducidad, como los yogures. Lo aceptamos, pero con tu firma.", end: "Mónica imprime el vale y lo sella. La pareja lo guarda en la funda del móvil como un talismán.", mood: "smile" },
+      { say: "Les propongo un vale con fecha dentro de tres meses. Si entonces siguen cantando a dúo, la casa invita.", reply: "Un vale con caducidad, como los yogures. Lo aceptamos, pero con tu firma.", end: "Mónica imprime el vale y lo sella. La pareja lo guarda en la funda del móvil como un talismán.", mood: "smile" },
     ],
     talk: [
       "Argumenta a favor de los gestos irreversibles en el amor, aunque personalmente no los compartas: ¿qué razones serían convincentes?",
@@ -134,7 +134,7 @@ export default {
     ],
     ask: "Baltasar extiende el brazo hacia ti, como si recepción fuera la capitanía del puerto. ¿Qué le aconsejas?",
     options: [
-      { say: "Le falta el puerto más difícil: el de vuelta. Una casita sencilla, con humo en la chimenea, cerraría el mapa.", reply: "El puerto de vuelta… Treinta años navegando y nunca lo había pensado así.", end: "Una casa diminuta corona el brazo de Baltasar. Jura que es la última escala de su vida.", mood: "love" },
+      { say: "Le falta el puerto más difícil: el de vuelta. Una casita sencilla, con humo en la chimenea, cerraría el mapa.", reply: "El puerto de vuelta… Cuarenta años navegando y nunca lo había pensado así.", end: "Una casa diminuta corona el brazo de Baltasar. Jura que es la última escala de su vida.", mood: "love" },
       { say: "Antes de añadir nada, me encantaría oír la historia de cada puerto. Quizá el brazo ya está completo.", reply: "Acomódate, que esto va para largo. Empiezo por Dakar, que es la más inconfesable.", end: "Baltasar relata sus travesías durante una hora entera. Nadie toca la máquina, y nadie protesta.", mood: "laugh" },
       { say: "Añada a Carmen al lado de «Rosa». Así el barco deja de navegar solo.", reply: "Me dirá que llego con cincuenta años de retraso. Y tendrá razón.", end: "Los dos nombres comparten ahora el brazo. Baltasar llama a su mujer por videollamada antes de pagar.", mood: "smile" },
     ],
@@ -225,7 +225,7 @@ export default {
     dialogue: [
       ["*La Vieja", "Los retratos llegaron después de mí, con máquinas más finas y pulsos más pacientes. Yo solo entiendo de líneas gruesas. Pero hasta yo veo que la novia de la foto antigua sonríe para la cámara, y la señora de hoy sonríe para alguien."],
       ["chabela", "Si mi hija va a llevarme encima, que sea con el vestido de novia, con cuarenta kilos menos de disgustos."],
-      ["patricia", "Mamá, esa chica de veintitrés años es una desconocida para mí. Yo quiero la cara que me regañaba y la que me cuidaba con fiebre."],
+      ["patricia", "Mamá, esa chica de veintiún años es una desconocida para mí. Yo quiero la cara que me regañaba y la que me cuidaba con fiebre."],
       ["dante", "Cada arruga cuenta un episodio. Si las borro, lo que dibujo es una ficción con su nombre."],
     ],
     ask: "Las dos mujeres se giran hacia ti, convencidas de que recepción hará de árbitro. ¿Qué sentencias?",
@@ -316,11 +316,11 @@ export default {
     words: ["el azahar", "subrayar", "el heroísmo", "los monosílabos", "sereno"],
   },
   seguidores: {
-    title: "Doce me gusta",
-    line: "A las ocho menos diez, una joven con aro de luz y móvil en ristre propone a Bruno un trato: un dibujo gratis a cambio de una mención ante sus treinta mil seguidores. La Vieja, que pertenece a una época sin pantallas, no entiende el negocio, pero huele el regateo.",
+    title: "Trescientos doce seguidores",
+    line: "A las ocho menos diez, una joven con aro de luz y móvil en ristre propone a Bruno un trato: un dibujo gratis a cambio de una mención ante sus trescientos doce seguidores. La Vieja, que pertenece a una época sin pantallas, no entiende el negocio, pero huele el regateo.",
     dialogue: [
       ["*La Vieja", "En mis tiempos, la publicidad era un cliente satisfecho enseñando el brazo en el bar. Funcionaba despacio, pero nadie pretendía que trabajáramos gratis a cambio de aplausos."],
-      ["daniela", "Treinta mil personas verían tu trabajo. Eso vale más que lo que cuesta una estrella."],
+      ["daniela", "Trescientas personas verían tu trabajo. Eso vale más que lo que cuesta una estrella."],
       ["bruno", "Lo que vale es lo que se paga. La visibilidad no cubre el alquiler ni el material."],
       ["daniela", "Bueno… la verdad es que la mitad son cuentas falsas. La más fiel es mi abuela, que comenta cada publicación."],
     ],
@@ -392,7 +392,7 @@ export default {
     line: "A las diez menos cuarto irrumpe una despedida de soltera con diademas luminosas, botellas de cava y una novia decidida a que sus cuatro amigas se marquen la fecha de su enlace. La Vieja ha visto muchas despedidas; casi ninguna terminó como había empezado.",
     dialogue: [
       ["*La Vieja", "Las despedidas de soltera son mi género favorito: entran cinco, salen tres, y alguna vuelve al mes pidiendo explicaciones. El cava convierte cualquier ocurrencia en un pacto de sangre."],
-      ["marisol", "El catorce de junio. Lo quiero en las cinco muñecas. Es el día más importante de mi vida."],
+      ["marisol", "El catorce de diciembre. Lo quiero en las cinco muñecas. Es el día más importante de mi vida."],
       ["monica", "De tu vida, sí. ¿Y de la suya? Ellas van a llevar para siempre el aniversario de otra."],
       ["marisol", "Visto así… Lo nuestro empezó mucho antes, con una tormenta en el colegio y un rayo que partió el pino del patio."],
     ],
