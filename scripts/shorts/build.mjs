@@ -6,7 +6,7 @@
 //
 // Needs: ffmpeg, `edge-tts` (pip), Playwright with Chromium. Writes <out>/<id>.mp4 and <out>/manifest.json
 // (title, description with UTM link, tags) for the uploader.
-import { mkdirSync, writeFileSync, existsSync, readdirSync, readFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,7 +30,11 @@ const VOICES = { en: "en-US-AndrewNeural", f: "es-MX-DaliaNeural", m: "es-MX-Jor
 const W = 1080, H = 1920, FPS = 30;
 
 function tts(text, voice, file) {
-  if (!existsSync(file)) execFileSync("python3", [join(here, "tts.py"), voice, voice.startsWith("en") ? "+12%" : "-4%", text, file], { stdio: ["ignore", "ignore", "inherit"] });
+  // Edge TTS sometimes returns an empty file under load: drop it and retry with a short pause.
+  for (let n = 0; n < 4 && !(existsSync(file) && statSync(file).size > 0); n++) {
+    if (n) execFileSync("sleep", [String(3 * n)]);
+    try { execFileSync("python3", [join(here, "tts.py"), voice, voice.startsWith("en") ? "+12%" : "-4%", text, file], { stdio: ["ignore", "ignore", "inherit"] }); } catch { /* retried */ }
+  }
   return Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file]).toString().trim());
 }
 
