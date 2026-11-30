@@ -364,7 +364,7 @@ export default {
     title: "La vigilancia como cuidado",
     line: "A las nueve, un funcionario de sanidad revela su cargo mientras espera un tatuaje sin diseño previo. Le intriga la gente que se marca para siempre por razones que nadie revisa, y lo dice sin rodeos.",
     dialogue: [
-      ["leandro", "En mi trabajo todo es protocolo. Aquí cada persona decide algo permanente sin que nadie lo revise. Por eso le pedí que me sorprendiera: quería ver cómo trabajan cuando nadie avisa."],
+      ["leandro", "En mi trabajo todo es protocolo. Aquí cada persona decide algo permanente sin que nadie lo revise. Por eso he pedido que me sorprendan: quería ver cómo trabajan cuando nadie avisa."],
       ["bruno", "El registro lo firma Mónica cada semana desde 1991. Dice que la limpieza es la parte del arte que el cliente no ve."],
       ["leandro", "Lo curioso es que la gente confía en un estudio por las fotos de su web y no por sus papeles. Juzgamos por la estética precisamente lo que debería juzgarse por la higiene."],
     ],

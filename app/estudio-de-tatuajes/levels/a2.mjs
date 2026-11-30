@@ -55,7 +55,7 @@ export default {
     dialogue: [
       ["kevin", "Nos conocimos hace tres semanas en un karaoke. Yo canté fatal y ella se rió toda la noche."],
       ["naiara", "Y ahora queremos el nombre del otro: yo en el cuello, él en el brazo."],
-      ["naiara", "Mira, ya escribí su nombre en el papel: K-E-B-I-N."],
+      ["naiara", "Mira, ya he escrito su nombre en el papel: K-E-B-I-N."],
       ["kevin", "Amor… Es con uve. Y mi apellido tiene dos erres."],
     ],
     ask: "Los dos te miran, muy enamorados. ¿Qué les dices?",
