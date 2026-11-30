@@ -460,9 +460,9 @@
           "model": "La foto de mi pasaporte, porque salgo serio."
         },
         {
-          "q": "¿Quién en tu familia tiene barba o bigote?",
-          "qEn": "Who in your family has a beard or moustache?",
-          "model": "Mi padre tiene bigote."
+          "q": "¿Qué persona famosa tiene una barba bonita?",
+          "qEn": "Which famous person has a nice beard?",
+          "model": "Un actor de una serie española."
         },
         {
           "q": "¿Qué documento llevas siempre en la cartera?",
@@ -1198,9 +1198,9 @@
           "model": "Una foto de mi madre en la playa."
         },
         {
-          "q": "¿Qué parte de tu cara te gusta en las fotos?",
-          "qEn": "What part of your face do you like in photos?",
-          "model": "Me gustan mis ojos."
+          "q": "¿Qué foto de tu teléfono te gusta mucho?",
+          "qEn": "Which photo on your phone do you really like?",
+          "model": "Una foto de la playa al atardecer."
         }
       ],
       "gaps": "Quiero la [cara] de mi [madre] en el brazo. Muy bien. ¿Tiene una [foto]? Sí, aquí está. ¡Pero sin [arrugas], por favor!",
@@ -1434,9 +1434,9 @@
           "model": "Vuelven los pantalones anchos."
         },
         {
-          "q": "¿Qué cosa haces igual que tu madre?",
-          "qEn": "What do you do the same as your mother?",
-          "model": "Canto en la ducha, como ella."
+          "q": "¿Qué canción de los años noventa te gusta?",
+          "qEn": "Which song from the nineties do you like?",
+          "model": "Me gusta una canción de Shakira."
         },
         {
           "q": "¿Qué foto vieja quieres borrar?",

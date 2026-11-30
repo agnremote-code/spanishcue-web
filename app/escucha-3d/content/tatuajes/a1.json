@@ -85,8 +85,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué regalo pequeño te gusta recibir en tu cumpleaños?",
-          "model": "Me gusta recibir flores o un libro."
+          "q": "¿Qué detalle te alegra el día de tu cumpleaños?",
+          "model": "Me alegra una llamada de mi abuela."
         },
         {
           "q": "¿Qué secreto pequeño de tu juventud puedes contar?",
@@ -542,8 +542,8 @@
           "model": "Escucho los autobuses y a los niños del colegio."
         },
         {
-          "q": "¿Qué vecino de tu edificio conoces bien?",
-          "model": "Conozco al señor del tercero; es muy amable."
+          "q": "¿Qué persona de tu edificio te saluda siempre?",
+          "model": "La señora del tercero; es muy amable."
         },
         {
           "q": "¿Qué te preocupa cuando no escuchas nada en casa?",

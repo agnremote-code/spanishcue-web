@@ -1118,8 +1118,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué foto antigua tuya te gusta mucho?",
-          "model": "Una foto de mis diez años con un gato en brazos."
+          "q": "¿Qué foto de tu infancia tiene una historia graciosa?",
+          "model": "Una foto de mis diez años con un gato que me arañó después."
         },
         {
           "q": "¿A quién de tu familia le harías un homenaje en vida?",
