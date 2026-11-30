@@ -157,7 +157,7 @@ export const FURNITURE = [
   F('marble', 29, 29.6, 3.2, 1.1), F('stoves', 29, 34.8, 4.2, 1.0), F('kpost', KITCHEN.x0 + 0.2, KITCHEN.z0 + 0.2, 0.25, 0.25), F('kpost', KITCHEN.x1 - 0.2, KITCHEN.z0 + 0.2, 0.25, 0.25), F('kpost', KITCHEN.x0 + 0.2, KITCHEN.z1 - 0.2, 0.25, 0.25), F('kpost', KITCHEN.x1 - 0.2, KITCHEN.z1 - 0.2, 0.25, 0.25),
   F('woodpile', 33, 31, 0.9, 2.0),
   // The long table under the vine pergola, its benches and the chair at the head.
-  F('longtable', 36, 8, 20, 1.2), F('bench', 36, 6.7, 20, 0.4), F('bench', 36, 9.3, 20, 0.4, 2), F('chair', 25.3, 8, 0.55, 0.55, 1),
+  F('longtable', 36, 8, 20, 1.2), F('bench', 36, 6.7, 20, 0.4), F('bench', 36, 9.4, 20, 0.4, 2), F('chair', 25.15, 8, 0.55, 0.55, 1),
   ...[24, 30, 36, 42, 48].flatMap((x) => [F('ppost', x, PERGOLA.z0 + 0.3, 0.2, 0.2), F('ppost', x, PERGOLA.z1 - 0.3, 0.2, 0.2)]),
   // The shed: La Pepa (red, 1974), the green tractor and two trailers.
   F('tractor', 40.4, 46.4, 2.0, 3.4, 0, { color: '#b8261e', old: true }), F('tractor', 45, 44.6, 2.0, 3.4, 0, { color: '#2e6a32' }),
@@ -203,7 +203,7 @@ const PLACES = {
   anillo: { spot: { x: 34.5, z: -30.9 }, npc: { x: 34.5, z: -33.3 }, pose: 'phone', mood: 'scared', look: L('#c99468', 'young', 'm', 'curly', '#2a1a12', 'shirt', '#5a7a9a', 'jeans', '#24304a', [], { seed: 81 }),
     extras: [{ x: 31.9, z: -32.4, pose: 'arms', mood: 'laugh', look: L('#f0d6c0', 'young', 'f', 'long', '#6a3a1a', 'shirt', '#e8a0a0', 'jeans', '#24304a', ['hat'], { seed: 82 }) }] },
   cocina: { spot: { x: 26.0, z: 32.4 }, npc: { x: 28.8, z: 32.1 }, pose: 'cook', mood: 'worried', look: LOOKS.pilar },
-  comida: { spot: { x: 25.0, z: 11.4 }, npc: { x: 25.6, z: 8, heading: Math.PI / 2, seat: true }, pose: 'sit', mood: 'smile', look: L('#c48f69', 'adult', 'm', 'short', '#2a2a2a', 'shirt', '#f4f4f0', 'pants', '#2a2a30', [], { seed: 101 }),
+  comida: { spot: { x: 25.0, z: 11.4 }, npc: { x: 25.45, z: 8, heading: Math.PI / 2, seat: true }, pose: 'sit', mood: 'smile', look: L('#c48f69', 'adult', 'm', 'short', '#2a2a2a', 'shirt', '#f4f4f0', 'pants', '#2a2a30', [], { seed: 101 }),
     extras: [{ x: 27.4, z: 6.9, heading: 0, seat: true, pose: 'sit', mood: 'worried', look: LOOKS.ines }] },
   abuela: { spot: { x: -40, z: -62.6 }, npc: { x: -40, z: -65.4 }, pose: 'stand', mood: 'sad', look: LOOKS.fermin },
   bascula: { spot: { x: 17.6, z: 24.8 }, npc: { x: 20.6, z: 22.6 }, pose: 'read', mood: 'neutral', look: L('#8d5a3c', 'adult', 'f', 'curly', '#2a2a2a', 'shirt', '#c8a040', 'pants', '#2a2a30', ['glasses'], { seed: 121 }),
@@ -239,7 +239,7 @@ export const CROWD = [
   { x: 2.6, z: 1.8, heading: 0.2, pose: 'arms', mood: 'smile' }, // Fabián, the press house
   { x: 21.6, z: 12.4, heading: -2.4, pose: 'stand', mood: 'laugh' }, // Nieves, by the tubs
   { x: 31.6, z: 27.2, heading: -2.6, pose: 'cook', mood: 'smile' }, // Tere, in the kitchen
-  { x: 33.2, z: 9.1, heading: Math.PI, pose: 'sit', seat: true, mood: 'tipsy' }, // Don Abel, at the long table
+  { x: 33.2, z: 9.2, heading: Math.PI, pose: 'sit', seat: true, mood: 'tipsy' }, // Don Abel, at the long table
   { x: 37.4, z: 6.9, heading: 0, pose: 'sit', seat: true, mood: 'smile' }, // Martina, at the long table
   { x: 37.0, z: 41.6, heading: 0.6, pose: 'arms', mood: 'worried' }, // Chuy, the shed
   { x: -45.4, z: 40.6, heading: 0.4, pose: 'stand', mood: 'smile' }, // Adama, the cabins
@@ -267,10 +267,10 @@ export const FILLERS = [
   // At the long table.
   { x: 29.2, z: 6.9, heading: 0, pose: 'sit', seat: true, mood: 'laugh' },
   { x: 31.0, z: 6.9, heading: 0, pose: 'sit', seat: true, mood: 'smile' },
-  { x: 35.0, z: 9.1, heading: Math.PI, pose: 'sit', seat: true, mood: 'smile' },
+  { x: 35.0, z: 9.2, heading: Math.PI, pose: 'sit', seat: true, mood: 'smile' },
   { x: 40.6, z: 6.9, heading: 0, pose: 'sit', seat: true, mood: 'tipsy' },
-  { x: 42.4, z: 9.1, heading: Math.PI, pose: 'sit', seat: true, mood: 'laugh' },
-  { x: 29.8, z: 9.1, heading: Math.PI, pose: 'sit', seat: true, mood: 'neutral' },
+  { x: 42.4, z: 9.2, heading: Math.PI, pose: 'sit', seat: true, mood: 'laugh' },
+  { x: 29.8, z: 9.2, heading: Math.PI, pose: 'sit', seat: true, mood: 'neutral' },
   // The patio and the yard.
   { x: 9.4, z: 21.6, heading: -1.8, pose: 'carry', mood: 'neutral' },
   { x: -8.8, z: 27.4, heading: 1.2, pose: 'arms', mood: 'smile' },
@@ -321,7 +321,7 @@ export const rowBox = (r) => box(r.x - 0.25, r.z0, r.x + 0.25, r.z1);
 const NOT_SOLID = new Set(['washline']);
 const TALL = new Set(['cabin', 'press', 'vat', 'barrels', 'tractor', 'olive', 'oak', 'archive', 'shelf']);
 // How high you stand after jumping onto something (Space).
-const TOPS = { boxes: 0.6, crate: 0.44, cart: 1.0, barrel: 0.95, tonel: 0.95, tasting: 0.92, spittoon: 0.6, desk: 0.76, chair: 0.46, stonetub: 0.75, smalltub: 0.5, scale: 0.16, scaledesk: 0.8, marble: 0.9, stoves: 0.92, woodpile: 0.8, longtable: 0.76, bench: 0.45, well: 0.85, stone: 0.5, trailer: 1.0, sheep: 0.8, goblet: 1.1 };
+const TOPS = { boxes: 0.6, crate: 0.44, cart: 1.0, barrel: 0.95, tonel: 0.95, tasting: 0.92, spittoon: 0.6, desk: 0.76, chair: 0.46, stonetub: 0.75, smalltub: 0.5, scale: 0.16, scaledesk: 0.8, marble: 0.9, stoves: 0.92, woodpile: 0.8, longtable: 0.82, bench: 0.45, well: 0.85, stone: 0.5, trailer: 1.0, sheep: 0.8, goblet: 1.1 };
 export function topOf(item) { return TOPS[item.type] ?? null; }
 
 export function cameraBlockers() {

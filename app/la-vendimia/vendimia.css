@@ -193,3 +193,13 @@
 /* Touch screens have no E key: the prompt shows only its words. */
 @media (hover: none) and (pointer: coarse) { .vd-prompt kbd { display: none; } }
 .vd-night .vd-storm { display: grid; place-items: center; padding: .35rem .6rem; background: #3a3e44; color: #e8eef2; border-radius: 4px; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+
+/* Phones: the clock and the storm share the first row with the place name, so the HUD
+   (place and time, the mode, the buttons) still ends above 236px at 390×844. */
+@media (max-width: 760px) {
+  .vd-hud { flex-direction: row; flex-wrap: wrap; }
+  .vd-where { flex: 1 1 0; min-width: 0; padding: .4rem .65rem; }
+  .vd-night { flex: none; }
+  .vd-night .vd-storm { font-size: .64rem; padding: .3rem .45rem; }
+  .vd-hud-right { flex: 1 1 100%; }
+}

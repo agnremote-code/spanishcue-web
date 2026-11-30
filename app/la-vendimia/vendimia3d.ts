@@ -272,8 +272,9 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
 
   // The slopes beyond the valley: vines on terraces climbing towards the sierra.
   const slopes: [number, number, number, number, number, number][] = [
-    // x, z, width, depth, tilt (x rotation), turn (y)
-    [0, -160, 420, 170, 0.22, 0], [-170, -40, 170, 360, 0.2, Math.PI / 2], [170, -40, 170, 360, 0.2, -Math.PI / 2],
+    // x, z, width (along the valley edge), depth (away from it, rising), tilt (x rotation), turn (y).
+    // Each low edge stays outside BOUNDS and below the ground, so no slope ever cuts into the valley.
+    [0, -170, 420, 170, 0.22, 0], [-160, -40, 360, 170, 0.2, Math.PI / 2], [160, -40, 360, 170, 0.2, -Math.PI / 2],
   ];
   slopes.forEach(([x, z, w, d, tilt, turn], i) => {
     const mat = new THREE.MeshStandardMaterial({ map: slopeTexture(40 + i), roughness: 1 });
@@ -512,11 +513,11 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
       }
       case 'woodpile': for (let y = 0; y < 3; y++) for (let k = 0; k < 6; k++) { const l = add(g, C(0.08, 0.08, w, 8), trunkMat, 0, 0.1 + y * 0.17 + 0.08, -d / 2 + 0.17 + k * 0.33); l.rotation.z = Math.PI / 2; } break;
       case 'longtable': {
-        add(g, B(w, 0.06, d), wood, 0, 0.74);
-        for (let k = -3; k <= 3; k++) for (const b of [-1, 1]) add(g, B(0.08, 0.72, 0.08), wood, k * (w / 6.6), 0.36, b * (d / 2 - 0.1));
-        add(g, B(w - 0.2, 0.01, d - 0.2), cloth, 0, 0.775, 0).castShadow = false;
-        for (let k = 0; k < 18; k++) { const px = -w / 2 + 0.6 + k * (w - 1.2) / 17; for (const s of [-1, 1]) { add(g, C(0.13, 0.11, 0.02, 14), white, px, 0.79, s * 0.36).castShadow = false; add(g, C(0.03, 0.025, 0.12, 8), glass, px + 0.2, 0.84, s * 0.2).castShadow = false; } }
-        for (let k = 0; k < 7; k++) { const px = -w / 2 + 1.5 + k * (w - 3) / 6; add(g, C(0.04, 0.045, 0.32, 10), std('#1a2a1a', 0.2), px, 0.94, 0); add(g, C(0.2, 0.16, 0.12, 14), std('#c86a2a', 0.8), px + 0.5, 0.84, 0); }
+        add(g, B(w, 0.06, d), wood, 0, 0.79); // a farm table, a little high: knees fit under it
+        for (let k = -3; k <= 3; k++) for (const b of [-1, 1]) add(g, B(0.08, 0.77, 0.08), wood, k * (w / 6.6), 0.385, b * (d / 2 - 0.1));
+        add(g, B(w - 0.2, 0.01, d - 0.2), cloth, 0, 0.825, 0).castShadow = false;
+        for (let k = 0; k < 18; k++) { const px = -w / 2 + 0.6 + k * (w - 1.2) / 17; for (const s of [-1, 1]) { add(g, C(0.13, 0.11, 0.02, 14), white, px, 0.84, s * 0.36).castShadow = false; add(g, C(0.03, 0.025, 0.12, 8), glass, px + 0.2, 0.89, s * 0.2).castShadow = false; } }
+        for (let k = 0; k < 7; k++) { const px = -w / 2 + 1.5 + k * (w - 3) / 6; add(g, C(0.04, 0.045, 0.32, 10), std('#1a2a1a', 0.2), px, 0.99, 0); add(g, C(0.2, 0.16, 0.12, 14), std('#c86a2a', 0.8), px + 0.5, 0.89, 0); }
         break;
       }
       case 'bench': add(g, B(w, 0.06, d), wood, 0, 0.42); for (let k = -3; k <= 3; k++) add(g, B(0.06, 0.4, d - 0.06), wood, k * (w / 6.6), 0.2, 0); break;
@@ -605,12 +606,15 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
 
   // ------------------------------------------------------------ people
   const npcs: Npc[] = [];
+  // Realistic bodies sit a little lower than the simple ones: lift them so their shoes stay on the floor
+  // and they sit on the bench, not in it (checked vertex by vertex in the browser).
+  const seatLift = (seat?: boolean) => (real && seat ? 0.06 : 0);
   for (const s of SCENES) {
     const people = [{ ...s.npc, pose: s.pose, mood: s.mood, look: s.look, main: true }, ...(s.extras ?? []).map(e => ({ ...e, main: false }))];
     for (const p of people) {
       const anyP = p as typeof p & { seat?: boolean; y?: number };
       const person = makePerson(p.look as Look, p.pose, { seat: anyP.seat, mood: p.mood });
-      person.root.position.set(p.x, anyP.y ?? 0, p.z); person.root.rotation.y = p.heading;
+      person.root.position.set(p.x, (anyP.y ?? 0) + seatLift(anyP.seat), p.z); person.root.rotation.y = p.heading;
       world.add(person.root);
       npcs.push({ person, scene: s.id, main: p.main, x: p.x, z: p.z, y: anyP.y ?? 0, heading: p.heading, baseMood: p.mood ?? 'neutral', seated: Boolean(anyP.seat) || p.pose === 'sit' || p.pose === 'lie', body: (p.look as Look).body, seed: npcs.length * 31 + 7 });
     }
@@ -619,7 +623,7 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
     const any = c as typeof c & { seat?: boolean; y?: number; mood?: string };
     const look = talk ? CROWD_LOOKS[i] : { ...PICKERS[i % PICKERS.length], seed: 500 + i * 7 };
     const person = makePerson(look, c.pose, { seat: any.seat, mood: any.mood });
-    person.root.position.set(c.x, any.y ?? 0, c.z); person.root.rotation.y = c.heading;
+    person.root.position.set(c.x, (any.y ?? 0) + seatLift(any.seat), c.z); person.root.rotation.y = c.heading;
     world.add(person.root);
     npcs.push({ person, x: c.x, z: c.z, y: any.y ?? 0, heading: c.heading, baseMood: any.mood ?? 'neutral', seated: Boolean(any.seat), talk: talk ? String(i) : undefined, key: talk ? undefined : `vendimia-${i}`, body: look.body, seed: (talk ? 300 : 500) + i });
   });
@@ -706,7 +710,7 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
     for (const l of lamps) l.light.intensity = l.base * (0.6 + Math.min(1, k) * 0.5);
   }
   applySky();
-  function setSky(phase: number) { k = Math.max(0, Math.min(2, phase)); applySky(); }
+  function setSky(phase: number) { k = Number.isFinite(phase) ? Math.max(0, Math.min(2, phase)) : 0; applySky(); }
 
   function bodies(): Body[] {
     const out: Body[] = [];
@@ -754,7 +758,7 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
     for (const m of movers) {
       const at = walkerAt(m.walker, t + m.offset);
       m.x = at.x; m.z = at.z; m.moving = at.moving; m.heading = at.heading;
-      m.person.root.position.set(at.x, 0, at.z);
+      m.person.root.position.set(at.x, 0.02, at.z); // the stride dips a heel a little: keep both shoes on the ground
       m.person.root.rotation.y = at.heading;
       animatePerson(m.person, dt, at.moving ? m.walker.speed : 0, false);
     }
