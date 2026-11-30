@@ -1,0 +1,2235 @@
+{
+ "game": "vendimia",
+ "level": "A0",
+ "items": [
+  {
+   "id": "amanecer",
+   "title": "La radio de la mañana",
+   "place": "El patio de la bodega",
+   "context": "Inés y su padre hablan en el patio. Son las siete de la mañana.",
+   "contextEn": "Inés and her father talk in the courtyard. It is seven in the morning.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Papá, la radio dice tormenta.",
+     "en": "Dad, the radio says storm."
+    },
+    {
+     "s": 1,
+     "text": "¿A qué hora?",
+     "en": "At what time?"
+    },
+    {
+     "s": 0,
+     "text": "A las ocho de la tarde.",
+     "en": "At eight in the evening."
+    },
+    {
+     "s": 1,
+     "text": "Bueno. Hay tiempo. Primero, un café.",
+     "en": "OK. There is time. First, a coffee."
+    },
+    {
+     "s": 0,
+     "text": "¡Papá! Quedan cuatro hectáreas.",
+     "en": "Dad! There are four hectares left."
+    },
+    {
+     "s": 1,
+     "text": "Un café pequeño, entonces.",
+     "en": "A small coffee, then."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué hora llega la tormenta?",
+     "qEn": "At what time does the storm arrive?",
+     "options": [
+      "A las ocho",
+      "A las dos de la tarde",
+      "A las once de la noche"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere Fermín primero?",
+     "qEn": "What does Fermín want first?",
+     "options": [
+      "Un café",
+      "Ir a la viña con su hija",
+      "Escuchar la radio otra vez"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas hectáreas quedan?",
+     "qEn": "How many hectares are left?",
+     "options": [
+      "Cuatro",
+      "Diez hectáreas",
+      "Dos y media"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo es el café al final?",
+     "qEn": "What is the coffee like in the end?",
+     "options": [
+      "Muy grande y con leche",
+      "Frío",
+      "Pequeño"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué bebes a las siete de la mañana?",
+     "qEn": "What do you drink at seven in the morning?",
+     "model": "Bebo un té con leche."
+    },
+    {
+     "q": "¿Quién te despierta los lunes?",
+     "qEn": "Who wakes you up on Mondays?",
+     "model": "Me despierta mi gato."
+    },
+    {
+     "q": "¿Qué haces en casa un día de tormenta?",
+     "qEn": "What do you do at home on a stormy day?",
+     "model": "Leo y bebo té."
+    }
+   ],
+   "gaps": "Bueno. Hay [tiempo]. Primero, un [café]. ¡Papá! [Quedan] cuatro [hectáreas].",
+   "glossary": [
+    {
+     "word": "tormenta",
+     "meaning": "mucha lluvia, viento y truenos",
+     "en": "storm"
+    },
+    {
+     "word": "quedan",
+     "meaning": "todavía hay",
+     "en": "there are … left"
+    },
+    {
+     "word": "hectáreas",
+     "meaning": "medida grande de tierra",
+     "en": "hectares"
+    }
+   ]
+  },
+  {
+   "id": "tijeras",
+   "title": "Un vendimiador con hambre",
+   "place": "Las hileras de abajo",
+   "context": "En las hileras de abajo, Marisol mira a Teodoro.",
+   "contextEn": "In the lower rows, Marisol watches Teodoro.",
+   "speakers": [
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Teodoro, ¿qué comes?",
+     "en": "Teodoro, what are you eating?"
+    },
+    {
+     "s": 1,
+     "text": "Una uva. Es para probar.",
+     "en": "A grape. It is to taste."
+    },
+    {
+     "s": 0,
+     "text": "¿Una uva de cada racimo?",
+     "en": "One grape from each bunch?"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Así sé si está dulce.",
+     "en": "Yes. That way I know if it is sweet."
+    },
+    {
+     "s": 0,
+     "text": "¡Tienes la boca morada!",
+     "en": "Your mouth is purple!"
+    },
+    {
+     "s": 1,
+     "text": "Y la caja llena.",
+     "en": "And the box full."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué come Teodoro?",
+     "qEn": "What is Teodoro eating?",
+     "options": [
+      "Pan con queso",
+      "Una uva",
+      "Una manzana"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tiene Teodoro al final?",
+     "qEn": "What does Teodoro have at the end?",
+     "options": [
+      "La caja vacía",
+      "Las manos frías",
+      "La caja llena"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para qué come Teodoro la uva?",
+     "qEn": "Why does Teodoro eat the grape?",
+     "options": [
+      "Porque tiene hambre",
+      "Para dar una sorpresa",
+      "Para saber si está dulce"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué color es la boca de Teodoro?",
+     "qEn": "What color is Teodoro’s mouth?",
+     "options": [
+      "Verde",
+      "Blanca",
+      "Morada"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué fruta comes en otoño?",
+     "qEn": "What fruit do you eat in autumn?",
+     "model": "Como uvas y peras."
+    },
+    {
+     "q": "¿Qué comida dulce te gusta más?",
+     "qEn": "What sweet food do you like most?",
+     "model": "Me gusta el chocolate."
+    },
+    {
+     "q": "¿Qué pruebas antes de comprar?",
+     "qEn": "What do you taste before buying?",
+     "model": "Pruebo el queso."
+    }
+   ],
+   "gaps": "¿Una [uva] de cada [racimo]? Sí. Así sé si está [dulce]. ¡Tienes la [boca] morada!",
+   "glossary": [
+    {
+     "word": "racimo",
+     "meaning": "muchas uvas juntas",
+     "en": "bunch"
+    },
+    {
+     "word": "probar",
+     "meaning": "comer un poco para saber",
+     "en": "to taste"
+    },
+    {
+     "word": "morada",
+     "meaning": "de color violeta oscuro",
+     "en": "purple"
+    }
+   ]
+  },
+  {
+   "id": "videollamada",
+   "title": "Una hija en Managua",
+   "place": "Las casetas de los temporeros",
+   "context": "Yolanda tiene el teléfono en la mano. Habla con Marisol.",
+   "contextEn": "Yolanda has the phone in her hand. She talks with Marisol.",
+   "speakers": [
+    {
+     "name": "Yolanda",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Marisol, hoy es un día importante.",
+     "en": "Marisol, today is an important day."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué?",
+     "en": "Why?"
+    },
+    {
+     "s": 0,
+     "text": "Mi hija Daniela es enfermera. Hoy es su graduación.",
+     "en": "My daughter Daniela is a nurse. Today is her graduation."
+    },
+    {
+     "s": 1,
+     "text": "¿Dónde?",
+     "en": "Where?"
+    },
+    {
+     "s": 0,
+     "text": "En Managua, a las doce. Yo estoy aquí, en la viña.",
+     "en": "In Managua, at twelve. I am here, in the vineyard."
+    },
+    {
+     "s": 1,
+     "text": "Aquí también hay teléfono, Yolanda.",
+     "en": "There is a phone here too, Yolanda."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué es Daniela?",
+     "qEn": "What is Daniela?",
+     "options": [
+      "Enfermera",
+      "Profesora de música",
+      "Cocinera en un hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿A qué hora es la graduación?",
+     "qEn": "At what time is the graduation?",
+     "options": [
+      "A las nueve de la noche",
+      "A las doce",
+      "A las tres y media"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde está Yolanda?",
+     "qEn": "Where is Yolanda?",
+     "options": [
+      "En Managua con su hija",
+      "En el aeropuerto",
+      "En la viña"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué idea tiene Marisol?",
+     "qEn": "What idea does Marisol have?",
+     "options": [
+      "Ver la graduación por teléfono",
+      "Comprar un regalo",
+      "Ir en avión hoy"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué día importante tienes este año?",
+     "qEn": "What important day do you have this year?",
+     "model": "Mi cumpleaños en mayo."
+    },
+    {
+     "q": "¿A quién llamas por videollamada?",
+     "qEn": "Who do you video call?",
+     "model": "Llamo a mi hermano."
+    },
+    {
+     "q": "¿Qué profesión tiene alguien de tu familia?",
+     "qEn": "What job does someone in your family have?",
+     "model": "Mi madre es médica."
+    }
+   ],
+   "gaps": "En Managua, a las [doce]. Yo estoy [aquí], en la [viña]. Aquí también hay [teléfono], Yolanda.",
+   "glossary": [
+    {
+     "word": "graduación",
+     "meaning": "fiesta del final de los estudios",
+     "en": "graduation"
+    },
+    {
+     "word": "enfermera",
+     "meaning": "trabaja en un hospital con los médicos",
+     "en": "nurse"
+    },
+    {
+     "word": "viña",
+     "meaning": "campo de uvas",
+     "en": "vineyard"
+    }
+   ]
+  },
+  {
+   "id": "nariz",
+   "title": "La copa sin olor",
+   "place": "La sala de catas",
+   "context": "Leandro tiene una copa en la mano. Gabriela entra.",
+   "contextEn": "Leandro has a glass in his hand. Gabriela comes in.",
+   "speakers": [
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Leandro, ¿a qué huele este vino?",
+     "en": "Leandro, what does this wine smell like?"
+    },
+    {
+     "s": 0,
+     "text": "Eh… a fruta. Fruta roja.",
+     "en": "Uh… fruit. Red fruit."
+    },
+    {
+     "s": 1,
+     "text": "¿Seguro? Es un vino blanco.",
+     "en": "Sure? It is a white wine."
+    },
+    {
+     "s": 0,
+     "text": "Ah. Fruta blanca, entonces.",
+     "en": "Ah. White fruit, then."
+    },
+    {
+     "s": 1,
+     "text": "Leandro, ¿estás bien?",
+     "en": "Leandro, are you OK?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué vino tiene Leandro?",
+     "qEn": "What wine does Leandro have?",
+     "options": [
+      "Un vino tinto viejo",
+      "Agua con azúcar",
+      "Un vino blanco"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué dice Leandro primero?",
+     "qEn": "What does Leandro say first?",
+     "options": [
+      "Que huele a fruta roja",
+      "Que huele a flores",
+      "Que no huele a nada"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué color tiene la fruta al final, según Leandro?",
+     "qEn": "What color is the fruit at the end, according to Leandro?",
+     "options": [
+      "Blanca",
+      "Roja",
+      "Verde"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pregunta Gabriela al final?",
+     "qEn": "What does Gabriela ask at the end?",
+     "options": [
+      "Si hay café",
+      "Qué hora es",
+      "Si Leandro está bien"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué olor de tu cocina te gusta?",
+     "qEn": "What smell from your kitchen do you like?",
+     "model": "Me gusta el olor del pan."
+    },
+    {
+     "q": "¿Qué olor no te gusta?",
+     "qEn": "What smell do you not like?",
+     "model": "No me gusta el olor del pescado."
+    },
+    {
+     "q": "¿Qué bebida pides en un restaurante?",
+     "qEn": "What drink do you order in a restaurant?",
+     "model": "Pido agua con gas."
+    }
+   ],
+   "gaps": "¿Seguro? Es un [vino] blanco. Ah. [Fruta] blanca, [entonces]. Leandro, ¿[estás bien]?",
+   "glossary": [
+    {
+     "word": "huele",
+     "meaning": "tiene un olor",
+     "en": "smells"
+    },
+    {
+     "word": "vino",
+     "meaning": "bebida de uva",
+     "en": "wine"
+    },
+    {
+     "word": "seguro",
+     "meaning": "sin duda",
+     "en": "sure"
+    }
+   ]
+  },
+  {
+   "id": "prensa",
+   "title": "Una máquina con nombre",
+   "place": "El lagar",
+   "context": "Don Baltasar está junto a la prensa. Inés llega con prisa.",
+   "contextEn": "Don Baltasar is next to the press. Inés arrives in a hurry.",
+   "speakers": [
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Baltasar, ¿la prensa funciona?",
+     "en": "Don Baltasar, does the press work?"
+    },
+    {
+     "s": 0,
+     "text": "Remedios está cansada.",
+     "en": "Remedios is tired."
+    },
+    {
+     "s": 1,
+     "text": "¿Remedios?",
+     "en": "Remedios?"
+    },
+    {
+     "s": 0,
+     "text": "La prensa. Se llama Remedios. Es de 1952.",
+     "en": "The press. Her name is Remedios. She is from 1952."
+    },
+    {
+     "s": 1,
+     "text": "Hay una prensa nueva en el pueblo.",
+     "en": "There is a new press in the village."
+    },
+    {
+     "s": 0,
+     "text": "No. Remedios es mi compañera.",
+     "en": "No. Remedios is my partner."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo se llama la prensa?",
+     "qEn": "What is the press called?",
+     "options": [
+      "Remedios",
+      "Doña Carmen la vieja",
+      "La Roja"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De qué año es la prensa?",
+     "qEn": "What year is the press from?",
+     "options": [
+      "De 1999",
+      "De 1952",
+      "Del año pasado"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde hay una prensa nueva?",
+     "qEn": "Where is there a new press?",
+     "options": [
+      "En la bodega de Inés",
+      "En el pueblo",
+      "En la ciudad grande"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere Don Baltasar?",
+     "qEn": "What does Don Baltasar want?",
+     "options": [
+      "Una prensa nueva y grande",
+      "Su prensa vieja",
+      "Ir al pueblo hoy"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cosa vieja tienes en casa?",
+     "qEn": "What old thing do you have at home?",
+     "model": "Tengo una radio vieja."
+    },
+    {
+     "q": "¿Qué máquina usas todos los días?",
+     "qEn": "What machine do you use every day?",
+     "model": "Uso la lavadora."
+    },
+    {
+     "q": "¿Qué cosa tuya tiene nombre?",
+     "qEn": "What thing of yours has a name?",
+     "model": "Mi bicicleta se llama Rayo."
+    }
+   ],
+   "gaps": "La prensa. Se [llama] Remedios. Es de 1952. Hay una [prensa] nueva en el [pueblo]. No. Remedios es mi [compañera].",
+   "glossary": [
+    {
+     "word": "prensa",
+     "meaning": "máquina que aprieta la uva",
+     "en": "press"
+    },
+    {
+     "word": "cansada",
+     "meaning": "sin energía",
+     "en": "tired"
+    },
+    {
+     "word": "compañera",
+     "meaning": "persona que está contigo",
+     "en": "partner"
+    }
+   ]
+  },
+  {
+   "id": "pisar",
+   "title": "Los pies del niño",
+   "place": "Las tinas de pisar",
+   "context": "Mateo, de ocho años, habla con su abuela Pilar al lado de las tinas.",
+   "contextEn": "Mateo, eight years old, talks with his grandmother Pilar next to the tubs.",
+   "speakers": [
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Pilar",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Abuela, quiero pisar la uva.",
+     "en": "Grandma, I want to stomp the grapes."
+    },
+    {
+     "s": 1,
+     "text": "Mateo, está prohibido.",
+     "en": "Mateo, it is not allowed."
+    },
+    {
+     "s": 0,
+     "text": "Pero tengo los pies limpios. Muy limpios.",
+     "en": "But my feet are clean. Very clean."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuántas veces?",
+     "en": "How many times?"
+    },
+    {
+     "s": 0,
+     "text": "Tres veces con jabón.",
+     "en": "Three times with soap."
+    },
+    {
+     "s": 1,
+     "text": "Ay, Mateo.",
+     "en": "Oh, Mateo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué quiere hacer Mateo?",
+     "qEn": "What does Mateo want to do?",
+     "options": [
+      "Comer uvas con su abuela",
+      "Ir a casa ahora",
+      "Pisar la uva"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo están los pies de Mateo?",
+     "qEn": "How are Mateo’s feet?",
+     "options": [
+      "Sucios de tierra",
+      "Fríos y mojados",
+      "Limpios"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas veces lava Mateo sus pies?",
+     "qEn": "How many times does Mateo wash his feet?",
+     "options": [
+      "Una vez",
+      "Cinco veces con agua",
+      "Tres veces"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué dice la abuela primero?",
+     "qEn": "What does grandma say first?",
+     "options": [
+      "Que sí, que puede",
+      "Que está prohibido",
+      "Que hace frío"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué te gustaba hacer de niño o de niña?",
+     "qEn": "What did you like to do as a child?",
+     "model": "Me gustaba nadar."
+    },
+    {
+     "q": "¿Qué está prohibido en tu casa?",
+     "qEn": "What is not allowed in your home?",
+     "model": "Está prohibido fumar."
+    },
+    {
+     "q": "¿Qué haces con tu abuela o tu abuelo?",
+     "qEn": "What do you do with your grandma or grandpa?",
+     "model": "Cocino con mi abuela."
+    }
+   ],
+   "gaps": "Pero tengo los [pies] limpios. Muy [limpios]. ¿Cuántas [veces]? Tres veces con [jabón].",
+   "glossary": [
+    {
+     "word": "pisar",
+     "meaning": "poner los pies encima",
+     "en": "to stomp"
+    },
+    {
+     "word": "prohibido",
+     "meaning": "no se puede hacer",
+     "en": "not allowed"
+    },
+    {
+     "word": "jabón",
+     "meaning": "lo usas para lavar",
+     "en": "soap"
+    }
+   ]
+  },
+  {
+   "id": "tractor",
+   "title": "Un problema en el cobertizo",
+   "place": "El cobertizo de los tractores",
+   "context": "Don Nicanor está en el cobertizo. Teodoro entra.",
+   "contextEn": "Don Nicanor is in the shed. Teodoro comes in.",
+   "speakers": [
+    {
+     "name": "Nicanor",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Nicanor, ¿y el tractor?",
+     "en": "Don Nicanor, and the tractor?"
+    },
+    {
+     "s": 0,
+     "text": "La Pepa no arranca hoy.",
+     "en": "La Pepa does not start today."
+    },
+    {
+     "s": 1,
+     "text": "¿Es muy vieja?",
+     "en": "Is she very old?"
+    },
+    {
+     "s": 0,
+     "text": "Es de 1974. Como yo, un poco vieja.",
+     "en": "She is from 1974. Like me, a bit old."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué necesita?",
+     "en": "What does she need?"
+    },
+    {
+     "s": 0,
+     "text": "Una canción. Siempre una canción.",
+     "en": "A song. Always a song."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo se llama el tractor?",
+     "qEn": "What is the tractor called?",
+     "options": [
+      "Remedios la grande",
+      "La Lola",
+      "La Pepa"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué año es el tractor?",
+     "qEn": "What year is the tractor from?",
+     "options": [
+      "De 1952",
+      "De 1974",
+      "De 2019"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué necesita el tractor, según Nicanor?",
+     "qEn": "What does the tractor need, according to Nicanor?",
+     "options": [
+      "Gasolina y agua",
+      "Un mecánico de la ciudad",
+      "Una canción"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pregunta Teodoro primero?",
+     "qEn": "What does Teodoro ask about first?",
+     "options": [
+      "Por las cajas",
+      "Por el café",
+      "Por el tractor"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué canción cantas en el coche?",
+     "qEn": "What song do you sing in the car?",
+     "model": "Canto canciones de los años ochenta."
+    },
+    {
+     "q": "¿Qué vehículo tienes o quieres?",
+     "qEn": "What vehicle do you have or want?",
+     "model": "Quiero una moto azul."
+    },
+    {
+     "q": "¿Qué haces cuando algo no funciona?",
+     "qEn": "What do you do when something does not work?",
+     "model": "Llamo a mi padre."
+    }
+   ],
+   "gaps": "Es de 1974. Como [yo], un poco [vieja]. ¿Qué [necesita]? Una [canción].",
+   "glossary": [
+    {
+     "word": "arranca",
+     "meaning": "empieza a funcionar",
+     "en": "starts"
+    },
+    {
+     "word": "tractor",
+     "meaning": "máquina grande para el campo",
+     "en": "tractor"
+    },
+    {
+     "word": "canción",
+     "meaning": "música con palabras",
+     "en": "song"
+    }
+   ]
+  },
+  {
+   "id": "anillo",
+   "title": "Javier no dice nada",
+   "place": "La ladera",
+   "context": "Javier mira el suelo entre las cepas de la ladera. Lucía llega.",
+   "contextEn": "Javier looks at the ground among the vines on the slope. Lucía arrives.",
+   "speakers": [
+    {
+     "name": "Javier",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Javier, ¿qué buscas?",
+     "en": "Javier, what are you looking for?"
+    },
+    {
+     "s": 0,
+     "text": "¿Yo? Nada. Una caja.",
+     "en": "Me? Nothing. A box."
+    },
+    {
+     "s": 1,
+     "text": "Hay cien cajas aquí.",
+     "en": "There are a hundred boxes here."
+    },
+    {
+     "s": 0,
+     "text": "Es una caja especial. Con una cosa pequeña.",
+     "en": "It is a special box. With a small thing."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué cosa?",
+     "en": "What thing?"
+    },
+    {
+     "s": 0,
+     "text": "Es… una sorpresa.",
+     "en": "It is… a surprise."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué busca Javier?",
+     "qEn": "What is Javier looking for?",
+     "options": [
+      "Sus gafas",
+      "Su gorra",
+      "Una caja"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas cajas hay, según Lucía?",
+     "qEn": "How many boxes are there, according to Lucía?",
+     "options": [
+      "Diez",
+      "Mil cajas grandes",
+      "Cien"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo es la cosa en la caja?",
+     "qEn": "What is the thing in the box like?",
+     "options": [
+      "Muy grande y pesada",
+      "Es pequeña",
+      "Roja y bonita"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice Javier al final?",
+     "qEn": "What does Javier say at the end?",
+     "options": [
+      "Que tiene hambre",
+      "Que es una sorpresa",
+      "Que no hay nada"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué sorpresa preparas para un cumpleaños?",
+     "qEn": "What surprise do you prepare for a birthday?",
+     "model": "Preparo un pastel."
+    },
+    {
+     "q": "¿Dónde buscas tus llaves?",
+     "qEn": "Where do you look for your keys?",
+     "model": "Busco en mi bolso."
+    },
+    {
+     "q": "¿Qué regalo pequeño das a tus amigos?",
+     "qEn": "What small gift do you give your friends?",
+     "model": "Doy libros."
+    }
+   ],
+   "gaps": "Hay cien [cajas] aquí. Es una caja [especial]. Con una [cosa] pequeña. ¿Qué cosa? Es… una [sorpresa].",
+   "glossary": [
+    {
+     "word": "buscas",
+     "meaning": "quieres encontrar",
+     "en": "you are looking for"
+    },
+    {
+     "word": "especial",
+     "meaning": "diferente, importante",
+     "en": "special"
+    },
+    {
+     "word": "sorpresa",
+     "meaning": "algo que no esperas",
+     "en": "surprise"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "El camión no llega",
+   "place": "La cocina de campo",
+   "context": "En la cocina de campo, Doña Pilar mira el teléfono.",
+   "contextEn": "In the outdoor kitchen, Doña Pilar looks at her phone.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    },
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mateo, el camión del cordero no llega.",
+     "en": "Mateo, the lamb truck is not coming."
+    },
+    {
+     "s": 1,
+     "text": "¿Y la comida?",
+     "en": "And the lunch?"
+    },
+    {
+     "s": 0,
+     "text": "Somos cuarenta. Tengo papas, arroz y cebollas.",
+     "en": "We are forty. I have potatoes, rice and onions."
+    },
+    {
+     "s": 1,
+     "text": "¡Me gustan las papas!",
+     "en": "I like potatoes!"
+    },
+    {
+     "s": 0,
+     "text": "Pues hoy, papas para todos.",
+     "en": "Well, today, potatoes for everyone."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué no llega?",
+     "qEn": "What is not coming?",
+     "options": [
+      "El pan del pueblo",
+      "El camión del cordero",
+      "La leche fresca"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas personas comen?",
+     "qEn": "How many people eat?",
+     "options": [
+      "Cuarenta",
+      "Veinte personas",
+      "Cien personas y niños"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué tiene Pilar?",
+     "qEn": "What does Pilar have?",
+     "options": [
+      "Pescado y pollo",
+      "Papas, arroz y cebollas",
+      "Pan, queso y leche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué come todo el mundo hoy?",
+     "qEn": "What does everyone eat today?",
+     "options": [
+      "Cordero con ensalada",
+      "Papas",
+      "Pizza grande"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cocinas para muchas personas?",
+     "qEn": "What do you cook for many people?",
+     "model": "Cocino pasta con queso."
+    },
+    {
+     "q": "¿Qué verdura comes todas las semanas?",
+     "qEn": "What vegetable do you eat every week?",
+     "model": "Como zanahorias."
+    },
+    {
+     "q": "¿Quién cocina los domingos en tu familia?",
+     "qEn": "Who cooks on Sundays in your family?",
+     "model": "Cocina mi padre."
+    }
+   ],
+   "gaps": "Somos [cuarenta]. Tengo [papas], arroz y [cebollas]. ¡Me gustan las papas! Pues hoy, papas para [todos].",
+   "glossary": [
+    {
+     "word": "camión",
+     "meaning": "vehículo grande para llevar cosas",
+     "en": "truck"
+    },
+    {
+     "word": "cordero",
+     "meaning": "carne de oveja joven",
+     "en": "lamb"
+    },
+    {
+     "word": "papas",
+     "meaning": "patatas",
+     "en": "potatoes"
+    }
+   ]
+  },
+  {
+   "id": "comida",
+   "title": "Un traje en el campo",
+   "place": "La mesa larga",
+   "context": "Un señor con traje llega a la mesa larga. Inés lo saluda.",
+   "contextEn": "A man in a suit arrives at the long table. Inés greets him.",
+   "speakers": [
+    {
+     "name": "Álvaro",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Buenas tardes, Álvaro.",
+     "en": "Good afternoon, Álvaro."
+    },
+    {
+     "s": 0,
+     "text": "Buenas tardes, Inés. ¿Y el contrato?",
+     "en": "Good afternoon, Inés. And the contract?"
+    },
+    {
+     "s": 1,
+     "text": "Primero, la comida. Siéntese.",
+     "en": "First, lunch. Sit down."
+    },
+    {
+     "s": 0,
+     "text": "Mis zapatos son blancos. Hay mucha tierra aquí.",
+     "en": "My shoes are white. There is a lot of dirt here."
+    },
+    {
+     "s": 1,
+     "text": "Es una viña, Álvaro.",
+     "en": "It is a vineyard, Álvaro."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué pregunta Álvaro?",
+     "qEn": "What does Álvaro ask about?",
+     "options": [
+      "Por el contrato",
+      "Por el baño",
+      "Por el vino tinto"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De qué color son los zapatos de Álvaro?",
+     "qEn": "What color are Álvaro’s shoes?",
+     "options": [
+      "Blancos",
+      "Negros y viejos",
+      "Marrones"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere Inés primero?",
+     "qEn": "What does Inés want first?",
+     "options": [
+      "Firmar el contrato",
+      "Comer primero",
+      "Ir a la ciudad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hay mucho en la viña?",
+     "qEn": "What is there a lot of in the vineyard?",
+     "options": [
+      "Tierra",
+      "Agua limpia",
+      "Gente con traje"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué ropa llevas para trabajar?",
+     "qEn": "What clothes do you wear for work?",
+     "model": "Llevo vaqueros y una camisa."
+    },
+    {
+     "q": "¿De qué color son tus zapatos favoritos?",
+     "qEn": "What color are your favorite shoes?",
+     "model": "Son rojos."
+    },
+    {
+     "q": "¿Qué comes a la una de la tarde?",
+     "qEn": "What do you eat at one in the afternoon?",
+     "model": "Como una ensalada."
+    }
+   ],
+   "gaps": "Primero, la [comida]. Siéntese. Mis [zapatos] son blancos. Hay mucha [tierra] aquí. Es una [viña], Álvaro.",
+   "glossary": [
+    {
+     "word": "contrato",
+     "meaning": "papel con un acuerdo y firmas",
+     "en": "contract"
+    },
+    {
+     "word": "siéntese",
+     "meaning": "tome asiento",
+     "en": "sit down"
+    },
+    {
+     "word": "tierra",
+     "meaning": "el suelo del campo",
+     "en": "dirt, soil"
+    }
+   ]
+  },
+  {
+   "id": "abuela",
+   "title": "Más vieja que Fermín",
+   "place": "La viña vieja",
+   "context": "Don Fermín está delante de una cepa muy vieja. Gabriela lo acompaña.",
+   "contextEn": "Don Fermín is in front of a very old vine. Gabriela is with him.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Gabriela, esta es la Abuela.",
+     "en": "Gabriela, this is the Abuela."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuántos años tiene?",
+     "en": "How old is she?"
+    },
+    {
+     "s": 0,
+     "text": "Es de 1898. Más vieja que yo.",
+     "en": "She is from 1898. Older than me."
+    },
+    {
+     "s": 1,
+     "text": "Tiene pocas uvas.",
+     "en": "She has few grapes."
+    },
+    {
+     "s": 0,
+     "text": "Pocas, pero muy buenas. Como los amigos.",
+     "en": "Few, but very good. Like friends."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De qué año es la cepa?",
+     "qEn": "What year is the vine from?",
+     "options": [
+      "De 1898",
+      "De 1931",
+      "De 1974"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo se llama la cepa?",
+     "qEn": "What is the vine called?",
+     "options": [
+      "La Abuela",
+      "La Reina de la viña",
+      "Carmen"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas uvas tiene la cepa?",
+     "qEn": "How many grapes does the vine have?",
+     "options": [
+      "Muchas y grandes",
+      "Ninguna uva",
+      "Pocas uvas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con qué compara Fermín las uvas?",
+     "qEn": "What does Fermín compare the grapes to?",
+     "options": [
+      "Con los amigos",
+      "Con las flores",
+      "Con sus hijos"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué planta tienes en casa?",
+     "qEn": "What plant do you have at home?",
+     "model": "Tengo una planta verde en la cocina."
+    },
+    {
+     "q": "¿Qué persona es tu amistad más vieja?",
+     "qEn": "Who is your oldest friend?",
+     "model": "Ana, desde la escuela."
+    },
+    {
+     "q": "¿Qué persona mayor es importante para ti?",
+     "qEn": "What older person is important to you?",
+     "model": "Mi abuelo Luis."
+    }
+   ],
+   "gaps": "Es de 1898. Más [vieja] que yo. Tiene [pocas] uvas. Pocas, pero muy [buenas]. Como los [amigos].",
+   "glossary": [
+    {
+     "word": "abuela",
+     "meaning": "la madre de tu madre o de tu padre",
+     "en": "grandmother"
+    },
+    {
+     "word": "vieja",
+     "meaning": "con muchos años",
+     "en": "old"
+    },
+    {
+     "word": "pocas",
+     "meaning": "no muchas",
+     "en": "few"
+    }
+   ]
+  },
+  {
+   "id": "bascula",
+   "title": "Una caja ligera",
+   "place": "La báscula",
+   "context": "Kevin pone su caja en la báscula. Rosaura lee el número.",
+   "contextEn": "Kevin puts his box on the scale. Rosaura reads the number.",
+   "speakers": [
+    {
+     "name": "Rosaura",
+     "country": "Cuba",
+     "voice": "es-CU-BelkysNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Once kilos.",
+     "en": "Eleven kilos."
+    },
+    {
+     "s": 1,
+     "text": "¿Solo once?",
+     "en": "Only eleven?"
+    },
+    {
+     "s": 0,
+     "text": "Una caja llena tiene veinte kilos, mi amor.",
+     "en": "A full box has twenty kilos, dear."
+    },
+    {
+     "s": 1,
+     "text": "Mi bisabuelo trabajó aquí. En 1951.",
+     "en": "My great-grandfather worked here. In 1951."
+    },
+    {
+     "s": 0,
+     "text": "¿Y él llenaba las cajas?",
+     "en": "And did he fill the boxes?"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Yo no.",
+     "en": "Yes. I do not."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántos kilos tiene la caja de Kevin?",
+     "qEn": "How many kilos does Kevin’s box have?",
+     "options": [
+      "Veinte kilos",
+      "Treinta y dos",
+      "Once kilos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántos kilos tiene una caja llena?",
+     "qEn": "How many kilos does a full box have?",
+     "options": [
+      "Veinte",
+      "Diez kilos más o menos",
+      "Cien"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Quién trabajó aquí antes?",
+     "qEn": "Who worked here before?",
+     "options": [
+      "El abuelo de Rosaura",
+      "El bisabuelo de Kevin",
+      "La madre de Kevin"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿En qué año trabajó aquí?",
+     "qEn": "In what year did he work here?",
+     "options": [
+      "En 1951",
+      "En 1974",
+      "En 2019, hace poco"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué persona de tu familia trabajó mucho?",
+     "qEn": "Which person in your family worked a lot?",
+     "model": "Mi abuela trabajó en una fábrica."
+    },
+    {
+     "q": "¿Qué cosa pesada llevas a veces?",
+     "qEn": "What heavy thing do you carry sometimes?",
+     "model": "Llevo la bolsa del supermercado."
+    },
+    {
+     "q": "¿Qué trabajo es difícil para ti?",
+     "qEn": "What job is hard for you?",
+     "model": "Para mí, cocinar es difícil."
+    }
+   ],
+   "gaps": "Una caja [llena] tiene [veinte] kilos, mi amor. Mi [bisabuelo] trabajó [aquí].",
+   "glossary": [
+    {
+     "word": "kilos",
+     "meaning": "medida de peso",
+     "en": "kilos"
+    },
+    {
+     "word": "bisabuelo",
+     "meaning": "el padre de tu abuelo o abuela",
+     "en": "great-grandfather"
+    },
+    {
+     "word": "llena",
+     "meaning": "sin espacio libre",
+     "en": "full"
+    }
+   ]
+  },
+  {
+   "id": "vecina",
+   "title": "La viña de Lola",
+   "place": "La cerca de Los Almendros",
+   "context": "Lola, una vecina, habla sola en el campo.",
+   "contextEn": "Lola, a neighbour, talks to herself in the field.",
+   "speakers": [
+    {
+     "name": "Lola",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Esta era mi viña. Se llama Los Almendros.",
+     "en": "This was my vineyard. It is called Los Almendros."
+    },
+    {
+     "s": 0,
+     "text": "Hace dos años, una empresa grande compró mi viña.",
+     "en": "Two years ago, a big company bought my vineyard."
+    },
+    {
+     "s": 0,
+     "text": "Ahora no hay cepas viejas. Todo es diferente.",
+     "en": "Now there are no old vines. Everything is different."
+    },
+    {
+     "s": 0,
+     "text": "Tengo dinero. Pero miro la cerca todos los días.",
+     "en": "I have money. But I look at the fence every day."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo se llama la viña de Lola?",
+     "qEn": "What is Lola’s vineyard called?",
+     "options": [
+      "Tres Lunas",
+      "Los Almendros",
+      "La Abuela vieja"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuándo vendió Lola la viña?",
+     "qEn": "When did Lola sell the vineyard?",
+     "options": [
+      "Hace dos años",
+      "Hace veinte años",
+      "Ayer por la tarde"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué no hay ahora?",
+     "qEn": "What is there not now?",
+     "options": [
+      "Agua para regar",
+      "Gente en el campo",
+      "Cepas viejas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué mira Lola todos los días?",
+     "qEn": "What does Lola look at every day?",
+     "options": [
+      "La televisión",
+      "La cerca",
+      "El cielo gris"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cosa ya no tienes y ahora quieres?",
+     "qEn": "What thing do you no longer have and now want?",
+     "model": "Mi guitarra vieja."
+    },
+    {
+     "q": "¿Qué miras por tu ventana?",
+     "qEn": "What do you look at from your window?",
+     "model": "Miro un parque."
+    },
+    {
+     "q": "¿Qué lugar de tu niñez es diferente ahora?",
+     "qEn": "What place from your childhood is different now?",
+     "model": "Mi escuela es diferente."
+    }
+   ],
+   "gaps": "Ahora no hay [cepas] viejas. Todo es [diferente]. Tengo [dinero]. Pero miro la [cerca] todos los días.",
+   "glossary": [
+    {
+     "word": "compró",
+     "meaning": "pagó dinero por algo",
+     "en": "bought"
+    },
+    {
+     "word": "empresa",
+     "meaning": "compañía, negocio",
+     "en": "company"
+    },
+    {
+     "word": "cerca",
+     "meaning": "pared de madera o metal entre dos campos",
+     "en": "fence"
+    }
+   ]
+  },
+  {
+   "id": "nubes",
+   "title": "La radio y el pastor",
+   "place": "La loma del pastor",
+   "context": "En la loma, Don Amadeo mira las montañas. Marisol sube.",
+   "contextEn": "On the hill, Don Amadeo looks at the mountains. Marisol comes up.",
+   "speakers": [
+    {
+     "name": "Amadeo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Amadeo, la radio dice lluvia a las ocho.",
+     "en": "Don Amadeo, the radio says rain at eight."
+    },
+    {
+     "s": 0,
+     "text": "Mi rodilla dice viento a las siete y media.",
+     "en": "My knee says wind at half past seven."
+    },
+    {
+     "s": 1,
+     "text": "¿Su rodilla?",
+     "en": "Your knee?"
+    },
+    {
+     "s": 0,
+     "text": "Mi rodilla tiene setenta y siete años. Nunca miente.",
+     "en": "My knee is seventy-seven years old. It never lies."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué dice la radio?",
+     "qEn": "What does the radio say?",
+     "options": [
+      "Lluvia a las ocho",
+      "Sol toda la tarde",
+      "Nieve a las cinco"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué parte del cuerpo dice el tiempo?",
+     "qEn": "What part of the body tells the weather?",
+     "options": [
+      "La espalda",
+      "La rodilla",
+      "La cabeza"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A qué hora llega el viento, según Amadeo?",
+     "qEn": "At what time does the wind arrive, according to Amadeo?",
+     "options": [
+      "A las nueve",
+      "A las siete y media",
+      "A las tres y diez"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos años tiene la rodilla?",
+     "qEn": "How old is the knee?",
+     "options": [
+      "Setenta y siete",
+      "Cincuenta y dos",
+      "Ochenta"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tiempo te gusta para pasear?",
+     "qEn": "What weather do you like for a walk?",
+     "model": "Me gusta el sol de otoño."
+    },
+    {
+     "q": "¿Qué parte del cuerpo te duele con el frío?",
+     "qEn": "What part of your body hurts in the cold?",
+     "model": "Me duelen las manos."
+    },
+    {
+     "q": "¿Dónde miras el tiempo de mañana?",
+     "qEn": "Where do you check tomorrow’s weather?",
+     "model": "En una aplicación del teléfono."
+    }
+   ],
+   "gaps": "Mi rodilla dice [viento] a las siete y media. ¿Su [rodilla]? Mi rodilla tiene setenta y siete [años]. Nunca [miente].",
+   "glossary": [
+    {
+     "word": "rodilla",
+     "meaning": "parte de la pierna, en el medio",
+     "en": "knee"
+    },
+    {
+     "word": "viento",
+     "meaning": "aire que se mueve fuerte",
+     "en": "wind"
+    },
+    {
+     "word": "miente",
+     "meaning": "no dice la verdad",
+     "en": "lies"
+    }
+   ]
+  },
+  {
+   "id": "enologa",
+   "title": "Una carta en el bolsillo",
+   "place": "La nave de las barricas",
+   "context": "En la nave de las barricas, Gabriela tiene una carta. Leandro la mira.",
+   "contextEn": "In the barrel hall, Gabriela has a letter. Leandro looks at her.",
+   "speakers": [
+    {
+     "name": "Gabriela",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Leandro",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Gabriela, ¿qué es esa carta?",
+     "en": "Gabriela, what is that letter?"
+    },
+    {
+     "s": 0,
+     "text": "Una oferta de trabajo. De una empresa grande.",
+     "en": "A job offer. From a big company."
+    },
+    {
+     "s": 1,
+     "text": "¿Mucho dinero?",
+     "en": "A lot of money?"
+    },
+    {
+     "s": 0,
+     "text": "El doble. Pero aquí está mi maestro, Don Fermín.",
+     "en": "Double. But my teacher, Don Fermín, is here."
+    },
+    {
+     "s": 1,
+     "text": "Difícil.",
+     "en": "Difficult."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué tiene Gabriela?",
+     "qEn": "What does Gabriela have?",
+     "options": [
+      "Una botella vieja",
+      "Una foto de su madre",
+      "Una oferta de trabajo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánto dinero ofrecen?",
+     "qEn": "How much money do they offer?",
+     "options": [
+      "Un poco menos",
+      "Lo mismo",
+      "El doble"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién es el maestro de Gabriela?",
+     "qEn": "Who is Gabriela’s teacher?",
+     "options": [
+      "Don Fermín",
+      "Leandro, el sumiller",
+      "Don Baltasar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dice Leandro al final?",
+     "qEn": "What does Leandro say at the end?",
+     "options": [
+      "¡Felicidades!",
+      "Que se vaya",
+      "Que es difícil"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué persona te enseña cosas en el trabajo?",
+     "qEn": "What person teaches you things at work?",
+     "model": "Mi primera jefa."
+    },
+    {
+     "q": "¿Qué trabajo quieres en el futuro?",
+     "qEn": "What job do you want in the future?",
+     "model": "Quiero ser arquitecta."
+    },
+    {
+     "q": "¿Qué carta importante recibiste?",
+     "qEn": "What important letter did you get?",
+     "model": "Una carta de mi universidad."
+    }
+   ],
+   "gaps": "El [doble]. Pero [aquí] está mi [maestro], Don Fermín. [Difícil].",
+   "glossary": [
+    {
+     "word": "oferta",
+     "meaning": "propuesta",
+     "en": "offer"
+    },
+    {
+     "word": "doble",
+     "meaning": "dos veces más",
+     "en": "double"
+    },
+    {
+     "word": "maestro",
+     "meaning": "persona que te enseña",
+     "en": "teacher"
+    }
+   ]
+  },
+  {
+   "id": "ultimas",
+   "title": "El cielo gris de la tarde",
+   "place": "Las hileras de arriba",
+   "context": "Teodoro habla con Marisol en las hileras de arriba. El cielo está gris.",
+   "contextEn": "Teodoro talks with Marisol in the upper rows. The sky is grey.",
+   "speakers": [
+    {
+     "name": "Teodoro",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-JavierNeural"
+    },
+    {
+     "name": "Marisol",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Marisol, estamos cansados.",
+     "en": "Marisol, we are tired."
+    },
+    {
+     "s": 1,
+     "text": "Ya lo sé. Falta una hora.",
+     "en": "I know. One hour to go."
+    },
+    {
+     "s": 0,
+     "text": "Una hora más, ¿y la paga?",
+     "en": "One more hour, and the pay?"
+    },
+    {
+     "s": 1,
+     "text": "Voy a hablar con Inés.",
+     "en": "I am going to talk to Inés."
+    },
+    {
+     "s": 0,
+     "text": "Y queremos música, por favor.",
+     "en": "And we want music, please."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo está la cuadrilla?",
+     "qEn": "How is the crew?",
+     "options": [
+      "Contenta",
+      "Enferma y triste",
+      "Cansada"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánto tiempo falta?",
+     "qEn": "How much time is left?",
+     "options": [
+      "Diez minutos",
+      "Una hora",
+      "Tres horas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Con quién va a hablar Marisol?",
+     "qEn": "Who is Marisol going to talk to?",
+     "options": [
+      "Con la radio",
+      "Con Inés",
+      "Con Don Amadeo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué más quiere Teodoro?",
+     "qEn": "What else does Teodoro want?",
+     "options": [
+      "Música",
+      "Agua fría",
+      "Más comida"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué música pones para trabajar?",
+     "qEn": "What music do you put on to work?",
+     "model": "Pongo música tranquila."
+    },
+    {
+     "q": "¿Qué haces cuando tu día es muy largo?",
+     "qEn": "What do you do when your day is very long?",
+     "model": "Me baño y duermo."
+    },
+    {
+     "q": "¿Qué haces en la última hora del trabajo?",
+     "qEn": "What do you do in the last hour of work?",
+     "model": "Escribo correos."
+    }
+   ],
+   "gaps": "Ya lo sé. Falta una [hora]. Una hora más, ¿y la [paga]? Voy a [hablar] con Inés. Y queremos [música], por favor.",
+   "glossary": [
+    {
+     "word": "falta",
+     "meaning": "todavía hay que esperar",
+     "en": "there is … to go"
+    },
+    {
+     "word": "paga",
+     "meaning": "el dinero del trabajo",
+     "en": "pay"
+    },
+    {
+     "word": "cansados",
+     "meaning": "sin energía",
+     "en": "tired"
+    }
+   ]
+  },
+  {
+   "id": "contrato",
+   "title": "Una llamada importante",
+   "place": "El despacho",
+   "context": "Inés está sola en el despacho. Habla por teléfono.",
+   "contextEn": "Inés is alone in the office. She is talking on the phone.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Hola, hijo. Sí, estoy en la bodega.",
+     "en": "Hi, son. Yes, I am at the winery."
+    },
+    {
+     "s": 0,
+     "text": "Tengo el contrato aquí, en la mesa.",
+     "en": "I have the contract here, on the desk."
+    },
+    {
+     "s": 0,
+     "text": "Tengo el bolígrafo en la mano.",
+     "en": "I have the pen in my hand."
+    },
+    {
+     "s": 0,
+     "text": "Una pregunta, hijo: ¿tú quieres la bodega?",
+     "en": "One question, son: do you want the winery?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Con quién habla Inés?",
+     "qEn": "Who is Inés talking to?",
+     "options": [
+      "Con su padre",
+      "Con Álvaro",
+      "Con su hijo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está el contrato?",
+     "qEn": "Where is the contract?",
+     "options": [
+      "En el coche",
+      "En la basura",
+      "En la mesa"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene Inés en la mano?",
+     "qEn": "What does Inés have in her hand?",
+     "options": [
+      "Un bolígrafo",
+      "Una copa",
+      "Un racimo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pregunta Inés?",
+     "qEn": "What does Inés ask?",
+     "options": [
+      "Si su hijo tiene hambre",
+      "Si su hijo quiere la bodega",
+      "A qué hora es la cena"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué papel importante firmaste?",
+     "qEn": "What important paper did you sign?",
+     "model": "Firmé un contrato de alquiler."
+    },
+    {
+     "q": "¿A quién llamas para una decisión difícil?",
+     "qEn": "Who do you call for a hard decision?",
+     "model": "Llamo a mi hermana."
+    },
+    {
+     "q": "¿Qué tienes en tu mesa ahora?",
+     "qEn": "What do you have on your desk now?",
+     "model": "Tengo un libro y un café."
+    }
+   ],
+   "gaps": "Tengo el [contrato] aquí, en la [mesa]. Tengo el [bolígrafo] en la [mano].",
+   "glossary": [
+    {
+     "word": "bolígrafo",
+     "meaning": "lo usas para escribir",
+     "en": "pen"
+    },
+    {
+     "word": "contrato",
+     "meaning": "papel con un acuerdo",
+     "en": "contract"
+    },
+    {
+     "word": "bodega",
+     "meaning": "lugar donde se hace el vino",
+     "en": "winery"
+    }
+   ]
+  },
+  {
+   "id": "tormenta",
+   "title": "Las primeras gotas",
+   "place": "El lagar, la última caja",
+   "context": "Son las ocho. En el lagar están Fermín, Inés y Don Baltasar.",
+   "contextEn": "It is eight. At the press are Fermín, Inés and Don Baltasar.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Baltasar",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 2,
+     "text": "¡La última caja!",
+     "en": "The last box!"
+    },
+    {
+     "s": 0,
+     "text": "¡Ya llueve! Las primeras gotas.",
+     "en": "It is raining! The first drops."
+    },
+    {
+     "s": 1,
+     "text": "Toda la uva está dentro, papá.",
+     "en": "All the grapes are inside, Dad."
+    },
+    {
+     "s": 0,
+     "text": "Entonces, el libro. Hija, lee tú.",
+     "en": "Then, the book. Daughter, you read."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué llega al lagar?",
+     "qEn": "What arrives at the press?",
+     "options": [
+      "Un camión nuevo",
+      "La última caja",
+      "El cordero"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tiempo hace?",
+     "qEn": "What is the weather like?",
+     "options": [
+      "Hace sol",
+      "Ya llueve",
+      "Nieva"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde está la uva?",
+     "qEn": "Where are the grapes?",
+     "options": [
+      "Toda dentro",
+      "En la viña",
+      "En el camión"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Quién lee el libro, según Fermín?",
+     "qEn": "Who reads the book?",
+     "options": [
+      "Don Baltasar",
+      "Su hija",
+      "Él mismo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces cuando empieza a llover?",
+     "qEn": "What do you do when it starts to rain?",
+     "model": "Corro a casa."
+    },
+    {
+     "q": "¿Qué libro lees en voz alta?",
+     "qEn": "What book do you read out loud?",
+     "model": "Leo cuentos a mi sobrino."
+    },
+    {
+     "q": "¿Cómo celebras el final de un trabajo?",
+     "qEn": "How do you celebrate the end of a job?",
+     "model": "Ceno con amigos."
+    }
+   ],
+   "gaps": "¡Ya [llueve]! Las primeras [gotas]. Toda la [uva] está [dentro], papá.",
+   "glossary": [
+    {
+     "word": "gotas",
+     "meaning": "agua pequeña que cae",
+     "en": "drops"
+    },
+    {
+     "word": "última",
+     "meaning": "la del final",
+     "en": "last"
+    },
+    {
+     "word": "dentro",
+     "meaning": "en el interior",
+     "en": "inside"
+    }
+   ]
+  }
+ ]
+}
