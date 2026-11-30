@@ -25,7 +25,7 @@ export const CAST = {
   nicanor: { name: 'Nicanor', full: 'Don Nicanor Benítez', role: 'Tractorista con un tractor de 1974', gender: 'm', voice: 'es-PY-MarioNeural', country: 'Paraguay' },
   javier: { name: 'Javier', full: 'Javier Robles', role: 'Se enamoró en la vendimia del año pasado', gender: 'm', voice: 'es-MX-JorgeNeural', country: 'México' },
   lucia: { name: 'Lucía', full: 'Lucía Pereira', role: 'Conoció a Javier en la vendimia del año pasado', gender: 'f', voice: 'es-UY-ValentinaNeural', country: 'Uruguay' },
-  alvaro: { name: 'Álvaro', full: 'Álvaro Corbalán', role: 'Director de compras del Grupo Norvid', gender: 'm', voice: 'es-CO-GonzaloNeural', country: 'Colombia' },
+  alvaro: { name: 'Álvaro', full: 'Álvaro Rey', role: 'Director de compras del Grupo Norvid', gender: 'm', voice: 'es-CO-GonzaloNeural', country: 'Colombia' },
   rosaura: { name: 'Rosaura', full: 'Rosaura Díaz', role: 'Pesa la uva en la báscula desde hace veinte años', gender: 'f', voice: 'es-CU-BelkysNeural', country: 'Cuba' },
   kevin: { name: 'Kevin', full: 'Kevin Salgado', role: 'Vino de California a buscar a su bisabuelo', gender: 'm', voice: 'es-US-AlonsoNeural', country: 'Estados Unidos' },
   lola: { name: 'Lola', full: 'Lola Benegas', role: 'Vecina que vendió su viña al Grupo Norvid', gender: 'f', voice: 'es-AR-ElenaNeural', country: 'Argentina' },
@@ -85,7 +85,7 @@ export const DAY = {
     libro: 'el libro de la bodega se escribe desde 1931, una página por vendimia; Fermín lee la página de este año en el lagar cuando entra la última caja',
     comida: 'a la una y media comen cuarenta personas en la mesa larga: treinta y dos vendimiadores, la familia y el personal',
     caja: 'cada caja lleva veinte kilos de uva; a los vendimiadores se les paga por caja',
-    fermin: '84 años; su primera vendimia fue en 1956, a los catorce; su esposa Carmen murió hace tres años y siempre cortaba el primer racimo',
+    fermin: '84 años; su primera vendimia fue en 1956, a los catorce; su esposa Carmen murió el invierno pasado; durante cincuenta años ella cortó el primer racimo',
     ines: '52 años; hija de Fermín; lleva las cuentas; el granizo de hace dos años destrozó media cosecha y dejó deudas con el banco; el Grupo Norvid espera su firma antes de las nueve de la noche',
     abuela: 'la Abuela es la cepa más vieja de la bodega, plantada en 1898; da poca uva y muy buena',
     marisol: '45 años; capataz de la cuadrilla; quince vendimias en Tres Lunas',
@@ -184,7 +184,7 @@ export const LIBRO = {
     n('Doña Pilar cocinó el arroz de su madre por primera vez en dieciocho vendimias.', 'Doña Pilar cooked her mother’s rice for the first time in eighteen harvests.'),
   ],
   comida: [
-    n('Álvaro Corbalán se quitó la corbata y vendimió una hora con zapatos blancos.', 'Álvaro Corbalán took off his tie and picked grapes for an hour in white shoes.'),
+    n('Álvaro Rey se quitó la corbata y vendimió una hora con zapatos blancos.', 'Álvaro Rey took off his tie and picked grapes for an hour in white shoes.'),
     n('Inés le dijo a Álvaro que firmará, o no, a las nueve, y no antes.', 'Inés told Álvaro she will sign, or not, at nine, and not before.'),
     n('Álvaro contó que de niño vendimiaba en este valle, y la mesa se quedó en silencio.', 'Álvaro told how he picked grapes in this valley as a boy, and the table went quiet.'),
   ],
@@ -215,7 +215,7 @@ export const LIBRO = {
   ],
   ultimas: [
     n('La cuadrilla cortó la última hilera cantando, a doble paga y sin una queja.', 'The crew cut the last row singing, on double pay and without a complaint.'),
-    n('Inés cortó uva por primera vez en veinte años, al lado de Teodoro.', 'Inés cut grapes for the first time in twenty years, next to Teodoro.'),
+    n('Inés cortó uva por primera vez en treinta años, al lado de Teodoro.', 'Inés cut grapes for the first time in thirty years, next to Teodoro.'),
     n('Cada vendimiador se llevó una botella con su nombre escrito a mano.', 'Each picker took home a bottle with their name written by hand.'),
   ],
   contrato: [

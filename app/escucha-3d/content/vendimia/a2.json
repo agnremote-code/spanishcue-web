@@ -1085,7 +1085,7 @@
     },
     {
      "s": 0,
-     "text": "Sí, en el verano de 1986. Usted me regaló una navaja porque corté más cajas que mi padre."
+     "text": "Sí, en el otoño de 1986. Usted me regaló una navaja porque corté más cajas que mi padre."
     },
     {
      "s": 1,
@@ -1113,8 +1113,8 @@
     {
      "q": "¿Cuándo vendimió Álvaro en Tres Lunas?",
      "options": [
-      "En el verano de 1986",
-      "El otoño pasado",
+      "En el otoño de 1986",
+      "La primavera pasada",
       "En el año 1951"
      ],
      "answer": 0

@@ -526,7 +526,7 @@
     },
     {
      "s": 0,
-     "text": "Mi padre la manejó treinta años. Yo, cuarenta y cinco. Cuando la toco, lo noto a él. No me pida que lo explique mejor, porque no sé."
+     "text": "Mi padre la manejó treinta años. Yo, cuarenta y siete. Cuando la toco, lo noto a él. No me pida que lo explique mejor, porque no sé."
     },
     {
      "s": 1,
@@ -585,7 +585,7 @@
      "model": "Buscaría una forma de usar mi experiencia en otra cosa."
     }
    ],
-   "gaps": "Mi padre la [manejó] treinta años. Yo, cuarenta y [cinco]. Cuando la [toco], lo [noto] a él.",
+   "gaps": "Mi padre la [manejó] treinta años. Yo, cuarenta y [siete]. Cuando la [toco], lo [noto] a él.",
    "glossary": [
     {
      "word": "engranaje",
@@ -1097,7 +1097,7 @@
    "lines": [
     {
      "s": 0,
-     "text": "Don Baltasar, me han dicho que lleva cuarenta y cinco años con la misma prensa. ¿No le gustaría trabajar con algo más moderno?"
+     "text": "Don Baltasar, me han dicho que lleva cuarenta y siete años con la misma prensa. ¿No le gustaría trabajar con algo más moderno?"
     },
     {
      "s": 1,
