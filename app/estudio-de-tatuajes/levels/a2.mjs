@@ -65,9 +65,9 @@ export default {
       { say: "¿Por qué no esperan tres meses? Si siguen juntos, vuelven.", reply: "¿Tres meses? Bueno… Nos parece una buena prueba.", end: "Mónica les da un vale con una fecha. Lo guardan en la cartera de Kevin.", mood: "worried" },
     ],
     talk: [
-      "¿Dónde conociste a una persona importante en tu vida?",
+      "¿En qué lugar especial empezó una amistad tuya?",
       "¿Qué canción cantaste mal pero con mucha alegría?",
-      "¿Qué letra de tu nombre escriben mal otras personas?",
+      "¿Qué error hacen muchas personas con tu nombre?",
       "¿Qué te parece más romántico: un regalo o un viaje?",
       "¿Cuánto tiempo esperas antes de presentar a tu pareja a tu familia?",
     ],
@@ -116,7 +116,7 @@ export default {
       "¿Qué persona de tu calle recuerdas de tu infancia?",
       "¿Qué sonido del barrio te despierta los sábados?",
       "¿Qué cosa nueva probaste a una edad poco normal?",
-      "¿Qué sonido te ayuda a dormir la siesta?",
+      "¿Qué ruido de tu barrio te gusta escuchar por la tarde?",
     ],
     words: ["la bata", "las zapatillas", "acostumbrarse", "el zumbido", "la siesta"],
   },
@@ -132,7 +132,7 @@ export default {
     ask: "Baltasar te pregunta qué dibujo le recomiendas. ¿Qué respondes?",
     options: [
       { say: "Una casa con humo en la chimenea. Es su último puerto.", reply: "Mi casa… Carmen va a llorar. Me gusta.", end: "El décimo tatuaje es una casa pequeña. Baltasar dice que ya no va a zarpar más.", mood: "love" },
-      { say: "Antes, cuéntenos la historia de los nueve puertos.", reply: "¿Tienes tiempo? Empiezo por Veracruz…", end: "Baltasar cuenta sus viajes durante una hora. Se va sin tinta nueva, pero con público.", mood: "smile" },
+      { say: "Antes, cuéntenos la historia de los nueve puertos.", reply: "Siéntate, que es largo. Empiezo por Veracruz…", end: "Baltasar cuenta sus viajes durante una hora. Se va sin tinta nueva, pero con público.", mood: "smile" },
       { say: "¿Por qué no pone «Carmen» al lado de «Rosa»?", reply: "¡Así deja de preguntar! Muy buena idea.", end: "Ahora el brazo dice «Rosa» y «Carmen». Baltasar le manda una foto a su mujer.", mood: "laugh" },
     ],
     talk: [
@@ -231,7 +231,7 @@ export default {
     ],
     talk: [
       "¿Qué foto antigua de tu familia te gusta especialmente?",
-      "¿A quién de tu familia le harías un homenaje?",
+      "¿Qué persona mayor de tu familia merece un regalo especial?",
       "¿Qué arruga o marca de tu cara tiene una historia?",
       "¿Qué prefieres en una foto: naturalidad o perfección?",
       "¿Qué gesto de tus padres copiabas en tu infancia?",
@@ -302,7 +302,7 @@ export default {
     ],
     talk: [
       "¿Qué dibujo de un niño o una niña te emocionó?",
-      "¿Qué parte de tu cuerpo aprendiste a querer con los años?",
+      "¿Qué cosa de tu cara te gusta más ahora que antes?",
       "¿Qué detalle escondes en las cosas que haces?",
       "¿Qué flor te recuerda a un lugar o a una persona?",
       "¿Qué te ayudó a volver a mirarte en el espejo después de un mal momento?",
@@ -374,7 +374,7 @@ export default {
       "¿Qué revisas siempre antes de salir de casa?",
       "¿Qué examen o visita inesperada recuerdas?",
       "¿Qué haces cuando alguien mira tu trabajo de cerca?",
-      "¿Qué lugar público te parece muy limpio?",
+      "¿En qué tienda de tu ciudad todo está siempre muy ordenado?",
       "¿Qué sorpresa te gustaría recibir este mes?",
     ],
     words: ["el esterilizador", "el registro", "la sanidad", "sorprender", "la lupa"],
@@ -394,8 +394,8 @@ export default {
       { say: "Cinco rayos, sí. Pero sin fecha de boda: la tormenta es de las cinco.", reply: "Sin fecha… Tienes razón. La tormenta es nuestra.", end: "Las cinco salen con el mismo rayo y sin ninguna fecha.", mood: "love" },
     ],
     talk: [
-      "¿Dónde conociste a tu mejor amistad?",
-      "¿Qué recuerdo tienes de una tormenta?",
+      "¿Cuántos años tenías cuando empezó tu amistad más larga?",
+      "¿Qué haces en casa cuando llueve mucho?",
       "¿Qué celebraste con tu grupo de amistades más antiguo?",
       "¿Qué dibujo pequeño compartirías con un grupo de personas?",
       "¿Qué tradición de boda te parece divertida?",

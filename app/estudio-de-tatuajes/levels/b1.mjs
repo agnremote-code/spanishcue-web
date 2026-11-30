@@ -131,7 +131,7 @@ export default {
     ask: "Baltasar te pide una idea para el décimo tatuaje. ¿Qué le propones?",
     options: [
       { say: "Yo que usted me haría una casa con humo en la chimenea: el último puerto.", reply: "El último puerto… Carmen va a llorar, y yo también.", end: "El décimo tatuaje es una casa pequeña. Baltasar dice que ya no va a zarpar nunca más.", mood: "love" },
-      { say: "Antes de elegir, cuéntenos qué pasó en cada uno de esos puertos.", reply: "¿Tienes tiempo? Empecemos por Veracruz, que es la más divertida…", end: "Baltasar cuenta sus viajes durante una hora entera. Se va sin tinta nueva, pero con un público entregado.", mood: "smile" },
+      { say: "Antes de elegir, cuéntenos qué pasó en cada uno de esos puertos.", reply: "Siéntate, que hay para rato. Empecemos por Veracruz, que es la más divertida…", end: "Baltasar cuenta sus viajes durante una hora entera. Se va sin tinta nueva, pero con un público entregado.", mood: "smile" },
       { say: "¿Por qué no pone «Carmen» al lado de «Rosa»? Así se acaban las dudas.", reply: "¡Por fin dejará de preguntarme! Es la mejor idea que he oído en años.", end: "Ahora el brazo dice «Rosa» y «Carmen». Baltasar le manda la foto a su mujer antes de pagar.", mood: "laugh" },
     ],
     talk: [
@@ -156,7 +156,7 @@ export default {
     options: [
       { say: "Te recomiendo que escribas «fuerza» en español, con una letra antigua. Así sabrás siempre lo que llevas.", reply: "En español… Tiene sentido. Y en el gimnasio lo entenderán todos.", end: "Bruno escribe «fuerza» con letras góticas encima del pollo frito. Jonás se hace diez fotos.", mood: "smile" },
       { say: "Yo que tú estudiaría un poco de japonés antes de tatuarme nada.", reply: "Tienes razón. ¿Conoces alguna academia buena?", end: "Bruno le da la dirección de su antigua academia. Jonás se va sin tatuaje y con un plan.", mood: "neutral" },
-      { say: "¿Y si te haces el pollo frito a propósito? Tendrás la mejor anécdota del gimnasio.", reply: "¿Sabes qué? Me encanta el pollo frito. Hazlo.", end: "Jonás lleva ahora el kanji de «pollo frito». Dice que su fuerza viene precisamente de ahí.", mood: "laugh" },
+      { say: "¿Y si te haces el pollo frito a propósito? Tendrás la mejor anécdota del gimnasio.", reply: "Pues mira, me encanta el pollo frito. Hazlo.", end: "Jonás lleva ahora el kanji de «pollo frito». Dice que su fuerza viene precisamente de ahí.", mood: "laugh" },
     ],
     talk: [
       "¿Qué error de traducción has visto en un cartel?",
@@ -209,7 +209,7 @@ export default {
       "¿Qué final difícil se convirtió después en un comienzo?",
       "¿Qué técnica usas para no pensar en algo que te asusta?",
       "¿Qué significado tiene para ti un símbolo pequeño que llevas siempre?",
-      "¿Qué trabajo te parece más estresante y por qué?",
+      "¿En qué profesión crees que se pasan más nervios cada día?",
     ],
     words: ["la cabina", "el pulso", "desmayarse", "el dedo anular", "divorciarse"],
   },
@@ -229,9 +229,9 @@ export default {
       { say: "¿Y si es doña Chabela la que se tatúa a su hija?", reply: "¿Yo? ¿A mis setenta y dos años? ¿Y por qué no?", end: "Chabela sale con el retrato de su hija en el brazo. Patricia no sabe si reír o llorar.", mood: "surprised" },
     ],
     talk: [
-      "¿A quién de tu familia le harías un homenaje mientras está vivo?",
+      "¿Qué persona de tu familia merece más reconocimiento del que recibe?",
       "¿Qué cicatriz tuya tiene una historia que te gusta contar?",
-      "¿Qué foto tuya del pasado elegirías para un retrato y por qué?",
+      "¿Qué imagen de tu infancia te gustaría ver colgada en una pared?",
       "¿Cómo crees que cambia la belleza con los años?",
       "¿Qué discusión familiar terminó siendo una anécdota graciosa?",
     ],
@@ -253,7 +253,7 @@ export default {
       { say: "Si tienes dudas, es mejor esperar. El tatuaje no se va a escapar.", reply: "Tienes razón. Voy a pedir el viernes libre y lo pienso con calma.", end: "Gonzalo se va sin tatuaje. Su jefa sale con el quinto, más tranquila que nunca.", mood: "worried" },
     ],
     talk: [
-      "¿Qué parte de tu vida no tiene nada que ver con tu trabajo?",
+      "¿Qué afición tuya sorprende a tus compañeros de trabajo?",
       "¿Qué descubriste de un compañero que te sorprendió mucho?",
       "¿Cómo sería tu tatuaje si tuviera que representar tu trabajo?",
       "¿Qué opinas de los tatuajes visibles en trabajos formales?",
@@ -276,7 +276,7 @@ export default {
       { say: "¿Y si se queda el tribal y lo comparte con su hija?", reply: "¿Madre e hija con el mismo tatuaje de 1999? Es una locura… Me encanta.", end: "Roxana se queda su tribal y su hija se lleva una copia exacta. Salen haciéndose fotos.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué moda de tu adolescencia te da vergüenza ahora?",
+      "¿Qué peinado de tus quince años preferirías olvidar?",
       "¿Qué decisión tomaste solo porque la tomaba todo tu grupo?",
       "¿Qué le dirías a un joven que quiere copiar una moda de tu época?",
       "¿Qué error tuyo transformarías en algo nuevo en lugar de borrarlo?",
@@ -301,7 +301,7 @@ export default {
     ],
     talk: [
       "¿Qué frase de un niño te hizo pensar durante días?",
-      "¿Qué te ayudó a aceptar un cambio importante en tu cuerpo?",
+      "¿Quién te apoyó en una etapa difícil de salud?",
       "¿Qué detalle escondido te hace sonreír cuando lo encuentras?",
       "¿Qué opinas de los tatuajes sobre cicatrices?",
       "¿Cómo demuestran el cariño las personas que hablan poco?",
@@ -348,9 +348,9 @@ export default {
       { say: "Si la apuesta es justa, que lleven los dos escudos, uno al lado del otro.", reply: "¿Yo también? Bueno… es justo, aunque me duela.", end: "Fede y Matías se tatúan los dos escudos. Desde hoy, rivales para siempre.", mood: "surprised" },
     ],
     talk: [
-      "¿Qué apuesta hiciste sin pensar y luego te arrepentiste?",
+      "¿Qué promesa absurda hiciste delante de tus amistades?",
       "¿Qué te parece cumplir una promesa hecha en broma?",
-      "¿Qué rivalidad divertida tienes con alguien cercano?",
+      "¿Con quién compites por tonterías en tu familia?",
       "¿Qué castigo justo le pondrías a alguien que pierde una apuesta?",
       "¿Qué equipo deportivo despierta pasiones en tu familia?",
     ],
@@ -374,7 +374,7 @@ export default {
       "¿Qué revisas siempre antes de confiar en un lugar nuevo?",
       "¿Qué visita inesperada te pilló sin nada preparado?",
       "¿Qué decisión dejarías en manos de otra persona sin miedo?",
-      "¿Qué detalle de un negocio te da confianza?",
+      "¿Qué te hace volver siempre al mismo comercio de tu barrio?",
       "¿Cómo reaccionas cuando alguien revisa tu trabajo?",
     ],
     words: ["el esterilizador", "sellado", "el registro", "el contenedor", "la lupa"],
@@ -394,7 +394,7 @@ export default {
       { say: "Cinco rayos, sí, pero sin la fecha de la boda: la tormenta es de las cinco.", reply: "Tienes razón. La boda es mía, pero la tormenta es nuestra.", end: "Las cinco salen con el mismo rayo y ninguna fecha. Se abrazan en la acera.", mood: "love" },
     ],
     talk: [
-      "¿Dónde y cómo conociste a tu mejor amistad?",
+      "¿Qué recuerdas del primer día con tu mejor amistad?",
       "¿Qué recuerdo compartido es más importante que una fecha oficial?",
       "¿Qué consejo le darías a un grupo que quiere un tatuaje igual?",
       "¿Qué te parece la costumbre de celebrar una despedida antes de la boda?",
@@ -420,7 +420,7 @@ export default {
       "¿Qué momento de esta semana te gustaría recordar antes de que se te olvide?",
       "¿Qué descubriste sobre tu profesión con los años?",
       "¿Qué objeto antiguo de tu familia guarda muchas historias?",
-      "¿Qué apuesta amistosa harías con alguien esta semana?",
+      "¿Qué reto divertido le propondrías a alguien de tu clase?",
       "¿Cómo cierras un día largo para poder descansar?",
     ],
     words: ["la persiana", "descalzarse", "el libro de citas", "la vitrina", "el trato"],

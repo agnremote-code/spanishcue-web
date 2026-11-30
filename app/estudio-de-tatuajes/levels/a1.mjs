@@ -276,7 +276,7 @@ export default {
     ],
     talk: [
       "¿Qué moda de tus padres vuelve ahora?",
-      "¿Qué ropa vieja no quieres tirar?",
+      "¿Qué camiseta tienes desde hace muchos años?",
       "¿Qué haces igual que tu madre o tu padre?",
       "¿Qué cosa de tu adolescencia te parece fea ahora?",
       "¿Qué estilo de ropa prefieres?",

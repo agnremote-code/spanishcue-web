@@ -91,9 +91,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué regalo quieres en tu próximo cumpleaños?",
-          "qEn": "What present do you want for your next birthday?",
-          "model": "Quiero un libro y una cena."
+          "q": "¿Qué cosa pequeña te hace feliz?",
+          "qEn": "What small thing makes you happy?",
+          "model": "Un café con mi hermana."
         },
         {
           "q": "¿Dónde llevas el reloj o la pulsera?",
@@ -209,9 +209,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué animal de tu calle conoces por su nombre?",
-          "qEn": "Which animal in your street do you know by name?",
-          "model": "Conozco a Luna, la gata de la panadería."
+          "q": "¿Qué animal tranquilo te gusta mirar?",
+          "qEn": "What calm animal do you like to watch?",
+          "model": "Me gusta mirar a Luna, la gata de la panadería."
         },
         {
           "q": "¿Cuántos años tiene el animal más viejo que conoces?",
@@ -1188,8 +1188,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué foto de tu familia te gusta mucho?",
-          "qEn": "Which family photo do you really like?",
+          "q": "¿Qué foto antigua guardas en el móvil?",
+          "qEn": "What old photo do you keep on your phone?",
           "model": "Una foto de mis padres en la playa."
         },
         {
