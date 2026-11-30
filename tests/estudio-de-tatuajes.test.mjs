@@ -205,6 +205,7 @@ test('PRO by default: route, catalog, cover, preview, shared engine, realistic l
   assert.ok(readFileSync('public/conversation-previews/286.mp4').length < 400_000);
   const game = readFileSync('app/estudio-de-tatuajes/TatuajesGame.tsx', 'utf8');
   assert.match(game, /<ListeningCard game="tatuajes"/);
+  assert.match(game, /<main className="tb" /, 'the root carries the class that scopes the studio palette');
   assert.match(game, /MusicVolume/, 'the shared music volume slider');
   assert.match(game, /import\(['"]\.\/World3D['"]\)/);
   assert.doesNotMatch(game, /from ['"]three['"]/);

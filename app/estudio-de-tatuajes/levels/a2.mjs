@@ -398,7 +398,7 @@ export default {
       "¿Qué haces en casa cuando llueve mucho?",
       "¿Qué celebraste con tu grupo de amistades más antiguo?",
       "¿Qué dibujo pequeño compartirías con un grupo de personas?",
-      "¿Qué tradición de boda te parece divertida?",
+      "¿Qué canción pondrías en el primer baile de una boda?",
     ],
     words: ["la despedida de soltera", "el rayo", "el tobillo", "la tormenta", "la corona"],
   },

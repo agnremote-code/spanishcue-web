@@ -414,10 +414,10 @@ export default {
     ],
     talk: [
       "¿Qué haces al final de un sábado largo?",
-      "¿Qué cosa de hoy quieres recordar?",
+      "¿Qué momento de este sábado quieres apuntar en tu diario?",
       "¿Qué objeto viejo tiene historia en tu casa?",
       "¿Dónde escribes tus citas y tus planes?",
-      "¿Qué persona de tu día te hace sonreír?",
+      "¿Qué persona mayor de tu calle conoces bien?",
     ],
     words: [t("la persiana", "the shutter"), t("el libro de citas", "the appointment book"), t("la vitrina", "the glass case"), t("jubilado", "retired"), t("invitar a cenar", "to buy someone dinner")],
   },

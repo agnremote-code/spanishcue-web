@@ -115,7 +115,7 @@ export default {
     talk: [
       "¿A quién le debes una disculpa desde hace tiempo y por qué no se la has dado?",
       "¿Qué ruido de tu infancia reconocerías con los ojos cerrados?",
-      "¿Qué opinión tuya sobre alguien cambió completamente con los años?",
+      "¿De qué vecino pensabas mal hasta que lo conociste de verdad?",
       "¿Qué gesto te parece más sincero para pedir perdón?",
       "¿Qué habrías hecho tú en la reunión de vecinos de 1991?",
     ],

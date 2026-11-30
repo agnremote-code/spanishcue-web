@@ -91,9 +91,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué cosa pequeña te hace feliz?",
-          "qEn": "What small thing makes you happy?",
-          "model": "Un café con mi hermana."
+          "q": "¿Qué cosa pequeña llevas siempre en el bolsillo?",
+          "qEn": "What small thing do you always carry in your pocket?",
+          "model": "Las llaves de casa."
         },
         {
           "q": "¿Dónde llevas el reloj o la pulsera?",
@@ -1685,9 +1685,9 @@
           "model": "Miro videos de cocina."
         },
         {
-          "q": "¿A cuántas personas sigues en las redes?",
-          "qEn": "How many people do you follow on social media?",
-          "model": "Sigo a unas cien personas."
+          "q": "¿A quién le enseñas tus fotos primero?",
+          "qEn": "Who do you show your photos to first?",
+          "model": "A mi madre."
         }
       ],
       "gaps": "Con mis [seguidores]. Tengo [trescientos doce]. ¿Y quién mira tus [videos]? Mi [abuela].",

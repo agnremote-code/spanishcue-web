@@ -38,7 +38,7 @@ export const INVITADOS = {
     basic: { es: 'Mi cita es a las cinco. Son las cinco y diez. El autobús llegó tarde. Corro mucho.', en: 'My appointment is at five. It is ten past five. The bus came late. I run a lot.' },
     basicAsk: { es: '¿Qué transporte usas cuando tienes prisa?', en: 'What transport do you use when you are in a hurry?' },
     mid: 'Reservé con Dante hace cuatro meses, porque tiene una lista de espera larguísima, y hoy el autobús se quedó parado media hora en un atasco. He bajado dos paradas antes y he corrido con el diseño en la mano. Estoy sudando, despeinada y con el corazón a mil. No sé si me va a tatuar o me va a mandar a casa.',
-    midAsk: '¿Qué haces cuando sabes que vas a llegar tarde?',
+    midAsk: '¿Cuántos minutos de retraso te parecen normales en tu ciudad?',
     high: 'Llegar tarde a algo que esperaste cuatro meses tiene una crueldad especial: la culpa no es tuya, pero la vergüenza sí. He corrido dos paradas pensando en las excusas posibles y me he dado cuenta de que todas suenan a mentira, incluso la verdadera. Al final he decidido decir solo «lo siento, ha sido el autobús», sin adornos. Si Dante me espera, bien. Si no, al menos llegaré a mi casa sin haber inventado nada.',
     highAsk: '¿Qué excusa verdadera te costó que alguien creyera?',
   },

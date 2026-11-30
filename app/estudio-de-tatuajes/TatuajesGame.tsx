@@ -208,7 +208,7 @@ export default function TatuajesGame() {
   const a0 = state.level === 'A0';
   const sentence = view?.back != null ? inkedSentence(view.back, a0) : null;
 
-  return <main className="op" data-level={state.level} data-mode={mode}>
+  return <main className="tb" data-level={state.level} data-mode={mode}>
     {ready && has3d && <World3D level={state.level} sceneId={state.scene?.id ?? (listenAt && sceneById(listenAt) ? listenAt : null)} mood={view?.mood ?? null}
       done={heardHere} paused={!entered || list || map || listenAt !== undefined} intro={!entered}
       onSpot={open} onNear={setNear} onPose={setPose} onFail={() => setHas3d(false)}
