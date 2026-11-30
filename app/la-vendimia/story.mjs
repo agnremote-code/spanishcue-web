@@ -6,7 +6,7 @@
 // the day. Don Fermín, 84, will not retire; his daughter Inés has a contract
 // from Grupo Norvid on the desk and must sign it, or not, before nine tonight.
 // Every answer you give writes a line in the book of the winery (kept since
-// 1931), and Don Fermín reads the page of this year at the press when the
+// 1898), and Don Fermín reads the page of this year at the press when the
 // last box goes in. Every character keeps one voice for the whole class
 // (scenes and the listenings of every level), taken from
 // app/escucha-3d/voices.json. The 18 white circles are listed in the order
@@ -82,7 +82,7 @@ export const DAY = {
   facts: {
     bodega: 'Bodega Tres Lunas, fundada en 1931 por Aurelio Olmedo, el abuelo de Fermín; doce hectáreas de viña en el valle de Peñaclara, bajo la sierra de Arcón',
     dia: 'último día de la vendimia; a las siete de la mañana quedan cuatro hectáreas sin cosechar; la radio dice que la tormenta llega a las ocho de la tarde',
-    libro: 'el libro de la bodega se escribe desde 1931, una página por vendimia; Fermín lee la página de este año en el lagar cuando entra la última caja',
+    libro: 'el libro de la bodega se escribe desde 1898, cuando Aurelio Olmedo plantó la viña y la Abuela; una página por vendimia (Aurelio escribió veintiocho, su hijo treinta y dos y Fermín sesenta y ocho); Fermín lee la página de este año en el lagar cuando entra la última caja',
     comida: 'a la una y media comen cuarenta personas en la mesa larga: treinta y dos vendimiadores, la familia y el personal',
     caja: 'cada caja lleva veinte kilos de uva; a los vendimiadores se les paga por caja',
     fermin: '84 años; su primera vendimia fue en 1956, a los catorce; su esposa Carmen murió el invierno pasado; durante cincuenta años ella cortó el primer racimo',
