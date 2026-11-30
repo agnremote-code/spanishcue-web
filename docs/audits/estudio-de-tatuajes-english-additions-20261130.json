@@ -1,0 +1,3494 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (standing approvals, applied 2026-11-30): «Tinta Brava: el estudio de tatuajes» (ID 286), a new A0–C2 3D conversation and listening class on a Saturday at the reception of a tattoo studio, whose A0 level is fully bilingual (conversation, extras, choices, appointment book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "A Saturday at the front desk of a tattoo studio in 3D: clients with stories, decisions for life and plenty of humour, all in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Doña Remedios talks to Mónica at the counter."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Good morning, madam. What would you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Today I am eighty. I want a swallow."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where? On your arm?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "No, on my wrist. Here, under my watch."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Oh! There are two letters here."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How old is Remedios?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What drawing does she want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where does she want the tattoo?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is under the watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What small thing makes you happy?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where do you wear your watch or bracelet?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What small drawing do you think is pretty?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "swallow"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "wrist"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "watch"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Don Fermín is in the street with his dog."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello. What a lovely dog! What is his name?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "His name is Tango. He is fifteen."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And what would you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I want his paw print here, on my chest. But Tango does not want the ink."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is the dog called?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How old is the dog?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where does Fermín want the print?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Tango not want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What calm animal do you like to watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How old is the oldest animal you know?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What part of your body is important to you?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "print"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "chest"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "ink"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A young couple is on the sofa, waiting for their turn."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Love, my name on your arm? How romantic!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes. And my name on your arm."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Write my name here, on the paper."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "K, E, B, I, N."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "No! It is with a v. Kevin, with a v."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where do they want the name?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who writes the name?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Naiara write wrong?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which letter is “Kevin” spelt with?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which letter of your name is hard for other people?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What romantic gesture do you like to receive?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where do you write important names?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "love"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "paper"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "the letter v"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A young boy shows an ID card at the counter."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hi. I am nineteen. Here is my ID."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hmm. In the photo you have a beard."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes… Not now. It is an old ID."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Here it says “Iván”. What is your name?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "My name is… Thiago."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How old does the boy say he is?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is in the photo on the ID?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What name is on the ID?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is the boy really called?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which ID photo do you not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which famous person has a nice beard?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What document do you always carry in your wallet?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "ID card"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "beard"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "old"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A neighbour talks to Bruno in the doorway."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello, young man. I live upstairs, on the first floor."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello, madam. What is the matter?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "The machines make noise. Bzzz, bzzz. All day."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I am sorry. Would you like a coffee?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes, with milk, please."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where does the lady live?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What makes noise?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "When is there noise?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What coffee does the lady want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What street noise do you hear from your bed?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What do you say to a neighbour who makes a lot of noise?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How do you have your coffee in the afternoon?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "floor"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "noise"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "machines"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Don Baltasar shows his arms to Yoli."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "So many tattoos! How many do you have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Nine. One for each port."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And this heart says “Rosa”. Is it your wife?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "No. My wife is called Carmen. Rosa is a boat."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How many tattoos does Baltasar have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does the heart say?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is his wife called?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is “Rosa”?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which port city do you think is pretty?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What name does an important thing of yours have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What souvenir from a trip do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "port"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "boat"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "heart"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Jonás shows Bruno a piece of paper."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Look. This is Japanese. It means “strength”."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where is the picture from?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "From the internet."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I speak Japanese. This is not “strength”. It is “fried chicken”."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Fried chicken? Oh, no!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What language is the drawing?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does it mean for Jonás?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where is the drawing from?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does it really mean?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What word from another language do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What do you sometimes copy from the internet?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What fast food do you eat with friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "means"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "strength"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "fried chicken"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Ulises shows his forearm to Yoli."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Here it says “Vanessa”. She is my ex-girlfriend."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And your new girlfriend?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Her name is Vanesa. With one s."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Easy! I cover one s with a star."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who is Vanessa?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is the new girlfriend called?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How many s letters does the new name have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What drawing does Yoli suggest?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which name in your family has a strange letter?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What old thing do you replace without regret?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What small drawing do you do in your notes?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I cover"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "star"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Elena arrives at the private booth in her work clothes."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello, doctor. What tattoo would you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A comma. Here, on my finger."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is very small. It is quick."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Good. But I do not want to see the needle. I am scared."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A surgeon who is scared of a needle?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What tattoo does Elena want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does she not want to see?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is her job?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What small thing scares you?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which punctuation mark do you use a lot?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What clothes do you wear at work or in class?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "comma"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "finger"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "needle"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Patricia talks to Dante at his station."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I want my mother’s face on my arm."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Very good. Do you have a photo?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes, here it is."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "But without wrinkles, please!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Madam, I do real faces."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Whose face does Patricia want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where does she want it?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Patricia have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does the mother not want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What old photo do you keep on your phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What photo of your mother or father do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which photo on your phone do you really like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "face"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "wrinkles"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "real"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Gonzalo sees someone he knows in Mónica’s chair."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Gonzalo? Hello!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Doña Leonor? You here?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes. It is my fifth tattoo. And you?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is my first. But… you are my boss."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And on Monday, back to work!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who is Leonor?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which tattoo is Leonor’s?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which tattoo is Gonzalo’s?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What day do they work?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does your boss or teacher know about your life?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where do you see people from work or class outside?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What do you do on Monday mornings?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "fifth"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "boss"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "to work"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Roxana talks to Yoli in the laser room."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I want to remove this tattoo from my back."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is a tribal. What year is it from?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "From 1999. But my daughter wants the same one."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "The same? Ha! It is fashionable again."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Roxana want to do?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Where is the tattoo?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What year is the tattoo from?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who wants the same tattoo?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What clothes from the nineties come back today?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which song from the nineties do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which old photo do you want to delete?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "to remove"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "back"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "the same"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Mariela shows Mónica a piece of paper."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Look. It is a drawing by my son Lucas."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is a branch with white flowers. It is very pretty."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is for my scar."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And this? Is it a dinosaur?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes! Lucas is fifteen."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who makes the drawing?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What colour are the flowers?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What animal is in the drawing?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How old is Lucas?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What child’s drawing do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which white flower do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What animal can you draw well?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "branch"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "scar"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "dinosaur"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Daniela is in front of the mirror with her phone."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello everyone! I am in a tattoo studio."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who are you talking to?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "With my followers. I have three hundred and twelve."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And who watches your videos?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "My grandmother. She watches everything."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is Daniela doing?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How many followers does she have?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who watches her videos?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who is she talking to in the video?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who looks at your photos on the internet?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What short videos do you watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How many people do you follow on social media?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "followers"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "videos"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "grandmother"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Fede and Matías talk in the courtyard, next to the lemon tree."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Three–nil! My team wins."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Yes, yes… I know."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Now, my team’s crest on your skin."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "But your crest is a red duck. It is ugly."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A bet is a bet!"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is the score?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What animal is on the crest?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What colour is the animal?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Fede think of the crest?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which team or sport do you follow?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What small bets do you make with your friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What animal do you like for a crest?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "team"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "crest"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "bet"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "A man in a suit talks to Bruno in the back room."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hello. I want a tattoo. Surprise me."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Very good! What do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I like cleanliness. I am a health inspector."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Inspector? The steriliser is here. It is clean."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does the man say?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does the man like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is his job?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How is the steriliser?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which part of your home is always clean?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What surprise do you like to prepare?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What job do you think is boring?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "surprise me"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "cleanliness"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "steriliser"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is night. Marisol talks to Yoli on the pavement."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hi! I am getting married in two weeks."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Congratulations! What would you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Five matching lightning bolts. And the wedding date."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "The date too?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hmm… No. No date."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "When is Marisol getting married?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "How many lightning bolts do they want?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What are the lightning bolts like?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Marisol decide in the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What do you do with your friends before a big party?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What date do you always remember?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What matching thing do you have with a friend?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "I am getting married"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "lightning bolts"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "date"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "The studio is closed. Mónica and Yoli are in the office."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "It is eleven. How many tattoos today?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "One moment. I am reading the appointment book."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Remember: fewer than ten, and you pay for dinner."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "And this is La Vieja, my first machine."
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What time is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is Mónica reading?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What does Mónica pay for with fewer than ten?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What is La Vieja?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "What do you do before sleeping on Saturdays?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Which old object in your home has a name?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Who pays for dinner when you lose a bet?"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "appointment book"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "dinner"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "machine"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/TatuajesGame.tsx",
+      "text": "Today one person left with a new tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/TatuajesGame.tsx",
+      "text": "Today ${n} people left with a new tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/TatuajesGame.tsx",
+      "text": "${en} ${won ? 'Yoli wins the bet: Mónica pays for dinner.' : 'Yoli loses the bet and pays for dinner.'}"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/TatuajesGame.tsx",
+      "text": "Yoli wins the bet: Mónica pays for dinner."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/TatuajesGame.tsx",
+      "text": "Yoli loses the bet and pays for dinner."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Retired man who came with his granddaughter to get a tattoo"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "My granddaughter is inside. It is her first tattoo. I wait here with a coffee. I am more nervous than she is."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Who do you go with when they are scared?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Student waiting for her first piercing"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Today I am getting a piercing in my ear. It is small. My parents do not know. I am a little scared."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What small change in your body or your clothes gives you courage?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Undecided client in front of the flash wall"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I am looking at the drawings on the wall. There are two hundred. I like the cat with a hat. I also like the anchor."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What animal do you draw in your notebooks?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "She is late for her appointment with Dante"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "My appointment is at five. It is ten past five. The bus came late. I run a lot."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What transport do you use when you are in a hurry?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Owner of the Café Brújula, across from the studio"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "This is my café. People have a coffee before the tattoo. Afterwards, they have a herbal tea."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What do you have to give yourself courage before something difficult?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Bike courier, between deliveries"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I work on a bike. I take food to people’s homes. I have a tattoo of a wheel. It is my favourite."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What food do you order for delivery?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "He has come to pick up a quote for a back tattoo"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I want a big tattoo on my back. It is a dragon. It is expensive. Today I ask the price."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What expensive thing are you saving money for?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Laser technician, she removes tattoos"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I remove tattoos with a laser. It is slow. You need many sessions. I remove a lot of names."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What thing from your past do you want to forget?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Thiago’s older brother, the one with the ID"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I am Iván. My brother has my ID. I am twenty-one. He is seventeen. What a problem!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What do you share with your brothers, sisters or friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "She has been cleaning the studio for fifteen years"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I clean the studio. Everything is very clean here. It is important. I do not have tattoos."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What part of your home do you clean first?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Waiting for the private booth for a lower-back tattoo"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I am waiting for the booth. My tattoo is on my back. Today the booth is not free. I wait a long time."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What do you read in a waiting room?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Mónica’s accountant, who does the numbers on Saturdays"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I am the studio’s accountant. I work with numbers. Today there are many clients. It is a good day."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What number is important to you?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Guest tattooist visiting from another city"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I am a tattooist. I live in another city. Today I work here. I like the courtyard very much."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What city do you want to visit to work?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "The studio’s piercer, on his break"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I do piercings. Today I did nine. I have a ten-minute break. I talk on the phone with my girlfriend."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What do you do on your breaks?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "The neighbour from the third floor, who comes down to the courtyard to water the plants"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I live on the third floor. I come down to the courtyard to water the plants. The lemon tree is Mónica’s. I look after it too."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What plant do you have at home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Waitress at the Café Brújula"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "I work at the café. I have a cup tattooed on my arm. Bruno did it. It was his first tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What small drawing would you get tattooed?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "He fainted here in 2019 and today he is trying again"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "In 2019 I fainted here. Today I come back. I want to finish my tattoo. It is half a moon."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "What do you try again after a mistake?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Eighty years old and a swallow"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "It is a quarter past eleven. Today you work at the front desk of Tinta Brava. An old lady is at the counter. Today is her birthday."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hello. My name is Remedios. Today I am eighty. I want a swallow on my wrist."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Look, under my watch I have two letters: J. M. I got them in 1965."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A client with a story! I like it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Remedios looks at you. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The swallow can go on top of the letters."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes! Goodbye, J. M. Hello, swallow."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica does the swallow. The letters are not there now. Remedios claps."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And a swallow next to the letters?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Next to them… Yes. It is my story. I don't hide it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Now Remedios has J. M. and a swallow. She does not wear the watch."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Shall I call your family first?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "My daughter? Well… but she is not the boss."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The daughter arrives very angry. An hour later, she has a tattoo too."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What food is there at your birthday party?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What bird do you see from your window?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What eighty-year-old person do you know with lots of energy?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Do you wear a watch or look at your phone?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What new thing do you want to do at eighty?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the swallow"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the wrist"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the watch"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the letters"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the birthday"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Tango's paw"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "On the pavement there is a man with an old dog. The dog is called Tango. He is fifteen."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Good morning. I am Fermín. I want Tango's paw print here, on my chest."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Tango is ill. But he does not want to put his paw in the ink."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Tango is sitting. What do you do?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I have stamp ink. It is soft for the paw."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Look! Tango puts his paw down. What a good boy!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The print is on a piece of paper. Then it is on Fermín's chest."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Look at your shirt. Tango has a black paw!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Oh, my white shirt! But… it is a perfect print."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yoli copies the print from the shirt. Fermín laughs and cries."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And the print on paper, for your home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "On paper… and in a frame. Yes, it is a good idea."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Fermín leaves with the print in a frame. Tango wags his tail."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What animal do you have at home or want to have?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which dog in your street is very friendly?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What colour shirt do you wear most?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Where do you go for a walk in the morning?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What old animal do you know?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the dog"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the paw print"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the paw"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the chest"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the pavement"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Two names in three weeks"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "On the sofa in the waiting room there is a couple. They are holding hands. They are very happy."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hi. I am Kevin and she is Naiara. We have been together for three weeks."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "We want each other's name on our arm!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Look, here is my name: K-E-B-I-N."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Kebin? Isn't it with a b?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "They both look at you. What do you suggest?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And a small drawing? A microphone, for example."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes! We met at a karaoke."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Kevin and Naiara have a small microphone on their wrists. No names."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "You write the names on paper. Slowly."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "K-E-V-I-N. With a v! Sorry, love."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "After three pieces of paper, the names are right. They both have their tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I have an idea: a voucher for three months from now."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Three months? Well… it is not a long time, right?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The couple leaves with the voucher. If they are together in three months, they come back."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Where do you meet new people?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Does your name have a difficult letter?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do with your partner or your friends on Saturday?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What small present do you like to receive?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "How long does it take for someone new to become a friend?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the sofa"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the couple, boyfriend and girlfriend"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the name"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the arm"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the voucher"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "An ID with a beard"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A young boy is at the counter. He has an ID card in his hand. In the photo, the boy has a beard. He does not have a beard."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hi. I am nineteen. Look, here is my ID."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I want “Mamá” with a rose. It is for my mother."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thiago? I'm in the café across the street! I can see you!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thiago is red. What do you say to him?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "You are seventeen, right? We don't tattoo minors here."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Seventeen… Yes. I turn eighteen in March."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thiago has an appointment for March. His mother hugs him at the door."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Your mother is here. Does she want a tattoo?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "My mum? Mum, come here! Do you want a tattoo?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Liliana has “Thiago” on her wrist. Thiago watches and smiles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "This ID is not yours. It is your brother's."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "How do you know? Because of the beard?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thiago leaves with his brother's ID. It does not work here."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At what age do you get your first ID card?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What flower do you like for your mother?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do on Mother's Day?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who in your family has a beard?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What can't you do at seventeen in your country?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the ID card"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the beard"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the rose"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the café"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the mother"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The neighbour from the first floor"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In the doorway there is a lady in a blue dressing gown. She is the neighbour from the first floor. She is angry."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Encarna. I live upstairs. The machines make noise. Bzzz, bzzz, all day."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I have heard that noise since 1991. Thirty-five years!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Encarna is waiting. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Do you want to see a machine? It is small."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "This? This noise is this? It is pretty…"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "An hour later, Encarna has a small canary on her ankle."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I'm sorry. We'll close the window. A coffee?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A coffee, yes. With milk, please."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Encarna goes up to her flat with a coffee. The window is closed."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Come in. You can watch for a while."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Well, five minutes. Only five."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Encarna watches for a whole hour. On Tuesday she comes back."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What noise is there in your street in the morning?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who lives above your home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which neighbour in your building talks a lot?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do when there is a lot of noise at home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What bird do you like, in a cage or free?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the floor, the flat"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the noise"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the window"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the ankle"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Nine ports on the skin"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "An old man looks at the drawings on the wall. He has many tattoos on his arms. He is a sailor."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Baltasar. I have nine tattoos. One for each port."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "This heart says “Rosa”. My wife is called Carmen. Rosa is my first boat."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And does your wife believe it?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Baltasar laughs. What do you suggest to him?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A tattoo number ten? A house, for example."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A house… Yes. Now I live on land. No more boats."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yoli tattoos a house with smoke. It is Baltasar's tenth tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Better tell me about the nine ports."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Of course! This is Cádiz, this is Havana…"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Baltasar tells his journeys for an hour. The whole studio listens."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And “Carmen” next to “Rosa”?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Ha! That way Carmen doesn't ask any more."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Now the heart says “Rosa” and “Carmen”. Baltasar sends a photo to his wife."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What port city do you want to visit?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What name do you give a boat?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Does your home have a fireplace or a balcony?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What memory do you have of a trip?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What boat trip do you want to take?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the sailor"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the port"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the boat"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the heart"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the house"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Strength or fried chicken"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At Bruno's station there is a young man with a piece of paper. On the paper there is a Japanese drawing."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Jonás. I want this on my arm. It means “strength”."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I speak a little Japanese. This is not “strength”. This is “fried chicken”."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Fried chicken? No!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Jonás is sad. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And “fuerza” in Spanish? It is pretty."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In Spanish… Yes. It is my language."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Bruno writes “fuerza” in old letters. Jonás is happy."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "First learn Japanese. Then, the tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Japanese? Well… Where do you study, Bruno?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Jonás leaves with the name of Bruno's school."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Do you like fried chicken?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I love it! It is my favourite food. I want it!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Jonás has “fried chicken” in Japanese. He says it is his strength."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What Japanese or Chinese word do you know?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What fried food do you like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What word in Spanish has a nice sound for you?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do to have strength?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What letter or symbol do you draw in your notebooks?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the paper"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the drawing"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "strength"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "fried chicken"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Japanese"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "One s too many"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At Yoli's station there is a man. On his arm he has a name: “Vanessa”. It is his ex-girlfriend's name."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Ulises. I want to cover this name. My new girlfriend is not happy."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And what is your new girlfriend's name?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Vanesa. With one s."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yoli looks at you and laughs. What do you suggest?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yoli covers one s with a star."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Only one s? How easy!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Now it says “Vanesa” and there is a small star. Ulises pays very little."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A big black drawing on top? A panther."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A panther… no names. I like it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Ulises has a black panther on his arm. There is no name."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Not today. Think for a week."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A week? Well…"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Ulises goes away to think. Yoli says he will come back with another name."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which letter of your name do you write nicely?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What black animal do you like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What name in your family do you like a lot?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you cover with a photo or a poster?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do when you spell a word wrong?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "to cover"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the ex-girlfriend"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the star"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the panther"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A very small comma"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In the private booth there is a woman in blue hospital clothes. She is a surgeon. She is pale."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Elena. I am a surgeon. I want a comma on this finger. It is very small."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At work I wear gloves. Nobody sees the finger."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "But… I am scared of needles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Elena looks at the needle. What do you do?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Close your eyes. I'll hold your hand."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thank you. With my eyes closed, everything is easier."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Elena has her comma. She does not see the needle. She smiles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Here is some water. Not today, another day."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes, another day… I am dizzy."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Elena drinks water and goes home. Without a comma."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What is your longest operation?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Twelve hours. It is a heart. It is a very nice story…"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Elena talks about her work. The comma is already done!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What clothes do you wear to work or study?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What scares you a lot?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do when you are at the doctor's?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which finger do you use for your phone?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What hospital job seems difficult to you?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the surgeon"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the comma"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the finger"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the gloves"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the needle"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mum without wrinkles"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At Dante's station there is a woman with a photo. It is her mother. The mother is here too, very serious."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Patricia. I want my mother's face on my arm."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "But without wrinkles! In the photo I have a lot of wrinkles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I do the real face. With wrinkles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mother and daughter look at you. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The wrinkles are pretty. They are your smile."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "My smile? Well… with wrinkles, then."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Dante does the portrait with all the wrinkles. Chabela cries a little."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Talk at home and come back another day."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At home we talk a lot! Come on, Patricia."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mother and daughter leave. They argue in the street."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And you, madam? Do you want your daughter's face?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Me? Yes! My daughter has no wrinkles."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Chabela has Patricia's face on her arm. What a surprise!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What is your mother's or father's face like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Where do you have photos of your mother or father?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who takes the photos in your family?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who do you argue with at home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What part of your face do you like most?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the face"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the wrinkles"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the photo"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the portrait"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the smile"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The boss in the next chair"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A man in a shirt and glasses is nervous. In Mónica's chair there is a lady in a suit. She has four tattoos."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Gonzalo. I am an accountant. I want a tattoo, but my boss doesn't want tattoos in the office."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Gonzalo? Hello! This is my fifth tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Doña Leonor! You?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Gonzalo does not speak. What do you say to him?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Your boss has tattoos! Now you can too."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "That's true… I want an old calculator."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Gonzalo has his first tattoo. Leonor says: “Very nice”."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The same tattoo for both of you?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The same? With my boss? Well… a plus sign."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Gonzalo and Leonor have a plus sign. One next to the other."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Not today. You are very pale."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes… Doña Leonor, Friday off?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Gonzalo leaves without a tattoo and with Friday off."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What is the person in charge at your work or class like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What clothes do you wear to the office or to class?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What number do you use a lot at work?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which day off do you want to have?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do when you see your teacher in the street?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the boss"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the accountant"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the office"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the calculator"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the plus sign"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The tribal from 1999"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In the laser room there is a woman. She has a black drawing on her back. It is from 1999."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Roxana. I want to remove this tattoo. It is ugly and old."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "But my daughter is nineteen. And she wants the same drawing!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Roxana is confused. What do you suggest?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "We start with the laser. It is nine sessions."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Nine? Phew! OK, let's start."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Roxana has her first session. It hurts, but she is calm."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yoli changes the drawing. Some wings, for example."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Wings? I like that a lot!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The tribal is now a pair of wings. Roxana looks at herself in the mirror."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "You keep the tribal and your daughter gets it too. The same!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mother and daughter the same? Ha! OK."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The daughter gets the same tribal. The two of them take a photo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What song from 1999 do you know?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What clothes of your parents do you like now?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What old clothes are fashionable again?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do the same as your mother or father?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What fashion do you not like at all?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "to remove, to erase"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the back"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the daughter"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the wings"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the session"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A drawing by Lucas"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At the drawing table there is a woman with a piece of paper. She has a scar on her chest. The drawing is by her son."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Mariela. I have a scar from an operation. My son Lucas made this drawing for me."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "It is a branch with white flowers. And… is this a dinosaur?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes! Lucas is fifteen. It is his joke."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mariela smiles. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "With the dinosaur. It is perfect."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes. My son and I, together on my skin."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica tattoos the branch and the dinosaur. Mariela sends a photo to Lucas."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "An appointment next month? You can think about it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes, a month. And Lucas can come."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mariela leaves with the drawing and an appointment with Mónica."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Without the dinosaur? Only the flowers."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Only flowers… Yes. Lucas doesn't know."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mariela has a branch with flowers. The dinosaur stays on the paper."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What white flower do you like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you draw when you are on the phone?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who draws well in your family?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What ancient animal do you like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What handmade present do you have at home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the scar"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the son"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the branch"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the flowers"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the dinosaur"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Three hundred and twelve followers"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In front of the big mirror there is a girl with a phone. She takes photos of everything."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hi! I am Daniela. I have three hundred and twelve followers."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I want a free tattoo. I make a video of the studio."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "My number one follower is my grandmother."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Daniela is filming you. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A henna tattoo? It is cheap and it is not forever."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Perfect for the video! And for my grandmother."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Daniela pays for the henna and records a fifteen-second video."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "There are no free tattoos here. A small star is cheap."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I pay? Well… no video."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Daniela has a star on her wrist. She doesn't record anything."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The studio follows you. It is free."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Really? Three hundred and thirteen!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Daniela leaves without a tattoo, but very happy."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "How many photos do you take in a day?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What app do you use most on your phone?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who looks at your photos?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What video do you watch before going to sleep?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What free thing do you like in your city?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "free"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the video"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the grandmother"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the mirror"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The rival's crest"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In the courtyard there are two friends. One is sad. The other laughs a lot."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Fede. My team is Racing del Sur. I lose a bet."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Three–nil! Now he gets my team's crest on his skin."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "But I hate that team…"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Fede looks at you. What do you suggest?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A very small crest. On the foot."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "On the foot? Nobody sees it. Perfect!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Fede has a small crest on his foot. Matías takes a photo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A beer and no bet?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A beer… Matías, OK?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The friends drink a beer in the courtyard. There is no tattoo."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And both crests? One from each team."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Both? Matías, you too!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Fede and Matías have both crests. One next to the other."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What football team is from your city?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who always wins in your group of friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you bet with your friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What drink do you have with your friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What colour is your favourite team's shirt?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the courtyard"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the bet"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the team"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the crest"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the foot"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Surprise me"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "In the back room there is the steriliser. A man in a suit looks at everything. Bruno is very nervous."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hello, Bruno. I want a tattoo. Surprise me."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Oh, one thing: I am a health inspector. Today I am checking the studio."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Inspector? Oh, no!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Bruno looks at you. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Bruno, a small stamp: “approved”."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Ha! Very good. I like it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The inspector has an “approved” stamp on his ankle."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "First the steriliser. Look, it is clean."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Very clean. I sign the paper. No tattoo, thank you."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The inspector signs and leaves. Bruno breathes."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A magnifying glass? You look at everything."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A magnifying glass! Perfect for me."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Bruno does a magnifying glass. He shakes a little, but it is good."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you clean every day?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What surprise do you prepare for a friend?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Who checks your work or your homework?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you drink before a difficult exam?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What clothes do you wear for an important meeting?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the back room"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the steriliser"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the inspector"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the stamp"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the magnifying glass"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Five lightning bolts"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "It is twenty to ten at night. On the pavement there are five girls in dresses. It is a hen party."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hi! I am Marisol. I get married in two weeks."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "We want five matching lightning bolts. And the wedding date!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Well… the wedding… I don't know."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Marisol is acting strange. What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Your friends today. You, after the wedding."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "After… Yes. It is better."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "The four friends get a lightning bolt. Marisol waits."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Will you call your fiancé? There is no noise here."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Yes. Now. Hi, love!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Marisol talks to her fiancé. The night ends at a karaoke."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Five lightning bolts, but no date."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "No date! I like it. Come on, girls!"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "All five have the same lightning bolt. None of them has a date."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do on a Saturday night?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What clothes do you wear to a party?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do with your best friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What date is important to you?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What song do you dance to with your friends?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the hen party"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the wedding"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the lightning bolt"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the date"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "to get married"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Eleven at night"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "It is eleven. Tinta Brava closes. In the office, Mónica has the appointment book. Yoli is with her."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Thank you for today. I'll read the book: the whole day is here."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "How many tattoos are there? My bet is: fewer than ten."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "And this is La Vieja, my first machine. It is from 1991."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica asks you: “And you? What tattoo do you want?” What do you say?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A swallow, like Doña Remedios."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Good choice! It flies far and always comes back."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica writes your name in the book. Your appointment is on Monday."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "None. I like watching."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Watching is an art too. I have been watching since 1991."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica closes the book. The three of you laugh in the office."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "A small machine, like La Vieja."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "La Vieja on your skin? I love it."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Mónica opens the glass case. La Vieja works one last time."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What time does your day end?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What part of your day is the best?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What old thing do you keep at home?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you write in your diary?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What do you do after a long day?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the appointment book"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "the machine"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "to close"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the swallow"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the wrist"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to have a birthday"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to hide"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the cake"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the paw print"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the paw"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the chest"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "stubborn"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the shop window"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the couple"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the surname"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the arm"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the voucher"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the microphone"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the ID card"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the cap"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "minor, underage"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "permission"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the beard"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the doorway"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the buzz"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the ankle"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the dressing gown"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the anchor"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the port"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the boat"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to sail"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the chimney"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the apprentice"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to mean"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "strength"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "fried chicken"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the internet"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to cover"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the forearm"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the ex-girlfriend"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the star"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the panther"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the surgeon"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the ring finger"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the gloves"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the needle"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "dizzy"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the portrait"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the wrinkles"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the raisin"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "crooked"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to look like"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the accountant"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the boss"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "long sleeves"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "pale"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the plus sign"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to remove, to erase"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the back"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to be fashionable"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the wings"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the session"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the scar"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the operation"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the orange-blossom branch"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the dinosaur"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the joke"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "free"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "in exchange"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to record, to film"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "henna"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the lemon tree"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the bet"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the crest"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the duck"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the sole of the foot"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the back room"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the steriliser"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to surprise"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the health inspector"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the magnifying glass"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the hen party"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to get married"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the lightning bolt"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the shoulder"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the crown"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the shutter"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the appointment book"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "the glass case"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "retired"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a1.mjs",
+      "text": "to buy someone dinner"
+    }
+  ]
+}
