@@ -588,7 +588,7 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What do you cook for many people?"
+      "text": "What food do you make for your friends?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -2180,7 +2180,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "What food do you cook for many people?"
+      "text": "What dish do you cook on Sundays?"
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",

@@ -1110,8 +1110,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué cocinas para muchas personas?",
-     "qEn": "What do you cook for many people?",
+     "q": "¿Qué comida haces para tus amigos?",
+     "qEn": "What food do you make for your friends?",
      "model": "Cocino pasta con queso."
     },
     {

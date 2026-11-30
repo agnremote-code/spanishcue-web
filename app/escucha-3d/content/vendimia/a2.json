@@ -680,7 +680,7 @@
      "model": "Mi tío me enseñó a nadar."
     },
     {
-     "q": "¿Qué tradición de tu familia ya no se hace?",
+     "q": "¿Qué costumbre de tus abuelos se ha perdido?",
      "model": "La matanza del cerdo en invierno."
     },
     {
@@ -1148,7 +1148,7 @@
      "model": "Repartía periódicos en mi barrio."
     },
     {
-     "q": "¿Qué regalo de tu infancia recuerdas todavía?",
+     "q": "¿Qué juguete de cuando eras pequeño guardas todavía?",
      "model": "Una bicicleta roja."
     }
    ],
@@ -2072,7 +2072,7 @@
      "model": "Me meto en un café."
     },
     {
-     "q": "¿Qué cosa no se puede comprar con dinero?",
+     "q": "¿Qué tiene más valor para ti que un buen sueldo?",
      "model": "La confianza de un amigo."
     }
    ],

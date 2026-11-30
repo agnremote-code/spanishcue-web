@@ -195,7 +195,7 @@ export default {
       { say: t("¿Y el arroz de su madre?", "And your mother's rice?"), reply: t("¿El arroz de mi madre? Ay… sí. Hoy, sí.", "My mother's rice? Oh… yes. Today, yes."), end: t("Doña Pilar cocina el arroz de su madre. Llora un poco y canta.", "Doña Pilar cooks her mother's rice. She cries a little and sings."), mood: "love" },
     ],
     talk: [
-      t("¿Qué comida cocinas para muchas personas?", "What food do you cook for many people?"),
+      t("¿Qué plato cocinas los domingos?", "What dish do you cook on Sundays?"),
       t("¿Qué plato de tu madre te gusta?", "What dish of your mother's do you like?"),
       t("¿Qué verdura comes mucho?", "What vegetable do you eat a lot?"),
       t("¿Quién hace la comida los fines de semana?", "Who makes lunch at the weekend?"),
