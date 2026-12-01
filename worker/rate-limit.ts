@@ -20,6 +20,7 @@ export const RATE_LIMITED_POSTS: ReadonlySet<string> = new Set([
   "/api/phonetics/speech-attempt",
   "/api/newsletter",
   "/api/partners/apply",
+  "/api/funnel",
 ]);
 
 export function rateLimitKey(request: Request, pathname: string, deployment: string | undefined): string | null {
