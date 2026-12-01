@@ -261,9 +261,10 @@ import g46English from './english/g46.json';
 import g47English from './english/g47.json';
 import g48English from './english/g48.json';
 import g106English from './english/g106.json';
+import g107English from './english/g107.json';
 
 /** EN help for beginner classes: every Spanish line of the class, keyed by its exact text. */
-const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English };
+const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English };
 const withEnglish = (lesson: LiveLesson): LiveLesson => englishHelp[lesson.id] ? { ...lesson, english: englishHelp[lesson.id] } : lesson;
 
 /** Grammar classes migrated to the live-class system, by catalog id. */
