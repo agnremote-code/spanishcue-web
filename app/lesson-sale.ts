@@ -41,7 +41,7 @@ export function lessonAudioPath(id: number) {
 
 /** The two lines that point to other offers only show once those offers are live in production:
  * the US$1 day pass (other thread, /pase) and the US$89 year (pricing restructure). */
-export const DAY_PASS_LIVE = false;
+export const DAY_PASS_LIVE = true;
 export const ANNUAL_89_LIVE = false;
 export const DAY_PASS_PATH = "/pase";
 

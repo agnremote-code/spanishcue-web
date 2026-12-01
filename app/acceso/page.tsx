@@ -76,7 +76,6 @@ export default async function Access({
   const requestedLesson = lessonAtPath(returnTo, lessons);
   // «Clase suelta · US$4,90»: a class in the current sale batch sells alone here (card, Paddle Live only).
   const saleLesson = requestedLesson && lessonOnSale(requestedLesson.id) && checkoutLive && !sandbox ? requestedLesson : null;
-  const accountId = accountIdFromHeaders(requestHeaders);
   const ownsSaleLesson = Boolean(saleLesson && accountId &&
     await ownsLesson(env.DB, { userId: accountId, email: accountEmail }, saleLesson.id).catch(() => false));
   const saleCopy = lessonSaleCopy();
