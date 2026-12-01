@@ -7,6 +7,7 @@ import { otherPlatformGuides } from "./other-platforms";
 import { pricingBusinessGuides } from "./pricing-business";
 import { operationsRetentionGuides } from "./operations-retention";
 import { tutorNicheGuides } from "./tutor-niches";
+import { lessonPlanGuides } from "./lesson-plans";
 
 export const tutorBusinessGuides = [
   ...preplyGuides,
@@ -19,6 +20,7 @@ export const tutorBusinessGuides = [
 
 export const teachingGuides = [
   ...coreGuides,
+  ...lessonPlanGuides,
   ...tutorBusinessGuides,
 ];
 
