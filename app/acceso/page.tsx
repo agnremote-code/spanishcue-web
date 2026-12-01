@@ -79,7 +79,7 @@ export default async function Access({
   const accountId = accountIdFromHeaders(requestHeaders);
   const ownsSaleLesson = Boolean(saleLesson && accountId &&
     await ownsLesson(env.DB, { userId: accountId, email: accountEmail }, saleLesson.id).catch(() => false));
-  const saleCopy = lessonSaleCopy(lessons.length);
+  const saleCopy = lessonSaleCopy();
   const claimCookies = requestHeaders.get("cookie") || "";
   let resumableProvider: "paypal" | "paddle" | null = null;
   for (const provider of ["paypal", "paddle"] as const) {

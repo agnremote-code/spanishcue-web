@@ -45,7 +45,10 @@ export const DAY_PASS_LIVE = false;
 export const ANNUAL_89_LIVE = false;
 export const DAY_PASS_PATH = "/pase";
 
-export function lessonSaleCopy(classCount: number) {
+/** «362»: the class count teachers see across the site (Ale's choice, 2026-12-01). */
+export const SITE_CLASS_COUNT = 362;
+
+export function lessonSaleCopy(classCount = SITE_CLASS_COUNT) {
   return {
     dayPassHref: DAY_PASS_LIVE ? DAY_PASS_PATH : null,
     dayPassLine: DAY_PASS_LIVE ? `O prueba las ${classCount} durante 24 horas por $1 →` : null,
