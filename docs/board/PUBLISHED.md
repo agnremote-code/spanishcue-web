@@ -17,6 +17,17 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-01 — Material ELE level pages: no list-order claims, vocabulary intros that name grammar classes (SEO/page, repair)
+- URL(s):
+  - every `https://spanishcue.com/material-ele/<grupo>/<tema>/<nivel>` page (352). Order line changed on 183 pages, FAQ on 304, intro on 58 vocabulary pages. Meta description changed only on the 80 grammar level pages. No URL, title, H1 or lessonIds changed (verified on Sofia's regeneration).
+  - Example: `/material-ele/vocabulario/compras-y-dinero/a1` («…; las otras cinco son clases de gramática»).
+- Level(s) / objectives: no lesson content changed. Fixes Sofia's 11-24 notes: NB1 («Con la primera de la lista», «el orden del curso», «ordenadas de lo regular a lo irregular»), NB2 (vocabulary intros said every class is a scene on 45 pages that list grammar or phonetics classes) and NB4 (allowlist tests).
+- PR / merged SHA / production deploy run: PR #616 → `d6ba46b38417c1760e4f156d8766ca2d1e6d70e7` (merged 03:01:45Z). CI + Auto Merge [46562834009](https://github.com/agnremote-code/spanishcue-web/actions/runs/46562834009), Deploy Staging [46566816286](https://github.com/agnremote-code/spanishcue-web/actions/runs/46566816286), Deploy Production [46567264160](https://github.com/agnremote-code/spanishcue-web/actions/runs/46567264160). All successful.
+- Production smoke evidence: "Production smoke" passed (job 142369263950, step at 03:20:27–03:20:37Z, `"passed": true` twice: production and lesson-reports smoke), and the rollback was skipped. **The changed URLs were not smoked individually.** The sandbox proxy refuses spanishcue.com (`curl: (56) CONNECT tunnel failed, response 403`).
+- Concept file / LQG review file: not a lesson. Evidence: [evidence/2026-12-01-search-console.md](evidence/2026-12-01-search-console.md). Record: [transcripts/2026-12-01-tuesday-seo.md](transcripts/2026-12-01-tuesday-seo.md).
+- Built by / reviewed by: facilitator (code). Sofia did the code review: APPROVE WITH CHANGES (B1), then DELTA APPROVE.
+- Known limitations: Martin's N4/N5 (should vocabulary topics list grammar classes at all?) is open and needs its own decision.
+
 ## 2026-11-24 — Material ELE level pages: true order claims, whole class names, intros that close (SEO/page, repair)
 - URL(s):
   - every `https://spanishcue.com/material-ele/<grupo>/<tema>/<nivel>` page (350). Copy changed on 264 intros, 145 order lines and 309 FAQs, per Sofia's generator diff. No URL, title, description or H1 changed.

@@ -104,7 +104,10 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Full `npm test` at `fbe5a809`: exit 0, **2,121 pass, 0 fail** (full history fetched, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
     - After the copy-only delta (`e3b3f746`): `material-ele-copy-quality` + `material-ele-temas`, 26/26. Full `npm test` at `e3b3f746`: exit 0, **2,121 pass, 0 fail**.
     - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: 3 errors, all in files this PR does not touch (`app/estados-unidos-a2-b1/data.ts` ×2, `app/noche-abierta/voice.ts`).
-  - **Release:** PR #616 marked ready after the checks above and Sofia's DELTA APPROVE. Merge, deploy and smoke results go in the follow-up records PR (`claude/board-tue-seo-records-20261201`).
+  - **Release of #616 (VERIFIED):** marked ready at 02:40Z after the checks and Sofia's DELTA APPROVE. Merged 03:01:45Z as `d6ba46b3`; main = `d6ba46b3`. The merge also carries another PR's `docs/clases-3d/LECCIONES.md` from main, and otherwise matches PR head `e67c69f4`.
+    - CI + Auto Merge [46562834009](https://github.com/agnremote-code/spanishcue-web/actions/runs/46562834009), Deploy Staging [46566816286](https://github.com/agnremote-code/spanishcue-web/actions/runs/46566816286) and Deploy Production [46567264160](https://github.com/agnremote-code/spanishcue-web/actions/runs/46567264160): all succeeded.
+    - "Production smoke" passed (job 142369263950, 03:20:27–03:20:37Z, `"passed": true`), and the rollback was skipped.
+    - **The changed URLs were not smoked individually** (proxy CONNECT 403 again). PUBLISHED.md lists the release under "Pending verification".
   - **Next action:**
     - Martin's N4/N5 topic-fit question, as a small decision (Alejandro drafts): should vocabulary topics list grammar classes at all? Use the 45-page evidence. Any lessonIds change needs the H7 retire/308 path.
     - Pass the `online-spanish-tutor-rates` snippet note and the `/conjugacion/` Indexable-Teacher-Page question to the non-board stream (no board edits to their files).
