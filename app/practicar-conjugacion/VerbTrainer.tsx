@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { createPortal } from "react-dom";
 import { verbPath, verbSlug } from "../conjugacion/verbos";
 import { TRAINER_COPY, VERB_GLOSS, type TrainerCopy, type TrainerLocale } from "./copy";
@@ -28,6 +28,7 @@ type Recognizer = {
   onerror: ((event: { error: string }) => void) | null;
   onend: (() => void) | null;
 };
+const noSubscribe = () => () => {};
 function recognizerClass(): (new () => Recognizer) | null {
   if (typeof window === "undefined") return null;
   const w = window as unknown as { SpeechRecognition?: new () => Recognizer; webkitSpeechRecognition?: new () => Recognizer };
@@ -83,12 +84,13 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
   const [theoryOpen, setTheoryOpen] = useState(false);
   /** Opening the theory before answering is help: the card then comes back like a miss. */
   const peeked = useRef(false);
-  const [canSpeak, setCanSpeak] = useState(false);
+  // false on the server and during hydration, then the browser's real answer.
+  const canSpeak = useSyncExternalStore(noSubscribe, () => Boolean(recognizerClass()), () => false);
   const [listening, setListening] = useState(false);
   const [micNote, setMicNote] = useState("");
   const [spoken, setSpoken] = useState(false);
   const recognizer = useRef<Recognizer | null>(null);
-  useEffect(() => { setCanSpeak(Boolean(recognizerClass())); return () => recognizer.current?.abort(); }, []);
+  useEffect(() => () => recognizer.current?.abort(), []);
   const [limit, setLimit] = useState(0);
   const [endedAt, setEndedAt] = useState(0);
 
