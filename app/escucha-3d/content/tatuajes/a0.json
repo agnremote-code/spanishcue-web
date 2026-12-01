@@ -52,8 +52,8 @@
           "q": "¿Cuántos años tiene Remedios?",
           "qEn": "How old is Remedios?",
           "options": [
-            "Setenta y ocho",
-            "Ochenta",
+            "Setenta y ocho años",
+            "Ochenta años, desde hoy",
             "Noventa y uno"
           ],
           "answer": 1
@@ -64,7 +64,7 @@
           "options": [
             "Una golondrina",
             "Una rosa roja",
-            "Un corazón con nombre"
+            "Un corazón"
           ],
           "answer": 0
         },
@@ -73,8 +73,8 @@
           "qEn": "Where does she want the tattoo?",
           "options": [
             "En el brazo derecho",
-            "En la muñeca",
-            "En el tobillo"
+            "En la muñeca, debajo del reloj",
+            "En el tobillo derecho"
           ],
           "answer": 1
         },
@@ -181,8 +181,8 @@
           "qEn": "How old is the dog?",
           "options": [
             "Cinco años",
-            "Quince",
-            "Veinte años"
+            "Quince años",
+            "Veinte"
           ],
           "answer": 1
         },
@@ -293,7 +293,7 @@
           "q": "¿Dónde quieren el nombre?",
           "qEn": "Where do they want the name?",
           "options": [
-            "En el brazo",
+            "En el brazo, los dos",
             "En la espalda, en grande",
             "En el cuello"
           ],
@@ -315,7 +315,7 @@
           "options": [
             "La fecha del día",
             "Su apellido",
-            "Una letra"
+            "Una letra de «Kevin»"
           ],
           "answer": 2
         },
@@ -387,8 +387,8 @@
       "lines": [
         {
           "s": 0,
-          "text": "Hola. Tengo diecinueve años. Aquí está mi carné.",
-          "en": "Hi. I am nineteen. Here is my ID."
+          "text": "Hola. Tengo veintiún años. Aquí está mi carné.",
+          "en": "Hi. I am twenty-one. Here is my ID."
         },
         {
           "s": 1,
@@ -416,9 +416,9 @@
           "q": "¿Cuántos años dice que tiene el chico?",
           "qEn": "How old does the boy say he is?",
           "options": [
-            "Diecinueve",
-            "Diecisiete",
-            "Veintiuno, casi veintidós"
+            "Veintiún años",
+            "Diecisiete años",
+            "Diecinueve"
           ],
           "answer": 0
         },
@@ -540,7 +540,7 @@
           "qEn": "Where does the lady live?",
           "options": [
             "En el tercer piso",
-            "En el primer piso",
+            "En el primer piso, arriba",
             "En la casa de enfrente"
           ],
           "answer": 1
@@ -549,7 +549,7 @@
           "q": "¿Qué hace ruido?",
           "qEn": "What makes noise?",
           "options": [
-            "Las máquinas",
+            "Las máquinas del estudio",
             "El perro de Bruno",
             "La radio del café"
           ],
@@ -569,7 +569,7 @@
           "q": "¿Qué café quiere la señora?",
           "qEn": "What coffee does the lady want?",
           "options": [
-            "Con leche",
+            "Con leche, por favor",
             "Solo y sin azúcar",
             "Con hielo"
           ],
@@ -657,8 +657,8 @@
           "q": "¿Cuántos tatuajes tiene Baltasar?",
           "qEn": "How many tattoos does Baltasar have?",
           "options": [
-            "Siete",
-            "Nueve",
+            "Siete en total",
+            "Nueve, uno por puerto",
             "Doce, todos azules"
           ],
           "answer": 1
@@ -687,8 +687,8 @@
           "q": "¿Qué es «Rosa»?",
           "qEn": "What is “Rosa”?",
           "options": [
-            "Una flor",
-            "Un barco",
+            "Una flor roja",
+            "Un barco, no una mujer",
             "Su hija mayor"
           ],
           "answer": 1
@@ -800,7 +800,7 @@
           "q": "¿De dónde es el dibujo?",
           "qEn": "Where is the drawing from?",
           "options": [
-            "De internet",
+            "De una foto de internet",
             "De un libro viejo",
             "De un amigo"
           ],
@@ -812,7 +812,7 @@
           "options": [
             "Sopa de fideos",
             "Arroz con leche",
-            "Pollo frito"
+            "Pollo frito, no fuerza"
           ],
           "answer": 2
         }
@@ -919,8 +919,8 @@
           "qEn": "How many s letters does the new name have?",
           "options": [
             "Dos eses",
-            "Tres o cuatro",
-            "Solo una"
+            "Tres eses",
+            "Solo una ese"
           ],
           "answer": 2
         },
@@ -1022,7 +1022,7 @@
           "qEn": "What tattoo does Elena want?",
           "options": [
             "Un corazón pequeño",
-            "Un punto",
+            "Un punto negro",
             "Una coma"
           ],
           "answer": 2
@@ -1032,7 +1032,7 @@
           "qEn": "Where does she want the tattoo?",
           "options": [
             "En la oreja",
-            "En el dedo",
+            "En un dedo de la mano",
             "En el cuello, atrás"
           ],
           "answer": 1
@@ -1170,7 +1170,7 @@
           "qEn": "What does Patricia have?",
           "options": [
             "Un dibujo",
-            "Una foto",
+            "Una foto de su madre",
             "Un video corto"
           ],
           "answer": 1
@@ -1179,9 +1179,9 @@
           "q": "¿Qué no quiere la madre?",
           "qEn": "What does the mother not want?",
           "options": [
-            "Sus gafas en el dibujo",
-            "Colores",
-            "Arrugas"
+            "Sus gafas",
+            "Colores fuertes",
+            "Arrugas en la cara"
           ],
           "answer": 2
         }
@@ -1272,9 +1272,9 @@
           "q": "¿Quién es Leonor?",
           "qEn": "Who is Leonor?",
           "options": [
-            "Su jefa",
-            "Su vecina del tercero",
-            "Su madre"
+            "Su jefa del trabajo",
+            "Su vecina",
+            "Su tía Rosa"
           ],
           "answer": 0
         },
@@ -1282,9 +1282,9 @@
           "q": "¿Qué tatuaje es el de Leonor?",
           "qEn": "Which tattoo is Leonor’s?",
           "options": [
-            "El primero de su vida",
+            "El primero, de joven",
             "El tercero",
-            "El quinto"
+            "Su quinto tatuaje"
           ],
           "answer": 2
         },
@@ -1292,7 +1292,7 @@
           "q": "¿Qué tatuaje es el de Gonzalo?",
           "qEn": "Which tattoo is Gonzalo’s?",
           "options": [
-            "El primero",
+            "El primero de su vida",
             "El segundo",
             "El cuarto, en la mano"
           ],
@@ -1390,7 +1390,7 @@
           "q": "¿Qué quiere hacer Roxana?",
           "qEn": "What does Roxana want to do?",
           "options": [
-            "Hacer otro tatuaje grande",
+            "Otro tatuaje",
             "Pintar la sala",
             "Borrar su tatuaje"
           ],
@@ -1411,8 +1411,8 @@
           "qEn": "What year is the tattoo from?",
           "options": [
             "De 2009",
-            "De 1989, en verano",
-            "De 1999"
+            "De 1989",
+            "Del año 1999"
           ],
           "answer": 2
         },
@@ -1513,7 +1513,7 @@
           "q": "¿Quién hace el dibujo?",
           "qEn": "Who makes the drawing?",
           "options": [
-            "Su hijo",
+            "Su hijo Lucas",
             "Mónica, la tatuadora",
             "Su hermana"
           ],
@@ -1543,7 +1543,7 @@
           "q": "¿Cuántos años tiene Lucas?",
           "qEn": "How old is Lucas?",
           "options": [
-            "Quince",
+            "Quince años",
             "Doce años",
             "Diecisiete, casi dieciocho"
           ],
@@ -1588,7 +1588,7 @@
     },
     {
       "id": "seguidores",
-      "title": "Un video para todos",
+      "title": "Daniela en directo",
       "place": "El rincón del espejo",
       "context": "Daniela está delante del espejo con su teléfono.",
       "contextEn": "Daniela is in front of the mirror with her phone.",
@@ -1713,7 +1713,7 @@
       "id": "apuesta",
       "title": "Una apuesta perdida",
       "place": "El patio",
-      "context": "Fede y Matías hablan en el patio, al lado del limonero.",
+      "context": "Dos amigos hablan en el patio, al lado del limonero.",
       "contextEn": "Fede and Matías talk in the courtyard, next to the lemon tree.",
       "speakers": [
         {
@@ -1730,7 +1730,7 @@
       "lines": [
         {
           "s": 1,
-          "text": "¡Tres a cero! Gana mi equipo.",
+          "text": "¡Tres a cero! Ganó mi equipo.",
           "en": "Three–nil! My team wins."
         },
         {
@@ -1761,7 +1761,7 @@
           "options": [
             "Dos a uno, en casa",
             "Cero a cero",
-            "Tres a cero"
+            "Tres a cero, para Matías"
           ],
           "answer": 2
         },
@@ -1790,7 +1790,7 @@
           "qEn": "What does Fede think of the crest?",
           "options": [
             "Es muy elegante",
-            "Es feo",
+            "Es un escudo feo",
             "Es pequeño"
           ],
           "answer": 1
@@ -2030,7 +2030,7 @@
           "q": "¿Qué decide Marisol al final?",
           "qEn": "What does Marisol decide in the end?",
           "options": [
-            "Sin fecha",
+            "Los rayos sin fecha",
             "Poner su nombre",
             "Hacer el tatuaje mañana"
           ],
@@ -2119,8 +2119,8 @@
           "qEn": "What time is it?",
           "options": [
             "Las nueve y media",
-            "Las once",
-            "Las doce"
+            "Las once de la noche",
+            "Las doce en punto"
           ],
           "answer": 1
         },

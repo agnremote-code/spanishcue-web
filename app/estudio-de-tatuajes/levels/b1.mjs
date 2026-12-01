@@ -4,7 +4,7 @@
 export default {
   abuela: {
     title: "Una golondrina a los ochenta",
-    line: "El sábado empieza a las once. Desde el mostrador de Tinta Brava ves entrar a una señora diminuta con un abrigo morado y una caja de pasteles atada con cinta. Se sienta en el sofá como si fuera su casa y te ofrece un pastel de crema antes de decir nada.",
+    line: "Empieza el sábado. A las once y cuarto, desde el mostrador de Tinta Brava ves entrar a una señora diminuta con un abrigo morado y una caja de pasteles atada con cinta. Se sienta en el sofá como si fuera su casa y te ofrece un pastel de crema antes de decir nada.",
     dialogue: [
       ["remedios", "Hoy cumplo ochenta años y he decidido hacerme una golondrina en la muñeca. Mis hijos creen que estoy en la peluquería."],
       ["remedios", "Aunque, para ser sincera, no es mi primer tatuaje. Debajo del reloj llevo dos letras desde 1965. Me las hizo un marinero en el puerto, con una aguja de coser."],
@@ -265,7 +265,7 @@ export default {
     title: "El tribal que vuelve",
     line: "A las seis y media, una mujer de cuarenta y siete años se prepara para su sesión en la sala blanca del láser. Se quita la chaqueta y aparece un tribal negro y grueso que le cruza la espalda de un hombro a otro.",
     dialogue: [
-      ["roxana", "Me lo hice en 1999, con veintiún años. Todas mis amigas tenían un tribal o un delfín, y yo me quedé con el tribal porque parecía más rebelde."],
+      ["roxana", "Me lo hice en 1999, con veinte años. Todas mis amigas tenían un tribal o un delfín, y yo me quedé con el tribal porque parecía más rebelde."],
       ["roxana", "Ahora quiero borrarlo. Cada vez que llevo un vestido escotado, alguien me pregunta si iba mucho de fiesta en los noventa."],
       ["roxana", "Lo gracioso es que mi hija, que tiene diecinueve, quiere uno igual. Dice que es retro."],
     ],
@@ -336,10 +336,10 @@ export default {
     title: "Un pato rojo con botas",
     line: "A las ocho y veinte entran dos jóvenes con camisetas de equipos rivales. Uno se ríe a carcajadas; el otro camina como si fuera a un juicio. Traen el móvil preparado para grabar.",
     dialogue: [
-      ["matias", "El jueves este señor dijo que, si ganaba el Deportivo Norte, se tatuaba el escudo de mi equipo, el Racing del Sur. Y ganó el Norte, tres a cero."],
+      ["matias", "El jueves este señor, que es del Racing del Sur, dijo: «Si gana el Norte, me tatúo su escudo». Y ayer ganó mi Deportivo Norte, tres a cero."],
       ["fede", "Lo dije con cuatro cervezas. Eso no cuenta."],
       ["matias", "Lo grabé. ¿Quieres verlo otra vez?"],
-      ["fede", "Su escudo es un pato rojo con botas, el más feo de la liga. Y mi novia es del Norte."],
+      ["fede", "Su escudo es un pato rojo con botas, el más feo de la liga. Y mi novia es del Racing, como yo."],
     ],
     ask: "Los dos esperan que decidas. ¿Qué propones?",
     options: [
@@ -413,7 +413,7 @@ export default {
     ask: "Mónica te pregunta qué te llevas de este sábado. ¿Qué le contestas?",
     options: [
       { say: "Me llevo una decisión: quiero una golondrina, como la de doña Remedios.", reply: "Pues el lunes a las once. Te apunto ahora mismo.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
-      { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Escuchar también es parte del oficio. Yo escucho desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres se ríen hasta tarde.", mood: "laugh" },
+      { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Escuchar también es parte del oficio. Yo escucho desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen hasta tarde.", mood: "laugh" },
       { say: "Me llevaría a La Vieja. ¿Podría trabajar una última vez?", reply: "¿La Vieja? Hace años que no zumba… Vamos a probar.", end: "Mónica saca La Vieja de la vitrina. Zumba igual que en 1991.", mood: "love" },
     ],
     talk: [

@@ -101,7 +101,7 @@ export const STUDIO = {
     roxana: '47 años; quiere borrar con láser el tribal que se hizo en 1999; su hija de 19 quiere ahora el mismo dibujo',
     mariela: '46 años; tiene la cicatriz de una mastectomía; su hijo Lucas, de 15, dibujó una rama de azahar con un dinosaurio escondido',
     daniela: 'tiene 312 seguidores; pide un tatuaje gratis a cambio de publicidad; su seguidora más fiel es su abuela',
-    apuesta: 'Fede perdió una apuesta: si ganaba el Deportivo Norte, se tatuaba el escudo del Racing del Sur; ganó el Deportivo Norte tres a cero',
+    apuesta: 'Fede es del Racing del Sur y Matías del Deportivo Norte, cuyo escudo es un pato rojo con botas. La apuesta: «Si gana el Norte, me tatúo su escudo». Ganó el Norte tres a cero, el viernes. La novia de Fede es del Racing',
     leandro: 'pide a Bruno «sorpréndeme»; es inspector de sanidad y hoy hace una visita sin avisar',
     marisol: 'celebra su despedida de soltera con cuatro amigas; la boda es dentro de dos semanas',
     cierre: 'a las once Mónica cierra la persiana y lee el libro de citas en su despacho',
@@ -202,7 +202,7 @@ export const LIBRO = {
     n(false, 'Daniela se fue sin tatuaje y con un seguidor más: el perfil del estudio.', 'Daniela left without a tattoo and with one more follower: the studio’s profile.'),
   ],
   apuesta: [
-    n(true, 'Fede: el escudo del Racing del Sur, del tamaño de una moneda, en la planta del pie.', 'Fede: the Racing del Sur crest, the size of a coin, on the sole of his foot.'),
+    n(true, 'Fede: el pato rojo con botas del Deportivo Norte, del tamaño de una moneda, en la planta del pie.', 'Fede: the red duck in boots of Deportivo Norte, the size of a coin, on the sole of his foot.'),
     n(false, 'Fede y Matías rompieron la apuesta con una cerveza en el patio.', 'Fede and Matías called off the bet with a beer in the courtyard.'),
     n(true, 'Fede y Matías: los dos escudos, uno al lado del otro, para siempre.', 'Fede and Matías: both crests, side by side, forever.'),
   ],

@@ -77,7 +77,7 @@ export default {
     title: "El carné del hermano mayor",
     line: "A la una y diez, un chico alto con una chaqueta grande deja un carné en el mostrador. En la foto hay un joven con barba. El chico no tiene ni bigote.",
     dialogue: [
-      ["thiago", "Hola. Tengo diecinueve años. Quiero «Mamá» con una rosa, aquí en el brazo."],
+      ["thiago", "Hola. Tengo veintiún años. Quiero «Mamá» con una rosa, aquí en el brazo."],
       ["thiago", "Mi madre trabajó en dos sitios durante diez años. Es un regalo para ella."],
       ["thiago", "Bueno… El carné es de mi hermano Iván. Yo tengo diecisiete. Cumplo dieciocho en marzo."],
       ["liliana", "¡Thiago! Te vi entrar desde el café de enfrente."],
@@ -266,7 +266,7 @@ export default {
     title: "Un tribal de 1999",
     line: "A las seis y media, una mujer de cuarenta y siete años entra en la sala blanca del láser. Se quita la chaqueta y enseña un tribal negro en la espalda.",
     dialogue: [
-      ["roxana", "Me lo hice en 1999, con veintiún años. Todas mis amigas tenían uno."],
+      ["roxana", "Me lo hice en 1999, con veinte años. Todas mis amigas tenían uno."],
       ["roxana", "Ahora quiero borrarlo. Pero tengo un problema: mi hija tiene diecinueve y quiere uno igual."],
       ["roxana", "Dice que es retro. Yo le dije que esperara un año."],
     ],
@@ -337,8 +337,8 @@ export default {
     line: "A las ocho y veinte llegan dos jóvenes con camisetas de equipos diferentes. Uno ríe mucho. El otro no.",
     dialogue: [
       ["matias", "Este señor perdió una apuesta. Ganó el Deportivo Norte, tres a cero."],
-      ["fede", "Sí… Dije que si ganaba el Norte, me tatuaba el escudo de su equipo, el Racing del Sur."],
-      ["fede", "Pero su escudo es un pato rojo con botas. Y mi novia es del Norte."],
+      ["fede", "Sí… Soy del Racing del Sur, y dije: «Si gana el Norte, me tatúo su escudo»."],
+      ["fede", "Pero su escudo es un pato rojo con botas. Y mi novia es del Racing, como yo."],
       ["matias", "Una apuesta es una apuesta. Además, lo grabé con el móvil."],
     ],
     ask: "Los dos te miran. ¿Qué propones?",
@@ -413,7 +413,7 @@ export default {
     ask: "Mónica te pregunta qué te llevas de este sábado. ¿Qué respondes?",
     options: [
       { say: "Me llevo una idea: quiero una golondrina, como doña Remedios.", reply: "Pues el lunes a las once. Te apunto en el libro.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
-      { say: "Me llevo las historias. Hoy he aprendido más mirando que tatuando.", reply: "Mirar también es un oficio. Yo miro desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres se ríen.", mood: "laugh" },
+      { say: "Me llevo las historias. Hoy he aprendido más mirando que tatuando.", reply: "Mirar también es un oficio. Yo miro desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen.", mood: "laugh" },
       { say: "Me llevo a La Vieja. ¿Puede trabajar una última vez?", reply: "¿La Vieja? Hace años que no zumba… Vamos a probar.", end: "Mónica saca La Vieja de la vitrina. Zumba como en 1991.", mood: "love" },
     ],
     talk: [

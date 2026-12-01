@@ -5,7 +5,7 @@
 export default {
   abuela: {
     title: "Una deuda bajo la correa",
-    line: "Once en punto. Desde la vitrina del despacho, La Vieja ve entrar a una octogenaria con bastón de nogal, labios pintados y un reloj de hombre que no se quita ni para dormir.",
+    line: "Las once y cuarto. Desde la vitrina del despacho, La Vieja ve entrar a una octogenaria con bastón de nogal, labios pintados y un reloj de hombre que no se quita ni para dormir.",
     dialogue: [
       ["*La Vieja", "Yo zumbaba ya cuando esta señora tenía cuarenta y tantos. Si me hubiera traído entonces su muñeca, me habría ahorrado tres décadas de curiosidad. Dos letras escondidas bajo una correa de cuero: eso, en mi oficio, se llama una deuda."],
       ["remedios", "J. M. Joaquín Mora. Lo conocí en unas verbenas de 1963 y se embarcó para Venezuela sin despedirse. Mi marido murió convencido de que debajo del reloj solo había piel."],
@@ -29,7 +29,7 @@ export default {
   },
   huella: {
     title: "Cuatro almohadillas",
-    line: "Mediodía. Un jubilado de gabardina remolonea en la acera con un chucho anciano que se ha tumbado en el felpudo como quien ocupa un escaño. La Vieja reconoce la escena: hay clientes que tardan más en entrar que en marcharse.",
+    line: "Las doce menos diez. Un jubilado de gabardina remolonea en la acera con un chucho anciano que se ha tumbado en el felpudo como quien ocupa un escaño. La Vieja reconoce la escena: hay clientes que tardan más en entrar que en marcharse.",
     dialogue: [
       ["*La Vieja", "De animales sé poco, pero de despedidas anticipadas, muchísimo. En los noventa me pedían a diario el nombre de una madre enferma o la fecha de un parto que aún no había llegado. La gente se adelanta a la pena para que no la sorprenda."],
       ["fermin", "Tango ya no sube escaleras. El veterinario habla de pocos meses, no de años. Y mi hija sigue insistiendo en que un perro no es motivo para marcarse la piel."],
@@ -53,7 +53,7 @@ export default {
   },
   pareja: {
     title: "Tres semanas de karaoke",
-    line: "A las doce y media, una pareja que se conoció hace tres semanas en un karaoke irrumpe en recepción con la euforia de quien ha decidido algo a las cuatro de la madrugada. La Vieja los observa con la paciencia de una abuela que ha visto demasiados flechazos.",
+    line: "A las doce y media, una pareja que se conoció hace tres semanas en un karaoke irrumpe en recepción con la euforia de quien ha decidido algo de madrugada. La Vieja los observa con la paciencia de una abuela que ha visto demasiados flechazos.",
     dialogue: [
       ["*La Vieja", "Corazones con iniciales, nombres en una cinta, fechas de aniversario: en mis años activos sellé más juramentos que un cura de pueblo. Y luego, con el mismo motor, ayudé a enterrarlos bajo panteras y rosas negras."],
       ["kevin", "Esta vez es distinto. Naiara y yo nos entendimos cantando a dúo una canción horrible. Eso no le pasa a cualquiera."],
@@ -77,7 +77,7 @@ export default {
   },
   menor: {
     title: "Diecisiete años y ocho meses",
-    line: "A la una y cuarto, un muchacho deja sobre el mostrador un documento con la foto de su hermano mayor. Diez minutos después aparece su madre, alertada por un mensaje, y el local se convierte en sala de vistas. La Vieja asiste sin perder detalle.",
+    line: "A la una y diez, un muchacho deja sobre el mostrador un documento con la foto de su hermano mayor. Diez minutos después aparece su madre, alertada por un mensaje, y el local se convierte en sala de vistas. La Vieja asiste sin perder detalle.",
     dialogue: [
       ["*La Vieja", "En mis tiempos, más de un chaval intentó engañarme con bigote pintado y voz grave. Mónica aprendió pronto a mirar las manos: la edad se disimula en la cara, pero las manos la confiesan."],
       ["thiago", "Quería sorprenderla. Su nombre, en el hombro, para su cumpleaños. Mi hermano me prestó el carné; no lo robé."],
@@ -101,7 +101,7 @@ export default {
   },
   vecina: {
     title: "Antecedentes vecinales",
-    line: "A las dos y veinte, la vecina del primero baja en zapatillas con una bandeja de croquetas y la solemnidad de una embajadora. La Vieja la reconoce enseguida: fue la primera persona que quiso echarla del barrio.",
+    line: "A las dos menos cuarto, la vecina del primero baja en zapatillas con una bandeja de croquetas y la solemnidad de una embajadora. La Vieja la reconoce enseguida: fue la primera persona que quiso echarla del barrio.",
     dialogue: [
       ["*La Vieja", "Octubre de 1991. Llevaba dos semanas enchufada cuando esta mujer pegó en el portal un cartel con letra preciosa: «Por la decencia del inmueble». Debo de ser la única máquina con antecedentes vecinales."],
       ["encarna", "Lo recuerdo con vergüenza. Y con cierta admiración, porque la caligrafía era impecable. Lástima que el contenido fuera una sandez."],
@@ -125,7 +125,7 @@ export default {
   },
   marinero: {
     title: "Nueve puertos y ninguna casa",
-    line: "A las tres menos cuarto, un antiguo marino mercante se sienta en la silla de Yoli y se arremanga como quien despliega una carta náutica. La Vieja, que conoce bien ese tipo de brazos, siente algo parecido a la envidia profesional.",
+    line: "A las dos y media, un antiguo marino mercante se sienta en la silla de Yoli y se arremanga como quien despliega una carta náutica. La Vieja, que conoce bien ese tipo de brazos, siente algo parecido a la envidia profesional.",
     dialogue: [
       ["*La Vieja", "Esos trazos no salieron de una máquina eléctrica como yo. Muchos se hicieron a mano, en camarotes, con tinta de imprenta y agujas de coser. Pura artesanía de alta mar; a su lado, soy una aprendiz."],
       ["baltasar", "Lisboa, Valparaíso, Dakar, Manila… Cada uno lleva su cicatriz y su borrachera. El único que no habla del mar es «Rosa», y era un barco."],
@@ -173,7 +173,7 @@ export default {
   },
   tapar: {
     title: "Una ese de más",
-    line: "A las cuatro menos cuarto, un cliente con barba de tres días señala una ese sobrante en su antebrazo. Yoli, que lleva quince años sepultando nombres ajenos, suspira antes de que él termine la frase.",
+    line: "A las cuatro menos diez, un cliente con barba de tres días señala una ese sobrante en su antebrazo. Yoli, que lleva quince años sepultando nombres ajenos, suspira antes de que él termine la frase.",
     dialogue: [
       ["*La Vieja", "Los nombres de amores difuntos son el pan de cada día de cualquier estudio. Lo que nunca había presenciado es un intento de reutilizar uno. Hay que reconocerle a este muchacho cierta vocación por el reciclaje."],
       ["ulises", "Mi ex era Vanessa, con dos eses; mi novia es Vanesa, con una. Si quitamos una letra, ahorramos dinero y disgustos."],
@@ -221,7 +221,7 @@ export default {
   },
   retrato: {
     title: "Fiel a las arrugas",
-    line: "A las cinco y cuarto, Dante despliega sobre la mesa dos fotografías de la misma mujer separadas por medio siglo. La hija prefiere una; la madre, la otra. La Vieja, que nunca supo hacer retratos, observa con la curiosidad de una principiante.",
+    line: "A las cinco y diez, Dante despliega sobre la mesa dos fotografías de la misma mujer separadas por medio siglo. La hija prefiere una; la madre, la otra. La Vieja, que nunca supo hacer retratos, observa con la curiosidad de una principiante.",
     dialogue: [
       ["*La Vieja", "Los retratos llegaron después de mí, con máquinas más finas y pulsos más pacientes. Yo solo entiendo de líneas gruesas. Pero hasta yo veo que la novia de la foto antigua sonríe para la cámara, y la señora de hoy sonríe para alguien."],
       ["chabela", "Si mi hija va a llevarme encima, que sea con el vestido de novia, con cuarenta kilos menos de disgustos."],
@@ -245,7 +245,7 @@ export default {
   },
   jefa: {
     title: "Los trajes también son uniformes",
-    line: "A las seis menos cuarto, un contador de traje gris comprueba que la mujer de la silla contigua es la directora financiera de su empresa. Ella lleva cuatro dibujos visibles; él, ninguno y mucho miedo. La Vieja disfruta del encuentro como de una telenovela.",
+    line: "A las seis menos diez, un contador de traje gris comprueba que la mujer de la silla contigua es la directora financiera de su empresa. Ella lleva cuatro dibujos visibles; él, ninguno y mucho miedo. La Vieja disfruta del encuentro como de una telenovela.",
     dialogue: [
       ["*La Vieja", "En 1993 vino un notario que quería un ancla donde nadie la viera jamás. Mónica lo resumió aquel día con una frase que todavía recuerdo: «Los trajes también son uniformes»."],
       ["gonzalo", "Leonor, yo… pensaba que en contabilidad un tatuaje restaba credibilidad."],
@@ -269,11 +269,11 @@ export default {
   },
   laser: {
     title: "Tribal del noventa y nueve",
-    line: "A las seis y media, mientras el aparato crepita sobre su espalda, una mujer de cuarenta y tantos recuerda la tarde en que cinco amigas eligieron el mismo tribal. Dante maneja el láser; La Vieja, que firmó decenas de dibujos idénticos aquel verano, siente una punzada de culpa.",
+    line: "A las seis y media, mientras el aparato crepita sobre su espalda, una mujer de cuarenta y tantos recuerda la tarde en que cinco amigas eligieron el mismo tribal. Yoli maneja el láser; La Vieja, que firmó decenas de dibujos idénticos aquel verano, siente una punzada de culpa.",
     dialogue: [
       ["*La Vieja", "El verano del noventa y nueve hice tantos tribales que llegué a soñar con ellos. Llegaban en grupos, con la misma foto recortada de una revista. Yo no juzgaba; cobraba por la línea, no por la intención."],
       ["roxana", "Lo gracioso es que ahora mi hija quiere justo el mismo, y yo aquí pagando para que desaparezca."],
-      ["dante", "Las modas giran. Dentro de veinte años alguien estará borrando los diseños minimalistas de hoy."],
+      ["yoli", "Las modas giran. Dentro de veinte años alguien estará borrando los diseños minimalistas de hoy."],
       ["roxana", "No lo odio, ¿eh? Odio haberlo elegido por inercia. Por eso me cuesta prohibírselo a ella."],
     ],
     ask: "Roxana aprovecha una pausa y te pide tu opinión, ya que nadie más se atreve. ¿Qué le dices?",
@@ -293,7 +293,7 @@ export default {
   },
   cicatriz: {
     title: "El dinosaurio escondido",
-    line: "A las siete y cuarto, Mariela despliega sobre el mostrador el dibujo que le hizo su hijo de quince años: una rama de azahar que brota de una cicatriz. Mónica lo examina con lupa y encuentra algo que la madre todavía no ha visto. La Vieja, que nunca tuvo hijos, se emociona igualmente.",
+    line: "A las siete y diez, Mariela despliega sobre el mostrador el dibujo que le hizo su hijo de quince años: una rama de azahar que brota de una cicatriz. Mónica lo examina con lupa y encuentra algo que la madre todavía no ha visto. La Vieja, que nunca tuvo hijos, se emociona igualmente.",
     dialogue: [
       ["*La Vieja", "Mujeres que vuelven de un hospital, he visto pasar muchas por esa puerta. Algunas querían borrar; otras, subrayar. Casi ninguna quería que le hablaran de heroísmo."],
       ["mariela", "No me apetece que nadie me felicite por sobrevivir. Fue la ciencia, no mi coraje."],
@@ -317,7 +317,7 @@ export default {
   },
   seguidores: {
     title: "Trescientos doce seguidores",
-    line: "A las ocho menos diez, una joven con aro de luz y móvil en ristre propone a Bruno un trato: un dibujo gratis a cambio de una mención ante sus trescientos doce seguidores. La Vieja, que pertenece a una época sin pantallas, no entiende el negocio, pero huele el regateo.",
+    line: "A las ocho menos cuarto, una joven con aro de luz y móvil en ristre propone a Bruno un trato: un dibujo gratis a cambio de una mención ante sus trescientos doce seguidores. La Vieja, que pertenece a una época sin pantallas, no entiende el negocio, pero huele el regateo.",
     dialogue: [
       ["*La Vieja", "En mis tiempos, la publicidad era un cliente satisfecho enseñando el brazo en el bar. Funcionaba despacio, pero nadie pretendía que trabajáramos gratis a cambio de aplausos."],
       ["daniela", "Trescientas personas verían tu trabajo. Eso vale más que lo que cuesta una estrella."],
@@ -341,12 +341,12 @@ export default {
   },
   apuesta: {
     title: "El pato rojo",
-    line: "A las ocho y veinticinco, dos amigos de equipos rivales entran discutiendo sobre una apuesta de bar con la seriedad de dos abogados. Uno de ellos lleva el móvil en alto como si fuera una prueba pericial. La Vieja, que ha presenciado muchas derrotas futbolísticas, se frota las bobinas.",
+    line: "A las ocho y veinte, dos amigos de equipos rivales entran discutiendo sobre una apuesta de bar con la seriedad de dos abogados. Uno de ellos lleva el móvil en alto como si fuera una prueba pericial. La Vieja, que ha presenciado muchas derrotas futbolísticas, se frota las bobinas.",
     dialogue: [
       ["*La Vieja", "En 1998 marqué el escudo de un equipo a un hincha del rival por una apuesta perdida. Volvió cada año durante una década, siempre a retocarlo. Decía que era su penitencia, y creo que acabó cogiéndole cariño."],
       ["fede", "Lo dije a las tantas, después de la cuarta cerveza. Eso no tiene validez jurídica."],
-      ["matias", "La tiene en el grupo de amigos, que es un tribunal más severo. Aquí está el video: «Si gana el Norte, me hago el pato del Sur»."],
-      ["yoli", "Y hay un detalle que se les escapa: la novia de Fede es del Norte, y nadie la ha consultado."],
+      ["matias", "La tiene en el grupo de amigos, que es un tribunal más severo. Aquí está el video: «Si gana el Norte, me tatúo su escudo»."],
+      ["yoli", "Y hay un detalle que se les escapa: la novia de Fede es del Racing, como él, y nadie la ha consultado."],
     ],
     ask: "Fede te pide ayuda con cara de condenado mientras Matías sigue grabando. ¿Qué le propones?",
     options: [
@@ -389,7 +389,7 @@ export default {
   },
   despedida: {
     title: "Las del rayo",
-    line: "A las diez menos cuarto irrumpe una despedida de soltera con diademas luminosas, botellas de cava y una novia decidida a que sus cuatro amigas se marquen la fecha de su enlace. La Vieja ha visto muchas despedidas; casi ninguna terminó como había empezado.",
+    line: "A las diez menos veinte irrumpe una despedida de soltera con diademas luminosas, botellas de cava y una novia decidida a que sus cuatro amigas se marquen la fecha de su enlace. La Vieja ha visto muchas despedidas; casi ninguna terminó como había empezado.",
     dialogue: [
       ["*La Vieja", "Las despedidas de soltera son mi género favorito: entran cinco, salen tres, y alguna vuelve al mes pidiendo explicaciones. El cava convierte cualquier ocurrencia en un pacto de sangre."],
       ["marisol", "El catorce de diciembre. Lo quiero en las cinco muñecas. Es el día más importante de mi vida."],
@@ -423,7 +423,7 @@ export default {
     ask: "Mónica te mira con la vitrina abierta y La Vieja entre las manos. ¿Qué respondes?",
     options: [
       { say: "Si me ofrecen algo, que sea una golondrina pequeña. Hoy he aprendido de dónde viene ese pájaro.", reply: "Una golondrina para quien vuelve. Y tú vas a volver; eso lo sabemos todas.", end: "Mónica anota tu nombre en el libro de citas para el próximo sábado. Yoli silba desde el sofá.", mood: "love" },
-      { say: "Lo mejor del día no cabe en la piel. Prefiero que me cuenten cómo empezó todo en 1991.", reply: "Pues acomódate, que hay para rato. Empezó con una vecina furiosa y un cartel muy bien escrito.", end: "Las tres se quedan hasta la una entre anécdotas y risas. Nadie vuelve a mencionar la cena.", mood: "laugh" },
+      { say: "Lo mejor del día no cabe en la piel. Prefiero que me cuenten cómo empezó todo en 1991.", reply: "Pues acomódate, que hay para rato. Empezó con una vecina furiosa y un cartel muy bien escrito.", end: "Las tres personas se quedan hasta la una entre anécdotas y risas. Nadie vuelve a mencionar la cena.", mood: "laugh" },
       { say: "¿Y si La Vieja trabaja una última vez? Dieciocho historias merecen un punto final con su zumbido.", reply: "Hace años que no la enchufo… Venga. Yoli, el brazo. Una línea, nada más.", end: "La Vieja arranca al primer intento y zumba como en 1991. Yoli estrena una línea diminuta, firmada por la reliquia.", mood: "surprised" },
     ],
     talk: [

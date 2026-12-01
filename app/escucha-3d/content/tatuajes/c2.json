@@ -4,7 +4,7 @@
   "items": [
     {
       "id": "abuela",
-      "title": "Mensaje de voz a una hija",
+      "title": "Un audio de cumpleaños",
       "place": "La sala de espera",
       "context": "Antes de pasar a la camilla, una clienta octogenaria graba un audio para alguien de su familia.",
       "speakers": [
@@ -176,7 +176,7 @@
           "q": "¿Por qué acepta un borrón en la huella?",
           "infer": true,
           "options": [
-            "Por coherencia",
+            "Por coherencia con su vida",
             "Porque Yoli no puede hacerlo mejor",
             "Porque así cuesta menos dinero"
           ],
@@ -299,7 +299,7 @@
           "q": "¿Qué tono tiene la última intervención de Kevin?",
           "infer": true,
           "options": [
-            "Irónico",
+            "Irónico, sin mala intención",
             "Resentido con Mónica",
             "Desconfiado hacia Naiara"
           ],
@@ -767,7 +767,7 @@
           "infer": true,
           "options": [
             "Un kanji escrito por un experto",
-            "Un tigre como el de todos",
+            "Un tigre, como el de todos",
             "Unos guantes de boxeo"
           ],
           "answer": 2
@@ -856,7 +856,7 @@
           "infer": true,
           "options": [
             "Porque estudió historia del arte",
-            "Como metáfora",
+            "Como metáfora de lo que propone",
             "Para lucirse ante el cliente"
           ],
           "answer": 1
@@ -973,7 +973,7 @@
           "q": "¿Por qué habla Elena sin parar?",
           "infer": true,
           "options": [
-            "Para enseñar medicina a Bruno",
+            "Para enseñar medicina, como en clase",
             "Porque está muy contenta",
             "Para no marearse"
           ],
@@ -1100,7 +1100,7 @@
           "q": "¿Qué observa Dante en los retratos póstumos?",
           "options": [
             "Que no se parecen",
-            "Que las fotos son de mala calidad",
+            "Que las fotos, en general, son malas",
             "Que tardan más en terminarse"
           ],
           "answer": 0
@@ -1131,7 +1131,7 @@
           "options": [
             "Amenazante y desconfiado",
             "Triste y resignado",
-            "Humorístico"
+            "Humorístico y cariñoso"
           ],
           "answer": 2
         }
@@ -1170,7 +1170,7 @@
       "id": "jefa",
       "title": "Informe confidencial",
       "place": "El salón de tatuaje",
-      "context": "Una directiva cuenta a un subordinado cómo cambió su idea de la imagen profesional.",
+      "context": "Una directiva cuenta a un subordinado cómo evolucionó su idea de la imagen profesional.",
       "speakers": [
         {
           "name": "Leonor",
@@ -1288,7 +1288,7 @@
       "id": "laser",
       "title": "Arqueología de una espalda",
       "place": "La sala del láser",
-      "context": "Una clienta reflexiona con el técnico sobre las modas que se borran y las que regresan.",
+      "context": "Una clienta reflexiona con la tatuadora sobre las modas que se borran y las que regresan.",
       "speakers": [
         {
           "name": "Roxana",
@@ -1296,9 +1296,9 @@
           "voice": "es-SV-LorenaNeural"
         },
         {
-          "name": "Dante",
-          "country": "México",
-          "voice": "es-MX-JorgeNeural"
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
         }
       ],
       "lines": [
@@ -1601,7 +1601,7 @@
           "q": "¿Por qué la abuela resultaría creíble?",
           "infer": true,
           "options": [
-            "No vende nada",
+            "Porque no intenta vender nada",
             "Conoce bien el oficio",
             "Por su edad avanzada"
           ],
@@ -1663,7 +1663,7 @@
       "lines": [
         {
           "s": 0,
-          "text": "Vamos a ver si lo entiendo. El jueves, con cuatro cervezas, Fede prometió tatuarse el escudo del Racing del Sur si ganaba el Deportivo Norte. Ganó el Norte tres a cero. Y ahora Fede sostiene que una promesa con alcohol es nula de pleno derecho."
+          "text": "Vamos a ver si lo entiendo. El jueves, con cuatro cervezas, Fede, que es del Racing del Sur, prometió: «Si gana el Norte, me tatúo su escudo». Ganó el Norte tres a cero. Y ahora Fede sostiene que una promesa con alcohol es nula de pleno derecho."
         },
         {
           "s": 1,
@@ -1675,7 +1675,7 @@
         },
         {
           "s": 0,
-          "text": "Aquí no hay jueces, hay piel. Y en treinta años de apuestas en este puesto he aprendido una cosa: la gente cumple por honor o por miedo a quedar mal. Los primeros salen riéndose. Los segundos vuelven al año para que se lo tape. Pero hay una tercera parte que siempre olvidan."
+          "text": "Aquí no hay jueces, hay piel. Y en veinte años de apuestas en este puesto he aprendido una cosa: la gente cumple por honor o por miedo a quedar mal. Los primeros salen riéndose. Los segundos vuelven al año para que se lo tape. Pero hay una tercera parte que siempre olvidan."
         },
         {
           "s": 1,
@@ -1683,7 +1683,7 @@
         },
         {
           "s": 0,
-          "text": "La que no estaba en el bar. Tu novia es del Norte desde la cuna. Si te tatúas el escudo del Sur en el brazo, la conviertes en rehén de tu apuesta. Y tú, Matías, que grabaste a tu amigo sin permiso y lo vas a enseñar en el grupo de la peña, tampoco sales limpio."
+          "text": "La que no estaba en el bar. Tu novia es del Racing desde la cuna, como tú. Si te tatúas el pato del Norte en el brazo, la conviertes en rehén de tu apuesta. Y tú, Matías, que grabaste a tu amigo sin permiso y lo vas a enseñar en el grupo de la peña, tampoco sales limpio."
         },
         {
           "s": 2,
@@ -1729,7 +1729,7 @@
           "infer": true,
           "options": [
             "Una venganza personal de Yoli",
-            "Simetría irónica",
+            "Una simetría muy irónica",
             "Una multa por grabar"
           ],
           "answer": 1
@@ -1951,7 +1951,7 @@
           "options": [
             "Que piensa separarse",
             "Desconfianza hacia el novio",
-            "Humor realista"
+            "Humor realista y sin drama"
           ],
           "answer": 2
         },
@@ -2079,7 +2079,7 @@
           "options": [
             "Superstición seria",
             "Tristeza contenida",
-            "Humor afectuoso"
+            "Humor afectuoso hacia Yoli"
           ],
           "answer": 2
         }

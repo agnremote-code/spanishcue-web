@@ -46,6 +46,7 @@ export function crossClassDuplicates(questions, sources = otherClassSources()) {
 // written in the item's title or context (which the student reads first).
 const normL = (t) => String(t ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const LEAD = /^(?:(?:es|son|un|una|unos|unas|el|la|los|las|lo|en|de|del|al|a|porque|que|su|sus|con|por|para|muy)\s+)+/;
+const FUNCTION = new Set('para pero como porque cuando donde desde hasta sobre entre todo toda todos todas esta este esto estos estas solo sola mucho mucha muchos muchas poco poca otro otra otros otras tiene tienen tenia quiere quieren hace hacen algo nada nadie ella ellos ellas usted ustedes nunca siempre ahora antes despues tambien porque mismo misma cada vez veces dice dicen decir puede pueden estar esta estan sido eran fue fueron hacer tener'.split(' '));
 export function givenAway(level, file) {
   const out = [];
   for (const item of file.items) {
@@ -57,6 +58,14 @@ export function givenAway(level, file) {
       // Its key content word (the longest word of the answer) is not there either.
       const content = (bare.match(/\p{L}{5,}/gu) ?? []).sort((a, b) => b.length - a.length)[0];
       if (content && seen.includes(` ${content} `)) out.push(`${level} listening ${item.id}: the key word «${content}» of the answer to «${c.q}» is already in the title or context`);
+      // Any content word of 4+ letters that only the key has, and that the student already read in
+      // the title, the context or the question itself, points at the key.
+      const others = c.options.filter((_, i) => i !== c.answer).map((x) => ` ${normL(typeof x === 'string' ? x : x?.es)} `).join(' ');
+      const read = `${seen} ${normL(c.q)} `;
+      for (const w of new Set(full.match(/\p{L}{4,}/gu) ?? [])) {
+        if (FUNCTION.has(w) || w === content || others.includes(` ${w} `)) continue;
+        if (read.includes(` ${w} `)) out.push(`${level} listening ${item.id}: «${w}» in the answer to «${c.q}» is only in the key and already in the title, context or question`);
+      }
     }
   }
   return out;
@@ -76,6 +85,10 @@ export function choiceBalance(level, file) {
   const shortest = choices.filter((c) => { const r = rank(c); return r.key === r.sorted[0]; }).length;
   if (middle / choices.length > 0.4) out.push(`${level} listening: the right answer is the middle-length option in ${middle} of ${choices.length} questions (max 40%)`);
   if (shortest / choices.length < 0.25) out.push(`${level} listening: the right answer is the shortest option in only ${shortest} of ${choices.length} questions (min 25%)`);
+  if (shortest / choices.length > 0.4) out.push(`${level} listening: the right answer is the shortest option in ${shortest} of ${choices.length} questions (max 40%)`);
+  // An option with a comma (a longer, explained answer) is the key about a third of the time, never always or never.
+  const comma = choices.flatMap((c) => c.options.map((o, i) => ({ comma: text(o).includes(','), key: i === c.answer }))).filter((o) => o.comma);
+  if (comma.length >= 4) { const share = comma.filter((o) => o.key).length / comma.length; if (share < 0.25 || share > 0.45) out.push(`${level} listening: options with a comma are the key in ${Math.round(share * 100)}% of cases (${comma.length} such options; 25–45%)`); }
   for (const c of choices) { const r = rank(c); c.options.forEach((o, i) => { if (i !== c.answer && r.len[i] < 0.45 * r.key) out.push(`${level} listening ${c.id}: distractor «${text(o)}» is under 45% of the key's length; it gives the key away`); }); }
   const pos = choices.map((c) => c.answer);
   for (let k = 0; k < 3; k++) { const share = pos.filter((p) => p === k).length / pos.length; if (share < 0.2 || share > 0.4) out.push(`${level} listening: answer position ${k} used in ${Math.round(share * 100)}% of questions (20–40%)`); }
@@ -96,6 +109,16 @@ const ME = '(?:estoy|estaba|estuve|estaría|me siento|me sentí|me sentía|me se
 const ADV = '(?:\\s+(?:muy|tan|más|menos|un poco|bastante|demasiado|algo|siempre|nunca|todavía|ya|tranquilamente|hoy))*[:,]?';
 const genderRe = (link) => new RegExp(`(?<!\\p{L})${link}${ADV}\\s+${ADJ}(?:o|a|os|as)?(?!\\p{L})`, 'iu');
 const YOU_RE = genderRe(YOU), ME_RE = genderRe(ME);
+// «A riesgo de parecer atrevido», «aunque parezca exagerada»: an adjective after parecer said by the student.
+const SEEM_RE = /(?<!\p{L}|(?:le|les|te|me|nos|lo|la|los|las)\s)(?:parecer|parezca|parezco|parecería|pareciera|parecía|parecí)(?:\s+(?:un poco|muy|tan|demasiado|algo|más|menos))?\s+(?!un\b|una\b|que\b|mentira\b|broma\b|idea\b|locura\b)\p{L}{3,}[oa]s?(?=[\s,.;:!?…]|$)/iu;
+// «Las tres ríen» in a scene where the student is the third: a number that counts the student must not take a gender.
+export function countsStudent(text, castSize) {
+  const words = { dos: 2, tres: 3, cuatro: 4 };
+  const m = String(text ?? '').match(/(?<!\p{L}|(?:a|son|de|desde|hasta|hacia|sobre|entre)\s)(?:las|los)\s+(dos|tres|cuatro)(?!\p{L})(?!\s+personas)/iu);
+  // «Las dos» about a mother and her daughter, or «las dos manos», is not about the student.
+  if (!m || /(?<!\p{L})(?:hija|madre|manos|mujeres|partes|fotografías|letras)(?!\p{L})/iu.test(String(text))) return null;
+  return words[m[1].toLowerCase()] === castSize + 1 ? m[0] : null;
+}
 const DOUBLET = /(?<!\p{L})(\p{L}{3,})o(s?) (?:o|y|u) \1a\2(?!\p{L})|(?<!\p{L})(\p{L}{3,})a(s?) (?:o|y|u) \3o\4(?!\p{L})|(?<!\p{L})(?:ti|tú) mism[oa] o (?:de )?(?:ti|tú) mism[oa]|\p{L}o\/a\b|\p{L}\(a\)|\p{L}@/iu;
 const NOUN_YOU = /(?<!\p{L})(?:eres|eras|fuiste|serías|seas|pareces|parecías)\s+(?:todo\s+)?(?:un|una)\s+\p{L}+/iu;
 const TOGETHER = /(?<!\p{L})\p{L}+(?:emos|amos|imos)\s+(?:tú y yo\s+)?junt(?:a|o)s(?!\p{L})|(?<!\p{L})(?:vamos|vayamos|bajemos|subamos)\s+junt(?:a|o)s(?!\p{L})/iu;
@@ -175,6 +198,7 @@ export function genderProblems(text, kind) {
   if (kind === 'npc') return out;
   if (NOUN_YOU.test(t)) out.push(`gendered «${t.match(NOUN_YOU)[0]}»`);
   if (kind === 'me' && ME_RE.test(t)) out.push(`gendered «${t.match(ME_RE)[0]}»`);
+  if (kind === 'me' && SEEM_RE.test(t)) out.push(`gendered «${t.match(SEEM_RE)[0]}»`);
   if (TOGETHER.test(t)) out.push(`gendered «${t.match(TOGETHER)[0]}»`);
   return out;
 }
@@ -228,6 +252,28 @@ export function c1c2Overlap(c1, c2) {
   return out;
 }
 
+// The clock: a time the scene states («son las dos y veinte», «a las ocho y veinte» in the narration)
+// is the scene's own time in STORY, give or take five minutes; a narration may also open with the bare time («Las once y cuarto.»).
+const HOURS = { una: 1, uno: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12 };
+const MINUTES = { 'en punto': 0, 'y cinco': 5, 'y diez': 10, 'y cuarto': 15, 'y quince': 15, 'y veinte': 20, 'y veinticinco': 25, 'y media': 30, 'y treinta': 30, 'y cuarenta': 40, 'y cuarenta y cinco': 45, 'y cincuenta': 50, 'menos veinticinco': -25, 'menos veinte': -20, 'menos cuarto': -15, 'menos diez': -10, 'menos cinco': -5 };
+const CLOCK = new RegExp(`(?<!\\p{L})(son|es|a)\\s+la(?:s)?\\s+(${Object.keys(HOURS).join('|')})(?:\\s+(${Object.keys(MINUTES).sort((a, b) => b.length - a.length).join('|')}))?(?!\\p{L})`, 'giu');
+export function clockProblems(text, time, narration) {
+  const out = [];
+  if (!time) return out;
+  const [h, m] = time.split(':').map(Number), at = (h % 12) * 60 + m;
+  const opening = narration ? String(text ?? '').match(new RegExp(`^(?:las?\\s+)?(${Object.keys(HOURS).join('|')})(?:\\s+(${Object.keys(MINUTES).sort((a, b) => b.length - a.length).join('|')}))?[.,]`, 'iu')) : null;
+  if (/^mediod[ií]a\b|^a media (?:tarde|mañana)|^a primera hora|^pasadas las/iu.test(String(text ?? '').trim()) && narration) out.push(`«${String(text).trim().split(/[,.]/)[0]}» is vague; open with the scene's time ${time}`);
+  const hits = [...String(text ?? '').matchAll(CLOCK)];
+  if (opening) hits.push([opening[0], 'son', opening[1], opening[2]]);
+  for (const hit of hits) {
+    if (hit[1].toLowerCase() === 'a' && !narration) continue; // «el lunes a las once» is an appointment, not now
+    const said = (HOURS[hit[2].toLowerCase()] % 12) * 60 + (MINUTES[(hit[3] ?? 'en punto').toLowerCase()] ?? 0);
+    const d = Math.min(Math.abs(said - at), 720 - Math.abs(said - at));
+    if (d > 5) out.push(`«${hit[0]}» is ${d} minutes away from the scene's time ${time}`);
+  }
+  return out;
+}
+
 export function checkLevel(level, content) {
   const out = [];
   const bad = (where, message) => out.push(`${level} ${where}: ${message}`);
@@ -276,6 +322,11 @@ export function checkLevel(level, content) {
     if (new Set(talk.map((q) => es(q).toLocaleLowerCase('es'))).size !== talk.length) bad(at, 'talk questions repeat');
     if (talk.filter((q) => TRAVEL.test(es(q))).length > 2) bad(at, 'more than 2 of the 5 talk questions stay in the studio; move them to the student\'s life');
     if (!['A0', 'A1', 'A2'].includes(level)) for (const q of talk) if (EITHER_OR.test(es(q).trim())) bad(at, `talk «${es(q)}» is an either/or question; make it open`);
+    const speakers = new Set(dialogue.map((d) => d[0]).filter((w) => !String(w).startsWith('*'))).size;
+    for (const o of options) for (const k of ['reply', 'end']) { const hit = countsStudent(es(o?.[k]), speakers); if (hit) bad(at, `option ${k} «${hit}» counts the student with a gender; write «las tres personas»`); }
+    for (const k of ['line', 'ask']) { const hit = countsStudent(es(s[k]), speakers); if (hit) bad(at, `${k} «${hit}» counts the student with a gender`); }
+    for (const p of clockProblems(es(s.line), story.time, true)) bad(at, `line: ${p}`);
+    for (const t of [es(s.ask), ...dialogue.map((d) => es(d[1])), ...options.flatMap((o) => [es(o?.say), es(o?.reply), es(o?.end)])]) for (const p of clockProblems(t, story.time, false)) bad(at, p);
     const list = Array.isArray(s.words) ? s.words : [];
     if (list.length < 4 || list.length > 6 || !list.every(word)) bad(at, `words needs 4 to 6 entries${a0 || level === 'A1' ? ', each { es, en }' : ''}`);
   }
@@ -328,6 +379,7 @@ async function main() {
     const file = JSON.parse(readFileSync(`app/escucha-3d/content/tatuajes/${level.toLowerCase()}.json`, 'utf8'));
     for (const item of file.items) for (const o of item.open ?? []) asked.push([o.q, `${level} listening ${item.id} open`]);
     problems.push(...choiceBalance(level, file));
+    for (const item of file.items) { const time = STORY.find((s) => s.id === item.id)?.time; for (const p of clockProblems(item.context, time, true)) problems.push(`${level} listening ${item.id} context: ${p}`); for (const l of item.lines ?? []) for (const p of clockProblems(l.text, time, false)) problems.push(`${level} listening ${item.id} line: ${p}`); }
     problems.push(...givenAway(level, file));
   }
   for (const [key, p] of Object.entries(INVITADOS)) for (const k of ['basicAsk', 'midAsk', 'highAsk']) asked.push([typeof p[k] === 'string' ? p[k] : p[k]?.es ?? '', `invitados ${key} ${k}`]);

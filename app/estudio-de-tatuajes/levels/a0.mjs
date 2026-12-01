@@ -58,16 +58,16 @@ export default {
     ],
     ask: t("Los dos te miran. ¿Qué propones?", "They both look at you. What do you suggest?"),
     options: [
-      { say: t("¿Y un dibujo pequeño? Un micrófono, por ejemplo.", "And a small drawing? A microphone, for example."), reply: t("¡Sí! Nos conocemos en un karaoke.", "Yes! We met at a karaoke."), end: t("Kevin y Naiara tienen un micrófono pequeño en la muñeca. Sin nombres.", "Kevin and Naiara have a small microphone on their wrists. No names."), mood: "smile" },
-      { say: t("Escriben los nombres en un papel. Despacio.", "You write the names on paper. Slowly."), reply: t("K-E-V-I-N. ¡Con v! Perdón, amor.", "K-E-V-I-N. With a v! Sorry, love."), end: t("Después de tres papeles, los nombres están bien. Los dos tienen su tatuaje.", "After three pieces of paper, the names are right. They both have their tattoo."), mood: "love" },
+      { say: t("¿Y un dibujo pequeño? Un micrófono, por ejemplo.", "And a small drawing? A microphone, for example."), reply: t("¡Sí! Nos conocimos en un karaoke.", "Yes! We met at a karaoke."), end: t("Kevin y Naiara tienen un micrófono pequeño en la muñeca. Sin nombres.", "Kevin and Naiara have a small microphone on their wrists. No names."), mood: "smile" },
+      { say: t("Escriban los nombres en un papel, despacio.", "Write the names on a piece of paper, slowly."), reply: t("K-E-V-I-N. ¡Con v! Perdón, amor.", "K-E-V-I-N. With a v! Sorry, love."), end: t("Después de tres papeles, los nombres están bien. Los dos tienen su tatuaje.", "After three pieces of paper, the names are right. They both have their tattoo."), mood: "love" },
       { say: t("Tengo una idea: un vale para dentro de tres meses.", "I have an idea: a voucher for three months from now."), reply: t("¿Tres meses? Bueno… es poco tiempo, ¿no?", "Three months? Well… it is not a long time, right?"), end: t("La pareja se va con el vale. Si están juntos en tres meses, vuelven.", "The couple leaves with the voucher. If they are together in three months, they come back."), mood: "worried" },
     ],
     talk: [
       t("¿Dónde conoces a gente nueva?", "Where do you meet new people?"),
-      t("¿Tu nombre tiene una letra difícil?", "Does your name have a difficult letter?"),
+      t("¿Qué letra de tu nombre es difícil?", "Which letter of your name is difficult?"),
       t("¿Qué haces con tu pareja o tus amigos el sábado?", "What do you do with your partner or your friends on Saturday?"),
       t("¿Qué regalo pequeño te gusta recibir?", "What small present do you like to receive?"),
-      t("¿Cuánto tiempo tarda en ser amigo alguien nuevo?", "How long does it take for someone new to become a friend?"),
+      t("¿Cuánto tiempo necesitas para tener un amigo nuevo?", "How long do you need to have a new friend?"),
     ],
     words: [t("el sofá", "the sofa"), t("los novios", "the couple, boyfriend and girlfriend"), t("el nombre", "the name"), t("el brazo", "the arm"), t("el vale", "the voucher")],
   },
@@ -75,7 +75,7 @@ export default {
     title: t("Un carné con barba", "An ID with a beard"),
     line: t("Un chico joven está en el mostrador. Tiene un carné en la mano. En la foto, el chico tiene barba. Él no tiene barba.", "A young boy is at the counter. He has an ID card in his hand. In the photo, the boy has a beard. He does not have a beard."),
     dialogue: [
-      ["thiago", t("Hola. Tengo diecinueve años. Mira, aquí está mi carné.", "Hi. I am nineteen. Look, here is my ID.")],
+      ["thiago", t("Hola. Tengo veintiún años. Mira, aquí está mi carné.", "Hi. I am twenty-one. Look, here is my ID.")],
       ["thiago", t("Quiero «Mamá» con una rosa. Es para mi madre.", "I want “Mamá” with a rose. It is for my mother.")],
       ["liliana", t("¿Thiago? ¡Estoy en el café de enfrente! ¡Te veo!", "Thiago? I'm in the café across the street! I can see you!")],
     ],
@@ -86,7 +86,7 @@ export default {
       { say: t("Este carné no es tuyo. Es de tu hermano.", "This ID is not yours. It is your brother's."), reply: t("¿Cómo lo sabes? ¿Por la barba?", "How do you know? Because of the beard?"), end: t("Thiago se va con el carné de su hermano. Aquí no funciona.", "Thiago leaves with his brother's ID. It does not work here."), mood: "angry" },
     ],
     talk: [
-      t("¿A qué edad tienes tu primer carné?", "At what age do you get your first ID card?"),
+      t("¿A qué edad tuviste tu primer carné?", "At what age did you get your first ID card?"),
       t("¿Qué flor te gusta para tu madre?", "What flower do you like for your mother?"),
       t("¿Qué haces el día de la madre?", "What do you do on Mother's Day?"),
       t("¿Quién en tu familia tiene barba?", "Who in your family has a beard?"),
@@ -121,7 +121,7 @@ export default {
     line: t("Un señor mayor mira los dibujos de la pared. Tiene muchos tatuajes en los brazos. Es marinero.", "An old man looks at the drawings on the wall. He has many tattoos on his arms. He is a sailor."),
     dialogue: [
       ["baltasar", t("Soy Baltasar. Tengo nueve tatuajes. Uno por cada puerto.", "I am Baltasar. I have nine tattoos. One for each port.")],
-      ["baltasar", t("Este corazón dice «Rosa». Mi mujer se llama Carmen. Rosa es mi primer barco.", "This heart says “Rosa”. My wife is called Carmen. Rosa is my first boat.")],
+      ["baltasar", t("Este corazón dice «Rosa». Mi mujer se llama Carmen. Rosa fue mi primer barco.", "This heart says “Rosa”. My wife is called Carmen. Rosa was my first boat.")],
       ["yoli", t("¿Y tu mujer lo cree?", "And does your wife believe it?")],
     ],
     ask: t("Baltasar ríe. ¿Qué le propones?", "Baltasar laughs. What do you suggest to him?"),
@@ -280,7 +280,7 @@ export default {
     title: t("Un dibujo de Lucas", "A drawing by Lucas"),
     line: t("En la mesa de dibujo hay una mujer con un papel. Tiene una cicatriz en el pecho. El dibujo es de su hijo.", "At the drawing table there is a woman with a piece of paper. She has a scar on her chest. The drawing is by her son."),
     dialogue: [
-      ["mariela", t("Soy Mariela. Tengo una cicatriz de una operación. Mi hijo Lucas hace este dibujo para mí.", "I am Mariela. I have a scar from an operation. My son Lucas made this drawing for me.")],
+      ["mariela", t("Soy Mariela. Tengo una cicatriz de una operación. Mi hijo Lucas hizo este dibujo para mí.", "I am Mariela. I have a scar from an operation. My son Lucas made this drawing for me.")],
       ["monica", t("Es una rama con flores blancas. Y… ¿esto es un dinosaurio?", "It is a branch with white flowers. And… is this a dinosaur?")],
       ["mariela", t("¡Sí! Lucas tiene quince años. Es su broma.", "Yes! Lucas is fifteen. It is his joke.")],
     ],
@@ -326,8 +326,8 @@ export default {
     title: t("El escudo del rival", "The rival's crest"),
     line: t("En el patio hay dos amigos. Uno está triste. El otro ríe mucho.", "In the courtyard there are two friends. One is sad. The other laughs a lot."),
     dialogue: [
-      ["fede", t("Soy Fede. Mi equipo es el Racing del Sur. Pierdo una apuesta.", "I am Fede. My team is Racing del Sur. I lose a bet.")],
-      ["matias", t("¡Tres a cero! Ahora él tiene el escudo de mi equipo en la piel.", "Three–nil! Now he gets my team's crest on his skin.")],
+      ["fede", t("Soy Fede. Mi equipo es el Racing del Sur. Hoy pago una apuesta.", "I am Fede. My team is Racing del Sur. Today I pay off a bet.")],
+      ["matias", t("¡Tres a cero para el Norte! Ahora él lleva el escudo de mi equipo en la piel.", "Three–nil to Norte! Now he wears my team's crest on his skin.")],
       ["fede", t("Pero yo odio ese equipo…", "But I hate that team…")],
     ],
     ask: t("Fede te mira. ¿Qué propones?", "Fede looks at you. What do you suggest?"),
@@ -402,7 +402,7 @@ export default {
     ask: t("Mónica te pregunta: «¿Y tú? ¿Qué tatuaje quieres?» ¿Qué dices?", "Mónica asks you: “And you? What tattoo do you want?” What do you say?"),
     options: [
       { say: t("Una golondrina, como Doña Remedios.", "A swallow, like Doña Remedios."), reply: t("¡Buena elección! Vuela lejos y siempre vuelve.", "Good choice! It flies far and always comes back."), end: t("Mónica apunta tu nombre en el libro. Tu cita es el lunes.", "Mónica writes your name in the book. Your appointment is on Monday."), mood: "smile" },
-      { say: t("Ninguno. Me gusta mirar.", "None. I like watching."), reply: t("Mirar también es un arte. Yo miro desde 1991.", "Watching is an art too. I have been watching since 1991."), end: t("Mónica cierra el libro. Las tres ríen en el despacho.", "Mónica closes the book. The three of you laugh in the office."), mood: "laugh" },
+      { say: t("Ninguno. Me gusta mirar.", "None. I like watching."), reply: t("Mirar también es un arte. Yo miro desde 1991.", "Watching is an art too. I have been watching since 1991."), end: t("Mónica cierra el libro. Las tres personas del despacho se ríen.", "Mónica closes the book. The three of you laugh in the office."), mood: "laugh" },
       { say: t("Una máquina pequeña, como La Vieja.", "A small machine, like La Vieja."), reply: t("¿La Vieja en tu piel? Me encanta.", "La Vieja on your skin? I love it."), end: t("Mónica abre la vitrina. La Vieja trabaja una última vez.", "Mónica opens the glass case. La Vieja works one last time."), mood: "love" },
     ],
     talk: [

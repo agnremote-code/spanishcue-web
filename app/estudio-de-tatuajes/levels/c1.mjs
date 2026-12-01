@@ -4,7 +4,7 @@
 export default {
   abuela: {
     title: "Demasiado algo para alguien",
-    line: "La jornada arranca a las once con una clienta que desmiente cualquier estadística: ochenta años, abrigo morado y la convicción tranquila de quien ya no necesita permiso. Mientras se seca la plantilla, se acomoda en el sofá y conversa con la dueña como si se conocieran de toda la vida.",
+    line: "La jornada arranca a las once y cuarto con una clienta que desmiente cualquier estadística: ochenta años, abrigo morado y la convicción tranquila de quien ya no necesita permiso. Mientras se seca la plantilla, se acomoda en el sofá y conversa con la dueña como si se conocieran de toda la vida.",
     dialogue: [
       ["remedios", "Opiniones hay siempre, hija. Con veintidós años me dijeron que era demasiado joven para casarme. Viuda y apuntada a bailar, demasiado indecente. Ahora dirán que una mujer de ochenta con un tatuaje es una vieja loca. Llevo toda la vida siendo demasiado algo para alguien."],
       ["remedios", "Me tapé estas letras con un reloj durante sesenta años, que es lo más irónico que se puede hacer: esconder el pasado con algo que mide el tiempo."],
@@ -14,7 +14,7 @@ export default {
     ask: "Remedios te pide que medies entre el pasado escondido y la golondrina que quiere hoy. ¿Qué le planteas?",
     options: [
       { say: "Por mucho que haya cambiado, ese secreto le pertenece. Yo dejaría que la golondrina lo cubriera, sin dar explicaciones a nadie.", reply: "No es que me avergüence, es que hay cosas que no se exhiben. Me has entendido perfectamente.", end: "La golondrina cubre las iniciales. Remedios vuelve a ponerse el reloj, ahora en la otra muñeca, por pura coquetería.", mood: "smile" },
-      { say: "A riesgo de parecer atrevido, yo haría que la golondrina saliera de las letras: lo que fue a los diecinueve también cuenta.", reply: "Exacto. No voy a corregir a aquella muchacha; voy a dejarla volar.", end: "La golondrina parte de «J. M.» rumbo a la mano. El reloj se queda para siempre en el fondo del bolso.", mood: "love" },
+      { say: "Aunque parezca un atrevimiento, yo haría que la golondrina saliera de las letras: lo que fue a los diecinueve también cuenta.", reply: "Exacto. No voy a corregir a aquella muchacha; voy a dejarla volar.", end: "La golondrina parte de «J. M.» rumbo a la mano. El reloj se queda para siempre en el fondo del bolso.", mood: "love" },
       { say: "Quizá antes convendría hablarlo con su hija. Un secreto revelado por sorpresa puede doler más que el propio secreto.", reply: "Puede que tengas razón, aunque me temo que Elvira va a montar un drama de los suyos.", end: "La hija irrumpe furiosa, hojea el catálogo y acaba tatuándose. Remedios se marcha con una cita para el lunes.", mood: "surprised" },
     ],
     talk: [
@@ -28,7 +28,7 @@ export default {
   },
   huella: {
     title: "Jerarquía y gratitud",
-    line: "Pasadas las doce, un viudo discute en la acera el sentido de un homenaje que su hija considera fuera de lugar. A sus pies, un perro de quince años, de hocico canoso, se niega a cruzar el umbral de un local que zumba como una colmena.",
+    line: "A las doce menos diez, un viudo discute en la acera el sentido de un homenaje que su hija considera fuera de lugar. A sus pies, un perro de quince años, de hocico canoso, se niega a cruzar el umbral de un local que zumba como una colmena.",
     dialogue: [
       ["fermin", "Mi hija opina que tatuarse un perro es infantil, que los recuerdos de verdad son las personas. Hasta insinuó que era una falta de respeto hacia su madre."],
       ["fermin", "Confunde jerarquía con gratitud. A mi mujer la llevo en todo: en cómo doblo las camisas, en las recetas que todavía me salen mal. A Tango le debo otra cosa: me sacó de casa cuando no quería ver a nadie. No sustituye a nadie; me devolvió a los demás."],
@@ -52,7 +52,7 @@ export default {
   },
   pareja: {
     title: "Contra el paternalismo",
-    line: "A mediodía, una pareja de enamorados recientes escucha con creciente impaciencia la experiencia de la dueña del estudio. Ellos han venido a sellar una promesa; ella insiste en hablarles de estadísticas.",
+    line: "A las doce y media, una pareja de enamorados recientes escucha con creciente impaciencia la experiencia de la dueña del estudio. Ellos han venido a sellar una promesa; ella insiste en hablarles de estadísticas.",
     dialogue: [
       ["naiara", "Mónica, sinceramente, me parece un poco paternalista que nos digas lo que tenemos que tatuarnos. Somos adultos."],
       ["monica", "Tienes toda la razón, y pueden tatuarse lo que quieran. Solo les cuento lo que he visto: en treinta años he cubierto más nombres de parejas que de cualquier otra cosa. Nadie entra aquí pensando que se va a equivocar."],
@@ -100,7 +100,7 @@ export default {
   },
   vecina: {
     title: "Un prejuicio con buena ortografía",
-    line: "A primera hora de la tarde, la vecina más antigua del edificio baja con una disculpa pendiente y un plato de croquetas. Durante treinta y cinco años ha sido la oposición más tenaz del estudio; hoy viene, según dice, a firmar un armisticio.",
+    line: "A las dos menos cuarto, la vecina más antigua del edificio baja con una disculpa pendiente y un plato de croquetas. Durante treinta y cinco años ha sido la oposición más tenaz del estudio; hoy viene, según dice, a firmar un armisticio.",
     dialogue: [
       ["encarna", "En el noventa y uno fui yo quien recogió firmas para que cerraran el estudio. Dije en la reunión de vecinos que esto atraería a gente de mal vivir."],
       ["encarna", "Mi juicio era un prejuicio con buena ortografía. Me imaginaba delincuentes y lo que vi entrar fue a una enfermera, a un panadero, a una profesora de mi nieta."],
@@ -123,7 +123,7 @@ export default {
   },
   marinero: {
     title: "Credenciales y ausencias",
-    line: "A media tarde, un marinero jubilado reflexiona en voz alta en la silla de Yoli sobre lo que cuentan sus tatuajes. Cada ancla y cada golondrina corresponde a un puerto; ninguno, admite, corresponde a su casa.",
+    line: "A las dos y media, un marinero jubilado reflexiona en voz alta en la silla de Yoli sobre lo que cuentan sus tatuajes. Cada ancla y cada golondrina corresponde a un puerto; ninguno, admite, corresponde a su casa.",
     dialogue: [
       ["baltasar", "En mi época, un ancla quería decir que habías cruzado el Atlántico; una golondrina, que habías navegado cinco mil millas. No eran adornos, eran credenciales."],
       ["baltasar", "El de «Rosa», mi primer barco, fue el único personal, y casi me cuesta el matrimonio. Cuando Carmen por fin creyó que era un pesquero, me dijo: «Lo grave no es que pensara que era una mujer. Lo grave es que te tatuaste el barco y a mí nunca»."],
@@ -221,7 +221,7 @@ export default {
     line: "A las cinco y diez, una hija, su madre y el retratista negocian qué significa ser fiel a un rostro. Sobre la mesa, la foto de una boda de 1975 compite con una mujer de setenta y dos años que se niega a parecerse a sí misma.",
     dialogue: [
       ["chabela", "Insisto, Dante. Si voy a estar en el brazo de mi hija para siempre, quiero que me recuerde guapa, no vieja."],
-      ["dante", "El problema es que usted ha decidido que esas dos palabras son contrarias. En treinta años de retratos, las caras que más me han costado no son las arrugadas, son las que fingen."],
+      ["dante", "El problema es que usted ha decidido que esas dos palabras son contrarias. En diez años de retratos, las caras que más me han costado no son las arrugadas, son las que fingen."],
       ["patricia", "Yo no quiero a la novia de 1975. A esa no la conocí. Quiero a la que me esperó despierta, a la que se enfadó conmigo y luego me hizo sopa."],
       ["chabela", "Es fácil decirlo con la piel lisa. Ustedes no saben lo que es mirarse al espejo y no reconocerse."],
     ],
@@ -266,10 +266,10 @@ export default {
   },
   laser: {
     title: "Herencia en tinta",
-    line: "A las seis y media, una clienta conversa con Dante sobre modas, arrepentimientos y su hija universitaria mientras el láser le recorre la espalda. Entre disparo y disparo, reflexiona sobre una ironía que no deja de divertirla.",
+    line: "A las seis y media, una clienta conversa con Yoli sobre modas, arrepentimientos y su hija universitaria mientras el láser le recorre la espalda. Entre disparo y disparo, reflexiona sobre una ironía que no deja de divertirla.",
     dialogue: [
       ["roxana", "Lo paradójico es que estoy pagando por borrar lo mismo que mi hija quiere pagar por hacerse."],
-      ["dante", "La moda es un péndulo. Lo que se borra en una generación vuelve en la siguiente con otro nombre."],
+      ["yoli", "La moda es un péndulo. Lo que se borra en una generación vuelve en la siguiente con otro nombre."],
       ["roxana", "Mi madre me dijo en 1999 que me arrepentiría, y acertó, pero por un motivo que ella no imaginaba. No me arrepiento del dibujo; me arrepiento de no haberlo elegido yo. Lo elegimos cinco amigas en una tarde, como quien compra el mismo bolso."],
       ["roxana", "A mi hija le he puesto una condición: que me explique por qué lo quiere sin decir «todo el mundo»."],
     ],
@@ -341,9 +341,9 @@ export default {
     line: "A las ocho y veinte, dos hinchas rivales y la tatuadora discuten el valor de una promesa hecha entre risas. Uno sostiene que el alcohol la anula; el otro esgrime un video como prueba irrefutable.",
     dialogue: [
       ["fede", "Una apuesta hecha con cuatro cervezas no es un contrato. Es una broma con testigos."],
-      ["matias", "Pues los testigos estamos aquí, y la broma la grabé. «Si gana el Norte, me tatúo el escudo del Sur». Palabra por palabra."],
+      ["matias", "Pues los testigos estamos aquí, y la broma la grabé. «Si gana el Norte, me tatúo su escudo». Palabra por palabra."],
       ["yoli", "La gente cumple las apuestas por honor o por miedo a quedar mal. Los primeros salen riéndose. Los segundos vuelven al año para taparlo."],
-      ["yoli", "Pero hay una tercera parte que nadie menciona: tu novia es del Norte. Tatuarte el escudo rival la mete a ella en tu apuesta sin preguntarle."],
+      ["yoli", "Pero hay una tercera parte que nadie menciona: tu novia es del Racing, como tú. Tatuarte el escudo rival la mete a ella en tu apuesta sin preguntarle."],
     ],
     ask: "Fede y Matías te piden un veredicto que respete a todas las partes, incluida la ausente. ¿Cuál es?",
     options: [
@@ -419,7 +419,7 @@ export default {
     ask: "Mónica te devuelve la pregunta de Yoli. ¿Qué respondes?",
     options: [
       { say: "Que también decidieron algo. Y que yo también he decidido: quiero una golondrina, como la de doña Remedios.", reply: "Pues el lunes a las once. Otra decisión tomada por dentro que hoy queda por escrito.", end: "Mónica anota tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
-      { say: "Que si solo contáramos agujas, este oficio sería una fábrica. Hoy he aprendido más escuchando que mirando.", reply: "Me estás preparando para perder la apuesta… y me da igual perderla.", end: "Mónica cierra el libro sin contar. En el despacho, las tres se ríen hasta tarde.", mood: "laugh" },
+      { say: "Que si solo contáramos agujas, este oficio sería una fábrica. Hoy he aprendido más escuchando que mirando.", reply: "Me estás preparando para perder la apuesta… y me da igual perderla.", end: "Mónica cierra el libro sin contar. En el despacho, las tres personas se ríen hasta tarde.", mood: "laugh" },
       { say: "Que La Vieja lo ha escuchado todo y merece despedir el día trabajando una última vez.", reply: "Hace años que no zumba. Si se estropea, la culpa será tuya.", end: "Mónica saca La Vieja de la vitrina. Zumba exactamente igual que en 1991.", mood: "love" },
     ],
     talk: [

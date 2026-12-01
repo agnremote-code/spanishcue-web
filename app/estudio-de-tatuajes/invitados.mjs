@@ -167,9 +167,9 @@ export const INVITADOS = {
     who: { es: 'Se desmayó aquí en 2019 y hoy vuelve a intentarlo', en: 'He fainted here in 2019 and today he is trying again' },
     basic: { es: 'En 2019 me desmayé aquí. Hoy vuelvo. Quiero terminar mi tatuaje. Es media luna.', en: 'In 2019 I fainted here. Today I come back. I want to finish my tattoo. It is half a moon.' },
     basicAsk: { es: '¿Qué cosa intentas otra vez después de un error?', en: 'What do you try again after a mistake?' },
-    mid: 'En 2019 me desmayé a los tres minutos y me quedó media luna en el hombro. Literalmente: la mitad. Durante seis años he dicho que era un diseño minimalista. Hoy vengo a terminarla. He desayunado bien, he dormido ocho horas y he traído caramelos. Yoli dice que si me caigo otra vez, me deja la luna en cuarto creciente para siempre.',
+    mid: 'En 2019 me desmayé a los tres minutos y me quedó media luna en el hombro. Literalmente: la mitad. Durante siete años he dicho que era un diseño minimalista. Hoy vengo a terminarla. He desayunado bien, he dormido ocho horas y he traído caramelos. Yoli dice que si me caigo otra vez, me deja la luna en cuarto creciente para siempre.',
     midAsk: '¿Qué proyecto dejaste a medias y te gustaría terminar?',
-    high: 'Durante seis años he defendido con total seriedad que mi media luna era una declaración estética sobre lo inacabado. Mentira, claro: me desmayé. Lo divertido es que la gente me creía y hasta me felicitaba. Hoy vuelvo a terminarla, aunque una parte de mí ya le ha cogido cariño a la versión a medias. Quizá esa sea la lección: a veces la excusa que inventamos acaba diciendo algo verdadero sobre nosotros.',
+    high: 'Durante siete años he defendido con total seriedad que mi media luna era una declaración estética sobre lo inacabado. Mentira, claro: me desmayé. Lo divertido es que la gente me creía y hasta me felicitaba. Hoy vuelvo a terminarla, aunque una parte de mí ya le ha cogido cariño a la versión a medias. Quizá esa sea la lección: a veces la excusa que inventamos acaba diciendo algo verdadero sobre nosotros.',
     highAsk: '¿Qué historia inventada sobre ti terminó pareciendo verdad?',
   },
 };

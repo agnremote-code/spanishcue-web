@@ -65,7 +65,7 @@
           "options": [
             "Corto y difícil",
             "Feliz",
-            "Bastante aburrido, aunque tranquilo"
+            "Aburrido pero tranquilo"
           ],
           "answer": 1
         },
@@ -157,7 +157,7 @@
           "q": "¿Dónde encontró Fermín al perro?",
           "options": [
             "En la playa, en verano",
-            "Junto a un contenedor",
+            "Junto a un contenedor, en una caja",
             "En una tienda de animales"
           ],
           "answer": 1
@@ -507,8 +507,8 @@
         {
           "q": "¿Cuántas quejas puso Encarna?",
           "options": [
-            "Una",
-            "Dos",
+            "Solo una",
+            "Dos, en realidad",
             "Cuatro, todas el mismo año"
           ],
           "answer": 1
@@ -739,8 +739,8 @@
           "q": "¿Cuánto tiempo vivió Bruno en Osaka?",
           "options": [
             "Seis meses, con una beca",
-            "Diez años",
-            "Dos años"
+            "Diez años enteros",
+            "Dos años, antes de esto"
           ],
           "answer": 2
         },
@@ -952,8 +952,8 @@
           "q": "¿Qué tipo de cirujana es Elena?",
           "options": [
             "Plástica, de cara",
-            "De huesos",
-            "Cardiaca"
+            "De huesos y de rodillas",
+            "Cardiaca, de corazones"
           ],
           "answer": 2
         },
@@ -1048,7 +1048,7 @@
         },
         {
           "s": 2,
-          "text": "Doña Chabela, si uso esa foto, el tatuaje será de una mujer de veinticinco años que su hija no conoció."
+          "text": "Doña Chabela, si uso esa foto, el tatuaje será de una mujer de veintiún años que su hija no conoció."
         },
         {
           "s": 1,
@@ -1076,9 +1076,9 @@
         {
           "q": "¿De qué año es la foto de la boda?",
           "options": [
-            "De 1985",
+            "De 1985 o 1986",
             "De 1957, en el pueblo",
-            "De 1975"
+            "De 1975, con veintiún años"
           ],
           "answer": 2
         },
@@ -1258,15 +1258,15 @@
           "voice": "es-SV-LorenaNeural"
         },
         {
-          "name": "Dante",
-          "country": "México",
-          "voice": "es-MX-JorgeNeural"
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
         }
       ],
       "lines": [
         {
           "s": 0,
-          "text": "Me lo hice en 1999, con veintiún años. Era la moda: todas mis amigas tenían un tribal o un delfín. Yo me quedé con el tribal porque me parecía más rebelde."
+          "text": "Me lo hice en 1999, con veinte años. Era la moda: todas mis amigas tenían un tribal o un delfín. Yo me quedé con el tribal porque me parecía más rebelde."
         },
         {
           "s": 1,
@@ -1309,7 +1309,7 @@
           "answer": 0
         },
         {
-          "q": "¿Qué le advierte Dante?",
+          "q": "¿Qué le advierte Yoli?",
           "options": [
             "Que es muy caro",
             "Que no se borra",
@@ -1318,7 +1318,7 @@
           "answer": 2
         },
         {
-          "q": "¿Qué aconseja Dante sobre la hija?",
+          "q": "¿Qué aconseja Yoli sobre la hija?",
           "options": [
             "Prohibírselo",
             "Dejarla",
@@ -1423,7 +1423,7 @@
           "q": "¿Desde cuándo esconde Lucas dinosaurios?",
           "options": [
             "Desde los cuatro años",
-            "Desde el año pasado",
+            "Desde hace dos años",
             "Desde la operación de su madre"
           ],
           "answer": 0
@@ -1581,9 +1581,9 @@
     },
     {
       "id": "apuesta",
-      "title": "El pato con botas",
+      "title": "Rivales en el patio",
       "place": "El puesto de Yoli",
-      "context": "Dos aficionados rivales llegan juntos después del partido del sábado.",
+      "context": "Dos aficionados rivales llegan juntos al día siguiente del partido.",
       "speakers": [
         {
           "name": "Fede",
@@ -1604,7 +1604,7 @@
       "lines": [
         {
           "s": 1,
-          "text": "Yoli, este señor dijo el jueves: «Si gana el Deportivo Norte, me tatúo el escudo del Racing del Sur». Y ganó el Norte tres a cero."
+          "text": "Yoli, este señor dijo el jueves: «Si gana el Norte, me tatúo su escudo». Y ayer ganó el Norte tres a cero."
         },
         {
           "s": 0,
@@ -1616,7 +1616,7 @@
         },
         {
           "s": 0,
-          "text": "No hace falta. Pero el escudo es un pato rojo con botas, el más feo de la liga. Y mi novia es del Norte."
+          "text": "No hace falta. Pero el escudo es un pato rojo con botas, el más feo de la liga. Y mi novia es del Racing, como yo."
         },
         {
           "s": 2,
@@ -1866,8 +1866,8 @@
           "q": "¿A qué edad se conocieron?",
           "options": [
             "A los dieciocho, en la universidad",
-            "A los seis",
-            "A los doce años"
+            "A los seis años",
+            "A los doce, un día de tormenta"
           ],
           "answer": 2
         },

@@ -201,7 +201,7 @@
           "q": "¿Por qué es importante que la huella sea real?",
           "infer": true,
           "options": [
-            "Porque será la última firma del perro",
+            "Porque será la última firma de Tango",
             "Porque es más barato que diseñar algo",
             "Porque así el tatuaje será más pequeño y discreto"
           ],
@@ -1023,7 +1023,7 @@
           "options": [
             "Como un trauma de su infancia",
             "Como una alergia",
-            "Como miedo a perder el control"
+            "Como pánico a perder el control"
           ],
           "answer": 2
         },
@@ -1116,7 +1116,7 @@
         },
         {
           "s": 2,
-          "text": "Doña Chabela, el problema es que usted ha decidido que esas dos palabras son contrarias. En treinta años de retratos, las caras que más me han costado no son las arrugadas, son las que fingen."
+          "text": "Doña Chabela, el problema es que usted ha decidido que esas dos palabras son contrarias. En diez años de retratos, las caras que más me han costado no son las arrugadas, son las que fingen."
         },
         {
           "s": 0,
@@ -1197,7 +1197,7 @@
           "model": "Parecido; lo favorecedor caduca antes."
         }
       ],
-      "gaps": "Doña Chabela, el problema es que usted ha decidido que esas dos palabras son [contrarias]. En treinta años de [retratos], las caras que más me han costado no son las [arrugadas], son las que [fingen].",
+      "gaps": "Doña Chabela, el problema es que usted ha decidido que esas dos palabras son [contrarias]. En diez años de [retratos], las caras que más me han costado no son las [arrugadas], son las que [fingen].",
       "glossary": [
         {
           "word": "fingen",
@@ -1338,7 +1338,7 @@
       "id": "laser",
       "title": "Herencia en tinta",
       "place": "La sala del láser",
-      "context": "Una clienta conversa con el técnico sobre modas, arrepentimientos y su hija universitaria.",
+      "context": "Una clienta conversa con la tatuadora sobre tendencias y arrepentimientos durante su sesión de láser.",
       "speakers": [
         {
           "name": "Roxana",
@@ -1346,9 +1346,9 @@
           "voice": "es-SV-LorenaNeural"
         },
         {
-          "name": "Dante",
-          "country": "México",
-          "voice": "es-MX-JorgeNeural"
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
         }
       ],
       "lines": [
@@ -1382,7 +1382,7 @@
         },
         {
           "s": 1,
-          "text": "Y yo, si sigo vivo, les haré precio de familia."
+          "text": "Y yo, si sigo viva, les haré precio de familia."
         }
       ],
       "choice": [
@@ -1396,7 +1396,7 @@
           "answer": 2
         },
         {
-          "q": "¿Qué compara Dante con un péndulo?",
+          "q": "¿Qué compara Yoli con un péndulo?",
           "infer": true,
           "options": [
             "La moda",
@@ -1728,7 +1728,7 @@
         },
         {
           "s": 1,
-          "text": "Pues los testigos estamos aquí y la broma la grabé. «Si gana el Norte, me tatúo el escudo del Sur». Palabra por palabra."
+          "text": "Pues los testigos estamos aquí y la broma la grabé. «Si gana el Norte, me tatúo su escudo». Palabra por palabra."
         },
         {
           "s": 2,
@@ -1740,7 +1740,7 @@
         },
         {
           "s": 2,
-          "text": "Tú dirás. Pero hay una tercera cosa que nadie menciona: tu novia es del Norte. Tatuarte el escudo del rival no te humilla solo a ti, la mete a ella en tu apuesta sin preguntarle."
+          "text": "Tú dirás. Pero hay una tercera cosa que nadie menciona: tu novia es del Racing, como tú. Tatuarte el escudo del rival no te humilla solo a ti, la mete a ella en tu apuesta sin preguntarle."
         },
         {
           "s": 1,
@@ -1950,9 +1950,9 @@
     },
     {
       "id": "despedida",
-      "title": "La fecha de quién",
+      "title": "Un rayo para cinco",
       "place": "La sala de espera",
-      "context": "Una novia y la dueña del estudio debaten qué fecha merece quedar en la piel de un grupo.",
+      "context": "Una novia y la dueña del estudio debaten qué recuerdo merece quedar en la piel de un grupo.",
       "speakers": [
         {
           "name": "Marisol",

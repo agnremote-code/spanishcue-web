@@ -4,7 +4,7 @@
 export default {
   abuela: {
     title: "Lo que el reloj tapaba",
-    line: "El sábado arranca a las once. Desde la recepción ves entrar a la clienta más mayor del día: ochenta años recién cumplidos, abrigo morado y una caja de pasteles que deja sobre el mostrador como si pagara con ella. Antes de sentarse, se quita el reloj con un gesto casi solemne.",
+    line: "Arranca el sábado. A las once y cuarto, desde la recepción ves entrar a la clienta más mayor del día: ochenta años recién cumplidos, abrigo morado y una caja de pasteles que deja sobre el mostrador como si pagara con ella. Antes de sentarse, se quita el reloj con un gesto casi solemne.",
     dialogue: [
       ["remedios", "Estas dos letras me las hice en 1965, la noche antes de que zarpara el barco de un muchacho que prometió volver de Argentina en seis meses. Nunca volvió."],
       ["remedios", "No me arrepiento de las letras. Me arrepiento de haberlas escondido toda la vida, como si hubiera hecho algo terrible. Mi marido murió sin saberlo, y creo que le habría hecho gracia."],
@@ -28,7 +28,7 @@ export default {
   },
   huella: {
     title: "Ridículo, según su hija",
-    line: "Pasadas las doce, un viudo de setenta años espera en la acera con su perro. El animal, un mestizo de quince años con el hocico blanco, se ha tumbado sobre las baldosas y no hay galleta que lo convenza de cruzar la puerta.",
+    line: "A las doce menos diez, un viudo de setenta años espera en la acera con su perro. El animal, un mestizo de quince años con el hocico blanco, se ha tumbado sobre las baldosas y no hay galleta que lo convenza de cruzar la puerta.",
     dialogue: [
       ["fermin", "Mi hija dice que tatuarse la huella de un perro a mi edad es ridículo. Que ya tengo bastantes recuerdos."],
       ["fermin", "Ella no estaba en casa el invierno que murió su madre. Tango sí. Me despertaba a las siete, me obligaba a saludar a los vecinos, me hizo volver a cocinar. Si no hubiera sido por él, no sé dónde estaría."],
@@ -266,11 +266,11 @@ export default {
   },
   laser: {
     title: "Lo que la espalda cuenta",
-    line: "A las seis y media, una clienta de cuarenta y siete años charla con Dante entre dos disparos de láser. Sobre la espalda tiene un tribal grueso que, después de una sesión, ya empieza a parecer una fotocopia gastada.",
+    line: "A las seis y media, una clienta de cuarenta y siete años charla con Yoli entre dos disparos de láser. Sobre la espalda tiene un tribal grueso que, después de una sesión, ya empieza a parecer una fotocopia gastada.",
     dialogue: [
       ["roxana", "Lo peor no es el dolor. Lo peor es que mi hija me ha pedido el mismo tribal. Dice que en su universidad los noventa están de moda."],
       ["roxana", "Mi madre me gritó en 1999 que me arrepentiría, y acertó, pero no por lo que ella creía. No me arrepiento del dibujo; me arrepiento de haberlo hecho solo porque todas mis amigas lo tenían."],
-      ["dante", "Esa es una diferencia importante. ¿Y qué le ha dicho a su hija?"],
+      ["yoli", "Esa es una diferencia importante. ¿Y qué le ha dicho a su hija?"],
       ["roxana", "Que me explique por qué lo quiere ella, no por qué lo lleva su grupo."],
     ],
     ask: "Roxana se gira y te pregunta qué harías tú. ¿Qué respondes?",
@@ -341,7 +341,7 @@ export default {
     dialogue: [
       ["fede", "Si hubiera sabido que el Deportivo Norte iba a ganar tres a cero, nunca habría apostado."],
       ["matias", "Ese es el principio de las apuestas, Fede. Si lo sabes, no es apuesta."],
-      ["fede", "Mi novia es del Norte de toda la vida. Si llego a casa con el escudo del Racing del Sur, me echa. Y con razón."],
+      ["fede", "Mi novia es del Racing de toda la vida, como yo. Si llego a casa con el pato del Norte, me echa. Y con razón."],
       ["yoli", "Hace años vino un señor con la misma apuesta. Se tatuó el escudo rival en el brazo y hoy es presidente de la peña de su equipo. Lleva manga larga en agosto."],
     ],
     ask: "Los dos esperan tu arbitraje. ¿Qué propones?",
@@ -419,7 +419,7 @@ export default {
     ask: "Mónica te mira y te pregunta qué te llevas tú de este sábado. ¿Qué respondes?",
     options: [
       { say: "Me llevo una decisión: quiero una golondrina, como doña Remedios. Ojalá me hubiera atrevido antes.", reply: "Pues el lunes a las once. Te apunto con tinta, que es lo nuestro.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
-      { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Si hubieras dicho eso en tu entrevista, te habría contratado el mismo día.", end: "Mónica cierra el libro. En el despacho, las tres se ríen hasta tarde.", mood: "laugh" },
+      { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Si hubieras dicho eso en tu entrevista, te habría contratado el mismo día.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen hasta tarde.", mood: "laugh" },
       { say: "Me llevaría a La Vieja. ¿Podría trabajar una última vez?", reply: "Hace años que no zumba… Si se estropea, la culpa es tuya.", end: "Mónica saca La Vieja de la vitrina. Zumba igual que en 1991.", mood: "love" },
     ],
     talk: [

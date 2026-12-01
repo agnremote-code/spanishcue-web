@@ -78,7 +78,7 @@ export default {
     title: "Mamá con una rosa",
     line: "A la una y diez llega al mostrador un chico con gorra. Te da un carné. En la foto hay un chico con barba. Él no tiene barba, ni un pelo.",
     dialogue: [
-      ["thiago", "Hola. Tengo diecinueve años. Este es mi carné. Quiero «Mamá» con una rosa roja en el brazo."],
+      ["thiago", "Hola. Tengo veintiún años. Este es mi carné. Quiero «Mamá» con una rosa roja en el brazo."],
       ["thiago", "Mi madre tiene un año difícil. Es un regalo para ella."],
       ["liliana", "¡Thiago! ¡Estoy en el café de enfrente y te veo por la ventana!"],
     ],
@@ -333,9 +333,9 @@ export default {
     title: "Tres a cero",
     line: "Son las ocho y veinte. En el patio, bajo el limonero, hay dos amigos con camisetas de fútbol. Uno es azul. El otro es rojo y ríe sin parar.",
     dialogue: [
-      ["fede", "Soy Fede. Mi equipo es el Racing del Sur. Ayer perdimos tres a cero contra el Deportivo Norte."],
-      ["matias", "¡Y la apuesta es clara! Ahora Fede tiene que tatuarse el escudo de mi equipo."],
-      ["fede", "Odio ese escudo. Es un pato rojo."],
+      ["fede", "Soy Fede. Mi equipo es el Racing del Sur. Ayer, viernes, perdimos tres a cero contra el Deportivo Norte."],
+      ["matias", "¡Y la apuesta es clara! «Si gana el Norte, me tatúo su escudo». Ahora Fede tiene que tatuarse el escudo de mi equipo."],
+      ["fede", "Odio ese escudo. Es un pato rojo con botas."],
     ],
     ask: "Fede te mira con cara de pena. ¿Qué propones?",
     options: [

@@ -234,7 +234,7 @@
     },
     {
       "id": "pareja",
-      "title": "Tres semanas y un micrófono",
+      "title": "Nombres en la piel",
       "place": "El mostrador",
       "context": "Una pareja reciente discute en el mostrador qué se va a tatuar.",
       "speakers": [
@@ -299,7 +299,7 @@
           "options": [
             "Dos años, lo que duró la universidad",
             "Una semana",
-            "Tres meses"
+            "Tres meses, una gira"
           ],
           "answer": 2
         },
@@ -474,7 +474,7 @@
     },
     {
       "id": "vecina",
-      "title": "Treinta y cinco años de zumbido",
+      "title": "La vecina de arriba",
       "place": "El mostrador",
       "context": "La vecina del piso de arriba baja con un plato tapado.",
       "speakers": [
@@ -532,7 +532,7 @@
         {
           "q": "¿Cuántos años tenía Mónica cuando abrió?",
           "options": [
-            "Veintitrés",
+            "Veintitrés, con una máquina",
             "Treinta y cinco",
             "Diecinueve, recién salida del instituto"
           ],
@@ -706,7 +706,7 @@
       "id": "kanji",
       "title": "La fuerza del pollo frito",
       "place": "El puesto de Bruno",
-      "context": "Un cliente musculoso se niega a aceptar lo que le explica el aprendiz.",
+      "context": "Un joven musculoso se niega a aceptar lo que le explica el aprendiz.",
       "speakers": [
         {
           "name": "Jonás",
@@ -1144,7 +1144,7 @@
           "options": [
             "Hacer varias sesiones cortas en semanas diferentes",
             "Usar dos fotos",
-            "Que la madre se siente enfrente"
+            "Que Chabela se siente enfrente"
           ],
           "answer": 2
         }
@@ -1234,8 +1234,8 @@
         {
           "q": "¿Cuánto tiempo lleva Gonzalo en la empresa?",
           "options": [
-            "Doce años",
-            "Seis años",
+            "Doce años, en silencio",
+            "Seis años más o menos",
             "Veinte años, desde que terminó sus estudios"
           ],
           "answer": 0
@@ -1302,7 +1302,7 @@
       "id": "laser",
       "title": "Lo que la espalda cuenta",
       "place": "La sala del láser",
-      "context": "Una clienta de cuarenta y siete años charla con el técnico entre dos disparos de láser.",
+      "context": "Una clienta de cuarenta y siete años charla con la tatuadora entre dos disparos de láser.",
       "speakers": [
         {
           "name": "Roxana",
@@ -1310,9 +1310,9 @@
           "voice": "es-SV-LorenaNeural"
         },
         {
-          "name": "Dante",
-          "country": "México",
-          "voice": "es-MX-JorgeNeural"
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
         }
       ],
       "lines": [
@@ -1374,7 +1374,7 @@
           "answer": 2
         },
         {
-          "q": "¿Qué consejo práctico da Dante?",
+          "q": "¿Qué consejo práctico da Yoli?",
           "options": [
             "Que lo haga en color",
             "Que el tribal sea más fino",
@@ -1474,8 +1474,8 @@
           "q": "¿Dónde dejó Lucas el dibujo?",
           "options": [
             "En la nevera, con un imán de dinosaurio",
-            "En su bolso",
-            "En la almohada"
+            "En su bolso de mano",
+            "En su almohada, una noche"
           ],
           "answer": 2
         },
@@ -1589,7 +1589,7 @@
           "q": "¿Quién dio el último me gusta?",
           "options": [
             "La madre del chico",
-            "Mónica",
+            "Mónica, por pena",
             "Bruno, para que el chico no estuviera tan triste"
           ],
           "answer": 1
@@ -1676,7 +1676,7 @@
         },
         {
           "s": 0,
-          "text": "Mi novia es del Norte de toda la vida. Si llego a casa con el escudo del Racing del Sur, me echa. Y con razón."
+          "text": "Mi novia es del Racing de toda la vida, como yo. Si llego a casa con el pato del Norte, me echa. Y con razón."
         },
         {
           "s": 2,
@@ -1714,7 +1714,7 @@
           "options": [
             "Se reiría de él",
             "Lo echaría de casa",
-            "Se tatuaría el escudo del Norte"
+            "Se tatuaría el escudo del Racing"
           ],
           "answer": 1
         },
@@ -1888,7 +1888,7 @@
     },
     {
       "id": "despedida",
-      "title": "La fecha equivocada",
+      "title": "Dos semanas antes",
       "place": "La sala de espera",
       "context": "Una novia y su grupo de siempre discuten el diseño que se van a hacer juntas.",
       "speakers": [

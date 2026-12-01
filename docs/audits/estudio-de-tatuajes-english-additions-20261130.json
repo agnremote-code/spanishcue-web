@@ -200,10 +200,6 @@
     },
     {
       "path": "app/escucha-3d/content/tatuajes/a0.json",
-      "text": "Hi. I am nineteen. Here is my ID."
-    },
-    {
-      "path": "app/escucha-3d/content/tatuajes/a0.json",
       "text": "Hmm. In the photo you have a beard."
     },
     {
@@ -1588,10 +1584,6 @@
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "You write the names on paper. Slowly."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "K-E-V-I-N. With a v! Sorry, love."
     },
     {
@@ -1616,19 +1608,11 @@
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "Does your name have a difficult letter?"
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "What do you do with your partner or your friends on Saturday?"
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "What small present do you like to receive?"
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "How long does it take for someone new to become a friend?"
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
@@ -1657,10 +1641,6 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "A young boy is at the counter. He has an ID card in his hand. In the photo, the boy has a beard. He does not have a beard."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "Hi. I am nineteen. Look, here is my ID."
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
@@ -1709,10 +1689,6 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "Thiago leaves with his brother's ID. It does not work here."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "At what age do you get your first ID card?"
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
@@ -1857,10 +1833,6 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "I am Baltasar. I have nine tattoos. One for each port."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "This heart says “Rosa”. My wife is called Carmen. Rosa is my first boat."
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
@@ -2748,14 +2720,6 @@
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "I am Fede. My team is Racing del Sur. I lose a bet."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "Three–nil! Now he gets my team's crest on his skin."
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "But I hate that team…"
     },
     {
@@ -3489,6 +3453,42 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a1.mjs",
       "text": "to buy someone dinner"
+    },
+    {
+      "path": "app/escucha-3d/content/tatuajes/a0.json",
+      "text": "Hi. I am twenty-one. Here is my ID."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Write the names on a piece of paper, slowly."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which letter of your name is difficult?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "How long do you need to have a new friend?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Hi. I am twenty-one. Look, here is my ID."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "At what age did you get your first ID card?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "This heart says “Rosa”. My wife is called Carmen. Rosa was my first boat."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "I am Fede. My team is Racing del Sur. Today I pay off a bet."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Three–nil to Norte! Now he wears my team's crest on his skin."
     }
   ]
 }

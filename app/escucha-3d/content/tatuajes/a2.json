@@ -58,8 +58,8 @@
         {
           "q": "¿Dónde se hizo las letras?",
           "options": [
-            "En un puerto",
-            "En su pueblo, en una fiesta de verano",
+            "En un puerto, en 1965",
+            "En su pueblo",
             "En casa de una amiga"
           ],
           "answer": 0
@@ -173,7 +173,7 @@
         {
           "q": "¿Cuándo habló Fermín con el veterinario?",
           "options": [
-            "Ayer por la noche, muy tarde",
+            "Ayer por la noche muy tarde",
             "El martes",
             "El domingo"
           ],
@@ -285,7 +285,7 @@
           "q": "¿Dónde quiere Naiara el nombre?",
           "options": [
             "En el cuello",
-            "En la muñeca, al lado del reloj",
+            "En la muñeca derecha",
             "En la pierna"
           ],
           "answer": 0
@@ -409,7 +409,7 @@
           "q": "¿Cuándo cumple Thiago dieciocho años?",
           "options": [
             "En marzo",
-            "La semana que viene, el jueves",
+            "El jueves que viene",
             "En diciembre"
           ],
           "answer": 0
@@ -643,7 +643,7 @@
         {
           "q": "¿Dónde quiere el ancla?",
           "options": [
-            "En la mano",
+            "En la mano, muy pequeña",
             "En el pecho, sobre el corazón",
             "En el cuello"
           ],
@@ -745,9 +745,9 @@
         {
           "q": "¿Dónde estudió japonés Bruno?",
           "options": [
-            "En una academia de su barrio, por la noche",
-            "En Tokio",
-            "En Osaka"
+            "En una academia de su barrio",
+            "En Tokio un año",
+            "En Osaka, en Japón"
           ],
           "answer": 2
         },
@@ -1092,8 +1092,8 @@
           "q": "¿De qué año es la foto de la madre?",
           "options": [
             "De 1958, del día de su boda",
-            "De 1995",
-            "De 1985"
+            "De 1995 o de 1996",
+            "De 1985, a los treinta y tres"
           ],
           "answer": 2
         },
@@ -1265,7 +1265,7 @@
       "id": "laser",
       "title": "Borrar los noventa",
       "place": "La sala del láser",
-      "context": "Una mujer de cuarenta y siete años habla con el técnico antes de su sesión.",
+      "context": "Una mujer de cuarenta y siete años habla con la tatuadora antes de su sesión.",
       "speakers": [
         {
           "name": "Roxana",
@@ -1273,9 +1273,9 @@
           "voice": "es-SV-LorenaNeural"
         },
         {
-          "name": "Dante",
-          "country": "México",
-          "voice": "es-MX-JorgeNeural"
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
         }
       ],
       "lines": [
@@ -1317,9 +1317,9 @@
         {
           "q": "¿Cuántas sesiones necesita?",
           "options": [
-            "Unas diez",
+            "Unas diez, más o menos",
             "Dos, si tiene suerte",
-            "Treinta, una cada semana"
+            "Treinta sesiones"
           ],
           "answer": 0
         },
@@ -1485,7 +1485,7 @@
     },
     {
       "id": "seguidores",
-      "title": "Publicidad a cambio de tinta",
+      "title": "Trescientos doce fieles",
       "place": "El rincón del espejo",
       "context": "Una joven creadora de contenido quiere hacer un trato con el aprendiz.",
       "speakers": [
@@ -1531,7 +1531,7 @@
           "q": "¿Qué propone Daniela?",
           "options": [
             "Pagar la mitad del precio",
-            "Hacer un video a cambio de un tatuaje",
+            "Un video por un tatuaje gratis",
             "Venir otro día con más tiempo"
           ],
           "answer": 1
@@ -1631,7 +1631,7 @@
         },
         {
           "s": 0,
-          "text": "Donde no lo vea nadie. Mi novia es del Racing del Sur, el equipo rival. Si lo ve, me deja."
+          "text": "Donde no lo vea nadie. Mi novia es del Racing del Sur, como yo. El Norte es nuestro rival. Si ve el pato, me deja."
         },
         {
           "s": 2,
@@ -1876,7 +1876,7 @@
         {
           "q": "¿Cuántas amigas tiene con ella?",
           "options": [
-            "Seis, de la universidad y del trabajo",
+            "Seis de la universidad",
             "Tres",
             "Cuatro"
           ],
@@ -2005,9 +2005,9 @@
         {
           "q": "¿Dónde está La Vieja hoy?",
           "options": [
-            "En el puesto de Yoli, encendida",
-            "En un cajón",
-            "En la vitrina"
+            "En el puesto de Yoli",
+            "En un cajón cerrado",
+            "En la vitrina, escuchando"
           ],
           "answer": 2
         },

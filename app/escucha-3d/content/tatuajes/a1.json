@@ -162,7 +162,7 @@
           "options": [
             "Para el perro",
             "Para el señor",
-            "Para la hija del señor, que vive en otra ciudad"
+            "Para la hija, que vive lejos"
           ],
           "answer": 1
         },
@@ -409,7 +409,7 @@
         {
           "q": "¿Quién es Iván?",
           "options": [
-            "Su padre, de cuarenta años",
+            "Su padre",
             "Su hermano",
             "Su vecino"
           ],
@@ -419,7 +419,7 @@
           "q": "¿Dónde está la madre?",
           "options": [
             "En casa, con la abuela",
-            "En el trabajo, en el hospital",
+            "En el hospital",
             "En el café de enfrente"
           ],
           "answer": 2
@@ -502,7 +502,7 @@
         {
           "q": "¿Dónde vive Encarna?",
           "options": [
-            "En el segundo piso, a la derecha",
+            "En el segundo piso",
             "En el primer piso",
             "En la casa del lado"
           ],
@@ -623,7 +623,7 @@
           "q": "¿Qué es «Rosa»?",
           "options": [
             "Su esposa",
-            "Su hija mayor, que vive en Cuba",
+            "Su hija mayor",
             "Su primer barco"
           ],
           "answer": 2
@@ -633,7 +633,7 @@
           "options": [
             "De 1979",
             "De 1997",
-            "De 1969, de su primer viaje"
+            "De 1969"
           ],
           "answer": 0
         },
@@ -748,7 +748,7 @@
           "options": [
             "Dos años",
             "Seis meses",
-            "Una semana, en un curso"
+            "Una semana"
           ],
           "answer": 0
         },
@@ -839,9 +839,9 @@
         {
           "q": "¿De qué año es el tatuaje?",
           "options": [
-            "De 2005",
-            "De 2015",
-            "De 2010, de un viaje"
+            "Del año 2005",
+            "De 2015, con su ex",
+            "De 2010 más o menos"
           ],
           "answer": 1
         },
@@ -849,7 +849,7 @@
           "q": "¿Cómo se llama la novia de ahora?",
           "options": [
             "Valeria",
-            "Verónica, como su madre",
+            "Verónica",
             "Vanesa"
           ],
           "answer": 2
@@ -858,7 +858,7 @@
           "q": "¿Cuántas eses tiene el nombre de la novia?",
           "options": [
             "Dos eses",
-            "Tres, una al final",
+            "Tres eses",
             "Una sola"
           ],
           "answer": 2
@@ -948,7 +948,7 @@
           "options": [
             "En la oreja",
             "En el dedo anular",
-            "Detrás del cuello, debajo del pelo"
+            "Detrás del cuello, bajo el pelo"
           ],
           "answer": 1
         },
@@ -1055,7 +1055,7 @@
           "options": [
             "La de su madre",
             "La de su abuela",
-            "La de su perro, que murió el año pasado"
+            "La de su perro muerto"
           ],
           "answer": 0
         },
@@ -1166,7 +1166,7 @@
           "options": [
             "El primero",
             "El tercero",
-            "El quinto, en el brazo izquierdo"
+            "El quinto"
           ],
           "answer": 0
         },
@@ -1182,7 +1182,7 @@
         {
           "q": "¿Qué lleva Leonor en la oficina?",
           "options": [
-            "Traje",
+            "Traje, siempre",
             "Ropa de deporte y gorra",
             "Vestido"
           ],
@@ -1247,7 +1247,7 @@
         },
         {
           "s": 0,
-          "text": "Me lo hice en 1999, a los veintiún años. Era la moda."
+          "text": "Me lo hice en 1999, a los veinte años. Era la moda."
         },
         {
           "s": 0,
@@ -1272,7 +1272,7 @@
           "q": "¿De qué color es el tribal?",
           "options": [
             "Negro",
-            "Azul y verde, con un poco de rojo",
+            "Azul y verde",
             "Rojo"
           ],
           "answer": 0
@@ -1310,7 +1310,7 @@
           "model": "Copio las recetas de mi madre."
         }
       ],
-      "gaps": "Me lo hice en 1999, a los veintiún [años]. Era la [moda]. Ahora tengo cuarenta y siete y no me [gusta] [nada].",
+      "gaps": "Me lo hice en 1999, a los veinte [años]. Era la [moda]. Ahora tengo cuarenta y siete y no me [gusta] [nada].",
       "glossary": [
         {
           "word": "borrar",
@@ -1400,7 +1400,7 @@
         {
           "q": "¿Qué hace Mónica con el dinosaurio?",
           "options": [
-            "Lo deja",
+            "Lo deja donde está",
             "Lo borra del papel",
             "Lo cambia por una flor más"
           ],
@@ -1495,7 +1495,7 @@
           "options": [
             "Tres mil",
             "Trescientos doce",
-            "Treinta mil, casi treinta y uno"
+            "Treinta mil"
           ],
           "answer": 1
         },
@@ -1511,8 +1511,8 @@
         {
           "q": "¿Quién mira todos sus videos?",
           "options": [
-            "Su abuela",
-            "Su profesor de música del colegio",
+            "Su abuela, cada día",
+            "Su profesor",
             "Su hermano"
           ],
           "answer": 0
@@ -1624,7 +1624,7 @@
           "options": [
             "En el brazo",
             "En el tobillo",
-            "En la espalda, muy grande"
+            "En la espalda entera"
           ],
           "answer": 1
         }
@@ -1733,9 +1733,9 @@
         {
           "q": "¿De qué color son los guantes?",
           "options": [
-            "Blancos y muy finos, de hospital",
-            "Negros",
-            "Azules"
+            "Blancos y finos",
+            "Negros, de nitrilo",
+            "Azules claros"
           ],
           "answer": 1
         }
@@ -1818,7 +1818,7 @@
           "q": "¿Cuándo se casa Marisol?",
           "options": [
             "Mañana por la tarde",
-            "En verano, en la playa de su familia",
+            "En verano en la playa",
             "En dos semanas"
           ],
           "answer": 2
@@ -1826,7 +1826,7 @@
         {
           "q": "¿Dónde quieren el tatuaje?",
           "options": [
-            "En la muñeca derecha, al lado del reloj",
+            "En la muñeca, al lado del reloj",
             "En el tobillo",
             "En el cuello"
           ],
@@ -1844,9 +1844,9 @@
         {
           "q": "¿Qué deciden al final?",
           "options": [
-            "Sin fecha",
+            "Sin fecha, solo el dibujo",
             "Con fecha y con nombre",
-            "No hacer nada y volver mañana"
+            "No hacer nada"
           ],
           "answer": 0
         }
@@ -1930,7 +1930,7 @@
           "options": [
             "Las diez y media",
             "Las once",
-            "Medianoche, más o menos"
+            "Medianoche"
           ],
           "answer": 1
         },
@@ -1947,7 +1947,7 @@
           "q": "¿Quién paga la cena con menos de diez?",
           "options": [
             "Yoli",
-            "Las dos, mitad y mitad",
+            "Las dos a medias",
             "Mónica"
           ],
           "answer": 2
@@ -1955,9 +1955,9 @@
         {
           "q": "¿De qué año es La Vieja?",
           "options": [
-            "De 1981, del primer estudio",
-            "De 2001",
-            "De 1991"
+            "Del año 1981",
+            "De 2001 o 2002",
+            "De 1991, la primera"
           ],
           "answer": 2
         }
