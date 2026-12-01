@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-01 (Tuesday SEO routine): run started 02:12Z, plan item W49-5** (branch `claude/seo-tuesday-20261201`, base main `08740fe2`). Mon 11-30: **no marker** (no Monday board branch or PR found). Subscription usage: **UNKNOWN**.
 - **2026-11-27 (Friday 3D + assessment routine): PR from branch `claude/friday-assessment-20261127`** (base main `db25cc2a`). Run-start marker pushed at 02:11Z (W48 item 0). Thu 11-26 left its marker (#543/#544). Subscription usage: **UNKNOWN**.
   - **R5 still open (VERIFIED, open-PR list at 02:12Z):** Codex #209 and board draft #282 both still hold `.github/workflows/**`. So «El taller de la greda» (#510) still cannot reach a VALID STT run and was **not touched**. B1, B4 and B5 are also still open.
   - **New (VERIFIED, merge list):** non-board #529 (11-25 04:52Z) regenerated every escucha-3d clip with es-MX Dalia/Jorge (`scripts/generate-escucha-3d-audio.py` `VERSION = 3`). That was after the Taller build head `8a17cfa1`. #510 has not merged main since, so its clips are the old voices, and any evidence on them is void. BOARD-DECISION-006 §2.1 (Emma/Florian) is out of date and needs re-checking (W49 item 3).
