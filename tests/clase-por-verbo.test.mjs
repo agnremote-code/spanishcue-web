@@ -82,3 +82,19 @@ test('Fase 5: nofollow automatic credit and a mention request with a ready examp
   assert.match(mention, /sendFunnelEvent\("widget_copy", \{ variant: "mencion" \}\)/);
   assert.match(page, /<MentionSnippet \/>/);
 });
+
+test('Fase 8: vos forms for the three test verbs and the selector wired around the tables only', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const b = await build({ stdin: { contents: `export { vosForm } from './app/practicar-conjugacion/drill';`, resolveDir: process.cwd() }, bundle: true, write: false, format: 'esm', platform: 'node' });
+  const d = await import('data:text/javascript;base64,' + Buffer.from(b.outputFiles[0].text).toString('base64'));
+  assert.deepEqual(['hablar', 'tener', 'ser'].map(v => d.vosForm(v, 'presente')), ['hablás', 'tenés', 'sos']);
+  assert.deepEqual(['hablar', 'tener', 'ser'].map(v => d.vosForm(v, 'imperativo')), ['hablá', 'tené', 'sé']);
+  assert.equal(d.vosForm('tener', 'indefinido'), 'tuviste');
+  const page = await readFile('app/conjugacion/[verbo]/page.tsx', 'utf8');
+  const region = await readFile('app/conjugacion/RegionTables.tsx', 'utf8');
+  assert.ok(page.indexOf('<RegionTables>') < page.indexOf('TENSE_GROUPS.map'));
+  assert.ok(page.indexOf('</RegionTables>') < page.indexOf('id="ejercicio"'), 'the exercise stays outside the selector');
+  assert.match(region, />España<\/button>/);
+  assert.match(region, />Río de la Plata<\/button>/);
+  assert.match(region, /Voseo rioplatense\./);
+});
