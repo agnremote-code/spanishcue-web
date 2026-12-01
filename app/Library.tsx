@@ -1594,6 +1594,7 @@ export default function Library({
             <nav className="topbar-navigation" aria-label={t("nav.main")}>
               <a href="#library-results">{t("common.library")}</a>
               <a href="#how-it-works">{t("nav.howItWorks")}</a>
+              <a href={locale === "es" ? "/practicar-conjugacion" : "/spanish-conjugation-practice"}>{t("nav.verbTrainer")}</a>
               {!fullAccess && <a href="#pricing">{t("nav.plans")}</a>}
             </nav>
             <div className="topbar-actions">

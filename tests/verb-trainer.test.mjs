@@ -15,7 +15,7 @@ test('free set: the 100 most used verbs, all known to the engine; PRO adds the r
   assert.equal(m.verbsForSet('irregulares').length + m.verbsForSet('regulares').length, m.verbsForSet('frecuentes').length);
   assert.ok(m.verbsForSet('todos').length > 1000);
   assert.ok(!m.verbsForSet('todos').includes('llover'), 'impersonal verbs are not drilled');
-  assert.deepEqual(m.FREE_TENSES, ['presente', 'indefinido', 'imperfecto', 'futuro', 'condicional', 'perfecto']);
+  assert.deepEqual(m.FREE_TENSES, ['presente', 'indefinido']);
   assert.equal(m.DRILL_TENSES.length, 15);
 });
 
@@ -96,6 +96,18 @@ test('FREE visitors lose PRO tenses and sets; shared links round-trip', () => {
   assert.deepEqual([back.tenses, back.set, back.list, back.vosotros], [shared.tenses, 'lista', ['tener', 'oír'], true]);
   assert.deepEqual(m.parseVerbList('Tener, oir; xyz pedir tener'), { verbs: ['tener', 'oír', 'pedir'], unknown: ['xyz'] });
   assert.equal(m.settingsFromQuery(new URLSearchParams('t=nada')).tenses[0], 'presente');
+});
+
+test('spoken answers: pronoun, extra words, capitals and unheard accents still count', () => {
+  const card = (verb, tense, person) => ({ verb, tense, person });
+  assert.equal(m.checkSpoken(card('hablar', 'indefinido', 2), ['Habló']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('hablar', 'indefinido', 2), ['hablo']).result.verdict, 'correct', 'accents cannot be heard');
+  assert.equal(m.checkSpoken(card('tener', 'presente', 0), ['yo tengo']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('ir', 'indefinido', 3), ['bueno fuimos ayer']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('pedir', 'presente', 0), ['pedo', 'pido']).result.verdict, 'correct', 'any guess may match');
+  const miss = m.checkSpoken(card('pedir', 'presente', 0), ['pedo']);
+  assert.deepEqual([miss.result.verdict, miss.result.expected, miss.heard], ['wrong', 'pido', 'pedo']);
+  assert.equal(m.checkSpoken(card('hacer', 'perfecto', 3), ['Hemos hecho.']).result.verdict, 'correct');
 });
 
 test('page is public, indexed, cached and linked; PRO comes only from server headers', () => {
