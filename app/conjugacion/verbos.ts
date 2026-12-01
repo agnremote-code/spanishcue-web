@@ -277,6 +277,43 @@ export function verbExercise(verb: string, cj: Conjugation, h: Highlight): { q: 
   });
 }
 
+/** Spelling doubts people search for («aterricen cómo se escribe», «muevo o muebo»), answered from the verb's own forms. */
+const SPELLING_FAQ: Record<string, { pair: string; from: string; to: string; rule: string; yo: "presente" | "subj"; ends: string }> = {
+  zar: { pair: "con c o con z", from: "z", to: "c", rule: "Delante de e, la z pasa a c: en español casi nunca se escribe ze.", yo: "subj", ends: "ce" },
+  car: { pair: "con qu o con c", from: "c", to: "qu", rule: "Delante de e, la c pasa a qu para mantener el sonido /k/.", yo: "subj", ends: "que" },
+  gar: { pair: "con gu o con g", from: "g", to: "gu", rule: "Delante de e, la g pasa a gu para mantener el sonido de la g.", yo: "subj", ends: "gue" },
+  guar: { pair: "con gü o con gu", from: "gu", to: "gü", rule: "Delante de e, la u lleva diéresis para que se siga pronunciando.", yo: "subj", ends: "güe" },
+  cer: { pair: "con z o con c", from: "c", to: "z", rule: "Delante de a y o, la c pasa a z para mantener el sonido.", yo: "presente", ends: "zo" },
+  ger: { pair: "con j o con g", from: "g", to: "j", rule: "Delante de a y o, la g pasa a j para mantener el sonido /x/.", yo: "presente", ends: "jo" },
+  guir: { pair: "con g o con gu", from: "gu", to: "g", rule: "Delante de a y o, la u ya no hace falta y desaparece.", yo: "presente", ends: "go" },
+};
+
+export function spellingFaq(verb: string, cj: Conjugation): { question: string; answer: string } | undefined {
+  const t = cj.tenses;
+  const sp = spelling(verb);
+  const rule = sp && SPELLING_FAQ[sp.key];
+  if (rule) {
+    const key = rule.yo === "subj" ? t.subjPresente[0] : t.presente[0];
+    if (key.endsWith(rule.ends)) {
+      const forms = rule.yo === "subj" ? `${t.indefinido[0]}, que ${t.subjPresente[0]}, que ${t.subjPresente[5]}` : `yo ${t.presente[0]}, que ${t.subjPresente[0]}, que ${t.subjPresente[5]}`;
+      return { question: `¿Cómo se escribe «${key}»: ${rule.pair}?`, answer: `${cap(rule.pair.split(" o ")[0])}: ${forms}. ${rule.rule.replace(/la (z|c|g|u) /, `la $1 de ${verb} `)}` };
+    }
+  }
+  const stem = verb.slice(0, -2);
+  const hasV = stem.includes("v"), hasB = stem.includes("b");
+  // Only when the b or v sits before a vowel (or ends the stem): nobody hesitates over «obtengo» or «hablo».
+  if (hasV === hasB || FULL_IRREGULAR.has(verb) || /[bv](?![aeiouáéíóú]|$)/.test(stem)) return undefined;
+  const letter = hasV ? "v" : "b";
+  const i = IMPERSONAL.has(verb) ? 2 : 0;
+  const form = t.presente[i];
+  if (!form.includes(letter)) return undefined;
+  const wrong = form.replace(/[bv]/g, (c) => (c === "b" ? "v" : "b"));
+  return {
+    question: `¿Se escribe «${form}» o «${wrong}»?`,
+    answer: `Se escribe «${form}», con ${letter}, como el infinitivo ${verb}. La ${letter} de la raíz se mantiene en todas las formas: ${t.indefinido[i]}, ${t.imperfecto[i]}, que ${t.subjPresente[i]}.`,
+  };
+}
+
 export type VerbPage = {
   verb: string; slug: string; path: string; title: string; description: string; h1: string;
   conjugation: Conjugation; highlight: Highlight; model: VerbModel; irregular: boolean; count: number;
@@ -320,6 +357,7 @@ export function verbPage(verb: string): VerbPage {
       { question: `¿Cuál es el gerundio y el participio de ${verb}?`, answer: `El gerundio es «${cj.gerund}» (estar ${cj.gerund}) y el participio es «${cj.participle}» (haber ${cj.participle}).` },
       { question: `¿Cómo se conjuga ${verb} en pretérito indefinido?`, answer: `${cap(persons(t.indefinido, false))}.` },
       { question: `¿Cómo es el presente de subjuntivo de ${verb}?`, answer: `Que ${persons(t.subjPresente, false)}.` },
+      ...[spellingFaq(verb, cj)].filter((item): item is { question: string; answer: string } => Boolean(item)),
     ],
   };
 }
