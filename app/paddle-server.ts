@@ -467,3 +467,21 @@ export async function verifyPaddleWebhook(
 }
 
 export type { PaddleTransaction, PaddleSubscription };
+
+/** One-time checkout with a server-built non-catalog item (single-class sale, app/lesson-sale-server.ts).
+ * The caller builds the item and the custom_data; attribution keys are sanitized here. */
+export async function createPaddleOneTimeTransaction(
+  config: PaddleRuntimeConfig, item: Record<string, unknown>, customData: Record<string, string>, attribution?: PaddleAttribution,
+) {
+  const data = await paddleJson<PaddleTransaction>(config, "/transactions", {
+    method: "POST",
+    body: JSON.stringify({
+      items: [{ price: item, quantity: 1 }],
+      currency_code: "USD",
+      collection_mode: "automatic",
+      custom_data: { ...customData, ...paddleAttributionData(attribution) },
+    }),
+  });
+  if (typeof data.id !== "string" || !data.id.startsWith("txn_")) throw new Error("paddle_transaction_invalid");
+  return data.id;
+}
