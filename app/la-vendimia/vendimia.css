@@ -203,3 +203,17 @@
   .vd-night .vd-storm { font-size: .64rem; padding: .3rem .45rem; }
   .vd-hud-right { flex: 1 1 100%; }
 }
+
+/* Phones: while a scene, a person or a listening is open, the HUD keeps only the place
+   and the clock, so the card has the screen; the place name may take two lines. In
+   Comprensión auditiva the listening badge sits under the HUD, left of the map, never
+   on the mode switch or the buttons. */
+@media (max-width: 760px) {
+  .vd[data-busy] .vd-hud-right { display: none; }
+  .vd[data-busy] .vd-card { max-height: calc(100% - 104px); }
+  .vd-where b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.12; font-size: .95rem; }
+  .vd-where span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .58rem; letter-spacing: .08em; }
+  .vd-mapbox:not(.is-big), .vd-notes { top: 244px; }
+  .vd-person { box-sizing: border-box; }
+  body:has(.vd) .e3-badge.e3-badge { box-sizing: border-box; top: 248px; bottom: auto; left: 12px; right: auto; transform: none; max-width: calc(100% - 136px); }
+}

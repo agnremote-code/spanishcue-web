@@ -214,7 +214,7 @@ export default function VendimiaGame() {
   const logAll = logFor(state);
   const a0 = state.level === 'A0';
 
-  return <main className="vd" data-level={state.level} data-mode={mode}>
+  return <main className="vd" data-level={state.level} data-mode={mode} data-busy={busy || undefined}>
     {ready && has3d && <World3D level={state.level} sceneId={state.scene?.id ?? (listenAt && sceneById(listenAt) ? listenAt : null)} mood={view?.mood ?? null}
       done={heardHere} paused={!entered || list || map || listenAt !== undefined} intro={!entered}
       onSpot={open} onNear={setNear} onPose={setPose} onFail={() => setHas3d(false)} onThunder={onThunder}
