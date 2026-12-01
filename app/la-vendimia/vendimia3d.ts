@@ -350,7 +350,11 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
     const rows = VINE_ROWS as { x: number; z0: number; z1: number }[];
     const step = 1.1;
     let count = 0; for (const r of rows) count += Math.floor((r.z1 - r.z0) / step);
-    const leaves = new THREE.InstancedMesh(B(0.5, 0.9, step * 0.98), leafMat, count);
+    // The canopy is a rough leafy blob per plant, not a box: rows read as vines
+    // whose plants overlap unevenly, not as clipped hedges.
+    const canopy = new THREE.IcosahedronGeometry(0.5, 1);
+    canopy.scale(1, 0.8, step * 1.4);
+    const leaves = new THREE.InstancedMesh(canopy, leafMat, count);
     const trunks = new THREE.InstancedMesh(C(0.05, 0.07, 0.62, 6), trunkMat, count);
     const bunchesPer = opts.low ? 1 : 2;
     const bunches = new THREE.InstancedMesh(new THREE.ConeGeometry(0.085, 0.2, 7), grapeMat, count * bunchesPer);
@@ -363,7 +367,7 @@ export function buildVendimia(scene: THREE.Scene, opts: { low: boolean; shadows:
       const n = Math.floor((r.z1 - r.z0) / step);
       for (let k = 0; k < n; k++) {
         const z = r.z0 + step * (k + 0.5);
-        p.set(r.x, 1.05, z); q.setFromEuler(new THREE.Euler(0, (rr() - 0.5) * 0.1, 0)); s.set(0.92 + rr() * 0.08, 0.85 + rr() * 0.3, 1);
+        p.set(r.x, 1.0 + rr() * 0.1, z + (k === 0 || k === n - 1 ? 0 : (rr() - 0.5) * 0.2)); q.setFromEuler(new THREE.Euler((rr() - 0.5) * 0.12, (rr() - 0.5) * 0.12, (rr() - 0.5) * 0.12)); s.set(0.5 * (0.85 + rr() * 0.15), 0.8 + rr() * 0.35, k === 0 || k === n - 1 ? 0.7 : 0.85 + rr() * 0.25);
         leaves.setMatrixAt(i, m4.compose(p, q, s));
         const autumn = rr();
         col.set(autumn < 0.12 ? '#a88a2a' : autumn < 0.18 ? '#8a3a20' : autumn < 0.5 ? '#4a6a2a' : '#5a7a30');
