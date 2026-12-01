@@ -209,8 +209,8 @@ test('level-page list intros are approved sentences that match the list',()=>{
   ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.group==='gramatica'&&p.freeCount>0],
   ['Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.group==='gramatica'&&p.freeCount===0],
   // Vocabulary pages mix scene classes with grammar and phonetics; the category on the card tells them apart.
-  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel y la duración, y su tipo distingue las escenas de conversación y escucha de las demás clases.',(p)=>p.group==='vocabulario'&&p.freeCount>0],
-  ['Cada tarjeta indica el nivel y la duración, y su tipo distingue las escenas de conversación y escucha de las demás clases.',(p)=>p.group==='vocabulario'&&p.freeCount===0],
+  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel, la duración y el tipo de clase: las de gramática y fonética no son escenas.',(p)=>p.group==='vocabulario'&&p.freeCount>0],
+  ['Cada tarjeta indica el nivel, la duración y el tipo de clase: las de gramática y fonética no son escenas.',(p)=>p.group==='vocabulario'&&p.freeCount===0],
   ['Cada tarjeta indica el nivel y la duración de la clase; dentro del formato, cada clase cambia la situación y el léxico.',(p)=>p.group==='formatos'],
   // These two describe the steps inside each class, not the order of the list.
   ['Primero el modelo y las fórmulas, después la práctica guiada y al final la escena donde hay que usarlas.',(p)=>p.group==='funciones'],
@@ -230,9 +230,9 @@ test('level-page list intros are approved sentences that match the list',()=>{
 // does not follow (free first, then catalog order; only some classes carry a curriculum order).
 test('level pages give a reason to pick a class that is not a list position or a course order',()=>{
  // Allowlist of «¿Con cuál empiezo?» openings per group; each must be true on every page of the group.
- // Grammar points to faq[0], which names every class of the level (checked by the F2 test above).
+ // Grammar points to faq[0], always rendered just before it (rewrite FAQs go in front), which names every class of the level (checked by the F2 test above).
  const leads={
-  gramatica:'Con la que trate el punto que toca en tu curso: la primera pregunta de esta página enumera todas las clases del nivel.',
+  gramatica:'Con la que trate el punto que toca en tu curso: la pregunta anterior enumera todas las clases del nivel.',
   vocabulario:'Con la escena que más se acerque a la vida de tu grupo: en cada escena, el alumno reconoce primero el léxico y después lo usa en una tarea oral.',
   funciones:'Con la situación que tu grupo vaya a necesitar primero: ',
   cultura:'Con el lugar o el tema que más interese a tu grupo: ',
