@@ -290,10 +290,11 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
         : "US$0.99 for the first 10 days. Then renews automatically at US$19.90/month. Cancel anytime."}</p>
     </div>;
   }
-  /** The 10% offer, reached from its card (/acceso?oferta=descuento10): it takes the promo week's place. */
+  /** The 10% offer, reached from its card (/acceso?oferta=descuento10): it takes the promo week's place.
+   * Once the promo week has ended (Omega, 2026-12-01) it is the entry offer on every checkout. */
   function discount10Offer(loaded: FounderStatus | null) {
     const offer = loaded?.discount10;
-    if (!discount10 || !loaded?.available || !offer?.cardAvailable || offer.eligible === false) return null;
+    if (!(discount10 || (loaded && !loaded.promoWeek?.available)) || !loaded?.available || !offer?.cardAvailable || offer.eligible === false) return null;
     const es = locale === "es";
     const money = (usd: number) => es ? usd.toFixed(2).replace(".", ",") : usd.toFixed(2);
     const first = money(offer.priceUsd ?? 17.91), then = money(offer.thenPriceUsd ?? 19.9);
@@ -377,7 +378,7 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
       {offer.mode === "sandbox" && <strong className="checkout-availability closed">{es ? "PRUEBA SANDBOX · no es un cobro real" : "SANDBOX TEST · not a real charge"}</strong>}
       {!pending && !offer.available && <strong className="checkout-availability closed">{es ? "Oferta fundadora completa" : "Founder offer fully claimed"}</strong>}
       {waiverBox()}
-      {promoWeekOffer(loaded)}
+      {discount10Offer(loaded) ?? promoWeekOffer(loaded)}
       <div className="checkout-landing-plans">
         {offer.paddleCheckoutAvailable && <div className="checkout-landing-plan checkout-landing-monthly">
           <button className="checkout-card-button" type="button" onClick={() => checkoutPaddle("monthly")} disabled={busy || !offer.available}>
