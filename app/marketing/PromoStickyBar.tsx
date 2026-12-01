@@ -7,7 +7,7 @@ import "./promo-sticky-bar.css";
 
 const CLOSED_KEY = "sc-promo-bar-closed";
 /** The free worksheets sections stay free of offers (outreach promise); the social twin keeps only its soft CTA. */
-const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-profes"];
+const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-profes", "/material-ele/ficha/", "/material-ele/fichas"];
 
 /**
  * Fixed offer bar at the bottom of the public SEO pages (owner, 2026-11-27: more aggressive CTAs).

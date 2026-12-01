@@ -10,6 +10,8 @@ import { consentFor } from "../privacy/consent";
 import ArsPrice from "../marketing/ArsPrice";
 
 type FounderStatus = {
+  dayPass?: { cardAvailable?: boolean; priceUsd?: number };
+  annualPass?: { cardAvailable?: boolean; priceUsd?: number; thenPriceUsd?: number; eligible?: boolean | null };
   limit: number;
   remaining: number;
   available: boolean;
@@ -91,7 +93,7 @@ function loadPaddle() {
  * choices for acquisition landings: direct monthly subscription first,
  * PayPal second. Existing paid trials remain supported in the billing system.
  */
-export default function CheckoutButton({ signedIn, returnTo, variant = "default", paddleOnly = false, discount10 = false, onPaddleOverlayChange }: { signedIn: boolean; returnTo: string; variant?: "default" | "landing"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean }) {
+export default function CheckoutButton({ signedIn, returnTo, variant = "default", paddleOnly = false, discount10 = false, only, label, onPaddleOverlayChange }: { signedIn: boolean; returnTo: string; variant?: "default" | "landing"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
   const { locale, t } = useI18n();
   const [status, setStatus] = useState<"idle" | "paypal" | "paddle" | "confirming" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -168,8 +170,8 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
           window.location.assign("/pro/claim?provider=paddle");
           return;
         }
-        if (response.ok && body.accessConfirmed === true && typeof body.subscriptionId === "string") {
-          await emitPaidConversion(body.subscriptionId);
+        if (response.ok && body.accessConfirmed === true && (typeof body.subscriptionId === "string" || only === "daypass")) {
+          if (typeof body.subscriptionId === "string") await emitPaidConversion(body.subscriptionId);
           window.location.assign(returnTo);
           return;
         }
@@ -179,14 +181,14 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
     window.location.assign(signedIn ? "/cuenta?checkout=paddle" : "/pro/claim?provider=paddle");
   }
 
-  async function checkoutPaddle(offer: "monthly" | "trial" | "annual" | "promo" | "discount10" = "monthly") {
+  async function checkoutPaddle(offer: "monthly" | "trial" | "annual" | "promo" | "discount10" | "daypass" | "annual88" = "monthly") {
     if (starting.current || waiverMissing()) return;
     trackMarketingEvent("cta_click", { placement: "paywall", cta_type: "subscribe_card", signed_in: signedIn });
-    if (!founder?.available || !founder.paddleCheckoutAvailable || (offer === "trial" && !founder.trialCheckoutAvailable) || (offer === "annual" && !founder.annualCheckoutAvailable) || (offer === "promo" && !founder.promoWeek?.cardAvailable) || (offer === "discount10" && !founder.discount10?.cardAvailable)) return;
+    if (!founder?.available || !founder.paddleCheckoutAvailable || (offer === "trial" && !founder.trialCheckoutAvailable) || (offer === "annual" && !founder.annualCheckoutAvailable) || (offer === "promo" && !founder.promoWeek?.cardAvailable) || (offer === "discount10" && !founder.discount10?.cardAvailable) || (offer === "daypass" && !founder.dayPass?.cardAvailable) || (offer === "annual88" && (!founder.annualPass?.cardAvailable || founder.annualPass.eligible !== true))) return;
     starting.current = true;
     // One checkout_start per opened checkout; `plan` tells the trial apart and
     // `value` is the first real charge. Starting a checkout is not a purchase.
-    trackMarketingEvent("checkout_start", { plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? 150 : 19.9, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : {}), currency: "USD", method: "paddle" });
+    trackMarketingEvent("checkout_start", { plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? 150 : 19.9, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : offer === "daypass" ? { value: 1 } : offer === "annual88" ? { value: 88 } : {}), currency: "USD", method: "paddle" });
     setStatus("paddle");
     setMessage("");
     try {
@@ -320,6 +322,17 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   </div>;
 
   if (variant === "landing") return landingCheckout(founder);
+
+  if (only) {
+    const ready = only === "daypass" ? founder.dayPass?.cardAvailable : founder.annualPass?.cardAvailable && founder.annualPass.eligible === true;
+    return <div className="checkout-action checkout-only">
+      {waiverBox()}
+      <button className="checkout-promo-button" type="button" onClick={() => checkoutPaddle(only)} disabled={busy || !ready}>
+        {status === "paddle" || status === "confirming" ? (locale === "es" ? "Abriendo el pago…" : "Opening checkout…") : label}
+      </button>
+      {status === "error" && <small role="alert">{message}</small>}
+    </div>;
+  }
 
   return <div className="checkout-action">
     {founder.mode === "sandbox" && <strong className="checkout-availability closed">{locale === "es" ? "PRUEBA SANDBOX · no es un cobro real" : "SANDBOX TEST · not a real charge"}</strong>}

@@ -62,6 +62,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: RECURSOS_PATH, priority: 0.85, changeFrequency: "weekly" },
   { path: "/guides", priority: 0.8, changeFrequency: "weekly" },
   { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/pase", priority: 0.7, changeFrequency: "monthly" },
   { path: "/spanish-grammar-lessons", priority: 0.9, changeFrequency: "weekly" },
   ...grammarLevels.map(level => ({path: level.path, priority: 0.8, changeFrequency: "monthly" as Frequency})),
   ...grammarTopicPages.filter(topic => topic.path.startsWith("/spanish-grammar-lessons/")).map(topic => ({path: topic.path, priority: 0.7, changeFrequency: "monthly" as Frequency})),

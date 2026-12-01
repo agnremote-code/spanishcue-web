@@ -9,6 +9,8 @@ import { promoWeekActive } from "../../../../promo-config";
 import { authorizePurchaseClaim, getOrCreatePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { referralCodeFromCookie } from "../../../../referrals-server";
 import { lockPurchaseCheckout, markPurchaseCheckout, releasePurchaseCheckout } from "../../../../../db/purchase-claims";
+import { isPaddleDayPassCheckout } from "../../../../day-pass";
+import { annualPassOfferSource } from "../../../../../db/day-pass";
 
 export const dynamic = "force-dynamic";
 
@@ -50,9 +52,9 @@ export async function POST(request: Request) {
     if (raw.length > 3000) throw new Error("invalid_request");
     const requested = JSON.parse(raw) as { returnTo?: unknown; offer?: unknown; priceId?: unknown; attribution?: unknown };
     attribution = sanitizePaddleAttribution(requested.attribution);
-    if (requested.priceId !== undefined || (requested.offer !== undefined && requested.offer !== "monthly" && requested.offer !== "trial" && requested.offer !== "annual" && requested.offer !== "promo" && requested.offer !== "discount10")
+    if (requested.priceId !== undefined || (requested.offer !== undefined && requested.offer !== "monthly" && requested.offer !== "trial" && requested.offer !== "annual" && requested.offer !== "promo" && requested.offer !== "discount10" && requested.offer !== "daypass" && requested.offer !== "annual88")
       || (requested.offer === "annual" && !paddleAnnualReady(paddle))) throw new Error("invalid_offer");
-    offer = requested.offer === "trial" ? "trial" : requested.offer === "annual" ? "annual" : requested.offer === "promo" ? "promo" : requested.offer === "discount10" ? "discount10" : "monthly";
+    offer = requested.offer === "trial" ? "trial" : requested.offer === "annual" ? "annual" : requested.offer === "promo" ? "promo" : requested.offer === "discount10" ? "discount10" : requested.offer === "daypass" ? "daypass" : requested.offer === "annual88" ? "annual88" : "monthly";
     returnTo = safeRelativeReturnPath(typeof requested.returnTo === "string" && requested.returnTo.length <= 300 ? requested.returnTo : null);
   } catch { return Response.json({ error: "Solicitud no válida." }, { status: 400 }); }
 
@@ -69,6 +71,14 @@ export async function POST(request: Request) {
   // 2026-12-01: no registration before paying). Signed-in PRO accounts were turned away above; a buyer
   // without an account pays first and the purchase claim creates the account from the payment email.
 
+  // The year at US$88: once, for an account that bought a day pass and never subscribed.
+  let fromPass: string | null = null;
+  if (offer === "annual88") {
+    if (!userId) return Response.json({ error: "Inicia sesión con el email del pase.", code: "pass_account_required" }, { status: 401 });
+    fromPass = await annualPassOfferSource(env.DB, userId);
+    if (!fromPass) return Response.json({ error: "Esta oferta es solo para quien compró un pase de un día.", code: "pass_offer_not_eligible" }, { status: 409 });
+  }
+
   try {
     if (!userId) {
       let cookie = request.headers.get("cookie");
@@ -76,7 +86,7 @@ export async function POST(request: Request) {
       if (previous?.status === "checkout" && previous.providerPaymentId) {
         const transaction = await getPaddleTransaction(paddle, previous.providerPaymentId);
         if (transaction.status === "completed") return Response.json({ claimUrl: "/pro/claim?provider=paddle" });
-        if (paddleOffer(transaction, paddle) !== offer) cookie = null;
+        if ((offer === "daypass") !== isPaddleDayPassCheckout(transaction) || (offer !== "daypass" && paddleOffer(transaction, paddle) !== offer)) cookie = null;
       }
       const { claim, setCookie } = await getOrCreatePurchaseClaim(env.DB, cookie, "paddle", {
         environment: "live", offerCode: billing.founderOffer.code, returnTo,
@@ -89,7 +99,8 @@ export async function POST(request: Request) {
       if (!locked) return Response.json({ error: "Estamos preparando tu pago. Vuelve a intentarlo en unos segundos." }, { status: 409, headers });
       try {
         const transactionId = await createPaddleCheckoutTransaction(paddle, {
-          claimId: claim.claimId, offerCode: billing.founderOffer.code, offer, attribution, referralCode,
+          claimId: claim.claimId, offerCode: billing.founderOffer.code, offer, attribution,
+          referralCode: offer === "daypass" ? null : referralCode,
         });
         await markPurchaseCheckout(env.DB, claim.claimId, "paddle", { paymentId: transactionId });
         return Response.json({ transactionId, clientToken: paddle.clientToken }, { headers });
@@ -104,7 +115,8 @@ export async function POST(request: Request) {
       offerCode: billing.founderOffer.code,
       attribution,
       // The promo week and the 10% offer do not stack with «Invitá a un colega».
-      referralCode: offer === "promo" || offer === "discount10" ? null : referralCode,
+      referralCode: offer === "promo" || offer === "discount10" || offer === "daypass" || offer === "annual88" ? null : referralCode,
+      fromPass,
     });
     return Response.json(
       { transactionId, clientToken: paddle.clientToken },

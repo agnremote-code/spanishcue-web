@@ -1,4 +1,5 @@
-import { DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
+import { ANNUAL_PASS_CENTS, ANNUAL_PASS_CODE, ANNUAL_PASS_THEN_CENTS, DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
+import { paddleDayPassPrice } from "./day-pass";
 import { PADDLE_MONTHLY_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_TRIAL_PRICE_ID, PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_CENTS, PADDLE_MONTHLY_CENTS, PADDLE_TRIAL_CENTS, PADDLE_ANNUAL_CENTS, PADDLE_PRODUCT_ID, PADDLE_REFERRAL_DISCOUNT_ID, type PaddleRuntimeConfig, type PaddleOffer } from "./paddle-config";
 
 type PaddlePrice = {
@@ -18,6 +19,7 @@ type PaddleTransaction = {
   currency_code?: unknown;
   discount_id?: unknown;
   billing_period?: { starts_at?: unknown; ends_at?: unknown } | null;
+  billed_at?: unknown;
   items?: Array<{
     quantity?: unknown;
     price?: PaddlePrice;
@@ -94,13 +96,15 @@ async function paddleJson<T>(config: PaddleRuntimeConfig, path: string, init: Re
 export async function createPaddleCheckoutTransaction(
   config: PaddleRuntimeConfig,
   input: ({ userId: string; claimId?: never } | { claimId: string; userId?: never }) & {
-    offerCode: string; offer?: PaddleOffer; attribution?: PaddleAttribution; referralCode?: string | null;
+    offerCode: string; offer?: PaddleOffer; attribution?: PaddleAttribution; referralCode?: string | null; fromPass?: string | null;
   },
 ) {
   const data = await paddleJson<PaddleTransaction>(config, "/transactions", {
     method: "POST",
     body: JSON.stringify({
-      items: [input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
+      items: [input.offer === "daypass" ? { price: paddleDayPassPrice(), quantity: 1 }
+        : input.offer === "annual88" ? { price: paddleAnnualPassPrice(), quantity: 1 }
+        : input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
         : input.offer === "discount10" ? { price: paddleDiscount10Price(), quantity: 1 }
         : { price_id: input.offer === "trial" ? config.trialPriceId : input.offer === "annual" ? config.annualPriceId : config.priceId, quantity: 1 }],
       currency_code: "USD",
@@ -111,6 +115,7 @@ export async function createPaddleCheckoutTransaction(
         spanishcue_checkout_offer: input.offer || "monthly",
         ...paddleAttributionData(input.attribution),
         ...(input.referralCode && REFERRAL_CODE.test(input.referralCode) ? { spanishcue_ref: input.referralCode } : {}),
+        ...(input.fromPass && /^txn_[a-z0-9]{26}$/.test(input.fromPass) ? { spanishcue_from_pass: input.fromPass } : {}),
       },
     }),
   });
@@ -153,6 +158,25 @@ export function paddleDiscount10Price() {
     tax_mode: "internal",
     quantity: { minimum: 1, maximum: 1 },
     custom_data: { spanishcue_promo: DISCOUNT_10_CODE },
+  };
+}
+
+/** The year after a day pass: a non-catalog yearly price of the PRO product whose first year (a paid
+ * one-year trial period) costs US$88, then US$89 every year. Nothing in the Paddle catalog changes. */
+export function paddleAnnualPassPrice() {
+  return {
+    product_id: PADDLE_PRODUCT_ID,
+    name: "SpanishCue PRO anual: US$88 el primer año (pase descontado), luego US$89/año",
+    description: `SpanishCue PRO ${ANNUAL_PASS_CODE}: first year US$88, then US$89 yearly`,
+    unit_price: { amount: String(ANNUAL_PASS_THEN_CENTS), currency_code: "USD" },
+    billing_cycle: { interval: "year", frequency: 1 },
+    trial_period: {
+      interval: "year", frequency: 1, requires_payment_method: true,
+      unit_price: { amount: String(ANNUAL_PASS_CENTS), currency_code: "USD" },
+    },
+    tax_mode: "internal",
+    quantity: { minimum: 1, maximum: 1 },
+    custom_data: { spanishcue_promo: ANNUAL_PASS_CODE },
   };
 }
 
@@ -241,7 +265,7 @@ export function validatePaddleSubscription(subscription: PaddleSubscription, con
     : {};
   if (custom[customKey] !== userId) return false;
   return paddleOffer(subscription, config) !== null
-    && (subscription.status !== "trialing" || ["trial", "promo", "discount10"].includes(String(paddleOffer(subscription, config))));
+    && (subscription.status !== "trialing" || ["trial", "promo", "discount10", "annual88"].includes(String(paddleOffer(subscription, config))));
 }
 
 export function validatePaddleTransaction(transaction: PaddleTransaction, config: PaddleRuntimeConfig, userId: string, customKey: "spanishcue_user_id" | "spanishcue_claim_id" = "spanishcue_user_id") {
@@ -265,6 +289,14 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
       && price.billing_cycle?.interval === "year" && price.billing_cycle.frequency === 1 && price.trial_period == null
       ? "annual" : null;
   }
+  // The year after a day pass: non-catalog, US$88 the first year (paid trial), then US$89/year.
+  if (price && item?.quantity === 1 && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
+      && typeof price.id === "string" && price.id.startsWith("pri_")
+      && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
+      && price.unit_price?.amount === String(ANNUAL_PASS_THEN_CENTS) && price.unit_price.currency_code === "USD"
+      && price.billing_cycle?.interval === "year" && price.billing_cycle.frequency === 1
+      && price.trial_period?.interval === "year" && price.trial_period.frequency === 1 && price.trial_period.requires_payment_method !== false
+      && price.trial_period.unit_price?.amount === String(ANNUAL_PASS_CENTS) && price.trial_period.unit_price.currency_code === "USD") return "annual88";
   if (!price || item?.quantity !== 1 || price.product_id !== PADDLE_PRODUCT_ID
       || price.tax_mode !== "internal" || price.unit_price?.currency_code !== "USD" || price.billing_cycle?.interval !== "month"
       || price.billing_cycle.frequency !== 1) return null;
@@ -305,6 +337,7 @@ function paddleTransactionAmountValid(transaction: PaddleTransaction, config: Pa
   return offer !== null && (amount === Number(transaction.items?.[0].price?.unit_price?.amount) || (offer === "trial" && amount === PADDLE_TRIAL_CENTS)
     || (offer === "promo" && amount === PROMO_WEEK_CENTS)
     || (offer === "discount10" && amount === DISCOUNT_10_CENTS)
+    || (offer === "annual88" && amount === ANNUAL_PASS_CENTS)
     || referralFreeMonth(transaction, offer));
 }
 
@@ -319,19 +352,21 @@ export function paddleCompletedPayment(transaction: PaddleTransaction, subscript
       || transaction.subscription_id !== subscription.id || !transaction.customer_id
       || transaction.customer_id !== subscription.customer_id) return null;
   const amountCents = Number(transaction.details?.totals?.total);
-  const isTrial = offer === "promo" ? amountCents === PROMO_WEEK_CENTS : offer === "discount10" ? amountCents === DISCOUNT_10_CENTS : amountCents === PADDLE_TRIAL_CENTS;
+  const isTrial = offer === "promo" ? amountCents === PROMO_WEEK_CENTS : offer === "discount10" ? amountCents === DISCOUNT_10_CENTS
+    : offer === "annual88" ? amountCents === ANNUAL_PASS_CENTS : amountCents === PADDLE_TRIAL_CENTS;
   // The promo lasts as many days as its own price says (10, or 7 on the original terms).
   const promoDays = Number(transaction.items?.[0].price?.trial_period?.frequency);
   const trialSeconds = (offer === "promo" ? promoDays : 1) * 86400;
   // The discounted first month is a calendar month (28 to 31 days), like a regular monthly period.
-  const trialLengthValid = (seconds: number) => offer === "discount10" ? seconds >= 28 * 86400 && seconds <= 31 * 86400 : seconds === trialSeconds;
+  const trialLengthValid = (seconds: number) => offer === "discount10" ? seconds >= 28 * 86400 && seconds <= 31 * 86400
+    : offer === "annual88" ? seconds >= 365 * 86400 && seconds <= 366 * 86400 : seconds === trialSeconds;
   const period = transaction.billing_period ?? (isTrial && subscription.status === "trialing" ? subscription.current_billing_period : null);
   const start = typeof period?.starts_at === "string" ? Math.floor(Date.parse(period.starts_at) / 1000) : NaN;
   const end = typeof period?.ends_at === "string" ? Math.floor(Date.parse(period.ends_at) / 1000) : NaN;
   if (!Number.isInteger(start) || !Number.isInteger(end) || end <= start
       || (isTrial && !trialLengthValid(end - start))
-      || (!isTrial && offer !== "annual" && (end - start < 28 * 86400 || end - start > 31 * 86400))
-      || (offer === "annual" && (end - start < 365 * 86400 || end - start > 366 * 86400))
+      || (!isTrial && offer !== "annual" && offer !== "annual88" && (end - start < 28 * 86400 || end - start > 31 * 86400))
+      || ((offer === "annual" || offer === "annual88") && (end - start < 365 * 86400 || end - start > 366 * 86400))
       || (subscription.status === "trialing" && !isTrial)
       || !["active", "trialing", "canceled", "paused", "past_due"].includes(String(subscription.status))) return null;
   return { amountCents, currency: "USD", isTrial, offer, referralFree: referralFreeMonth(transaction, offer), paidThrough: end, paidAt: start,
