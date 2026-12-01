@@ -159,6 +159,17 @@ export const CASTS = {
     r('Una estudiante que perdió los apuntes', 'Tiene un examen a las nueve y los apuntes en algún lugar de la fiesta.', ['miedo', 'tiempo']),
     r('Un señor que viene a dejar algo', 'Trae un paraguas que encontró y quiere un recibo con su nombre.', ['ley', 'calle']),
   ],
+  // Tinta Brava: the people who wait, work or wander at the tattoo studio on Saturday.
+  tatuajes: [
+    r('Una chica que mira el flash', 'Duda entre una golondrina y un gato con sombrero desde hace media hora.', ['arte', 'persona']),
+    r('Un chico con el brazo envuelto en film', 'Acaba de salir de la silla y no deja de mirarse el antebrazo.', ['salud', 'persona']),
+    r('Una señora que espera a su hijo', 'Lee una revista de 2019 y dice que no piensa mirar.', ['familia', 'miedo']),
+    r('Un repartidor con agujas nuevas', 'Trae dos cajas para Mónica y pregunta si duele mucho.', ['trabajo', 'calle']),
+    r('Una pareja que discute un diseño', 'Ella quiere una luna; él, un sol; y los dos quieren el mismo brazo.', ['amor', 'arte']),
+    r('Un turista con el móvil en la mano', 'Enseña una foto de un tatuaje que vio en una playa de Brasil.', ['viaje', 'arte']),
+    r('Una camarera del café de enfrente', 'Trae cuatro cafés con leche y conoce de memoria quién toma azúcar.', ['comida', 'trabajo']),
+    r('Un hombre que cuenta sus tatuajes', 'Va por el número veintitrés y recuerda la fecha de cada uno.', ['historia', 'tiempo']),
+  ],
   bosque: [
     r('Una exploradora con un mapa', 'Dice que ningún mapa explica este bosque.', ['aventura', 'naturaleza']),
     r('Un recolector de setas', 'Lleva una cesta y sabe cuáles son venenosas.', ['naturaleza', 'comida']),

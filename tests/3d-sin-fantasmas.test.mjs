@@ -29,6 +29,7 @@ const hr = await import('../app/hr-crisis/oficina.mjs');
 const perdidos = await import('../app/objetos-perdidos/layout.mjs');
 const crucero = await import('../app/ultimo-crucero/layout.mjs');
 const estrellas = await import('../app/lluvia-de-estrellas/layout.mjs');
+const tatuajes = await import('../app/estudio-de-tatuajes/layout.mjs');
 const vendimia = await import('../app/la-vendimia/layout.mjs');
 const bosque = await import('../app/bosque-de-los-hongos-gigantes/engine.mjs');
 const { pushOut } = await import('../app/escucha-3d/bump.mjs');
@@ -311,6 +312,21 @@ function estrellasWorld() {
     spots: [{ id: 'spawn', ...estrellas.SPAWN }, ...estrellas.SCENES.map(s => ({ id: s.id, ...s.spot })), ...estrellas.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
   };
 }
+// Tinta Brava: the tattoo studio, its street with the café and its
+// courtyard: the people of the 18 circles (clients seated in the tattoo
+// chairs and on the sofas), the 17 who talk, the rest of the Saturday crowd
+// and the three who walk. The mascot is put at the spawn, every circle and
+// every landmark circle.
+function tatuajesWorld() {
+  const scenePeople = tatuajes.SCENES.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: Boolean(p.seat || /sit|lie|sleep/.test(i === 0 ? s.pose : p.pose ?? '')), lying: Boolean(p.lying) })));
+  const party = (list, tag) => list.map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: Boolean(c.seat || /sit|lie|sleep/.test(c.pose)), lying: /lie|fallen/.test(c.pose) }));
+  return {
+    id: 'tatuajes', solids: tatuajes.solidsFor().filter(b => !b.person), bounds: tatuajes.BOUNDS, staticWalkers: true,
+    people: [...scenePeople, ...party(tatuajes.CROWD, 'cliente'), ...party(tatuajes.FILLERS, 'sabado')],
+    walkers: tatuajes.WALKERS.map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(tatuajes.walkerAt(w, t)); return { id: `walker-${i}`, points: pts }; }),
+    spots: [{ id: 'spawn', ...tatuajes.SPAWN }, ...tatuajes.SCENES.map(s => ({ id: s.id, ...s.spot })), ...tatuajes.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
+  };
+}
 // La vendimia: Bodega Tres Lunas, from the patio to the old vines and the
 // shepherd's hill: the people of the 18 circles, the 17 who talk, the other
 // pickers and the three who walk. The vine rows are solid like the barrels,
@@ -326,7 +342,7 @@ function vendimiaWorld() {
     spots: [{ id: 'spawn', ...vendimia.SPAWN }, ...vendimia.SCENES.map(s => ({ id: s.id, ...s.spot })), ...vendimia.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
   };
 }
-const WORLDS = [papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), vendimiaWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
+const WORLDS = [papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
 
 // ------------------------------------------------------------------ checks
 test('every world in the list has solids, people or walkers to check', () => {

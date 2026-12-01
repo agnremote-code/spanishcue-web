@@ -1,0 +1,18 @@
+export type CastMember = { name: string; full: string; role: string; gender: 'f' | 'm'; voice: string; country: string };
+export type StoryScene = { id: string; sector: string; time: string; cast: string[] };
+export type Note = { es: string; en: string };
+export type Line = Note & { ink: boolean };
+export const CAST: Record<string, CastMember>;
+export const STORY: StoryScene[];
+export const STORY_IDS: string[];
+export function castByName(name: string): string | null;
+export const LEVEL_IDS: string[];
+export const SCENE_WORDS: Record<string, [number, number]>;
+export const MOODS: string[];
+export const STUDIO: { name: string; address: string; opened: number; day: string; open: [number, number]; close: string; goal: number; facts: Record<string, string> };
+export function studioClock(done: string[]): string;
+export function dayPhase(done: string[]): number;
+export const LIBRO: Record<string, Line[]>;
+export const LIBRO_IDS: string[];
+export function bookLines(done: string[], picks: Record<string, number> | undefined): { id: string; line: Line }[];
+export function inked(done: string[], picks: Record<string, number> | undefined): number;

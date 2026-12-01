@@ -33,6 +33,7 @@ try{
  await run(['--test','tests/ultimo-crucero.test.mjs']);
  await run(['--test','tests/objetos-perdidos.test.mjs']);
  await run(['--test','tests/lluvia-de-estrellas.test.mjs']);
+ await run(['--test','tests/estudio-de-tatuajes.test.mjs']);
  await run(['--test','tests/roleplays-hispanos.test.mjs']);
  await run(['--test','tests/la-vendimia.test.mjs']);
  await run(['--test','tests/clase-de-nivelacion.test.mjs']);

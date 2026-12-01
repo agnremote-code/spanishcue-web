@@ -222,6 +222,15 @@ export const LOADERS: Record<string, Record<string, Loader>> = (import.meta as u
     C1: () => import('./content/estrellas/c1.json'),
     C2: () => import('./content/estrellas/c2.json'),
   },
+  tatuajes: {
+    A0: () => import('./content/tatuajes/a0.json'),
+    A1: () => import('./content/tatuajes/a1.json'),
+    A2: () => import('./content/tatuajes/a2.json'),
+    B1: () => import('./content/tatuajes/b1.json'),
+    B2: () => import('./content/tatuajes/b2.json'),
+    C1: () => import('./content/tatuajes/c1.json'),
+    C2: () => import('./content/tatuajes/c2.json'),
+  },
   vendimia: {
     A0: () => import('./content/vendimia/a0.json'),
     A1: () => import('./content/vendimia/a1.json'),

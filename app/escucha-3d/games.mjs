@@ -264,6 +264,17 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Tinta Brava: every circle of the Saturday at the tattoo studio has its
+  // own listening at each level, voiced by the same people who speak there.
+  // PRO lesson (ID 286).
+  tatuajes: {
+    title: 'Tinta Brava',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['abuela', 'huella', 'pareja', 'menor', 'vecina', 'marinero', 'kanji', 'tapar', 'cirujana',
+      'retrato', 'jefa', 'laser', 'cicatriz', 'seguidores', 'apuesta', 'inspector', 'despedida', 'cierre'],
+    ownListening: true,
+    bilingualA0: true,
+  },
   // La vendimia: every circle of the last day of the harvest at Bodega Tres
   // Lunas has its own listening at each level, voiced by the same people who
   // speak there. PRO lesson (ID 287).
