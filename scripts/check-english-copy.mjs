@@ -197,6 +197,8 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/clase-de-nivelacion-english-additions-20261118.json',
   'docs/audits/objetos-perdidos-english-additions-20261123.json',
   'docs/audits/lluvia-de-estrellas-english-additions-20261123.json',
+  'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',
+  'docs/audits/la-vendimia-english-additions-20261130.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

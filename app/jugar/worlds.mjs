@@ -32,6 +32,8 @@ export const HUB_WORLDS = [
   { id: 264, slug: 'objetos-perdidos', kind: 'historia', save: { key: 'spanishcue:objetos-perdidos:v1', shape: 'levels' }, total: 18, tint: '#c9873a' },
   { id: 261, slug: 'ultimo-crucero', kind: 'historia', save: { key: 'spanishcue:ultimo-crucero:v1', shape: 'levels' }, total: 18, tint: '#3b5b86' },
   { id: 263, slug: 'lluvia-de-estrellas', kind: 'historia', save: { key: 'spanishcue:lluvia-de-estrellas:v1', shape: 'levels' }, total: 18, tint: '#2c3470' },
+  { id: 286, slug: 'estudio-de-tatuajes', kind: 'historia', save: { key: 'spanishcue:estudio-de-tatuajes:v1', shape: 'levels' }, total: 18, tint: '#b8232f' },
+  { id: 287, slug: 'la-vendimia', kind: 'historia', save: { key: 'spanishcue:la-vendimia:v1', shape: 'levels' }, total: 18, tint: '#7a2a3a' },
   { id: 243, slug: 'mas-alla', kind: 'historia', save: { key: 'spanishcue:mas-alla:v1', shape: 'levels' }, total: 12, tint: '#e0b84f' },
   { id: 237, slug: 'marketing-de-casinos', kind: 'historia', save: { key: 'spanishcue:gran-meridiano:v1', shape: 'levels' }, total: 30, tint: '#c23b4a' },
   { id: 260, slug: 'la-casa-del-reality', kind: 'historia', save: { key: 'spanishcue:la-casa-del-reality:v1', shape: 'levels' }, total: 18, tint: '#c4232f' },

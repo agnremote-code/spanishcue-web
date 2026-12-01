@@ -159,6 +159,17 @@ export const CASTS = {
     r('Una estudiante que perdió los apuntes', 'Tiene un examen a las nueve y los apuntes en algún lugar de la fiesta.', ['miedo', 'tiempo']),
     r('Un señor que viene a dejar algo', 'Trae un paraguas que encontró y quiere un recibo con su nombre.', ['ley', 'calle']),
   ],
+  // Tinta Brava: the people who wait, work or wander at the tattoo studio on Saturday.
+  tatuajes: [
+    r('Una chica que mira el flash', 'Duda entre una golondrina y un gato con sombrero desde hace media hora.', ['arte', 'persona']),
+    r('Un chico con el brazo envuelto en film', 'Acaba de salir de la silla y no deja de mirarse el antebrazo.', ['salud', 'persona']),
+    r('Una señora que espera a su hijo', 'Lee una revista de 2019 y dice que no piensa mirar.', ['familia', 'miedo']),
+    r('Un repartidor con agujas nuevas', 'Trae dos cajas para Mónica y pregunta si duele mucho.', ['trabajo', 'calle']),
+    r('Una pareja que discute un diseño', 'Ella quiere una luna; él, un sol; y los dos quieren el mismo brazo.', ['amor', 'arte']),
+    r('Un turista con el móvil en la mano', 'Enseña una foto de un tatuaje que vio en una playa de Brasil.', ['viaje', 'arte']),
+    r('Una camarera del café de enfrente', 'Trae cuatro cafés con leche y conoce de memoria quién toma azúcar.', ['comida', 'trabajo']),
+    r('Un hombre que cuenta sus tatuajes', 'Va por el número veintitrés y recuerda la fecha de cada uno.', ['historia', 'tiempo']),
+  ],
   bosque: [
     r('Una exploradora con un mapa', 'Dice que ningún mapa explica este bosque.', ['aventura', 'naturaleza']),
     r('Un recolector de setas', 'Lleva una cesta y sabe cuáles son venenosas.', ['naturaleza', 'comida']),
@@ -166,6 +177,21 @@ export const CASTS = {
     r('Un ermitaño del bosque', 'Hace diez años que no va a la ciudad.', ['soledad', 'naturaleza']),
     r('Una bióloga con lupa', 'Estudia unos insectos que brillan.', ['animales', 'trabajo']),
     r('Un caminante perdido', 'Busca el camino desde hace horas.', ['miedo', 'aventura']),
+  ],
+  // La vendimia: the pickers, the neighbours and the family of Bodega Tres Lunas without a scene of their own.
+  vendimia: [
+    r('Una vendimiadora con las manos moradas', 'Se limpia las manos en el pantalón y sigue cortando.', ['trabajo', 'naturaleza']),
+    r('Un temporero que canta entre las cepas', 'Canta una canción de su país y otros le hacen los coros.', ['trabajo', 'viaje']),
+    r('Un señor que lleva cajas al remolque', 'Lleva dos cajas llenas a la vez y no quiere ayuda.', ['trabajo', 'salud']),
+    r('Una chica que busca sombra', 'Se sienta un minuto bajo la pérgola con una botella de agua.', ['salud', 'tiempo']),
+    r('Un abuelo que prueba el mosto', 'Moja un dedo en el mosto y cierra los ojos.', ['comida', 'historia']),
+    r('Una vecina que trae empanadas', 'Trae una bandeja tapada con un paño: «Para quien tenga hambre».', ['comida', 'familia']),
+    r('Un vendimiador que mira las nubes', 'Señala la sierra: «Esa nube no me gusta nada».', ['naturaleza', 'miedo']),
+    r('Una estudiante en su primera vendimia', 'Tiene una tirita en cada dedo y una sonrisa enorme.', ['trabajo', 'aventura']),
+    r('Un comensal de la mesa larga', 'Te sirve un poco de vino sin preguntar.', ['comida', 'fiesta']),
+    r('Una mujer que hace fotos con el móvil', 'Fotografía los racimos como si fueran joyas.', ['arte', 'tecnologia']),
+    r('Un niño que corre entre las hileras', 'Lleva un racimo en cada mano y la cara manchada.', ['infancia', 'juego']),
+    r('Un temporero que habla con su familia', 'Habla por el móvil en voz baja, de espaldas a todos.', ['familia', 'viaje']),
   ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [

@@ -10,7 +10,8 @@ node scripts/shorts/build.mjs --series ser-estar --out build/shorts --clips <dir
 ```
 
 - Series (`--series`): `ser-estar` (18 adjectives that change meaning, from `app/ser-o-estar/contenido.ts`) and
-  `por-para` (15 uses, from `app/por-o-para/usos.ts`).
+  `por-para` (15 uses, from `app/por-o-para/usos.ts`) and `pasado` (21 time markers, indefinido o imperfecto,
+  loaded from the site's .ts files through `ts-hook.mjs` and Node's type stripping).
   Add a series as another module that returns the same shape and register it in `build.mjs`.
 - Voices: only native Edge voices, es-MX Dalia (female) and Jorge (male); voice gender follows the
   sentence. No English TTS: English is on-screen text only.

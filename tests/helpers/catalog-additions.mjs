@@ -13,6 +13,38 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 // The additions' own behaviour is covered by their tests (tests/noche-abierta.test.mjs).
 const additions = [
   ...courseLessons,
+  {
+    // 2026-11-30: La vendimia (A0–C2), a PRO 3D family winery on the last day of the grape harvest with a storm coming, wired like Lluvia de estrellas.
+    id:287,path:'/la-vendimia',files:/^(?:app\/la-vendimia\/|app\/escucha-3d\/content\/vendimia\/|public\/la-vendimia\/|public\/audio\/escucha-3d\/vendimia-|tests\/la-vendimia\.test\.mjs$|scripts\/check-la-vendimia\.mjs$|scripts\/covers\/art\/la-vendimia\.webp$|public\/conversation-previews\/287\.mp4$|docs\/audits\/la-vendimia-english-additions-20261130\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:287,')&&line.includes('path:"/la-vendimia"')?[i]:[]);
+        assert.equal(at.length,1,'one la vendimia catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287],',',284,286],']],
+      'app/conversation-preview-videos.ts':[[',284,286,287]);',',284,286]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/la-vendimia-english-additions-20261130.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/la-vendimia.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 369);','assert.equal(lessons.length, 368);'],['261,264,263,286,287].includes(lesson.id)','261,264,263,286].includes(lesson.id)'],["l.levels?.includes('A0')).length,40);","l.levels?.includes('A0')).length,39);"],['assert.equal(a1Lessons.length, 120);','assert.equal(a1Lessons.length, 119);'],["relative.startsWith('app/la-vendimia/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/362(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/361(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-11-30: Tinta Brava (A0–C2), a PRO 3D Saturday at the reception of a tattoo studio, wired like Lluvia de estrellas.
+    id:286,path:'/estudio-de-tatuajes',files:/^(?:app\/estudio-de-tatuajes\/|app\/escucha-3d\/content\/tatuajes\/|public\/estudio-de-tatuajes\/|public\/audio\/escucha-3d\/tatuajes-|tests\/estudio-de-tatuajes\.test\.mjs$|scripts\/check-estudio-de-tatuajes\.mjs$|scripts\/covers\/art\/estudio-de-tatuajes\.webp$|public\/conversation-previews\/286\.mp4$|docs\/audits\/estudio-de-tatuajes-english-additions-20261130\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:286,')&&line.includes('path:"/estudio-de-tatuajes"')?[i]:[]);
+        assert.equal(at.length,1,'one estudio de tatuajes catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',283,284,286],',',283,284],']],
+      'app/conversation-preview-videos.ts':[[',283,284,286]);',',283,284]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/estudio-de-tatuajes.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 368);','assert.equal(lessons.length, 367);'],['261,264,263,286].includes(lesson.id)','261,264,263].includes(lesson.id)'],["l.levels?.includes('A0')).length,39);","l.levels?.includes('A0')).length,38);"],['assert.equal(a1Lessons.length, 119);','assert.equal(a1Lessons.length, 118);'],["relative.startsWith('app/estudio-de-tatuajes/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/361(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/360(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
   // 2026-11-24: Roleplays del mundo hispano, twenty country roleplay classes (A1–A2, ids 265–284)
   // on the shared engine app/roleplays-hispanos. Every shared-file edit sits on the first entry (265);
   // the other nineteen only take their lesson out of the historical catalog.
@@ -779,7 +811,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -790,7 +822,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

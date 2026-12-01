@@ -136,3 +136,4 @@ y >10 profes (E1 puede hacerlo crecer).
 - 2026-11-26 · Ciclo 3: E3 conjugador embebible en cada página de verbo; carril periodistas pedido a Ale.
 - 2026-11-26 · Encargo «mecanismos de ingreso»: economía real (US$34,90 cobrados en total, 1 clienta, 0 checkouts desde la promo, 0 academias en el panel tras ~39 mails sin precio); 5 supervivientes en MECANISMOS-INGRESO.md. Primer paso: lista de centros acreditados Cervantes + precio de academia (tarjeta a Ale).
 - 2026-11-26 · Ciclo 2: E2 (alta → panel con primeros pasos, invitar colega para gratis).
+- 2026-11-30 · Periodistas (SOS): respuesta enviada a Business Insight, tema «Education Leaders: alumnos que no encajan en el molde» (fundador de edtech; ángulo 3D conversación + escucha y deberes). Sin respuesta aún.

@@ -7161,6 +7161,636 @@
    "seconds": 72.54,
    "src": "/audio/escucha-3d/suiza-b1-zurich.mp3"
   },
+  "tatuajes/a0-abuela": {
+   "hash": "4e10aa4f396ce9461ce1",
+   "seconds": 29.92,
+   "src": "/audio/escucha-3d/tatuajes-a0-abuela.mp3"
+  },
+  "tatuajes/a0-apuesta": {
+   "hash": "1fe8c13d9ed7d51c3e12",
+   "seconds": 25.39,
+   "src": "/audio/escucha-3d/tatuajes-a0-apuesta.mp3"
+  },
+  "tatuajes/a0-cicatriz": {
+   "hash": "d46c63eaf084f7e9be6b",
+   "seconds": 27.45,
+   "src": "/audio/escucha-3d/tatuajes-a0-cicatriz.mp3"
+  },
+  "tatuajes/a0-cierre": {
+   "hash": "e2165b3388f6a92a4e73",
+   "seconds": 22.79,
+   "src": "/audio/escucha-3d/tatuajes-a0-cierre.mp3"
+  },
+  "tatuajes/a0-cirujana": {
+   "hash": "3b462dcb513abf5a58b2",
+   "seconds": 29.4,
+   "src": "/audio/escucha-3d/tatuajes-a0-cirujana.mp3"
+  },
+  "tatuajes/a0-despedida": {
+   "hash": "25b5d23e95eee5223aca",
+   "seconds": 27.88,
+   "src": "/audio/escucha-3d/tatuajes-a0-despedida.mp3"
+  },
+  "tatuajes/a0-huella": {
+   "hash": "d9ba352ad38eb60c86d2",
+   "seconds": 24.09,
+   "src": "/audio/escucha-3d/tatuajes-a0-huella.mp3"
+  },
+  "tatuajes/a0-inspector": {
+   "hash": "a0a70aead72aa20d91bf",
+   "seconds": 26.58,
+   "src": "/audio/escucha-3d/tatuajes-a0-inspector.mp3"
+  },
+  "tatuajes/a0-jefa": {
+   "hash": "5a88f9d1c14b53fecf94",
+   "seconds": 26.9,
+   "src": "/audio/escucha-3d/tatuajes-a0-jefa.mp3"
+  },
+  "tatuajes/a0-kanji": {
+   "hash": "6ca0385959461e12e87b",
+   "seconds": 28.82,
+   "src": "/audio/escucha-3d/tatuajes-a0-kanji.mp3"
+  },
+  "tatuajes/a0-laser": {
+   "hash": "390a5f88f8759cb68dd2",
+   "seconds": 25.17,
+   "src": "/audio/escucha-3d/tatuajes-a0-laser.mp3"
+  },
+  "tatuajes/a0-marinero": {
+   "hash": "0767f973ca46eb1d9090",
+   "seconds": 23.94,
+   "src": "/audio/escucha-3d/tatuajes-a0-marinero.mp3"
+  },
+  "tatuajes/a0-menor": {
+   "hash": "5ef7d9fa01960c379eb7",
+   "seconds": 31.72,
+   "src": "/audio/escucha-3d/tatuajes-a0-menor.mp3"
+  },
+  "tatuajes/a0-pareja": {
+   "hash": "69ec2cb31e3ca9415ec8",
+   "seconds": 28.7,
+   "src": "/audio/escucha-3d/tatuajes-a0-pareja.mp3"
+  },
+  "tatuajes/a0-retrato": {
+   "hash": "ea27ae98b09d805c549a",
+   "seconds": 22.36,
+   "src": "/audio/escucha-3d/tatuajes-a0-retrato.mp3"
+  },
+  "tatuajes/a0-seguidores": {
+   "hash": "a312dcd9b9299c511a0e",
+   "seconds": 25.44,
+   "src": "/audio/escucha-3d/tatuajes-a0-seguidores.mp3"
+  },
+  "tatuajes/a0-tapar": {
+   "hash": "c72d1ce5b3ef5e5bfff7",
+   "seconds": 21.21,
+   "src": "/audio/escucha-3d/tatuajes-a0-tapar.mp3"
+  },
+  "tatuajes/a0-vecina": {
+   "hash": "32ee47b4f4edeb16b655",
+   "seconds": 32.66,
+   "src": "/audio/escucha-3d/tatuajes-a0-vecina.mp3"
+  },
+  "tatuajes/a1-abuela": {
+   "hash": "0eb154b9c1d5fa906a78",
+   "seconds": 47.26,
+   "src": "/audio/escucha-3d/tatuajes-a1-abuela.mp3"
+  },
+  "tatuajes/a1-apuesta": {
+   "hash": "be747d2b02d70f574d88",
+   "seconds": 39.46,
+   "src": "/audio/escucha-3d/tatuajes-a1-apuesta.mp3"
+  },
+  "tatuajes/a1-cicatriz": {
+   "hash": "6b79d3c3dccf52945bc4",
+   "seconds": 41.81,
+   "src": "/audio/escucha-3d/tatuajes-a1-cicatriz.mp3"
+  },
+  "tatuajes/a1-cierre": {
+   "hash": "813767dc018342ebbb0f",
+   "seconds": 38.18,
+   "src": "/audio/escucha-3d/tatuajes-a1-cierre.mp3"
+  },
+  "tatuajes/a1-cirujana": {
+   "hash": "a93b8bd71338fe3473bd",
+   "seconds": 34.51,
+   "src": "/audio/escucha-3d/tatuajes-a1-cirujana.mp3"
+  },
+  "tatuajes/a1-despedida": {
+   "hash": "9445be2954a967ab6989",
+   "seconds": 44.02,
+   "src": "/audio/escucha-3d/tatuajes-a1-despedida.mp3"
+  },
+  "tatuajes/a1-huella": {
+   "hash": "c01676c2030dbe31f9aa",
+   "seconds": 43.49,
+   "src": "/audio/escucha-3d/tatuajes-a1-huella.mp3"
+  },
+  "tatuajes/a1-inspector": {
+   "hash": "869d7d88ae22b0bf4315",
+   "seconds": 44.62,
+   "src": "/audio/escucha-3d/tatuajes-a1-inspector.mp3"
+  },
+  "tatuajes/a1-jefa": {
+   "hash": "ad83a1a01cbc79412e55",
+   "seconds": 40.15,
+   "src": "/audio/escucha-3d/tatuajes-a1-jefa.mp3"
+  },
+  "tatuajes/a1-kanji": {
+   "hash": "237aa35f7330237daf46",
+   "seconds": 40.54,
+   "src": "/audio/escucha-3d/tatuajes-a1-kanji.mp3"
+  },
+  "tatuajes/a1-laser": {
+   "hash": "8a698047188034181ec9",
+   "seconds": 30.38,
+   "src": "/audio/escucha-3d/tatuajes-a1-laser.mp3"
+  },
+  "tatuajes/a1-marinero": {
+   "hash": "c7a4422599c2605cfbb7",
+   "seconds": 39.38,
+   "src": "/audio/escucha-3d/tatuajes-a1-marinero.mp3"
+  },
+  "tatuajes/a1-menor": {
+   "hash": "42bef20520933428bb0a",
+   "seconds": 43.49,
+   "src": "/audio/escucha-3d/tatuajes-a1-menor.mp3"
+  },
+  "tatuajes/a1-pareja": {
+   "hash": "ec1e8857a4679b809e60",
+   "seconds": 38.69,
+   "src": "/audio/escucha-3d/tatuajes-a1-pareja.mp3"
+  },
+  "tatuajes/a1-retrato": {
+   "hash": "63789b9185b94003d947",
+   "seconds": 42.7,
+   "src": "/audio/escucha-3d/tatuajes-a1-retrato.mp3"
+  },
+  "tatuajes/a1-seguidores": {
+   "hash": "5cbd4c02bc4817f759e7",
+   "seconds": 39.98,
+   "src": "/audio/escucha-3d/tatuajes-a1-seguidores.mp3"
+  },
+  "tatuajes/a1-tapar": {
+   "hash": "d41f01cc088326777e2f",
+   "seconds": 35.69,
+   "src": "/audio/escucha-3d/tatuajes-a1-tapar.mp3"
+  },
+  "tatuajes/a1-vecina": {
+   "hash": "216f7c3a6091029e0e5d",
+   "seconds": 36.58,
+   "src": "/audio/escucha-3d/tatuajes-a1-vecina.mp3"
+  },
+  "tatuajes/a2-abuela": {
+   "hash": "80ad4a785796d4724bda",
+   "seconds": 51.65,
+   "src": "/audio/escucha-3d/tatuajes-a2-abuela.mp3"
+  },
+  "tatuajes/a2-apuesta": {
+   "hash": "cb12564186e3bb0b77b6",
+   "seconds": 44.11,
+   "src": "/audio/escucha-3d/tatuajes-a2-apuesta.mp3"
+  },
+  "tatuajes/a2-cicatriz": {
+   "hash": "c3a7381ed550ad6ef921",
+   "seconds": 45.69,
+   "src": "/audio/escucha-3d/tatuajes-a2-cicatriz.mp3"
+  },
+  "tatuajes/a2-cierre": {
+   "hash": "5dd578c900f4a081c526",
+   "seconds": 46.97,
+   "src": "/audio/escucha-3d/tatuajes-a2-cierre.mp3"
+  },
+  "tatuajes/a2-cirujana": {
+   "hash": "32622a700afa4f689b50",
+   "seconds": 44.37,
+   "src": "/audio/escucha-3d/tatuajes-a2-cirujana.mp3"
+  },
+  "tatuajes/a2-despedida": {
+   "hash": "297beea7f0ab06558433",
+   "seconds": 44.27,
+   "src": "/audio/escucha-3d/tatuajes-a2-despedida.mp3"
+  },
+  "tatuajes/a2-huella": {
+   "hash": "2b6a22a70d1076bb9c4f",
+   "seconds": 47.63,
+   "src": "/audio/escucha-3d/tatuajes-a2-huella.mp3"
+  },
+  "tatuajes/a2-inspector": {
+   "hash": "b0a4076df990ac75161d",
+   "seconds": 49.02,
+   "src": "/audio/escucha-3d/tatuajes-a2-inspector.mp3"
+  },
+  "tatuajes/a2-jefa": {
+   "hash": "fe011c9923606dc15139",
+   "seconds": 46.84,
+   "src": "/audio/escucha-3d/tatuajes-a2-jefa.mp3"
+  },
+  "tatuajes/a2-kanji": {
+   "hash": "3de188f2e55feebb92e9",
+   "seconds": 49.13,
+   "src": "/audio/escucha-3d/tatuajes-a2-kanji.mp3"
+  },
+  "tatuajes/a2-laser": {
+   "hash": "c12578ae68dbf6665a44",
+   "seconds": 47.95,
+   "src": "/audio/escucha-3d/tatuajes-a2-laser.mp3"
+  },
+  "tatuajes/a2-marinero": {
+   "hash": "000bc55d9a3645a83529",
+   "seconds": 51.5,
+   "src": "/audio/escucha-3d/tatuajes-a2-marinero.mp3"
+  },
+  "tatuajes/a2-menor": {
+   "hash": "3ba3d5fb3eaab214a6f9",
+   "seconds": 46.07,
+   "src": "/audio/escucha-3d/tatuajes-a2-menor.mp3"
+  },
+  "tatuajes/a2-pareja": {
+   "hash": "6489bb7554e19bbd2536",
+   "seconds": 48.42,
+   "src": "/audio/escucha-3d/tatuajes-a2-pareja.mp3"
+  },
+  "tatuajes/a2-retrato": {
+   "hash": "82cf51ea1d519201d69f",
+   "seconds": 47.49,
+   "src": "/audio/escucha-3d/tatuajes-a2-retrato.mp3"
+  },
+  "tatuajes/a2-seguidores": {
+   "hash": "81991e9b8ea1a3aaa295",
+   "seconds": 46.37,
+   "src": "/audio/escucha-3d/tatuajes-a2-seguidores.mp3"
+  },
+  "tatuajes/a2-tapar": {
+   "hash": "3ff9eae568df29d7ee36",
+   "seconds": 44.72,
+   "src": "/audio/escucha-3d/tatuajes-a2-tapar.mp3"
+  },
+  "tatuajes/a2-vecina": {
+   "hash": "35a822e5c0980589aaf9",
+   "seconds": 50.18,
+   "src": "/audio/escucha-3d/tatuajes-a2-vecina.mp3"
+  },
+  "tatuajes/b1-abuela": {
+   "hash": "91b35e6d7605854bf0e5",
+   "seconds": 52.97,
+   "src": "/audio/escucha-3d/tatuajes-b1-abuela.mp3"
+  },
+  "tatuajes/b1-apuesta": {
+   "hash": "fcb5e607f566a1fc6e33",
+   "seconds": 50.03,
+   "src": "/audio/escucha-3d/tatuajes-b1-apuesta.mp3"
+  },
+  "tatuajes/b1-cicatriz": {
+   "hash": "80314ec168c6c46f1225",
+   "seconds": 54.84,
+   "src": "/audio/escucha-3d/tatuajes-b1-cicatriz.mp3"
+  },
+  "tatuajes/b1-cierre": {
+   "hash": "61361a007e2fcec09aa4",
+   "seconds": 56.76,
+   "src": "/audio/escucha-3d/tatuajes-b1-cierre.mp3"
+  },
+  "tatuajes/b1-cirujana": {
+   "hash": "8e7ebd98b4d129a17cc1",
+   "seconds": 48.29,
+   "src": "/audio/escucha-3d/tatuajes-b1-cirujana.mp3"
+  },
+  "tatuajes/b1-despedida": {
+   "hash": "533dfca0c82a4e493f50",
+   "seconds": 52.62,
+   "src": "/audio/escucha-3d/tatuajes-b1-despedida.mp3"
+  },
+  "tatuajes/b1-huella": {
+   "hash": "f5242b9f5b24f981b63e",
+   "seconds": 49.77,
+   "src": "/audio/escucha-3d/tatuajes-b1-huella.mp3"
+  },
+  "tatuajes/b1-inspector": {
+   "hash": "82d3c613e7e7589c5176",
+   "seconds": 62.22,
+   "src": "/audio/escucha-3d/tatuajes-b1-inspector.mp3"
+  },
+  "tatuajes/b1-jefa": {
+   "hash": "0968f444d4da5100f0c2",
+   "seconds": 54.9,
+   "src": "/audio/escucha-3d/tatuajes-b1-jefa.mp3"
+  },
+  "tatuajes/b1-kanji": {
+   "hash": "7195e0519a6d09defe9a",
+   "seconds": 52.94,
+   "src": "/audio/escucha-3d/tatuajes-b1-kanji.mp3"
+  },
+  "tatuajes/b1-laser": {
+   "hash": "c20cb8544e582afdd292",
+   "seconds": 52.61,
+   "src": "/audio/escucha-3d/tatuajes-b1-laser.mp3"
+  },
+  "tatuajes/b1-marinero": {
+   "hash": "1d1d2217bea6f75658f3",
+   "seconds": 59.13,
+   "src": "/audio/escucha-3d/tatuajes-b1-marinero.mp3"
+  },
+  "tatuajes/b1-menor": {
+   "hash": "1ec4a6fc743f7f44e97f",
+   "seconds": 52.98,
+   "src": "/audio/escucha-3d/tatuajes-b1-menor.mp3"
+  },
+  "tatuajes/b1-pareja": {
+   "hash": "53f1a798f0d7f4f1c619",
+   "seconds": 52.37,
+   "src": "/audio/escucha-3d/tatuajes-b1-pareja.mp3"
+  },
+  "tatuajes/b1-retrato": {
+   "hash": "874e599d72e0894731aa",
+   "seconds": 50.35,
+   "src": "/audio/escucha-3d/tatuajes-b1-retrato.mp3"
+  },
+  "tatuajes/b1-seguidores": {
+   "hash": "a1c260c2dc07627a4b1c",
+   "seconds": 50.61,
+   "src": "/audio/escucha-3d/tatuajes-b1-seguidores.mp3"
+  },
+  "tatuajes/b1-tapar": {
+   "hash": "f70ee198741d359c0223",
+   "seconds": 51.53,
+   "src": "/audio/escucha-3d/tatuajes-b1-tapar.mp3"
+  },
+  "tatuajes/b1-vecina": {
+   "hash": "14eded4abaed10e23679",
+   "seconds": 60.38,
+   "src": "/audio/escucha-3d/tatuajes-b1-vecina.mp3"
+  },
+  "tatuajes/b2-abuela": {
+   "hash": "6ae0125306e34396a878",
+   "seconds": 65.03,
+   "src": "/audio/escucha-3d/tatuajes-b2-abuela.mp3"
+  },
+  "tatuajes/b2-apuesta": {
+   "hash": "2ac40086a94f27b4b362",
+   "seconds": 62.72,
+   "src": "/audio/escucha-3d/tatuajes-b2-apuesta.mp3"
+  },
+  "tatuajes/b2-cicatriz": {
+   "hash": "d6c4ea49d71df7766ee8",
+   "seconds": 63.86,
+   "src": "/audio/escucha-3d/tatuajes-b2-cicatriz.mp3"
+  },
+  "tatuajes/b2-cierre": {
+   "hash": "d6470c234f57752f4d16",
+   "seconds": 71.18,
+   "src": "/audio/escucha-3d/tatuajes-b2-cierre.mp3"
+  },
+  "tatuajes/b2-cirujana": {
+   "hash": "bad7dfc381612854897b",
+   "seconds": 59.3,
+   "src": "/audio/escucha-3d/tatuajes-b2-cirujana.mp3"
+  },
+  "tatuajes/b2-despedida": {
+   "hash": "1f52b9834aec30a41e58",
+   "seconds": 71.63,
+   "src": "/audio/escucha-3d/tatuajes-b2-despedida.mp3"
+  },
+  "tatuajes/b2-huella": {
+   "hash": "083190cc3e75a3267d01",
+   "seconds": 61.38,
+   "src": "/audio/escucha-3d/tatuajes-b2-huella.mp3"
+  },
+  "tatuajes/b2-inspector": {
+   "hash": "0f21526bfc8f95a4538c",
+   "seconds": 72.3,
+   "src": "/audio/escucha-3d/tatuajes-b2-inspector.mp3"
+  },
+  "tatuajes/b2-jefa": {
+   "hash": "5d720b1b6d37560a37c0",
+   "seconds": 65.1,
+   "src": "/audio/escucha-3d/tatuajes-b2-jefa.mp3"
+  },
+  "tatuajes/b2-kanji": {
+   "hash": "5ae1fcfc96d38a01f4f7",
+   "seconds": 63.87,
+   "src": "/audio/escucha-3d/tatuajes-b2-kanji.mp3"
+  },
+  "tatuajes/b2-laser": {
+   "hash": "9097845e2cca90d8d16e",
+   "seconds": 62.78,
+   "src": "/audio/escucha-3d/tatuajes-b2-laser.mp3"
+  },
+  "tatuajes/b2-marinero": {
+   "hash": "b88320ad997db9643daa",
+   "seconds": 62.22,
+   "src": "/audio/escucha-3d/tatuajes-b2-marinero.mp3"
+  },
+  "tatuajes/b2-menor": {
+   "hash": "3c82a27deac63c468274",
+   "seconds": 64.65,
+   "src": "/audio/escucha-3d/tatuajes-b2-menor.mp3"
+  },
+  "tatuajes/b2-pareja": {
+   "hash": "5b2b7d5a665ddf153edd",
+   "seconds": 67.77,
+   "src": "/audio/escucha-3d/tatuajes-b2-pareja.mp3"
+  },
+  "tatuajes/b2-retrato": {
+   "hash": "b597620583e32cd2166d",
+   "seconds": 70.79,
+   "src": "/audio/escucha-3d/tatuajes-b2-retrato.mp3"
+  },
+  "tatuajes/b2-seguidores": {
+   "hash": "034d19d9f55cc23d47b3",
+   "seconds": 67.62,
+   "src": "/audio/escucha-3d/tatuajes-b2-seguidores.mp3"
+  },
+  "tatuajes/b2-tapar": {
+   "hash": "52528505c461a47271e2",
+   "seconds": 63.59,
+   "src": "/audio/escucha-3d/tatuajes-b2-tapar.mp3"
+  },
+  "tatuajes/b2-vecina": {
+   "hash": "f08981a47c3befc4e118",
+   "seconds": 64.29,
+   "src": "/audio/escucha-3d/tatuajes-b2-vecina.mp3"
+  },
+  "tatuajes/c1-abuela": {
+   "hash": "80578ea22f7212d8bd21",
+   "seconds": 73.43,
+   "src": "/audio/escucha-3d/tatuajes-c1-abuela.mp3"
+  },
+  "tatuajes/c1-apuesta": {
+   "hash": "d3c67f956b26f9f209f0",
+   "seconds": 75.49,
+   "src": "/audio/escucha-3d/tatuajes-c1-apuesta.mp3"
+  },
+  "tatuajes/c1-cicatriz": {
+   "hash": "ebcd8930416de6777e24",
+   "seconds": 80.75,
+   "src": "/audio/escucha-3d/tatuajes-c1-cicatriz.mp3"
+  },
+  "tatuajes/c1-cierre": {
+   "hash": "2ef9b78cfdf390eb9fad",
+   "seconds": 76.57,
+   "src": "/audio/escucha-3d/tatuajes-c1-cierre.mp3"
+  },
+  "tatuajes/c1-cirujana": {
+   "hash": "6868f6ac3d0a9f3056c7",
+   "seconds": 73.62,
+   "src": "/audio/escucha-3d/tatuajes-c1-cirujana.mp3"
+  },
+  "tatuajes/c1-despedida": {
+   "hash": "1a82ec315343313bfe2c",
+   "seconds": 80.46,
+   "src": "/audio/escucha-3d/tatuajes-c1-despedida.mp3"
+  },
+  "tatuajes/c1-huella": {
+   "hash": "ff366c35cbb30987daf0",
+   "seconds": 74.7,
+   "src": "/audio/escucha-3d/tatuajes-c1-huella.mp3"
+  },
+  "tatuajes/c1-inspector": {
+   "hash": "fc021c0b0adaa80b8291",
+   "seconds": 76.09,
+   "src": "/audio/escucha-3d/tatuajes-c1-inspector.mp3"
+  },
+  "tatuajes/c1-jefa": {
+   "hash": "cf8e2970615e8bd8ddbb",
+   "seconds": 78.25,
+   "src": "/audio/escucha-3d/tatuajes-c1-jefa.mp3"
+  },
+  "tatuajes/c1-kanji": {
+   "hash": "ff231c3f294049d37755",
+   "seconds": 78.03,
+   "src": "/audio/escucha-3d/tatuajes-c1-kanji.mp3"
+  },
+  "tatuajes/c1-laser": {
+   "hash": "01c5b961be4dd0ba0844",
+   "seconds": 80.91,
+   "src": "/audio/escucha-3d/tatuajes-c1-laser.mp3"
+  },
+  "tatuajes/c1-marinero": {
+   "hash": "da1eccf8504e0f00763d",
+   "seconds": 79.88,
+   "src": "/audio/escucha-3d/tatuajes-c1-marinero.mp3"
+  },
+  "tatuajes/c1-menor": {
+   "hash": "a0d59e3607d03c8b5f99",
+   "seconds": 74.68,
+   "src": "/audio/escucha-3d/tatuajes-c1-menor.mp3"
+  },
+  "tatuajes/c1-pareja": {
+   "hash": "7e35118f41ee98bce516",
+   "seconds": 73.7,
+   "src": "/audio/escucha-3d/tatuajes-c1-pareja.mp3"
+  },
+  "tatuajes/c1-retrato": {
+   "hash": "3b2a38e179001c6ebc29",
+   "seconds": 75.23,
+   "src": "/audio/escucha-3d/tatuajes-c1-retrato.mp3"
+  },
+  "tatuajes/c1-seguidores": {
+   "hash": "8a2d29f1ba0c237c95a8",
+   "seconds": 85.86,
+   "src": "/audio/escucha-3d/tatuajes-c1-seguidores.mp3"
+  },
+  "tatuajes/c1-tapar": {
+   "hash": "41c550646147b00da45f",
+   "seconds": 78.92,
+   "src": "/audio/escucha-3d/tatuajes-c1-tapar.mp3"
+  },
+  "tatuajes/c1-vecina": {
+   "hash": "b7df7c8ea94a3db502db",
+   "seconds": 73.53,
+   "src": "/audio/escucha-3d/tatuajes-c1-vecina.mp3"
+  },
+  "tatuajes/c2-abuela": {
+   "hash": "ec2742c27bff5a8850a9",
+   "seconds": 71.46,
+   "src": "/audio/escucha-3d/tatuajes-c2-abuela.mp3"
+  },
+  "tatuajes/c2-apuesta": {
+   "hash": "ee3c0d1a9375b44e2a3a",
+   "seconds": 92.29,
+   "src": "/audio/escucha-3d/tatuajes-c2-apuesta.mp3"
+  },
+  "tatuajes/c2-cicatriz": {
+   "hash": "3b460558529665311c4c",
+   "seconds": 88.89,
+   "src": "/audio/escucha-3d/tatuajes-c2-cicatriz.mp3"
+  },
+  "tatuajes/c2-cierre": {
+   "hash": "9e2c24d9972a9c433d12",
+   "seconds": 86.15,
+   "src": "/audio/escucha-3d/tatuajes-c2-cierre.mp3"
+  },
+  "tatuajes/c2-cirujana": {
+   "hash": "bec93af90c37983d69de",
+   "seconds": 86.61,
+   "src": "/audio/escucha-3d/tatuajes-c2-cirujana.mp3"
+  },
+  "tatuajes/c2-despedida": {
+   "hash": "2c2361dfbdb2a9717c7c",
+   "seconds": 80.09,
+   "src": "/audio/escucha-3d/tatuajes-c2-despedida.mp3"
+  },
+  "tatuajes/c2-huella": {
+   "hash": "75f9f320608c0f7f671f",
+   "seconds": 75.98,
+   "src": "/audio/escucha-3d/tatuajes-c2-huella.mp3"
+  },
+  "tatuajes/c2-inspector": {
+   "hash": "a82bba6143122d10cd48",
+   "seconds": 96.52,
+   "src": "/audio/escucha-3d/tatuajes-c2-inspector.mp3"
+  },
+  "tatuajes/c2-jefa": {
+   "hash": "03cae0c07d783ad93f43",
+   "seconds": 85.22,
+   "src": "/audio/escucha-3d/tatuajes-c2-jefa.mp3"
+  },
+  "tatuajes/c2-kanji": {
+   "hash": "5c8f673536067f42ea69",
+   "seconds": 78.5,
+   "src": "/audio/escucha-3d/tatuajes-c2-kanji.mp3"
+  },
+  "tatuajes/c2-laser": {
+   "hash": "90d2593241f1be8c931a",
+   "seconds": 86.63,
+   "src": "/audio/escucha-3d/tatuajes-c2-laser.mp3"
+  },
+  "tatuajes/c2-marinero": {
+   "hash": "2238fd1ba0566c2e1f68",
+   "seconds": 79.26,
+   "src": "/audio/escucha-3d/tatuajes-c2-marinero.mp3"
+  },
+  "tatuajes/c2-menor": {
+   "hash": "4e5c91ffad1c63dc02fb",
+   "seconds": 78.01,
+   "src": "/audio/escucha-3d/tatuajes-c2-menor.mp3"
+  },
+  "tatuajes/c2-pareja": {
+   "hash": "baff6d7af2e12b0800f5",
+   "seconds": 81.14,
+   "src": "/audio/escucha-3d/tatuajes-c2-pareja.mp3"
+  },
+  "tatuajes/c2-retrato": {
+   "hash": "cc88e931f1f1c54b7d95",
+   "seconds": 82.62,
+   "src": "/audio/escucha-3d/tatuajes-c2-retrato.mp3"
+  },
+  "tatuajes/c2-seguidores": {
+   "hash": "a0c39acff51b73b0fb9d",
+   "seconds": 87.33,
+   "src": "/audio/escucha-3d/tatuajes-c2-seguidores.mp3"
+  },
+  "tatuajes/c2-tapar": {
+   "hash": "82c162f1e67f35d8a7fd",
+   "seconds": 86.58,
+   "src": "/audio/escucha-3d/tatuajes-c2-tapar.mp3"
+  },
+  "tatuajes/c2-vecina": {
+   "hash": "e4b73534766ec3271c26",
+   "seconds": 76.29,
+   "src": "/audio/escucha-3d/tatuajes-c2-vecina.mp3"
+  },
   "tren/a0-amanecer": {
    "hash": "7ec65be163fdb5f87ff3",
    "seconds": 22.0,
@@ -7990,6 +8620,636 @@
    "hash": "305e1a43ebf0229edf0d",
    "seconds": 53.18,
    "src": "/audio/escucha-3d-libre/usa-b1-texas.mp3"
+  },
+  "vendimia/a0-abuela": {
+   "hash": "5e6b49bdfb7919cbb073",
+   "seconds": 24.74,
+   "src": "/audio/escucha-3d/vendimia-a0-abuela.mp3"
+  },
+  "vendimia/a0-amanecer": {
+   "hash": "9e0151faad5c80b715cd",
+   "seconds": 28.49,
+   "src": "/audio/escucha-3d/vendimia-a0-amanecer.mp3"
+  },
+  "vendimia/a0-anillo": {
+   "hash": "64ec1e509f20d0fc5c37",
+   "seconds": 26.71,
+   "src": "/audio/escucha-3d/vendimia-a0-anillo.mp3"
+  },
+  "vendimia/a0-bascula": {
+   "hash": "e33bfe0477801eda5869",
+   "seconds": 26.78,
+   "src": "/audio/escucha-3d/vendimia-a0-bascula.mp3"
+  },
+  "vendimia/a0-cocina": {
+   "hash": "d44eafcbb28540273b94",
+   "seconds": 23.35,
+   "src": "/audio/escucha-3d/vendimia-a0-cocina.mp3"
+  },
+  "vendimia/a0-comida": {
+   "hash": "59e09bd15b155dac6f70",
+   "seconds": 26.56,
+   "src": "/audio/escucha-3d/vendimia-a0-comida.mp3"
+  },
+  "vendimia/a0-contrato": {
+   "hash": "86a3190b72a57cfaff4f",
+   "seconds": 19.22,
+   "src": "/audio/escucha-3d/vendimia-a0-contrato.mp3"
+  },
+  "vendimia/a0-enologa": {
+   "hash": "1564fcd4c6db92588161",
+   "seconds": 23.61,
+   "src": "/audio/escucha-3d/vendimia-a0-enologa.mp3"
+  },
+  "vendimia/a0-nariz": {
+   "hash": "9bf23170a1ec677ff754",
+   "seconds": 25.03,
+   "src": "/audio/escucha-3d/vendimia-a0-nariz.mp3"
+  },
+  "vendimia/a0-nubes": {
+   "hash": "ac00f85eb5bfebdcfc27",
+   "seconds": 20.58,
+   "src": "/audio/escucha-3d/vendimia-a0-nubes.mp3"
+  },
+  "vendimia/a0-pisar": {
+   "hash": "ca4b4c7ab8bebf902d2d",
+   "seconds": 25.34,
+   "src": "/audio/escucha-3d/vendimia-a0-pisar.mp3"
+  },
+  "vendimia/a0-prensa": {
+   "hash": "1ace25a7419ff7243196",
+   "seconds": 30.53,
+   "src": "/audio/escucha-3d/vendimia-a0-prensa.mp3"
+  },
+  "vendimia/a0-tijeras": {
+   "hash": "81eebeae9ad34d6a1c7a",
+   "seconds": 25.01,
+   "src": "/audio/escucha-3d/vendimia-a0-tijeras.mp3"
+  },
+  "vendimia/a0-tormenta": {
+   "hash": "7f885be9236bedaec516",
+   "seconds": 19.82,
+   "src": "/audio/escucha-3d/vendimia-a0-tormenta.mp3"
+  },
+  "vendimia/a0-tractor": {
+   "hash": "1f38db5156fe28a625d9",
+   "seconds": 27.36,
+   "src": "/audio/escucha-3d/vendimia-a0-tractor.mp3"
+  },
+  "vendimia/a0-ultimas": {
+   "hash": "ab9ed4724f753c191eb0",
+   "seconds": 23.11,
+   "src": "/audio/escucha-3d/vendimia-a0-ultimas.mp3"
+  },
+  "vendimia/a0-vecina": {
+   "hash": "eb742b4309f51f0992ff",
+   "seconds": 24.74,
+   "src": "/audio/escucha-3d/vendimia-a0-vecina.mp3"
+  },
+  "vendimia/a0-videollamada": {
+   "hash": "2d565ed0b61adeb929a0",
+   "seconds": 29.23,
+   "src": "/audio/escucha-3d/vendimia-a0-videollamada.mp3"
+  },
+  "vendimia/a1-abuela": {
+   "hash": "0d925eeddf100008459e",
+   "seconds": 34.9,
+   "src": "/audio/escucha-3d/vendimia-a1-abuela.mp3"
+  },
+  "vendimia/a1-amanecer": {
+   "hash": "838d79b8153948ee6a5f",
+   "seconds": 37.63,
+   "src": "/audio/escucha-3d/vendimia-a1-amanecer.mp3"
+  },
+  "vendimia/a1-anillo": {
+   "hash": "3b6a21f85f7999880e98",
+   "seconds": 33.88,
+   "src": "/audio/escucha-3d/vendimia-a1-anillo.mp3"
+  },
+  "vendimia/a1-bascula": {
+   "hash": "04ace1d6b12fad26b55d",
+   "seconds": 38.61,
+   "src": "/audio/escucha-3d/vendimia-a1-bascula.mp3"
+  },
+  "vendimia/a1-cocina": {
+   "hash": "cd25bfeee159e7df2b33",
+   "seconds": 37.97,
+   "src": "/audio/escucha-3d/vendimia-a1-cocina.mp3"
+  },
+  "vendimia/a1-comida": {
+   "hash": "f128ab9a754adf13a1c5",
+   "seconds": 31.0,
+   "src": "/audio/escucha-3d/vendimia-a1-comida.mp3"
+  },
+  "vendimia/a1-contrato": {
+   "hash": "5ff89680240347b4c814",
+   "seconds": 34.72,
+   "src": "/audio/escucha-3d/vendimia-a1-contrato.mp3"
+  },
+  "vendimia/a1-enologa": {
+   "hash": "e6112f576ddf723f67f4",
+   "seconds": 38.28,
+   "src": "/audio/escucha-3d/vendimia-a1-enologa.mp3"
+  },
+  "vendimia/a1-nariz": {
+   "hash": "07f1c1ef93a469eaa4ae",
+   "seconds": 37.42,
+   "src": "/audio/escucha-3d/vendimia-a1-nariz.mp3"
+  },
+  "vendimia/a1-nubes": {
+   "hash": "21b7bc708484c70cc309",
+   "seconds": 32.35,
+   "src": "/audio/escucha-3d/vendimia-a1-nubes.mp3"
+  },
+  "vendimia/a1-pisar": {
+   "hash": "5bd469692a0a661d875b",
+   "seconds": 39.41,
+   "src": "/audio/escucha-3d/vendimia-a1-pisar.mp3"
+  },
+  "vendimia/a1-prensa": {
+   "hash": "1a2b7c55c58aaca2d3cf",
+   "seconds": 37.63,
+   "src": "/audio/escucha-3d/vendimia-a1-prensa.mp3"
+  },
+  "vendimia/a1-tijeras": {
+   "hash": "23dd06182d87f38b6c4b",
+   "seconds": 37.59,
+   "src": "/audio/escucha-3d/vendimia-a1-tijeras.mp3"
+  },
+  "vendimia/a1-tormenta": {
+   "hash": "68193387fbf8a4c4232b",
+   "seconds": 34.99,
+   "src": "/audio/escucha-3d/vendimia-a1-tormenta.mp3"
+  },
+  "vendimia/a1-tractor": {
+   "hash": "d912375ef408ddc4babb",
+   "seconds": 37.22,
+   "src": "/audio/escucha-3d/vendimia-a1-tractor.mp3"
+  },
+  "vendimia/a1-ultimas": {
+   "hash": "ac9a39e9cdb65cd1b1eb",
+   "seconds": 40.03,
+   "src": "/audio/escucha-3d/vendimia-a1-ultimas.mp3"
+  },
+  "vendimia/a1-vecina": {
+   "hash": "e36706cc84614e03019f",
+   "seconds": 34.73,
+   "src": "/audio/escucha-3d/vendimia-a1-vecina.mp3"
+  },
+  "vendimia/a1-videollamada": {
+   "hash": "02f2a1b4da073ff58430",
+   "seconds": 36.82,
+   "src": "/audio/escucha-3d/vendimia-a1-videollamada.mp3"
+  },
+  "vendimia/a2-abuela": {
+   "hash": "dce2dc5de921d7b35675",
+   "seconds": 47.03,
+   "src": "/audio/escucha-3d/vendimia-a2-abuela.mp3"
+  },
+  "vendimia/a2-amanecer": {
+   "hash": "26c95f5673cd21a1cef9",
+   "seconds": 49.26,
+   "src": "/audio/escucha-3d/vendimia-a2-amanecer.mp3"
+  },
+  "vendimia/a2-anillo": {
+   "hash": "e593edebe9edc778fad9",
+   "seconds": 44.51,
+   "src": "/audio/escucha-3d/vendimia-a2-anillo.mp3"
+  },
+  "vendimia/a2-bascula": {
+   "hash": "e439d1f30b5d5baf9fe0",
+   "seconds": 44.7,
+   "src": "/audio/escucha-3d/vendimia-a2-bascula.mp3"
+  },
+  "vendimia/a2-cocina": {
+   "hash": "c5677687b504e49b0981",
+   "seconds": 46.33,
+   "src": "/audio/escucha-3d/vendimia-a2-cocina.mp3"
+  },
+  "vendimia/a2-comida": {
+   "hash": "a2d13c14ef73f12dce9d",
+   "seconds": 48.33,
+   "src": "/audio/escucha-3d/vendimia-a2-comida.mp3"
+  },
+  "vendimia/a2-contrato": {
+   "hash": "c58c1106f29cd9013476",
+   "seconds": 45.66,
+   "src": "/audio/escucha-3d/vendimia-a2-contrato.mp3"
+  },
+  "vendimia/a2-enologa": {
+   "hash": "5b9ba730bd7e3f619f6d",
+   "seconds": 43.0,
+   "src": "/audio/escucha-3d/vendimia-a2-enologa.mp3"
+  },
+  "vendimia/a2-nariz": {
+   "hash": "a724f6576e93bcbd3d3b",
+   "seconds": 51.92,
+   "src": "/audio/escucha-3d/vendimia-a2-nariz.mp3"
+  },
+  "vendimia/a2-nubes": {
+   "hash": "ebee95a7e9e7205b7255",
+   "seconds": 43.12,
+   "src": "/audio/escucha-3d/vendimia-a2-nubes.mp3"
+  },
+  "vendimia/a2-pisar": {
+   "hash": "c87ad1a19688b92d60fd",
+   "seconds": 51.08,
+   "src": "/audio/escucha-3d/vendimia-a2-pisar.mp3"
+  },
+  "vendimia/a2-prensa": {
+   "hash": "9903905e2931457730a9",
+   "seconds": 48.35,
+   "src": "/audio/escucha-3d/vendimia-a2-prensa.mp3"
+  },
+  "vendimia/a2-tijeras": {
+   "hash": "2c78bbb40b2d0cfb54ba",
+   "seconds": 45.62,
+   "src": "/audio/escucha-3d/vendimia-a2-tijeras.mp3"
+  },
+  "vendimia/a2-tormenta": {
+   "hash": "e46585aed4b30260d84b",
+   "seconds": 46.43,
+   "src": "/audio/escucha-3d/vendimia-a2-tormenta.mp3"
+  },
+  "vendimia/a2-tractor": {
+   "hash": "6b94684c70c50f088b74",
+   "seconds": 47.18,
+   "src": "/audio/escucha-3d/vendimia-a2-tractor.mp3"
+  },
+  "vendimia/a2-ultimas": {
+   "hash": "8bccf522fa8994b1ad6f",
+   "seconds": 46.67,
+   "src": "/audio/escucha-3d/vendimia-a2-ultimas.mp3"
+  },
+  "vendimia/a2-vecina": {
+   "hash": "cf9cffa57dd7f2e0c1ac",
+   "seconds": 43.6,
+   "src": "/audio/escucha-3d/vendimia-a2-vecina.mp3"
+  },
+  "vendimia/a2-videollamada": {
+   "hash": "cba48939eee2dc7a54bf",
+   "seconds": 49.67,
+   "src": "/audio/escucha-3d/vendimia-a2-videollamada.mp3"
+  },
+  "vendimia/b1-abuela": {
+   "hash": "845504ba3f481833154c",
+   "seconds": 56.37,
+   "src": "/audio/escucha-3d/vendimia-b1-abuela.mp3"
+  },
+  "vendimia/b1-amanecer": {
+   "hash": "6293f600718570faee46",
+   "seconds": 51.33,
+   "src": "/audio/escucha-3d/vendimia-b1-amanecer.mp3"
+  },
+  "vendimia/b1-anillo": {
+   "hash": "84b609a3a6299c1aa1e9",
+   "seconds": 53.46,
+   "src": "/audio/escucha-3d/vendimia-b1-anillo.mp3"
+  },
+  "vendimia/b1-bascula": {
+   "hash": "b0a348d4b25c7fb0d36d",
+   "seconds": 54.87,
+   "src": "/audio/escucha-3d/vendimia-b1-bascula.mp3"
+  },
+  "vendimia/b1-cocina": {
+   "hash": "ef43758b8bf4627d767b",
+   "seconds": 47.52,
+   "src": "/audio/escucha-3d/vendimia-b1-cocina.mp3"
+  },
+  "vendimia/b1-comida": {
+   "hash": "8a3bc27cfd67cc12170c",
+   "seconds": 48.66,
+   "src": "/audio/escucha-3d/vendimia-b1-comida.mp3"
+  },
+  "vendimia/b1-contrato": {
+   "hash": "af06ffbaf62d1e7583f0",
+   "seconds": 51.01,
+   "src": "/audio/escucha-3d/vendimia-b1-contrato.mp3"
+  },
+  "vendimia/b1-enologa": {
+   "hash": "1ae6ebafed1ca17f2e75",
+   "seconds": 52.64,
+   "src": "/audio/escucha-3d/vendimia-b1-enologa.mp3"
+  },
+  "vendimia/b1-nariz": {
+   "hash": "546469e39628cc862954",
+   "seconds": 49.67,
+   "src": "/audio/escucha-3d/vendimia-b1-nariz.mp3"
+  },
+  "vendimia/b1-nubes": {
+   "hash": "509d09573bc4261bec49",
+   "seconds": 53.72,
+   "src": "/audio/escucha-3d/vendimia-b1-nubes.mp3"
+  },
+  "vendimia/b1-pisar": {
+   "hash": "15369fdc81f821d63ecb",
+   "seconds": 53.84,
+   "src": "/audio/escucha-3d/vendimia-b1-pisar.mp3"
+  },
+  "vendimia/b1-prensa": {
+   "hash": "4e44438fcd5aff851fdb",
+   "seconds": 52.96,
+   "src": "/audio/escucha-3d/vendimia-b1-prensa.mp3"
+  },
+  "vendimia/b1-tijeras": {
+   "hash": "603721d3eff574221d0e",
+   "seconds": 48.95,
+   "src": "/audio/escucha-3d/vendimia-b1-tijeras.mp3"
+  },
+  "vendimia/b1-tormenta": {
+   "hash": "afda2e2a3ee2ed1c18de",
+   "seconds": 53.36,
+   "src": "/audio/escucha-3d/vendimia-b1-tormenta.mp3"
+  },
+  "vendimia/b1-tractor": {
+   "hash": "07004252185efe1f8f48",
+   "seconds": 50.0,
+   "src": "/audio/escucha-3d/vendimia-b1-tractor.mp3"
+  },
+  "vendimia/b1-ultimas": {
+   "hash": "93528e4b97a4f8911f08",
+   "seconds": 52.26,
+   "src": "/audio/escucha-3d/vendimia-b1-ultimas.mp3"
+  },
+  "vendimia/b1-vecina": {
+   "hash": "11939e9150fabbc4964f",
+   "seconds": 51.27,
+   "src": "/audio/escucha-3d/vendimia-b1-vecina.mp3"
+  },
+  "vendimia/b1-videollamada": {
+   "hash": "c5d91269a7c0624b9ce0",
+   "seconds": 51.11,
+   "src": "/audio/escucha-3d/vendimia-b1-videollamada.mp3"
+  },
+  "vendimia/b2-abuela": {
+   "hash": "d421cc2a33833d30c764",
+   "seconds": 68.0,
+   "src": "/audio/escucha-3d/vendimia-b2-abuela.mp3"
+  },
+  "vendimia/b2-amanecer": {
+   "hash": "6bdb7b1a86a5ebff5fcb",
+   "seconds": 71.58,
+   "src": "/audio/escucha-3d/vendimia-b2-amanecer.mp3"
+  },
+  "vendimia/b2-anillo": {
+   "hash": "939485b09c0c5e9efd6d",
+   "seconds": 68.67,
+   "src": "/audio/escucha-3d/vendimia-b2-anillo.mp3"
+  },
+  "vendimia/b2-bascula": {
+   "hash": "8f6bd1ef3f11981d2874",
+   "seconds": 72.24,
+   "src": "/audio/escucha-3d/vendimia-b2-bascula.mp3"
+  },
+  "vendimia/b2-cocina": {
+   "hash": "ccc9d93445f2764facf5",
+   "seconds": 66.32,
+   "src": "/audio/escucha-3d/vendimia-b2-cocina.mp3"
+  },
+  "vendimia/b2-comida": {
+   "hash": "6a46c552c90a45687f28",
+   "seconds": 66.9,
+   "src": "/audio/escucha-3d/vendimia-b2-comida.mp3"
+  },
+  "vendimia/b2-contrato": {
+   "hash": "6fbba96dbd19eae4a51e",
+   "seconds": 68.19,
+   "src": "/audio/escucha-3d/vendimia-b2-contrato.mp3"
+  },
+  "vendimia/b2-enologa": {
+   "hash": "b16bc9f08d86ab06023c",
+   "seconds": 67.32,
+   "src": "/audio/escucha-3d/vendimia-b2-enologa.mp3"
+  },
+  "vendimia/b2-nariz": {
+   "hash": "3a1b6faf769ba52329c0",
+   "seconds": 66.2,
+   "src": "/audio/escucha-3d/vendimia-b2-nariz.mp3"
+  },
+  "vendimia/b2-nubes": {
+   "hash": "8c8e7f2d21cb8609ff0e",
+   "seconds": 65.22,
+   "src": "/audio/escucha-3d/vendimia-b2-nubes.mp3"
+  },
+  "vendimia/b2-pisar": {
+   "hash": "d90b75ed21e333504807",
+   "seconds": 69.06,
+   "src": "/audio/escucha-3d/vendimia-b2-pisar.mp3"
+  },
+  "vendimia/b2-prensa": {
+   "hash": "cedf9969d4e9603cb915",
+   "seconds": 70.44,
+   "src": "/audio/escucha-3d/vendimia-b2-prensa.mp3"
+  },
+  "vendimia/b2-tijeras": {
+   "hash": "4f582d2f3c802203199b",
+   "seconds": 62.8,
+   "src": "/audio/escucha-3d/vendimia-b2-tijeras.mp3"
+  },
+  "vendimia/b2-tormenta": {
+   "hash": "f2b123b81920a49ae401",
+   "seconds": 64.78,
+   "src": "/audio/escucha-3d/vendimia-b2-tormenta.mp3"
+  },
+  "vendimia/b2-tractor": {
+   "hash": "80228b918a7ef0b707ee",
+   "seconds": 63.47,
+   "src": "/audio/escucha-3d/vendimia-b2-tractor.mp3"
+  },
+  "vendimia/b2-ultimas": {
+   "hash": "d6c17cee4caaabd77d5a",
+   "seconds": 62.38,
+   "src": "/audio/escucha-3d/vendimia-b2-ultimas.mp3"
+  },
+  "vendimia/b2-vecina": {
+   "hash": "01027869655616f527fd",
+   "seconds": 63.27,
+   "src": "/audio/escucha-3d/vendimia-b2-vecina.mp3"
+  },
+  "vendimia/b2-videollamada": {
+   "hash": "a8bed7ebce09d68987db",
+   "seconds": 63.18,
+   "src": "/audio/escucha-3d/vendimia-b2-videollamada.mp3"
+  },
+  "vendimia/c1-abuela": {
+   "hash": "03f8093571e260eca638",
+   "seconds": 75.46,
+   "src": "/audio/escucha-3d/vendimia-c1-abuela.mp3"
+  },
+  "vendimia/c1-amanecer": {
+   "hash": "ac0447ab6b39ab2e041d",
+   "seconds": 70.43,
+   "src": "/audio/escucha-3d/vendimia-c1-amanecer.mp3"
+  },
+  "vendimia/c1-anillo": {
+   "hash": "5515a78166a4b6c0b628",
+   "seconds": 81.87,
+   "src": "/audio/escucha-3d/vendimia-c1-anillo.mp3"
+  },
+  "vendimia/c1-bascula": {
+   "hash": "36e4c85106a7026d4dc0",
+   "seconds": 86.0,
+   "src": "/audio/escucha-3d/vendimia-c1-bascula.mp3"
+  },
+  "vendimia/c1-cocina": {
+   "hash": "d10b8d42106b8f23bf85",
+   "seconds": 72.37,
+   "src": "/audio/escucha-3d/vendimia-c1-cocina.mp3"
+  },
+  "vendimia/c1-comida": {
+   "hash": "5e2297fecbc656ddf1d5",
+   "seconds": 81.06,
+   "src": "/audio/escucha-3d/vendimia-c1-comida.mp3"
+  },
+  "vendimia/c1-contrato": {
+   "hash": "1d060faf93e30cd207bb",
+   "seconds": 86.38,
+   "src": "/audio/escucha-3d/vendimia-c1-contrato.mp3"
+  },
+  "vendimia/c1-enologa": {
+   "hash": "470f2f1aa7fd335c925d",
+   "seconds": 73.07,
+   "src": "/audio/escucha-3d/vendimia-c1-enologa.mp3"
+  },
+  "vendimia/c1-nariz": {
+   "hash": "bfb596949dc813dcabf2",
+   "seconds": 76.02,
+   "src": "/audio/escucha-3d/vendimia-c1-nariz.mp3"
+  },
+  "vendimia/c1-nubes": {
+   "hash": "c8b26fc1a76795600904",
+   "seconds": 76.59,
+   "src": "/audio/escucha-3d/vendimia-c1-nubes.mp3"
+  },
+  "vendimia/c1-pisar": {
+   "hash": "336c710a45865170f0ce",
+   "seconds": 75.32,
+   "src": "/audio/escucha-3d/vendimia-c1-pisar.mp3"
+  },
+  "vendimia/c1-prensa": {
+   "hash": "4b61a7ff1a58fccf012b",
+   "seconds": 79.91,
+   "src": "/audio/escucha-3d/vendimia-c1-prensa.mp3"
+  },
+  "vendimia/c1-tijeras": {
+   "hash": "3f11926bc0cd10f8b0c2",
+   "seconds": 77.37,
+   "src": "/audio/escucha-3d/vendimia-c1-tijeras.mp3"
+  },
+  "vendimia/c1-tormenta": {
+   "hash": "5149d790e7371fb9c1f1",
+   "seconds": 81.68,
+   "src": "/audio/escucha-3d/vendimia-c1-tormenta.mp3"
+  },
+  "vendimia/c1-tractor": {
+   "hash": "162fa65bab28dd19fa50",
+   "seconds": 73.09,
+   "src": "/audio/escucha-3d/vendimia-c1-tractor.mp3"
+  },
+  "vendimia/c1-ultimas": {
+   "hash": "88dbed510cfd61ae138d",
+   "seconds": 76.16,
+   "src": "/audio/escucha-3d/vendimia-c1-ultimas.mp3"
+  },
+  "vendimia/c1-vecina": {
+   "hash": "4d97bd7f4a35dcf703f7",
+   "seconds": 88.16,
+   "src": "/audio/escucha-3d/vendimia-c1-vecina.mp3"
+  },
+  "vendimia/c1-videollamada": {
+   "hash": "3920ca2993ef8afbff67",
+   "seconds": 75.2,
+   "src": "/audio/escucha-3d/vendimia-c1-videollamada.mp3"
+  },
+  "vendimia/c2-abuela": {
+   "hash": "5c6f94268fbe07e32b72",
+   "seconds": 88.67,
+   "src": "/audio/escucha-3d/vendimia-c2-abuela.mp3"
+  },
+  "vendimia/c2-amanecer": {
+   "hash": "adf0da10f46a9b818ed5",
+   "seconds": 69.47,
+   "src": "/audio/escucha-3d/vendimia-c2-amanecer.mp3"
+  },
+  "vendimia/c2-anillo": {
+   "hash": "05957c62e7b627967078",
+   "seconds": 90.91,
+   "src": "/audio/escucha-3d/vendimia-c2-anillo.mp3"
+  },
+  "vendimia/c2-bascula": {
+   "hash": "1c9a7c94167fd226072d",
+   "seconds": 89.54,
+   "src": "/audio/escucha-3d/vendimia-c2-bascula.mp3"
+  },
+  "vendimia/c2-cocina": {
+   "hash": "83fa442afdf92ad5af29",
+   "seconds": 86.96,
+   "src": "/audio/escucha-3d/vendimia-c2-cocina.mp3"
+  },
+  "vendimia/c2-comida": {
+   "hash": "e8ba371f5a18f7a33ada",
+   "seconds": 84.11,
+   "src": "/audio/escucha-3d/vendimia-c2-comida.mp3"
+  },
+  "vendimia/c2-contrato": {
+   "hash": "d2213f19feb899d397ea",
+   "seconds": 88.87,
+   "src": "/audio/escucha-3d/vendimia-c2-contrato.mp3"
+  },
+  "vendimia/c2-enologa": {
+   "hash": "0852672bb7b47ae1ff70",
+   "seconds": 91.23,
+   "src": "/audio/escucha-3d/vendimia-c2-enologa.mp3"
+  },
+  "vendimia/c2-nariz": {
+   "hash": "c9748c6d502dd52a72d5",
+   "seconds": 84.13,
+   "src": "/audio/escucha-3d/vendimia-c2-nariz.mp3"
+  },
+  "vendimia/c2-nubes": {
+   "hash": "b9aa7e34b295aa3009c3",
+   "seconds": 85.62,
+   "src": "/audio/escucha-3d/vendimia-c2-nubes.mp3"
+  },
+  "vendimia/c2-pisar": {
+   "hash": "a12b037545bb30372902",
+   "seconds": 79.17,
+   "src": "/audio/escucha-3d/vendimia-c2-pisar.mp3"
+  },
+  "vendimia/c2-prensa": {
+   "hash": "09b668e9818fe6572063",
+   "seconds": 83.81,
+   "src": "/audio/escucha-3d/vendimia-c2-prensa.mp3"
+  },
+  "vendimia/c2-tijeras": {
+   "hash": "a4d46d345d891aff96c1",
+   "seconds": 82.98,
+   "src": "/audio/escucha-3d/vendimia-c2-tijeras.mp3"
+  },
+  "vendimia/c2-tormenta": {
+   "hash": "b62e01784b610b97038e",
+   "seconds": 84.81,
+   "src": "/audio/escucha-3d/vendimia-c2-tormenta.mp3"
+  },
+  "vendimia/c2-tractor": {
+   "hash": "4217f248e75b5d2f1aa2",
+   "seconds": 74.51,
+   "src": "/audio/escucha-3d/vendimia-c2-tractor.mp3"
+  },
+  "vendimia/c2-ultimas": {
+   "hash": "91ee94d6e8ef64447976",
+   "seconds": 84.99,
+   "src": "/audio/escucha-3d/vendimia-c2-ultimas.mp3"
+  },
+  "vendimia/c2-vecina": {
+   "hash": "41c7cddfd161202a62b9",
+   "seconds": 83.22,
+   "src": "/audio/escucha-3d/vendimia-c2-vecina.mp3"
+  },
+  "vendimia/c2-videollamada": {
+   "hash": "5f2af36bb3609512f1c5",
+   "seconds": 85.45,
+   "src": "/audio/escucha-3d/vendimia-c2-videollamada.mp3"
   },
   "voces/ar-f": {
    "hash": "fe4a856214b41f97c126",
