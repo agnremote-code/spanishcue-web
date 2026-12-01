@@ -90,10 +90,32 @@ jobs:
           }
           # Each holder keeps the lock through its reverification (full test suite,
           # ~8 minutes). With several PRs queued, wait up to 45 minutes.
-          for attempt in $(seq 1 270); do
+          # Poll gently: every waiting PR shares the repository GITHUB_TOKEN quota
+          # (1,000 requests/hour). Polling 4 calls every 10 s with ~10 PRs queued
+          # drained it in minutes on 2026-12-01, which then failed deploys with 403
+          # and blinded the stale-lock check. While the lock is held, a waiter makes
+          # one cheap read per 45 s and checks staleness only every 4th round.
+          for attempt in $(seq 1 60); do
+            LOCK_SHA="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${LOCK_REF}" --jq '.object.sha' 2>/dev/null || true)"
+            if [ -n "$LOCK_SHA" ]; then
+              if [ $((attempt % 4)) = 0 ]; then
+                ACTIVE_RUNS="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${LOCK_SHA}&per_page=100" \
+                  --jq '[.workflow_runs[] | select(.name == "CI + Auto Merge" and (.status == "in_progress" or .status == "queued"))] | length' \
+                  2>/dev/null || echo 1)"
+                if [ "$ACTIVE_RUNS" = "0" ]; then
+                  echo "Removing stale merge lock at ${LOCK_SHA}."
+                  gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${LOCK_REF}" || true
+                  continue
+                fi
+              fi
+              echo "Merge lock busy (${LOCK_SHA:0:12}); retry ${attempt}/60."
+              sleep 45
+              continue
+            fi
+
             if ! release_idle; then
               echo "Sites release is active or its state is unavailable; waiting."
-              sleep 10
+              sleep 45
               continue
             fi
             if gh api \
@@ -103,27 +125,14 @@ jobs:
               -f sha="$EXPECTED_HEAD_SHA" >/tmp/merge-lock.json 2>/tmp/merge-lock.err; then
               if ! release_idle; then
                 gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${LOCK_REF}"
-                sleep 10
+                sleep 45
                 continue
               fi
               echo "Acquired merge lock for PR #${PR_NUMBER}."
               exit 0
             fi
-
-            LOCK_SHA="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${LOCK_REF}" --jq '.object.sha' 2>/dev/null || true)"
-            if [ -n "$LOCK_SHA" ]; then
-              ACTIVE_RUNS="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${LOCK_SHA}&per_page=100" \
-                --jq '[.workflow_runs[] | select(.name == "CI + Auto Merge" and (.status == "in_progress" or .status == "queued"))] | length' \
-                2>/dev/null || echo 1)"
-              if [ "$ACTIVE_RUNS" = "0" ]; then
-                echo "Removing stale merge lock at ${LOCK_SHA}."
-                gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${LOCK_REF}" || true
-                continue
-              fi
-            fi
-
-            echo "Merge lock busy; retry ${attempt}/270."
-            sleep 10
+            # Another PR won the race for the lock; retry soon.
+            sleep $((5 + RANDOM % 10))
           done
 
           echo "Could not acquire merge lock."
