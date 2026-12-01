@@ -167,9 +167,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/formatos/comprension-auditiva/a2": {
-    lote: "L1",
-    title: "Comprensión auditiva A2 en español: audios con transcripción",
-    description: "Audios de español A2 con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase, sin registro.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Comprensión auditiva A2: audios gratis con transcripción",
+    description: "Audios de español A2 gratis, con transcripción y preguntas con soluciones, sin registro. Y {n} clases interactivas para practicar la escucha en clase.",
     h1: "Comprensión auditiva A2: audios y {n} clases para practicar la escucha",
     intro: "En A2 el alumno ya sigue un relato corto si los hechos van en orden: primero, después, al final. La dificultad pasa de los datos a los tiempos verbales, porque tiene que oír si algo pasaba o pasó, y quién lo cuenta. Aquí tienes cuatro audios gratis de A2 con transcripción y preguntas, una guía para trabajar cada uno y las {n} clases de A2 que tienen escucha.",
     sections: [
@@ -334,9 +334,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/futuro": {
-    lote: "L1",
-    title: "El futuro en español: actividades y ejercicios ELE (A2–B1)",
-    description: "Futuro ELE en tres usos (ir a, futuro simple y suposición) con 5 actividades de clase, 20 frases con soluciones y 7 clases interactivas.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Futuro en español: actividades y ejercicios gratis (A2–B1)",
+    description: "Gratis: 5 actividades y 20 frases con soluciones de ir a, futuro simple y suposición. Y 7 clases interactivas listas para dar: 2 gratis, el resto en PRO.",
     sections: [
       {
         id: "situacion-y-forma",
@@ -374,9 +374,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/imperativo": {
-    lote: "L1",
-    title: "Imperativo ELE: actividades y ejercicios con soluciones",
-    description: "Imperativo afirmativo y negativo con tú, usted y ustedes: 3 actividades de clase, 20 frases con soluciones y 6 ejercicios con corrección al instante.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Imperativo en español: ejercicios gratis con soluciones",
+    description: "Gratis: imperativo afirmativo y negativo con tú, usted y ustedes, 3 actividades y 20 frases con soluciones. Y 4 clases listas para dar: 1 gratis, 3 en PRO.",
     sections: [
       {
         id: "para-que-sirve",
@@ -494,9 +494,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/condicional": {
-    lote: "L1",
-    title: "Condicional ELE: actividades y ejercicios con soluciones",
-    description: "Condicional para pedir con cortesía, aconsejar e imaginar: 5 actividades de clase, 20 frases con soluciones y 7 clases interactivas de B1 a B2.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Condicional ELE: actividades y ejercicios gratis (B1–B2)",
+    description: "Gratis: 5 actividades y 20 frases con soluciones para pedir con cortesía, aconsejar e imaginar. Y 7 clases interactivas listas: 2 gratis, el resto en PRO.",
     sections: [
       {
         id: "escalera-de-cortesia",
@@ -533,9 +533,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/verbos-reflexivos": {
-    lote: "L1",
-    title: "Verbos reflexivos ELE: actividades y ejercicios (A1–A2)",
-    description: "Reflexivos con la rutina real del alumno: 6 actividades de clase, cambios de estado (ponerse, quedarse) y 20 frases con soluciones explicadas.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Verbos reflexivos: actividades y ejercicios gratis (A1–A2)",
+    description: "Gratis: 6 actividades con la rutina del alumno y 20 frases con soluciones (ponerse, quedarse). Y 6 clases interactivas listas: 1 gratis, el resto en PRO.",
     sections: [
       {
         id: "con-y-sin-pronombre",
@@ -574,9 +574,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/comprension-auditiva": {
-    lote: "L1",
-    title: "Comprensión auditiva ELE: actividades y audios por nivel",
-    description: "Seis actividades de comprensión auditiva para cualquier audio, audios gratis con transcripción y preguntas, y clases interactivas por nivel de A1 a C2.",
+    lote: "L1", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Comprensión auditiva ELE: audios gratis por nivel (A1–C2)",
+    description: "Gratis: audios con transcripción y preguntas con soluciones, más 6 actividades para cualquier audio. Y 10 clases de escucha: 3 gratis, el resto en PRO.",
     sections: [
       {
         id: "audios-por-nivel",
@@ -879,9 +879,9 @@ const rewrites: Record<string, PageRewrite> = {
   },
 
   "/material-ele/preposiciones": {
-    lote: "L2",
-    title: "Preposiciones en español: actividades y ejercicios ELE",
-    description: "Preposiciones en tres pasos: lugar y movimiento con objetos, tiempo en bloques y las que pide cada verbo, con 5 actividades y 20 frases con soluciones.",
+    lote: "L2", // titles: tanda material-ele 1/12/2026 (docs/seo-plan/material-ele-titulos.md),
+    title: "Preposiciones en español: ejercicios gratis con soluciones",
+    description: "Gratis: 5 actividades y 20 frases con soluciones de lugar, tiempo y las que pide cada verbo. Y 8 clases interactivas listas: 1 gratis, el resto en PRO.",
     sections: [
       {
         id: "mapa-de-movimiento",
