@@ -279,9 +279,10 @@ import g319English from './english/g319.json';
 import g320English from './english/g320.json';
 import g323English from './english/g323.json';
 import g324English from './english/g324.json';
+import g327English from './english/g327.json';
 
 /** EN help for beginner classes: every Spanish line of the class, keyed by its exact text. */
-const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English, 110: g110English, 111: g111English, 140: g140English, 211: g211English, 212: g212English, 239: g239English, 303: g303English, 305: g305English, 307: g307English, 311: g311English, 312: g312English, 314: g314English, 318: g318English, 319: g319English, 320: g320English, 323: g323English, 324: g324English };
+const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English, 110: g110English, 111: g111English, 140: g140English, 211: g211English, 212: g212English, 239: g239English, 303: g303English, 305: g305English, 307: g307English, 311: g311English, 312: g312English, 314: g314English, 318: g318English, 319: g319English, 320: g320English, 323: g323English, 324: g324English, 327: g327English };
 const withEnglish = (lesson: LiveLesson): LiveLesson => englishHelp[lesson.id] ? { ...lesson, english: englishHelp[lesson.id] } : lesson;
 
 /** Grammar classes migrated to the live-class system, by catalog id. */
