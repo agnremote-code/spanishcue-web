@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {build} from 'esbuild';
-const r=await build({stdin:{contents:'export * from "./app/material-ele/temas.ts"; export {actividadPages,activityLevel} from "./app/material-ele/actividades.ts"; export {lessons as lessonsForTest} from "./app/lesson-catalog.ts"; export {isFreeLesson} from "./app/access-policy.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {guiaPages} from "./app/material-ele/guias.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm'});
+const r=await build({stdin:{contents:'export * from "./app/material-ele/temas.ts"; export {actividadPages,activityLevel} from "./app/material-ele/actividades.ts"; export {lessons as lessonsForTest} from "./app/lesson-catalog.ts"; export {isFreeLesson} from "./app/access-policy.ts"; export {lessonCards} from "./app/growth/lessons.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {guiaPages} from "./app/material-ele/guias.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm'});
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 
 const copyOf=(p)=>[p.h1,p.description,p.intro,...p.faq.flatMap((f)=>[f.question,f.answer])].join('\n');
@@ -205,8 +205,12 @@ test('the guide sentence on three free classes per level names every level that 
 test('level-page list intros are approved sentences that match the list',()=>{
  const approved=new Map([
   // The cards put free classes first (app/growth/lessons.ts lessonCards) and show level, category and duration (EleLessonGrid).
-  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.freeCount>0],
-  ['Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.freeCount===0],
+  // Grammar pages list only grammar and phonetics classes.
+  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.group==='gramatica'&&p.freeCount>0],
+  ['Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.group==='gramatica'&&p.freeCount===0],
+  // Vocabulary pages mix scene classes with grammar and phonetics; the category on the card tells them apart.
+  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel y la duración, y su tipo distingue las escenas de conversación y escucha de las demás clases.',(p)=>p.group==='vocabulario'&&p.freeCount>0],
+  ['Cada tarjeta indica el nivel y la duración, y su tipo distingue las escenas de conversación y escucha de las demás clases.',(p)=>p.group==='vocabulario'&&p.freeCount===0],
   ['Cada tarjeta indica el nivel y la duración de la clase; dentro del formato, cada clase cambia la situación y el léxico.',(p)=>p.group==='formatos'],
   // These two describe the steps inside each class, not the order of the list.
   ['Primero el modelo y las fórmulas, después la práctica guiada y al final la escena donde hay que usarlas.',(p)=>p.group==='funciones'],
@@ -216,8 +220,8 @@ test('level-page list intros are approved sentences that match the list',()=>{
   const ok=approved.get(p.order);
   assert.ok(ok,`${p.path}: list intro not on the allowlist: ${p.order}`);
   assert.ok(ok(p),`${p.path}: list intro does not fit this page: ${p.order}`);
-  // The claim «free first» must hold for the ids the page lists.
-  const free=p.lessonIds.map((id)=>m.isFreeLesson(id));
+  // The claim «free first» must hold for the cards the page renders (eleLessonCards wraps lessonCards).
+  const free=m.lessonCards(p.lessonIds,'es').map((c)=>c.free);
   assert.ok(free.indexOf(false)===-1||free.lastIndexOf(true)<free.indexOf(false),`${p.path}: a PRO class is listed before a free one`);
  }
 });
@@ -225,6 +229,19 @@ test('level-page list intros are approved sentences that match the list',()=>{
 // NB1 (Sofia, 2026-11-24): «Con la primera de la lista» and «En el orden del curso» claimed an order the list
 // does not follow (free first, then catalog order; only some classes carry a curriculum order).
 test('level pages give a reason to pick a class that is not a list position or a course order',()=>{
+ // Allowlist of «¿Con cuál empiezo?» openings per group; each must be true on every page of the group.
+ // Grammar points to faq[0], which names every class of the level (checked by the F2 test above).
+ const leads={
+  gramatica:'Con la que trate el punto que toca en tu curso: la primera pregunta de esta página enumera todas las clases del nivel.',
+  vocabulario:'Con la escena que más se acerque a la vida de tu grupo: en cada escena, el alumno reconoce primero el léxico y después lo usa en una tarea oral.',
+  funciones:'Con la situación que tu grupo vaya a necesitar primero: ',
+  cultura:'Con el lugar o el tema que más interese a tu grupo: ',
+  formatos:'Con la que encaje en el tiempo de tu clase: ',
+ };
+ for(const p of m.temaLevelPages){
+  assert.equal(p.faq[1].question,'¿Con cuál empiezo?',p.path);
+  assert.ok(p.faq[1].answer.startsWith(leads[p.group]),`${p.path}: «¿Con cuál empiezo?» opening not on the allowlist: ${p.faq[1].answer}`);
+ }
  for(const p of m.temaLevelPages){
   const text=[p.order,p.description,copyOf(p)].join('\n');
   assert.doesNotMatch(text,/primera de la lista|orden del curso|ordenadas de lo regular/,p.path);
@@ -239,9 +256,13 @@ test('vocabulary level intros call only scene classes scenes',()=>{
  let mixed=0;
  for(const p of m.temaLevelPages.filter((p)=>p.group==='vocabulario')){
   const others=p.lessonIds.filter((id)=>!scene.has(byId.get(id).category)).length;
-  if(others===0){assert.match(p.intro,/Cada una mete el léxico/,p.path);continue;}
+  // Only the text after the quoted class titles, so a title containing «Cada una» cannot trip the check.
+  const tail=p.intro.split(/» y más\. |»\. /).pop();
+  assert.ok(others<p.lessonIds.length,`${p.path}: a vocabulary page with no scene class needs its own wording`);
+  assert.doesNotMatch(tail,/^\d/,`${p.path}: sentence starts with a numeral`);
+  if(others===0){assert.match(tail,/^Cada una mete el léxico/,p.path);continue;}
   mixed++;
-  assert.doesNotMatch(p.intro,/Cada una|En cada clase/,p.path);
+  assert.doesNotMatch(tail,/Cada una|En cada clase/,p.path);
   assert.match(p.intro,others===1?/la otra es una clase de /:/las otras \S+ son clases de /,p.path);
  }
  assert.ok(mixed>0,'no vocabulary page lists a non-scene class');
