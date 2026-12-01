@@ -94,3 +94,14 @@ test('card: hidden while the better US$0.99 week is open to the teacher, and for
   // The owner sees it in the FREE preview of the library.
   assert.equal(visible({ ...base, discount10: { cardAvailable: true, eligible: false } }, true), true);
 });
+
+test('guest checkout: a paid US$17.91 first month can be verified and bound without an account', async () => {
+  const config = await readFile('app/promo-config.ts', 'utf8');
+  assert.match(config, /GUEST_PADDLE_FIRST_CHARGE_CENTS = \[[^\]]*1791/);
+  for (const file of ['db/purchase-claims.ts', 'db/purchase-binding.ts', 'app/api/billing/claim/bind/route.ts']) {
+    const source = await readFile(file, 'utf8');
+    assert.match(source, /guestPaddleFirstCharge\(/, file);
+    assert.doesNotMatch(source, /\[200, 1500, 1550, 1990, 12900, 15000\]/, file);
+  }
+  assert.match(await readFile('db/purchase-binding.ts', 'utf8'), /isTrial: isTrialCharge\(claim\.amountCents\)/);
+});
