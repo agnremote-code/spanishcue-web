@@ -13,6 +13,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { BOUNDS, SPAWN, cameraBlockers, ceilingAt, circleStep, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
 import { buildEstancia, talking as talkingNow, type Estancia, type Npc, type Mover } from './estancia3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
@@ -79,7 +80,7 @@ export default function World3D(props: WorldProps) {
     const camera = new THREE.PerspectiveCamera(58, 1, 0.08, 900);
     let building: Estancia;
     let hero: ReturnType<typeof createHero>;
-    try { building = buildEstancia(scene, { low, shadows: !low }); hero = createHero(!low); }
+    try { building = buildEstancia(scene, { low, shadows: !low }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();
