@@ -6,6 +6,14 @@
  */
 import type { TenseKey } from "../conjugacion/engine";
 import type { Mood, VerbSetKey } from "./drill";
+import { PADDLE_MONTHLY_CENTS } from "../paddle-config";
+import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS } from "../promo-config";
+
+/** Prices come from the central billing config, so the trainer follows any price change. */
+const usd = (cents: number, locale: TrainerLocale) => {
+  const value = (cents / 100).toFixed(2);
+  return `US$${locale === "es" ? value.replace(".", ",") : value}`;
+};
 
 export type TrainerLocale = "es" | "en";
 
@@ -35,7 +43,16 @@ const es = {
   finish: "← Terminar",
   inARow: (n: number) => `${n} seguidas`,
   placeholder: "Escribe la forma",
-  specialKeys: "Letras especiales",
+  /** «Ver teoría» panel (Spanish grammar content); null hides it. */
+  theory: "Ver teoría" as string | null,
+  theoryBack: "Volver a la pregunta",
+  speak: "Responder hablando",
+  speakHint: "Escribe la forma o toca el micrófono y dila en voz alta.",
+  listening: "Te escucho…",
+  heard: "Escuché:",
+  micBlocked: "El micrófono está bloqueado. Actívalo en el navegador o escribe la respuesta.",
+  micNothing: "No te escuché. Toca el micrófono y habla cerca del teléfono, o escribe la respuesta.",
+  micError: "La voz no está disponible ahora. Escribe la respuesta.",
   great: "¡Bien!",
   accentOk: "Bien, pero ojo con la tilde:",
   accentBad: "Casi: falta o sobra una tilde.",
@@ -65,16 +82,19 @@ const es = {
   tough: "Te cuestan:",
   close: "Cerrar",
   proLocked: (what: string) => `${what} es parte de PRO`,
-  proTitle: "Practica el subjuntivo, el imperativo y más de 1.200 verbos",
+  proTitle: "Practica los 15 tiempos y más de 1.200 verbos",
   proPoints: [
-    "Los 15 tiempos: subjuntivo, imperativo y todos los compuestos",
+    "Imperfecto, futuro, condicional, subjuntivo, imperativo y todos los compuestos",
     "Todos los verbos del diccionario y listas sin límite",
     "Además, toda la biblioteca de clases listas para dar",
   ],
   proPromo: "Probar PRO 10 días por US$0,99",
   proPromoThen: "Después US$19,90/mes. Cancela cuando quieras.",
   proSee: "Ver SpanishCue PRO",
-  proPrice: "US$19,90/mes. Cancela cuando quieras.",
+  proPrice: `${usd(PADDLE_MONTHLY_CENTS, "es")}/mes. Cancela cuando quieras.`,
+  /** The 10% first-month offer (promo-config DISCOUNT_10_*); null falls back to proSee/proPrice. */
+  proOffer: `Obtener ${DISCOUNT_10_PERCENT} % de descuento en el primer mes` as string | null,
+  proOfferThen: `${usd(DISCOUNT_10_CENTS, "es")} el primer mes con tarjeta. Después ${usd(DISCOUNT_10_THEN_CENTS, "es")}/mes. Cancela cuando quieras.` as string | null,
   proStudent: "¿Eres alumno? Si tu profe tiene SpanishCue PRO, abre su enlace de alumno y aquí tendrás todo abierto.",
   moods: { indicativo: "Indicativo", compuesto: "Tiempos compuestos", subjuntivo: "Subjuntivo", imperativo: "Imperativo" } as Record<Mood, string>,
   tense: null as Partial<Record<TenseKey, { label: string; short: string }>> | null,
@@ -109,7 +129,16 @@ const en: TrainerCopy = {
   finish: "← Finish",
   inARow: (n) => `${n} in a row`,
   placeholder: "Type the form",
-  specialKeys: "Special letters",
+  // The theory panel is Spanish-only until its English labels are approved.
+  theory: null,
+  theoryBack: "",
+  speak: "Answer out loud",
+  speakHint: "Type the form or tap the mic and say it out loud.",
+  listening: "Listening…",
+  heard: "I heard:",
+  micBlocked: "The microphone is blocked. Allow it in your browser or type the answer.",
+  micNothing: "I didn't hear anything. Tap the mic and speak close to your device, or type the answer.",
+  micError: "Voice isn't available right now. Type the answer.",
   great: "Great!",
   accentOk: "Right, but watch the accent:",
   accentBad: "Almost: an accent is missing or extra.",
@@ -148,7 +177,9 @@ const en: TrainerCopy = {
   proPromo: "Try PRO for 10 days for US$0.99",
   proPromoThen: "Then US$19.90/month. Cancel anytime.",
   proSee: "See SpanishCue PRO",
-  proPrice: "US$19.90/month. Cancel anytime.",
+  proPrice: `${usd(PADDLE_MONTHLY_CENTS, "en")}/month. Cancel anytime.`,
+  proOffer: `Get ${DISCOUNT_10_PERCENT}% off your first month`,
+  proOfferThen: `${usd(DISCOUNT_10_CENTS, "en")} for the first month by card. Then ${usd(DISCOUNT_10_THEN_CENTS, "en")}/month. Cancel anytime.`,
   proStudent: "Are you a student? If your teacher has SpanishCue PRO, open their student link and everything here unlocks.",
   moods: { indicativo: "Indicative", compuesto: "Compound tenses", subjuntivo: "Subjunctive", imperativo: "Commands" },
   tense: {

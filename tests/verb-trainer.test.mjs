@@ -15,7 +15,7 @@ test('free set: the 100 most used verbs, all known to the engine; PRO adds the r
   assert.equal(m.verbsForSet('irregulares').length + m.verbsForSet('regulares').length, m.verbsForSet('frecuentes').length);
   assert.ok(m.verbsForSet('todos').length > 1000);
   assert.ok(!m.verbsForSet('todos').includes('llover'), 'impersonal verbs are not drilled');
-  assert.deepEqual(m.FREE_TENSES, ['presente', 'indefinido', 'imperfecto', 'futuro', 'condicional', 'perfecto']);
+  assert.deepEqual(m.FREE_TENSES, ['presente', 'indefinido']);
   assert.equal(m.DRILL_TENSES.length, 15);
 });
 
@@ -96,6 +96,41 @@ test('FREE visitors lose PRO tenses and sets; shared links round-trip', () => {
   assert.deepEqual([back.tenses, back.set, back.list, back.vosotros], [shared.tenses, 'lista', ['tener', 'oír'], true]);
   assert.deepEqual(m.parseVerbList('Tener, oir; xyz pedir tener'), { verbs: ['tener', 'oír', 'pedir'], unknown: ['xyz'] });
   assert.equal(m.settingsFromQuery(new URLSearchParams('t=nada')).tenses[0], 'presente');
+});
+
+test('spoken answers: pronoun, extra words, capitals and unheard accents still count', () => {
+  const card = (verb, tense, person) => ({ verb, tense, person });
+  assert.equal(m.checkSpoken(card('hablar', 'indefinido', 2), ['Habló']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('hablar', 'indefinido', 2), ['hablo']).result.verdict, 'correct', 'accents cannot be heard');
+  assert.equal(m.checkSpoken(card('tener', 'presente', 0), ['yo tengo']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('ir', 'indefinido', 3), ['bueno fuimos ayer']).result.verdict, 'correct');
+  assert.equal(m.checkSpoken(card('pedir', 'presente', 0), ['pedo', 'pido']).result.verdict, 'correct', 'any guess may match');
+  const miss = m.checkSpoken(card('pedir', 'presente', 0), ['pedo']);
+  assert.deepEqual([miss.result.verdict, miss.result.expected, miss.heard], ['wrong', 'pido', 'pedo']);
+  assert.equal(m.checkSpoken(card('hacer', 'perfecto', 3), ['Hemos hecho.']).result.verdict, 'correct');
+});
+
+test('vos: own present and imperative forms, accepted for «tú», shown in the theory table', () => {
+  assert.equal(m.vosForm('hablar', 'presente'), 'hablás');
+  assert.equal(m.vosForm('tener', 'presente'), 'tenés');
+  assert.equal(m.vosForm('vivir', 'presente'), 'vivís');
+  assert.equal(m.vosForm('ser', 'presente'), 'sos');
+  assert.equal(m.vosForm('ir', 'presente'), 'vas');
+  assert.equal(m.vosForm('poder', 'presente'), 'podés');
+  assert.equal(m.vosForm('decir', 'imperativo'), 'decí');
+  assert.equal(m.vosForm('hablar', 'imperativo'), 'hablá');
+  assert.equal(m.vosForm('ir', 'imperativo'), 'andá');
+  assert.equal(m.vosForm('hablar', 'indefinido'), 'hablaste');
+  const card = (verb, tense, person) => ({ verb, tense, person });
+  assert.equal(m.checkAnswer(card('tener', 'presente', 1), 'tenés', true).verdict, 'correct');
+  assert.equal(m.checkAnswer(card('tener', 'presente', 1), 'tienes', true).verdict, 'correct');
+  assert.equal(m.checkAnswer(card('tener', 'presente', 2), 'tenés', true).verdict, 'wrong', 'vos only for tú');
+  const rows = m.theoryRows('tener', 'presente', false);
+  assert.deepEqual(rows.map((row) => row.person), ['yo', 'tú', 'vos', 'él / ella / usted', 'nosotros', 'ellos / ellas / ustedes']);
+  assert.equal(rows[2].form, 'tenés');
+  assert.equal(m.theoryRows('hablar', 'imperativoNegativo', false).find((row) => row.vos).form, 'no hables');
+  const theory = read('app/practicar-conjugacion/theory.ts');
+  for (const tense of m.DRILL_TENSES) assert.match(theory, new RegExp(`\\b${tense.key}: \\{`), `theory for ${tense.key}`);
 });
 
 test('page is public, indexed, cached and linked; PRO comes only from server headers', () => {

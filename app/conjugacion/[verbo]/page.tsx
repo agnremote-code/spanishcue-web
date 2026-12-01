@@ -14,6 +14,7 @@ import { ParticipioReal } from "../../datos/enlaces";
 import { SER_PATH, serPath } from "../../ser-o-estar/data";
 import { CONJUGACION_PATH, PERSONS, TENSE_GROUPS, verbFromParam, verbPage, verbPath, verbSlug, verbos, type Highlight } from "../verbos";
 import { TRAINER_PATH } from "../../practicar-conjugacion/drill";
+import TrainerPromo from "../../practicar-conjugacion/TrainerPromo";
 
 const SER_LINKS = [["ubicacion", "Ubicación"], ["estado-de-animo", "Estado de ánimo"], ["origen-y-nacionalidad", "Origen y nacionalidad"], ["eventos", "Dónde es un evento"], ["listo", "Ser listo o estar listo"], ["aburrido", "Ser aburrido o estar aburrido"]] as const;
 
@@ -75,6 +76,7 @@ export default async function VerbPage({ params }: Props) {
       <Section id="claves" title={`Claves para enseñar ${verb}`}>
         <ul className={cj.notes}>{page.notes.map((note) => <li key={note}>{note}</li>)}</ul>
       </Section>
+      <TrainerPromo verb={verb} />
       {TENSE_GROUPS.map((group) => (
         <Section key={group.mood} title={`${group.mood} de ${verb}`} intro={group.intro}>
           {page.count ? <p className={cj.legend}>Las formas en <span className={cj.irr}>rojo</span> son irregulares.</p> : null}

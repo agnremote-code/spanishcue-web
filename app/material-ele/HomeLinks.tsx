@@ -6,6 +6,7 @@ import { temaGroups, temaPages } from "./temas";
 import { livePath } from "../seo-prune";
 import { guiaPages } from "./guias";
 import { FICHAS_GRATIS_PATH, fichasGratis } from "./fichas-gratis";
+import TrainerPromo from "../practicar-conjugacion/TrainerPromo";
 
 /** Server-rendered index of Material ELE on the home page, for visitors without PRO: every topic is one click from the home page,
  * which is how crawlers find the Spanish cluster fastest. Spanish only, because the pages are Spanish. */
@@ -27,6 +28,7 @@ export default function MaterialEleHomeLinks() {
           </nav>
         ))}
       </div>
+      <TrainerPromo />
       <p className="mk-ele-levels">
         Guías para profesores: {guiaPages.map((guide, index) => <span key={guide.path}>{index ? " · " : ""}<Link href={guide.path}>{guide.h1}</Link></span>)}
       </p>

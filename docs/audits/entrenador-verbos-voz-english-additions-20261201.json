@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "authorization": "Ale approved this English copy on 2026-12-01 by choosing «Sí, publicá todo» on the decision card «¿Apruebo los textos en inglés y publico el entrenador nuevo?» (cmsg_01Gr5R4j3t2Yet65UcmhcVhAJsKFTATJGw56nqkL9W4pjU) in thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAYJqPhLbVgUUkTwN7K9QkH3; the exact texts were listed in message cmsg_01Gr5R4j3t2Yet65UcmhcVhAKbe9afMuBqWaDM4aiAgoVH. Prices are read from the central billing config (PADDLE_MONTHLY_CENTS, DISCOUNT_10_*), as the coordinator asked, so the amounts follow price changes. «Verb trainer» reuses the approved 2026-11-27 trainer name for the home menu link.",
+ "additions": [
+  { "path": "app/i18n/messages.ts", "text": "Verb trainer" },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "Answer out loud" },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "Type the form or tap the mic and say it out loud." },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "Listening…" },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "I heard:" },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "The microphone is blocked. Allow it in your browser or type the answer." },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "I didn't hear anything. Tap the mic and speak close to your device, or type the answer." },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "Voice isn't available right now. Type the answer." },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "${usd(PADDLE_MONTHLY_CENTS, \"en\")}/month. Cancel anytime." },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "Get ${DISCOUNT_10_PERCENT}% off your first month" },
+  { "path": "app/practicar-conjugacion/copy.ts", "text": "${usd(DISCOUNT_10_CENTS, \"en\")} for the first month by card. Then ${usd(DISCOUNT_10_THEN_CENTS, \"en\")}/month. Cancel anytime." }
+ ]
+}
