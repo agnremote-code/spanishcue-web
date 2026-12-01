@@ -58,7 +58,7 @@
      "q": "¿Qué teme Inés, aunque no lo dice abiertamente?",
      "infer": true,
      "options": [
-      "Que su padre ya no esté para ese esfuerzo",
+      "Que Fermín ya no esté para ese esfuerzo",
       "Que la cuadrilla se ría del primer corte",
       "Que Álvaro llegue antes de lo previsto"
      ],
@@ -539,7 +539,7 @@
      "q": "¿Qué sugiere Baltasar al decir que la prensa es «más fiable» que Álvaro?",
      "infer": true,
      "options": [
-      "Que desconfía del comprador",
+      "Que no se fía de Álvaro",
       "Que la máquina es más moderna de lo que parece",
       "Que Álvaro no sabe usar una prensa"
      ],
@@ -727,7 +727,7 @@
   },
   {
    "id": "tractor",
-   "title": "La Pepa y la máquina de catálogo",
+   "title": "La Pepa y el futuro",
    "place": "El cobertizo de los tractores",
    "context": "Junto a la báscula, el tractorista enseña a la mujer de las pesadas un folleto que le han dado.",
    "speakers": [
@@ -848,9 +848,9 @@
   },
   {
    "id": "anillo",
-   "title": "Una caja con cinta azul en la báscula",
+   "title": "Cinta azul en la báscula",
    "place": "La ladera",
-   "context": "Lucía llega a la báscula preguntando por una caja que, según ella, no tiene nada especial.",
+   "context": "Lucía llega a la báscula preguntando por algo que, según ella, no tiene nada especial.",
    "speakers": [
     {
      "name": "Lucía",
@@ -981,7 +981,7 @@
   },
   {
    "id": "cocina",
-   "title": "Un cordero atrapado en el puerto",
+   "title": "Un camión atrapado en el puerto",
    "place": "La cocina de campo",
    "context": "El viejo pastor baja a la cocina de campo con una propuesta para la cocinera.",
    "speakers": [
@@ -1838,7 +1838,7 @@
    "id": "ultimas",
    "title": "La última hora de luz",
    "place": "Las hileras de arriba",
-   "context": "En las hileras de arriba, la capataz reorganiza a una cuadrilla agotada mientras se oscurece el cielo.",
+   "context": "En las hileras de arriba, la capataz reorganiza a los vendimiadores agotados mientras se oscurece el cielo.",
    "speakers": [
     {
      "name": "Marisol",

@@ -53,27 +53,27 @@
     {
      "q": "¿En cuántos grupos tiene que dividir Marisol a la gente?",
      "options": [
+      "En dos",
       "En cuatro",
-      "En dos grupos grandes",
-      "En seis grupos de cinco"
+      "En seis"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué pasó con los guantes el año pasado?",
      "options": [
-      "Se acabaron a las diez de la mañana",
       "Llegaron rotos de la tienda",
+      "Se acabaron a las diez de la mañana",
       "Nadie quiso usarlos"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Dónde están los guantes ahora?",
      "options": [
       "En la camioneta",
-      "En una caja de la cocina",
-      "En el despacho de Inés"
+      "En la cocina",
+      "En el despacho"
      ],
      "answer": 0
     },
@@ -81,10 +81,10 @@
      "q": "¿Qué le pide Inés a Marisol sobre su padre?",
      "options": [
       "Que lo mande a casa a descansar",
-      "Que corte ella el racimo",
-      "Que lo ayude sin decírselo"
+      "Que lo ayude sin decírselo",
+      "Que corte ella el racimo"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -168,38 +168,38 @@
     {
      "q": "¿Cuántas cajas lleva Teodoro a las ocho menos cuarto?",
      "options": [
-      "Ciento veinte",
-      "Tres",
-      "Ninguna todavía"
+      "Dos",
+      "Ninguna",
+      "Tres"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué hace Teodoro con cada racimo?",
      "options": [
       "Lo mira contra la luz",
-      "Le quita las hojas secas",
-      "Come una uva para probarla"
+      "Come una uva para probarla",
+      "Le quita las hojas secas"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué fue diferente el año pasado?",
      "options": [
       "Había menos cajas en la viña",
-      "Teodoro trabajaba con Marisol",
-      "No venía una tormenta"
+      "No venía una tormenta",
+      "Teodoro trabajaba con Marisol"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué puede hacer Teodoro con la boca?",
      "options": [
-      "Comer uva dulce",
-      "Beber agua fría",
-      "Cantar"
+      "Silbar",
+      "Cantar",
+      "Comer uva"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -234,9 +234,9 @@
   },
   {
    "id": "videollamada",
-   "title": "La señal del teléfono",
+   "title": "Yolanda pide ayuda",
    "place": "Las casetas de los temporeros",
-   "context": "Junto a las casetas, Yolanda pide ayuda con algo que no funciona.",
+   "context": "Yolanda pide ayuda con algo que no funciona.",
    "speakers": [
     {
      "name": "Yolanda",
@@ -283,11 +283,11 @@
     {
      "q": "¿Por qué no funciona el teléfono de Yolanda?",
      "options": [
-      "Porque abajo, junto a las casetas, no hay señal",
       "Porque no tiene batería",
+      "Porque abajo, junto a las casetas, no hay señal",
       "Porque la pantalla está rota"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Adónde tiene que subir Kevin?",
@@ -301,7 +301,7 @@
     {
      "q": "¿Cómo se llama la hija de Yolanda?",
      "options": [
-      "Lucía Martínez",
+      "Lucía",
       "Rosaura",
       "Daniela"
      ],
@@ -402,8 +402,8 @@
     {
      "q": "¿Cuántas copas preparó Gabriela?",
      "options": [
-      "Tres copas de vino tinto",
-      "Doce copas",
+      "Tres",
+      "Doce",
       "Cuatro"
      ],
      "answer": 2
@@ -420,20 +420,20 @@
     {
      "q": "¿Con qué trabajó Leandro en verano?",
      "options": [
-      "Con la memoria y la lengua",
       "Con los ojos y una libreta",
+      "Con la memoria y la lengua",
       "Con un aparato de la empresa"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué copa es el vino de la Abuela?",
      "options": [
+      "La tercera",
       "La primera de la izquierda",
-      "La última",
-      "La tercera"
+      "La última"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
    "open": [
@@ -522,19 +522,19 @@
      "q": "¿Cuántos remolques de uva esperan?",
      "options": [
       "Tres",
-      "Uno pequeño",
-      "Diez remolques"
+      "Uno",
+      "Diez"
      ],
      "answer": 0
     },
     {
      "q": "¿Qué no hizo Baltasar esta mañana?",
      "options": [
-      "Ponerle aceite a la máquina",
-      "Decirle buenos días a la prensa",
-      "Limpiar el lagar"
+      "Ponerle aceite a la prensa",
+      "Limpiar el lagar",
+      "Decirle buenos días a la prensa"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Desde cuándo trabaja Baltasar con Remedios?",
@@ -548,11 +548,11 @@
     {
      "q": "¿Por qué arrancó la prensa, según Nicanor?",
      "options": [
-      "Por las palabras amables de su dueño",
-      "Por el tornillo",
-      "Por el aceite nuevo"
+      "Por el aceite",
+      "Por la canción",
+      "Por el tornillo"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -658,11 +658,11 @@
     {
      "q": "¿Cómo hay que caminar en la tina?",
      "options": [
-      "Muy rápido y saltando",
-      "De lado, como un cangrejo",
-      "En círculo"
+      "En círculo",
+      "De lado",
+      "Saltando"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿A quién tiene que preguntar Mateo?",
@@ -755,35 +755,35 @@
     {
      "q": "¿Dónde se paró el tractor?",
      "options": [
+      "En la cuesta",
       "En la puerta del cobertizo",
-      "Junto a la báscula",
-      "En la cuesta"
+      "Junto a la báscula"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cómo está el motor?",
      "options": [
       "Lleno de agua de la lluvia",
-      "Caliente",
-      "Roto"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "¿Cuántas personas tiene que traer Teodoro?",
-     "options": [
-      "Toda la cuadrilla",
-      "Dos personas",
-      "Cinco"
+      "Roto",
+      "Caliente"
      ],
      "answer": 2
     },
     {
+     "q": "¿Cuántas personas tiene que traer Teodoro?",
+     "options": [
+      "Cinco",
+      "Dos",
+      "Veinte"
+     ],
+     "answer": 0
+    },
+    {
      "q": "¿Qué tienen que hacer cuando Nicanor grite?",
      "options": [
-      "Saltar del remolque deprisa",
-      "Llamar a Inés",
+      "Saltar",
+      "Correr",
       "Empujar"
      ],
      "answer": 2
@@ -871,37 +871,37 @@
      "q": "¿Cuánto tiempo lleva Javier mirando las cajas?",
      "options": [
       "Toda la mañana",
-      "Cinco minutos",
-      "Media hora"
+      "Media hora",
+      "Cinco minutos"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Dónde se conocieron Javier y Lucía?",
      "options": [
       "En la mesa de la comida",
-      "En el pueblo",
-      "En la misma hilera"
+      "En la misma hilera",
+      "En el pueblo"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué le ofreció Javier a Lucía el año pasado?",
      "options": [
-      "Un racimo de uva negra",
-      "Agua",
-      "Su gorra"
+      "Uva",
+      "Su gorra",
+      "Agua"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Quién se llevó la caja de la cinta azul?",
      "options": [
-      "Teodoro, el más rápido de la cuadrilla",
       "Rosaura",
+      "Teodoro, el más rápido de la cuadrilla",
       "Inés"
      ],
-     "answer": 1
+     "answer": 0
     }
    ],
    "open": [
@@ -989,20 +989,20 @@
     {
      "q": "¿Qué trae Lola?",
      "options": [
-      "Pan casero y queso",
+      "Queso",
       "Lentejas",
-      "El cordero"
+      "Cordero"
      ],
      "answer": 1
     },
     {
      "q": "¿Dónde se quedó el camión?",
      "options": [
-      "En el puerto",
       "En la puerta del pueblo",
+      "En el puerto",
       "En el patio"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cómo hay que calentar las lentejas?",
@@ -1017,10 +1017,10 @@
      "q": "¿Qué quiere hacer Lola después?",
      "options": [
       "Comer con la cuadrilla",
-      "Irse",
-      "Ver a Inés en el despacho"
+      "Ver a Inés en el despacho",
+      "Irse"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1104,11 +1104,11 @@
     {
      "q": "¿Cómo son los zapatos de Álvaro?",
      "options": [
-      "Blancos",
       "Viejos y llenos de barro",
-      "Negros"
+      "Negros",
+      "Blancos"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Cuándo vendimió Álvaro en Tres Lunas?",
@@ -1123,19 +1123,19 @@
      "q": "¿Qué le regaló Fermín a Álvaro de niño?",
      "options": [
       "Una botella de vino de la casa",
-      "Una navaja",
-      "Unas tijeras"
+      "Unas tijeras",
+      "Una navaja"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué le pide Fermín a Álvaro al final?",
      "options": [
+      "La sal",
       "El pan",
-      "Su tarjeta de visita",
-      "Más dinero"
+      "Su tarjeta"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1219,29 +1219,29 @@
     {
      "q": "¿Qué quiere Fermín que haga Gabriela?",
      "options": [
-      "Que corte los racimos de la Abuela",
       "Que pruebe el vino de la nave",
+      "Que corte los racimos de la Abuela",
       "Que hable con Inés del contrato"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué pasó esta mañana?",
      "options": [
-      "Fermín cortó un racimo verde por error",
       "La Abuela perdió todas sus hojas",
-      "Gabriela llegó tarde"
+      "Gabriela llegó tarde",
+      "Fermín cortó un racimo verde por error"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Cuándo se plantó la Abuela?",
      "options": [
       "Hace cincuenta años",
-      "En 1931",
-      "En 1898"
+      "En 1898",
+      "En 1931"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué no sabe la Abuela todavía?",
@@ -1345,27 +1345,27 @@
      "options": [
       "Que no vacíe la caja de la cinta azul",
       "Que llame a Lucía por teléfono",
-      "Que pese otra vez"
+      "Que pese otra vez la caja"
      ],
      "answer": 0
     },
     {
      "q": "¿Por qué pesa más la caja?",
      "options": [
-      "Por un anillo de oro muy grande",
       "Por una piedra",
+      "Por un anillo de oro muy grande",
       "Por la uva mojada"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué quiere Rosaura?",
      "options": [
-      "Estar en la boda",
       "Quedarse con el anillo de la caja",
-      "Cantar en la fiesta"
+      "Cantar en la fiesta",
+      "Estar en la boda"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "open": [
@@ -1458,11 +1458,11 @@
     {
      "q": "¿De qué color están subrayadas las frases?",
      "options": [
-      "En rojo",
       "En azul oscuro",
-      "En verde"
+      "En verde",
+      "En rojo"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué puede cambiar la empresa, según el contrato?",
@@ -1477,10 +1477,10 @@
      "q": "¿Cuántos años tenían las cepas de Lola?",
      "options": [
       "Más de ciento veinte años",
-      "Ochenta",
-      "Diez"
+      "Diez",
+      "Ochenta"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1574,10 +1574,10 @@
      "q": "¿Quién se equivocó el año pasado?",
      "options": [
       "La rodilla de Amadeo",
-      "La radio",
-      "Marisol"
+      "Marisol",
+      "La radio"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Cuándo tiene que empezar las hileras de arriba?",
@@ -1591,11 +1591,11 @@
     {
      "q": "¿Qué pide Amadeo?",
      "options": [
-      "Un vaso de vino",
       "Ayuda con las ovejas",
+      "Un vaso de vino",
       "Una silla para la rodilla"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1679,11 +1679,11 @@
     {
      "q": "¿Cuánto le paga Norvid a Gabriela?",
      "options": [
-      "Lo mismo que Tres Lunas",
-      "Un poco menos",
-      "El doble"
+      "El doble",
+      "Lo mismo",
+      "Un poco menos"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cuántos años tenía Gabriela cuando llegó?",
@@ -1697,11 +1697,11 @@
     {
      "q": "¿Dónde quiere vender Álvaro el vino?",
      "options": [
-      "En treinta países distintos del mundo",
       "Solo en las tiendas del valle",
+      "En treinta países distintos del mundo",
       "En el pueblo de al lado"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cuándo tiene que contestar Gabriela?",
@@ -1794,29 +1794,29 @@
     {
      "q": "¿Desde cuándo no corta uva Inés?",
      "options": [
+      "Desde hace treinta años",
       "Desde el año pasado",
-      "Desde la mañana",
-      "Desde hace treinta años"
+      "Desde la mañana"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué no tiene que hacer Inés?",
      "options": [
-      "Usar la mano izquierda",
       "Probar la uva",
+      "Usar la mano izquierda",
       "Cantar"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Cuántas cajas le faltan a Teodoro para su récord?",
      "options": [
-      "Ciento quince cajas",
-      "Cinco",
-      "Veinte"
+      "Dos",
+      "Veinte",
+      "Cinco"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué promete Inés si Teodoro llega al récord?",
@@ -1909,29 +1909,29 @@
     {
      "q": "¿Qué trae Gabriela al despacho?",
      "options": [
+      "Dos copas de vino de la Abuela",
       "El contrato de Norvid firmado",
-      "Un café con leche y pan",
-      "Dos copas de vino de la Abuela"
+      "Un café con leche y pan"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cuántas horas tiene Inés para firmar?",
      "options": [
-      "Toda la noche y mañana",
-      "Media hora",
-      "Dos"
+      "Dos",
+      "Una",
+      "Toda la noche"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué hace Gabriela si Inés no vende?",
      "options": [
-      "Se queda",
       "Se va a otro país a estudiar",
-      "Abre su bodega"
+      "Abre su bodega",
+      "Se queda"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Cómo tiene que leer Inés la última página?",
@@ -2028,38 +2028,38 @@
     {
      "q": "¿Cómo están las cuarenta personas?",
      "options": [
-      "Cansadas y enfadadas con Inés",
       "Mojadas pero contentas",
+      "Cansadas y enfadadas con Inés",
       "Secas y tranquilas"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿De quién es la última caja?",
      "options": [
-      "De Teodoro, el más rápido",
       "De la Abuela",
+      "De Teodoro, el más rápido",
       "De Inés"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Dónde está Inés?",
      "options": [
-      "En el despacho",
       "En las hileras de arriba",
+      "En el despacho",
       "En el pueblo, en el banco"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué hacían los vendimiadores bajo la lluvia?",
      "options": [
       "Corrían hacia sus coches",
-      "Cantaban",
-      "Comían"
+      "Comían",
+      "Cantaban"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [

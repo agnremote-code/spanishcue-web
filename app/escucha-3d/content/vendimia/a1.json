@@ -4,7 +4,7 @@
  "items": [
   {
    "id": "amanecer",
-   "title": "Las tijeras de Carmen",
+   "title": "Fermín busca algo",
    "place": "El patio de la bodega",
    "context": "Fermín abre un cajón del patio. Inés espera con las cajas.",
    "speakers": [
@@ -45,20 +45,20 @@
     {
      "q": "¿Qué busca Fermín?",
      "options": [
-      "Las tijeras rojas de su esposa",
       "Las llaves del tractor viejo",
+      "Las tijeras rojas de su esposa",
       "Un racimo de uva blanca"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cuántas tijeras nuevas tienen?",
      "options": [
-      "Cuarenta",
       "Doce tijeras",
+      "Cuarenta",
       "Ninguna"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Quién corta siempre el primer racimo?",
@@ -73,10 +73,10 @@
      "q": "¿Cuánto tiempo pide Fermín?",
      "options": [
       "Una hora entera",
-      "Todo el día",
-      "Cinco minutos"
+      "Cinco minutos",
+      "Todo el día"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -111,7 +111,7 @@
   },
   {
    "id": "tijeras",
-   "title": "Mano abajo, tijera arriba",
+   "title": "La primera lección",
    "place": "Las hileras de abajo",
    "context": "Marisol enseña a cortar a un chico de California.",
    "speakers": [
@@ -161,37 +161,37 @@
      "q": "¿Con qué mano toma Kevin el racimo?",
      "options": [
       "Con las dos manos juntas",
-      "Con la izquierda",
-      "Con la derecha"
+      "Con la derecha",
+      "Con la izquierda"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Dónde corta Kevin?",
      "options": [
       "Abajo, en la uva",
-      "En el medio del racimo",
-      "Arriba, en el tallo"
+      "Arriba, en el tallo",
+      "En el medio del racimo"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Adónde va la uva podrida?",
      "options": [
-      "A una caja especial pequeña",
-      "A la cocina",
-      "Al suelo"
+      "A la caja",
+      "Al suelo",
+      "Al cubo"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿A qué hora es la comida?",
      "options": [
-      "A las doce",
-      "A las tres de la tarde",
-      "A la una y media"
+      "A las doce del mediodía",
+      "A la una y media",
+      "A las tres de la tarde"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -271,11 +271,11 @@
     {
      "q": "¿Cuántos años viene Yolanda a la bodega?",
      "options": [
+      "Dos",
       "Once",
-      "Veintiuno",
-      "Dos años"
+      "Veintiuno"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cuántos años tiene la hija ahora?",
@@ -289,8 +289,8 @@
     {
      "q": "¿Dónde es la graduación?",
      "options": [
-      "En la bodega Tres Lunas",
-      "En el hospital del pueblo",
+      "En la bodega",
+      "En León",
       "En Managua"
      ],
      "answer": 2
@@ -382,8 +382,8 @@
     {
      "q": "¿De cuándo es el café?",
      "options": [
-      "De esta mañana",
-      "De la semana pasada",
+      "De hoy",
+      "Del lunes",
       "De ayer"
      ],
      "answer": 2
@@ -392,7 +392,7 @@
      "q": "¿Desde cuándo no huele Leandro?",
      "options": [
       "Desde la primavera",
-      "Desde el verano",
+      "Desde el verano pasado",
       "Desde ayer por la noche"
      ],
      "answer": 0
@@ -400,20 +400,20 @@
     {
      "q": "¿Qué tiene que probar hoy?",
      "options": [
-      "El mosto nuevo",
       "Un vino de Francia",
+      "El mosto nuevo",
       "La comida de Pilar"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué es Leandro?",
      "options": [
-      "Cocinero del pueblo",
-      "Tractorista",
-      "Sumiller"
+      "Sumiller",
+      "Cocinero",
+      "Pastor"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
    "open": [
@@ -503,17 +503,17 @@
      "q": "¿Desde cuándo trabaja Baltasar con ella?",
      "options": [
       "Desde 1952",
-      "Desde 1979",
-      "Desde el año dos mil"
+      "Desde el año dos mil",
+      "Desde 1979"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Por qué hace ruido la prensa?",
      "options": [
-      "Porque está rota hoy",
+      "Porque está rota",
       "Porque es mayor",
-      "Porque tiene mucha uva"
+      "Porque está sucia"
      ],
      "answer": 1
     },
@@ -521,10 +521,10 @@
      "q": "¿Qué necesita la prensa para funcionar?",
      "options": [
       "Una pieza nueva",
-      "Aceite y palabras bonitas",
-      "Agua fría cada mañana"
+      "Agua fría cada mañana",
+      "Aceite y palabras bonitas"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -559,7 +559,7 @@
   },
   {
    "id": "pisar",
-   "title": "La regla de 2019",
+   "title": "Los pies de Mateo",
    "place": "Las tinas de pisar",
    "context": "Pilar lava verduras. Su nieto Mateo tiene los pies mojados.",
    "speakers": [
@@ -604,8 +604,8 @@
     {
      "q": "¿De quién es la regla?",
      "options": [
-      "De Don Fermín",
-      "De la abuela Pilar",
+      "De Fermín",
+      "De Pilar",
       "De Inés"
      ],
      "answer": 2
@@ -614,7 +614,7 @@
      "q": "¿Desde cuándo está prohibido pisar la uva?",
      "options": [
       "Desde 1952",
-      "Desde el año pasado",
+      "Desde ayer",
       "Desde 2019"
      ],
      "answer": 2
@@ -622,11 +622,11 @@
     {
      "q": "¿Con quién pisaba Pilar la uva?",
      "options": [
+      "Con sus hermanas",
       "Con su marido y sus hijos",
-      "Sola, en silencio",
-      "Con sus hermanas"
+      "Sola, en silencio"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué hacían dentro de la tina?",
@@ -670,7 +670,7 @@
   },
   {
    "id": "tractor",
-   "title": "Una máquina para el año que viene",
+   "title": "Papeles en el cobertizo",
    "place": "El cobertizo de los tractores",
    "context": "Inés entra en el cobertizo con unos papeles. Don Nicanor limpia su tractor.",
    "speakers": [
@@ -715,29 +715,29 @@
     {
      "q": "¿Cuántos años tiene La Pepa?",
      "options": [
+      "Cincuenta y dos",
       "Setenta y cuatro",
-      "Veinte años",
-      "Cincuenta y dos"
+      "Veinte años"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué trae la empresa si Inés vende?",
      "options": [
       "Un tractor rojo nuevo",
-      "Una máquina para vendimiar",
-      "Más vendimiadores"
+      "Más vendimiadores",
+      "Una máquina para vendimiar"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué problema tiene Inés por la noche?",
      "options": [
+      "No duerme",
       "Tiene frío",
-      "Trabaja en la ciudad",
-      "No duerme"
+      "No come"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué promete Nicanor?",
@@ -822,38 +822,38 @@
     {
      "q": "¿Qué tiene la caja?",
      "options": [
-      "Uva y una carta de amor",
-      "Solo uva blanca",
-      "Uva y un anillo"
+      "Uva y una carta",
+      "Uva y un anillo",
+      "Uva y una foto"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Cuántas cajas hay en la báscula?",
      "options": [
       "Cuarenta y dos",
-      "Mil cajas",
-      "Doscientas"
+      "Doscientas",
+      "Mil cajas"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué celebran Javier y Lucía hoy?",
      "options": [
       "El cumpleaños de Lucía",
-      "Un año juntos",
-      "El final del verano"
+      "El final del verano",
+      "Un año juntos"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué pasó con la caja?",
      "options": [
-      "Un perro la comió",
       "Alguien la cortó",
+      "Un perro la comió",
       "Se rompió en el camino"
      ],
-     "answer": 1
+     "answer": 0
     }
    ],
    "open": [
@@ -942,18 +942,18 @@
     {
      "q": "¿Cuántos kilos de papas tiene Pilar?",
      "options": [
-      "Veinte",
       "Cuarenta kilos",
+      "Veinte",
       "Dos"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué van a cocinar?",
      "options": [
-      "Cordero al horno",
+      "Una sopa",
       "Un guiso",
-      "Una sopa de pescado"
+      "Pescado frito"
      ],
      "answer": 1
     },
@@ -961,10 +961,10 @@
      "q": "¿Cuánto tiempo puede ayudar Yolanda?",
      "options": [
       "Toda la mañana",
-      "Diez minutos",
-      "Una hora y media"
+      "Una hora y media",
+      "Diez minutos"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1040,17 +1040,17 @@
     {
      "q": "¿Para quién trabaja Álvaro?",
      "options": [
-      "Para una empresa de vinos",
       "Para el banco del pueblo",
-      "Para Doña Pilar"
+      "Para Doña Pilar",
+      "Para una empresa de vinos"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué quiere comprar Álvaro?",
      "options": [
       "La bodega",
-      "Uva blanca para su vino",
+      "La casa",
       "Un tractor"
      ],
      "answer": 0
@@ -1059,19 +1059,19 @@
      "q": "¿A qué hora firma Inés, o no?",
      "options": [
       "A las ocho",
-      "A las nueve",
-      "Mañana a las doce"
+      "Mañana a las doce",
+      "A las nueve"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué es lo mejor de Tres Lunas, para Lucía?",
      "options": [
-      "El guiso de Pilar",
       "El vino de la Abuela",
-      "La vista"
+      "El guiso de Pilar",
+      "La vista del valle"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1151,29 +1151,29 @@
     {
      "q": "¿Cuántos años tiene la cepa?",
      "options": [
-      "Más de cien",
       "Ochenta y cuatro",
+      "Más de cien",
       "Cincuenta"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cómo son sus uvas?",
      "options": [
-      "Pocas y las mejores",
       "Muchas y muy grandes",
-      "Pocas y malas"
+      "Pocas y bastante malas",
+      "Pocas y las mejores"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué quiere hacer Mateo con la cepa?",
      "options": [
       "Regarla todos los días",
-      "Pintarla de colores",
-      "Cortarla y plantar otra"
+      "Cortarla y plantar otra",
+      "Pintarla de colores"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Por qué son importantes las raíces viejas?",
@@ -1243,7 +1243,7 @@
     },
     {
      "s": 1,
-     "text": "Todos, desde 1931. ¿Por qué?"
+     "text": "Todos, desde 1898. ¿Por qué?"
     },
     {
      "s": 0,
@@ -1259,7 +1259,7 @@
      "q": "¿Cuántos kilos tiene la caja de Kevin?",
      "options": [
       "Veinte",
-      "Once kilos y medio",
+      "Dos",
       "Doce"
      ],
      "answer": 2
@@ -1267,29 +1267,29 @@
     {
      "q": "¿Desde cuándo hay libros de la bodega?",
      "options": [
-      "Desde 1931",
+      "Desde 1898",
       "Desde 1951",
-      "Desde hace diez años"
+      "Desde hace poco"
      ],
      "answer": 0
     },
     {
      "q": "¿Adónde se fue el bisabuelo de Kevin?",
      "options": [
-      "A Nicaragua",
       "A California",
+      "A Nicaragua",
       "A la ciudad de al lado"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Cuándo van a mirar el libro?",
      "options": [
-      "Esta noche",
-      "Ahora mismo",
-      "Mañana por la mañana"
+      "Ahora",
+      "Mañana por la mañana",
+      "Esta noche"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "open": [
@@ -1378,11 +1378,11 @@
     {
      "q": "¿Cómo son las cepas nuevas?",
      "options": [
-      "Todas iguales",
       "Muy viejas y torcidas",
-      "Pequeñas y de colores"
+      "Pequeñas y de colores",
+      "Todas iguales"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿En cuánto tiempo arrancaron las cepas viejas?",
@@ -1397,10 +1397,10 @@
      "q": "¿Qué consejo tiene Lola para Inés?",
      "options": [
       "Vender pronto la bodega",
-      "Leer bien el contrato",
-      "Plantar más cepas"
+      "Plantar más cepas",
+      "Leer bien el contrato"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1486,10 +1486,10 @@
      "q": "¿Cómo están las ovejas?",
      "options": [
       "Dormidas bajo un árbol",
-      "Nerviosas",
-      "Contentas"
+      "Contentas",
+      "Nerviosas"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿A qué hora llega el viento, según Amadeo?",
@@ -1503,11 +1503,11 @@
     {
      "q": "¿A quién va a avisar Nicanor?",
      "options": [
-      "A Marisol",
       "A la radio del pueblo",
+      "A Marisol",
       "A Inés"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1587,11 +1587,11 @@
     {
      "q": "¿Cuándo empezó a enseñarle Fermín?",
      "options": [
+      "Hace diez años",
       "Hace un año",
-      "Hace treinta años",
-      "Hace diez años"
+      "Hace treinta años"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué abría Fermín, según él?",
@@ -1605,11 +1605,11 @@
     {
      "q": "¿Cuánto pagan en la otra empresa?",
      "options": [
+      "La mitad",
       "El doble",
-      "Un poco más",
       "Lo mismo"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cuándo tiene que contestar Gabriela?",
@@ -1671,7 +1671,7 @@
    "lines": [
     {
      "s": 0,
-     "text": "Inés, la gente está cansada. Queda una hora y mucha uva."
+     "text": "Inés, la gente está cansada. Quedan casi dos horas y mucha uva."
     },
     {
      "s": 1,
@@ -1679,7 +1679,7 @@
     },
     {
      "s": 0,
-     "text": "Doble paga para la última hora. Y agua fría. Y música."
+     "text": "Doble paga para las últimas horas. Y agua fría. Y música."
     },
     {
      "s": 1,
@@ -1698,36 +1698,36 @@
     {
      "q": "¿Cuánto tiempo queda?",
      "options": [
+      "Casi dos horas",
       "Media hora",
-      "Tres horas",
-      "Una hora"
+      "Más de cuatro horas"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué pide la cuadrilla, además de agua y música?",
      "options": [
-      "Una cena especial",
       "Doble paga",
+      "Una cena especial",
       "Un día libre"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué pasa sin la cuadrilla?",
      "options": [
       "La tormenta no llega",
-      "La uva se queda en la viña",
-      "Inés vende la bodega hoy"
+      "Inés vende la bodega hoy",
+      "La uva se queda en la viña"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué va a hacer Inés también?",
      "options": [
       "Cortar uva",
-      "Llamar a su padre",
-      "Ir al banco"
+      "Ir al banco",
+      "Llorar"
      ],
      "answer": 0
     }
@@ -1746,7 +1746,7 @@
      "model": "En los días de mucho trabajo."
     }
    ],
-   "gaps": "Doble [paga] para la última [hora]. Y agua [fría]. Y [música].",
+   "gaps": "Doble [paga] para las últimas [horas]. Y agua [fría]. Y [música].",
    "glossary": [
     {
      "word": "cuadrilla",
@@ -1805,29 +1805,29 @@
     {
      "q": "¿Cuánto tiempo tiene Inés el bolígrafo en la mano?",
      "options": [
+      "Media hora",
       "Toda la tarde",
-      "Dos minutos",
-      "Media hora"
+      "Dos minutos"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué dice Fermín si Inés vende?",
      "options": [
+      "Que lo entiende",
       "Que se va a enfadar",
-      "Que se va de la casa",
-      "Que lo entiende"
+      "Que se va de la casa"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cuál no es el problema, según Inés?",
      "options": [
-      "Las deudas",
       "La Abuela",
-      "Las personas"
+      "Las personas",
+      "Las deudas"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué tiene que leer Inés?",
@@ -1917,38 +1917,38 @@
     {
      "q": "¿Cuántas horas trabajaron?",
      "options": [
-      "Ocho horas",
       "Doce",
+      "Ocho",
       "Veinte"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Cómo está la uva?",
      "options": [
-      "Mojada de lluvia",
       "Sin una gota de agua",
+      "Mojada de lluvia",
       "Fría y en el suelo"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Quién lee el libro este año?",
      "options": [
+      "Pilar",
       "Inés",
-      "Don Baltasar",
-      "Don Fermín, como siempre"
+      "Rosaura"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Para cuántas personas hay guiso?",
      "options": [
       "Para cuarenta y dos",
-      "Para cien",
-      "Para doce"
+      "Para doce",
+      "Para cien"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [

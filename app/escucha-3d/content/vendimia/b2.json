@@ -357,9 +357,9 @@
   },
   {
    "id": "nariz",
-   "title": "Una apuesta a ciegas",
+   "title": "Un reto a ciegas",
    "place": "La sala de catas",
-   "context": "En la sala de catas, el vendimiador más rápido le propone al sumiller un juego con dos vasos de mosto.",
+   "context": "En la sala de catas, el vendimiador más rápido le propone al sumiller un juego con el mosto nuevo.",
    "speakers": [
     {
      "name": "Leandro",
@@ -565,7 +565,7 @@
      "q": "¿Qué decide Inés al final?",
      "options": [
       "Comprar una prensa automática",
-      "Encargar la pieza aunque sea cara",
+      "Encargarla aunque sea cara",
       "Esperar a vender la bodega"
      ],
      "answer": 1
@@ -843,7 +843,7 @@
    "id": "anillo",
    "title": "Un consejo de última hora",
    "place": "La ladera",
-   "context": "En la ladera, Javier busca desesperado una caja y se encuentra con la enóloga.",
+   "context": "En la ladera, Javier busca algo, desesperado, y se encuentra con la enóloga.",
    "speakers": [
     {
      "name": "Javier",
@@ -1132,7 +1132,7 @@
     {
      "q": "¿Qué pregunta Álvaro a Baltasar?",
      "options": [
-      "Si preferiría una prensa más moderna",
+      "Si preferiría una máquina más moderna",
       "Cuántos años le quedan para jubilarse",
       "Cuánto vino produce cada año"
      ],
@@ -1559,9 +1559,9 @@
   },
   {
    "id": "nubes",
-   "title": "Golondrinas a ras de suelo",
+   "title": "Lo que sabe el pastor",
    "place": "La loma del pastor",
-   "context": "En la loma, Lucía sube a buscar agua y encuentra al pastor mirando al cielo.",
+   "context": "En la loma, Lucía sube a buscar agua y encuentra al pastor sentado en una piedra.",
    "speakers": [
     {
      "name": "Amadeo",
@@ -1605,7 +1605,7 @@
     },
     {
      "s": 0,
-     "text": "Que alguien se acuerde de mí cuando abran el vino de este año. Llevo cincuenta años avisando de las tormentas y nunca me han invitado a una copa. Ni una sola vez."
+     "text": "Que alguien se acuerde de mí cuando abran el vino de este año. Llevo más de sesenta años avisando de las tormentas y nunca me han invitado a una copa. Ni una sola vez."
     }
    ],
    "choice": [
@@ -1746,7 +1746,7 @@
      "options": [
       "Que ya ha decidido vender",
       "Que Gabriela le debe lealtad",
-      "Que no puede igualar la oferta"
+      "Que no puede pagarle lo mismo"
      ],
      "answer": 2
     },

@@ -54,32 +54,32 @@
    ],
    "choice": [
     {
-     "q": "¿A qué hora llega la tormenta?",
-     "qEn": "At what time does the storm arrive?",
+     "q": "¿Qué pregunta Fermín a su hija?",
+     "qEn": "What does Fermín ask his daughter?",
      "options": [
-      "A las ocho",
-      "A las dos de la tarde",
-      "A las once de la noche"
+      "¿Por qué ahora?",
+      "¿A qué hora?",
+      "¿Dónde está?"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué quiere Fermín primero?",
      "qEn": "What does Fermín want first?",
      "options": [
+      "Un zumo",
       "Un café",
-      "Ir a la viña con su hija",
-      "Escuchar la radio otra vez"
+      "Un yogur"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cuántas hectáreas quedan?",
      "qEn": "How many hectares are left?",
      "options": [
       "Cuatro",
-      "Diez hectáreas",
-      "Dos y media"
+      "Dos",
+      "Quince"
      ],
      "answer": 0
     },
@@ -88,10 +88,10 @@
      "qEn": "What is the coffee like in the end?",
      "options": [
       "Muy grande y con leche",
-      "Frío",
-      "Pequeño"
+      "Pequeño",
+      "Frío"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -186,40 +186,40 @@
      "qEn": "What is Teodoro eating?",
      "options": [
       "Pan con queso",
-      "Una uva",
-      "Una manzana"
+      "Una manzana",
+      "Una uva"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué tiene Teodoro al final?",
      "qEn": "What does Teodoro have at the end?",
      "options": [
       "La caja vacía",
-      "Las manos frías",
-      "La caja llena"
+      "La caja llena",
+      "Las manos frías"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Para qué come Teodoro la uva?",
      "qEn": "Why does Teodoro eat the grape?",
      "options": [
       "Porque tiene hambre",
-      "Para dar una sorpresa",
-      "Para saber si está dulce"
+      "Para saber si está dulce",
+      "Para dar una sorpresa"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿De qué color es la boca de Teodoro?",
      "qEn": "What color is Teodoro’s mouth?",
      "options": [
-      "Verde",
       "Blanca",
-      "Morada"
+      "Morada",
+      "Amarilla"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -262,8 +262,8 @@
    "id": "videollamada",
    "title": "Una hija en Managua",
    "place": "Las casetas de los temporeros",
-   "context": "Yolanda tiene el teléfono en la mano. Habla con Marisol.",
-   "contextEn": "Yolanda has the phone in her hand. She talks with Marisol.",
+   "context": "Yolanda tiene el móvil en la mano. Habla con Marisol.",
+   "contextEn": "Yolanda has her mobile in her hand. She talks with Marisol.",
    "speakers": [
     {
      "name": "Yolanda",
@@ -313,19 +313,19 @@
      "q": "¿Qué es Daniela?",
      "qEn": "What is Daniela?",
      "options": [
+      "Profesora",
       "Enfermera",
-      "Profesora de música",
-      "Cocinera en un hotel"
+      "Cocinera"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿A qué hora es la graduación?",
      "qEn": "At what time is the graduation?",
      "options": [
-      "A las nueve de la noche",
+      "A las nueve",
       "A las doce",
-      "A las tres y media"
+      "A las once"
      ],
      "answer": 1
     },
@@ -436,8 +436,8 @@
      "q": "¿Qué vino tiene Leandro?",
      "qEn": "What wine does Leandro have?",
      "options": [
-      "Un vino tinto viejo",
-      "Agua con azúcar",
+      "Un vino tinto",
+      "Un rosado",
       "Un vino blanco"
      ],
      "answer": 2
@@ -456,21 +456,21 @@
      "q": "¿Qué color tiene la fruta al final, según Leandro?",
      "qEn": "What color is the fruit at the end, according to Leandro?",
      "options": [
+      "Rosada",
       "Blanca",
-      "Roja",
-      "Verde"
+      "Amarilla"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué pregunta Gabriela al final?",
      "qEn": "What does Gabriela ask at the end?",
      "options": [
+      "Si él está bien",
       "Si hay café",
-      "Qué hora es",
-      "Si Leandro está bien"
+      "Qué hora es"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
    "open": [
@@ -561,32 +561,32 @@
    ],
    "choice": [
     {
-     "q": "¿Cómo se llama la prensa?",
-     "qEn": "What is the press called?",
+     "q": "¿Cómo está Remedios hoy?",
+     "qEn": "How is Remedios today?",
      "options": [
-      "Remedios",
-      "Doña Carmen la vieja",
-      "La Roja"
+      "Cansada",
+      "Rota",
+      "Nueva"
      ],
      "answer": 0
     },
     {
-     "q": "¿De qué año es la prensa?",
-     "qEn": "What year is the press from?",
+     "q": "¿Qué es Remedios para Don Baltasar?",
+     "qEn": "What is Remedios to Don Baltasar?",
      "options": [
-      "De 1999",
-      "De 1952",
-      "Del año pasado"
+      "Su jefa",
+      "Su hermana",
+      "Su compañera"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Dónde hay una prensa nueva?",
      "qEn": "Where is there a new press?",
      "options": [
-      "En la bodega de Inés",
+      "En la bodega",
       "En el pueblo",
-      "En la ciudad grande"
+      "En la estación"
      ],
      "answer": 1
     },
@@ -594,11 +594,11 @@
      "q": "¿Qué quiere Don Baltasar?",
      "qEn": "What does Don Baltasar want?",
      "options": [
-      "Una prensa nueva y grande",
-      "Su prensa vieja",
-      "Ir al pueblo hoy"
+      "Una prensa nueva",
+      "Una prensa grande",
+      "Su prensa vieja"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -702,8 +702,8 @@
      "q": "¿Cómo están los pies de Mateo?",
      "qEn": "How are Mateo’s feet?",
      "options": [
-      "Sucios de tierra",
-      "Fríos y mojados",
+      "Mojados",
+      "Muy sucios",
       "Limpios"
      ],
      "answer": 2
@@ -712,11 +712,11 @@
      "q": "¿Cuántas veces lava Mateo sus pies?",
      "qEn": "How many times does Mateo wash his feet?",
      "options": [
+      "Tres veces",
       "Una vez",
-      "Cinco veces con agua",
-      "Tres veces"
+      "Cinco veces con agua"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué dice la abuela primero?",
@@ -817,34 +817,34 @@
    ],
    "choice": [
     {
-     "q": "¿Cómo se llama el tractor?",
-     "qEn": "What is the tractor called?",
+     "q": "¿Qué le pasa a La Pepa hoy?",
+     "qEn": "What is wrong with La Pepa today?",
      "options": [
-      "Remedios la grande",
-      "La Lola",
-      "La Pepa"
+      "No arranca",
+      "No frena",
+      "No tiene luz"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
-     "q": "¿De qué año es el tractor?",
-     "qEn": "What year is the tractor from?",
+     "q": "¿Cómo es Don Nicanor, según él?",
+     "qEn": "What is Don Nicanor like, according to him?",
      "options": [
-      "De 1952",
-      "De 1974",
-      "De 2019"
+      "Muy joven",
+      "Muy alto",
+      "Un poco viejo"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué necesita el tractor, según Nicanor?",
      "qEn": "What does the tractor need, according to Nicanor?",
      "options": [
-      "Gasolina y agua",
-      "Un mecánico de la ciudad",
-      "Una canción"
+      "Una canción",
+      "Gasolina",
+      "Un mecánico"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué pregunta Teodoro primero?",
@@ -948,41 +948,41 @@
      "q": "¿Qué busca Javier?",
      "qEn": "What is Javier looking for?",
      "options": [
-      "Sus gafas",
-      "Su gorra",
-      "Una caja"
+      "Su gato",
+      "Una caja",
+      "Su teléfono"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Cuántas cajas hay, según Lucía?",
      "qEn": "How many boxes are there, according to Lucía?",
      "options": [
       "Diez",
-      "Mil cajas grandes",
-      "Cien"
+      "Cien",
+      "Veinte"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Cómo es la cosa en la caja?",
      "qEn": "What is the thing in the box like?",
      "options": [
       "Muy grande y pesada",
-      "Es pequeña",
-      "Roja y bonita"
+      "Roja y bonita",
+      "Es pequeña"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué dice Javier al final?",
      "qEn": "What does Javier say at the end?",
      "options": [
-      "Que tiene hambre",
       "Que es una sorpresa",
+      "Que tiene hambre",
       "Que no hay nada"
      ],
-     "answer": 1
+     "answer": 0
     }
    ],
    "open": [
@@ -1023,7 +1023,7 @@
   },
   {
    "id": "cocina",
-   "title": "El camión no llega",
+   "title": "Pilar tiene un problema",
    "place": "La cocina de campo",
    "context": "En la cocina de campo, Doña Pilar mira el teléfono.",
    "contextEn": "In the outdoor kitchen, Doña Pilar looks at her phone.",
@@ -1081,11 +1081,11 @@
      "q": "¿Cuántas personas comen?",
      "qEn": "How many people eat?",
      "options": [
+      "Cincuenta",
       "Cuarenta",
-      "Veinte personas",
-      "Cien personas y niños"
+      "Treinta y dos"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué tiene Pilar?",
@@ -1102,10 +1102,10 @@
      "qEn": "What does everyone eat today?",
      "options": [
       "Cordero con ensalada",
-      "Papas",
-      "Pizza grande"
+      "Pizza grande",
+      "Papas"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1194,19 +1194,19 @@
      "q": "¿Qué pregunta Álvaro?",
      "qEn": "What does Álvaro ask about?",
      "options": [
-      "Por el contrato",
       "Por el baño",
-      "Por el vino tinto"
+      "Por el vino tinto",
+      "Por el contrato"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿De qué color son los zapatos de Álvaro?",
      "qEn": "What color are Álvaro’s shoes?",
      "options": [
       "Blancos",
-      "Negros y viejos",
-      "Marrones"
+      "Marrones",
+      "Amarillos"
      ],
      "answer": 0
     },
@@ -1215,20 +1215,20 @@
      "qEn": "What does Inés want first?",
      "options": [
       "Firmar el contrato",
-      "Comer primero",
-      "Ir a la ciudad"
+      "Ir a la ciudad",
+      "Comer primero"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué hay mucho en la viña?",
      "qEn": "What is there a lot of in the vineyard?",
      "options": [
+      "Agua",
       "Tierra",
-      "Agua limpia",
-      "Gente con traje"
+      "Piedras"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1314,34 +1314,34 @@
    ],
    "choice": [
     {
-     "q": "¿De qué año es la cepa?",
-     "qEn": "What year is the vine from?",
+     "q": "¿Qué pregunta Gabriela sobre la cepa?",
+     "qEn": "What does Gabriela ask about the vine?",
      "options": [
-      "De 1898",
-      "De 1931",
-      "De 1974"
+      "Su nombre",
+      "Su edad",
+      "Su precio"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "¿Cómo se llama la cepa?",
-     "qEn": "What is the vine called?",
+     "q": "¿Cómo son las uvas de la Abuela?",
+     "qEn": "What are the Abuela's grapes like?",
      "options": [
-      "La Abuela",
-      "La Reina de la viña",
-      "Carmen"
+      "Muy malas",
+      "Muy pequeñas",
+      "Muy buenas"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Cuántas uvas tiene la cepa?",
      "qEn": "How many grapes does the vine have?",
      "options": [
-      "Muchas y grandes",
-      "Ninguna uva",
-      "Pocas uvas"
+      "Muchas uvas",
+      "Pocas uvas",
+      "Ninguna"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Con qué compara Fermín las uvas?",
@@ -1411,13 +1411,13 @@
    "lines": [
     {
      "s": 0,
-     "text": "Once kilos.",
-     "en": "Eleven kilos."
+     "text": "Doce kilos.",
+     "en": "Twelve kilos."
     },
     {
      "s": 1,
-     "text": "¿Solo once?",
-     "en": "Only eleven?"
+     "text": "¿Solo doce?",
+     "en": "Only twelve?"
     },
     {
      "s": 0,
@@ -1446,8 +1446,8 @@
      "qEn": "How many kilos does Kevin’s box have?",
      "options": [
       "Veinte kilos",
-      "Treinta y dos",
-      "Once kilos"
+      "Dos kilos",
+      "Doce kilos"
      ],
      "answer": 2
     },
@@ -1465,21 +1465,21 @@
      "q": "¿Quién trabajó aquí antes?",
      "qEn": "Who worked here before?",
      "options": [
-      "El abuelo de Rosaura",
       "El bisabuelo de Kevin",
+      "El abuelo de Rosaura",
       "La madre de Kevin"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "q": "¿En qué año trabajó aquí?",
-     "qEn": "In what year did he work here?",
+     "q": "¿Qué hacía el bisabuelo de Kevin?",
+     "qEn": "What did Kevin's great-grandfather do?",
      "options": [
-      "En 1951",
-      "En 1974",
-      "En 2019, hace poco"
+      "Pesaba la uva",
+      "Cocinaba",
+      "Llenaba las cajas"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "open": [
@@ -1568,11 +1568,11 @@
      "q": "¿Cuándo vendió Lola la viña?",
      "qEn": "When did Lola sell the vineyard?",
      "options": [
-      "Hace dos años",
-      "Hace veinte años",
-      "Ayer por la tarde"
+      "Hace un mes",
+      "Hace diez años",
+      "Hace dos años"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué no hay ahora?",
@@ -1589,10 +1589,10 @@
      "qEn": "What does Lola look at every day?",
      "options": [
       "La televisión",
-      "La cerca",
-      "El cielo gris"
+      "El cielo gris",
+      "La cerca"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1687,10 +1687,10 @@
      "qEn": "What part of the body tells the weather?",
      "options": [
       "La espalda",
-      "La rodilla",
-      "La cabeza"
+      "La mano derecha",
+      "La rodilla"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿A qué hora llega el viento, según Amadeo?",
@@ -1706,11 +1706,11 @@
      "q": "¿Cuántos años tiene la rodilla?",
      "qEn": "How old is the knee?",
      "options": [
-      "Setenta y siete",
       "Cincuenta y dos",
+      "Setenta y siete",
       "Ochenta"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1799,11 +1799,11 @@
      "q": "¿Qué tiene Gabriela?",
      "qEn": "What does Gabriela have?",
      "options": [
+      "Una oferta de trabajo",
       "Una botella vieja",
-      "Una foto de su madre",
-      "Una oferta de trabajo"
+      "Una foto de su madre"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cuánto dinero ofrecen?",
@@ -1819,11 +1819,11 @@
      "q": "¿Quién es el maestro de Gabriela?",
      "qEn": "Who is Gabriela’s teacher?",
      "options": [
-      "Don Fermín",
       "Leandro, el sumiller",
+      "Don Fermín",
       "Don Baltasar"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué dice Leandro al final?",
@@ -1898,13 +1898,13 @@
     },
     {
      "s": 1,
-     "text": "Ya lo sé. Falta una hora.",
-     "en": "I know. One hour to go."
+     "text": "Ya lo sé. Faltan casi dos horas.",
+     "en": "I know. Almost two hours to go."
     },
     {
      "s": 0,
-     "text": "Una hora más, ¿y la paga?",
-     "en": "One more hour, and the pay?"
+     "text": "Dos horas más, ¿y la paga?",
+     "en": "Two more hours, and the pay?"
     },
     {
      "s": 1,
@@ -1922,39 +1922,39 @@
      "q": "¿Cómo está la cuadrilla?",
      "qEn": "How is the crew?",
      "options": [
+      "Cansada",
       "Contenta",
-      "Enferma y triste",
-      "Cansada"
+      "Triste"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Cuánto tiempo falta?",
      "qEn": "How much time is left?",
      "options": [
+      "Casi dos horas",
       "Diez minutos",
-      "Una hora",
-      "Tres horas"
+      "Más de tres horas"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Con quién va a hablar Marisol?",
      "qEn": "Who is Marisol going to talk to?",
      "options": [
       "Con la radio",
-      "Con Inés",
-      "Con Don Amadeo"
+      "Con Don Amadeo",
+      "Con Inés"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué más quiere Teodoro?",
      "qEn": "What else does Teodoro want?",
      "options": [
       "Música",
-      "Agua fría",
-      "Más comida"
+      "Agua",
+      "Silencio"
      ],
      "answer": 0
     }
@@ -1976,12 +1976,12 @@
      "model": "Escribo correos."
     }
    ],
-   "gaps": "Ya lo sé. Falta una [hora]. Una hora más, ¿y la [paga]? Voy a [hablar] con Inés. Y queremos [música], por favor.",
+   "gaps": "Ya lo sé. Faltan casi dos [horas]. Dos horas más, ¿y la [paga]? Voy a [hablar] con Inés. Y queremos [música], por favor.",
    "glossary": [
     {
-     "word": "falta",
+     "word": "faltan",
      "meaning": "todavía hay que esperar",
-     "en": "there is … to go"
+     "en": "there are … to go"
     },
     {
      "word": "paga",
@@ -2035,31 +2035,31 @@
      "q": "¿Con quién habla Inés?",
      "qEn": "Who is Inés talking to?",
      "options": [
+      "Con su hijo",
       "Con su padre",
-      "Con Álvaro",
-      "Con su hijo"
+      "Con Álvaro"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Dónde está el contrato?",
      "qEn": "Where is the contract?",
      "options": [
+      "En la mesa",
       "En el coche",
-      "En la basura",
-      "En la mesa"
+      "En el bar"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué tiene Inés en la mano?",
      "qEn": "What does Inés have in her hand?",
      "options": [
-      "Un bolígrafo",
-      "Una copa",
-      "Un racimo"
+      "Un vaso de agua",
+      "Una copa de vino",
+      "Un bolígrafo"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué pregunta Inés?",
@@ -2158,41 +2158,41 @@
      "q": "¿Qué llega al lagar?",
      "qEn": "What arrives at the press?",
      "options": [
-      "Un camión nuevo",
       "La última caja",
+      "Un camión nuevo",
       "El cordero"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué tiempo hace?",
      "qEn": "What is the weather like?",
      "options": [
-      "Hace sol",
       "Ya llueve",
-      "Nieva"
+      "Nieva",
+      "Hace mucho sol"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Dónde está la uva?",
      "qEn": "Where are the grapes?",
      "options": [
-      "Toda dentro",
       "En la viña",
+      "Toda dentro",
       "En el camión"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Quién lee el libro, según Fermín?",
      "qEn": "Who reads the book?",
      "options": [
       "Don Baltasar",
-      "Su hija",
-      "Él mismo"
+      "Él mismo",
+      "Su hija"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [

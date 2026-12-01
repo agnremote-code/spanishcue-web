@@ -169,7 +169,7 @@
      "q": "¿Qué tono tiene la respuesta «Creen al que trae el dinero»?",
      "infer": true,
      "options": [
-      "Esperanzado y conciliador",
+      "Esperanzado",
       "Indiferente y distraído",
       "Desencantado y lúcido"
      ],
@@ -340,7 +340,7 @@
    "id": "nariz",
    "title": "Notas de cata de un hombre sin olfato",
    "place": "La sala de catas",
-   "context": "En la sala de catas, el sumiller confiesa al viejo dueño un secreto y le muestra lo que ha escrito en el libro durante el verano.",
+   "context": "En la sala de catas, el sumiller confiesa al viejo dueño un secreto y le muestra las notas que ha tomado en el libro durante el verano.",
    "speakers": [
     {
      "name": "Leandro",
@@ -896,7 +896,7 @@
      "q": "¿Qué tono tiene la respuesta final de Lucía?",
      "infer": true,
      "options": [
-      "Dubitativo y algo distante",
+      "Dubitativo y bastante distante con él",
       "Afectuoso con un toque de humor",
       "Solemne y muy formal"
      ],
@@ -1008,9 +1008,9 @@
      "q": "¿Qué revela el detalle de la sopa de ajo?",
      "infer": true,
      "options": [
-      "La pobreza extrema de aquel año",
+      "La pobreza de aquel año",
       "Un duelo compartido",
-      "Un error de Pilar en la compra"
+      "Un error de Pilar"
      ],
      "answer": 1
     },
@@ -1110,8 +1110,8 @@
      "q": "¿Qué decisión tomó Álvaro aquella noche de 1986?",
      "options": [
       "Dedicarse al vino",
-      "Volver cada año a vendimiar",
-      "Comprar algún día la bodega"
+      "Volver cada año",
+      "Comprar la bodega entera"
      ],
      "answer": 0
     },
@@ -1255,7 +1255,7 @@
      "q": "¿Qué estrategia sugiere la última frase de Fermín?",
      "infer": true,
      "options": [
-      "Que cortar la Abuela crea un vínculo que protege",
+      "Que cortar la cepa crea un vínculo que protege",
       "Que hay que impedir que Norvid entre en la viña",
       "Que la cepa morirá sola si nadie la cuida"
      ],
@@ -1454,8 +1454,8 @@
      "infer": true,
      "options": [
       "Su uniformidad sin carácter",
-      "Su escasa producción de uva",
-      "Su resistencia a las plagas"
+      "Su escasa producción",
+      "Su resistencia"
      ],
      "answer": 0
     },
@@ -1567,7 +1567,7 @@
      "options": [
       "Que el saber local acierta más que la predicción oficial",
       "Que las tormentas son cada vez más frecuentes",
-      "Que la radio se equivoca solo en vendimia"
+      "Que la predicción de la radio solo falla en vendimia"
      ],
      "answer": 0
     },
@@ -1584,9 +1584,9 @@
      "q": "¿Qué le molesta a Amadeo de cómo aparece en el libro?",
      "infer": true,
      "options": [
-      "Que sus predicciones no se hayan apuntado nunca",
+      "Que no apunten nunca sus predicciones",
       "Que se le nombre por su función",
-      "Que su nombre esté mal escrito desde siempre"
+      "Que escriban mal su nombre"
      ],
      "answer": 1
     },
@@ -1632,7 +1632,7 @@
   },
   {
    "id": "enologa",
-   "title": "Dos firmas en una etiqueta",
+   "title": "Lo que vale una firma",
    "place": "La nave de las barricas",
    "context": "En la nave de las barricas, la enóloga y el sumiller hablan de la oferta de Norvid y de una página del libro que ella acaba de leer.",
    "speakers": [
@@ -1829,9 +1829,9 @@
     {
      "q": "¿Qué rechaza Inés al decir «sin equipo de vendimia»?",
      "options": [
-      "La idea de trabajar en grupo",
+      "El trabajo en grupo",
       "El anonimato colectivo",
-      "El uso de etiquetas en las botellas"
+      "Las etiquetas"
      ],
      "answer": 1
     },
@@ -1891,7 +1891,7 @@
    "lines": [
     {
      "s": 0,
-     "text": "Son las ocho y diez. Tengo el contrato de Norvid encima de la mesa y el libro de la bodega abierto al lado. Escribo esto porque no sé qué hacer con el bolígrafo."
+     "text": "Son las siete y diez. Tengo el contrato de Norvid encima de la mesa y el libro de la bodega abierto al lado. Escribo esto porque no sé qué hacer con el bolígrafo."
     },
     {
      "s": 0,
@@ -1984,7 +1984,7 @@
    "id": "tormenta",
    "title": "Última anotación de la vendimia",
    "place": "El lagar, la última caja",
-   "context": "Llueve sobre el lagar. Mientras la prensa aprieta la última caja, padre e hija escriben juntos en el libro y el encargado de la prensa escucha.",
+   "context": "Llueve sobre el lagar. Mientras la prensa aprieta la última caja, padre e hija escriben juntos la última página y el encargado de la prensa escucha.",
    "speakers": [
     {
      "name": "Fermín",

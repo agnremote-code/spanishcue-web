@@ -53,20 +53,20 @@
     {
      "q": "¿Cuántos años tenía Fermín cuando cortó su primer racimo?",
      "options": [
+      "Ocho",
       "Catorce",
-      "Veinte, recién casado",
-      "Ocho, como Mateo"
+      "Veinte"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Por qué cortaba Carmen el primer racimo?",
      "options": [
-      "Porque decía que traía suerte",
       "Porque Fermín viajaba mucho",
+      "Porque decía que traía suerte",
       "Porque ella era la dueña"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué le pide Fermín a Marisol?",
@@ -81,10 +81,10 @@
      "q": "¿Qué piensa Fermín de las tradiciones?",
      "options": [
       "Que hay que olvidarlas al morir alguien",
-      "Que cuestan demasiado",
-      "Que deben pasar a otras manos"
+      "Que deben pasar a otras manos",
+      "Que cuestan demasiado"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -172,38 +172,38 @@
     {
      "q": "¿Cuántas tijeras eléctricas mandó la empresa?",
      "options": [
-      "Cuarenta, una por persona",
-      "Veinte",
-      "Dos de prueba"
+      "Dos",
+      "Cuarenta",
+      "Veinte"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué piensa Marisol del regalo?",
      "options": [
       "Que es un regalo muy generoso",
-      "Que no sirve para nada",
-      "Que es una forma de presentarse"
+      "Que es una forma de presentarse",
+      "Que no sirve para nada"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Dónde pueden probar las tijeras los jóvenes?",
      "options": [
       "En las hileras de arriba",
-      "Junto a la báscula",
-      "En la hilera dieciséis"
+      "En la hilera dieciséis",
+      "Junto a la báscula"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué hará Marisol si Kevin corta más?",
      "options": [
-      "Pedirá una tijera a la empresa",
-      "Dejará de hablarle",
-      "Lo invitará a cenar y se jubilará"
+      "Pedirá una tijera nueva a la empresa",
+      "Lo invitará a cenar y se jubilará",
+      "Dejará de hablarle durante semanas"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "open": [
@@ -291,18 +291,18 @@
     {
      "q": "¿De qué se gradúa Daniela?",
      "options": [
+      "De maestra",
       "De enfermera",
-      "De maestra de primaria",
-      "De abogada laboral"
+      "De abogada"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Por qué no avisó Yolanda antes?",
      "options": [
       "Porque no sabía la fecha",
       "Porque es el último día de vendimia",
-      "Porque le daba vergüenza pedirlo"
+      "Porque le daba vergüenza pedírselo a Inés"
      ],
      "answer": 1
     },
@@ -406,8 +406,8 @@
     {
      "q": "¿Cuándo perdió Leandro el olfato?",
      "options": [
-      "Hace veinte años",
-      "Ayer por la tarde",
+      "En enero",
+      "En agosto",
       "En marzo"
      ],
      "answer": 2
@@ -424,20 +424,20 @@
     {
      "q": "¿Qué hacía el marido de Lola sin vista?",
      "options": [
-      "Podaba las cepas de memoria",
       "Escuchaba la radio en casa",
+      "Podaba las cepas de memoria",
       "Vendía su vino en el mercado"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué le queda a Leandro, según Lola?",
      "options": [
-      "Su puesto en la bodega",
-      "El gusto por el vino",
-      "La memoria"
+      "La memoria",
+      "El puesto",
+      "El gusto"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
    "open": [
@@ -531,17 +531,17 @@
      "q": "¿Qué propone Gabriela al principio?",
      "options": [
       "Cerrar el lagar hasta el lunes",
-      "Pedir una prensa moderna",
-      "Llamar enseguida a Inés"
+      "Llamar enseguida a Inés",
+      "Pedir una máquina moderna"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Quién arreglaba la prensa antes que Baltasar?",
      "options": [
-      "El herrero del pueblo",
+      "El herrero",
       "Su padre",
-      "Don Fermín Olmedo"
+      "Don Fermín"
      ],
      "answer": 1
     },
@@ -549,10 +549,10 @@
      "q": "¿A quién va a llamar Gabriela?",
      "options": [
       "A la fábrica de Norvid",
-      "A la nieta del herrero",
-      "A un mecánico de la ciudad"
+      "A un mecánico de la ciudad",
+      "A la nieta del herrero"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -658,11 +658,11 @@
     {
      "q": "¿Qué hacía Inés de niña en la vendimia?",
      "options": [
+      "Pisaba la uva",
       "Ayudaba en la cocina",
-      "Dormía la siesta en el patio",
-      "Pisaba la uva"
+      "Dormía la siesta en el patio"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Para quién será el vino de la tina pequeña?",
@@ -759,29 +759,29 @@
     {
      "q": "¿Qué hace la máquina que traería la empresa?",
      "options": [
+      "Vendimia sola",
       "Lleva las cajas a la báscula",
-      "Pisa la uva en el lagar",
-      "Vendimia sola"
+      "Pisa la uva en el lagar"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Con qué dinero compró Nicanor el tractor?",
      "options": [
       "Con un préstamo de Fermín",
-      "Con el dinero de su boda",
-      "Con su primer sueldo del campo"
+      "Con su primer sueldo del campo",
+      "Con el dinero de su boda"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Cuántas ovejas tiene Amadeo ahora?",
      "options": [
-      "Trescientas, como antes",
-      "Unas pocas",
-      "Cuarenta"
+      "Cuarenta",
+      "Diez",
+      "Trescientas"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué aprendió Amadeo?",
@@ -879,37 +879,37 @@
      "q": "¿A qué hora quería Javier que Lucía encontrara el anillo?",
      "options": [
       "A las once y media",
-      "Por la noche, en la cena",
-      "A las doce"
+      "A las doce",
+      "Por la noche, en la cena"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Por qué eligió Javier una caja de uva?",
      "options": [
       "Porque no tenía dinero",
-      "Porque perdió una apuesta con Teodoro",
-      "Porque se conocieron en esa hilera"
+      "Porque se conocieron en esa hilera",
+      "Porque perdió una apuesta con Teodoro"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Cuántas cajas había esta mañana?",
      "options": [
-      "Una sola",
-      "Veinte",
-      "Cien o más"
+      "Cinco",
+      "Cien",
+      "Veinte"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué hará Teodoro?",
      "options": [
-      "Buscar la caja con él",
       "Cubrirlo con Marisol",
+      "Buscar la caja con él",
       "Llamar a Lucía por teléfono"
      ],
-     "answer": 1
+     "answer": 0
     }
    ],
    "open": [
@@ -1010,11 +1010,11 @@
     {
      "q": "¿A qué hora come la gente?",
      "options": [
-      "A la una y media",
       "A las dos en punto",
+      "A la una y media",
       "A mediodía"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué le ponía al guiso la madre de Álvaro?",
@@ -1028,11 +1028,11 @@
     {
      "q": "¿Cuánto tiempo hace que Álvaro no pela una cebolla?",
      "options": [
-      "Desde la semana pasada",
-      "Treinta años",
-      "No lo ha hecho nunca"
+      "Diez años",
+      "Cuarenta y dos años",
+      "Treinta años"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1116,11 +1116,11 @@
     {
      "q": "¿Qué pasó hace dos años?",
      "options": [
-      "El granizo destruyó media cosecha",
       "Murió la madre de Inés",
-      "Norvid compró la bodega vecina"
+      "Norvid compró la bodega vecina",
+      "El granizo destruyó media cosecha"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué opina Fermín de la tierra?",
@@ -1135,19 +1135,19 @@
      "q": "¿Qué hay ahora en el pueblo de Lucía?",
      "options": [
       "Una fábrica nueva de vino",
-      "Casas de verano vacías",
-      "Solo campos de trigo"
+      "Solo campos de trigo",
+      "Casas de verano vacías"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Por qué vuelve Lucía cada otoño?",
      "options": [
-      "Porque es lo más parecido a casa",
       "Porque le pagan mejor",
+      "Porque es lo más parecido a casa",
       "Para ver a Javier"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1182,7 +1182,7 @@
   },
   {
    "id": "abuela",
-   "title": "La cepa que llegó en tren",
+   "title": "El viaje de la Abuela",
    "place": "La viña vieja",
    "context": "El chico de California encuentra al viejo dueño cuidando una cepa retorcida.",
    "speakers": [
@@ -1231,36 +1231,36 @@
     {
      "q": "¿Cómo llegó la Abuela al valle?",
      "options": [
-      "En tren, envuelta en un saco",
       "En barco desde Francia",
+      "En tren, envuelta en un saco",
       "En el carro de un vecino"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Hasta dónde bajan sus raíces?",
      "options": [
-      "Doce metros",
       "Tres metros, como las demás",
-      "Un metro y medio"
+      "Un metro y medio",
+      "Doce metros"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Qué hacen en California con las viñas de treinta años?",
      "options": [
       "Las venden a otras bodegas",
-      "Las riegan el doble",
-      "Las arrancan"
+      "Las arrancan",
+      "Las riegan el doble"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
      "q": "¿Qué le pide Fermín a Kevin al final?",
      "options": [
       "Que toque la cepa",
       "Que se quede el año que viene",
-      "Que pruebe un racimo"
+      "Que pruebe un racimo de la cepa"
      ],
      "answer": 0
     }
@@ -1368,20 +1368,20 @@
     {
      "q": "¿Quién pesaba antes que Rosaura?",
      "options": [
-      "Don Fermín, de joven",
       "Su madre",
+      "Don Fermín, de joven",
       "Inés, cuando era niña"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué hacen las básculas automáticas?",
      "options": [
-      "Mandan los datos a la ciudad",
       "Cantan cuando llega una caja",
-      "Pesan dos cajas a la vez"
+      "Pesan dos cajas a la vez",
+      "Mandan los datos a la ciudad"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "open": [
@@ -1478,11 +1478,11 @@
     {
      "q": "¿Cuándo llegaron las máquinas a Los Almendros?",
      "options": [
-      "Dos días después de firmar",
       "Un año después de la venta",
-      "La semana pasada"
+      "La semana pasada",
+      "Dos días después de firmar"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Cómo es la uva de las cepas nuevas?",
@@ -1497,10 +1497,10 @@
      "q": "¿Qué piensa Lola de Inés y Fermín?",
      "options": [
       "Que no se hablan desde hace años",
-      "Que ella lo escucha más de lo que él cree",
-      "Que discuten por todo"
+      "Que discuten por todo",
+      "Que ella lo escucha más de lo que él cree"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
@@ -1598,10 +1598,10 @@
      "q": "¿Cuántas veces se equivocó la rodilla?",
      "options": [
       "Ninguna en toda su vida",
-      "Dos veces",
-      "Muchísimas veces"
+      "Muchísimas veces",
+      "Dos veces"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿Qué decía el bisabuelo de Kevin?",
@@ -1615,11 +1615,11 @@
     {
      "q": "¿Qué tiene que hacer Kevin?",
      "options": [
-      "Avisar a Marisol",
       "Llamar a su familia en California",
+      "Avisar a Marisol",
       "Guardar las ovejas"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "open": [
@@ -1654,7 +1654,7 @@
   },
   {
    "id": "enologa",
-   "title": "El doble del sueldo",
+   "title": "La propuesta de Norvid",
    "place": "La nave de las barricas",
    "context": "En la nave de las barricas, la enóloga le cuenta una oferta al sumiller.",
    "speakers": [
@@ -1707,11 +1707,11 @@
     {
      "q": "¿Qué le ofrece Norvid a Gabriela?",
      "options": [
+      "El doble de sueldo y un laboratorio",
       "Un viaje a Francia y una casa",
-      "Un coche y más vacaciones",
-      "El doble de sueldo y un laboratorio"
+      "Un coche y más vacaciones"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué no sabía Gabriela al llegar?",
@@ -1725,11 +1725,11 @@
     {
      "q": "¿Para qué enseñan los maestros, según Leandro?",
      "options": [
-      "Para que sus alumnos se vayan",
       "Para tener ayuda gratis",
+      "Para que sus alumnos se vayan",
       "Para ganar más dinero"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Qué se nota en la copa?",
@@ -1822,36 +1822,36 @@
     {
      "q": "¿Cuántas horas lleva cortando la gente?",
      "options": [
-      "Ocho, desde el desayuno",
-      "Tres o cuatro",
-      "Doce"
+      "Doce",
+      "Ocho",
+      "Cuatro"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué le pide Marisol a Teodoro?",
      "options": [
-      "Que corte más rápido",
       "Que cante",
+      "Que corte más rápido",
       "Que descanse un rato"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué decía el abuelo de Marisol?",
      "options": [
       "Que la música distrae a la gente",
-      "Que una cuadrilla que canta corta el doble",
-      "Que hay que dormir la siesta"
+      "Que hay que dormir la siesta",
+      "Que un grupo que canta corta el doble"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
      "q": "¿De cuántos países es la cuadrilla?",
      "options": [
       "De seis",
-      "De dos países vecinos",
-      "De diez o más"
+      "De dos",
+      "De doce"
      ],
      "answer": 0
     }
@@ -1941,29 +1941,29 @@
     {
      "q": "¿Cuántas veces ha leído Inés el contrato?",
      "options": [
-      "Una sola vez",
-      "Ninguna todavía",
-      "Tres"
+      "Tres",
+      "Una",
+      "Ninguna"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Qué pasa con la marca Tres Lunas?",
      "options": [
+      "Pasa a ser de Norvid",
       "Desaparece de las botellas",
-      "Se queda con Inés",
-      "Pasa a ser de Norvid"
+      "Se queda con Inés"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
      "q": "¿Con qué uva podría hacerse el vino?",
      "options": [
-      "Con uva de otros valles",
       "Solo con uva de la Abuela",
-      "Con uva blanca de Francia"
+      "Con uva blanca de Francia",
+      "Con uva de otros valles"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "¿Hasta cuándo tiene Inés para contestar?",
@@ -2065,38 +2065,38 @@
     {
      "q": "¿De quién es la última caja?",
      "options": [
-      "De los chicos de Paraguay",
       "De la Abuela",
+      "De los chicos de Paraguay",
       "De la propia Inés"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué ha hecho Fermín toda la tarde?",
      "options": [
-      "Cortar uva con la cuadrilla",
       "Esperar que su hija bajara",
+      "Cortar uva con la cuadrilla",
       "Dormir en su casa"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
      "q": "¿Qué no se puede hacer, según Baltasar?",
      "options": [
-      "Volver a comprar lo vendido",
       "Vender una bodega en un día",
+      "Volver a comprar lo vendido",
       "Parar una tormenta"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
      "q": "¿Cómo quiere decidir Inés?",
      "options": [
       "Sola, en el despacho",
-      "Junto con otras personas",
-      "Lanzando una moneda al aire"
+      "Lanzando una moneda al aire",
+      "Junto con otros"
      ],
-     "answer": 1
+     "answer": 2
     }
    ],
    "open": [
