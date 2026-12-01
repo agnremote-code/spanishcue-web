@@ -184,7 +184,7 @@ test('account sign-in wiring: only brand-new accounts are enrolled, after purcha
   const [route, accounts] = await Promise.all(['app/api/auth/session/route.ts', 'db/accounts.ts'].map(f => readFile(f, 'utf8')));
   assert.match(accounts, /created: !existingIdentity && account\.id === candidateId/);
   const binding = route.indexOf('bindPurchaseToUser(env.DB');
-  const enroll = route.indexOf('enrollAccount(env.DB, account)');
+  const enroll = route.indexOf('enrollAccount(env.DB, account, origin)');
   assert.ok(binding > 0 && enroll > binding);
   assert.match(route, /if \(accountCreated\) \{/);
   assert.match(route, /subscriber, "account"\)/);
@@ -244,4 +244,30 @@ test('account welcome carries a single offer: US$0,99 week until 30-nov, then 10
     assert.match(mail.text, /Crear mi primer alumno: https:\/\/spanishcue\.test\/cuenta\?.*utm_campaign=cuenta_d0_alumno/);
     assert.match(mail.html, /Crear mi primer alumno<\/a>/);
   }
+});
+
+test('signup origin: a YouTube short tag is stored with the source path, junk is ignored', async () => {
+  const { sqlite, mod } = await setup();
+  const ok = await mod.POST(request({ email: 'yt@example.test', consent: true, source: '/clase-gratis', origin: 'youtube.shorts-pasado.pasado-ayer' }));
+  assert.equal(ok.status, 201);
+  assert.equal(sqlite.prepare("SELECT source_path FROM newsletter_subscribers WHERE normalized_email='yt@example.test'").get().source_path, '/clase-gratis?o=youtube.shorts-pasado.pasado-ayer');
+  for (const [email, origin] of [['a1@example.test', '<script>'], ['a2@example.test', 'x'.repeat(200)], ['a3@example.test', 42], ['a4@example.test', 'a.b.c.d']]) {
+    await mod.POST(request({ email, consent: true, source: '/clase-gratis', origin }));
+    assert.equal(sqlite.prepare('SELECT source_path FROM newsletter_subscribers WHERE normalized_email=?').get(email).source_path, '/clase-gratis');
+  }
+  await mod.enrollAccount(globalThis.__NEWSLETTER_TEST_ENV.DB, { email: 'cuenta@example.test', role: 'teacher', accessLevel: 'free' }, 'youtube.shorts-ser-estar');
+  assert.equal(sqlite.prepare("SELECT source_path FROM newsletter_subscribers WHERE normalized_email='cuenta@example.test'").get().source_path, '/cuenta?o=youtube.shorts-ser-estar');
+});
+
+test('signup origin tag: built from UTM values, sanitized and bounded', async () => {
+  const { originTag, withOrigin } = await import('data:text/javascript;base64,' + Buffer.from((await build({ entryPoints: ['app/marketing/signup-origin.ts'], bundle: true, write: false, format: 'esm', platform: 'node' })).outputFiles[0].text).toString('base64'));
+  assert.equal(originTag('YouTube', 'shorts-pasado', 'pasado-ayer'), 'youtube.shorts-pasado.pasado-ayer');
+  assert.equal(originTag('youtube', '', ''), 'youtube');
+  assert.equal(originTag('', 'x', 'y'), undefined);
+  assert.equal(originTag('e mail', 'nurture d0', null), 'e-mail.nurture-d0');
+  assert.equal(withOrigin('/a?b=1', 'youtube'), '/a?b=1');
+  const [client, form, auth] = await Promise.all(['app/marketing/signup-origin-client.ts', 'app/newsletter/GiftSignup.tsx', 'app/ingresar/AuthForm.tsx'].map(f => readFile(f, 'utf8')));
+  assert.match(client, /readMarketingAttribution\(\)/);
+  assert.match(form, /origin: signupOrigin\(\)/);
+  assert.match(auth, /idToken, origin: signupOrigin\(\)/);
 });

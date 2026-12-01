@@ -1,4 +1,5 @@
 import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
+import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
 
 // Imported only by route handlers and the Worker. Never import from a client component.
@@ -72,7 +73,7 @@ export async function subscribe(db: D1Database, value: Record<string, unknown>) 
   const normalized = email.toLowerCase();
   if (!validEmail(normalized)) throw new NewsletterError('Ingresa un email válido.');
   if (value.consent !== true) throw new NewsletterError('Acepta recibir la newsletter para desbloquear la clase.');
-  const source = safePath(value.source);
+  const source = withOrigin(safePath(value.source), value.origin);
   const now = new Date().toISOString();
   const existing = await db.prepare('SELECT id,status,unsubscribe_token FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
   if (existing) {
@@ -92,7 +93,7 @@ export async function subscribe(db: D1Database, value: Record<string, unknown>) 
  * A new free account joins the same profes sequence. Only an email that was never in the list is enrolled:
  * an existing row (including one that unsubscribed) is left untouched, so a past unsubscribe is respected.
  */
-export async function enrollAccount(db: D1Database, account: { email: string; role: string; accessLevel: string }) {
+export async function enrollAccount(db: D1Database, account: { email: string; role: string; accessLevel: string }, origin?: unknown) {
   if (account.role === 'owner' || account.accessLevel !== 'free') return null;
   const email = account.email.trim();
   const normalized = email.toLowerCase();
@@ -100,7 +101,7 @@ export async function enrollAccount(db: D1Database, account: { email: string; ro
   const now = new Date().toISOString();
   const id = randomToken(), token = randomToken();
   await db.prepare(`INSERT INTO newsletter_subscribers (id,email,normalized_email,source_path,status,unsubscribe_token,consent_at,created_at,updated_at)
-    VALUES (?,?,?,?,'active',?,?,?,?) ON CONFLICT(normalized_email) DO NOTHING`).bind(id, email, normalized, ACCOUNT_SOURCE_PATH, token, now, now, now).run();
+    VALUES (?,?,?,?,'active',?,?,?,?) ON CONFLICT(normalized_email) DO NOTHING`).bind(id, email, normalized, withOrigin(ACCOUNT_SOURCE_PATH, origin), token, now, now, now).run();
   const row = await db.prepare('SELECT id,unsubscribe_token FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
   if (!row || row.id !== id) return null;
   return { id, email: normalized, unsubscribeToken: token, created: true };
