@@ -72,3 +72,13 @@ test('Fase 4: A/B/C block on every verb page, after the exercise, with one UTM c
   for (const text of ['¿Enseñás español?', 'Tu próxima clase sobre «{verb}» ya está preparada: gramática, audio, ejercicios y conversación. Una clase completa de 60 minutos.', 'Ver la clase de {topic}', 'O explorá toda la biblioteca 24 horas por {passPrice} →', '{classCount} clases. Cero preparación.', 'Una clase de 60 min con «{verb}» ya montada, y {classCount - 1} más detrás.', '{passPrice} / 24 horas', 'Abrir la clase', 'O quedate el año por {annualPrice} →']) assert.ok(ui.includes(text), text);
   assert.match(ui, /sendFunnelEvent\("conjugation_to_lesson", \{ variant, verb_family: family \}\)/);
 });
+
+test('Fase 5: nofollow automatic credit and a mention request with a ready example on the widget page', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const [snippet, embed, mention, page] = await Promise.all(['app/material-ele/EmbedSnippet.tsx', 'app/embed/conjugador/route.ts', 'app/material-ele/MentionSnippet.tsx', 'app/material-ele/conjugador-para-tu-web/page.tsx'].map(p => readFile(p, 'utf8')));
+  assert.ok(snippet.includes('<a href="https://spanishcue.com/conjugacion" rel="nofollow">Conjugador por SpanishCue</a>'));
+  assert.ok(embed.includes('rel="nofollow noopener">Conjugador por SpanishCue</a>'));
+  assert.match(mention, /<a href="https:\/\/spanishcue\.com\/conjugacion">conjugador de SpanishCue<\/a>/);
+  assert.match(mention, /sendFunnelEvent\("widget_copy", \{ variant: "mencion" \}\)/);
+  assert.match(page, /<MentionSnippet \/>/);
+});

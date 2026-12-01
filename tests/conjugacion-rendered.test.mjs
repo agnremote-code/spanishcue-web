@@ -62,7 +62,7 @@ test('every verb page offers the embed code with a visible credit link outside t
  const d=new JSDOM(await (await fetch(origin+'/conjugacion/tener')).text()).window.document;
  const code=d.querySelector('[id="insertar"] textarea')?.value??d.querySelector('[id="insertar"] textarea')?.textContent??'';
  assert.match(code,/<iframe src="https:\/\/spanishcue\.com\/embed\/conjugador\?v=tener"/);
- assert.match(code,/<\/iframe>\n<p><a href="https:\/\/spanishcue\.com\/conjugacion">/);
+ assert.match(code,/<\/iframe>\n<p><a href="https:\/\/spanishcue\.com\/conjugacion" rel="nofollow">Conjugador por SpanishCue<\/a><\/p>$/);
  assert.ok(d.querySelector('[id="insertar"] a[href="/material-ele/conjugador-para-tu-web"]'));
 });
 test('verb pages carry the contextual A/B/C block after the exercise and never the old generic band',async()=>{
