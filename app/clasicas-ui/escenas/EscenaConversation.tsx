@@ -142,7 +142,7 @@ function Ruleta({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof use
     <div className="es-ruleta-side" aria-live="polite">
       {landed !== null
         ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel="Otra de este tema" onBack={spin} backLabel="Girar otra vez" />
-        : <div className="es-ruleta-hint"><b>{spinning ? '…' : 'Girá la ruleta'}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
+        : <div className="es-ruleta-hint"><b>{spinning ? '…' : 'Gira la ruleta'}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
     </div>
   </div>;
 }
