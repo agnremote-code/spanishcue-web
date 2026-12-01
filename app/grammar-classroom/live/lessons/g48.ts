@@ -56,6 +56,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Ser en presente', head: ['Persona', 'Ser', 'Ejemplo'], rows: [
             ['yo', '[[soy|blue]]', '[[Soy|blue]] profesora.'],
             ['tú', '[[eres|blue]]', '[[Eres|blue]] muy simpático.'],
+            ['vos', '[[sos|blue]]', '[[Sos|blue]] muy simpático.'],
             ['él, ella, usted', '[[es|blue]]', 'Julia [[es|blue]] diseñadora.'],
             ['nosotros, nosotras', '[[somos|blue]]', '[[Somos|blue]] compañeros.'],
             ['vosotros, vosotras', '[[sois|blue]]', '[[Sois|blue]] de Madrid.'],
@@ -79,7 +80,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Estar en presente', head: ['Persona', 'Estar', 'Ejemplo'], rows: [
             ['yo', '[[estoy|teal]]', '[[Estoy|teal]] en casa.'],
-            ['tú', '[[estás|teal]]', '¿Dónde [[estás|teal]]?'],
+            ['tú · vos', '[[estás|teal]]', '¿Dónde [[estás|teal]]?'],
             ['él, ella, usted', '[[está|teal]]', 'La mesa [[está|teal]] aquí.'],
             ['nosotros, nosotras', '[[estamos|teal]]', '[[Estamos|teal]] listos.'],
             ['vosotros, vosotras', '[[estáis|teal]]', '[[Estáis|teal]] en la oficina.'],

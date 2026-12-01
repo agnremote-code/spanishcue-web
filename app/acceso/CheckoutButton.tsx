@@ -298,13 +298,11 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
     const es = locale === "es";
     const money = (usd: number) => es ? usd.toFixed(2).replace(".", ",") : usd.toFixed(2);
     const first = money(offer.priceUsd ?? 17.91), then = money(offer.thenPriceUsd ?? 19.9);
-    const accountHref = `/ingresar?modo=entrar&returnTo=${encodeURIComponent(`/acceso?oferta=descuento10&returnTo=${encodeURIComponent(returnTo)}`)}`;
+    // No account needed: Paddle opens here and the account is created after payment from its email.
     return <div className="checkout-promo">
-      {signedIn
-        ? <button className="checkout-promo-button" type="button" onClick={() => checkoutPaddle("discount10")} disabled={busy}>
-          {status === "paddle" || status === "confirming" ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? `Reclamar 10 % · US$${first} el primer mes` : `Claim 10% off · US$${first} first month`)}
-        </button>
-        : <a className="checkout-promo-button" href={accountHref}>{es ? "Inicia sesión para reclamar tu 10 %" : "Log in to claim your 10% off"}</a>}
+      <button className="checkout-promo-button" type="button" onClick={() => checkoutPaddle("discount10")} disabled={busy}>
+        {status === "paddle" || status === "confirming" ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? `Reclamar 10 % · US$${first} el primer mes` : `Claim 10% off · US$${first} first month`)}
+      </button>
       <p className="checkout-promo-terms">{es
         ? `Tarjeta: US$${first} el primer mes. Luego se renueva automáticamente a US$${then}/mes. Cancelas cuando quieras.`
         : `Card: US$${first} for the first month. Then renews automatically at US$${then}/month. Cancel anytime.`}</p>

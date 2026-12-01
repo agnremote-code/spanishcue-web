@@ -128,3 +128,11 @@ test('verb pages answer the spelling doubts people search for',()=>{
  assert.equal(q('llover').question,'¿Se escribe «llueve» o «lluebe»?');
  for(const v of ['obtener','hablar','haber','tener','estrenar'])assert.equal(q(v),undefined,v);
 });
+
+test('title test batch: 20 verbs show key forms in the title and the spelling doubt first',()=>{
+ assert.equal(m.TITLE_TEST.size,20);
+ for(const v of m.TITLE_TEST){assert.ok(m.verbos.includes(v),v);const p=m.verbPage(v);assert.ok(!p.title.includes('todos los tiempos'),p.title);}
+ assert.equal(m.verbPage('mover').title,'Verbo mover: conjugación (muevo, moví, mueva) | SpanishCue');
+ assert.ok(m.verbPage('priorizar').description.startsWith('¿Cómo se escribe «priorice»: con c o con z? Con c.'));
+ assert.equal(m.verbPage('hablar').title,'Verbo hablar: conjugación en todos los tiempos | SpanishCue');
+});

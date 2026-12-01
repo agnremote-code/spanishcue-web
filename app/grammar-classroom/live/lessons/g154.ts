@@ -33,7 +33,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Aclara desde el principio que el objetivo es receptivo: el alumno debe reconocer e interpretar la forma, no usarla al hablar.', self: 'En esta clase no vas a usar esta forma al hablar: vas a aprender a reconocerla, entenderla y reformularla.' } },
           { kind: 'table', title: 'Pretérito indefinido de «haber» + participio · Preterite of «haber» + participle', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**hube** hablado', '**hube** comido', '**hube** vivido'],
-            ['tú', '**hubiste** hablado', '**hubiste** comido', '**hubiste** vivido'],
+            ['tú · vos', '**hubiste** hablado', '**hubiste** comido', '**hubiste** vivido'],
             ['él / ella / usted', '**hubo** hablado', '**hubo** comido', '**hubo** vivido'],
             ['nosotros / nosotras', '**hubimos** hablado', '**hubimos** comido', '**hubimos** vivido'],
             ['vosotros / vosotras', '**hubisteis** hablado', '**hubisteis** comido', '**hubisteis** vivido'],

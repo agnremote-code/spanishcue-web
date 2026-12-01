@@ -57,7 +57,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Presente de subjuntivo regular', head: ['', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'habl**e**', 'com**a**', 'viv**a**'],
-            ['tú', 'habl**es**', 'com**as**', 'viv**as**'],
+            ['tú · vos', 'habl**es**', 'com**as**', 'viv**as**'],
             ['él / ella / usted', 'habl**e**', 'com**a**', 'viv**a**'],
             ['nosotros / nosotras', 'habl**emos**', 'com**amos**', 'viv**amos**'],
             ['vosotros / vosotras', 'habl**éis**', 'com**áis**', 'viv**áis**'],

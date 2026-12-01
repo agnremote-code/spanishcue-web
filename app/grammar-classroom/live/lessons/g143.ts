@@ -57,13 +57,13 @@ export const lesson: LiveLesson = {
         { title: 'Las formas', mascot: '/brand/mascot/studying.webp', coach: 'Solo dos terminaciones y tres irregulares.', blocks: [
           { kind: 'table', title: 'Imperfecto regular', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'habl**aba**', 'com**ía**', 'viv**ía**'],
-            ['tú', 'habl**abas**', 'com**ías**', 'viv**ías**'],
+            ['tú · vos', 'habl**abas**', 'com**ías**', 'viv**ías**'],
             ['él / ella / usted', 'habl**aba**', 'com**ía**', 'viv**ía**'],
             ['nosotros / nosotras', 'habl**ábamos**', 'com**íamos**', 'viv**íamos**'],
             ['vosotros / vosotras', 'habl**abais**', 'com**íais**', 'viv**íais**'],
             ['ellos / ellas / ustedes', 'habl**aban**', 'com**ían**', 'viv**ían**'],
           ], note: '-ar → **-aba**. -er e -ir → **-ía** (siempre con tilde). Yo y él / ella tienen la misma forma: el contexto o el pronombre deciden.' },
-          { kind: 'table', title: 'Solo tres irregulares', head: ['Infinitivo', 'yo', 'tú', 'él / ella', 'nosotros', 'ellos'], rows: [
+          { kind: 'table', title: 'Solo tres irregulares', head: ['Infinitivo', 'yo', 'tú · vos', 'él / ella', 'nosotros', 'ellos'], rows: [
             ['ser', '**era**', 'eras', 'era', 'éramos', 'eran'],
             ['ir', '**iba**', 'ibas', 'iba', 'íbamos', 'iban'],
             ['ver', '**veía**', 'veías', 'veía', 'veíamos', 'veían'],

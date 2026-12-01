@@ -14820,6 +14820,840 @@
       "text": "«Mientras comí, sonó»: la acción que dura es el fondo, en imperfecto.",
       "reason": "Pretérito en primera persona (yo) en un error de alumno citado sobre indefinido e imperfecto, no voseo.",
       "category": "neutral-context"
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w01.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w01.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w05.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w05.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w05.ts",
+      "text": "Sos de Oaxaca.",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w06.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w07.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w07.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w07.ts",
+      "text": "¿Tenés tiempo el sábado?",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w08.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w08.ts",
+      "text": "preparás",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w08.ts",
+      "text": "aprendés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w08.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w08.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "hacés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "ponés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "querés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w09.ts",
+      "text": "podés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w14.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w18.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w18.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w18.ts",
+      "text": "tenés que",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a1/w19.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w01.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w02.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w03.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w04.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w06.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/a2/w08.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/b1/w01.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/b1/w02.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/b1/w05.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/b1/w05.ts",
+      "text": "subí / ponete",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/c2/w01.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/autoestudio/curriculum/modules/c2/w07.ts",
+      "text": "vos (Río de la Plata, Centroamérica)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "hablás",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "comés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "hablá / no hables",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "comé / no comas",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/condicionales/data.ts",
+      "text": "viví / no vivas",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g107.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g115.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g140.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g140.ts",
+      "text": "hacés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g140.ts",
+      "text": "salís",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g140.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g140.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g141.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g142.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g143.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g144.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "Imperativo (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**vení**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**tené**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**poné**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**salí**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**hacé**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**decí**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g145.ts",
+      "text": "**andá**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g146.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g147.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g148.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g149.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g150.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g151.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g152.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g153.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g154.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g155.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g156.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g18.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g219.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g23.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "[[hablás|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "[[comés|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "[[vivís|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g31.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g312.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g314.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g314.ts",
+      "text": "**tenés**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g314.ts",
+      "text": "¿[[Tenés frío|teal]]?",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g318.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g318.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g318.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "[[hacés|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "[[ponés|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "[[venís|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "[[conocés|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g319.ts",
+      "text": "[[sabés|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g320.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g320.ts",
+      "text": "[[querés|blue]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g320.ts",
+      "text": "[[podés|blue]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g331.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g339.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g340.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g340.ts",
+      "text": "**querés**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g340.ts",
+      "text": "**podés**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g340.ts",
+      "text": "**tenés que**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g341.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g352.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g356.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g360.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g361.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g361.ts",
+      "text": "te ponés nervioso/a",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g365.ts",
+      "text": "vos: decí · hacé · poné · tené",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g365.ts",
+      "text": "**decime** · **hacelo** · **ponelo** · **tenelo**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g365.ts",
+      "text": "**decímelo** · **hacémelo** · **ponémelo** · **tenémelo**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g375.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g391.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g393.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "vos (sí)",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "**vení**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "**decí**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "**hacé**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "**andá**",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "[[decímelo|blue]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g396.ts",
+      "text": "vos + se",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g46.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g48.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g48.ts",
+      "text": "[[sos|blue]]",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g48.ts",
+      "text": "[[Sos|blue]] muy simpático.",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g48.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/subjuntivo-pais-maravillas/data.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "hablás",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "comés",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "vivís",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "hablá / no hables",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "comé / no comas",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "viví / no vivas",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/verbal-system/paradigms.ts",
+      "text": "tú · vos",
+      "category": "regional-pedagogy",
+      "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
     }
   ]
 }

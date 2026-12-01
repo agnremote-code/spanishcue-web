@@ -55,6 +55,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Presente · levantarse, ducharse', head: ['Persona', 'Pronombre', 'levantarse (get up)', 'ducharse (shower)'], rows: [
             ['yo', 'me', '[[me levanto|blue]]', '[[me ducho|blue]]'],
             ['tú', 'te', '[[te levantas|blue]]', '[[te duchas|blue]]'],
+            ['vos', 'te', '[[te levantás|blue]]', '[[te duchás|blue]]'],
             ['él · ella · usted', 'se', '[[se levanta|blue]]', '[[se ducha|blue]]'],
             ['nosotros · nosotras', 'nos', '[[nos levantamos|blue]]', '[[nos duchamos|blue]]'],
             ['vosotros · vosotras (España)', 'os', '[[os levantáis|blue]]', '[[os ducháis|blue]]'],

@@ -69,7 +69,7 @@ export const lesson: LiveLesson = {
             note: 'Solo cambia **ir**. La **a** y el **infinitivo** no cambian nunca: voy a cocinar, vamos a cocinar. Ojo: «visitar **a** Marta» lleva otra «a», la de las personas (to visit Marta).' },
           { kind: 'table', title: 'Ir + a + infinitivo · All the people', head: ['Persona', 'ir', '+ a + infinitivo', 'English'], rows: [
             ['yo', '**voy**', 'a cocinar', 'I am going to cook'],
-            ['tú', '**vas**', 'a cocinar', 'you are going to cook'],
+            ['tú · vos', '**vas**', 'a cocinar', 'you are going to cook'],
             ['él · ella · usted', '**va**', 'a cocinar', 'he / she is · you are going to cook'],
             ['nosotros · nosotras', '**vamos**', 'a cocinar', 'we are going to cook'],
             ['vosotros · vosotras (España)', 'vais', 'a cocinar', 'you all are going to cook'],

@@ -54,6 +54,7 @@ export const a1w07: Module = {
           rows: [
             ["yo", "tengo", "Tengo una idea."],
             ["tú", "tienes", "¿Tienes tiempo el sábado?"],
+            ["vos (Río de la Plata, Centroamérica)", "tenés", "¿Tenés tiempo el sábado?"],
             ["él, ella, usted", "tiene", "Mi tía tiene una tienda."],
             ["nosotros, nosotras", "tenemos", "Tenemos un regalo para ti."],
             ["vosotros, vosotras", "tenéis", "¿Tenéis las velas?"],

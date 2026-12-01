@@ -52,7 +52,7 @@ export const a2w08: Module = {
           head: ["Persona", "indefinido", "imperfecto", "perfecto"],
           rows: [
             ["yo", "me desperté", "me despertaba", "me he despertado"],
-            ["tú", "te despertaste", "te despertabas", "te has despertado"],
+            ["tú · vos", "te despertaste", "te despertabas", "te has despertado"],
             ["él, ella, usted", "se despertó", "se despertaba", "se ha despertado"],
             ["nosotros, nosotras", "nos despertamos", "nos despertábamos", "nos hemos despertado"],
             ["vosotros, vosotras", "os despertasteis", "os despertabais", "os habéis despertado"],
@@ -133,7 +133,7 @@ export const a2w08: Module = {
           head: ["Persona", "ponerse", "quedarse"],
           rows: [
             ["yo", "me puse", "me quedé"],
-            ["tú", "te pusiste", "te quedaste"],
+            ["tú · vos", "te pusiste", "te quedaste"],
             ["él, ella, usted", "se puso", "se quedó"],
             ["nosotros, nosotras", "nos pusimos", "nos quedamos"],
             ["vosotros, vosotras", "os pusisteis", "os quedasteis"],
