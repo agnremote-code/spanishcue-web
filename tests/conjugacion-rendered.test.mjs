@@ -62,6 +62,25 @@ test('every verb page offers the embed code with a visible credit link outside t
  const d=new JSDOM(await (await fetch(origin+'/conjugacion/tener')).text()).window.document;
  const code=d.querySelector('[id="insertar"] textarea')?.value??d.querySelector('[id="insertar"] textarea')?.textContent??'';
  assert.match(code,/<iframe src="https:\/\/spanishcue\.com\/embed\/conjugador\?v=tener"/);
- assert.match(code,/<\/iframe>\n<p><a href="https:\/\/spanishcue\.com\/conjugacion">/);
+ assert.match(code,/<\/iframe>\n<p><a href="https:\/\/spanishcue\.com\/conjugacion" rel="nofollow">Conjugador por SpanishCue<\/a><\/p>$/);
  assert.ok(d.querySelector('[id="insertar"] a[href="/material-ele/conjugador-para-tu-web"]'));
+});
+test('verb pages carry the contextual A/B/C block after the exercise and never the old generic band',async()=>{
+ for(const verb of ['tener','hablar','abrir','oir']){
+  const html=await (await fetch(origin+'/conjugacion/'+verb)).text();
+  const d=new JSDOM(html).window.document;
+  const block=d.querySelector('section[data-bloque]');
+  assert.ok(block,verb);
+  assert.ok(html.indexOf('data-bloque')>html.indexOf('id="ejercicio"'),verb);
+  assert.match(block.querySelector('a').getAttribute('href'),/utm_campaign=conjugador_[abc]&/);
+  assert.ok(!html.includes('Todas las clases, todos los niveles'),verb);
+ }
+});
+test('verb tables carry the vos row for Río de la Plata (hidden until selected) on three test verbs',async()=>{
+ for(const [verb,form] of [['hablar','hablás'],['tener','tenés'],['ser','sos']]){
+  const d=new JSDOM(await (await fetch(origin+'/conjugacion/'+verb)).text()).window.document;
+  assert.ok([...d.querySelectorAll('tr[data-vos] td')].some(td=>td.textContent===form),verb);
+  assert.ok(d.querySelector('[data-region="es"]'),verb);
+  assert.equal(d.querySelector('[id="ejercicio"] tr[data-vos]'),null);
+ }
 });

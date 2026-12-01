@@ -6,6 +6,7 @@ import { guideWithBody } from "../../guide-bodies";
 import { lessons, type Lesson } from "../../lesson-catalog";
 import { resourceLevelLabel, resourcePathForLesson } from "../../resource-seo";
 import { formatReviewedDate, guideModifiedDate } from "../guide-format";
+import { DAY_PASS_CENTS, dollars } from "../../site-facts";
 import GrammarTopicPage from '../../growth/GrammarTopicPage';
 import { grammarTopicByPath } from '../../growth/grammar-topics';
 import { grammarMetadata } from '../../growth/grammar-metadata';
@@ -185,6 +186,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </div>
             ) : null}
             <Link className={styles.button} href={guide.relatedHref}>{guide.relatedLabel}</Link>
+            {guide.passCta ? <p><Link href="/pase">Or open the whole library for 24 hours for {dollars(DAY_PASS_CENTS, "en")} →</Link></p> : null}
           </aside>
         </article>
       </div>

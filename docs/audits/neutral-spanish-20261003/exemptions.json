@@ -15708,6 +15708,24 @@
       "text": "Vos: el infinitivo sin -r y con tilde: hablá, comé, viví, tené, decí. Ir: andá.",
       "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/conjugacion/RegionTables.tsx",
+      "text": "En Argentina y Uruguay, vos reemplaza a tú: vos hablás, vos tenés, vos sos.\n          Cambian el presente y el imperativo afirmativo (hablá, tené, decí); en los demás tiempos, vos usa la forma de tú\n          (vos hablaste, vos hablabas, vos hablarás). En el presente de subjuntivo se enseña la forma de tú (que vos hables);\n          la forma con tilde (que vos hablés) es coloquial. Vosotros no se usa: en plural se dice ustedes.",
+      "reason": "Fase 8 (Ale, 2026-12-01): nota de uso del selector España / Río de la Plata en las tablas de conjugación; enseña el voseo explícitamente, la interfaz sigue en tú.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/conjugacion/[verbo]/page.tsx",
+      "text": "vos",
+      "reason": "Fase 8 (Ale, 2026-12-01): etiqueta «vos» de la fila de voseo en las tablas (visible solo con Río de la Plata).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/conjugacion/ClaseBlock.tsx",
+      "text": "O quedate el año por",
+      "reason": "Fase 4 (Ale, 2026-12-01): texto literal del bloque A/B del conjugador dictado por Ale («Los textos van literales»), incluida su forma rioplatense.",
+      "category": "neutral-context"
     }
   ]
 }
