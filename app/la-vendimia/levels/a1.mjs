@@ -57,7 +57,7 @@ export default {
     ],
     ask: "Yolanda guarda el teléfono. ¿Qué le dices?",
     options: [
-      { say: "A las doce, toda la cuadrilla va a aplaudir para Daniela.", reply: "¿Toda la cuadrilla? ¿Desde la viña?", end: "A las doce, cuarenta personas aplauden entre las cepas. Daniela llora en Managua.", mood: "surprised" },
+      { say: "A las doce, toda la cuadrilla va a aplaudir a Daniela.", reply: "¿Toda la cuadrilla? ¿Desde la viña?", end: "A las doce, cuarenta personas aplauden entre las cepas. Daniela llora en Managua.", mood: "surprised" },
       { say: "Mira la graduación tranquila. Una hora no es nada.", reply: "¿Y las cajas? … Gracias. Gracias de verdad.", end: "Yolanda ve a su hija con el uniforme. Nadie le quita ni una caja.", mood: "love" },
       { say: "¿Por qué no grabas un mensaje para Daniela, con el valle detrás?", reply: "¡Qué buena idea! Así ella ve dónde estoy.", end: "Yolanda graba un mensaje con las montañas y las cepas detrás. Lo manda a las doce en punto.", mood: "smile" },
     ],
@@ -122,7 +122,7 @@ export default {
     dialogue: [
       ["mateo", "Abuela, quiero pisar la uva. Tengo los pies limpios. ¡Mira!"],
       ["pilar", "Mateo, está prohibido desde 2019. Es la regla de Inés."],
-      ["mateo", "Pero tú pisas la uva de niña. Lo cuentas siempre."],
+      ["mateo", "Pero de niña pisabas la uva. Lo cuentas siempre."],
       ["pilar", "Eso es otra historia, Mateo."],
     ],
     ask: "Mateo te mira con los ojos muy abiertos. ¿Qué dices?",
@@ -138,7 +138,7 @@ export default {
       "¿Qué trabajo serio te gustaría hacer un día?",
       "¿Qué cosas haces con tus abuelos?",
     ],
-    words: [w("el nieto", "the grandson"), w("las tinas", "the tubs"), w("pisar", "to tread"), w("prohibido", "forbidden"), w("el guardián", "the guardian")],
+    words: [w("el nieto", "the grandson"), w("las tinas", "the tubs"), w("pisar", "to tread"), w("prohibido", "forbidden"), w("el guardián", "the guardian"), w("pisabas", "you used to tread")],
   },
   tractor: {
     title: "Un tractor con nombre de mujer",
@@ -168,7 +168,7 @@ export default {
     line: "En la ladera, Javier busca entre las cajas. Lucía, su novia, corta uva cerca. Ella no sabe nada.",
     dialogue: [
       ["javier", "Tengo un anillo en una caja con una cinta azul. ¡Y la caja no está!"],
-      ["javier", "Hoy es nuestro aniversario. Un año. Nos conocemos aquí, en esta hilera."],
+      ["javier", "Hoy es nuestro aniversario. Un año. Nos conocimos aquí, en esta hilera."],
       ["lucia", "Javier, ¿qué te pasa? Estás muy raro."],
     ],
     ask: "Javier te mira. Está pálido. ¿Qué haces?",
@@ -184,7 +184,7 @@ export default {
       "¿Qué te gusta regalar a las personas que quieres?",
       "¿Qué haces con las manos cuando tienes nervios?",
     ],
-    words: [w("la ladera", "the slope"), w("el anillo", "the ring"), w("la cinta", "the ribbon"), w("el aniversario", "the anniversary"), w("casarte", "to marry")],
+    words: [w("la ladera", "the slope"), w("el anillo", "the ring"), w("la cinta", "the ribbon"), w("el aniversario", "the anniversary"), w("casarte", "to marry"), w("nos conocimos", "we met")],
   },
   cocina: {
     title: "Cuarenta platos sin carne",
@@ -221,7 +221,7 @@ export default {
     options: [
       { say: "Álvaro, ¿por qué no corta uva una hora con nosotros?", reply: "¿Con estos zapatos? … Bueno. Una hora.", end: "Álvaro se quita la corbata y vendimia una hora. Sus zapatos ya no son blancos.", mood: "laugh" },
       { say: "Inés, usted decide a las nueve. Ni un minuto antes.", reply: "Exacto. A las nueve. Ahora, a comer.", end: "Inés come tranquila. Álvaro mira su reloj muchas veces.", mood: "neutral" },
-      { say: "Álvaro, ¿usted conoce este valle?", reply: "Sí. De niño vengo aquí a vendimiar con mi padre.", end: "Álvaro habla de su infancia. La mesa larga se queda en silencio.", mood: "sad" },
+      { say: "Álvaro, ¿usted conoce este valle?", reply: "Sí. De niño vine aquí a vendimiar con mi padre.", end: "Álvaro habla de su infancia. La mesa larga se queda en silencio.", mood: "sad" },
     ],
     talk: [
       "¿Qué ropa te pones para una comida importante?",
@@ -230,14 +230,14 @@ export default {
       "¿Qué lugar de tu infancia quieres visitar otra vez?",
       "¿Qué te gusta comer en una comida larga?",
     ],
-    words: [w("la mesa larga", "the long table"), w("el traje", "the suit"), w("comprar", "to buy"), w("contestar", "to answer"), w("vendimia", "picks grapes")],
+    words: [w("la mesa larga", "the long table"), w("el traje", "the suit"), w("comprar", "to buy"), w("contestar", "to answer"), w("vendimia", "picks grapes"), w("vine", "I came")],
   },
   abuela: {
     title: "Una cepa de 1898",
     line: "Al final de la viña hay una cepa muy torcida. Es de 1898. Todos la llaman la Abuela. Don Fermín está delante de ella.",
     dialogue: [
       ["fermin", "Esta cepa da muy poca uva. Pero es la mejor de Tres Lunas."],
-      ["fermin", "Esta mañana corto un racimo verde. Uno verde. Mis ojos ya no ven bien."],
+      ["fermin", "Esta mañana corté un racimo verde. Uno verde. Mis ojos ya no ven bien."],
       ["fermin", "No se lo digas a Inés."],
     ],
     ask: "Don Fermín toca la cepa. ¿Qué dices?",
@@ -253,14 +253,14 @@ export default {
       "¿Qué cosa vieja de tu casa te gusta mucho?",
       "¿Qué haces mejor ahora que antes?",
     ],
-    words: [w("la cepa", "the vine"), w("torcida", "twisted"), w("los ojos", "the eyes"), w("la barrica", "the barrel"), w("la madera", "the wood")],
+    words: [w("la cepa", "the vine"), w("torcida", "twisted"), w("los ojos", "the eyes"), w("la barrica", "the barrel"), w("la madera", "the wood"), w("corté", "I cut")],
   },
   bascula: {
     title: "Doce kilos y un apellido",
     line: "En la báscula, Rosaura pesa todas las cajas. Kevin es de California y vendimia por primera vez. Su caja pesa poco.",
     dialogue: [
       ["rosaura", "Kevin, doce kilos. Una caja llena tiene veinte."],
-      ["kevin", "Lo siento. Mi bisabuelo, Ramón Salgado, vendimia aquí en 1951. Yo no soy tan bueno."],
+      ["kevin", "Lo siento. Mi bisabuelo, Ramón Salgado, vendimió aquí en 1951. Yo no soy tan bueno."],
       ["rosaura", "¿Salgado? Tengo los libros viejos en el despacho."],
     ],
     ask: "Kevin mira el suelo. ¿Qué haces?",
@@ -276,13 +276,13 @@ export default {
       "¿Qué haces cuando algo te sale mal?",
       "¿Qué país de tu familia quieres conocer?",
     ],
-    words: [w("la báscula", "the scale"), w("pesa", "weighs"), w("el bisabuelo", "the great-grandfather"), w("el libro", "the book"), w("llena", "full")],
+    words: [w("la báscula", "the scale"), w("pesa", "weighs"), w("el bisabuelo", "the great-grandfather"), w("el libro", "the book"), w("llena", "full"), w("vendimió", "he picked grapes")],
   },
   vecina: {
     title: "La cerca de Los Almendros",
     line: "Al lado de Tres Lunas está Los Almendros, otra viña. Hay una cerca de madera entre las dos. Lola, la antigua dueña, mira su viña desde aquí.",
     dialogue: [
-      ["lola", "Hace dos años, una empresa compra mi viña. Ahora todo es diferente."],
+      ["lola", "Hace dos años, una empresa compró mi viña. Ahora todo es diferente."],
       ["lola", "Las cepas viejas de mi padre no están. Ahora todas son iguales."],
       ["lola", "Inés tiene que leer bien su contrato."],
     ],
@@ -299,7 +299,7 @@ export default {
       "¿Qué papel tienes que leer con cuidado?",
       "¿Hablas mucho con la gente de tu calle?",
     ],
-    words: [w("la cerca", "the fence"), w("la madera", "wood"), w("la dueña", "the owner"), w("el contrato", "the contract"), w("el sarmiento", "the vine cutting")],
+    words: [w("la cerca", "the fence"), w("la madera", "wood"), w("la dueña", "the owner"), w("el contrato", "the contract"), w("el sarmiento", "the vine cutting"), w("compró", "bought")],
   },
   nubes: {
     title: "Una rodilla sabia",

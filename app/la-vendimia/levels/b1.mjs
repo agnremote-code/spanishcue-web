@@ -56,9 +56,9 @@ export default {
       ["yolanda", "Pero aquí pagan por caja. Si paro una hora, pierdo seis cajas. Y el último día nadie quiere parar."],
       ["yolanda", "Cuando ella era pequeña, no estuve en ninguno de sus cumpleaños. Pensé que hoy sería diferente."],
     ],
-    ask: "Yolanda mira la hora. Son las once y media. ¿Qué le dices?",
+    ask: "Yolanda mira la hora y suspira. Faltan casi cuatro horas para la ceremonia. ¿Qué le dices?",
     options: [
-      { say: "Yolanda, a las doce le pedimos a toda la cuadrilla que pare un minuto y aplauda para Daniela.", reply: "¿Toda la cuadrilla? Ay, no sé… Bueno, si Marisol dice que sí.", end: "A las doce, toda la cuadrilla aplaudió entre las cepas a una enfermera de Managua. Daniela lo vio todo en directo.", mood: "surprised" },
+      { say: "Yolanda, a las doce le pedimos a toda la cuadrilla que pare un minuto y aplauda a Daniela.", reply: "¿Toda la cuadrilla? Ay, no sé… Bueno, si Marisol dice que sí.", end: "A las doce, toda la cuadrilla aplaudió entre las cepas a una enfermera de Managua. Daniela lo vio todo en directo.", mood: "surprised" },
       { say: "Sube a la loma, que allí hay cobertura, y mira la ceremonia. Yo hablo con Marisol de las cajas.", reply: "¿Lo harías por mí? Gracias. Te traigo un trozo de pastel de Managua el año que viene.", end: "Yolanda vio la graduación de su hija y nadie le descontó ni una caja. Lloró en la loma con las ovejas de Don Amadeo.", mood: "love" },
       { say: "¿Y si le grabas un mensaje a Daniela con el valle detrás? Así ve dónde trabajaste estos once años.", reply: "Qué buena idea. Ella nunca vio este lugar. Solo lo conoce por mis fotos borrosas.", end: "Yolanda le grabó a Daniela un mensaje con el valle entero detrás. La cuadrilla saludó al fondo.", mood: "smile" },
     ],

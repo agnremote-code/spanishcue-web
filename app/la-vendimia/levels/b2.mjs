@@ -56,9 +56,9 @@ export default {
       ["yolanda", "Me pagan por caja. Una hora parada son seis cajas, y el último día nadie para. No quiero que piensen que me aprovecho."],
       ["yolanda", "Lo que más me duele es que mi madre hizo lo mismo conmigo, y yo me juré que nunca lo haría."],
     ],
-    ask: "Yolanda tira el vaso y recoge sus tijeras. Son las once y media. ¿Qué le dices?",
+    ask: "Yolanda tira el vaso y recoge sus tijeras. Para la ceremonia faltan casi cuatro horas. ¿Qué le dices?",
     options: [
-      { say: "Yolanda, propongo que a las doce toda la cuadrilla pare un minuto y aplauda para Daniela. Nadie lo va a ver como un favor.", reply: "¿Toda la cuadrilla? Me da vergüenza… pero a Daniela le encantaría. Bueno, si Marisol está de acuerdo.", end: "A las doce, toda la cuadrilla aplaudió entre las cepas a una enfermera de Managua. Daniela dijo después que fue lo mejor de la ceremonia.", mood: "surprised" },
+      { say: "Yolanda, propongo que a las doce toda la cuadrilla pare un minuto y aplauda a Daniela. Nadie lo va a ver como un favor.", reply: "¿Toda la cuadrilla? Me da vergüenza… pero a Daniela le encantaría. Bueno, si Marisol está de acuerdo.", end: "A las doce, toda la cuadrilla aplaudió entre las cepas a una enfermera de Managua. Daniela dijo después que fue lo mejor de la ceremonia.", mood: "surprised" },
       { say: "Sube a la loma, que allí hay cobertura, y mira la ceremonia entera. Yo hablo con Marisol para que no te descuente nada.", reply: "No sé cómo agradecértelo. Llevo once años pidiendo perdón por estar lejos; hoy, por fin, voy a estar.", end: "Yolanda vio la graduación de su hija y nadie le descontó ni una caja. Volvió a la hilera con los ojos rojos y cortó más rápido que nunca.", mood: "love" },
       { say: "¿Y si le grabas un mensaje con el valle detrás? Así, por primera vez, Daniela verá el lugar que le pagó los estudios.", reply: "Nunca lo había pensado así. Ella solo conoce este sitio por mis quejas por teléfono.", end: "Yolanda le grabó a Daniela un mensaje con el valle entero detrás. Teodoro se coló al fondo saludando con un racimo.", mood: "smile" },
     ],

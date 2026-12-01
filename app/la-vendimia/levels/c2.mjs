@@ -54,7 +54,7 @@ export default {
   },
   videollamada: {
     title: "Folio 3: geografía de una ausencia",
-    line: "Asiento de las ocho y cuarto, casetas de los temporeros. Registro a Yolanda, natural de Nicaragua, once vendimias en mis páginas, sentada en la única roca donde la señal telefónica condesciende a aparecer. Su primogénita, Daniela, se gradúa en enfermería a mediodía, hora de Managua, y la madre estará en esta ladera, remunerada a destajo. El libro observa, no sin cierta melancolía, que con el jornal de estas cepas se financiaron manuales, batas y matrículas a nueve mil kilómetros.",
+    line: "Asiento de las ocho y cuarto, casetas de los temporeros. Registro a Yolanda, natural de Nicaragua, once vendimias en mis páginas, sentada en la única roca donde la señal telefónica condesciende a aparecer. Su primogénita, Daniela, se gradúa en enfermería a mediodía y la madre estará en esta ladera, remunerada a destajo. El libro observa, no sin cierta melancolía, que con el jornal de estas cepas se financiaron manuales, batas y matrículas a nueve mil kilómetros.",
     dialogue: [
       ["yolanda", "Mi hija dice que la acompaño igual. Es lo que se dice cuando una ya ha aprendido a no esperar."],
       ["*El libro", "Dejo escrito que la distancia, en esta finca, siempre ha tenido acento extranjero."],

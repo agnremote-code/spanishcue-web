@@ -12,7 +12,7 @@ export default {
     ask: "Inés consulta el reloj con un gesto elocuente; Don Fermín finge no verlo. Los dos esperan que medies. ¿Qué haces?",
     options: [
       { say: "Don Fermín, permítame sujetarle el racimo mientras usted corta. Así el gesto sigue siendo suyo y nadie tiene que esperar.", reply: "Sujételo con firmeza, que estas tijeras no perdonan. Carmen habría dicho que por fin alguien se ofrece en lugar de opinar.", end: "Don Fermín cortó el primer racimo con su mano y con la mano de alguien más. La cuadrilla aplaudió sin saber muy bien a quién.", mood: "smile" },
-      { say: "Inés, quizá la manera de no perder tiempo sea cortarlo usted con su padre. Un racimo, dos manos y en marcha.", reply: "Hace veinte años que no corto uva delante de él… Está bien. Papá, sujeta tú, que yo tengo mejor pulso.", end: "Padre e hija cortaron juntos el primer racimo, sin decir una palabra. Fue la primera tregua del día, y no la última.", mood: "love" },
+      { say: "Inés, quizá la manera de no perder tiempo sea cortarlo usted con su padre. Un racimo, dos manos y en marcha.", reply: "Hace treinta años que no corto uva delante de él… Está bien. Papá, sujeta tú, que yo tengo mejor pulso.", end: "Padre e hija cortaron juntos el primer racimo, sin decir una palabra. Fue la primera tregua del día, y no la última.", mood: "love" },
       { say: "Don Fermín, la mitad de esta cuadrilla no conoció a Carmen. Cuénteles en dos minutos por qué el primer racimo era suyo.", reply: "En dos minutos no cabe medio siglo, pero lo intentaré. Ella decía que la viña tenía que oír primero una voz conocida.", end: "Don Fermín contó por qué el primer racimo era de Carmen, y nadie miró el reloj. Ni siquiera Inés, que fingía buscar las llaves.", mood: "sad" },
     ],
     talk: [
@@ -56,7 +56,7 @@ export default {
       ["yolanda", "Lo curioso es que esta finca, que nunca ha visto, le ha pagado los libros, el uniforme y el alquiler. Y hoy me la quita."],
       ["yolanda", "Aquí todos dicen que la globalización nos acerca. A mí me ha dado un buen sueldo y una hija a la que veo por una pantalla."],
     ],
-    ask: "Son las once y media. Yolanda guarda el móvil y vuelve a coger las tijeras. ¿Qué le dices?",
+    ask: "Faltan casi cuatro horas para la ceremonia. Yolanda guarda el móvil y vuelve a coger las tijeras. ¿Qué le dices?",
     options: [
       { say: "Yolanda, a las doce paramos todos un minuto y aplaudimos a Daniela delante de la cámara. Un minuto no hunde a nadie.", reply: "No me atrevía a pedirlo. Si Marisol da el visto bueno, que suenen esos aplausos hasta Managua.", end: "A las doce, toda la cuadrilla aplaudió entre las cepas a una enfermera de Managua. Daniela guardó el vídeo y lo enseñó en el hospital.", mood: "surprised" },
       { say: "Sube a la loma y mira la ceremonia entera. Tus cajas las cubrimos entre varios y Marisol no tiene por qué descontarte nada.", reply: "Once años perdiéndome cumpleaños y fiestas… Esta vez no. Gracias, de verdad.", end: "Yolanda vio la graduación de su hija y nadie le descontó ni una caja. Cuando bajó, cortó como si tuviera veinte años.", mood: "love" },

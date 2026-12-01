@@ -36,7 +36,7 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "At what time does the storm arrive?"
+      "text": "What does Fermín ask his daughter?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -144,7 +144,7 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "Yolanda has the phone in her hand. She talks with Marisol."
+      "text": "Yolanda has her mobile in her hand. She talks with Marisol."
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -304,11 +304,11 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What is the press called?"
+      "text": "How is Remedios today?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What year is the press from?"
+      "text": "What is Remedios to Don Baltasar?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -440,11 +440,11 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What is the tractor called?"
+      "text": "What is wrong with La Pepa today?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What year is the tractor from?"
+      "text": "What is Don Nicanor like, according to him?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -700,11 +700,11 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What year is the vine from?"
+      "text": "What does Gabriela ask about the vine?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "What is the vine called?"
+      "text": "What are the Abuela's grapes like?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -744,11 +744,11 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "Eleven kilos."
+      "text": "Twelve kilos."
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "Only eleven?"
+      "text": "Only twelve?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -780,7 +780,7 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "In what year did he work here?"
+      "text": "What did Kevin's great-grandfather do?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -996,11 +996,11 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "I know. One hour to go."
+      "text": "I know. Almost two hours to go."
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "One more hour, and the pay?"
+      "text": "Two more hours, and the pay?"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -1040,7 +1040,7 @@
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
-      "text": "there is … to go"
+      "text": "there are … to go"
     },
     {
       "path": "app/escucha-3d/content/vendimia/a0.json",
@@ -1852,7 +1852,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "But you tread the grapes as a girl, grandma."
+      "text": "But as a girl you trod the grapes, grandma."
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
@@ -2268,7 +2268,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "Yes… as a boy. I cut grapes here, with my father."
+      "text": "Yes… As a boy I cut grapes here, with my father."
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
@@ -2416,7 +2416,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "My great-grandfather, Ramón Salgado, cuts grapes here in 1951. I am not very good."
+      "text": "My great-grandfather, Ramón Salgado, worked here in 1951. I am not very good."
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
@@ -2500,7 +2500,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "This vineyard belongs to a company. Before, it is mine. Now it is not."
+      "text": "This vineyard belongs to a company. Before, it was mine. Now it is not."
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
@@ -2776,7 +2776,7 @@
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
-      "text": "You are in the upper rows. There are black clouds. One hour is left."
+      "text": "You are in the upper rows. There are black clouds. A little over an hour is left."
     },
     {
       "path": "app/la-vendimia/levels/a0.mjs",
@@ -3164,6 +3164,10 @@
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "you used to tread"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
       "text": "the shed"
     },
     {
@@ -3201,6 +3205,10 @@
     {
       "path": "app/la-vendimia/levels/a1.mjs",
       "text": "to marry"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "we met"
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",
@@ -3244,6 +3252,10 @@
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "I came"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
       "text": "the vine"
     },
     {
@@ -3261,6 +3273,10 @@
     {
       "path": "app/la-vendimia/levels/a1.mjs",
       "text": "the wood"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "I cut"
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",
@@ -3284,6 +3300,10 @@
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "he picked grapes"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
       "text": "the fence"
     },
     {
@@ -3301,6 +3321,10 @@
     {
       "path": "app/la-vendimia/levels/a1.mjs",
       "text": "the vine cutting"
+    },
+    {
+      "path": "app/la-vendimia/levels/a1.mjs",
+      "text": "bought"
     },
     {
       "path": "app/la-vendimia/levels/a1.mjs",

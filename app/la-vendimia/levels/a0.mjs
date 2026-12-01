@@ -56,7 +56,7 @@ export default {
     ],
     ask: t("Yolanda está triste. ¿Qué dices?", "Yolanda is sad. What do you say?"),
     options: [
-      { say: t("A las doce, todos aplaudimos para Daniela.", "At twelve, we all clap for Daniela."), reply: t("¿Todos? ¿Aquí, en la viña?", "Everyone? Here, in the vineyard?"), end: t("A las doce, la cuadrilla aplaude entre las cepas.", "At twelve, the crew claps among the vines."), mood: "surprised" },
+      { say: t("A las doce, todos aplaudimos a Daniela.", "At twelve, we all clap for Daniela."), reply: t("¿Todos? ¿Aquí, en la viña?", "Everyone? Here, in the vineyard?"), end: t("A las doce, la cuadrilla aplaude entre las cepas.", "At twelve, the crew claps among the vines."), mood: "surprised" },
       { say: t("Mira la graduación. Una hora. No pasa nada.", "Watch the graduation. One hour. It is fine."), reply: t("¿Y las cajas? … Gracias. Gracias.", "And the boxes? … Thank you. Thank you."), end: t("Yolanda ve a su hija. Nadie quita cajas de su paga.", "Yolanda watches her daughter. Nobody takes boxes from her pay."), mood: "love" },
       { say: t("Graba un mensaje para ella. Con el valle detrás.", "Record a message for her. With the valley behind."), reply: t("¡Qué bonito! Daniela, mira: esto es Tres Lunas.", "How lovely! Daniela, look: this is Tres Lunas."), end: t("Yolanda graba un mensaje. Detrás hay montañas y uvas.", "Yolanda records a message. Behind her there are mountains and grapes."), mood: "smile" },
     ],
@@ -119,7 +119,7 @@ export default {
     dialogue: [
       ["mateo", t("¡Quiero pisar la uva! Con los pies.", "I want to tread the grapes! With my feet.")],
       ["pilar", t("No, Mateo. Está prohibido. Es la regla de Inés.", "No, Mateo. It is forbidden. It is Inés's rule.")],
-      ["mateo", t("Pero tú pisas la uva de niña, abuela.", "But you tread the grapes as a girl, grandma.")],
+      ["mateo", t("Pero de niña pisabas la uva, abuela.", "But as a girl you trod the grapes, grandma.")],
     ],
     ask: t("Mateo te mira. ¿Qué dices?", "Mateo looks at you. What do you say?"),
     options: [
@@ -214,7 +214,7 @@ export default {
     options: [
       { say: t("Álvaro, corte uva una hora con nosotros.", "Álvaro, cut grapes for an hour with us."), reply: t("¿Con estos zapatos? Bueno… una hora.", "With these shoes? Well… one hour."), end: t("Álvaro corta uva. Sus zapatos blancos ya no son blancos.", "Álvaro cuts grapes. His white shoes are not white anymore."), mood: "laugh" },
       { say: t("Inés, usted decide a las nueve. No antes.", "Inés, you decide at nine. Not before."), reply: t("Sí. A las nueve. Ni un minuto antes.", "Yes. At nine. Not a minute before."), end: t("Inés mira a Álvaro y come tranquila.", "Inés looks at Álvaro and eats calmly."), mood: "neutral" },
-      { say: t("Álvaro, ¿usted conoce este valle?", "Álvaro, do you know this valley?"), reply: t("Sí… de niño. Corto uva aquí, con mi padre.", "Yes… as a boy. I cut grapes here, with my father."), end: t("La mesa está en silencio. Álvaro mira las montañas.", "The table is silent. Álvaro looks at the mountains."), mood: "sad" },
+      { say: t("Álvaro, ¿usted conoce este valle?", "Álvaro, do you know this valley?"), reply: t("Sí… De niño corté uva aquí, con mi padre.", "Yes… As a boy I cut grapes here, with my father."), end: t("La mesa está en silencio. Álvaro mira las montañas.", "The table is silent. Álvaro looks at the mountains."), mood: "sad" },
     ],
     talk: [
       t("¿Qué ropa llevas al trabajo?", "What clothes do you wear to work?"),
@@ -230,7 +230,7 @@ export default {
     line: t("Hay una cepa muy vieja y torcida. Se llama la Abuela. Tiene más de cien años.", "There is a very old, twisted vine. Its name is the Grandmother. It is more than a hundred years old."),
     dialogue: [
       ["fermin", t("Esta es la Abuela. Pocas uvas, pero muy buenas.", "This is the Grandmother. Few grapes, but very good ones.")],
-      ["fermin", t("Mis ojos no ven bien. Hoy corto un racimo verde.", "My eyes do not see well. Today I cut a green bunch.")],
+      ["fermin", t("Mis ojos no ven bien. Hoy corté un racimo verde.", "My eyes do not see well. Today I cut a green bunch.")],
     ],
     ask: t("Don Fermín mira la cepa. ¿Qué dices?", "Don Fermín looks at the vine. What do you say?"),
     options: [
@@ -252,7 +252,7 @@ export default {
     line: t("Estás en la báscula. Rosaura pesa las cajas. Kevin es de California.", "You are at the scale. Rosaura weighs the boxes. Kevin is from California."),
     dialogue: [
       ["rosaura", t("Kevin, tu caja tiene doce kilos. Una caja buena tiene veinte.", "Kevin, your box has twelve kilos. A good box has twenty.")],
-      ["kevin", t("Mi bisabuelo, Ramón Salgado, corta uva aquí en 1951. Yo no soy muy bueno.", "My great-grandfather, Ramón Salgado, cuts grapes here in 1951. I am not very good.")],
+      ["kevin", t("Mi bisabuelo, Ramón Salgado, trabajó aquí en 1951. Yo no soy muy bueno.", "My great-grandfather, Ramón Salgado, worked here in 1951. I am not very good.")],
     ],
     ask: t("Kevin mira su caja. ¿Qué dices?", "Kevin looks at his box. What do you say?"),
     options: [
@@ -273,7 +273,7 @@ export default {
     title: t("Al otro lado", "On the other side"),
     line: t("Estás junto a la cerca. Al otro lado hay otra viña. Lola mira la viña.", "You are next to the fence. On the other side there is another vineyard. Lola looks at the vineyard."),
     dialogue: [
-      ["lola", t("Esta viña es de una empresa. Antes es mía. Ahora no.", "This vineyard belongs to a company. Before, it is mine. Now it is not.")],
+      ["lola", t("Esta viña es de una empresa. Antes era mía. Ahora no.", "This vineyard belongs to a company. Before, it was mine. Now it is not.")],
       ["lola", t("Mis cepas viejas no están. Todo es diferente y todo es igual.", "My old vines are not here. Everything is different and everything is the same.")],
     ],
     ask: t("Lola está triste. ¿Qué haces?", "Lola is sad. What do you do?"),
@@ -337,7 +337,7 @@ export default {
   },
   ultimas: {
     title: t("Una hora más", "One more hour"),
-    line: t("Estás en las hileras de arriba. Hay nubes negras. Queda una hora.", "You are in the upper rows. There are black clouds. One hour is left."),
+    line: t("Estás en las hileras de arriba. Hay nubes negras. Queda poco más de una hora.", "You are in the upper rows. There are black clouds. A little over an hour is left."),
     dialogue: [
       ["teodoro", t("Tengo ciento quince cajas. ¡Cinco más y es mi récord!", "I have one hundred and fifteen boxes. Five more and it is my record!")],
       ["marisol", t("La gente está cansada. Muy cansada.", "People are tired. Very tired.")],

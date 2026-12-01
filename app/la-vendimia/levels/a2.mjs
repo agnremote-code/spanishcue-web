@@ -58,7 +58,7 @@ export default {
     ],
     ask: "Yolanda guarda el teléfono en el bolsillo. ¿Qué le dices?",
     options: [
-      { say: "A las doce paramos todos un minuto y aplaudimos para Daniela.", reply: "¿Todos? ¿Toda la cuadrilla? Ay, no sé si…", end: "A las doce, cuarenta personas aplaudieron entre las cepas. En Managua, una enfermera lloró de risa.", mood: "surprised" },
+      { say: "A las doce paramos todos un minuto y aplaudimos a Daniela.", reply: "¿Todos? ¿Toda la cuadrilla? Ay, no sé si…", end: "A las doce, cuarenta personas aplaudieron entre las cepas. En Managua, una enfermera lloró de risa.", mood: "surprised" },
       { say: "Siéntate en la loma y mira la graduación. Yo hablo con Marisol.", reply: "¿De verdad? Gracias. No sé cómo agradecértelo.", end: "Yolanda vio a su hija con el uniforme blanco. Marisol no le descontó ni una caja.", mood: "love" },
       { say: "Graba un mensaje para ella. Pon el valle y las montañas detrás.", reply: "¡Sí! Así ve dónde trabajé todos estos años.", end: "Yolanda grabó un mensaje con el valle entero detrás. Daniela lo puso en su fiesta.", mood: "smile" },
     ],
