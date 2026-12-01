@@ -238,7 +238,7 @@ export default {
     words: [t("el retrato", "the portrait"), t("las arrugas", "the wrinkles"), t("la pasa", "the raisin"), t("torcido", "crooked"), t("parecer", "to look like")],
   },
   jefa: {
-    title: "La quinta de Doña Leonor",
+    title: "La quinta de doña Leonor",
     line: "Son las seis menos diez. Un hombre con camisa planchada y gafas camina de un lado a otro. En la silla de Mónica hay una señora con traje elegante y cuatro tatuajes.",
     dialogue: [
       ["gonzalo", "Soy Gonzalo, contador. Quiero mi primer tatuaje, pero mi jefa odia los tatuajes en la oficina."],
@@ -250,7 +250,7 @@ export default {
     options: [
       { say: "Su jefa tiene cinco tatuajes. Usted puede tener uno, ¿no?", reply: "Es verdad… Quiero una calculadora antigua.", end: "Gonzalo tiene su primer tatuaje. Leonor dice: «Muy bonito, Gonzalo».", mood: "smile" },
       { say: "¿Por qué no se hacen el mismo dibujo los dos?", reply: "¿Con mi jefa? Bueno… un signo de más.", end: "Gonzalo y Leonor tienen el mismo signo de más. Se hacen una foto.", mood: "laugh" },
-      { say: "Hoy no. Usted está muy blanco.", reply: "Sí… Doña Leonor, ¿puedo tener el viernes libre?", end: "Gonzalo se va sin tatuaje y con el viernes libre. Leonor sale con el quinto.", mood: "scared" },
+      { say: "Hoy no. Usted está muy blanco.", reply: "Sí… doña Leonor, ¿puedo tener el viernes libre?", end: "Gonzalo se va sin tatuaje y con el viernes libre. Leonor sale con el quinto.", mood: "scared" },
     ],
     talk: [
       "¿Qué ropa no puedes llevar en tu trabajo o en clase?",
@@ -399,8 +399,8 @@ export default {
     words: [t("la despedida de soltera", "the hen party"), t("casarse", "to get married"), t("el rayo", "the lightning bolt"), t("el hombro", "the shoulder"), t("la corona", "the crown")],
   },
   cierre: {
-    title: "El libro de citas",
-    line: "Son las once de la noche. Mónica baja la persiana de Tinta Brava. En el despacho, abre el libro de citas. Yoli se sienta en el sofá con los zapatos en la mano.",
+    title: "El libro de reservas",
+    line: "Son las once de la noche. Mónica baja la persiana de Tinta Brava. En el despacho, abre el libro de reservas. Yoli se sienta en el sofá con los zapatos en la mano.",
     dialogue: [
       ["monica", "Vamos a ver el día. Aquí está todo: quién vino, qué quería y qué decidiste."],
       ["yoli", "¿Cuántos tatuajes hay? Recuerda: si son menos de diez, me invitas a cenar."],
@@ -408,7 +408,7 @@ export default {
     ],
     ask: "Mónica te pregunta: «¿Y tú? ¿Qué tatuaje quieres?». ¿Qué respondes?",
     options: [
-      { say: "Una golondrina, como Doña Remedios.", reply: "Buena elección. La golondrina se va lejos y siempre vuelve a casa.", end: "Mónica escribe tu nombre en el libro. Tu cita es el lunes a las once.", mood: "smile" },
+      { say: "Una golondrina, como doña Remedios.", reply: "Buena elección. La golondrina se va lejos y siempre vuelve a casa.", end: "Mónica escribe tu nombre en el libro. Tu cita es el lunes a las once.", mood: "smile" },
       { say: "Ninguno. Prefiero mirar y escuchar las historias.", reply: "Mirar también es un arte. Yo miro desde 1991.", end: "Mónica cierra el libro. Las tres personas del despacho se ríen.", mood: "laugh" },
       { say: "Quiero una máquina pequeña, como La Vieja.", reply: "¿La Vieja en tu piel? Me encanta la idea.", end: "Mónica abre la vitrina. La Vieja va a trabajar una última vez.", mood: "love" },
     ],
@@ -419,6 +419,6 @@ export default {
       "¿Dónde escribes tus citas y tus planes?",
       "¿Qué persona mayor de tu calle conoces bien?",
     ],
-    words: [t("la persiana", "the shutter"), t("el libro de citas", "the appointment book"), t("la vitrina", "the glass case"), t("jubilado", "retired"), t("invitar a cenar", "to buy someone dinner")],
+    words: [t("la persiana", "the shutter"), t("el libro de reservas", "the appointment book"), t("la vitrina", "the glass case"), t("jubilado", "retired"), t("invitar a cenar", "to buy someone dinner")],
   },
 };

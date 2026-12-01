@@ -114,10 +114,10 @@ export const INVITADOS = {
   },
   '11': {
     name: 'Sergio',
-    who: { es: 'El contable de Mónica, que hace números los sábados', en: 'Mónica’s accountant, who does the numbers on Saturdays' },
-    basic: { es: 'Soy el contable del estudio. Trabajo con números. Hoy hay muchos clientes. Es un buen día.', en: 'I am the studio’s accountant. I work with numbers. Today there are many clients. It is a good day.' },
+    who: { es: 'El contador de Mónica, que hace números los sábados', en: 'Mónica’s accountant, who does the numbers on Saturdays' },
+    basic: { es: 'Soy el contador del estudio. Trabajo con números. Hoy hay muchos clientes. Es un buen día.', en: 'I am the studio’s accountant. I work with numbers. Today there are many clients. It is a good day.' },
     basicAsk: { es: '¿Qué número es importante para ti?', en: 'What number is important to you?' },
-    mid: 'Vengo los sábados porque es el único día que Mónica tiene tiempo de firmar papeles. Llevo las cuentas del estudio desde 2008. He visto años malos, cuando casi cierran, y años en que no daban abasto. Mónica se niega a subir los precios a los clientes de toda la vida. Como contable me desespera. Como persona, la admiro.',
+    mid: 'Vengo los sábados porque es el único día que Mónica tiene tiempo de firmar papeles. Llevo las cuentas del estudio desde 2008. He visto años malos, cuando casi cierran, y años en que no daban abasto. Mónica se niega a subir los precios a los clientes de toda la vida. Como contador me desespera. Como persona, la admiro.',
     midAsk: '¿Qué principio mantienes aunque te cueste dinero?',
     high: 'Mi trabajo consiste en convencer a una artista de que los números también son reales, y el suyo en recordarme que no todo lo real cabe en una hoja de cálculo. En 2009 le aconsejé cerrar; tenía todos los argumentos. Ella respondió que el estudio no era un negocio, sino un lugar donde la gente se atreve. Siguió abierta y le fue bien. Desde entonces escucho las razones que no salen en mis tablas, aunque no sepa sumarlas.',
     highAsk: '¿Qué decisión tuya contradijo un consejo sensato y salió bien?',

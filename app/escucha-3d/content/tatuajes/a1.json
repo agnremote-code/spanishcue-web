@@ -1905,7 +1905,7 @@
         },
         {
           "s": 0,
-          "text": "Un momento. Abro el libro de citas."
+          "text": "Un momento. Abro el libro de reservas."
         },
         {
           "s": 1,
@@ -1937,7 +1937,7 @@
         {
           "q": "¿Qué abre Mónica?",
           "options": [
-            "El libro de citas",
+            "El libro de reservas",
             "Una botella de vino tinto del sur",
             "La caja del dinero"
           ],

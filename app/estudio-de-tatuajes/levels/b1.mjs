@@ -403,8 +403,8 @@ export default {
     words: ["la despedida de soltera", "las coronas", "el rayo", "la tormenta", "el gimnasio"],
   },
   cierre: {
-    title: "El libro de citas",
-    line: "Son las once de la noche. Mónica baja la persiana con un golpe metálico y se sienta en el despacho con el libro de citas abierto. Yoli se descalza en el sofá. En la vitrina, La Vieja, la primera máquina del estudio, brilla bajo la lámpara.",
+    title: "El libro de reservas",
+    line: "Son las once de la noche. Mónica baja la persiana con un golpe metálico y se sienta en el despacho con el libro de reservas abierto. Yoli se descalza en el sofá. En la vitrina, La Vieja, la primera máquina del estudio, brilla bajo la lámpara.",
     dialogue: [
       ["yoli", "Hora de pagar. Si han salido menos de diez personas con tinta nueva, la cena la pagas tú. Ese fue el trato."],
       ["monica", "Espera. Antes quiero recordar el día. Una señora de ochenta años con un secreto de 1965. Un perro que firmó con la pata. Un inspector que pidió una lupa."],
@@ -412,7 +412,7 @@ export default {
     ],
     ask: "Mónica te pregunta qué te llevas de este sábado. ¿Qué le contestas?",
     options: [
-      { say: "Me llevo una decisión: quiero una golondrina, como la de doña Remedios.", reply: "Pues el lunes a las once. Te apunto ahora mismo.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
+      { say: "Me llevo una decisión: quiero una golondrina, como la de doña Remedios.", reply: "Pues el lunes a las once. Te apunto ahora mismo.", end: "Mónica escribe tu nombre en el libro de reservas. Yoli aplaude desde el sofá.", mood: "smile" },
       { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Escuchar también es parte del oficio. Yo escucho desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen hasta tarde.", mood: "laugh" },
       { say: "Me llevaría a La Vieja. ¿Podría trabajar una última vez?", reply: "¿La Vieja? Hace años que no zumba… Vamos a probar.", end: "Mónica saca La Vieja de la vitrina. Zumba igual que en 1991.", mood: "love" },
     ],
@@ -423,6 +423,6 @@ export default {
       "¿Qué reto divertido le propondrías a alguien de tu clase?",
       "¿Cómo cierras un día largo para poder descansar?",
     ],
-    words: ["la persiana", "descalzarse", "el libro de citas", "la vitrina", "el trato"],
+    words: ["la persiana", "descalzarse", "el libro de reservas", "la vitrina", "el trato"],
   },
 };

@@ -112,7 +112,7 @@ export default {
       t("¿Quién vive arriba de tu casa?", "Who lives above your home?"),
       t("¿Qué vecino de tu edificio habla mucho?", "Which neighbour in your building talks a lot?"),
       t("¿Qué haces cuando hay mucho ruido en casa?", "What do you do when there is a lot of noise at home?"),
-      t("¿Qué pájaro te gusta en una jaula o libre?", "What bird do you like, in a cage or free?"),
+      t("¿Qué pájaro te gusta?", "What bird do you like?"),
     ],
     words: [t("la vecina", "the neighbour"), t("el piso", "the floor, the flat"), t("el ruido", "the noise"), t("la ventana", "the window"), t("el tobillo", "the ankle")],
   },
@@ -243,7 +243,7 @@ export default {
     options: [
       { say: t("¡Su jefa tiene tatuajes! Ahora usted también puede.", "Your boss has tattoos! Now you can too."), reply: t("Es verdad… Quiero una calculadora antigua.", "That's true… I want an old calculator."), end: t("Gonzalo tiene su primer tatuaje. Leonor dice: «Muy bonito».", "Gonzalo has his first tattoo. Leonor says: “Very nice”."), mood: "smile" },
       { say: t("¿Un tatuaje igual para los dos?", "The same tattoo for both of you?"), reply: t("¿Igual? ¿Con mi jefa? Bueno… un signo de más.", "The same? With my boss? Well… a plus sign."), end: t("Gonzalo y Leonor tienen un signo de más. Uno al lado del otro.", "Gonzalo and Leonor have a plus sign. One next to the other."), mood: "laugh" },
-      { say: t("Hoy no. Usted está muy blanco.", "Not today. You are very pale."), reply: t("Sí… Doña Leonor, ¿el viernes libre?", "Yes… Doña Leonor, Friday off?"), end: t("Gonzalo se va sin tatuaje y con el viernes libre.", "Gonzalo leaves without a tattoo and with Friday off."), mood: "scared" },
+      { say: t("Hoy no. Usted está muy blanco.", "Not today. You are very pale."), reply: t("Sí… doña Leonor, ¿el viernes libre?", "Yes… Doña Leonor, Friday off?"), end: t("Gonzalo se va sin tatuaje y con el viernes libre.", "Gonzalo leaves without a tattoo and with Friday off."), mood: "scared" },
     ],
     talk: [
       t("¿Cómo es la persona que manda en tu trabajo o clase?", "What is the person in charge at your work or class like?"),
@@ -393,7 +393,7 @@ export default {
   },
   cierre: {
     title: t("Las once de la noche", "Eleven at night"),
-    line: t("Son las once. Tinta Brava cierra. En el despacho, Mónica tiene el libro de citas. Yoli está con ella.", "It is eleven. Tinta Brava closes. In the office, Mónica has the appointment book. Yoli is with her."),
+    line: t("Son las once. Tinta Brava cierra. En el despacho, Mónica tiene el libro de reservas. Yoli está con ella.", "It is eleven. Tinta Brava closes. In the office, Mónica has the appointment book. Yoli is with her."),
     dialogue: [
       ["monica", t("Gracias por hoy. Leo el libro: aquí está todo el día.", "Thank you for today. I'll read the book: the whole day is here.")],
       ["yoli", t("¿Cuántos tatuajes hay? Mi apuesta es: menos de diez.", "How many tattoos are there? My bet is: fewer than ten.")],
@@ -401,7 +401,7 @@ export default {
     ],
     ask: t("Mónica te pregunta: «¿Y tú? ¿Qué tatuaje quieres?» ¿Qué dices?", "Mónica asks you: “And you? What tattoo do you want?” What do you say?"),
     options: [
-      { say: t("Una golondrina, como Doña Remedios.", "A swallow, like Doña Remedios."), reply: t("¡Buena elección! Vuela lejos y siempre vuelve.", "Good choice! It flies far and always comes back."), end: t("Mónica apunta tu nombre en el libro. Tu cita es el lunes.", "Mónica writes your name in the book. Your appointment is on Monday."), mood: "smile" },
+      { say: t("Una golondrina, como doña Remedios.", "A swallow, like Doña Remedios."), reply: t("¡Buena elección! Vuela lejos y siempre vuelve.", "Good choice! It flies far and always comes back."), end: t("Mónica apunta tu nombre en el libro. Tu cita es el lunes.", "Mónica writes your name in the book. Your appointment is on Monday."), mood: "smile" },
       { say: t("Ninguno. Me gusta mirar.", "None. I like watching."), reply: t("Mirar también es un arte. Yo miro desde 1991.", "Watching is an art too. I have been watching since 1991."), end: t("Mónica cierra el libro. Las tres personas del despacho se ríen.", "Mónica closes the book. The three of you laugh in the office."), mood: "laugh" },
       { say: t("Una máquina pequeña, como La Vieja.", "A small machine, like La Vieja."), reply: t("¿La Vieja en tu piel? Me encanta.", "La Vieja on your skin? I love it."), end: t("Mónica abre la vitrina. La Vieja trabaja una última vez.", "Mónica opens the glass case. La Vieja works one last time."), mood: "love" },
     ],
@@ -412,6 +412,6 @@ export default {
       t("¿Qué escribes en tu agenda?", "What do you write in your diary?"),
       t("¿Qué haces después de un día largo?", "What do you do after a long day?"),
     ],
-    words: [t("el despacho", "the office"), t("el libro de citas", "the appointment book"), t("la máquina", "the machine"), t("cerrar", "to close"), t("la apuesta", "the bet")],
+    words: [t("el despacho", "the office"), t("el libro de reservas", "the appointment book"), t("la máquina", "the machine"), t("cerrar", "to close"), t("la apuesta", "the bet")],
   },
 };

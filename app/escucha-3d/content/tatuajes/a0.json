@@ -2099,7 +2099,7 @@
         },
         {
           "s": 0,
-          "text": "Un momento. Leo el libro de citas.",
+          "text": "Un momento. Leo el libro de reservas.",
           "en": "One moment. I am reading the appointment book."
         },
         {
@@ -2128,7 +2128,7 @@
           "q": "¿Qué lee Mónica?",
           "qEn": "What is Mónica reading?",
           "options": [
-            "El libro de citas",
+            "El libro de reservas",
             "Una revista de motos",
             "Un mensaje"
           ],
@@ -2172,10 +2172,10 @@
           "model": "Yo pago, claro."
         }
       ],
-      "gaps": "Son las [once]. ¿Cuántos [tatuajes] hoy? Un momento. Leo el [libro] de [citas].",
+      "gaps": "Son las [once]. ¿Cuántos [tatuajes] hoy? Un momento. Leo el [libro] de [reservas].",
       "glossary": [
         {
-          "word": "libro de citas",
+          "word": "libro de reservas",
           "meaning": "cuaderno con los clientes del día",
           "en": "appointment book"
         },

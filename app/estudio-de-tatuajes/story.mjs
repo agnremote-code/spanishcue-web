@@ -81,7 +81,7 @@ export const STUDIO = {
   facts: {
     horario: 'el sábado el estudio abre a las once de la mañana y cierra a las once de la noche',
     cena: 'Yoli apostó una cena con Mónica a que hoy salen menos de diez personas con un tatuaje nuevo',
-    alumno: 'el alumno trabaja hoy en la recepción: recibe, escucha, aconseja y apunta en el libro de citas',
+    alumno: 'el alumno trabaja hoy en la recepción: recibe, escucha, aconseja y apunta en el libro de reservas',
     monica: '58 años; abrió Tinta Brava en 1991; su primera máquina, «La Vieja», está jubilada en una vitrina del despacho',
     yoli: '41 años; tatúa estilo tradicional desde hace veinte años; habla claro y sin anestesia',
     dante: '34 años; hace retratos realistas; tarda seis horas en una cara',
@@ -104,7 +104,7 @@ export const STUDIO = {
     apuesta: 'Fede es del Racing del Sur y Matías del Deportivo Norte, cuyo escudo es un pato rojo con botas. La apuesta: «Si gana el Norte, me tatúo su escudo». Ganó el Norte tres a cero, el viernes. La novia de Fede es del Racing',
     leandro: 'pide a Bruno «sorpréndeme»; es inspector de sanidad y hoy hace una visita sin avisar',
     marisol: 'celebra su despedida de soltera con cuatro amigas; la boda es dentro de dos semanas',
-    cierre: 'a las once Mónica cierra la persiana y lee el libro de citas en su despacho',
+    cierre: 'a las once Mónica cierra la persiana y lee el libro de reservas en su despacho',
   },
 };
 
@@ -153,7 +153,7 @@ export const LIBRO = {
   ],
   vecina: [
     n(true, 'Doña Encarna, la vecina: un canario diminuto en el tobillo, después de 35 años de zumbidos.', 'Doña Encarna, the neighbour: a tiny canary on her ankle, after 35 years of buzzing.'),
-    n(false, 'Doña Encarna subió con un café y la promesa de cerrar la ventana del salón.', 'Doña Encarna went upstairs with a coffee and the promise that we will close the front window.'),
+    n(false, 'Doña Encarna subió con un café y la promesa de cerrar la ventana del salón.', 'Doña Encarna went upstairs with a coffee and the promise that we will close the living-room window.'),
     n(false, 'Doña Encarna se quedó una hora mirando cómo se tatúa. Vuelve el martes.', 'Doña Encarna stayed for an hour watching people get tattooed. She is coming back on Tuesday.'),
   ],
   marinero: [
@@ -178,12 +178,12 @@ export const LIBRO = {
   ],
   retrato: [
     n(true, 'Patricia: el retrato de su madre, con todas sus arrugas y su sonrisa torcida.', 'Patricia: her mother’s portrait, with all her wrinkles and her crooked smile.'),
-    n(false, 'Patricia y Doña Chabela se fueron a discutir las arrugas a casa.', 'Patricia and Doña Chabela went home to argue about the wrinkles.'),
+    n(false, 'Patricia y doña Chabela se fueron a discutir las arrugas a casa.', 'Patricia and Doña Chabela went home to argue about the wrinkles.'),
     n(true, 'Doña Chabela, 72 años: el retrato de su hija en el brazo. Sorpresa general.', 'Doña Chabela, 72: her daughter’s portrait on her arm. General surprise.'),
   ],
   jefa: [
     n(true, 'Gonzalo: su primer tatuaje, una calculadora antigua, con la bendición de su jefa.', 'Gonzalo: his first tattoo, an old calculator, with his boss’s blessing.'),
-    n(true, 'Gonzalo y Doña Leonor: el mismo signo de más, uno al lado del otro.', 'Gonzalo and Doña Leonor: the same plus sign, side by side.'),
+    n(true, 'Gonzalo y doña Leonor: el mismo signo de más, uno al lado del otro.', 'Gonzalo and Doña Leonor: the same plus sign, side by side.'),
     n(false, 'Gonzalo pidió el viernes libre y se fue sin tatuaje. Su jefa salió con el quinto.', 'Gonzalo asked for Friday off and left without a tattoo. His boss left with her fifth.'),
   ],
   laser: [

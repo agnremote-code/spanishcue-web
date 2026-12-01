@@ -232,7 +232,7 @@ export const CROWD = [
   { x: 0.0, z: -4.6, heading: 0.4, pose: 'carry', mood: 'neutral' }, // Iván, el hermano de Thiago
   { x: -9.6, z: -11.6, heading: 0.8, pose: 'arms', mood: 'sleepy' }, // Pepa, la de la limpieza
   { x: 10.2, z: 2.8, heading: 2.0, pose: 'phone', mood: 'worried' }, // Héctor, que espera la cabina
-  { x: 9.6, z: -7.2, heading: 2.6, pose: 'arms', mood: 'neutral' }, // Sergio, el contable de Mónica
+  { x: 9.6, z: -7.2, heading: 2.6, pose: 'arms', mood: 'neutral' }, // Sergio, el contador de Mónica
   { ...sitIn({ x: 0, z: -18.0, rot: 2 }), pose: 'sit', mood: 'smile' }, // Nerea, tatuadora invitada
   { x: 10.0, z: -17.0, heading: -2.4, pose: 'phone', mood: 'laugh' }, // Rafa, el piercer
   { ...sitIn({ x: 8, z: -23.4, rot: 0 }), pose: 'sit', mood: 'sleepy' }, // Doña Felisa, la del tercero

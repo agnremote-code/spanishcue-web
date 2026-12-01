@@ -1800,10 +1800,6 @@
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "What bird do you like, in a cage or free?"
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "the neighbour"
     },
     {
@@ -3489,6 +3485,10 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "Three–nil to Norte! Now he wears my team's crest on his skin."
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "What bird do you like?"
     }
   ]
 }

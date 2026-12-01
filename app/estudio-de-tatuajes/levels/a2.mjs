@@ -404,7 +404,7 @@ export default {
   },
   cierre: {
     title: "Las once en el despacho",
-    line: "Son las once de la noche. Mónica baja la persiana y se sienta en el despacho con el libro de citas. Yoli se quita los zapatos en el sofá. En la vitrina brilla La Vieja, la primera máquina del estudio.",
+    line: "Son las once de la noche. Mónica baja la persiana y se sienta en el despacho con el libro de reservas. Yoli se quita los zapatos en el sofá. En la vitrina brilla La Vieja, la primera máquina del estudio.",
     dialogue: [
       ["yoli", "Hora de contar. Si salieron menos de diez personas con tinta, me invitas a cenar."],
       ["monica", "Espera. Antes, recordamos el día. Una señora de ochenta años, un perro, un inspector…"],
@@ -412,7 +412,7 @@ export default {
     ],
     ask: "Mónica te pregunta qué te llevas de este sábado. ¿Qué respondes?",
     options: [
-      { say: "Me llevo una idea: quiero una golondrina, como doña Remedios.", reply: "Pues el lunes a las once. Te apunto en el libro.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
+      { say: "Me llevo una idea: quiero una golondrina, como doña Remedios.", reply: "Pues el lunes a las once. Te apunto en el libro.", end: "Mónica escribe tu nombre en el libro de reservas. Yoli aplaude desde el sofá.", mood: "smile" },
       { say: "Me llevo las historias. Hoy he aprendido más mirando que tatuando.", reply: "Mirar también es un oficio. Yo miro desde 1991.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen.", mood: "laugh" },
       { say: "Me llevo a La Vieja. ¿Puede trabajar una última vez?", reply: "¿La Vieja? Hace años que no zumba… Vamos a probar.", end: "Mónica saca La Vieja de la vitrina. Zumba como en 1991.", mood: "love" },
     ],
@@ -423,6 +423,6 @@ export default {
       "¿Qué apuesta hiciste con un compañero o una compañera?",
       "¿Qué persona de hoy te dio la mejor lección?",
     ],
-    words: ["la persiana", "el libro de citas", "la vitrina", "invitar a cenar", "el oficio"],
+    words: ["la persiana", "el libro de reservas", "la vitrina", "invitar a cenar", "el oficio"],
   },
 };

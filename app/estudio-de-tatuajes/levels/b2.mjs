@@ -337,7 +337,7 @@ export default {
   },
   apuesta: {
     title: "Una promesa con cuatro cervezas",
-    line: "A las ocho y veinte, dos aficionados de equipos rivales discuten las condiciones de una apuesta perdida. Uno se agarra a tecnicismos legales; el otro, a un vídeo grabado en el bar el jueves por la noche.",
+    line: "A las ocho y veinte, dos aficionados de equipos rivales discuten las condiciones de una apuesta perdida. Uno se agarra a tecnicismos legales; el otro, a un video grabado en el bar el jueves por la noche.",
     dialogue: [
       ["fede", "Si hubiera sabido que el Deportivo Norte iba a ganar tres a cero, nunca habría apostado."],
       ["matias", "Ese es el principio de las apuestas, Fede. Si lo sabes, no es apuesta."],
@@ -409,7 +409,7 @@ export default {
   },
   cierre: {
     title: "Lo que guarda La Vieja",
-    line: "Son las once. Con la persiana bajada, Mónica y Yoli repasan el libro de citas en el despacho. En la vitrina, La Vieja, la máquina con la que empezó todo en 1991, parece escuchar.",
+    line: "Son las once. Con la persiana bajada, Mónica y Yoli repasan el libro de reservas en el despacho. En la vitrina, La Vieja, la máquina con la que empezó todo en 1991, parece escuchar.",
     dialogue: [
       ["yoli", "Cuenta. Si salen menos de diez con tinta nueva, me debes una cena en el sitio caro."],
       ["monica", "Antes déjame decirte algo que no te he dicho en veinte años: casi cierro en 2008. No tenía clientes, debía tres meses de alquiler y La Vieja hacía un ruido de tractor."],
@@ -418,7 +418,7 @@ export default {
     ],
     ask: "Mónica te mira y te pregunta qué te llevas tú de este sábado. ¿Qué respondes?",
     options: [
-      { say: "Me llevo una decisión: quiero una golondrina, como doña Remedios. Ojalá me hubiera atrevido antes.", reply: "Pues el lunes a las once. Te apunto con tinta, que es lo nuestro.", end: "Mónica escribe tu nombre en el libro de citas. Yoli aplaude desde el sofá.", mood: "smile" },
+      { say: "Me llevo una decisión: quiero una golondrina, como doña Remedios. Ojalá me hubiera atrevido antes.", reply: "Pues el lunes a las once. Te apunto con tinta, que es lo nuestro.", end: "Mónica escribe tu nombre en el libro de reservas. Yoli aplaude desde el sofá.", mood: "smile" },
       { say: "Me llevo las historias. Hoy he aprendido más escuchando que mirando agujas.", reply: "Si hubieras dicho eso en tu entrevista, te habría contratado el mismo día.", end: "Mónica cierra el libro. En el despacho, las tres personas se ríen hasta tarde.", mood: "laugh" },
       { say: "Me llevaría a La Vieja. ¿Podría trabajar una última vez?", reply: "Hace años que no zumba… Si se estropea, la culpa es tuya.", end: "Mónica saca La Vieja de la vitrina. Zumba igual que en 1991.", mood: "love" },
     ],

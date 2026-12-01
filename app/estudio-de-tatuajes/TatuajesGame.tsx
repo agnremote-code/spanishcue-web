@@ -70,8 +70,8 @@ function Book({ state, open, onToggle }: { state: State; open: boolean; onToggle
   const lines = logFor(state);
   const a0 = state.level === 'A0';
   const last = lines.slice(-2);
-  return <button type="button" className={open ? 'tb-notes is-open' : 'tb-notes'} onClick={onToggle} aria-expanded={open} aria-label={`El libro de citas: ${lines.length} líneas`}>
-    <span className="tb-notes-title">Libro de citas · sábado</span>
+  return <button type="button" className={open ? 'tb-notes is-open' : 'tb-notes'} onClick={onToggle} aria-expanded={open} aria-label={`El libro de reservas: ${lines.length} líneas`}>
+    <span className="tb-notes-title">Libro de reservas · sábado</span>
     {lines.length === 0 && <em>La página está en blanco. Mónica lo leerá a las once de la noche.</em>}
     <ul>{(open ? lines : last).map(n => <li key={n.id}>{n.line.es}{a0 && <small lang="en">{n.line.en}</small>}</li>)}</ul>
     {!open && lines.length > 2 && <small className="tb-notes-more">y {lines.length - 2} más…</small>}
@@ -221,7 +221,7 @@ export default function TatuajesGame() {
         <p className="tb-kicker">{STUDIO.address} · un sábado</p>
         <h1 id="tb-title-h">Tinta Brava: el estudio de tatuajes</h1>
         <p className="tb-tagline">Hoy trabajas en la recepción de Tinta Brava, un estudio de tatuajes abierto desde 1991 en una gran ciudad. De las once de la mañana a las once de la noche entra gente con una historia en la piel o con ganas de escribirla. Yoli ha apostado una cena a que hoy no salen ni diez personas con un tatuaje nuevo.</p>
-        <p className="tb-lede">Un estudio entero: la acera con el Café Brújula enfrente, la sala de espera con la pared del flash, el mostrador, la sala del láser, cuatro puestos de tatuar, la cabina privada, la trastienda, el despacho de Mónica con La Vieja en su vitrina y el patio del limonero. Dieciocho círculos blancos con alguien que viene a decidir algo (una abuela que cumple ochenta, un marinero con nueve puertos en el brazo, un kanji que dice «pollo frito», una cirujana que se marea con las agujas) y diecisiete personas más. Cada respuesta escribe una línea del libro de citas.</p>
+        <p className="tb-lede">Un estudio entero: la acera con el Café Brújula enfrente, la sala de espera con la pared del flash, el mostrador, la sala del láser, cuatro puestos de tatuar, la cabina privada, la trastienda, el despacho de Mónica con La Vieja en su vitrina y el patio del limonero. Dieciocho círculos blancos con alguien que viene a decidir algo (una abuela que cumple ochenta, un marinero con nueve puertos en el brazo, un kanji que dice «pollo frito», una cirujana que se marea con las agujas) y diecisiete personas más. Cada respuesta escribe una línea del libro de reservas.</p>
         <p className="tb-label">Elige el nivel</p>
         <div className="tb-levels" role="radiogroup" aria-label="Nivel">
           {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
@@ -319,10 +319,10 @@ export default function TatuajesGame() {
           <p className="tb-chosen"><span>Tú</span><Bi t={view.chosen.say} /></p>
           <Bi t={view.chosen.reply} as="p" className="tb-reply" />
           <Bi t={view.chosen.end} as="p" className="tb-end" />
-          {view.note && <p className="tb-wrote"><span>Escribes en el libro de citas</span>{view.note.es}{a0 && <small lang="en">{view.note.en}</small>}</p>}
+          {view.note && <p className="tb-wrote"><span>Escribes en el libro de reservas</span>{view.note.es}{a0 && <small lang="en">{view.note.en}</small>}</p>}
         </div>}
         {view.log && <section className="tb-toast" aria-labelledby="tb-log-h">
-          <h3 id="tb-log-h">El libro de citas</h3>
+          <h3 id="tb-log-h">El libro de reservas</h3>
           {view.log.length === 0 ? <p>El libro está en blanco: Mónica lo cierra sin leer nada. Juega los otros círculos y vuelve; el libro se escribe con lo que haces hoy.</p>
             : <ol>{view.log.map((n, i) => <li key={i}>{n.es}{a0 && <small lang="en">{n.en}</small>}</li>)}</ol>}
           {sentence && <p className="tb-returned">{sentence.es}{a0 && <small lang="en" className="tb-en">{sentence.en}</small>}</p>}
