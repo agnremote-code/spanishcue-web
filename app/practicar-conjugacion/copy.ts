@@ -6,8 +6,8 @@
  */
 import type { TenseKey } from "../conjugacion/engine";
 import type { Mood, VerbSetKey } from "./drill";
-import { PADDLE_MONTHLY_CENTS } from "../paddle-config";
-import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS } from "../promo-config";
+import { MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../site-facts";
+import { DISCOUNT_10_CENTS, DISCOUNT_10_OFFERED, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS } from "../promo-config";
 
 /** Prices come from the central billing config, so the trainer follows any price change. */
 const usd = (cents: number, locale: TrainerLocale) => {
@@ -89,12 +89,12 @@ const es = {
     "Además, toda la biblioteca de clases listas para dar",
   ],
   proPromo: "Probar PRO 10 días por US$0,99",
-  proPromoThen: "Después US$19,90/mes. Cancela cuando quieras.",
+  proPromoThen: `Después ${usd(REGULAR_MONTHLY_CENTS, "es")}/mes. Cancela cuando quieras.`,
   proSee: "Ver SpanishCue PRO",
-  proPrice: `${usd(PADDLE_MONTHLY_CENTS, "es")}/mes. Cancela cuando quieras.`,
+  proPrice: `${usd(MONTHLY_CENTS, "es")}/mes. Cancela cuando quieras.`,
   /** The 10% first-month offer (promo-config DISCOUNT_10_*); null falls back to proSee/proPrice. */
-  proOffer: `Obtener ${DISCOUNT_10_PERCENT} % de descuento en el primer mes` as string | null,
-  proOfferThen: `${usd(DISCOUNT_10_CENTS, "es")} el primer mes con tarjeta. Después ${usd(DISCOUNT_10_THEN_CENTS, "es")}/mes. Cancela cuando quieras.` as string | null,
+  proOffer: (DISCOUNT_10_OFFERED ? `Obtener ${DISCOUNT_10_PERCENT} % de descuento en el primer mes` : null) as string | null,
+  proOfferThen: (DISCOUNT_10_OFFERED ? `${usd(DISCOUNT_10_CENTS, "es")} el primer mes con tarjeta. Después ${usd(DISCOUNT_10_THEN_CENTS, "es")}/mes. Cancela cuando quieras.` : null) as string | null,
   proStudent: "¿Eres alumno? Si tu profe tiene SpanishCue PRO, abre su enlace de alumno y aquí tendrás todo abierto.",
   moods: { indicativo: "Indicativo", compuesto: "Tiempos compuestos", subjuntivo: "Subjuntivo", imperativo: "Imperativo" } as Record<Mood, string>,
   tense: null as Partial<Record<TenseKey, { label: string; short: string }>> | null,
@@ -175,11 +175,11 @@ const en: TrainerCopy = {
     "Plus the full library of ready-to-teach lessons",
   ],
   proPromo: "Try PRO for 10 days for US$0.99",
-  proPromoThen: "Then US$19.90/month. Cancel anytime.",
+  proPromoThen: `Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month. Cancel anytime.`,
   proSee: "See SpanishCue PRO",
-  proPrice: `${usd(PADDLE_MONTHLY_CENTS, "en")}/month. Cancel anytime.`,
-  proOffer: `Get ${DISCOUNT_10_PERCENT}% off your first month`,
-  proOfferThen: `${usd(DISCOUNT_10_CENTS, "en")} for the first month by card. Then ${usd(DISCOUNT_10_THEN_CENTS, "en")}/month. Cancel anytime.`,
+  proPrice: `${usd(MONTHLY_CENTS, "en")}/month. Cancel anytime.`,
+  proOffer: DISCOUNT_10_OFFERED ? `Get ${DISCOUNT_10_PERCENT}% off your first month` : null,
+  proOfferThen: DISCOUNT_10_OFFERED ? `${usd(DISCOUNT_10_CENTS, "en")} for the first month by card. Then ${usd(DISCOUNT_10_THEN_CENTS, "en")}/month. Cancel anytime.` : null,
   proStudent: "Are you a student? If your teacher has SpanishCue PRO, open their student link and everything here unlocks.",
   moods: { indicativo: "Indicative", compuesto: "Compound tenses", subjuntivo: "Subjunctive", imperativo: "Commands" },
   tense: {

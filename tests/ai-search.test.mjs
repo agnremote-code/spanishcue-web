@@ -21,7 +21,9 @@ test('llms.txt follows the convention and only links open pages that exist in th
  for(const g of m.guiaPages)assert.ok(text.includes(`https://spanishcue.com${g.path}`),g.slug);
  assert.doesNotMatch(text,/testimoni|mejor plataforma|n\.º 1|número uno/i,'facts only, no self-praise');
  assert.equal(m.isSearchPrivatePath(m.LLMS_PATH),false);
- assert.ok(readFileSync('app/material-ele/components.tsx','utf8').includes(`PRICE_LABEL = "${m.LLMS_PRICE}"`),'llms.txt price matches the site price');
+ // Both labels come from the single source (app/site-facts.ts).
+ assert.equal(m.LLMS_PRICE,'US$12,90 al mes','llms.txt price matches the site price');
+ assert.ok(readFileSync('app/material-ele/components.tsx','utf8').includes('PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`'),'material ELE price from the single source');
 });
 
 test('every long guide opens with a short quotable answer and steps',()=>{

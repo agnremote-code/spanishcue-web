@@ -3,7 +3,8 @@ import { accountIdFromHeaders, fullAccessFromHeaders } from "../../../access-pol
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing";
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
-import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
+import { ANNUAL_CENTS, FEATURED_PLAN, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
+import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
 import { legalOperator } from "../../../legal/operator";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
 import { annualPassOfferSource } from "../../../../db/day-pass";
@@ -45,7 +46,7 @@ export async function GET(request: Request) {
       },
       // «10% de descuento en tu próxima suscripción»: card only, for signed-in teachers without PRO.
       discount10: {
-        cardAvailable: status.available && paddleCheckoutAvailable,
+        cardAvailable: DISCOUNT_10_OFFERED && status.available && paddleCheckoutAvailable,
         percent: DISCOUNT_10_PERCENT,
         priceUsd: DISCOUNT_10_CENTS / 100,
         thenPriceUsd: DISCOUNT_10_THEN_CENTS / 100,
@@ -61,12 +62,14 @@ export async function GET(request: Request) {
         thenPriceUsd: ANNUAL_PASS_THEN_CENTS / 100,
         eligible: userId ? Boolean(await annualPassOfferSource(env.DB, userId)) : null,
       },
-      priceUsd: 19.9,
+      priceUsd: MONTHLY_CENTS / 100,
+      regularPriceUsd: REGULAR_MONTHLY_CENTS / 100,
       paypalPriceUsd: config.founderOffer.priceUsd,
       trialPriceUsd: 2,
       trialDays: 1,
       trialCheckoutAvailable: paddleCheckoutAvailable,
-      annualPriceUsd: 150,
+      annualPriceUsd: ANNUAL_CENTS / 100,
+      featuredPlan: FEATURED_PLAN,
       annualCheckoutAvailable: paddleCheckoutAvailable && paddleAnnualReady(paddleConfig(env)),
       checkoutLive,
       checkoutAvailable: checkoutLive || paddleCheckoutAvailable,

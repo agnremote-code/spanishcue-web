@@ -1,3 +1,5 @@
+import { ANNUAL_CENTS, usd } from "./site-facts";
+import { CURRENT_MONTHLY_CENTS, NONCATALOG_MONTHLY_CENTS } from "./promo-config";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_CODE, ANNUAL_PASS_THEN_CENTS, DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
 import { paddleDayPassPrice } from "./day-pass";
 import { PADDLE_MONTHLY_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_TRIAL_PRICE_ID, PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_CENTS, PADDLE_MONTHLY_CENTS, PADDLE_TRIAL_CENTS, PADDLE_ANNUAL_CENTS, PADDLE_PRODUCT_ID, PADDLE_REFERRAL_DISCOUNT_ID, type PaddleRuntimeConfig, type PaddleOffer } from "./paddle-config";
@@ -106,7 +108,10 @@ export async function createPaddleCheckoutTransaction(
         : input.offer === "annual88" ? { price: paddleAnnualPassPrice(), quantity: 1 }
         : input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
         : input.offer === "discount10" ? { price: paddleDiscount10Price(), quantity: 1 }
-        : { price_id: input.offer === "trial" ? config.trialPriceId : input.offer === "annual" ? config.annualPriceId : config.priceId, quantity: 1 }],
+        : input.offer === "annual" ? { price: paddleAnnualPrice(), quantity: 1 }
+        : input.offer === "trial" ? { price_id: config.trialPriceId, quantity: 1 }
+        : CURRENT_MONTHLY_CENTS === PADDLE_MONTHLY_CENTS ? { price_id: config.priceId, quantity: 1 }
+        : { price: paddleMonthlyPrice(), quantity: 1 }],
       currency_code: "USD",
       collection_mode: "automatic",
       custom_data: {
@@ -123,13 +128,42 @@ export async function createPaddleCheckoutTransaction(
   return data.id;
 }
 
+/** The monthly price of a new checkout while it differs from the catalog one (launch test, 2026-12-01):
+ * a non-catalog monthly price of the PRO product, no trial. Nothing in the Paddle catalog changes. */
+export function paddleMonthlyPrice() {
+  return {
+    product_id: PADDLE_PRODUCT_ID,
+    name: `SpanishCue PRO mensual ${usd(CURRENT_MONTHLY_CENTS, "en")}`,
+    description: `SpanishCue PRO: ${usd(CURRENT_MONTHLY_CENTS, "en")} every month until cancelled`,
+    unit_price: { amount: String(CURRENT_MONTHLY_CENTS), currency_code: "USD" },
+    billing_cycle: { interval: "month", frequency: 1 },
+    tax_mode: "internal",
+    quantity: { minimum: 1, maximum: 1 },
+    custom_data: { spanishcue_promo: `mensual-${CURRENT_MONTHLY_CENTS}` },
+  };
+}
+
+/** The annual price of a new checkout (app/site-facts.ts): a non-catalog yearly price, no trial. */
+export function paddleAnnualPrice() {
+  return {
+    product_id: PADDLE_PRODUCT_ID,
+    name: `SpanishCue PRO anual ${usd(ANNUAL_CENTS, "en")}`,
+    description: `SpanishCue PRO: ${usd(ANNUAL_CENTS, "en")} every year until cancelled`,
+    unit_price: { amount: String(ANNUAL_CENTS), currency_code: "USD" },
+    billing_cycle: { interval: "year", frequency: 1 },
+    tax_mode: "internal",
+    quantity: { minimum: 1, maximum: 1 },
+    custom_data: { spanishcue_promo: `anual-${ANNUAL_CENTS}` },
+  };
+}
+
 /** The promo price is created with each transaction (non-catalog), on the PRO product: the first
- * PROMO_WEEK_DAYS days US$0.99, then US$19.90 every month. Nothing in the Paddle catalog changes. */
+ * PROMO_WEEK_DAYS days US$0.99, then the regular monthly price. Nothing in the Paddle catalog changes. */
 export function paddlePromoPrice() {
   return {
     product_id: PADDLE_PRODUCT_ID,
-    name: `First ${PROMO_WEEK_DAYS} days US$0.99, then US$19.90/month`,
-    description: `SpanishCue PRO promo ${PROMO_WEEK_CODE}: ${PROMO_WEEK_DAYS} days at US$0.99, then US$19.90 monthly`,
+    name: `First ${PROMO_WEEK_DAYS} days US$0.99, then ${usd(PROMO_WEEK_THEN_CENTS, "en")}/month`,
+    description: `SpanishCue PRO promo ${PROMO_WEEK_CODE}: ${PROMO_WEEK_DAYS} days at US$0.99, then ${usd(PROMO_WEEK_THEN_CENTS, "en")} monthly`,
     unit_price: { amount: String(PROMO_WEEK_THEN_CENTS), currency_code: "USD" },
     billing_cycle: { interval: "month", frequency: 1 },
     trial_period: {
@@ -143,12 +177,12 @@ export function paddlePromoPrice() {
 }
 
 /** The 10% offer: a non-catalog price of the PRO product whose first month (a paid one-month trial
- * period) costs US$17.91, then US$19.90 every month. Nothing in the Paddle catalog changes. */
+ * period) costs US$17.91, then the regular monthly price. Nothing in the Paddle catalog changes. */
 export function paddleDiscount10Price() {
   return {
     product_id: PADDLE_PRODUCT_ID,
-    name: "First month 10% off (US$17.91), then US$19.90/month",
-    description: `SpanishCue PRO offer ${DISCOUNT_10_CODE}: first month US$17.91, then US$19.90 monthly`,
+    name: `First month 10% off (US$17.91), then ${usd(DISCOUNT_10_THEN_CENTS, "en")}/month`,
+    description: `SpanishCue PRO offer ${DISCOUNT_10_CODE}: first month US$17.91, then ${usd(DISCOUNT_10_THEN_CENTS, "en")} monthly`,
     unit_price: { amount: String(DISCOUNT_10_THEN_CENTS), currency_code: "USD" },
     billing_cycle: { interval: "month", frequency: 1 },
     trial_period: {
@@ -282,14 +316,25 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
   const price = item?.price;
   if (price && item?.quantity === 1 && PADDLE_ANNUAL_PRICE_ID && config.annualPriceId === PADDLE_ANNUAL_PRICE_ID
       && (price.id === PADDLE_ANNUAL_PRICE_ID || price.id === PADDLE_LEGACY_ANNUAL_PRICE_ID)) {
-    // US$150/year; subscriptions created on the legacy US$129/year price stay valid.
+    // The catalog annual (previous price); subscriptions created on the legacy US$129/year price stay valid.
     const annualCents = price.id === PADDLE_ANNUAL_PRICE_ID ? PADDLE_ANNUAL_CENTS : PADDLE_LEGACY_ANNUAL_CENTS;
     return price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
       && price.unit_price?.amount === String(annualCents) && price.unit_price.currency_code === "USD"
       && price.billing_cycle?.interval === "year" && price.billing_cycle.frequency === 1 && price.trial_period == null
       ? "annual" : null;
   }
-  // The year after a day pass: non-catalog, US$88 the first year (paid trial), then US$89/year.
+  const nonCatalog = Boolean(price) && typeof price!.id === "string" && (price!.id as string).startsWith("pri_")
+    && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price!.id as string);
+  // The annual of a new checkout since 2026-12-01: non-catalog, the current annual price, no trial.
+  if (price && item?.quantity === 1 && nonCatalog && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
+      && price.unit_price?.amount === String(ANNUAL_CENTS) && price.unit_price.currency_code === "USD"
+      && price.billing_cycle?.interval === "year" && price.billing_cycle.frequency === 1 && price.trial_period == null) return "annual";
+  // The monthly of a new checkout while the launch price is on sale (and every subscription created on it):
+  // non-catalog, one of NONCATALOG_MONTHLY_CENTS, no trial.
+  if (price && item?.quantity === 1 && nonCatalog && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
+      && NONCATALOG_MONTHLY_CENTS.map(String).includes(String(price.unit_price?.amount)) && price.unit_price?.currency_code === "USD"
+      && price.billing_cycle?.interval === "month" && price.billing_cycle.frequency === 1 && price.trial_period == null) return "monthly";
+  // The year after a day pass: non-catalog, US$88 the first year (paid trial), then the annual price.
   if (price && item?.quantity === 1 && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
       && typeof price.id === "string" && price.id.startsWith("pri_")
       && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
@@ -301,7 +346,7 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
       || price.tax_mode !== "internal" || price.unit_price?.currency_code !== "USD" || price.billing_cycle?.interval !== "month"
       || price.billing_cycle.frequency !== 1) return null;
   const amount = price.unit_price?.amount;
-  // Current US$19.90 price; the legacy monthly price stays valid for subscriptions created on it
+  // The catalog monthly (regular price); the legacy monthly price stays valid for subscriptions created on it
   // (US$15.50, or US$15.00 for the server-only legacy path).
   if (price.id === config.priceId && amount === String(PADDLE_MONTHLY_CENTS) && price.trial_period == null) return "monthly";
   if (price.id === PADDLE_LEGACY_MONTHLY_PRICE_ID && price.trial_period == null
@@ -314,7 +359,7 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
       && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
       && trial?.interval === "day" && (PROMO_ALLOWED_DAYS as readonly unknown[]).includes(trial.frequency) && trial.requires_payment_method !== false
       && trial.unit_price?.amount === String(PROMO_WEEK_CENTS) && trial.unit_price.currency_code === "USD") return "promo";
-  // The 10% offer: the same safeguards, exactly one paid month at US$17.91, then US$19.90/month.
+  // The 10% offer: the same safeguards, exactly one paid month at US$17.91, then the regular monthly.
   if (amount === String(DISCOUNT_10_THEN_CENTS) && typeof price.id === "string" && price.id.startsWith("pri_")
       && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
       && trial?.interval === "month" && trial.frequency === 1 && trial.requires_payment_method !== false

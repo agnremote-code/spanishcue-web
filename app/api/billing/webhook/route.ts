@@ -107,7 +107,7 @@ export async function POST(request: Request) {
       } else if (payment) {
         const money = paymentMoney(event);
         const providerPaymentId = paymentId(event);
-        if (!providerPaymentId || !validatePaypalPayment(money, config)) throw new Error("paypal_payment_mismatch");
+        if (!providerPaymentId || !validatePaypalPayment(money, config, provider.plan_id)) throw new Error("paypal_payment_mismatch");
         if (payment === "COMPLETED") {
           const email = provider.subscriber?.email_address;
           const paidThrough = seconds(provider.billing_info?.next_billing_time);

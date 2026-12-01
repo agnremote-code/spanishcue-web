@@ -279,7 +279,7 @@ export async function recordPaypalPayment(
     environment: PaypalEnvironment; paypalSubscriptionId: string; providerPaymentId: string;
     providerEventId?: string; amountCents: number; currency: string; status: PaymentStatus;
     occurredAt: number; paidThrough?: number | null;
-    /** The subscription is on the verified promo plan: US$0.99 opens its first week, then US$19.90. */
+    /** The subscription is on the verified promo plan: US$0.99 opens its first week, then the regular monthly price. */
     promoPlan?: boolean;
   },
   config: BillingRuntimeConfig,

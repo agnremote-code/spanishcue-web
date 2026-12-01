@@ -14,6 +14,7 @@ import PaidLandingTracker from './PaidLandingTracker';
 import { promoWeekActive } from '../promo-config';
 import PromoHeroCta from '../marketing/PromoHeroCta';
 import { featureMedia, paidCopy, type FeatureKey, type PaidLandingSlug } from './paid-copy';
+import { PRICE_LABELS } from "../site-facts";
 
 /** Fill-in-the-blank lines for the "worksheet" side of the contrast block. */
 const worksheetLines = ['1. Yo ______ (ir) al mercado.', '2. Ella ______ (tener) dos hermanos.', '3. Nosotros ______ (comer) a las dos.'];
@@ -33,7 +34,7 @@ export default async function PaidLanding({ config, slug, pathname }: { config: 
  const t = paidCopy[locale];
  // While the promo week runs, the buy buttons offer the US$0.99 first week; the checkout states the renewal.
  const promoCta = promoWeekActive() ? (locale === 'es' ? 'Probar PRO US$0,99' : 'Try PRO US$0.99') : null;
- const promoNote = locale === 'es' ? 'Luego US$19,90/mes · cancelas cuando quieras' : 'Then US$19.90/month · cancel anytime';
+ const promoNote = locale === 'es' ? `Luego ${PRICE_LABELS.es.monthly} · cancelas cuando quieras` : `Then ${PRICE_LABELS.en.monthly} · cancel anytime`;
  const c = campaignCopy[locale];
  const original = config.copy[locale];
  const organicIntent = {

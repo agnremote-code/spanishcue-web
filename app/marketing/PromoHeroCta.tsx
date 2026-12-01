@@ -1,4 +1,5 @@
 "use client";
+import { REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
 
 import { trackMarketingEvent } from "./analytics";
 import "./promo-hero-cta.css";
@@ -26,7 +27,7 @@ export default function PromoHeroCta({ locale, href, freeHref, placement, tone =
       <b aria-hidden="true">→</b>
     </a>
     <p className="promo-hero-cta-note">
-      {es ? "Luego US$19,90/mes · Cancelas cuando quieras · " : "Then US$19.90/month · Cancel anytime · "}
+      {es ? `Luego ${usd(REGULAR_MONTHLY_CENTS, "es")}/mes · Cancelas cuando quieras · ` : `Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month · Cancel anytime · `}
       <a
         href={freeHref}
         onClick={() => trackMarketingEvent("cta_click", { placement: `${placement}_free`, cta_type: "view_lesson", destination: freeHref })}

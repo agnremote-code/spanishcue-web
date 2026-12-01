@@ -1,3 +1,4 @@
+import { SITE_CLASS_COUNT } from "../site-facts";
 import type { Metadata } from 'next';
 import { env } from 'cloudflare:workers';
 import { headers } from 'next/headers';
@@ -7,7 +8,6 @@ import LanguageSwitcher from '../i18n/LanguageSwitcher';
 import { SpanishCueBrand, SpanishCueFooter } from '../SpanishCueBrand';
 import AudienceSwitch from '../audience/AudienceSwitch';
 import TrackedLink from '../audience/TrackedLink';
-import { catalogLessons } from '../conversation-families/catalog';
 import { canonicalUrl } from '../seo';
 import DemoForm from './DemoForm';
 import WhatsAppFloat from './WhatsAppFloat';
@@ -35,7 +35,7 @@ export default async function Academias() {
   const formReady = await demoStorageReady(env.DB);
   const panelReady = await institutionsReady(env.DB);
   const contactEmail = publicContactEmail(env);
-  const lessonCount = catalogLessons.filter(lesson => !lesson.path?.startsWith('http')).length;
+  const lessonCount = SITE_CLASS_COUNT;
   const grammarCount = lessons.filter(lesson => lesson.category === 'Gramática').length;
   const worlds = [
     { href: '/demo/noche-abierta', image: '/noche-abierta/portada.webp', title: 'Noche abierta', free: true, body: es ? 'Una ciudad de noche para conversar y escuchar. El centro es gratis.' : 'A city at night for speaking and listening. The centre is free.' },

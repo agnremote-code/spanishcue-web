@@ -7,6 +7,7 @@ import type { MessageKey } from "./i18n/messages";
 import { trackMarketingEvent } from "./marketing/analytics";
 import { CookieSettingsButton } from "./privacy/CookieConsent";
 import ArsPrice from "./marketing/ArsPrice";
+import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
 
 /** Where «Probar una clase gratis» goes: a free grammar class (ID 350), which asks for a free account after 30 s. The 3D demos stay one tap away. */
 const FREE_DEMO_PATH = "/gramatica/indefinido-e-imperfecto";
@@ -119,7 +120,7 @@ export function SpanishCueHero({ kicker, kickerInHeading = false, pricing = fals
               </div>
             </div>
             <p className="sc-hero-reassurance">
-              {locale === "es" ? "Luego US$19,90/mes · Cancelas cuando quieras · " : "Then US$19.90/month · Cancel anytime · "}
+              {locale === "es" ? `Luego ${usd(REGULAR_MONTHLY_CENTS, "es")}/mes · Cancelas cuando quieras · ` : `Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month · Cancel anytime · `}
               <a href={FREE_DEMO_PATH} className="sc-hero-free-link" onClick={openSamples}>{locale === "es" ? "O prueba una clase gratis" : "Or try a free lesson"}</a>
             </p>
           </>
@@ -150,9 +151,9 @@ export function SpanishCueHero({ kicker, kickerInHeading = false, pricing = fals
         {pricing && !promo && (
           <p className="sc-hero-price">
             {locale === "es"
-              ? <>Todo PRO: <b>US$19,90/mes</b> o <b>US$150/año</b> <span className="sc-hero-save">Ahorras 37 %</span></>
-              : <>Full PRO: <b>US$19.90/month</b> or <b>US$150/year</b> <span className="sc-hero-save">Save 37%</span></>}
-            <ArsPrice usd={19.9} className="sc-hero-ars" />
+              ? <>Todo PRO: <b>{PRICE_LABELS.es.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.es.save}</span> o <b>{PRICE_LABELS.es.monthly}</b></>
+              : <>Full PRO: <b>{PRICE_LABELS.en.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.en.save}</span> or <b>{PRICE_LABELS.en.monthly}</b></>}
+            <ArsPrice usd={ANNUAL_CENTS / 100} className="sc-hero-ars" />
           </p>
         )}
         {pricing && !promo && (

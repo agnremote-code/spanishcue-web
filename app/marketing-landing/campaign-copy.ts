@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 export const campaignCopy = {
  es: {
   teacher: 'PARA PROFESORES DE ESPAÑOL', title: 'Tu próxima clase ya está lista.',
@@ -15,11 +16,11 @@ export const campaignCopy = {
   made: 'Creado por un profesor de español para profesores de español.',
   madeCopy: 'SPANISHCUE nace de un problema real: dedicar horas a preparar una sola clase. Por eso cada experiencia se centra en lo que pasa cuando tienes un alumno delante: explicar, practicar, reaccionar y hablar.',
   founder: 'SÉ UNO DE LOS PRIMEROS 1.000 PROFESORES.', founderCopy: 'Precio fundador para las primeras 1.000 suscripciones activadas.',
-  keep: 'Mantienes US$19.90/mes mientras esa misma suscripción continúe activa.', month: 'mes', full: 'Toda la biblioteca.',
+  keep: `Mantienes ${usd(MONTHLY_CENTS, "en")}/mes mientras esa misma suscripción continúe activa.`, month: 'mes', full: 'Toda la biblioteca.',
   payment: 'Tarjeta o PayPal. Cancelación online. Pagas primero y después vinculas la compra a tu cuenta.',
-  launch: 'Tu próxima clase, gratis. PRO, próximamente.', launchCopy: 'Precio fundador previsto: US$19.90/mes. Los pagos aún no están habilitados. Puedes conocer el lanzamiento sin tarjeta ni cobro.',
-  launchCta: 'CONOCER EL LANZAMIENTO PRO', remaining: 'de 1.000 lugares disponibles', free: 'GRATIS', pro: 'PRO', open: 'ABRIR CLASE REAL', viewPro: 'DESBLOQUEAR CON PRO · US$19.90/MES',
-  modalTitle: 'Toda SPANISHCUE por US$19.90/mes.', continue: 'SEGUIR MIRANDO CLASES', tryFirst: 'Puedes probar clases reales gratis primero.', close: 'Cerrar oferta', login: 'Mi cuenta', loginVisitor: 'Entrar',
+  launch: 'Tu próxima clase, gratis. PRO, próximamente.', launchCopy: `Precio fundador previsto: ${usd(MONTHLY_CENTS, "en")}/mes. Los pagos aún no están habilitados. Puedes conocer el lanzamiento sin tarjeta ni cobro.`,
+  launchCta: 'CONOCER EL LANZAMIENTO PRO', remaining: 'de 1.000 lugares disponibles', free: 'GRATIS', pro: 'PRO', open: 'ABRIR CLASE REAL', viewPro: `DESBLOQUEAR CON PRO · ${usd(MONTHLY_CENTS, "en")}/MES`,
+  modalTitle: `Toda SPANISHCUE por ${usd(MONTHLY_CENTS, "en")}/mes.`, continue: 'SEGUIR MIRANDO CLASES', tryFirst: 'Puedes probar clases reales gratis primero.', close: 'Cerrar oferta', login: 'Mi cuenta', loginVisitor: 'Entrar',
   stats: ['clases reales', 'rutas docentes', 'niveles', 'clases gratuitas'],
  },
  en: {
@@ -38,11 +39,11 @@ export const campaignCopy = {
   made: 'Built by a Spanish teacher for Spanish teachers.',
   madeCopy: 'SPANISHCUE started with a familiar problem: spending hours preparing a single class. Each experience focuses on what happens with a learner in front of you: explaining, practising, reacting and speaking.',
   founder: 'BE ONE OF THE FIRST 1,000 TEACHERS.', founderCopy: 'Founder Price for the first 1,000 activated subscriptions.',
-  keep: 'Keep US$19.90/month while that same subscription remains active.', month: 'month', full: 'The full library.',
+  keep: `Keep ${usd(MONTHLY_CENTS, "en")}/month while that same subscription remains active.`, month: 'month', full: 'The full library.',
   payment: 'Card or PayPal. Cancel online. Pay first, then link the purchase to your account.',
-  launch: 'Your next lesson is free. PRO is coming.', launchCopy: 'Planned Founder Price: US$19.90/month. Payments are not enabled yet. Explore the launch with no card or charge.',
-  launchCta: 'EXPLORE THE PRO LAUNCH', remaining: 'of 1,000 places available', free: 'FREE', pro: 'PRO', open: 'OPEN A REAL LESSON', viewPro: 'UNLOCK WITH PRO · US$19.90/MONTH',
-  modalTitle: 'All of SPANISHCUE for US$19.90/month.', continue: 'KEEP EXPLORING LESSONS', tryFirst: 'You can try real lessons free first.', close: 'Close offer', login: 'My account', loginVisitor: 'Log in',
+  launch: 'Your next lesson is free. PRO is coming.', launchCopy: `Planned Founder Price: ${usd(MONTHLY_CENTS, "en")}/month. Payments are not enabled yet. Explore the launch with no card or charge.`,
+  launchCta: 'EXPLORE THE PRO LAUNCH', remaining: 'of 1,000 places available', free: 'FREE', pro: 'PRO', open: 'OPEN A REAL LESSON', viewPro: `UNLOCK WITH PRO · ${usd(MONTHLY_CENTS, "en")}/MONTH`,
+  modalTitle: `All of SPANISHCUE for ${usd(MONTHLY_CENTS, "en")}/month.`, continue: 'KEEP EXPLORING LESSONS', tryFirst: 'You can try real lessons free first.', close: 'Close offer', login: 'My account', loginVisitor: 'Log in',
   stats: ['real lessons', 'teaching paths', 'levels', 'free lessons'],
  },
 } as const;

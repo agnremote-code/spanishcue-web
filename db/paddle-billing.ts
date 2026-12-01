@@ -1,4 +1,4 @@
-import { isTrialCharge } from "../app/promo-config";
+import { PADDLE_FULL_CHARGE_CENTS, isTrialCharge } from "../app/promo-config";
 import { PRO_PRODUCT_CODE, type BillingRuntimeConfig } from "../app/billing-config";
 import { getFounderOfferStatus, type SubscriptionStatus } from "./billing";
 
@@ -197,7 +197,7 @@ export async function recordPaddleCompletedPayment(
   config: BillingRuntimeConfig,
 ) {
   if (config.paypalEnv !== "live") throw new Error("paddle_requires_live_billing");
-  if (input.currency !== "USD" || (input.isTrial ? !isTrialCharge(input.amountCents) : input.referralFree ? input.amountCents !== 0 : ![1500, 1550, 1990, 12900, 15000, 8900].includes(input.amountCents))) throw new Error("paddle_payment_amount_invalid");
+  if (input.currency !== "USD" || (input.isTrial ? !isTrialCharge(input.amountCents) : input.referralFree ? input.amountCents !== 0 : !(PADDLE_FULL_CHARGE_CENTS as readonly number[]).includes(input.amountCents))) throw new Error("paddle_payment_amount_invalid");
   const subscription = await paddleSubscriptionById(db, input.subscriptionId);
   if (!subscription || subscription.userId !== input.userId) throw new Error("paddle_subscription_unknown");
 
@@ -236,7 +236,7 @@ export async function recordPaddleCompletedPayment(
   if (!payment) throw new Error("paddle_payment_not_persisted");
 
   const earliest = await db.prepare(
-    `SELECT id FROM billing_payments WHERE subscription_id = ? AND amount_cents >= 1500 AND status = 'COMPLETED' ORDER BY occurred_at, id LIMIT 1`,
+    `SELECT id FROM billing_payments WHERE subscription_id = ? AND amount_cents >= 1000 AND status = 'COMPLETED' ORDER BY occurred_at, id LIMIT 1`,
   ).bind(subscription.id).first<{ id: number }>();
   const isFirst = !input.isTrial && earliest?.id === payment.id;
   const paidThrough = Math.max(subscription.paidThrough ?? 0, input.paidThrough);

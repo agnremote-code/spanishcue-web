@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "./site-facts";
 /**
  * «Clase suelta · US$4,90» (owner order, 2026-12-01): every PRO grammar class can be bought alone,
  * one payment, permanent access to that class only. Client-safe: no secrets, no server imports.
@@ -42,17 +43,18 @@ export function lessonAudioPath(id: number) {
 /** The two lines that point to other offers only show once those offers are live in production:
  * the US$1 day pass (other thread, /pase) and the US$89 year (pricing restructure). */
 export const DAY_PASS_LIVE = true;
-export const ANNUAL_89_LIVE = false;
+/** The annual price of the single source is live since 2026-12-01. */
+export const ANNUAL_89_LIVE = true;
 export const DAY_PASS_PATH = "/pase";
 
-/** «362»: the class count teachers see across the site (Ale's choice, 2026-12-01). */
-export const SITE_CLASS_COUNT = 362;
+/** The class count teachers see across the site lives in the single source (app/site-facts.ts). */
+export { SITE_CLASS_COUNT };
 
 export function lessonSaleCopy(classCount = SITE_CLASS_COUNT) {
   return {
     dayPassHref: DAY_PASS_LIVE ? DAY_PASS_PATH : null,
-    dayPassLine: DAY_PASS_LIVE ? `O prueba las ${classCount} durante 24 horas por $1 →` : null,
-    annualLine: ANNUAL_89_LIVE ? "Si compras dos clases al mes, el año ($89) ya te sale más barato." : null,
+    dayPassLine: DAY_PASS_LIVE ? `O prueba las ${classCount} durante 24 horas por ${dollars(DAY_PASS_CENTS)} →` : null,
+    annualLine: ANNUAL_89_LIVE ? `Si compras dos clases al mes, el año (${dollars(ANNUAL_CENTS)}) ya te sale más barato.` : null,
   };
 }
 

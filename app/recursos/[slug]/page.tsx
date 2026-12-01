@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -29,7 +30,7 @@ import styles from "../../resources/resources.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
-const PRICE_LABEL = "US$19,90 al mes";
+const PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`;
 
 export function generateStaticParams() {
   return resourceLessons.map((lesson) => ({ slug: recursoSlugForLesson(lesson) }));

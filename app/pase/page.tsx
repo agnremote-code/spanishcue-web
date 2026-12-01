@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../site-facts";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import CheckoutButton from "../acceso/CheckoutButton";
@@ -6,8 +7,8 @@ import PassShell from "./PassShell";
 
 export const dynamic = "force-dynamic";
 
-const title = "Pase de un día · $1 | SPANISHCUE";
-const description = "24 horas para abrir las 362 clases de A1 a C2, incluidos los mundos 3D de conversación. Sin suscripción. Sin renovación.";
+const title = `Pase de un día · ${dollars(DAY_PASS_CENTS)} | SPANISHCUE`;
+const description = `24 horas para abrir las ${SITE_CLASS_COUNT} clases de A1 a C2, incluidos los mundos 3D de conversación. Sin suscripción. Sin renovación.`;
 
 export const metadata: Metadata = {
   title,
@@ -22,16 +23,16 @@ export default async function PassPage() {
   const signedIn = signedInFromHeaders(await headers());
   return <PassShell>
     <section className="pase-hero" aria-labelledby="pase-title">
-      <h1 id="pase-title">Un día entero. Todas las clases. $1.</h1>
-      <p>24 horas para abrir las 362 clases de A1 a C2, incluidos los mundos 3D de conversación. Sin suscripción. Sin renovación. Cuando pasan las 24 horas, se apaga solo.</p>
+      <h1 id="pase-title">Un día entero. Todas las clases. {dollars(DAY_PASS_CENTS)}.</h1>
+      <p>24 horas para abrir las {SITE_CLASS_COUNT} clases de A1 a C2, incluidos los mundos 3D de conversación. Sin suscripción. Sin renovación. Cuando pasan las 24 horas, se apaga solo.</p>
       <div className="pase-cta">
-        <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" label="Empezar mis 24 horas · $1" />
+        <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" label={`Empezar mis 24 horas · ${dollars(DAY_PASS_CENTS)}`} />
         <p className="pase-micro">Pago único. No se renueva. No hace falta cuenta hasta después.</p>
       </div>
     </section>
     <section className="pase-blocks">
       <article className="pase-block">
-        <h2>Las 362 clases enteras</h2>
+        <h2>Las {SITE_CLASS_COUNT} clases enteras</h2>
         <ul>
           <li>Teoría, práctica, audio, conversación y escritura en la misma pantalla.</li>
           <li>Los mundos 3D: tu alumno habla para resolver la escena, de A1 a C2.</li>
@@ -49,7 +50,7 @@ export default async function PassPage() {
       </article>
     </section>
     <section className="pase-close">
-      <p>¿Y si me sirve? Entonces tienes una decisión de un solo paso: quedarte por $89 al año y te descontamos el dólar que acabas de pagar. Si no, no haces nada.</p>
+      <p>¿Y si me sirve? Entonces tienes una decisión de un solo paso: quedarte por {dollars(ANNUAL_CENTS)} al año y te descontamos el dólar que acabas de pagar. Si no, no haces nada.</p>
     </section>
     <p className="pase-legal">Pase de un día: acceso completo durante 24 horas desde la compra, pago único, sin renovación. La garantía de 30 días aplica a la suscripción anual, no al pase.</p>
   </PassShell>;

@@ -1,3 +1,4 @@
+import { REGULAR_MONTHLY_CENTS, usd } from "../app/site-facts";
 import { VERIFICATION_FROM } from "./verification-template";
 import { PROMO_REMINDER_DAYS_BEFORE } from "../app/promo-config";
 
@@ -17,12 +18,12 @@ export function promoReminderMessage(chargeAt: number) {
   const account = "https://spanishcue.com/cuenta";
   const paragraphs = [
     "Hola:",
-    `Tu prueba de SpanishCue PRO por US$0,99 termina el ${es}. Ese día tu suscripción se renueva sola a US$19,90 por mes, con el mismo medio de pago.`,
+    `Tu prueba de SpanishCue PRO por US$0,99 termina el ${es}. Ese día tu suscripción se renueva sola a ${usd(REGULAR_MONTHLY_CENTS, "es")} por mes, con el mismo medio de pago.`,
     "Si quieres seguir, no tienes que hacer nada: conservas todas las clases sin interrupción.",
     `Si prefieres no continuar, cancela antes de esa fecha desde tu cuenta, en la pestaña Suscripción: ${account}. No se te cobrará nada más. Si ya cancelaste, ignora este mensaje.`,
     "—",
     "Hi,",
-    `Your SpanishCue PRO trial for US$0.99 ends on ${en}. On that day your subscription renews automatically at US$19.90 per month, using the same payment method.`,
+    `Your SpanishCue PRO trial for US$0.99 ends on ${en}. On that day your subscription renews automatically at ${usd(REGULAR_MONTHLY_CENTS, "en")} per month, using the same payment method.`,
     "To keep going, you do not need to do anything: you keep every lesson with no interruption.",
     `If you would rather not continue, cancel before that date from your account, in the Subscription tab: ${account}. You will not be charged again. If you already cancelled, please ignore this message.`,
     "SpanishCue",
@@ -67,7 +68,7 @@ export function promoOnboardingMessages(chargeAt: number) {
     mail("dia-8", 8, "Mira cómo le fue a tu alumno con la tarea", [
       "Hola:",
       `Antes de tu próxima clase, revisa qué hizo tu alumno y en qué se equivocó. Así empiezas la clase por lo que necesita: ${STUDENTS}`,
-      `Tu prueba termina el ${date}. Ese día la suscripción se renueva a US$19,90 por mes. Si no quieres seguir, cancela antes desde tu cuenta, en la pestaña Suscripción: ${SUBSCRIPTION}`,
+      `Tu prueba termina el ${date}. Ese día la suscripción se renueva a ${usd(REGULAR_MONTHLY_CENTS, "es")} por mes. Si no quieres seguir, cancela antes desde tu cuenta, en la pestaña Suscripción: ${SUBSCRIPTION}`,
       "SpanishCue",
     ]),
   ];

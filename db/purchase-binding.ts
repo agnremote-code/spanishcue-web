@@ -1,4 +1,4 @@
-import type { BillingRuntimeConfig } from "../app/billing-config";
+import { PAYPAL_ALLOWED_CENTS, type BillingRuntimeConfig } from "../app/billing-config";
 import { DAY_PASS_CENTS, guestPaddleFirstCharge, isTrialCharge } from "../app/promo-config";
 import { grantDayPass } from "./day-pass";
 import {
@@ -16,7 +16,7 @@ export async function bindPurchaseToUser(
 ) {
   const claim = await beginPurchaseBind(db, claimId, userId, verifiedEmail);
   if (!claim || claim.environment !== config.paypalEnv || claim.offerCode !== config.founderOffer.code ||
-      typeof claim.amountCents !== "number" || !(claim.provider === "paddle" ? guestPaddleFirstCharge(claim.amountCents) : [1500, 1990].includes(claim.amountCents ?? 0)) || claim.currency !== "USD" ||
+      typeof claim.amountCents !== "number" || !(claim.provider === "paddle" ? guestPaddleFirstCharge(claim.amountCents) : (PAYPAL_ALLOWED_CENTS as readonly number[]).includes(claim.amountCents ?? 0)) || claim.currency !== "USD" ||
       !claim.providerSubscriptionId || !claim.providerPaymentId || !claim.paidAt ||
       !claim.paidThrough || claim.paidThrough <= Math.floor(Date.now() / 1000)) return null;
 

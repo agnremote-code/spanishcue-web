@@ -1,20 +1,32 @@
 export const PRO_PRODUCT_CODE = "spanishcue-pro";
 export const FOUNDER_PLAN_CODE = "spanishcue-founder-monthly";
+import { FOUNDER_LIMIT, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
+
 export const APPROVED_PRICE_CENTS = 1500;
-/** PayPal Live monthly plan at US$19.90, created by the owner on 2026-11-04. Empty keeps the legacy US$15 Founder plan from the environment. */
-export const PAYPAL_LIVE_MONTHLY_PLAN_ID = "P-6KF00654VL845614NNLVQQNY";
-export const PAYPAL_LIVE_PRICE_CENTS = 1990;
-/** Amounts a PayPal payment may carry: the legacy US$15 Founder plan and, in Live, the US$19.90 plan. */
-export const PAYPAL_ALLOWED_CENTS = [APPROVED_PRICE_CENTS, PAYPAL_LIVE_PRICE_CENTS] as const;
-/** PayPal Live plan of the promo (US$0.99 for 10 days, then US$19.90/month, owner order 2026-11-26),
+/** PayPal Live monthly plan at the current monthly price (app/site-facts.ts), created in PayPal Live on
+ * 2026-12-01 on the owner's order. Empty keeps the legacy US$15 Founder plan from the environment. */
+export const PAYPAL_LIVE_MONTHLY_PLAN_ID = "P-3BD325196L6259056NMHLFBI";
+export const PAYPAL_LIVE_PRICE_CENTS = MONTHLY_CENTS;
+/** Earlier PayPal Live monthly plans whose subscribers KEEP their price (owner, 2026-12-01: never change
+ * an existing subscriber's price). Never offered again; their subscriptions and renewals stay valid at that amount. */
+export const PAYPAL_LIVE_PREVIOUS_PLANS = [
+  { id: "P-6KF00654VL845614NNLVQQNY", cents: REGULAR_MONTHLY_CENTS },
+] as const;
+/** Amounts a PayPal payment may carry: the legacy US$15 Founder plan, the current plan and the earlier plans. */
+export const PAYPAL_ALLOWED_CENTS = [APPROVED_PRICE_CENTS, PAYPAL_LIVE_PRICE_CENTS, ...PAYPAL_LIVE_PREVIOUS_PLANS.map((plan) => plan.cents)] as const;
+
+export function paypalPreviousPlanCents(planId: unknown) {
+  return PAYPAL_LIVE_PREVIOUS_PLANS.find((plan) => plan.id === planId)?.cents ?? null;
+}
+/** PayPal Live plan of the promo (US$0.99 for 10 days, then the regular monthly price, owner order 2026-11-26),
  * created once by the server on 2026-11-26 and pinned here. Sandbox finds or creates its own by name. */
 export const PAYPAL_LIVE_PROMO_PLAN_ID = "P-87F77087HH263243MNMEGHGQ";
-export const PAYPAL_PROMO_PLAN_NAME = "SpanishCue PRO · 10 días US$0.99, luego US$19.90/mes";
+export const PAYPAL_PROMO_PLAN_NAME = `SpanishCue PRO · 10 días US$0.99, luego ${usd(REGULAR_MONTHLY_CENTS, "en")}/mes`;
 /** The original 7-day promo plan (2026-11-17), created by the server and kept only so subscriptions
  * already on it stay valid. It is never offered again. */
 export const PAYPAL_LIVE_PROMO_LEGACY_PLAN_ID = "P-3BW31966S0028752HNL6KR5Y";
 export const APPROVED_CURRENCY = "USD";
-export const APPROVED_FOUNDER_LIMIT = 1000;
+export const APPROVED_FOUNDER_LIMIT = FOUNDER_LIMIT;
 export const APPROVED_INTERVAL = { unit: "MONTH", count: 1 } as const;
 
 export type BillingRuntimeConfig = {

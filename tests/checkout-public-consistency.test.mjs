@@ -41,8 +41,9 @@ test("public pages honor live checkout availability and both providers", async (
   assert.doesNotMatch(home, /PayPal está integrado en modo de pruebas y el checkout público permanece desactivado/);
   assert.doesNotMatch(home, /The full library for US\$15 a month/);
   assert.match(legal, /<td>Paddle<\/td>/);
-  assert.match(legal, /US\$19\.90\/mes/);
-  assert.match(prelaunch, /US\$19\.90 monthly Founder Price/);
+  // Prices come from the single source (app/site-facts.ts), never typed in the page.
+  assert.match(legal, /\$\{usd\(MONTHLY_CENTS, "es"\)\}\/mes/);
+  assert.match(prelaunch, /\$\{usd\(MONTHLY_CENTS, "en"\)\} monthly Founder Price/);
 });
 
 test("pricing presents card or PayPal without falsely promising unavailable trial", async () => {

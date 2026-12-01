@@ -24,7 +24,7 @@ function safe(subscription: Awaited<ReturnType<typeof currentSubscriptionForUser
     // A paid trial period (the legacy US$2 day or the US$0.99 promo week): the first full charge is due when it ends.
     trial: isTrialCharge(subscription.lastAmountCents),
     promoWeek: subscription.lastAmountCents === PROMO_WEEK_CENTS,
-    // The first month of the 10% offer (US$17.91), then US$19.90.
+    // The first month of the 10% offer (US$17.91), then the regular monthly price.
     discountMonth: subscription.lastAmountCents === DISCOUNT_10_CENTS,
     amountCents: subscription.lastAmountCents,
     // A declined renewal newer than the last completed payment.
