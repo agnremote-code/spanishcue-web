@@ -15,3 +15,6 @@
 .footer { border-top: 1px solid #d8e0ec; margin: 40px 0 0; padding: 20px 0 40px; line-height: 1.6; font-size: 15px; }
 .footer p { margin: 0 0 6px; }
 @media print { .fichaBreak:first-of-type { break-before: auto; } }
+
+.passLine{margin:0;padding:8px 16px;text-align:center;font-size:14px;font-weight:700;background:#03112d;color:#f7fbff}
+.passLine a{color:#67dcff}

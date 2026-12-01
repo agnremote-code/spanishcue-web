@@ -49,3 +49,13 @@ test('nothing in the free section leads to a payment (owner rule)',()=>{
  assert.match(layout,/freeSection = \/\^\\\/material-ele\\\/fichas-gratis/);
  assert.match(layout,/bautiRoute = !currentLesson && !freeSection/);
 });
+
+test('owner 2026-12-01: every ficha carries the day pass line, the fixed bar and the desktop exit modal',()=>{
+ const header=readFileSync('app/material-ele/fichas-gratis/free-components.tsx','utf8');
+ assert.ok(header.includes('Estas 100 fichas son gratis y lo seguirán siendo.'));
+ assert.ok(header.includes('Las clases enteras, $1 por 24 horas.'));
+ const bar=readFileSync('app/marketing/FichaPassBar.tsx','utf8');
+ for(const text of['Ficha gratis. La clase entera de 60 min, con audio y conversación →','Abrir en PRO','¿Te llevas la ficha?','La clase entera de esto mismo está montada: teoría, audio y conversación. $1 por 24 horas.','Abrir la clase','Solo la ficha','href="/pase"','ficha_sticky_bar','(min-width: 1024px) and (pointer: fine)','sessionStorage'])assert.ok(bar.includes(text),text);
+ assert.doesNotMatch(bar,/setBarClosed|closeBar/);
+ assert.match(readFileSync('app/layout.tsx','utf8'),/FICHA_PASS_PATHS\.test\(pathname\) && <FichaPassBar \/>/);
+});

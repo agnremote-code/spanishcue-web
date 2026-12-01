@@ -1,4 +1,5 @@
 import DayPassBanner from "./pase/DayPassBanner";
+import FichaPassBar, { FICHA_PASS_PATHS } from "./marketing/FichaPassBar";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
@@ -131,6 +132,7 @@ export default async function RootLayout({
           />
           {freeVersionBar && <FreeVersionBar />}
           {children}
+          {!fullAccess && FICHA_PASS_PATHS.test(pathname) && <FichaPassBar />}
           {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={Math.floor(Date.now() / 1000)} />}
           {!fullAccess && (freeLesson || pathname === "/" || pathname === "/sistema-verbal" || pathname === "/choose-conversation") && <ProDiscovery signedIn={signedIn} />}
           <LessonReportRoutes lessons={reportLessons} signedIn={signedIn} />
