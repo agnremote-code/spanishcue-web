@@ -13,6 +13,14 @@ search engines, free classes or checkout.
 | PRO content | existing (`scripts/protect-client-assets.mjs`, encrypted blobs, per-account watermark) | PRO pages, chunks, audio and question banks are only served to entitled accounts. |
 | Client code | build | Minified, no source maps (`tests/anti-scrape.test.mjs` guards the config). |
 
+Since 2026-12-01 the scraping-tool list also covers automated browsers that keep
+their default User-Agent (HeadlessChrome, Puppeteer, Playwright, Selenium), more
+HTTP libraries and scraping services (Apify, ScrapingBee, ZenRows, Crawlee…), and
+archive/dataset crawlers (archive.org_bot, ia_archiver, Brightbot…). Same rule as
+the other tools: refused on content pages, never on `/`, `*.xml`, `*.txt`,
+`/api/*`, `/s/*` or presentation files. Threads that check spanishcue.com with
+the container's headless Chromium must set a normal browser User-Agent.
+
 ## What is never blocked
 
 - Googlebot, Bingbot, Applebot, DuckDuckBot, Yandex, link previews (WhatsApp,
