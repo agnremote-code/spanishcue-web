@@ -27,6 +27,10 @@ import { legalOperator } from "../legal/operator";
 import { billingConfig, billingReadiness, checkoutAllowed } from "../billing-config";
 import FounderAccessForm from "./FounderAccessForm";
 import { authorizePurchaseClaim } from "../purchase-claim-cookie";
+import { latestDayPass } from "../../db/day-pass";
+import LessonPurchase from "./LessonPurchase";
+import { lessonGallery, lessonSaleCopy, lessonOnSale } from "../lesson-sale";
+import { ownsLesson } from "../../db/lesson-purchases";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -49,6 +53,17 @@ export default async function Access({
   const t = (key: MessageKey, values?: Record<string, string | number>) =>
     translate(locale, key, values);
   const signedIn = signedInFromHeaders(requestHeaders);
+  // A day pass that ended in the last 7 days: the paywall is its end page, with the year at US$88.
+  const accountId = accountIdFromHeaders(requestHeaders);
+  if (signedIn && accountId) {
+    let passEnded = false;
+    try {
+      const pass = await latestDayPass(env.DB, accountId);
+      const nowSeconds = Math.floor(Date.now() / 1000);
+      passEnded = Boolean(pass && pass.expiresAt <= nowSeconds && pass.expiresAt > nowSeconds - 7 * 86400);
+    } catch { /* Billing data must never hide the paywall. */ }
+    if (passEnded) redirect("/pase/terminado");
+  }
   const config = billingConfig(env);
   const priceLabel = "US$19.90";
   // In Sandbox the same paywall opens the test checkout; Live still requires
@@ -59,6 +74,11 @@ export default async function Access({
   const accountEmail = emailFromHeaders(requestHeaders) || "";
   const signInHref = `/ingresar?modo=entrar&returnTo=${encodeURIComponent(returnTo)}`;
   const requestedLesson = lessonAtPath(returnTo, lessons);
+  // «Clase suelta · US$4,90»: a class in the current sale batch sells alone here (card, Paddle Live only).
+  const saleLesson = requestedLesson && lessonOnSale(requestedLesson.id) && checkoutLive && !sandbox ? requestedLesson : null;
+  const ownsSaleLesson = Boolean(saleLesson && accountId &&
+    await ownsLesson(env.DB, { userId: accountId, email: accountEmail }, saleLesson.id).catch(() => false));
+  const saleCopy = lessonSaleCopy();
   const claimCookies = requestHeaders.get("cookie") || "";
   let resumableProvider: "paypal" | "paddle" | null = null;
   for (const provider of ["paypal", "paddle"] as const) {
@@ -118,6 +138,12 @@ export default async function Access({
 
         <aside className="founder-card" aria-labelledby="founder-title">
           <div className="founder-card-shine" aria-hidden="true" />
+          {saleLesson ? <>
+          <h2 id="founder-title">{saleLesson.title}</h2>
+          <LessonPurchase lessonId={saleLesson.id} openHref={returnTo} owned={ownsSaleLesson}
+            gallery={lessonGallery(saleLesson.id, saleLesson.title)}
+            dayPassHref={saleCopy.dayPassHref} dayPassLine={saleCopy.dayPassLine} annualLine={saleCopy.annualLine} />
+          </> : <>
           <div className="founder-badge">
             <span aria-hidden="true">◆</span> {sandbox ? "PAYPAL SANDBOX · TEST" : checkoutLive ? t("paywall.founderOffer") : locale === "es" ? "PRO · checkout no configurado" : "PRO · checkout not configured"}
           </div>
@@ -163,6 +189,8 @@ export default async function Access({
               <small>{requestedLesson.level} · {translateCategory(locale, requestedLesson.category)}</small>
             </div>
           )}
+
+          </>}
 
           <ul className="founder-benefits">
             <li><span>✓</span><div><b>{t("paywall.allPremium")}</b><small>{t("paywall.allPremiumCopy")}</small></div></li>

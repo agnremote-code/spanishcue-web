@@ -21,6 +21,7 @@ import { useI18n } from "../i18n/LocaleProvider";
 import type { Locale, MessageKey } from "../i18n/messages";
 import { SpanishCueBrand } from "../SpanishCueBrand";
 import { trackMarketingEvent } from "../marketing/analytics";
+import { signupOrigin } from "../marketing/signup-origin-client";
 
 type Mode = "entrar" | "registro";
 
@@ -108,7 +109,7 @@ export async function establishSession(user: User, returnTo?: string) {
       response = await authStage("session-post", () => fetch("/api/auth/session", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ idToken }),
+        body: JSON.stringify({ idToken, origin: signupOrigin() }),
         credentials: "same-origin",
       }));
     } catch (reason) {

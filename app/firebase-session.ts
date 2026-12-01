@@ -21,6 +21,8 @@ export const VERIFIED_OWNER_HEADER = "x-chespanish-owner";
 export const VERIFIED_ACCOUNT_ID_HEADER = "x-chespanish-account-id";
 export const VERIFIED_ROLE_HEADER = "x-chespanish-role";
 export const VERIFIED_ACCESS_HEADER = "x-chespanish-access-level";
+/** Set only for a day pass: its server-side end (unix seconds), so pages can show the countdown. */
+export const VERIFIED_DAY_PASS_HEADER = "x-chespanish-day-pass-expires";
 
 export type FirebaseUser = {
   uid: string;
@@ -137,6 +139,7 @@ export function authenticatedRequestHeaders(
   headers.delete(VERIFIED_ACCOUNT_ID_HEADER);
   headers.delete(VERIFIED_ROLE_HEADER);
   headers.delete(VERIFIED_ACCESS_HEADER);
+  headers.delete(VERIFIED_DAY_PASS_HEADER);
   if (user?.emailVerified) {
     headers.set(VERIFIED_UID_HEADER, user.uid);
     headers.set(VERIFIED_EMAIL_HEADER, user.email);
@@ -144,6 +147,9 @@ export function authenticatedRequestHeaders(
       headers.set(VERIFIED_ACCOUNT_ID_HEADER, account.userId);
       headers.set(VERIFIED_ROLE_HEADER, account.role);
       headers.set(VERIFIED_ACCESS_HEADER, account.accessLevel);
+      if (account.accessLevel === "full" && account.accessSource === "day_pass" && account.accessExpiresAt) {
+        headers.set(VERIFIED_DAY_PASS_HEADER, String(account.accessExpiresAt));
+      }
     }
     if (account?.role === "owner" || isOwnerUser(user, ownerIdentity)) {
       headers.set(VERIFIED_OWNER_HEADER, "1");

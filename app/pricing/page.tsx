@@ -68,6 +68,7 @@ export default async function PricingPage() {
       <div><b>{lessons.length}</b> {es ? "clases reales" : "real lessons"}<i /> <b>A1–C2</b><i /> <b>5</b> {es ? "rutas" : "paths"}</div>
     </section>
 
+    {es && !fullAccess && <p className="pricing-pass-link"><Link href="/pase">¿Solo quieres probar? $1 por 24 horas.</Link></p>}
     <section className="pricing-grid" aria-label={es ? "Comparación de planes" : "Plan comparison"}>
       <article className="pricing-free">
         <div className="pricing-card-label">FREE</div>

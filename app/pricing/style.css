@@ -7,3 +7,5 @@
 .pricing-free>a.pricing-student-demo{margin-top:10px;border-color:transparent!important;background:transparent!important;color:#bdeaff!important;text-decoration:underline;text-underline-offset:3px}
 .pricing-guarantee{margin:12px 0 0;padding:10px 12px;border:1px solid rgba(215,237,255,.35);border-radius:10px;color:#eaf4ff;font-size:14px;line-height:1.45}.pricing-guarantee b{color:#ffd76a}.pricing-guarantee a{color:#d7edff;text-decoration:underline;text-underline-offset:3px;margin-left:4px}
 .pricing-invite{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#ffd76a;color:#14213d;font-size:14px;font-weight:600;line-height:1.45}.pricing-invite:target{display:block}
+
+.pricing-pass-link{width:min(1050px,calc(100% - 40px));margin:0 auto 16px;text-align:center;font-size:15px;font-weight:800}.pricing-pass-link a{color:var(--pp-cyan)}

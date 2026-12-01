@@ -27,6 +27,12 @@ const ENTITLED_GRANT_SQL = `(
         AND s.environment = 'live'
     )
   )
+  OR (
+    g.product_code = '${PRO_PRODUCT_CODE}'
+    AND g.source = 'day_pass'
+    AND g.source_reference LIKE 'txn_%'
+    AND g.expires_at IS NOT NULL
+  )
 )`;
 
 type AccountRow = {

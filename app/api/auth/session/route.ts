@@ -38,9 +38,11 @@ export async function POST(request: Request) {
     return Response.json({ error: "Solicitud demasiado grande." }, { status: 413 });
   }
   let idToken = "";
+  let origin: unknown;
   try {
-    const parsed = JSON.parse(body) as { idToken?: unknown };
+    const parsed = JSON.parse(body) as { idToken?: unknown; origin?: unknown };
     if (typeof parsed.idToken === "string") idToken = parsed.idToken;
+    origin = parsed.origin;
   } catch {
     return Response.json({ error: "Formato no válido." }, { status: 400 });
   }
@@ -103,7 +105,7 @@ export async function POST(request: Request) {
   // Best effort, after billing binding so a just-paid account is not treated as free.
   if (accountCreated) {
     try {
-      const subscriber = await enrollAccount(env.DB, account);
+      const subscriber = await enrollAccount(env.DB, account, origin);
       if (subscriber) {
         await deliverWelcome(env as unknown as NewsletterEnvironment, (input, init) => fetch(input, init),
           new URL(request.url).origin, subscriber, "account");

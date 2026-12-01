@@ -12,6 +12,8 @@ import {
 import { recordPaddleCompletedPayment, upsertPaddleSubscription } from "../../../../../db/paddle-billing";
 import { authorizePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { verifyGuestPaddlePayment } from "../../../../guest-purchase-verification";
+import { dayPassPeriod, isPaddleDayPassCheckout, validPaddleDayPassTransaction } from "../../../../day-pass";
+import { grantDayPass } from "../../../../../db/day-pass";
 
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
 export const dynamic = "force-dynamic";
@@ -55,6 +57,13 @@ export async function POST(request: Request) {
 
   try {
     const transaction = await getPaddleTransaction(paddle, transactionId);
+    if (isPaddleDayPassCheckout(transaction)) {
+      if (!validPaddleDayPassTransaction(transaction, paddle, userId, "spanishcue_user_id")) {
+        return Response.json({ pending: true, accessConfirmed: false }, { status: 202 });
+      }
+      await grantDayPass(env.DB, { userId, transactionId, ...dayPassPeriod(transaction) });
+      return Response.json({ pending: false, accessConfirmed: true, dayPass: true }, { headers: { "cache-control": "private, no-store" } });
+    }
     if (transaction.status !== "completed" || !validatePaddleTransaction(transaction, paddle, userId)) {
       return Response.json({ pending: true, accessConfirmed: false }, { status: 202 });
     }

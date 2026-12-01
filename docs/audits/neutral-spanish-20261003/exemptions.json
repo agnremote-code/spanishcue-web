@@ -15654,6 +15654,60 @@
       "text": "tú · vos",
       "category": "regional-pedagogy",
       "reason": "Ale 2026-12-01: conjugation tables show vos next to tú (own row where the form differs, «tú · vos» where it is the same)."
+    },
+    {
+      "path": "app/practicar-conjugacion/VerbTrainer.tsx",
+      "text": "Vos",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/drill.ts",
+      "text": "sos",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/drill.ts",
+      "text": "andá",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/drill.ts",
+      "text": "vos",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/theory.ts",
+      "text": "Vos usa la misma forma que tú.",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/theory.ts",
+      "text": "Vos lleva el acento en la terminación y no cambia la raíz: hablás, tenés, podés, venís, pedís. Ser: vos sos.",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/theory.ts",
+      "text": "Vos usa la forma de tú: hablaste, tuviste. («Hablastes» es coloquial; no es la forma estándar.)",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/theory.ts",
+      "text": "Vos usa la forma de tú: has hablado.",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/theory.ts",
+      "text": "Vos: el infinitivo sin -r y con tilde: hablá, comé, viví, tené, decí. Ir: andá.",
+      "reason": "Entrenador de verbos: enseñanza explícita del voseo (tabla «vos», regla de formación y respuestas aceptadas para tú); la interfaz sigue en tú. Pedido de Ale 2026-12-01: teoría con conjugaciones incluido vos.",
+      "category": "regional-pedagogy"
     }
   ]
 }

@@ -24,10 +24,10 @@ export type DrillTense = { key: TenseKey; label: string; short: string; mood: Mo
 export const DRILL_TENSES: DrillTense[] = [
   { key: "presente", label: "Presente", short: "Presente", mood: "indicativo", pro: false },
   { key: "indefinido", label: "Pretérito indefinido", short: "Indefinido", mood: "indicativo", pro: false },
-  { key: "imperfecto", label: "Pretérito imperfecto", short: "Imperfecto", mood: "indicativo", pro: false },
-  { key: "futuro", label: "Futuro simple", short: "Futuro", mood: "indicativo", pro: false },
-  { key: "condicional", label: "Condicional simple", short: "Condicional", mood: "indicativo", pro: false },
-  { key: "perfecto", label: "Pretérito perfecto", short: "Perfecto", mood: "compuesto", pro: false },
+  { key: "imperfecto", label: "Pretérito imperfecto", short: "Imperfecto", mood: "indicativo", pro: true },
+  { key: "futuro", label: "Futuro simple", short: "Futuro", mood: "indicativo", pro: true },
+  { key: "condicional", label: "Condicional simple", short: "Condicional", mood: "indicativo", pro: true },
+  { key: "perfecto", label: "Pretérito perfecto", short: "Perfecto", mood: "compuesto", pro: true },
   { key: "pluscuamperfecto", label: "Pretérito pluscuamperfecto", short: "Pluscuamperfecto", mood: "compuesto", pro: true },
   { key: "futuroPerfecto", label: "Futuro compuesto", short: "Futuro compuesto", mood: "compuesto", pro: true },
   { key: "condicionalPerfecto", label: "Condicional compuesto", short: "Condicional comp.", mood: "compuesto", pro: true },
@@ -193,7 +193,39 @@ export function expectedForms(card: Card): string[] {
   const answers = [main];
   if (card.tense === "subjImperfecto") answers.push(tenses.subjImperfectoSe[card.person]);
   if (card.tense === "subjPluscuamperfecto") answers.push(main.replace(/^hubi([eé])ra/, "hubi$1se"));
+  // Voseo: for «tú», the vos form is right too (hablás, tenés, sos, hablá).
+  if (card.person === 1) answers.push(stripNo(vosForm(card.verb, card.tense)));
   return answers.filter((form, index, all) => form && all.indexOf(form) === index);
+}
+
+const STRESS: Record<string, string> = { a: "á", e: "é", i: "í" };
+/**
+ * The vos form (Río de la Plata and Central America). The present and the affirmative imperative
+ * have their own forms; every other tense uses the tú form (the -és subjunctive is colloquial).
+ */
+export function vosForm(verb: string, tense: TenseKey): string {
+  const tenses = tensesOf(verb);
+  if (tense === "presente") {
+    if (verb === "ser") return "sos";
+    return (tenses.presente[4] ?? "").replace(/áis$/, "ás").replace(/éis$/, "és").replace(/ais$/, "as").replace(/eis$/, "es");
+  }
+  if (tense === "imperativo") {
+    if (verb === "ir") return "andá";
+    const stem = verb.replace(/r$/, "");
+    return stem.replace(/[aei]$/, (vowel) => STRESS[vowel]);
+  }
+  return tenses[tense][1] ?? "";
+}
+
+/** The theory table: every person of the tense, with vos right after tú. */
+export function theoryRows(verb: string, tense: TenseKey, vosotros: boolean): { person: string; form: string; vos?: boolean }[] {
+  const forms = tensesOf(verb)[tense];
+  const rows: { person: string; form: string; vos?: boolean }[] = [];
+  for (const person of personsFor(tense, vosotros)) {
+    rows.push({ person: personLabel(tense, person), form: forms[person] });
+    if (person === 1) rows.push({ person: "vos", form: tense === "imperativoNegativo" ? `no ${stripNo(vosForm(verb, tense))}` : vosForm(verb, tense), vos: true });
+  }
+  return rows;
 }
 
 /** The whole row of the tense, for the feedback panel. */
@@ -225,6 +257,31 @@ export function checkAnswer(card: Card, typed: string, strictAccents: boolean): 
   const loose = answers.find((form) => plain(form) === plain(value));
   if (loose && value) return { verdict: "accent", expected: loose, counted: !strictAccents };
   return { verdict: "wrong", expected: answers[0], counted: false };
+}
+
+/**
+ * Spoken answers (Web Speech API). The recognizer hands back a few guesses, sometimes with the pronoun,
+ * a trailing word or a capital letter. Accents cannot be heard in writing (hablo / habló come out by
+ * context), so a spoken form with the right letters counts as right. Returns the guess that matched,
+ * or the first guess when none did.
+ */
+export function checkSpoken(card: Card, guesses: string[]): { result: Result; heard: string } {
+  const clean = guesses.map((guess) => guess.replace(/[,;:"«»]/g, " ").trim()).filter(Boolean);
+  const answers = expectedForms(card);
+  for (const guess of clean) {
+    const words = normalizeAnswer(guess, card.tense).split(" ").filter(Boolean);
+    // The whole phrase first, then every run of one to three words inside it.
+    const tries = [words.join(" ")];
+    for (let size = Math.min(3, words.length); size >= 1; size--) {
+      for (let from = 0; from + size <= words.length; from++) tries.push(words.slice(from, from + size).join(" "));
+    }
+    for (const attempt of tries) {
+      const value = normalizeAnswer(attempt, card.tense);
+      const hit = answers.find((form) => form === value) ?? answers.find((form) => value && plain(form) === plain(value));
+      if (hit) return { result: { verdict: "correct", expected: hit, counted: true }, heard: hit };
+    }
+  }
+  return { result: { verdict: "wrong", expected: answers[0], counted: false }, heard: clean[0] ?? "" };
 }
 
 /** Marks the letters of `expected` the student missed (simple common-prefix/suffix diff). */

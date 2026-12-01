@@ -10,6 +10,8 @@ import {
 } from "./paypal-server";
 import { getPurchaseClaim, recordVerifiedPurchase, type PurchaseClaim } from "../db/purchase-claims";
 import type { PaypalSubscription } from "./paypal-server";
+import { dayPassPeriod, isPaddleDayPassCheckout, validPaddleDayPassTransaction } from "./day-pass";
+import { DAY_PASS_CENTS } from "./promo-config";
 
 const seconds = (value: unknown) => {
   if (typeof value !== "string") return null;
@@ -29,6 +31,19 @@ export async function verifyGuestPaddlePayment(db: D1Database, paddle: PaddleRun
       (claim.providerPaymentId && claim.providerPaymentId !== transactionId && !claim.providerSubscriptionId)) return null;
   if (claim.amountCents === 1500 && claim.paidAt && claim.providerSubscriptionId) paddle = { ...paddle, legacyMonthly: true };
   const transaction = await getPaddleTransaction(paddle, transactionId);
+  if (isPaddleDayPassCheckout(transaction)) {
+    // Day pass: one payment, no subscription. The transaction id stands in for the subscription id.
+    if (!validPaddleDayPassTransaction(transaction, paddle, claim.claimId, "spanishcue_claim_id")) return null;
+    const customer = transaction.customer;
+    if (typeof customer?.email !== "string" || !customer.email) return null;
+    const period = dayPassPeriod(transaction);
+    return recordVerifiedPurchase(db, claim.claimId, "paddle", {
+      subscriptionId: transactionId, paymentId: transactionId,
+      customerId: typeof transaction.customer_id === "string" ? transaction.customer_id : null, email: customer.email,
+      amountCents: DAY_PASS_CENTS, currency: "USD", paidThrough: period.paidThrough, paidAt: period.paidAt,
+      eventId, providerStatus: "day_pass",
+    });
+  }
   if (!validatePaddleClaimTransaction(transaction, paddle, claim.claimId, claim.offerCode)) return null;
   const subscriptionId = typeof transaction.subscription_id === "string" ? transaction.subscription_id : "";
   if (!/^sub_[a-z0-9]{26}$/.test(subscriptionId)) return null;

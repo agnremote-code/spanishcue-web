@@ -3,6 +3,7 @@ import { useState, type FormEvent } from 'react';
 import { GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE, GIFT_POPUP_STORAGE_KEY } from './gift';
 import { promoWeekActive } from '../promo-config';
 import styles from './newsletter.module.css';
+import { signupOrigin } from '../marketing/signup-origin-client';
 
 function remember(value: string) {
   try { window.localStorage.setItem(GIFT_POPUP_STORAGE_KEY, value); } catch { /* private mode: the popup may ask again */ }
@@ -21,7 +22,7 @@ export function GiftSignupForm({ source, locale = 'es' }: { source: string; loca
       const response = await fetch('/api/newsletter', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ email: data.get('email'), consent: data.get('consent') === 'on', website: data.get('website'), source }),
+        body: JSON.stringify({ email: data.get('email'), consent: data.get('consent') === 'on', website: data.get('website'), source, origin: signupOrigin() }),
       });
       const body = await response.json().catch(() => ({})) as { message?: string };
       if (!response.ok) { setError((es && body.message) || (es ? 'No pudimos guardar tu email. Inténtalo de nuevo.' : 'We could not save your email. Please try again.')); setState('idle'); return; }

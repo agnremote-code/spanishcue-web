@@ -5,6 +5,8 @@ import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
 import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
 import { legalOperator } from "../../../legal/operator";
+import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
+import { annualPassOfferSource } from "../../../../db/day-pass";
 import { paddleAnnualReady, paddleConfig, paddleReady } from "../../../paddle-config";
 
 export const dynamic = "force-dynamic";
@@ -49,6 +51,15 @@ export async function GET(request: Request) {
         thenPriceUsd: DISCOUNT_10_THEN_CENTS / 100,
         // null: not signed in yet.
         eligible: userId ? !fullAccessFromHeaders(request.headers) : null,
+      },
+      // «Pase de un día · US$1»: card only, no account needed before paying.
+      dayPass: { cardAvailable: paddleCheckoutAvailable, priceUsd: DAY_PASS_CENTS / 100 },
+      // The year at US$88 after a pass: once, signed in, never subscribed before.
+      annualPass: {
+        cardAvailable: paddleCheckoutAvailable,
+        priceUsd: ANNUAL_PASS_CENTS / 100,
+        thenPriceUsd: ANNUAL_PASS_THEN_CENTS / 100,
+        eligible: userId ? Boolean(await annualPassOfferSource(env.DB, userId)) : null,
       },
       priceUsd: 19.9,
       paypalPriceUsd: config.founderOffer.priceUsd,
