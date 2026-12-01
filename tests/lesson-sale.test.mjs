@@ -88,3 +88,8 @@ test('fichas never sell a class, and the table is prepared in both deploys', asy
   }
   assert.match(await readFile('drizzle/0021_lesson_purchases.sql', 'utf8'), /CREATE TABLE IF NOT EXISTS lesson_purchases/);
 });
+
+test('the purchase block and thank-you page ship public client chunks (no lesson content)', async () => {
+  const script = await readFile('scripts/protect-client-assets.mjs', 'utf8');
+  for (const file of ['app/acceso/LessonPurchase.tsx', 'app/clase-suelta/gracias/ThankYou.tsx']) assert.ok(script.includes(`"${file}"`), file);
+});
