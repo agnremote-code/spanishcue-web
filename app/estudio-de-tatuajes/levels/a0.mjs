@@ -409,7 +409,7 @@ export default {
       t("¿A qué hora termina tu día?", "What time does your day end?"),
       t("¿Qué parte de tu día es la mejor?", "What part of your day is the best?"),
       t("¿Qué cosa vieja guardas en casa?", "What old thing do you keep at home?"),
-      t("¿Qué escribes en tu agenda?", "What do you write in your diary?"),
+      t("¿Qué día de la semana es bueno para un tatuaje?", "Which day of the week is good for a tattoo?"),
       t("¿Qué haces después de un día largo?", "What do you do after a long day?"),
     ],
     words: [t("el despacho", "the office"), t("el libro de reservas", "the appointment book"), t("la máquina", "the machine"), t("cerrar", "to close"), t("la apuesta", "the bet")],

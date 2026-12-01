@@ -1320,10 +1320,6 @@
     },
     {
       "path": "app/estudio-de-tatuajes/invitados.mjs",
-      "text": "What plant do you have at home?"
-    },
-    {
-      "path": "app/estudio-de-tatuajes/invitados.mjs",
       "text": "Waitress at the Café Brújula"
     },
     {
@@ -3072,10 +3068,6 @@
     },
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
-      "text": "What do you write in your diary?"
-    },
-    {
-      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "What do you do after a long day?"
     },
     {
@@ -3489,6 +3481,14 @@
     {
       "path": "app/estudio-de-tatuajes/levels/a0.mjs",
       "text": "What bird do you like?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/invitados.mjs",
+      "text": "Who waters the plants in your building?"
+    },
+    {
+      "path": "app/estudio-de-tatuajes/levels/a0.mjs",
+      "text": "Which day of the week is good for a tattoo?"
     }
   ]
 }
