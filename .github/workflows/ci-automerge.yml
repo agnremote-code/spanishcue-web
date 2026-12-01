@@ -96,7 +96,9 @@ jobs:
           # and blinded the stale-lock check. While the lock is held, a waiter makes
           # one cheap read per 45 s and checks staleness only every 4th round.
           for attempt in $(seq 1 60); do
-            LOCK_SHA="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${LOCK_REF}" --jq '.object.sha' 2>/dev/null || true)"
+            # On 404 gh still prints the error body, so trust only a real SHA.
+            LOCK_SHA="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${LOCK_REF}" --jq '.object.sha' 2>/dev/null)" || LOCK_SHA=""
+            [[ "$LOCK_SHA" =~ ^[0-9a-f]{40}$ ]] || LOCK_SHA=""
             if [ -n "$LOCK_SHA" ]; then
               if [ $((attempt % 4)) = 0 ]; then
                 ACTIVE_RUNS="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${LOCK_SHA}&per_page=100" \
