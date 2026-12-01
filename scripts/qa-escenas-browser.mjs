@@ -1,6 +1,6 @@
 // Screenshots of the redesigned classic classes (app/clasicas-ui/escenas) without auth:
 // esbuild-bundles EscenaConversation with the class's real content and opens it in Chromium.
-// Usage: node scripts/qa-escenas-browser.mjs <slug> <escena> <outdir> [accent]
+// Usage: node scripts/qa-escenas-browser.mjs <slug> <escena> <formato> <outdir> [accent] [nivel]
 import { createRequire } from 'node:module';
 import { mkdirSync, writeFileSync, copyFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -8,12 +8,12 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { build } from 'esbuild';
 const repo = process.cwd();
-const [slug, escena, outArg, accent = '#7b2cff'] = process.argv.slice(2);
+const [slug, escena, formato, outArg, accent = '#7b2cff', nivel = 'B1'] = process.argv.slice(2);
 const out = resolve(outArg); const site = resolve(out, 'site'); mkdirSync(resolve(site, 'assets'), { recursive: true });
 await build({
   stdin: { contents: `import React from 'react';import{createRoot}from'react-dom/client';
 import E from './app/clasicas-ui/escenas/EscenaConversation';import{CONTENT}from'./app/${slug}/content/index.mjs';
-createRoot(document.getElementById('root')).render(<E meta={{slug:'${slug}',title:document.title,kicker:'Conversación',image:'/cover.webp',escena:'${escena}',accent:'${accent}'}} content={CONTENT}/>);`, resolveDir: repo, loader: 'tsx' },
+createRoot(document.getElementById('root')).render(<E meta={{slug:'${slug}',title:document.title,kicker:'Conversación',image:'/cover.webp',escena:'${escena}',formato:'${formato}',accent:'${accent}'}} content={CONTENT}/>);`, resolveDir: repo, loader: 'tsx' },
   bundle: true, format: 'esm', outdir: resolve(site, 'assets'), entryNames: 'app', jsx: 'automatic', define: { 'process.env.NODE_ENV': '"production"' },
   plugins: [{ name: 'link', setup(b) { b.onResolve({ filter: /^next\/link$/ }, () => ({ path: 'link', namespace: 'p' })); b.onLoad({ filter: /.*/, namespace: 'p' }, () => ({ contents: 'export default function Link({children,...p}){return <a {...p}>{children}</a>}', loader: 'jsx', resolveDir: repo })); } }],
 });
@@ -29,14 +29,19 @@ const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODUL
 const browser = await chromium.launch();
 const shot = async (name, w, h, act) => {
   const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
-  await page.goto(`http://localhost:${port}/?nivel=B1`); await page.waitForTimeout(1500);
+  await page.goto(`http://localhost:${port}/?nivel=${nivel}`); await page.waitForTimeout(1500);
   if (act) await act(page); await page.waitForTimeout(700);
   await page.screenshot({ path: resolve(out, `${slug}-${name}.png`) }); await page.close();
 };
+const toGame = (p) => p.locator('#es-juego').evaluate((e) => window.scrollTo(0, e.offsetTop - 72));
 await shot('hero', 1440, 900);
-await shot('topico', 1440, 900, async (p) => { await p.getByRole('tab', { name: /Tópicos/ }).click(); await p.locator('#es-modo').evaluate((e) => window.scrollTo(0, e.offsetTop - 64)); await p.getByRole('button', { name: /Empezar/ }).click(); await p.waitForTimeout(2600); });
-await shot('ideas', 1440, 900, async (p) => { await p.locator('#es-modo').evaluate((e) => window.scrollTo(0, e.offsetTop - 64)); await p.getByRole('button', { name: /Ver ideas/ }).click(); await p.locator('.es-ideas').evaluate((e) => e.scrollIntoView({ block: 'end' })); });
-await shot('preguntas', 1440, 900, async (p) => { await p.getByRole('tab', { name: /Preguntas/ }).click(); await p.locator('#es-modo').evaluate((e) => window.scrollTo(0, e.offsetTop - 64)); await p.locator('.es-qs button').nth(1).click(); });
-await shot('movil', 390, 844, async (p) => { await p.locator('#es-modo').evaluate((e) => window.scrollTo(0, e.offsetTop)); });
+await shot('juego', 1440, 900, toGame);
+await shot('pregunta', 1440, 900, async (p) => {
+  await toGame(p);
+  if (formato === 'ruleta') { await p.locator('.es-spin').click(); await p.waitForTimeout(4600); }
+  else if (formato === 'cartas') { await p.locator('.es-carta').nth(2).click(); }
+  else { await p.getByRole('button', { name: /A hablar/ }).last().click(); await p.waitForTimeout(2200); }
+});
+await shot('movil', 390, 844, toGame);
 await browser.close(); server.close();
 console.log('ok', out);
