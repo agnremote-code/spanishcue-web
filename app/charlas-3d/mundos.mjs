@@ -178,6 +178,21 @@ export const CASTS = {
     r('Una bióloga con lupa', 'Estudia unos insectos que brillan.', ['animales', 'trabajo']),
     r('Un caminante perdido', 'Busca el camino desde hace horas.', ['miedo', 'aventura']),
   ],
+  // La vendimia: the pickers, the neighbours and the family of Bodega Tres Lunas without a scene of their own.
+  vendimia: [
+    r('Una vendimiadora con las manos moradas', 'Se limpia las manos en el pantalón y sigue cortando.', ['trabajo', 'naturaleza']),
+    r('Un temporero que canta entre las cepas', 'Canta una canción de su país y otros le hacen los coros.', ['trabajo', 'viaje']),
+    r('Un señor que lleva cajas al remolque', 'Lleva dos cajas llenas a la vez y no quiere ayuda.', ['trabajo', 'salud']),
+    r('Una chica que busca sombra', 'Se sienta un minuto bajo la pérgola con una botella de agua.', ['salud', 'tiempo']),
+    r('Un abuelo que prueba el mosto', 'Moja un dedo en el mosto y cierra los ojos.', ['comida', 'historia']),
+    r('Una vecina que trae empanadas', 'Trae una bandeja tapada con un paño: «Para quien tenga hambre».', ['comida', 'familia']),
+    r('Un vendimiador que mira las nubes', 'Señala la sierra: «Esa nube no me gusta nada».', ['naturaleza', 'miedo']),
+    r('Una estudiante en su primera vendimia', 'Tiene una tirita en cada dedo y una sonrisa enorme.', ['trabajo', 'aventura']),
+    r('Un comensal de la mesa larga', 'Te sirve un poco de vino sin preguntar.', ['comida', 'fiesta']),
+    r('Una mujer que hace fotos con el móvil', 'Fotografía los racimos como si fueran joyas.', ['arte', 'tecnologia']),
+    r('Un niño que corre entre las hileras', 'Lleva un racimo en cada mano y la cara manchada.', ['infancia', 'juego']),
+    r('Un temporero que habla con su familia', 'Habla por el móvil en voz baja, de espaldas a todos.', ['familia', 'viaje']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),
