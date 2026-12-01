@@ -252,7 +252,7 @@ import { lesson as g549 } from './lessons/g549';
 import type { LiveLesson } from './types';
 import g46English from './english/g46.json';
 
-/** EN help for A0–A1 classes: every Spanish line of the class, keyed by its exact text. */
+/** EN help for beginner classes: every Spanish line of the class, keyed by its exact text. */
 const englishHelp: Record<number, Record<string, string>> = { 46: g46English };
 const withEnglish = (lesson: LiveLesson): LiveLesson => englishHelp[lesson.id] ? { ...lesson, english: englishHelp[lesson.id] } : lesson;
 
