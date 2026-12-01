@@ -4,6 +4,40 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
+## Semana 5 · 2026-11-30 · Tinta Brava (286) y La vendimia (287)
+
+- **El chequeo de longitud solo ponía piso**: con «la más corta ≥ 25 %» los
+  creadores optimizaron hacia el otro lado y la respuesta correcta era la
+  más corta en el 57–65 % de A0 (distractores inflados al lado de una clave
+  pelada). Otra pista igual de fuerte: en A0–B1 la opción con coma nunca era
+  la correcta. Ahora hay techo (más corta ≤ 40 %, `SHORTEST_KEYS`) y la
+  opción con coma tiene que ser la clave el 25–45 % de las veces.
+  Distractores con la misma forma que la clave.
+- **Regalar la respuesta con una palabra**: comparar la opción entera con el
+  título no alcanza («El pato con botas» → «Un pato pequeño…»). El check mira
+  cada palabra de contenido de 4+ letras que solo tiene la clave contra
+  título, contexto y pregunta. Pendiente: que también empareje plurales
+  («Nombres en la piel» / «nombre»).
+- **Presente forzado en A0/A1 otra vez** («Nos conocemos aquí», «una empresa
+  compra mi viña en 1951»). Fórmulas fijas de pasado glosadas en A1.
+  El guard neutro marca «perdí» como voseo: falso positivo a corregir.
+- **Reloj en el texto**: «Son las once y media» con el HUD en 08:15. Check
+  `clockProblems()`: toda hora dicha en escena o escucha a ≤ 15 min de su
+  círculo (Tinta Brava usa 5 min).
+- **Tabla de hechos sin lógica interna**: la apuesta de fútbol de Tinta Brava
+  cambiaba de equipo según el nivel, y la propia tabla era imposible. Al
+  escribir la tabla, leerla como historia antes de repartirla en niveles.
+- **C1 de ensayo**: unas 20 preguntas por clase sin «tú» («¿Qué se pierde
+  cuando una empresa familiar…?»). La regla A (personal) vale también en C1.
+- **Merge de la segunda clase**: git colapsa en silencio los contadores que
+  las dos ramas subieron igual (level-cleanup, rendered-html). Comparar a
+  mano qué cambió cada rama y sumar los dos; encadenar los reverts de
+  catalog-additions (la última clase revierte primero). Además, las
+  preguntas de la segunda clase pueden chocar con la primera en el auditor
+  (1087 > 1085): reescribirlas en la segunda.
+- **Portadas**: Canva sin crédito y la Mac apagada: las dos clases salieron
+  con portada provisional y la ilustración va en un PR aparte.
+
 ## Semana 4 · 2026-11-23 · Lluvia de estrellas (263) y Objetos perdidos (264)
 
 - **Los chequeos de la semana 3 funcionaron**: ninguna clase volvió a meter
