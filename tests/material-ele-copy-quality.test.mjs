@@ -198,3 +198,51 @@ test('the guide sentence on three free classes per level names every level that 
  assert.ok(texts.length>=1,'the sentence exists');
  for(const t of texts)for(const level of ['A1','A2','B1','B2','C1','C2']){const named=t.includes(`[${level}](/material-ele/${level.toLowerCase()})`);if(named)assert.ok(freeGrammarAt(level)>=3,`guide names ${level}, which has only ${freeGrammarAt(level)} free grammar classes`);if(freeGrammarAt(level)>=3)assert.match(t,new RegExp(`\\[${level}\\]\\(/material-ele/${level.toLowerCase()}\\)`),`guide omits ${level}`);}
 });
+
+// NB4 (Sofia, 2026-11-24): the order test above is a denylist. This one is an allowlist: every level-page
+// list intro must be one of the sentences below, each checked against what the page actually renders.
+// A new wording has to be added here with the reason it is true.
+test('level-page list intros are approved sentences that match the list',()=>{
+ const approved=new Map([
+  // The cards put free classes first (app/growth/lessons.ts lessonCards) and show level, category and duration (EleLessonGrid).
+  ['Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.freeCount>0],
+  ['Cada tarjeta indica el nivel, el tipo de clase y la duración.',(p)=>p.freeCount===0],
+  ['Cada tarjeta indica el nivel y la duración de la clase; dentro del formato, cada clase cambia la situación y el léxico.',(p)=>p.group==='formatos'],
+  // These two describe the steps inside each class, not the order of the list.
+  ['Primero el modelo y las fórmulas, después la práctica guiada y al final la escena donde hay que usarlas.',(p)=>p.group==='funciones'],
+  ['Primero el recorrido y la escucha, después la conversación comparada con la vida del alumno.',(p)=>p.group==='cultura'],
+ ]);
+ for(const p of m.temaLevelPages){
+  const ok=approved.get(p.order);
+  assert.ok(ok,`${p.path}: list intro not on the allowlist: ${p.order}`);
+  assert.ok(ok(p),`${p.path}: list intro does not fit this page: ${p.order}`);
+  // The claim «free first» must hold for the ids the page lists.
+  const free=p.lessonIds.map((id)=>m.isFreeLesson(id));
+  assert.ok(free.indexOf(false)===-1||free.lastIndexOf(true)<free.indexOf(false),`${p.path}: a PRO class is listed before a free one`);
+ }
+});
+
+// NB1 (Sofia, 2026-11-24): «Con la primera de la lista» and «En el orden del curso» claimed an order the list
+// does not follow (free first, then catalog order; only some classes carry a curriculum order).
+test('level pages give a reason to pick a class that is not a list position or a course order',()=>{
+ for(const p of m.temaLevelPages){
+  const text=[p.order,p.description,copyOf(p)].join('\n');
+  assert.doesNotMatch(text,/primera de la lista|orden del curso|ordenadas de lo regular/,p.path);
+ }
+});
+
+// NB2 (Sofia, 2026-11-24): vocabulary topics also list grammar and phonetics classes, so the intro may say
+// «Cada una mete el léxico en una escena» only when every listed class is a scene class.
+test('vocabulary level intros call only scene classes scenes',()=>{
+ const byId=new Map(m.lessonsForTest.map((l)=>[l.id,l]));
+ const scene=new Set(['Conversación','Escucha','Vocabulario']);
+ let mixed=0;
+ for(const p of m.temaLevelPages.filter((p)=>p.group==='vocabulario')){
+  const others=p.lessonIds.filter((id)=>!scene.has(byId.get(id).category)).length;
+  if(others===0){assert.match(p.intro,/Cada una mete el léxico/,p.path);continue;}
+  mixed++;
+  assert.doesNotMatch(p.intro,/Cada una|En cada clase/,p.path);
+  assert.match(p.intro,others===1?/la otra es una clase de /:/las otras \S+ son clases de /,p.path);
+ }
+ assert.ok(mixed>0,'no vocabulary page lists a non-scene class');
+});

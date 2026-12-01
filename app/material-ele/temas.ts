@@ -281,13 +281,33 @@ const levelSlugs = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const levelWords: Record<string, string> = { A1: "principiantes", A2: "nivel básico", B1: "nivel intermedio", B2: "intermedio alto", C1: "nivel avanzado", C2: "nivel de maestría" };
 /** The level as it reads after «N clases» in a heading. */
 const levelPhrase: Record<string, string> = { A1: "para principiantes", A2: "de nivel básico", B1: "de nivel intermedio", B2: "de nivel intermedio alto", C1: "de nivel avanzado", C2: "de nivel de maestría" };
-type LevelCopy = { where: (topic: string) => string; order: string; faqLead?: string; faqStart: string; descTail: string; shortTail: string };
+type LevelCopy = { where: (topic: string, items: Lesson[]) => string; order: string; faqLead: string; faqStart: string; descTail: string; shortTail: string };
+/** Lesson categories whose classes put vocabulary inside a scene with a closing oral task (NB2, 2026-12-01). */
+const sceneCategories = new Set(["Conversación", "Escucha", "Vocabulario"]);
+const countWords = ["", "una", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez"];
+const countWord = (n: number) => countWords[n] ?? String(n);
+/** Vocabulary topics also list grammar and phonetics classes. The intro describes the scene classes as scenes
+ *  and names the others by type, so no sentence claims every class is a scene (Sofia NB2, 2026-11-24). */
+function vocabularyWhere(topic: string, items: Lesson[]): string {
+  const scene = items.filter((lesson) => sceneCategories.has(lesson.category)).length;
+  const scenePart = `meten el léxico en una escena real, con audio y contexto, y terminan con una tarea oral en la que el alumno necesita el léxico de ${topic} para decir lo que quiere decir`;
+  if (scene === items.length) return `Cada una ${scenePart.replace("meten", "mete").replace("terminan", "termina")}.`;
+  const others = items.filter((lesson) => !sceneCategories.has(lesson.category));
+  const types = uniq(others.map((lesson) => lesson.category.toLowerCase()));
+  const typeList = types.length > 1 ? `${types.slice(0, -1).join(", ")} y ${types[types.length - 1]}` : types[0];
+  const rest = others.length === 1 ? `la otra es una clase de ${typeList}` : `las otras ${countWord(others.length)} son clases de ${typeList}`;
+  if (scene === 0) return `Son clases de ${typeList}, con la regla primero y práctica con corrección.`;
+  const lead = scene === 1 ? `Una de ellas ${scenePart.replace("meten", "mete").replace("terminan", "termina")}` : `${countWord(scene).replace(/^./, (c) => c.toUpperCase())} de ellas ${scenePart}`;
+  return `${lead}; ${rest}.`;
+}
+/** The list puts free classes first (`lessonCards`), so a page with a free class may say so; a page without one drops the sentence. */
+const FREE_FIRST = "Las clases gratis aparecen primero. ";
 /** How each group's classes are described on a level page: a grammar page talks about rules, a vocabulary page about scenes, a function page about acts of speech, a culture page about places. */
 const levelCopy: Record<TemaGroupId, LevelCopy> = {
-  gramatica: { where: (topic) => `Cada una abre en una pantalla para compartir, con la regla primero, práctica con corrección y una tarea de conversación en la que el alumno necesita ${topic} para decir lo que quiere decir.`, order: "En el orden del curso: primero la forma regular, después las irregularidades y el uso.", faqStart: "las clases están en el orden del curso de gramática de SpanishCue, de lo regular a lo irregular y de la forma al uso", descTail: "ordenadas de lo regular a lo irregular", shortTail: "teoría, práctica y conversación" },
-  vocabulario: { where: (topic) => `Cada una mete el léxico en una escena real, con audio y contexto, y termina con una tarea oral en la que el alumno necesita el léxico de ${topic} para decir lo que quiere decir.`, order: "En cada clase, primero se reconoce el léxico dentro de la escena y después se usa en una tarea oral.", faqLead: "Con la escena que más se acerque a la vida de tu grupo", faqStart: "cada clase pasa de reconocer el léxico dentro de la escena a usarlo en una tarea oral", descTail: "dentro de situaciones reales, con audio y tarea oral", shortTail: "escenas reales, audio y tarea oral" },
-  funciones: { where: (topic) => `Cada una muestra un modelo, practica las fórmulas con corrección y cierra con una escena en la que la única salida es ${topic}.`, order: "Primero el modelo y las fórmulas, después la práctica guiada y al final la escena donde hay que usarlas.", faqStart: "las clases van del modelo a la práctica guiada y de ahí a la tarea real, con la gramática que cada función necesita", descTail: "con modelo, práctica guiada y tarea real", shortTail: "modelo, práctica guiada y tarea real" },
-  cultura: { where: () => "Cada una lleva al alumno a un lugar que se recorre hablando, con escuchas por zona y preguntas sobre su propia vida.", order: "Primero el recorrido y la escucha, después la conversación comparada con la vida del alumno.", faqStart: "las clases van del recorrido y la escucha a la conversación, y cada país o tema suma acentos y registros nuevos", descTail: "con recorrido, escuchas por zona y conversación", shortTail: "recorrido, escucha y conversación" },
+  gramatica: { where: (topic) => `Cada una abre en una pantalla para compartir, con la regla primero, práctica con corrección y una tarea de conversación en la que el alumno necesita ${topic} para decir lo que quiere decir.`, order: "Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.", faqLead: "Con la que trabaje lo que tu grupo necesita ahora", faqStart: "el título de cada clase dice qué parte del tema enseña", descTail: "listas para compartir en pantalla", shortTail: "teoría, práctica y conversación" },
+  vocabulario: { where: vocabularyWhere, order: "Las clases gratis aparecen primero. Cada tarjeta indica el nivel, el tipo de clase y la duración.", faqLead: "Con la escena que más se acerque a la vida de tu grupo", faqStart: "en cada escena, el alumno reconoce primero el léxico y después lo usa en una tarea oral", descTail: "dentro de situaciones reales, con audio y tarea oral", shortTail: "escenas reales, audio y tarea oral" },
+  funciones: { where: (topic) => `Cada una muestra un modelo, practica las fórmulas con corrección y cierra con una escena en la que la única salida es ${topic}.`, order: "Primero el modelo y las fórmulas, después la práctica guiada y al final la escena donde hay que usarlas.", faqLead: "Con la situación que tu grupo vaya a necesitar antes", faqStart: "las clases van del modelo a la práctica guiada y de ahí a la tarea real, con la gramática que cada función necesita", descTail: "con modelo, práctica guiada y tarea real", shortTail: "modelo, práctica guiada y tarea real" },
+  cultura: { where: () => "Cada una lleva al alumno a un lugar que se recorre hablando, con escuchas por zona y preguntas sobre su propia vida.", order: "Primero el recorrido y la escucha, después la conversación comparada con la vida del alumno.", faqLead: "Con el lugar o el tema que más interese a tu grupo", faqStart: "las clases van del recorrido y la escucha a la conversación, y cada país o tema suma acentos y registros nuevos", descTail: "con recorrido, escuchas por zona y conversación", shortTail: "recorrido, escucha y conversación" },
   formatos: { where: () => "Cada una usa este formato con la exigencia del nivel: la misma mecánica pide más lengua a medida que el alumno sube, y en todas tiene que hablar.", order: "Cada tarjeta indica el nivel y la duración de la clase; dentro del formato, cada clase cambia la situación y el léxico.", faqLead: "Con la que encaje en el tiempo de tu clase", faqStart: "la duración de cada clase aparece en su tarjeta, y dentro del formato cada clase cambia la situación y el léxico", descTail: "con la mecánica del formato y conversación final", shortTail: "mecánica del formato y conversación final" },
 };
 /** Search-facing title and description for the level pages that Search Console
@@ -328,8 +348,8 @@ function buildLevelPage(tema: TemaPage, level: string): TemaLevelPage | null {
   const seoDescription = seo?.description(level, ids.length);
   return {
     group: tema.group, parent: tema.parent, slug: tema.slug, level, path: `${tema.path}/${level.toLowerCase()}`, name: tema.name, tema,
-    h1: `${tema.name} en ${level}: ${ids.length} clases ${levelPhrase[level]}`, title: seoTitle && seoTitle.length <= 78 ? seoTitle : title, description: seoDescription && seoDescription.length >= 110 && seoDescription.length <= 165 ? seoDescription : description, order: copy.order,
-    intro: `En ${level}, el tema «${tema.name}» se trabaja en ${ids.length} clases: ${titles}${ids.length > 3 ? " y más" : ""}. ${copy.where(lower)}`,
+    h1: `${tema.name} en ${level}: ${ids.length} clases ${levelPhrase[level]}`, title: seoTitle && seoTitle.length <= 78 ? seoTitle : title, description: seoDescription && seoDescription.length >= 110 && seoDescription.length <= 165 ? seoDescription : description, order: freeCount ? copy.order : copy.order.replace(FREE_FIRST, ""),
+    intro: `En ${level}, el tema «${tema.name}» se trabaja en ${ids.length} clases: ${titles}${ids.length > 3 ? " y más" : ""}. ${copy.where(lower, items)}`,
     lessonIds: ids, freeCount,
     // BOARD-DECISION-007 H1: goals and prompts come only from classes written for this one level.
     // A class written for several levels (the multi-level worlds) carries generic copy that would show
@@ -339,7 +359,7 @@ function buildLevelPage(tema: TemaPage, level: string): TemaLevelPage | null {
     speaking: uniq(singleLevel.flatMap((lesson) => lesson.speaking).filter(Boolean)).slice(0, 8),
     faq: [
       { question: `¿Qué parte de ${lower} corresponde a ${level}?`, answer: `La que enseñan estas ${ids.length} clases, alineadas con el MCER y el PCIC para ${level}: ${items.map((lesson) => lesson.title.replace(/: .*$/, "")).join("; ")}.` },
-      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead ?? "Con la primera de la lista"}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} sin registro.` : "Para ver cómo funciona una clase completa, abre una clase gratis de este nivel en Material ELE por nivel."}` },
+      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} sin registro.` : "Para ver cómo funciona una clase completa, abre una clase gratis de este nivel en Material ELE por nivel."}` },
       { question: `¿Hay ${lower} en otros niveles?`, answer: `Sí: la página de ${lower} reúne todas las clases del tema, de ${tema.levels[0]} a ${tema.levels[tema.levels.length - 1]}, y enlaza cada nivel.` },
     ],
   };
