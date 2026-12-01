@@ -126,6 +126,7 @@ export const lesson: LiveLesson = {
             ['haz (hacer)', '**hazlo**', '**házmelo**'],
             ['pon (poner)', '**ponlo**', '**pónmelo**'],
             ['ten (tener)', '**tenlo** a mano', '**ténmelo** listo'],
+            ['vos: decí · hacé · poné · tené', '**decime** · **hacelo** · **ponelo** · **tenelo**', '**decímelo** · **hacémelo** · **ponémelo** · **tenémelo**'],
             ['usted: diga · ponga', '**dígame** · **póngalo**', '**dígamelo** · **póngamelo**'],
             ['usted: siéntese · ustedes: siéntense', 'siéntese aquí', 'díganmelo (ustedes)'],
           ], note: 'Imperativo de una sílaba + un pronombre: dos sílabas, sin tilde (dime, hazlo, ponlo). Con dos pronombres: esdrújula, con tilde (dímelo, házmelo). Las formas de usted ya son llanas (diga, ponga): con un pronombre, tilde (dígame, póngalo).' },

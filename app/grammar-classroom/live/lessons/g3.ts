@@ -93,6 +93,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Presente regular: hablar, comer, vivir', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'hablo', 'como', 'vivo'],
             ['tú', '[[hablas|orange]]', '[[comes|orange]]', '[[vives|orange]]'],
+            ['vos', '[[hablás|orange]]', '[[comés|orange]]', '[[vivís|orange]]'],
             ['**vos**', '[[hablás|blue]]', '[[comés|teal]]', '[[vivís|violet]]'],
             ['él / ella / usted', 'habla', 'come', 'vive'],
             ['nosotros / nosotras', 'hablamos', 'comemos', 'vivimos'],

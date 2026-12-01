@@ -101,7 +101,7 @@ export const a2w04: Module = {
           head: ["Persona", "soler", "Ejemplo"],
           rows: [
             ["yo", "solía", "solía estudiar de noche"],
-            ["tú", "solías", "solías llegar tarde"],
+            ["tú · vos", "solías", "solías llegar tarde"],
             ["él, ella, usted", "solía", "solía cantar en el coro"],
             ["nosotros, nosotras", "solíamos", "solíamos ir al cine"],
             ["vosotros, vosotras", "solíais", "solíais jugar al ajedrez"],

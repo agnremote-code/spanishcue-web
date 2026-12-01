@@ -59,7 +59,7 @@ export const lesson: LiveLesson = {
               { es: '[[Me parece bien que vengas|teal]] con nosotros.', en: 'I think it’s good that you’re coming with us.' },
             ],
             note: '**Hace falta que** = es necesario que: «Hace falta que alguien lleve el botiquín» (someone needs to bring the first-aid kit).' },
-          { kind: 'table', title: 'Recuerda las formas · Remember the forms (clase 088)', head: ['Infinitivo', 'tú', 'él / ella / usted', 'nosotros', 'ellos / ustedes'], rows: [
+          { kind: 'table', title: 'Recuerda las formas · Remember the forms (clase 088)', head: ['Infinitivo', 'tú · vos', 'él / ella / usted', 'nosotros', 'ellos / ustedes'], rows: [
             ['llevar', 'lleves', 'lleve', 'llevemos', '**lleven**'],
             ['traer (traigo)', 'traigas', 'traiga', 'traigamos', '**traigan**'],
             ['salir (salgo)', 'salgas', 'salga', '**salgamos**', 'salgan'],

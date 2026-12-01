@@ -59,7 +59,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Formas regulares', head: ['', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**había** habl**ado**', '**había** com**ido**', '**había** viv**ido**'],
-            ['tú', '**habías** habl**ado**', '**habías** com**ido**', '**habías** viv**ido**'],
+            ['tú · vos', '**habías** habl**ado**', '**habías** com**ido**', '**habías** viv**ido**'],
             ['él / ella / usted', '**había** habl**ado**', '**había** com**ido**', '**había** viv**ido**'],
             ['nosotros / nosotras', '**habíamos** habl**ado**', '**habíamos** com**ido**', '**habíamos** viv**ido**'],
             ['vosotros / vosotras', '**habíais** habl**ado**', '**habíais** com**ido**', '**habíais** viv**ido**'],

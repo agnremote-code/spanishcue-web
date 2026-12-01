@@ -35,7 +35,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Lean la tabla por filas; tu alumno forma una frase con cada persona sobre la próxima semana.', self: 'Lee la tabla y fíjate en qué parte cambia con la persona. Después di una frase con «yo» y otra con «nosotros».' } },
           { kind: 'table', title: 'Futuro de «haber» + participio', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**habré** hablado', '**habré** comido', '**habré** vivido'],
-            ['tú', '**habrás** hablado', '**habrás** comido', '**habrás** vivido'],
+            ['tú · vos', '**habrás** hablado', '**habrás** comido', '**habrás** vivido'],
             ['él / ella / usted', '**habrá** hablado', '**habrá** comido', '**habrá** vivido'],
             ['nosotros / nosotras', '**habremos** hablado', '**habremos** comido', '**habremos** vivido'],
             ['vosotros / vosotras', '**habréis** hablado', '**habréis** comido', '**habréis** vivido'],

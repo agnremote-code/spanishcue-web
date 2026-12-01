@@ -70,7 +70,7 @@ export const lesson: LiveLesson = {
             note: 'Ser, estar e ir son **regulares** en futuro: seré, estaré, iré.' },
           { kind: 'table', title: 'Futuro simple regular · Regular future', head: ['Persona', 'llamar', 'comer', 'abrir'], rows: [
             ['yo', 'llamar**é**', 'comer**é**', 'abrir**é**'],
-            ['tú', 'llamar**ás**', 'comer**ás**', 'abrir**ás**'],
+            ['tú · vos', 'llamar**ás**', 'comer**ás**', 'abrir**ás**'],
             ['él, ella, usted', 'llamar**á**', 'comer**á**', 'abrir**á**'],
             ['nosotros, nosotras', 'llamar**emos**', 'comer**emos**', 'abrir**emos**'],
             ['vosotros, vosotras (España)', 'llamar**éis**', 'comer**éis**', 'abrir**éis**'],

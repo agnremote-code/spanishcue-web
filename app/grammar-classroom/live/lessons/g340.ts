@@ -63,6 +63,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Las formas · All the people', head: ['Persona', 'querer', 'poder', 'tener que', '+ infinitivo'], rows: [
             ['yo', '**quiero**', '**puedo**', '**tengo que**', 'viajar'],
             ['tú', '**quieres**', '**puedes**', '**tienes que**', 'viajar'],
+            ['vos', '**querés**', '**podés**', '**tenés que**', 'viajar'],
             ['él · ella · usted', '**quiere**', '**puede**', '**tiene que**', 'viajar'],
             ['nosotros · nosotras', '**queremos**', '**podemos**', '**tenemos que**', 'viajar'],
             ['vosotros · vosotras (España)', 'queréis', 'podéis', 'tenéis que', 'viajar'],

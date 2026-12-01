@@ -86,6 +86,7 @@ export const a1w01: Module = {
           rows: [
             ["yo", "soy", "estoy"],
             ["tú", "eres", "estás"],
+            ["vos (Río de la Plata, Centroamérica)", "sos", "estás"],
             ["él, ella, usted", "es", "está"],
             ["nosotros, nosotras", "somos", "estamos"],
             ["vosotros, vosotras", "sois", "estáis"],
