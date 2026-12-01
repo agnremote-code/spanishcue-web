@@ -28,7 +28,7 @@
   text-align: left;
   container-type: inline-size;
 }
-.vt-app button { font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.vt-app button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .vt-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .vt-panel {
@@ -259,3 +259,74 @@
   .vt-answer input, .vt-mic { min-height: 56px; height: 56px; }
   .vt-mic { width: 56px; }
 }
+
+/* Theory: a bottom sheet with the whole tense (vos included), when it is used and how it is formed */
+.vt-theory-btn {
+  position: absolute; top: 16px; right: 16px; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 0 12px; border: 0; border-radius: 12px; background: var(--vt-soft); color: var(--vt-ink);
+  font-size: 13px; font-weight: 700; transition: background .18s, transform .18s;
+}
+.vt-theory-btn:hover { background: color-mix(in srgb, var(--vt-c) 12%, #fff); color: var(--vt-c); }
+.vt-theory-btn:active { transform: scale(.95); }
+.vt-sheet-wrap {
+  position: fixed; inset: 0; z-index: 1000; display: flex; align-items: flex-end; justify-content: center;
+  background: rgba(11, 27, 54, .45); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+  animation: vt-fade .2s ease both;
+}
+.vt-sheet {
+  --vt-c: var(--vt-indicativo);
+  position: relative; width: min(100%, 560px); max-height: 88vh; overflow-y: auto; box-sizing: border-box;
+  padding: 14px 22px calc(22px + env(safe-area-inset-bottom)); border-radius: 26px 26px 0 0; background: #fff;
+  box-shadow: 0 -20px 60px -20px rgba(11, 27, 54, .45); animation: vt-up .32s cubic-bezier(.2, .9, .3, 1) both;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "SF Pro Text", "Segoe UI", Roboto, sans-serif; color: var(--vt-ink); text-align: left;
+}
+.vt-sheet[data-mood="compuesto"] { --vt-c: var(--vt-compuesto); }
+.vt-sheet[data-mood="subjuntivo"] { --vt-c: var(--vt-subjuntivo); }
+.vt-sheet[data-mood="imperativo"] { --vt-c: var(--vt-imperativo); }
+.vt-sheet-grip { width: 40px; height: 5px; margin: 0 auto 12px; border-radius: 99px; background: #d5dce7; }
+.vt-sheet-close { position: absolute; top: 14px; right: 16px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--vt-soft); color: var(--vt-ink); font-size: 20px; line-height: 1; cursor: pointer; }
+.vt-sheet-kicker { margin: 0 0 4px; color: var(--vt-c); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.vt-theory-table { width: 100%; margin: 12px 0 4px; border-collapse: separate; border-spacing: 0; border-radius: 16px; overflow: hidden; background: var(--vt-soft); font-size: 16px; }
+.vt-theory-table caption { caption-side: top; padding: 0 0 8px; text-align: left; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+.vt-theory-table th { width: 46%; padding: 9px 14px; color: var(--vt-muted); font-weight: 600; text-align: right; }
+.vt-theory-table td { padding: 9px 14px 9px 4px; font-weight: 700; }
+.vt-theory-table tr + tr th, .vt-theory-table tr + tr td { border-top: 1px solid #e6ecf4; }
+.vt-theory-table tr[data-vos] th, .vt-theory-table tr[data-vos] td { background: color-mix(in srgb, var(--vt-c) 10%, #fff); color: var(--vt-c); }
+.vt-theory-p { margin: 0; font-size: 15px; line-height: 1.55; color: #334155; }
+.vt-endings { display: grid; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+.vt-endings li { padding: 8px 12px; border-radius: 12px; background: var(--vt-soft); font-size: 14px; font-weight: 600; }
+.vt-theory-vos { margin: 16px 0 0; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--vt-c) 8%, #fff); font-size: 14px; line-height: 1.5; }
+.vt-theory-vos b { margin-right: 6px; color: var(--vt-c); }
+.vt-sheet-back { width: 100%; margin-top: 18px; }
+@keyframes vt-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes vt-up { from { transform: translateY(40px); opacity: .4; } to { transform: none; opacity: 1; } }
+@media (min-width: 700px) {
+  .vt-sheet-wrap { align-items: center; }
+  .vt-sheet { border-radius: 26px; }
+  .vt-sheet-grip { display: none; }
+}
+@media (max-width: 560px) {
+  .vt-theory-btn { top: 12px; right: 12px; }
+  .vt-card { padding-top: 56px; }
+}
+
+.vt-sheet-wrap {
+  --vt-blue: #087eff;
+  --vt-blue-dark: #0552b6;
+  --vt-ink: #0b1b36;
+  --vt-muted: #64748b;
+  --vt-line: #e3e9f2;
+  --vt-soft: #f3f6fb;
+  --vt-card: #ffffff;
+  --vt-ok: #12a150;
+  --vt-ok-soft: #e7f8ee;
+  --vt-bad: #e5484d;
+  --vt-bad-soft: #fdecec;
+  --vt-indicativo: #087eff;
+  --vt-compuesto: #0ea5a4;
+  --vt-subjuntivo: #7c5cff;
+  --vt-imperativo: #f2555a;
+  --vt-radius: 22px;
+}
+.vt-sheet-wrap button { font: inherit; }
+@media (prefers-reduced-motion: reduce) { .vt-sheet-wrap, .vt-sheet { animation: none !important; } }

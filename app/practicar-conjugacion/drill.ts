@@ -193,7 +193,39 @@ export function expectedForms(card: Card): string[] {
   const answers = [main];
   if (card.tense === "subjImperfecto") answers.push(tenses.subjImperfectoSe[card.person]);
   if (card.tense === "subjPluscuamperfecto") answers.push(main.replace(/^hubi([eé])ra/, "hubi$1se"));
+  // Voseo: for «tú», the vos form is right too (hablás, tenés, sos, hablá).
+  if (card.person === 1) answers.push(stripNo(vosForm(card.verb, card.tense)));
   return answers.filter((form, index, all) => form && all.indexOf(form) === index);
+}
+
+const STRESS: Record<string, string> = { a: "á", e: "é", i: "í" };
+/**
+ * The vos form (Río de la Plata and Central America). The present and the affirmative imperative
+ * have their own forms; every other tense uses the tú form (the -és subjunctive is colloquial).
+ */
+export function vosForm(verb: string, tense: TenseKey): string {
+  const tenses = tensesOf(verb);
+  if (tense === "presente") {
+    if (verb === "ser") return "sos";
+    return (tenses.presente[4] ?? "").replace(/áis$/, "ás").replace(/éis$/, "és").replace(/ais$/, "as").replace(/eis$/, "es");
+  }
+  if (tense === "imperativo") {
+    if (verb === "ir") return "andá";
+    const stem = verb.replace(/r$/, "");
+    return stem.replace(/[aei]$/, (vowel) => STRESS[vowel]);
+  }
+  return tenses[tense][1] ?? "";
+}
+
+/** The theory table: every person of the tense, with vos right after tú. */
+export function theoryRows(verb: string, tense: TenseKey, vosotros: boolean): { person: string; form: string; vos?: boolean }[] {
+  const forms = tensesOf(verb)[tense];
+  const rows: { person: string; form: string; vos?: boolean }[] = [];
+  for (const person of personsFor(tense, vosotros)) {
+    rows.push({ person: personLabel(tense, person), form: forms[person] });
+    if (person === 1) rows.push({ person: "vos", form: tense === "imperativoNegativo" ? `no ${stripNo(vosForm(verb, tense))}` : vosForm(verb, tense), vos: true });
+  }
+  return rows;
 }
 
 /** The whole row of the tense, for the feedback panel. */

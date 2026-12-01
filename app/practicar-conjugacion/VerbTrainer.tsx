@@ -1,13 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { createPortal } from "react-dom";
 import { verbPath, verbSlug } from "../conjugacion/verbos";
 import { TRAINER_COPY, VERB_GLOSS, type TrainerCopy, type TrainerLocale } from "./copy";
+import { THEORY } from "./theory";
 import { promoWeekActive } from "../promo-config";
 import {
   DEFAULT_SETTINGS, DRILL_TENSES, FREE_LIST_LIMIT, ROUND_LENGTHS, TENSE_BY_KEY, TRAINER_ACCESS_PATH,
   TRAINER_PATH, TRAINER_PATH_EN, TRAINER_STORAGE_KEY, VERB_SETS, VERB_TOTAL, formatCount, allowedSettings, answerPrefix, cardKey, checkAnswer, checkSpoken, diffMarks,
-  dueCards, emptyMemory, nextCard, parseMemory, parseVerbList, personLabel, poolOf, remember, settingsFromQuery,
+  dueCards, emptyMemory, theoryRows, nextCard, parseMemory, parseVerbList, personLabel, poolOf, remember, settingsFromQuery,
   shareQuery, statsOf, tenseRow, verbsForSet, type Card, type Memory, type Mood, type Result, type Settings,
 } from "./drill";
 import type { TenseKey } from "../conjugacion/engine";
@@ -78,6 +80,9 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
   const advanceTimer = useRef<number | undefined>(undefined);
   const doneRef = useRef(0);
   const memoryRef = useRef(memory);
+  const [theoryOpen, setTheoryOpen] = useState(false);
+  /** Opening the theory before answering is help: the card then comes back like a miss. */
+  const peeked = useRef(false);
   const [canSpeak, setCanSpeak] = useState(false);
   const [listening, setListening] = useState(false);
   const [micNote, setMicNote] = useState("");
@@ -164,6 +169,8 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
     setResult(null);
     setSpoken(false);
     setMicNote("");
+    setTheoryOpen(false);
+    peeked.current = false;
     if (next) {
       recent.current = [cardKey(next), ...recent.current].slice(0, 6);
       window.setTimeout(() => input.current?.focus(), 30);
@@ -221,19 +228,20 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
     const answer = voice ? voice.heard : typed;
     const outcome = voice ? voice.result : giveUp ? { ...checkAnswer(card, "", true), verdict: "wrong" as const, counted: false } : checkAnswer(card, typed, settings.strictAccents);
     setResult(outcome);
-    const combo = outcome.counted ? round.combo + 1 : 0;
-    const recorded = remember(memory, card, outcome.counted);
+    const learned = outcome.counted && !peeked.current;
+    const combo = learned ? round.combo + 1 : 0;
+    const recorded = remember(memory, card, learned);
     commitMemory({ ...recorded, best: Math.max(recorded.best, combo) });
     doneRef.current += 1;
     setRound({
       ...round,
       done: round.done + 1,
-      right: round.right + (outcome.counted ? 1 : 0),
+      right: round.right + (learned ? 1 : 0),
       combo,
       bestCombo: Math.max(round.bestCombo, combo),
-      misses: outcome.counted ? round.misses : [...round.misses, { card, typed: giveUp ? "" : answer.trim(), expected: outcome.expected }],
+      misses: learned ? round.misses : [...round.misses, { card, typed: giveUp ? "" : answer.trim(), expected: outcome.expected }],
     });
-    if (!outcome.counted) {
+    if (!learned) {
       if (!queue.current) retry.current.push({ card, wait: 3 });
       else queue.current.splice(Math.min(3, queue.current.length), 0, card);
     } else if (outcome.verdict === "correct") {
@@ -374,6 +382,12 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
 
           <form className="vt-card" data-mood={tense.mood} data-verdict={result?.verdict} onSubmit={submit}>
             <span className="vt-tense">{tenseName(t, card.tense).label}</span>
+            {t.theory && (
+              <button type="button" className="vt-theory-btn" onClick={() => { if (!result) peeked.current = true; setTheoryOpen(true); }} aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H7.5a.5.5 0 0 0 0 1H19a1 1 0 1 1 0 2H7.5A2.5 2.5 0 0 1 5 19.5v-15Z"/></svg>
+                {t.theory}
+              </button>
+            )}
             <p className="vt-verb" lang="es">{card.verb}</p>
             {en && VERB_GLOSS[card.verb] && <p className="vt-gloss">{VERB_GLOSS[card.verb]}</p>}
             <p className="vt-person" lang="es">{personLabel(card.tense, card.person)}</p>
@@ -421,6 +435,7 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
               <button type="submit" className="vt-primary">{result ? (result.verdict === "correct" ? t.next : t.continue) : t.check}</button>
             </div>
           </form>
+          {theoryOpen && t.theory && <TheorySheet t={t} card={card} vosotros={settings.vosotros} label={tenseName(t, card.tense).label} mood={tense.mood} onClose={() => { setTheoryOpen(false); window.setTimeout(() => input.current?.focus(), 30); }} />}
         </section>
       )}
 
@@ -456,6 +471,42 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
         </section>
       )}
     </div>
+  );
+}
+
+function TheorySheet({ t, card, vosotros, label, mood, onClose }: { t: TrainerCopy; card: Card; vosotros: boolean; label: string; mood: Mood; onClose: () => void }) {
+  const theory = THEORY[card.tense === "subjImperfectoSe" ? "subjImperfecto" : card.tense];
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") onClose(); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
+  // Portal: the trainer is a size container, which would trap a fixed overlay inside it.
+  return createPortal(
+    <div className="vt-sheet-wrap" onClick={onClose}>
+      <div className="vt-sheet" data-mood={mood} role="dialog" aria-modal="true" aria-labelledby="vt-sheet-title" lang="es" onClick={(event) => event.stopPropagation()}>
+        <div className="vt-sheet-grip" aria-hidden="true" />
+        <button type="button" className="vt-sheet-close" onClick={onClose} aria-label={t.close}>×</button>
+        <p className="vt-sheet-kicker">Teoría</p>
+        <h2 id="vt-sheet-title" className="vt-h">{label}</h2>
+        <table className="vt-theory-table">
+          <caption>{card.verb}</caption>
+          <tbody>
+            {theoryRows(card.verb, card.tense, vosotros).map((row) => (
+              <tr key={row.person} data-vos={row.vos || undefined}><th scope="row">{row.person}</th><td>{row.form}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <h3 className="vt-h3">Cuándo se usa</h3>
+        <p className="vt-theory-p">{theory.use}</p>
+        <h3 className="vt-h3">Cómo se forma</h3>
+        <p className="vt-theory-p">{theory.form}</p>
+        {theory.endings && <ul className="vt-endings">{theory.endings.map((line) => <li key={line}>{line}</li>)}</ul>}
+        <p className="vt-theory-vos"><b>Vos</b> {theory.vos}</p>
+        <button type="button" className="vt-primary vt-sheet-back" onClick={onClose}>{t.theoryBack}</button>
+      </div>
+    </div>,
+    document.body,
   );
 }
 
