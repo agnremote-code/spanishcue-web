@@ -32,6 +32,7 @@ import { processReferrals } from "../../../../referrals-server";
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
 import { isPaddleLessonCheckout, verifiedPaddleLessonPurchase } from "../../../../lesson-sale-server";
 import { recordLessonPurchase } from "../../../../../db/lesson-purchases";
+import { paidFunnelContext, recordFunnelEvent } from "../../../../../db/funnel-events";
 
 export const dynamic = "force-dynamic";
 
@@ -138,6 +139,8 @@ export async function POST(request: Request) {
           if (!validPaddleDayPassTransaction(remoteTransaction, paddle, passUserId, "spanishcue_user_id")) throw new Error("paddle_day_pass_mismatch");
           await grantDayPass(env.DB, { userId: passUserId, transactionId, ...dayPassPeriod(remoteTransaction, occurredAt) });
         }
+        // Funnel count: a verified US$1 day pass (unique per transaction, so retries never double count).
+        await recordFunnelEvent(env.DB, { event: "day_pass_purchase", transactionId, ...paidFunnelContext(paddleAttributionFrom(remoteTransaction)) });
         await finishPaddleWebhook(env.DB, eventId, "processed");
         return Response.json({ ok: true });
       }
@@ -174,8 +177,14 @@ export async function POST(request: Request) {
             transactionId, amountCents: payment.amountCents, currency: payment.currency, attribution: paddleAttributionFrom(subscription),
           });
           await processReferrals(env.DB, paddle, { userId: claim.claimedUserId, subscriptionId, subscription, referralFree: payment.referralFree });
+          if (recorded.kind === "first" || recorded.kind === "trial") {
+            await recordFunnelEvent(env.DB, { event: "pro_subscription", transactionId, ...paidFunnelContext(paddleAttributionFrom(subscription)) });
+          }
         } else if (!(await verifyGuestPaddlePayment(env.DB, paddle, claim, transactionId, eventId))) {
           throw new Error("paddle_claim_payment_pending");
+        } else {
+          // Paid before creating an account: the first verified charge starts the subscription.
+          await recordFunnelEvent(env.DB, { event: "pro_subscription", transactionId, ...paidFunnelContext(paddleAttributionFrom(remoteTransaction)) });
         }
         await finishPaddleWebhook(env.DB, eventId, "processed");
         return Response.json({ ok: true });
@@ -211,6 +220,9 @@ export async function POST(request: Request) {
         transactionId, amountCents: payment.amountCents, currency: payment.currency, attribution: paddleAttributionFrom(subscription),
       });
       await processReferrals(env.DB, paddle, { userId, subscriptionId, subscription, referralFree: payment.referralFree });
+      if (recorded.kind === "first" || recorded.kind === "trial") {
+        await recordFunnelEvent(env.DB, { event: "pro_subscription", transactionId, ...paidFunnelContext(paddleAttributionFrom(subscription)) });
+      }
       if (recorded.kind === "trial" && payment.offer === "promo") {
         await schedulePromoReminder(env, env.DB, { userId, provider: "paddle", subscriptionId, chargeAt: payment.paidThrough, startedAt: payment.paidAt });
       }
