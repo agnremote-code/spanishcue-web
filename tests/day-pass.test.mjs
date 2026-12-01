@@ -7,7 +7,7 @@ const load = async (contents) => {
   const built = await build({ stdin: { contents, resolveDir: process.cwd() }, bundle: true, write: false, format: 'esm', platform: 'node' });
   return import(`data:text/javascript;base64,${Buffer.from(built.outputFiles[0].text).toString('base64')}`);
 };
-const p = await load('export * from "./app/day-pass"; export * from "./app/paddle-server"; export * from "./app/promo-config"; export * from "./app/firebase-session"; export { dayPassExpiresFromHeaders } from "./app/access-policy";');
+const p = await load('export * from "./app/day-pass"; export * from "./app/paddle-server"; export * from "./app/promo-config"; export * from "./app/firebase-session"; export { dayPassExpiresFromHeaders } from "./app/day-pass-headers";');
 
 const monthly = 'pri_01m6k17xns79tsteephk45n7qq', trialId = 'pri_01m3xv2ybze2yve1phknvm3r4b', annualId = 'pri_01m6k19ak3sep13j06ysgrxzp7';
 const cfg = { apiKey: 'test', clientToken: 'test', webhookSecret: 'test', priceId: monthly, trialPriceId: trialId, annualPriceId: annualId };
