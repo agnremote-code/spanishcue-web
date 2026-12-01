@@ -14,6 +14,7 @@ import {
 } from "../../../../db/billing";
 import { cancelUnclaimedPurchase, getPurchaseClaim, recordVerifiedPurchase, updatePurchaseLifecycle } from "../../../../db/purchase-claims";
 import { validatePaypalOwnedSubscription } from "../../../guest-purchase-verification";
+import { recordFunnelEvent } from "../../../../db/funnel-events";
 
 export const dynamic = "force-dynamic";
 
@@ -119,6 +120,8 @@ export async function POST(request: Request) {
             paidAt: seconds(event.create_time) ?? Math.floor(Date.now() / 1000), paidThrough,
             eventId, providerStatus: typeof provider.status === "string" ? provider.status : "ACTIVE",
           });
+          // Funnel count: the first verified charge of a PayPal subscription paid before creating an account.
+          if (!claim.paidAt) await recordFunnelEvent(env.DB, { event: "pro_subscription", transactionId: providerPaymentId });
         } else {
           await cancelUnclaimedPurchase(env.DB, claim.claimId, providerPaymentId);
         }
@@ -162,6 +165,9 @@ export async function POST(request: Request) {
         paidThrough,
         promoPlan,
       }, config);
+      if (recorded.kind === "first" || recorded.kind === "trial") {
+        await recordFunnelEvent(env.DB, { event: "pro_subscription", transactionId: providerPaymentId });
+      }
       if (recorded.kind === "trial" && cents(money.value) === PROMO_WEEK_CENTS && paidThrough) {
         await schedulePromoReminder(env, env.DB, { userId: local.userId, provider: "paypal", subscriptionId: providerSubscriptionId, chargeAt: paidThrough, startedAt: eventTime });
       }
