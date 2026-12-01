@@ -1,0 +1,1934 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), typed «apruebo» on 2026-12-01 05:57Z (message cmsg_01Gr5R4j3t2Yet65UcmhcVhAK4ovxWMsk6TEyFZTZ5gh2A) in the thread «Hacer bilingües las clases A0-A1 con el botón EN», after reviewing screenshots of the translated class: English help for every line of lesson 46 (La Central de las Identidades), shown only when EN is on.",
+  "additions": [
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Personal and reflexive pronouns"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Say who does what with yo, tú, él or ella, and talk about your routine with me, te, se and nos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Subject pronoun · I, you, he, she, you (formal)…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Reflexive verb · I get up, you shower, he goes to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Me\" goes with \"yo\": me levanto, me llamo."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Te\" goes with \"tú\": te levantas, te llamas."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Se\" goes with él, ella, usted, ellos, ellas or ustedes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Nos\" goes with \"nosotros\" or \"nosotras\": it includes the person speaking."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Nos\" includes the person speaking. Here, neither of them is speaking."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Se acuesta\" is for one person. Here there are two."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Trabajar\" is not reflexive, and \"me\" or \"se\" are not subjects."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"La\" and \"le\" are not subjects. For contrast, use yo, tú, él…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Understand"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who does what?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The verb already tells you who it is."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I, you, he, she"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía lives with her brother Diego. **She** works in an office. **He** works at home. To say **who** does something, we use subject pronouns."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Point at people or photos and your student says the pronoun: \"yo\", \"tú\", \"él\", \"ella\". Then read the table together."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Read the table aloud, with the verb. Point with your finger: yo (yourself), tú, él, ella."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Subject pronouns"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Person"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Pronoun"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Example: to speak"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "1st singular"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "2nd singular"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "3rd singular"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "he, she, you (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "1st plural"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "we (masc.), we (fem.)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "2nd plural (Spain)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you all (masc.), you all (fem.)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "3rd plural"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "they (masc.), they (fem.), you all"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "**Usted** and **ustedes** use the él / ellos form. In Latin America, to talk to several people you use **ustedes**; in Spain, also **vosotros**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tú and usted"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "**Tú** for friends, family and classmates. **Usted** for older people, customers or formal situations: \"Do **you** live here?\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Check"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía works in an office. ___ works in an office."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "He"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "She"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "They"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía is a woman: ella (she)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego and I live together. ___ live together."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You all"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Diego and I\" includes the person speaking: nosotros (we)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You are talking to an older man you don't know. Do ___ live here?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You (informal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Formal situation: usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With or without a pronoun?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Usually, without a pronoun."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "SUBJECT LEFT OUT OR SAID"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do I say \"yo\" or not?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "verb alone: I work at home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "pronoun + verb: to contrast or clarify"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "In Spanish, the verb already says who it is: \"trabaj**o**\" = I. That's why we usually do **not** use the pronoun. We use it to **contrast** two people, to add **emphasis** or to **clarify**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work at home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I cook; you wash the dishes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you live here? (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "She gets up at seven and he, at eight."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Two correct forms"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "NORMAL"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I live in Bogotá."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Simple information. The verb already says \"I\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "CONTRAST"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I live in Bogotá, and you, in Lima."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Two different people: the pronoun marks the difference."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Don't repeat \"yo\" in every sentence"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Yo me levanto. Yo me ducho. Yo desayuno.\" sounds strange. Better: \"Me levanto, me ducho y desayuno\" (I get up, shower and have breakfast)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Which sentence shows a **contrast** between two people?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work at the office."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work at the office; he works at home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Yo\" and \"él\" mark the difference between two people."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"We study Spanish.\" Who studies?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "They."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The ending -amos says \"nosotros\" (we)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up: reflexive verbs"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me, te, se: the action goes back to the person."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "REFLEXIVE VERBS"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you do it to yourself?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "me / te / se / nos / os / se + verb"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "to get up → I get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With verbs like **levantarse** (to get up), **ducharse** (to shower) or **llamarse** (to be called), the action **goes back** to the same person. Before the verb comes **me, te, se, nos, os** or **se**, depending on the person."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What's your name?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía gets ready for work."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We go to bed late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "To get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Reflexive pronoun"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Verb"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "myself"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "yourself"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you (Argentina, Uruguay…)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "he, she, you (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "himself, herself"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "gets up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "we (masc.), we (fem.)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "ourselves"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you all (Spain)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "yourselves"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "they, you all"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "In the dictionary, the verb ends in **-se**: levantar**se**, duchar**se**, llamar**se**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Routine verbs"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "to get up · to shower · to wash · to comb your hair · to get dressed · to get ready · to sit down · to go to bed · to stay. Some change the vowel: acostarse → **me acuesto**, sentarse → **me siento**, vestirse → **me visto**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With yo: me."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you shower before breakfast?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With tú: te."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego gets up at eight."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With él: se."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "How to choose"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "First the person, then the form."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Think of a sentence about your routine"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you want to contrast two people or clarify who it is?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Use the subject pronoun: \"I get up early; you, late.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You don't need it: \"I get up early.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Is the verb reflexive (levantarse, ducharse, llamarse…)?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Put **me, te, se, nos** before the verb: \"we sit down\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Just the verb: \"I work\", \"We have breakfast\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Se\" for one person and for several"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "ONE PERSON"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego goes to bed at twelve."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Se + singular verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "SEVERAL PEOPLE"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and Diego go to bed at eleven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Se + plural verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "To learn more"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "There are other pronouns: \"I see **him**\", \"I write **to him**\", and questions like \"**Who**…?\". You will study them in other classes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Common mistakes"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "These mistakes are very common."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your student finds the mistake before you show the correction."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Read each sentence, find the mistake and then tap to see the correction."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Where is the mistake?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Levantarse\" is reflexive: it needs \"me\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You shower in the morning."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You shower in the morning."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Me llamo\" already has the verb: it doesn't need \"es\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and Diego go to bed at eleven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and Diego go to bed at eleven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Two people: plural verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I go to bed at twelve."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I go to bed at twelve."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Acostarse\" changes the vowel: me acuesto."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work. I eat. I sleep."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work, eat and sleep."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Don't repeat \"yo\": the verb already says who it is."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Say a verb in the infinitive and a person (\"ducharse, tú\"). The student says the form: \"te duchas\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Explore"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Pronouns in real situations"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tap the marked expressions."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Two different timetables"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Read the dialogue in roles. Then the student taps each expression and explains who does the action."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Read the dialogue aloud. Then tap each marked expression and see who does the action."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The bathroom at seven"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and her brother Diego live together. It's Sunday night and they are planning the week."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego, tomorrow I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "That early?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes. I work at the office; you work at home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "That's true. Then I'll shower after you."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Perfect. I get ready quickly and leave at eight."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "And what time are you going to bed today?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "At eleven. And you?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me, at twelve. But tomorrow we sit down together for dinner, right?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes, at nine. See you in the kitchen."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Levantarse\" is reflexive. With yo: **me** levanto."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía uses \"yo\" to **contrast**: she works at the office and Diego, at home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Tú\" marks the difference with the other person. Without contrast, you don't need it."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Ducharse\", with yo: **me** ducho."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Prepararse\", with yo: **me** preparo."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Acostarse\", with tú: **te** acuestas. The o changes to **ue**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Sentarse\", with nosotros: **nos** sentamos. It includes Diego and Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Verse\", with nosotros: the two of them see each other. **Nos** vemos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Did you understand?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who gets up at seven?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Both of them."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Diego, tomorrow I get up at seven,\" says Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Why does Lucía say \"yo\" and \"tú\"?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "To contrast where each one works."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Because it's required."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The pronoun marks the difference: office / home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The first day of class"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "New classmates"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego starts a photography course. He talks with other students."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Hi, what's your name?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Paula. And you?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego. Nice to meet you. Are you from here?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "No, I'm from Chile, but I live here. And he's Marco; he's from Peru."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Hi. Sorry, are you the teacher? (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "No, no! I'm a student, like you all."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Oh, sorry! The teacher's name is Andrés, right?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes. Look, here he comes! Shall we sit here?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Llamarse\", with tú: **te** llamas. It's the normal question for someone's name."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Llamarse\", with yo: **me** llamo. Don't say \"me llamo es\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"¿Y tú?\" returns the question: here the pronoun is necessary."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Paula contrasts where she's from (Chile) with where she lives."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Él\" clarifies who Paula is talking about: Marco."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Marco thinks Diego is the teacher: he uses **usted**, the formal form."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "**Ustedes**: Paula and Marco, several people."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Llamarse\", with él: **se** llama."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Sentarse\", with nosotros: **nos** sentamos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Practise a group introduction: \"Me llamo… Yo soy de…, y él / ella es de…\" (My name is… I'm from…, and he / she is from…)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me, te, se or nos?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Sort the sentences from the two conversations"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "me · I"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "te · you"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "se · he, she, you (formal)…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "nos · we"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tomorrow I get up at seven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía is talking about herself: me levanto."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What time do you go to bed?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego asks Lucía (tú): te acuestas."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The teacher's name is Andrés."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Él: se llama."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tomorrow we sit down together for dinner."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego and Lucía (nosotros): nos sentamos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What's your name?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Asking another person (tú): te llamas."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I'll shower after you."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego is talking about himself: me ducho."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Practise"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who is it? Choose the form."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Choose according to the person"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your routine."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You ask your friend."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and Diego."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía and her brother go to bed at eleven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "they go to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "he/she goes to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "we go to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Two people, not including the speaker: se acuestan."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your family and you."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "On Sundays we get up late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With nosotros: nos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "A guest at a hotel."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What is your name? (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With usted: se."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía wants to contrast."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Which sentence works?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work at the office; he works at home"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Yo\" and \"él\" are subjects and mark the contrast."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Compare the meanings"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"___ gets up at six.\" Who can it be?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My mother."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Se levanta\": he, she or you (formal)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Which sentence puts **emphasis** on the person?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I'm the one cooking today."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I'm cooking today."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Cocino yo\": me, and not someone else."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"We go to bed late.\" Does it include the person speaking?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "No."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Nos\": we, including the person speaking."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"I wash the clothes\" and \"I wash (myself)\". Which sentence is reflexive?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I wash the clothes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I wash (myself)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Me lavo\": the action goes back to the same person."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Complete the conversation"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "A morning at home"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía, are you showering now?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego asks Lucía (tú): te."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes, and now I'm making myself a coffee."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Lucía is talking about herself: me."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Perfect. ___'ll shower now, then."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me (myself)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Me (after a preposition)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The subject pronoun \"yo\" marks the turn: now it's him."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The cat always sits on my chair."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The cat (él): se."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Haha. Tonight we're staying home, right?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Both of them (nosotros): nos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes. Today ___ cook; you wash the dishes."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "me (after a preposition)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Cocinar\" is not reflexive. \"Yo\" and \"tú\" contrast the two chores."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Find the mistake"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven and shower."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Correct: with yo, me."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My brother goes to bed very late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My brother goes to bed very late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "With él: se acuesta."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit here."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit here."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Paula."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Paula."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Me llamo\" + name, without \"es\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You all get up early."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Correct: with ustedes, se + plural verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at eight."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at eight."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Levantarse\" is reflexive: me levanto."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Build and transform"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Put the words in order"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "seven"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "home"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "and"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "she"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "office"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "eleven"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Change the person"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven and get ready for work."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Write the sentence with \"Tú\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit in the kitchen and go to bed at eleven."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Talk about \"Lucía and her brother\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I shower in the morning."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Talk about \"Diego\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What's your name?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Ask with \"usted\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Listen"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Saturday morning"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "First listen without reading."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "First listening for the general idea. In the second, the student makes two columns, \"Diego\" and \"Lucía\", and notes what each one does."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Listen once for the general idea. Then listen again and make two columns: what Diego does and what Lucía does. You can slow it down."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Diego, on Saturday"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "It's Saturday. Diego leaves a message for his sister Lucía. What do you think he suggests?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What does Diego suggest?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Having lunch together and then sitting on the terrace."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Going to a dinner at night."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Getting up early on Saturday."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"We can have lunch together at one. Then we sit on the terrace.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "When does Diego get up today?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Early."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "At one."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Today I get up late.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What does Diego do at home?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "He makes himself a coffee and works a little."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "He cooks for Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "He sleeps."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"I make myself a coffee and work a little at home.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who gets up early on Saturdays?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"You get up early on Saturdays, right?\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What do they talk about on the terrace?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "About the dinner."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "About the week."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "About Diego's work."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"…we sit on the terrace and talk about the week.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who has a dinner at night?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"At night I'm staying home; you have a dinner.\" \"Tú\" is Lucía."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Hi, Lucía. Today I'm getting up late. I'll make myself a coffee and work a little at home. You get up early on Saturdays, right? We can have lunch together at one. Then we sit on the terrace and talk about the week. At night I'm staying home; you have a dinner."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The student answers aloud as if they were Lucía: they accept the plan or not and describe their Saturday with two reflexive verbs."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Answer Diego as if you were Lucía: are you having lunch with him? What time do you get up on Saturday? Use \"me\" and \"nos\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Talk"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your routine and other people's"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tell your day, step by step."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You don't need to use every question. Share your routine too, to create contrasts: \"Yo me levanto a las seis, ¿y tú?\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Answer each question aloud. Use reflexive verbs and, when you compare, the pronouns yo, tú, él, ella."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What's your name and where are you from?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Where do you live now?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What's your best friend's name?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Where is he or she from?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I'm from…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My friend's name is…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "For your name: \"Me llamo + name\", without \"es\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My name is Kenji. I'm from Japan, but I live in Madrid. My best friend's name is Yuki. She's from Osaka."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Now, your mornings."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What time do you usually get up?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you get up quickly or slowly?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you shower in the morning or at night?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What do you have for breakfast?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I shower…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Then I get dressed and…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Tell your morning in steps: \"Me levanto, me ducho, me visto y desayuno.\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at seven. First I shower, then I get dressed and have coffee and bread for breakfast."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Now, compare with another person."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Ask for the exact time and one more step: \"¿Y después?\" (And then?)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who do you live with? Do you have the same routine?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who gets up first?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who goes to bed later?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What do you do together?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at…; he / she…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My partner goes to bed…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit down together…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "To compare two people, use the pronouns: \"Yo…; ella…\""
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I live with my partner. I get up at six; he gets up at eight. At night we sit down together for dinner."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Now, your weekend."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Is your Saturday different?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you get up late?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Do you stay home or go out?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who do you meet up with?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "On Saturday I get up late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I stay home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We meet up with friends."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Compare: \"Los lunes me levanto a las siete; el sábado, a las diez\" (On Mondays I get up at seven; on Saturday, at ten)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Yes. On Saturday I get up at ten and stay home in the morning. In the afternoon we meet up with friends."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Now, the people in your life."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Think of someone in your family. What is their day like?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What time does he or she get up?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Where does he or she work or study?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What does he or she do at night?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My mother gets up…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "She works at…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "She goes to bed at…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "For another person: \"se\" + verb with -a or -e: \"se levanta\", \"se acuesta\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My grandmother gets up very early, at five. She doesn't work, but she walks in the park. She goes to bed at nine."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "To finish, imagine a perfect day."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What is your perfect day like?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What time do you get up?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Who are you with?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Where do you sit down to eat?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up without an alarm clock."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit down at…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I go to bed late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Use the present: \"En mi día perfecto, me levanto a las diez…\" (On my perfect day, I get up at ten…)"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "On my perfect day I get up without an alarm clock, at ten. I have breakfast with my family and we sit on the beach. I go to bed late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "It's an open question: your student speaks freely and you only correct the reflexive pronouns."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "At the end, swap roles: the student asks the teacher about their routine and compares it with their own."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Write your morning routine in five steps and read it aloud. Then tell it for another person: \"Mi hermano se levanta…\" (My brother gets up…)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Write"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "A message to organise the house"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your timetable and the other person's."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "They can write in class or as homework. Use the automatic review and then check each reflexive together: me, te, se or nos?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Write your message and tap \"Revisar mi texto\". Then check each reflexive verb: is the pronoun for the right person?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Our week"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You live with someone else: your partner, a friend or a relative. Write them a message to organise the mornings and suggest a time together."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Explain **your morning timetable** with reflexive verbs (me levanto, me ducho…)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Say what **the other person** does (tú te levantas…)."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Use **yo** and **tú** once to **contrast**."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Suggest a time **together** with \"nos\"."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Hi, …:"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up at…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You get up…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I shower…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We can…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "We sit down…"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I shower"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get ready"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "you get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "we sit down"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "see you / we meet"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "early"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "late"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "together"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Hi, Diego: I get up at seven and get ready for work. You get up at eight, so I'll shower first. We can have breakfast together on Saturday. We'll sit in the kitchen and talk before going out."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Wrap up"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The essentials"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "What are you taking away today?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "SUBJECT PRONOUN"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I, you, he, she, you (formal), we, they, you all"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I work at home; you, at the office."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Only to contrast, add emphasis or clarify."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "REFLEXIVES"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "me · te · se · nos · os · se + verb"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "For routines: to get up, to shower, to go to bed."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "The verb already says it"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You usually don't need \"yo\": \"**Me levanto**\". But the reflexive **is** necessary: \"Yo levanto\" is not correct."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Final challenge"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Four sentences, no help"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "You get up very early."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My parents ___ at ten."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Ellos: se + plural verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "My sister and I stay home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"My sister and I\" = nosotras: nos."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Which sentence shows a contrast?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up early."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "I get up early; he, late."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "\"Yo\" and \"él\" contrast two people."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Your mistakes and review"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g46.json",
+      "text": "Closing question: \"Change 'me levanto' to talk about tú.\" Answer: \"Tú te levantas.\""
+    }
+  ]
+}

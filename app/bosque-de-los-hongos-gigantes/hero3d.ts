@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { createHero, animateHero, type Hero } from '../noche-abierta/hero3d';
 import { PLATFORMS, OBSTACLES, type Player } from './engine.mjs';
+import { showDrawnParts, putMascot } from '../mundo-real/mascota';
 
 // The forest uses the same procedural SpanishCue mascot as La Noche Abierta:
 // a real 3D figure with a distance-driven run cycle. The forest adds what a
@@ -22,6 +23,7 @@ const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 export function createForestHero(shadows = true): ForestHero {
   const root = new THREE.Group();
   const hero = createHero(shadows);
+  putMascot(hero, shadows);
   root.add(hero.root);
   const canvas = document.createElement('canvas'); canvas.width = canvas.height = 64;
   const c = canvas.getContext('2d')!;
@@ -71,6 +73,8 @@ export function breakForestHero(h: ForestHero, player: Player, reduced = false) 
   });
   const drops = Array.from({ length: 34 }, () => new THREE.Vector3((Math.random() - .5) * 3.2, 1.5 + Math.random() * 3.5, (Math.random() - .5) * 3.2));
   h.broken = { t: 0, floor: Number.isFinite(floor) ? floor : player.y, pieces, drops };
+  // With the 3D mascot on, the flying pieces are the drawn ones: show them, hide the real body.
+  if (h.hero.mascot) { showDrawnParts(pieces.map(piece => piece.obj), true); h.hero.mascot.visible = false; }
   h.blood.material.opacity = 1; h.blood.position.set(player.x, player.y + .9, player.z);
   h.splat.position.set(player.x, h.broken.floor + .03, player.z); h.splat.material.opacity = .85; h.splat.scale.setScalar(.6); h.splat.rotation.y = Math.random() * 6;
   h.shadow.visible = false;
@@ -79,6 +83,7 @@ export function breakForestHero(h: ForestHero, player: Player, reduced = false) 
 export function reassembleForestHero(h: ForestHero) {
   if (!h.broken) return;
   for (const piece of [...h.broken.pieces].reverse()) { piece.parent.add(piece.obj); piece.obj.position.copy(piece.pos); piece.obj.quaternion.copy(piece.quat); piece.obj.scale.copy(piece.scale); }
+  if (h.hero.mascot) { showDrawnParts(h.broken.pieces.map(piece => piece.obj), false); h.hero.mascot.visible = true; }
   h.broken = null; h.blood.material.opacity = 0; h.hero.root.visible = true;
 }
 export function animateForestHero(h: ForestHero, dt: number, player: Player, speed: number, reduced = false, talking = false) {

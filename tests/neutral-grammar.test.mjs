@@ -10,25 +10,29 @@ test('every verbal tense teaches all six international persons and the imperativ
   assert.equal(Object.keys(verbalParadigms).length, verbalLessons.length);
   for (const lesson of verbalLessons) {
     const rows = verbalParadigms[lesson.id];
-    assert.equal(rows.length, lesson.mood === 'Imperativo' ? 5 : 6, lesson.title);
-    if (lesson.mood !== 'Imperativo') assert.deepEqual(rows.map(row => row.person), paradigmPersons);
+    const hasVosRow = lesson.id === 140 || lesson.id === 145;
+    assert.equal(rows.length, (lesson.mood === 'Imperativo' ? 5 : 6) + (hasVosRow ? 1 : 0), lesson.title);
+    const persons = rows.map(row => row.person).filter(person => person !== 'vos').map(person => person === 'tú · vos' ? 'tú' : person);
+    if (lesson.mood !== 'Imperativo') assert.deepEqual(persons, paradigmPersons);
     assert.ok(rows.some(row => row.person.includes('vosotros')));
     assert.ok(rows.some(row => row.person.includes('ustedes')));
     assert.ok(rows.every(row => row.hablar && row.comer && row.vivir));
-    assert.ok(!rows.some(row => /\bvos\b/.test(row.person)));
+    // Ale 2026-12-01: vos always shown next to tú, own row only where its form differs.
+    assert.ok(rows.some(row => row.person === (hasVosRow ? 'vos' : 'tú · vos')), lesson.title);
   }
 });
 test('vosotros morphology remains distinct from ustedes across simple, compound and imperative forms', () => {
   const expected = new Map([[140,'vivís'],[141,'habéis vivido'],[142,'vivisteis'],[143,'vivíais'],[144,'viviréis'],[146,'viviríais'],[147,'habíais vivido'],[148,'viváis'],[149,'hayáis vivido'],[150,'vivierais / vivieseis'],[151,'hubierais vivido / hubieseis vivido'],[152,'habríais vivido'],[153,'habréis vivido'],[154,'hubisteis vivido'],[155,'viviereis'],[156,'hubiereis vivido']]);
-  for (const [id, form] of expected) assert.equal(verbalParadigms[id][4].vivir, form);
-  assert.equal(verbalParadigms[145][3].vivir, 'vivid / no viváis');
-  assert.equal(verbalParadigms[145][4].vivir, 'vivan / no vivan');
+  const vosotros = id => verbalParadigms[id].find(row => row.person.startsWith('vosotros'));
+  for (const [id, form] of expected) assert.equal(vosotros(id).vivir, form);
+  assert.equal(vosotros(145).vivir, 'vivid / no viváis');
+  assert.equal(verbalParadigms[145].find(row => row.person === 'ustedes').vivir, 'vivan / no vivan');
 });
-test('conditional and subjunctive reference tables retain both plurals without a default vos row', () => {
+test('conditional and subjunctive reference tables retain both plurals and show vos next to tú', () => {
   for (const table of [...tenseTables, ...tables]) {
     assert.ok(table.rows.some(row => row[0].includes('vosotros')), table.title);
     assert.ok(table.rows.some(row => row[0].includes('ustedes')), table.title);
-    assert.ok(!table.rows.some(row => /\bvos\b/.test(row[0])), table.title);
+    assert.ok(table.rows.some(row => /\bvos\b/.test(row[0])), table.title);
   }
 });
 test('neutral examples and labeled regional comparisons coexist', () => {

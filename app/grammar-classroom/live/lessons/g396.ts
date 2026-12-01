@@ -64,13 +64,13 @@ export const lesson: LiveLesson = {
               { es: 'Chicos, [[esperen|orange]] en el camerino. / No [[esperen|orange]] en el pasillo.', en: 'Guys, wait in the dressing room. / Don’t wait in the corridor.' },
             ],
             note: 'Con usted y ustedes, la forma es la misma en afirmativo y en negativo: solo se añade **no**.' },
-          { kind: 'table', title: 'Seis verbos frecuentes · Six common verbs', head: ['Verbo', 'tú (sí)', 'tú (no) = subj.', 'usted = subj.', 'ustedes = subj.'], rows: [
-            ['esperar', '**espera**', 'no esperes', '(no) espere', '(no) esperen'],
-            ['venir', '**ven**', 'no vengas', '(no) venga', '(no) vengan'],
-            ['decir', '**di**', 'no digas', '(no) diga', '(no) digan'],
-            ['hacer', '**haz**', 'no hagas', '(no) haga', '(no) hagan'],
-            ['ir', '**ve**', 'no vayas', '(no) vaya', '(no) vayan'],
-            ['dar', '**da**', 'no des', '(no) dé', '(no) den'],
+          { kind: 'table', title: 'Seis verbos frecuentes · Six common verbs', head: ['Verbo', 'tú (sí)', 'vos (sí)', 'tú (no) = subj.', 'usted = subj.', 'ustedes = subj.'], rows: [
+            ['esperar', '**espera**', '**esperá**', 'no esperes', '(no) espere', '(no) esperen'],
+            ['venir', '**ven**', '**vení**', 'no vengas', '(no) venga', '(no) vengan'],
+            ['decir', '**di**', '**decí**', 'no digas', '(no) diga', '(no) digan'],
+            ['hacer', '**haz**', '**hacé**', 'no hagas', '(no) haga', '(no) hagan'],
+            ['ir', '**ve**', '**andá**', 'no vayas', '(no) vaya', '(no) vayan'],
+            ['dar', '**da**', '**da**', 'no des', '(no) dé', '(no) den'],
           ], note: 'En España, con vosotros, el afirmativo también tiene forma propia (esperad, venid) y el negativo es subjuntivo (no esperéis, no vengáis).' },
           { kind: 'tip', icon: '🌎', title: 'Con vos · With vos', text: 'En el Río de la Plata y en buena parte de Centroamérica, el afirmativo de **vos** es el infinitivo sin **-r**, con acento al final: **vení**, **esperá**, **decí**, **hacé**; ir → **andá**. Con pronombres: **decile**, **decímelo**. En negativo, lo más general es la forma de tú: **no vengas**, **no me lo digas** (también se oye «no vengás»). Usted y ustedes no cambian.', en: 'In the River Plate region and much of Central America, the affirmative vos command is the infinitive without -r, stressed at the end: vení, esperá, decí, hacé; ir becomes andá. With pronouns: decile, decímelo. In the negative the most widespread form is the tú form: no vengas, no me lo digas (you also hear “no vengás”). Usted and ustedes do not change.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
@@ -123,9 +123,11 @@ export const lesson: LiveLesson = {
           { kind: 'lead', text: 'La regla de la clase 065 vale para todas las personas: en la orden **afirmativa**, el pronombre va **detrás y unido**; en la **negativa** y después de **que**, va **delante** del verbo. Con dos pronombres, **le / les** + lo, la, los, las se convierte en **se**: dáselo, no se lo des.', en: 'The rule from class 065 works for every person: in an affirmative command, the pronoun goes after the verb and joined to it; in a negative command and after “que”, it goes before the verb. With two pronouns, le / les + lo, la, los, las becomes se: dáselo, no se lo des.' },
           { kind: 'table', title: 'Decir y dar con pronombres · Decir and dar with pronouns', head: ['', 'Afirmativo (detrás)', 'Negativo (delante)', 'Con «que» (delante)'], rows: [
             ['tú', '[[dímelo|blue]]', 'no me lo [[digas|orange]]', 'dile que me lo [[diga|orange]]'],
+            ['vos', '[[decímelo|blue]]', 'no me lo [[digas|orange]]', 'decile que me lo [[diga|orange]]'],
             ['usted', '[[dígamelo|orange]]', 'no me lo [[diga|orange]]', 'le pido que me lo [[diga|orange]]'],
             ['ustedes', '[[díganmelo|orange]]', 'no me lo [[digan|orange]]', 'les pido que me lo [[digan|orange]]'],
             ['tú + se', '[[dáselas|blue]] (a Celia)', 'no se las [[des|orange]]', 'dile que se las [[dé|orange]]'],
+            ['vos + se', '[[dáselas|blue]] (a Celia)', 'no se las [[des|orange]]', 'decile que se las [[dé|orange]]'],
           ], note: 'Al unir pronombres, la palabra se alarga y muchas veces necesita tilde: dímelo, dígamelo, díganmelo, dáselas. Pero: dile, dame.' },
           { kind: 'tip', icon: '🔑', title: 'Dile que me lo dé · Tell him to give it to me', text: 'En una orden transmitida hay **dos verbos**: el primero es imperativo, con el pronombre detrás (**dile**); el segundo es subjuntivo, con los pronombres delante (**que me lo dé**).', en: 'A relayed order has two verbs: the first is an imperative with the pronoun after it (dile); the second is a subjunctive with the pronouns before it (que me lo dé).' },
           { kind: 'choice', title: 'Comprueba · Check', items: [

@@ -104,7 +104,7 @@ export const b1w01: Module = {
           head: ["Persona", "haber (imperfecto)", "dejar", "hacer"],
           rows: [
             ["yo", "había", "había dejado", "había hecho"],
-            ["tú", "habías", "habías dejado", "habías hecho"],
+            ["tú · vos", "habías", "habías dejado", "habías hecho"],
             ["él, ella, usted", "había", "había dejado", "había hecho"],
             ["nosotros, nosotras", "habíamos", "habíamos dejado", "habíamos hecho"],
             ["vosotros, vosotras", "habíais", "habíais dejado", "habíais hecho"],

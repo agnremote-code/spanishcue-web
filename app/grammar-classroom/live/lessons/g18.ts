@@ -58,7 +58,7 @@ export const lesson: LiveLesson = {
             note: 'Un período largo también puede ir en indefinido si lo ves cerrado: «[[Estuve|blue]] tres semanas allí» (y ya no estoy).' },
           { kind: 'table', title: 'Formas regulares del indefinido · Regular preterite forms', head: ['', 'trabajar', 'conocer', 'interrumpir'], rows: [
             ['yo', 'trabaj**é**', 'conoc**í**', 'interrump**í**'],
-            ['tú', 'trabaj**aste**', 'conoc**iste**', 'interrump**iste**'],
+            ['tú · vos', 'trabaj**aste**', 'conoc**iste**', 'interrump**iste**'],
             ['él / ella / usted', 'trabaj**ó**', 'conoc**ió**', 'interrump**ió**'],
             ['nosotros / nosotras', 'trabaj**amos**', 'conoc**imos**', 'interrump**imos**'],
             ['vosotros / vosotras', 'trabaj**asteis**', 'conoc**isteis**', 'interrump**isteis**'],
@@ -90,7 +90,7 @@ export const lesson: LiveLesson = {
             note: 'Palabras que suelen acompañar al hábito: **cada** mañana, **siempre**, **normalmente**, **todos los** días, **a menudo**, **soler** + infinitivo.' },
           { kind: 'table', title: 'Formas del imperfecto · Imperfect forms', head: ['', 'caminar', 'tener', 'salir'], rows: [
             ['yo', 'camin**aba**', 'ten**ía**', 'sal**ía**'],
-            ['tú', 'camin**abas**', 'ten**ías**', 'sal**ías**'],
+            ['tú · vos', 'camin**abas**', 'ten**ías**', 'sal**ías**'],
             ['él / ella / usted', 'camin**aba**', 'ten**ía**', 'sal**ía**'],
             ['nosotros / nosotras', 'camin**ábamos**', 'ten**íamos**', 'sal**íamos**'],
             ['vosotros / vosotras', 'camin**abais**', 'ten**íais**', 'sal**íais**'],
@@ -130,7 +130,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Haber y participios · Haber and participles', head: ['', 'haber', 'participio'], rows: [
             ['yo', '**he**', 'practic**ado**'],
-            ['tú', '**has**', 'aprend**ido**'],
+            ['tú · vos', '**has**', 'aprend**ido**'],
             ['él / ella / usted', '**ha**', 'eleg**ido**'],
             ['nosotros / nosotras', '**hemos**', '**hecho**'],
             ['vosotros / vosotras', '**habéis**', '**visto**'],

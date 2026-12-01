@@ -87,7 +87,7 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'creo que NO + indicativo', sentence: '[[Creo que no es|blue]] el mejor momento.', idea: 'Afirmas una opinión negativa. El «no» va con el segundo verbo: indicativo.', en: 'I think it isn’t the best time.' },
             { tone: 'orange', label: 'NO creo que + subjuntivo', sentence: '[[No creo que sea|orange]] el mejor momento.', idea: 'Niegas el verbo de opinión: subjuntivo. Es la forma más frecuente y más suave.', en: 'I don’t think it’s the best time.' },
           ] },
-          { kind: 'table', title: 'Recuerda las formas · Remember the forms (clase 088)', head: ['Infinitivo', 'yo', 'tú', 'él / ella', 'ellos / ellas'], rows: [
+          { kind: 'table', title: 'Recuerda las formas · Remember the forms (clase 088)', head: ['Infinitivo', 'yo', 'tú · vos', 'él / ella', 'ellos / ellas'], rows: [
             ['ser', 'sea', 'seas', '**sea**', 'sean'],
             ['estar', 'esté', 'estés', 'esté', '**estén**'],
             ['haber', '—', '—', '**haya**', '—'],

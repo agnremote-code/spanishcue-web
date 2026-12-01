@@ -15,6 +15,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { BOUNDS, LANDMARKS, SPAWN, cameraBlockers, ceilingAt, circleStep, jumpSpeedFor, sceneById, sceneFraming, sectorAt, solidsFor, spotAt, teleportStep } from './layout.mjs';
 import { buildOficina, talking as talkingNow, type Oficina, type Npc, type Mover } from './oficina3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
@@ -92,7 +93,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     // Realistic mode gives everyone in the office a real body (skin, hair, clothes) that follows the same poses.
     enableRealPeople(real);
-    try { building = buildOficina(scene, { low, shadows: !low, real }); hero = createHero(!low); }
+    try { building = buildOficina(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();
