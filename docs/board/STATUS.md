@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-11-27 by the Friday 3D + assessment routine (scheduled cloud run; Alejandro convened twice as fresh subagents, once for the assessment and once for G4; see "Current work")._
+_Last updated: 2026-12-01 by the Tuesday SEO routine (scheduled cloud run; Sofia convened as a fresh subagent for code review; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,34 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-01 (Tuesday SEO routine): PR #616** (branch `claude/seo-tuesday-20261201`, base main `08740fe2`). Run-start marker pushed at 02:12Z (`77d20ba7`, W49 item 0). Mon 11-30: **no marker** (no Monday board branch or PR found, VERIFIED from the PR list and remote branches). Subscription usage: **UNKNOWN**.
+  - **W49 item 5: DONE (copy pass).** Sofia's NB1, NB2 and NB4 from 11-24, on the generated `/material-ele/<grupo>/<tema>/<nivel>` pages (`app/material-ele/temas.ts`):
+    - NB1: «¿Con cuál empiezo?» no longer says «Con la primera de la lista» (grammar, function, culture). Grammar no longer claims «el orden del curso» or, in its meta description, «ordenadas de lo regular a lo irregular». The list is free first, then catalog order; only about 40 lessons carry a `curriculumOrder`. Grammar now points to the previous FAQ, which names every class of the level.
+    - Grammar and vocabulary class-section intros say what the cards show: free classes first (only when the page has one; 144 pages have none), then level, duration and class type.
+    - NB2: **45 of 97 vocabulary level pages also list grammar or phonetics classes** (VERIFIED by running the generator). Their intros now call only the conversation/listening classes scenes and name the rest by type («…; las otras cinco son clases de gramática»).
+    - NB4: allowlist tests for list intros and «¿Con cuál empiezo?» openings, free-first checked on the rendered cards, NB1/NB2 guards. The 3 new tests fail on main's `temas.ts` and pass on the branch (checked by the facilitator and again by Sofia).
+    - No path, title, H1, lessonIds or indexing change (Sofia regenerated all 465 pages). Meta descriptions changed only on the 80 grammar level pages.
+    - Not done: Martin's N4/N5 (topic fit, e.g. grammar class 429 under emociones). Changing topic membership changes lessonIds and could retire level pages, so it needs its own decision. The 45-page count above is its evidence. The vocabulary meta description («dentro de situaciones reales, con audio y tarea oral») is collective, not per class, and was left.
+  - **Search Console (VERIFIED, Windsor, data through 11-28):** [evidence/2026-12-01-search-console.md](evidence/2026-12-01-search-console.md).
+    - 28 days (11-01..11-28): **300 clicks, 12,558 impressions, position 15.56** (11-24 pull: 148 / 2,417 / 13.20).
+    - **From 11-26, 82% of site impressions come from the 1,258 non-board `/conjugacion/<verb>` pages** that shipped on 11-25 (`392a6a7f`): 7,345 of 8,946 impressions on 11-26..28, 6 of 68 clicks. This alone explains the drop in average position (HYPOTHESIS on cause; dates VERIFIED). Not a board action. Whether those pages meet the Indexable Teacher Page standard was not checked.
+    - Generated level pages: 58 with impressions, **99 clicks (33% of the site)**, 953 impressions, weighted position 8.87 (11-24: 54 / 487 / 9.61).
+    - Watch item `juegos-de-conversacion/b2`: W47 9.5 → W48 6.5 on about 30 impressions a week. It has recovered; **watch closed**.
+    - `spanish tutor cost` is now 140 impressions at position 8.9 with 0 clicks on the non-board `/guides/online-spanish-tutor-rates`. **Snippet note for the non-board /guides stream** (HYPOTHESIS: the title/description don't answer the price question). Not acted on.
+    - Indexed count UNKNOWN (R1).
+  - **Board:** Sofia as a fresh subagent did the code review: APPROVE WITH CHANGES (blocker B1: a new grammar FAQ sentence was false on 9 pages), then DELTA APPROVE at `fbe5a809`. Her two non-blocking delta notes were applied in `e3b3f746`. Alejandro and Martin were not convened (no vote, no content). Record: [transcripts/2026-12-01-tuesday-seo.md](transcripts/2026-12-01-tuesday-seo.md).
+  - **Checks (local, Linux):**
+    - Full `npm test` at `ce26ae1b`: 1 fail. `tests/material-ele-temas.test.mjs:89` requires the vocabulary and grammar list intros to differ. Fixed in `fbe5a809`.
+    - Full `npm test` at `fbe5a809`: exit 0, **2,121 pass, 0 fail** (full history fetched, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
+    - After the copy-only delta (`e3b3f746`): `material-ele-copy-quality` + `material-ele-temas`, 26/26. Full `npm test` at `e3b3f746`: exit 0, **2,121 pass, 0 fail**.
+    - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: 3 errors, all in files this PR does not touch (`app/estados-unidos-a2-b1/data.ts` ×2, `app/noche-abierta/voice.ts`).
+  - **Release:** PR #616 marked ready after the checks above and Sofia's DELTA APPROVE. Merge, deploy and smoke results go in the follow-up records PR (`claude/board-tue-seo-records-20261201`).
+  - **Next action:**
+    - Martin's N4/N5 topic-fit question, as a small decision (Alejandro drafts): should vocabulary topics list grammar classes at all? Use the 45-page evidence. Any lessonIds change needs the H7 retire/308 path.
+    - Pass the `online-spanish-tutor-rates` snippet note and the `/conjugacion/` Indexable-Teacher-Page question to the non-board stream (no board edits to their files).
+    - Owed smokes (11-17, 11-24 and this release): the sandbox proxy still refuses spanishcue.com. Any session that can reach the site should check `/material-ele/formatos/comprension-auditiva/a1` (11-24 strings) and `/material-ele/vocabulario/compras-y-dinero/a1` («las otras cinco son clases de gramática»).
+    - Wed 12-02: W49 items 3 and 6 as planned.
+
 - **2026-11-27 (Friday 3D + assessment routine): PR from branch `claude/friday-assessment-20261127`** (base main `db25cc2a`). Run-start marker pushed at 02:11Z (W48 item 0). Thu 11-26 left its marker (#543/#544). Subscription usage: **UNKNOWN**.
   - **R5 still open (VERIFIED, open-PR list at 02:12Z):** Codex #209 and board draft #282 both still hold `.github/workflows/**`. So «El taller de la greda» (#510) still cannot reach a VALID STT run and was **not touched**. B1, B4 and B5 are also still open.
   - **New (VERIFIED, merge list):** non-board #529 (11-25 04:52Z) regenerated every escucha-3d clip with es-MX Dalia/Jorge (`scripts/generate-escucha-3d-audio.py` `VERSION = 3`). That was after the Taller build head `8a17cfa1`. #510 has not merged main since, so its clips are the old voices, and any evidence on them is void. BOARD-DECISION-006 §2.1 (Emma/Florian) is out of date and needs re-checking (W49 item 3).
