@@ -73,9 +73,12 @@ test('Paddle: other terms, amounts or catalog IDs are not the 10% offer', () => 
   }
 });
 
-test('checkout route: the 10% offer needs an account and never stacks with a referral', async () => {
+test('checkout route: the 10% offer needs no account (pay first, account after) and never stacks with a referral', async () => {
   const route = await readFile('app/api/billing/paddle/checkout/route.ts', 'utf8');
-  assert.match(route, /offer === "discount10" && !userId/);
+  assert.doesNotMatch(route, /offer === "discount10" && !userId/);
+  assert.doesNotMatch(route, /discount_account_required/);
+  const button = await readFile('app/acceso/CheckoutButton.tsx', 'utf8');
+  assert.doesNotMatch(button, /Inicia sesión para reclamar tu 10/);
   assert.match(route, /offer === "promo" \|\| offer === "discount10" \? null : referralCode/);
 });
 
