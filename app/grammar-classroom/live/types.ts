@@ -74,4 +74,6 @@ export type LiveLesson = {
   /** Why a tempting option is wrong, keyed by the option text (shared by every exercise). */
   optionNotes?: Record<string, string>;
   stages: LiveStage[];
+  /** Optional EN help for every Spanish line of the class, keyed by the exact Spanish text (live/english/g<id>.json). */
+  english?: Record<string, string>;
 };

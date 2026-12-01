@@ -31,6 +31,9 @@ export const AI_CRAWLERS = [
   "Timpibot", "YouBot", "AI2Bot", "MistralAI-Training", "DeepSeekBot",
   "PanguBot", "ICC-Crawler", "iaskspider", "Kangaroo Bot", "img2dataset",
   "FirecrawlAgent", "Crawl4AI", "Google-CloudVertexBot", "Google-NotebookLM",
+  // 2026-12-01: more dataset and archive crawlers that copy whole sites (none is a search engine).
+  "Brightbot", "Novellum", "Cotoyogi", "SBIntuitionsBot", "QualifiedBot", "Awario",
+  "archive.org_bot", "ia_archiver",
 ] as const;
 
 /**
@@ -62,6 +65,11 @@ export const SCRAPING_TOOLS = [
   "python-requests", "python-urllib", "python-httpx", "aiohttp", "Scrapy", "curl/", "Wget", "HTTrack",
   "Go-http-client", "Java/", "libwww-perl", "okhttp", "node-fetch", "axios/", "got (", "colly",
   "PhantomJS", "WebCopier", "SiteSucker", "Offline Explorer", "WebZIP", "Teleport",
+  // 2026-12-01: more HTTP libraries, scraping services and automated browsers. A headless browser that keeps its
+  // default User-Agent (HeadlessChrome, Puppeteer, Playwright, Selenium) is a deep scraper, not a teacher;
+  // Google and Bing render with their own Googlebot/bingbot User-Agents and stay exempt above all of this.
+  "HeadlessChrome", "Puppeteer", "Playwright", "Selenium", "Apache-HttpClient", "Guzzle", "Faraday", "Mechanize",
+  "Crawlee", "ScrapingBee", "Apify", "ZenRows", "lwp-", "Nutch", "heritrix", "Bun/", "Deno/",
 ] as const;
 
 /** Search engines and link previews that must never be refused or slowed down. */
