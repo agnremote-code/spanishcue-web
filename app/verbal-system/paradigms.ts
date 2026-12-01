@@ -1,4 +1,5 @@
-// International reference order; regional contrasts belong in each lesson's optional notes.
+// International reference order. Vos (Río de la Plata, Centroamérica) sits next to tú:
+// its own row where the form differs (present, imperative), «tú · vos» where it is the same.
 export const paradigmPersons = ["yo", "tú", "él / ella / usted", "nosotros / nosotras", "vosotros / vosotras", "ellos / ellas / ustedes"];
 export type VerbParadigm = { person: string; hablar: string; comer: string; vivir: string }[];
 const regular = (stems: string[], endings: string[][]): VerbParadigm => paradigmPersons.map((person, i) => ({
@@ -39,3 +40,15 @@ export const verbalParadigms: Record<number, VerbParadigm> = {
   155: futureSubjunctive,
   156: compound("hubiere hubieres hubiere hubiéremos hubiereis hubieren"),
 };
+
+// Vos: own forms only in the present and the affirmative imperative.
+const vosRows: Record<number, VerbParadigm[number]> = {
+  140: {person: "vos", hablar: "hablás", comer: "comés", vivir: "vivís"},
+  145: {person: "vos", hablar: "hablá / no hables", comer: "comé / no comas", vivir: "viví / no vivas"},
+};
+for (const [id, rows] of Object.entries(verbalParadigms)) {
+  const i = rows.findIndex(row => row.person === "tú");
+  const vos = vosRows[Number(id)];
+  if (vos) rows.splice(i + 1, 0, vos);
+  else rows[i] = {...rows[i], person: "tú · vos"};
+}

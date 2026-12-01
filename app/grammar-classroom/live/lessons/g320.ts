@@ -62,6 +62,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Presente · querer, poder, pedir', head: ['Persona', 'querer (e → ie)', 'poder (o → ue)', 'pedir (e → i)'], rows: [
             ['yo', '[[quiero|orange]]', '[[puedo|teal]]', '[[pido|violet]]'],
             ['tú', '[[quieres|orange]]', '[[puedes|teal]]', '[[pides|violet]]'],
+            ['vos', '[[querés|blue]]', '[[podés|blue]]', '[[pedís|blue]]'],
             ['él · ella · usted', '[[quiere|orange]]', '[[puede|teal]]', '[[pide|violet]]'],
             ['nosotros · nosotras', '[[queremos|blue]]', '[[podemos|blue]]', '[[pedimos|blue]]'],
             ['vosotros · vosotras (España)', '[[queréis|blue]]', '[[podéis|blue]]', '[[pedís|blue]]'],

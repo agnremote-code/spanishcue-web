@@ -117,6 +117,7 @@ export const a1w05: Module = {
           rows: [
             ["yo", "soy", "Soy fotógrafa."],
             ["tú", "eres", "Eres de Oaxaca."],
+            ["vos (Río de la Plata, Centroamérica)", "sos", "Sos de Oaxaca."],
             ["él, ella, usted", "es", "Es colombiano."],
             ["nosotros, nosotras", "somos", "Somos estudiantes."],
             ["vosotros, vosotras", "sois", "Sois muy simpáticos."],

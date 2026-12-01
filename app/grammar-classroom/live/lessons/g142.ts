@@ -59,7 +59,7 @@ export const lesson: LiveLesson = {
         { title: 'Las formas regulares', mascot: '/brand/mascot/studying.webp', coach: 'Dos grupos: -ar y -er / -ir.', blocks: [
           { kind: 'table', title: 'Indefinido regular', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'habl**é**', 'com**í**', 'viv**í**'],
-            ['tú', 'habl**aste**', 'com**iste**', 'viv**iste**'],
+            ['tú · vos', 'habl**aste**', 'com**iste**', 'viv**iste**'],
             ['él / ella / usted', 'habl**ó**', 'com**ió**', 'viv**ió**'],
             ['nosotros / nosotras', 'habl**amos**', 'com**imos**', 'viv**imos**'],
             ['vosotros / vosotras', 'habl**asteis**', 'com**isteis**', 'viv**isteis**'],
@@ -76,7 +76,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Verbos irregulares frecuentes', mascot: '/autoestudio/mascot/noting.webp', coach: 'Pocos verbos, muy frecuentes.', blocks: [
           { kind: 'lead', text: 'Algunos verbos muy frecuentes tienen una **raíz nueva** y terminaciones propias, **sin tilde**: tuv-e, hic-e, estuv-e.', en: 'Common irregular verbs have a new stem and no written accent.' },
-          { kind: 'table', title: 'Irregulares del indefinido', head: ['Infinitivo', 'yo', 'tú', 'él / ella', 'nosotros', 'ellos'], rows: [
+          { kind: 'table', title: 'Irregulares del indefinido', head: ['Infinitivo', 'yo', 'tú · vos', 'él / ella', 'nosotros', 'ellos'], rows: [
             ['ir / ser', '**fui**', 'fuiste', '**fue**', 'fuimos', 'fueron'],
             ['tener', '**tuve**', 'tuviste', '**tuvo**', 'tuvimos', 'tuvieron'],
             ['estar', '**estuve**', 'estuviste', '**estuvo**', 'estuvimos', 'estuvieron'],

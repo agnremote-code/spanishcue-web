@@ -87,6 +87,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Llevar · presente', head: ['Persona', 'llevar', 'Ejemplo'], rows: [
             ['yo', '**llevo**', 'Hoy [[llevo|orange]] un vestido azul.'],
             ['tú', '**llevas**', '¿[[Llevas|orange]] gafas para leer?'],
+            ['vos', '**llevás**', '¿[[Llevás|orange]] gafas para leer?'],
             ['él · ella · usted', '**lleva**', 'Raúl [[lleva|orange]] barba.'],
             ['nosotros · nosotras', '**llevamos**', '[[Llevamos|orange]] abrigo: hace frío.'],
             ['vosotros · vosotras (España)', '**lleváis**', '¿[[Lleváis|orange]] paraguas?'],

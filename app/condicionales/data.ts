@@ -224,7 +224,7 @@ export const tenseTables: TenseTable[] = [
     cue: "Portal 01–02 · después de SI para condiciones reales",
     cueEn: "Portal 01–02 · after SI for real conditions",
     rows: [
-      ["yo", "hablo", "como", "vivo"], ["tú", "hablas", "comes", "vives"],
+      ["yo", "hablo", "como", "vivo"], ["tú", "hablas", "comes", "vives"], ["vos", "hablás", "comés", "vivís"],
       ["él / ella / usted", "habla", "come", "vive"], ["nosotros/as", "hablamos", "comemos", "vivimos"],
       ["vosotros/as", "habláis", "coméis", "vivís"], ["ellos / ellas / ustedes", "hablan", "comen", "viven"]
     ]
@@ -236,7 +236,7 @@ export const tenseTables: TenseTable[] = [
     cue: "Portal 02 · consecuencia probable",
     cueEn: "Portal 02 · probable result",
     rows: [
-      ["yo", "hablaré", "comeré", "viviré"], ["tú", "hablarás", "comerás", "vivirás"],
+      ["yo", "hablaré", "comeré", "viviré"], ["tú · vos", "hablarás", "comerás", "vivirás"],
       ["él / ella / usted", "hablará", "comerá", "vivirá"], ["nosotros/as", "hablaremos", "comeremos", "viviremos"],
       ["vosotros/as", "hablaréis", "comeréis", "viviréis"], ["ellos / ellas / ustedes", "hablarán", "comerán", "vivirán"]
     ]
@@ -248,7 +248,7 @@ export const tenseTables: TenseTable[] = [
     cue: "Portal 01–02 · instrucciones y consecuencias",
     cueEn: "Portal 01–02 · instructions and results",
     rows: [
-            ["tú", "habla / no hables", "come / no comas", "vive / no vivas"],
+            ["tú", "habla / no hables", "come / no comas", "vive / no vivas"], ["vos", "hablá / no hables", "comé / no comas", "viví / no vivas"],
       ["usted", "hable / no hable", "coma / no coma", "viva / no viva"],
       ["nosotros/as", "hablemos / no hablemos", "comamos / no comamos", "vivamos / no vivamos"],
       ["vosotros/as", "hablad / no habléis", "comed / no comáis", "vivid / no viváis"], ["ustedes", "hablen / no hablen", "coman / no coman", "vivan / no vivan"]
@@ -260,7 +260,7 @@ export const tenseTables: TenseTable[] = [
     english: "Present subjunctive",
     cue: "Portal 05 · requisitos, excepciones y advertencias",
     rows: [
-      ["yo", "hable", "coma", "viva"], ["tú", "hables", "comas", "vivas"],
+      ["yo", "hable", "coma", "viva"], ["tú · vos", "hables", "comas", "vivas"],
       ["él / ella / usted", "hable", "coma", "viva"], ["nosotros/as", "hablemos", "comamos", "vivamos"],
       ["vosotros/as", "habléis", "comáis", "viváis"], ["ellos / ellas / ustedes", "hablen", "coman", "vivan"]
     ]
@@ -271,7 +271,7 @@ export const tenseTables: TenseTable[] = [
     english: "Past subjunctive · -RA form",
     cue: "Portal 03 · condición hipotética",
     rows: [
-      ["yo", "hablara", "comiera", "viviera"], ["tú", "hablaras", "comieras", "vivieras"],
+      ["yo", "hablara", "comiera", "viviera"], ["tú · vos", "hablaras", "comieras", "vivieras"],
       ["él / ella / usted", "hablara", "comiera", "viviera"], ["nosotros/as", "habláramos", "comiéramos", "viviéramos"],
       ["vosotros/as", "hablarais", "comierais", "vivierais"], ["ellos / ellas / ustedes", "hablaran", "comieran", "vivieran"]
     ]
@@ -282,7 +282,7 @@ export const tenseTables: TenseTable[] = [
     english: "Simple conditional",
     cue: "Portal 03 · consecuencia imaginaria",
     rows: [
-      ["yo", "hablaría", "comería", "viviría"], ["tú", "hablarías", "comerías", "vivirías"],
+      ["yo", "hablaría", "comería", "viviría"], ["tú · vos", "hablarías", "comerías", "vivirías"],
       ["él / ella / usted", "hablaría", "comería", "viviría"], ["nosotros/as", "hablaríamos", "comeríamos", "viviríamos"],
       ["vosotros/as", "hablaríais", "comeríais", "viviríais"], ["ellos / ellas / ustedes", "hablarían", "comerían", "vivirían"]
     ]
@@ -293,7 +293,7 @@ export const tenseTables: TenseTable[] = [
     english: "Past perfect subjunctive",
     cue: "Portal 04 · condición pasada imposible",
     rows: [
-      ["yo", "hubiera hablado", "hubiera comido", "hubiera vivido"], ["tú", "hubieras hablado", "hubieras comido", "hubieras vivido"],
+      ["yo", "hubiera hablado", "hubiera comido", "hubiera vivido"], ["tú · vos", "hubieras hablado", "hubieras comido", "hubieras vivido"],
       ["él / ella / usted", "hubiera hablado", "hubiera comido", "hubiera vivido"], ["nosotros/as", "hubiéramos hablado", "hubiéramos comido", "hubiéramos vivido"],
       ["vosotros/as", "hubierais hablado", "hubierais comido", "hubierais vivido"], ["ellos / ellas / ustedes", "hubieran hablado", "hubieran comido", "hubieran vivido"]
     ]
@@ -304,7 +304,7 @@ export const tenseTables: TenseTable[] = [
     english: "Perfect conditional",
     cue: "Portal 04 · consecuencia pasada no realizada",
     rows: [
-      ["yo", "habría hablado", "habría comido", "habría vivido"], ["tú", "habrías hablado", "habrías comido", "habrías vivido"],
+      ["yo", "habría hablado", "habría comido", "habría vivido"], ["tú · vos", "habrías hablado", "habrías comido", "habrías vivido"],
       ["él / ella / usted", "habría hablado", "habría comido", "habría vivido"], ["nosotros/as", "habríamos hablado", "habríamos comido", "habríamos vivido"],
       ["vosotros/as", "habríais hablado", "habríais comido", "habríais vivido"], ["ellos / ellas / ustedes", "habrían hablado", "habrían comido", "habrían vivido"]
     ]

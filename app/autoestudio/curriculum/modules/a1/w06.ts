@@ -53,7 +53,7 @@ export const a1w06: Module = {
           head: ["Persona", "estar", "Ejemplo"],
           rows: [
             ["yo", "estoy", "Estoy un poco enfermo."],
-            ["tú", "estás", "¿Estás ocupada?"],
+            ["tú · vos", "estás", "¿Estás ocupada?"],
             ["él, ella, usted", "está", "Don Mateo está contento."],
             ["nosotros, nosotras", "estamos", "Estamos muy cansadas."],
             ["vosotros, vosotras", "estáis", "¿Estáis bien?"],

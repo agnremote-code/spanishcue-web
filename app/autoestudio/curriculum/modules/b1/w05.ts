@@ -92,6 +92,7 @@ export const b1w05: Module = {
           head: ["Persona", "Afirmativo", "Negativo"],
           rows: [
             ["tú", "sube / ponte", "no subas / no te pongas"],
+            ["vos (Río de la Plata, Centroamérica)", "subí / ponete", "no subas / no te pongas"],
             ["usted", "suba / póngase", "no suba / no se ponga"],
             ["nosotros, nosotras", "subamos / pongámonos", "no subamos / no nos pongamos"],
             ["vosotros, vosotras", "subid / poneos", "no subáis / no os pongáis"],

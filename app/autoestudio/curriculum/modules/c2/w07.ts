@@ -55,6 +55,7 @@ export const c2w07: Module = {
           rows: [
             ["yo", "tengo", "—"],
             ["tú", "tienes", "ten"],
+            ["vos (Río de la Plata, Centroamérica)", "tenés", "tené"],
             ["vos", "tenés", "tené"],
             ["él / ella / usted", "tiene", "tenga (usted)"],
             ["nosotros / nosotras", "tenemos", "tengamos"],

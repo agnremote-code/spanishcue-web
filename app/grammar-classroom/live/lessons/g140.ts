@@ -69,6 +69,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Presente regular', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'habl**o**', 'com**o**', 'viv**o**'],
             ['tú', 'habl**as**', 'com**es**', 'viv**es**'],
+            ['vos', 'habl**ás**', 'com**és**', 'viv**ís**'],
             ['él / ella / usted', 'habl**a**', 'com**e**', 'viv**e**'],
             ['nosotros / nosotras', 'habl**amos**', 'com**emos**', 'viv**imos**'],
             ['vosotros / vosotras', 'habl**áis**', 'com**éis**', 'viv**ís**'],
@@ -108,13 +109,13 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Verbos especiales con yo', mascot: '/autoestudio/mascot/noting.webp', coach: 'Unos pocos verbos cambian con yo.', blocks: [
           { kind: 'lead', text: 'Los verbos regulares siguen la tabla. Algunos verbos muy frecuentes son **diferentes en la forma de yo**. Las otras personas son casi regulares.', en: 'Some very common verbs are irregular in the “yo” form.' },
-          { kind: 'table', title: 'Diferentes con yo', head: ['Infinitivo', 'yo', 'tú', 'él / ella'], rows: [
-            ['hacer', '**hago**', 'haces', 'hace'],
-            ['salir', '**salgo**', 'sales', 'sale'],
-            ['tener', '**tengo**', 'tienes', 'tiene'],
-            ['ser', '**soy**', 'eres', 'es'],
-            ['estar', '**estoy**', 'estás', 'está'],
-            ['ir', '**voy**', 'vas', 'va'],
+          { kind: 'table', title: 'Diferentes con yo', head: ['Infinitivo', 'yo', 'tú', 'vos', 'él / ella'], rows: [
+            ['hacer', '**hago**', 'haces', 'hacés', 'hace'],
+            ['salir', '**salgo**', 'sales', 'salís', 'sale'],
+            ['tener', '**tengo**', 'tienes', 'tenés', 'tiene'],
+            ['ser', '**soy**', 'eres', 'sos', 'es'],
+            ['estar', '**estoy**', 'estás', 'estás', 'está'],
+            ['ir', '**voy**', 'vas', 'vas', 'va'],
           ], note: 'Hoy solo necesitas reconocerlos y usar la forma de **yo** en tu rutina: «**Salgo** de casa a las ocho».' },
           { kind: 'tip', icon: '👀', title: 'Para más adelante', text: 'Otros verbos cambian la vocal de la raíz: c**ie**rro, emp**ie**zo, p**ue**do. Los vas a ver en el audio de hoy, pero los estudiamos en otra clase.', en: 'Stem-changing verbs come later.' },
           { kind: 'choice', title: 'Comprueba', items: [
