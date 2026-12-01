@@ -17,10 +17,10 @@ import './roleplays.css';
 type Tab = 'dialogo' | 'turno' | 'roles';
 type Help = 'mucha' | 'poca' | 'nada';
 
-const HELP: { id: Help; label: string; hint: string }[] = [
-  { id: 'mucha', label: 'Mucha ayuda', hint: 'Elige una respuesta modelo y dila.' },
-  { id: 'poca', label: 'Poca ayuda', hint: 'Completa la frase con una pieza.' },
-  { id: 'nada', label: 'Sin ayuda', hint: 'Responde con tus palabras.' },
+const HELP: { id: Help; label: string; labelEn: string; hint: string; hintEn: string }[] = [
+  { id: 'mucha', label: 'Mucha ayuda', labelEn: 'A lot of help', hint: 'Elige una respuesta modelo y dila.', hintEn: 'Choose a model answer and say it.' },
+  { id: 'poca', label: 'Poca ayuda', labelEn: 'A little help', hint: 'Completa la frase con una pieza.', hintEn: 'Complete the sentence with one piece.' },
+  { id: 'nada', label: 'Sin ayuda', labelEn: 'No help', hint: 'Responde con tus palabras.', hintEn: 'Answer in your own words.' },
 ];
 
 const HELP_PHRASES: { title: Pair; items: Pair[] }[] = [
@@ -65,6 +65,11 @@ function Gloss({ pair, english, className = '' }: { pair: Pair; english: boolean
   return <span className={`rph-gloss ${className}`}><b>{pair[0]}</b>{english && <small lang="en">{pair[1]}</small>}</span>;
 }
 
+/** English line for interface copy, shown only while the EN toggle is on. */
+function En({ on, children }: { on: boolean; children: ReactNode }) {
+  return on ? <small lang="en" className="rph-ui-en">{children}</small> : null;
+}
+
 function scrollTop() {
   const smooth = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
@@ -81,7 +86,7 @@ export default function Roleplays({ slug }: { slug: string }) {
   const [chosen, setChosen] = useState<number | null>(null);
   const [filled, setFilled] = useState<number | null>(null);
   const [idea, setIdea] = useState(false);
-  const [english, setEnglish] = useState(true);
+  const [english, setEnglish] = useState(false);
   const [drawer, setDrawer] = useState<'expresiones' | 'ayuda' | null>(null);
   const closeDrawer = () => setDrawer(null);
   const drawerRef = useAccessibleModal(Boolean(drawer), closeDrawer);
@@ -103,7 +108,7 @@ export default function Roleplays({ slug }: { slug: string }) {
   const flag = `/roleplays-hispanos/banderas/${pais.flag}.svg`;
   const title = `Roleplays de ${pais.name}`;
 
-  const englishToggle = <button type="button" className={`cx-chip rph-en-toggle${english ? ' is-accent' : ''}`} aria-pressed={english} onClick={() => setEnglish((v) => !v)}>{english ? 'Inglés: sí' : 'Inglés: no'}</button>;
+  const englishToggle = <button type="button" className={`cx-chip rph-en-toggle${english ? ' is-accent' : ''}`} aria-pressed={english} onClick={() => setEnglish((v) => !v)}>EN</button>;
 
   return <main className="cx rph" style={style}>
     <ClassicTopBar title={title} context="Conversación · A1–A2">{englishToggle}</ClassicTopBar>
@@ -115,13 +120,13 @@ export default function Roleplays({ slug }: { slug: string }) {
           <h1>Roleplays de <em>{pais.name}</em></h1>
           <p className="rph-lead">Situaciones de la vida real con el español de {pais.name}: lee el diálogo, responde con la ayuda que necesites y después cambia de papel.</p>
           {english && <p className="rph-lead-en" lang="en">Real-life situations in the Spanish of {pais.name}: read the dialogue, answer with as much help as you need, then swap roles.</p>}
-          <div className="rph-trato"><b>¿Tú, vos o usted?</b><Gloss pair={pais.trato} english={english} /></div>
+          <div className="rph-trato"><b>¿Tú, vos o usted?<En on={english}>Tú, vos or usted?</En></b><Gloss pair={pais.trato} english={english} /></div>
           <ol className="rph-steps">
-            <li><b>1 · Diálogo</b><span>Lean los dos papeles en voz alta.</span></li>
-            <li><b>2 · Tu turno</b><span>Responde paso a paso, con mucha, poca o ninguna ayuda.</span></li>
-            <li><b>3 · Cambio de roles</b><span>Ahora el alumno hace las preguntas.</span></li>
+            <li><b>1 · Diálogo<En on={english}>Dialogue</En></b><span>Lean los dos papeles en voz alta.<En on={english}>Read both parts aloud.</En></span></li>
+            <li><b>2 · Tu turno<En on={english}>Your turn</En></b><span>Responde paso a paso, con mucha, poca o ninguna ayuda.<En on={english}>Answer step by step, with a lot of help, a little or none.</En></span></li>
+            <li><b>3 · Cambio de roles<En on={english}>Role swap</En></b><span>Ahora el alumno hace las preguntas.<En on={english}>Now the student asks the questions.</En></span></li>
           </ol>
-          <button type="button" className="cx-btn is-accent" onClick={() => setDrawer('expresiones')}>Expresiones de {pais.name}</button>
+          <button type="button" className="cx-btn is-accent" onClick={() => setDrawer('expresiones')}>Expresiones de {pais.name}<En on={english}>Expressions from {pais.name}</En></button>
         </div>
         <div className="rph-hero-art" aria-hidden="true">
           <img className="rph-flag" src={flag} alt="" width="640" height="480" />
@@ -139,14 +144,14 @@ export default function Roleplays({ slug }: { slug: string }) {
             <h3>{item.title}</h3>
             {english && <em lang="en">{item.en}</em>}
             <Gloss pair={item.c} english={english} />
-            <span className="rph-card-who">Con: {item.who[0]}</span>
+            <span className="rph-card-who">Con: {item.who[0]}<En on={english}>With: {item.who[1]}</En></span>
           </button>)}
         </div>
       </section>
     </> : <section className="rph-class">
       <header className="rph-class-head">
-        <button type="button" className="cx-btn" onClick={() => { setCurrent(null); scrollTop(); }}>← Todas las situaciones</button>
-        <span className="cx-chip">Situación {current! + 1} de {scenes.length}</span>
+        <button type="button" className="cx-btn" onClick={() => { setCurrent(null); scrollTop(); }}>← Todas las situaciones<En on={english}>All situations</En></button>
+        <span className="cx-chip">Situación {current! + 1} de {scenes.length}{english && <small lang="en"> · Situation {current! + 1} of {scenes.length}</small>}</span>
       </header>
       <section className="rph-scene-title cx-rise">
         <i aria-hidden="true">{scene.emoji}</i>
@@ -159,7 +164,7 @@ export default function Roleplays({ slug }: { slug: string }) {
       </section>
 
       <div className="cx-seg rph-tabs" role="tablist" aria-label="Momento de la escena">
-        {([['dialogo', '1 · Diálogo'], ['turno', '2 · Tu turno'], ['roles', '3 · Cambio de roles']] as [Tab, string][]).map(([id, label]) => <button key={id} type="button" role="tab" aria-selected={tab === id} className={tab === id ? 'is-on' : undefined} onClick={() => setTab(id)}>{label}</button>)}
+        {([['dialogo', '1 · Diálogo', 'Dialogue'], ['turno', '2 · Tu turno', 'Your turn'], ['roles', '3 · Cambio de roles', 'Role swap']] as [Tab, string, string][]).map(([id, label, labelEn]) => <button key={id} type="button" role="tab" aria-selected={tab === id} className={tab === id ? 'is-on' : undefined} onClick={() => setTab(id)}>{label}<En on={english}>{labelEn}</En></button>)}
       </div>
 
       {tab === 'dialogo' && <DialogueView scene={scene} english={english} highlight={highlight} onNext={() => { setTab('turno'); toStep(0); }} />}
@@ -167,19 +172,19 @@ export default function Roleplays({ slug }: { slug: string }) {
       {tab === 'turno' && <section className="rph-panel" role="tabpanel">
         <div className="rph-help-row">
           <div className="cx-seg" role="radiogroup" aria-label="Cuánta ayuda">
-            {HELP.map((h) => <button key={h.id} type="button" role="radio" aria-checked={help === h.id} className={help === h.id ? 'is-on' : undefined} onClick={() => { setHelp(h.id); resetStep(); }}>{h.label}</button>)}
+            {HELP.map((h) => <button key={h.id} type="button" role="radio" aria-checked={help === h.id} className={help === h.id ? 'is-on' : undefined} onClick={() => { setHelp(h.id); resetStep(); }}>{h.label}<En on={english}>{h.labelEn}</En></button>)}
           </div>
-          <p>{HELP.find((h) => h.id === help)!.hint}</p>
+          <p>{HELP.find((h) => h.id === help)!.hint}<En on={english}>{HELP.find((h) => h.id === help)!.hintEn}</En></p>
         </div>
         <ol className="rph-dots" aria-label="Pasos">
           {scene.s.map((_, i) => <li key={i}><button type="button" aria-current={i === step ? 'step' : undefined} className={i === step ? 'is-on' : i < step ? 'is-done' : undefined} onClick={() => toStep(i)}>{i + 1}</button></li>)}
         </ol>
         <StepView key={`${current}-${step}-${help}`} pais={pais.name} scene={scene} index={step} help={help} english={english} chosen={chosen} setChosen={setChosen} filled={filled} setFilled={setFilled} idea={idea} setIdea={setIdea} />
         <footer className="rph-step-nav">
-          <button type="button" className="cx-btn" disabled={step === 0} onClick={() => toStep(step - 1)}>← Paso anterior</button>
+          <button type="button" className="cx-btn" disabled={step === 0} onClick={() => toStep(step - 1)}>← Paso anterior<En on={english}>Previous step</En></button>
           {step < scene.s.length - 1
-            ? <button type="button" className="cx-btn is-primary" onClick={() => toStep(step + 1)}>Siguiente paso →</button>
-            : <button type="button" className="cx-btn is-accent" onClick={() => { setTab('roles'); scrollTop(); }}>Cambio de roles →</button>}
+            ? <button type="button" className="cx-btn is-primary" onClick={() => toStep(step + 1)}>Siguiente paso →<En on={english}>Next step</En></button>
+            : <button type="button" className="cx-btn is-accent" onClick={() => { setTab('roles'); scrollTop(); }}>Cambio de roles →<En on={english}>Role swap</En></button>}
         </footer>
       </section>}
 
@@ -187,31 +192,31 @@ export default function Roleplays({ slug }: { slug: string }) {
         <div className="rph-roles-intro cx-card">
           <h2>Ahora tú eres: {scene.who[0]}</h2>
           {english && <p lang="en">Now you are: {scene.who[1]}</p>}
-          <p>Haz estas preguntas a tu profe. Tu profe responde como alumno, y a veces con una sorpresa.</p>
+          <p>Haz estas preguntas a tu profe. Tu profe responde como alumno, y a veces con una sorpresa.<En on={english}>Ask your teacher these questions. Your teacher answers as the student, sometimes with a surprise.</En></p>
         </div>
         <ol className="rph-roles">
           {scene.s.map((item, i) => <li key={item.q[0]} className="cx-card"><span className="rph-letter">{i + 1}</span><Gloss pair={item.q} english={english} /></li>)}
         </ol>
-        <p className="cx-teacher"><b>Para el profe</b>Responde con una sorpresa pequeña (no hay, es muy caro, cambias de idea) para que el alumno reaccione con las expresiones de la escena.</p>
+        <p className="cx-teacher"><b>Para el profe</b>Responde con una sorpresa pequeña (no hay, es muy caro, cambias de idea) para que el alumno reaccione con las expresiones de la escena.<En on={english}>Answer with a small surprise (there is none, it is very expensive, you change your mind) so that the student reacts with the expressions from the scene.</En></p>
       </section>}
 
       <footer className="rph-scene-nav">
-        <button type="button" className="cx-btn" onClick={() => go(-1)}>← Anterior</button>
+        <button type="button" className="cx-btn" onClick={() => go(-1)}>← Anterior<En on={english}>Previous</En></button>
         <span>{current! + 1} / {scenes.length}</span>
-        <button type="button" className="cx-btn" onClick={() => go(1)}>Siguiente →</button>
+        <button type="button" className="cx-btn" onClick={() => go(1)}>Siguiente →<En on={english}>Next</En></button>
       </footer>
     </section>}
 
     <div className="rph-floating">
-      <button type="button" className="cx-btn is-accent" onClick={() => setDrawer('expresiones')}><img src={flag} alt="" width="24" height="18" /> Expresiones</button>
-      <button type="button" className="cx-btn" onClick={() => setDrawer('ayuda')}>Ayuda para hablar</button>
+      <button type="button" className="cx-btn is-accent" onClick={() => setDrawer('expresiones')}><img src={flag} alt="" width="24" height="18" /> Expresiones<En on={english}>Expressions</En></button>
+      <button type="button" className="cx-btn" onClick={() => setDrawer('ayuda')}>Ayuda para hablar<En on={english}>Speaking help</En></button>
     </div>
 
     {drawer && <aside ref={drawerRef} tabIndex={-1} className="rph-drawer" role="dialog" aria-modal="true" aria-label={drawer === 'expresiones' ? `Expresiones de ${pais.name}` : 'Ayuda para hablar'} onMouseDown={(event) => { if (event.target === event.currentTarget) closeDrawer(); }}>
       <div className="rph-drawer-box">
         <header>
-          <div>{drawer === 'expresiones' && <img src={flag} alt="" width="48" height="36" />}<h2>{drawer === 'expresiones' ? `Expresiones de ${pais.name}` : 'Ayuda para hablar'}</h2></div>
-          <button type="button" className="cx-btn" onClick={closeDrawer}>Cerrar ×</button>
+          <div>{drawer === 'expresiones' && <img src={flag} alt="" width="48" height="36" />}<h2>{drawer === 'expresiones' ? `Expresiones de ${pais.name}` : 'Ayuda para hablar'}<En on={english}>{drawer === 'expresiones' ? `Expressions from ${pais.name}` : 'Speaking help'}</En></h2></div>
+          <button type="button" className="cx-btn" onClick={closeDrawer}>Cerrar ×<En on={english}>Close</En></button>
         </header>
         {drawer === 'expresiones'
           ? <div className="rph-expr">{(content?.expresiones ?? []).map((item) => <article key={item.t} className="cx-card">
@@ -230,7 +235,7 @@ function DialogueView({ scene, english, highlight, onNext }: { scene: Scene; eng
   const lines = scene.d.map(([who, pair]) => ({ who, pair, ...highlight(pair[0]) }));
   const found = [...new Set(lines.flatMap((line) => line.found))];
   return <section className="rph-panel" role="tabpanel">
-    <p className="cx-teacher"><b>Para el profe</b>Lean el diálogo dos veces: primero el profe es {scene.who[0].toLocaleLowerCase('es')} y el alumno es «Tú»; después, al revés.</p>
+    <p className="cx-teacher"><b>Para el profe</b>Lean el diálogo dos veces: primero el profe es {scene.who[0].toLocaleLowerCase('es')} y el alumno es «Tú»; después, al revés.<En on={english}>Read the dialogue twice: first the teacher is {scene.who[1].toLocaleLowerCase('en')} and the student is “Tú”; then the other way round.</En></p>
     <div className="rph-dialogue">
       {lines.map((line, i) => <article key={i} className={line.who === 'L' ? 'is-local' : 'is-tu'}>
         <span className="rph-who">{line.who === 'L' ? scene.who[0] : 'Tú'}</span>
@@ -239,10 +244,10 @@ function DialogueView({ scene, english, highlight, onNext }: { scene: Scene; eng
       </article>)}
     </div>
     {found.length > 0 && <aside className="rph-found cx-card">
-      <h3>Expresiones de esta escena</h3>
+      <h3>Expresiones de esta escena<En on={english}>Expressions in this scene</En></h3>
       <ul>{found.map((item) => <li key={item.t}><b>{item.t}</b> <span lang="en">{item.en}</span></li>)}</ul>
     </aside>}
-    <div className="rph-next"><button type="button" className="cx-btn is-primary" onClick={onNext}>Ir a Tu turno →</button></div>
+    <div className="rph-next"><button type="button" className="cx-btn is-primary" onClick={onNext}>Ir a Tu turno →<En on={english}>Go to Your turn</En></button></div>
   </section>;
 }
 
@@ -262,17 +267,17 @@ function StepView({ pais, scene, index, help, english, chosen, setChosen, filled
     </div>
 
     {help === 'mucha' && <div className="rph-choose">
-      <h3>Elige una respuesta y dila en voz alta</h3>
+      <h3>Elige una respuesta y dila en voz alta<En on={english}>Choose an answer and say it aloud</En></h3>
       <div className="rph-options">
         {item.a.map((answer, i) => <button type="button" key={answer[0]} className={`rph-option${chosen === i ? ' is-on' : ''}`} aria-pressed={chosen === i} onClick={() => setChosen(i)}>
           <span className="rph-letter">{String.fromCharCode(65 + i)}</span><Gloss pair={answer} english={english} />
         </button>)}
       </div>
-      <p className="rph-or">¿Otra idea? Usa la frase: <b>{before}<u>…</u>{after}</b></p>
+      <p className="rph-or">¿Otra idea? Usa la frase: <b>{before}<u>…</u>{after}</b><En on={english}>Another idea? Use the sentence: {beforeEn}…{afterEn}</En></p>
     </div>}
 
     {help === 'poca' && <div className="rph-frame">
-      <h3>Completa la frase y dila</h3>
+      <h3>Completa la frase y dila<En on={english}>Complete the sentence and say it</En></h3>
       <p className="rph-frame-line"><b>{before}</b><span className={`rph-gap${piece ? ' is-full' : ''}`}>{piece ? piece[0] : '…'}</span><b>{after}</b></p>
       {english && <small lang="en" className="rph-frame-en">{beforeEn}{piece ? piece[1] : '…'}{afterEn}</small>}
       <div className="rph-chips">
@@ -280,13 +285,13 @@ function StepView({ pais, scene, index, help, english, chosen, setChosen, filled
           {pieceItem[0]}{english && <small lang="en">{pieceItem[1]}</small>}
         </button>)}
       </div>
-      <p className="rph-or">También puedes decir otra cosa.</p>
+      <p className="rph-or">También puedes decir otra cosa.<En on={english}>You can also say something else.</En></p>
     </div>}
 
     {help === 'nada' && <div className="rph-free">
-      <h3>Responde con tus palabras</h3>
-      <p>Una o dos frases son suficientes. Si puedes, usa una expresión de {pais}.</p>
-      {idea ? <p className="rph-idea"><Gloss pair={item.a[0]} english={english} /></p> : <button type="button" className="cx-btn" onClick={() => setIdea(true)}>Ver una idea</button>}
+      <h3>Responde con tus palabras<En on={english}>Answer in your own words</En></h3>
+      <p>Una o dos frases son suficientes. Si puedes, usa una expresión de {pais}.<En on={english}>One or two sentences are enough. If you can, use an expression from {pais}.</En></p>
+      {idea ? <p className="rph-idea"><Gloss pair={item.a[0]} english={english} /></p> : <button type="button" className="cx-btn" onClick={() => setIdea(true)}>Ver una idea<En on={english}>See an idea</En></button>}
     </div>}
   </article>;
 }
