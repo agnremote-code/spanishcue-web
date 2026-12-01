@@ -15,6 +15,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { CEILING, OPEN_AIR, SPAWN, arrivalFor, cameraBlockers, circleStep, jumpSpeedFor, sceneCamera, floorById, isCar, portalAt, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
 import { buildTrain, talking as talkingNow, type Train, type Npc, type Mover } from './tren3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
@@ -85,7 +86,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     // People with real bodies (skin, hair, clothes) on computers; phones keep the light drawn figures. ?real=0 turns it off.
     enableRealPeople(!low && new URLSearchParams(window.location.search).get('real') !== '0');
-    try { building = buildTrain(scene, { low, shadows: !low }); hero = createHero(!low); }
+    try { building = buildTrain(scene, { low, shadows: !low }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();

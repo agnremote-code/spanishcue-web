@@ -61,7 +61,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Pluscuamperfecto de subjuntivo', head: ['', 'haber', 'participio'], rows: [
             ['yo', '**hubiera** / **hubiese**', 'habl**ado** · com**ido** · viv**ido**'],
-            ['tú', '**hubieras** / **hubieses**', 'habl**ado** · com**ido** · viv**ido**'],
+            ['tú · vos', '**hubieras** / **hubieses**', 'habl**ado** · com**ido** · viv**ido**'],
             ['él / ella / usted', '**hubiera** / **hubiese**', 'habl**ado** · com**ido** · viv**ido**'],
             ['nosotros / nosotras', '**hubiéramos** / **hubiésemos**', 'habl**ado** · com**ido** · viv**ido**'],
             ['vosotros / vosotras', '**hubierais** / **hubieseis**', 'habl**ado** · com**ido** · viv**ido**'],
@@ -69,7 +69,7 @@ export const lesson: LiveLesson = {
           ], note: 'Las formas en -ra y en -se son equivalentes. «Nosotros» lleva tilde: **hubiéramos**.' },
           { kind: 'table', title: 'Para la consecuencia: condicional compuesto', head: ['', 'haber', 'ejemplo'], rows: [
             ['yo', '**habría**', 'habría visto'],
-            ['tú', '**habrías**', 'habrías llegado'],
+            ['tú · vos', '**habrías**', 'habrías llegado'],
             ['él / ella / usted', '**habría**', 'habría detectado'],
             ['nosotros / nosotras', '**habríamos**', 'habríamos ganado'],
             ['vosotros / vosotras', '**habríais**', 'habríais podido'],

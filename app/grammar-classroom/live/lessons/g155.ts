@@ -42,7 +42,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Futuro de subjuntivo · Future subjunctive', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'habla**re**', 'comie**re**', 'vivie**re**'],
-            ['tú', 'habla**res**', 'comie**res**', 'vivie**res**'],
+            ['tú · vos', 'habla**res**', 'comie**res**', 'vivie**res**'],
             ['él / ella / usted', 'habla**re**', 'comie**re**', 'vivie**re**'],
             ['nosotros / nosotras', 'habl**áremos**', 'com**iéremos**', 'viv**iéremos**'],
             ['vosotros / vosotras', 'habla**reis**', 'comie**reis**', 'vivie**reis**'],

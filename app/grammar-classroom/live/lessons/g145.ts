@@ -58,15 +58,15 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Ocho afirmativos irregulares', mascot: '/brand/mascot/studying.webp', coach: 'Cortos y muy frecuentes.', blocks: [
-          { kind: 'table', title: 'Imperativo afirmativo irregular (tú)', head: ['Infinitivo', 'Imperativo', 'Ejemplo'], rows: [
-            ['venir', '**ven**', '[[Ven|blue]] conmigo, por favor.'],
-            ['tener', '**ten**', '[[Ten|blue]] cuidado con el cable.'],
-            ['poner', '**pon**', '[[Pon|blue]] el documento en la carpeta.'],
-            ['salir', '**sal**', '[[Sal|blue]] de la reunión a las doce.'],
-            ['hacer', '**haz**', '[[Haz|blue]] una lista de preguntas.'],
-            ['decir', '**di**', '[[Di|blue]] tu nombre al empezar.'],
-            ['ir', '**ve**', '[[Ve|blue]] a la sala pequeña.'],
-            ['ser', '**sé**', '[[Sé|blue]] paciente con la cámara.'],
+          { kind: 'table', title: 'Imperativo afirmativo irregular (tú)', head: ['Infinitivo', 'Imperativo (tú)', 'Imperativo (vos)', 'Ejemplo'], rows: [
+            ['venir', '**ven**', '**vení**', '[[Ven|blue]] conmigo, por favor.'],
+            ['tener', '**ten**', '**tené**', '[[Ten|blue]] cuidado con el cable.'],
+            ['poner', '**pon**', '**poné**', '[[Pon|blue]] el documento en la carpeta.'],
+            ['salir', '**sal**', '**salí**', '[[Sal|blue]] de la reunión a las doce.'],
+            ['hacer', '**haz**', '**hacé**', '[[Haz|blue]] una lista de preguntas.'],
+            ['decir', '**di**', '**decí**', '[[Di|blue]] tu nombre al empezar.'],
+            ['ir', '**ve**', '**andá**', '[[Ve|blue]] a la sala pequeña.'],
+            ['ser', '**sé**', '**sé**', '[[Sé|blue]] paciente con la cámara.'],
           ], note: 'Ocho verbos, ocho formas cortas. Apréndelas de memoria: ven, ten, pon, sal, haz, di, ve, sé.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Organiza una visita: ___ mañana a las diez.', options: ['Ven', 'Vienes', 'Viene'], answer: 0, why: 'Venir es irregular: ven.' },

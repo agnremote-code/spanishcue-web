@@ -314,6 +314,19 @@ export function spellingFaq(verb: string, cj: Conjugation): { question: string; 
   };
 }
 
+/** First sentence (up to the first «. » or «: »), ending in a period. No lookbehind: Safari. */
+function firstSentence(text: string): string {
+  const m = text.match(/^[^]*?[.:](?= |$)/);
+  return m ? m[0].replace(/:$/, ".") : text;
+}
+
+/**
+ * Title test, batch 1 (1/12/2026): the 20 verb pages with the most Google impressions at positions 8–16
+ * and zero clicks (GSC, 28 days). They show key forms in the title and the spelling doubt first in the
+ * description; every other verb keeps the old title as the control group. Plan: docs/seo-plan/titulos-conjugador.md.
+ */
+export const TITLE_TEST = new Set("empezar comenzar priorizar cotizar sentir participar aterrizar saltar sugerir mover gemir arreglar organizar crecer confiar armar rezar visualizar amenazar utilizar".split(" "));
+
 export type VerbPage = {
   verb: string; slug: string; path: string; title: string; description: string; h1: string;
   conjugation: Conjugation; highlight: Highlight; model: VerbModel; irregular: boolean; count: number;
@@ -336,13 +349,27 @@ export function verbPage(verb: string): VerbPage {
     : irregular
     ? `${cap(verb)} es un verbo irregular: ${model.label}.${count ? ` ${count === 1 ? "Una forma" : `${count} formas`} de los tiempos simples se aparta${count === 1 ? "" : "n"} del modelo regular.` : ""}`
     : `${cap(verb)} es un verbo regular: ${model.label}.${spelling(verb) ? " Solo cambia la ortografía en algunas formas para mantener el sonido." : ""}`;
+  // Key forms in the title: Google bolds them against doubt queries («muevo o muebo», «priorice cómo se escribe»).
+  const ti = IMPERSONAL.has(verb) ? 2 : 0;
+  const keyForms = [t.presente[ti], t.indefinido[ti], t.subjPresente[ti]].filter(Boolean);
+  const titles = TITLE_TEST.has(verb) && keyForms.length === 3 && new Set(keyForms).size === 3
+    ? [`Verbo ${verb}: conjugación (${keyForms.join(", ")}) | SpanishCue`, `${cap(verb)}: conjugación (${keyForms.join(", ")}) | SpanishCue`, `${cap(verb)}: conjugación (${keyForms.slice(0, 2).join(", ")}) | SpanishCue`]
+    : [];
+  const title = titles.find((x) => x.length <= 78) ?? `Verbo ${verb}: conjugación en todos los tiempos | SpanishCue`;
+  const doubt = spellingFaq(verb, cj);
+  const doubtLead = doubt ? `${doubt.question} ${firstSentence(doubt.answer).replace(/, como el infinitivo [^ .]+\./, ".")} ` : "";
+  const doubtDescriptions = doubtLead && TITLE_TEST.has(verb) ? [
+    `${doubtLead}Conjugación de ${verb}${irregular ? "" : ` (regular en -${e})`} en todos los tiempos, con ${irregular ? "las formas irregulares marcadas y " : ""}un ejercicio corregido.`,
+    `${doubtLead}Conjugación de ${verb} en todos los tiempos y ejercicio corregido.`,
+  ] : [];
+  const fullDescription = doubtDescriptions.find((d) => d.length >= 110 && d.length <= 165) ?? description;
   const persons = (forms: Forms, skip4 = true) => forms.map((form, i) => (form && !(skip4 && i === 4) ? `${PERSONS[i].split(" / ")[0]} ${form}` : "")).filter(Boolean).join(", ");
   return {
     verb,
     slug: verbSlug(verb),
     path: verbPath(verb),
-    title: `Verbo ${verb}: conjugación en todos los tiempos | SpanishCue`,
-    description,
+    title,
+    description: fullDescription,
     h1: `Conjugación del verbo ${verb}`,
     conjugation: cj,
     highlight: h,
@@ -357,7 +384,7 @@ export function verbPage(verb: string): VerbPage {
       { question: `¿Cuál es el gerundio y el participio de ${verb}?`, answer: `El gerundio es «${cj.gerund}» (estar ${cj.gerund}) y el participio es «${cj.participle}» (haber ${cj.participle}).` },
       { question: `¿Cómo se conjuga ${verb} en pretérito indefinido?`, answer: `${cap(persons(t.indefinido, false))}.` },
       { question: `¿Cómo es el presente de subjuntivo de ${verb}?`, answer: `Que ${persons(t.subjPresente, false)}.` },
-      ...[spellingFaq(verb, cj)].filter((item): item is { question: string; answer: string } => Boolean(item)),
+      ...[doubt].filter((item): item is { question: string; answer: string } => Boolean(item)),
     ],
   };
 }

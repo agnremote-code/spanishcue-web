@@ -3,6 +3,7 @@ import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-polic
 import { billingConfig } from "../../../../billing-config";
 import { getPaddleTransaction, validatePaddleClaimTransaction } from "../../../../paddle-server";
 import { paddleConfig } from "../../../../paddle-config";
+import { guestPaddleFirstCharge } from "../../../../promo-config";
 import { authorizePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { processReferrals } from "../../../../referrals-server";
 import { bindPurchaseToUser } from "../../../../../db/purchase-binding";
@@ -30,7 +31,7 @@ export async function POST(request: Request) {
     ?? await purchaseClaimByVerifiedEmail(env.DB, provider, config.paypalEnv, email, userId);
   if (!cookieClaim || cookieClaim.provider !== provider) return Response.json({ error: "No encontramos esta compra en el navegador." }, { status: 404 });
   if (cookieClaim.environment !== config.paypalEnv || cookieClaim.offerCode !== config.founderOffer.code ||
-      !(provider === "paddle" ? [200, 1500, 1550, 1990, 12900, 15000].includes(cookieClaim.amountCents ?? 0) : [1500, 1990].includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
+      !(provider === "paddle" ? guestPaddleFirstCharge(cookieClaim.amountCents) : [1500, 1990].includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
     return Response.json({ error: "La compra no coincide con la oferta." }, { status: 409 });
   }
   if (cookieClaim.normalizedEmail !== email.trim().toLowerCase()) {

@@ -35,7 +35,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'El objetivo es receptivo e interpretativo: el alumno analiza, distingue y parafrasea. No se pide producir la forma ni se ofrece interpretación jurídica de textos vigentes.', self: 'En esta clase vas a interpretar y parafrasear esta forma, no a usarla. Los textos son históricos: no se trata de asesoría legal.' } },
           { kind: 'table', title: 'Futuro de subjuntivo de «haber» + participio · Future subjunctive of «haber» + participle', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**hubiere** hablado', '**hubiere** comido', '**hubiere** vivido'],
-            ['tú', '**hubieres** hablado', '**hubieres** comido', '**hubieres** vivido'],
+            ['tú · vos', '**hubieres** hablado', '**hubieres** comido', '**hubieres** vivido'],
             ['él / ella / usted', '**hubiere** hablado', '**hubiere** comido', '**hubiere** vivido'],
             ['nosotros / nosotras', '**hubiéremos** hablado', '**hubiéremos** comido', '**hubiéremos** vivido'],
             ['vosotros / vosotras', '**hubiereis** hablado', '**hubiereis** comido', '**hubiereis** vivido'],

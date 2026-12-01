@@ -65,10 +65,9 @@ export async function POST(request: Request) {
     }
   }
 
-  // «10% de descuento»: for signed-in FREE teachers (PRO accounts were turned away above).
-  if (offer === "discount10" && !userId) {
-    return Response.json({ error: "Inicia sesión para usar tu descuento.", code: "discount_account_required" }, { status: 401 });
-  }
+  // «10% de descuento»: the entry offer since 2026-12-01, open to buyers without an account (Ale,
+  // 2026-12-01: no registration before paying). Signed-in PRO accounts were turned away above; a buyer
+  // without an account pays first and the purchase claim creates the account from the payment email.
 
   try {
     if (!userId) {

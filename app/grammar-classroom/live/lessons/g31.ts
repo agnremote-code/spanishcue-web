@@ -82,7 +82,7 @@ export const lesson: LiveLesson = {
             note: 'Compara: «Envía los documentos hoy» (orden) / «Yo enviaría los documentos hoy» (consejo).' },
           { kind: 'table', title: 'El condicional regular: infinitivo + terminación · The regular conditional: infinitive + ending', head: ['', 'enviar', 'comer', 'decidir'], rows: [
             ['yo', 'enviar**ía**', 'comer**ía**', 'decidir**ía**'],
-            ['tú', 'enviar**ías**', 'comer**ías**', 'decidir**ías**'],
+            ['tú · vos', 'enviar**ías**', 'comer**ías**', 'decidir**ías**'],
             ['él / ella / usted', 'enviar**ía**', 'comer**ía**', 'decidir**ía**'],
             ['nosotros / nosotras', 'enviar**íamos**', 'comer**íamos**', 'decidir**íamos**'],
             ['ellos / ellas / ustedes', 'enviar**ían**', 'comer**ían**', 'decidir**ían**'],

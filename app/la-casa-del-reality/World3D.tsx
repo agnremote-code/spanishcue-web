@@ -15,6 +15,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { BOUNDS, JUMP_SPEED, LANDMARKS, SPAWN, cameraBlockers, ceilingAt, circleStep, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
 import { buildCasa, talking as talkingNow, type Casa, type Npc, type Mover } from './casa3d';
 import { createCeilingLight, createRealComposer, loadEnvironment } from '../mundo-real/real3d';
@@ -90,7 +91,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     // Everyone in the house gets a real body (skin, hair, clothes) that follows the same poses: before any person is built.
     enableRealPeople(real);
-    try { building = buildCasa(scene, { low, shadows: !low, real }); hero = createHero(!low); }
+    try { building = buildCasa(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();

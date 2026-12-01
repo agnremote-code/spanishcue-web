@@ -24,6 +24,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { angleBetween, canUseKeys, escapeSolids, followYaw, inputFrom, keyAction, stepPlayer, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { animatePerson, setMood, setPose } from '../noche-abierta/people3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
 import { insultFor, shout } from '../escucha-3d/shout';
@@ -123,7 +124,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     let gear: ReturnType<typeof gearUp>;
     let city: City3D;
-    try { hero = createHero(!low); gear = gearUp(hero); city = keepPeopleClear(buildCity({ low, shadows: !low })) as City3D; }
+    try { hero = createHero(!low); putMascot(hero, !low); gear = gearUp(hero); city = keepPeopleClear(buildCity({ low, shadows: !low })) as City3D; }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.domElement.remove();

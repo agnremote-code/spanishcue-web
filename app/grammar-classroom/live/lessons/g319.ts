@@ -67,6 +67,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Hacer, poner, salir · presente', head: ['Persona', 'hacer (do / make)', 'poner (put)', 'salir (leave)'], rows: [
             ['yo', '[[hago|blue]]', '[[pongo|blue]]', '[[salgo|blue]]'],
             ['tú', '[[haces|teal]]', '[[pones|teal]]', '[[sales|teal]]'],
+            ['vos', '[[hacés|teal]]', '[[ponés|teal]]', '[[salís|teal]]'],
             ['él / ella / usted', '[[hace|teal]]', '[[pone|teal]]', '[[sale|teal]]'],
             ['nosotros / nosotras', '[[hacemos|teal]]', '[[ponemos|teal]]', '[[salimos|teal]]'],
             ['vosotros / vosotras (España)', '[[hacéis|teal]]', '[[ponéis|teal]]', '[[salís|teal]]'],
@@ -85,6 +86,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Tener y venir · Two twins', head: ['Persona', 'tener (clase 018)', 'venir (come)'], rows: [
             ['yo', 'ten**go**', '[[vengo|blue]]'],
             ['tú', 't**ie**nes', '[[vienes|orange]]'],
+            ['vos', 'tenés', '[[venís|orange]]'],
             ['él / ella / usted', 't**ie**ne', '[[viene|orange]]'],
             ['nosotros / nosotras', 'tenemos', '[[venimos|teal]]'],
             ['vosotros / vosotras (España)', 'tenéis', '[[venís|teal]]'],
@@ -124,6 +126,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Yo en -zco, -uyo, doy, sé · present', head: ['Persona', 'conocer (know)', 'conducir (drive)', 'construir (build)', 'dar (give)', 'saber (know)'], rows: [
             ['yo', '[[conozco|blue]]', '[[conduzco|blue]]', '[[construyo|blue]]', '[[doy|blue]]', '[[sé|blue]]'],
             ['tú', '[[conoces|teal]]', '[[conduces|teal]]', '**construyes**', '[[das|teal]]', '[[sabes|teal]]'],
+            ['vos', '[[conocés|teal]]', '[[conducís|teal]]', '**construís**', '[[das|teal]]', '[[sabés|teal]]'],
             ['él / ella / usted', '[[conoce|teal]]', '[[conduce|teal]]', '**construye**', '[[da|teal]]', '[[sabe|teal]]'],
             ['nosotros / nosotras', '[[conocemos|teal]]', '[[conducimos|teal]]', '[[construimos|teal]]', '[[damos|teal]]', '[[sabemos|teal]]'],
             ['vosotros / vosotras (España)', '[[conocéis|teal]]', '[[conducís|teal]]', '[[construís|teal]]', '[[dais|teal]]', '[[sabéis|teal]]'],

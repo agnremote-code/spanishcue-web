@@ -36,7 +36,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Lean la tabla. Después tu alumno forma una condición sobre algo que no hizo la semana pasada.', self: 'Lee la tabla. Después piensa en algo que no hiciste la semana pasada y empieza una frase con «Si hubiera…».' } },
           { kind: 'table', title: 'Las dos piezas de la frase · The two parts of the sentence', head: ['Persona', 'Condición: hubiera / hubiese + participio', 'Resultado: habría + participio'], rows: [
             ['yo', 'si **hubiera** (hubiese) probado', '**habría** detectado'],
-            ['tú', 'si **hubieras** (hubieses) probado', '**habrías** detectado'],
+            ['tú · vos', 'si **hubieras** (hubieses) probado', '**habrías** detectado'],
             ['él / ella / usted', 'si **hubiera** (hubiese) probado', '**habría** detectado'],
             ['nosotros / nosotras', 'si **hubiéramos** (hubiésemos) probado', '**habríamos** detectado'],
             ['vosotros / vosotras', 'si **hubierais** (hubieseis) probado', '**habríais** detectado'],
