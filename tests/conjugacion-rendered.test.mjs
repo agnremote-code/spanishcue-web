@@ -76,3 +76,11 @@ test('verb pages carry the contextual A/B/C block after the exercise and never t
   assert.ok(!html.includes('Todas las clases, todos los niveles'),verb);
  }
 });
+test('verb tables carry the vos row for Río de la Plata (hidden until selected) on three test verbs',async()=>{
+ for(const [verb,form] of [['hablar','hablás'],['tener','tenés'],['ser','sos']]){
+  const d=new JSDOM(await (await fetch(origin+'/conjugacion/'+verb)).text()).window.document;
+  assert.ok([...d.querySelectorAll('tr[data-vos] td')].some(td=>td.textContent===form),verb);
+  assert.ok(d.querySelector('[data-region="es"]'),verb);
+  assert.equal(d.querySelector('[id="ejercicio"] tr[data-vos]'),null);
+ }
+});
