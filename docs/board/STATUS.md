@@ -102,9 +102,9 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
   - **Checks (local, Linux):**
     - Full `npm test` at `ce26ae1b`: 1 fail. `tests/material-ele-temas.test.mjs:89` requires the vocabulary and grammar list intros to differ. Fixed in `fbe5a809`.
     - Full `npm test` at `fbe5a809`: exit 0, **2,121 pass, 0 fail** (full history fetched, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
-    - After the copy-only delta (`e3b3f746`): `material-ele-copy-quality` + `material-ele-temas`, 26/26. FINAL_TEST_LINE
+    - After the copy-only delta (`e3b3f746`): `material-ele-copy-quality` + `material-ele-temas`, 26/26. Full `npm test` at `e3b3f746`: exit 0, **2,121 pass, 0 fail**.
     - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: 3 errors, all in files this PR does not touch (`app/estados-unidos-a2-b1/data.ts` ×2, `app/noche-abierta/voice.ts`).
-  - **Release:** RELEASE_LINE
+  - **Release:** PR #616 marked ready after the checks above and Sofia's DELTA APPROVE. Merge, deploy and smoke results go in the follow-up records PR (`claude/board-tue-seo-records-20261201`).
   - **Next action:**
     - Martin's N4/N5 topic-fit question, as a small decision (Alejandro drafts): should vocabulary topics list grammar classes at all? Use the 45-page evidence. Any lessonIds change needs the H7 retire/308 path.
     - Pass the `online-spanish-tutor-rates` snippet note and the `/conjugacion/` Indexable-Teacher-Page question to the non-board stream (no board edits to their files).
