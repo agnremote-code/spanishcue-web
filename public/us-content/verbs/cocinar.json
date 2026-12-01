@@ -1,0 +1,278 @@
+{
+ "verb": "cocinar",
+ "meaning": "to cook",
+ "level": "A1",
+ "title": "Spanish Verb Cocinar Practice: Conjugation, Kitchen Uses and Quiz",
+ "description": "Practice the Spanish verb cocinar: present and preterite forms, cocinar vs cocer, cooking words and ten questions that correct themselves. Free, no login.",
+ "h1": "Spanish verb cocinar: practice",
+ "intro": "Cocinar means to cook. It is a regular -ar verb, useful for talking about food, family and routines. Learn its forms, the cooking words around it and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb cocinar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To cook",
+   "example": "Cocino la cena los domingos.",
+   "meaning": "I cook dinner on Sundays."
+  },
+  {
+   "use": "Cocinar para alguien",
+   "example": "Mi papá cocina para toda la familia.",
+   "meaning": "My dad cooks for the whole family."
+  },
+  {
+   "use": "Cocinar con: cooking with an ingredient",
+   "example": "Cocinamos con aceite de oliva.",
+   "meaning": "We cook with olive oil."
+  },
+  {
+   "use": "Saber cocinar",
+   "example": "¿Sabes cocinar arroz?",
+   "meaning": "Do you know how to cook rice?"
+  },
+  {
+   "use": "El cocinero / la cocinera",
+   "example": "La cocinera del restaurante es de Oaxaca.",
+   "meaning": "The restaurant's cook is from Oaxaca."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "cocino"
+  ],
+  [
+   "tú",
+   "cocinas"
+  ],
+  [
+   "él / ella / usted",
+   "cocina"
+  ],
+  [
+   "nosotros / nosotras",
+   "cocinamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cocinan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "cociné"
+  ],
+  [
+   "tú",
+   "cocinaste"
+  ],
+  [
+   "él / ella / usted",
+   "cocinó"
+  ],
+  [
+   "nosotros / nosotras",
+   "cocinamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cocinaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " huevos con tortillas para el desayuno.",
+   "options": [
+    "cocino",
+    "cocina",
+    "cociné mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: cocino."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " o comes en la cafetería?",
+   "options": [
+    "cocinas",
+    "cocines",
+    "cocinan"
+   ],
+   "answer": 0,
+   "why": "Present tú: cocinas."
+  },
+  {
+   "before": "Mi abuela ",
+   "after": " los mejores tamales del mundo.",
+   "options": [
+    "cocina",
+    "cocino",
+    "cocinan"
+   ],
+   "answer": 0,
+   "why": "Present ella: cocina."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " juntos los fines de semana.",
+   "options": [
+    "cocinamos",
+    "cocinemos",
+    "cocinan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: cocinamos."
+  },
+  {
+   "before": "En ese restaurante ",
+   "after": " con ingredientes locales.",
+   "options": [
+    "cocinan",
+    "cocina yo",
+    "cocinamos ayer"
+   ],
+   "answer": 0,
+   "why": "They (impersonal): cocinan."
+  },
+  {
+   "before": "Anoche ",
+   "after": " pasta para mis amigos.",
+   "options": [
+    "cociné",
+    "cocine",
+    "cocinó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: cociné."
+  },
+  {
+   "before": "¿Qué ",
+   "after": " para el Día de Acción de Gracias?",
+   "options": [
+    "cocinaste",
+    "cocinastes",
+    "cocinabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: cocinaste."
+  },
+  {
+   "before": "Mi hermano ",
+   "after": " pupusas por primera vez.",
+   "options": [
+    "cocinó",
+    "cocino",
+    "cociné"
+   ],
+   "answer": 0,
+   "why": "Preterite él: cocinó."
+  },
+  {
+   "before": "Mis tías ",
+   "after": " un pavo enorme en Navidad.",
+   "options": [
+    "cocinaron",
+    "cocinó",
+    "cocinamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: cocinaron."
+  },
+  {
+   "before": "Mi papá no sabe ",
+   "after": ", solo hace sándwiches.",
+   "options": [
+    "cocinar",
+    "cocina",
+    "cocinando"
+   ],
+   "answer": 0,
+   "why": "Saber + infinitive."
+  }
+ ],
+ "reading": {
+  "titleEs": "Cocinar con la abuela",
+  "paragraphs": [
+   "Cada diciembre, la familia Hernández se reúne en la casa de la abuela Teresa en Fresno para cocinar tamales. La abuela cocina desde las seis de la mañana. Los nietos lavan las hojas de maíz y los tíos preparan la carne.",
+   "Este año, por primera vez, Sofía, de dieciséis años, cocinó la salsa roja sola. Antes solo ayudaba, pero esta vez la abuela le dijo: «Hoy cocinas tú y yo miro». Sofía estaba nerviosa, pero siguió todos los pasos. Cuando la familia probó los tamales, el abuelo dijo que la salsa estaba perfecta. La abuela sonrió: «Ya sabes cocinar como yo. Ahora te toca enseñar a tu hermanito»."
+  ],
+  "comprehension": [
+   {
+    "before": "La familia se reúne para cocinar tamales ",
+    "after": ".",
+    "options": [
+     "cada diciembre",
+     "cada domingo",
+     "en verano"
+    ],
+    "answer": 0,
+    "why": "Every December."
+   },
+   {
+    "before": "Los nietos ",
+    "after": ".",
+    "options": [
+     "lavan las hojas de maíz",
+     "preparan la carne",
+     "compran la comida"
+    ],
+    "answer": 0,
+    "why": "They wash the corn husks."
+   },
+   {
+    "before": "Este año, Sofía cocinó ",
+    "after": ".",
+    "options": [
+     "la salsa roja",
+     "la carne",
+     "el postre"
+    ],
+    "answer": 0,
+    "why": "The red salsa."
+   },
+   {
+    "before": "Según el abuelo, la salsa estaba ",
+    "after": ".",
+    "options": [
+     "perfecta",
+     "muy picante",
+     "fría"
+    ],
+    "answer": 0,
+    "why": "It was perfect."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo cocina la cena.",
+   "right": "Yo cocino la cena.",
+   "why": "The yo form ends in -o: cocino."
+  },
+  {
+   "wrong": "Anoche cocine arroz.",
+   "right": "Anoche cociné arroz.",
+   "why": "Without the accent, cocine is the subjunctive."
+  },
+  {
+   "wrong": "Mi mamá es una buena cocina.",
+   "right": "Mi mamá es una buena cocinera.",
+   "why": "The person is la cocinera; la cocina is the kitchen or the cuisine."
+  },
+  {
+   "wrong": "Cociné mañana.",
+   "right": "Voy a cocinar mañana.",
+   "why": "For the future, use ir a + infinitive."
+  }
+ ],
+ "heritage": "Watch «la cocina», which means both the kitchen and a cuisine (la cocina mexicana), and «la cocinera», the person who cooks. Many heritage speakers know cooking verbs from home, like «guisar», «freír» or «hervir»; they make a page like this one richer.",
+ "teacher": "Ask students to explain how their family cooks a favorite dish in five steps with cocinamos and cocina, then share one dish the class should try.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb cocinar». Searches ask for the conjugation, so the page uses cocinar as a regular model and adds the food and family vocabulary around it.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

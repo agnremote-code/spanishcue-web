@@ -1,0 +1,278 @@
+{
+ "verb": "mover",
+ "meaning": "to move",
+ "level": "A2",
+ "title": "Spanish Verb Mover Practice: Muevo, Moverse and Quiz",
+ "description": "Practice the Spanish verb mover: the o to ue stem change (muevo, mueves), moverse, preterite forms and ten questions that explain each answer. Free.",
+ "h1": "Spanish verb mover: practice",
+ "intro": "Mover means to move something; moverse means to move yourself. It is a stem-changing verb (o becomes ue in muevo, mueves, mueve, mueven) and regular in the preterite. Practice both here.",
+ "demand": {
+  "query": "spanish verb mover",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To move an object",
+   "example": "Muevo la mesa cerca de la ventana.",
+   "meaning": "I move the table near the window."
+  },
+  {
+   "use": "Moverse: to move (yourself)",
+   "example": "No te muevas, voy a sacar la foto.",
+   "meaning": "Don't move, I'm going to take the photo."
+  },
+  {
+   "use": "Moverse en: to get around",
+   "example": "Nos movemos en bicicleta.",
+   "meaning": "We get around by bike."
+  },
+  {
+   "use": "To move a part of the body",
+   "example": "Mi perro mueve la cola cuando me ve.",
+   "meaning": "My dog wags its tail when it sees me."
+  },
+  {
+   "use": "Mudarse, not mover, for a new home",
+   "example": "Nos mudamos a Dallas.",
+   "meaning": "We moved to Dallas."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "muevo"
+  ],
+  [
+   "tú",
+   "mueves"
+  ],
+  [
+   "él / ella / usted",
+   "mueve"
+  ],
+  [
+   "nosotros / nosotras",
+   "movemos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "mueven"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "moví"
+  ],
+  [
+   "tú",
+   "moviste"
+  ],
+  [
+   "él / ella / usted",
+   "movió"
+  ],
+  [
+   "nosotros / nosotras",
+   "movimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "movieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " las sillas para limpiar el piso.",
+   "options": [
+    "muevo",
+    "movo",
+    "mueve"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: muevo."
+  },
+  {
+   "before": "¿Por qué ",
+   "after": " tanto la pierna en clase?",
+   "options": [
+    "mueves",
+    "moves",
+    "muevas"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: mueves."
+  },
+  {
+   "before": "El viento ",
+   "after": " las hojas de los árboles.",
+   "options": [
+    "mueve",
+    "move",
+    "mueven"
+   ],
+   "answer": 0,
+   "why": "Present él: mueve."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " los muebles cada primavera.",
+   "options": [
+    "movemos",
+    "muevemos",
+    "mueven"
+   ],
+   "answer": 0,
+   "why": "No stem change in nosotros: movemos."
+  },
+  {
+   "before": "Los bailarines ",
+   "after": " los brazos al ritmo de la música.",
+   "options": [
+    "mueven",
+    "moven",
+    "mueve"
+   ],
+   "answer": 0,
+   "why": "Stem change in ellos: mueven."
+  },
+  {
+   "before": "Ayer ",
+   "after": " mi escritorio al otro lado del cuarto.",
+   "options": [
+    "moví",
+    "muevé",
+    "muví"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: moví, no stem change."
+  },
+  {
+   "before": "¿Quién ",
+   "after": " mis llaves de la mesa?",
+   "options": [
+    "movió",
+    "muevió",
+    "movío"
+   ],
+   "answer": 0,
+   "why": "Preterite él: movió."
+  },
+  {
+   "before": "Los obreros ",
+   "after": " la estatua al museo nuevo.",
+   "options": [
+    "movieron",
+    "muevieron",
+    "movió"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: movieron."
+  },
+  {
+   "before": "En la ciudad, me ",
+   "after": " en metro casi siempre.",
+   "options": [
+    "muevo",
+    "muevi",
+    "mueves"
+   ],
+   "answer": 0,
+   "why": "Moverse, yo: me muevo."
+  },
+  {
+   "before": "El año pasado mi familia se ",
+   "after": " a Atlanta.",
+   "options": [
+    "mudó",
+    "movió",
+    "moví"
+   ],
+   "answer": 0,
+   "why": "Changing homes is mudarse."
+  }
+ ],
+ "reading": {
+  "titleEs": "El gran cambio del salón",
+  "paragraphs": [
+   "Al empezar el semestre, el señor Gómez, profesor de español en una escuela de Raleigh, decidió cambiar su salón. Les pidió ayuda a sus estudiantes. Primero movieron todos los pupitres hacia las paredes. Después, entre todos, movieron la mesa grande al centro.",
+   "Al final, el salón parecía otro: los pupitres estaban en círculo y nadie se sentaba atrás. «Ahora todos nos vemos la cara», dijo el profesor. Durante la clase, los estudiantes se movían por el salón para hablar con distintos compañeros. Solo hubo un problema: nadie encontraba el borrador. Alguien lo movió y todavía no aparece."
+  ],
+  "comprehension": [
+   {
+    "before": "El señor Gómez es profesor de ",
+    "after": ".",
+    "options": [
+     "español",
+     "matemáticas",
+     "música"
+    ],
+    "answer": 0,
+    "why": "He teaches Spanish."
+   },
+   {
+    "before": "Primero, los estudiantes movieron ",
+    "after": ".",
+    "options": [
+     "los pupitres hacia las paredes",
+     "la mesa grande",
+     "el pizarrón"
+    ],
+    "answer": 0,
+    "why": "The desks toward the walls."
+   },
+   {
+    "before": "Al final, los pupitres estaban ",
+    "after": ".",
+    "options": [
+     "en círculo",
+     "en filas",
+     "afuera"
+    ],
+    "answer": 0,
+    "why": "In a circle."
+   },
+   {
+    "before": "Después del cambio, nadie encontraba ",
+    "after": ".",
+    "options": [
+     "el borrador",
+     "la mesa",
+     "su mochila"
+    ],
+    "answer": 0,
+    "why": "The eraser was missing."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo movo la caja.",
+   "right": "Yo muevo la caja.",
+   "why": "Mover changes o to ue in yo, tú, él and ellos."
+  },
+  {
+   "wrong": "Nosotros muevemos el sofá.",
+   "right": "Nosotros movemos el sofá.",
+   "why": "Nosotros keeps the o: movemos."
+  },
+  {
+   "wrong": "Nos movimos a otra ciudad.",
+   "right": "Nos mudamos a otra ciudad.",
+   "why": "To move house is mudarse, not moverse."
+  },
+  {
+   "wrong": "Ayer muevé la silla.",
+   "right": "Ayer moví la silla.",
+   "why": "The preterite has no stem change: moví."
+  }
+ ],
+ "heritage": "Many heritage speakers in the US say «moverse» for changing homes, from English to move; standard Spanish uses «mudarse»: nos mudamos a Texas. Also remember the stem change stays out of nosotros: movemos.",
+ "teacher": "Give students commands to move objects around the room in Spanish, then ask them to describe in the preterite what each person moved.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb mover». Searches ask for conjugation and the word itself, so the page focuses on the stem change and on mover vs mudarse.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

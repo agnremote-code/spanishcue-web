@@ -1,0 +1,278 @@
+{
+ "verb": "parecer",
+ "meaning": "to seem, to look like",
+ "level": "A2",
+ "title": "Spanish Verb Parecer Practice: Me parece, Parecerse and Quiz",
+ "description": "Practice the Spanish verb parecer: me parece for opinions, parecerse a for looking alike, present and preterite forms and ten questions that correct themselves.",
+ "h1": "Spanish verb parecer: practice",
+ "intro": "Parecer means to seem, and with an indirect object pronoun it gives opinions: me parece bien. Its reflexive form parecerse a means to look like someone. Learn both and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb parecer",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "Opinion: me parece + adjective",
+   "example": "Me parece una buena idea.",
+   "meaning": "It seems like a good idea to me."
+  },
+  {
+   "use": "Asking for an opinion",
+   "example": "¿Qué te parece el plan?",
+   "meaning": "What do you think of the plan?"
+  },
+  {
+   "use": "To seem",
+   "example": "Parece que va a llover.",
+   "meaning": "It looks like it's going to rain."
+  },
+  {
+   "use": "Parecerse a: to look like",
+   "example": "Me parezco a mi abuelo.",
+   "meaning": "I look like my grandfather."
+  },
+  {
+   "use": "Al parecer: apparently",
+   "example": "Al parecer, cerraron la tienda.",
+   "meaning": "Apparently, they closed the store."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "parezco"
+  ],
+  [
+   "tú",
+   "pareces"
+  ],
+  [
+   "él / ella / usted",
+   "parece"
+  ],
+  [
+   "nosotros / nosotras",
+   "parecemos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "parecen"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "parecí"
+  ],
+  [
+   "tú",
+   "pareciste"
+  ],
+  [
+   "él / ella / usted",
+   "pareció"
+  ],
+  [
+   "nosotros / nosotras",
+   "parecimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "parecieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "¿Qué te ",
+   "after": " mi nuevo corte de pelo?",
+   "options": [
+    "parece",
+    "pareces",
+    "parezco"
+   ],
+   "answer": 0,
+   "why": "Opinion about one thing: te parece."
+  },
+  {
+   "before": "A mis padres les ",
+   "after": " caros los boletos.",
+   "options": [
+    "parecen",
+    "parece",
+    "parecemos"
+   ],
+   "answer": 0,
+   "why": "Plural thing: les parecen."
+  },
+  {
+   "before": "Yo me ",
+   "after": " mucho a mi mamá.",
+   "options": [
+    "parezco",
+    "parezo",
+    "parece"
+   ],
+   "answer": 0,
+   "why": "Yo form: parezco, with zc."
+  },
+  {
+   "before": "Tú te pareces ",
+   "after": " tu hermano mayor.",
+   "options": [
+    "a",
+    "con",
+    "de"
+   ],
+   "answer": 0,
+   "why": "Parecerse a someone."
+  },
+  {
+   "before": "",
+   "after": " que el profesor está enfermo hoy.",
+   "options": [
+    "Parece",
+    "Parezco",
+    "Pareces"
+   ],
+   "answer": 0,
+   "why": "It seems that: parece que."
+  },
+  {
+   "before": "Nosotras nos ",
+   "after": " porque somos gemelas.",
+   "options": [
+    "parecemos",
+    "parecen",
+    "parezcamos"
+   ],
+   "answer": 0,
+   "why": "Nosotros: parecemos."
+  },
+  {
+   "before": "La película me ",
+   "after": " aburrida.",
+   "options": [
+    "pareció",
+    "parecí",
+    "parecieron"
+   ],
+   "answer": 0,
+   "why": "Opinion about a past event: pareció."
+  },
+  {
+   "before": "Las preguntas del examen nos ",
+   "after": " fáciles.",
+   "options": [
+    "parecieron",
+    "pareció",
+    "parecimos"
+   ],
+   "answer": 0,
+   "why": "Plural thing in the past: parecieron."
+  },
+  {
+   "before": "¿Qué te ",
+   "after": " la fiesta de anoche?",
+   "options": [
+    "pareció",
+    "parecías",
+    "pareciste"
+   ],
+   "answer": 0,
+   "why": "Opinion about last night: te pareció."
+  },
+  {
+   "before": "",
+   "after": " parecer, el concierto se canceló.",
+   "options": [
+    "Al",
+    "A",
+    "Para"
+   ],
+   "answer": 0,
+   "why": "Apparently: al parecer."
+  }
+ ],
+ "reading": {
+  "titleEs": "¿A quién te pareces?",
+  "paragraphs": [
+   "En la clase de español de la señora Ortiz, en Denver, cada estudiante trajo una foto de su familia. La tarea era describir a quién se parece cada uno. Marcos dijo: «Me parezco a mi papá: tenemos la misma nariz y la misma risa».",
+   "Lucía mostró una foto de su abuela de joven. A todos les pareció increíble: eran casi iguales. Al final, la profesora preguntó: «¿Qué les pareció la actividad?». A la mayoría les pareció divertida, pero a Daniel le pareció difícil, porque él no se parece a nadie de su familia. «Te pareces a ti mismo», le dijo la profesora, y todos se rieron."
+  ],
+  "comprehension": [
+   {
+    "before": "Cada estudiante trajo ",
+    "after": ".",
+    "options": [
+     "una foto de su familia",
+     "un dibujo",
+     "un libro"
+    ],
+    "answer": 0,
+    "why": "A family photo."
+   },
+   {
+    "before": "Marcos se parece a ",
+    "after": ".",
+    "options": [
+     "su papá",
+     "su abuela",
+     "su hermano"
+    ],
+    "answer": 0,
+    "why": "He looks like his father."
+   },
+   {
+    "before": "A los estudiantes, la foto de Lucía les pareció ",
+    "after": ".",
+    "options": [
+     "increíble",
+     "aburrida",
+     "fea"
+    ],
+    "answer": 0,
+    "why": "They found it incredible."
+   },
+   {
+    "before": "A Daniel la actividad le pareció ",
+    "after": ".",
+    "options": [
+     "difícil",
+     "divertida",
+     "fácil"
+    ],
+    "answer": 0,
+    "why": "He found it difficult."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo parezco que estoy cansado.",
+   "right": "Parece que estoy cansado.",
+   "why": "To say it seems that, use the impersonal parece que."
+  },
+  {
+   "wrong": "Me parecen bien la idea.",
+   "right": "Me parece bien la idea.",
+   "why": "The verb agrees with the thing: one idea, parece."
+  },
+  {
+   "wrong": "Me parezco con mi tía.",
+   "right": "Me parezco a mi tía.",
+   "why": "Parecerse takes a, not con."
+  },
+  {
+   "wrong": "Yo pareco cansado.",
+   "right": "Yo parezco cansado.",
+   "why": "The yo form adds z: parezco."
+  }
+ ],
+ "heritage": "Heritage speakers often say «¿cómo te pareció?», which is common in some countries; standard Spanish asks «¿qué te pareció?». Remember that parecer works like gustar: the thing you have an opinion about is the subject.",
+ "teacher": "Show three photos and have students give opinions with me parece / me parecen, then ask a partner ¿Qué te parece? and agree or disagree.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb parecer». One suggestion asks how to use parecer, so the page starts from the opinion pattern me parece, which students meet first.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

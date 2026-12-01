@@ -234,10 +234,59 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "andar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb andar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "ayudar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb ayudar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "bailar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb bailar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "buscar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb buscar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "caer",
   "level": "A2",
   "theme": "",
   "title": "Spanish verb caer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "cambiar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb cambiar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "caminar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb caminar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "cantar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb cantar: practice"
  },
  {
   "family": "verbs",
@@ -248,10 +297,24 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "cocinar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb cocinar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "comprar",
   "level": "A1",
   "theme": "",
   "title": "Spanish verb comprar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "conducir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb conducir: practice"
  },
  {
   "family": "verbs",
@@ -266,6 +329,20 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A2",
   "theme": "",
   "title": "Spanish verb contar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "costar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb costar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "crecer",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb crecer: practice"
  },
  {
   "family": "verbs",
@@ -332,6 +409,20 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "escuchar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb escuchar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "esperar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb esperar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "estar",
   "level": "A1",
   "theme": "",
@@ -343,6 +434,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb estudiar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "ganar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb ganar: practice"
  },
  {
   "family": "verbs",
@@ -409,6 +507,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "limpiar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb limpiar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "llamar",
   "level": "A1",
   "theme": "",
@@ -430,10 +535,80 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "manejar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb manejar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "mentir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mentir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "mirar",
   "level": "A1",
   "theme": "",
   "title": "Spanish verb mirar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "morir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb morir: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "mostrar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mostrar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "mover",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb mover: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "nacer",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb nacer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "nadar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb nadar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "necesitar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb necesitar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "pagar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb pagar: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "parecer",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb parecer: practice"
  },
  {
   "family": "verbs",
@@ -465,6 +640,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "preferir",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb preferir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "quedar",
   "level": "A2",
   "theme": "",
@@ -476,6 +658,13 @@ export const usCatalog: UsCatalogEntry[] = [
   "level": "A1",
   "theme": "",
   "title": "Spanish verb querer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "recordar",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb recordar: practice"
  },
  {
   "family": "verbs",
@@ -507,6 +696,13 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "terminar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb terminar: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "tomar",
   "level": "A1",
   "theme": "",
@@ -521,10 +717,24 @@ export const usCatalog: UsCatalogEntry[] = [
  },
  {
   "family": "verbs",
+  "slug": "traducir",
+  "level": "A2",
+  "theme": "",
+  "title": "Spanish verb traducir: practice"
+ },
+ {
+  "family": "verbs",
   "slug": "traer",
   "level": "A2",
   "theme": "",
   "title": "Spanish verb traer: practice"
+ },
+ {
+  "family": "verbs",
+  "slug": "usar",
+  "level": "A1",
+  "theme": "",
+  "title": "Spanish verb usar: practice"
  },
  {
   "family": "verbs",

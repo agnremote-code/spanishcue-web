@@ -1,0 +1,278 @@
+{
+ "verb": "andar",
+ "meaning": "to walk, to go around",
+ "level": "A2",
+ "title": "Spanish Verb Andar Practice: Anduve, Anduvo and Quiz",
+ "description": "Practice the Spanish verb andar: regular present, irregular preterite anduve and anduvo, andar en bicicleta, everyday uses and ten questions with explanations.",
+ "h1": "Spanish verb andar: practice",
+ "intro": "Andar means to walk or to go around, and it has many everyday uses: andar en bicicleta, ¿cómo andas? It is regular in the present but irregular in the preterite: anduve, anduvo, anduvieron. Practice it here.",
+ "demand": {
+  "query": "spanish verb andar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To walk, to go around",
+   "example": "Ando por el centro los sábados.",
+   "meaning": "I walk around downtown on Saturdays."
+  },
+  {
+   "use": "Andar en bicicleta / en moto",
+   "example": "Mi hermano anda en bicicleta.",
+   "meaning": "My brother rides a bike."
+  },
+  {
+   "use": "How someone is doing",
+   "example": "¿Cómo andas?",
+   "meaning": "How are you doing?"
+  },
+  {
+   "use": "Andar + adjective: to be",
+   "example": "Ando muy ocupada esta semana.",
+   "meaning": "I'm very busy this week."
+  },
+  {
+   "use": "A machine working",
+   "example": "El reloj no anda.",
+   "meaning": "The watch doesn't work."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "ando"
+  ],
+  [
+   "tú",
+   "andas"
+  ],
+  [
+   "él / ella / usted",
+   "anda"
+  ],
+  [
+   "nosotros / nosotras",
+   "andamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "andan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "anduve"
+  ],
+  [
+   "tú",
+   "anduviste"
+  ],
+  [
+   "él / ella / usted",
+   "anduvo"
+  ],
+  [
+   "nosotros / nosotras",
+   "anduvimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "anduvieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " en bicicleta al trabajo.",
+   "options": [
+    "ando",
+    "anda",
+    "anduve mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: ando."
+  },
+  {
+   "before": "¡Hola! ¿Cómo ",
+   "after": "?",
+   "options": [
+    "andas",
+    "andes",
+    "andan"
+   ],
+   "answer": 0,
+   "why": "How are you doing: ¿cómo andas?"
+  },
+  {
+   "before": "Mi computadora no ",
+   "after": " bien desde ayer.",
+   "options": [
+    "anda",
+    "ando",
+    "andan"
+   ],
+   "answer": 0,
+   "why": "A machine working: anda."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " muy cansados esta semana.",
+   "options": [
+    "andamos",
+    "andemos",
+    "andan"
+   ],
+   "answer": 0,
+   "why": "Andar + adjective: andamos."
+  },
+  {
+   "before": "Los niños ",
+   "after": " descalzos por la casa.",
+   "options": [
+    "andan",
+    "anda",
+    "andamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: andan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " por el mercado toda la mañana.",
+   "options": [
+    "anduve",
+    "andé",
+    "anduvo"
+   ],
+   "answer": 0,
+   "why": "Irregular preterite: anduve."
+  },
+  {
+   "before": "¿Por dónde ",
+   "after": " tú anoche?",
+   "options": [
+    "anduviste",
+    "andaste",
+    "anduvistes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: anduviste."
+  },
+  {
+   "before": "El explorador ",
+   "after": " cien kilómetros por la selva.",
+   "options": [
+    "anduvo",
+    "andó",
+    "anduvió"
+   ],
+   "answer": 0,
+   "why": "Preterite él: anduvo."
+  },
+  {
+   "before": "Mis primos ",
+   "after": " en moto por la costa.",
+   "options": [
+    "anduvieron",
+    "andaron",
+    "anduvo"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: anduvieron."
+  },
+  {
+   "before": "¿Sabes andar ",
+   "after": " patineta?",
+   "options": [
+    "en",
+    "a",
+    "con"
+   ],
+   "answer": 0,
+   "why": "Andar en + vehicle."
+  }
+ ],
+ "reading": {
+  "titleEs": "Andar por Oaxaca",
+  "paragraphs": [
+   "El verano pasado, Ethan, un estudiante de Ohio, pasó un mes en Oaxaca con una familia anfitriona. El primer día anduvo perdido por el centro durante dos horas, porque todas las calles le parecían iguales.",
+   "Con el tiempo aprendió a moverse. Por las mañanas andaba en bicicleta hasta la escuela de idiomas, y por las tardes anduvo por los mercados probando chapulines y chocolate. Su mamá anfitriona siempre le preguntaba: «¿Cómo andas, mijo?». Al final del mes, Ethan contestaba sin pensar: «Ando muy bien». Dice que anduvo tanto que volvió a casa con los zapatos rotos y la cabeza llena de español."
+  ],
+  "comprehension": [
+   {
+    "before": "Ethan pasó un mes en Oaxaca con ",
+    "after": ".",
+    "options": [
+     "una familia anfitriona",
+     "sus padres",
+     "su clase"
+    ],
+    "answer": 0,
+    "why": "With a host family."
+   },
+   {
+    "before": "El primer día, Ethan anduvo perdido ",
+    "after": ".",
+    "options": [
+     "dos horas",
+     "todo el día",
+     "diez minutos"
+    ],
+    "answer": 0,
+    "why": "For two hours."
+   },
+   {
+    "before": "Por las mañanas iba a la escuela ",
+    "after": ".",
+    "options": [
+     "en bicicleta",
+     "a pie",
+     "en autobús"
+    ],
+    "answer": 0,
+    "why": "By bike."
+   },
+   {
+    "before": "Ethan volvió a casa con ",
+    "after": ".",
+    "options": [
+     "los zapatos rotos",
+     "una bicicleta nueva",
+     "un perro"
+    ],
+    "answer": 0,
+    "why": "Worn-out shoes."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Ayer andé mucho.",
+   "right": "Ayer anduve mucho.",
+   "why": "Andar has an irregular preterite: anduve."
+  },
+  {
+   "wrong": "Ellos andaron por la playa.",
+   "right": "Ellos anduvieron por la playa.",
+   "why": "Preterite ellos: anduvieron."
+  },
+  {
+   "wrong": "Ando a bicicleta.",
+   "right": "Ando en bicicleta.",
+   "why": "With vehicles, use en."
+  },
+  {
+   "wrong": "Él anduvió perdido.",
+   "right": "Él anduvo perdido.",
+   "why": "Preterite él: anduvo, no accent."
+  }
+ ],
+ "heritage": "You will hear «andé» and «andaron» in casual speech in many places, but the standard forms are «anduve» and «anduvieron». In Mexico «¿qué onda?, ¿cómo andas?» is a friendly greeting, and «andar» also means to be dating: «Ana anda con Luis».",
+ "teacher": "Have students describe where they went last weekend with anduve and anduvimos, and greet each other with ¿Cómo andas? using an adjective.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb andar». Searches ask for the conjugation, so the page leads with the irregular preterite, anduve, that students rarely see in tables.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

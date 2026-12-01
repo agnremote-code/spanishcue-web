@@ -1,0 +1,278 @@
+{
+ "verb": "mentir",
+ "meaning": "to lie (tell a lie)",
+ "level": "A2",
+ "title": "Spanish Verb Mentir Practice: Miento, Mintió and Quiz",
+ "description": "Practice the Spanish verb mentir: the e to ie stem change, the preterite mintió and mintieron, mentiroso and la mentira, and ten questions with explanations.",
+ "h1": "Spanish verb mentir: practice",
+ "intro": "Mentir means to lie, to say something that isn't true. It changes e to ie in the present (miento, mientes) and e to i in the third-person preterite (mintió, mintieron). Practice it with its family of words: la mentira, mentiroso.",
+ "demand": {
+  "query": "spanish verb mentir",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To lie",
+   "example": "No me mientas, por favor.",
+   "meaning": "Please don't lie to me."
+  },
+  {
+   "use": "Mentir a alguien",
+   "example": "Le mintió a su jefe.",
+   "meaning": "He lied to his boss."
+  },
+  {
+   "use": "La mentira: the lie",
+   "example": "Eso es una mentira.",
+   "meaning": "That's a lie."
+  },
+  {
+   "use": "Mentiroso / mentirosa: liar",
+   "example": "¡Qué mentiroso eres!",
+   "meaning": "You're such a liar!"
+  },
+  {
+   "use": "Mentira piadosa: white lie",
+   "example": "Fue una mentira piadosa.",
+   "meaning": "It was a white lie."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "miento"
+  ],
+  [
+   "tú",
+   "mientes"
+  ],
+  [
+   "él / ella / usted",
+   "miente"
+  ],
+  [
+   "nosotros / nosotras",
+   "mentimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "mienten"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "mentí"
+  ],
+  [
+   "tú",
+   "mentiste"
+  ],
+  [
+   "él / ella / usted",
+   "mintió"
+  ],
+  [
+   "nosotros / nosotras",
+   "mentimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "mintieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo nunca ",
+   "after": " sobre mi edad.",
+   "options": [
+    "miento",
+    "mento",
+    "miente"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: miento."
+  },
+  {
+   "before": "¿Por qué ",
+   "after": " si ya sé la verdad?",
+   "options": [
+    "mientes",
+    "mentes",
+    "mientas"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: mientes."
+  },
+  {
+   "before": "Ese político ",
+   "after": " en cada discurso.",
+   "options": [
+    "miente",
+    "mente",
+    "mienten"
+   ],
+   "answer": 0,
+   "why": "Present él: miente."
+  },
+  {
+   "before": "Nosotros no ",
+   "after": " a nuestros padres.",
+   "options": [
+    "mentimos",
+    "mientimos",
+    "mienten"
+   ],
+   "answer": 0,
+   "why": "Nosotros keeps the e: mentimos."
+  },
+  {
+   "before": "Los niños a veces ",
+   "after": " para no meterse en problemas.",
+   "options": [
+    "mienten",
+    "menten",
+    "miente"
+   ],
+   "answer": 0,
+   "why": "Stem change in ellos: mienten."
+  },
+  {
+   "before": "Cuando era pequeño, le ",
+   "after": " a mi mamá sobre la ventana rota.",
+   "options": [
+    "mentí",
+    "mintí",
+    "miento ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: mentí, no change."
+  },
+  {
+   "before": "¿Le ",
+   "after": " a la profesora sobre la tarea?",
+   "options": [
+    "mentiste",
+    "mintiste",
+    "mentistes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: mentiste."
+  },
+  {
+   "before": "El testigo ",
+   "after": " ante el juez.",
+   "options": [
+    "mintió",
+    "mentió",
+    "mintí"
+   ],
+   "answer": 0,
+   "why": "Third person preterite: mintió."
+  },
+  {
+   "before": "Los vendedores nos ",
+   "after": " sobre el precio.",
+   "options": [
+    "mintieron",
+    "mentieron",
+    "mintió"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: mintieron."
+  },
+  {
+   "before": "Decir que me gustó la comida fue una mentira ",
+   "after": ".",
+   "options": [
+    "piadosa",
+    "mentirosa",
+    "mintiendo"
+   ],
+   "answer": 0,
+   "why": "A white lie: mentira piadosa."
+  }
+ ],
+ "reading": {
+  "titleEs": "La mentira de Gabriel",
+  "paragraphs": [
+   "Gabriel tenía doce años cuando rompió el teléfono de su hermana mayor. Tenía miedo, así que le mintió: dijo que el teléfono se cayó solo de la mesa. Su hermana no le creyó mucho, pero no dijo nada.",
+   "Durante una semana, Gabriel se sintió muy mal. Cada vez que su hermana usaba el teléfono roto, él recordaba su mentira. Por fin, una noche le dijo la verdad. Ella se enojó un poco, pero después le dijo: «Gracias por no mentirme más». Gabriel ahorró dinero durante tres meses para ayudarla a pagar la reparación. Desde entonces, dice que no miente nunca, aunque la verdad sea difícil."
+  ],
+  "comprehension": [
+   {
+    "before": "Gabriel rompió ",
+    "after": ".",
+    "options": [
+     "el teléfono de su hermana",
+     "una ventana",
+     "la mesa"
+    ],
+    "answer": 0,
+    "why": "His sister's phone."
+   },
+   {
+    "before": "Gabriel dijo que el teléfono ",
+    "after": ".",
+    "options": [
+     "se cayó solo de la mesa",
+     "estaba viejo",
+     "lo rompió el perro"
+    ],
+    "answer": 0,
+    "why": "It fell off the table by itself."
+   },
+   {
+    "before": "Durante una semana, Gabriel ",
+    "after": ".",
+    "options": [
+     "se sintió muy mal",
+     "no habló con nadie",
+     "estuvo enfermo"
+    ],
+    "answer": 0,
+    "why": "He felt very bad."
+   },
+   {
+    "before": "Gabriel ahorró dinero para ",
+    "after": ".",
+    "options": [
+     "ayudar a pagar la reparación",
+     "comprar un juego",
+     "un viaje"
+    ],
+    "answer": 0,
+    "why": "To help pay for the repair."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo mento a veces.",
+   "right": "Yo miento a veces.",
+   "why": "Mentir changes e to ie: miento."
+  },
+  {
+   "wrong": "Él mentió sobre todo.",
+   "right": "Él mintió sobre todo.",
+   "why": "In the third-person preterite, e becomes i: mintió."
+  },
+  {
+   "wrong": "Nosotros mientimos.",
+   "right": "Nosotros mentimos.",
+   "why": "Nosotros keeps the e."
+  },
+  {
+   "wrong": "Me dijo una mentiroso.",
+   "right": "Me dijo una mentira.",
+   "why": "The lie is la mentira; mentiroso is the person."
+  }
+ ],
+ "heritage": "Heritage speakers may hear «decir mentiras» more than «mentir» at home; both are correct. In writing, watch the forms with i: mintió, mintieron, mintiendo. «Mentiroso» is also used playfully among friends, but it can sound strong.",
+ "teacher": "Play «dos verdades y una mentira»: each student says three facts about themselves and the class guesses which one is the lie, using mientes or miente.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 9 searches to people in the United States who typed «spanish verb mentir». One suggestion asks for mentiroso, so the page includes the word family: mentir, la mentira and mentiroso.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

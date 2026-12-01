@@ -1,0 +1,278 @@
+{
+ "verb": "cambiar",
+ "meaning": "to change, to exchange",
+ "level": "A2",
+ "title": "Spanish Verb Cambiar Practice: Cambiar de, Cambiarse and Quiz",
+ "description": "Practice the Spanish verb cambiar: present and preterite forms, cambiar de opinión, cambiarse de ropa, changing money and ten questions with explanations.",
+ "h1": "Spanish verb cambiar: practice",
+ "intro": "Cambiar means to change or to exchange. It is regular, but the patterns around it matter: cambiar de opinión, cambiarse de ropa, cambiar dinero. Learn them and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb cambiar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To change something",
+   "example": "Voy a cambiar la contraseña.",
+   "meaning": "I'm going to change the password."
+  },
+  {
+   "use": "Cambiar de + noun: switch",
+   "example": "Cambié de escuela este año.",
+   "meaning": "I switched schools this year."
+  },
+  {
+   "use": "Cambiar de opinión",
+   "example": "¿Cambiaste de opinión?",
+   "meaning": "Did you change your mind?"
+  },
+  {
+   "use": "Cambiarse de ropa",
+   "example": "Me cambio de ropa después del gimnasio.",
+   "meaning": "I change clothes after the gym."
+  },
+  {
+   "use": "To exchange money or items",
+   "example": "Cambiamos dólares por pesos.",
+   "meaning": "We exchanged dollars for pesos."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "cambio"
+  ],
+  [
+   "tú",
+   "cambias"
+  ],
+  [
+   "él / ella / usted",
+   "cambia"
+  ],
+  [
+   "nosotros / nosotras",
+   "cambiamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cambian"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "cambié"
+  ],
+  [
+   "tú",
+   "cambiaste"
+  ],
+  [
+   "él / ella / usted",
+   "cambió"
+  ],
+  [
+   "nosotros / nosotras",
+   "cambiamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cambiaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " las sábanas cada semana.",
+   "options": [
+    "cambio",
+    "cambia",
+    "cambié mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: cambio."
+  },
+  {
+   "before": "¿Por qué ",
+   "after": " de canal cada cinco minutos?",
+   "options": [
+    "cambias",
+    "cambies",
+    "cambian"
+   ],
+   "answer": 0,
+   "why": "Present tú: cambias."
+  },
+  {
+   "before": "El clima ",
+   "after": " mucho en primavera.",
+   "options": [
+    "cambia",
+    "cambio",
+    "cambian"
+   ],
+   "answer": 0,
+   "why": "Present: cambia."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " los muebles de lugar.",
+   "options": [
+    "cambiamos",
+    "cambiemos",
+    "cambian"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: cambiamos."
+  },
+  {
+   "before": "Las hojas ",
+   "after": " de color en otoño.",
+   "options": [
+    "cambian",
+    "cambia",
+    "cambiamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: cambian."
+  },
+  {
+   "before": "El año pasado ",
+   "after": " de trabajo.",
+   "options": [
+    "cambié",
+    "cambie",
+    "cambió yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: cambié."
+  },
+  {
+   "before": "¿",
+   "after": " de opinión sobre el viaje?",
+   "options": [
+    "Cambiaste",
+    "Cambiastes",
+    "Cambiabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: cambiaste."
+  },
+  {
+   "before": "La ciudad ",
+   "after": " mucho en los últimos diez años.",
+   "options": [
+    "cambió",
+    "cambio",
+    "cambié"
+   ],
+   "answer": 0,
+   "why": "Preterite: cambió."
+  },
+  {
+   "before": "Antes del partido, los jugadores se cambian ",
+   "after": " ropa.",
+   "options": [
+    "de",
+    "la",
+    "a"
+   ],
+   "answer": 0,
+   "why": "Cambiarse de ropa."
+  },
+  {
+   "before": "En el aeropuerto cambiamos dólares ",
+   "after": " euros.",
+   "options": [
+    "por",
+    "a",
+    "en"
+   ],
+   "answer": 0,
+   "why": "Exchange X for Y: por."
+  }
+ ],
+ "reading": {
+  "titleEs": "Una escuela nueva",
+  "paragraphs": [
+   "En enero, la familia de Tomasina se mudó de Puerto Rico a Orlando, y ella cambió de escuela a mitad del año. Todo cambió de golpe: el idioma de las clases, el clima y hasta la hora del almuerzo.",
+   "Las primeras semanas fueron difíciles. Tomasina pensó en pedir a sus padres volver a la isla. Pero poco a poco las cosas cambiaron: se unió al equipo de voleibol y conoció a dos chicas de Colombia. Su inglés mejoró mucho. En mayo, su abuela le preguntó por teléfono si quería volver. Tomasina lo pensó un momento: «Antes sí, pero ya cambié de opinión»."
+  ],
+  "comprehension": [
+   {
+    "before": "La familia de Tomasina se mudó de ",
+    "after": ".",
+    "options": [
+     "Puerto Rico a Orlando",
+     "Orlando a Puerto Rico",
+     "Colombia a Miami"
+    ],
+    "answer": 0,
+    "why": "From Puerto Rico to Orlando."
+   },
+   {
+    "before": "Tomasina cambió de escuela ",
+    "after": ".",
+    "options": [
+     "a mitad del año",
+     "en septiembre",
+     "dos veces"
+    ],
+    "answer": 0,
+    "why": "In the middle of the year."
+   },
+   {
+    "before": "Se unió al equipo de ",
+    "after": ".",
+    "options": [
+     "voleibol",
+     "fútbol",
+     "natación"
+    ],
+    "answer": 0,
+    "why": "The volleyball team."
+   },
+   {
+    "before": "En mayo, Tomasina ya no quería ",
+    "after": ".",
+    "options": [
+     "volver a la isla",
+     "jugar voleibol",
+     "estudiar inglés"
+    ],
+    "answer": 0,
+    "why": "To go back to the island."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Cambié mi opinión.",
+   "right": "Cambié de opinión.",
+   "why": "To change your mind is cambiar de opinión."
+  },
+  {
+   "wrong": "Me cambio mi ropa.",
+   "right": "Me cambio de ropa.",
+   "why": "Cambiarse de ropa, no possessive."
+  },
+  {
+   "wrong": "Cambiamos dólares a pesos.",
+   "right": "Cambiamos dólares por pesos.",
+   "why": "Exchanging X for Y uses por."
+  },
+  {
+   "wrong": "Ayer cambie la llanta.",
+   "right": "Ayer cambié la llanta.",
+   "why": "Without the accent, cambie is the subjunctive."
+  }
+ ],
+ "heritage": "Heritage speakers often say «cambiar la mente» from English «change your mind»; the Spanish expression is «cambiar de opinión» or «cambiar de idea». Keep the i in every form: cambio, cambié, cambiamos.",
+ "teacher": "Ask students to write five things that changed in their life or city in the last few years with cambió and cambiaron, then share one with the class.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 6 searches to people in the United States who typed «spanish verb cambiar». Searches ask for the word and the conjugation, so the page adds the patterns with de that learners need: cambiar de escuela, de opinión, de ropa.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

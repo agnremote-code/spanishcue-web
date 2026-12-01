@@ -1,0 +1,278 @@
+{
+ "verb": "preferir",
+ "meaning": "to prefer",
+ "level": "A1",
+ "title": "Spanish Verb Preferir Practice: Prefiero, Prefirió and Quiz",
+ "description": "Practice the Spanish verb preferir: the e to ie stem change, preferir + infinitive, the preterite prefirió and ten questions that explain each answer. Free.",
+ "h1": "Spanish verb preferir: practice",
+ "intro": "Preferir means to prefer. It changes e to ie in the present (prefiero, prefieres) and e to i in the third-person preterite (prefirió, prefirieron). It is one of the first verbs students use to give opinions. Practice it here.",
+ "demand": {
+  "query": "spanish verb preferir",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To prefer something",
+   "example": "Prefiero el café sin azúcar.",
+   "meaning": "I prefer coffee without sugar."
+  },
+  {
+   "use": "Preferir + infinitive",
+   "example": "Preferimos caminar.",
+   "meaning": "We prefer to walk."
+  },
+  {
+   "use": "Choosing between two: preferir… a…",
+   "example": "Prefiero el verano al invierno.",
+   "meaning": "I prefer summer to winter."
+  },
+  {
+   "use": "Asking about preferences",
+   "example": "¿Qué prefieres, té o café?",
+   "meaning": "Which do you prefer, tea or coffee?"
+  },
+  {
+   "use": "A past choice",
+   "example": "Mi hermana prefirió quedarse en casa.",
+   "meaning": "My sister preferred to stay home."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "prefiero"
+  ],
+  [
+   "tú",
+   "prefieres"
+  ],
+  [
+   "él / ella / usted",
+   "prefiere"
+  ],
+  [
+   "nosotros / nosotras",
+   "preferimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "prefieren"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "preferí"
+  ],
+  [
+   "tú",
+   "preferiste"
+  ],
+  [
+   "él / ella / usted",
+   "prefirió"
+  ],
+  [
+   "nosotros / nosotras",
+   "preferimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "prefirieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " las películas de comedia.",
+   "options": [
+    "prefiero",
+    "prefero",
+    "prefiere"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: prefiero."
+  },
+  {
+   "before": "¿Qué ",
+   "after": " tú, pizza o hamburguesas?",
+   "options": [
+    "prefieres",
+    "preferes",
+    "prefieras"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: prefieres."
+  },
+  {
+   "before": "Mi papá ",
+   "after": " leer el periódico en papel.",
+   "options": [
+    "prefiere",
+    "prefere",
+    "prefieren"
+   ],
+   "answer": 0,
+   "why": "Present él: prefiere."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " estudiar en la biblioteca.",
+   "options": [
+    "preferimos",
+    "prefierimos",
+    "prefieren"
+   ],
+   "answer": 0,
+   "why": "Nosotros keeps the e: preferimos."
+  },
+  {
+   "before": "Mis amigos ",
+   "after": " jugar al básquetbol.",
+   "options": [
+    "prefieren",
+    "preferen",
+    "prefiere"
+   ],
+   "answer": 0,
+   "why": "Stem change in ellos: prefieren."
+  },
+  {
+   "before": "Prefiero la playa ",
+   "after": " la montaña.",
+   "options": [
+    "a",
+    "que",
+    "de"
+   ],
+   "answer": 0,
+   "why": "Preferir X a Y."
+  },
+  {
+   "before": "Al final, ",
+   "after": " el vestido azul.",
+   "options": [
+    "preferí",
+    "prefirí",
+    "prefiero ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: preferí, no change."
+  },
+  {
+   "before": "¿Por qué ",
+   "after": " no venir a la fiesta?",
+   "options": [
+    "preferiste",
+    "prefiriste",
+    "preferistes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: preferiste."
+  },
+  {
+   "before": "Mi abuela ",
+   "after": " viajar en tren.",
+   "options": [
+    "prefirió",
+    "preferió",
+    "prefiró"
+   ],
+   "answer": 0,
+   "why": "Third person preterite: e becomes i, prefirió."
+  },
+  {
+   "before": "Los estudiantes ",
+   "after": " hacer el examen el viernes.",
+   "options": [
+    "prefirieron",
+    "preferieron",
+    "prefirió"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: prefirieron."
+  }
+ ],
+ "reading": {
+  "titleEs": "La encuesta de la cafetería",
+  "paragraphs": [
+   "La cafetería de una escuela en Albuquerque quería cambiar el menú, así que hizo una encuesta. Les preguntó a los estudiantes qué prefieren comer al mediodía. Muchos estudiantes prefieren comida mexicana; otros prefieren ensaladas o sándwiches.",
+   "Los resultados sorprendieron a todos. El sesenta por ciento de los estudiantes prefirió los burritos de frijoles. Los profesores, en cambio, prefirieron la sopa de verduras. Ahora la cafetería ofrece las dos opciones cada día. Una estudiante, Mía, dice: «Yo prefiero el burrito, pero los viernes, cuando hay enchiladas verdes, no hay nada mejor»."
+  ],
+  "comprehension": [
+   {
+    "before": "La cafetería hizo una encuesta para ",
+    "after": ".",
+    "options": [
+     "cambiar el menú",
+     "contratar cocineros",
+     "cerrar los viernes"
+    ],
+    "answer": 0,
+    "why": "To change the menu."
+   },
+   {
+    "before": "El sesenta por ciento de los estudiantes prefirió ",
+    "after": ".",
+    "options": [
+     "los burritos de frijoles",
+     "las ensaladas",
+     "la sopa"
+    ],
+    "answer": 0,
+    "why": "Bean burritos."
+   },
+   {
+    "before": "Los profesores prefirieron ",
+    "after": ".",
+    "options": [
+     "la sopa de verduras",
+     "los sándwiches",
+     "las enchiladas"
+    ],
+    "answer": 0,
+    "why": "Vegetable soup."
+   },
+   {
+    "before": "Los viernes hay ",
+    "after": ".",
+    "options": [
+     "enchiladas verdes",
+     "pizza",
+     "tacos"
+    ],
+    "answer": 0,
+    "why": "Green enchiladas."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo prefero el té.",
+   "right": "Yo prefiero el té.",
+   "why": "Preferir changes e to ie: prefiero."
+  },
+  {
+   "wrong": "Prefiero el té que el café.",
+   "right": "Prefiero el té al café.",
+   "why": "The comparison uses a: preferir X a Y."
+  },
+  {
+   "wrong": "Ella preferió quedarse.",
+   "right": "Ella prefirió quedarse.",
+   "why": "In the third-person preterite, e becomes i."
+  },
+  {
+   "wrong": "Nosotros prefierimos ir.",
+   "right": "Nosotros preferimos ir.",
+   "why": "Nosotros keeps the e."
+  }
+ ],
+ "heritage": "Heritage speakers often say «prefiero… que…», which you will hear everywhere; in careful writing «prefiero el té al café» is preferred. Remember the stem change in the preterite: prefirió and prefirieron, but preferí and preferiste.",
+ "teacher": "Run a quick class survey with ¿Qué prefieres…? on three topics, then have groups report results with prefieren and prefirió.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb preferir». Searches ask for the conjugation, so the page shows both stem changes: ie in the present and i in the third-person preterite.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

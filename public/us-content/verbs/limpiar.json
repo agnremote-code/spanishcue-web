@@ -1,0 +1,278 @@
+{
+ "verb": "limpiar",
+ "meaning": "to clean",
+ "level": "A1",
+ "title": "Spanish Verb Limpiar Practice: Conjugation, Cleaning Uses and Quiz",
+ "description": "Practice the Spanish verb limpiar: present and preterite forms, limpiar vs lavar, cleaning phrases and ten questions that correct themselves. Free, no login.",
+ "h1": "Spanish verb limpiar: practice",
+ "intro": "Limpiar means to clean. It is a regular -ar verb; just keep the i in every form (limpio, limpié). Learn how it differs from lavar and the cleaning phrases around it, and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb limpiar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To clean a place",
+   "example": "Limpio mi cuarto los sábados.",
+   "meaning": "I clean my room on Saturdays."
+  },
+  {
+   "use": "To wipe a surface",
+   "example": "Limpia la mesa, por favor.",
+   "meaning": "Wipe the table, please."
+  },
+  {
+   "use": "Limpiar vs lavar",
+   "example": "Lavo los platos y limpio la cocina.",
+   "meaning": "I wash the dishes and clean the kitchen."
+  },
+  {
+   "use": "Limpio / limpia: clean (adjective)",
+   "example": "La casa está limpia.",
+   "meaning": "The house is clean."
+  },
+  {
+   "use": "La limpieza: cleaning",
+   "example": "Hoy es día de limpieza.",
+   "meaning": "Today is cleaning day."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "limpio"
+  ],
+  [
+   "tú",
+   "limpias"
+  ],
+  [
+   "él / ella / usted",
+   "limpia"
+  ],
+  [
+   "nosotros / nosotras",
+   "limpiamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "limpian"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "limpié"
+  ],
+  [
+   "tú",
+   "limpiaste"
+  ],
+  [
+   "él / ella / usted",
+   "limpió"
+  ],
+  [
+   "nosotros / nosotras",
+   "limpiamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "limpiaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " el baño los domingos.",
+   "options": [
+    "limpio",
+    "limpia",
+    "limpié mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: limpio."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " tu cuarto todas las semanas?",
+   "options": [
+    "limpias",
+    "limpies",
+    "limpian"
+   ],
+   "answer": 0,
+   "why": "Present tú: limpias."
+  },
+  {
+   "before": "Mi papá ",
+   "after": " la cocina después de cenar.",
+   "options": [
+    "limpia",
+    "limpio",
+    "limpian"
+   ],
+   "answer": 0,
+   "why": "Present él: limpia."
+  },
+  {
+   "before": "En casa nosotros ",
+   "after": " juntos los sábados.",
+   "options": [
+    "limpiamos",
+    "limpiemos",
+    "limpian"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: limpiamos."
+  },
+  {
+   "before": "Los voluntarios ",
+   "after": " la playa cada mes.",
+   "options": [
+    "limpian",
+    "limpia",
+    "limpiamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: limpian."
+  },
+  {
+   "before": "Ayer ",
+   "after": " las ventanas de la sala.",
+   "options": [
+    "limpié",
+    "limpie",
+    "limpió yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: limpié."
+  },
+  {
+   "before": "¿Ya ",
+   "after": " el refrigerador?",
+   "options": [
+    "limpiaste",
+    "limpiastes",
+    "limpiabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: limpiaste."
+  },
+  {
+   "before": "Mi hermana ",
+   "after": " el carro por dentro.",
+   "options": [
+    "limpió",
+    "limpio",
+    "limpié"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: limpió."
+  },
+  {
+   "before": "Primero ",
+   "after": " los platos y después limpio la mesa.",
+   "options": [
+    "lavo",
+    "limpio",
+    "lava"
+   ],
+   "answer": 0,
+   "why": "Dishes with water: lavar."
+  },
+  {
+   "before": "Después de la fiesta, la casa no estaba ",
+   "after": ".",
+   "options": [
+    "limpia",
+    "limpiando",
+    "limpió"
+   ],
+   "answer": 0,
+   "why": "Adjective: limpia."
+  }
+ ],
+ "reading": {
+  "titleEs": "La limpieza de la playa",
+  "paragraphs": [
+   "Un sábado al mes, un grupo de voluntarios limpia una playa cerca de San Diego. Este mes fueron más de cincuenta personas: familias, estudiantes y jubilados. Cada uno recibió guantes y una bolsa.",
+   "En tres horas limpiaron casi dos kilómetros de arena. Encontraron botellas, tapas, redes de pesca y hasta una silla vieja. Los niños limpiaron la zona de las rocas y contaron los objetos de plástico para un proyecto de ciencias. Al final, la playa estaba limpia y el grupo se sentó a comer. «Limpiamos hoy», dijo la organizadora, «pero lo importante es no ensuciar mañana»."
+  ],
+  "comprehension": [
+   {
+    "before": "Los voluntarios limpian la playa ",
+    "after": ".",
+    "options": [
+     "un sábado al mes",
+     "todos los días",
+     "una vez al año"
+    ],
+    "answer": 0,
+    "why": "One Saturday a month."
+   },
+   {
+    "before": "Este mes fueron ",
+    "after": ".",
+    "options": [
+     "más de cincuenta personas",
+     "diez personas",
+     "doscientas personas"
+    ],
+    "answer": 0,
+    "why": "More than fifty people."
+   },
+   {
+    "before": "En la playa encontraron ",
+    "after": ".",
+    "options": [
+     "una silla vieja",
+     "un carro",
+     "un perro"
+    ],
+    "answer": 0,
+    "why": "An old chair, among other things."
+   },
+   {
+    "before": "Los niños contaron objetos de plástico para ",
+    "after": ".",
+    "options": [
+     "un proyecto de ciencias",
+     "un concurso",
+     "venderlos"
+    ],
+    "answer": 0,
+    "why": "A science project."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo limpo mi cuarto.",
+   "right": "Yo limpio mi cuarto.",
+   "why": "Keep the i in every form: limpio."
+  },
+  {
+   "wrong": "Ayer limpé la cocina.",
+   "right": "Ayer limpié la cocina.",
+   "why": "The yo preterite is limpié."
+  },
+  {
+   "wrong": "Limpio los platos con agua.",
+   "right": "Lavo los platos.",
+   "why": "Washing with water is lavar."
+  },
+  {
+   "wrong": "La mesa está limpiada.",
+   "right": "La mesa está limpia.",
+   "why": "For the state, use the adjective limpia."
+  }
+ ],
+ "heritage": "Heritage speakers often say «limpiar la casa» and «hacer la limpieza» interchangeably; both are correct. Watch the spelling: limpié and limpió keep the i before the ending, and the adjective «limpio» has no accent.",
+ "teacher": "Give groups a messy classroom scene and have them assign cleaning tasks with limpias and limpiamos, then report what each group cleaned with limpió.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb limpiar». Searches ask for the word and the conjugation, so the page covers the forms and the difference with lavar that students need for chores.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

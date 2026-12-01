@@ -1,0 +1,278 @@
+{
+ "verb": "cantar",
+ "meaning": "to sing",
+ "level": "A1",
+ "title": "Spanish Verb Cantar Practice: Conjugation, Uses and Quiz",
+ "description": "Practice the Spanish verb cantar: present and preterite forms, cantar una canción, cantar bien or mal and ten questions that correct themselves. Free, no login.",
+ "h1": "Spanish verb cantar: practice",
+ "intro": "Cantar means to sing. It is a regular -ar verb and a fun one to practice with songs. Learn its forms, the words around it and a few expressions, then test yourself with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb cantar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To sing",
+   "example": "Canto en el coro de la iglesia.",
+   "meaning": "I sing in the church choir."
+  },
+  {
+   "use": "Cantar una canción",
+   "example": "Cantamos «Las mañanitas» a la abuela.",
+   "meaning": "We sang «Las mañanitas» to grandma."
+  },
+  {
+   "use": "Cantar bien / mal / desafinado",
+   "example": "Mi papá canta desafinado.",
+   "meaning": "My dad sings off-key."
+  },
+  {
+   "use": "Birds singing",
+   "example": "Los pájaros cantan al amanecer.",
+   "meaning": "Birds sing at dawn."
+  },
+  {
+   "use": "El cantante / la cantante",
+   "example": "Es la cantante más famosa de Colombia.",
+   "meaning": "She is the most famous singer in Colombia."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "canto"
+  ],
+  [
+   "tú",
+   "cantas"
+  ],
+  [
+   "él / ella / usted",
+   "canta"
+  ],
+  [
+   "nosotros / nosotras",
+   "cantamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cantan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "canté"
+  ],
+  [
+   "tú",
+   "cantaste"
+  ],
+  [
+   "él / ella / usted",
+   "cantó"
+  ],
+  [
+   "nosotros / nosotras",
+   "cantamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "cantaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo siempre ",
+   "after": " en la ducha.",
+   "options": [
+    "canto",
+    "canta",
+    "canté mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: canto."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " en el karaoke?",
+   "options": [
+    "cantas",
+    "cantes",
+    "cantan"
+   ],
+   "answer": 0,
+   "why": "Present tú: cantas."
+  },
+  {
+   "before": "Bad Bunny ",
+   "after": " casi siempre en español.",
+   "options": [
+    "canta",
+    "canto",
+    "cantan"
+   ],
+   "answer": 0,
+   "why": "Present él: canta."
+  },
+  {
+   "before": "En el coro nosotros ",
+   "after": " canciones en tres idiomas.",
+   "options": [
+    "cantamos",
+    "cantemos",
+    "cantan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: cantamos."
+  },
+  {
+   "before": "Los gallos ",
+   "after": " muy temprano en el rancho.",
+   "options": [
+    "cantan",
+    "canta",
+    "cantamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: cantan."
+  },
+  {
+   "before": "En la boda de mi tía ",
+   "after": " una canción de Juan Gabriel.",
+   "options": [
+    "canté",
+    "cante",
+    "cantó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: canté."
+  },
+  {
+   "before": "¿Qué canción ",
+   "after": " en el concurso?",
+   "options": [
+    "cantaste",
+    "cantastes",
+    "cantabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: cantaste."
+  },
+  {
+   "before": "Selena ",
+   "after": " en el Astrodome de Houston en 1995.",
+   "options": [
+    "cantó",
+    "canto",
+    "canté"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: cantó."
+  },
+  {
+   "before": "Todos le ",
+   "after": " «Las mañanitas» a mi abuelo.",
+   "options": [
+    "cantamos",
+    "cantemos",
+    "cantan ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: cantamos."
+  },
+  {
+   "before": "Mis hermanos ",
+   "after": " en el festival de la escuela.",
+   "options": [
+    "cantaron",
+    "cantó",
+    "cantamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: cantaron."
+  }
+ ],
+ "reading": {
+  "titleEs": "El coro del barrio",
+  "paragraphs": [
+   "En una iglesia de Albuquerque, un grupo de vecinos canta todos los jueves por la noche. El coro empezó con cinco personas; hoy cantan veinticinco, de los ocho a los ochenta años. Cantan en español, en inglés y, a veces, en latín.",
+   "En diciembre, el coro cantó en la plaza del barrio durante las posadas. La señora Luz, que tiene setenta y nueve años, cantó un solo de «Noche de paz» y la gente aplaudió muchísimo. Su nieto Andrés, de ocho años, cantó con ella. «Yo canté mal», dijo Andrés después, un poco triste. «Cantaste con el corazón», le contestó su abuela, «y eso es lo que importa»."
+  ],
+  "comprehension": [
+   {
+    "before": "El coro canta ",
+    "after": ".",
+    "options": [
+     "los jueves por la noche",
+     "los domingos",
+     "todos los días"
+    ],
+    "answer": 0,
+    "why": "Thursday nights."
+   },
+   {
+    "before": "Hoy el coro tiene ",
+    "after": ".",
+    "options": [
+     "veinticinco personas",
+     "cinco personas",
+     "ochenta personas"
+    ],
+    "answer": 0,
+    "why": "Twenty-five people."
+   },
+   {
+    "before": "En diciembre, el coro cantó ",
+    "after": ".",
+    "options": [
+     "en la plaza del barrio",
+     "en la escuela",
+     "en la radio"
+    ],
+    "answer": 0,
+    "why": "In the neighborhood plaza."
+   },
+   {
+    "before": "La señora Luz cantó con ",
+    "after": ".",
+    "options": [
+     "su nieto Andrés",
+     "su hija",
+     "el sacerdote"
+    ],
+    "answer": 0,
+    "why": "With her grandson."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo canta bien.",
+   "right": "Yo canto bien.",
+   "why": "The yo form ends in -o: canto."
+  },
+  {
+   "wrong": "Ayer cante en la fiesta.",
+   "right": "Ayer canté en la fiesta.",
+   "why": "Without the accent, cante is the subjunctive."
+  },
+  {
+   "wrong": "Ella cantó una canta.",
+   "right": "Ella cantó una canción.",
+   "why": "The song is la canción."
+  },
+  {
+   "wrong": "Cantastes muy bonito.",
+   "right": "Cantaste muy bonito.",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "Songs are one of the best ways heritage speakers keep their Spanish: «Las mañanitas», boleros or corridos all count. In writing, watch the accents in «canté» and «cantó», and the noun «la canción», with an accent on the o.",
+ "teacher": "Choose a short Spanish song, give students the lyrics with the verbs missing, and have them fill in the forms while listening, then sing the chorus together.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 8 searches to people in the United States who typed «spanish verb cantar». Searches ask for the word and the conjugation, so the page uses cantar as a regular model with real songs and singers.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
