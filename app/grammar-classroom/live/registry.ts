@@ -270,9 +270,33 @@ import g212English from './english/g212.json';
 import g239English from './english/g239.json';
 import g303English from './english/g303.json';
 import g305English from './english/g305.json';
+import g307English from './english/g307.json';
+import g311English from './english/g311.json';
+import g312English from './english/g312.json';
+import g314English from './english/g314.json';
+import g318English from './english/g318.json';
+import g319English from './english/g319.json';
+import g320English from './english/g320.json';
+import g323English from './english/g323.json';
+import g324English from './english/g324.json';
+import g327English from './english/g327.json';
+import g328English from './english/g328.json';
+import g330English from './english/g330.json';
+import g331English from './english/g331.json';
+import g332English from './english/g332.json';
+import g333English from './english/g333.json';
+import g335English from './english/g335.json';
+import g336English from './english/g336.json';
+import g337English from './english/g337.json';
+import g338English from './english/g338.json';
+import g339English from './english/g339.json';
+import g340English from './english/g340.json';
+import g341English from './english/g341.json';
+import g343English from './english/g343.json';
+import g344English from './english/g344.json';
 
 /** EN help for beginner classes: every Spanish line of the class, keyed by its exact text. */
-const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English, 110: g110English, 111: g111English, 140: g140English, 211: g211English, 212: g212English, 239: g239English, 303: g303English, 305: g305English };
+const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English, 110: g110English, 111: g111English, 140: g140English, 211: g211English, 212: g212English, 239: g239English, 303: g303English, 305: g305English, 307: g307English, 311: g311English, 312: g312English, 314: g314English, 318: g318English, 319: g319English, 320: g320English, 323: g323English, 324: g324English, 327: g327English, 328: g328English, 330: g330English, 331: g331English, 332: g332English, 333: g333English, 335: g335English, 336: g336English, 337: g337English, 338: g338English, 339: g339English, 340: g340English, 341: g341English, 343: g343English, 344: g344English };
 const withEnglish = (lesson: LiveLesson): LiveLesson => englishHelp[lesson.id] ? { ...lesson, english: englishHelp[lesson.id] } : lesson;
 
 /** Grammar classes migrated to the live-class system, by catalog id. */
