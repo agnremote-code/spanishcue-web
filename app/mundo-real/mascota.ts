@@ -155,5 +155,17 @@ export async function attachMascot(hero: Hero, shadows = true) {
   };
   update();
   hero.real = update;
+  hero.mascot = model;
   return model;
+}
+
+/** Every 3D class: the mascot's real body takes over the drawn hero as soon as it arrives; ?mascota=0 keeps the drawn one. */
+export function putMascot(hero: Hero, shadows = true) {
+  if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('mascota') === '0') return;
+  void attachMascot(hero, shadows).catch(error => console.warn('mascota', error));
+}
+
+/** Shows (or hides again) drawn hero parts while the mascot is on, e.g. when the hero falls apart in pieces. */
+export function showDrawnParts(parts: THREE.Object3D[], show: boolean) {
+  for (const part of parts) part.traverse(o => { if ((o as THREE.Mesh).isMesh) o.layers.set(show ? 0 : HIDDEN_LAYER); });
 }

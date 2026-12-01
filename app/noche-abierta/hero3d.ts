@@ -51,6 +51,8 @@ export type Hero = {
   shift: number;
   /** Set when a real body (the 3D mascot) follows this hero: copies the pose onto it, once per frame. */
   real?: () => void;
+  /** The 3D mascot's body, once attachMascot put it on this hero. */
+  mascot?: THREE.Object3D;
 };
 export type HeroMode = 'move' | 'talk' | 'seated';
 
@@ -570,6 +572,7 @@ export function animateHero(hero: Hero, dt: number, speed: number, turn: number,
     hero.speed = 0;
     animateFace(hero, dt, Math.sin(hero.idle * 0.5) * 0.12, 0.05, reduced);
     waveFlag(hero, 0, reduced);
+    hero.real?.();
     return;
   }
 
@@ -680,6 +683,8 @@ export function animateHero(hero: Hero, dt: number, speed: number, turn: number,
   hero.lean += (goal - hero.lean) * Math.min(1, dt * 8);
   hero.body.rotation.z = hero.lean;
   waveFlag(hero, speed, reduced);
+  // The 3D mascot (if attached) copies the finished pose.
+  hero.real?.();
 }
 
 // The flag cloth ripples, more when he runs.
