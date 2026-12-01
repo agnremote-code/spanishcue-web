@@ -133,12 +133,8 @@ export default async function RootLayout({
           />
           {freeVersionBar && <FreeVersionBar />}
           {children}
-<<<<<<< HEAD
           {!fullAccess && FICHA_PASS_PATHS.test(pathname) && <FichaPassBar />}
-          {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={Math.floor(Date.now() / 1000)} />}
-=======
           {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={serverNowSeconds()} />}
->>>>>>> claude/pase-dia-wip
           {!fullAccess && (freeLesson || pathname === "/" || pathname === "/sistema-verbal" || pathname === "/choose-conversation") && <ProDiscovery signedIn={signedIn} />}
           <LessonReportRoutes lessons={reportLessons} signedIn={signedIn} />
           {!fullAccess && bautiRoute && <AskBauti audience={pathname.startsWith("/academias") ? "academy" : "teacher"} fullAccess={fullAccess} identityChecked={requestHeaders.get("x-spanishcue-identity-checked") === "1"} />}
