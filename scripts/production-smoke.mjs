@@ -140,7 +140,8 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
   }
   assert.match(await (await check("/acceso", 200)).text(), /SPANISHCUE/i);
   const founder = await (await check("/api/billing/founder-status", 200)).json();
-  assert.equal(founder.priceUsd, 19.9);
+  // Monthly price comes from app/site-facts.ts: US$12.90 one-month test, back to US$19.90 on 2027-01-01 (manual switch).
+  assert.ok([12.9, 19.9].includes(founder.priceUsd), `unexpected monthly price ${founder.priceUsd}`);
   assert.equal(founder.trialPriceUsd, 2);
   // Only spanishcue.com runs Live billing; staging and inert workers.dev
   // deploys use PayPal Sandbox and have no Paddle.
