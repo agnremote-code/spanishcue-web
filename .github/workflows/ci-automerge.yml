@@ -88,9 +88,9 @@ jobs:
             gh api "repos/${GITHUB_REPOSITORY}/contents/state.json?ref=automation/sites-release-state" --jq '.content' |
               base64 --decode | jq -e '.status == "idle"' >/dev/null
           }
-          # The holder keeps the lock through its post-merge health check (full
-          # test suite), which alone can pass ten minutes; wait up to 30.
-          for attempt in $(seq 1 180); do
+          # Each holder keeps the lock through its reverification (full test suite,
+          # ~8 minutes). With several PRs queued, wait up to 45 minutes.
+          for attempt in $(seq 1 270); do
             if ! release_idle; then
               echo "Sites release is active or its state is unavailable; waiting."
               sleep 10
@@ -122,7 +122,7 @@ jobs:
               fi
             fi
 
-            echo "Merge lock busy; retry ${attempt}/180."
+            echo "Merge lock busy; retry ${attempt}/270."
             sleep 10
           done
 
@@ -184,7 +184,12 @@ jobs:
           set -o pipefail
           MERGED_TREE="$(git rev-parse 'HEAD^{tree}')"
           if [ "$MERGED_TREE" = "$CANDIDATE_TREE" ]; then
-            echo "Merged tree ${MERGED_TREE} is identical to the reverified candidate."
+            # Byte-identical tree: "Reverify against current main" already ran the full
+            # suite, lint and artifact validation on exactly these files minutes ago,
+            # under this same lock. Running it again only doubled how long every merge
+            # held the lock (~7 minutes each), which is what made PRs queue for hours.
+            echo "Merged tree ${MERGED_TREE} is identical to the reverified candidate; it already passed the full suite. Skipping the duplicate run."
+            exit 0
           else
             echo "::warning title=Post-merge tree differs::Merged tree ${MERGED_TREE} differs from reverified candidate ${CANDIDATE_TREE}."
           fi
