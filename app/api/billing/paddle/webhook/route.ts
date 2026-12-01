@@ -30,6 +30,8 @@ import { grantDayPass } from "../../../../../db/day-pass";
 import { deliverPaddleServerConversion } from "../../../../server-conversions";
 import { processReferrals } from "../../../../referrals-server";
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
+import { isPaddleLessonCheckout, verifiedPaddleLessonPurchase } from "../../../../lesson-sale-server";
+import { recordLessonPurchase } from "../../../../../db/lesson-purchases";
 
 export const dynamic = "force-dynamic";
 
@@ -111,6 +113,14 @@ export async function POST(request: Request) {
       const transactionId = typeof transaction.id === "string" ? transaction.id : "";
       if (!transactionId) throw new Error("paddle_transaction_missing");
       const remoteTransaction = await getPaddleTransaction(paddle, transactionId);
+      if (isPaddleLessonCheckout(remoteTransaction)) {
+        // «Clase suelta · US$4,90»: one payment, one class, no subscription and no purchase claim.
+        const purchase = verifiedPaddleLessonPurchase(remoteTransaction, paddle);
+        if (!purchase) throw new Error("paddle_lesson_transaction_mismatch");
+        await recordLessonPurchase(env.DB, purchase);
+        await finishPaddleWebhook(env.DB, eventId, "processed");
+        return Response.json({ ok: true });
+      }
       if (isPaddleDayPassCheckout(remoteTransaction)) {
         // Day pass: one payment, no subscription; access is a 24-hour grant.
         const passClaimId = customClaimId(remoteTransaction);

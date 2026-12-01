@@ -1,5 +1,6 @@
 import {
   accountIdFromHeaders,
+  emailFromHeaders,
   freeAudioPrefixes,
   fullAccessFromHeaders,
   isFreeLesson,
@@ -37,6 +38,8 @@ import { withDeploymentHeaders } from "./deployment-headers";
 import { writeFreezeActive, writeFreezeResponse } from "./write-freeze";
 import { pagePathname, pageSearch } from "./page-path";
 import { giftCoversPath, hasGift } from "../app/newsletter/server";
+import { OWNED_LESSON_HEADER, lessonOnSale } from "../app/lesson-sale";
+import { ownsLesson } from "../db/lesson-purchases";
 import { GIFT_LANDING_PATH } from "../app/newsletter/gift";
 import { rateLimitKey, rateLimited, rateLimitResponse, type RateLimitBinding } from "./rate-limit";
 import { pageReadKey, pageReadLimitResponse, refusedAgent, refusedAgentResponse } from "./anti-scrape";
@@ -378,6 +381,12 @@ const app = {
     applyStudentPassHeaders(verifiedHeaders,studentPass);
     const studentWorld=Boolean(studentPass)&&isStudentWorldLesson(lesson?.id);
     const studentAudio=Boolean(studentPass)&&isStudentAudioPath(pathname);
+    // «Clase suelta · US$4,90»: a class bought alone opens that page and its audio, permanently, nothing else.
+    verifiedHeaders.delete(OWNED_LESSON_HEADER);
+    const ownedCandidate=!fullAccess?(lessonOnSale(lesson?.id)?lesson!.id:Number(pathname.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1]??NaN)):NaN;
+    const buyerId=accountIdFromHeaders(verifiedHeaders);
+    const ownedLesson=buyerId&&lessonOnSale(ownedCandidate)&&await ownsLesson(env.DB,{userId:buyerId,email:emailFromHeaders(verifiedHeaders)},ownedCandidate).catch(()=>false);
+    if(ownedLesson)verifiedHeaders.set(OWNED_LESSON_HEADER,String(ownedCandidate));
     const verifiedRequest=new Request(routedRequest,{headers:verifiedHeaders});
     const verifiedLocale=localeFromHeaders(verifiedHeaders);
     const edgeKey = !identityAware && !lesson && !premiumBoard && !premiumAutoestudio && !autoestudio && !administrative && !shareApi && !premiumAudio && !rscPayload
@@ -401,12 +410,12 @@ const app = {
     }
     // Newsletter gift: an authentic email-signup cookie opens one PRO grammar class and its audio, nothing else.
     const gifted=!fullAccess&&giftCoversPath(pathname,lesson?.id??null)&&await hasGift(request.headers.get('cookie'),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>false);
-    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareFull) && !studentAudio) {
+    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareFull) && !studentAudio && !ownedLesson) {
       const headers = new Headers({'Cache-Control':'private, no-store'});
       setSecurityHeaders(headers,url,verifiedLocale);
       return new Response('Forbidden',{status:403,headers});
     }
-    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
+    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
       if(pathname.startsWith('/api/')) {
         const headers = new Headers({'content-type':'application/json','Cache-Control':'private, no-store'});
         setSecurityHeaders(headers,url,verifiedLocale);
