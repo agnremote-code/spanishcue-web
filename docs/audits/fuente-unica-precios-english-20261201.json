@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "authorization": "Owner (Ale) ordered on 2026-12-01 a single source of truth for prices and counts (app/site-facts.ts): monthly US$12.90 as a one-month test (back to US$19.90 afterwards), annual US$89 featured, day pass US$1/24 h, free plan 3 classes + 1 3D world, 362 classes. Ale approved this English copy by choosing «Apruebo todo» on decision card cmsg_01Gr5R4j3t2Yet65UcmhcVhAGoJv27SR4JMFNEhcC1LgWw (2026-12-01). Only figures and the free-plan description changed.",
+  "additions": [
+    {
+      "path": "app/SpanishCueBrand.tsx",
+      "text": "Then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month · Cancel anytime · "
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "US$0.99 for the first 10 days. Then renews automatically at ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month. Cancel anytime."
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Annual plan · ${PRICE_LABELS.en.annual}"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Card: ${usd(ANNUAL_CENTS, \"en\")} now and every year. Final price, taxes included."
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Pay by card · ${PRICE_LABELS.en.monthly}"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Card: ${usd(MONTHLY_CENTS, \"en\")} now and every month. Final price, taxes included."
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Pay with PayPal · ${usd(Math.round((founder.paypalPriceUsd ?? 15) * 100), \"en\")}/month"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Subscribe · ${PRICE_LABELS.en.monthly}"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Card: ${usd(MONTHLY_CENTS, \"en\")} now and every month. Final price, taxes included."
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Or pay with PayPal · ${usd(Math.round((offer.paypalPriceUsd ?? 15) * 100), \"en\")}/month"
+    },
+    {
+      "path": "app/cuenta/SubscriptionManager.tsx",
+      "text": "First ${usd(REGULAR_MONTHLY_CENTS, \"en\")} charge"
+    },
+    {
+      "path": "app/cuenta/SubscriptionManager.tsx",
+      "text": "US$0.99 for the first week, then ${usd(REGULAR_MONTHLY_CENTS, es ? \"es\" : \"en\")} / month"
+    },
+    {
+      "path": "app/cuenta/SubscriptionManager.tsx",
+      "text": "US$17.91 for the first month, then ${usd(REGULAR_MONTHLY_CENTS, es ? \"es\" : \"en\")} / month"
+    },
+    {
+      "path": "app/cuenta/SubscriptionManager.tsx",
+      "text": "year"
+    },
+    {
+      "path": "app/cuenta/SubscriptionManager.tsx",
+      "text": "month"
+    },
+    {
+      "path": "app/i18n/messages.ts",
+      "text": "PRO · UNLIMITED ACCESS · ${usd(MONTHLY_CENTS, \"en\")}/mo"
+    },
+    {
+      "path": "app/i18n/messages.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")} per month"
+    },
+    {
+      "path": "app/i18n/messages.ts",
+      "text": "Unlimited access. Keep ${usd(MONTHLY_CENTS, \"en\")}/month while the same subscription remains active."
+    },
+    {
+      "path": "app/i18n/messages.ts",
+      "text": "Subscribe for ${usd(MONTHLY_CENTS, \"en\")}/month →"
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "The conditions shown before payment—plan, currency, price, period, renewal and applicable taxes—form part of the purchase. SPANISHCUE PRO can be purchased by card through Paddle or via PayPal, depending on which methods are available. Current plans: monthly, ${usd(MONTHLY_CENTS, \"en\")}/month; annual by card, ${usd(ANNUAL_CENTS)}/year; and, while advertised, welcome offers for new teachers (first week for US$0.99 or 10% off the first month), which then continue at ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month. All renew automatically until cancelled. Card payments are processed by Paddle.com as authorised reseller (merchant of record): Paddle sells and invoices the order and calculates applicable taxes. Any future price change is disclosed before it applies and does not reduce rights already acquired."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "Before confirmation, checkout shows the selected method and its final amount: monthly, ${usd(MONTHLY_CENTS, \"en\")}/month by card (Paddle) or PayPal; annual, ${usd(ANNUAL_CENTS)}/year by card. Renewal is automatic until cancellation, with the term and applicable taxes disclosed. Access begins after the relevant payment is confirmed. Subscriptions created earlier at another price keep that price while they stay active."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "10 days for US$0.99: for teachers with an account and no earlier payments on SPANISHCUE, by card or PayPal. You pay US$0.99 today; after 10 days ${usd(REGULAR_MONTHLY_CENTS, \"en\")} is charged automatically and then every month, unless you cancel first (if you took it before 26 November 2026, the charge comes after 7 days). The offer can be taken until 30 November 2026 at 23:59 (Argentina time)."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "10% off the first month: for signed-in teachers without active PRO, card only. You pay US$17.91 for the first month and then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month. It cannot be combined with the US$0.99 10-day offer."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "What it is: the price you confirm at checkout stays fixed while that same subscription remains active, even if SPANISHCUE raises its prices in the future. Today the Founder Price equals the current price (${usd(MONTHLY_CENTS, \"en\")}/month or ${usd(ANNUAL_CENTS)}/year); it is not a discount on an earlier price."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "text": "First payment means your account’s first charge: ${usd(MONTHLY_CENTS, \"en\")} on the monthly plan, ${usd(ANNUAL_CENTS)} on the annual plan, US$0.99 on the welcome week or US$17.91 on the 10% offer."
+    },
+    {
+      "path": "app/legal/PrelaunchLegalDocument.tsx",
+      "text": "SPANISHCUE provides a digital library of visual lessons for Spanish teachers. The free account provides access to samples marked as free without a card. The planned PRO plan and ${usd(MONTHLY_CENTS, \"en\")} monthly Founder Price are displayed to explain the launch, but public checkout is not active; creating an account starts neither a subscription nor a charge."
+    },
+    {
+      "path": "app/marketing-landing/LandingConversion.tsx",
+      "text": "PRO coming soon · planned Founder Price ${usd(MONTHLY_CENTS, \"en\")}/month"
+    },
+    {
+      "path": "app/marketing-landing/LandingConversion.tsx",
+      "text": "Buy PRO · ${usd(MONTHLY_CENTS, \"en\")}/month"
+    },
+    {
+      "path": "app/marketing-landing/campaign-copy.ts",
+      "text": "Keep ${usd(MONTHLY_CENTS, \"en\")}/month while that same subscription remains active."
+    },
+    {
+      "path": "app/marketing-landing/campaign-copy.ts",
+      "text": "Planned Founder Price: ${usd(MONTHLY_CENTS, \"en\")}/month. Payments are not enabled yet. Explore the launch with no card or charge."
+    },
+    {
+      "path": "app/marketing-landing/campaign-copy.ts",
+      "text": "UNLOCK WITH PRO · ${usd(MONTHLY_CENTS, \"en\")}/MONTH"
+    },
+    {
+      "path": "app/marketing-landing/campaign-copy.ts",
+      "text": "All of SPANISHCUE for ${usd(MONTHLY_CENTS, \"en\")}/month."
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "text": "${PRICE_LABELS.en.monthly} by card"
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "text": ". Then"
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "text": ". Cancel anytime."
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "text": "Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}, or choose PayPal. Your first payment has a 30-day guarantee and you can cancel anytime."
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "text": "Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. Your first payment has a 30-day guarantee and you can cancel anytime."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Compare SPANISHCUE Free and PRO. Try ${PRICE_LABELS.en.free} free, or unlock all ${SITE_CLASS_COUNT} lessons for ${PRICE_LABELS.en.annualLong} or ${PRICE_LABELS.en.monthlyLong}."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Compare SPANISHCUE Free with the upcoming PRO plan. Try ${PRICE_LABELS.en.free} free and reserve the planned Founder Price of ${PRICE_LABELS.en.monthlyLong}."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Try ${PRICE_LABELS.en.free} free. You can reserve the planned PRO price, but no charges are taken today."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "${FREE_PLAN_CLASSES} complete free lessons"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "${FREE_PLAN_3D_WORLDS} 3D conversation world"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "FIRST ${FOUNDER_LIMIT.toLocaleString(\"en-US\")}"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. PayPal shows its price before confirmation. Your first payment has a 30-day guarantee."
+    },
+    {
+      "path": "public/brand/ads/manifest.json",
+      "text": "Try 3 complete free lessons and 1 3D world without a card."
+    },
+    {
+      "path": "app/bauti/copy.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")} a month, final price including taxes. It unlocks the whole library and you can cancel any time before the next renewal."
+    },
+    {
+      "path": "app/immersive/PremiumPanel.tsx",
+      "text": "PRO · ${usd(MONTHLY_CENTS, \"en\")} a month"
+    },
+    {
+      "path": "app/immersive/PremiumPanel.tsx",
+      "text": "Unlock PRO for ${usd(MONTHLY_CENTS, \"en\")}/month by card or PayPal. No annual commitment; cancel before renewal."
+    },
+    {
+      "path": "app/immersive/google-copy.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")}/month by card or PayPal. No annual commitment."
+    },
+    {
+      "path": "app/immersive/google-copy.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")}/month, final price with taxes. Cancel anytime before the next renewal."
+    },
+    {
+      "path": "app/immersive/google-copy.ts",
+      "text": "Prices in USD; cards through Paddle, taxes handled at checkout; PayPal at ${usd(MONTHLY_CENTS, \"en\")}/month. Pay first, then link the purchase to your account. Access is granted only after the payment is confirmed."
+    },
+    {
+      "path": "app/marketing-landing/PaidLanding.tsx",
+      "text": "Then ${PRICE_LABELS.en.monthly} · cancel anytime"
+    },
+    {
+      "path": "app/marketing-landing/paid-copy.ts",
+      "text": "Founder price: ${usd(MONTHLY_CENTS, \"en\")}/month, kept while that same subscription stays active. That is about 66¢ a day."
+    },
+    {
+      "path": "app/marketing-landing/paid-copy.ts",
+      "text": "Subscribe to PRO · ${usd(MONTHLY_CENTS, \"en\")}/month"
+    },
+    {
+      "path": "app/marketing-landing/paid-copy.ts",
+      "text": "Unlock PRO · ${usd(MONTHLY_CENTS, \"en\")}/month"
+    },
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "text": "Unlock everything · ${usd(MONTHLY_CENTS, \"en\")}/month →"
+    },
+    {
+      "path": "app/marketing/PromoHeroCta.tsx",
+      "text": "Then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month · Cancel anytime · "
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "text": "Every lesson, every level. Then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month · Cancel anytime."
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "text": "Grammar, conversation and listening from A1 to C2 for ${usd(MONTHLY_CENTS, \"en\")}/month."
+    },
+    {
+      "path": "app/material-ele/ExerciseCheck.tsx",
+      "text": "See SpanishCue PRO · ${usd(MONTHLY_CENTS, \"en\")}/month →"
+    },
+    {
+      "path": "app/material-ele/ExerciseCheck.tsx",
+      "text": "Then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month · Cancel anytime"
+    },
+    {
+      "path": "app/practicar-conjugacion/copy.ts",
+      "text": "Then ${usd(REGULAR_MONTHLY_CENTS, \"en\")}/month. Cancel anytime."
+    },
+    {
+      "path": "app/practicar-conjugacion/copy.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")}/month. Cancel anytime."
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "${usd(MONTHLY_CENTS, \"en\")} a month"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "${usd(ANNUAL_CENTS, \"en\")} a year"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "${dollars(DAY_PASS_CENTS, \"en\")} / ${DAY_PASS_HOURS} hours"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "Save ${ANNUAL_SAVING_PERCENT}%"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "SAVE ${ANNUAL_SAVING_PERCENT}%"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world, no card"
+    },
+    {
+      "path": "app/site-facts.ts",
+      "text": "${SITE_CLASS_COUNT} lessons"
+    }
+  ],
+  "changes": [
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Pay with PayPal · US$${founder.paypalPriceUsd ?? 15}/month",
+      "kind": "english-changed-or-deleted"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Try ten complete lessons with no card. You can reserve the planned PRO price, but no charges are taken today.",
+      "kind": "english-changed-or-deleted"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "10 complete free lessons",
+      "kind": "english-changed-or-deleted"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "2 from every category",
+      "kind": "english-changed-or-deleted"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "FIRST 1,000",
+      "kind": "english-changed-or-deleted"
+    },
+    {
+      "path": "public/brand/ads/manifest.json",
+      "text": "Try 10 complete free lessons across five categories without a card.",
+      "kind": "english-changed-or-deleted"
+    }
+  ]
+}

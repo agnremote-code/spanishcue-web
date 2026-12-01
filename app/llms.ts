@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "./site-facts";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
 import { ACTIVIDADES_PATH } from "./material-ele/actividades";
@@ -9,7 +10,7 @@ import { SITE_ORIGIN } from "./seo";
 
 export const LLMS_PATH = "/llms.txt";
 /** Same price as PRICE_LABEL in material-ele/components (a test keeps them equal); typed here so this file stays free of React and CSS imports. */
-export const LLMS_PRICE = "US$19,90 al mes";
+export const LLMS_PRICE = `${usd(MONTHLY_CENTS, "es")} al mes`;
 const PRICING_PATH = "/pricing";
 
 const url = (path: string) => `${SITE_ORIGIN}${path}`;

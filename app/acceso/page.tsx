@@ -1,3 +1,4 @@
+import { MONTHLY_CENTS, usd } from "../site-facts";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
@@ -65,7 +66,7 @@ export default async function Access({
     if (passEnded) redirect("/pase/terminado");
   }
   const config = billingConfig(env);
-  const priceLabel = "US$19.90";
+  const priceLabel = usd(MONTHLY_CENTS, locale === "es" ? "es" : "en");
   // In Sandbox the same paywall opens the test checkout; Live still requires
   // the legal operator data before the public billing flow is enabled.
   const readiness = billingReadiness(config, Boolean(legalOperator(env)));

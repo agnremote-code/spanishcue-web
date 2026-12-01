@@ -5,7 +5,7 @@ import { legalOperator } from "../../../../legal/operator";
 import { paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
 import { createPaddleCheckoutTransaction, getPaddleTransaction, paddleOffer, sanitizePaddleAttribution, type PaddleAttribution } from "../../../../paddle-server";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../../db/billing";
-import { promoWeekActive } from "../../../../promo-config";
+import { DISCOUNT_10_OFFERED, promoWeekActive } from "../../../../promo-config";
 import { authorizePurchaseClaim, getOrCreatePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { referralCodeFromCookie } from "../../../../referrals-server";
 import { lockPurchaseCheckout, markPurchaseCheckout, releasePurchaseCheckout } from "../../../../../db/purchase-claims";
@@ -55,6 +55,8 @@ export async function POST(request: Request) {
     if (requested.priceId !== undefined || (requested.offer !== undefined && requested.offer !== "monthly" && requested.offer !== "trial" && requested.offer !== "annual" && requested.offer !== "promo" && requested.offer !== "discount10" && requested.offer !== "daypass" && requested.offer !== "annual88")
       || (requested.offer === "annual" && !paddleAnnualReady(paddle))) throw new Error("invalid_offer");
     offer = requested.offer === "trial" ? "trial" : requested.offer === "annual" ? "annual" : requested.offer === "promo" ? "promo" : requested.offer === "discount10" ? "discount10" : requested.offer === "daypass" ? "daypass" : requested.offer === "annual88" ? "annual88" : "monthly";
+    // The 10% offer is retired while the launch monthly (cheaper) is on sale: it checks out at that price.
+    if (offer === "discount10" && !DISCOUNT_10_OFFERED) offer = "monthly";
     returnTo = safeRelativeReturnPath(typeof requested.returnTo === "string" && requested.returnTo.length <= 300 ? requested.returnTo : null);
   } catch { return Response.json({ error: "Solicitud no válida." }, { status: 400 }); }
 

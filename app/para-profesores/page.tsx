@@ -1,3 +1,4 @@
+import { SITE_CLASS_COUNT } from "../site-facts";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
@@ -7,7 +8,6 @@ import AudienceTopbar from "../audience/AudienceTopbar";
 import TrackedLink from "../audience/TrackedLink";
 import { STUDENT_LANDING_PATH, TEACHER_LANDING_PATH } from "../audience/audiences";
 import "../audience/audience.css";
-import { catalogLessons } from "../conversation-families/catalog";
 import { localeFromHeaders, type Locale } from "../i18n/messages";
 import { SpanishCueFooter, SpanishCueHero } from "../SpanishCueBrand";
 import { canonicalUrl } from "../seo";
@@ -104,7 +104,7 @@ export default async function Page() {
   const locale = localeFromHeaders(h);
   const signedIn = signedInFromHeaders(h);
   const t = copy[locale];
-  const lessonCount = catalogLessons.filter((lesson) => !lesson.path?.startsWith("http")).length;
+  const lessonCount = SITE_CLASS_COUNT;
   return (
     <main className="main-content aud-page aud-teacher">
       <AudienceSchema path={TEACHER_LANDING_PATH} name={meta[locale].title} description={meta[locale].description} audience="teacher" language={locale} />

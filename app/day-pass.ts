@@ -1,3 +1,4 @@
+import { SITE_CLASS_COUNT } from "./site-facts";
 import { PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_PRODUCT_ID, type PaddleRuntimeConfig } from "./paddle-config";
 import { DAY_PASS_CENTS, DAY_PASS_CODE, DAY_PASS_SECONDS } from "./promo-config";
 import type { PaddleTransaction } from "./paddle-server";
@@ -12,7 +13,7 @@ export function paddleDayPassPrice() {
   return {
     product_id: PADDLE_PRODUCT_ID,
     name: "Pase de un día · SpanishCue",
-    description: "24 horas de acceso a las 362 clases. Pago único, sin renovación.",
+    description: `24 horas de acceso a las ${SITE_CLASS_COUNT} clases. Pago único, sin renovación.`,
     unit_price: { amount: String(DAY_PASS_CENTS), currency_code: "USD" },
     tax_mode: "internal",
     quantity: { minimum: 1, maximum: 1 },

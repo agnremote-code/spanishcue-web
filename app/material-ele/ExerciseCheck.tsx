@@ -1,4 +1,5 @@
 "use client";
+import { MONTHLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
 
 import { useState } from "react";
 import ele from "./material-ele.module.css";
@@ -85,9 +86,9 @@ export default function ExerciseCheck({ items, cta = true, locale = "es" }: { it
           <a href="/pricing" onClick={() => trackMarketingEvent("cta_click", { placement: es ? "exercise_checked" : "exercise_checked_en", cta_type: "buy", destination: "/pricing" })}>
             {promoWeekActive()
               ? (es ? "Probar PRO · US$0,99 los primeros 10 días →" : "Try PRO · US$0.99 for the first 10 days →")
-              : (es ? "Ver SpanishCue PRO · US$19,90 al mes →" : "See SpanishCue PRO · US$19.90/month →")}
+              : (es ? `Ver SpanishCue PRO · ${usd(MONTHLY_CENTS, "es")} al mes →` : `See SpanishCue PRO · ${usd(MONTHLY_CENTS, "en")}/month →`)}
           </a>
-          {promoWeekActive() ? <small>{es ? "Luego US$19,90 al mes · Cancelas cuando quieras" : "Then US$19.90/month · Cancel anytime"}</small> : null}
+          {promoWeekActive() ? <small>{es ? `Luego ${usd(REGULAR_MONTHLY_CENTS, "es")} al mes · Cancelas cuando quieras` : `Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month · Cancel anytime`}</small> : null}
         </aside>
       ) : null}
     </form>

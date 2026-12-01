@@ -1,6 +1,6 @@
 import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-policy";
-import { billingConfig } from "../../../../billing-config";
+import { PAYPAL_ALLOWED_CENTS, billingConfig } from "../../../../billing-config";
 import { getPaddleTransaction, validatePaddleClaimTransaction } from "../../../../paddle-server";
 import { paddleConfig } from "../../../../paddle-config";
 import { DAY_PASS_CENTS, guestPaddleFirstCharge } from "../../../../promo-config";
@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     ?? await purchaseClaimByVerifiedEmail(env.DB, provider, config.paypalEnv, email, userId);
   if (!cookieClaim || cookieClaim.provider !== provider) return Response.json({ error: "No encontramos esta compra en el navegador." }, { status: 404 });
   if (cookieClaim.environment !== config.paypalEnv || cookieClaim.offerCode !== config.founderOffer.code ||
-      !(provider === "paddle" ? guestPaddleFirstCharge(cookieClaim.amountCents) : [1500, 1990].includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
+      !(provider === "paddle" ? guestPaddleFirstCharge(cookieClaim.amountCents) : (PAYPAL_ALLOWED_CENTS as readonly number[]).includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
     return Response.json({ error: "La compra no coincide con la oferta." }, { status: 409 });
   }
   if (cookieClaim.normalizedEmail !== email.trim().toLowerCase()) {

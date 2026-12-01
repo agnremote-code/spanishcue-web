@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, DAY_PASS_CENTS, dollars } from "../../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { headers } from "next/headers";
@@ -26,10 +27,10 @@ export default async function PassThanksPage() {
     </section>
     <section className="pase-close" aria-labelledby="pase-offer">
       <p id="pase-offer"><b>Y una cosa antes de que se te olvide</b></p>
-      <p>Has pagado $1 por un día. Si te sirve, el año entero son $89 y te descontamos ese dólar: se queda en $88.</p>
-      <p>Son $7,33 al mes. Menos de lo que cuesta un cuaderno.</p>
+      <p>Has pagado {dollars(DAY_PASS_CENTS)} por un día. Si te sirve, el año entero son {dollars(ANNUAL_CENTS)} y te descontamos ese dólar: se queda en {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}.</p>
+      <p>Son {dollars(Math.floor((ANNUAL_CENTS - DAY_PASS_CENTS) / 12))} al mes. Menos de lo que cuesta un cuaderno.</p>
       <div className="pase-cta">
-        <CheckoutButton signedIn={signedIn} returnTo="/" only="annual88" label="Quedarme el año por $88" />
+        <CheckoutButton signedIn={signedIn} returnTo="/" only="annual88" label={`Quedarme el año por ${dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}`} />
       </div>
       <div className="pase-buttons"><Link className="pase-secondary" href="/">Solo quiero el día</Link></div>
       <p className="pase-note">Sin prisa: puedes decidirlo durante las 24 horas. La oferta sigue aquí hasta que se acaben.</p>

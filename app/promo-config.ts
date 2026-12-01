@@ -1,6 +1,15 @@
+import { ANNUAL_CENTS, DAY_PASS_CENTS as DAY_PASS_CENTS_FACT, MONTHLY_CENTS, PREVIOUS_ANNUAL_CENTS, REGULAR_MONTHLY_CENTS } from "./site-facts";
+
+/** Every non-catalog monthly price ever offered by card (launch monthly, 2026-12-01). Kept so those
+ * subscriptions stay valid after the launch price ends. */
+export const LAUNCH_MONTHLY_CENTS: number = 1290;
+export const NONCATALOG_MONTHLY_CENTS = [LAUNCH_MONTHLY_CENTS] as const;
+/** The monthly checkout today: a catalog price when it equals the regular one, else non-catalog. */
+export const CURRENT_MONTHLY_CENTS = MONTHLY_CENTS;
+
 /**
  * «Primera semana por US$0,99» (owner order, 2026-11-17): new teachers pay US$0.99 for a short
- * paid trial and the subscription then renews at the regular US$19.90/month until cancelled.
+ * paid trial and the subscription then renews at the regular monthly price until cancelled.
  * Since 2026-11-26 (owner: «cambialo dale») the trial lasts 10 days instead of 7, so a teacher
  * reaches the second weekly class with the same student before the first full charge. The names
  * keep «WEEK» for continuity. Subscriptions started on the 7-day terms stay valid until they end.
@@ -18,7 +27,8 @@ export const PROMO_LEGACY_DAYS = 7;
 export const PROMO_ALLOWED_DAYS = [PROMO_WEEK_DAYS, PROMO_LEGACY_DAYS] as const;
 /** Days before the first full charge when the reminder goes out (Visa: at least 7; Mastercard: 3 to 7). */
 export const PROMO_REMINDER_DAYS_BEFORE = 7;
-export const PROMO_WEEK_THEN_CENTS = 1990;
+/** The promo (ended 2026-11-30) renews at the regular monthly price of its time. */
+export const PROMO_WEEK_THEN_CENTS = REGULAR_MONTHLY_CENTS;
 /** Last moment to start the promo: end of 30 November 2026 in Argentina (UTC−3). */
 export const PROMO_WEEK_ENDS_AT = Date.UTC(2026, 11, 1, 3, 0, 0) / 1000;
 /** The same last day as text, for the site copy. */
@@ -31,16 +41,20 @@ export function promoWeekActive(nowSeconds = Math.floor(Date.now() / 1000)) {
 }
 
 /** Paddle first charges a buyer WITHOUT an account may pay and later bind (purchase claims). */
-export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, 1990, 12900, 15000, 1791, 100] as const;
+export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, 1791, DAY_PASS_CENTS_FACT, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS] as const;
+
+/** Every full (non-trial) Paddle charge a subscription may carry: legacy prices, the regular and the
+ * launch monthly, the previous and the current annual. Never remove an amount: subscribers keep their price. */
+export const PADDLE_FULL_CHARGE_CENTS = [1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS] as const;
 
 /** «Pase de un día · US$1» (owner, 2026-12-01): one payment, 24 hours of PRO, no renewal (app/day-pass.ts). */
 export const DAY_PASS_CODE = "pase-dia-1usd-20261201";
-export const DAY_PASS_CENTS = 100;
+export const DAY_PASS_CENTS = DAY_PASS_CENTS_FACT;
 export const DAY_PASS_SECONDS = 24 * 3600;
 /** After a day pass, the year once at US$88 (the dollar of the pass discounted), then US$89/year. */
 export const ANNUAL_PASS_CODE = "anual-88-desde-pase-20261201";
 export const ANNUAL_PASS_CENTS = 8800;
-export const ANNUAL_PASS_THEN_CENTS = 8900;
+export const ANNUAL_PASS_THEN_CENTS = ANNUAL_CENTS;
 
 export function guestPaddleFirstCharge(amountCents: number | null | undefined) {
   return (GUEST_PADDLE_FIRST_CHARGE_CENTS as readonly number[]).includes(amountCents ?? -1);
@@ -52,11 +66,14 @@ export function isTrialCharge(amountCents: number | null | undefined) {
 
 /**
  * «Obtén un 10% de descuento en tu próxima suscripción» (owner order, 2026-11-24): signed-in FREE
- * teachers pay US$17.91 (10% off) for their FIRST month by card, then the regular US$19.90/month
+ * teachers pay US$17.91 (10% off) for their FIRST month by card, then the regular monthly price
  * (owner, same day: «el primer mes»). Like the promo week, it lives on its own Paddle non-catalog price of the PRO
  * product: no catalog price, PayPal plan or existing subscription changes.
  */
 export const DISCOUNT_10_CODE = "descuento10-20261124";
 export const DISCOUNT_10_PERCENT = 10;
 export const DISCOUNT_10_CENTS = 1791;
-export const DISCOUNT_10_THEN_CENTS = 1990;
+export const DISCOUNT_10_THEN_CENTS = REGULAR_MONTHLY_CENTS;
+/** The 10% offer is retired while the launch monthly (cheaper than it) is on sale: requests for it
+ * check out at the launch monthly instead (owner, 2026-12-01). Existing 10% subscriptions stay valid. */
+export const DISCOUNT_10_OFFERED = false;

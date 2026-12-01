@@ -1,4 +1,5 @@
-import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd as usdLabel } from "../site-facts";
+import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
 import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
 
@@ -14,7 +15,7 @@ export const NURTURE_EVENT = 'spanishcue.newsletter.subscribed';
 export const ACCOUNT_SOURCE_PATH = '/cuenta';
 export const ACCOUNT_FREE_CLASS_PATH = '/gramatica/indefinido-e-imperfecto';
 export const ACCOUNT_FREE_CLASS_TITLE = 'Indefinido e imperfecto';
-export const PRICING_CTA = 'Desbloquear todo · US$19,90/mes';
+export const PRICING_CTA = `Desbloquear todo · ${usdLabel(MONTHLY_CENTS, "es")}/mes`;
 const GIFT_MAX_AGE = 60 * 60 * 24 * 365;
 const encoder = new TextEncoder();
 const hex = (bytes: Uint8Array) => Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
@@ -163,11 +164,15 @@ export function welcomeEmail(origin: string, unsubscribeToken: string) {
 
 /**
  * One offer per mail, the one the site shows a signed-in FREE teacher at send time:
- * the US$0.99 first 10 days while it runs (until 30-nov), then the 10% first month by card.
+ * the US$0.99 first 10 days while it runs (until 30-nov), then the 10% first month by card while offered,
+ * and since 2026-12-01 the annual (featured) with the launch monthly as alternative.
  */
 export function accountOffer(nowSeconds = Math.floor(Date.now() / 1000)) {
   if (promoWeekActive(nowSeconds)) {
     return { cta: `${PROMO_WEEK_DAYS} días por US$${usd(PROMO_WEEK_CENTS)}`, detail: `Hasta el ${PROMO_WEEK_UNTIL.es}. Después, US$${usd(PROMO_WEEK_THEN_CENTS)}/mes hasta que lo canceles.`, campaign: 'cuenta_d0_semana' };
+  }
+  if (!DISCOUNT_10_OFFERED) {
+    return { cta: `PRO anual por ${usdLabel(ANNUAL_CENTS)}`, detail: `O ${usdLabel(MONTHLY_CENTS, "es")}/mes con tarjeta o PayPal, hasta que lo canceles.`, campaign: 'cuenta_d0_anual' };
   }
   return { cta: `${DISCOUNT_10_PERCENT} % de descuento en tu primer mes`, detail: `US$${usd(DISCOUNT_10_CENTS)} el primer mes con tarjeta. Después, US$${usd(DISCOUNT_10_THEN_CENTS)}/mes hasta que lo canceles.`, campaign: 'cuenta_d0_descuento10' };
 }

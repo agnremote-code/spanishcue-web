@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -19,7 +20,7 @@ import grammar from "../growth/grammar.module.css";
 import ele from "./material-ele.module.css";
 
 export const PRICING_PATH = "/pricing";
-export const PRICE_LABEL = "US$19,90 al mes";
+export const PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`;
 /** Promo week (app/promo-config.ts): while it runs, every buy button of the SEO pages offers the US$0,99 first 10 days. */
 export const PROMO_LABEL = "Probar PRO · US$0,99 los primeros 10 días";
 export const PROMO_NOTE = `Luego ${PRICE_LABEL} · Cancelas cuando quieras`;

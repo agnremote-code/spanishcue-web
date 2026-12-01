@@ -35,9 +35,12 @@ test('marketing assets never depend on private lessons or user data', () => {
   assert.ok(kit.assets?.length >= 20);
   assert.ok(kit.assets.some(a => a.kind === 'screenshot'));
   assert.ok(kit.assets.some(a => a.kind === 'ad'));
-  assert.equal(kit.pricing.monthly.amount, 19.9);
-  assert.equal(kit.pricing.paidTrial.amount, 2);
-  assert.equal(kit.pricing.paidTrial.days, 1);
+  // Generated from app/site-facts.ts by scripts/sync-site-facts.mjs (2026-12-01 prices; the paid trial is no longer sold).
+  assert.equal(kit.pricing.monthly.amount, 12.9);
+  assert.equal(kit.pricing.annual.amount, 89);
+  assert.equal(kit.pricing.featured, 'annual');
+  assert.equal(kit.pricing.dayPass.amount, 1);
+  assert.equal(kit.pricing.paidTrial, undefined);
   for (const asset of kit.assets) {
     assert.ok(asset.path.startsWith('/brand/') || asset.path.startsWith('/social/'));
     assert.doesNotMatch(asset.path, /\/pro\/|\/api\/|premium/);
