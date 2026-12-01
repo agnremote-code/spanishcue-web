@@ -29,7 +29,21 @@ const UA = {
   curl: "curl/8.5.0",
   scrapy: "Scrapy/2.11.2 (+https://scrapy.org)",
   node: "node",
+  headless: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36",
+  wayback: "Mozilla/5.0 (compatible; archive.org_bot +http://archive.org/details/archive.org_bot)",
+  lighthouse: "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 Chrome-Lighthouse",
 };
+
+test("default automated browsers and archive crawlers are refused on content pages, never Googlebot", () => {
+  for (const path of ["/material-ele", "/material-ele/fichas", "/clase-gratis", "/demo/noche-abierta"]) {
+    assert.equal(refused(path, UA.headless), true, `headless ${path}`);
+    assert.equal(refused(path, UA.wayback), true, `wayback ${path}`);
+    assert.equal(refused(path, UA.lighthouse), false, `lighthouse ${path}`);
+    assert.equal(refused(path, UA.googlebot), false, `googlebot ${path}`);
+  }
+  assert.equal(refused("/", UA.headless), false, "home stays open to smokes");
+  assert.equal(refused("/assets/app.js", UA.headless), false, "presentation files stay open");
+});
 
 const get = (path, ua, extra = {}) => new Request(`https://spanishcue.com${path}`, { headers: { ...(ua ? { "user-agent": ua } : {}), "cf-connecting-ip": "203.0.113.7", ...extra } });
 const refused = (path, ua, init) => refusedAgent(init ? new Request(`https://spanishcue.com${path}`, { ...init, headers: { "user-agent": ua } }) : get(path, ua), path);

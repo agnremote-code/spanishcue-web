@@ -38,11 +38,20 @@ test('the social twin is not in the sitemap and stays out of the clean section',
  assert.ok(!urls.some(u=>u.includes('/fichas-para-profes')));
 });
 
+test('batch-1 titles and metas: owner copy, unique, within limits, H1 untouched',()=>{
+ const t=m.FICHAS_TANDA1;const slugs=Object.keys(t);assert.equal(slugs.length,18);
+ assert.equal(new Set(Object.values(t).map(x=>x.description)).size,18);
+ for(const s of slugs){const p=m.fichasGratis.find(x=>x.slug===s);assert.ok(p,s);assert.ok(p.classLink);assert.equal(p.freeTitle,t[s].title);assert.equal(p.freeDescription,t[s].description);
+  assert.ok(t[s].title.length<=60,s);assert.ok(t[s].description.length<=155,s);assert.match(p.freeH1,/^Ficha .+ completa y gratis: /);}
+ assert.equal(m.fichasGratis.filter(p=>p.classLink).length,18);
+});
+
 test('nothing in the free section leads to a payment (owner rule)',()=>{
  const dir='app/material-ele/fichas-gratis';
  const files=[];const walk=d=>{for(const e of readdirSync(d,{withFileTypes:true})){if(e.isDirectory())walk(join(d,e.name));else files.push(join(d,e.name));}};walk(dir);
  for(const f of [...files,'app/material-ele/fichas-gratis.ts']){
-  const src=readFileSync(f,'utf8');
+  // Owner 2026-12-01: batch-1 sheets end with one link to their class; that code sits between tanda1 markers.
+  const src=readFileSync(f,'utf8').replace(/tanda1:start[\s\S]*?tanda1:end/g,'');
   assert.doesNotMatch(src,/EleBuyBand|EleTopbar|GrowthFooter|GrowthTopbar|CtaBand|Breadcrumbs|PRICE_LABEL|PRICING_PATH|\/pricing|checkout|lessonPath|lessonCards|US\$|Suscri|suscríbete|\bPRO\b/,f);
  }
  const layout=readFileSync('app/layout.tsx','utf8');
