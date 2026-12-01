@@ -5,3 +5,8 @@ export function dayPassExpiresFromHeaders(h: Headers) {
   const value = Number(h.get('x-chespanish-day-pass-expires'));
   return Number.isInteger(value) && value > 0 ? value : null;
 }
+
+/** Server time in unix seconds, sent with the pass end so the countdown corrects the browser clock. */
+export function serverNowSeconds() {
+  return Math.floor(Date.now() / 1000);
+}
