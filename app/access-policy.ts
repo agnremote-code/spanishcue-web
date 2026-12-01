@@ -23,8 +23,6 @@ export function signedInFromHeaders(h: Headers) { return Boolean(h.get('x-chespa
 export function emailFromHeaders(h: Headers) { return h.get('x-chespanish-user-email')?.trim().toLowerCase() ?? null; }
 export function accountIdFromHeaders(h: Headers) { return h.get('x-chespanish-account-id')?.trim() || null; }
 export function roleFromHeaders(h: Headers) { return h.get('x-chespanish-role') === 'owner' ? 'owner' : 'teacher'; }
-/** The day pass end (unix seconds) when today's full access comes only from a day pass. */
-export function dayPassExpiresFromHeaders(h: Headers) { if (ownerFromHeaders(h)) return null; const v = Number(h.get('x-chespanish-day-pass-expires')); return Number.isInteger(v) && v > 0 ? v : null; }
 export function fullAccessFromHeaders(h: Headers) { return ownerFromHeaders(h) || h.get('x-chespanish-access-level') === 'full'; }
 
 export type UserRole = 'visitor' | 'authenticated_free' | 'pro' | 'owner';

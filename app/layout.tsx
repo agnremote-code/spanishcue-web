@@ -1,4 +1,5 @@
 import DayPassBanner from "./pase/DayPassBanner";
+import { dayPassExpiresFromHeaders } from "./day-pass-headers";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
@@ -20,7 +21,6 @@ import { LocaleProvider } from "./i18n/LocaleProvider";
 import { localeFromHeaders, translate } from "./i18n/messages";
 import { lessons } from "./lesson-catalog";
 import {
-  dayPassExpiresFromHeaders,
   fullAccessFromHeaders,
   isFreeLesson,
   lessonAtPath,
