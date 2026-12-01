@@ -239,4 +239,9 @@ test('account welcome carries a single offer: US$0,99 week until 30-nov, then 10
   assert.match(discount.text, /US\$17,91 el primer mes con tarjeta\. Después, US\$19,90\/mes/);
   assert.doesNotMatch(discount.text, /0,99/);
   for (const mail of [week, discount]) assert.match(mail.html, /Darme de baja/);
+  // Activation (docs/omega/LOG.md): the main action of the account welcome is the first student + Homework.
+  for (const mail of [week, discount]) {
+    assert.match(mail.text, /Crear mi primer alumno: https:\/\/spanishcue\.test\/cuenta\?.*utm_campaign=cuenta_d0_alumno/);
+    assert.match(mail.html, /Crear mi primer alumno<\/a>/);
+  }
 });

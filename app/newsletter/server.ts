@@ -178,6 +178,7 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
   const offer = accountOffer(nowSeconds);
   const free = `${origin}${ACCOUNT_FREE_CLASS_PATH}?utm_source=email&utm_medium=email&utm_campaign=cuenta_d0`;
   const library = `${origin}/?utm_source=email&utm_medium=email&utm_campaign=cuenta_d0`;
+  const panel = `${origin}/cuenta?utm_source=email&utm_medium=email&utm_campaign=cuenta_d0_alumno`;
   const leave = `${origin}/api/newsletter/baja?t=${unsubscribeToken}`;
   const pricing = `${origin}/pricing?utm_source=email&utm_medium=email&utm_campaign=${offer.campaign}`;
   const subject = 'Tu cuenta de SpanishCue: por dónde empezar';
@@ -185,9 +186,11 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
     '¡Hola!',
     '',
     'Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.',
-    `Para empezar, abre la clase gratis «${ACCOUNT_FREE_CLASS_TITLE}»: explicación, práctica guiada y conversación, lista para usar en vivo con tu alumno.`,
+    'El primer paso que más rinde: crea tu primer alumno y mándale sus deberes de esta semana. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.',
     '',
-    `Abrir la clase gratis: ${free}`,
+    `Crear mi primer alumno: ${panel}`,
+    '',
+    `Para tu próxima clase en vivo, la clase gratis «${ACCOUNT_FREE_CLASS_TITLE}»: ${free}`,
     `Ver la biblioteca: ${library}`,
     '',
     'En los próximos días te voy a escribir algunas veces con otras clases gratis e ideas para tus clases de ELE.',
@@ -206,9 +209,9 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
 <p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 14px">Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.</p>
-<p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">Para empezar, abre la clase gratis <strong>${escapeHtml(ACCOUNT_FREE_CLASS_TITLE)}</strong>: explicación, práctica guiada y conversación, lista para usar en vivo con tu alumno.</p>
-<p style="margin:0 0 22px"><a href="${escapeHtml(free)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Abrir la clase gratis</a></p>
-<p style="font-size:15px;line-height:1.6;margin:0 0 14px"><a href="${escapeHtml(library)}" style="color:#2457c5">Ver la biblioteca</a></p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">El primer paso que más rinde: <strong>crea tu primer alumno y mándale sus deberes de esta semana</strong>. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.</p>
+<p style="margin:0 0 22px"><a href="${escapeHtml(panel)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Crear mi primer alumno</a></p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 14px">Para tu próxima clase en vivo: <a href="${escapeHtml(free)}" style="color:#2457c5">${escapeHtml(ACCOUNT_FREE_CLASS_TITLE)}</a> (gratis) · <a href="${escapeHtml(library)}" style="color:#2457c5">ver la biblioteca</a></p>
 <p style="font-size:15px;line-height:1.6;margin:0">En los próximos días te voy a escribir algunas veces con otras clases gratis e ideas para tus clases de ELE.</p>
 <p style="margin:22px 0 0"><a href="${escapeHtml(pricing)}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(offer.cta)}</a></p>
 <p style="font-size:13px;line-height:1.6;margin:8px 0 0;color:#4a5875">${escapeHtml(offer.detail)}</p>
