@@ -15,6 +15,9 @@ import { SER_PATH, serPath } from "../../ser-o-estar/data";
 import { CONJUGACION_PATH, PERSONS, TENSE_GROUPS, verbFromParam, verbPage, verbPath, verbSlug, verbos, type Highlight } from "../verbos";
 import { TRAINER_PATH } from "../../practicar-conjugacion/drill";
 import TrainerPromo from "../../practicar-conjugacion/TrainerPromo";
+import ClaseBlock from "../ClaseBlock";
+import { blockForVerb } from "../clase-por-verbo";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../../site-facts";
 
 const SER_LINKS = [["ubicacion", "Ubicación"], ["estado-de-animo", "Estado de ánimo"], ["origen-y-nacionalidad", "Origen y nacionalidad"], ["eventos", "Dónde es un evento"], ["listo", "Ser listo o estar listo"], ["aburrido", "Ser aburrido o estar aburrido"]] as const;
 
@@ -62,7 +65,7 @@ export default async function VerbPage({ params }: Props) {
     <ConjugacionFrame
       path={page.path} title={page.title} description={page.description} h1={page.h1}
       kicker={page.irregular ? "Verbo irregular · Conjugación" : "Verbo regular · Conjugación"}
-      crumbs={[{ name: verb, href: page.path }]} faq={page.faq}
+      crumbs={[{ name: verb, href: page.path }]} faq={page.faq} buyBand={false}
       about={[`conjugación de ${verb}`, `verbo ${verb}`, "conjugación de verbos en español", "ELE"]}
       hero={(
         <dl className={cj.summary}>
@@ -98,6 +101,7 @@ export default async function VerbPage({ params }: Props) {
         <EleExerciseBlock exercise={{ title: `Ejercicio con ${verb}`, instructions: `Escribe la forma correcta de ${verb} en el tiempo y la persona indicados.`, items: page.exercise }} />
         <p className={styles.sectionIntro}>¿Quieres más? <Link className={styles.textLink} href={`${TRAINER_PATH}?v=${encodeURIComponent(verbSlug(verb))}`}>Practica {verb} en el entrenador de verbos</Link>: corrección al instante y repaso de lo que fallas.</p>
       </Section>
+      <ClaseBlock {...blockForVerb(verb)} classCount={SITE_CLASS_COUNT} passPrice={dollars(DAY_PASS_CENTS)} annualPrice={dollars(ANNUAL_CENTS)} />
       <ParticipioReal verb={verb} />
       <EleNewsletterInline source={page.path} />
       {verb === "ser" || verb === "estar" ? (

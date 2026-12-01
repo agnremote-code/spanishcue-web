@@ -65,3 +65,14 @@ test('every verb page offers the embed code with a visible credit link outside t
  assert.match(code,/<\/iframe>\n<p><a href="https:\/\/spanishcue\.com\/conjugacion">/);
  assert.ok(d.querySelector('[id="insertar"] a[href="/material-ele/conjugador-para-tu-web"]'));
 });
+test('verb pages carry the contextual A/B/C block after the exercise and never the old generic band',async()=>{
+ for(const verb of ['tener','hablar','abrir','oir']){
+  const html=await (await fetch(origin+'/conjugacion/'+verb)).text();
+  const d=new JSDOM(html).window.document;
+  const block=d.querySelector('section[data-bloque]');
+  assert.ok(block,verb);
+  assert.ok(html.indexOf('data-bloque')>html.indexOf('id="ejercicio"'),verb);
+  assert.match(block.querySelector('a').getAttribute('href'),/utm_campaign=conjugador_[abc]&/);
+  assert.ok(!html.includes('Todas las clases, todos los niveles'),verb);
+ }
+});
