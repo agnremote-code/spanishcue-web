@@ -25,27 +25,26 @@ export default function DayPassBanner({ expiresAt, serverNow }: { expiresAt: num
 
   useEffect(() => {
     offset.current = serverNow - Date.now() / 1000;
-    const tick = () => setNow(Date.now() / 1000 + (offset.current ?? 0));
-    tick();
+    const key = `spanishcue.pass-warning.${expiresAt}`;
+    const tick = () => {
+      const current = Date.now() / 1000 + (offset.current ?? 0);
+      const left = expiresAt - current;
+      if (left <= 0) {
+        window.clearInterval(timer);
+        if (!window.location.pathname.startsWith("/pase/terminado")) window.location.assign("/pase/terminado");
+      } else if (left <= LAST_HOURS) {
+        try {
+          if (!window.localStorage.getItem(key)) { window.localStorage.setItem(key, "1"); setWarning(true); }
+        } catch { /* Without storage the warning shows on this page only. */ }
+      }
+      setNow(current);
+    };
     const timer = window.setInterval(tick, 1000);
-    return () => window.clearInterval(timer);
-  }, [serverNow]);
+    const first = window.setTimeout(tick, 0);
+    return () => { window.clearInterval(timer); window.clearTimeout(first); };
+  }, [serverNow, expiresAt]);
 
   const remaining = now === null ? null : expiresAt - now;
-
-  useEffect(() => {
-    if (remaining === null) return;
-    if (remaining <= 0) {
-      if (!window.location.pathname.startsWith("/pase/terminado")) window.location.assign("/pase/terminado");
-      return;
-    }
-    if (remaining <= LAST_HOURS) {
-      const key = `spanishcue.pass-warning.${expiresAt}`;
-      try {
-        if (!window.localStorage.getItem(key)) { window.localStorage.setItem(key, "1"); setWarning(true); }
-      } catch { /* Without storage the warning simply shows once per page. */ }
-    }
-  }, [remaining, expiresAt]);
 
   if (remaining === null || remaining <= 0) return <style>{PRINT_BLOCK}</style>;
   const started = PASS_SECONDS - remaining;
