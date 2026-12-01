@@ -16,7 +16,7 @@ export const PADDLE_ANNUAL_CENTS = 15000;
 export const PADDLE_REFERRAL_DISCOUNT_ID = "dsc_01m686383k32zpnm3t5geedqss";
 /** `promo`: first week US$0.99, then US$19.90/month, on a non-catalog price of the same product (app/promo-config.ts). */
 /** `discount10`: US$17.91/month (10% off), on a non-catalog price of the same product (app/promo-config.ts). */
-export type PaddleOffer = "monthly" | "trial" | "annual" | "promo" | "discount10" | "daypass";
+export type PaddleOffer = "monthly" | "trial" | "annual" | "promo" | "discount10" | "daypass" | "annual88";
 
 export type PaddleRuntimeConfig = {
   apiKey: string;

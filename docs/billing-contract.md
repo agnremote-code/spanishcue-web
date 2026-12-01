@@ -122,3 +122,11 @@ No browser callback, `localStorage`, `sessionStorage`, client analytics event or
 - [Verify webhook signature](https://developer.paypal.com/api/webhooks/v1/verify-webhook-signature-post/)
 - [PayPal request idempotency](https://developer.paypal.com/api/rest/reference/idempotency/)
 - [PayPal webhook event names](https://developer.paypal.com/api/rest/webhooks/event-names/)
+
+## Pase de un día (US$1) y año a US$88 — 2026-12-01
+
+Owner order (2026-12-01). `app/day-pass.ts`, `db/day-pass.ts`, `app/promo-config.ts` (`DAY_PASS_*`, `ANNUAL_PASS_*`).
+
+- **Pase de un día:** one-time Paddle non-catalog price of the PRO product (US$1, no billing cycle, no trial), created per transaction by the server. Checkout works without an account (purchase claim; the claim stores the transaction id in `provider_subscription_id`). Access is an `access_grants` row with `source = 'day_pass'`, `source_reference = txn_…`, `expires_at = billed_at + 24 h`. The grant expires on the server; `ENTITLED_GRANT_SQL` counts it only before `expires_at`. The pass grant never consumes a Founder allocation and creates no `billing_subscriptions` row.
+- The Worker sends the pass end in the verified header `x-chespanish-day-pass-expires` (stripped from browser input); the countdown banner only displays it. During a pass, printing PRO content is blocked.
+- **Año a US$88:** non-catalog yearly price (US$89/year) with a paid one-year trial at US$88. Only for a signed-in account with a day pass grant and no earlier `billing_subscriptions` row; the checkout records `spanishcue_from_pass`.

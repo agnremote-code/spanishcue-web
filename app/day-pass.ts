@@ -11,8 +11,8 @@ import type { PaddleTransaction } from "./paddle-server";
 export function paddleDayPassPrice() {
   return {
     product_id: PADDLE_PRODUCT_ID,
-    name: "SpanishCue PRO day pass (24 hours, US$1)",
-    description: `SpanishCue PRO ${DAY_PASS_CODE}: 24 hours of full access, one payment, no renewal`,
+    name: "Pase de un día · SpanishCue",
+    description: "24 horas de acceso a las 362 clases. Pago único, sin renovación.",
     unit_price: { amount: String(DAY_PASS_CENTS), currency_code: "USD" },
     tax_mode: "internal",
     quantity: { minimum: 1, maximum: 1 },

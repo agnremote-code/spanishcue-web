@@ -1,3 +1,4 @@
+import DayPassBanner from "./pase/DayPassBanner";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
@@ -19,6 +20,7 @@ import { LocaleProvider } from "./i18n/LocaleProvider";
 import { localeFromHeaders, translate } from "./i18n/messages";
 import { lessons } from "./lesson-catalog";
 import {
+  dayPassExpiresFromHeaders,
   fullAccessFromHeaders,
   isFreeLesson,
   lessonAtPath,
@@ -106,6 +108,7 @@ export default async function RootLayout({
   const freeLesson = Boolean(currentLesson && isFreeLesson(currentLesson.id));
   const fullAccess = fullAccessFromHeaders(requestHeaders);
   const signedIn = signedInFromHeaders(requestHeaders);
+  const dayPassExpires = dayPassExpiresFromHeaders(requestHeaders);
   const audience = audienceFromAccess(signedIn, fullAccess);
   const freeLessonCta = primaryCtaFor(audience, pathname);
   // Bauti stays out of lessons, 3D worlds and private tools, where the corner belongs to the class.
@@ -128,6 +131,7 @@ export default async function RootLayout({
           />
           {freeVersionBar && <FreeVersionBar />}
           {children}
+          {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={Math.floor(Date.now() / 1000)} />}
           {!fullAccess && (freeLesson || pathname === "/" || pathname === "/sistema-verbal" || pathname === "/choose-conversation") && <ProDiscovery signedIn={signedIn} />}
           <LessonReportRoutes lessons={reportLessons} signedIn={signedIn} />
           {!fullAccess && bautiRoute && <AskBauti audience={pathname.startsWith("/academias") ? "academy" : "teacher"} fullAccess={fullAccess} identityChecked={requestHeaders.get("x-spanishcue-identity-checked") === "1"} />}

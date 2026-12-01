@@ -25,6 +25,8 @@ import {
 import type { SubscriptionStatus } from "../../../../../db/billing";
 import { getPurchaseClaim, markPurchaseCheckout, updatePurchaseLifecycle } from "../../../../../db/purchase-claims";
 import { verifyGuestPaddlePayment } from "../../../../guest-purchase-verification";
+import { dayPassPeriod, isPaddleDayPassCheckout, validPaddleDayPassTransaction } from "../../../../day-pass";
+import { grantDayPass } from "../../../../../db/day-pass";
 import { deliverPaddleServerConversion } from "../../../../server-conversions";
 import { processReferrals } from "../../../../referrals-server";
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
@@ -109,6 +111,26 @@ export async function POST(request: Request) {
       const transactionId = typeof transaction.id === "string" ? transaction.id : "";
       if (!transactionId) throw new Error("paddle_transaction_missing");
       const remoteTransaction = await getPaddleTransaction(paddle, transactionId);
+      if (isPaddleDayPassCheckout(remoteTransaction)) {
+        // Day pass: one payment, no subscription; access is a 24-hour grant.
+        const passClaimId = customClaimId(remoteTransaction);
+        if (passClaimId) {
+          const claim = await getPurchaseClaim(env.DB, passClaimId);
+          if (!claim || claim.provider !== "paddle" || claim.environment !== "live") throw new Error("paddle_claim_unknown");
+          if (claim.status === "claimed" && claim.claimedUserId) {
+            if (!validPaddleDayPassTransaction(remoteTransaction, paddle, passClaimId, "spanishcue_claim_id")) throw new Error("paddle_claim_transaction_mismatch");
+            await grantDayPass(env.DB, { userId: claim.claimedUserId, transactionId, ...dayPassPeriod(remoteTransaction, occurredAt) });
+          } else if (!(await verifyGuestPaddlePayment(env.DB, paddle, claim, transactionId, eventId))) {
+            throw new Error("paddle_claim_payment_pending");
+          }
+        } else {
+          const passUserId = customUserId(remoteTransaction as PaddleSubscription);
+          if (!validPaddleDayPassTransaction(remoteTransaction, paddle, passUserId, "spanishcue_user_id")) throw new Error("paddle_day_pass_mismatch");
+          await grantDayPass(env.DB, { userId: passUserId, transactionId, ...dayPassPeriod(remoteTransaction, occurredAt) });
+        }
+        await finishPaddleWebhook(env.DB, eventId, "processed");
+        return Response.json({ ok: true });
+      }
       const claimId = customClaimId(remoteTransaction);
       if (claimId) {
         const claim = await getPurchaseClaim(env.DB, claimId);

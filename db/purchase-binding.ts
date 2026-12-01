@@ -1,5 +1,6 @@
 import type { BillingRuntimeConfig } from "../app/billing-config";
-import { guestPaddleFirstCharge, isTrialCharge } from "../app/promo-config";
+import { DAY_PASS_CENTS, guestPaddleFirstCharge, isTrialCharge } from "../app/promo-config";
+import { grantDayPass } from "./day-pass";
 import {
   applyPaypalSubscriptionLifecycle, createPendingSubscription, recordPaypalPayment,
   subscriptionByPaypalId, type SubscriptionStatus,
@@ -38,6 +39,9 @@ export async function bindPurchaseToUser(
         status: status as SubscriptionStatus, eventType: `CLAIM.${status}`,
       });
     }
+  } else if (claim.provider === "paddle" && config.paypalEnv === "live" && claim.amountCents === DAY_PASS_CENTS) {
+    // Day pass: no subscription, only the 24-hour grant from the verified payment time.
+    await grantDayPass(db, { userId, transactionId: claim.providerPaymentId, paidAt: claim.paidAt, paidThrough: claim.paidThrough });
   } else if (claim.provider === "paddle" && config.paypalEnv === "live" && paddlePriceId) {
     await upsertPaddleSubscription(db, {
       userId, subscriptionId: claim.providerSubscriptionId,

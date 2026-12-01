@@ -27,6 +27,7 @@ import { legalOperator } from "../legal/operator";
 import { billingConfig, billingReadiness, checkoutAllowed } from "../billing-config";
 import FounderAccessForm from "./FounderAccessForm";
 import { authorizePurchaseClaim } from "../purchase-claim-cookie";
+import { latestDayPass } from "../../db/day-pass";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -49,6 +50,17 @@ export default async function Access({
   const t = (key: MessageKey, values?: Record<string, string | number>) =>
     translate(locale, key, values);
   const signedIn = signedInFromHeaders(requestHeaders);
+  // A day pass that ended in the last 7 days: the paywall is its end page, with the year at US$88.
+  const accountId = accountIdFromHeaders(requestHeaders);
+  if (signedIn && accountId) {
+    let passEnded = false;
+    try {
+      const pass = await latestDayPass(env.DB, accountId);
+      const nowSeconds = Math.floor(Date.now() / 1000);
+      passEnded = Boolean(pass && pass.expiresAt <= nowSeconds && pass.expiresAt > nowSeconds - 7 * 86400);
+    } catch { /* Billing data must never hide the paywall. */ }
+    if (passEnded) redirect("/pase/terminado");
+  }
   const config = billingConfig(env);
   const priceLabel = "US$19.90";
   // In Sandbox the same paywall opens the test checkout; Live still requires

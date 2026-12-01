@@ -24,3 +24,23 @@ export async function grantDayPass(db: D1Database, input: { userId: string; tran
       updated_at = excluded.updated_at`,
   ).bind(input.userId, PRO_PRODUCT_CODE, input.transactionId, DAY_PASS_CODE, input.paidAt, input.paidThrough, stamp, stamp).run();
 }
+
+/** The latest day pass of this account (even an expired one), or null. */
+export async function latestDayPass(db: D1Database, userId: string) {
+  return db.prepare(
+    `SELECT source_reference AS transactionId, starts_at AS startsAt, expires_at AS expiresAt
+     FROM access_grants WHERE user_id = ? AND product_code = ? AND source = 'day_pass' AND source_reference LIKE 'txn_%'
+     ORDER BY expires_at DESC LIMIT 1`,
+  ).bind(userId, PRO_PRODUCT_CODE).first<{ transactionId: string; startsAt: number; expiresAt: number }>();
+}
+
+/** The pass a US$88 year would come from: once per account, only if it never subscribed before.
+ *  Returns the pass transaction id (recorded on the annual checkout) or null when not eligible. */
+export async function annualPassOfferSource(db: D1Database, userId: string) {
+  const pass = await latestDayPass(db, userId);
+  if (!pass) return null;
+  const subscribed = await db.prepare(
+    `SELECT 1 AS found FROM billing_subscriptions WHERE user_id = ? AND product_code = ? LIMIT 1`,
+  ).bind(userId, PRO_PRODUCT_CODE).first<{ found: number }>();
+  return subscribed ? null : pass.transactionId;
+}

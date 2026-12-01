@@ -1595,6 +1595,7 @@ export default function Library({
               <a href="#library-results">{t("common.library")}</a>
               <a href="#how-it-works">{t("nav.howItWorks")}</a>
               {!fullAccess && <a href="#pricing">{t("nav.plans")}</a>}
+              {!fullAccess && locale === "es" && <a href="/pase">Pase de un día · $1</a>}
             </nav>
             <div className="topbar-actions">
               <LanguageSwitcher className="topbar-language" />
