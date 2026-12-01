@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { SpanishCueBrand } from '../../SpanishCueBrand';
 import { LiveBlock } from './Blocks';
-import { LiveContext, type Mode } from './Rich';
+import { LiveContext, UI_EN, type Mode } from './Rich';
 import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useStored, type Position } from './store';
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
@@ -115,8 +115,10 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
   const mood = reaction ? (reaction.ok ? cheer.ok : cheer.retry) : null;
   const coach = { pose: mood?.pose ?? step.mascot ?? stage.mascot, line: mood?.line ?? step.coach ?? stage.coach, mood: reaction ? (reaction.ok ? 'ok' : 'retry') : 'idle' };
   const style = { '--gl-level': levelColors[lesson.level] || '#075de7' } as CSSProperties;
-  const settings = useMemo(() => ({ english, mode, legend: lesson.legend, optionNotes: lesson.optionNotes ?? {}, go, scenes }), [english, mode, lesson.legend, lesson.optionNotes, go, scenes]);
-  const hasEnglish = useMemo(() => JSON.stringify(lesson).includes('"en":'), [lesson]);
+  const settings = useMemo(() => ({ english, dict: lesson.english, mode, legend: lesson.legend, optionNotes: lesson.optionNotes ?? {}, go, scenes }), [english, lesson.english, mode, lesson.legend, lesson.optionNotes, go, scenes]);
+  const hasEnglish = useMemo(() => Boolean(lesson.english) || JSON.stringify(lesson).includes('"en":'), [lesson]);
+  /** English under the shell's own lines when EN is on (the lesson dictionary, then the interface words). */
+  const en = (spanish?: string, tight = true) => { const line = english && spanish ? lesson.english?.[spanish] ?? UI_EN[spanish] : undefined; return line ? <small className={tight ? 'gl-en gl-en-tight' : 'gl-en'} lang="en">{line}</small> : null; };
   // Self-study offers to continue; a teacher's class opens for that student where they left off.
   const resume = mode === 'self' && store.resume && (store.resume.stage !== at.stage || store.resume.step !== at.step) ? store.resume : undefined;
   const [where, setWhere] = useState<string>();
@@ -151,12 +153,12 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
       return <li key={s.id} className={i === at.stage ? 'is-current' : ''}>
         <button type="button" data-stage={s.id} aria-current={i === at.stage ? 'step' : undefined} onClick={() => go(i, 0)}>
           <i className={complete ? 'is-complete' : ''}>{complete ? '✓' : String(i + 1).padStart(2, '0')}</i>
-          <span>{s.label}</span>
+          <span>{s.label}{en(s.label)}</span>
           {p.total > 0 && <small data-progress={`${p.done}/${p.total}`} aria-label={`${p.done} de ${p.total} actividades`}>{p.done}/{p.total}</small>}
         </button>
         {p.total > 0 && <span className="gl-stage-meter" aria-hidden="true"><span style={{ width: `${(p.done / p.total) * 100}%` }} /></span>}
         {i === at.stage && s.steps.length > 1 && <ol className="gl-substeps">{s.steps.map((st, j) => <li key={j}>
-          <button type="button" data-step={j} aria-current={j === at.step ? 'true' : undefined} onClick={() => go(i, j)}>{st.title}</button>
+          <button type="button" data-step={j} aria-current={j === at.step ? 'true' : undefined} onClick={() => go(i, j)}>{st.title}{en(st.title)}</button>
         </li>)}</ol>}
       </li>;
     })}</ol>
@@ -171,7 +173,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           : <Link href="/" className="gl-brand" aria-label="SPANISHCUE, volver a la biblioteca"><SpanishCueBrand variant="compact" context="GRAMÁTICA" /></Link>}
         <div className="gl-tools">
           {!homework && <div className="gl-mode" role="radiogroup" aria-label="Cómo usas la clase">
-            {([['teacher', 'Con profesor'], ['self', 'Por mi cuenta']] as const).map(([value, label]) => <button type="button" role="radio" key={value} data-mode-option={value} aria-checked={mode === value} onClick={() => setMode(value)}>{label}</button>)}
+            {([['teacher', 'Con profesor'], ['self', 'Por mi cuenta']] as const).map(([value, label]) => <button type="button" role="radio" key={value} data-mode-option={value} aria-checked={mode === value} onClick={() => setMode(value)}>{label}{en(label)}</button>)}
           </div>}
           {hasEnglish && <button type="button" data-tool="english" aria-pressed={english} onClick={() => setEnglish(!english)} title="Mostrar u ocultar la ayuda en inglés">EN</button>}
           <button type="button" data-tool="large" aria-pressed={large} onClick={() => setLarge(!large)} title="Texto más grande">A+</button>
@@ -180,8 +182,8 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
 
       <section className="gl-hero">
         <p className="gl-kicker"><span className="gl-level-pill">{lesson.level}</span> {homework ? 'Homework · Tema' : 'Gramática'}</p>
-        <h1>{lesson.title}</h1>
-        <p className="gl-hero-sub">{lesson.subtitle}{lesson.now && <> <span className="gl-now">En esta clase, hoy es {lesson.now}.</span></>}</p>
+        <h1>{lesson.title}{en(lesson.title)}</h1>
+        <p className="gl-hero-sub">{lesson.subtitle}{lesson.now && <> <span className="gl-now">En esta clase, hoy es {lesson.now}.</span></>}{en(lesson.subtitle, false)}</p>
         {homework && <nav className="gl-course" aria-label="Homework" data-homework-topic={lesson.id}>
           {homework.alias && <b>✓ {homework.alias} <small>· Acceso de tu profe</small></b>}
           <Link href={homework.returnTo}>← Volver a Homework</Link>
@@ -214,9 +216,9 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
             <span className="gl-stage-icon" aria-hidden="true">{stage.icon}</span>
             <div>
               <small>{String(at.stage + 1).padStart(2, '0')} · {stage.label}{stage.steps.length > 1 ? ` · ${at.step + 1}/${stage.steps.length}` : ''}</small>
-              <h2 ref={headRef} tabIndex={-1}>{stage.steps.length > 1 ? step.title : stage.title}</h2>
+              <h2 ref={headRef} tabIndex={-1}>{stage.steps.length > 1 ? step.title : stage.title}{en(stage.steps.length > 1 ? step.title : stage.title)}</h2>
             </div>
-            <figure className="gl-coach" data-mood={coach.mood} aria-hidden="true"><figcaption>{coach.line}</figcaption><img key={coach.pose} src={coach.pose} alt="" width="600" height="1350" /></figure>
+            <figure className="gl-coach" data-mood={coach.mood} aria-hidden="true"><figcaption>{coach.line}{en(coach.line)}</figcaption><img key={coach.pose} src={coach.pose} alt="" width="600" height="1350" /></figure>
           </header>
 
           <div className="gl-stage-body">
@@ -234,7 +236,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
         </main>
 
         <aside className="gl-rail" data-mood={coach.mood} aria-hidden="true">
-          <p className="gl-rail-bubble" key={coach.line}>{coach.line}</p>
+          <p className="gl-rail-bubble" key={coach.line}>{coach.line}{en(coach.line)}</p>
           <img key={coach.pose} src={coach.pose} alt="" width="600" height="1350" />
         </aside>
       </div>
