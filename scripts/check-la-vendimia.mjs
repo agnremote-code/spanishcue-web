@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { CAST, LEVEL_IDS, MOODS, SCENE_WORDS, STORY, STORY_IDS } from '../app/la-vendimia/story.mjs';
+import { CAST, LEVEL_IDS, MOODS, SCENE_WORDS, STORY, STORY_IDS, sceneTime } from '../app/la-vendimia/story.mjs';
 import { scanSource } from './neutral-spanish.mjs';
 
 const words = (text) => (String(text).match(/[\p{L}\p{N}]+/gu) ?? []).length;
@@ -45,6 +45,8 @@ export function crossClassDuplicates(questions, sources = otherClassSources()) {
 // written in the item's title or context (which the student reads first).
 const normKey = (t) => String(t ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const LEAD = /^(?:(?:es|son|un|una|unos|unas|el|la|los|las|lo|en|de|del|al|a|porque|que|su|sus|con|por|para|muy)\s+)+/;
+// Function words say nothing about the answer even when the title shares them.
+const GIVEAWAY_STOP = new Set('para pero como porque desde hasta antes despues cuando donde entre sobre esta este esto estos estas todo toda todos todas solo sola nunca siempre otra otro otros otras cada mucho mucha muchos muchas poco poca mismo misma tiene tienen hace tras algo nada'.split(' '));
 export function givenAway(level, file) {
   const out = [];
   for (const item of file.items) {
@@ -53,6 +55,14 @@ export function givenAway(level, file) {
       const o = c.options[c.answer];
       const full = normKey(typeof o === 'string' ? o : o?.es), bare = full.replace(LEAD, ''), key = bare.length >= 4 ? bare : full;
       if (key.length >= 3 && seen.includes(` ${key} `)) out.push(`${level} listening ${item.id}: the answer «${typeof o === 'string' ? o : o?.es}» to «${c.q}» is already in the title or context`);
+      // A content word of the key (4+ letters) that no distractor and not the question
+      // share, printed in the title or context, also points at the answer.
+      const others = c.options.filter((_, i) => i !== c.answer).map(x => ` ${normKey(typeof x === 'string' ? x : x?.es)} `);
+      const asked = ` ${normKey(c.q)} `;
+      for (const w of new Set(full.split(' ').filter(w => w.length >= 4 && !GIVEAWAY_STOP.has(w)))) {
+        if (others.some(x => x.includes(` ${w} `)) || asked.includes(` ${w} `)) continue;
+        if (seen.includes(` ${w} `)) { out.push(`${level} listening ${item.id}: «${w}» from the answer to «${c.q}» is in the title or context`); break; }
+      }
     }
   }
   return out;
@@ -286,6 +296,35 @@ export function checkLevel(level, content) {
 }
 
 // The scenes never reach the Worker: levels.mjs must keep the SSR guard.
+// The hour a text says («son las once y media», «es la una menos cuarto») must
+// agree with the HUD clock of its circle, within a quarter of an hour.
+const HOURS = ['una', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce'];
+const PARTS = { cuarto: 15, media: 30, cinco: 5, diez: 10, veinte: 20, veinticinco: 25 };
+const CLOCK = new RegExp(`\\b(?:son las|es la) (${HOURS.join('|')})(?: (y|menos) (${Object.keys(PARTS).join('|')}))?(?: de la (mañana|tarde|noche))?`, 'giu');
+const SKIP_KEYS = new Set(['en', 'contextEn', 'qEn', 'titleEn', 'speakers', 'voice', 'country']);
+function textsOf(value, out = []) {
+  if (typeof value === 'string') out.push(value);
+  else if (Array.isArray(value)) value.forEach((v) => textsOf(v, out));
+  else if (value && typeof value === 'object') for (const [k, v] of Object.entries(value)) if (!SKIP_KEYS.has(k)) textsOf(v, out);
+  return out;
+}
+export function clockProblems(where, id, value) {
+  const at = sceneTime(id);
+  if (!at) return [];
+  const [hh, mm] = at.split(':').map(Number), scene = hh * 60 + mm;
+  const out = [];
+  for (const text of textsOf(value)) {
+    for (const m of text.matchAll(CLOCK)) {
+      let h = HOURS.indexOf(m[1].toLowerCase()) + 1;
+      const delta = m[3] ? PARTS[m[3].toLowerCase()] * (m[2].toLowerCase() === 'menos' ? -1 : 1) : 0;
+      if (m[4] && m[4].toLowerCase() !== 'mañana' && h < 12) h += 12;
+      const said = h * 60 + delta;
+      const gap = m[4] ? Math.abs(said - scene) : Math.min(...[0, 720, -720, 1440, -1440].map((k) => Math.abs(said + k - scene)));
+      if (gap > 15) out.push(`${where}: «${m[0]}» but the clock of ${id} says ${at}`);
+    }
+  }
+  return out;
+}
 export function ssrGuardProblems(source = readFileSync('app/la-vendimia/levels.mjs', 'utf8')) {
   const out = [];
   if (!/export const LOADERS = import\.meta\.env\?\.SSR \? \{\} : \{/.test(source)) out.push('levels.mjs: LOADERS must start with `import.meta.env?.SSR ? {} : {` so the server build carries no scenes');
@@ -303,6 +342,7 @@ async function main() {
     try { content = (await import(pathToFileURL(path).href + `?t=${Date.now()}`)).default; }
     catch (error) { problems.push(`${path}: ${error.message}`); continue; }
     problems.push(...checkLevel(level, content));
+    for (const [id, scene] of Object.entries(content)) problems.push(...clockProblems(`${level} ${id}`, id, scene));
     for (const f of scanSource(readFileSync(path, 'utf8'), path)) problems.push(`${path}:${f.line}: neutral Spanish guard flags «${f.token}» (${f.kind}); rewrite with tú`);
   }
   // Every guest in the crowd tells a story at three levels.
@@ -330,6 +370,7 @@ async function main() {
     for (const item of file.items) for (const o of item.open ?? []) asked.push([o.q, `${level} listening ${item.id} open`]);
     problems.push(...choiceBalance(level, file));
     problems.push(...givenAway(level, file));
+    for (const item of file.items) problems.push(...clockProblems(`${level} listening ${item.id}`, item.id, item));
   }
   for (const [key, p] of Object.entries(INVITADOS)) for (const k of ['basicAsk', 'midAsk', 'highAsk']) asked.push([typeof p[k] === 'string' ? p[k] : p[k]?.es ?? '', `invitados ${key} ${k}`]);
   problems.push(...crossClassDuplicates(asked));
