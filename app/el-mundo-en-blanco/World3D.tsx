@@ -14,6 +14,7 @@ import * as THREE from 'three';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { angleBetween, canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, createFramePacer, skipHiddenMatrices, worldPixelRatio } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
 import { insultFor, shout } from '../escucha-3d/shout';
 import { createBubbles, disposeGroup, type Box, type Talker } from '../mundo-3d/kit3d';
@@ -98,7 +99,7 @@ export default function World3D(props: WorldProps) {
     const camera = new THREE.PerspectiveCamera(56, 1, 0.1, 900);
     let hero: ReturnType<typeof createHero>;
     let mundo: Mundo;
-    try { hero = createHero(!low); mundo = buildMundo({ low, shadows: !low }); }
+    try { hero = createHero(!low); putMascot(hero, !low); mundo = buildMundo({ low, shadows: !low }); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.domElement.remove();

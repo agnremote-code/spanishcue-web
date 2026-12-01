@@ -63,7 +63,7 @@ export const lesson: LiveLesson = {
           { kind: 'lead', text: 'Estar es irregular, pero fácil: **estoy** es especial y las otras formas llevan tilde en la **a** (menos estamos).', en: 'Estar is irregular but easy: “estoy” is special, and the other forms carry an accent on the a (except estamos).' },
           { kind: 'table', title: 'Estar · presente (to be: state / place)', head: ['Persona', 'estar', 'English', 'Ejemplo'], rows: [
             ['yo', '**estoy**', 'I am', '[[Estoy|blue]] en el hotel.'],
-            ['tú', '**estás**', 'you are', '¿Cómo [[estás|teal]]?'],
+            ['tú · vos', '**estás**', 'you are', '¿Cómo [[estás|teal]]?'],
             ['él · ella · usted', '**está**', 'he / she / it is · you are', 'Mamá [[está|teal]] nerviosa.'],
             ['nosotros · nosotras', '**estamos**', 'we are', '[[Estamos|blue]] en casa.'],
             ['vosotros · vosotras', '**estáis**', 'you all are (Spain)', '¿[[Estáis|teal]] bien?'],

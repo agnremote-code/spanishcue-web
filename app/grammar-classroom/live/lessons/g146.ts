@@ -39,7 +39,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Muestra la tabla y tu alumno descubre la regla antes de leer la nota: ¿qué parte del verbo no cambia?', self: 'Mira la tabla: ¿qué parte del verbo se mantiene? ¿Qué se añade?' } },
           { kind: 'table', title: 'Formas regulares: infinitivo + terminación', head: ['', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'hablar**ía**', 'comer**ía**', 'vivir**ía**'],
-            ['tú', 'hablar**ías**', 'comer**ías**', 'vivir**ías**'],
+            ['tú · vos', 'hablar**ías**', 'comer**ías**', 'vivir**ías**'],
             ['él / ella / usted', 'hablar**ía**', 'comer**ía**', 'vivir**ía**'],
             ['nosotros / nosotras', 'hablar**íamos**', 'comer**íamos**', 'vivir**íamos**'],
             ['vosotros / vosotras', 'hablar**íais**', 'comer**íais**', 'vivir**íais**'],

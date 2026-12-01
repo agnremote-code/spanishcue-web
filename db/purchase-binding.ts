@@ -1,4 +1,5 @@
 import type { BillingRuntimeConfig } from "../app/billing-config";
+import { guestPaddleFirstCharge, isTrialCharge } from "../app/promo-config";
 import {
   applyPaypalSubscriptionLifecycle, createPendingSubscription, recordPaypalPayment,
   subscriptionByPaypalId, type SubscriptionStatus,
@@ -14,7 +15,7 @@ export async function bindPurchaseToUser(
 ) {
   const claim = await beginPurchaseBind(db, claimId, userId, verifiedEmail);
   if (!claim || claim.environment !== config.paypalEnv || claim.offerCode !== config.founderOffer.code ||
-      typeof claim.amountCents !== "number" || !(claim.provider === "paddle" ? [200, 1500, 1550, 1990, 12900, 15000].includes(claim.amountCents ?? 0) : [1500, 1990].includes(claim.amountCents ?? 0)) || claim.currency !== "USD" ||
+      typeof claim.amountCents !== "number" || !(claim.provider === "paddle" ? guestPaddleFirstCharge(claim.amountCents) : [1500, 1990].includes(claim.amountCents ?? 0)) || claim.currency !== "USD" ||
       !claim.providerSubscriptionId || !claim.providerPaymentId || !claim.paidAt ||
       !claim.paidThrough || claim.paidThrough <= Math.floor(Date.now() / 1000)) return null;
 
@@ -45,7 +46,7 @@ export async function bindPurchaseToUser(
     });
     await recordPaddleCompletedPayment(db, {
       userId, subscriptionId: claim.providerSubscriptionId, transactionId: claim.providerPaymentId,
-      eventId: claim.providerEventId, amountCents: claim.amountCents, currency: claim.currency, isTrial: claim.amountCents === 200,
+      eventId: claim.providerEventId, amountCents: claim.amountCents, currency: claim.currency, isTrial: isTrialCharge(claim.amountCents),
       occurredAt: claim.paidAt, paidThrough: claim.paidThrough,
     }, config);
     if (claim.providerStatus === "paused" || claim.providerStatus === "past_due" || claim.providerStatus === "canceled") {

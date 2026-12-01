@@ -30,6 +30,13 @@ export function promoWeekActive(nowSeconds = Math.floor(Date.now() / 1000)) {
   return nowSeconds < PROMO_WEEK_ENDS_AT;
 }
 
+/** Paddle first charges a buyer WITHOUT an account may pay and later bind (purchase claims). */
+export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, 1990, 12900, 15000, 1791] as const;
+
+export function guestPaddleFirstCharge(amountCents: number | null | undefined) {
+  return (GUEST_PADDLE_FIRST_CHARGE_CENTS as readonly number[]).includes(amountCents ?? -1);
+}
+
 export function isTrialCharge(amountCents: number | null | undefined) {
   return (TRIAL_CHARGE_CENTS as readonly number[]).includes(amountCents ?? -1);
 }

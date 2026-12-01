@@ -56,7 +56,7 @@ export const c2w01: Module = {
           head: ["Persona", "Forma histórica", "Equivalente actual tras relativo o «cuando»"],
           rows: [
             ["yo", "hubiere cumplido", "haya cumplido"],
-            ["tú", "hubieres cumplido", "hayas cumplido"],
+            ["tú · vos", "hubieres cumplido", "hayas cumplido"],
             ["él / ella / usted", "hubiere cumplido", "haya cumplido"],
             ["nosotros / nosotras", "hubiéremos cumplido", "hayamos cumplido"],
             ["vosotros / vosotras", "hubiereis cumplido", "hayáis cumplido"],

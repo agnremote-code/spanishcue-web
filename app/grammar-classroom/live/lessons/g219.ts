@@ -85,7 +85,7 @@ export const lesson: LiveLesson = {
           ], note: 'Quita **-ron** al pretérito de «ellos» y añade **-ra**. Por eso los irregulares del pretérito (tuvieron, pudieron, hicieron) son irregulares también aquí. El condicional se forma con el infinitivo + -ía; sus irregulares son otros (tendr-, podr-, har-, habr-).' },
           { kind: 'table', title: 'Las personas: tener', head: ['Persona', 'Imperfecto de subjuntivo', 'Condicional'], rows: [
             ['yo', 'tuvier**a**', 'tendrí**a**'],
-            ['tú', 'tuvier**as**', 'tendrí**as**'],
+            ['tú · vos', 'tuvier**as**', 'tendrí**as**'],
             ['él, ella, usted', 'tuvier**a**', 'tendrí**a**'],
             ['nosotros, nosotras', 'tuvié**ramos**', 'tendrí**amos**'],
             ['vosotros, vosotras', 'tuvier**ais**', 'tendrí**ais**'],

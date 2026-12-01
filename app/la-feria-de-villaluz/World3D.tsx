@@ -16,6 +16,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { BOUNDS, SOLIDS, SPAWN, buscaCamera, buscaHeading, circleById, circleStep, framing, isClearGround, spotAt } from './layout.mjs';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
 import { insultFor, shout } from '../escucha-3d/shout';
@@ -97,7 +98,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     // People with real bodies (skin, hair, clothes) on computers; phones keep the light drawn figures. ?real=0 turns it off.
     enableRealPeople(!low && new URLSearchParams(window.location.search).get('real') !== '0');
-    try { fair = buildFair(scene, { low, shadows: !low }); hero = createHero(!low); }
+    try { fair = buildFair(scene, { low, shadows: !low }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.domElement.removeEventListener('webglcontextlost', lost);

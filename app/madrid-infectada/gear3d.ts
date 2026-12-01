@@ -59,6 +59,7 @@ export function gearUp(hero: Hero): Gear {
   // The pistol: grip in the left fist, barrel along the forearm (pointing at
   // the ground while he walks, forward when he aims), a glowing cell and muzzle.
   const gun = new THREE.Group();
+  gun.name = 'held:pistola';
   gun.position.set(0, -0.3, 0.03);
   p.foreL.add(gun);
   const dark = mat('#20262b', 0.35, 0.6);

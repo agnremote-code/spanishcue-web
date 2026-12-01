@@ -45,7 +45,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Lean juntos la tabla. Pregunta: «¿Qué parte cambia con la persona? ¿Qué parte no cambia?».', self: 'Mira la tabla. Fíjate en qué parte cambia con la persona y qué parte es siempre igual.' } },
           { kind: 'table', title: 'Presente de haber + participio', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**he** hablado', '**he** comido', '**he** vivido'],
-            ['tú', '**has** hablado', '**has** comido', '**has** vivido'],
+            ['tú · vos', '**has** hablado', '**has** comido', '**has** vivido'],
             ['él / ella / usted', '**ha** hablado', '**ha** comido', '**ha** vivido'],
             ['nosotros / nosotras', '**hemos** hablado', '**hemos** comido', '**hemos** vivido'],
             ['vosotros / vosotras', '**habéis** hablado', '**habéis** comido', '**habéis** vivido'],
