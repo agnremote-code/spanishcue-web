@@ -31,7 +31,12 @@ export function promoWeekActive(nowSeconds = Math.floor(Date.now() / 1000)) {
 }
 
 /** Paddle first charges a buyer WITHOUT an account may pay and later bind (purchase claims). */
-export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, 1990, 12900, 15000, 1791] as const;
+export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, 1990, 12900, 15000, 1791, 100] as const;
+
+/** «Pase de un día · US$1» (owner, 2026-12-01): one payment, 24 hours of PRO, no renewal (app/day-pass.ts). */
+export const DAY_PASS_CODE = "pase-dia-1usd-20261201";
+export const DAY_PASS_CENTS = 100;
+export const DAY_PASS_SECONDS = 24 * 3600;
 
 export function guestPaddleFirstCharge(amountCents: number | null | undefined) {
   return (GUEST_PADDLE_FIRST_CHARGE_CENTS as readonly number[]).includes(amountCents ?? -1);

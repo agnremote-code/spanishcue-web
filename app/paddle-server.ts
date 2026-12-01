@@ -1,4 +1,5 @@
 import { DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
+import { paddleDayPassPrice } from "./day-pass";
 import { PADDLE_MONTHLY_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_TRIAL_PRICE_ID, PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_CENTS, PADDLE_MONTHLY_CENTS, PADDLE_TRIAL_CENTS, PADDLE_ANNUAL_CENTS, PADDLE_PRODUCT_ID, PADDLE_REFERRAL_DISCOUNT_ID, type PaddleRuntimeConfig, type PaddleOffer } from "./paddle-config";
 
 type PaddlePrice = {
@@ -18,6 +19,7 @@ type PaddleTransaction = {
   currency_code?: unknown;
   discount_id?: unknown;
   billing_period?: { starts_at?: unknown; ends_at?: unknown } | null;
+  billed_at?: unknown;
   items?: Array<{
     quantity?: unknown;
     price?: PaddlePrice;
@@ -100,7 +102,8 @@ export async function createPaddleCheckoutTransaction(
   const data = await paddleJson<PaddleTransaction>(config, "/transactions", {
     method: "POST",
     body: JSON.stringify({
-      items: [input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
+      items: [input.offer === "daypass" ? { price: paddleDayPassPrice(), quantity: 1 }
+        : input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
         : input.offer === "discount10" ? { price: paddleDiscount10Price(), quantity: 1 }
         : { price_id: input.offer === "trial" ? config.trialPriceId : input.offer === "annual" ? config.annualPriceId : config.priceId, quantity: 1 }],
       currency_code: "USD",
