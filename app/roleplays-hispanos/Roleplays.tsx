@@ -120,7 +120,7 @@ export default function Roleplays({ slug }: { slug: string }) {
           <h1>Roleplays de <em>{pais.name}</em></h1>
           <p className="rph-lead">Situaciones de la vida real con el español de {pais.name}: lee el diálogo, responde con la ayuda que necesites y después cambia de papel.</p>
           {english && <p className="rph-lead-en" lang="en">Real-life situations in the Spanish of {pais.name}: read the dialogue, answer with as much help as you need, then swap roles.</p>}
-          <div className="rph-trato"><b>¿Tú, vos o usted?<En on={english}>Tú, vos or usted?</En></b><Gloss pair={pais.trato} english={english} /></div>
+          <div className="rph-trato"><b>¿Tú, vos o usted?<En on={english}>Which “you” do people use?</En></b><Gloss pair={pais.trato} english={english} /></div>
           <ol className="rph-steps">
             <li><b>1 · Diálogo<En on={english}>Dialogue</En></b><span>Lean los dos papeles en voz alta.<En on={english}>Read both parts aloud.</En></span></li>
             <li><b>2 · Tu turno<En on={english}>Your turn</En></b><span>Responde paso a paso, con mucha, poca o ninguna ayuda.<En on={english}>Answer step by step, with a lot of help, a little or none.</En></span></li>
