@@ -130,6 +130,9 @@ const publicRoots = new Set([
   "app/PasswordResetButton.tsx",
   "app/acceso/CheckoutButton.tsx",
   "app/acceso/FounderAccessForm.tsx",
+  // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
+  "app/acceso/LessonPurchase.tsx",
+  "app/clase-suelta/gracias/ThankYou.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",
