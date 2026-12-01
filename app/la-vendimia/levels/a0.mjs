@@ -20,7 +20,7 @@ export default {
       t("¿Qué objeto de tu madre o tu padre tienes?", "What object of your mother's or father's do you have?"),
       t("¿Qué bebes antes de salir por la mañana?", "What do you drink before going out in the morning?"),
       t("¿Qué fruta comes en otoño?", "What fruit do you eat in autumn?"),
-      t("¿De qué color son tus tijeras?", "What colour are your scissors?"),
+      t("¿Quién corta el pastel en tu familia?", "Who cuts the cake in your family?"),
     ],
     words: [t("el racimo", "the bunch"), t("las tijeras", "the scissors"), t("la tormenta", "the storm"), t("la prisa", "the hurry")],
   },
@@ -84,7 +84,7 @@ export default {
     ],
     talk: [
       t("¿Qué olor te gusta por la mañana?", "What smell do you like in the morning?"),
-      t("¿Te gusta el olor del pan por la mañana?", "Do you like the smell of bread in the morning?"),
+      t("¿Qué olor no soportas?", "What smell can you not stand?"),
       t("¿A quién le dices un secreto?", "Who do you tell a secret to?"),
       t("¿Qué flor tiene un olor bonito?", "What flower has a nice smell?"),
       t("¿Qué comida huele muy fuerte?", "What food smells very strong?"),
@@ -105,7 +105,7 @@ export default {
       { say: t("Usted y Remedios son un equipo.", "You and Remedios are a team."), reply: t("Sí. Ella y yo, juntos. Siempre.", "Yes. She and I, together. Always."), end: t("Don Baltasar toca la máquina. Remedios funciona. Siguen juntos.", "Don Baltasar touches the machine. Remedios works. They are still together."), mood: "love" },
     ],
     talk: [
-      t("¿Usas una radio en casa?", "Do you use a radio at home?"),
+      t("¿Qué aparato antiguo usas todavía?", "What old device do you still use?"),
       t("¿Cuántos años tiene tu cosa favorita?", "How old is your favourite thing?"),
       t("¿A qué objeto le hablas?", "What object do you talk to?"),
       t("¿Qué aparato de tu cocina tiene muchos años?", "What appliance in your kitchen is many years old?"),

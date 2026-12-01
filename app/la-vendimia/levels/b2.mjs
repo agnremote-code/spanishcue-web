@@ -87,7 +87,7 @@ export default {
     ],
     talk: [
       "¿Qué harías si descubrieras que un compañero oculta una limitación que afecta a su trabajo?",
-      "¿Hasta qué punto la experiencia puede compensar la pérdida de una habilidad fundamental?",
+      "¿Cuándo has tenido que compensar con experiencia la pérdida de una habilidad que creías fundamental?",
       "¿Qué olor asocias a una etapa concreta de tu vida, y por qué crees que se te quedó grabado?",
       "¿Cuándo pedir ayuda te resolvió un problema que llevabas tiempo escondiendo?",
       "¿Qué palabras poco técnicas usarías para describir tu comida favorita?",
