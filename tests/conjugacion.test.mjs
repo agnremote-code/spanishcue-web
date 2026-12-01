@@ -60,7 +60,7 @@ test('every listed verb conjugates fully, with unique slugs and a real page',()=
   for(const [k,forms] of Object.entries(p.conjugation.tenses)){assert.equal(forms.length,6);forms.forEach((f,i)=>{if(!((k==='imperativo'||k==='imperativoNegativo')&&i===0))assert.ok(f&&!/undefined|NaN/.test(f),`${v} ${k} ${i}`);});}
   assert.ok(p.title.length<=78&&p.title.endsWith('| SpanishCue'),p.title);
   assert.ok(p.description.length>=110&&p.description.length<=165,`${v}: ${p.description.length}`);
-  assert.ok(p.notes.length>=1);assert.equal(p.exercise.length,12);assert.equal(p.faq.length,4);
+  assert.ok(p.notes.length>=1);assert.equal(p.exercise.length,12);assert.ok(p.faq.length===4||p.faq.length===5,v);
   for(const item of p.exercise){assert.ok(item.q.includes('___'));assert.ok(item.a&&!item.q.includes('vosotros'));}
   assert.equal(m.verbFromParam(encodeURIComponent(m.verbSlug(v))),v);
  }
@@ -115,4 +115,16 @@ test('irregular-verb pages per tense list the right verbs',async()=>{
   assert.ok(p.faq.length>=3);
   const ex=t.tiempoExercise(p,t.irregularRows(p));assert.ok(ex.length>=5);for(const i of ex)assert.ok(i.q.includes('___')&&i.a);
  }
+});
+
+test('verb pages answer the spelling doubts people search for',()=>{
+ const q=(v)=>m.verbPage(v).faq[4];
+ assert.deepEqual(q('aterrizar')&&q('aterrizar').question,'¿Cómo se escribe «aterrice»: con c o con z?');
+ assert.match(q('aterrizar').answer,/^Con c: aterricé, que aterrice, que aterricen\./);
+ assert.equal(q('mover').question,'¿Se escribe «muevo» o «muebo»?');
+ assert.match(q('mover').answer,/con v, como el infinitivo mover/);
+ assert.equal(q('buscar').question,'¿Cómo se escribe «busque»: con qu o con c?');
+ assert.equal(q('escoger').question,'¿Cómo se escribe «escojo»: con j o con g?');
+ assert.equal(q('llover').question,'¿Se escribe «llueve» o «lluebe»?');
+ for(const v of ['obtener','hablar','haber','tener','estrenar'])assert.equal(q(v),undefined,v);
 });
