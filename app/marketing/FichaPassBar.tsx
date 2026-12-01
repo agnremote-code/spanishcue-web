@@ -3,8 +3,6 @@
 import { useEffect, useState } from "react";
 import { trackMarketingEvent } from "./analytics";
 
-/** Every worksheet page: the free fichas, their social twin and the Material ELE fichas. */
-export const FICHA_PASS_PATHS = /^\/material-ele\/(fichas-gratis|fichas-para-profes|ficha|fichas)(\/|$)/;
 const EXIT_KEY = "sc-ficha-exit-shown";
 
 /**

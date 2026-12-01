@@ -1,5 +1,6 @@
 import DayPassBanner from "./pase/DayPassBanner";
-import FichaPassBar, { FICHA_PASS_PATHS } from "./marketing/FichaPassBar";
+import FichaPassBar from "./marketing/FichaPassBar";
+import { FICHA_PASS_PATHS } from "./marketing/ficha-pass-paths";
 import { dayPassExpiresFromHeaders } from "./day-pass-headers";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
@@ -117,7 +118,7 @@ export default async function RootLayout({
   const freeSection = /^\/material-ele\/fichas-gratis(\/|$)/.test(pathname);
   const bautiRoute = !currentLesson && !freeSection && !/^\/(demo|admin|autoestudio|clase|gramatica|ingresar|jugar|pro\/claim)(\/|$)/.test(pathname);
   // The free-version bar follows Bauti's browsing pages, minus the pages that already are a checkout or a campaign.
-  const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias)(\/|$)/.test(pathname);
+  const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias|pase)(\/|$)/.test(pathname);
   return (
     <html lang={locale}>
       <body className={freeVersionBar ? "has-free-bar" : undefined}>
