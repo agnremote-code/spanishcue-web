@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-01 by the Tuesday SEO routine (scheduled cloud run; Sofia convened as a fresh subagent for code review; see "Current work")._
+_Last updated: 2026-12-02 by the Wednesday 3D routine (scheduled cloud run, in progress; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-02 (Wednesday 3D routine): IN PROGRESS** (branch `claude/wednesday-3d-20261202`, base main `5dd1396c`). Run-start marker pushed at 02:10Z (W49 item 0). Tue 12-01 left its marker (#616). Subscription usage: **UNKNOWN**.
 - **2026-12-01 (Tuesday SEO routine): PR #616** (branch `claude/seo-tuesday-20261201`, base main `08740fe2`). Run-start marker pushed at 02:12Z (`77d20ba7`, W49 item 0). Mon 11-30: **no marker** (no Monday board branch or PR found, VERIFIED from the PR list and remote branches). Subscription usage: **UNKNOWN**.
   - **W49 item 5: DONE (copy pass).** Sofia's NB1, NB2 and NB4 from 11-24, on the generated `/material-ele/<grupo>/<tema>/<nivel>` pages (`app/material-ele/temas.ts`):
     - NB1: «¿Con cuál empiezo?» no longer says «Con la primera de la lista» (grammar, function, culture). Grammar no longer claims «el orden del curso» or, in its meta description, «ordenadas de lo regular a lo irregular». The list is free first, then catalog order; only about 40 lessons carry a `curriculumOrder`. Grammar now points to the previous FAQ, which names every class of the level.
