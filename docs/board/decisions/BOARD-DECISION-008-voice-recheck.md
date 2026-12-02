@@ -2,7 +2,7 @@
 
 - Date: 2026-12-02 (Wednesday 3D routine, W49 plan item 3, [assessments/2026-W48.md](../assessments/2026-W48.md) §6)
 - Drafted by: Alejandro (CEO)
-- Status: **v2, voting open.** Part A and Part B are voted on separately. v2 (facilitator) adds Martin's two Part B changes and Alejandro's added point, which Alejandro accepted. Sofia has not voted yet.
+- Status: **ADOPTED 2026-12-02, Part A 3 of 3 and Part B 3 of 3, LOCKED.** v2 (facilitator) adds Martin's two Part B changes and Alejandro's added point, which Alejandro accepted. Sofia voted on v2. Part B is a rule only; its checker commit (with a test) is still to be written and reviewed (§3.6), and no run uses it yet.
 - Labels: every claim is VERIFIED (with its source) or HYPOTHESIS.
 
 ## 1. Why
@@ -36,5 +36,6 @@
 ## Votes
 - Martin: Part A **APPROVE**. Part B **APPROVE WITH CHANGES** (the two v2 changes above, both applied). Reasons, as he gave them: Part A corrects only the facts, and Fact 3 shows the checker reproduces the assembly through the generator itself. Fact 6 is a real gap, shown by the Taller's old-voice clips, and Part B relaxes nothing.
 - Alejandro (drafter): Part A **APPROVE**. Part B **APPROVE**, accepting both of Martin's changes and adding that the digest must first become a generator function (v2).
-- Sofia: not yet voted (2026-12-02).
+- Sofia (on v2): Part A **APPROVE**. Part B **APPROVE**. Her non-binding note: a matching manifest hash proves the entry is current, not that the MP3 on disk is that output (the generator also trusts "hash matches and file exists"). A later decision could add a check of the MP3 bytes.
+- **Result: Part A ADOPTED 3 of 3; Part B ADOPTED 3 of 3. LOCKED.**
 - Record of the messages: [transcripts/2026-12-02-wednesday-3d.md](../transcripts/2026-12-02-wednesday-3d.md).
