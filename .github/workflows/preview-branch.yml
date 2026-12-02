@@ -53,8 +53,15 @@ jobs:
           node scripts/prepare-staging-worker-config.mjs dist/server/wrangler.json
           # Preview URLs answer only at <alias>-spanishcue-staging.*.workers.dev; the live staging URL is unchanged.
           node -e 'const f="dist/server/wrangler.json";const fs=require("fs");const c=JSON.parse(fs.readFileSync(f,"utf8"));c.preview_urls=true;fs.writeFileSync(f,JSON.stringify(c,null,2));'
+      - name: Enable preview URLs on the staging Worker (staging only; live staging URL unchanged)
+        run: |
+          curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/scripts/spanishcue-staging/subdomain" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
+            --data '{"enabled":true,"previews_enabled":true}' | tee subdomain.json | head -c 600; echo
+          grep -q '"success":true' subdomain.json
       - name: Upload preview version (no deploy)
         run: |
           npx wrangler versions upload --config dist/server/wrangler.json --preview-alias "$ALIAS" --tag "${GITHUB_SHA:0:12}" --message "preview ${GITHUB_REF_NAME} ${GITHUB_SHA}" | tee upload.log
-          grep -oE 'https://[a-z0-9.-]+\.workers\.dev' upload.log | sort -u | tee urls.txt
+          grep -oE 'https://[a-z0-9.-]+\.workers\.dev' upload.log | sort -u | tee urls.txt || true
+          echo "Alias URL: https://${ALIAS}-spanishcue-staging.agnremote.workers.dev" | tee -a urls.txt
           { echo "Preview URLs:"; cat urls.txt; } >> "$GITHUB_STEP_SUMMARY"
