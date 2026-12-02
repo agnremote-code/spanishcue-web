@@ -90,14 +90,14 @@
     ],
     "bytes": 159706,
     "source_generated_png": "/workspace/scratch/69ba5305cbf2/generated_images/exec-1ea1546f-cf06-4e3c-b067-f8b657c48145.png",
-    "sha256": "07b1de6d191c52d3c1145b9f4aadd88f36f91cef9d7f9785669bb74e13b36f4d",
+    "sha256": "5e1b590661f582eb8073392f210cd8dfad0bfc67187d56288dcda40d0274d930",
     "visual_qa": "Bright cafe and same two adults preserve editorial family. Elderly relative portrait is clear on phone, red/green flags balance judgments, thoughtful interaction without melodrama. No text; plausible hands and faces.",
     "reference_metadata": [
       {
         "path": "public/play-mode/red-flag-o-no/a2.webp",
         "role": "family style reference",
         "inspected_before_generation": true,
-        "sha256": "47a08260b8393f67b8d946833d4bbdcc27802e2a1bca4bb6c20246409521a635"
+        "sha256": "5e1b590661f582eb8073392f210cd8dfad0bfc67187d56288dcda40d0274d930"
       }
     ]
   },
