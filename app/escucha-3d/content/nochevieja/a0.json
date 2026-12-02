@@ -1,0 +1,2135 @@
+{
+  "game": "nochevieja",
+  "level": "A0",
+  "items": [
+    {
+      "id": "reloj",
+      "title": "El reloj no anda",
+      "place": "La puerta de la Torre del Reloj",
+      "context": "En la plaza, el relojero mira la torre.",
+      "contextEn": "In the square, the clockmaker looks at the tower.",
+      "speakers": [
+        {
+          "name": "Ezequiel",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        },
+        {
+          "name": "Nuria",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Buenas noches. ¿Qué pasa con el reloj?",
+          "en": "Good evening. What is wrong with the clock?"
+        },
+        {
+          "s": 0,
+          "text": "Está parado. Marca las nueve menos trece.",
+          "en": "It has stopped. It shows thirteen to nine."
+        },
+        {
+          "s": 1,
+          "text": "¿Y las uvas a medianoche?",
+          "en": "And the grapes at midnight?"
+        },
+        {
+          "s": 0,
+          "text": "Tranquila. Tengo una pieza nueva en mi taller.",
+          "en": "Don’t worry. I have a new part in my workshop."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo está el reloj?",
+          "qEn": "How is the clock?",
+          "options": [
+            "Muy rápido",
+            "Parado",
+            "Nuevo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hora marca?",
+          "qEn": "What time does it show?",
+          "options": [
+            "Las doce en punto",
+            "Las ocho y diez",
+            "Las nueve menos trece"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Ezequiel en el taller?",
+          "qEn": "What does Ezequiel have in the workshop?",
+          "options": [
+            "Un perro",
+            "Una pieza nueva",
+            "Una radio muy vieja"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué comen todos a medianoche?",
+          "qEn": "What does everyone eat at midnight?",
+          "options": [
+            "Pan con queso",
+            "Uvas",
+            "Sopa caliente"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hay un reloj grande en una torre o una plaza de tu ciudad?",
+          "model": "Sí, hay uno en la estación.",
+          "qEn": "Is there a big clock on a tower or square in your city?"
+        },
+        {
+          "q": "¿Tienes un reloj antiguo de tu familia en casa?",
+          "model": "Sí, un reloj de mi abuelo.",
+          "qEn": "Do you have an old family clock at home?"
+        },
+        {
+          "q": "¿A qué hora empieza la cena de Nochevieja en tu familia?",
+          "model": "Empieza a las diez.",
+          "qEn": "What time does the New Year’s Eve dinner start in your family?"
+        }
+      ],
+      "gaps": "Está [parado]. Marca las [nueve] menos trece. ¿Y las [uvas] a [medianoche]?",
+      "glossary": [
+        {
+          "word": "parado",
+          "meaning": "que no se mueve",
+          "en": "stopped"
+        },
+        {
+          "word": "pieza",
+          "meaning": "parte de una máquina",
+          "en": "part"
+        },
+        {
+          "word": "taller",
+          "meaning": "lugar de trabajo de un relojero",
+          "en": "workshop"
+        }
+      ]
+    },
+    {
+      "id": "uvas",
+      "title": "Seiscientas uvas",
+      "place": "La frutería de Félix",
+      "context": "Maite entra en la frutería con prisa.",
+      "contextEn": "Maite comes into the fruit shop in a hurry.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Félix",
+          "country": "Bolivia",
+          "voice": "es-BO-MarceloNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Félix. Necesito uvas. Muchas.",
+          "en": "Félix, I need grapes. Lots."
+        },
+        {
+          "s": 1,
+          "text": "¿Cuántas?",
+          "en": "How many?"
+        },
+        {
+          "s": 0,
+          "text": "Doce por persona. Somos cincuenta.",
+          "en": "Twelve per person. There are fifty of us."
+        },
+        {
+          "s": 1,
+          "text": "Uf, seiscientas. Tengo cuatrocientas.",
+          "en": "Phew, six hundred. I have four hundred."
+        },
+        {
+          "s": 0,
+          "text": "¿Y mandarinas?",
+          "en": "And mandarins?"
+        },
+        {
+          "s": 1,
+          "text": "Mandarinas, sí. Muchas.",
+          "en": "Mandarins, yes. Lots."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas personas hay en la fiesta?",
+          "qEn": "How many people are at the party?",
+          "options": [
+            "Veinte",
+            "Sesenta y dos",
+            "Cincuenta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas uvas tiene Félix?",
+          "qEn": "How many grapes does Félix have?",
+          "options": [
+            "Seiscientas",
+            "Ninguna uva",
+            "Cuatrocientas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas uvas come una persona?",
+          "qEn": "How many grapes does one person eat?",
+          "options": [
+            "Doce",
+            "Cincuenta",
+            "Veinte"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué fruta tiene Félix también?",
+          "qEn": "What fruit does Félix also have?",
+          "options": [
+            "Mandarinas",
+            "Plátanos",
+            "Peras verdes"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué fruta de invierno comes en diciembre: uvas, naranjas o mandarinas?",
+          "model": "Como mandarinas.",
+          "qEn": "What winter fruit do you eat in December: grapes, oranges or tangerines?"
+        },
+        {
+          "q": "¿Cuántas uvas comes en tu país a medianoche?",
+          "model": "No como uvas, como pan dulce.",
+          "qEn": "How many grapes do you eat at midnight in your country?"
+        },
+        {
+          "q": "¿Te gustan las uvas verdes o las negras?",
+          "model": "Me gustan las verdes.",
+          "qEn": "Do you like green or black grapes?"
+        }
+      ],
+      "gaps": "Doce por [persona]. Somos [cincuenta]. Uf, [seiscientas]. Tengo [cuatrocientas].",
+      "glossary": [
+        {
+          "word": "necesito",
+          "meaning": "me hace falta",
+          "en": "I need"
+        },
+        {
+          "word": "doce",
+          "meaning": "el número 12",
+          "en": "twelve"
+        },
+        {
+          "word": "mandarinas",
+          "meaning": "frutas pequeñas y naranjas",
+          "en": "mandarins"
+        }
+      ]
+    },
+    {
+      "id": "barrer",
+      "title": "La escoba del portal",
+      "place": "El portal del edificio Aurora",
+      "context": "Don Lisandro está en la puerta del edificio.",
+      "contextEn": "Don Lisandro is at the door of the building.",
+      "speakers": [
+        {
+          "name": "Lisandro",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Don Lisandro, ¿barre ahora? Es de noche.",
+          "en": "Don Lisandro, are you sweeping now? It is night."
+        },
+        {
+          "s": 0,
+          "text": "Sí. Barro de dentro hacia fuera. Así sale la mala suerte.",
+          "en": "Yes. I sweep from inside to outside. That way the bad luck goes out."
+        },
+        {
+          "s": 1,
+          "text": "¿Y mañana?",
+          "en": "And tomorrow?"
+        },
+        {
+          "s": 0,
+          "text": "Mañana no trabajo. Me jubilo.",
+          "en": "Tomorrow I do not work. I am retiring."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hace Don Lisandro?",
+          "qEn": "What is Don Lisandro doing?",
+          "options": [
+            "Cocina sopa",
+            "Duerme mucho",
+            "Barre el suelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Hacia dónde barre?",
+          "qEn": "Which way does he sweep?",
+          "options": [
+            "Hacia la cocina",
+            "De dentro hacia fuera",
+            "Hacia arriba"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sale por la puerta?",
+          "qEn": "What goes out of the door?",
+          "options": [
+            "El perro",
+            "Un gato negro",
+            "La mala suerte"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasa mañana?",
+          "qEn": "What happens tomorrow?",
+          "options": [
+            "Trabaja mucho",
+            "Viaja a París",
+            "Se jubila"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Quién barre o friega el suelo de tu casa antes de una fiesta?",
+          "model": "Limpiamos todos.",
+          "qEn": "Who sweeps or mops the floor at home before a party?"
+        },
+        {
+          "q": "¿Qué haces por la mañana el treinta y uno de diciembre?",
+          "model": "Compro pan y limpio la casa.",
+          "qEn": "What do you do on the morning of 31 December?"
+        },
+        {
+          "q": "¿Tienes un objeto pequeño de la suerte en tu bolso o tu cartera?",
+          "model": "Sí, una moneda vieja.",
+          "qEn": "Do you have a small lucky object in your bag or wallet?"
+        }
+      ],
+      "gaps": "Barro de [dentro] hacia [fuera]. Así sale la [mala] [suerte].",
+      "glossary": [
+        {
+          "word": "barro",
+          "meaning": "limpio el suelo con la escoba",
+          "en": "I sweep"
+        },
+        {
+          "word": "suerte",
+          "meaning": "lo bueno o malo que pasa sin control",
+          "en": "luck"
+        },
+        {
+          "word": "me jubilo",
+          "meaning": "dejo de trabajar por la edad",
+          "en": "I retire"
+        }
+      ]
+    },
+    {
+      "id": "maleta",
+      "title": "Corre, Yesenia, corre",
+      "place": "La calle de la Luna",
+      "context": "Yesenia corre por la calle.",
+      "contextEn": "Yesenia runs down the street.",
+      "speakers": [
+        {
+          "name": "Yesenia",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola! Corro con una maleta. Es una tradición.",
+          "en": "Hi! I am running with a suitcase. It is a tradition."
+        },
+        {
+          "s": 0,
+          "text": "Una vuelta a la manzana y, en el año nuevo, viajo.",
+          "en": "One lap round the block and, in the new year, I travel."
+        },
+        {
+          "s": 0,
+          "text": "Quiero ir a Maracaibo. Mi madre vive allí.",
+          "en": "I want to go to Maracaibo. My mother lives there."
+        },
+        {
+          "s": 0,
+          "text": "Pero la maleta tiene una rueda rota.",
+          "en": "But the suitcase has a broken wheel."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con qué corre Yesenia?",
+          "qEn": "What is Yesenia running with?",
+          "options": [
+            "Con una maleta",
+            "Con un perro",
+            "Con su madre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Adónde quiere ir?",
+          "qEn": "Where does she want to go?",
+          "options": [
+            "A Maracaibo",
+            "A la playa de Cancún",
+            "A Lima"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién vive allí?",
+          "qEn": "Who lives there?",
+          "options": [
+            "Su hermano mayor",
+            "Su madre",
+            "Su jefe"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué está rota?",
+          "qEn": "What is broken?",
+          "options": [
+            "La puerta del coche",
+            "Una rueda",
+            "La llave"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ciudad nueva quieres visitar en 2027 con tu maleta?",
+          "model": "Quiero ir a México.",
+          "qEn": "What new city do you want to visit in 2027 with your suitcase?"
+        },
+        {
+          "q": "¿Tu maleta de viaje tiene ruedas, nombre o pegatinas?",
+          "model": "Tiene ruedas y una pegatina.",
+          "qEn": "Does your travel suitcase have wheels, a name or stickers?"
+        },
+        {
+          "q": "¿Qué familiar tuyo vive en otro país o en otro continente?",
+          "model": "Mi tío vive en Canadá.",
+          "qEn": "Which relative of yours lives in another country or continent?"
+        }
+      ],
+      "gaps": "Una [vuelta] a la [manzana] y, en el año [nuevo], [viajo].",
+      "glossary": [
+        {
+          "word": "maleta",
+          "meaning": "bolsa grande para viajar",
+          "en": "suitcase"
+        },
+        {
+          "word": "manzana",
+          "meaning": "grupo de edificios entre cuatro calles",
+          "en": "city block"
+        },
+        {
+          "word": "rueda",
+          "meaning": "parte redonda que gira",
+          "en": "wheel"
+        }
+      ]
+    },
+    {
+      "id": "enfermera",
+      "title": "Trabajo esta noche",
+      "place": "La ambulancia de la plaza",
+      "context": "Rocío está junto a la ambulancia.",
+      "contextEn": "Rocío is next to the ambulance.",
+      "speakers": [
+        {
+          "name": "Rocío",
+          "country": "Paraguay",
+          "voice": "es-PY-TaniaNeural"
+        },
+        {
+          "name": "Abril",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Rocío, ¿trabajas a medianoche?",
+          "en": "Rocío, are you working at midnight?"
+        },
+        {
+          "s": 0,
+          "text": "Sí, de diez a ocho. Soy enfermera.",
+          "en": "Yes, from ten to eight. I am a nurse."
+        },
+        {
+          "s": 1,
+          "text": "¿Y tu familia?",
+          "en": "And your family?"
+        },
+        {
+          "s": 0,
+          "text": "Está en Asunción, muy lejos. Mi madre me manda chipá.",
+          "en": "It is in Asunción, very far. My mother sends me chipá."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué es Rocío?",
+          "qEn": "What is Rocío?",
+          "options": [
+            "Enfermera",
+            "Cocinera famosa",
+            "Taxista"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Hasta qué hora trabaja?",
+          "qEn": "Until what time does she work?",
+          "options": [
+            "Hasta las ocho",
+            "Hasta las diez y media",
+            "Hasta medianoche"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde está su familia?",
+          "qEn": "Where is her family?",
+          "options": [
+            "Aquí cerca",
+            "En Lima",
+            "En Asunción"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le manda su madre?",
+          "qEn": "What does her mother send her?",
+          "options": [
+            "Una carta larga",
+            "Flores",
+            "Chipá"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Quién cuida a los enfermos de tu ciudad la noche del treinta y uno?",
+          "model": "Los médicos y las enfermeras del hospital.",
+          "qEn": "Who looks after sick people in your city on the night of the 31st?"
+        },
+        {
+          "q": "¿Qué comida te manda tu familia?",
+          "model": "Mi abuela me manda galletas.",
+          "qEn": "What food does your family send you?"
+        },
+        {
+          "q": "¿Conoces a una enfermera?",
+          "model": "Sí, mi tía es enfermera.",
+          "qEn": "Do you know a nurse?"
+        }
+      ],
+      "gaps": "Sí, de [diez] a [ocho]. Soy [enfermera]. ¿Y tu [familia]?",
+      "glossary": [
+        {
+          "word": "enfermera",
+          "meaning": "persona que cuida a los enfermos",
+          "en": "nurse"
+        },
+        {
+          "word": "lejos",
+          "meaning": "a mucha distancia",
+          "en": "far"
+        },
+        {
+          "word": "chipá",
+          "meaning": "pan de queso de Paraguay",
+          "en": "Paraguayan cheese bread"
+        }
+      ]
+    },
+    {
+      "id": "anioviejo",
+      "title": "Un muñeco en la esquina",
+      "place": "La esquina de la calle del Olmo",
+      "context": "Luna mira un muñeco muy grande en la esquina.",
+      "contextEn": "Luna looks at a very big dummy on the corner.",
+      "speakers": [
+        {
+          "name": "Luna",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        },
+        {
+          "name": "Hernán",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Abuelo, ¿quién es?",
+          "en": "Grandpa, who is it?"
+        },
+        {
+          "s": 1,
+          "text": "Es el año viejo: el año 2026. Es de papel y ropa vieja.",
+          "en": "It is the old year: the year 2026. It is made of paper and old clothes."
+        },
+        {
+          "s": 0,
+          "text": "¡Tiene la cara de Don Gregorio!",
+          "en": "It has Don Gregorio’s face!"
+        },
+        {
+          "s": 1,
+          "text": "Uy… un poco. A las doce y cinco, fuego.",
+          "en": "Oops… a little. At five past twelve, fire."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué es el muñeco?",
+          "qEn": "What is the dummy made of?",
+          "options": [
+            "De madera pintada",
+            "De plástico",
+            "De papel y ropa vieja"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué año es el muñeco?",
+          "qEn": "Which year is the dummy?",
+          "options": [
+            "El año 2026",
+            "El año que viene",
+            "El 1950"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A quién se parece?",
+          "qEn": "Who does it look like?",
+          "options": [
+            "A la pequeña Luna",
+            "A un actor de cine",
+            "A Don Gregorio"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasa a las doce y cinco?",
+          "qEn": "What happens at five past twelve?",
+          "options": [
+            "Una canción",
+            "Fuego",
+            "Una cena larga"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué camiseta vieja das para un muñeco de fin de año?",
+          "model": "Doy una camiseta roja.",
+          "qEn": "What old T-shirt do you give for an end-of-year dummy?"
+        },
+        {
+          "q": "¿Haces cosas de papel?",
+          "model": "Sí, hago flores de papel.",
+          "qEn": "Do you make things out of paper?"
+        },
+        {
+          "q": "¿Qué receta de diciembre cocinas con tus abuelos o tus padres?",
+          "model": "Cocino con mi abuela.",
+          "qEn": "What December recipe do you cook with your grandparents or parents?"
+        }
+      ],
+      "gaps": "Es el año [viejo]: el año 2026. Es de [papel] y [ropa] [vieja].",
+      "glossary": [
+        {
+          "word": "abuelo",
+          "meaning": "el padre de tu padre o de tu madre",
+          "en": "grandfather"
+        },
+        {
+          "word": "cara",
+          "meaning": "parte de delante de la cabeza",
+          "en": "face"
+        },
+        {
+          "word": "fuego",
+          "meaning": "llamas que queman",
+          "en": "fire"
+        }
+      ]
+    },
+    {
+      "id": "lentejas",
+      "title": "La bolsa de Marcela",
+      "place": "La barra de la azotea",
+      "context": "En la barra, Marcela tiene una bolsa grande.",
+      "contextEn": "At the bar, Marcela has a big bag.",
+      "speakers": [
+        {
+          "name": "Marcela",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        },
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¿Quieres lentejas? Son para el bolsillo.",
+          "en": "Do you want lentils? They are for your pocket."
+        },
+        {
+          "s": 1,
+          "text": "¿En el bolsillo? ¿Por qué?",
+          "en": "In my pocket? Why?"
+        },
+        {
+          "s": 0,
+          "text": "Para tener dinero y comida todo el año.",
+          "en": "To have money and food all year."
+        },
+        {
+          "s": 1,
+          "text": "Vale. Tres lentejas, por favor.",
+          "en": "OK. Three lentils, please."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tiene Marcela?",
+          "qEn": "What does Marcela have?",
+          "options": [
+            "Caramelos de menta",
+            "Lentejas",
+            "Uvas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde van las lentejas?",
+          "qEn": "Where do the lentils go?",
+          "options": [
+            "En la sopa",
+            "En la mesa",
+            "En el bolsillo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para qué son?",
+          "qEn": "What are they for?",
+          "options": [
+            "Para cocinar",
+            "Para el perro",
+            "Para tener dinero y comida"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas lentejas pide Tito?",
+          "qEn": "How many lentils does Tito ask for?",
+          "options": [
+            "Doce lentejas",
+            "Cincuenta",
+            "Tres"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tres cosas hay en tus bolsillos ahora?",
+          "model": "Llaves, móvil y un caramelo.",
+          "qEn": "What three things are in your pockets now?"
+        },
+        {
+          "q": "¿Comes lentejas en invierno con tu familia?",
+          "model": "Sí, con arroz, los lunes.",
+          "qEn": "Do you eat lentils in winter with your family?"
+        },
+        {
+          "q": "¿Qué comes para tener suerte?",
+          "model": "Como uvas.",
+          "qEn": "What do you eat to have luck?"
+        }
+      ],
+      "gaps": "Para tener [dinero] y [comida] todo el [año]. Vale. Tres [lentejas], por favor.",
+      "glossary": [
+        {
+          "word": "lentejas",
+          "meaning": "semillas pequeñas que se cocinan",
+          "en": "lentils"
+        },
+        {
+          "word": "bolsillo",
+          "meaning": "parte de la ropa para guardar cosas",
+          "en": "pocket"
+        },
+        {
+          "word": "dinero",
+          "meaning": "monedas y billetes",
+          "en": "money"
+        }
+      ]
+    },
+    {
+      "id": "dj",
+      "title": "Sin música",
+      "place": "La cabina del DJ",
+      "context": "Tito mira su ordenador.",
+      "contextEn": "Tito looks at his computer.",
+      "speakers": [
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Ay, no! El portátil no funciona.",
+          "en": "Oh no! The laptop does not work."
+        },
+        {
+          "s": 1,
+          "text": "¿Y la música?",
+          "en": "And the music?"
+        },
+        {
+          "s": 0,
+          "text": "No hay música. Mis canciones están en el portátil.",
+          "en": "There is no music. My songs are on the laptop."
+        },
+        {
+          "s": 1,
+          "text": "Tengo una guitarra en casa.",
+          "en": "I have a guitar at home."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué no funciona?",
+          "qEn": "What is not working?",
+          "options": [
+            "La luz",
+            "El móvil",
+            "El portátil"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde están las canciones?",
+          "qEn": "Where are the songs?",
+          "options": [
+            "En el portátil",
+            "En un disco",
+            "En la radio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tiene Maite en casa?",
+          "qEn": "What does Maite have at home?",
+          "options": [
+            "Un piano",
+            "Otro portátil nuevo",
+            "Una guitarra"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién es Tito?",
+          "qEn": "Who is Tito?",
+          "options": [
+            "El DJ",
+            "El cocinero del hotel",
+            "El portero"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué canción pones a las doce y un minuto?",
+          "model": "Pongo una salsa.",
+          "qEn": "What song do you put on at one minute past twelve?"
+        },
+        {
+          "q": "¿Qué instrumento tocas en las fiestas de tu familia?",
+          "model": "Ninguno, pero canto.",
+          "qEn": "What instrument do you play at your family parties?"
+        },
+        {
+          "q": "¿Qué canción de tu infancia bailas todavía?",
+          "model": "Bailo una canción de Shakira.",
+          "qEn": "What song from your childhood do you still dance to?"
+        }
+      ],
+      "gaps": "No hay [música]. Mis [canciones] están en el [portátil]. Tengo una [guitarra] en casa.",
+      "glossary": [
+        {
+          "word": "portátil",
+          "meaning": "ordenador pequeño que se lleva",
+          "en": "laptop"
+        },
+        {
+          "word": "funciona",
+          "meaning": "trabaja bien, va",
+          "en": "works"
+        },
+        {
+          "word": "canciones",
+          "meaning": "música con palabras",
+          "en": "songs"
+        }
+      ]
+    },
+    {
+      "id": "amarillo",
+      "title": "Dos colores",
+      "place": "La mesa de los regalos",
+      "context": "Lupe abre una caja en la mesa.",
+      "contextEn": "Lupe opens a box on the table.",
+      "speakers": [
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mira: ropa interior amarilla. Para la suerte.",
+          "en": "Look: yellow underwear. For luck."
+        },
+        {
+          "s": 1,
+          "text": "En mi familia es roja. Para el amor.",
+          "en": "In my family it is red. For love."
+        },
+        {
+          "s": 0,
+          "text": "¿Y tú? ¿Suerte o amor?",
+          "en": "And you? Luck or love?"
+        },
+        {
+          "s": 1,
+          "text": "Las dos cosas, por favor.",
+          "en": "Both, please."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué color es la ropa de Lupe?",
+          "qEn": "What colour are Lupe’s clothes?",
+          "options": [
+            "Azul oscuro",
+            "Verde",
+            "Amarilla"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para qué es el amarillo?",
+          "qEn": "What is yellow for?",
+          "options": [
+            "Para la suerte",
+            "Para el trabajo",
+            "Para el frío"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué color usa la familia de Maite?",
+          "qEn": "What colour does Maite’s family use?",
+          "options": [
+            "El rojo",
+            "El blanco puro",
+            "El negro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué quiere Maite?",
+          "qEn": "What does Maite want?",
+          "options": [
+            "Las dos cosas",
+            "Solo amor",
+            "Nada de nada"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué color llevas el 31 de diciembre?",
+          "model": "Llevo algo rojo.",
+          "qEn": "What colour do you wear on 31 December?"
+        },
+        {
+          "q": "¿Qué ropa nueva estrenas en Nochevieja?",
+          "model": "Estreno unos zapatos negros.",
+          "qEn": "What new clothes do you wear for the first time on New Year’s Eve?"
+        },
+        {
+          "q": "¿Qué prefieres para el año nuevo, suerte o amor?",
+          "model": "Prefiero suerte.",
+          "qEn": "What do you prefer for the new year, luck or love?"
+        }
+      ],
+      "gaps": "Mira: ropa [interior] [amarilla]. Para la [suerte]. En mi familia es [roja].",
+      "glossary": [
+        {
+          "word": "ropa interior",
+          "meaning": "ropa que va debajo de la otra ropa",
+          "en": "underwear"
+        },
+        {
+          "word": "amor",
+          "meaning": "sentimiento de querer mucho",
+          "en": "love"
+        },
+        {
+          "word": "familia",
+          "meaning": "padres, hijos, abuelos…",
+          "en": "family"
+        }
+      ]
+    },
+    {
+      "id": "abuela",
+      "title": "Doña Caridad recuerda",
+      "place": "El rincón de las macetas",
+      "context": "Una señora mayor está sentada junto a las plantas.",
+      "contextEn": "An old lady is sitting next to the plants.",
+      "speakers": [
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Tengo ochenta y ocho años. Soy de Cuba.",
+          "en": "I am eighty-eight years old. I am from Cuba."
+        },
+        {
+          "s": 0,
+          "text": "Mi primera Nochevieja es en 1950. Tengo doce años.",
+          "en": "My first New Year’s Eve is in 1950. I am twelve."
+        },
+        {
+          "s": 0,
+          "text": "Hay música, baile y un pastel de guayaba.",
+          "en": "There is music, dancing and a guava cake."
+        },
+        {
+          "s": 0,
+          "text": "Vivo en este edificio desde 1971.",
+          "en": "I have lived in this building since 1971."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene Doña Caridad?",
+          "qEn": "How old is Doña Caridad?",
+          "options": [
+            "Ochenta y ocho",
+            "Doce años",
+            "Setenta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De dónde es?",
+          "qEn": "Where is she from?",
+          "options": [
+            "De la isla de Cuba",
+            "De Chile o Perú",
+            "De aquí cerca"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pastel hay en 1950?",
+          "qEn": "What cake is there in 1950?",
+          "options": [
+            "De chocolate blanco",
+            "De queso",
+            "De guayaba"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Desde cuándo vive en el edificio?",
+          "qEn": "Since when has she lived in the building?",
+          "options": [
+            "Desde 1971",
+            "Desde el año 1950",
+            "Desde hace un mes"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuántos años tiene tu vecino o vecina más mayor del edificio?",
+          "model": "Tiene noventa y cinco años.",
+          "qEn": "How old is the oldest neighbour in your building?"
+        },
+        {
+          "q": "¿Qué pastel comes en las fiestas de diciembre?",
+          "model": "Como pastel de chocolate.",
+          "qEn": "What cake do you eat at December parties?"
+        },
+        {
+          "q": "¿Desde qué año vives en tu casa o tu piso actual?",
+          "model": "Desde 2019.",
+          "qEn": "Since what year have you lived in your current house or flat?"
+        }
+      ],
+      "gaps": "Hay [música], [baile] y un [pastel] de [guayaba].",
+      "glossary": [
+        {
+          "word": "Nochevieja",
+          "meaning": "la noche del 31 de diciembre",
+          "en": "New Year’s Eve"
+        },
+        {
+          "word": "guayaba",
+          "meaning": "fruta tropical dulce",
+          "en": "guava"
+        },
+        {
+          "word": "edificio",
+          "meaning": "casa grande con muchos pisos",
+          "en": "building"
+        }
+      ]
+    },
+    {
+      "id": "vecino",
+      "title": "Visita en la azotea",
+      "place": "La puerta de la azotea",
+      "context": "Un señor sube a la azotea con cara seria.",
+      "contextEn": "A man comes up to the rooftop with a serious face.",
+      "speakers": [
+        {
+          "name": "Gregorio",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas noches. Vivo en el séptimo. Hay mucho ruido.",
+          "en": "Good evening. I live on the seventh floor. There is a lot of noise."
+        },
+        {
+          "s": 1,
+          "text": "Lo siento, Don Gregorio. ¿Quiere uvas?",
+          "en": "I am sorry, Don Gregorio. Do you want grapes?"
+        },
+        {
+          "s": 0,
+          "text": "No… Bueno, sí. Estoy solo esta noche.",
+          "en": "No… Well, yes. I am alone tonight."
+        },
+        {
+          "s": 1,
+          "text": "Aquí no. Hay una silla para usted.",
+          "en": "Not here. There is a chair for you."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿En qué piso vive Don Gregorio?",
+          "qEn": "What floor does Don Gregorio live on?",
+          "options": [
+            "En el primer piso",
+            "En el séptimo",
+            "En el bajo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué problema hay?",
+          "qEn": "What problem is there?",
+          "options": [
+            "No hay luz",
+            "Mucho ruido",
+            "Hace calor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le ofrece Maite primero?",
+          "qEn": "What does Maite offer him first?",
+          "options": [
+            "Un café caliente",
+            "Uvas",
+            "Una manta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo está Don Gregorio esta noche?",
+          "qEn": "How is Don Gregorio tonight?",
+          "options": [
+            "Con Elvira",
+            "Muy feliz",
+            "Solo esta noche"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Tu casa tiene ascensor o escaleras?",
+          "model": "Tiene escaleras.",
+          "qEn": "Does your home have a lift or stairs?"
+        },
+        {
+          "q": "¿Hay mucho ruido en tu barrio el 31 de diciembre?",
+          "model": "Sí, hay petardos.",
+          "qEn": "Is there a lot of noise in your neighbourhood on 31 December?"
+        },
+        {
+          "q": "¿Celebras el año nuevo con tus vecinos?",
+          "model": "No, con mis amigos.",
+          "qEn": "Do you celebrate the new year with your neighbours?"
+        }
+      ],
+      "gaps": "Vivo en el [séptimo]. Hay mucho [ruido]. Lo siento, Don Gregorio. ¿Quiere [uvas]? No… Bueno, sí. Estoy [solo] esta noche.",
+      "glossary": [
+        {
+          "word": "ruido",
+          "meaning": "sonido fuerte que molesta",
+          "en": "noise"
+        },
+        {
+          "word": "séptimo",
+          "meaning": "número siete en orden",
+          "en": "seventh"
+        },
+        {
+          "word": "silla",
+          "meaning": "mueble para sentarse",
+          "en": "chair"
+        }
+      ]
+    },
+    {
+      "id": "deseos",
+      "title": "El lápiz rojo de Luna",
+      "place": "El muro de los deseos",
+      "context": "Luna escribe con un lápiz rojo.",
+      "contextEn": "Luna writes with a red pencil.",
+      "speakers": [
+        {
+          "name": "Luna",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Escribo tres deseos en un papel.",
+          "en": "I write three wishes on a paper."
+        },
+        {
+          "s": 0,
+          "text": "Uno: un perro. Dos: un viaje a la playa.",
+          "en": "One: a dog. Two: a trip to the beach."
+        },
+        {
+          "s": 0,
+          "text": "Tres… es un secreto.",
+          "en": "Three… it is a secret."
+        },
+        {
+          "s": 0,
+          "text": "A medianoche, quemamos el papel con el muñeco.",
+          "en": "At midnight, we burn the paper with the dummy."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos deseos escribe Luna?",
+          "qEn": "How many wishes does Luna write?",
+          "options": [
+            "Tres",
+            "Doce deseos",
+            "Uno"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es el primer deseo?",
+          "qEn": "What is the first wish?",
+          "options": [
+            "Una bicicleta",
+            "Un libro de cuentos",
+            "Un perro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Adónde quiere viajar?",
+          "qEn": "Where does she want to travel?",
+          "options": [
+            "A la playa",
+            "A la montaña",
+            "A una gran ciudad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pasa con el papel?",
+          "qEn": "What happens to the paper?",
+          "options": [
+            "Lo guardan en una caja",
+            "Lo comen",
+            "Lo queman"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué deseas para el año que viene?",
+          "model": "Deseo más tiempo libre.",
+          "qEn": "What do you wish for next year?"
+        },
+        {
+          "q": "¿Tienes un deseo secreto?",
+          "model": "Sí, pero es secreto.",
+          "qEn": "Do you have a secret wish?"
+        },
+        {
+          "q": "¿Pegas notas con deseos en la nevera o en la pared?",
+          "model": "Sí, en la nevera.",
+          "qEn": "Do you stick notes with wishes on the fridge or the wall?"
+        }
+      ],
+      "gaps": "Escribo tres [deseos] en un [papel]. Uno: un [perro]. Dos: un [viaje] a la playa.",
+      "glossary": [
+        {
+          "word": "deseos",
+          "meaning": "cosas que quieres",
+          "en": "wishes"
+        },
+        {
+          "word": "secreto",
+          "meaning": "algo que no se dice",
+          "en": "secret"
+        },
+        {
+          "word": "quemamos",
+          "meaning": "ponemos en el fuego",
+          "en": "we burn"
+        }
+      ]
+    },
+    {
+      "id": "propositos",
+      "title": "Ramiro y sus planes",
+      "place": "El depósito de agua",
+      "context": "Ramiro lee un cuaderno viejo junto al depósito.",
+      "contextEn": "Ramiro reads an old notebook next to the water tank.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mis propósitos para 2027: gimnasio, inglés y nada de azúcar.",
+          "en": "My resolutions for 2027: gym, English and no sugar."
+        },
+        {
+          "s": 1,
+          "text": "¿Son nuevos?",
+          "en": "Are they new?"
+        },
+        {
+          "s": 0,
+          "text": "No. Son los mismos desde 2009.",
+          "en": "No. They are the same since 2009."
+        },
+        {
+          "s": 1,
+          "text": "¡Ramiro! Uno solo, por favor.",
+          "en": "Ramiro! Just one, please."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué no quiere comer Ramiro?",
+          "qEn": "What does Ramiro not want to eat?",
+          "options": [
+            "Pan con mantequilla",
+            "Azúcar",
+            "Fruta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué idioma quiere aprender?",
+          "qEn": "Which language does he want to learn?",
+          "options": [
+            "Francés",
+            "Inglés",
+            "Chino mandarín"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Desde cuándo tiene esos propósitos?",
+          "qEn": "Since when has he had those resolutions?",
+          "options": [
+            "Desde 2009",
+            "Desde este año",
+            "Desde que era niño"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué propone Lupe?",
+          "qEn": "What does Lupe suggest?",
+          "options": [
+            "Diez propósitos",
+            "Ninguno",
+            "Uno solo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuál es tu propósito para el año nuevo?",
+          "model": "Quiero leer más.",
+          "qEn": "What is your resolution for the new year?"
+        },
+        {
+          "q": "¿Qué deporte quieres empezar en enero de 2027?",
+          "model": "Quiero nadar.",
+          "qEn": "What sport do you want to start in January 2027?"
+        },
+        {
+          "q": "¿Qué dulce no quieres comer en 2027?",
+          "model": "No quiero comer tantas galletas.",
+          "qEn": "What sweet do you not want to eat in 2027?"
+        }
+      ],
+      "gaps": "Mis [propósitos] para 2027: [gimnasio], [inglés] y nada de [azúcar].",
+      "glossary": [
+        {
+          "word": "propósitos",
+          "meaning": "cosas que quieres hacer en el año nuevo",
+          "en": "resolutions"
+        },
+        {
+          "word": "mismos",
+          "meaning": "iguales",
+          "en": "the same"
+        },
+        {
+          "word": "nada de",
+          "meaning": "ninguna cantidad de",
+          "en": "no … at all"
+        }
+      ]
+    },
+    {
+      "id": "perro",
+      "title": "¿Dónde está Canelo?",
+      "place": "El cuarto de la lavadora",
+      "context": "Marta busca a Canelo en la azotea.",
+      "contextEn": "Marta looks for Canelo on the rooftop.",
+      "speakers": [
+        {
+          "name": "Marta",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        },
+        {
+          "name": "Ramona",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Canelo! ¿Dónde estás?",
+          "en": "Canelo! Where are you?"
+        },
+        {
+          "s": 1,
+          "text": "¿Qué pasa, Marta?",
+          "en": "What is wrong, Marta?"
+        },
+        {
+          "s": 0,
+          "text": "Mi perro tiene miedo. Hay petardos en la calle.",
+          "en": "My dog is scared. There are bangers in the street."
+        },
+        {
+          "s": 1,
+          "text": "Mira, ahí, detrás de la lavadora.",
+          "en": "Look, there, behind the washing machine."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién es Canelo?",
+          "qEn": "Who is Canelo?",
+          "options": [
+            "Su perro",
+            "Su hijo",
+            "Su gato blanco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué tiene miedo?",
+          "qEn": "Why is he scared?",
+          "options": [
+            "Por la lluvia fuerte",
+            "Por los petardos",
+            "Por un gato"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde está el perro?",
+          "qEn": "Where is the dog?",
+          "options": [
+            "En la calle",
+            "En el ascensor",
+            "Detrás de la lavadora"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién ve al perro?",
+          "qEn": "Who sees the dog?",
+          "options": [
+            "Marta",
+            "Ramona",
+            "Un policía de la plaza"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Tu perro o tu gato tiene miedo de los petardos?",
+          "model": "Sí, mi gata tiene mucho miedo.",
+          "qEn": "Is your dog or cat afraid of firecrackers?"
+        },
+        {
+          "q": "¿Ves los fuegos artificiales de Año Nuevo en la calle?",
+          "model": "No, los veo en la tele.",
+          "qEn": "Do you watch the New Year fireworks in the street?"
+        },
+        {
+          "q": "¿Dónde se esconde un animal de tu casa cuando hay tormenta?",
+          "model": "Debajo de la cama.",
+          "qEn": "Where does an animal in your home hide when there is a storm?"
+        }
+      ],
+      "gaps": "Mi [perro] tiene [miedo]. Hay [petardos] en la [calle].",
+      "glossary": [
+        {
+          "word": "miedo",
+          "meaning": "sensación cuando algo te asusta",
+          "en": "fear"
+        },
+        {
+          "word": "petardos",
+          "meaning": "cosas que explotan con mucho ruido",
+          "en": "bangers"
+        },
+        {
+          "word": "lavadora",
+          "meaning": "máquina para lavar la ropa",
+          "en": "washing machine"
+        }
+      ]
+    },
+    {
+      "id": "ex",
+      "title": "Matías y Valeria",
+      "place": "La baranda de la plaza",
+      "context": "Matías mira a Valeria desde lejos.",
+      "contextEn": "Matías looks at Valeria from far away.",
+      "speakers": [
+        {
+          "name": "Matías",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Valeria",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Valeria. ¿Hablamos un minuto?",
+          "en": "Hi, Valeria. Can we talk for a minute?"
+        },
+        {
+          "s": 1,
+          "text": "Un minuto, Matías.",
+          "en": "One minute, Matías."
+        },
+        {
+          "s": 0,
+          "text": "Lo siento. Lo siento mucho. Antes de 2027.",
+          "en": "I am sorry. I am very sorry. Before 2027."
+        },
+        {
+          "s": 1,
+          "text": "Gracias, Matías. Yo también lo siento.",
+          "en": "Thank you. I am sorry too."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo quiere hablar Matías?",
+          "qEn": "How long does Matías want to talk?",
+          "options": [
+            "Una hora",
+            "Un minuto",
+            "Un día"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice Matías?",
+          "qEn": "What does Matías say?",
+          "options": [
+            "Te quiero mucho",
+            "Adiós",
+            "Lo siento"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Antes de qué año?",
+          "qEn": "Before which year?",
+          "options": [
+            "Antes de 2027",
+            "Antes del verano",
+            "Antes de las vacaciones"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué contesta Valeria?",
+          "qEn": "What does Valeria answer?",
+          "options": [
+            "Nunca",
+            "Adiós",
+            "Gracias"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Llamas o escribes para pedir perdón?",
+          "model": "Llamo por teléfono.",
+          "qEn": "Do you call or write to say sorry?"
+        },
+        {
+          "q": "¿A quién mandas un mensaje el 31 de diciembre?",
+          "model": "A mi hermana.",
+          "qEn": "Who do you send a message to on 31 December?"
+        },
+        {
+          "q": "¿Dices «lo siento» en tu idioma o en español?",
+          "model": "En mi idioma, es más fácil.",
+          "qEn": "Do you say «I am sorry» in your language or in Spanish?"
+        }
+      ],
+      "gaps": "Lo [siento]. Lo siento [mucho]. Antes de 2027. [Gracias], Matías. Yo [también] lo siento.",
+      "glossary": [
+        {
+          "word": "lo siento",
+          "meaning": "frase para pedir perdón",
+          "en": "I am sorry"
+        },
+        {
+          "word": "minuto",
+          "meaning": "sesenta segundos",
+          "en": "minute"
+        },
+        {
+          "word": "también",
+          "meaning": "igual, además",
+          "en": "too"
+        }
+      ]
+    },
+    {
+      "id": "husos",
+      "title": "Tres relojes",
+      "place": "La mesa larga",
+      "context": "Andrés habla por el móvil en la mesa larga.",
+      "contextEn": "Andrés talks on his phone at the long table.",
+      "speakers": [
+        {
+          "name": "Andrés",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        },
+        {
+          "name": "Diego",
+          "country": "Estados Unidos",
+          "voice": "es-US-AlonsoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Diego, hijo, ¿qué hora tienes en Sídney?",
+          "en": "Diego, son, what time is it in Sydney?"
+        },
+        {
+          "s": 1,
+          "text": "Las nueve y media de la mañana. ¡Ya estoy en 2027!",
+          "en": "Half past nine in the morning. I am already in 2027!"
+        },
+        {
+          "s": 0,
+          "text": "¿Y cómo es 2027?",
+          "en": "And what is 2027 like?"
+        },
+        {
+          "s": 1,
+          "text": "Igual. Pero con mucho sol.",
+          "en": "The same. But with lots of sun."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde vive Diego?",
+          "qEn": "Where does Diego live?",
+          "options": [
+            "En Roma",
+            "En Sídney",
+            "En Lima"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué parte del día es en Sídney?",
+          "qEn": "What part of the day is it in Sydney?",
+          "options": [
+            "La noche",
+            "La mañana",
+            "La tarde"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿En qué año está Diego?",
+          "qEn": "What year is Diego in?",
+          "options": [
+            "En 2027",
+            "Todavía en 2026",
+            "En el año 2025"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hay en Sídney?",
+          "qEn": "What is there in Sydney?",
+          "options": [
+            "Nieve",
+            "Lluvia y viento frío",
+            "Mucho sol"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A qué hora llega el año nuevo en el país de tu familia o tus amigos?",
+          "model": "En Canadá llega más tarde.",
+          "qEn": "What time does the new year arrive in the country of your family or friends?"
+        },
+        {
+          "q": "¿Hace sol a las doce de la noche en tu ciudad?",
+          "model": "No, es de noche.",
+          "qEn": "Is it sunny at midnight in your city?"
+        },
+        {
+          "q": "¿Hace frío o calor en tu ciudad la noche del treinta y uno?",
+          "model": "Hace frío.",
+          "qEn": "Is it cold or hot in your city on the night of the 31st?"
+        }
+      ],
+      "gaps": "Las [nueve] y [media] de la [mañana]. ¡Ya estoy en [2027]!",
+      "glossary": [
+        {
+          "word": "hijo",
+          "meaning": "chico de una madre o un padre",
+          "en": "son"
+        },
+        {
+          "word": "mañana",
+          "meaning": "primera parte del día",
+          "en": "morning"
+        },
+        {
+          "word": "igual",
+          "meaning": "lo mismo",
+          "en": "the same"
+        }
+      ]
+    },
+    {
+      "id": "cubo",
+      "title": "Adiós, lo malo",
+      "place": "La esquina del norte",
+      "context": "Doña Ramona va a la baranda con un cubo.",
+      "contextEn": "Doña Ramona goes to the railing with a bucket.",
+      "speakers": [
+        {
+          "name": "Ramona",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Marta",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "En mi país, tiramos agua por la ventana. Adiós, lo malo.",
+          "en": "In my country, we throw water out of the window. Goodbye, bad things."
+        },
+        {
+          "s": 1,
+          "text": "¡Doña Ramona, no! Abajo hay mucha gente.",
+          "en": "Doña Ramona, no! Below there are a lot of people."
+        },
+        {
+          "s": 0,
+          "text": "Ay, es verdad. ¿Y en la planta?",
+          "en": "Oh, that is true. And on the plant?"
+        },
+        {
+          "s": 1,
+          "text": "Sí, en la planta. Perfecto.",
+          "en": "Yes, on the plant. Perfect."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hay en el cubo?",
+          "qEn": "What is in the bucket?",
+          "options": [
+            "Uvas verdes",
+            "Agua",
+            "Lentejas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por dónde tiran el agua en su país?",
+          "qEn": "Where do they throw the water in her country?",
+          "options": [
+            "Por la ventana",
+            "Por la puerta",
+            "Por la calle mayor"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién hay abajo?",
+          "qEn": "Who is down below?",
+          "options": [
+            "Mucha gente",
+            "Un gato",
+            "Nadie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde va el agua al final?",
+          "qEn": "Where does the water go in the end?",
+          "options": [
+            "En la plaza",
+            "En el ascensor",
+            "En la planta"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cosa mala del año dices adiós?",
+          "model": "Adiós al estrés.",
+          "qEn": "Which bad thing of the year do you say goodbye to?"
+        },
+        {
+          "q": "¿Tiras agua por la ventana o haces otra cosa rara a medianoche?",
+          "model": "No, solo como uvas.",
+          "qEn": "Do you throw water out of the window or do another strange thing at midnight?"
+        },
+        {
+          "q": "¿Hay mucha gente en tu plaza en Nochevieja?",
+          "model": "Sí, muchísima.",
+          "qEn": "Are there many people in your square on New Year’s Eve?"
+        }
+      ],
+      "gaps": "¡Doña Ramona, [no]! [Abajo] hay [mucha] [gente].",
+      "glossary": [
+        {
+          "word": "planta",
+          "meaning": "ser vivo verde con hojas",
+          "en": "plant"
+        },
+        {
+          "word": "tiramos",
+          "meaning": "echamos lejos",
+          "en": "we throw"
+        },
+        {
+          "word": "abajo",
+          "meaning": "en un lugar más bajo",
+          "en": "below"
+        }
+      ]
+    },
+    {
+      "id": "campanadas",
+      "title": "En el escenario",
+      "place": "El escenario de la azotea",
+      "context": "Todos suben al escenario de la azotea.",
+      "contextEn": "Everyone goes up onto the rooftop stage.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        },
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Atención! Faltan sesenta segundos.",
+          "en": "Attention! Sixty seconds to go."
+        },
+        {
+          "s": 2,
+          "text": "Una uva con cada campanada. Doce.",
+          "en": "One grape with each chime. Twelve."
+        },
+        {
+          "s": 1,
+          "text": "Despacio, ¿eh? Sin prisa.",
+          "en": "Slowly, OK? No hurry."
+        },
+        {
+          "s": 2,
+          "text": "Sí, sin prisa, niños.",
+          "en": "Yes, no hurry, kids."
+        },
+        {
+          "s": 0,
+          "text": "¡Feliz Año Nuevo! ¡Feliz 2027!",
+          "en": "Happy New Year! Happy 2027!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos segundos faltan?",
+          "qEn": "How many seconds are left?",
+          "options": [
+            "Sesenta",
+            "Doce segundos",
+            "Diez"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas uvas se comen?",
+          "qEn": "How many grapes are eaten?",
+          "options": [
+            "Una sola uva",
+            "Doce",
+            "Cincuenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo quiere comer Doña Caridad?",
+          "qEn": "How does Doña Caridad want to eat?",
+          "options": [
+            "Despacio",
+            "Muy rápido",
+            "Con los ojos cerrados"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué año empieza?",
+          "qEn": "Which year begins?",
+          "options": [
+            "El año 2026",
+            "2027",
+            "Otra vez 1950"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Con quién comes las uvas este año?",
+          "model": "Con mi familia.",
+          "qEn": "Who do you eat the grapes with this year?"
+        },
+        {
+          "q": "¿Comes uvas en Nochevieja?",
+          "model": "No, pero quiero probar.",
+          "qEn": "Do you eat grapes on New Year’s Eve?"
+        },
+        {
+          "q": "¿Qué dices a las doce?",
+          "model": "Digo «¡Feliz Año!».",
+          "qEn": "What do you say at twelve?"
+        }
+      ],
+      "gaps": "Una [uva] con cada [campanada]. Doce. [Despacio], ¿eh? Sin [prisa].",
+      "glossary": [
+        {
+          "word": "campanada",
+          "meaning": "sonido de la campana del reloj",
+          "en": "chime"
+        },
+        {
+          "word": "faltan",
+          "meaning": "quedan para llegar",
+          "en": "there are … left"
+        },
+        {
+          "word": "despacio",
+          "meaning": "sin velocidad",
+          "en": "slowly"
+        }
+      ]
+    }
+  ]
+}
