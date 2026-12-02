@@ -39,8 +39,9 @@ export const AI_CRAWLERS = [
 /**
  * AI search agents that answer a person's question live and can recommend
  * SpanishCue with a link (owner decision 2026-11-14). They are allowed, never
- * listed in robots.txt, and counted by the per-IP page limiter like any
- * visitor. Training crawlers of the same companies stay blocked above.
+ * listed in robots.txt. When their request is proven (published IP ranges or
+ * Cloudflare's verified-bot flag, worker/ai-search-verify.ts) the per-IP page
+ * limiter skips them like Google and Bing; unproven copies stay counted. Training crawlers of the same companies stay blocked above.
  */
 export const AI_SEARCH_AGENTS = [
   "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "Claude-SearchBot", "Claude-User",
