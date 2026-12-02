@@ -1,7 +1,7 @@
 {
   "producer": "Microsoft Edge online speech via edge-tts",
   "synthetic": true,
-  "generatedAt": "2026-12-02T10:25:27.920330+00:00",
+  "generatedAt": "2026-12-02T12:23:09.950781+00:00",
   "humanListeningQA": false,
   "clips": [
     {
@@ -2705,6 +2705,20 @@
       "channels": 1,
       "peakPCM": 21470,
       "rmsPCM": 2660.48
+    },
+    {
+      "id": 551,
+      "voice": "es-MX-JorgeNeural",
+      "rate": "-10%",
+      "src": "/audio/grammar-live/551.mp3",
+      "transcriptSha256": "74f748905b5b29922af98a4ba51b847c370a09629762bd5bca5d611e1d42ad24",
+      "sha256": "73f8cdd69008d9896489d8a13f56e3acb4db6e091bd193ef968a5fcdfe8e2dd5",
+      "durationSeconds": 56.98,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "peakPCM": 28238,
+      "rmsPCM": 3275.79
     }
   ]
 }
