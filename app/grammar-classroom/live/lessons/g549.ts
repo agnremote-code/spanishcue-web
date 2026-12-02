@@ -14,6 +14,9 @@ import type { LiveLesson } from '../types';
  * Mistakes: *un mil pesos, *ciento pesos, *doscientos libras, *un millón pesos,
  * *ciento y veinte, *¿cuánto cuesta los zapatos? Instructions use tú; the Argentine
  * lines keep vos on purpose (regional pedagogy). Prices are examples, not real quotes.
+ * 2026-12-02 (owner): added a step on modern payments (Apple Pay / Google Pay, contactless
+ * NFC, QR, digital wallets, transfers, cuotas) with each country's app (Bizum, CoDi/SPEI, Nequi,
+ * Yape, Mercado Pago) and a vos dialogue in a Buenos Aires café; the voice message mentions QR.
  */
 export const lesson: LiveLesson = {
   id: 549,
@@ -125,6 +128,63 @@ export const lesson: LiveLesson = {
             { prompt: 'Pagas 800 pesos con un billete de mil. Te devuelven 200 pesos: es…', options: ['la propina.', 'el vuelto.', 'el descuento.'], answer: 1, why: 'El vuelto (o el cambio) es el dinero que te devuelven.', en: 'You pay 800 pesos with a 1,000 note. You get 200 pesos back: it is…' },
             { prompt: 'En un mercado quieres pagar menos. Preguntas:', options: ['¿Me hace un descuento?', '¿Me hace una cuenta?', '¿Me cambia la propina?'], answer: 0, why: 'Para pedir un precio más bajo: ¿Me hace un descuento?', en: 'At a market you want to pay less. You ask:' },
           ] },
+        ] },
+        { title: 'Pagos modernos: celular, QR y transferencias · Modern payments', mascot: '/brand/mascot/speaking.webp', coach: '¿Puedo pagar con QR? Can I pay by QR?', blocks: [
+          { kind: 'lead', text: 'Hoy en muchos países casi nadie saca la billetera. La gente paga **con el celular** (Apple Pay, Google Pay), **acerca la tarjeta** al lector sin meterla, **escanea un código QR** o manda el dinero **por transferencia** desde la app del banco. Cada país tiene además su app favorita: Bizum en España, Yape en Perú, Nequi en Colombia, Mercado Pago en Argentina.', en: 'Today, in many countries, hardly anyone takes out their wallet. People pay with their phone (Apple Pay, Google Pay), hold their card to the reader without inserting it, scan a QR code or send the money by bank transfer from their banking app. Each country also has its favourite app: Bizum in Spain, Yape in Peru, Nequi in Colombia, Mercado Pago in Argentina.' },
+          { kind: 'concept', tone: 'violet', label: 'PAGOS MODERNOS', question: '¿Cómo digo que pago con el celular, con QR o por transferencia?', en: 'How do I say I pay by phone, by QR or by bank transfer?', formula: ['pagar con el celular (América) · con el móvil (España)', 'pagar con QR → escanear el código', 'pagar sin contacto → acercar la tarjeta o el teléfono', 'hacer una transferencia · transferir el dinero'],
+            meaning: 'Las preposiciones son las mismas de siempre: **con** el celular, **con** Apple Pay, **con** QR, **por** transferencia. El pago **sin contacto** (con tecnología NFC) es el que haces cuando **acercas** la tarjeta, el teléfono o el reloj al lector. Para saber si puedes, preguntas: **¿Puedo pagar con QR?**, **¿Aceptan Apple Pay?**, **¿Te hago una transferencia?**',
+            examples: [
+              { es: '¿Puedo pagar [[con el celular|violet]]? Tengo [[Apple Pay|violet]].', en: 'Can I pay with my phone? I have Apple Pay.' },
+              { es: '[[Acerque la tarjeta|violet]] al lector, por favor.', en: 'Hold your card to the reader, please.' },
+              { es: 'No tengo efectivo. ¿Te hago [[una transferencia|violet]]?', en: 'I have no cash. Shall I send you a bank transfer?' },
+            ],
+            note: 'Si pagas una compra grande en partes, pagas **en cuotas**. En México se dice **a meses sin intereses** y en España, **a plazos**.' },
+          { kind: 'table', title: 'Palabras del pago digital · Digital payment words', head: ['Se dice…', 'Quiere decir…', 'Ejemplo'], rows: [
+            ['[[Apple Pay|violet]] · [[Google Pay|violet]]', 'la tarjeta guardada en el teléfono', '¿Aceptan Apple Pay?'],
+            ['[[el pago sin contacto|violet]] (NFC)', 'acercar la tarjeta o el teléfono, sin meterla', 'Acerque el teléfono, por favor.'],
+            ['[[el código QR|violet]]', 'un cuadrado que escaneas con la app para pagar', 'Escanee el QR y listo.'],
+            ['[[la billetera virtual|violet]]', 'una app donde tienes tu dinero', 'Pago con la billetera virtual.'],
+            ['[[la transferencia|violet]]', 'enviar dinero de una cuenta a otra', 'Te hago una transferencia ahora.'],
+            ['[[en cuotas|violet]] · a meses sin intereses · a plazos', 'pagar en varias partes', 'Lo pago en seis cuotas.'],
+            ['[[el datáfono|violet]] · la terminal · el posnet · el POS', 'la máquina para pagar con tarjeta', 'Le traigo el datáfono.'],
+          ], note: 'La máquina de la tarjeta cambia de nombre: **datáfono** en España y Colombia, **terminal** en México, **posnet** en Argentina, **POS** en Perú. Con un QR o una transferencia, al final dices: «Ya está, **ya te llegó el pago**».' },
+          { kind: 'table', title: 'La app de pago de cada país · Each country’s payment app', head: ['País', 'App o sistema', 'En la calle se oye…'], rows: [
+            ['España', '[[Bizum|blue]]', '«Te hago un Bizum.» · «Te lo paso por Bizum.»'],
+            ['México', '[[CoDi|blue]] · transferencias SPEI', '«Te transfiero.» · «¿Me pasas tu CLABE?»'],
+            ['Colombia', '[[Nequi|blue]] · Daviplata · Bre-B', '«¿Le paso por Nequi?» · «Le transfiero por Bre-B.»'],
+            ['Perú', '[[Yape|blue]] · Plin', '«¿Te yapeo?» · «Yapéame.»'],
+            ['Argentina', '[[Mercado Pago|blue]] · transferencia con alias', '«¿Me pasás el alias?» · «¿Puedo pagar con QR?»'],
+            ['Chile', 'transferencia bancaria · Mach', '«Te transfiero altiro.» · «Pásame tus datos.»'],
+          ], note: 'Algunas apps ya son verbos: en Perú **yapear** (pagar con Yape), en España **hacer un Bizum**. En Argentina el **alias** es un nombre fácil para tu cuenta: con el alias, cualquiera te transfiere.' },
+          { kind: 'explore', title: 'En una cafetería de Buenos Aires', setting: 'Una cafetería en Palermo, Buenos Aires. Lucía pide un café con leche y quiere pagar sin efectivo. El mozo habla de vos. (A café in Palermo, Buenos Aires. Lucía orders a white coffee and wants to pay without cash. The waiter uses vos.)', lines: [
+            { who: 'Lucía', text: 'Un café con leche y una medialuna, por favor. ¿[[Cuánto es|orange]]?', en: 'A white coffee and a croissant, please. How much is it?' },
+            { who: 'Mozo', text: 'Son [[seis mil quinientos|teal]]. ¿Cómo pagás?', en: 'It’s six thousand five hundred. How are you paying?' },
+            { who: 'Lucía', text: '¿[[Aceptan Apple Pay|violet]]? Tengo la tarjeta en el celular.', en: 'Do you take Apple Pay? I have my card on my phone.' },
+            { who: 'Mozo', text: 'Sí, claro. [[Acercá el celular|violet]] al posnet.', en: 'Sure. Hold your phone to the card machine.' },
+            { who: 'Lucía', text: 'Uy, dice «rechazada». ¿Puedo [[pagar con QR|violet]]?', en: 'Oops, it says “declined”. Can I pay by QR?' },
+            { who: 'Mozo', text: 'Sí. [[Escaneá este QR|violet]] con [[Mercado Pago|blue]]. O te paso el [[alias|blue]] y me hacés una [[transferencia|violet]].', en: 'Yes. Scan this QR with Mercado Pago. Or I give you the alias and you send me a transfer.' },
+            { who: 'Lucía', text: 'Con el QR es más rápido. Listo, ya está.', en: 'The QR is quicker. Done, that’s it.' },
+            { who: 'Mozo', text: 'Perfecto, [[ya me llegó el pago|violet]]. ¡Gracias!', en: 'Perfect, the payment has come through. Thanks!' },
+          ], notes: {
+            'Cuánto es': 'Para el total de la compra: **¿Cuánto es?**',
+            'seis mil quinientos': '6.500: **seis mil quinientos**.',
+            'Aceptan Apple Pay': 'Lucía pregunta con **¿Aceptan…?**: sirve para tarjeta, dólares, Apple Pay o QR.',
+            'Acercá el celular': 'Pago **sin contacto** (NFC): el teléfono se acerca al lector. «Acercá» es la forma de vos de «acerca».',
+            'pagar con QR': 'Pagar **con** QR: escaneas el código con la app y confirmas.',
+            'Escaneá este QR': '«Escaneá» es la forma de vos de «escanea». En España o México: «Escanea este QR».',
+            'Mercado Pago': 'La billetera virtual más usada en Argentina. También existe en México, Chile, Colombia, Perú y Uruguay.',
+            'alias': 'En Argentina, un nombre fácil para tu cuenta bancaria o virtual, por ejemplo «sol.casa.verde».',
+            'transferencia': 'Enviar dinero de una cuenta a otra: hacer **una transferencia**, pagar **por** transferencia.',
+            'ya me llegó el pago': 'Con QR o transferencia, el vendedor confirma: **ya me llegó** = ya tengo el dinero.',
+          } },
+          { kind: 'choice', title: 'Comprueba · Check', items: [
+            { prompt: 'Acercas el teléfono al lector y pagas sin meter la tarjeta. Es un pago…', options: ['sin contacto.', 'en efectivo.', 'en cuotas.'], answer: 0, why: 'Acercar la tarjeta o el teléfono (NFC) = pago sin contacto.', en: 'You hold your phone to the reader and pay without inserting the card. It is a… payment.' },
+            { prompt: 'En Lima tu amigo dice: «Te yapeo». Quiere decir…', options: ['Te pago con Yape.', 'Te pago en efectivo.', 'Te invito un café.'], answer: 0, why: 'Yapear = pagar con la app Yape.', en: 'In Lima your friend says: “Te yapeo”. It means…' },
+            { prompt: 'En Madrid quieres pagarle a un amigo con el móvil: «Te hago ___».', options: ['un Bizum', 'una cuota', 'un vuelto'], answer: 0, why: 'En España: hacer un Bizum.', en: 'In Madrid you want to pay a friend by phone.' },
+            { prompt: 'No tienes efectivo, pero el vendedor tiene un código. Preguntas:', options: ['¿Puedo pagar con QR?', '¿Puedo pagar en QR?', '¿Puedo pagar de QR?'], answer: 0, why: 'Pagar con QR, con tarjeta, con el celular.', en: 'You have no cash, but the seller has a code. You ask:' },
+            { prompt: '«Lo pago en seis cuotas» quiere decir…', options: ['Lo pago en seis partes.', 'Lo pago seis veces más caro.', 'Lo pago con seis tarjetas.'], answer: 0, why: 'En cuotas = en varias partes (en México, a meses; en España, a plazos).', en: '“Lo pago en seis cuotas” means…' },
+          ] },
+          { kind: 'teacher', text: 'Pregunta extra: «¿Cómo pagas en tu país: efectivo, tarjeta, celular, QR o transferencia? ¿Qué app usas?». Tu alumno responde con dos formas de pago y una situación para cada una.' },
         ] },
         { title: 'Monedas por país · Currencies by country', mascot: '/brand/mascot/walking.webp', coach: 'Peso, euro, sol, dólar…', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno elige tres países de la tabla y dice una frase con cada moneda: «En Perú pago con soles». Tú preguntas por el país de tu alumno y su moneda.', self: 'Elige tres países de la tabla y di una frase con cada moneda: «En Perú pago con soles». (Choose three countries and say a sentence with each currency.)' } },
@@ -257,6 +317,8 @@ export const lesson: LiveLesson = {
             { text: 'Son cuarenta y cinco euros.', answer: 'precio', why: 'Dice el total.' },
             { text: 'Quédese con el vuelto.', answer: 'pago', why: 'Deja el cambio como propina.' },
             { text: 'Quiero cambiar dólares a pesos.', answer: 'moneda', why: 'Cambia una moneda por otra.' },
+            { text: '¿Puedo pagar con QR?', answer: 'pago', why: 'Pregunta si puede pagar escaneando un código QR.' },
+            { text: 'Te hago un Bizum.', answer: 'pago', why: 'Paga con el móvil, con la app Bizum (España).' },
           ] },
           { kind: 'teacher', text: 'Pregunta extra: «¿Qué compraste esta semana y cuánto costó?». Tu alumno dice dos compras con el precio completo en la moneda de su país.' },
         ] },
@@ -331,8 +393,9 @@ export const lesson: LiveLesson = {
               { prompt: '¿Qué es «una luca»?', options: ['Un billete de cien pesos.', 'Mil pesos.', 'Un café con leche.'], answer: 1, why: '«La gente dice luca para decir mil pesos».', en: 'What is “una luca”?' },
               { prompt: '¿Cuánto pagó Lucía por la mochila?', options: ['Noventa mil pesos.', 'Ochenta mil pesos.', 'Quince mil pesos.'], answer: 1, why: 'Costaba noventa mil, pero «la pagué ochenta mil».', en: 'How much did Lucía pay for the backpack?' },
               { prompt: '¿Cómo pagó el taxi?', options: ['En efectivo.', 'Con dólares.', 'Con tarjeta.'], answer: 2, why: '«No tenían cambio, así que pagué con tarjeta».', en: 'How did she pay for the taxi?' },
+              { prompt: '¿Cómo pagó Lucía en la cafetería?', options: ['Con el celular, con un código QR.', 'En efectivo, con un billete de mil.', 'Con dólares.'], answer: 0, why: '«Pagué con el celular, con un código QR».', en: 'How did Lucía pay at the café?' },
             ],
-            transcript: 'Hola, Marta, soy Lucía. Ya estoy en Buenos Aires. Hoy cambié [[doscientos|teal]] dólares en una casa de cambio y ahora tengo muchísimos billetes. Aquí todo se cuenta en miles: un café [[cuesta|orange]] [[tres mil quinientos|teal]] pesos y el almuerzo me costó [[quince mil|teal]]. La gente dice «luca» para decir mil pesos: «son [[quince lucas|blue]]». En el mercado de San Telmo vi una mochila de cuero. Costaba [[noventa mil|teal]] pesos, pero pregunté: «¿[[Me hace un descuento|violet]] si pago [[en efectivo|violet]]?». Y la pagué [[ochenta mil|teal]]. En el taxi no tenían cambio, así que pagué [[con tarjeta|violet]]. Mañana viajo a Montevideo y allí hay otra moneda: [[el peso uruguayo|blue]]. ¡Un beso!',
+            transcript: 'Hola, Marta, soy Lucía. Ya estoy en Buenos Aires. Hoy cambié [[doscientos|teal]] dólares en una casa de cambio y ahora tengo muchísimos billetes. Aquí todo se cuenta en miles: un café [[cuesta|orange]] [[tres mil quinientos|teal]] pesos y el almuerzo me costó [[quince mil|teal]]. La gente dice «luca» para decir mil pesos: «son [[quince lucas|blue]]». En el mercado de San Telmo vi una mochila de cuero. Costaba [[noventa mil|teal]] pesos, pero pregunté: «¿[[Me hace un descuento|violet]] si pago [[en efectivo|violet]]?». Y la pagué [[ochenta mil|teal]]. En el taxi no tenían cambio, así que pagué [[con tarjeta|violet]]. Y en una cafetería ni saqué la billetera: pagué [[con el celular|violet]], con un código QR. Aquí mucha gente paga con QR o [[por transferencia|violet]]. Mañana viajo a Montevideo y allí hay otra moneda: [[el peso uruguayo|blue]]. ¡Un beso!',
             reply: { teacher: 'Tú eres Lucía. Tu alumno es Marta y responde al audio: comenta un precio, pregunta por otro y cuenta cuánto cuesta un café en su ciudad.', self: 'Responde a Lucía en voz alta como Marta: comenta un precio, pregunta por otro y di cuánto cuesta un café en tu ciudad. (Answer as Marta: react to a price, ask about another and say how much a coffee costs in your city.)' } },
         ] },
       ],
@@ -346,7 +409,7 @@ export const lesson: LiveLesson = {
           { kind: 'talk', cards: [
             { q: '¿Cuál es la moneda de tu país? ¿Qué billetes y monedas hay? · What is your country’s currency? Which notes and coins are there?', followUps: ['¿Qué billete usas más? (Which note do you use most?)', '¿Usas monedas? (Do you use coins?)'], phrases: ['La moneda de mi país es [[el…|blue]]', 'Hay billetes de [[cinco, diez, veinte…|teal]]', 'Uso mucho el billete de…'], hint: 'La moneda es… · Hay billetes de…', example: 'La moneda de mi país es la libra. Hay billetes de cinco, diez, veinte y cincuenta libras. Uso mucho el billete de diez.', next: 'Ahora, los precios.' },
             { q: '¿Cuánto cuestan estas cosas en tu ciudad: un café, un menú, el transporte? · How much are these things in your city?', followUps: ['¿Es caro o barato para ti? (Is it expensive or cheap for you?)', '¿Qué es lo más caro? (What is the most expensive thing?)'], phrases: ['Un café [[cuesta|orange]]…', 'Los billetes de metro [[cuestan|orange]]…', 'Es [[caro|orange]] / [[barato|orange]] porque…'], hint: 'Cuesta + singular · Cuestan + plural.', example: 'En mi ciudad un café cuesta tres libras con cincuenta y un menú cuesta quince libras. El transporte es caro: el billete de metro cuesta casi tres libras.', next: 'Ahora, cómo pagas.' },
-            { q: '¿Cómo pagas normalmente: en efectivo, con tarjeta, con el teléfono? · How do you usually pay?', followUps: ['¿Cuándo usas efectivo? (When do you use cash?)', '¿Dejas propina? ¿Cuánto? (Do you tip? How much?)'], phrases: ['Casi siempre pago [[con tarjeta|violet]].', 'Pago [[en efectivo|violet]] cuando…', 'Dejo [[propina|violet]] de…'], hint: 'En efectivo · con tarjeta · por transferencia.', example: 'Casi siempre pago con el teléfono. Pago en efectivo solo en el mercado. En los restaurantes dejo propina del diez por ciento.', next: 'Ahora, un mercado.' },
+            { q: '¿Cómo pagas normalmente: en efectivo, con tarjeta, con el teléfono? · How do you usually pay?', followUps: ['¿Cuándo usas efectivo? (When do you use cash?)', '¿Dejas propina? ¿Cuánto? (Do you tip? How much?)'], phrases: ['Casi siempre pago [[con tarjeta|violet]].', 'Pago [[en efectivo|violet]] cuando…', 'Pago [[con el celular|violet]] / [[con QR|violet]] / con Apple Pay.', 'Dejo [[propina|violet]] de…'], hint: 'En efectivo · con tarjeta · por transferencia.', example: 'Casi siempre pago con el teléfono. Pago en efectivo solo en el mercado. En los restaurantes dejo propina del diez por ciento.', next: 'Ahora, un mercado.' },
             { q: 'Estás en un mercado de Buenos Aires y quieres un mate de recuerdo. Pregunta el precio, pide descuento y paga. · You are at a market in Buenos Aires and want a mate as a souvenir.', followUps: ['¿Y si llevas dos? (What if you take two?)', '¿Tiene cambio de veinte mil? (Do you have change for twenty thousand?)'], phrases: ['¿[[Cuánto cuesta|orange]] este mate?', '¿[[Me hace un descuento|violet]] si pago en efectivo?', 'Aquí tiene: [[diez mil|teal]] pesos.'], hint: 'Con el vendedor: usted. ¿Me hace…? ¿Tiene…?', example: 'Buenas tardes. ¿Cuánto cuesta este mate? ¿Doce mil? Es un poco caro. ¿Me hace un descuento si pago en efectivo? Perfecto, aquí tiene diez mil pesos.', teacher: 'Haz tú de vendedor: empieza con un precio alto, usa «luca» una vez y baja el precio solo si tu alumno pide descuento.' },
           ], swap: { teacher: 'Al final, cambian los papeles: tu alumno es el vendedor, pone los precios y decide si hace descuento.', self: 'Ahora haz tú de vendedor en voz alta: di tres precios y responde a un cliente que pide descuento. (Now be the seller: say three prices and answer a customer who asks for a discount.)' } },
         ] },
@@ -398,6 +461,7 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Seis frases, sin ayuda · Six sentences, no help', items: [
             { prompt: 'El museo cuesta 100 pesos: «Cuesta ___ pesos».', options: ['cien', 'ciento', 'un ciento'], answer: 0, why: 'Justo delante del nombre: cien.', en: 'The museum costs 100 pesos.' },
             { prompt: '¿Cuánto ___ estas gafas de sol?', options: ['cuesta', 'cuestan', 'es'], answer: 1, why: 'Las gafas: plural → cuestan.', en: 'How much are these sunglasses?' },
+            { prompt: 'No tengo efectivo. ¿Puedo pagar ___ el celular?', options: ['con', 'en', 'por'], answer: 0, why: 'Con el celular, con QR, con tarjeta. Por transferencia.', en: 'I have no cash. Can I pay with my phone?' },
             { prompt: 'El coche cuesta 2.000.000 de pesos: «Cuesta dos ___ pesos».', options: ['millón de', 'millones', 'millones de'], answer: 2, why: 'Plural: millones, y con «de» delante del nombre.', en: 'The car costs 2,000,000 pesos.' },
             { prompt: 'En el mercado solo puedes pagar ___ efectivo.', options: ['con', 'en', 'por'], answer: 1, why: 'En efectivo.', en: 'At the market you can only pay in cash.' },
             { prompt: 'En Buenos Aires: «Son cinco lucas» = «Son ___ pesos».', options: ['cinco mil', 'quinientos', 'cinco millones de'], answer: 0, why: 'Una luca = mil pesos.', en: 'In Buenos Aires: “Son cinco lucas” = “It’s … pesos”.' },
