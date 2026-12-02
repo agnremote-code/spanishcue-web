@@ -17,6 +17,8 @@ permissions:
 # commit step failed (lost clips), so the repository counters may only add up to 98,000 (~8,000 margin).
 env:
   VOICE_MONTH_CAP: "98000"
+  # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
+  VOICE_RECOVER_ONLY: "1"
 
 concurrency:
   group: trainer-voice
@@ -40,11 +42,11 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: npx --yes tsx@4 scripts/generate-trainer-voice.ts
       - uses: actions/setup-python@v5
-        if: success() || failure()
+        if: (success() || failure()) && env.VOICE_RECOVER_ONLY != '1'
         with:
           python-version: "3.12"
       - name: Replace class audio with Ale's voice (lowest level first, rest of the quota)
-        if: success() || failure()
+        if: (success() || failure()) && env.VOICE_RECOVER_ONLY != '1'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: npm ci --ignore-scripts --no-audit --no-fund && python scripts/generate-ale-voice-classes.py

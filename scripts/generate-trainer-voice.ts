@@ -30,6 +30,8 @@ const MODEL = process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2";
 const LIMIT = Number(process.env.VOICE_LIMIT || 0); // 0 = everything that fits
 const BUDGET_SHARE = Number(process.env.VOICE_BUDGET_SHARE || 0.95);
 const CONCURRENCY = Number(process.env.VOICE_CONCURRENCY || 2);
+/** VOICE_RECOVER_ONLY=1: only download what the history already has, spend nothing. */
+const RECOVER_ONLY = process.env.VOICE_RECOVER_ONLY === "1";
 /** Creator plan: 100,000 characters a month; 95,000 leaves room for retries. */
 const MONTH_CAP = Number(process.env.VOICE_MONTH_CAP || 95000);
 
@@ -85,7 +87,35 @@ async function findVoice(): Promise<string> {
   return voice.voice_id;
 }
 
+/** Audio already generated for this voice (ElevenLabs history): downloading it again costs no credits.
+ *  Needs the key permission «History: Read»; without it the run says so and records normally. */
+const history = new Map<string, string>();
+async function loadHistory(voice: string) {
+  let after = "";
+  try {
+    for (let page = 0; page < 100; page++) {
+      const query = `/history?page_size=1000&voice_id=${voice}${after ? `&start_after_history_item_id=${after}` : ""}`;
+      const data = (await (await api(query)).json()) as { history: { history_item_id: string; text: string }[]; has_more: boolean; last_history_item_id: string };
+      for (const item of data.history) if (!history.has(item.text)) history.set(item.text, item.history_item_id);
+      if (!data.has_more || !data.history.length) break;
+      after = data.last_history_item_id;
+    }
+    console.log(`History: ${history.size} texts already generated can be downloaded for free.`);
+  } catch (error) {
+    console.log(`History not readable (${(error as Error).message.slice(0, 120)}): add «History: Read» to the key to recover earlier generations.`);
+  }
+}
+let recovered = 0;
+
 async function synthesize(voice: string, text: string): Promise<Buffer> {
+  const saved = history.get(text);
+  if (saved) {
+    try {
+      const audio = Buffer.from(await (await api(`/history/${saved}/audio`)).arrayBuffer());
+      if (audio.length >= 1000) { recovered += 1; return audio; }
+    } catch { /* fall through to a new generation */ }
+  }
+  if (RECOVER_ONLY) throw Object.assign(new Error(`not in history: ${text}`), { notInHistory: true });
   for (let attempt = 1; ; attempt++) {
     try {
       const response = await api(`/text-to-speech/${voice}?output_format=mp3_44100_64`, {
@@ -127,6 +157,7 @@ async function main() {
   if (!KEY) throw new Error("ELEVENLABS_API_KEY is missing (repository secret).");
   mkdirSync(OUT, { recursive: true });
   const voice = await findVoice();
+  await loadHistory(voice);
   const blank: Manifest = { voice, model: MODEL, groups: {}, clips: {} };
   const saved: Manifest | null = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : null;
   const manifest: Manifest = saved && saved.voice === voice && saved.groups ? { ...saved, model: MODEL } : blank;
@@ -138,7 +169,8 @@ async function main() {
   const todo: VoiceClipGroup[] = [];
   for (const group of groups) {
     if (manifest.groups[group.id] === groupFile(group.id) && existsSync(join(OUT, groupFile(group.id)))) continue;
-    const cost = group.texts.reduce((sum, text) => sum + text.length, 0);
+    const cost = group.texts.reduce((sum, text) => sum + (history.has(text) ? 0 : text.length), 0); // history is free
+    if (RECOVER_ONLY) { if (cost === 0) todo.push(group); continue; }
     if (cost > budget || (LIMIT && todo.length >= LIMIT)) break; // priority order: stop, never skip ahead
     budget -= cost;
     todo.push(group);
@@ -162,7 +194,7 @@ async function main() {
         const spans = buildGroup(pcms, join(OUT, file), dir);
         group.texts.forEach((text, index) => { manifest.clips[text] = [file, ...spans[index]]; });
         manifest.groups[group.id] = file;
-        manifest.characters = (manifest.characters ?? 0) + group.texts.reduce((sum, text) => sum + text.length, 0);
+        manifest.characters = (manifest.characters ?? 0) + group.texts.reduce((sum, text) => sum + (history.has(text) ? 0 : text.length), 0);
         if (++done % 25 === 0) { save(); console.log(`${done} groups…`); }
       }
     } finally {
@@ -173,7 +205,7 @@ async function main() {
     await Promise.all(Array.from({ length: CONCURRENCY }, worker));
   } finally {
     save();
-    console.log(`Generated ${done} groups. Manifest holds ${Object.keys(manifest.groups).length}/${groups.length} groups, ${Object.keys(manifest.clips).length} forms.`);
+    console.log(`Recovered ${recovered} forms from history at no cost. Generated ${done} groups. Manifest holds ${Object.keys(manifest.groups).length}/${groups.length} groups, ${Object.keys(manifest.clips).length} forms.`);
   }
 }
 
