@@ -1648,13 +1648,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/470.mp3",
       "transcriptSha256": "4b3350c4ede53b5baca9401a38732c1cf241011ab98f95fde35c5bdce6866bb8",
-      "sha256": "8261d4b93b9edc6ffcaacfd0c3f660f101558b7ba85561930e85a6fba90265c8",
-      "durationSeconds": 80.26,
+      "sha256": "3f1ef4dd08e1fbf75723d3161e741617153ec1f2d371b490aa346d6c05f9ad4e",
+      "durationSeconds": 72.53,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22936,
-      "rmsPCM": 3540.99
+      "peakPCM": 20422,
+      "rmsPCM": 3077.45
     },
     {
       "id": 471,
@@ -1662,13 +1662,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/471.mp3",
       "transcriptSha256": "b882a1b64150dfb6ad7b13661011c57d5ecf8c00e2d5d96bab098c0b53061aa6",
-      "sha256": "993553c66327e176cf02bacb554895485a545f5236da1d9cd96febe0ed358586",
-      "durationSeconds": 69.0,
+      "sha256": "2ae193407ba020882e474ccacbc7afcd740a7118437b550e7626bd6955155695",
+      "durationSeconds": 63.1,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22107,
-      "rmsPCM": 3430.38
+      "peakPCM": 20982,
+      "rmsPCM": 3312.91
     },
     {
       "id": 472,
@@ -1676,13 +1676,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/472.mp3",
       "transcriptSha256": "d423d3e086c595ead2e1b77be460b1a40f1747e0388f1508fe73ba720d81123c",
-      "sha256": "259b7af190fdd37b4180a55c07e30cf94a1e21ff938048ba899480687bae303d",
-      "durationSeconds": 74.35,
+      "sha256": "7564e7007ccc6789e1f80a8568aae6e42fc6939698d8106c235dd68361cbaf20",
+      "durationSeconds": 65.69,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23974,
-      "rmsPCM": 3479.68
+      "peakPCM": 19148,
+      "rmsPCM": 2941.43
     },
     {
       "id": 473,
@@ -1690,13 +1690,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/473.mp3",
       "transcriptSha256": "562d782b47fed2bc76e71823654fbf0f9a7b632e3cdda62ea49e150abdae8451",
-      "sha256": "64df30f939a0792d911cc59ffb955727f65bd2c71f0decbd10f1de901eed80d5",
-      "durationSeconds": 73.37,
+      "sha256": "b22ed3e734f5c09dabf17965c80456df74b58c9c24b77e5c271bab556ee57f19",
+      "durationSeconds": 73.58,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22081,
-      "rmsPCM": 3547.81
+      "peakPCM": 18631,
+      "rmsPCM": 3090.34
     },
     {
       "id": 474,
@@ -1704,13 +1704,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/474.mp3",
       "transcriptSha256": "52fea523444ad4886a7749a2fc465d907376c818ed84f5d9cd5487af7cef78c5",
-      "sha256": "f9baf117d66a4f5a1b934989d39a730d04e33ea616eddc92774aa5a064b02f15",
-      "durationSeconds": 69.77,
+      "sha256": "cb15dfe8d9d03fbfaf4603b36ed19ca7a9f02f70859c0ba72a0f5fe3641a9195",
+      "durationSeconds": 64.9,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 21877,
-      "rmsPCM": 3492.19
+      "peakPCM": 20126,
+      "rmsPCM": 3222.05
     },
     {
       "id": 476,
@@ -1718,13 +1718,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/476.mp3",
       "transcriptSha256": "f25dfdec7a2b4c915c603957228827523e05b4b07418b5d829beeae05fbf5085",
-      "sha256": "39ec3363b784ac51bec523dc3d24a339b75ae1a3ac6190e512d2cd230a7747d1",
-      "durationSeconds": 83.88,
+      "sha256": "b8fb3c525f0c625172d3ac564e5ed6d34cde77f1a011abea0d81cd2b2475d8a0",
+      "durationSeconds": 81.53,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 24228,
-      "rmsPCM": 3460.77
+      "peakPCM": 22164,
+      "rmsPCM": 3104.18
     },
     {
       "id": 477,
@@ -1732,13 +1732,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/477.mp3",
       "transcriptSha256": "514bd3c64531b210357787e898f329b59a6f2c55bbf5de01705099363ae163c7",
-      "sha256": "eca10c5196d8757807e7fd9dd9917e38fc814c3939231ee9985798f1cc5c2135",
+      "sha256": "8aa903877176de83bd975022ee5e2560efce6996d4a36e012bd71034ab81348b",
       "durationSeconds": 83.02,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 27995,
-      "rmsPCM": 3282.38
+      "peakPCM": 19843,
+      "rmsPCM": 3098.14
     },
     {
       "id": 478,
@@ -1746,13 +1746,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/478.mp3",
       "transcriptSha256": "20dafc76a526010407ee3fd5fecd9e75823f434105ed39f42fe7d93de2999507",
-      "sha256": "64b8c67feaf1410998f14cd5289c707b0b605342b2f5c57958dd254a8f8da297",
-      "durationSeconds": 78.53,
+      "sha256": "1c22f9d2ec17456260cdd9d08ada5b330ed5f0a7f14f61ad19abddf31db2614b",
+      "durationSeconds": 76.94,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 21516,
-      "rmsPCM": 3512.0
+      "peakPCM": 20266,
+      "rmsPCM": 3174.65
     },
     {
       "id": 479,
@@ -1760,13 +1760,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/479.mp3",
       "transcriptSha256": "60b96763abb825c679d2658c9bf1a602be32322186cb90a4d5865793c0447f20",
-      "sha256": "3a82bd7cbbd63231a15a1ac0fe9df8dd1712dd26541a3499c4dcb175278b9036",
-      "durationSeconds": 74.09,
+      "sha256": "160967e1ad7b16cc966c736d1745325601378cb80e9080b3290af10c59246700",
+      "durationSeconds": 78.74,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 25000,
-      "rmsPCM": 3429.79
+      "peakPCM": 18404,
+      "rmsPCM": 2982.86
     },
     {
       "id": 480,
@@ -1774,13 +1774,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-free/480.mp3",
       "transcriptSha256": "89c1f709177f9cffceed431037629151e3519f2e561fe00219386dd0c921640a",
-      "sha256": "b5d5770e986c38c3ae6399343920d34ff5832886079012603a589163121765a4",
-      "durationSeconds": 82.8,
+      "sha256": "9e6d7d3722eab031807bcf12434d3c2edf1f80ccc45d1cca1ad9ab4d8c8d837f",
+      "durationSeconds": 78.31,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23024,
-      "rmsPCM": 3432.75
+      "peakPCM": 21201,
+      "rmsPCM": 2924.0
     },
     {
       "id": 481,
@@ -1788,13 +1788,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-free/481.mp3",
       "transcriptSha256": "ab773c85ce2854b40c2180f5d9a3748b669927140c32939e9bec29df6dbb9619",
-      "sha256": "9213259d0bff0d0e73cf6abd3ed0e119de76dfdb8266fb04d5a1e19de6c809da",
-      "durationSeconds": 75.86,
+      "sha256": "b19c796fe86ec494d8091bf79e26bfed1e1fc9ba2cfcabfb5f8d52e434f7a79a",
+      "durationSeconds": 71.88,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23806,
-      "rmsPCM": 3448.24
+      "peakPCM": 20294,
+      "rmsPCM": 3015.37
     },
     {
       "id": 482,
@@ -1802,13 +1802,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/482.mp3",
       "transcriptSha256": "6c2e855cb73f0d0da590cb0cfeb621e44c6b70927dbe2915b5a80d6a9ef070c3",
-      "sha256": "c0e92c1a4491582e62cee448b95a58053bf8cb7d287aa4d2d5218abaa392532e",
-      "durationSeconds": 62.3,
+      "sha256": "82989655c6609021774ffa93986a14e4bf77037cf867a4ad0073bcb23fa454f8",
+      "durationSeconds": 56.35,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 20895,
-      "rmsPCM": 3368.22
+      "peakPCM": 20080,
+      "rmsPCM": 3213.06
     },
     {
       "id": 483,
@@ -1816,13 +1816,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/483.mp3",
       "transcriptSha256": "c0470b38bfb0e217bd8040846b3bcd66a3329fe823b82134329c7f69f181f90b",
-      "sha256": "0afe0720ff34af233aeddb28afd95bc3c5ee1fec14147743271291508df5ff60",
-      "durationSeconds": 72.5,
+      "sha256": "4fdd8693df388bdbe49e828e20e0d26369fd23b069f2e0a1a85cfdf6c0d02850",
+      "durationSeconds": 67.92,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 27620,
-      "rmsPCM": 3391.35
+      "peakPCM": 20026,
+      "rmsPCM": 3004.3
     },
     {
       "id": 484,
@@ -1830,13 +1830,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/484.mp3",
       "transcriptSha256": "0a693c6b0980d9e676cba1e6d37a5aaf8a70831496772d141a6e8fc24df99ed6",
-      "sha256": "0651b6f426d86135ceb4dde03a880e691b9d0f3df41643efa93832a01fcfedd8",
-      "durationSeconds": 66.5,
+      "sha256": "3545fdd47d833793feb48324d843f07a57cde4911b31415a81deb5a5b456c236",
+      "durationSeconds": 67.15,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23346,
-      "rmsPCM": 3582.66
+      "peakPCM": 20342,
+      "rmsPCM": 2994.94
     },
     {
       "id": 485,
@@ -1844,13 +1844,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/485.mp3",
       "transcriptSha256": "df709e6fda5a6730f647cb5dc86ef55fe90b5fe23638c6c6966c5e802c8681bd",
-      "sha256": "e97b84333662bac10cbb25101562db1e1317c9a20c9242db0bd6dfa3a1692bfe",
-      "durationSeconds": 72.43,
+      "sha256": "713ecd27ef4e8c68d7c4c1e00bfba4b3a9f905c474512962c9bb032588851ec0",
+      "durationSeconds": 67.46,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23751,
-      "rmsPCM": 3513.79
+      "peakPCM": 20009,
+      "rmsPCM": 3139.6
     },
     {
       "id": 487,
@@ -1858,13 +1858,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/487.mp3",
       "transcriptSha256": "18bfdbb11fa10dba199b4987ccf2a18d7a83387665ff492df513d45f686d1c8d",
-      "sha256": "15a77f5d767f76e11e227b3f2f3bfb93be3d46c1ff7591b08f6e7432f9de803f",
-      "durationSeconds": 71.83,
+      "sha256": "cc96075670faca1d7a74b7cb3a6096db3ae3050a443f337b7812b615a3411205",
+      "durationSeconds": 65.74,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22291,
-      "rmsPCM": 3459.13
+      "peakPCM": 20764,
+      "rmsPCM": 3049.65
     },
     {
       "id": 488,
@@ -1872,13 +1872,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/488.mp3",
       "transcriptSha256": "30625eb01da077b74769716467852503e099c3b657f10edf255555c7822caed9",
-      "sha256": "6630287c00b074375b6c29d62d62356ebfbc35857efe8e2d410121da5feaefef",
-      "durationSeconds": 77.45,
+      "sha256": "f01a2cf366d08ce477e2151150758c41e2962e4002ca4cbe043ad608cd5e4d43",
+      "durationSeconds": 74.86,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 26247,
-      "rmsPCM": 3378.64
+      "peakPCM": 21536,
+      "rmsPCM": 3063.58
     },
     {
       "id": 489,
@@ -1886,13 +1886,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/489.mp3",
       "transcriptSha256": "9b6b0f3c51e9567e9cfad3aebda4413b25dcdb449d930f05a3a539c71911783a",
-      "sha256": "188a515e2e89e184b249f2625edf441c4bd5f41e03bfe33f18b92627276bc763",
-      "durationSeconds": 76.94,
+      "sha256": "e04fa946eff37d45c205a3a16cd13ee306dc560f5ed529b7f1f2dac51fb3c275",
+      "durationSeconds": 70.99,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 32767,
-      "rmsPCM": 3363.17
+      "peakPCM": 22135,
+      "rmsPCM": 2987.12
     },
     {
       "id": 490,
@@ -1900,13 +1900,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/490.mp3",
       "transcriptSha256": "e3753e1b1a76d903e4a6abef1a5d1aeac34b5a4e6f628dd96f85b48e96be5815",
-      "sha256": "41589d197ee883c19d001cd6bd23eb968bbed9e66311ef7e3b8fe64f041cb784",
-      "durationSeconds": 79.15,
+      "sha256": "2e07abc351706d28fb783f800be3554d095908c5182d0642a8954e1939b634a7",
+      "durationSeconds": 78.38,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23086,
-      "rmsPCM": 3497.06
+      "peakPCM": 20031,
+      "rmsPCM": 3051.06
     },
     {
       "id": 491,
@@ -1914,13 +1914,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/491.mp3",
       "transcriptSha256": "30481c10b053b961314356c493d80358690e83a36abc3f9c5ec51e2edaedb94f",
-      "sha256": "e30535f2a885d78567ac7a3c2218a370600ae724711319032177df7963b8267d",
-      "durationSeconds": 65.02,
+      "sha256": "72afd395d54e855a043c35395390eea9c2c02bf20aed574ab798b0b676d21806",
+      "durationSeconds": 63.14,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22506,
-      "rmsPCM": 3493.2
+      "peakPCM": 20567,
+      "rmsPCM": 3180.13
     },
     {
       "id": 492,
@@ -1928,13 +1928,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/492.mp3",
       "transcriptSha256": "9eb45ab556f5a61dd5ed20538963496dfaed3e980f1d1d86d9c0ced71a0cc096",
-      "sha256": "da84aa5dd10ce36156e1dcdb0943d70a8cff101b16f9e152ec2fd91905d7e95c",
-      "durationSeconds": 64.63,
+      "sha256": "bbf4445092fbe005a59fb1c91374fc8f1c966425a0c3c8adbcc2610e8292216b",
+      "durationSeconds": 63.7,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 25514,
-      "rmsPCM": 3215.62
+      "peakPCM": 21338,
+      "rmsPCM": 3029.46
     },
     {
       "id": 493,
@@ -1942,13 +1942,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/493.mp3",
       "transcriptSha256": "8e09f737ba4453b5f13a236263085225ccd69e5177fe7c966981fb1aa232ed10",
-      "sha256": "708463833b74118360d2634f2d68354bb2844c37b5e5386f5b9c6d5fe0b88f09",
-      "durationSeconds": 75.26,
+      "sha256": "d1f4123c217d0e5a1ead316d88c6f360b4a31b43c7daa9f9496795a4b47f712f",
+      "durationSeconds": 74.42,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 24476,
-      "rmsPCM": 3526.08
+      "peakPCM": 21259,
+      "rmsPCM": 3119.17
     },
     {
       "id": 494,
@@ -1956,13 +1956,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/494.mp3",
       "transcriptSha256": "0d588ba4cf93e1c5b27d5916bd3b0402abd2146e3cb0cbc35fc7de4d5280d9f5",
-      "sha256": "3853d162f540a4d54aee66669ff8bf331cd03b140ca098f6a9739c708f3ebdbc",
-      "durationSeconds": 68.14,
+      "sha256": "a9c88e8de020dfa75cb859e86520772d5c6705bb12b30e5f5c5d1acfb7c2ecb6",
+      "durationSeconds": 73.49,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 24255,
-      "rmsPCM": 3574.23
+      "peakPCM": 21107,
+      "rmsPCM": 3030.88
     },
     {
       "id": 495,
@@ -1970,13 +1970,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/495.mp3",
       "transcriptSha256": "cfaf58bc879e249f3ebef656bd937482e37c8f3e6b541738bf3e3823baa5df79",
-      "sha256": "5d3be7180bf8b57a706bf8aa206d45dd18de2a25d20b27159105f30fed87eb06",
-      "durationSeconds": 74.02,
+      "sha256": "a41e34e0e407ca7f3902c73fbe0f0e5acb22b7e2ab5a80c0a02a982100af5fd0",
+      "durationSeconds": 77.3,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 26640,
-      "rmsPCM": 3407.03
+      "peakPCM": 19924,
+      "rmsPCM": 2994.29
     },
     {
       "id": 496,
@@ -1984,13 +1984,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/496.mp3",
       "transcriptSha256": "bd26d03823915da45780c64c5843f3fddb2cd318e915bc35abea373add79b329",
-      "sha256": "813612025bac554fc7820b2ae1282de41efdb8b727a9742c9707bdbc50a768fa",
-      "durationSeconds": 71.11,
+      "sha256": "3f7d628a150ada916caf5ffe22fb3449c54e28b1ccafc7ebf8d2062bf78f9e74",
+      "durationSeconds": 67.51,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23752,
-      "rmsPCM": 3361.44
+      "peakPCM": 20122,
+      "rmsPCM": 3034.24
     },
     {
       "id": 497,
@@ -1998,13 +1998,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/497.mp3",
       "transcriptSha256": "76f7bcacc243eba8f6ef562c59b160cea8a27fe8454b5938f46729f1d30609f4",
-      "sha256": "8b5569532c3a644b651892a969fc179a2d42bfeedd50fb66e6c9351ec13f8026",
-      "durationSeconds": 67.42,
+      "sha256": "7b50ed9aa75f5fa90d56a70a1c80102cc505930f068e292c2a36017f577cbb96",
+      "durationSeconds": 63.38,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22458,
-      "rmsPCM": 3454.03
+      "peakPCM": 21398,
+      "rmsPCM": 3085.67
     },
     {
       "id": 498,
@@ -2012,13 +2012,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/498.mp3",
       "transcriptSha256": "6c8ff2f56efdd67660bd10e64cb7ca2715371ce50b4315d852346da30afb8fd9",
-      "sha256": "06dd4260158f6b09f1593e8ff8bf1e6bc4155cb44ed0b674e3698907f053fa6a",
-      "durationSeconds": 87.14,
+      "sha256": "e6f2bc661631b744e69431d89e206bd56b9a707646ae59c0c2dd1d788bcb4bf6",
+      "durationSeconds": 91.51,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22891,
-      "rmsPCM": 3596.19
+      "peakPCM": 21485,
+      "rmsPCM": 3162.22
     },
     {
       "id": 499,
@@ -2026,13 +2026,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/499.mp3",
       "transcriptSha256": "7feee3d3060c94713a6148708110182afecfc2fd9cf828d479ec052b2afb2aea",
-      "sha256": "88acc0cbfe4d5c88d2b0a85057ca2458a8cc93f71c7100ce153a981d3300e9aa",
-      "durationSeconds": 68.86,
+      "sha256": "d03e3044998c4f587c9fd24e5409aaf8c347d3ac7fccd934bc2c338aac4e3def",
+      "durationSeconds": 55.7,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23353,
-      "rmsPCM": 3442.55
+      "peakPCM": 22614,
+      "rmsPCM": 3139.01
     },
     {
       "id": 500,
@@ -2040,13 +2040,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/500.mp3",
       "transcriptSha256": "68e01edbf669f69b9da4cd8f7404dd292d87fdd652b664c16bac15ec8a86de2a",
-      "sha256": "e51063656ef04c7436c53f3e48df79a2d8fa704634f222d11bf101aa40eef4c7",
-      "durationSeconds": 74.54,
+      "sha256": "4865680227c5c9047f26af973fa22a63c3b14ca97e3de32e06b37d73c551b45f",
+      "durationSeconds": 69.65,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22782,
-      "rmsPCM": 3336.77
+      "peakPCM": 20269,
+      "rmsPCM": 2978.4
     },
     {
       "id": 503,
@@ -2054,13 +2054,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/503.mp3",
       "transcriptSha256": "854765b60910270e228509b760fd7a9b172be7765a96eae11b617942f204a5db",
-      "sha256": "0c960306f480a96f17534bf6025729a236ef49527a5b80c903a78f30f3a9a4e5",
-      "durationSeconds": 67.22,
+      "sha256": "156fea896c79c7776af9adc21af4aad910edacc10fc623af073c77402b6cbc1c",
+      "durationSeconds": 64.63,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 21969,
-      "rmsPCM": 3591.01
+      "peakPCM": 19801,
+      "rmsPCM": 3215.32
     },
     {
       "id": 504,
@@ -2068,13 +2068,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/504.mp3",
       "transcriptSha256": "1c080a38d3dff1792118c9986818a5d2299c45623c7ad8b4e0ee72532a0686c0",
-      "sha256": "f484adf6330340f8745a14a5b47ba8853801f9c28398d2aa8da58fb2d4e0af3e",
-      "durationSeconds": 84.67,
+      "sha256": "8bb756143c0c2889ee59fc9a7c3cd68bb81c3cab47ecd4a58523173155a5423d",
+      "durationSeconds": 80.83,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22936,
-      "rmsPCM": 3486.12
+      "peakPCM": 21756,
+      "rmsPCM": 3112.59
     },
     {
       "id": 506,
@@ -2082,13 +2082,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/506.mp3",
       "transcriptSha256": "9f9946891936021f190a7f822928db9c4fe3260c9493002bfdcf944ba61a24c9",
-      "sha256": "a5f65a6ccf6858e78d066cbee14fb1987e75d7f53b056d479d5f675d1a6ad53a",
-      "durationSeconds": 84.48,
+      "sha256": "d4fa5e0d8c4bb0d5507f4b911f4da6ebec4fd90a277d268763e3bf690c38954b",
+      "durationSeconds": 85.9,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 25505,
-      "rmsPCM": 3307.48
+      "peakPCM": 22027,
+      "rmsPCM": 3165.78
     },
     {
       "id": 507,
@@ -2096,13 +2096,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-free/507.mp3",
       "transcriptSha256": "fb7767ce1b2692a098722c5a55b41828b3633c9f4f0c3b7fcba5ea2b6e085d2c",
-      "sha256": "213945b7b38c6102d5ae5129cfc4d6172549be7b647cdc0b0cd313006c941784",
-      "durationSeconds": 72.74,
+      "sha256": "adcd98e0b6a51d4a18b120ab4e65505207a0cf344e16f747ecdb3f98d3adc9a2",
+      "durationSeconds": 71.21,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22289,
-      "rmsPCM": 3490.08
+      "peakPCM": 21335,
+      "rmsPCM": 2996.49
     },
     {
       "id": 508,
@@ -2110,13 +2110,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/508.mp3",
       "transcriptSha256": "63375268eca292b5ab2acc41800fcf2bcbe59aeba3803d30bcf128facdf92563",
-      "sha256": "e9921e3eb2423700b84c6c7e725f6234107ffec9be09d1aa67e9b18fbfac6b4f",
-      "durationSeconds": 80.35,
+      "sha256": "3f16de3ac0671aba0a4a10da2a0e58506095dae0756aa5096fa1fe0f20512232",
+      "durationSeconds": 85.49,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 26209,
-      "rmsPCM": 3398.14
+      "peakPCM": 20904,
+      "rmsPCM": 3124.09
     },
     {
       "id": 509,
@@ -2124,13 +2124,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/509.mp3",
       "transcriptSha256": "ff774c4b76a0b95d9df8594147dd922680acfc34ebe9881d8d95a723a99e7e34",
-      "sha256": "07c4a5167d1c8437a58f37d764086f321f1f2c8a1311a91b1bf5c2f1d95037c3",
-      "durationSeconds": 71.33,
+      "sha256": "6755aeb79bc3fb7197d4909ef6e2dcc731a0f73d6b84349d3c36bf5fce89264b",
+      "durationSeconds": 70.68,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 21896,
-      "rmsPCM": 3634.57
+      "peakPCM": 20101,
+      "rmsPCM": 3287.13
     },
     {
       "id": 510,
@@ -2138,13 +2138,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/510.mp3",
       "transcriptSha256": "42bd3b8d297b8d3a5605a3cd8c3b0a17b54acf0c80cffa54df1fc7736923edf5",
-      "sha256": "4350949ca5c19ac215b7f32ca5bb4bcabcb48a3a9dd68b7f3906bf6cdc7f2408",
-      "durationSeconds": 74.26,
+      "sha256": "a39e66b321bbbb7642a5747e3e87e521ea46382a0b03c3ea31cc973cb1e444e2",
+      "durationSeconds": 76.13,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 23170,
-      "rmsPCM": 3541.6
+      "peakPCM": 21838,
+      "rmsPCM": 3324.87
     },
     {
       "id": 511,
@@ -2628,13 +2628,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/545.mp3",
       "transcriptSha256": "2061f5c8f4863cac0d7a01da1d9dfdd39c147cab53ef3566f9c7a64c6101e658",
-      "sha256": "5387455a7364903c6e7300b099252254a7a78ba72826924dde5053477d609b39",
-      "durationSeconds": 42.46,
+      "sha256": "0265702a01e900599b550c0d8bb12f70bb3650466280fb10f8934fe7938a8dab",
+      "durationSeconds": 40.75,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22841,
-      "rmsPCM": 3478.9
+      "peakPCM": 19538,
+      "rmsPCM": 3163.02
     },
     {
       "id": 546,
@@ -2642,13 +2642,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/546.mp3",
       "transcriptSha256": "e585faf3eac8ca6d83604a7025d5dd9575dad1eef62e3e6f3a302d5f5bc23ac1",
-      "sha256": "238955c322b428634fda1ddb14687d91e806ce8f0be481762bed66caab1afcce",
-      "durationSeconds": 47.28,
+      "sha256": "56d00da24a93379e9b47ecb825364979d916671eb1907bfc4ebaca390cb3cc03",
+      "durationSeconds": 39.26,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 27290,
-      "rmsPCM": 3171.12
+      "peakPCM": 20183,
+      "rmsPCM": 3142.61
     },
     {
       "id": 547,
@@ -2656,13 +2656,13 @@
       "rate": "+0%",
       "src": "/audio/grammar-live/547.mp3",
       "transcriptSha256": "87acb7bcb9deddebb521d028fe8863d73149196412e989be869240b85fd448f6",
-      "sha256": "d6ad2cfcaf2cf7922bd5c687f3ab95f53756b33a38ce336eabf9df20a7c7f55d",
-      "durationSeconds": 44.45,
+      "sha256": "fbfca695b679e020556e42d8c081fa082123c53f8c169cbdb07970a3df4f1c78",
+      "durationSeconds": 40.94,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 22390,
-      "rmsPCM": 3502.04
+      "peakPCM": 21099,
+      "rmsPCM": 3044.75
     },
     {
       "id": 548,
