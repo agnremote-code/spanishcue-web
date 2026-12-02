@@ -16,4 +16,3 @@ export function topicFor(lessonId: number, name: string) {
     .filter((tema) => tema.group === "gramatica" && tema.lessonIds.includes(lessonId) && !isPrunedPath(tema.path) && !isPrunedNoindexPath(tema.path))
     .sort((a, b) => shared(b.name) - shared(a.name) || a.lessonIds.length - b.lessonIds.length)[0];
 }
-
