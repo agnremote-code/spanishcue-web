@@ -67,7 +67,7 @@ function* files(dir) {
 
 test('no price or class count is hardcoded outside app/site-facts.ts', () => {
   const offenders = [];
-  const pattern = /US\$ ?19[.,]90|\$19[.,]90|19,90|US\$ ?150\b|\$150\b|150 ?(?:al año|\/año|\/year)|\b(?:362|345|338|369) ?(?:clases|lessons|classes)\b/;
+  const pattern = /US\$ ?19[.,]90|\$19[.,]90|19,90|US\$ ?150\b|\$150\b|150 ?(?:al año|\/año|\/year)|\b(?:363|362|345|338|370|369) ?(?:clases|lessons|classes)\b/;
   for (const dir of SCAN) for (const path of files(dir)) {
     if (path === join('app', 'site-facts.ts')) continue;
     readFileSync(path, 'utf8').split('\n').forEach((line, i) => { if (pattern.test(line)) offenders.push(`${path}:${i + 1}`); });

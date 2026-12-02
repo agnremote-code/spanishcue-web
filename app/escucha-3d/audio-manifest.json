@@ -7161,6 +7161,46 @@
    "seconds": 72.54,
    "src": "/audio/escucha-3d/suiza-b1-zurich.mp3"
   },
+  "taller/b1-esmaltes": {
+   "hash": "ed085bdae9e89f5b1541",
+   "seconds": 64.4,
+   "src": "/audio/escucha-3d/taller-b1-esmaltes.mp3"
+  },
+  "taller/b1-greda": {
+   "hash": "47a046cca0ae7bf428d6",
+   "seconds": 57.12,
+   "src": "/audio/escucha-3d/taller-b1-greda.mp3"
+  },
+  "taller/b1-horno": {
+   "hash": "d98c19f511be07d5d93b",
+   "seconds": 62.5,
+   "src": "/audio/escucha-3d/taller-b1-horno.mp3"
+  },
+  "taller/b1-mostrador": {
+   "hash": "4a01f577bdc6a9628043",
+   "seconds": 72.48,
+   "src": "/audio/escucha-3d/taller-b1-mostrador.mp3"
+  },
+  "taller/b1-oficina": {
+   "hash": "53b26c22d7e37d982a23",
+   "seconds": 68.48,
+   "src": "/audio/escucha-3d/taller-b1-oficina.mp3"
+  },
+  "taller/b1-patio": {
+   "hash": "e3056851ad1ac21af618",
+   "seconds": 69.6,
+   "src": "/audio/escucha-3d/taller-b1-patio.mp3"
+  },
+  "taller/b1-secadero": {
+   "hash": "3408b9c554b8db3cfd7e",
+   "seconds": 45.48,
+   "src": "/audio/escucha-3d/taller-b1-secadero.mp3"
+  },
+  "taller/b1-torno": {
+   "hash": "4da8f29edc68121790ee",
+   "seconds": 64.11,
+   "src": "/audio/escucha-3d/taller-b1-torno.mp3"
+  },
   "tatuajes/a0-abuela": {
    "hash": "4e10aa4f396ce9461ce1",
    "seconds": 29.92,
