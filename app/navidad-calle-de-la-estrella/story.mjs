@@ -243,7 +243,7 @@ export const WISHES = [
   'Gracias por este 2026',
   '¡Llega 2027!',
   'Una profesora: «Que en 2027 nadie tenga miedo de equivocarse en voz alta».',
-  'Un estudiante: «Este año pedí un café en español sin mirar el móvil».',
+  'Un estudiante: «Este año he pedido un café en español sin mirar el móvil».',
   'Una estudiante: «Que 2027 me traiga una conversación larga con mi abuela, en su idioma».',
   'Un profesor: «Gracias por cada pregunta que me hizo pensar».',
   'Una estudiante: «Mi deseo: soñar una noche en español».',
