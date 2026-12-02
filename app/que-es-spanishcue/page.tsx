@@ -30,7 +30,7 @@ const answer = `SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummar
 
 const facts: { label: string; value: string }[] = [
   { label: "Qué es", value: "Una biblioteca de clases de español completas, interactivas y listas para compartir en pantalla o proyectar." },
-  { label: "Para quién", value: "Profesores de ELE, tutores online (Zoom, Google Meet, Teams, Preply, italki) y academias de español. No es una app para que el alumno estudie solo." },
+  { label: "Para quién", value: "La biblioteca está pensada para profesores de ELE, tutores online y academias. Los alumnos también pueden seguir el curso de Autoestudio entre clases." },
   { label: "Cuántas clases", value: `${catalogSummary.total} clases: ${catalogSummary.grammar} de gramática por uso y ${catalogSummary.conversation} de conversación, más escucha, fonética y vocabulario.` },
   { label: "Mundos 3D", value: `${WORLDS_3D} mundos 3D donde el alumno recorre una escena (un hospital, una boda, un vuelo cancelado, ciudades de distintos países) y habla para resolver algo. Cada mundo tiene modo Conversación y modo Comprensión auditiva.` },
   { label: "Niveles", value: "A1, A2, B1, B2, C1 y C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia. Las tablas de conjugación incluyen las formas del voseo." },
@@ -41,7 +41,7 @@ const facts: { label: string; value: string }[] = [
 ];
 
 const notWhat = [
-  "No es una app para aprender solo tipo Duolingo: la usa el profesor en clase (y desde ahí puede mandar tareas a sus alumnos).",
+  "La biblioteca principal sirve para dar clase. Para practicar por cuenta propia, Autoestudio organiza el trabajo por nivel y por semana.",
   "No es un banco de fichas sueltas: cada clase trae la secuencia completa, de la presentación al cierre oral.",
   "No tiene relación con ProfeDeELE, Lesson Here ni otros sitios de material ELE; es un proyecto independiente.",
 ];
@@ -99,6 +99,8 @@ export default function QueEsSpanishCuePage() {
             <div className={styles.panel}>
               <ul>
                 <li><Link className={styles.textLink} href="/clase-gratis">Una clase completa gratis</Link> para darla hoy con un alumno.</li>
+                <li><Link className={styles.textLink} href="/academias">SpanishCue para academias</Link> si varios profesores van a usar los materiales.</li>
+                <li><Link className={styles.textLink} href="/autoestudio">Curso de autoestudio de A1 a C2</Link> para practicar español entre clases.</li>
                 <li><Link className={styles.textLink} href="/clases-de-espanol-en-3d">Clases de español en 3D</Link>: qué son y cómo se usan.</li>
                 <li><Link className={styles.textLink} href="/mejor-material-para-profesores-de-ele">Qué material ELE elegir</Link> según cómo das clase.</li>
                 <li><Link className={styles.textLink} href={MATERIAL_ELE_PATH}>Material ELE gratis</Link> y <Link className={styles.textLink} href={FICHAS_GRATIS_PATH}>fichas completas con soluciones</Link>.</li>

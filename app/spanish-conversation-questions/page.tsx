@@ -12,9 +12,9 @@ import { conversationQuestionsExtra } from "../growth/conversation-page-extras";
 import styles from "../growth/growth.module.css";
 
 const total = conversationQuestions.length;
-const title = `${total} Spanish Conversation Questions by Level (A1–C2)`;
+const title = `${total} Spanish Conversation Questions With Answers (A1–C2)`;
 const description =
-  `${total} Spanish conversation questions graded from A1 to C2, in the tú form with an English gloss, plus a model answer and a follow-up for each level.`;
+  `Practice with ${total} Spanish conversation questions from A1 to C2. Each has an English translation and a sample answer in Spanish. Filter by level or topic.`;
 
 export const metadata: Metadata = {
   title,
@@ -48,10 +48,11 @@ export default function ConversationQuestionsPage() {
           />
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Question bank · A1–C2</p>
-            <h1 className={styles.title}>{total} Spanish Conversation Questions by Level, From A1 to C2</h1>
+            <h1 className={styles.title}>{total} Spanish Conversation Questions With Sample Answers, A1 to C2</h1>
             <p className={styles.lead}>
-              Graded questions in the tú form, each with an English gloss for teachers. Beginners get concrete questions about routines and preferences;
-              advanced learners get hypotheses, nuance and language itself. Filter by level and topic, then copy the question into your lesson.
+              Pick a level or topic, ask the question in Spanish, then open a sample answer for comparison.
+              Each prompt includes an English translation. For a longer exchange, try the{" "}
+              <a className={styles.textLink} href="#model-answers">follow-up questions for each level</a>.
             </p>
             <ul className={styles.levelStrip} aria-label="Jump to a level">
               {conversationLevels.map((level) => (
@@ -91,7 +92,7 @@ export default function ConversationQuestionsPage() {
 
           <CtaBand
             title="Questions start the conversation. A visual world keeps it going."
-            copy="SpanishCue conversation lessons give learners scenarios, decisions and consequences to talk about, with authored versions for each level. Two of them are free."
+            copy="Give your learners a reason to keep talking. Open the free Mexico lesson and use the places on the map to ask where they would go and why."
             primary={{ href: "/mexico", label: "Open a free conversation lesson" }}
             secondary={{ href: CONVERSATION_HUB_PATH, label: "Browse activities by level" }}
           />

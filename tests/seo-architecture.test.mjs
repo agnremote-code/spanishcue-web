@@ -185,11 +185,13 @@ test("the question bank is large, graded, unique and tagged with known topics", 
   assert.ok(questions.length >= 150, `only ${questions.length} questions`);
   assert.equal(new Set(questions.map((question) => question.id)).size, questions.length);
   assert.equal(new Set(questions.map((question) => question.es)).size, questions.length, "duplicate Spanish questions");
+  assert.equal(new Set(questions.map((question) => question.answerEs)).size, questions.length, "each prompt has its own model answer");
   const topics = new Set(mod.questionTopics.map((topic) => topic.slug));
   for (const question of questions) {
     assert.ok(topics.has(question.topic), question.id);
     assert.ok(/[?.!]$/.test(question.es.trim()), question.es);
     assert.ok(question.en.trim().length > 10, question.id);
+    assert.ok(question.answerEs.trim().length > 10 && question.answerEs !== question.es, question.id);
     assert.doesNotMatch(question.es, /\b(?:vos|tenés|querés|podés|sos)\b/i, question.es);
   }
   for (const code of ["A1", "A2", "B1", "B2", "C1", "C2"]) assert.ok(mod.questionCountByLevel[code] >= 20, `${code}: ${mod.questionCountByLevel[code]}`);

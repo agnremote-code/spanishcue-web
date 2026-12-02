@@ -2,6 +2,11 @@ export type GuideSection = {
   heading: string;
   paragraphs?: string[];
   bullets?: string[];
+  table?: {
+    caption: string;
+    columns: string[];
+    rows: { label: string; source: string; cells: string[] }[];
+  };
 };
 
 export type GuidePillar = "teach-spanish" | "tutor-business";

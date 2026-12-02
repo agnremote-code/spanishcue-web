@@ -64,6 +64,10 @@ export default function QuestionBank({ questions, levels, topics }: Props) {
                   <small>{item.code} · {topicLabel.get(question.topic)}</small>
                   <b lang="es">{question.es}</b>
                   <span>{question.en}</span>
+                  <details className={styles.sampleAnswer}>
+                    <summary>Sample answer</summary>
+                    <p lang="es">{question.answerEs}</p>
+                  </details>
                   <button type="button" className={styles.copyButton} onClick={() => copy(question)} aria-label={`Copy the Spanish question: ${question.es}`}>
                     {copied === question.id ? "Copied" : "Copy question"}
                   </button>

@@ -137,6 +137,22 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <section key={section.heading}>
                 <h2>{section.heading}</h2>
                 {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                {section.table && (
+                  <div className={styles.tableWrap}>
+                    <table>
+                      <caption>{section.table.caption}</caption>
+                      <thead><tr>{section.table.columns.map(column => <th key={column} scope="col">{column}</th>)}</tr></thead>
+                      <tbody>
+                        {section.table.rows.map(row => (
+                          <tr key={row.label}>
+                            <th scope="row"><a href={row.source}>{row.label}</a></th>
+                            {row.cells.map((cell, index) => <td key={index}>{cell}</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets?.length ? (
                   <ul>
                     {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
