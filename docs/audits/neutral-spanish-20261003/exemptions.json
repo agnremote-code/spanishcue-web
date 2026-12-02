@@ -13556,6 +13556,36 @@
       "reason": "Clase de monedas por país (G249): el paso de Argentina y el mercado de San Telmo enseñan a reconocer el voseo rioplatense en compras reales; el alumno sigue hablando con tú o usted."
     },
     {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Una cafetería en Palermo, Buenos Aires. Lucía pide un café con leche y quiere pagar sin efectivo. El mozo habla de vos. (A café in Palermo, Buenos Aires. Lucía orders a white coffee and wants to pay without cash. The waiter uses vos.)",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Son [[seis mil quinientos|teal]]. ¿Cómo pagás?",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Sí. [[Escaneá este QR|violet]] con [[Mercado Pago|blue]]. O te paso el [[alias|blue]] y me hacés una [[transferencia|violet]].",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Pago **sin contacto** (NFC): el teléfono se acerca al lector. «Acercá» es la forma de vos de «acerca».",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "«Escaneá» es la forma de vos de «escanea». En España o México: «Escanea este QR».",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
       "path": "app/clase-de-nivelacion/content.mjs",
       "text": "Se usa **vos**: «vos **tenés**», «vos **querés**», «vos **sos**».",
       "category": "regional-pedagogy",

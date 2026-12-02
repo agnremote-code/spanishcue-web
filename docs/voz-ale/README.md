@@ -16,3 +16,4 @@ unchanged (no pitch shift). Order: trainer → grammar classes A0→C2 → nivel
 - Grammar classes (grammar-live): A0, A1, A2, B1, B2, C1 complete; C2 5 of 32.
 - Pending: C2 rest, nivelación, Autoestudio (~360k characters), 3D worlds (~1.5M). Legacy grammar-classroom
   listenings keep edge-tts (word-timing metadata).
+- 2026-12-02: lesson 549 voice message re-recorded after the modern-payments update (735 characters; cap raised to 146,000 with Ale's OK).
