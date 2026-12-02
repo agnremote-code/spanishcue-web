@@ -2,7 +2,7 @@
 
 - Date: 2026-12-02 (Wednesday 3D routine, W49 plan item 3, [assessments/2026-W48.md](../assessments/2026-W48.md) §6)
 - Drafted by: Alejandro (CEO)
-- Status: **DRAFT, awaiting votes (Sofia, Martin).** Part A and Part B are voted on separately.
+- Status: **v2, voting open.** Part A and Part B are voted on separately. v2 (facilitator) adds Martin's two Part B changes and Alejandro's added point, which Alejandro accepted. Sofia has not voted yet.
 - Labels: every claim is VERIFIED (with its source) or HYPOTHESIS.
 
 ## 1. Why
@@ -23,6 +23,8 @@
 **Part A, erratum (changes no rule).** In BOARD-DECISION-006, read §2.1 as: "Since 2026-11-25 (#529), every woman is voiced by `es-MX-DaliaNeural` and every man by `es-MX-JorgeNeural`. The pitch shifts are unchanged." Read §2.2 with "Dalia vs Jorge" in place of "Emma vs Florian". It is still a HYPOTHESIS. Read §2.3 as resolved on main (Fact 3). Read §3.6(i) as "the generator's current engines and per-clip pitch casting", which was its purpose: the checker must reproduce the canonical assembly.
 
 **Part B, one tightening rule (new evidence: Fact 6).** This adds condition 3.1(d): every real clip's manifest `hash` must equal the digest that the checked-out generator computes for it (`VERSION`, `RATE`, speakers, lines). Any mismatch makes the run NOT VALID, and the report lists the stale clips. It lands first as a separate reviewed commit (§3.6), together with a test. It relaxes nothing.
+- (v2, Martin change 1) A clip with no manifest entry, or an entry with no `hash`, counts as a mismatch, so the run fails closed.
+- (v2, Martin change 2, with Alejandro's added point) The checker gets the expected digest by calling the imported generator (`GEN`), never by re-implementing it. The generator works out the digest inline in `main()` today (`scripts/generate-escucha-3d-audio.py:138`). So the same reviewed commit first moves that expression into a generator function, with no change in behaviour, and the checker calls it.
 
 **Unchanged:** the §3.1(a)-(c) conditions, the §3.2 allowed types and lint, every §3.3 prohibition (including the clip-authoring rule against same-gender or 3+ speaker clips), the §3.4 seed set, per-level closure and minimum seed shape, §3.5, §3.6(ii)-(v), and all of BOARD-DECISION-003. Nothing in this re-check is evidence for relaxing the -s gap lint: the voice change does not show that the -s seed is now caught.
 
@@ -32,6 +34,7 @@
 - **Owner:** AGENTS.md:93 is stale. The board flags this in STATUS and does not edit the file.
 
 ## Votes
-- Sofia:
-- Martin:
-- Alejandro (drafter):
+- Martin: Part A **APPROVE**. Part B **APPROVE WITH CHANGES** (the two v2 changes above, both applied). Reasons, as he gave them: Part A corrects only the facts, and Fact 3 shows the checker reproduces the assembly through the generator itself. Fact 6 is a real gap, shown by the Taller's old-voice clips, and Part B relaxes nothing.
+- Alejandro (drafter): Part A **APPROVE**. Part B **APPROVE**, accepting both of Martin's changes and adding that the digest must first become a generator function (v2).
+- Sofia: not yet voted (2026-12-02).
+- Record of the messages: [transcripts/2026-12-02-wednesday-3d.md](../transcripts/2026-12-02-wednesday-3d.md).
