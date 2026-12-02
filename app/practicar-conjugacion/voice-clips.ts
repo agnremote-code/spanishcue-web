@@ -3,14 +3,14 @@
  *
  * The clip list is derived from the public conjugation engine and shared by the generator
  * (scripts/generate-trainer-voice.ts), the trainer (spokenText) and the tests. The clips themselves
- * never enter the bundle: the trainer fetches /audio/entrenador/manifest.json (text → file) once and
+ * never enter the bundle: the trainer fetches /datos/entrenador-voz.json (text → [file, start, end]) once and
  * falls back to the browser's own voice for any form without a clip.
  */
 import { FREE_VERBS } from "./drill";
 import { PRONOUNS, PRACTICE_TENSES, answerPrefixOf, answersFor, isNonPersonal, pronounLabel, validPronoun, type Card, type PracticeTense } from "./srs";
 
 export const VOICE_CLIP_DIR = "/audio/entrenador";
-export const VOICE_MANIFEST_PATH = `${VOICE_CLIP_DIR}/manifest.json`;
+export const VOICE_MANIFEST_PATH = "/datos/entrenador-voz.json"; // outside /audio: that folder holds MP3s only
 
 /** The exact words the trainer reads aloud for a card («vos hablás», «ellos no hablen»). */
 export function spokenText(card: Card, answer: string) {
@@ -20,7 +20,7 @@ export function spokenText(card: Card, answer: string) {
 }
 
 /** Generation priority: what free users hear first, then the most taught PRO tenses. */
-/** Month 1 (Ale, 2026-12-02): basic levels first, so only the A1–A2 tenses; the rest of the quota goes to A0–A1 classes. */
+/** Month 1 (Ale, 2026-12-02): basic levels first, so only the A1–A2 tenses; the rest of the quota goes to grammar classes. */
 export const VOICE_TENSE_PRIORITY: PracticeTense[] = ["presente", "indefinido", "imperfecto", "futuro", "perfecto"];
 /** Next in line when there is more quota (B1+). */
 export const VOICE_TENSE_LATER: PracticeTense[] = [

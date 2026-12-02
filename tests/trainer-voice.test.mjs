@@ -20,7 +20,7 @@ test('the clip list covers the free trainer first, vos included, without duplica
 
 test('every manifest entry points to a recorded MP3 of a known text, served as free audio', () => {
   // The folder appears with the first recorded clips (an empty audio folder would fail the access audit).
-  const path = 'public/audio/entrenador/manifest.json';
+  const path = 'public/datos/entrenador-voz.json';
   const manifest = existsSync(path) ? JSON.parse(read(path)) : { groups: {}, clips: {} };
   const known = new Set(m.voiceClipTexts());
   for (const [text, [file, start, end]] of Object.entries(manifest.clips)) {

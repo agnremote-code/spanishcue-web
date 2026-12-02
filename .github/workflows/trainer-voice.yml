@@ -2,12 +2,12 @@ name: Trainer voice (ElevenLabs)
 
 # Records Ale's cloned voice: trainer forms (scripts/generate-trainer-voice.ts), then class audio lowest level
 # first (scripts/generate-ale-voice-classes.py) until the month's characters run out.
-# Runs only when public/audio/entrenador/RUN changes on a claude/voz-ale-* branch, so a normal PR never
+# Runs only when docs/voz-ale/RUN changes on a claude/voz-ale-* branch, so a normal PR never
 # spends ElevenLabs characters. Re-runs skip clips already recorded.
 on:
   push:
     branches: ["claude/voz-ale-*"]
-    paths: ["public/audio/entrenador/RUN"]
+    paths: ["docs/voz-ale/RUN"]
   workflow_dispatch:
 
 permissions:
@@ -60,6 +60,7 @@ jobs:
           if-no-files-found: ignore
           path: |
             public/audio/entrenador
+            public/datos/entrenador-voz.json
             public/audio/grammar-live
             public/audio/grammar-free
             public/audio/nivelacion
@@ -74,7 +75,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           mkdir -p docs/voz-ale
-          git add -A public/audio app/clase-de-nivelacion app/grammar-classroom/live/audio scripts/autoestudio-audio-state.json docs
+          git add -A public/audio public/datos/entrenador-voz.json app/clase-de-nivelacion app/grammar-classroom/live/audio scripts/autoestudio-audio-state.json docs
           if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
           git commit -m "Record Ale's voice clips"
           git pull --rebase origin ${GITHUB_REF_NAME}

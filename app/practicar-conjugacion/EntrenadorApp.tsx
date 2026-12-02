@@ -51,7 +51,7 @@ function saveState(state: TrainerState) {
   try { window.localStorage.setItem(STORAGE_KEY_V2, JSON.stringify(state)); } catch { /* private mode: progress lives for this visit */ }
 }
 
-/** Ale's recorded clips (public/audio/entrenador/manifest.json, text → [file, start, end]), fetched once per visit. */
+/** Ale's recorded clips (public/datos/entrenador-voz.json, text → [file, start, end]), fetched once per visit. */
 const VOICE_DIR = "/audio/entrenador";
 let voiceClips: Record<string, [string, number, number]> | null = null;
 let voiceClipsRequested = false;
@@ -59,7 +59,7 @@ let voicePlayer: HTMLAudioElement | null = null;
 function loadVoiceClips() {
   if (voiceClipsRequested || typeof window === "undefined") return;
   voiceClipsRequested = true;
-  fetch(`${VOICE_DIR}/manifest.json`)
+  fetch("/datos/entrenador-voz.json")
     .then((response) => (response.ok ? response.json() : null))
     .then((data) => { voiceClips = (data as { clips?: Record<string, [string, number, number]> } | null)?.clips ?? null; })
     .catch(() => { voiceClips = null; });

@@ -68,7 +68,7 @@ def remaining_budget():
     except RuntimeError as error:
         if 'HTTP 401' not in str(error):
             raise
-    trainer = json.loads((ROOT / 'public/audio/entrenador/manifest.json').read_text())
+    trainer = json.loads((ROOT / 'public/datos/entrenador-voz.json').read_text())
     month = time.strftime('%Y-%m')
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
     used = (trainer.get('characters', 0) if trainer.get('month') == month else 0) + (ledger.get('characters', 0) if ledger.get('month') == month else 0)

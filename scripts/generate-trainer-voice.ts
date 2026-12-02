@@ -1,6 +1,6 @@
 /**
  * Generates Ale's cloned voice (ElevenLabs) for the conjugation trainer as static MP3s in
- * public/audio/entrenador, plus manifest.json. Runs in GitHub Actions
+ * public/audio/entrenador, plus public/datos/entrenador-voz.json. Runs in GitHub Actions
  * (.github/workflows/trainer-voice.yml) with the ELEVENLABS_API_KEY repository secret; needs ffmpeg.
  *
  * One MP3 per verb and tense (about 1,300 files instead of 7,800 static assets): each form is
@@ -22,7 +22,7 @@ import { voiceClipGroups, type VoiceClipGroup } from "../app/practicar-conjugaci
 const HERE = fileURLToPath(import.meta.url);
 const ROOT = join(dirname(HERE), "..");
 const OUT = join(ROOT, "public/audio/entrenador");
-const MANIFEST = join(OUT, "manifest.json");
+const MANIFEST = join(ROOT, "public/datos/entrenador-voz.json"); // /audio holds MP3s only
 const API = "https://api.elevenlabs.io/v1";
 const KEY = process.env.ELEVENLABS_API_KEY ?? "";
 const VOICE_NAME = process.env.ELEVENLABS_VOICE_NAME || "Ale SpanishCue";
