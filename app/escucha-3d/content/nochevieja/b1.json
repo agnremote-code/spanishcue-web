@@ -205,7 +205,7 @@
         },
         {
           "q": "¿Qué tienda o comercio de tu barrio te ha salvado alguna vez en una emergencia?",
-          "model": "La farmacia de guardia de mi calle me salvó una noche de fiebre."
+          "model": "Una noche de fiebre, la farmacia de guardia de mi calle me salvó."
         },
         {
           "q": "¿Cómo te organizas cuando te toca preparar una cena para muchísimos invitados?",
