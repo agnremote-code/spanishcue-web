@@ -12,6 +12,7 @@ import { createPortal } from "react-dom";
 import { verbPath } from "../conjugacion/verbos";
 import { VERB_GLOSS } from "./copy";
 import { THEORY } from "./theory";
+import { spokenText } from "./voice-clips";
 import { promoWeekActive } from "../promo-config";
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_PERCENT } from "../promo-config";
 import { TRAINER_ACCESS_PATH, TRAINER_PATH, theoryRows, type Mood } from "./drill";
@@ -50,8 +51,22 @@ function saveState(state: TrainerState) {
   try { window.localStorage.setItem(STORAGE_KEY_V2, JSON.stringify(state)); } catch { /* private mode: progress lives for this visit */ }
 }
 
-/** Reads the form aloud with a Spanish voice of the chosen variant (the browser's own voices). */
-function speak(text: string, dialect: Dialect) {
+/** Ale's recorded clips (public/audio/entrenador/manifest.json, text → [file, start, end]), fetched once per visit. */
+const VOICE_DIR = "/audio/entrenador";
+let voiceClips: Record<string, [string, number, number]> | null = null;
+let voiceClipsRequested = false;
+let voicePlayer: HTMLAudioElement | null = null;
+function loadVoiceClips() {
+  if (voiceClipsRequested || typeof window === "undefined") return;
+  voiceClipsRequested = true;
+  fetch(`${VOICE_DIR}/manifest.json`)
+    .then((response) => (response.ok ? response.json() : null))
+    .then((data) => { voiceClips = (data as { clips?: Record<string, [string, number, number]> } | null)?.clips ?? null; })
+    .catch(() => { voiceClips = null; });
+}
+
+/** The browser's own Spanish voice of the chosen variant: fallback for forms without a recorded clip. */
+function speakWithBrowser(text: string, dialect: Dialect) {
   if (!hasSpeechSynthesis() || !text) return;
   const synth = window.speechSynthesis;
   synth.cancel();
@@ -65,15 +80,26 @@ function speak(text: string, dialect: Dialect) {
   synth.speak(utterance);
 }
 
+/** Reads the form aloud: Ale's recording when there is one (looked up synchronously so iOS keeps the tap), else the browser voice. */
+function speak(text: string, dialect: Dialect) {
+  if (!text) return;
+  const clip = voiceClips?.[text];
+  if (!clip || typeof Audio === "undefined") { speakWithBrowser(text, dialect); return; }
+  if (hasSpeechSynthesis()) window.speechSynthesis.cancel();
+  voicePlayer?.pause();
+  // One MP3 per verb and tense; the media fragment plays just this form.
+  const [file, start, end] = clip;
+  const player = new Audio(`${VOICE_DIR}/${file}#t=${start},${end}`);
+  voicePlayer = player;
+  player.play().catch(() => { if (voicePlayer === player) speakWithBrowser(text, dialect); });
+}
+
 const tenseLabel = (tense: PracticeTense) => PRACTICE_TENSE.get(tense)!.label;
 const moodOf = (tense: PracticeTense) => PRACTICE_TENSE.get(tense)!.mood;
 const STATUS_LABEL: Record<LearningStatus, string> = { new: "Nueva", learning: "Aprendiendo", difficult: "Difícil", mastered: "Dominada" };
 const SOURCE_LABEL: Record<Pick["source"], string> = { due: "Repaso", difficult: "Para reforzar", new: "Nueva", review: "Repaso extra" };
 const fullAnswer = (card: Card, answer: string) => `${answerPrefixOf(card.tense) ? `${answerPrefixOf(card.tense)} ` : ""}${answer}`;
-const spoken = (card: Card, answer: string) => {
-  const pronoun = card.pronoun === "-" ? "" : pronounLabel(card.tense, card.pronoun).split(" / ")[0];
-  return `${pronoun} ${fullAnswer(card, answer)}`.trim();
-};
+const spoken = spokenText;
 
 export default function EntrenadorApp() {
   const [state, setState] = useState<TrainerState>(emptyState);
@@ -101,6 +127,7 @@ export default function EntrenadorApp() {
     stateRef.current = saved;
     setSettings(sanitizeSettings(wanted, false).settings);
     setReady(true);
+    loadVoiceClips();
     fetch(TRAINER_ACCESS_PATH, { credentials: "same-origin" })
       .then((response) => (response.ok ? (response.json() as Promise<{ pro?: boolean; via?: "pro" | "pase" | "free" }>) : null))
       .then((data) => {
