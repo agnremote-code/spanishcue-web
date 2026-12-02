@@ -49,7 +49,10 @@ jobs:
           npm run build
           npm run validate:artifact
       - name: Rewrite build config for staging
-        run: node scripts/prepare-staging-worker-config.mjs dist/server/wrangler.json
+        run: |
+          node scripts/prepare-staging-worker-config.mjs dist/server/wrangler.json
+          # Preview URLs answer only at <alias>-spanishcue-staging.*.workers.dev; the live staging URL is unchanged.
+          node -e 'const f="dist/server/wrangler.json";const fs=require("fs");const c=JSON.parse(fs.readFileSync(f,"utf8"));c.preview_urls=true;fs.writeFileSync(f,JSON.stringify(c,null,2));'
       - name: Upload preview version (no deploy)
         run: |
           npx wrangler versions upload --config dist/server/wrangler.json --preview-alias "$ALIAS" --tag "${GITHUB_SHA:0:12}" --message "preview ${GITHUB_REF_NAME} ${GITHUB_SHA}" | tee upload.log
