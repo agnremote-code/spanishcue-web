@@ -44,3 +44,10 @@ test('the hub is in the sitemap, the expression pages are noindex (lote N3), all
  assert.ok(m.isEdgeCacheablePath('/indicativo-o-subjuntivo')&&m.isEdgeCacheablePath('/indicativo-o-subjuntivo/ojala'));
  assert.equal(m.mixedItems().length,12);
 });
+
+test('title test batch: 15 expressions get a doubt-shaped title and the answer first; the rest keep the old copy',()=>{
+ assert.equal(m.MODO_TITLE_TEST.size,15);
+ for(const slug of m.MODO_TITLE_TEST){const e=m.expresiones.find(x=>x.slug===slug);assert.ok(e,slug);const p=m.modoPage(e);
+  assert.match(p.title,/\?/,p.title);assert.match(p.description,e.mood==='depende'?/Depende\./:/\? Sí\./,p.description);}
+ const control=m.expresiones.find(x=>!m.MODO_TITLE_TEST.has(x.slug));assert.doesNotMatch(m.modoPage(control).title,/\?.*Regla y ejemplos|lleva .*\? Regla/);
+});
