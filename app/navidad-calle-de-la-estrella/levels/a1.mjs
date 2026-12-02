@@ -158,7 +158,7 @@ export default {
       "¿Qué bebida con coco, leche o canela conoces?",
       "¿Cantas villancicos con tus vecinos o con tu familia?",
       "¿Qué canción de cuna sabes en tu idioma?",
-      "¿Qué haces si un amigo llega a tu casa a las diez de la noche sin avisar?",
+      "¿Qué haces si llega una visita sin avisar?",
     ],
     words: [w("la parranda", "the musical visit"), w("bajito", "quietly"), w("la cuerda", "the string"), w("el ruido", "noise"), w("la isla", "the island")],
   },
@@ -247,7 +247,7 @@ export default {
     ],
     talk: [
       "¿Qué pan o pastel típico hay en tu país en Navidad?",
-      "¿Qué haces cuando se te quema la comida?",
+      "¿Qué receta de tu familia es difícil?",
       "¿Te gusta el café frío o caliente?",
       "¿Qué comida llevas a una cena con amigos?",
       "¿Qué receta de tu madre o de tu padre sabes hacer?",
@@ -292,7 +292,7 @@ export default {
       { say: "Santi, ¿en qué crees tú?", reply: "Creo en esta calle. Nieve de un lado, verano del otro. ¡Eso sí es magia!", end: "Santi mira la raya blanca. Sonríe con toda la cara.", mood: "surprised" },
     ],
     talk: [
-      "¿Quién trae los regalos a los niños de tu país?",
+      "¿Qué día abren los regalos en tu casa?",
       "¿Cuándo descubren la verdad sobre los regalos los niños de tu familia?",
       "¿Dónde esconde los regalos tu familia?",
       "¿Qué niño de tu familia todavía espera a Papá Noel o a los Reyes?",
@@ -338,7 +338,7 @@ export default {
     ],
     talk: [
       "¿Qué villancico es famoso en tu país?",
-      "¿Te gusta cantar en grupo o prefieres escuchar?",
+      "¿Qué canción cantas con tu familia?",
       "¿Qué villancico de tu infancia te sabes entero?",
       "¿Hay un coro en tu barrio o en tu escuela?",
       "¿Qué canción navideña te parece muy alegre?",

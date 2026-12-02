@@ -356,7 +356,7 @@ export default {
       { say: "¿El aguinaldo significa lo mismo en todos los países?", reply: "No. En Puerto Rico es una canción y en otros sitios, un regalo para el cartero.", end: "Emilio y Wilfredo cuentan los significados: tres palabras en una.", mood: "smile" },
     ],
     talk: [
-      "¿Qué recibes en tu trabajo o en tus estudios en diciembre?",
+      "¿Cómo es la fiesta de fin de año de tu trabajo?",
       "¿Qué trabajador de tu barrio conoces por su nombre?",
       "¿Cómo le das las gracias a la persona que te trae el correo?",
       "¿Qué palabra de tu idioma significa cosas distintas en otros países?",

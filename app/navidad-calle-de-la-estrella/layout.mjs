@@ -255,7 +255,7 @@ export const WALKERS = [
 export const CHATTER = [
   '¡Feliz Nochebuena!', '¿Ya has visto la nieve de enfrente?', 'Qué calor hace en esta acera.', '¡Cuidado, que resbala!', '¿A qué hora es la cena?',
   'Huele a turrón.', 'Este año sí se enciende.', '¿Quién trae el pan dulce?', 'Me encantan las luces.', '¡Pásame el abrigo!',
-  '¿Has visto a Doña Pura?', 'Hoy no se queda nadie solo.', '¡Qué bonita está la calle!', 'Mira la Estrella.', 'Otro villancico, por favor.',
+  '¿Dónde se habrá metido Doña Pura?', 'Hoy no se queda nadie solo.', '¡Qué bonita está la calle!', 'Mira la Estrella.', 'Otro villancico, por favor.',
 ];
 
 // The street's loudspeaker and the neighbourhood radio during the night.

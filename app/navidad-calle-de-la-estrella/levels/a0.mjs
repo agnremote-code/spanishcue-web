@@ -218,11 +218,11 @@ export default {
       { say: t("¿Cómo hace la alfombra?", "How do you make the carpet?"), reply: t("Serrín de colores y un colador. Mira: rojo, amarillo, verde.", "Coloured sawdust and a sieve. Look: red, yellow, green."), end: t("Tú haces una flor roja en la alfombra. Es bonita.", "You make a red flower on the carpet. It is pretty."), mood: "surprised" },
     ],
     talk: [
-      t("¿Hay un nacimiento en tu casa?", "Is there a nativity at your house?"),
+      t("¿Qué figuras pones en la mesa en diciembre?", "What figures do you put on the table in December?"),
       t("¿Cuántos niños hay en tu familia en Navidad?", "How many children are there in your family at Christmas?"),
       t("¿Qué colores tiene tu casa en diciembre?", "What colours does your house have in December?"),
       t("¿Haces adornos de Navidad con papel?", "Do you make Christmas decorations with paper?"),
-      t("¿Quién es el más pequeño de tu familia?", "Who is the youngest in your family?"),
+      t("¿Quién cuida a los niños en Navidad?", "Who looks after the children at Christmas?"),
     ],
     words: [t("la alfombra", "the carpet"), t("el serrín", "the sawdust"), t("el nieto", "the grandson"), t("el colador", "the sieve"), t("el suelo", "the floor")],
   },
@@ -285,7 +285,7 @@ export default {
       { say: t("Santi, ¿qué es mágico para ti?", "Santi, what is magic for you?"), reply: t("Esta calle. La nieve y el verano juntos. ¡Eso es mágico!", "This street. Snow and summer together. That is magic!"), end: t("Santi mira la calle. Sonríe otra vez.", "Santi looks at the street. He smiles again."), mood: "surprised" },
     ],
     talk: [
-      t("¿Quién trae los regalos en tu país?", "Who brings the presents in your country?"),
+      t("¿Dónde escondes los regalos en tu casa?", "Where do you hide the presents at home?"),
       t("¿Dónde están los regalos en tu casa antes de la fiesta?", "Where are the presents in your house before the holiday?"),
       t("¿Qué secreto de Navidad guardas para un niño?", "What Christmas secret do you keep for a child?"),
       t("¿Qué es mágico para ti?", "What is magic for you?"),
