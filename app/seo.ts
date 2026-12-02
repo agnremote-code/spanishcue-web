@@ -158,6 +158,9 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/spanish-grammar-lessons" ||
     path.startsWith("/spanish-grammar-lessons/") ||
     path === "/alternativa-a-profedeele" ||
+    path === "/comparativas" ||
+    path === "/pau-2027" ||
+    path.startsWith("/comparativas/") ||
     path === "/clases-de-espanol-listas-para-dar" ||
     path === "/que-es-spanishcue" ||
     path === "/prensa" ||
@@ -187,7 +190,11 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     // Crawler endpoints: identical for every visitor and fetched constantly by
     // bots, so the edge answers them instead of the Worker (2026-11-02 incident).
     path === "/sitemap.xml" ||
-    path === "/robots.txt"
+    path === "/robots.txt" ||
+    // Machine-readable layer for assistants (app/citabilidad.ts): same bytes for everyone.
+    path === "/llms.txt" ||
+    path === "/llms-full.txt" ||
+    path === "/catalogo.json"
   );
 }
 

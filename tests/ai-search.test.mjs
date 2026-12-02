@@ -8,14 +8,14 @@ const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0]
 test('llms.txt follows the convention and only links open pages that exist in the sitemap',()=>{
  const text=m.llmsTxt();
  assert.match(text,/^# SpanishCue\n\n> /);
- assert.ok(text.length<20000,'short enough to be read whole');
+ assert.ok(text.length<24000,'short enough to be read whole');
  const urls=[...text.matchAll(/\]\((https:\/\/spanishcue\.com[^)]*)\)/g)].map(x=>x[1]);
  assert.ok(urls.length>=25);
  const known=new Set(m.sitemap().map(x=>x.url.replace(/\/$/,'')));
  for(const url of urls){
   const path=new URL(url).pathname;
   assert.equal(m.isSearchPrivatePath(path),false,url);
-  if(path==='/material-ele/feed.xml')continue;
+  if(['/material-ele/feed.xml','/llms-full.txt','/catalogo.json','/.well-known/citation.txt','/sitemap.xml'].includes(path))continue;
   assert.ok(known.has(url.replace(/\/$/,''))||known.has(url),`${url} is not in the sitemap`);
  }
  for(const g of m.guiaPages)assert.ok(text.includes(`https://spanishcue.com${g.path}`),g.slug);

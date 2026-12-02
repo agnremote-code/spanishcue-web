@@ -1,14 +1,17 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { fichaExtractable } from "../../listo-para-clase";
 import { Faq, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema, collectionPageSchema } from "../../../growth/schema";
-import { eleMetadata } from "../../components";
+import { ElePageDates, eleMetadata } from "../../components";
+import { pageDates } from "../../indice";
 import { fichaContent } from "../../ficha-content";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichaGratisBySlug, fichasGratis, packLevelBySlug, packPath, packSlug } from "../../fichas-gratis";
 import PrintButton from "../../PrintButton";
 import { FichaSheet, FreeBadge, FreeFooter, FreeHeader } from "../free-components";
-import { temaPages } from "../../temas";
-import { isPrunedNoindexPath, isPrunedPath } from "../../../seo-prune";
+import { topicFor } from "../../ficha-topic";
+import { guiaForFicha } from "../../guia-fichas";
 import styles from "../../../growth/growth.module.css";
 import print from "../../print.module.css";
 import free from "../fichas-gratis.module.css";
@@ -47,7 +50,7 @@ async function PackPage({ level }: { level: string }) {
           <p className={styles.eyebrow}><FreeBadge /> Pack {level} · 100 % gratis</p>
           <h1 className={styles.title}>Todas las fichas ELE {level} completas y gratis</h1>
           <p className={styles.lead}>{description}</p>
-          <div className={`${styles.heroActions} ${print.noPrint}`}><PrintButton label={`Descargar el pack ${level} completo en PDF`} /></div>
+          <div className={`${styles.heroActions} ${print.noPrint}`}><PrintButton label={`Descargar el pack ${level} completo en PDF`} fileName={`pack fichas ELE ${level} completas SpanishCue`} /></div>
           <nav className={print.noPrint} aria-label={`Fichas del pack ${level}`}>
             <ol>{pages.map((page) => <li key={page.slug}><a href={`#${page.slug}`}>{page.name}</a></li>)}</ol>
           </nav>
@@ -64,22 +67,6 @@ async function PackPage({ level }: { level: string }) {
       </div>
     </main>
   );
-}
-
-/**
- * The Material ELE grammar topic page that teaches this worksheet's class. Fichas used to receive links from
- * the topic hubs without linking back (SEO audit, 2026-12-02), so each sheet now points to its topic with the
- * topic's own name as anchor. Only grammar topics whose classes include the sheet's class qualify (vocabulary
- * and function hubs list many unrelated classes); a topic that shares a word with the sheet wins, then the
- * most specific one (fewest classes). No good match, no link.
- */
-const words = (text: string) => new Set(text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z]+/).filter((word) => word.length > 3));
-function topicFor(lessonId: number, name: string) {
-  const own = words(name);
-  const shared = (topicName: string) => [...words(topicName)].filter((word) => own.has(word)).length;
-  return temaPages
-    .filter((tema) => tema.group === "gramatica" && tema.lessonIds.includes(lessonId) && !isPrunedPath(tema.path) && !isPrunedNoindexPath(tema.path))
-    .sort((a, b) => shared(b.name) - shared(a.name) || a.lessonIds.length - b.lessonIds.length)[0];
 }
 
 // tanda1:start
@@ -107,6 +94,8 @@ export default async function FichaGratisPage({ params }: Props) {
   const content = page ? await fichaContent(page.id, false) : undefined;
   if (!page || !content) notFound();
   const topic = topicFor(page.id, page.name);
+  const guia = guiaForFicha(page.id);
+  const extract = fichaExtractable({ name: page.name, level: page.level, path: page.freePath, free: true }, content);
   const siblings = fichasGratis.filter((other) => other.level === page.level && other.slug !== page.slug);
   const faq = [
     { question: "¿Esta ficha es completa y gratis?", answer: "Sí. La ficha está entera, con teoría, errores típicos, ejercicios, escritura, conversación y soluciones. Se abre sin registro y no se paga nada." },
@@ -116,23 +105,27 @@ export default async function FichaGratisPage({ params }: Props) {
   return (
     <main className={styles.page} lang="es">
       <div className={styles.shell}>
-        <JsonLd data={webPageSchema({ pathname: page.freePath, name: page.freeTitle, description: page.freeDescription, inLanguage: "es", educationalLevel: page.level, about: ["ficha ELE gratis", page.name, page.level] })} />
+        <JsonLd data={webPageSchema({ pathname: page.freePath, name: page.freeTitle, description: page.freeDescription, inLanguage: "es", educationalLevel: page.level, dates: pageDates(page.freePath), about: ["ficha ELE gratis", page.name, page.level] })} />
         <JsonLd data={faqPageSchema(faq, "es")} />
         <FreeHeader />
         {printHeader(page.level)}
         <section className={styles.hero}>
           <p className={styles.eyebrow}><FreeBadge /> Ficha ELE {page.level} · 100 % gratis</p>
           <h1 className={styles.title}>{page.freeH1}</h1>
+          <Respuesta text={extract.answer} />
+          <ElePageDates dates={pageDates(page.freePath)} />
           <p className={styles.lead}>{content.subtitle}</p>
           <div className={`${styles.heroActions} ${print.noPrint}`}>
-            <PrintButton label="Descargar ficha completa en PDF" />
+            <PrintButton label="Descargar ficha completa en PDF" fileName={`ficha ELE ${page.level} ${page.name} gratis SpanishCue`} />
             <Link className={styles.secondaryButton} href={packPath(page.level)}>Pack {page.level} completo (PDF)</Link>
           </div>
         </section>
         <FichaSheet content={content} />
+        <ListoParaClase lines={extract.listo} path={page.freePath} />
         {/* tanda1:start */}{page.classLink ? <ClassLink level={page.level} name={page.name} href={page.lessonPath} /> : null}{/* tanda1:end */}
         <div className={print.noPrint}>
           {topic ? <p data-ficha-tema>Actividades y clases de ELE sobre este tema: <Link href={topic.path}>{topic.name}</Link></p> : null}
+          {guia ? <p data-ficha-guia>Cómo enseñarlo: <Link href={guia.href}>{guia.anchor}</Link></p> : null}
           <Section title={`Más fichas ${page.level} completas y gratis`}>
             <div className={styles.cardGrid}>{siblings.map((sibling) => <Link className={styles.levelCard} key={sibling.freePath} href={sibling.freePath}><em><FreeBadge /> {sibling.level}</em><b>{sibling.name}</b></Link>)}</div>
             <p><Link href={FICHAS_GRATIS_PATH}>Todas las fichas completas y gratis (A1–C2)</Link></p>

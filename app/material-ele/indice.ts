@@ -23,26 +23,29 @@ const addedAtById = new Map(lessons.flatMap((lesson) => (lesson.news?.addedAt ? 
 export function modifiedDate(publishedDay: string, lessonIds: readonly number[] = []): string {
   return lessonIds.reduce<string>((latest, id) => { const added = addedAtById.get(id); return added && added > latest ? added : latest; }, publishedDay);
 }
-const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = []): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: modifiedDate(publishedDay, lessonIds) });
+/** Day every resource page got its short answer under the H1 and its «Listo para clase» block (citabilidad phase 2): a real content change. */
+export const EXTRACTABLE_DAY = "2026-12-02";
+const latest = (a: string, b: string) => (a > b ? a : b);
+const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = [], extractable = true): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: extractable ? latest(modifiedDate(publishedDay, lessonIds), EXTRACTABLE_DAY) : modifiedDate(publishedDay, lessonIds) });
 const temaPublished = (group: string) => (group === "formatos" ? published.formatos : published.temas);
 const levelPublished = (group: string) => (group === "gramatica" ? published.niveles : group === "formatos" ? published.formatos : published.otherLevels);
 
 const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[] = [
   { id: "portadas", title: "Portadas", entries: [
-    row(MATERIAL_ELE_PATH, "Material ELE: clases listas para profesores de español | SpanishCue", "La portada de Material ELE: niveles, guías, temas y banco de actividades.", "Portadas", published.hub, lessons.map((lesson) => lesson.id)),
-    row(ACTIVIDADES_PATH, "Banco de actividades ELE: fichas, ejercicios y preguntas | SpanishCue", "Todas las fichas, ejercicios con soluciones y preguntas de conversación, cada una en su página.", "Portadas", published.banco),
+    row(MATERIAL_ELE_PATH, "Material ELE: clases listas para profesores de español | SpanishCue", "La portada de Material ELE: niveles, guías, temas y banco de actividades.", "Portadas", published.hub, lessons.map((lesson) => lesson.id), false),
+    row(ACTIVIDADES_PATH, "Banco de actividades ELE: fichas, ejercicios y preguntas | SpanishCue", "Todas las fichas, ejercicios con soluciones y preguntas de conversación, cada una en su página.", "Portadas", published.banco, [], false),
   ] },
   { id: "niveles", title: "Material ELE por nivel", entries: eleLevels.map((page) => row(page.path, page.title, page.description, "Por nivel", published.levels, page.lessonIds)) },
   { id: "guias-largas", title: "Guías completas para profesores", entries: guiaPages.map((page) => row(page.path, page.title, page.description, "Guías completas", page.published, page.lessonIds)) },
   { id: "guias", title: "Guías por tema con fichas imprimibles", entries: eleTopics.map((page) => row(page.path, page.title, page.description, "Guías", published.topics, page.lessonIds)) },
-  { id: "indices", title: "Índices de temas", entries: temaGroups.map((group) => row(group.path, group.title, group.description, group.label, group.id === "formatos" ? published.formatos : published.groups, temaPages.filter((page) => page.group === group.id).flatMap((page) => page.lessonIds))) },
+  { id: "indices", title: "Índices de temas", entries: temaGroups.map((group) => row(group.path, group.title, group.description, group.label, group.id === "formatos" ? published.formatos : published.groups, temaPages.filter((page) => page.group === group.id).flatMap((page) => page.lessonIds), false)) },
   ...temaGroups.map((group) => ({ id: `temas-${group.id}`, title: `${group.label}: temas`, entries: temaPages.filter((page) => page.group === group.id).map((page) => row(page.path, page.title, page.description, group.label, temaPublished(group.id), page.lessonIds)) })),
   ...temaGroups.map((group) => ({ id: `niveles-${group.id}`, title: `${group.label}: temas por nivel`, entries: temaLevelPages.filter((page) => page.group === group.id).map((page) => row(page.path, page.title, page.description, `${group.label} por nivel`, levelPublished(group.id), page.lessonIds)) })),
   { id: "actividades", title: "Banco de actividades", entries: actividadPages.map((page) => row(page.path, page.title, page.description, "Actividades", published.banco)) },
   { id: "ejercicios", title: "Ejercicios con soluciones", entries: ejercicioPages.map((page) => row(page.path, page.title, page.description, "Ejercicios", published.banco)) },
-  { id: "fichas", title: "Fichas de gramática para imprimir", entries: [row(FICHAS_PATH, fichasTitle, fichasDescription, "Fichas", fichasPublished, fichaPages.map((page) => page.id)), ...fichaPages.map((page) => row(page.path, page.title, page.description, "Fichas", fichasPublished, [page.id]))] },
+  { id: "fichas", title: "Fichas de gramática para imprimir", entries: [row(FICHAS_PATH, fichasTitle, fichasDescription, "Fichas", fichasPublished, fichaPages.map((page) => page.id), false), ...fichaPages.map((page) => row(page.path, page.title, page.description, "Fichas", fichasPublished, [page.id]))] },
   { id: "fichas-gratis", title: "Fichas completas y 100 % gratis", entries: [row(FICHAS_GRATIS_PATH, fichasGratisTitle, fichasGratisDescription, "Fichas gratis", fichasGratisPublished), ...fichasGratis.map((page) => row(page.freePath, page.freeTitle, page.freeDescription, "Fichas gratis", fichasGratisPublished)), ...FICHAS_GRATIS_LEVELS.map((level) => row(packPath(level), `Pack de fichas ELE ${level} completas y gratis (PDF)`, `Todas las fichas ELE ${level} completas y gratis en un solo PDF, con soluciones.`, "Fichas gratis", fichasGratisPublished))] },
-  { id: "plantillas", title: "Plantillas para profesores en PDF", entries: [row(PLANTILLAS_PATH, plantillasTitle, plantillasDescription, "Plantillas", plantillasPublished), ...plantillas.map((page) => row(page.path, page.title, page.description, "Plantillas", plantillasPublished))] },
+  { id: "plantillas", title: "Plantillas para profesores en PDF", entries: [row(PLANTILLAS_PATH, plantillasTitle, plantillasDescription, "Plantillas", plantillasPublished, [], false), ...plantillas.map((page) => row(page.path, page.title, page.description, "Plantillas", plantillasPublished))] },
   { id: "preguntas", title: "Preguntas de conversación por nivel", entries: preguntasPages.map((page) => row(page.path, page.title, page.description, "Preguntas", published.banco)) },
 ];
 

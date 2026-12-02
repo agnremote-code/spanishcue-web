@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { preguntasExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Section } from "../../../growth/components";
 import { EleQuestions, eleMetadata } from "../../components";
@@ -17,7 +18,7 @@ export default async function PreguntasPage({ params }: Props) {
   const page = preguntasBySlug.get((await params).nivel);
   if (!page) notFound();
   return (
-    <BancoFrame path={page.path} title={page.title} description={page.description} h1={page.h1} level={page.level} kicker="Preguntas de conversación" parent={page.parent} faq={page.faq} about={["preguntas de conversación", `español ${page.level}`, "clase de ELE"]}>
+    <BancoFrame extract={preguntasExtractable(page)} path={page.path} title={page.title} description={page.description} h1={page.h1} level={page.level} kicker="Preguntas de conversación" parent={page.parent} faq={page.faq} about={["preguntas de conversación", `español ${page.level}`, "clase de ELE"]}>
       <Section id="preguntas" title={`Las ${page.set.items.length} preguntas`} intro="Suben de dificultad dentro de la lista. Elige tres o cuatro por clase.">
         <EleQuestions sets={[page.set]} />
       </Section>

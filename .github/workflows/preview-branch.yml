@@ -1,0 +1,67 @@
+name: Preview Branch (staging Worker, never deployed)
+
+# Builds a claude/* feature branch and uploads it as a PREVIEW version of the
+# spanishcue-staging Worker (workers.dev only, staging D1, no routes). It never
+# runs `versions deploy`, so the live staging version and production are not
+# touched; the preview answers only at its own alias URL:
+#   https://<alias>-spanishcue-staging.agnremote.workers.dev
+# No D1 statements run here (public pages do not need them).
+
+on:
+  push:
+    branches: ['claude/citabilidad-ia']
+  workflow_dispatch:
+    inputs:
+      alias:
+        description: Preview alias (lowercase letters, digits and hyphens)
+        required: true
+        default: citas-ia
+
+concurrency:
+  group: preview-${{ github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: staging
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN_STAGING }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+      ALIAS: ${{ inputs.alias || 'citas-ia' }}
+    steps:
+      - name: Validate alias
+        run: '[[ "$ALIAS" =~ ^[a-z0-9][a-z0-9-]{1,30}$ ]] || { echo "::error::bad alias"; exit 1; }'
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22.19.0"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Build and validate
+        run: |
+          npm run build
+          npm run validate:artifact
+      - name: Rewrite build config for staging
+        run: |
+          node scripts/prepare-staging-worker-config.mjs dist/server/wrangler.json
+          # Preview URLs answer only at <alias>-spanishcue-staging.*.workers.dev; the live staging URL is unchanged.
+          node -e 'const f="dist/server/wrangler.json";const fs=require("fs");const c=JSON.parse(fs.readFileSync(f,"utf8"));c.preview_urls=true;fs.writeFileSync(f,JSON.stringify(c,null,2));'
+      - name: Enable preview URLs on the staging Worker (staging only; live staging URL unchanged)
+        run: |
+          curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/scripts/spanishcue-staging/subdomain" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
+            --data '{"enabled":true,"previews_enabled":true}' | tee subdomain.json | head -c 600; echo
+          grep -qE '"success": ?true' subdomain.json
+      - name: Upload preview version (no deploy)
+        run: |
+          npx wrangler versions upload --config dist/server/wrangler.json --preview-alias "$ALIAS" --tag "${GITHUB_SHA:0:12}" --message "preview ${GITHUB_REF_NAME} ${GITHUB_SHA}" | tee upload.log
+          grep -oE 'https://[a-z0-9.-]+\.workers\.dev' upload.log | sort -u | tee urls.txt || true
+          echo "Alias URL: https://${ALIAS}-spanishcue-staging.agnremote.workers.dev" | tee -a urls.txt
+          { echo "Preview URLs:"; cat urls.txt; } >> "$GITHUB_STEP_SUMMARY"

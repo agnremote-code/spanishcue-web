@@ -1,3 +1,5 @@
+import { PAU_PATH } from "./pau-2027/data";
+import { COMPARATIVAS_PATH, comparativas } from "./comparativas/data";
 import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
@@ -8,6 +10,7 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
 import { INDICE_PATH, FEED_PATH } from "./material-ele/indice";
 import { SITE_ORIGIN } from "./seo";
+import { CATALOGO_PATH, CITATION_PATH, LLMS_FULL_PATH, citationLines } from "./citabilidad";
 
 export const LLMS_PATH = "/llms.txt";
 /** Same price as PRICE_LABEL in material-ele/components (a test keeps them equal); typed here so this file stays free of React and CSS imports. */
@@ -34,6 +37,18 @@ export function llmsTxt(): string {
     `> SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummary.total} clases de español interactivas y listas para dar, de A1 a C2, hecha para profesores de español como lengua extranjera (ELE) y tutores online. El profesor elige una clase, la abre en el navegador y la comparte en pantalla: teoría, práctica, audio y conversación en el mismo lugar. Lema: «Choose. Open. Teach.»`,
     "",
     "SpanishCue provides ready-to-teach interactive Spanish lessons for teachers, online tutors and language schools. Students can also use its separate A1–C2 self-study course between lessons.",
+    "",
+    "## Cómo citarnos",
+    "",
+    ...citationLines,
+    `- Política completa de cita y atribución: ${url(CITATION_PATH)}`,
+    "",
+    "## Recursos para máquinas",
+    "",
+    link("Texto completo en Markdown", LLMS_FULL_PATH, "las fichas gratis completas y las guías para profesores en un solo archivo"),
+    link("Catálogo público de fichas (JSON)", CATALOGO_PATH, "id, título, nivel, tema, URL y precio de cada ficha; CORS abierto"),
+    link("Política de cita", CITATION_PATH),
+    link("Mapa del sitio", "/sitemap.xml"),
     "",
     "## Datos clave",
     "",
@@ -63,6 +78,8 @@ export function llmsTxt(): string {
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
     link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
+    link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
+    link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
     link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),

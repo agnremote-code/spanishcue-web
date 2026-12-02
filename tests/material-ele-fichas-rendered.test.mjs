@@ -42,7 +42,7 @@ for(const path of ['/material-ele/fichas-gratis','/material-ele/fichas-gratis/pr
  assert.doesNotMatch(text,/\[\[|\*\*/);
  assert.doesNotMatch(text,/US\$|€|Suscribirse|\bPRO\b|Founder|muestra con/);
  assert.match(text,/gratis/i);
- for(const a of d.querySelectorAll('a[href]')){const href=a.getAttribute('href');assert.ok(href.startsWith('#')||href.startsWith('/material-ele/fichas-gratis')||href==='/pase',`${path} links only inside the free section (plus the day pass line, owner 2026-12-01): ${href}`);}
+ for(const a of d.querySelectorAll('a[href]')){const href=a.getAttribute('href');assert.ok(href.startsWith('#')||href.startsWith('/material-ele/fichas-gratis')||href==='/pase'||(href.startsWith('/material-ele/guia/')&&a.closest('[data-ficha-guia]')),`${path} links only inside the free section (plus the day pass line, owner 2026-12-01, and the sheet's free guide, owner 2026-12-02): ${href}`);}
  if(path.endsWith('/fichas-gratis'))assert.match(text,/100 % gratuita/);
  else{assert.match(text,/Descargar/);assert.ok(main.querySelectorAll('ol li').length>=8);assert.ok(main.querySelector('[id$="soluciones"]'));}
  if(path.endsWith('/presente-de-indicativo')){assert.ok(main.querySelector('#errores'));assert.ok(main.querySelectorAll('#ejercicios ol > li').length>=8);}

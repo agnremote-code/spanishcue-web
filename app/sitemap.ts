@@ -1,3 +1,5 @@
+import { PAU_MODIFIED, PAU_PATH } from "./pau-2027/data";
+import { COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPaths } from "./comparativas/data";
 import { isPrunedNoindexPath, isPrunedPath } from "./seo-prune";
 import type { MetadataRoute } from "next";
 import { isFreeLesson, localLessonPath } from "./access-policy";
@@ -90,11 +92,17 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   ...usCatalog.filter((entry) => entry.family === "grammar").map((entry) => ({ path: `/spanish-grammar-practice/${entry.slug}`, priority: 0.5, changeFrequency: "monthly" as Frequency })),
   { path: "/datos/errores-preterito-perfecto-a2", priority: 0.6, changeFrequency: "monthly" },
   { path: "/datos/que-autocompleta-google-en-gramatica", priority: 0.6, changeFrequency: "monthly" },
+  { path: PAU_PATH, priority: 0.7, changeFrequency: "weekly", lastModified: PAU_MODIFIED },
   { path: MATERIAL_ELE_PATH, priority: 0.95, changeFrequency: "weekly" },
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
+  ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
+  // Coverage audit 2026-12-02 (citabilidad phase 6): indexable pages linked from the home that the sitemap missed.
+  { path: "/clase-gratis", priority: 0.5, changeFrequency: "monthly" },
+  { path: "/partners", priority: 0.4, changeFrequency: "monthly" },
+  ...["/legal", "/subscription-terms", "/refunds"].map((path) => ({ path, priority: 0.2, changeFrequency: "yearly" as Frequency })),
   { path: "/clases-de-espanol-en-3d", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mejor-material-para-profesores-de-ele", priority: 0.85, changeFrequency: "monthly" },
   ...guiaPages.map((page) => ({ path: page.path, priority: 0.85, changeFrequency: "monthly" as Frequency })),
@@ -187,9 +195,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const route of curatedRoutes) push(entry(route.path, route.priority, route.changeFrequency, route.lastModified ?? lastModifiedByPath.get(route.path), mediaByPath.get(route.path)));
 
   for (const lesson of lessons) {
-    if (!isFreeLesson(lesson.id)) continue;
     const path = localLessonPath(lesson);
-    if (path) push(entry(path, 0.7, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));
+    // PRO classes answer with their public block (statement, objective, level, two examples) and the wall
+    // (app/vista-previa, citability phase 3), so their clean URLs are indexable too.
+    if (path) push(entry(path, isFreeLesson(lesson.id) ? 0.7 : 0.5, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));
   }
 
   for (const lesson of resourceLessons) push(entry(resourcePathForLesson(lesson), 0.6, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));

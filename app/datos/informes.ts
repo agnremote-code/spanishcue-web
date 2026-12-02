@@ -9,6 +9,14 @@ export type Informe = { path: string; title: string; summary: string; source: st
 
 export const informes: Informe[] = [
   {
+    path: "/pau-2027",
+    title: "PAU 2027: fechas por comunidad y examen de Lengua",
+    summary: "7 comunidades con fechas publicadas (ordinaria del 1 al 3 o al 4 de junio de 2027) y 10 sin publicar, cada fila con su fuente.",
+    source: "Universidades, comisiones organizadoras y prensa que las cita, consultadas el 2 de diciembre de 2026.",
+    published: "2026-12-02",
+    dataset: true,
+  },
+  {
     path: "/datos/que-autocompleta-google-en-gramatica",
     title: "Qué autocompleta Google cuando buscas gramática del español",
     summary: "2876 sugerencias de Google: «pdf» salió 100 veces en español e «interactivo», 11; en inglés, «interactive» ninguna.",

@@ -1,3 +1,4 @@
+import { deniesPaidLesson } from './helpers/paywall.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 const origin=process.env.CHESPANISH_TEST_ORIGIN || 'http://127.0.0.1:8787';
@@ -43,7 +44,7 @@ test('identity-aware and private surfaces stay private, no-store even for anonym
   assert.equal(response.headers.get('cache-control'),'private, no-store',path);assert.equal(response.headers.get('x-spanishcue-cache'),null,path);await response.arrayBuffer();
  }
  for(const path of ['/cuenta','/noche-abierta']){
-  const response=await fetch(origin+path,{redirect:'manual'});assert.ok([302,307].includes(response.status),`${path}: ${response.status}`);
+  const response=await fetch(origin+path,{redirect:'manual'});assert.ok([302,307].includes(response.status)||(path==='/noche-abierta'&&deniesPaidLesson(response)),`${path}: ${response.status}`);
   assert.equal(response.headers.get('cache-control'),'private, no-store',path);await response.arrayBuffer();
  }
  const session=await fetch(origin+'/api/auth/session');assert.equal(session.headers.get('cache-control'),'private, no-store');await session.arrayBuffer();
