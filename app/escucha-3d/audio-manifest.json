@@ -5321,6 +5321,366 @@
    "seconds": 100.15,
    "src": "/audio/escucha-3d/noche-c2-terraza.mp3"
   },
+  "nochevieja/a0-abuela": {
+   "hash": "b6afe2bd79a932104d33",
+   "seconds": 24.65,
+   "src": "/audio/escucha-3d/nochevieja-a0-abuela.mp3"
+  },
+  "nochevieja/a0-amarillo": {
+   "hash": "1675d6f49e76cfe29e00",
+   "seconds": 21.86,
+   "src": "/audio/escucha-3d/nochevieja-a0-amarillo.mp3"
+  },
+  "nochevieja/a0-anioviejo": {
+   "hash": "7f58f712f0803cb74bbe",
+   "seconds": 23.34,
+   "src": "/audio/escucha-3d/nochevieja-a0-anioviejo.mp3"
+  },
+  "nochevieja/a0-barrer": {
+   "hash": "02314ea9ff115028c661",
+   "seconds": 23.2,
+   "src": "/audio/escucha-3d/nochevieja-a0-barrer.mp3"
+  },
+  "nochevieja/a0-campanadas": {
+   "hash": "14856d55e5081c9288a4",
+   "seconds": 28.8,
+   "src": "/audio/escucha-3d/nochevieja-a0-campanadas.mp3"
+  },
+  "nochevieja/a0-cubo": {
+   "hash": "bcbbeda1baac48b23c64",
+   "seconds": 26.18,
+   "src": "/audio/escucha-3d/nochevieja-a0-cubo.mp3"
+  },
+  "nochevieja/a0-deseos": {
+   "hash": "2683947d1e8416ecde38",
+   "seconds": 19.92,
+   "src": "/audio/escucha-3d/nochevieja-a0-deseos.mp3"
+  },
+  "nochevieja/a0-dj": {
+   "hash": "bcb6bc92ba2ef2c3e075",
+   "seconds": 19.84,
+   "src": "/audio/escucha-3d/nochevieja-a0-dj.mp3"
+  },
+  "nochevieja/a0-enfermera": {
+   "hash": "0346d3aabffb607384db",
+   "seconds": 21.5,
+   "src": "/audio/escucha-3d/nochevieja-a0-enfermera.mp3"
+  },
+  "nochevieja/a0-ex": {
+   "hash": "d6223a07bb08880fe368",
+   "seconds": 24.98,
+   "src": "/audio/escucha-3d/nochevieja-a0-ex.mp3"
+  },
+  "nochevieja/a0-husos": {
+   "hash": "0e9db1981d9fcb3ab37b",
+   "seconds": 22.26,
+   "src": "/audio/escucha-3d/nochevieja-a0-husos.mp3"
+  },
+  "nochevieja/a0-lentejas": {
+   "hash": "c1ec82bbe41540d08a46",
+   "seconds": 21.57,
+   "src": "/audio/escucha-3d/nochevieja-a0-lentejas.mp3"
+  },
+  "nochevieja/a0-maleta": {
+   "hash": "5261234ab090acd033e2",
+   "seconds": 23.45,
+   "src": "/audio/escucha-3d/nochevieja-a0-maleta.mp3"
+  },
+  "nochevieja/a0-perro": {
+   "hash": "9395ca9112323df65aa5",
+   "seconds": 20.06,
+   "src": "/audio/escucha-3d/nochevieja-a0-perro.mp3"
+  },
+  "nochevieja/a0-propositos": {
+   "hash": "18acb7326c7b3cfbe008",
+   "seconds": 23.22,
+   "src": "/audio/escucha-3d/nochevieja-a0-propositos.mp3"
+  },
+  "nochevieja/a0-reloj": {
+   "hash": "6e7fb0da133f6cbea7f6",
+   "seconds": 22.41,
+   "src": "/audio/escucha-3d/nochevieja-a0-reloj.mp3"
+  },
+  "nochevieja/a0-uvas": {
+   "hash": "4dde7ca55fbdca5d59f2",
+   "seconds": 32.4,
+   "src": "/audio/escucha-3d/nochevieja-a0-uvas.mp3"
+  },
+  "nochevieja/a0-vecino": {
+   "hash": "229043398c344af3036a",
+   "seconds": 27.86,
+   "src": "/audio/escucha-3d/nochevieja-a0-vecino.mp3"
+  },
+  "nochevieja/a1-abuela": {
+   "hash": "e9139b33896b25fedf4e",
+   "seconds": 35.81,
+   "src": "/audio/escucha-3d/nochevieja-a1-abuela.mp3"
+  },
+  "nochevieja/a1-amarillo": {
+   "hash": "347bdd5a1e246f241e24",
+   "seconds": 38.02,
+   "src": "/audio/escucha-3d/nochevieja-a1-amarillo.mp3"
+  },
+  "nochevieja/a1-anioviejo": {
+   "hash": "3f7b5594a2d40bb8aed7",
+   "seconds": 35.14,
+   "src": "/audio/escucha-3d/nochevieja-a1-anioviejo.mp3"
+  },
+  "nochevieja/a1-barrer": {
+   "hash": "fe5995ca4347961f5630",
+   "seconds": 33.07,
+   "src": "/audio/escucha-3d/nochevieja-a1-barrer.mp3"
+  },
+  "nochevieja/a1-campanadas": {
+   "hash": "1091eccefe0adffa62d6",
+   "seconds": 32.64,
+   "src": "/audio/escucha-3d/nochevieja-a1-campanadas.mp3"
+  },
+  "nochevieja/a1-cubo": {
+   "hash": "5cbf8916b2adb22c2155",
+   "seconds": 32.42,
+   "src": "/audio/escucha-3d/nochevieja-a1-cubo.mp3"
+  },
+  "nochevieja/a1-deseos": {
+   "hash": "7f2a3897d3243373a398",
+   "seconds": 33.89,
+   "src": "/audio/escucha-3d/nochevieja-a1-deseos.mp3"
+  },
+  "nochevieja/a1-dj": {
+   "hash": "0462a77c28c441f99ba5",
+   "seconds": 35.06,
+   "src": "/audio/escucha-3d/nochevieja-a1-dj.mp3"
+  },
+  "nochevieja/a1-enfermera": {
+   "hash": "29d6376ef0d41fa0f94f",
+   "seconds": 37.34,
+   "src": "/audio/escucha-3d/nochevieja-a1-enfermera.mp3"
+  },
+  "nochevieja/a1-ex": {
+   "hash": "7a1a2dd72ff1644b8c45",
+   "seconds": 34.7,
+   "src": "/audio/escucha-3d/nochevieja-a1-ex.mp3"
+  },
+  "nochevieja/a1-husos": {
+   "hash": "70c2d846f1b898217f3b",
+   "seconds": 32.48,
+   "src": "/audio/escucha-3d/nochevieja-a1-husos.mp3"
+  },
+  "nochevieja/a1-lentejas": {
+   "hash": "4bcdcf8f503e140d5731",
+   "seconds": 29.4,
+   "src": "/audio/escucha-3d/nochevieja-a1-lentejas.mp3"
+  },
+  "nochevieja/a1-maleta": {
+   "hash": "3bdd7444cd5a2031bf09",
+   "seconds": 35.54,
+   "src": "/audio/escucha-3d/nochevieja-a1-maleta.mp3"
+  },
+  "nochevieja/a1-perro": {
+   "hash": "da6bc788d139b19594cf",
+   "seconds": 35.26,
+   "src": "/audio/escucha-3d/nochevieja-a1-perro.mp3"
+  },
+  "nochevieja/a1-propositos": {
+   "hash": "974b9fe5c64058ab7ec0",
+   "seconds": 34.13,
+   "src": "/audio/escucha-3d/nochevieja-a1-propositos.mp3"
+  },
+  "nochevieja/a1-reloj": {
+   "hash": "7d7259ed6f8931b0c71e",
+   "seconds": 43.49,
+   "src": "/audio/escucha-3d/nochevieja-a1-reloj.mp3"
+  },
+  "nochevieja/a1-uvas": {
+   "hash": "0c16b9a4f1f629a88eb9",
+   "seconds": 36.94,
+   "src": "/audio/escucha-3d/nochevieja-a1-uvas.mp3"
+  },
+  "nochevieja/a1-vecino": {
+   "hash": "70ca39527bd56cba7d47",
+   "seconds": 38.38,
+   "src": "/audio/escucha-3d/nochevieja-a1-vecino.mp3"
+  },
+  "nochevieja/a2-abuela": {
+   "hash": "fd91581d080122a5af15",
+   "seconds": 43.65,
+   "src": "/audio/escucha-3d/nochevieja-a2-abuela.mp3"
+  },
+  "nochevieja/a2-amarillo": {
+   "hash": "a6032d663a53ca39e7d5",
+   "seconds": 40.25,
+   "src": "/audio/escucha-3d/nochevieja-a2-amarillo.mp3"
+  },
+  "nochevieja/a2-anioviejo": {
+   "hash": "cb5c176573c54c6f705e",
+   "seconds": 45.67,
+   "src": "/audio/escucha-3d/nochevieja-a2-anioviejo.mp3"
+  },
+  "nochevieja/a2-barrer": {
+   "hash": "a7797cb2324202c0ac06",
+   "seconds": 45.91,
+   "src": "/audio/escucha-3d/nochevieja-a2-barrer.mp3"
+  },
+  "nochevieja/a2-campanadas": {
+   "hash": "1cab21998efabc06a9d6",
+   "seconds": 39.53,
+   "src": "/audio/escucha-3d/nochevieja-a2-campanadas.mp3"
+  },
+  "nochevieja/a2-cubo": {
+   "hash": "8ad19f8e3d872565661b",
+   "seconds": 38.52,
+   "src": "/audio/escucha-3d/nochevieja-a2-cubo.mp3"
+  },
+  "nochevieja/a2-deseos": {
+   "hash": "ec2e2d500b47bebd8c0b",
+   "seconds": 34.25,
+   "src": "/audio/escucha-3d/nochevieja-a2-deseos.mp3"
+  },
+  "nochevieja/a2-dj": {
+   "hash": "5ab74767ca5b79d12204",
+   "seconds": 38.57,
+   "src": "/audio/escucha-3d/nochevieja-a2-dj.mp3"
+  },
+  "nochevieja/a2-enfermera": {
+   "hash": "4858e340b0210c11718c",
+   "seconds": 36.59,
+   "src": "/audio/escucha-3d/nochevieja-a2-enfermera.mp3"
+  },
+  "nochevieja/a2-ex": {
+   "hash": "49a354edbf13aa25a050",
+   "seconds": 47.09,
+   "src": "/audio/escucha-3d/nochevieja-a2-ex.mp3"
+  },
+  "nochevieja/a2-husos": {
+   "hash": "fc80de58e171be58e85f",
+   "seconds": 44.14,
+   "src": "/audio/escucha-3d/nochevieja-a2-husos.mp3"
+  },
+  "nochevieja/a2-lentejas": {
+   "hash": "596c465164f4da45f60e",
+   "seconds": 40.27,
+   "src": "/audio/escucha-3d/nochevieja-a2-lentejas.mp3"
+  },
+  "nochevieja/a2-maleta": {
+   "hash": "69d2e088d7baadad0bf7",
+   "seconds": 47.25,
+   "src": "/audio/escucha-3d/nochevieja-a2-maleta.mp3"
+  },
+  "nochevieja/a2-perro": {
+   "hash": "d0ecea8d83132a3620c4",
+   "seconds": 46.58,
+   "src": "/audio/escucha-3d/nochevieja-a2-perro.mp3"
+  },
+  "nochevieja/a2-propositos": {
+   "hash": "e4edeea30430f329e79a",
+   "seconds": 46.7,
+   "src": "/audio/escucha-3d/nochevieja-a2-propositos.mp3"
+  },
+  "nochevieja/a2-reloj": {
+   "hash": "486b177aae8a745035f1",
+   "seconds": 38.39,
+   "src": "/audio/escucha-3d/nochevieja-a2-reloj.mp3"
+  },
+  "nochevieja/a2-uvas": {
+   "hash": "982a6abb1c7409015458",
+   "seconds": 42.6,
+   "src": "/audio/escucha-3d/nochevieja-a2-uvas.mp3"
+  },
+  "nochevieja/a2-vecino": {
+   "hash": "dd419904f6704cc0279c",
+   "seconds": 43.87,
+   "src": "/audio/escucha-3d/nochevieja-a2-vecino.mp3"
+  },
+  "nochevieja/b1-abuela": {
+   "hash": "aae74fa0999d5ed671e7",
+   "seconds": 56.22,
+   "src": "/audio/escucha-3d/nochevieja-b1-abuela.mp3"
+  },
+  "nochevieja/b1-amarillo": {
+   "hash": "e0602b8691af2d7ebbea",
+   "seconds": 57.42,
+   "src": "/audio/escucha-3d/nochevieja-b1-amarillo.mp3"
+  },
+  "nochevieja/b1-anioviejo": {
+   "hash": "f8b51f1ddcffc5b02060",
+   "seconds": 52.38,
+   "src": "/audio/escucha-3d/nochevieja-b1-anioviejo.mp3"
+  },
+  "nochevieja/b1-barrer": {
+   "hash": "e294179e76c3c473ed6d",
+   "seconds": 53.94,
+   "src": "/audio/escucha-3d/nochevieja-b1-barrer.mp3"
+  },
+  "nochevieja/b1-campanadas": {
+   "hash": "e85ae8241b500396576c",
+   "seconds": 52.27,
+   "src": "/audio/escucha-3d/nochevieja-b1-campanadas.mp3"
+  },
+  "nochevieja/b1-cubo": {
+   "hash": "43ad4662e6360849ef50",
+   "seconds": 48.26,
+   "src": "/audio/escucha-3d/nochevieja-b1-cubo.mp3"
+  },
+  "nochevieja/b1-deseos": {
+   "hash": "00b180916daa8cdb2b39",
+   "seconds": 56.68,
+   "src": "/audio/escucha-3d/nochevieja-b1-deseos.mp3"
+  },
+  "nochevieja/b1-dj": {
+   "hash": "917096d140d2c3762ee1",
+   "seconds": 48.76,
+   "src": "/audio/escucha-3d/nochevieja-b1-dj.mp3"
+  },
+  "nochevieja/b1-enfermera": {
+   "hash": "f9a557b828fae7788710",
+   "seconds": 52.41,
+   "src": "/audio/escucha-3d/nochevieja-b1-enfermera.mp3"
+  },
+  "nochevieja/b1-ex": {
+   "hash": "8256eaa50d58ee358259",
+   "seconds": 55.94,
+   "src": "/audio/escucha-3d/nochevieja-b1-ex.mp3"
+  },
+  "nochevieja/b1-husos": {
+   "hash": "ee6ccaf6db071b27b221",
+   "seconds": 53.34,
+   "src": "/audio/escucha-3d/nochevieja-b1-husos.mp3"
+  },
+  "nochevieja/b1-lentejas": {
+   "hash": "996a736cd77824fad666",
+   "seconds": 50.66,
+   "src": "/audio/escucha-3d/nochevieja-b1-lentejas.mp3"
+  },
+  "nochevieja/b1-maleta": {
+   "hash": "9a92fa2f2f5439f9c45a",
+   "seconds": 47.73,
+   "src": "/audio/escucha-3d/nochevieja-b1-maleta.mp3"
+  },
+  "nochevieja/b1-perro": {
+   "hash": "83821eeaef9ed3fc0786",
+   "seconds": 46.65,
+   "src": "/audio/escucha-3d/nochevieja-b1-perro.mp3"
+  },
+  "nochevieja/b1-propositos": {
+   "hash": "336ae1ccd7126d71c76b",
+   "seconds": 61.94,
+   "src": "/audio/escucha-3d/nochevieja-b1-propositos.mp3"
+  },
+  "nochevieja/b1-reloj": {
+   "hash": "d42b220cc74c28ea02a5",
+   "seconds": 59.97,
+   "src": "/audio/escucha-3d/nochevieja-b1-reloj.mp3"
+  },
+  "nochevieja/b1-uvas": {
+   "hash": "6f270f6f86a63b4b27e5",
+   "seconds": 53.37,
+   "src": "/audio/escucha-3d/nochevieja-b1-uvas.mp3"
+  },
+  "nochevieja/b1-vecino": {
+   "hash": "a442aacca8171685c13c",
+   "seconds": 51.38,
+   "src": "/audio/escucha-3d/nochevieja-b1-vecino.mp3"
+  },
   "papel/a0-bosque": {
    "hash": "a1e00b65944bff2667a4",
    "seconds": 35.4,
