@@ -12,6 +12,7 @@ import PrintButton from "../../PrintButton";
 import { FichaSheet, FreeBadge, FreeFooter, FreeHeader } from "../free-components";
 import { topicFor } from "../../ficha-topic";
 import { guiaForFicha } from "../../guia-fichas";
+import { solucionarioById } from "../../../solucionario/data";
 import styles from "../../../growth/growth.module.css";
 import print from "../../print.module.css";
 import free from "../fichas-gratis.module.css";
@@ -96,6 +97,7 @@ export default async function FichaGratisPage({ params }: Props) {
   const topic = topicFor(page.id, page.name);
   const guia = guiaForFicha(page.id);
   const extract = fichaExtractable({ name: page.name, level: page.level, path: page.freePath, free: true }, content);
+  const solucionario = solucionarioById.get(page.id);
   const siblings = fichasGratis.filter((other) => other.level === page.level && other.slug !== page.slug);
   const faq = [
     { question: "¿Esta ficha es completa y gratis?", answer: "Sí. La ficha está entera, con teoría, errores típicos, ejercicios, escritura, conversación y soluciones. Se abre sin registro y no se paga nada." },
@@ -125,6 +127,7 @@ export default async function FichaGratisPage({ params }: Props) {
         {/* tanda1:start */}{page.classLink ? <ClassLink level={page.level} name={page.name} href={page.lessonPath} /> : null}{/* tanda1:end */}
         <div className={print.noPrint}>
           {topic ? <p data-ficha-tema>Actividades y clases de ELE sobre este tema: <Link href={topic.path}>{topic.name}</Link></p> : null}
+          {solucionario ? <p data-ficha-solucionario>Respuestas con la explicación de cada error: <Link href={solucionario.path}>solucionario de esta ficha</Link></p> : null}
           {guia ? <p data-ficha-guia>Cómo enseñarlo: <Link href={guia.href}>{guia.anchor}</Link></p> : null}
           <Section title={`Más fichas ${page.level} completas y gratis`}>
             <div className={styles.cardGrid}>{siblings.map((sibling) => <Link className={styles.levelCard} key={sibling.freePath} href={sibling.freePath}><em><FreeBadge /> {sibling.level}</em><b>{sibling.name}</b></Link>)}</div>
