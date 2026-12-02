@@ -1,0 +1,2195 @@
+{
+  "game": "tatuajes",
+  "level": "A0",
+  "items": [
+    {
+      "id": "abuela",
+      "title": "Un regalo de cumpleaños",
+      "place": "La recepción",
+      "context": "Doña Remedios habla con Mónica en el mostrador.",
+      "contextEn": "Doña Remedios talks to Mónica at the counter.",
+      "speakers": [
+        {
+          "name": "Remedios",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Buenos días, señora. ¿Qué quiere?",
+          "en": "Good morning, madam. What would you like?"
+        },
+        {
+          "s": 0,
+          "text": "Hoy tengo ochenta años. Quiero una golondrina.",
+          "en": "Today I am eighty. I want a swallow."
+        },
+        {
+          "s": 1,
+          "text": "¿Dónde? ¿En el brazo?",
+          "en": "Where? On your arm?"
+        },
+        {
+          "s": 0,
+          "text": "No, en la muñeca. Aquí, debajo del reloj.",
+          "en": "No, on my wrist. Here, under my watch."
+        },
+        {
+          "s": 1,
+          "text": "¡Ah! Aquí hay dos letras.",
+          "en": "Oh! There are two letters here."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene Remedios?",
+          "qEn": "How old is Remedios?",
+          "options": [
+            "Setenta y ocho años",
+            "Ochenta años, desde hoy",
+            "Noventa y uno"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dibujo quiere?",
+          "qEn": "What drawing does she want?",
+          "options": [
+            "Una golondrina",
+            "Una rosa roja",
+            "Un corazón"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde quiere el tatuaje?",
+          "qEn": "Where does she want the tattoo?",
+          "options": [
+            "En el brazo derecho",
+            "En la muñeca, debajo del reloj",
+            "En el tobillo derecho"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hay debajo del reloj?",
+          "qEn": "What is under the watch?",
+          "options": [
+            "Una flor azul",
+            "Un número pequeño",
+            "Dos letras"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cosa pequeña llevas siempre en el bolsillo?",
+          "qEn": "What small thing do you always carry in your pocket?",
+          "model": "Las llaves de casa."
+        },
+        {
+          "q": "¿Dónde llevas el reloj o la pulsera?",
+          "qEn": "Where do you wear your watch or bracelet?",
+          "model": "Llevo el reloj en la muñeca izquierda."
+        },
+        {
+          "q": "¿Qué dibujo pequeño te parece bonito?",
+          "qEn": "What small drawing do you think is pretty?",
+          "model": "Una estrella me parece bonita."
+        }
+      ],
+      "gaps": "Hoy tengo [ochenta] años. Quiero una [golondrina]. ¿Dónde? ¿En el [brazo]? No, en la [muñeca].",
+      "glossary": [
+        {
+          "word": "golondrina",
+          "meaning": "pájaro pequeño que vuela lejos",
+          "en": "swallow"
+        },
+        {
+          "word": "muñeca",
+          "meaning": "parte entre la mano y el brazo",
+          "en": "wrist"
+        },
+        {
+          "word": "reloj",
+          "meaning": "objeto para ver la hora",
+          "en": "watch"
+        }
+      ]
+    },
+    {
+      "id": "huella",
+      "title": "Un perro muy viejo",
+      "place": "La acera",
+      "context": "Don Fermín está en la calle con su perro.",
+      "contextEn": "Don Fermín is in the street with his dog.",
+      "speakers": [
+        {
+          "name": "Fermín",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Hola. ¡Qué perro tan bonito! ¿Cómo se llama?",
+          "en": "Hello. What a lovely dog! What is his name?"
+        },
+        {
+          "s": 0,
+          "text": "Se llama Tango. Tiene quince años.",
+          "en": "His name is Tango. He is fifteen."
+        },
+        {
+          "s": 1,
+          "text": "¿Y qué quiere usted?",
+          "en": "And what would you like?"
+        },
+        {
+          "s": 0,
+          "text": "Quiero su huella aquí, en el pecho. Pero Tango no quiere la tinta.",
+          "en": "I want his paw print here, on my chest. But Tango does not want the ink."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo se llama el perro?",
+          "qEn": "What is the dog called?",
+          "options": [
+            "Canelo, como su padre",
+            "Tango",
+            "Bruno"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos años tiene el perro?",
+          "qEn": "How old is the dog?",
+          "options": [
+            "Cinco años",
+            "Quince años",
+            "Veinte"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde quiere Fermín la huella?",
+          "qEn": "Where does Fermín want the print?",
+          "options": [
+            "En el pecho",
+            "En la espalda",
+            "En la mano izquierda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué no quiere Tango?",
+          "qEn": "What does Tango not want?",
+          "options": [
+            "La tinta",
+            "Salir a la calle",
+            "Comer"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué animal tranquilo te gusta mirar?",
+          "qEn": "What calm animal do you like to watch?",
+          "model": "Me gusta mirar a Luna, la gata de la panadería."
+        },
+        {
+          "q": "¿Cuántos años tiene el animal más viejo que conoces?",
+          "qEn": "How old is the oldest animal you know?",
+          "model": "El perro de mi tía tiene catorce años."
+        },
+        {
+          "q": "¿Qué parte de tu cuerpo es importante para ti?",
+          "qEn": "What part of your body is important to you?",
+          "model": "Mis manos, porque toco la guitarra."
+        }
+      ],
+      "gaps": "Se llama [Tango]. Tiene [quince] años. ¿Y qué quiere usted? Quiero su [huella] aquí, en el [pecho].",
+      "glossary": [
+        {
+          "word": "huella",
+          "meaning": "marca de un pie o una pata",
+          "en": "print"
+        },
+        {
+          "word": "pecho",
+          "meaning": "parte delantera del cuerpo",
+          "en": "chest"
+        },
+        {
+          "word": "tinta",
+          "meaning": "líquido de color para dibujar",
+          "en": "ink"
+        }
+      ]
+    },
+    {
+      "id": "pareja",
+      "title": "Tres semanas juntos",
+      "place": "La sala de espera",
+      "context": "Una pareja joven está en el sofá. Espera su turno.",
+      "contextEn": "A young couple is on the sofa, waiting for their turn.",
+      "speakers": [
+        {
+          "name": "Kevin",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Naiara",
+          "country": "Puerto Rico",
+          "voice": "es-PR-KarinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Amor, ¿mi nombre en tu brazo? ¡Qué romántico!",
+          "en": "Love, my name on your arm? How romantic!"
+        },
+        {
+          "s": 1,
+          "text": "Sí. Y mi nombre en tu brazo.",
+          "en": "Yes. And my name on your arm."
+        },
+        {
+          "s": 0,
+          "text": "Escribe mi nombre aquí, en el papel.",
+          "en": "Write my name here, on the paper."
+        },
+        {
+          "s": 1,
+          "text": "K, E, B, I, N.",
+          "en": "K, E, B, I, N."
+        },
+        {
+          "s": 0,
+          "text": "¡No! Es con uve. Kevin, con uve.",
+          "en": "No! It is with a v. Kevin, with a v."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde quieren el nombre?",
+          "qEn": "Where do they want the name?",
+          "options": [
+            "En el brazo, los dos",
+            "En la espalda, en grande",
+            "En el cuello"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién escribe el nombre?",
+          "qEn": "Who writes the name?",
+          "options": [
+            "Kevin escribe los dos",
+            "Yoli, la tatuadora",
+            "Naiara"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué escribe mal Naiara?",
+          "qEn": "What does Naiara write wrong?",
+          "options": [
+            "La fecha del día",
+            "Su apellido",
+            "Una letra de «Kevin»"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Con qué letra es «Kevin»?",
+          "qEn": "Which letter is “Kevin” spelt with?",
+          "options": [
+            "Con uve",
+            "Con be de burro",
+            "Con doble ele"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué letra de tu nombre es difícil para otras personas?",
+          "qEn": "Which letter of your name is hard for other people?",
+          "model": "La jota, porque en inglés suena diferente."
+        },
+        {
+          "q": "¿Qué detalle romántico te gusta recibir?",
+          "qEn": "What romantic gesture do you like to receive?",
+          "model": "Me gusta recibir una carta escrita a mano."
+        },
+        {
+          "q": "¿Dónde escribes los nombres importantes?",
+          "qEn": "Where do you write important names?",
+          "model": "En mi agenda de papel."
+        }
+      ],
+      "gaps": "Escribe mi [nombre] aquí, en el [papel]. K, E, B, I, N. ¡No! Es con [uve]. [Kevin], con uve.",
+      "glossary": [
+        {
+          "word": "amor",
+          "meaning": "palabra cariñosa para la pareja",
+          "en": "love"
+        },
+        {
+          "word": "papel",
+          "meaning": "hoja para escribir",
+          "en": "paper"
+        },
+        {
+          "word": "uve",
+          "meaning": "nombre de la letra v",
+          "en": "the letter v"
+        }
+      ]
+    },
+    {
+      "id": "menor",
+      "title": "La foto del carné",
+      "place": "El mostrador",
+      "context": "Un chico joven enseña un carné en el mostrador.",
+      "contextEn": "A young boy shows an ID card at the counter.",
+      "speakers": [
+        {
+          "name": "Thiago",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Tengo veintiún años. Aquí está mi carné.",
+          "en": "Hi. I am twenty-one. Here is my ID."
+        },
+        {
+          "s": 1,
+          "text": "Mmm. En la foto tienes barba.",
+          "en": "Hmm. In the photo you have a beard."
+        },
+        {
+          "s": 0,
+          "text": "Sí… Ahora no. Es un carné viejo.",
+          "en": "Yes… Not now. It is an old ID."
+        },
+        {
+          "s": 1,
+          "text": "Aquí dice «Iván». ¿Cómo te llamas tú?",
+          "en": "Here it says “Iván”. What is your name?"
+        },
+        {
+          "s": 0,
+          "text": "Me llamo… Thiago.",
+          "en": "My name is… Thiago."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años dice que tiene el chico?",
+          "qEn": "How old does the boy say he is?",
+          "options": [
+            "Veintiún años",
+            "Diecisiete años",
+            "Diecinueve"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hay en la foto del carné?",
+          "qEn": "What is in the photo on the ID?",
+          "options": [
+            "Una cara con barba",
+            "Una cara con gafas",
+            "Una chica rubia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué nombre hay en el carné?",
+          "qEn": "What name is on the ID?",
+          "options": [
+            "Thiago",
+            "Iván",
+            "Hugo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo se llama de verdad el chico?",
+          "qEn": "What is the boy really called?",
+          "options": [
+            "Iván, como su padre",
+            "Mateo",
+            "Thiago"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué foto de tu carné no te gusta?",
+          "qEn": "Which ID photo do you not like?",
+          "model": "La foto de mi pasaporte, porque salgo serio."
+        },
+        {
+          "q": "¿Qué persona famosa tiene una barba bonita?",
+          "qEn": "Which famous person has a nice beard?",
+          "model": "Un actor de una serie española."
+        },
+        {
+          "q": "¿Qué documento llevas siempre en la cartera?",
+          "qEn": "What document do you always carry in your wallet?",
+          "model": "Llevo el carné de conducir."
+        }
+      ],
+      "gaps": "En la foto tienes [barba]. Sí… Ahora no. Es un [carné] [viejo]. Aquí dice «[Iván]».",
+      "glossary": [
+        {
+          "word": "carné",
+          "meaning": "documento con tu foto y tu nombre",
+          "en": "ID card"
+        },
+        {
+          "word": "barba",
+          "meaning": "pelo en la cara",
+          "en": "beard"
+        },
+        {
+          "word": "viejo",
+          "meaning": "que tiene muchos años",
+          "en": "old"
+        }
+      ]
+    },
+    {
+      "id": "vecina",
+      "title": "Bzzz, bzzz",
+      "place": "El portal de la calle",
+      "context": "Una vecina habla con Bruno en el portal.",
+      "contextEn": "A neighbour talks to Bruno in the doorway.",
+      "speakers": [
+        {
+          "name": "Encarna",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, joven. Vivo arriba, en el primer piso.",
+          "en": "Hello, young man. I live upstairs, on the first floor."
+        },
+        {
+          "s": 1,
+          "text": "Hola, señora. ¿Qué pasa?",
+          "en": "Hello, madam. What is the matter?"
+        },
+        {
+          "s": 0,
+          "text": "Las máquinas hacen ruido. Bzzz, bzzz. Todo el día.",
+          "en": "The machines make noise. Bzzz, bzzz. All day."
+        },
+        {
+          "s": 1,
+          "text": "Lo siento. ¿Quiere un café?",
+          "en": "I am sorry. Would you like a coffee?"
+        },
+        {
+          "s": 0,
+          "text": "Sí, con leche, por favor.",
+          "en": "Yes, with milk, please."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde vive la señora?",
+          "qEn": "Where does the lady live?",
+          "options": [
+            "En el tercer piso",
+            "En el primer piso, arriba",
+            "En la casa de enfrente"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hace ruido?",
+          "qEn": "What makes noise?",
+          "options": [
+            "Las máquinas del estudio",
+            "El perro de Bruno",
+            "La radio del café"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuándo hay ruido?",
+          "qEn": "When is there noise?",
+          "options": [
+            "Solo por la noche",
+            "Todo el día",
+            "Los domingos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué café quiere la señora?",
+          "qEn": "What coffee does the lady want?",
+          "options": [
+            "Con leche, por favor",
+            "Solo y sin azúcar",
+            "Con hielo"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ruido de la calle escuchas desde tu cama?",
+          "qEn": "What street noise do you hear from your bed?",
+          "model": "Escucho los autobuses."
+        },
+        {
+          "q": "¿Qué le dices a un vecino con mucho ruido?",
+          "qEn": "What do you say to a neighbour who makes a lot of noise?",
+          "model": "Le digo: «Por favor, más bajo»."
+        },
+        {
+          "q": "¿Cómo tomas el café por la tarde?",
+          "qEn": "How do you have your coffee in the afternoon?",
+          "model": "Con un poco de leche y sin azúcar."
+        }
+      ],
+      "gaps": "Las [máquinas] hacen [ruido]. Bzzz, bzzz. Todo el [día]. Lo siento. ¿Quiere un [café]?",
+      "glossary": [
+        {
+          "word": "piso",
+          "meaning": "parte de un edificio a una altura",
+          "en": "floor"
+        },
+        {
+          "word": "ruido",
+          "meaning": "sonido fuerte y molesto",
+          "en": "noise"
+        },
+        {
+          "word": "máquinas",
+          "meaning": "aparatos que trabajan",
+          "en": "machines"
+        }
+      ]
+    },
+    {
+      "id": "marinero",
+      "title": "Un corazón con nombre",
+      "place": "La pared del flash",
+      "context": "Don Baltasar enseña los brazos a Yoli.",
+      "contextEn": "Don Baltasar shows his arms to Yoli.",
+      "speakers": [
+        {
+          "name": "Baltasar",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Cuántos tatuajes! ¿Cuántos tiene?",
+          "en": "So many tattoos! How many do you have?"
+        },
+        {
+          "s": 0,
+          "text": "Nueve. Uno por cada puerto.",
+          "en": "Nine. One for each port."
+        },
+        {
+          "s": 1,
+          "text": "Y este corazón dice «Rosa». ¿Es su mujer?",
+          "en": "And this heart says “Rosa”. Is it your wife?"
+        },
+        {
+          "s": 0,
+          "text": "No. Mi mujer se llama Carmen. Rosa es un barco.",
+          "en": "No. My wife is called Carmen. Rosa is a boat."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos tatuajes tiene Baltasar?",
+          "qEn": "How many tattoos does Baltasar have?",
+          "options": [
+            "Siete en total",
+            "Nueve, uno por puerto",
+            "Doce, todos azules"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice el corazón?",
+          "qEn": "What does the heart say?",
+          "options": [
+            "Carmen, con letras rojas",
+            "Mamá",
+            "Rosa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo se llama su mujer?",
+          "qEn": "What is his wife called?",
+          "options": [
+            "Carmen",
+            "Rosa María",
+            "Lola"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es «Rosa»?",
+          "qEn": "What is “Rosa”?",
+          "options": [
+            "Una flor roja",
+            "Un barco, no una mujer",
+            "Su hija mayor"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ciudad con puerto te parece bonita?",
+          "qEn": "Which port city do you think is pretty?",
+          "model": "Valparaíso me parece muy bonita."
+        },
+        {
+          "q": "¿Qué nombre tiene una cosa importante para ti?",
+          "qEn": "What name does an important thing of yours have?",
+          "model": "Mi bicicleta se llama Flecha."
+        },
+        {
+          "q": "¿Qué recuerdo de un viaje tienes en casa?",
+          "qEn": "What souvenir from a trip do you have at home?",
+          "model": "Tengo una taza de Lisboa."
+        }
+      ],
+      "gaps": "Nueve. Uno por cada [puerto]. Y este [corazón] dice «Rosa». ¿Es su mujer? No. Mi mujer se llama [Carmen]. Rosa es un [barco].",
+      "glossary": [
+        {
+          "word": "puerto",
+          "meaning": "lugar del mar donde llegan los barcos",
+          "en": "port"
+        },
+        {
+          "word": "barco",
+          "meaning": "vehículo para ir por el mar",
+          "en": "boat"
+        },
+        {
+          "word": "corazón",
+          "meaning": "dibujo del amor",
+          "en": "heart"
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "title": "Una palabra en otro idioma",
+      "place": "El puesto de Bruno",
+      "context": "Jonás enseña un papel a Bruno.",
+      "contextEn": "Jonás shows Bruno a piece of paper.",
+      "speakers": [
+        {
+          "name": "Jonás",
+          "country": "Honduras",
+          "voice": "es-HN-CarlosNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mira. Esto es japonés. Significa «fuerza».",
+          "en": "Look. This is Japanese. It means “strength”."
+        },
+        {
+          "s": 1,
+          "text": "¿Dónde está la foto?",
+          "en": "Where is the picture from?"
+        },
+        {
+          "s": 0,
+          "text": "En internet.",
+          "en": "From the internet."
+        },
+        {
+          "s": 1,
+          "text": "Yo hablo japonés. Esto no es «fuerza». Es «pollo frito».",
+          "en": "I speak Japanese. This is not “strength”. It is “fried chicken”."
+        },
+        {
+          "s": 0,
+          "text": "¿Pollo frito? ¡Ay, no!",
+          "en": "Fried chicken? Oh, no!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué idioma es el dibujo?",
+          "qEn": "What language is the drawing?",
+          "options": [
+            "Chino antiguo",
+            "Japonés",
+            "Árabe"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué significa para Jonás?",
+          "qEn": "What does it mean for Jonás?",
+          "options": [
+            "Amor para siempre",
+            "Paz",
+            "Fuerza"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De dónde es el dibujo?",
+          "qEn": "Where is the drawing from?",
+          "options": [
+            "De una foto de internet",
+            "De un libro viejo",
+            "De un amigo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué significa de verdad?",
+          "qEn": "What does it really mean?",
+          "options": [
+            "Sopa de fideos",
+            "Arroz con leche",
+            "Pollo frito, no fuerza"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué palabra de otro idioma te gusta?",
+          "qEn": "What word from another language do you like?",
+          "model": "Me gusta «saudade», en portugués."
+        },
+        {
+          "q": "¿Qué cosa de internet copias a veces?",
+          "qEn": "What do you sometimes copy from the internet?",
+          "model": "Copio recetas de cocina."
+        },
+        {
+          "q": "¿Qué comida rápida comes con amigos?",
+          "qEn": "What fast food do you eat with friends?",
+          "model": "Comemos pizza los viernes."
+        }
+      ],
+      "gaps": "Esto es [japonés]. Significa «[fuerza]». ¿Dónde está la [foto]? En [internet].",
+      "glossary": [
+        {
+          "word": "significa",
+          "meaning": "quiere decir",
+          "en": "means"
+        },
+        {
+          "word": "fuerza",
+          "meaning": "energía de una persona fuerte",
+          "en": "strength"
+        },
+        {
+          "word": "pollo frito",
+          "meaning": "carne de pollo cocinada en aceite",
+          "en": "fried chicken"
+        }
+      ]
+    },
+    {
+      "id": "tapar",
+      "title": "Una letra de más",
+      "place": "El puesto de Yoli",
+      "context": "Ulises enseña el antebrazo a Yoli.",
+      "contextEn": "Ulises shows his forearm to Yoli.",
+      "speakers": [
+        {
+          "name": "Ulises",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Aquí dice «Vanessa». Es mi exnovia.",
+          "en": "Here it says “Vanessa”. She is my ex-girlfriend."
+        },
+        {
+          "s": 1,
+          "text": "¿Y tu novia nueva?",
+          "en": "And your new girlfriend?"
+        },
+        {
+          "s": 0,
+          "text": "Se llama Vanesa. Con una ese.",
+          "en": "Her name is Vanesa. With one s."
+        },
+        {
+          "s": 1,
+          "text": "¡Fácil! Tapo una ese con una estrella.",
+          "en": "Easy! I cover one s with a star."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién es Vanessa?",
+          "qEn": "Who is Vanessa?",
+          "options": [
+            "Su hermana",
+            "Su exnovia",
+            "Su madre, que vive lejos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo se llama la novia nueva?",
+          "qEn": "What is the new girlfriend called?",
+          "options": [
+            "Valeria Ruiz",
+            "Verónica",
+            "Vanesa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas eses tiene el nombre nuevo?",
+          "qEn": "How many s letters does the new name have?",
+          "options": [
+            "Dos eses",
+            "Tres eses",
+            "Solo una ese"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué dibujo propone Yoli?",
+          "qEn": "What drawing does Yoli suggest?",
+          "options": [
+            "Una estrella",
+            "Una pantera negra",
+            "Un sol"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué nombre de tu familia tiene una letra rara?",
+          "qEn": "Which name in your family has a strange letter?",
+          "model": "Mi prima se llama Xiomara, con equis."
+        },
+        {
+          "q": "¿Qué cosa vieja cambias sin pena?",
+          "qEn": "What old thing do you replace without regret?",
+          "model": "Cambio mi teléfono cada cuatro años."
+        },
+        {
+          "q": "¿Qué dibujo pequeño haces en tus notas?",
+          "qEn": "What small drawing do you do in your notes?",
+          "model": "Dibujo estrellas y flechas."
+        }
+      ],
+      "gaps": "Se llama [Vanesa]. Con una [ese]. ¡Fácil! [Tapo] una ese con una [estrella].",
+      "glossary": [
+        {
+          "word": "exnovia",
+          "meaning": "novia del pasado",
+          "en": "ex-girlfriend"
+        },
+        {
+          "word": "tapo",
+          "meaning": "cubro una cosa",
+          "en": "I cover"
+        },
+        {
+          "word": "estrella",
+          "meaning": "dibujo con puntas",
+          "en": "star"
+        }
+      ]
+    },
+    {
+      "id": "cirujana",
+      "title": "Miedo a una cosa pequeña",
+      "place": "La cabina privada",
+      "context": "Elena llega a la cabina privada con ropa del trabajo.",
+      "contextEn": "Elena arrives at the private booth in her work clothes.",
+      "speakers": [
+        {
+          "name": "Elena",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Hola, doctora. ¿Qué tatuaje quiere?",
+          "en": "Hello, doctor. What tattoo would you like?"
+        },
+        {
+          "s": 0,
+          "text": "Una coma. Aquí, en el dedo.",
+          "en": "A comma. Here, on my finger."
+        },
+        {
+          "s": 1,
+          "text": "Es muy pequeña. Es rápido.",
+          "en": "It is very small. It is quick."
+        },
+        {
+          "s": 0,
+          "text": "Bien. Pero no quiero ver la aguja. Tengo miedo.",
+          "en": "Good. But I do not want to see the needle. I am scared."
+        },
+        {
+          "s": 1,
+          "text": "¿Una cirujana con miedo a una aguja?",
+          "en": "A surgeon who is scared of a needle?"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tatuaje quiere Elena?",
+          "qEn": "What tattoo does Elena want?",
+          "options": [
+            "Un corazón pequeño",
+            "Un punto negro",
+            "Una coma"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde quiere el tatuaje?",
+          "qEn": "Where does she want the tattoo?",
+          "options": [
+            "En la oreja",
+            "En un dedo de la mano",
+            "En el cuello, atrás"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no quiere ver?",
+          "qEn": "What does she not want to see?",
+          "options": [
+            "La aguja",
+            "La sangre",
+            "Su mano"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es su trabajo?",
+          "qEn": "What is her job?",
+          "options": [
+            "Es profesora",
+            "Es cirujana",
+            "Es enfermera de noche"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cosa pequeña te da miedo?",
+          "qEn": "What small thing scares you?",
+          "model": "Las arañas me dan miedo."
+        },
+        {
+          "q": "¿Qué signo de puntuación usas mucho?",
+          "qEn": "Which punctuation mark do you use a lot?",
+          "model": "Uso mucho la coma."
+        },
+        {
+          "q": "¿Qué ropa usas en tu trabajo o en clase?",
+          "qEn": "What clothes do you wear at work or in class?",
+          "model": "Uso vaqueros y una camisa."
+        }
+      ],
+      "gaps": "Una [coma]. Aquí, en el [dedo]. Es muy pequeña. Es rápido. Bien. Pero no quiero ver la [aguja]. Tengo [miedo].",
+      "glossary": [
+        {
+          "word": "coma",
+          "meaning": "signo de puntuación: ,",
+          "en": "comma"
+        },
+        {
+          "word": "dedo",
+          "meaning": "parte de la mano",
+          "en": "finger"
+        },
+        {
+          "word": "aguja",
+          "meaning": "objeto fino de metal que pincha",
+          "en": "needle"
+        }
+      ]
+    },
+    {
+      "id": "retrato",
+      "title": "Un retrato de familia",
+      "place": "El puesto de Dante",
+      "context": "Patricia habla con Dante en su puesto.",
+      "contextEn": "Patricia talks to Dante at his station.",
+      "speakers": [
+        {
+          "name": "Patricia",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        },
+        {
+          "name": "Chabela",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        },
+        {
+          "name": "Dante",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Quiero la cara de mi madre en el brazo.",
+          "en": "I want my mother’s face on my arm."
+        },
+        {
+          "s": 2,
+          "text": "Muy bien. ¿Tiene una foto?",
+          "en": "Very good. Do you have a photo?"
+        },
+        {
+          "s": 0,
+          "text": "Sí, aquí está.",
+          "en": "Yes, here it is."
+        },
+        {
+          "s": 1,
+          "text": "¡Pero sin arrugas, por favor!",
+          "en": "But without wrinkles, please!"
+        },
+        {
+          "s": 2,
+          "text": "Señora, yo hago caras reales.",
+          "en": "Madam, I do real faces."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué cara quiere Patricia?",
+          "qEn": "Whose face does Patricia want?",
+          "options": [
+            "La de su madre",
+            "La de su padre",
+            "La de su abuela, de joven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde la quiere?",
+          "qEn": "Where does she want it?",
+          "options": [
+            "En la espalda",
+            "En la pierna derecha",
+            "En el brazo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Patricia?",
+          "qEn": "What does Patricia have?",
+          "options": [
+            "Un dibujo",
+            "Una foto de su madre",
+            "Un video corto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no quiere la madre?",
+          "qEn": "What does the mother not want?",
+          "options": [
+            "Sus gafas",
+            "Colores fuertes",
+            "Arrugas en la cara"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué foto antigua guardas en el móvil?",
+          "qEn": "What old photo do you keep on your phone?",
+          "model": "Una foto de mis padres en la playa."
+        },
+        {
+          "q": "¿Qué foto de tu madre o tu padre te gusta?",
+          "qEn": "What photo of your mother or father do you like?",
+          "model": "Una foto de mi madre en la playa."
+        },
+        {
+          "q": "¿Qué foto de tu teléfono te gusta mucho?",
+          "qEn": "Which photo on your phone do you really like?",
+          "model": "Una foto de la playa al atardecer."
+        }
+      ],
+      "gaps": "Quiero la [cara] de mi [madre] en el brazo. Muy bien. ¿Tiene una [foto]? Sí, aquí está. ¡Pero sin [arrugas], por favor!",
+      "glossary": [
+        {
+          "word": "cara",
+          "meaning": "parte delantera de la cabeza",
+          "en": "face"
+        },
+        {
+          "word": "arrugas",
+          "meaning": "líneas en la piel de las personas mayores",
+          "en": "wrinkles"
+        },
+        {
+          "word": "reales",
+          "meaning": "como son de verdad",
+          "en": "real"
+        }
+      ]
+    },
+    {
+      "id": "jefa",
+      "title": "La silla de al lado",
+      "place": "El puesto de Mónica",
+      "context": "Gonzalo ve a una persona conocida en la silla de Mónica.",
+      "contextEn": "Gonzalo sees someone he knows in Mónica’s chair.",
+      "speakers": [
+        {
+          "name": "Gonzalo",
+          "country": "Colombia",
+          "voice": "es-CO-GonzaloNeural"
+        },
+        {
+          "name": "Leonor",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¿Gonzalo? ¡Hola!",
+          "en": "Gonzalo? Hello!"
+        },
+        {
+          "s": 0,
+          "text": "¿Doña Leonor? ¿Usted aquí?",
+          "en": "Doña Leonor? You here?"
+        },
+        {
+          "s": 1,
+          "text": "Sí. Es mi quinto tatuaje. ¿Y usted?",
+          "en": "Yes. It is my fifth tattoo. And you?"
+        },
+        {
+          "s": 0,
+          "text": "Es mi primero. Pero… usted es mi jefa.",
+          "en": "It is my first. But… you are my boss."
+        },
+        {
+          "s": 1,
+          "text": "¡Y el lunes, a trabajar!",
+          "en": "And on Monday, back to work!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién es Leonor?",
+          "qEn": "Who is Leonor?",
+          "options": [
+            "Su jefa del trabajo",
+            "Su vecina",
+            "Su tía Rosa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tatuaje es el de Leonor?",
+          "qEn": "Which tattoo is Leonor’s?",
+          "options": [
+            "El primero, de joven",
+            "El tercero",
+            "Su quinto tatuaje"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tatuaje es el de Gonzalo?",
+          "qEn": "Which tattoo is Gonzalo’s?",
+          "options": [
+            "El primero de su vida",
+            "El segundo",
+            "El cuarto, en la mano"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué día trabajan?",
+          "qEn": "What day do they work?",
+          "options": [
+            "El domingo",
+            "El lunes",
+            "El viernes por la tarde"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué sabe tu jefe o tu profesor de tu vida?",
+          "qEn": "What does your boss or teacher know about your life?",
+          "model": "Sabe que tengo dos gatos."
+        },
+        {
+          "q": "¿Dónde ves a gente de tu trabajo o de clase fuera?",
+          "qEn": "Where do you see people from work or class outside?",
+          "model": "En el supermercado."
+        },
+        {
+          "q": "¿Qué haces los lunes por la mañana?",
+          "qEn": "What do you do on Monday mornings?",
+          "model": "Tomo un café y voy a la oficina."
+        }
+      ],
+      "gaps": "Es mi [quinto] tatuaje. ¿Y usted? Es mi [primero]. Pero… usted es mi [jefa]. ¡Y el [lunes], a trabajar!",
+      "glossary": [
+        {
+          "word": "quinto",
+          "meaning": "número cinco en orden",
+          "en": "fifth"
+        },
+        {
+          "word": "jefa",
+          "meaning": "mujer que manda en el trabajo",
+          "en": "boss"
+        },
+        {
+          "word": "trabajar",
+          "meaning": "hacer tu trabajo",
+          "en": "to work"
+        }
+      ]
+    },
+    {
+      "id": "laser",
+      "title": "Un dibujo antiguo",
+      "place": "La sala del láser",
+      "context": "Roxana habla con Yoli en la sala del láser.",
+      "contextEn": "Roxana talks to Yoli in the laser room.",
+      "speakers": [
+        {
+          "name": "Roxana",
+          "country": "El Salvador",
+          "voice": "es-SV-LorenaNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Quiero borrar este tatuaje de la espalda.",
+          "en": "I want to remove this tattoo from my back."
+        },
+        {
+          "s": 1,
+          "text": "Es un tribal. ¿De qué año es?",
+          "en": "It is a tribal. What year is it from?"
+        },
+        {
+          "s": 0,
+          "text": "De 1999. Pero mi hija quiere uno igual.",
+          "en": "From 1999. But my daughter wants the same one."
+        },
+        {
+          "s": 1,
+          "text": "¿Igual? ¡Ja! Está de moda otra vez.",
+          "en": "The same? Ha! It is fashionable again."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué quiere hacer Roxana?",
+          "qEn": "What does Roxana want to do?",
+          "options": [
+            "Otro tatuaje",
+            "Pintar la sala",
+            "Borrar su tatuaje"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde está el tatuaje?",
+          "qEn": "Where is the tattoo?",
+          "options": [
+            "En la espalda",
+            "En el brazo izquierdo",
+            "En el pie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De qué año es el tatuaje?",
+          "qEn": "What year is the tattoo from?",
+          "options": [
+            "De 2009",
+            "De 1989",
+            "Del año 1999"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién quiere un tatuaje igual?",
+          "qEn": "Who wants the same tattoo?",
+          "options": [
+            "Su marido, Juan",
+            "Su hija",
+            "Yoli"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ropa de los años noventa vuelve hoy?",
+          "qEn": "What clothes from the nineties come back today?",
+          "model": "Vuelven los pantalones anchos."
+        },
+        {
+          "q": "¿Qué canción de los años noventa te gusta?",
+          "qEn": "Which song from the nineties do you like?",
+          "model": "Me gusta una canción de Shakira."
+        },
+        {
+          "q": "¿Qué foto vieja quieres borrar?",
+          "qEn": "Which old photo do you want to delete?",
+          "model": "Una foto con un peinado horrible."
+        }
+      ],
+      "gaps": "Quiero [borrar] este tatuaje de la [espalda]. Es un [tribal]. ¿De qué año es? De 1999. Pero mi [hija] quiere uno igual.",
+      "glossary": [
+        {
+          "word": "borrar",
+          "meaning": "hacer desaparecer",
+          "en": "to remove"
+        },
+        {
+          "word": "espalda",
+          "meaning": "parte de atrás del cuerpo",
+          "en": "back"
+        },
+        {
+          "word": "igual",
+          "meaning": "del mismo tipo",
+          "en": "the same"
+        }
+      ]
+    },
+    {
+      "id": "cicatriz",
+      "title": "Un dibujo familiar",
+      "place": "La mesa de dibujo",
+      "context": "Mariela enseña un papel a Mónica.",
+      "contextEn": "Mariela shows Mónica a piece of paper.",
+      "speakers": [
+        {
+          "name": "Mariela",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mire. Es un dibujo de mi hijo Lucas.",
+          "en": "Look. It is a drawing by my son Lucas."
+        },
+        {
+          "s": 1,
+          "text": "Es una rama con flores blancas. Es muy bonita.",
+          "en": "It is a branch with white flowers. It is very pretty."
+        },
+        {
+          "s": 0,
+          "text": "Es para mi cicatriz.",
+          "en": "It is for my scar."
+        },
+        {
+          "s": 1,
+          "text": "¿Y esto? ¿Es un dinosaurio?",
+          "en": "And this? Is it a dinosaur?"
+        },
+        {
+          "s": 0,
+          "text": "¡Sí! Lucas tiene quince años.",
+          "en": "Yes! Lucas is fifteen."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién hace el dibujo?",
+          "qEn": "Who makes the drawing?",
+          "options": [
+            "Su hijo Lucas",
+            "Mónica, la tatuadora",
+            "Su hermana"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De qué color son las flores?",
+          "qEn": "What colour are the flowers?",
+          "options": [
+            "Rojas y amarillas",
+            "Azules",
+            "Blancas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué animal hay en el dibujo?",
+          "qEn": "What animal is in the drawing?",
+          "options": [
+            "Un dinosaurio",
+            "Un gato pequeño",
+            "Un pájaro azul"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos años tiene Lucas?",
+          "qEn": "How old is Lucas?",
+          "options": [
+            "Quince años",
+            "Doce años",
+            "Diecisiete, casi dieciocho"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué dibujo de un niño tienes en casa?",
+          "qEn": "What child’s drawing do you have at home?",
+          "model": "Tengo un dibujo de mi sobrina."
+        },
+        {
+          "q": "¿Qué flor blanca te gusta?",
+          "qEn": "Which white flower do you like?",
+          "model": "Me gusta la margarita."
+        },
+        {
+          "q": "¿Qué animal dibujas bien?",
+          "qEn": "What animal can you draw well?",
+          "model": "Dibujo bien los gatos."
+        }
+      ],
+      "gaps": "Es una [rama] con [flores] [blancas]. Es muy bonita. Es para mi [cicatriz].",
+      "glossary": [
+        {
+          "word": "rama",
+          "meaning": "parte de un árbol con hojas",
+          "en": "branch"
+        },
+        {
+          "word": "cicatriz",
+          "meaning": "marca en la piel de una herida",
+          "en": "scar"
+        },
+        {
+          "word": "dinosaurio",
+          "meaning": "animal muy antiguo y grande",
+          "en": "dinosaur"
+        }
+      ]
+    },
+    {
+      "id": "seguidores",
+      "title": "Daniela en directo",
+      "place": "El rincón del espejo",
+      "context": "Daniela está delante del espejo con su teléfono.",
+      "contextEn": "Daniela is in front of the mirror with her phone.",
+      "speakers": [
+        {
+          "name": "Daniela",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola a todos! Estoy en un estudio de tatuajes.",
+          "en": "Hello everyone! I am in a tattoo studio."
+        },
+        {
+          "s": 1,
+          "text": "¿Con quién hablas?",
+          "en": "Who are you talking to?"
+        },
+        {
+          "s": 0,
+          "text": "Con mis seguidores. Tengo trescientos doce.",
+          "en": "With my followers. I have three hundred and twelve."
+        },
+        {
+          "s": 1,
+          "text": "¿Y quién mira tus videos?",
+          "en": "And who watches your videos?"
+        },
+        {
+          "s": 0,
+          "text": "Mi abuela. Ella mira todo.",
+          "en": "My grandmother. She watches everything."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hace Daniela?",
+          "qEn": "What is Daniela doing?",
+          "options": [
+            "Pide un café con leche",
+            "Graba un video",
+            "Lee un libro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos seguidores tiene?",
+          "qEn": "How many followers does she have?",
+          "options": [
+            "Doscientos",
+            "Trescientos doce",
+            "Tres mil cien"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién mira sus videos?",
+          "qEn": "Who watches her videos?",
+          "options": [
+            "Su hermano pequeño",
+            "Su madre",
+            "Su abuela"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Con quién habla en el video?",
+          "qEn": "Who is she talking to in the video?",
+          "options": [
+            "Con sus seguidores",
+            "Con Mónica",
+            "Con su novio"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Quién mira tus fotos en internet?",
+          "qEn": "Who looks at your photos on the internet?",
+          "model": "Mis amigos y mi hermana."
+        },
+        {
+          "q": "¿Qué videos cortos miras?",
+          "qEn": "What short videos do you watch?",
+          "model": "Miro videos de cocina."
+        },
+        {
+          "q": "¿A quién le enseñas tus fotos primero?",
+          "qEn": "Who do you show your photos to first?",
+          "model": "A mi madre."
+        }
+      ],
+      "gaps": "Con mis [seguidores]. Tengo [trescientos doce]. ¿Y quién mira tus [videos]? Mi [abuela].",
+      "glossary": [
+        {
+          "word": "seguidores",
+          "meaning": "personas que miran tus fotos y videos",
+          "en": "followers"
+        },
+        {
+          "word": "videos",
+          "meaning": "imágenes que se mueven",
+          "en": "videos"
+        },
+        {
+          "word": "abuela",
+          "meaning": "la madre de tu madre o de tu padre",
+          "en": "grandmother"
+        }
+      ]
+    },
+    {
+      "id": "apuesta",
+      "title": "Una apuesta perdida",
+      "place": "El patio",
+      "context": "Dos amigos hablan en el patio, al lado del limonero.",
+      "contextEn": "Fede and Matías talk in the courtyard, next to the lemon tree.",
+      "speakers": [
+        {
+          "name": "Fede",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "Nicaragua",
+          "voice": "es-NI-FedericoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Tres a cero! Ganó mi equipo.",
+          "en": "Three–nil! My team wins."
+        },
+        {
+          "s": 0,
+          "text": "Sí, sí… Ya lo sé.",
+          "en": "Yes, yes… I know."
+        },
+        {
+          "s": 1,
+          "text": "Ahora, el escudo de mi equipo en tu piel.",
+          "en": "Now, my team’s crest on your skin."
+        },
+        {
+          "s": 0,
+          "text": "Pero tu escudo es un pato rojo. Es feo.",
+          "en": "But your crest is a red duck. It is ugly."
+        },
+        {
+          "s": 1,
+          "text": "¡Una apuesta es una apuesta!",
+          "en": "A bet is a bet!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuál es el resultado?",
+          "qEn": "What is the score?",
+          "options": [
+            "Dos a uno, en casa",
+            "Cero a cero",
+            "Tres a cero, para Matías"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué animal hay en el escudo?",
+          "qEn": "What animal is on the crest?",
+          "options": [
+            "Un león",
+            "Un pato",
+            "Un toro negro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De qué color es el animal?",
+          "qEn": "What colour is the animal?",
+          "options": [
+            "Verde y blanco",
+            "Azul",
+            "Rojo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué piensa Fede del escudo?",
+          "qEn": "What does Fede think of the crest?",
+          "options": [
+            "Es muy elegante",
+            "Es un escudo feo",
+            "Es pequeño"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué equipo o deporte sigues?",
+          "qEn": "Which team or sport do you follow?",
+          "model": "Sigo el baloncesto."
+        },
+        {
+          "q": "¿Qué apuestas pequeñas haces con tus amigos?",
+          "qEn": "What small bets do you make with your friends?",
+          "model": "Apostamos un café."
+        },
+        {
+          "q": "¿Qué animal te gusta para un escudo?",
+          "qEn": "What animal do you like for a crest?",
+          "model": "Un lobo, porque es fuerte."
+        }
+      ],
+      "gaps": "Ahora, el [escudo] de mi [equipo] en tu piel. Pero tu escudo es un [pato] [rojo].",
+      "glossary": [
+        {
+          "word": "equipo",
+          "meaning": "grupo de jugadores",
+          "en": "team"
+        },
+        {
+          "word": "escudo",
+          "meaning": "símbolo de un equipo",
+          "en": "crest"
+        },
+        {
+          "word": "apuesta",
+          "meaning": "juego: quien pierde paga",
+          "en": "bet"
+        }
+      ]
+    },
+    {
+      "id": "inspector",
+      "title": "Un cliente con traje",
+      "place": "La trastienda",
+      "context": "Un señor con traje habla con Bruno en la trastienda.",
+      "contextEn": "A man in a suit talks to Bruno in the back room.",
+      "speakers": [
+        {
+          "name": "Leandro",
+          "country": "Guinea Ecuatorial",
+          "voice": "es-GQ-JavierNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Quiero un tatuaje. Sorpréndeme.",
+          "en": "Hello. I want a tattoo. Surprise me."
+        },
+        {
+          "s": 1,
+          "text": "¡Muy bien! ¿Qué le gusta?",
+          "en": "Very good! What do you like?"
+        },
+        {
+          "s": 0,
+          "text": "Me gusta la limpieza. Soy inspector de sanidad.",
+          "en": "I like cleanliness. I am a health inspector."
+        },
+        {
+          "s": 1,
+          "text": "¿Inspector? El esterilizador está aquí. Está limpio.",
+          "en": "Inspector? The steriliser is here. It is clean."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué dice el señor?",
+          "qEn": "What does the man say?",
+          "options": [
+            "No quiero nada",
+            "Sorpréndeme",
+            "Tengo prisa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le gusta al señor?",
+          "qEn": "What does the man like?",
+          "options": [
+            "El fútbol y la música",
+            "El café",
+            "La limpieza"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es su trabajo?",
+          "qEn": "What is his job?",
+          "options": [
+            "Es inspector",
+            "Es médico",
+            "Es tatuador en otra ciudad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo está el esterilizador?",
+          "qEn": "How is the steriliser?",
+          "options": [
+            "Muy sucio y viejo",
+            "Limpio",
+            "Roto"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de tu casa está siempre limpia?",
+          "qEn": "Which part of your home is always clean?",
+          "model": "La cocina está siempre limpia."
+        },
+        {
+          "q": "¿Qué sorpresa te gusta preparar?",
+          "qEn": "What surprise do you like to prepare?",
+          "model": "Me gusta preparar una cena."
+        },
+        {
+          "q": "¿Qué trabajo te parece aburrido?",
+          "qEn": "What job do you think is boring?",
+          "model": "Contar papeles todo el día."
+        }
+      ],
+      "gaps": "Me gusta la [limpieza]. Soy [inspector] de [sanidad]. ¿Inspector? El esterilizador está aquí. Está [limpio].",
+      "glossary": [
+        {
+          "word": "sorpréndeme",
+          "meaning": "haz algo que no espero",
+          "en": "surprise me"
+        },
+        {
+          "word": "limpieza",
+          "meaning": "acción de limpiar",
+          "en": "cleanliness"
+        },
+        {
+          "word": "esterilizador",
+          "meaning": "máquina que limpia sin microbios",
+          "en": "steriliser"
+        }
+      ]
+    },
+    {
+      "id": "despedida",
+      "title": "Antes de la boda",
+      "place": "La acera",
+      "context": "Es de noche. Marisol habla con Yoli en la acera.",
+      "contextEn": "It is night. Marisol talks to Yoli on the pavement.",
+      "speakers": [
+        {
+          "name": "Marisol",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola! Me caso en dos semanas.",
+          "en": "Hi! I am getting married in two weeks."
+        },
+        {
+          "s": 1,
+          "text": "¡Felicidades! ¿Qué quieren?",
+          "en": "Congratulations! What would you like?"
+        },
+        {
+          "s": 0,
+          "text": "Cinco rayos iguales. Y la fecha de la boda.",
+          "en": "Five matching lightning bolts. And the wedding date."
+        },
+        {
+          "s": 1,
+          "text": "¿La fecha también?",
+          "en": "The date too?"
+        },
+        {
+          "s": 0,
+          "text": "Mmm… No. Sin fecha.",
+          "en": "Hmm… No. No date."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo se casa Marisol?",
+          "qEn": "When is Marisol getting married?",
+          "options": [
+            "Mañana por la tarde",
+            "En un año",
+            "En dos semanas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos rayos quieren?",
+          "qEn": "How many lightning bolts do they want?",
+          "options": [
+            "Cuatro, uno por amiga",
+            "Cinco",
+            "Diez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo son los rayos?",
+          "qEn": "What are the lightning bolts like?",
+          "options": [
+            "Grandes y de colores",
+            "Negros",
+            "Iguales"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué decide Marisol al final?",
+          "qEn": "What does Marisol decide in the end?",
+          "options": [
+            "Los rayos sin fecha",
+            "Poner su nombre",
+            "Hacer el tatuaje mañana"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces con tus amigos antes de una fiesta grande?",
+          "qEn": "What do you do with your friends before a big party?",
+          "model": "Cenamos en casa de Ana."
+        },
+        {
+          "q": "¿Qué fecha llevas en la cabeza siempre?",
+          "qEn": "What date do you always remember?",
+          "model": "El cumpleaños de mi madre."
+        },
+        {
+          "q": "¿Qué cosa igual tienes con un amigo?",
+          "qEn": "What matching thing do you have with a friend?",
+          "model": "Tenemos la misma pulsera."
+        }
+      ],
+      "gaps": "Me caso en dos [semanas]. ¡Felicidades! ¿Qué quieren? Cinco [rayos] [iguales]. Y la fecha de la [boda].",
+      "glossary": [
+        {
+          "word": "me caso",
+          "meaning": "hago mi boda",
+          "en": "I am getting married"
+        },
+        {
+          "word": "rayos",
+          "meaning": "luces de una tormenta",
+          "en": "lightning bolts"
+        },
+        {
+          "word": "fecha",
+          "meaning": "día, mes y año",
+          "en": "date"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "El final del día",
+      "place": "El despacho de Mónica",
+      "context": "El estudio está cerrado. Mónica y Yoli están en el despacho.",
+      "contextEn": "The studio is closed. Mónica and Yoli are in the office.",
+      "speakers": [
+        {
+          "name": "Mónica",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Yoli",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Son las once. ¿Cuántos tatuajes hoy?",
+          "en": "It is eleven. How many tattoos today?"
+        },
+        {
+          "s": 0,
+          "text": "Un momento. Leo el libro de reservas.",
+          "en": "One moment. I am reading the appointment book."
+        },
+        {
+          "s": 1,
+          "text": "Recuerda: menos de diez, y tú pagas la cena.",
+          "en": "Remember: fewer than ten, and you pay for dinner."
+        },
+        {
+          "s": 0,
+          "text": "Y esta es La Vieja, mi primera máquina.",
+          "en": "And this is La Vieja, my first machine."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hora es?",
+          "qEn": "What time is it?",
+          "options": [
+            "Las nueve y media",
+            "Las once de la noche",
+            "Las doce en punto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué lee Mónica?",
+          "qEn": "What is Mónica reading?",
+          "options": [
+            "El libro de reservas",
+            "Una revista de motos",
+            "Un mensaje"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué paga Mónica con menos de diez?",
+          "qEn": "What does Mónica pay for with fewer than ten?",
+          "options": [
+            "El taxi a casa",
+            "Las cervezas del patio",
+            "La cena"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué es La Vieja?",
+          "qEn": "What is La Vieja?",
+          "options": [
+            "Su madre",
+            "Una silla muy antigua",
+            "Una máquina"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces antes de dormir los sábados?",
+          "qEn": "What do you do before sleeping on Saturdays?",
+          "model": "Veo una película en el sofá."
+        },
+        {
+          "q": "¿Qué objeto viejo de tu casa tiene nombre?",
+          "qEn": "Which old object in your home has a name?",
+          "model": "Mi coche se llama Chispa."
+        },
+        {
+          "q": "¿Quién paga la cena cuando pierdes una apuesta?",
+          "qEn": "Who pays for dinner when you lose a bet?",
+          "model": "Yo pago, claro."
+        }
+      ],
+      "gaps": "Son las [once]. ¿Cuántos [tatuajes] hoy? Un momento. Leo el [libro] de [reservas].",
+      "glossary": [
+        {
+          "word": "libro de reservas",
+          "meaning": "cuaderno con los clientes del día",
+          "en": "appointment book"
+        },
+        {
+          "word": "cena",
+          "meaning": "comida de la noche",
+          "en": "dinner"
+        },
+        {
+          "word": "máquina",
+          "meaning": "aparato para tatuar",
+          "en": "machine"
+        }
+      ]
+    }
+  ]
+}

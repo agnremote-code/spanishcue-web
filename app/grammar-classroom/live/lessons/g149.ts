@@ -59,7 +59,7 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'table', title: 'Formas · Forms', head: ['', 'haber', 'enviar', 'recibir'], rows: [
             ['yo', '**haya**', 'haya envi**ado**', 'haya recib**ido**'],
-            ['tú', '**hayas**', 'hayas envi**ado**', 'hayas recib**ido**'],
+            ['tú · vos', '**hayas**', 'hayas envi**ado**', 'hayas recib**ido**'],
             ['él / ella / usted', '**haya**', 'haya envi**ado**', 'haya recib**ido**'],
             ['nosotros / nosotras', '**hayamos**', 'hayamos envi**ado**', 'hayamos recib**ido**'],
             ['vosotros / vosotras', '**hayáis**', 'hayáis envi**ado**', 'hayáis recib**ido**'],

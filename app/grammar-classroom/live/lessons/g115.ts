@@ -46,6 +46,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'El verbo soler', head: ['Persona', 'Presente (ahora)', 'Imperfecto (antes)'], rows: [
             ['yo', '[[suelo|blue]]', '[[solía|blue]]'],
             ['tú', '[[sueles|blue]]', '[[solías|blue]]'],
+            ['vos', '[[solés|blue]]', '[[solías|blue]]'],
             ['él, ella, usted', '[[suele|blue]]', '[[solía|blue]]'],
             ['nosotros, nosotras', '[[solemos|blue]]', '[[solíamos|blue]]'],
             ['ellos, ellas, ustedes', '[[suelen|blue]]', '[[solían|blue]]'],

@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { teachingGuideBySlug, teachingGuides } from "../../teaching-guides";
+import { guideWithBody } from "../../guide-bodies";
 import { lessons, type Lesson } from "../../lesson-catalog";
 import { resourceLevelLabel, resourcePathForLesson } from "../../resource-seo";
 import { formatReviewedDate, guideModifiedDate } from "../guide-format";
+import { DAY_PASS_CENTS, dollars } from "../../site-facts";
 import GrammarTopicPage from '../../growth/GrammarTopicPage';
 import { grammarTopicByPath } from '../../growth/grammar-topics';
 import { grammarMetadata } from '../../growth/grammar-metadata';
@@ -49,8 +51,9 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
 
 export default async function GuidePage({ params }: GuidePageProps) {
   const { slug } = await params;
-  const guide = teachingGuideBySlug.get(slug);
-  if (!guide) notFound();
+  const card = teachingGuideBySlug.get(slug);
+  if (!card) notFound();
+  const guide = await guideWithBody(card);
   const topic = grammarTopicByPath.get(`/guides/${slug}`);
   if (topic) return <GrammarTopicPage topic={topic} guide={guide} />;
 
@@ -73,11 +76,13 @@ export default async function GuidePage({ params }: GuidePageProps) {
     dateModified: guideModifiedDate(guide),
     author: {
       "@type": "Organization",
+      "@id": "https://spanishcue.com/#organization",
       name: "SPANISHCUE",
       url: "https://spanishcue.com",
     },
     publisher: {
       "@type": "Organization",
+      "@id": "https://spanishcue.com/#organization",
       name: "SPANISHCUE",
       url: "https://spanishcue.com",
     },
@@ -88,7 +93,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "SPANISHCUE", item: "https://spanishcue.com" },
+      { "@type": "ListItem", position: 1, name: "SPANISHCUE", item: "https://spanishcue.com/" },
       { "@type": "ListItem", position: 2, name: "Teaching Guides", item: "https://spanishcue.com/guides" },
       { "@type": "ListItem", position: 3, name: guide.title, item: canonical },
     ],
@@ -181,6 +186,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </div>
             ) : null}
             <Link className={styles.button} href={guide.relatedHref}>{guide.relatedLabel}</Link>
+            {guide.passCta ? <p><Link href="/pase">Or open the whole library for 24 hours for {dollars(DAY_PASS_CENTS, "en")} →</Link></p> : null}
           </aside>
         </article>
       </div>

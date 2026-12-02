@@ -1,0 +1,278 @@
+{
+ "verb": "necesitar",
+ "meaning": "to need",
+ "level": "A1",
+ "title": "Spanish Verb Necesitar Practice: Necesito + Infinitive and Quiz",
+ "description": "Practice the Spanish verb necesitar: present and preterite forms, necesitar + noun or infinitive, se necesita and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb necesitar: practice",
+ "intro": "Necesitar means to need. It is a regular -ar verb that works with a noun (necesito agua) or an infinitive (necesito estudiar). Learn both patterns plus se necesita, and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb necesitar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To need something",
+   "example": "Necesito un lápiz.",
+   "meaning": "I need a pencil."
+  },
+  {
+   "use": "Necesitar + infinitive",
+   "example": "Necesitamos salir temprano.",
+   "meaning": "We need to leave early."
+  },
+  {
+   "use": "Se necesita: is needed / wanted",
+   "example": "Se necesita cocinero.",
+   "meaning": "Cook wanted."
+  },
+  {
+   "use": "Asking politely",
+   "example": "¿Necesita ayuda?",
+   "meaning": "Do you need help?"
+  },
+  {
+   "use": "No necesitar",
+   "example": "No necesitas traer nada.",
+   "meaning": "You don't need to bring anything."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "necesito"
+  ],
+  [
+   "tú",
+   "necesitas"
+  ],
+  [
+   "él / ella / usted",
+   "necesita"
+  ],
+  [
+   "nosotros / nosotras",
+   "necesitamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "necesitan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "necesité"
+  ],
+  [
+   "tú",
+   "necesitaste"
+  ],
+  [
+   "él / ella / usted",
+   "necesitó"
+  ],
+  [
+   "nosotros / nosotras",
+   "necesitamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "necesitaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " una computadora nueva.",
+   "options": [
+    "necesito",
+    "necesita",
+    "necesité mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: necesito."
+  },
+  {
+   "before": "¿",
+   "after": " algo de la tienda?",
+   "options": [
+    "Necesitas",
+    "Necesites",
+    "Necesitan"
+   ],
+   "answer": 0,
+   "why": "Present tú: necesitas."
+  },
+  {
+   "before": "Esta planta ",
+   "after": " mucha luz.",
+   "options": [
+    "necesita",
+    "necesito",
+    "necesitan"
+   ],
+   "answer": 0,
+   "why": "Present: necesita."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " practicar más para el concierto.",
+   "options": [
+    "necesitamos",
+    "necesitemos",
+    "necesitan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: necesitamos."
+  },
+  {
+   "before": "Los estudiantes ",
+   "after": " una calculadora para el examen.",
+   "options": [
+    "necesitan",
+    "necesita",
+    "necesitamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: necesitan."
+  },
+  {
+   "before": "No tengo que ir; no ",
+   "after": " ir a la reunión.",
+   "options": [
+    "necesito",
+    "necesito a",
+    "necesito de"
+   ],
+   "answer": 0,
+   "why": "Necesitar + infinitive, no preposition."
+  },
+  {
+   "before": "Ayer ",
+   "after": " ayuda con el carro.",
+   "options": [
+    "necesité",
+    "necesite",
+    "necesitó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: necesité."
+  },
+  {
+   "before": "¿",
+   "after": " un abrigo en Chicago?",
+   "options": [
+    "Necesitaste",
+    "Necesitastes",
+    "Necesitabas mañana"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: necesitaste."
+  },
+  {
+   "before": "El equipo ",
+   "after": " un portero nuevo el año pasado.",
+   "options": [
+    "necesitó",
+    "necesito",
+    "necesité"
+   ],
+   "answer": 0,
+   "why": "Preterite: necesitó."
+  },
+  {
+   "before": "Se ",
+   "after": " meseros para el fin de semana.",
+   "options": [
+    "necesitan",
+    "necesita",
+    "necesito"
+   ],
+   "answer": 0,
+   "why": "Plural noun: se necesitan."
+  }
+ ],
+ "reading": {
+  "titleEs": "La lista para la universidad",
+  "paragraphs": [
+   "En agosto, Javier se muda de Miami a Gainesville para empezar la universidad. Su mamá y él hacen una lista de lo que necesita. «Necesitas sábanas, una lámpara y una cafetera», dice ella. Javier dice que también necesita una consola de videojuegos.",
+   "Su hermana mayor, que terminó la universidad el año pasado, se ríe: «Yo pensaba que necesitaba muchas cosas, pero al final no necesité ni la mitad». Ella le da un consejo: «Lo que más necesitas es un buen horario y dormir bien». Al final, Javier compró solo lo necesario. La consola, dice, la va a pedir para Navidad."
+  ],
+  "comprehension": [
+   {
+    "before": "Javier se muda a ",
+    "after": ".",
+    "options": [
+     "Gainesville",
+     "Miami",
+     "Orlando"
+    ],
+    "answer": 0,
+    "why": "To Gainesville."
+   },
+   {
+    "before": "Su mamá dice que necesita sábanas, una lámpara y ",
+    "after": ".",
+    "options": [
+     "una cafetera",
+     "una consola",
+     "un carro"
+    ],
+    "answer": 0,
+    "why": "A coffee maker."
+   },
+   {
+    "before": "La hermana de Javier no necesitó ",
+    "after": ".",
+    "options": [
+     "ni la mitad de las cosas",
+     "su computadora",
+     "su horario"
+    ],
+    "answer": 0,
+    "why": "Not even half of the things."
+   },
+   {
+    "before": "Según la hermana, lo que más necesita es ",
+    "after": ".",
+    "options": [
+     "un buen horario y dormir bien",
+     "dinero",
+     "videojuegos"
+    ],
+    "answer": 0,
+    "why": "A good schedule and sleep."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Necesito de un lápiz.",
+   "right": "Necesito un lápiz.",
+   "why": "In everyday Spanish, necesitar takes the noun directly."
+  },
+  {
+   "wrong": "Necesito a estudiar.",
+   "right": "Necesito estudiar.",
+   "why": "No preposition before the infinitive."
+  },
+  {
+   "wrong": "Se necesita meseros.",
+   "right": "Se necesitan meseros.",
+   "why": "With a plural noun, se necesitan."
+  },
+  {
+   "wrong": "Ayer necesite dinero.",
+   "right": "Ayer necesité dinero.",
+   "why": "Without the accent, necesite is the subjunctive."
+  }
+ ],
+ "heritage": "Heritage speakers sometimes hear «necesito de» in formal speech; it exists but sounds literary. In daily use, say «necesito agua». Signs that say «Se solicita» or «Se busca» mean the same as «Se necesita».",
+ "teacher": "Ask groups to plan a class trip and make a list with necesitamos + noun and necesitamos + infinitive, then compare lists with another group.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb necesitar». Searches ask for the conjugation and the word, so the page shows the two patterns students use every day: necesito + noun and necesito + infinitive.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

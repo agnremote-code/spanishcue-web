@@ -64,6 +64,23 @@ async function PackPage({ level }: { level: string }) {
   );
 }
 
+// tanda1:start
+/** One contextual link to the PRO class at the end of the sheet (owner copy, 2026-12-01); the variant rotates by level. Never printed. */
+function ClassLink({ level, name, href }: { level: string; name: string; href: string }) {
+  const variant = FICHAS_GRATIS_LEVELS.indexOf(level as never) % 3;
+  const lines = variant === 0
+    ? { lead: "Esta ficha es gratis y lo seguirá siendo.", body: "La clase entera —60 min, audio, conversación y escritura— ya está montada:", cta: `Abrir «${name}» →` }
+    : variant === 1
+    ? { lead: "¿La quieres entera y sin preparar nada?", body: "La clase de 60 min con esta misma teoría, audio y conversación está en PRO:", cta: "Ver la clase completa →" }
+    : { lead: "Aquí tienes la teoría y la práctica en papel.", body: "La versión para compartir en pantalla, con audio y conversación, está en PRO:", cta: "Abrir la clase →" };
+  return (
+    <aside className={print.noPrint} data-ficha-clase aria-label="Clase completa">
+      <p><strong>{lines.lead}</strong><br />{lines.body}<br /><Link href={href}>{lines.cta}</Link></p>
+    </aside>
+  );
+}
+// tanda1:end
+
 export default async function FichaGratisPage({ params }: Props) {
   const slug = (await params).slug;
   const level = packLevelBySlug.get(slug);
@@ -94,6 +111,7 @@ export default async function FichaGratisPage({ params }: Props) {
           </div>
         </section>
         <FichaSheet content={content} />
+        {/* tanda1:start */}{page.classLink ? <ClassLink level={page.level} name={page.name} href={page.lessonPath} /> : null}{/* tanda1:end */}
         <div className={print.noPrint}>
           <Section title={`Más fichas ${page.level} completas y gratis`}>
             <div className={styles.cardGrid}>{siblings.map((sibling) => <Link className={styles.levelCard} key={sibling.freePath} href={sibling.freePath}><em><FreeBadge /> {sibling.level}</em><b>{sibling.name}</b></Link>)}</div>

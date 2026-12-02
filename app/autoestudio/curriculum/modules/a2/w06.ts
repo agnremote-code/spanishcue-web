@@ -84,7 +84,7 @@ export const a2w06: Module = {
           head: ["Persona", "visitar", "volver", "subir"],
           rows: [
             ["yo", "visitaré", "volveré", "subiré"],
-            ["tú", "visitarás", "volverás", "subirás"],
+            ["tú · vos", "visitarás", "volverás", "subirás"],
             ["él, ella, usted", "visitará", "volverá", "subirá"],
             ["nosotros, nosotras", "visitaremos", "volveremos", "subiremos"],
             ["vosotros, vosotras", "visitaréis", "volveréis", "subiréis"],

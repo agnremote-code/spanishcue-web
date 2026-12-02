@@ -38,7 +38,7 @@ export const lesson: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Lean la tabla en voz alta por columnas. Tu alumno dice qué parte cambia (haber) y qué parte no cambia (el participio).', self: 'Lee la tabla y fíjate en qué parte cambia con la persona y qué parte se queda igual.' } },
           { kind: 'table', title: 'Condicional de «haber» + participio', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', '**habría** hablado', '**habría** comido', '**habría** vivido'],
-            ['tú', '**habrías** hablado', '**habrías** comido', '**habrías** vivido'],
+            ['tú · vos', '**habrías** hablado', '**habrías** comido', '**habrías** vivido'],
             ['él / ella / usted', '**habría** hablado', '**habría** comido', '**habría** vivido'],
             ['nosotros / nosotras', '**habríamos** hablado', '**habríamos** comido', '**habríamos** vivido'],
             ['vosotros / vosotras', '**habríais** hablado', '**habríais** comido', '**habríais** vivido'],

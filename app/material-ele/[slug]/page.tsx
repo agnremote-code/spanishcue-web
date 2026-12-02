@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { EleNewsletterInline } from "../PopularLinks";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
-import { faqPageSchema, webPageSchema } from "../../growth/schema";
+import { courseSchema, faqPageSchema, webPageSchema } from "../../growth/schema";
 import { EleActivities, EleBuyBand, EleExerciseBlock, EleFeaturedLesson, EleLessonGrid, EleLevelNav, ElePageDates, ElePreviewVideo, EleQuestions, EleTopbar, EleTopicCards, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, pageImage } from "../components";
 import { pageDates } from "../indice";
 import { MATERIAL_ELE_PATH, elePageBySlug, elePages } from "../data";
@@ -9,11 +10,27 @@ import { teachingGuidesForTopic } from "../guias";
 import { ejercicioBySlug } from "../actividades";
 import { EleFreeAudios, freeAudioSamples } from "../audios";
 import { TemaGroupIndexPage } from "../tema-group-page";
+import { isPrunedPath, livePath } from "../../seo-prune";
 import { temaGroupById, temaLevelsForTopic, temasByGroup, type TemaGroupId } from "../temas";
 import { EleFichaLinks } from "../ficha-links";
+import { fillCount, pageRewrites } from "../seo-rewrites";
+import { RewriteSections } from "../rewrite-components";
 import styles from "../../growth/growth.module.css";
 import PrintButton from "../PrintButton";
+import { InformesDelTema } from "../../datos/enlaces";
 import print from "../print.module.css";
+
+/** Topic guides that have an interactive mini-app family: one rule and one quiz per use. */
+const MINI_APPS: Record<string, { href: string; label: string; detail: string }> = {
+  "ser-y-estar": { href: "/ser-o-estar", label: "¿Ser o estar? Ejercicios por uso y por adjetivo", detail: "15 usos y 18 adjetivos que cambian de significado" },
+  "por-y-para": { href: "/por-o-para", label: "¿Por o para? Ejercicios por uso", detail: "15 usos, cada uno con su regla" },
+  "indefinido-e-imperfecto": { href: "/indefinido-o-imperfecto", label: "¿Indefinido o imperfecto? Ejercicios por marcador", detail: "26 marcadores temporales" },
+  subjuntivo: { href: "/indicativo-o-subjuntivo", label: "¿Indicativo o subjuntivo? Ejercicios por expresión", detail: "36 expresiones" },
+  imperativo: { href: "/ejercicios-de-imperativo", label: "Ejercicios del imperativo por regla", detail: "6 ejercicios: tú, irregulares, negativo, usted, pronombres y reflexivos" },
+  gustar: { href: "/ejercicios-de-gustar", label: "Ejercicios de gustar y verbos como gustar", detail: "8 ejercicios: gusta o gustan, pronombres, encantar, doler…" },
+  "pronombres-de-objeto": { href: "/ejercicios-de-pronombres", label: "Ejercicios de objeto directo e indirecto", detail: "4 ejercicios: lo/la, le/les, se lo y posición" },
+  preposiciones: { href: "/verbos-con-preposicion", label: "Verbos con preposición: ejercicios", detail: "48 verbos con su preposición" },
+};
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -25,7 +42,9 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const page = elePageBySlug.get(slug);
   const group = temaGroupById.get(slug as TemaGroupId);
-  return page ? eleMetadata(page.path, page.title, page.description, pageImage(page.lessonIds)) : group ? eleMetadata(group.path, group.title, group.description, pageImage(temasByGroup(group.id).flatMap((tema) => tema.lessonIds))) : {};
+  const rewrite = page ? pageRewrites.get(page.path) : undefined;
+  const count = page?.lessonIds.length ?? 0;
+  return page ? eleMetadata(page.path, fillCount(rewrite?.title ?? page.title, count), fillCount(rewrite?.description ?? page.description, count), pageImage(page.lessonIds)) : group ? eleMetadata(group.path, group.title, group.description, pageImage(temasByGroup(group.id).flatMap((tema) => tema.lessonIds))) : {};
 }
 
 export default async function ElePage({ params }: Props) {
@@ -36,12 +55,17 @@ export default async function ElePage({ params }: Props) {
     if (group) return <TemaGroupIndexPage group={group} />;
     notFound();
   }
+  const rewrite = pageRewrites.get(page.path);
+  const fill = (text: string) => fillCount(text, page.lessonIds.length);
+  const title = fill(rewrite?.title ?? page.title);
+  const description = fill(rewrite?.description ?? page.description);
+  const faq = [...(rewrite?.faq ?? []), ...page.faq];
   const lessons = eleLessonCards(page.lessonIds);
   const freeLesson = lessons.find((lesson) => lesson.free);
   const featured = featuredGrammarLesson(page.lessonIds);
   const dates = pageDates(page.path);
   const preview = elePreviewLesson(page.lessonIds);
-  const levelPages = temaLevelsForTopic(page.slug);
+  const levelPages = temaLevelsForTopic(page.slug).filter((level) => !isPrunedPath(level.path));
   const ejercicio = ejercicioBySlug.get(page.slug);
   // A long topic exercise lives in full on its own page (the one built for «ejercicios de …» searches);
   // the guide shows the first sentences so the two pages are not duplicates of each other.
@@ -51,8 +75,9 @@ export default async function ElePage({ params }: Props) {
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={webPageSchema({ pathname: page.path, name: page.title, description: page.description, about: page.keyPoints.items, inLanguage: "es", ...(page.code ? { educationalLevel: page.code } : {}), image: pageImage(page.lessonIds), dates })} />
-          <JsonLd data={faqPageSchema(page.faq, "es")} />
+          <JsonLd data={webPageSchema({ pathname: page.path, name: title, description, about: page.keyPoints.items, inLanguage: "es", ...(page.code ? { educationalLevel: page.code } : {}), image: pageImage(page.lessonIds), dates })} />
+          {page.kind === "level" && page.code ? <JsonLd data={courseSchema({ pathname: page.path, name: title, description, educationalLevel: page.code, lessons: lessons.map((lesson) => ({ name: lesson.title, href: lesson.href })) })} /> : null}
+          <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={page.slug === "preguntas-de-conversacion" || page.slug === "juegos-para-clase-de-espanol" ? page.path : MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: page.label, href: page.path }]} />
           <p className={print.printOnly}>
@@ -61,11 +86,11 @@ export default async function ElePage({ params }: Props) {
           </p>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.kicker}</p>
-            <h1 className={styles.title}>{page.h1}</h1>
-            <p className={styles.lead}>{page.intro}</p>
+            <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
+            <p className={styles.lead}>{fill(rewrite?.intro ?? page.intro)}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href="#actividades">Ver las actividades</Link>
-              {ejercicio ? <Link className={styles.secondaryButton} href={ejercicio.path}>Ejercicios con soluciones</Link> : null}
+              {ejercicio ? <Link className={styles.secondaryButton} href={livePath(ejercicio.path)}>Ejercicios con soluciones</Link> : null}
               <PrintButton />
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : <Link className={styles.secondaryButton} href="/demo/noche-abierta">Probar una clase gratis</Link>}
             </div>
@@ -79,6 +104,8 @@ export default async function ElePage({ params }: Props) {
             <div className={styles.panel}><ul>{page.keyPoints.items.map((item) => <li key={item}>{item}</li>)}</ul></div>
           </Section>
 
+          <RewriteSections rewrite={rewrite} />
+
           {page.questions ? (
             <Section id="preguntas" title="60 preguntas de conversación por nivel" intro="Elige el nivel de tu alumno. Las preguntas suben de dificultad dentro de cada lista.">
               <EleQuestions sets={page.questions} />
@@ -89,10 +116,18 @@ export default async function ElePage({ params }: Props) {
             <EleActivities activities={page.activities} />
           </Section>
 
+          <div className={print.noPrint}><EleNewsletterInline source={page.path} topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} /></div>
+
           {page.exercise ? (
             <Section id="ejercicio" title={page.exercise.title} intro={exercisePreview ? `Las primeras ${exercisePreview.items.length} de ${page.exercise.items.length} frases. Las ${page.exercise.items.length}, con corrección automática y ficha en PDF, están en la página del ejercicio.` : undefined}>
               <EleExerciseBlock exercise={exercisePreview ?? page.exercise} />
-              {ejercicio ? <p className={print.noPrint}><Link className={styles.textLink} href={ejercicio.path}>Ejercicio de {page.kind === "level" ? `nivel ${page.code}` : page.label.toLowerCase()} {exercisePreview ? "completo" : "en página propia"}, para mandar al alumno: {ejercicio.exercise.items.length} frases con corrección automática y soluciones →</Link></p> : null}
+              {ejercicio ? <p className={print.noPrint}><Link className={styles.textLink} href={livePath(ejercicio.path)}>Ejercicio de {page.kind === "level" ? `nivel ${page.code}` : page.label.toLowerCase()} {exercisePreview ? "completo" : "en página propia"}, para mandar al alumno: {ejercicio.exercise.items.length} frases con corrección automática y soluciones →</Link></p> : null}
+            </Section>
+          ) : null}
+
+          {MINI_APPS[page.slug] ? (
+            <Section id="practica" title="Práctica interactiva por reglas" intro={`${MINI_APPS[page.slug].detail}, con corrección al instante. Abierto y sin registro.`}>
+              <p><Link className={styles.textLink} href={MINI_APPS[page.slug].href}>{MINI_APPS[page.slug].label} →</Link></p>
             </Section>
           ) : null}
 
@@ -101,6 +136,8 @@ export default async function ElePage({ params }: Props) {
           </Section>
 
           <div className={print.noPrint}>
+          <InformesDelTema topic={page.slug} />
+
           <Section id="clases" title="Clases interactivas para continuar" intro={`Las clases GRATIS se abren ya. Las PRO están incluidas en la suscripción de ${PRICE_LABEL}.`}>
             <EleLessonGrid lessons={lessons} />
             <p><Link className={styles.textLink} href={PRICING_PATH}>Desbloquear todas las clases →</Link></p>
@@ -122,7 +159,7 @@ export default async function ElePage({ params }: Props) {
           ) : null}
 
           <Section title="Preguntas frecuentes">
-            <Faq items={page.faq} />
+            <Faq items={faq} />
           </Section>
 
           <div className={print.noPrint}>

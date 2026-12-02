@@ -1,0 +1,278 @@
+{
+ "verb": "conducir",
+ "meaning": "to drive",
+ "level": "A2",
+ "title": "Spanish Verb Conducir Practice: Conduzco, Conduje and Quiz",
+ "description": "Practice the Spanish verb conducir: conduzco in the present, the irregular preterite conduje, conducir vs manejar and ten questions that explain each answer.",
+ "h1": "Spanish verb conducir: practice",
+ "intro": "Conducir means to drive in Spain and much of the Spanish-speaking world; Mexico and the US mostly say manejar. It has two irregular spots: conduzco in the present and the j preterite conduje. Practice them here.",
+ "demand": {
+  "query": "spanish verb conducir",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To drive a vehicle",
+   "example": "Conduzco al trabajo todos los días.",
+   "meaning": "I drive to work every day."
+  },
+  {
+   "use": "Licencia / carné de conducir",
+   "example": "Tengo licencia de conducir desde los dieciséis.",
+   "meaning": "I've had a driver's license since sixteen."
+  },
+  {
+   "use": "To drive a certain way",
+   "example": "Mi tío conduce muy despacio.",
+   "meaning": "My uncle drives very slowly."
+  },
+  {
+   "use": "To lead (a road, a path)",
+   "example": "Este camino conduce al lago.",
+   "meaning": "This road leads to the lake."
+  },
+  {
+   "use": "To host a show",
+   "example": "Ella conduce un programa de radio.",
+   "meaning": "She hosts a radio show."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "conduzco"
+  ],
+  [
+   "tú",
+   "conduces"
+  ],
+  [
+   "él / ella / usted",
+   "conduce"
+  ],
+  [
+   "nosotros / nosotras",
+   "conducimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "conducen"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "conduje"
+  ],
+  [
+   "tú",
+   "condujiste"
+  ],
+  [
+   "él / ella / usted",
+   "condujo"
+  ],
+  [
+   "nosotros / nosotras",
+   "condujimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "condujeron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " con mucho cuidado cuando llueve.",
+   "options": [
+    "conduzco",
+    "conduco",
+    "conduje mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: conduzco."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " o vas en autobús?",
+   "options": [
+    "conduces",
+    "conduzcas",
+    "conducen"
+   ],
+   "answer": 0,
+   "why": "Present tú: conduces."
+  },
+  {
+   "before": "Mi abuela todavía ",
+   "after": " a los ochenta años.",
+   "options": [
+    "conduce",
+    "conduzco",
+    "conducen"
+   ],
+   "answer": 0,
+   "why": "Present ella: conduce."
+  },
+  {
+   "before": "En Inglaterra la gente ",
+   "after": " por la izquierda.",
+   "options": [
+    "conduce",
+    "conducimos",
+    "conduzco"
+   ],
+   "answer": 0,
+   "why": "La gente is singular: conduce."
+  },
+  {
+   "before": "El año pasado ",
+   "after": " de Texas a California.",
+   "options": [
+    "conduje",
+    "conducí",
+    "condujé"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: conduje, no accent."
+  },
+  {
+   "before": "¿Quién ",
+   "after": " anoche, tú o tu hermano?",
+   "options": [
+    "condujo",
+    "condució",
+    "condujó"
+   ],
+   "answer": 0,
+   "why": "Preterite él: condujo."
+  },
+  {
+   "before": "¿",
+   "after": " tú todo el viaje sin descansar?",
+   "options": [
+    "Condujiste",
+    "Conduciste",
+    "Condujistes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: condujiste."
+  },
+  {
+   "before": "Mis padres ",
+   "after": " seis horas para visitarnos.",
+   "options": [
+    "condujeron",
+    "condujieron",
+    "conducieron"
+   ],
+   "answer": 0,
+   "why": "J preterite: condujeron, no i."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " por la costa en el verano.",
+   "options": [
+    "condujimos",
+    "conducimos ayer",
+    "condujemos"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: condujimos."
+  },
+  {
+   "before": "Este sendero ",
+   "after": " a una cascada.",
+   "options": [
+    "conduce",
+    "conduzco",
+    "conducen"
+   ],
+   "answer": 0,
+   "why": "A path leads: conduce."
+  }
+ ],
+ "reading": {
+  "titleEs": "El examen de manejo",
+  "paragraphs": [
+   "Andrea tiene dieciséis años y vive en Phoenix. Por fin, el martes tuvo su examen para la licencia de conducir. Su mamá condujo hasta la oficina de tráfico porque Andrea estaba muy nerviosa.",
+   "En el examen, Andrea condujo por el barrio con un examinador serio. Paró en todas las señales, usó las luces y estacionó bien. Al final, el examinador le dijo: «Conduces con mucha calma». Andrea aprobó. En el camino a casa, ella condujo y su mamá se sentó a su lado. «Ahora tú conduces y yo descanso», dijo su mamá, riendo."
+  ],
+  "comprehension": [
+   {
+    "before": "Andrea tuvo el examen ",
+    "after": ".",
+    "options": [
+     "el martes",
+     "el sábado",
+     "en verano"
+    ],
+    "answer": 0,
+    "why": "On Tuesday."
+   },
+   {
+    "before": "Su mamá condujo hasta la oficina porque Andrea ",
+    "after": ".",
+    "options": [
+     "estaba nerviosa",
+     "no tenía carro",
+     "estaba enferma"
+    ],
+    "answer": 0,
+    "why": "Andrea was nervous."
+   },
+   {
+    "before": "El examinador dijo que Andrea conduce ",
+    "after": ".",
+    "options": [
+     "con mucha calma",
+     "muy rápido",
+     "muy mal"
+    ],
+    "answer": 0,
+    "why": "Very calmly."
+   },
+   {
+    "before": "En el camino a casa condujo ",
+    "after": ".",
+    "options": [
+     "Andrea",
+     "su mamá",
+     "el examinador"
+    ],
+    "answer": 0,
+    "why": "Andrea drove home."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo conduco al trabajo.",
+   "right": "Yo conduzco al trabajo.",
+   "why": "The yo present adds z: conduzco."
+  },
+  {
+   "wrong": "Ayer conducí dos horas.",
+   "right": "Ayer conduje dos horas.",
+   "why": "The preterite stem is conduj-: conduje."
+  },
+  {
+   "wrong": "Ellos condujieron toda la noche.",
+   "right": "Ellos condujeron toda la noche.",
+   "why": "After j, the ending is -eron, not -ieron."
+  },
+  {
+   "wrong": "Conduje rápido mañana.",
+   "right": "Voy a conducir rápido mañana.",
+   "why": "For the future, use ir a + infinitive, not the preterite."
+  }
+ ],
+ "heritage": "Many heritage speakers in the US say «manejar» and «la licencia de manejar»; they are standard in Mexico and Central America. In Spain you will hear «conducir» and «el carné de conducir». The j preterite (conduje, condujeron) is the same in every country.",
+ "teacher": "Have students plan a road trip and describe it in the past: who drove each day, how many hours they drove and where the road led.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb conducir». Several searches pair conducir with ir and other verbs, so the page compares it with manejar and shows the forms that change.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

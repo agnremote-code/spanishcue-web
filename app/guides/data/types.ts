@@ -51,4 +51,6 @@ export type TeachingGuide = {
   lastReviewed?: string;
   officialSources?: GuideOfficialSource[];
   containsVolatilePlatformFacts?: boolean;
+  /** Adds the 24-hour pass link next to the class link (Fase 7 pages). */
+  passCta?: boolean;
 };

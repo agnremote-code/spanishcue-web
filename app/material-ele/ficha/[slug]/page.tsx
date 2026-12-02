@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
-import { faqPageSchema, webPageSchema } from "../../../growth/schema";
+import { faqPageSchema, learningResourceSchema, webPageSchema } from "../../../growth/schema";
 import { EleBuyBand, EleTopbar, eleMetadata } from "../../components";
 import { MATERIAL_ELE_PATH } from "../../data";
 import { lessonCards } from "../../../growth/lessons";
@@ -10,6 +10,7 @@ import { fichaGratisById } from "../../fichas-gratis";
 import { fichaContent } from "../../ficha-content";
 import { temaPages } from "../../temas";
 import { ejercicioBySlug } from "../../actividades";
+import { livePath } from "../../../seo-prune";
 import { Bold } from "../../ficha-components";
 import PrintButton from "../../PrintButton";
 import ShareSnippet from "../../ShareSnippet";
@@ -47,6 +48,7 @@ export default async function FichaPage({ params }: Props) {
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
           <JsonLd data={webPageSchema({ pathname: page.path, name: page.title, description: page.description, inLanguage: "es", educationalLevel: page.level, about: ["ficha ELE", page.name, page.level] })} />
+          <JsonLd data={learningResourceSchema({ pathname: page.path, name: page.title, description: page.description, learningResourceType: "worksheet", interactivityType: "mixed", educationalLevel: page.level, teaches: [page.name] })} />
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Fichas de gramática", href: FICHAS_PATH }, { name: page.h1, href: page.path }]} />
@@ -132,7 +134,7 @@ export default async function FichaPage({ params }: Props) {
           {ejercicios.length ? (
             <div className={print.noPrint}>
               <Section title="Más práctica con corrección automática" intro="El alumno escribe, pulsa «Comprobar respuestas» y ve la solución explicada de cada frase.">
-                {ejercicios.map((item) => <p key={item.path}><Link className={styles.textLink} href={item.path}>{item.h1} →</Link></p>)}
+                {ejercicios.map((item) => <p key={item.path}><Link className={styles.textLink} href={livePath(item.path)}>{item.h1} →</Link></p>)}
               </Section>
             </div>
           ) : null}
@@ -147,7 +149,7 @@ export default async function FichaPage({ params }: Props) {
           {temas.length ? (
             <div className={print.noPrint}>
               <Section title="Este tema en Material ELE" intro="Todas las clases, actividades y fichas del mismo tema.">
-                <div className={styles.cardGrid}>{temas.map((tema) => <Link className={styles.levelCard} key={tema.path} href={tema.path}><em>{tema.parent}</em><b>{tema.name}</b><span>{tema.lessonIds.length} clases</span></Link>)}</div>
+                <div className={styles.cardGrid}>{temas.map((tema) => <Link className={styles.levelCard} key={tema.path} href={livePath(tema.path)}><em>{tema.parent}</em><b>{tema.name}</b><span>{tema.lessonIds.length} clases</span></Link>)}</div>
               </Section>
             </div>
           ) : null}

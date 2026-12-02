@@ -63,6 +63,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Ponerse: presente e indefinido · Present and indefinido', head: ['Persona', 'Presente (siempre, ahora)', 'Indefinido (un momento del pasado)'], rows: [
             ['yo', 'me **pongo** nervioso/a', 'me **puse** rojo/a'],
             ['tú', 'te pones nervioso/a', 'te pusiste rojo/a'],
+            ['vos', 'te ponés nervioso/a', 'te pusiste rojo/a'],
             ['él, ella, usted', 'se pone nervioso/a', 'se **puso** rojo/a'],
             ['nosotros/as', 'nos ponemos nerviosos/as', 'nos pusimos rojos/as'],
             ['vosotros/as (España)', 'os ponéis nerviosos/as', 'os pusisteis rojos/as'],

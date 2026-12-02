@@ -59,7 +59,7 @@ export const lesson: LiveLesson = {
             note: 'El gerundio es igual para yo, tú, ella, nosotros…: «estoy cocinando», «estamos cocinando». Solo cambia **estar**.' },
           { kind: 'table', title: 'Estar + gerundio · The forms', head: ['Persona', 'estar', '+ gerundio', 'English'], rows: [
             ['yo', '**estoy**', 'cocinando', 'I am cooking'],
-            ['tú', '**estás**', 'cocinando', 'you are cooking'],
+            ['tú · vos', '**estás**', 'cocinando', 'you are cooking'],
             ['él · ella · usted', '**está**', 'cocinando', 'he / she is · you are cooking'],
             ['nosotros · nosotras', '**estamos**', 'cocinando', 'we are cooking'],
             ['vosotros · vosotras', 'estáis', 'cocinando', 'you all are cooking (España)'],

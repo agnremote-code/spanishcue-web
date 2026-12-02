@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "./site-facts";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
 import { ACTIVIDADES_PATH } from "./material-ele/actividades";
@@ -9,7 +10,7 @@ import { SITE_ORIGIN } from "./seo";
 
 export const LLMS_PATH = "/llms.txt";
 /** Same price as PRICE_LABEL in material-ele/components (a test keeps them equal); typed here so this file stays free of React and CSS imports. */
-export const LLMS_PRICE = "US$19,90 al mes";
+export const LLMS_PRICE = `${usd(MONTHLY_CENTS, "es")} al mes`;
 const PRICING_PATH = "/pricing";
 
 const url = (path: string) => `${SITE_ORIGIN}${path}`;
@@ -49,6 +50,18 @@ export function llmsTxt(): string {
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
     link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
+    link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
+    link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
+    link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),
+    link("Dudas frecuentes del español", "/dudas-del-espanol", "16 dudas (muy o mucho, saber o conocer, hay o está, haber o a ver, hecho o echo, porque o por qué…) con su regla y un ejercicio"),
+    link("Ejercicios del imperativo", "/ejercicios-de-imperativo", "tú afirmativo y negativo, los ocho irregulares, usted y ustedes, pronombres y reflexivos, con corrección al instante"),
+    link("Ejercicios de gustar y verbos como gustar", "/ejercicios-de-gustar", "gusta o gustan, me/te/le/nos/les, encantar, doler, interesar, faltar, quedar, molestar, importar y parecer"),
+    link("Ejercicios de pronombres de objeto directo e indirecto", "/ejercicios-de-pronombres", "lo, la, los, las; le, les; se lo; posición con infinitivo y gerundio"),
+    link("¿Por o para? Usos y ejercicios", "/por-o-para", "15 usos de por y para (causa, finalidad, destino, plazo, medio, precio, opinión…) con su regla y un ejercicio"),
+    link("¿Ser o estar? Usos y ejercicios", "/ser-o-estar", "15 usos de ser y estar y 18 adjetivos que cambian de significado (listo, malo, rico, aburrido…), cada uno con su regla y un ejercicio"),
+    link("¿Indefinido o imperfecto? Ejercicios por marcador", "/indefinido-o-imperfecto", "26 marcadores temporales (ayer, de repente, mientras, siempre, cuando…) con su regla y un ejercicio de elegir el tiempo"),
+    link("Verbos con preposición", "/verbos-con-preposicion", "48 verbos con su preposición (soñar con, depender de, pensar en…), el error típico de cada uno y un ejercicio de elegir la preposición"),
+    link("¿Indicativo o subjuntivo? Ejercicios por expresión", "/indicativo-o-subjuntivo", "36 expresiones (quiero que, ojalá, aunque, cuando, creo que…) con su regla y un ejercicio interactivo de elegir el modo"),
     "",
     "## Guías para profesores de español",
     "",

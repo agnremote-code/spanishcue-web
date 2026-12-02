@@ -69,7 +69,7 @@ export const b1w02: Module = {
           head: ["Persona", "hablar", "comer", "vivir"],
           rows: [
             ["yo", "hable", "coma", "viva"],
-            ["tú", "hables", "comas", "vivas"],
+            ["tú · vos", "hables", "comas", "vivas"],
             ["él, ella, usted", "hable", "coma", "viva"],
             ["nosotros, nosotras", "hablemos", "comamos", "vivamos"],
             ["vosotros, vosotras", "habléis", "comáis", "viváis"],

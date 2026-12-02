@@ -68,6 +68,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Tener · presente (to have)', head: ['Persona', 'tener', 'English', 'Ejemplo'], rows: [
             ['yo', '**tengo**', 'I have', '[[Tengo una pregunta|violet]].'],
             ['tú', '**tienes**', 'you have', '¿[[Tienes frío|teal]]?'],
+            ['vos', '**tenés**', 'you have', '¿[[Tenés frío|teal]]?'],
             ['él · ella · usted', '**tiene**', 'he / she has · you have', 'Leo [[tiene seis años|blue]].'],
             ['nosotros · nosotras', '**tenemos**', 'we have', '[[Tenemos una cita|violet]].'],
             ['vosotros · vosotras', '**tenéis**', 'you all have (Spain)', '¿[[Tenéis hambre|teal]]?'],

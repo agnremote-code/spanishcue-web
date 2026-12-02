@@ -52,7 +52,7 @@ export const a1w19: Module = {
           head: ["Persona", "estar", "+ gerundio"],
           rows: [
             ["yo", "estoy", "pintando"],
-            ["tú", "estás", "cosiendo"],
+            ["tú · vos", "estás", "cosiendo"],
             ["él, ella, usted", "está", "escribiendo"],
             ["nosotros, nosotras", "estamos", "bailando"],
             ["vosotros, vosotras", "estáis", "leyendo"],

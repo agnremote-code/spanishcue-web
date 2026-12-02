@@ -32,6 +32,10 @@ export const marketingEvents = [
   "audience_selected_student",
   "teacher_demo_started",
   "student_demo_started",
+  // First screen of a free account (app/cuenta/modules/FirstStudent.tsx): activation, not purchases.
+  "onboarding_student_created",
+  "onboarding_homework_sent",
+  "onboarding_progress_viewed",
 ] as const;
 
 export type MarketingEvent = (typeof marketingEvents)[number];
@@ -251,7 +255,7 @@ export function trackMarketingEvent(
   }
 
   // `subscription_first_paid` is the entry point for the customer's first
-  // server-verified paid transaction (the US$2 trial or the first US$19.90
+  // server-verified paid transaction (the US$2 trial or the first monthly
   // month). It is the only event allowed to reach the Google Ads purchase
   // conversion, which follows marketing consent independently from analytics.
   if (event === "subscription_first_paid") {

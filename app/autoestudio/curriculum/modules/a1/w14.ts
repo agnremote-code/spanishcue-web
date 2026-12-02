@@ -115,6 +115,7 @@ export const a1w14: Module = {
           rows: [
             ["yo", "me levanto", "me acuesto", "me visto"],
             ["tú", "te levantas", "te acuestas", "te vistes"],
+            ["vos (Río de la Plata, Centroamérica)", "te levantás", "te acostás", "te vestís"],
             ["él, ella, usted", "se levanta", "se acuesta", "se viste"],
             ["nosotros, nosotras", "nos levantamos", "nos acostamos", "nos vestimos"],
             ["vosotros, vosotras", "os levantáis", "os acostáis", "os vestís"],

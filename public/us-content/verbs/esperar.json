@@ -1,0 +1,278 @@
+{
+ "verb": "esperar",
+ "meaning": "to wait, to hope, to expect",
+ "level": "A2",
+ "title": "Spanish Verb Esperar Practice: Wait, Hope, Expect and Quiz",
+ "description": "Practice the Spanish verb esperar: its three meanings (wait, hope, expect), espero que, present and preterite forms and ten questions with explanations.",
+ "h1": "Spanish verb esperar: practice",
+ "intro": "Esperar is one regular verb with three English meanings: to wait, to hope and to expect. Context tells you which one. Learn each use, the forms and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb esperar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To wait (for): no por",
+   "example": "Espero el autobús.",
+   "meaning": "I'm waiting for the bus."
+  },
+  {
+   "use": "To hope",
+   "example": "Espero aprobar el examen.",
+   "meaning": "I hope to pass the test."
+  },
+  {
+   "use": "Espero que + subjunctive",
+   "example": "Espero que estés bien.",
+   "meaning": "I hope you're well."
+  },
+  {
+   "use": "To expect",
+   "example": "No esperaba tantos invitados.",
+   "meaning": "I didn't expect so many guests."
+  },
+  {
+   "use": "Esperar a alguien",
+   "example": "Te espero en la puerta.",
+   "meaning": "I'll wait for you at the door."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "espero"
+  ],
+  [
+   "tú",
+   "esperas"
+  ],
+  [
+   "él / ella / usted",
+   "espera"
+  ],
+  [
+   "nosotros / nosotras",
+   "esperamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "esperan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "esperé"
+  ],
+  [
+   "tú",
+   "esperaste"
+  ],
+  [
+   "él / ella / usted",
+   "esperó"
+  ],
+  [
+   "nosotros / nosotras",
+   "esperamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "esperaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " a mi hermana después de clase.",
+   "options": [
+    "espero",
+    "espera",
+    "esperé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: espero."
+  },
+  {
+   "before": "¿Qué ",
+   "after": " de este curso?",
+   "options": [
+    "esperas",
+    "esperes",
+    "esperan"
+   ],
+   "answer": 0,
+   "why": "Present tú: esperas."
+  },
+  {
+   "before": "La doctora te ",
+   "after": " en el consultorio dos.",
+   "options": [
+    "espera",
+    "espero",
+    "esperan"
+   ],
+   "answer": 0,
+   "why": "Present ella: espera."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " ganar el campeonato este año.",
+   "options": [
+    "esperamos",
+    "esperemos",
+    "esperan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: esperamos."
+  },
+  {
+   "before": "Mis abuelos ",
+   "after": " nuestra visita con mucha ilusión.",
+   "options": [
+    "esperan",
+    "espera",
+    "esperamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: esperan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " dos horas en el aeropuerto.",
+   "options": [
+    "esperé",
+    "espere",
+    "esperó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: esperé."
+  },
+  {
+   "before": "¿Cuánto tiempo ",
+   "after": " en la fila?",
+   "options": [
+    "esperaste",
+    "esperastes",
+    "esperabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: esperaste."
+  },
+  {
+   "before": "Mi perro me ",
+   "after": " en la puerta toda la tarde.",
+   "options": [
+    "esperó",
+    "espero",
+    "esperé"
+   ],
+   "answer": 0,
+   "why": "Preterite él: esperó."
+  },
+  {
+   "before": "Estoy esperando ",
+   "after": " tren de las cinco.",
+   "options": [
+    "el",
+    "por el",
+    "para el"
+   ],
+   "answer": 0,
+   "why": "To wait for: no por."
+  },
+  {
+   "before": "Espero que ",
+   "after": " un buen fin de semana.",
+   "options": [
+    "tengas",
+    "tienes",
+    "tener"
+   ],
+   "answer": 0,
+   "why": "Espero que + subjunctive: tengas."
+  }
+ ],
+ "reading": {
+  "titleEs": "La sala de espera",
+  "paragraphs": [
+   "Lucía llegó a la sala de emergencias con su abuelo, que se cayó en la cocina. La recepcionista les dijo: «Esperen aquí, por favor». Lucía esperaba media hora, pero esperaron casi tres horas. Mientras esperaban, ella le traducía al abuelo los anuncios.",
+   "Por fin, una enfermera los llamó. La doctora revisó al abuelo y dijo que no era grave, solo un golpe en el brazo. Lucía respiró tranquila. Al salir, el abuelo le dijo: «Gracias por esperar conmigo, mija». Ella sonrió: «Espero que no te caigas más, abuelo». Él se rió: «Yo también lo espero»."
+  ],
+  "comprehension": [
+   {
+    "before": "Lucía llevó a su abuelo a ",
+    "after": ".",
+    "options": [
+     "la sala de emergencias",
+     "la farmacia",
+     "su casa"
+    ],
+    "answer": 0,
+    "why": "To the emergency room."
+   },
+   {
+    "before": "Esperaron casi ",
+    "after": ".",
+    "options": [
+     "tres horas",
+     "media hora",
+     "una hora"
+    ],
+    "answer": 0,
+    "why": "Almost three hours."
+   },
+   {
+    "before": "Mientras esperaban, Lucía ",
+    "after": ".",
+    "options": [
+     "traducía los anuncios",
+     "dormía",
+     "llamaba a su mamá"
+    ],
+    "answer": 0,
+    "why": "She translated the announcements."
+   },
+   {
+    "before": "Según la doctora, el golpe ",
+    "after": ".",
+    "options": [
+     "no era grave",
+     "era muy grave",
+     "necesitaba cirugía"
+    ],
+    "answer": 0,
+    "why": "It was not serious."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Espero por el autobús.",
+   "right": "Espero el autobús.",
+   "why": "Esperar already means to wait for: no por."
+  },
+  {
+   "wrong": "Espero que tienes suerte.",
+   "right": "Espero que tengas suerte.",
+   "why": "Espero que takes the subjunctive."
+  },
+  {
+   "wrong": "Esperé a la carta todo el día.",
+   "right": "Esperé la carta todo el día.",
+   "why": "Use a only with people: esperé a mi amigo."
+  },
+  {
+   "wrong": "Ayer espere mucho.",
+   "right": "Ayer esperé mucho.",
+   "why": "Without the accent, espere is the subjunctive."
+  }
+ ],
+ "heritage": "In many families «¡espérate!» or «espera tantito» means hold on; you will hear it everywhere. Heritage speakers sometimes say «esperar por» from English «wait for»; in standard Spanish «esperar» needs no preposition, except a with people.",
+ "teacher": "Give students three situations (a bus stop, a birthday, a test) and have them write one sentence for each meaning of esperar: wait, hope and expect.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb esperar». Searches ask for the word and the conjugation, so the page separates the three meanings that English splits into wait, hope and expect.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

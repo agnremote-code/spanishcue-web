@@ -1,0 +1,278 @@
+{
+ "verb": "mostrar",
+ "meaning": "to show",
+ "level": "A2",
+ "title": "Spanish Verb Mostrar Practice: Muestro, Mostré and Quiz",
+ "description": "Practice the Spanish verb mostrar: the o to ue stem change, mostrar with indirect object pronouns, preterite forms and ten questions that explain each answer.",
+ "h1": "Spanish verb mostrar: practice",
+ "intro": "Mostrar means to show. It changes o to ue in the present (muestro, muestras) and usually goes with an indirect object pronoun: te muestro, les mostré. Practice its forms and the pronoun pattern here.",
+ "demand": {
+  "query": "spanish verb mostrar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To show something",
+   "example": "Te muestro mi cuarto.",
+   "meaning": "I'll show you my room."
+  },
+  {
+   "use": "To show someone how",
+   "example": "La maestra nos mostró cómo resolverlo.",
+   "meaning": "The teacher showed us how to solve it."
+  },
+  {
+   "use": "To show a document",
+   "example": "Muestre su identificación, por favor.",
+   "meaning": "Show your ID, please."
+  },
+  {
+   "use": "To show a feeling",
+   "example": "No muestra sus emociones.",
+   "meaning": "He doesn't show his emotions."
+  },
+  {
+   "use": "Enseñar: a common synonym",
+   "example": "Te enseño las fotos.",
+   "meaning": "I'll show you the photos."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "muestro"
+  ],
+  [
+   "tú",
+   "muestras"
+  ],
+  [
+   "él / ella / usted",
+   "muestra"
+  ],
+  [
+   "nosotros / nosotras",
+   "mostramos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "muestran"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "mostré"
+  ],
+  [
+   "tú",
+   "mostraste"
+  ],
+  [
+   "él / ella / usted",
+   "mostró"
+  ],
+  [
+   "nosotros / nosotras",
+   "mostramos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "mostraron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Ven, te ",
+   "after": " las fotos de la boda.",
+   "options": [
+    "muestro",
+    "mostro",
+    "muestra"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: muestro."
+  },
+  {
+   "before": "¿Me ",
+   "after": " tu dibujo nuevo?",
+   "options": [
+    "muestras",
+    "mostras",
+    "muestres"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: muestras."
+  },
+  {
+   "before": "El guía nos ",
+   "after": " el castillo por dentro.",
+   "options": [
+    "muestra",
+    "mostra",
+    "muestran"
+   ],
+   "answer": 0,
+   "why": "Present él: muestra."
+  },
+  {
+   "before": "Nosotros les ",
+   "after": " la ciudad a los visitantes.",
+   "options": [
+    "mostramos",
+    "muestramos",
+    "muestran"
+   ],
+   "answer": 0,
+   "why": "Nosotros keeps the o: mostramos."
+  },
+  {
+   "before": "Los datos ",
+   "after": " que el clima está cambiando.",
+   "options": [
+    "muestran",
+    "mostran",
+    "muestra"
+   ],
+   "answer": 0,
+   "why": "Plural subject: muestran."
+  },
+  {
+   "before": "Ayer le ",
+   "after": " mi tarea al profesor.",
+   "options": [
+    "mostré",
+    "muestré",
+    "mostró yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: mostré."
+  },
+  {
+   "before": "¿Le ",
+   "after": " el boleto al conductor?",
+   "options": [
+    "mostraste",
+    "muestraste",
+    "mostrastes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: mostraste."
+  },
+  {
+   "before": "Mi hermana me ",
+   "after": " su anillo de compromiso.",
+   "options": [
+    "mostró",
+    "muestró",
+    "mostré"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: mostró."
+  },
+  {
+   "before": "Los estudiantes les ",
+   "after": " sus proyectos a los padres.",
+   "options": [
+    "mostraron",
+    "muestraron",
+    "mostró"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: mostraron."
+  },
+  {
+   "before": "Perdone, señora, ¿me ",
+   "after": " el camino a la estación?",
+   "options": [
+    "muestra",
+    "muestro",
+    "mostramos"
+   ],
+   "answer": 0,
+   "why": "Usted form: me muestra."
+  }
+ ],
+ "reading": {
+  "titleEs": "El primer día de Ahmed",
+  "paragraphs": [
+   "Ahmed llegó de Marruecos a una escuela de Nueva York en septiembre. Hablaba árabe, francés y un poco de inglés, pero no conocía a nadie. La consejera le pidió a Sofía, una estudiante de su grado, que le mostrara la escuela.",
+   "Sofía le mostró la cafetería, el gimnasio y la biblioteca. Le mostró también el mejor lugar para almorzar: una mesa al lado de la ventana. En la clase de español, Ahmed le mostró a Sofía cómo se escribe su nombre en árabe. Ella quedó fascinada. Ahora se muestran cosas de sus culturas cada semana: música, comida y palabras nuevas."
+  ],
+  "comprehension": [
+   {
+    "before": "Ahmed llegó de ",
+    "after": ".",
+    "options": [
+     "Marruecos",
+     "Francia",
+     "Egipto"
+    ],
+    "answer": 0,
+    "why": "From Morocco."
+   },
+   {
+    "before": "La consejera le pidió ayuda a ",
+    "after": ".",
+    "options": [
+     "Sofía",
+     "un profesor",
+     "la directora"
+    ],
+    "answer": 0,
+    "why": "She asked Sofía."
+   },
+   {
+    "before": "El mejor lugar para almorzar es ",
+    "after": ".",
+    "options": [
+     "una mesa al lado de la ventana",
+     "el gimnasio",
+     "la biblioteca"
+    ],
+    "answer": 0,
+    "why": "A table by the window."
+   },
+   {
+    "before": "Ahmed le mostró a Sofía ",
+    "after": ".",
+    "options": [
+     "cómo se escribe su nombre en árabe",
+     "una canción francesa",
+     "su casa"
+    ],
+    "answer": 0,
+    "why": "How to write his name in Arabic."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Te mostro el libro.",
+   "right": "Te muestro el libro.",
+   "why": "Mostrar changes o to ue: muestro."
+  },
+  {
+   "wrong": "Mostré a ella la foto.",
+   "right": "Le mostré la foto (a ella).",
+   "why": "Use the indirect object pronoun le, even when a ella is added."
+  },
+  {
+   "wrong": "Nosotros muestramos el video.",
+   "right": "Nosotros mostramos el video.",
+   "why": "Nosotros keeps the o."
+  },
+  {
+   "wrong": "Ayer muestré mi casa.",
+   "right": "Ayer mostré mi casa.",
+   "why": "The preterite has no stem change."
+  }
+ ],
+ "heritage": "At home many heritage speakers say «enseñar» for to show («te enseño mi cuarto»), which is completely correct. In writing, watch the indirect object pronoun: «le mostré a mi mamá», not «mostré a mi mamá» alone.",
+ "teacher": "Ask students to bring an object or photo from home and show it to a partner with Te muestro…, then report what each person showed with le mostró.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 9 searches to people in the United States who typed «spanish verb mostrar». Searches ask for the conjugation and the word, so the page pairs the forms with the pronoun pattern that mostrar almost always needs.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

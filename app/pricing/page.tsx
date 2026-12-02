@@ -1,3 +1,4 @@
+import { FOUNDER_LIMIT, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { headers } from "next/headers";
@@ -5,7 +6,6 @@ import CheckoutButton from "../acceso/CheckoutButton";
 import { emailFromHeaders, fullAccessFromHeaders, signedInFromHeaders } from "../access-policy";
 import LanguageSwitcher from "../i18n/LanguageSwitcher";
 import { localeFromHeaders } from "../i18n/messages";
-import { lessons } from "../lesson-catalog";
 import { MarketingLink } from "../marketing/MarketingSections";
 import { SpanishCueBrand } from "../SpanishCueBrand";
 import "./style.css";
@@ -28,11 +28,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const checkoutLive = config.paypalEnv === "live" && config.publicCheckoutEnabled && paypalReady(config) && Boolean(legalOperator(env));
   const description = checkoutLive
     ? es
-      ? "Compara SPANISHCUE Gratis y PRO. Prueba diez clases reales o accede a toda la biblioteca interactiva por US$19.90 al mes con el precio fundador."
-      : "Compare SPANISHCUE Free and PRO. Try ten real Spanish lessons or unlock the complete interactive library for US$19.90/month with Founder Price."
+      ? `Compara SPANISHCUE Gratis y PRO. Prueba gratis ${PRICE_LABELS.es.free} o accede a las ${SITE_CLASS_COUNT} clases por ${PRICE_LABELS.es.annualLong} o ${PRICE_LABELS.es.monthlyLong}.`
+      : `Compare SPANISHCUE Free and PRO. Try ${PRICE_LABELS.en.free} free, or unlock all ${SITE_CLASS_COUNT} lessons for ${PRICE_LABELS.en.annualLong} or ${PRICE_LABELS.en.monthlyLong}.`
     : es
-      ? "Compara SPANISHCUE Gratis y el próximo plan PRO. Prueba diez clases reales sin tarjeta y reserva el precio fundador previsto de US$19.90 al mes."
-      : "Compare SPANISHCUE Free with the upcoming PRO plan. Try ten real lessons with no card and reserve the planned US$19.90 monthly Founder Price.";
+      ? `Compara SPANISHCUE Gratis y el próximo plan PRO. Prueba gratis ${PRICE_LABELS.es.free} y reserva el precio fundador previsto de ${PRICE_LABELS.es.monthlyLong}.`
+      : `Compare SPANISHCUE Free with the upcoming PRO plan. Try ${PRICE_LABELS.en.free} free and reserve the planned Founder Price of ${PRICE_LABELS.en.monthlyLong}.`;
   return {
     title,
     description,
@@ -52,7 +52,7 @@ export default async function PricingPage() {
   const config = billingConfig(env);
   const checkoutLive = config.paypalEnv === "live" && config.publicCheckoutEnabled && paypalReady(config) && Boolean(legalOperator(env));
   const cardCheckoutLive = checkoutLive && paddleReady(paddleConfig(env));
-  const priceLabel = checkoutLive && !cardCheckoutLive ? `US$${config.founderOffer.priceUsd.toFixed(2)}` : "US$19.90";
+  const priceLabel = checkoutLive && !cardCheckoutLive ? usd(Math.round(config.founderOffer.priceUsd * 100), es ? "es" : "en") : usd(MONTHLY_CENTS, es ? "es" : "en");
   const accountEmail = emailFromHeaders(requestHeaders) || "";
   // Two free doors, one per kind of class: the full Clase inicial (grammar) and the free centre of Noche abierta (3D conversation).
   const grammarCta = { href: "/gramatica/clase-inicial", labelKey: "nav.viewLesson" as const, event: "cta_click" as const, intent: "view_lesson" as const };
@@ -64,17 +64,18 @@ export default async function PricingPage() {
     <section className="pricing-intro" aria-labelledby="pricing-title">
       <span>{es ? "PRECIOS SIMPLES" : "SIMPLE PRICING"}</span>
       <h1 id="pricing-title">{checkoutLive ? (es ? "Empieza gratis. Desbloquea todo cuando lo necesites." : "Start free. Unlock everything when you need it.") : (es ? "Empieza gratis. PRO abre próximamente." : "Start free. PRO is launching soon.")}</h1>
-      <p>{checkoutLive ? (es ? "Prueba clases completas sin tarjeta. PRO abre la biblioteca entera sin límites de acceso." : "Try complete lessons with no card. PRO opens the entire library with unlimited access.") : (es ? "Prueba diez clases completas sin tarjeta. Puedes reservar el precio previsto de PRO, pero hoy no se realizan cobros." : "Try ten complete lessons with no card. You can reserve the planned PRO price, but no charges are taken today.")}</p>
-      <div><b>{lessons.length}</b> {es ? "clases reales" : "real lessons"}<i /> <b>A1–C2</b><i /> <b>5</b> {es ? "rutas" : "paths"}</div>
+      <p>{checkoutLive ? (es ? "Prueba clases completas sin tarjeta. PRO abre la biblioteca entera sin límites de acceso." : "Try complete lessons with no card. PRO opens the entire library with unlimited access.") : (es ? `Prueba gratis ${PRICE_LABELS.es.free}. Puedes reservar el precio previsto de PRO, pero hoy no se realizan cobros.` : `Try ${PRICE_LABELS.en.free} free. You can reserve the planned PRO price, but no charges are taken today.`)}</p>
+      <div><b>{SITE_CLASS_COUNT}</b> {es ? "clases reales" : "real lessons"}<i /> <b>A1–C2</b><i /> <b>5</b> {es ? "rutas" : "paths"}</div>
     </section>
 
+    {es && !fullAccess && <p className="pricing-pass-link"><Link href="/pase">¿Solo quieres probar? $1 por 24 horas.</Link></p>}
     <section className="pricing-grid" aria-label={es ? "Comparación de planes" : "Plan comparison"}>
       <article className="pricing-free">
         <div className="pricing-card-label">FREE</div>
         <h2>{es ? "Cuenta gratuita" : "Free account"}</h2>
         <div className="pricing-amount"><b>US$0</b></div>
         <p>{es ? "Para conocer el producto con clases verdaderas, no una demo vacía." : "Experience the product through real lessons, not an empty demo."}</p>
-        <ul><li>✓ {es ? "10 clases completas gratis" : "10 complete free lessons"}</li><li>✓ {es ? "2 por cada categoría" : "2 from every category"}</li><li>✓ {es ? "Sin tarjeta" : "No card required"}</li><li>✓ {es ? "Cuenta docente personal" : "Personal teacher account"}</li></ul>
+        <ul><li>✓ {es ? `${FREE_PLAN_CLASSES} clases completas gratis` : `${FREE_PLAN_CLASSES} complete free lessons`}</li><li>✓ {es ? `${FREE_PLAN_3D_WORLDS} mundo 3D de conversación` : `${FREE_PLAN_3D_WORLDS} 3D conversation world`}</li><li>✓ {es ? "Sin tarjeta" : "No card required"}</li><li>✓ {es ? "Cuenta docente personal" : "Personal teacher account"}</li></ul>
         <div className="pricing-free-doors">
           <MarketingLink cta={grammarCta} placement="pricing_free_grammar">{es ? "Probar una clase de gramática" : "Try a grammar lesson"} →</MarketingLink>
           <MarketingLink cta={conversationCta} placement="pricing_free_conversation">{es ? "Probar una clase de conversación 3D" : "Try a 3D conversation lesson"} →</MarketingLink>
@@ -83,10 +84,11 @@ export default async function PricingPage() {
       </article>
 
       <article className="pricing-pro">
-        <div className="pricing-card-label">FOUNDING TEACHERS · {checkoutLive ? (es ? "PRIMEROS 1.000" : "FIRST 1,000") : (es ? "LANZAMIENTO PRÓXIMO" : "LAUNCHING SOON")}</div>
+        <div className="pricing-card-label">FOUNDING TEACHERS · {checkoutLive ? (es ? `PRIMEROS ${FOUNDER_LIMIT.toLocaleString("es-AR")}` : `FIRST ${FOUNDER_LIMIT.toLocaleString("en-US")}`) : (es ? "LANZAMIENTO PRÓXIMO" : "LAUNCHING SOON")}</div>
         <h2>SPANISHCUE PRO</h2>
         <div className="pricing-amount"><b>{priceLabel}</b><span>{es ? "/ mes" : "/ month"}</span></div>
-        {priceLabel === "US$19.90" && <ArsPrice usd={19.9} />}
+        {cardCheckoutLive && <p className="pricing-annual"><b>{PRICE_LABELS[es ? "es" : "en"].annual}</b> <span className="sc-hero-save">{PRICE_LABELS[es ? "es" : "en"].save}</span></p>}
+        <ArsPrice usd={MONTHLY_CENTS / 100} />
         <p>{checkoutLive ? (es ? `${priceLabel} por mes, con renovación automática hasta que canceles. Mantienes el precio mientras la misma suscripción continúe activa.` : `${priceLabel} per month, renewing automatically until cancelled. Keep the price while the same subscription remains active.`) : (es ? `Precio fundador previsto: ${priceLabel} por mes. El checkout todavía no está activo; reservar no inicia una suscripción ni un cobro.` : `Planned Founder Price: ${priceLabel} per month. Checkout is not active yet; reserving starts neither a subscription nor a charge.`)}</p>
         <ul><li>✓ {es ? "Toda la biblioteca" : "The complete library"}</li><li>✓ {es ? "Acceso ilimitado" : "Unlimited access"}</li><li>✓ {es ? "Gramática, conversación y escucha" : "Grammar, conversation and listening"}</li><li>✓ {es ? "Fonética y vocabulario" : "Pronunciation and vocabulary"}</li><li>✓ {es ? "Nuevas clases dentro de la plataforma" : "New lessons added to the platform"}</li></ul>
         {fullAccess ? <Link className="pricing-open-library" href="/">{es ? "Abrir mi biblioteca" : "Open my library"} →</Link> : checkoutLive ? <CheckoutButton signedIn={signedIn} returnTo="/" /> : <FounderAccessForm defaultEmail={accountEmail} priceLabel={`${priceLabel}/${es ? "mes" : "month"}`} returnTo="/" />}
@@ -100,7 +102,7 @@ export default async function PricingPage() {
 
     <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las diez clases incluidas no piden tarjeta." : "No. The free account and its ten included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Cuando PRO esté disponible, permitirá abrir cualquier clase mientras la suscripción siga activa." : "When PRO becomes available, it will let you open any lesson while the subscription stays active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
   ? cardCheckoutLive
-    ? (es ? "Sí. Con tarjeta pagas US$19.90/mes o US$150/año (ahorras 37 %). PayPal muestra su precio antes de confirmar. Tu primer pago tiene garantía de 30 días." : "Yes. By card you pay US$19.90/month or US$150/year (save 37%). PayPal shows its price before confirmation. Your first payment has a 30-day guarantee.")
+    ? (es ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. PayPal muestra su precio antes de confirmar. Tu primer pago tiene garantía de 30 días.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. PayPal shows its price before confirmation. Your first payment has a 30-day guarantee.`)
     : (es ? `Sí. Puedes suscribirte mediante PayPal por ${priceLabel}/mes; el importe final se muestra antes de confirmar.` : `Yes. You can subscribe via PayPal for ${priceLabel}/month; the final amount is shown before confirmation.`)
   : (es ? "No todavía. El checkout público está desactivado; reservar no produce ningún cobro." : "Not yet. Public checkout is disabled; reserving does not create a charge.")}</p></details>{checkoutLive && <details><summary>{es ? "¿Y si no me sirve?" : "What if it isn’t right for me?"}</summary><p>{es ? "Tienes 30 días desde tu primer pago: escribe a soporte desde el email de tu cuenta y te devolvemos ese pago completo." : "You have 30 days from your first payment: email support from your account email and we refund that payment in full."}</p></details>}<details><summary>{es ? "¿Cómo funcionará la cancelación?" : "How will cancellation work?"}</summary><p>{checkoutLive ? (es ? "Puedes cancelar online desde Mi cuenta; los términos de renovación se muestran antes del pago." : "You can cancel online in My account; renewal terms are shown before payment.") : (es ? "La integración permite cancelar online desde Mi cuenta cuando las suscripciones estén disponibles." : "Once subscriptions are available, you can cancel online in My account.")}</p></details></div></section>
     <footer className="pricing-footer"><SpanishCueBrand variant="compact" tone="light" /><nav aria-label={es ? "Legal" : "Legal"}><Link href="/privacy">{es ? "Privacidad" : "Privacy"}</Link><Link href="/terms">{es ? "Términos" : "Terms"}</Link><Link href="/contact">{es ? "Contacto" : "Contact"}</Link></nav><p>{es ? "Clases visuales listas para enseñar." : "Visual lessons ready to teach."}</p></footer>

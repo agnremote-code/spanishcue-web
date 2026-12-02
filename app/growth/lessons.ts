@@ -1,3 +1,4 @@
+import { SITE_CLASS_COUNT } from "../site-facts";
 import { isFreeLesson, localLessonPath } from "../access-policy";
 import { catalogLessons, type ConversationCatalogLesson } from "../conversation-families/catalog";
 import { translateCategory } from "../i18n/messages";
@@ -65,7 +66,8 @@ export function lessonsAtLevel(level: string, category?: string): LessonCardData
 export const freeLessonCards = (): LessonCardData[] => lessonCards(catalogLessons.filter((lesson) => isFreeLesson(lesson.id)).map((lesson) => lesson.id));
 
 export const catalogSummary = {
-  total: catalogLessons.length,
+  // The single public class count (app/site-facts.ts); tests/site-facts.test.mjs keeps it equal to the catalog.
+  total: SITE_CLASS_COUNT,
   free: catalogLessons.filter((lesson) => isFreeLesson(lesson.id)).length,
   conversation: catalogLessons.filter((lesson) => lesson.category === "Conversación").length,
   grammar: catalogLessons.filter((lesson) => lesson.category === "Gramática").length,

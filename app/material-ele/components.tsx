@@ -1,9 +1,11 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { isPrunedNoindexPath } from "../seo-prune";
 import { catalogLessons } from "../conversation-families/catalog";
 import { lessonCards, type LessonCardData } from "../growth/lessons";
-import { canonicalUrl } from "../seo";
+import { canonicalUrl, languageAlternates } from "../seo";
 import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
 import { JsonLd } from "../growth/components";
 import { elePreviewLesson, formatDateEs, pageImage } from "./media";
@@ -12,12 +14,18 @@ export { elePreviewLesson, formatDateEs, pageImage } from "./media";
 import { videoObjectSchema, type PageDates } from "../growth/schema";
 import { MATERIAL_ELE_PATH, eleLevels, eleTopics, elePageBySlug, type EleActivity, type EleExercise, type EleQuestionSet } from "./data";
 import { actividadPathByName } from "./actividades";
+import { promoWeekActive } from "../promo-config";
 import styles from "../growth/growth.module.css";
 import grammar from "../growth/grammar.module.css";
 import ele from "./material-ele.module.css";
 
 export const PRICING_PATH = "/pricing";
-export const PRICE_LABEL = "US$19,90 al mes";
+export const PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`;
+/** Promo week (app/promo-config.ts): while it runs, every buy button of the SEO pages offers the US$0,99 first 10 days. */
+export const PROMO_LABEL = "Probar PRO · US$0,99 los primeros 10 días";
+export const PROMO_NOTE = `Luego ${PRICE_LABEL} · Cancelas cuando quieras`;
+/** The free grammar class the home page opens: no account, no card. */
+export const FREE_CLASS_PATH = "/gramatica/indefinido-e-imperfecto";
 
 /** Page metadata; `image` is the page's own featured class picture (the cover of its first class), so every page shares a different picture and Google can show it next to the result. */
 export function eleMetadata(path: string, title: string, description: string, image?: string): Metadata {
@@ -25,8 +33,8 @@ export function eleMetadata(path: string, title: string, description: string, im
   return {
     title,
     description,
-    alternates: { canonical: canonicalUrl(path) },
-    robots: { index: true, follow: true },
+    alternates: { canonical: canonicalUrl(path), ...(languageAlternates(path) ? { languages: languageAlternates(path) } : {}) },
+    robots: { index: !isPrunedNoindexPath(path), follow: true },
     openGraph: { title, description, url: canonicalUrl(path), type: "website", locale: "es_ES", images: [ogImage] },
     twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : socialPreviewUrl] },
   };
@@ -67,17 +75,26 @@ const topLinks = [
   { href: "/para-profesores", label: "Para profesores" },
 ];
 
-export function EleTopbar({ current }: { current?: string }) {
+/** `promo={false}` keeps the bar free of offers: the social twin of the free worksheets uses it. */
+export function EleTopbar({ current, promo = true }: { current?: string; promo?: boolean }) {
   return (
+    <>
+    {promo && promoWeekActive() ? (
+      <p className={ele.promoRibbon}>
+        <span><b>Oferta para profes nuevos:</b> todas las clases de SpanishCue PRO, 10 días por US$0,99.</span>
+        <Link href={PRICING_PATH}>Probar ahora →</Link>
+      </p>
+    ) : null}
     <header className={styles.topbar}>
       <Link className={styles.brand} href="/" aria-label="Inicio de SpanishCue">SPANISHCUE</Link>
       <nav className={styles.topnav} aria-label="Material ELE">
         {topLinks.map((link) => (
           <Link href={link.href} key={link.href} aria-current={link.href === current ? "page" : undefined}>{link.label}</Link>
         ))}
-        <Link className={ele.navCta} href={PRICING_PATH}>Suscribirse</Link>
+        <Link className={ele.navCta} href={PRICING_PATH}>{promoWeekActive() ? "Probar PRO US$0,99" : "Suscribirse"}</Link>
       </nav>
     </header>
+    </>
   );
 }
 
@@ -88,9 +105,12 @@ export function eleLessonCards(ids: readonly number[]): LessonCardData[] {
   return lessonCards(ids, "es").map((card) => ({ ...card, category: categoryLabel.get(card.id) ?? card.category }));
 }
 
-export function EleLessonGrid({ lessons }: { lessons: LessonCardData[] }) {
+/** `compact` drops the card blurb: pages whose own copy already describes each class for this level use it, so the shared multi-level blurbs do not repeat across every level page. */
+export function EleLessonGrid({ lessons, compact = false }: { lessons: LessonCardData[]; compact?: boolean }) {
   if (!lessons.length) return null;
+  const proCount = lessons.filter((lesson) => !lesson.free).length;
   return (
+    <>
     <div className={styles.lessonGrid}>
       {lessons.map((lesson) => (
         <Link className={styles.lessonCard} href={lesson.href} key={lesson.id}>
@@ -101,11 +121,19 @@ export function EleLessonGrid({ lessons }: { lessons: LessonCardData[] }) {
               <span>{lesson.level} · {lesson.category} · {lesson.duration}</span>
             </div>
             <h3>{lesson.title}</h3>
-            <p>{lesson.subtitle}</p>
+            {compact ? null : <p>{lesson.subtitle}</p>}
           </div>
         </Link>
       ))}
     </div>
+    {proCount && promoWeekActive() ? (
+      <p className={ele.gridPromo}>
+        <span>{proCount === 1 ? "La clase PRO se abre" : `Las ${proCount} clases PRO se abren`} con la suscripción, junto con el resto de la biblioteca.</span>
+        <Link className={ele.buyButton} href={PRICING_PATH}>{PROMO_LABEL} →</Link>
+        <small>{PROMO_NOTE}</small>
+      </p>
+    ) : null}
+    </>
   );
 }
 
@@ -204,24 +232,26 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
             <Link className={styles.primaryButton} href={lesson.href}>Abrir la clase gratis</Link>
           ) : (
             <>
-              <Link className={ele.buyButton} href={PRICING_PATH}>Desbloquear · {PRICE_LABEL}</Link>
+              <Link className={ele.buyButton} href={PRICING_PATH}>{promoWeekActive() ? `${PROMO_LABEL} →` : `Desbloquear · ${PRICE_LABEL}`}</Link>
               <Link className={styles.secondaryButton} href={lesson.href}>Ver qué incluye</Link>
             </>
           )}
         </div>
+        {!lesson.free && promoWeekActive() ? <p className={ele.promoNote}>{PROMO_NOTE}</p> : null}
       </div>
     </section>
   );
 }
 
 export function EleBuyBand() {
+  const promo = promoWeekActive();
   return (
     <section className={styles.ctaBand} aria-label="Suscribirse a SpanishCue PRO">
-      <h2>Todas las clases, todos los niveles, {PRICE_LABEL}.</h2>
-      <p>Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno. Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras.</p>
+      <h2>{promo ? "Todas las clases, todos los niveles: tus primeros 10 días por US$0,99." : `Todas las clases, todos los niveles, ${PRICE_LABEL}.`}</h2>
+      <p>Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno. {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
       <div className={styles.heroActions}>
-        <Link className={ele.buyButton} href={PRICING_PATH}>Suscribirse · {PRICE_LABEL}</Link>
-        <Link className={styles.secondaryButton} href="/demo/noche-abierta">Probar una clase gratis</Link>
+        <Link className={ele.buyButton} href={PRICING_PATH}>{promo ? `${PROMO_LABEL} →` : `Suscribirse · ${PRICE_LABEL}`}</Link>
+        <Link className={styles.secondaryButton} href={FREE_CLASS_PATH}>Probar una clase gratis</Link>
       </div>
     </section>
   );

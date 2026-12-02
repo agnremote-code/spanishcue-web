@@ -185,17 +185,27 @@ test("Sandbox and Live use distinct credentials and exact monthly plan validatio
   assert.equal(sandbox.clientId, "sandbox-client");
   assert.equal(live.clientId, "live-client");
   assert.equal(sandbox.founderPlanId, "sandbox-plan");
-  // Live is pinned in code to the owner-created US$19.90 plan; the environment's plan stays only as legacy.
-  assert.equal(live.founderPlanId, "P-6KF00654VL845614NNLVQQNY");
+  // Live is pinned in code to the current monthly plan (US$12.90 since 2026-12-01); the environment's plan stays only as legacy.
+  assert.equal(live.founderPlanId, "P-3BD325196L6259056NMHLFBI");
   assert.equal(live.legacyFounderPlanId, "live-plan");
-  assert.equal(live.founderOffer.priceUsd, 19.9);
+  assert.equal(live.founderOffer.priceUsd, 12.9);
   assert.equal(sandbox.founderOffer.priceUsd, 15);
   const livePlan = structuredClone(validPlan(live));
-  livePlan.billing_cycles[0].pricing_scheme.fixed_price.value = "19.90";
+  livePlan.billing_cycles[0].pricing_scheme.fixed_price.value = "12.90";
   assert.equal(billing.validatePaypalPlan(livePlan, live), true);
+  livePlan.billing_cycles[0].pricing_scheme.fixed_price.value = "19.90";
+  assert.equal(billing.validatePaypalPlan(livePlan, live), false);
   livePlan.billing_cycles[0].pricing_scheme.fixed_price.value = "15.00";
   assert.equal(billing.validatePaypalPlan(livePlan, live), false);
-  assert.equal(billing.validatePaypalPayment({ value: "19.90", currency_code: "USD" }, live), true);
+  assert.equal(billing.validatePaypalPayment({ value: "12.90", currency_code: "USD" }, live), true);
+  // A subscriber on the earlier US$19.90 plan keeps paying US$19.90 (owner, 2026-12-01), and only that.
+  const previousPlan = "P-6KF00654VL845614NNLVQQNY";
+  assert.equal(billing.validatePaypalPayment({ value: "19.90", currency_code: "USD" }, live, previousPlan), true);
+  assert.equal(billing.validatePaypalPayment({ value: "12.90", currency_code: "USD" }, live, previousPlan), false);
+  assert.equal(billing.validatePaypalSubscription({ id: "I-evelyn", plan_id: previousPlan, custom_id: "u" }, { subscriptionId: "I-evelyn", userId: "u", config: live }), true);
+  assert.equal(billing.validatePaypalSubscription({ id: "I-evelyn", plan_id: previousPlan, custom_id: "u" }, { subscriptionId: "I-evelyn", userId: "u", config: sandbox }), false);
+  assert.equal(billing.validatePaypalPayment({ value: "12.90", currency_code: "USD" }, live, live.founderPlanId), true);
+  assert.equal(billing.validatePaypalPayment({ value: "19.90", currency_code: "USD" }, live, live.founderPlanId), false);
   assert.equal(billing.validatePaypalPayment({ value: "15.00", currency_code: "USD" }, live), true);
   assert.equal(billing.validatePaypalPayment({ value: "17.00", currency_code: "USD" }, live), false);
   assert.equal(billing.validatePaypalSubscription({ id: "I-old", plan_id: "live-plan", custom_id: "u" }, { subscriptionId: "I-old", userId: "u", config: live }), true);

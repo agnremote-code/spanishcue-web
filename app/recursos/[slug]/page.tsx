@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -29,7 +30,7 @@ import styles from "../../resources/resources.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
-const PRICE_LABEL = "US$19,90 al mes";
+const PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`;
 
 export function generateStaticParams() {
   return resourceLessons.map((lesson) => ({ slug: recursoSlugForLesson(lesson) }));
@@ -87,7 +88,7 @@ export default async function RecursoPage({ params }: Props) {
     learningResourceType: world3d ? [typeLabel, "Mundo 3D interactivo"] : typeLabel,
     audience: { "@type": "EducationalAudience", educationalRole: "teacher" },
     isAccessibleForFree: free,
-    provider: { "@type": "Organization", name: "SPANISHCUE", url: "https://spanishcue.com" },
+    provider: { "@type": "Organization", "@id": "https://spanishcue.com/#organization", name: "SPANISHCUE", url: "https://spanishcue.com" },
   };
   const breadcrumbs = breadcrumbSchema([
     { name: "SpanishCue", href: "/" },

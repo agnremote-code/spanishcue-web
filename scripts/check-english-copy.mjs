@@ -104,6 +104,21 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/guias-ingles-fase7-english-additions-20261201.json',
+  'docs/audits/fuente-unica-precios-english-20261201.json',
+  'docs/audits/entrenador-verbos-voz-english-additions-20261201.json',
+  'docs/audits/a0-a1-bilingue-tanda2-english-additions-20261201.json',
+  'docs/audits/a0-a1-bilingue-tanda3-english-additions-20261201.json',
+  'docs/audits/a0-a1-bilingue-g46-english-additions-20261201.json',
+  'docs/audits/cta-promo-english-additions-20261128.json',
+  'docs/audits/entrenador-verbos-english-additions-20261127.json',
+  'docs/audits/datos-autocompletado-english-additions-20261127.json',
+  'docs/audits/lectura-comprensiva-english-additions-20261127.json',
+  'docs/audits/prueba-10-dias-english-changes-20261126.json',
+  'docs/audits/cumplimiento-legal-english-20261126.json',
+  'docs/audits/newsletter-popup-english-additions-20261126.json',
+  'docs/audits/spanish-verbs-english-additions-20261125.json',
+  'docs/audits/seo-ctr-tutor-rates-english-changes-20261125.json',
   'docs/audits/roleplays-hispanos-english-additions-20261124.json',
   'docs/audits/descuento-10-english-additions-20261124.json',
   'docs/audits/promo-hero-limpio-english-additions-20261118.json',
@@ -188,6 +203,8 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/clase-de-nivelacion-english-additions-20261118.json',
   'docs/audits/objetos-perdidos-english-additions-20261123.json',
   'docs/audits/lluvia-de-estrellas-english-additions-20261123.json',
+  'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',
+  'docs/audits/la-vendimia-english-additions-20261130.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
@@ -239,6 +256,12 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(priceChangeReviewedPath))reviewed.push(...JSON.parse(readFileSync(priceChangeReviewedPath,'utf8')).changes);
   const espejoReviewedPath=resolve(root,'docs/audits/autoestudio-espejo-english-20261105.json');
   if(existsSync(espejoReviewedPath))reviewed.push(...JSON.parse(readFileSync(espejoReviewedPath,'utf8')).changes);
+  const tutorRatesReviewedPath=resolve(root,'docs/audits/seo-ctr-tutor-rates-english-changes-20261125.json');
+  if(existsSync(tutorRatesReviewedPath))reviewed.push(...JSON.parse(readFileSync(tutorRatesReviewedPath,'utf8')).changes);
+  const legalReviewedPath=resolve(root,'docs/audits/cumplimiento-legal-english-20261126.json');
+  if(existsSync(legalReviewedPath))reviewed.push(...JSON.parse(readFileSync(legalReviewedPath,'utf8')).changes);
+  const sourceOfTruthReviewedPath=resolve(root,'docs/audits/fuente-unica-precios-english-20261201.json');
+  if(existsSync(sourceOfTruthReviewedPath))reviewed.push(...JSON.parse(readFileSync(sourceOfTruthReviewedPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

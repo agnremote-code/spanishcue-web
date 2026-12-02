@@ -25,6 +25,7 @@ import { build } from "esbuild";
 import { liveLessonData } from "./live-lessons.mjs";
 import { autoestudioModuleData } from "./autoestudio-modules.mjs";
 import { clasicasData } from "./clasicas-content.mjs";
+import { guideBodiesData } from "./guide-bodies.mjs";
 import { HUB_WORLDS } from "../app/jugar/worlds.mjs";
 import { tmpdir } from "node:os";
 import { dirname, extname, relative, resolve } from "node:path";
@@ -65,6 +66,15 @@ const publicRoots = new Set([
   "app/material-ele/PrintButton.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
+  // «¿Indicativo o subjuntivo?» chooser (public mini-apps).
+  "app/indicativo-o-subjuntivo/MoodChooser.tsx",
+  // Shared multiple-choice quiz of the public mini-app families.
+  "app/mini-apps/ChoiceQuiz.tsx",
+  // Entrenador de verbos (/practicar-conjugacion): the public conjugation engine
+  // and its verb list (already on every /conjugacion page); PRO only unlocks options.
+  "app/practicar-conjugacion/VerbTrainer.tsx",
+  // Copy button of the embeddable conjugator page (public, no account data).
+  "app/material-ele/EmbedSnippet.tsx",
   "app/newsletter/GiftSignup.tsx",
   "app/Library.tsx",
   // Public demo imports geometry/physics only; server allowlists every lesson payload.
@@ -74,6 +84,8 @@ const publicRoots = new Set([
   "app/immersive/ProDiscovery.tsx",
   // Free-version bar above every browsing page for non-PRO visitors: copy and a /pricing link only.
   "app/marketing/FreeVersionBar.tsx",
+  // Fixed offer bar at the bottom of the public SEO pages: copy and a /pricing link only.
+  "app/marketing/PromoStickyBar.tsx",
   // Material ELE share card (copy HTML / link) on public topic and activity pages.
   "app/material-ele/ShareSnippet.tsx",
   "app/immersive/PremiumPanel.tsx",
@@ -118,6 +130,9 @@ const publicRoots = new Set([
   "app/PasswordResetButton.tsx",
   "app/acceso/CheckoutButton.tsx",
   "app/acceso/FounderAccessForm.tsx",
+  // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
+  "app/acceso/LessonPurchase.tsx",
+  "app/clase-suelta/gracias/ThankYou.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",
@@ -485,6 +500,18 @@ for (const [slug, body] of Object.entries(clasicasBodies)) {
     "application/json",
   );
 }
+// Long-form guide prose (scripts/guide-bodies.mjs): one blob per guide.
+await mkdir(resolve("dist/client/_protected-guides"), { recursive: true });
+const { bodies: guideBodies } = await guideBodiesData();
+const guideAssets = {};
+for (const [key, body] of Object.entries(guideBodies)) {
+  guideAssets[key] = await encryptAsset(
+    Buffer.from(body),
+    `/guide-body/${key}`,
+    "_protected-guides",
+    "application/json",
+  );
+}
 const serverText = async (directory) => {
   let text = "";
   for (const entry of await readdir(directory, { withFileTypes: true })) {
@@ -516,6 +543,21 @@ for (const [slug, body] of Object.entries(clasicasBodies)) {
     if (workerText.includes(probe)) throw new Error(`Classic conversation ${slug} questions are still inside the Worker bundle`);
   }
 }
+const plainRun = (value) => {
+  // Any 60-character run of plain prose identifies a body: no quotes or escapes to differ in the bundle.
+  if (typeof value === "string") return value.match(/[A-Za-zÁÉÍÓÚáéíóúÑñü,. ]{60}/)?.[0];
+  if (value && typeof value === "object") for (const child of Object.values(value).reverse()) { const hit = plainRun(child); if (hit) return hit; }
+  return undefined;
+};
+for (const [key, body] of Object.entries(guideBodies)) {
+  const probe = plainRun(JSON.parse(body).sections);
+  if (!probe) throw new Error(`Guide ${key} has no prose to verify`);
+  if (workerText.includes(probe)) throw new Error(`Guide ${key} prose is still inside the Worker bundle`);
+}
+await writeFile(
+  "dist/server/private-guide-assets.js",
+  `export default ${JSON.stringify(guideAssets)};\n`,
+);
 await writeFile(
   "dist/server/private-clasicas-assets.js",
   `export default ${JSON.stringify(clasicasAssets)};\n`,
@@ -553,6 +595,7 @@ import routedWebp from './public-webp-assets.js';
 import privateLessons from './private-lesson-assets.js';
 import privateAutoestudio from './private-autoestudio-assets.js';
 import privateClasicas from './private-clasicas-assets.js';
+import privateGuides from './private-guide-assets.js';
 import {mayReadPrivateMedia,mayReadStudentAsset} from './private-access-runtime.js';
 
 const privateHeaders=()=>new Headers({'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'});
@@ -619,6 +662,15 @@ globalThis.__spanishcueClasicas={async load(assets,slug){
  if(!record)return undefined;
  const response=await assets.fetch(new Request(new URL(record.assetPath,'https://assets.local')));
  if(!response.ok)throw new Error(\`Classic conversation \${slug} unavailable (\${response.status})\`);
+ const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:base64Bytes(record.iv)},await mediaKey(),await response.arrayBuffer());
+ return JSON.parse(new TextDecoder().decode(plain));
+}};
+// Read by the guide body loader inside app-worker.js (scripts/guide-bodies.mjs).
+globalThis.__spanishcueGuides={async load(assets,key){
+ const record=Object.hasOwn(privateGuides,key)?privateGuides[key]:undefined;
+ if(!record)return undefined;
+ const response=await assets.fetch(new Request(new URL(record.assetPath,'https://assets.local')));
+ if(!response.ok)throw new Error(\`Guide \${key} unavailable (\${response.status})\`);
  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:base64Bytes(record.iv)},await mediaKey(),await response.arrayBuffer());
  return JSON.parse(new TextDecoder().decode(plain));
 }};

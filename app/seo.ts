@@ -1,3 +1,4 @@
+import { isPrunedNoindexPath } from "./seo-prune";
 import type { Locale } from "./i18n/messages";
 import { resourceLanguagePair } from "./resource-seo";
 
@@ -45,13 +46,23 @@ export const languagePairs: ReadonlyArray<{ es: string; en: string }> = [
 export function languageAlternates(pathname: string): Record<string, string> | undefined {
   const path = normalizePathname(pathname);
   // Every lesson resource page exists in both languages (/recursos ↔ /resources).
-  const pair = languagePairs.find((item) => item.es === path || item.en === path) ?? resourceLanguagePair(path);
-  if (!pair) return undefined;
+  const pair = languagePairs.find((item) => item.es === path || item.en === path) ?? resourceLanguagePair(path) ?? verbLanguagePair(path);
+  // A pair is only declared while both pages are indexable (SEO plan, app/seo-prune.ts).
+  if (!pair || isPrunedNoindexPath(pair.es) || isPrunedNoindexPath(pair.en)) return undefined;
   return {
     es: canonicalUrl(pair.es),
     en: canonicalUrl(pair.en),
     "x-default": canonicalUrl(pair.en),
   };
+}
+
+/** Verb conjugation pages exist in both languages (/conjugacion/tener ↔ /spanish-verbs/tener). */
+function verbLanguagePair(path: string): { es: string; en: string } | undefined {
+  if (path === "/conjugacion" || path === "/spanish-verbs") return { es: "/conjugacion", en: "/spanish-verbs" };
+  if (path === "/practicar-conjugacion" || path === "/spanish-conjugation-practice") return { es: "/practicar-conjugacion", en: "/spanish-conjugation-practice" };
+  const match = /^\/(?:conjugacion|spanish-verbs)\/([^/]+)$/.exec(path);
+  if (!match || match[1] === "irregulares") return undefined;
+  return { es: `/conjugacion/${match[1]}`, en: `/spanish-verbs/${match[1]}` };
 }
 
 /** Paths whose default UI language is English when no explicit choice exists. */
@@ -68,6 +79,8 @@ export function isEnglishDefaultPath(pathname: string): boolean {
     path === "/lp" ||
     path.startsWith("/lp/") ||
     path.startsWith("/spanish-") ||
+    path === "/ap-spanish-language" ||
+    path.startsWith("/ap-spanish-language/") ||
     path === "/online-spanish-teaching-resources" ||
     path === "/free-spanish-lesson"
   );
@@ -117,6 +130,21 @@ export function isEdgeCacheablePath(pathname: string): boolean {
   if (isSearchPrivatePath(path)) return false;
   return (
     path === "/about" ||
+    path === "/equipo" ||
+    path === "/datos" ||
+    path.startsWith("/datos/") ||
+    path === "/spanish-reading-comprehension" ||
+    path.startsWith("/spanish-reading-comprehension/") ||
+    path === "/spanish-grammar-practice" ||
+    path.startsWith("/spanish-grammar-practice/") ||
+    path === "/spanish-sub-plans" ||
+    path.startsWith("/spanish-sub-plans/") ||
+    path === "/spanish-verb-practice" ||
+    path.startsWith("/spanish-verb-practice/") ||
+    path === "/spanish-vocabulary" ||
+    path.startsWith("/spanish-vocabulary/") ||
+    path === "/ap-spanish-language" ||
+    path.startsWith("/ap-spanish-language/") ||
     path === "/resources" ||
     path.startsWith("/resources/") ||
     path === "/recursos" ||
@@ -132,6 +160,25 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/alternativa-a-profedeele" ||
     path === "/clases-de-espanol-listas-para-dar" ||
     path === "/material-ele" ||
+    path === "/conjugacion" ||
+    path === "/practicar-conjugacion" ||
+    path === "/spanish-conjugation-practice" ||
+    path === "/spanish-verbs" ||
+    path.startsWith("/spanish-verbs/") ||
+    path.startsWith("/conjugacion/") ||
+    path === "/indicativo-o-subjuntivo" ||
+    path.startsWith("/indicativo-o-subjuntivo/") ||
+    path === "/verbos-con-preposicion" ||
+    path.startsWith("/verbos-con-preposicion/") ||
+    path === "/indefinido-o-imperfecto" ||
+    path.startsWith("/indefinido-o-imperfecto/") ||
+    path === "/ser-o-estar" ||
+    path === "/por-o-para" ||
+    path.startsWith("/ejercicios-de-") ||
+    path === "/dudas-del-espanol" ||
+    path.startsWith("/dudas-del-espanol/") ||
+    path.startsWith("/por-o-para/") ||
+    path.startsWith("/ser-o-estar/") ||
     path.startsWith("/material-ele/") ||
     // Crawler endpoints: identical for every visitor and fetched constantly by
     // bots, so the edge answers them instead of the Worker (2026-11-02 incident).
@@ -173,6 +220,7 @@ export function isCampaignPath(pathname: string): boolean {
  * crawlers at the indexable hubs.
  */
 export function robotsHeaderFor(pathname: string): string | null {
+  if (isPrunedNoindexPath(normalizePathname(pathname))) return "noindex, follow";
   if (isIndexablePurchaseLandingPath(pathname)) return null;
   if (isCampaignPath(pathname)) return "noindex, follow";
   if (isSearchPrivatePath(pathname)) return "noindex, nofollow";

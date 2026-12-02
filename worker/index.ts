@@ -1,5 +1,6 @@
 import {
   accountIdFromHeaders,
+  emailFromHeaders,
   freeAudioPrefixes,
   fullAccessFromHeaders,
   isFreeLesson,
@@ -37,6 +38,8 @@ import { withDeploymentHeaders } from "./deployment-headers";
 import { writeFreezeActive, writeFreezeResponse } from "./write-freeze";
 import { pagePathname, pageSearch } from "./page-path";
 import { giftCoversPath, hasGift } from "../app/newsletter/server";
+import { OWNED_LESSON_HEADER, lessonOnSale } from "../app/lesson-sale";
+import { ownsLesson } from "../db/lesson-purchases";
 import { GIFT_LANDING_PATH } from "../app/newsletter/gift";
 import { rateLimitKey, rateLimited, rateLimitResponse, type RateLimitBinding } from "./rate-limit";
 import { pageReadKey, pageReadLimitResponse, refusedAgent, refusedAgentResponse } from "./anti-scrape";
@@ -44,6 +47,7 @@ import { watermarkDay, watermarkToken, withWatermark, type Rewriter } from "../a
 import { bindAttribution } from "../db/partners";
 import { PARTNER_COOKIE, partnerCookieValue, partnerMarketingConsent, verifyReferral } from "../app/partners/referral";
 import { RenderGate, busyResponse, gatedRender } from "./render-gate";
+import { prunedRedirects } from "../app/seo-prune";
 import { deviceCookieHeader, deviceHash, deviceIdFromCookie, deviceLabel, newDeviceId, recordPremiumOpen } from "../db/account-security";
 
 // vinext's default in-memory ISR cache is unbounded and grew past the isolate's
@@ -86,7 +90,12 @@ interface ExecutionContext {
 function setSecurityHeaders(headers: Headers, url: URL, locale: string): void {
   headers.set('X-Content-Type-Options','nosniff');
   headers.set('Referrer-Policy',url.pathname.startsWith('/s/') || url.pathname.startsWith('/api/autoestudio/') || url.pathname === '/autoestudio/claim' ? 'no-referrer' : 'strict-origin-when-cross-origin');
-  headers.set('X-Frame-Options','DENY');
+  // /embed/* are stateless, script-free widgets (the conjugator) that teachers
+  // frame on their own sites; every other path stays unframeable.
+  if (url.pathname.startsWith('/embed/')) {
+    headers.delete('X-Frame-Options');
+    headers.set('Content-Security-Policy',"frame-ancestors *; default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'");
+  } else headers.set('X-Frame-Options','DENY');
   // Autoestudio lets learners record themselves; the audio never leaves the browser.
   headers.set('Permissions-Policy',isAutoestudioPath(url.pathname)?'camera=(), microphone=(self), geolocation=()':'camera=(), microphone=(), geolocation=()');
   headers.set('Content-Language',locale);
@@ -286,6 +295,10 @@ const app = {
     }
     if (canonicalRedirect) return Response.redirect(url, 308);
 
+    // SEO plan step 4: URLs consolidated into the one URL that owns their intent.
+    const prunedTo = prunedRedirects.get(url.pathname);
+    if (prunedTo) return Response.redirect(new URL(prunedTo, url), 301);
+
     // Retire the old USA A1 landing before catalog entitlement checks can gate it.
     if (url.pathname === "/estados-unidos-basico") {
       return Response.redirect(new URL("/estados-unidos-a2-b1?level=A2", url), 308);
@@ -334,7 +347,7 @@ const app = {
     const audioPrefix = pathname.match(/^\/audio\/([^/]+)\//)?.[1] || null;
     const premiumAudio = Boolean(audioPrefix && !freeAudioPrefixes.has(audioPrefix));
     const administrative=(pathname==='/admin'||pathname.startsWith('/admin/'))||pathname.startsWith('/api/settings')||pathname.startsWith('/api/admin/');
-    const identityAware=pathname==='/'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
+    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
     // Pages only learn the visitor's session where it is resolved; elsewhere the
     // layout must not treat "no verified user" as "signed out" (AuthSessionSync).
     if(identityAware)routedHeaders.set("x-spanishcue-identity-checked","1");
@@ -352,6 +365,12 @@ const app = {
       ? await verifyShareSession(routedHeaders.get("cookie"),env).catch(()=>null)
       : null;
     applyShareHeaders(verifiedHeaders,shareSession);
+    // A pass opens PRO weeks, topics and topic audio only while its teacher has full access.
+    // Passes from free teachers (FREE_HOMEWORK_LEARNERS) keep the public preview weeks only.
+    const sharePremium=Boolean(shareSession)&&(premiumAutoestudio||topicAudio);
+    const shareFull=sharePremium
+      ? Boolean(await studentWorldPass(routedHeaders.get("cookie"),env).catch(()=>null))
+      : false;
     const owner=ownerFromHeaders(verifiedHeaders);
     const fullAccess=fullAccessFromHeaders(verifiedHeaders);
     // Teacher's pass (app/jugar/student-pass.ts): a student with a valid pass from a
@@ -362,6 +381,12 @@ const app = {
     applyStudentPassHeaders(verifiedHeaders,studentPass);
     const studentWorld=Boolean(studentPass)&&isStudentWorldLesson(lesson?.id);
     const studentAudio=Boolean(studentPass)&&isStudentAudioPath(pathname);
+    // «Clase suelta · US$4,90»: a class bought alone opens that page and its audio, permanently, nothing else.
+    verifiedHeaders.delete(OWNED_LESSON_HEADER);
+    const ownedCandidate=!fullAccess?(lessonOnSale(lesson?.id)?lesson!.id:Number(pathname.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1]??NaN)):NaN;
+    const buyerId=accountIdFromHeaders(verifiedHeaders);
+    const ownedLesson=buyerId&&lessonOnSale(ownedCandidate)&&await ownsLesson(env.DB,{userId:buyerId,email:emailFromHeaders(verifiedHeaders)},ownedCandidate).catch(()=>false);
+    if(ownedLesson)verifiedHeaders.set(OWNED_LESSON_HEADER,String(ownedCandidate));
     const verifiedRequest=new Request(routedRequest,{headers:verifiedHeaders});
     const verifiedLocale=localeFromHeaders(verifiedHeaders);
     const edgeKey = !identityAware && !lesson && !premiumBoard && !premiumAutoestudio && !autoestudio && !administrative && !shareApi && !premiumAudio && !rscPayload
@@ -385,12 +410,12 @@ const app = {
     }
     // Newsletter gift: an authentic email-signup cookie opens one PRO grammar class and its audio, nothing else.
     const gifted=!fullAccess&&giftCoversPath(pathname,lesson?.id??null)&&await hasGift(request.headers.get('cookie'),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>false);
-    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareSession) && !studentAudio) {
+    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareFull) && !studentAudio && !ownedLesson) {
       const headers = new Headers({'Cache-Control':'private, no-store'});
       setSecurityHeaders(headers,url,verifiedLocale);
       return new Response('Forbidden',{status:403,headers});
     }
-    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!shareAllowsPath(pathname,shareSession))) {
+    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
       if(pathname.startsWith('/api/')) {
         const headers = new Headers({'content-type':'application/json','Cache-Control':'private, no-store'});
         setSecurityHeaders(headers,url,verifiedLocale);
@@ -403,6 +428,8 @@ const app = {
       // must see «open your teacher's link again», never the teacher PRO paywall.
       // A student who lost the pass on a 3D world goes back to the hub, never to the teacher paywall.
       if(isStudentWorldLesson(lesson?.id)&&shareHint(request.headers.get('cookie'))&&!rscPayload) return noStoreRedirect(new URL('/jugar?pase=vencido',url),verifiedLocale);
+      // The student has a valid pass, but the teacher's free plan stops at the preview weeks.
+      if(premiumAutoestudio&&!rscPayload&&shareSession&&!shareFull&&shareAllowsPath(pathname,shareSession)) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}&profe=gratis`,url),verifiedLocale);
       if(premiumAutoestudio&&!rscPayload) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}`,url),verifiedLocale);
       return noStoreRedirect(new URL(`/acceso?returnTo=${encodeURIComponent(pagePath+pageSearch(url))}`,url),verifiedLocale);
     }

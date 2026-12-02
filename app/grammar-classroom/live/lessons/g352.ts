@@ -63,7 +63,7 @@ export const lesson: LiveLesson = {
             note: '«Soler» es un verbo especial: se usa casi solo en **presente** (suelo) y en **imperfecto** (solía). En imperfecto es regular, como comer: com**ía** → sol**ía**.' },
           { kind: 'table', title: 'Soler en imperfecto · Soler in the imperfect', head: ['Persona', 'soler', '+ infinitivo'], rows: [
             ['yo', '**solía**', 'caminar al trabajo'],
-            ['tú', '**solías**', 'jugar en la calle'],
+            ['tú · vos', '**solías**', 'jugar en la calle'],
             ['él, ella, usted', '**solía**', 'abrir a las seis'],
             ['nosotros, nosotras', '**solíamos**', 'comer en casa'],
             ['vosotros, vosotras', '**solíais**', 'salir los viernes'],

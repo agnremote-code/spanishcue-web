@@ -85,7 +85,8 @@ test("marketing surfaces stay reusable and the free lesson close is global", asy
   assert.match(brand, /href=\{FREE_DEMO_PATH\}/);
   // Ale 2026-11-04: the home hero also sells: a PRO plans button, monthly + annual price, more free lessons.
   assert.match(brand, /placement: "hero_secondary", cta_type: "buy", destination: "\/pricing"/);
-  assert.match(brand, /US\$150\/año/);
+  // Since 2026-12-01 the annual is featured and every amount comes from app/site-facts.ts.
+  assert.match(brand, /PRICE_LABELS\.es\.annual/);
   assert.match(sections, /id="free-lessons"/);
   assert.match(layout, /MarketingAttribution/);
   assert.match(layout, /FreeLessonConversionBar/);
@@ -98,7 +99,7 @@ test("marketing surfaces stay reusable and the free lesson close is global", asy
   assert.match(gate, /href="\/terms"/);
   assert.match(gate, /href="\/privacy"/);
   assert.match(checkout, /checkout_start/);
-  assert.match(checkout, /value: offer === "trial" \? 2 : offer === "annual" \? 150 : 19\.9/);
+  assert.match(checkout, /value: offer === "trial" \? 2 : offer === "annual" \? ANNUAL_CENTS \/ 100 : MONTHLY_CENTS \/ 100/);
   assert.match(checkout, /currency: "USD"/);
   assert.match(checkout, /founder-status/);
   assert.match(sections, /subscriptionCtaFor\(audience\)/);
@@ -146,7 +147,8 @@ test("search landings, including a dedicated free demo, and crawl controls are i
         assert.match(page, /grammarMetadata\(GRAMMAR_HUB_PATH/);
         const metadata = await source("app/growth/grammar-metadata.ts");
         assert.match(metadata, /canonicalUrl\(/);
-        assert.match(metadata, /index: true, follow: true/);
+        // Indexable unless the SEO plan's pruning list takes the page out (batch N5: /spanish-grammar-lessons/a2 and b2).
+        assert.match(metadata, /robots: \{index: !isPrunedNoindexPath\(path\), follow: true\}/);
       } else {
         assert.match(page, /canonicalUrl\(/);
       }

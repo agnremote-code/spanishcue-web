@@ -73,10 +73,13 @@ test('Paddle: other terms, amounts or catalog IDs are not the 10% offer', () => 
   }
 });
 
-test('checkout route: the 10% offer needs an account and never stacks with a referral', async () => {
+test('checkout route: the 10% offer needs no account (pay first, account after) and never stacks with a referral', async () => {
   const route = await readFile('app/api/billing/paddle/checkout/route.ts', 'utf8');
-  assert.match(route, /offer === "discount10" && !userId/);
-  assert.match(route, /offer === "promo" \|\| offer === "discount10" \? null : referralCode/);
+  assert.doesNotMatch(route, /offer === "discount10" && !userId/);
+  assert.doesNotMatch(route, /discount_account_required/);
+  const button = await readFile('app/acceso/CheckoutButton.tsx', 'utf8');
+  assert.doesNotMatch(button, /Inicia sesión para reclamar tu 10/);
+  assert.match(route, /offer === "promo" \|\| offer === "discount10" \|\| offer === "daypass" \|\| offer === "annual88" \? null : referralCode/);
 });
 
 test('card: hidden while the better US$0.99 week is open to the teacher, and for PRO accounts', async () => {
@@ -90,4 +93,15 @@ test('card: hidden while the better US$0.99 week is open to the teacher, and for
   assert.equal(visible(null), false);
   // The owner sees it in the FREE preview of the library.
   assert.equal(visible({ ...base, discount10: { cardAvailable: true, eligible: false } }, true), true);
+});
+
+test('guest checkout: a paid US$17.91 first month can be verified and bound without an account', async () => {
+  const config = await readFile('app/promo-config.ts', 'utf8');
+  assert.match(config, /GUEST_PADDLE_FIRST_CHARGE_CENTS = \[[^\]]*1791/);
+  for (const file of ['db/purchase-claims.ts', 'db/purchase-binding.ts', 'app/api/billing/claim/bind/route.ts']) {
+    const source = await readFile(file, 'utf8');
+    assert.match(source, /guestPaddleFirstCharge\(/, file);
+    assert.doesNotMatch(source, /\[200, 1500, 1550, 1990, 12900, 15000\]/, file);
+  }
+  assert.match(await readFile('db/purchase-binding.ts', 'utf8'), /isTrial: isTrialCharge\(claim\.amountCents\)/);
 });

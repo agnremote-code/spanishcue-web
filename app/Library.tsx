@@ -1,4 +1,5 @@
 "use client";
+import { SITE_CLASS_COUNT } from "./site-facts";
 import Link from "next/link";
 import HowItWorksVideos from "./marketing/HowItWorksVideos";
 import TrustStats from "./marketing/TrustStats";
@@ -1594,7 +1595,9 @@ export default function Library({
             <nav className="topbar-navigation" aria-label={t("nav.main")}>
               <a href="#library-results">{t("common.library")}</a>
               <a href="#how-it-works">{t("nav.howItWorks")}</a>
+              <a href={locale === "es" ? "/practicar-conjugacion" : "/spanish-conjugation-practice"}>{t("nav.verbTrainer")}</a>
               {!fullAccess && <a href="#pricing">{t("nav.plans")}</a>}
+              {!fullAccess && locale === "es" && <a href="/pase">Pase de un día · $1</a>}
             </nav>
             <div className="topbar-actions">
               <LanguageSwitcher className="topbar-language" />
@@ -1976,7 +1979,7 @@ export default function Library({
             <NewsCarousel lessons={lessons} onOpen={openLesson} hrefFor={lessonHref} onNavigate={prepareLessonNavigation} />
             <ProblemSolution primary={primaryCta} primaryLabel={primaryCtaLabel} />
             <BenefitSection primary={primaryCta} primaryLabel={primaryCtaLabel} />
-            <SocialProof lessonCount={lessons.length} routeCount={routeCount} levelRange={levelRange} cultureCount={SPANISH_SPEAKING_COUNTRY_COUNT} />
+            <SocialProof lessonCount={SITE_CLASS_COUNT} routeCount={routeCount} levelRange={levelRange} cultureCount={SPANISH_SPEAKING_COUNTRY_COUNT} />
             <Pricing audience={audience} primary={subscriptionCta} primaryLabel={subscriptionCtaLabel} />
             <FAQ />
             <CTASection

@@ -96,6 +96,10 @@ test("legal pages stay unpublished until real operator and refund data exist", a
   assert.equal(compact?.privacyEmail, "owner@example.test");
   assert.equal(compact?.taxId, "");
   assert.equal(compact?.registration, "");
+  // The production record (street only, no tax ID) is completed with the owner's published data.
+  const production = legal.legalOperator({ CHESPANISH_OWNER_EMAIL: "owner@example.test", LEGAL_OPERATOR_JSON: JSON.stringify({ legalName: "Real Name", address: "Avenida Belgrano 1646" }) });
+  assert.match(production?.address || "", /C1093 Ciudad Autónoma de Buenos Aires/);
+  assert.match(production?.taxId || "", /^CUIT \d{2}-\d{8}-\d$/);
   assert.match(compact?.refundPolicyEs || "", /cancelar/i);
   assert.equal(legal.legalOperator({ LEGAL_OPERATOR_JSON: "{bad-json" }), null);
   assert.equal(legal.legalOperator({
@@ -150,7 +154,7 @@ test("paywall puts dual-provider purchase actions directly below the price", asy
   const checkout = page.indexOf("<CheckoutButton", price);
   const facts = page.indexOf('className="paywall-billing-facts"', price);
   assert.ok(price >= 0 && checkout > price && facts > checkout);
-  assert.match(button, /Pagar con tarjeta · US\$19\.90\/mes/);
+  assert.match(button, /Pagar con tarjeta · \$\{PRICE_LABELS\.es\.monthly\}/);
   assert.match(button, /Pagar con PayPal/);
   assert.match(button, /cdn\.paddle\.com\/paddle\/v2\/paddle\.js/);
   assert.match(button, /checkout\.completed/);

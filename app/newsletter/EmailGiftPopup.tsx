@@ -7,6 +7,8 @@ import styles from './newsletter.module.css';
 const SNOOZE_DAYS = 14;
 
 function shouldAsk() {
+  // The fichas have their own exit modal (day pass, owner 2026-12-01).
+  if (/^\/material-ele\/(fichas-gratis|fichas-para-profes|ficha|fichas)(\/|$)/.test(window.location.pathname)) return false;
   try {
     const value = window.localStorage.getItem(GIFT_POPUP_STORAGE_KEY);
     if (value === 'joined') return false;
@@ -17,10 +19,17 @@ function shouldAsk() {
 
 /**
  * Email capture on public SEO pages. Runs only in the browser, so edge-cached
- * HTML stays identical for everyone. Opens after 25 s or once the reader has
- * scrolled 40 % of the page (after the cookie banner is answered), at most
- * once every two weeks after a close.
+ * HTML stays identical for everyone. Opens after 15 s, once the reader has
+ * scrolled 40 % of the page, or when the pointer leaves through the top of the
+ * window on a desktop (exit intent, not before 4 s), always after the cookie
+ * banner is answered and at most once every two weeks after a close.
  */
+/** English growth pages have no `lang="es"` on their main column; Spanish SEO pages always do. */
+function pageLocale(): 'es' | 'en' {
+  const lang = document.querySelector('main[lang]')?.getAttribute('lang') || document.documentElement.lang || 'es';
+  return lang.toLowerCase().startsWith('en') ? 'en' : 'es';
+}
+
 export default function EmailGiftPopup() {
   const [open, setOpen] = useState(false);
   useEffect(() => {
@@ -37,9 +46,12 @@ export default function EmailGiftPopup() {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max >= .4) show();
     };
-    const timer = window.setTimeout(show, 25000);
+    const started = Date.now();
+    const onLeave = (event: MouseEvent) => { if (!event.relatedTarget && event.clientY <= 0 && Date.now() - started > 4000) show(); };
+    const timer = window.setTimeout(show, 15000);
     window.addEventListener('scroll', onScroll, { passive: true });
-    function cleanup() { window.clearTimeout(timer); window.removeEventListener('scroll', onScroll); }
+    document.addEventListener('mouseout', onLeave);
+    function cleanup() { window.clearTimeout(timer); window.removeEventListener('scroll', onScroll); document.removeEventListener('mouseout', onLeave); }
     return () => { cleanup(); window.clearTimeout(waiting); };
   }, []);
   useEffect(() => {
@@ -53,13 +65,14 @@ export default function EmailGiftPopup() {
     setOpen(false);
   }
   if (!open) return null;
+  const locale = pageLocale();
   return (
     <div className={styles.backdrop} onClick={event => { if (event.target === event.currentTarget) close(); }}>
       <div className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="sc-gift-title">
-        <button type="button" className={styles.close} onClick={close} aria-label="Cerrar">×</button>
-        <div id="sc-gift-title"><GiftPitch /></div>
+        <button type="button" className={styles.close} onClick={close} aria-label={locale === 'es' ? 'Cerrar' : 'Close'}>×</button>
+        <div id="sc-gift-title"><GiftPitch locale={locale} /></div>
         <img className={styles.mascot} src="/brand/mascot/pointing.webp" alt="" width={120} height={160} loading="lazy" />
-        <GiftSignupForm source={typeof window === 'undefined' ? '/' : window.location.pathname} />
+        <GiftSignupForm locale={locale} source={typeof window === 'undefined' ? '/' : window.location.pathname} />
       </div>
     </div>
   );

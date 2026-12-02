@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 import { MATERIAL_ELE_PATH } from "./data";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages, preguntasPages } from "./actividades";
 import { temasByGroup } from "./temas";
@@ -169,7 +170,7 @@ export const guiaPages: GuiaPage[] = [
     faq: [
       { question: "¿Qué materiales necesito para empezar a enseñar español online?", answer: "Una clase inicial lista, una lista de preguntas de conversación por nivel y un material de gramática secuenciado para A1 y A2. Con eso cubres las primeras semanas con cualquier alumno." },
       { question: "¿Hay materiales para enseñar español gratis de verdad?", answer: `Sí. En Material ELE todas las fichas, ejercicios y preguntas son gratis sin registro, y hay ${free} clases interactivas gratis, incluidas tres de gramática por nivel. Los sitios de la lista de arriba también tienen parte gratuita.` },
-      { question: "¿Cuánto cuesta tener todas las clases?", answer: "En SpanishCue, US$19,90 al mes o US$150 al año, con tarjeta o PayPal, y se cancela cuando quieras. Se prueban primero las clases marcadas GRATIS." },
+      { question: "¿Cuánto cuesta tener todas las clases?", answer: `En SpanishCue, ${usd(MONTHLY_CENTS, "es")} al mes o ${usd(ANNUAL_CENTS)} al año, con tarjeta o PayPal, y se cancela cuando quieras. Se prueban primero las clases marcadas GRATIS.` },
       { question: "¿Dónde hay ejercicios de español con soluciones gratis?", answer: "En las páginas de tema de Material ELE: cada una trae un ejercicio con soluciones explicadas y cinco actividades de clase. Los temas más buscados, como gustar, ser y estar o por y para, tienen más de veinte frases." },
       { question: "¿Sirven para clases presenciales?", answer: "Sí: cada guía tiene una ficha imprimible, y las clases interactivas se proyectan igual que se comparten por pantalla." },
       { question: "¿Cómo sé el nivel de un material?", answer: "Por el MCER y el PCIC. Cada clase y cada página de SpanishCue indica su nivel y, en los mundos 3D, el nivel se elige dentro." },
@@ -265,7 +266,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Sirve el mismo método para clases presenciales?", answer: "Sí. Los seis pasos son los mismos; cambia solo el soporte: proyectas en vez de compartir pantalla, y las fichas se imprimen desde cada guía." },
       { question: "¿Qué hago si el alumno no sabe su nivel?", answer: "Empieza por la pregunta de entrada de un nivel por debajo del que crees. Si responde con soltura, sube. La respuesta a tres preguntas de conversación te dice más que un test de huecos." },
       { question: "¿Puedo preparar varias clases de golpe?", answer: "Sí, y es lo más eficiente: elige el objetivo de las próximas cuatro sesiones en la página de nivel de tu alumno y guarda las clases como favoritas. Cada día solo ajustas la pregunta de entrada según lo que pasó en la clase anterior." },
-      { question: "¿Las clases de SpanishCue son gratis?", answer: `Hay ${free} clases gratis, incluidas tres de gramática en cada nivel, y todas las fichas, ejercicios y preguntas de Material ELE son gratis sin registro. El resto de clases está en la suscripción de US$19,90 al mes.` },
+      { question: "¿Las clases de SpanishCue son gratis?", answer: `Hay ${free} clases gratis, incluidas tres de gramática en cada nivel, y todas las fichas, ejercicios y preguntas de Material ELE son gratis sin registro. El resto de clases está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes.` },
     ],
     related: ["primera-clase-de-espanol", "a1", "a2", "b1", "indefinido-e-imperfecto", "subjuntivo"],
   },
@@ -499,7 +500,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Qué actividades de conversación funcionan con adultos principiantes?", answer: "Preguntas cerradas sobre su vida con apoyo visual, roleplays de una situación cotidiana (pedir en un bar, presentarse) y un mundo 3D en nivel principiante, donde cada escena trae cuatro o seis palabras clave. La Clase inicial gratis termina con el alumno diciendo diez frases sobre sí mismo." },
       { question: "¿Cómo evito que el alumno conteste con monosílabos?", answer: "Pregunta por decisiones y razones, no por hechos: «¿qué harías?» y «¿por qué?» en vez de «¿te gusta?». Y responde tú primero: el modelo baja la tensión y marca la longitud esperada." },
       { question: "¿Sirven estas actividades para clases presenciales en grupo?", answer: "Sí. Las preguntas y los roleplays se reparten en parejas sin cambios; los mundos 3D se proyectan y el grupo decide adónde ir y qué responder." },
-      { question: "¿Las actividades de conversación son gratis?", answer: `Las preguntas de conversación, las fichas y los ejercicios de Material ELE son gratis sin registro. De los mundos 3D, Estados Unidos es gratis completo y Noche abierta tiene el centro gratis; el resto está en la suscripción de US$19,90 al mes, que incluye las ${total} clases.` },
+      { question: "¿Las actividades de conversación son gratis?", answer: `Las preguntas de conversación, las fichas y los ejercicios de Material ELE son gratis sin registro. De los mundos 3D, Estados Unidos es gratis completo y Noche abierta tiene el centro gratis; el resto está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes, que incluye las ${total} clases.` },
       { question: "¿Cómo practico gramática con conversación en clases de adultos?", answer: "Elige una situación de su vida en la que necesite el tema: planes para el futuro, consejos para el condicional, anécdotas para el pasado. Las páginas de tema de Material ELE traen actividades así, con modelo y corrección." },
       { question: "¿Cuánto dura una actividad de conversación?", answer: "Una lista de preguntas, de cinco a diez minutos; un roleplay, de diez a quince; un mundo 3D, la clase entera de 45 minutos, con su escucha incluida." },
     ],
@@ -508,9 +509,9 @@ export const guiaPages: GuiaPage[] = [
   {
     slug: "ejercicios-ele-con-soluciones",
     path: `${GUIAS_PATH}/ejercicios-ele-con-soluciones`,
-    title: `Ejercicios ELE con soluciones: ${exercises} ejercicios gratis por nivel y tema`,
+    title: `Ejercicios ELE con soluciones: ${exercises} gratis por nivel y tema`,
     description:
-      "Ejercicios ELE con soluciones, gratis y sin registro: por nivel y por tema (ser y estar, pasados, subjuntivo, por y para…), con tres formas de corregirlos en clase.",
+      "Gratis y sin registro: ejercicios ELE con soluciones por nivel y por tema (ser y estar, pasados, subjuntivo, por y para) y tres formas de corregirlos en clase.",
     h1: "Ejercicios ELE con soluciones: por nivel, por tema y listos para corregir en clase",
     kicker: "Guía para profesores de ELE",
     intro:
@@ -552,9 +553,9 @@ export const guiaPages: GuiaPage[] = [
             title: "Las parejas que siempre se confunden",
             blocks: [
               { type: "ul", items: [
-                "[Ser, estar o hay](/material-ele/ejercicio/ser-y-estar) (A1–B1), con la [guía de ser y estar](/material-ele/ser-y-estar) para explicar antes de practicar.",
-                "[Indefinido o imperfecto](/material-ele/ejercicio/indefinido-e-imperfecto) (A2–B1): conjugar el verbo en el pasado que pide el relato. La [guía de los pasados](/material-ele/indefinido-e-imperfecto) tiene la explicación con ejemplos.",
-                "[Por o para](/material-ele/ejercicio/por-y-para) (A2–B1), veintidós frases con los usos que más errores producen; guía en [por y para](/material-ele/por-y-para).",
+                "[Ser, estar o hay](/ser-o-estar) (A1–B1), con la [guía de ser y estar](/material-ele/ser-y-estar) para explicar antes de practicar.",
+                "[Indefinido o imperfecto](/indefinido-o-imperfecto) (A2–B1): conjugar el verbo en el pasado que pide el relato. La [guía de los pasados](/material-ele/indefinido-e-imperfecto) tiene la explicación con ejemplos.",
+                "[Por o para](/por-o-para) (A2–B1), veintidós frases con los usos que más errores producen; guía en [por y para](/material-ele/por-y-para).",
                 "[Indicativo o subjuntivo](/material-ele/ejercicio/subjuntivo) (B1–C1): elegir el modo en frases con «creo que», «no creo que», «cuando», «aunque». Explicación en la [guía del subjuntivo](/material-ele/subjuntivo).",
               ] },
             ],
@@ -566,11 +567,11 @@ export const guiaPages: GuiaPage[] = [
                 "[Pretérito perfecto](/material-ele/ejercicio/preterito-perfecto) (A1–A2): el primer pasado que aprende un alumno, con «hoy», «esta semana», «ya» y «todavía no».",
                 "[Futuro: ir a, presente o futuro simple](/material-ele/ejercicio/futuro) (A2–B1): la forma más natural para cada plan, no la más gramatical.",
                 "[Condicional y oraciones con si](/material-ele/ejercicio/condicional) (B1–B2): condicional simple, compuesto o imperfecto de subjuntivo.",
-                "[Imperativo afirmativo y negativo](/material-ele/ejercicio/imperativo) (A2–B1), con la persona indicada en cada frase.",
+                "[Imperativo afirmativo y negativo](/ejercicios-de-imperativo) (A2–B1), con la persona indicada en cada frase.",
                 "[Verbos reflexivos](/material-ele/ejercicio/verbos-reflexivos) (A1–A2): el pronombre y la forma en presente.",
                 "[Perífrasis verbales](/material-ele/ejercicio/perifrasis-verbales) (B1–B2): «acabar de», «seguir + gerundio», «volver a», «dejar de».",
                 "[Verbos de cambio](/material-ele/ejercicio/verbos-de-cambio) (B1–B2): ponerse, volverse, hacerse, quedarse, convertirse en, llegar a ser.",
-                "[Gustar, encantar, interesar, doler](/material-ele/ejercicio/gustar) (A1–A2): pronombre más verbo concordado con lo que gusta.",
+                "[Gustar, encantar, interesar, doler](/ejercicios-de-gustar) (A1–A2): pronombre más verbo concordado con lo que gusta.",
               ] },
             ],
           },
@@ -578,7 +579,7 @@ export const guiaPages: GuiaPage[] = [
             title: "Pronombres, conectores y textos",
             blocks: [
               { type: "ul", items: [
-                "[Lo, la, le, se lo](/material-ele/ejercicio/pronombres-de-objeto) (A1–B1): completar respuestas con el pronombre o los pronombres correctos.",
+                "[Lo, la, le, se lo](/ejercicios-de-pronombres) (A1–B1): completar respuestas con el pronombre o los pronombres correctos.",
                 "[Conectores](/material-ele/ejercicio/conectores) (A2–C1): porque, como, por eso, sin embargo, además, en el lugar que pide cada frase.",
                 "[Estilo indirecto](/material-ele/ejercicio/estilo-indirecto) (B1–B2): transmitir un mensaje con el verbo introductor en pasado.",
                 "[Acentuación](/material-ele/ejercicio/acentuacion) (A1–B2): escribir la palabra con tilde si la necesita.",
@@ -875,7 +876,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "p", text: "Cuando ya tienes la clase y te falta una pieza, lo que necesitas es una ficha o un ejercicio. El [banco de actividades](/material-ele/actividades) tiene las dos cosas separadas por nivel." },
           { type: "ul", items: [
             "**Fichas de actividades**: cada una con objetivo, consigna, pasos y respuesta modelo. Se imprimen con el botón de PDF o se proyectan en pantalla compartida. La guía [fichas ELE para imprimir y proyectar](/material-ele/guia/fichas-ele-para-imprimir-y-proyectar) explica cuándo conviene cada formato.",
-            "**Ejercicios con soluciones**: entre seis y diez frases sobre un solo punto, con la solución oculta hasta que el alumno la abre. Hay uno por nivel, como el de [ser, estar o hay en A1](/material-ele/ejercicio/a1), y uno por tema, como [ser y estar](/material-ele/ejercicio/ser-y-estar). La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) los lista todos con tres formas de corregirlos.",
+            "**Ejercicios con soluciones**: entre seis y diez frases sobre un solo punto, con la solución oculta hasta que el alumno la abre. Hay uno por nivel, como el de [ser, estar o hay en A1](/material-ele/ejercicio/a1), y uno por tema, como [ser y estar](/ser-o-estar). La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) los lista todos con tres formas de corregirlos.",
           ] },
           { type: "p", text: "Cada tema de gramática tiene además su propia página con explicación, actividades y la clase recomendada: por ejemplo [ser y estar](/material-ele/ser-y-estar), [subjuntivo](/material-ele/subjuntivo) o [por y para](/material-ele/por-y-para)." },
         ],
@@ -1160,7 +1161,7 @@ export const guiaPages: GuiaPage[] = [
             "**«Es cansado».** Confunde una característica con un estado. Solución: pares mínimos con adjetivos de ánimo.",
             "**«La fiesta está en mi casa».** El caso de los eventos. Solución: presentarlo como excepción en A2, con ejemplos de conciertos, reuniones y clases.",
           ] },
-          { type: "p", text: "El [ejercicio de ser y estar](/material-ele/ejercicio/ser-y-estar) y el [ejercicio de A1](/material-ele/ejercicio/a1) sirven para practicar estos puntos con soluciones. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
+          { type: "p", text: "El [ejercicio de ser y estar](/ser-o-estar) y el [ejercicio de A1](/material-ele/ejercicio/a1) sirven para practicar estos puntos con soluciones. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
         ],
       },
       {
@@ -1293,7 +1294,7 @@ export const guiaPages: GuiaPage[] = [
             "**Todo en indefinido.** El alumno cuenta una lista de hechos sin escenario. Solución: pedir siempre dos frases de fondo antes de empezar la historia.",
             "**«Ya empezó cuando llegué».** Falta el pluscuamperfecto en B1. Solución: dos hechos en la línea del tiempo y la pregunta «¿cuál pasó antes?».",
           ] },
-          { type: "p", text: "El [ejercicio de indefinido e imperfecto](/material-ele/ejercicio/indefinido-e-imperfecto) practica estos puntos con soluciones. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
+          { type: "p", text: "El [ejercicio de indefinido e imperfecto](/indefinido-o-imperfecto) practica estos puntos con soluciones. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
         ],
       },
       {
@@ -1559,7 +1560,7 @@ export const guiaPages: GuiaPage[] = [
             "**«Le gusta a ellos».** Confusión entre le y les. Solución: en A2, contar las personas que reciben el efecto antes de elegir el pronombre.",
             "**«Me gusta que vienes».** Indicativo después de que en B1. Solución: la regla del sujeto distinto y ejemplos de reacciones reales.",
           ] },
-          { type: "p", text: "El [ejercicio de gustar](/material-ele/ejercicio/gustar) practica estos puntos con soluciones, el de [pronombres de objeto](/material-ele/ejercicio/pronombres-de-objeto) refuerza el sistema completo y el [ejercicio de A1](/material-ele/ejercicio/a1) los mezcla con el resto del nivel. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
+          { type: "p", text: "El [ejercicio de gustar](/ejercicios-de-gustar) practica estos puntos con soluciones, el de [pronombres de objeto](/ejercicios-de-pronombres) refuerza el sistema completo y el [ejercicio de A1](/material-ele/ejercicio/a1) los mezcla con el resto del nivel. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
         ],
       },
       {
@@ -1694,7 +1695,7 @@ export const guiaPages: GuiaPage[] = [
             "**«Dame lo».** Separado o sin tilde en el imperativo. Solución: escribir dámelo, dímelo y póntelo como palabras enteras.",
             "**Le por lo.** «Le vi ayer» por «lo vi ayer»: es leísmo, aceptado en parte de España para personas. Conviene explicarlo como variación y no corregirlo como error grave.",
           ] },
-          { type: "p", text: "El [ejercicio de pronombres de objeto](/material-ele/ejercicio/pronombres-de-objeto) practica estos puntos con soluciones, y el [ejercicio de A2](/material-ele/ejercicio/a2) los mezcla con el resto del nivel. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
+          { type: "p", text: "El [ejercicio de pronombres de objeto](/ejercicios-de-pronombres) practica estos puntos con soluciones, y el [ejercicio de A2](/material-ele/ejercicio/a2) los mezcla con el resto del nivel. La guía [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) propone tres formas de corregirlos sin bloquear al alumno." },
         ],
       },
       {
@@ -2582,6 +2583,179 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Hay una clase gratis sobre preposiciones?", answer: "Sí. La clase interactiva de por y para de A2 se abre gratis en SpanishCue, y en Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro." },
     ],
     related: ["preposiciones", "por-y-para", "a1", "b1"],
+  },
+  {
+    slug: "ia-de-google-en-busquedas-de-profes-de-ele",
+    path: `${GUIAS_PATH}/ia-de-google-en-busquedas-de-profes-de-ele`,
+    title: "La IA de Google sale en 37 de 42 búsquedas de profes de ELE",
+    description:
+      "Medimos 42 búsquedas reales de profesores de ELE en Google: la vista creada con IA salió en 37. Qué fuentes cita, qué desaparece y qué cambia al buscar material.",
+    h1: "La vista creada con IA de Google en las búsquedas de profes de ELE: 37 de 42",
+    kicker: "Datos · noviembre de 2026",
+    intro:
+      "El 26 de noviembre de 2026 buscamos en Google 42 cosas que un profesor de español como lengua extranjera escribe cuando prepara clase: «material ele», «fichas ele gratis pdf», «ser y estar ejercicios», «spanish lesson plans» y otras 38. En 37 de las 42, lo primero que mostró Google no fue una lista de enlaces sino una vista creada con IA. Esta página publica lo que vimos, cómo lo medimos y qué límites tiene la muestra, para que cualquier profe pueda usar el dato o comprobarlo.",
+    keywords: ["vista creada con IA", "IA de Google profesores de español", "AI Overview ELE", "buscar material ELE en Google", "búsquedas de profesores de ELE", "Google y recursos ELE"],
+    published: "2026-11-26",
+    lessonIds: [239, 36, 244],
+    sections: [
+      {
+        id: "como-se-midio",
+        title: "Cómo se midió",
+        blocks: [
+          { type: "p", text: "Las búsquedas se hicieron el **26 de noviembre de 2026 a las 09:09 UTC**, desde Chrome en un ordenador con conexión doméstica en España y con una sesión de Google iniciada. Cada búsqueda llevó sus parámetros de idioma y país (español y España para las búsquedas en español; inglés para las búsquedas en inglés) y el parámetro que pide resultados sin personalizar. Aun así, puede quedar algo de personalización: es un límite real de la medición." },
+          { type: "p", text: "Se eligieron **42 búsquedas**: 31 en español y 11 en inglés. Salen de tres fuentes: las consultas que ya traen visitas de Google a SpanishCue, las que escribe un profe que busca material, ejercicios o clases, y una de control por cada tipo de página que publicamos (conjugación, verbos con preposición). La búsqueda de nuestra propia marca se midió aparte y no está en estas cifras." },
+          { type: "p", text: "De cada página de resultados se anotó si había vista creada con IA, qué dominios citaba en los enlaces visibles sin desplegarla, qué resultados orgánicos salían y si había fragmentos destacados, preguntas de otros usuarios, vídeos o documentos PDF. **No se usaron volúmenes de búsqueda**: no sabemos cuántas veces al mes se escribe cada consulta, y por eso todas cuentan igual." },
+          { type: "ul", items: [
+            "**Lo que la muestra dice:** qué vio una persona en España, un día concreto, para 42 búsquedas típicas de un profe de ELE.",
+            "**Lo que no dice:** qué ve un profe en México, Argentina o Estados Unidos, ni cómo cambia de una semana a otra. Google modifica estos bloques con frecuencia.",
+            "**Lo que no medimos:** el texto de cada respuesta de la IA ni si era correcto. Solo su presencia y sus fuentes visibles.",
+          ] },
+        ],
+      },
+      {
+        id: "resultado",
+        title: "La vista creada con IA sale en 37 de 42 búsquedas",
+        blocks: [
+          { type: "p", text: "En **37 de las 42 búsquedas (88 %)** apareció una vista creada con IA encima de los resultados. Por idioma, la diferencia es clara: salió en **26 de las 31 búsquedas en español** y en **las 11 búsquedas en inglés**." },
+          { type: "p", text: "Las cinco búsquedas sin vista creada con IA fueron «comprensión auditiva a1 español», «comprensión auditiva a2 español», «futuro ele», «ejercicios verbo gustar» e «indefinido e imperfecto ejercicios». Cuatro de las cinco piden algo para hacer (un audio, ejercicios), no una explicación. Con cinco casos no se puede sacar una regla, pero coincide con lo que se ve en el resto de la muestra: cuanto más concreto es lo que se pide, más espacio queda para los enlaces." },
+          { type: "p", text: "Cada vista creada con IA mostró una **mediana de 7 fuentes enlazadas**: 6 en las búsquedas en español y 8 en las de inglés. En total hubo 238 citas a 107 dominios distintos. La vista creada con IA no reemplaza a las fuentes: las elige y las pone arriba, y eso cambia qué páginas ve primero un profe." },
+        ],
+      },
+      {
+        id: "quien-sale-citado",
+        title: "Qué páginas cita la IA de Google",
+        blocks: [
+          { type: "p", text: "La fuente más citada no es una web de ELE: es **YouTube, en 25 de las 37 vistas creadas con IA**. En 15 de ellas el vídeo aparece dentro del propio bloque de la IA. Para un profe que busca cómo explicar el condicional o una actividad de conversación, esto significa que la primera recomendación muchas veces es un vídeo, no una ficha." },
+          { type: "p", text: "Después de YouTube, los dominios más citados en la muestra fueron estos (número de vistas creadas con IA en las que aparecen):" },
+          { type: "ul", items: [
+            "profedeele.es: 16 de las 26 vistas en español.",
+            "profe-de-espanol.de: 10.",
+            "todoele.net: 8.",
+            "spanishunicorn.com: 7.",
+            "deleahora.com: 5.",
+            "eleinternacional.com, facebook.com, aprenderespanol.org, espanol.lingolia.com y formacionele.com: 4 cada uno.",
+          ] },
+          { type: "p", text: "La mayoría de las citas vienen de páginas que ya estaban en los resultados normales de la misma búsqueda: **163 de 238 (68 %)**, y en español **116 de 160 (72 %)**. El dominio del primer resultado orgánico estaba citado en 27 de las 37 vistas. De las 75 citas que llegan de fuera de los resultados orgánicos, 24 son de YouTube. Dicho de otra forma: la IA de Google cita sobre todo lo que Google ya posicionaba, más vídeos." },
+        ],
+      },
+      {
+        id: "que-desaparece",
+        title: "Lo que casi no aparece: fragmentos, preguntas y resultados",
+        blocks: [
+          { type: "ul", items: [
+            "**Fragmentos destacados: ninguno** en las 42 búsquedas. El recuadro con un párrafo extraído de una web, que durante años fue el premio de una buena página, no salió ni una vez.",
+            "**«Otras preguntas de los usuarios»: ninguna en las 31 búsquedas en español** y sí en 9 de las 11 en inglés.",
+            "**Menos resultados orgánicos por página.** Google mostró 8 resultados en 25 de las 42 búsquedas y 10 solo en una. Con la vista creada con IA arriba, el quinto resultado queda lejos de la primera pantalla.",
+            "**Documentos PDF, todavía muchos.** Hubo al menos un PDF entre los resultados en 19 de las 31 búsquedas en español. «Fichas ele gratis pdf» tuvo seis.",
+          ] },
+          { type: "p", text: "Las búsquedas en inglés tienen otro problema: «spanish teacher resources» y «spanish lesson plans» devuelven sobre todo material escolar de Estados Unidos, pensado para institutos, no para clases de adultos ni para ELE en el sentido europeo o latinoamericano." },
+        ],
+      },
+      {
+        id: "para-quien-busca",
+        title: "Qué cambia para el profe que busca material",
+        blocks: [
+          { type: "p", text: "La vista creada con IA resume bien qué es algo («qué son los conectores», «cuándo se usa por y cuándo para»). Sirve menos cuando lo que necesitas es una actividad que puedas dar hoy, con nivel y soluciones. Tres hábitos ayudan:" },
+          { type: "ol", items: [
+            "**Pide el formato y el nivel en la búsqueda.** «ser y estar ejercicios B1 con soluciones» devuelve páginas más concretas que «ser y estar». En nuestra muestra, las búsquedas de ejercicios fueron las que más veces salieron sin vista creada con IA o con menos fuentes (3 o 4).",
+            "**Abre las fuentes, no solo el resumen.** Las fuentes citadas suelen ser las mismas páginas del top 10, así que el resumen no te ahorra comprobar el nivel, la variedad de español y si el material trae soluciones.",
+            "**Busca en español para material de ELE.** En inglés, la IA y los resultados se inclinan hacia el sistema escolar de Estados Unidos.",
+          ] },
+          { type: "p", text: "Si buscas por tema, en Material ELE tienes páginas que ya vienen ordenadas por nivel: [conectores](/material-ele/conectores), [perífrasis verbales](/material-ele/perifrasis-verbales), [preposiciones](/material-ele/preposiciones), [ser y estar](/material-ele/ser-y-estar), [por y para](/material-ele/por-y-para), [indefinido e imperfecto](/material-ele/indefinido-e-imperfecto), [subjuntivo](/material-ele/subjuntivo), [imperativo](/material-ele/imperativo), [gustar](/material-ele/gustar) y [futuro](/material-ele/futuro). Para comprensión auditiva, una de las búsquedas que se quedó sin IA, está [comprensión auditiva por nivel](/material-ele/comprension-auditiva)." },
+          { type: "p", text: "Para elegir entre todo lo que encuentres, la guía [materiales para enseñar español](/material-ele/guia/materiales-para-ensenar-espanol) explica cinco criterios, y [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne webs abiertas de otros autores. Si buscas ejercicios para corregir en clase, [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) explica tres formas de hacerlo." },
+        ],
+      },
+      {
+        id: "para-quien-publica",
+        title: "Qué cambia para el profe que publica material",
+        blocks: [
+          { type: "p", text: "Muchos profes de ELE tienen un blog, una tienda de materiales o un canal. Para ellos, la muestra deja tres observaciones. Son observaciones de un día y 42 búsquedas, no reglas de Google:" },
+          { type: "ol", items: [
+            "**Estar en los resultados sigue siendo la puerta de entrada.** Siete de cada diez citas en español fueron a páginas que ya estaban entre los resultados orgánicos de esa búsqueda.",
+            "**El vídeo tiene un sitio propio.** YouTube fue la fuente más citada y la única que entra con frecuencia sin estar en los resultados orgánicos. Un vídeo corto que explique el mismo punto que tu ficha amplía dónde puede aparecer tu trabajo.",
+            "**El clic no está garantizado.** Si la vista creada con IA ya contesta qué es el pretérito perfecto, la visita llega cuando la página ofrece algo que el resumen no trae: la actividad, el audio, las soluciones o la secuencia de una clase.",
+          ] },
+          { type: "p", text: "Por eso nuestras páginas de tema muestran algo que se usa en clase, no solo una explicación: la tabla de [preguntas de conversación](/material-ele/preguntas-de-conversacion) con la pregunta de seguimiento y el error típico, o el mapa del [nivel B2](/material-ele/b2) de función a gramática y clase." },
+        ],
+      },
+      {
+        id: "spanishcue",
+        title: "Dónde sale SpanishCue en estas búsquedas",
+        blocks: [
+          { type: "p", text: "Lo publicamos también porque nos afecta. En la muestra, SpanishCue salió entre los diez primeros resultados en **tres búsquedas**: 2.º en «ejercicios ele con soluciones», 3.º en «spanish subjunctive lesson plan» y 7.º en «actividades de conversación en español para adultos». Las tres páginas son guías escritas a mano. La vista creada con IA nos citó en dos de las tres; en «ejercicios ele con soluciones», aun estando segundos, no aparecimos entre sus enlaces visibles." },
+          { type: "p", text: "Ninguna de nuestras páginas generadas por plantilla entró en el top 10 de estas búsquedas. Es una de las razones por las que estamos reescribiendo a mano las páginas de tema con un elemento propio en cada una, en lugar de publicar más páginas." },
+          { type: "p", text: "Las guías que sí salieron son [ejercicios ELE con soluciones](/material-ele/guia/ejercicios-ele-con-soluciones) y [actividades de conversación para adultos](/material-ele/guia/actividades-de-conversacion-en-espanol-para-adultos), además de la guía en inglés del subjuntivo." },
+        ],
+      },
+      {
+        id: "las-42-busquedas",
+        title: "Las 42 búsquedas, una por una",
+        blocks: [
+          { type: "p", text: "Esta es la lista completa, en el orden en que se buscaron. «Fuentes visibles» son los dominios enlazados en la vista creada con IA sin desplegarla." },
+          { type: "ul", items: [
+            "**material ele**: vista creada con IA con 10 fuentes visibles, YouTube entre ellas.",
+            "**fichas ele**: vista creada con IA con 5 fuentes visibles.",
+            "**fichas ele gratis pdf**: vista creada con IA con 5 fuentes visibles.",
+            "**actividades de conversación en español para adultos**: vista creada con IA con 10 fuentes visibles, YouTube entre ellas.",
+            "**actividades ele conversación**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**comprensión auditiva a1 español**: sin vista creada con IA.",
+            "**comprensión auditiva a2 español**: sin vista creada con IA.",
+            "**comprensión auditiva b1 español**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**juegos de conversación en español**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**recursos para profesores de español**: vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**materiales para enseñar español**: vista creada con IA con 10 fuentes visibles, YouTube entre ellas.",
+            "**ejercicios ele con soluciones**: vista creada con IA con 4 fuentes visibles.",
+            "**futuro ele**: sin vista creada con IA.",
+            "**ejercicios del imperativo**: vista creada con IA con 3 fuentes visibles.",
+            "**ejercicios verbo gustar**: sin vista creada con IA.",
+            "**objeto directo e indirecto ejercicios**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**verbos reflexivos ele**: vista creada con IA con 5 fuentes visibles, YouTube entre ellas.",
+            "**preposiciones ele ejercicios**: vista creada con IA con 3 fuentes visibles.",
+            "**condicional ele**: vista creada con IA con 7 fuentes visibles, YouTube entre ellas.",
+            "**ser y estar ejercicios**: vista creada con IA con 5 fuentes visibles, YouTube entre ellas.",
+            "**por y para ejercicios**: vista creada con IA con 4 fuentes visibles, YouTube entre ellas.",
+            "**indefinido e imperfecto ejercicios**: sin vista creada con IA.",
+            "**presente de subjuntivo ejercicios**: vista creada con IA con 3 fuentes visibles.",
+            "**perífrasis verbales ele**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**conectores ele**: vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**preguntas para clase de conversación en español**: vista creada con IA con 7 fuentes visibles, YouTube entre ellas.",
+            "**roleplays en español**: vista creada con IA con 5 fuentes visibles, YouTube entre ellas.",
+            "**material ele b2**: vista creada con IA con 10 fuentes visibles, YouTube entre ellas.",
+            "**planes de clase ele**: vista creada con IA con 7 fuentes visibles, YouTube entre ellas.",
+            "**conjugación verbo tener**: vista creada con IA con 6 fuentes visibles, YouTube entre ellas.",
+            "**verbos con preposición**: vista creada con IA con 5 fuentes visibles, YouTube entre ellas.",
+            "**spanish conversation questions** (en inglés): vista creada con IA sin enlaces visibles.",
+            "**spanish teaching resources** (en inglés): vista creada con IA con 7 fuentes visibles.",
+            "**spanish teacher resources** (en inglés): vista creada con IA con 7 fuentes visibles.",
+            "**spanish tutor cost** (en inglés): vista creada con IA con 7 fuentes visibles.",
+            "**how much do spanish tutors charge** (en inglés): vista creada con IA con 8 fuentes visibles.",
+            "**how to teach spanish online** (en inglés): vista creada con IA con 7 fuentes visibles.",
+            "**spanish conversation activities** (en inglés): vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**por vs para activities** (en inglés): vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**spanish lesson plans** (en inglés): vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**spanish subjunctive lesson plan** (en inglés): vista creada con IA con 8 fuentes visibles, YouTube entre ellas.",
+            "**tener conjugation** (en inglés): vista creada con IA con 10 fuentes visibles, YouTube entre ellas.",
+          ] },
+        ],
+      },
+      {
+        id: "citar",
+        title: "Cómo citar estos datos",
+        blocks: [
+          { type: "p", text: "Puedes citar estas cifras en un artículo, un podcast o una formación de profesores. Pedimos dos cosas: que digas que es una muestra de **42 búsquedas, desde España, el 26 de noviembre de 2026**, y que enlaces esta página, donde están el método y la lista completa." },
+          { type: "p", text: "Una forma corta de citarlo: «Según una medición de SpanishCue del 26/11/2026, la vista creada con IA de Google apareció en 37 de 42 búsquedas típicas de profesores de ELE hechas desde España». Si repetimos la medición, la publicaremos con su fecha y dejaremos esta como referencia." },
+          { type: "p", text: "Si te interesa el lado práctico, la guía [cómo dar clases de español online](/material-ele/guia/como-dar-clases-de-espanol-online) y las [fichas ELE para imprimir y proyectar](/material-ele/guia/fichas-ele-para-imprimir-y-proyectar) siguen siendo el punto de partida para preparar una clase sin depender de lo que muestre Google ese día." },
+        ],
+      },
+    ],
+    faq: [
+      { question: "¿Qué es la vista creada con IA de Google?", answer: "Es el bloque que Google muestra encima de los resultados con un resumen escrito por su IA y enlaces a las páginas que usó. En inglés se llama AI Overview. En nuestra medición del 26/11/2026 apareció en 37 de 42 búsquedas de profesores de ELE." },
+      { question: "¿En qué búsquedas de profes de ELE no salió la IA de Google?", answer: "En cinco: «comprensión auditiva a1 español», «comprensión auditiva a2 español», «futuro ele», «ejercicios verbo gustar» e «indefinido e imperfecto ejercicios». Cuatro de ellas piden ejercicios o audios concretos." },
+      { question: "¿Qué webs cita más la IA de Google cuando un profe busca material de ELE?", answer: "En la muestra, YouTube fue la más citada (25 de 37 vistas creadas con IA). Entre las webs de ELE, profedeele.es apareció en 16 de las 26 vistas en español, profe-de-espanol.de en 10 y todoele.net en 8." },
+      { question: "¿Los datos sirven para otros países?", answer: "No directamente. Las búsquedas se hicieron desde España, con sesión de Google iniciada, un solo día. En otros países y en otras fechas los resultados pueden ser distintos." },
+      { question: "¿Puedo usar estos datos en un artículo o un podcast?", answer: "Sí. Indica que es una muestra de 42 búsquedas desde España del 26 de noviembre de 2026 y enlaza esta página, que tiene el método y la lista completa." },
+    ],
+    related: ["preguntas-de-conversacion", "conectores", "comprension-auditiva", "b2"],
   },
 ];
 

@@ -1,0 +1,278 @@
+{
+ "verb": "manejar",
+ "meaning": "to drive, to manage",
+ "level": "A1",
+ "title": "Spanish Verb Manejar Practice: Drive, Manage and Quiz",
+ "description": "Practice the Spanish verb manejar: present and preterite forms, manejar for driving and for managing, manejar vs conducir and ten questions with explanations.",
+ "h1": "Spanish verb manejar: practice",
+ "intro": "Manejar means to drive in Mexico, Central America and the US, and also to manage or handle something. It is a regular -ar verb. Learn both meanings, how it compares with conducir, and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb manejar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To drive",
+   "example": "Manejo al trabajo todos los días.",
+   "meaning": "I drive to work every day."
+  },
+  {
+   "use": "Licencia de manejar",
+   "example": "Saqué mi licencia de manejar a los dieciséis.",
+   "meaning": "I got my driver's license at sixteen."
+  },
+  {
+   "use": "To manage, to handle",
+   "example": "Ella maneja el dinero de la familia.",
+   "meaning": "She manages the family's money."
+  },
+  {
+   "use": "To handle a situation",
+   "example": "Manejaste muy bien el problema.",
+   "meaning": "You handled the problem very well."
+  },
+  {
+   "use": "To use a tool or language",
+   "example": "Maneja bien la computadora.",
+   "meaning": "He's good with computers."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "manejo"
+  ],
+  [
+   "tú",
+   "manejas"
+  ],
+  [
+   "él / ella / usted",
+   "maneja"
+  ],
+  [
+   "nosotros / nosotras",
+   "manejamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "manejan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "manejé"
+  ],
+  [
+   "tú",
+   "manejaste"
+  ],
+  [
+   "él / ella / usted",
+   "manejó"
+  ],
+  [
+   "nosotros / nosotras",
+   "manejamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "manejaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " con cuidado en la nieve.",
+   "options": [
+    "manejo",
+    "maneja",
+    "manejé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: manejo."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " un carro automático o estándar?",
+   "options": [
+    "manejas",
+    "manejes",
+    "manejan"
+   ],
+   "answer": 0,
+   "why": "Present tú: manejas."
+  },
+  {
+   "before": "Mi mamá ",
+   "after": " un restaurante en el centro.",
+   "options": [
+    "maneja",
+    "manejo",
+    "manejan"
+   ],
+   "answer": 0,
+   "why": "To manage: maneja."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " a Disney cada verano.",
+   "options": [
+    "manejamos",
+    "manejemos",
+    "manejan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: manejamos."
+  },
+  {
+   "before": "Los camioneros ",
+   "after": " muchas horas seguidas.",
+   "options": [
+    "manejan",
+    "maneja",
+    "manejamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: manejan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " sola por primera vez.",
+   "options": [
+    "manejé",
+    "maneje",
+    "manejó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: manejé."
+  },
+  {
+   "before": "¿Quién ",
+   "after": " de Los Ángeles a Las Vegas?",
+   "options": [
+    "manejó",
+    "manejo",
+    "manejé"
+   ],
+   "answer": 0,
+   "why": "Preterite él: manejó."
+  },
+  {
+   "before": "¿Cómo ",
+   "after": " la situación con tu jefe?",
+   "options": [
+    "manejaste",
+    "manejastes",
+    "manejabas ayer"
+   ],
+   "answer": 0,
+   "why": "To handle: manejaste."
+  },
+  {
+   "before": "Mis tíos ",
+   "after": " toda la noche para llegar a la boda.",
+   "options": [
+    "manejaron",
+    "manejó",
+    "manejamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: manejaron."
+  },
+  {
+   "before": "Mi primo aprendió ",
+   "after": " a los quince años.",
+   "options": [
+    "a manejar",
+    "manejar",
+    "de manejar"
+   ],
+   "answer": 0,
+   "why": "Aprender a + infinitive."
+  }
+ ],
+ "reading": {
+  "titleEs": "La primera vez al volante",
+  "paragraphs": [
+   "Mariana tiene dieciséis años y vive en un pueblo cerca de Fresno, donde no hay transporte público. Su papá le enseñó a manejar en el estacionamiento vacío de la iglesia los domingos por la mañana.",
+   "Las primeras veces, Mariana manejaba muy despacio y frenaba demasiado fuerte. Su papá se agarraba del asiento, pero nunca gritó. Después de tres meses, Mariana manejó por la carretera sin problemas. Ahora maneja a la escuela y lleva a su hermano menor. Su papá dice que lo más difícil no fue enseñarle a manejar, sino manejar sus nervios cuando ella salía sola."
+  ],
+  "comprehension": [
+   {
+    "before": "Mariana aprendió a manejar en ",
+    "after": ".",
+    "options": [
+     "el estacionamiento de la iglesia",
+     "una escuela de manejo",
+     "la carretera"
+    ],
+    "answer": 0,
+    "why": "In the church parking lot."
+   },
+   {
+    "before": "Al principio, Mariana frenaba ",
+    "after": ".",
+    "options": [
+     "demasiado fuerte",
+     "muy suave",
+     "tarde"
+    ],
+    "answer": 0,
+    "why": "Too hard."
+   },
+   {
+    "before": "Después de tres meses, manejó ",
+    "after": ".",
+    "options": [
+     "por la carretera",
+     "a otra ciudad",
+     "de noche"
+    ],
+    "answer": 0,
+    "why": "On the highway."
+   },
+   {
+    "before": "Para el papá, lo más difícil fue ",
+    "after": ".",
+    "options": [
+     "manejar sus nervios",
+     "pagar el carro",
+     "enseñar las reglas"
+    ],
+    "answer": 0,
+    "why": "Handling his own nerves."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo maneja al trabajo.",
+   "right": "Yo manejo al trabajo.",
+   "why": "The yo form ends in -o: manejo."
+  },
+  {
+   "wrong": "Ayer maneje dos horas.",
+   "right": "Ayer manejé dos horas.",
+   "why": "Without the accent, maneje is the subjunctive."
+  },
+  {
+   "wrong": "Mi hermano aprendió manejar.",
+   "right": "Mi hermano aprendió a manejar.",
+   "why": "Aprender a + infinitive."
+  },
+  {
+   "wrong": "Manejo en carro al trabajo.",
+   "right": "Manejo al trabajo.",
+   "why": "Manejar already implies the car."
+  }
+ ],
+ "heritage": "Manejar is the everyday verb for driving in Mexico, Central America, Colombia and among most Spanish speakers in the US; Spain says «conducir». Heritage speakers often use «manejar» for managing too: «ella maneja la tienda».",
+ "teacher": "Have students give directions from school to a nearby place with manejas and luego, then tell a partner about the longest drive they took with manejamos.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 7 searches to people in the United States who typed «spanish verb manejar». Searches ask for the word and the conjugation, so the page shows both meanings, drive and manage, and links the idea to conducir.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

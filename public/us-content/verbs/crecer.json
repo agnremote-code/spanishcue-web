@@ -1,0 +1,278 @@
+{
+ "verb": "crecer",
+ "meaning": "to grow, to grow up",
+ "level": "A2",
+ "title": "Spanish Verb Crecer Practice: Crezco, Crecí and Quiz",
+ "description": "Practice the Spanish verb crecer: crezco in the present, crecí for where you grew up, crecer vs cultivar and ten questions that explain each answer. Free.",
+ "h1": "Spanish verb crecer: practice",
+ "intro": "Crecer means to grow, and when you talk about childhood, to grow up: crecí en Miami. Its only irregular form is crezco. Practice its uses and its forms with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb crecer",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To grow up",
+   "example": "Crecí en un pueblo pequeño.",
+   "meaning": "I grew up in a small town."
+  },
+  {
+   "use": "To grow (in size)",
+   "example": "El niño creció mucho este año.",
+   "meaning": "The boy grew a lot this year."
+  },
+  {
+   "use": "Plants growing",
+   "example": "El maíz crece rápido en verano.",
+   "meaning": "Corn grows fast in summer."
+  },
+  {
+   "use": "To increase",
+   "example": "La población crece cada año.",
+   "meaning": "The population grows every year."
+  },
+  {
+   "use": "Cultivar: to grow plants yourself",
+   "example": "Mi abuela cultiva tomates.",
+   "meaning": "My grandmother grows tomatoes."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "crezco"
+  ],
+  [
+   "tú",
+   "creces"
+  ],
+  [
+   "él / ella / usted",
+   "crece"
+  ],
+  [
+   "nosotros / nosotras",
+   "crecemos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "crecen"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "crecí"
+  ],
+  [
+   "tú",
+   "creciste"
+  ],
+  [
+   "él / ella / usted",
+   "creció"
+  ],
+  [
+   "nosotros / nosotras",
+   "crecimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "crecieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " en Chicago, pero ahora vivo en Miami.",
+   "options": [
+    "crecí",
+    "crezco ayer",
+    "creció"
+   ],
+   "answer": 0,
+   "why": "Where you grew up: crecí."
+  },
+  {
+   "before": "¿Dónde ",
+   "after": " tú?",
+   "options": [
+    "creciste",
+    "crecistes",
+    "creces ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: creciste."
+  },
+  {
+   "before": "Mi primo ",
+   "after": " diez centímetros en un año.",
+   "options": [
+    "creció",
+    "crecío",
+    "crecí"
+   ],
+   "answer": 0,
+   "why": "Preterite él: creció."
+  },
+  {
+   "before": "Mis padres ",
+   "after": " en el mismo barrio de San Juan.",
+   "options": [
+    "crecieron",
+    "creció",
+    "crecimos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: crecieron."
+  },
+  {
+   "before": "Mi hermano y yo ",
+   "after": " con perros y gatos.",
+   "options": [
+    "crecimos",
+    "crecemos ayer",
+    "crecieron"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: crecimos."
+  },
+  {
+   "before": "Las uñas ",
+   "after": " más rápido en verano.",
+   "options": [
+    "crecen",
+    "crece",
+    "crezcan"
+   ],
+   "answer": 0,
+   "why": "Plural subject: crecen."
+  },
+  {
+   "before": "Este árbol ",
+   "after": " un metro cada año.",
+   "options": [
+    "crece",
+    "crezco",
+    "crecen"
+   ],
+   "answer": 0,
+   "why": "Present: crece."
+  },
+  {
+   "before": "Todos los días yo ",
+   "after": " un poco más como persona.",
+   "options": [
+    "crezco",
+    "creco",
+    "crece"
+   ],
+   "answer": 0,
+   "why": "Yo form: crezco, with zc."
+  },
+  {
+   "before": "¡Cómo ",
+   "after": " tú! Ya estás más alto que yo.",
+   "options": [
+    "has crecido",
+    "creces ayer",
+    "crezcas"
+   ],
+   "answer": 0,
+   "why": "Recent change: has crecido."
+  },
+  {
+   "before": "Mi abuelo ",
+   "after": " chiles y calabazas en su jardín.",
+   "options": [
+    "cultiva",
+    "crece",
+    "crecen"
+   ],
+   "answer": 0,
+   "why": "Growing plants yourself: cultivar."
+  }
+ ],
+ "reading": {
+  "titleEs": "Crecer entre dos idiomas",
+  "paragraphs": [
+   "Daniela creció en San Antonio, en una casa donde se hablaba español con los abuelos e inglés con los primos. Cuando era niña, pensaba que todas las familias hablaban dos idiomas. En la escuela, descubrió que no era así.",
+   "Al crecer, Daniela dejó de hablar español por un tiempo, porque le daba vergüenza su acento. En la universidad, tomó una clase para hablantes de herencia y todo cambió. Su vocabulario creció muy rápido y empezó a escribir en español. Hoy es maestra bilingüe. «Yo crecí entre dos idiomas», les dice a sus estudiantes, «y ustedes también pueden crecer con los dos»."
+  ],
+  "comprehension": [
+   {
+    "before": "Daniela creció en ",
+    "after": ".",
+    "options": [
+     "San Antonio",
+     "Monterrey",
+     "Chicago"
+    ],
+    "answer": 0,
+    "why": "In San Antonio."
+   },
+   {
+    "before": "En su casa, con los abuelos se hablaba ",
+    "after": ".",
+    "options": [
+     "español",
+     "inglés",
+     "francés"
+    ],
+    "answer": 0,
+    "why": "Spanish with the grandparents."
+   },
+   {
+    "before": "Daniela dejó de hablar español porque ",
+    "after": ".",
+    "options": [
+     "le daba vergüenza su acento",
+     "se mudó",
+     "no tenía tiempo"
+    ],
+    "answer": 0,
+    "why": "She was embarrassed by her accent."
+   },
+   {
+    "before": "Hoy Daniela es ",
+    "after": ".",
+    "options": [
+     "maestra bilingüe",
+     "abogada",
+     "periodista"
+    ],
+    "answer": 0,
+    "why": "A bilingual teacher."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo creco muy rápido.",
+   "right": "Yo crezco muy rápido.",
+   "why": "The yo present adds z: crezco."
+  },
+  {
+   "wrong": "Mi abuela crece tomates.",
+   "right": "Mi abuela cultiva tomates.",
+   "why": "To grow plants yourself is cultivar; the plant itself crece."
+  },
+  {
+   "wrong": "Fui crecido en Texas.",
+   "right": "Crecí en Texas.",
+   "why": "Crecer is active: crecí."
+  },
+  {
+   "wrong": "Él crecío aquí.",
+   "right": "Él creció aquí.",
+   "why": "The accent goes on the o: creció."
+  }
+ ],
+ "heritage": "Heritage speakers often say «me crié en…» for I was raised in; it is correct and very common. Watch the English-influenced «crecer tomates»: in Spanish, people «cultivan» or «siembran» tomatoes, and the tomatoes «crecen».",
+ "teacher": "Ask students to write a short paragraph about where they grew up with crecí, then interview a family member and add one sentence with creció.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 4 searches to people in the United States who typed «spanish verb crecer». Searches ask for the word and examples, so the page shows the two meanings students need: grow up and grow.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

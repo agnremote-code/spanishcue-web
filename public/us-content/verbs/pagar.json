@@ -1,0 +1,278 @@
+{
+ "verb": "pagar",
+ "meaning": "to pay",
+ "level": "A1",
+ "title": "Spanish Verb Pagar Practice: Pago, Pagué and Quiz",
+ "description": "Practice the Spanish verb pagar: present forms, the spelling change in pagué, pagar con tarjeta or en efectivo and ten questions that explain each answer.",
+ "h1": "Spanish verb pagar: practice",
+ "intro": "Pagar means to pay. It is regular, but the yo preterite adds a u to keep the hard g sound: pagué. Learn how to pay for things in Spanish and practice with questions that explain every answer.",
+ "demand": {
+  "query": "spanish verb pagar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To pay for something (no por)",
+   "example": "Pago la cuenta.",
+   "meaning": "I pay the bill."
+  },
+  {
+   "use": "Pagar con tarjeta / en efectivo",
+   "example": "¿Puedo pagar con tarjeta?",
+   "meaning": "Can I pay by card?"
+  },
+  {
+   "use": "Pagar a alguien",
+   "example": "Le pagamos al plomero ayer.",
+   "meaning": "We paid the plumber yesterday."
+  },
+  {
+   "use": "An amount",
+   "example": "Pagué cuarenta dólares por los boletos.",
+   "meaning": "I paid forty dollars for the tickets."
+  },
+  {
+   "use": "Pagar a plazos: in installments",
+   "example": "Pagan el carro a plazos.",
+   "meaning": "They're paying for the car in installments."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "pago"
+  ],
+  [
+   "tú",
+   "pagas"
+  ],
+  [
+   "él / ella / usted",
+   "paga"
+  ],
+  [
+   "nosotros / nosotras",
+   "pagamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "pagan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "pagué"
+  ],
+  [
+   "tú",
+   "pagaste"
+  ],
+  [
+   "él / ella / usted",
+   "pagó"
+  ],
+  [
+   "nosotros / nosotras",
+   "pagamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "pagaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " el alquiler el primer día del mes.",
+   "options": [
+    "pago",
+    "paga",
+    "pagué mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: pago."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " con tarjeta o en efectivo?",
+   "options": [
+    "pagas",
+    "pagues",
+    "pagan"
+   ],
+   "answer": 0,
+   "why": "Present tú: pagas."
+  },
+  {
+   "before": "Esta empresa ",
+   "after": " bien a sus empleados.",
+   "options": [
+    "paga",
+    "pago",
+    "pagan"
+   ],
+   "answer": 0,
+   "why": "Present ella: paga."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " la luz y el agua por internet.",
+   "options": [
+    "pagamos",
+    "paguemos",
+    "pagan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: pagamos."
+  },
+  {
+   "before": "Mis padres ",
+   "after": " la universidad de mi hermana.",
+   "options": [
+    "pagan",
+    "paga",
+    "pagamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: pagan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " la cuenta del restaurante.",
+   "options": [
+    "pagué",
+    "pagé",
+    "pagó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: pagué, with u."
+  },
+  {
+   "before": "¿Cuánto ",
+   "after": " por tu bicicleta?",
+   "options": [
+    "pagaste",
+    "pagastes",
+    "pagabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: pagaste."
+  },
+  {
+   "before": "Mi tío ",
+   "after": " la cena de todos.",
+   "options": [
+    "pagó",
+    "pago",
+    "pagué"
+   ],
+   "answer": 0,
+   "why": "Preterite él: pagó."
+  },
+  {
+   "before": "¿Puedo pagar ",
+   "after": " efectivo?",
+   "options": [
+    "en",
+    "con el",
+    "por"
+   ],
+   "answer": 0,
+   "why": "In cash: en efectivo."
+  },
+  {
+   "before": "Yo pago ",
+   "after": " cuenta de la luz cada mes.",
+   "options": [
+    "la",
+    "por la",
+    "para la"
+   ],
+   "answer": 0,
+   "why": "Pagar takes the thing directly, no por."
+  }
+ ],
+ "reading": {
+  "titleEs": "El primer sueldo de Diego",
+  "paragraphs": [
+   "Diego tiene diecisiete años y trabaja los fines de semana en una tienda de deportes en Phoenix. El viernes pasado recibió su primer cheque: trescientos veinte dólares. Estaba muy contento y ya tenía muchos planes.",
+   "Primero, le pagó a su hermano los cincuenta dólares que le debía. Después pagó su parte del plan del teléfono. Con el resto, invitó a su mamá a cenar a un restaurante salvadoreño. Cuando llegó la cuenta, su mamá quiso pagar, pero Diego dijo: «No, hoy pago yo». Pagó con su tarjeta nueva y dejó propina. Su mamá le dijo que nunca había comido unas pupusas tan ricas."
+  ],
+  "comprehension": [
+   {
+    "before": "Diego trabaja en ",
+    "after": ".",
+    "options": [
+     "una tienda de deportes",
+     "un restaurante",
+     "un banco"
+    ],
+    "answer": 0,
+    "why": "A sports store."
+   },
+   {
+    "before": "Su primer cheque fue de ",
+    "after": ".",
+    "options": [
+     "trescientos veinte dólares",
+     "cincuenta dólares",
+     "mil dólares"
+    ],
+    "answer": 0,
+    "why": "320 dollars."
+   },
+   {
+    "before": "Primero, Diego le pagó a ",
+    "after": ".",
+    "options": [
+     "su hermano",
+     "su mamá",
+     "su jefe"
+    ],
+    "answer": 0,
+    "why": "His brother."
+   },
+   {
+    "before": "En el restaurante pagó ",
+    "after": ".",
+    "options": [
+     "Diego",
+     "su mamá",
+     "su hermano"
+    ],
+    "answer": 0,
+    "why": "Diego paid."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Ayer pagé la cuenta.",
+   "right": "Ayer pagué la cuenta.",
+   "why": "The yo preterite needs u: pagué."
+  },
+  {
+   "wrong": "Pagué por la cuenta.",
+   "right": "Pagué la cuenta.",
+   "why": "Pagar takes the thing directly; use por only with the price or the item bought: pagué veinte dólares por el libro."
+  },
+  {
+   "wrong": "Pago con efectivo.",
+   "right": "Pago en efectivo.",
+   "why": "Cash is en efectivo; card is con tarjeta."
+  },
+  {
+   "wrong": "Pagastes mucho.",
+   "right": "Pagaste mucho.",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "English «pay for» leads many learners to say «pagar por la comida»; in Spanish you «pagas la comida». Heritage speakers often say «cash» or «el cheque» at home; in writing use «en efectivo» and «el cheque» is fine everywhere.",
+ "teacher": "Set up a role-play at a store: one student is the cashier and asks ¿Cómo va a pagar?, the other pays and then reports what they paid with pagué.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 5 searches to people in the United States who typed «spanish verb pagar». Searches ask for the conjugation, so the page shows the one spelling change students trip on, pagué, and the payment phrases they need.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

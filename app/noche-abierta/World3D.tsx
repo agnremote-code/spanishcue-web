@@ -6,6 +6,7 @@
 // the activity opens where it happens. The museum and the bar are rooms you
 // walk around in; the plaza is full of people you can talk to.
 import { enableRealPeople } from '../mundo-real/persona';
+import { putMascot } from '../mundo-real/mascota';
 import * as THREE from 'three';
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent } from 'react';
 import { LOCATIONS, type Level, type Phase, type WorldOutcome } from './engine.mjs';
@@ -192,6 +193,8 @@ export default function World3D(props: WorldProps) {
 
     const hero = createHero(!low);
     scene.add(hero.root);
+    // The official mascot (rigged GLB) takes over the drawn hero as soon as it arrives; ?mascota=0 keeps the drawn one.
+    putMascot(hero, !low);
     const boxes: Box[] = colliders(castSizes());
     const taxiBox = boxes.find(item => item.vehicle === 'taxi')!;
     const crowd = createStreetCrowd(scene, city.night, { low, boxes });

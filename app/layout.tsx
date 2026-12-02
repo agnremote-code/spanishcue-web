@@ -1,3 +1,7 @@
+import DayPassBanner from "./pase/DayPassBanner";
+import FichaPassBar from "./marketing/FichaPassBar";
+import { FICHA_PASS_PATHS } from "./marketing/ficha-pass-paths";
+import { dayPassExpiresFromHeaders, serverNowSeconds } from "./day-pass-headers";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
@@ -106,6 +110,7 @@ export default async function RootLayout({
   const freeLesson = Boolean(currentLesson && isFreeLesson(currentLesson.id));
   const fullAccess = fullAccessFromHeaders(requestHeaders);
   const signedIn = signedInFromHeaders(requestHeaders);
+  const dayPassExpires = dayPassExpiresFromHeaders(requestHeaders);
   const audience = audienceFromAccess(signedIn, fullAccess);
   const freeLessonCta = primaryCtaFor(audience, pathname);
   // Bauti stays out of lessons, 3D worlds and private tools, where the corner belongs to the class.
@@ -113,7 +118,7 @@ export default async function RootLayout({
   const freeSection = /^\/material-ele\/fichas-gratis(\/|$)/.test(pathname);
   const bautiRoute = !currentLesson && !freeSection && !/^\/(demo|admin|autoestudio|clase|gramatica|ingresar|jugar|pro\/claim)(\/|$)/.test(pathname);
   // The free-version bar follows Bauti's browsing pages, minus the pages that already are a checkout or a campaign.
-  const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias)(\/|$)/.test(pathname);
+  const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias|pase)(\/|$)/.test(pathname);
   return (
     <html lang={locale}>
       <body className={freeVersionBar ? "has-free-bar" : undefined}>
@@ -128,6 +133,8 @@ export default async function RootLayout({
           />
           {freeVersionBar && <FreeVersionBar />}
           {children}
+          {!fullAccess && FICHA_PASS_PATHS.test(pathname) && <FichaPassBar />}
+          {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={serverNowSeconds()} />}
           {!fullAccess && (freeLesson || pathname === "/" || pathname === "/sistema-verbal" || pathname === "/choose-conversation") && <ProDiscovery signedIn={signedIn} />}
           <LessonReportRoutes lessons={reportLessons} signedIn={signedIn} />
           {!fullAccess && bautiRoute && <AskBauti audience={pathname.startsWith("/academias") ? "academy" : "teacher"} fullAccess={fullAccess} identityChecked={requestHeaders.get("x-spanishcue-identity-checked") === "1"} />}

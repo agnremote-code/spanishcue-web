@@ -1,0 +1,278 @@
+{
+ "verb": "ayudar",
+ "meaning": "to help",
+ "level": "A1",
+ "title": "Spanish Verb Ayudar Practice: Ayudar a + Infinitive and Quiz",
+ "description": "Practice the Spanish verb ayudar: present and preterite forms, ayudar a + infinitive, pronouns like te ayudo and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb ayudar: practice",
+ "intro": "Ayudar means to help. It is regular, but two patterns matter: ayudar a alguien and ayudar a + infinitive (te ayudo a estudiar). Learn both with the pronouns that go with them, and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb ayudar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To help someone",
+   "example": "Ayudo a mi abuela los sábados.",
+   "meaning": "I help my grandmother on Saturdays."
+  },
+  {
+   "use": "Ayudar a + infinitive",
+   "example": "Me ayudó a mover el sofá.",
+   "meaning": "He helped me move the sofa."
+  },
+  {
+   "use": "Ayudar con: help with something",
+   "example": "¿Me ayudas con la tarea?",
+   "meaning": "Can you help me with my homework?"
+  },
+  {
+   "use": "Asking for help",
+   "example": "¿Me puede ayudar, por favor?",
+   "meaning": "Can you help me, please?"
+  },
+  {
+   "use": "La ayuda: help",
+   "example": "Gracias por tu ayuda.",
+   "meaning": "Thanks for your help."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "ayudo"
+  ],
+  [
+   "tú",
+   "ayudas"
+  ],
+  [
+   "él / ella / usted",
+   "ayuda"
+  ],
+  [
+   "nosotros / nosotras",
+   "ayudamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "ayudan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "ayudé"
+  ],
+  [
+   "tú",
+   "ayudaste"
+  ],
+  [
+   "él / ella / usted",
+   "ayudó"
+  ],
+  [
+   "nosotros / nosotras",
+   "ayudamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "ayudaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " a mi hermano con las matemáticas.",
+   "options": [
+    "ayudo",
+    "ayuda",
+    "ayudé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: ayudo."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " en casa con la limpieza?",
+   "options": [
+    "ayudas",
+    "ayudes",
+    "ayudan"
+   ],
+   "answer": 0,
+   "why": "Present tú: ayudas."
+  },
+  {
+   "before": "Esta aplicación te ",
+   "after": " a aprender vocabulario.",
+   "options": [
+    "ayuda",
+    "ayudo",
+    "ayudan"
+   ],
+   "answer": 0,
+   "why": "Present: ayuda."
+  },
+  {
+   "before": "Los sábados nosotros ",
+   "after": " en el banco de comida.",
+   "options": [
+    "ayudamos",
+    "ayudemos",
+    "ayudan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: ayudamos."
+  },
+  {
+   "before": "Los vecinos se ",
+   "after": " cuando hay una tormenta.",
+   "options": [
+    "ayudan",
+    "ayuda",
+    "ayudamos"
+   ],
+   "answer": 0,
+   "why": "Each other: se ayudan."
+  },
+  {
+   "before": "Ayer ",
+   "after": " a una señora a cruzar la calle.",
+   "options": [
+    "ayudé",
+    "ayude",
+    "ayudó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: ayudé."
+  },
+  {
+   "before": "¿Quién te ",
+   "after": " con el proyecto?",
+   "options": [
+    "ayudó",
+    "ayudo",
+    "ayudé"
+   ],
+   "answer": 0,
+   "why": "Preterite él: ayudó."
+  },
+  {
+   "before": "Mi tío me ayudó ",
+   "after": " arreglar la bicicleta.",
+   "options": [
+    "a",
+    "de",
+    "para"
+   ],
+   "answer": 0,
+   "why": "Ayudar a + infinitive."
+  },
+  {
+   "before": "Los voluntarios ",
+   "after": " a las familias después del huracán.",
+   "options": [
+    "ayudaron",
+    "ayudó",
+    "ayudamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: ayudaron."
+  },
+  {
+   "before": "¿Me puedes ayudar ",
+   "after": " estas bolsas?",
+   "options": [
+    "con",
+    "a",
+    "de"
+   ],
+   "answer": 0,
+   "why": "Help with something: ayudar con."
+  }
+ ],
+ "reading": {
+  "titleEs": "Después del huracán",
+  "paragraphs": [
+   "Cuando el huracán pasó por la costa de Texas, muchas familias perdieron sus casas. En la escuela de Marisol, en Corpus Christi, los estudiantes decidieron ayudar. Organizaron una colecta de agua, comida y ropa en el gimnasio.",
+   "Durante dos semanas, Marisol ayudó a clasificar la ropa por tallas. Su amigo Kevin ayudó a cargar las cajas en los camiones. Los profesores ayudaron a contactar a las familias que necesitaban ayuda. Al final, ayudaron a más de cien familias. Una señora le escribió una carta a la escuela: «Ustedes nos ayudaron cuando no teníamos nada. Nunca lo vamos a olvidar»."
+  ],
+  "comprehension": [
+   {
+    "before": "La escuela de Marisol está en ",
+    "after": ".",
+    "options": [
+     "Corpus Christi",
+     "Houston",
+     "Dallas"
+    ],
+    "answer": 0,
+    "why": "In Corpus Christi."
+   },
+   {
+    "before": "La colecta se organizó en ",
+    "after": ".",
+    "options": [
+     "el gimnasio",
+     "la biblioteca",
+     "una iglesia"
+    ],
+    "answer": 0,
+    "why": "In the gym."
+   },
+   {
+    "before": "Marisol ayudó a ",
+    "after": ".",
+    "options": [
+     "clasificar la ropa",
+     "cargar cajas",
+     "llamar a las familias"
+    ],
+    "answer": 0,
+    "why": "She sorted clothes."
+   },
+   {
+    "before": "En total ayudaron a ",
+    "after": ".",
+    "options": [
+     "más de cien familias",
+     "diez familias",
+     "mil familias"
+    ],
+    "answer": 0,
+    "why": "Over a hundred families."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Te ayudo estudiar.",
+   "right": "Te ayudo a estudiar.",
+   "why": "Ayudar + infinitive needs a."
+  },
+  {
+   "wrong": "Ayudo mi mamá.",
+   "right": "Ayudo a mi mamá.",
+   "why": "A person takes the personal a."
+  },
+  {
+   "wrong": "¿Me ayudas en la tarea?",
+   "right": "¿Me ayudas con la tarea?",
+   "why": "Help with something: con."
+  },
+  {
+   "wrong": "Ayer ayude a mi papá.",
+   "right": "Ayer ayudé a mi papá.",
+   "why": "Without the accent, ayude is the subjunctive."
+  }
+ ],
+ "heritage": "Heritage speakers often say «¿me ayudas?» or «échame la mano» at home; both ask for help. In writing, remember the personal a with people and the a before an infinitive: «ayudé a mi abuela a cocinar».",
+ "teacher": "Have students write three ways they help at home or in the community with ayudo a + infinitive, then interview a partner with ¿A quién ayudas?",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 6 searches to people in the United States who typed «spanish verb ayudar». Searches ask for the word and conjugation, so the page shows the pattern students need most: ayudar a alguien a hacer algo.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

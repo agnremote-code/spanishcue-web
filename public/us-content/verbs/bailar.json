@@ -1,0 +1,278 @@
+{
+ "verb": "bailar",
+ "meaning": "to dance",
+ "level": "A1",
+ "title": "Spanish Verb Bailar Practice: Conjugation, Dance Words and Quiz",
+ "description": "Practice the Spanish verb bailar: present and preterite forms, bailar con and sacar a bailar, dance names and ten questions that correct themselves. Free.",
+ "h1": "Spanish verb bailar: practice",
+ "intro": "Bailar means to dance. It is a regular -ar verb, so its endings work for hundreds of verbs. Learn its forms, how to invite someone to dance and the names of Latin dances, and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb bailar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To dance",
+   "example": "Bailo en mi cuarto con música fuerte.",
+   "meaning": "I dance in my room with loud music."
+  },
+  {
+   "use": "Bailar con alguien",
+   "example": "¿Quieres bailar conmigo?",
+   "meaning": "Do you want to dance with me?"
+  },
+  {
+   "use": "A dance style",
+   "example": "Mis tíos bailan salsa muy bien.",
+   "meaning": "My uncle and aunt dance salsa very well."
+  },
+  {
+   "use": "Sacar a bailar: to ask to dance",
+   "example": "Me sacó a bailar en la boda.",
+   "meaning": "He asked me to dance at the wedding."
+  },
+  {
+   "use": "El baile / el bailarín / la bailarina",
+   "example": "La bailarina practica ocho horas.",
+   "meaning": "The dancer practices eight hours."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "bailo"
+  ],
+  [
+   "tú",
+   "bailas"
+  ],
+  [
+   "él / ella / usted",
+   "baila"
+  ],
+  [
+   "nosotros / nosotras",
+   "bailamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "bailan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "bailé"
+  ],
+  [
+   "tú",
+   "bailaste"
+  ],
+  [
+   "él / ella / usted",
+   "bailó"
+  ],
+  [
+   "nosotros / nosotras",
+   "bailamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "bailaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo no ",
+   "after": " muy bien, pero me encanta.",
+   "options": [
+    "bailo",
+    "baila",
+    "bailé mañana"
+   ],
+   "answer": 0,
+   "why": "Present yo: bailo."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " bachata?",
+   "options": [
+    "bailas",
+    "bailes",
+    "bailan"
+   ],
+   "answer": 0,
+   "why": "Present tú: bailas."
+  },
+  {
+   "before": "Mi abuela ",
+   "after": " cumbia en todas las fiestas.",
+   "options": [
+    "baila",
+    "bailo",
+    "bailan"
+   ],
+   "answer": 0,
+   "why": "Present ella: baila."
+  },
+  {
+   "before": "En la clase de educación física nosotros ",
+   "after": " zumba.",
+   "options": [
+    "bailamos",
+    "bailemos",
+    "bailan"
+   ],
+   "answer": 0,
+   "why": "Present nosotros: bailamos."
+  },
+  {
+   "before": "Las parejas ",
+   "after": " tango en la plaza.",
+   "options": [
+    "bailan",
+    "baila",
+    "bailamos"
+   ],
+   "answer": 0,
+   "why": "Present ellos: bailan."
+  },
+  {
+   "before": "En la quinceañera de mi prima ",
+   "after": " toda la noche.",
+   "options": [
+    "bailé",
+    "baile",
+    "bailó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: bailé, with an accent."
+  },
+  {
+   "before": "¿Con quién ",
+   "after": " en la fiesta?",
+   "options": [
+    "bailaste",
+    "bailastes",
+    "bailabas ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: bailaste."
+  },
+  {
+   "before": "Shakira ",
+   "after": " en el show del Super Bowl en 2020.",
+   "options": [
+    "bailó",
+    "bailo",
+    "bailé"
+   ],
+   "answer": 0,
+   "why": "Preterite ella: bailó."
+  },
+  {
+   "before": "Los novios ",
+   "after": " el primer baile solos.",
+   "options": [
+    "bailaron",
+    "bailó",
+    "bailamos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: bailaron."
+  },
+  {
+   "before": "Un chico muy simpático me sacó ",
+   "after": " bailar.",
+   "options": [
+    "a",
+    "de",
+    "para"
+   ],
+   "answer": 0,
+   "why": "Sacar a bailar."
+  }
+ ],
+ "reading": {
+  "titleEs": "La quinceañera de Isabela",
+  "paragraphs": [
+   "El sábado pasado, Isabela celebró sus quince años en un salón de fiestas en Dallas. Primero bailó el vals con su papá, como es tradición. Toda la familia los miró en silencio y muchos lloraron de emoción.",
+   "Después bailó con sus chambelanes una coreografía que practicaron durante dos meses. Luego empezó la música para todos: cumbia, reguetón y, al final, una canción de Selena que hizo bailar hasta a los abuelos. Su primo Mateo, que siempre dice que no sabe bailar, bailó más que nadie. A las dos de la mañana, Isabela se quitó los zapatos y siguió bailando descalza."
+  ],
+  "comprehension": [
+   {
+    "before": "Isabela celebró sus quince años en ",
+    "after": ".",
+    "options": [
+     "Dallas",
+     "Houston",
+     "su casa"
+    ],
+    "answer": 0,
+    "why": "In Dallas."
+   },
+   {
+    "before": "Primero, Isabela bailó el vals con ",
+    "after": ".",
+    "options": [
+     "su papá",
+     "su primo",
+     "sus chambelanes"
+    ],
+    "answer": 0,
+    "why": "With her father."
+   },
+   {
+    "before": "La coreografía la practicaron durante ",
+    "after": ".",
+    "options": [
+     "dos meses",
+     "una semana",
+     "un año"
+    ],
+    "answer": 0,
+    "why": "Two months."
+   },
+   {
+    "before": "Al final de la noche, Isabela bailó ",
+    "after": ".",
+    "options": [
+     "descalza",
+     "con su abuela",
+     "sola"
+    ],
+    "answer": 0,
+    "why": "She danced barefoot."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo baila salsa.",
+   "right": "Yo bailo salsa.",
+   "why": "The yo form ends in -o: bailo."
+  },
+  {
+   "wrong": "Bailé con ella mañana.",
+   "right": "Voy a bailar con ella mañana.",
+   "why": "For the future, use ir a + infinitive."
+  },
+  {
+   "wrong": "Ayer baile mucho.",
+   "right": "Ayer bailé mucho.",
+   "why": "Without the accent, baile is a noun or the subjunctive."
+  },
+  {
+   "wrong": "¿Quieres bailar con yo?",
+   "right": "¿Quieres bailar conmigo?",
+   "why": "With me is conmigo."
+  }
+ ],
+ "heritage": "Many heritage speakers grew up dancing at quinceañeras, weddings and family parties, so dance names like cumbia, bachata or quebradita are already familiar. In writing, watch «bailé» and «bailó» with accents, and remember «conmigo» and «contigo».",
+ "teacher": "Play thirty seconds of different Latin rhythms and have students guess the dance, then ask a partner ¿Qué bailas en las fiestas? and report back.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 8 searches to people in the United States who typed «spanish verb bailar». Searches ask for the word and the conjugation, so the page pairs the regular endings with the dance words students actually hear.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

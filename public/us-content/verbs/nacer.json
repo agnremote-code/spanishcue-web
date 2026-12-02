@@ -1,0 +1,278 @@
+{
+ "verb": "nacer",
+ "meaning": "to be born",
+ "level": "A1",
+ "title": "Spanish Verb Nacer Practice: Nací, Naciste, Nació and Quiz",
+ "description": "Practice the Spanish verb nacer: nazco in the present, nací and nació for birthplaces and birthdays, nacer en vs nacer el and ten questions with explanations.",
+ "h1": "Spanish verb nacer: practice",
+ "intro": "Nacer means to be born. In Spanish it is an active verb: nací en Chicago, not «fui nacido». Students use it most in the preterite to say where and when they were born. Practice its forms here.",
+ "demand": {
+  "query": "spanish verb nacer",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "Where you were born",
+   "example": "Nací en Los Ángeles.",
+   "meaning": "I was born in Los Angeles."
+  },
+  {
+   "use": "When you were born: el + date",
+   "example": "Nació el 3 de mayo de 2010.",
+   "meaning": "She was born on May 3, 2010."
+  },
+  {
+   "use": "Asking someone",
+   "example": "¿Dónde naciste?",
+   "meaning": "Where were you born?"
+  },
+  {
+   "use": "Born in a year: en",
+   "example": "Mi papá nació en 1980.",
+   "meaning": "My dad was born in 1980."
+  },
+  {
+   "use": "Nacer para: to be born to",
+   "example": "Nació para cantar.",
+   "meaning": "She was born to sing."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "nazco"
+  ],
+  [
+   "tú",
+   "naces"
+  ],
+  [
+   "él / ella / usted",
+   "nace"
+  ],
+  [
+   "nosotros / nosotras",
+   "nacemos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "nacen"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "nací"
+  ],
+  [
+   "tú",
+   "naciste"
+  ],
+  [
+   "él / ella / usted",
+   "nació"
+  ],
+  [
+   "nosotros / nosotras",
+   "nacimos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "nacieron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "Yo ",
+   "after": " en Houston, pero crecí en Monterrey.",
+   "options": [
+    "nací",
+    "nació",
+    "nazco"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: nací."
+  },
+  {
+   "before": "¿En qué ciudad ",
+   "after": " tú?",
+   "options": [
+    "naciste",
+    "nacistes",
+    "naces ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: naciste."
+  },
+  {
+   "before": "Mi hermanito ",
+   "after": " el 14 de febrero.",
+   "options": [
+    "nació",
+    "nacía",
+    "nace ayer"
+   ],
+   "answer": 0,
+   "why": "Preterite él: nació."
+  },
+  {
+   "before": "Mi hermana y yo ",
+   "after": " en el mismo hospital.",
+   "options": [
+    "nacimos",
+    "nacemos ayer",
+    "nacieron"
+   ],
+   "answer": 0,
+   "why": "Preterite nosotros: nacimos."
+  },
+  {
+   "before": "Mis abuelos ",
+   "after": " en Puerto Rico.",
+   "options": [
+    "nacieron",
+    "nació",
+    "nacimos"
+   ],
+   "answer": 0,
+   "why": "Preterite ellos: nacieron."
+  },
+  {
+   "before": "Frida Kahlo nació ",
+   "after": " 1907.",
+   "options": [
+    "en",
+    "el",
+    "a"
+   ],
+   "answer": 0,
+   "why": "With a year: en."
+  },
+  {
+   "before": "Mi cumpleaños es el día que nací: nací ",
+   "after": " 10 de junio.",
+   "options": [
+    "el",
+    "en",
+    "a"
+   ],
+   "answer": 0,
+   "why": "With a full date: el."
+  },
+  {
+   "before": "Cada año, en este hospital ",
+   "after": " más de dos mil bebés.",
+   "options": [
+    "nacen",
+    "nace",
+    "nazco"
+   ],
+   "answer": 0,
+   "why": "Present ellos: nacen."
+  },
+  {
+   "before": "Las flores ",
+   "after": " en primavera.",
+   "options": [
+    "nacen",
+    "nazcan",
+    "nace"
+   ],
+   "answer": 0,
+   "why": "Present plural: nacen."
+  },
+  {
+   "before": "No fue nacido aquí: ",
+   "after": " en Cuba.",
+   "options": [
+    "nació",
+    "fue nació",
+    "nacido"
+   ],
+   "answer": 0,
+   "why": "Spanish uses the active nació."
+  }
+ ],
+ "reading": {
+  "titleEs": "Una familia, tres países",
+  "paragraphs": [
+   "En la familia de Natalia, cada persona nació en un lugar distinto. Su abuela nació en El Salvador en 1955. Su papá nació en Guatemala, porque la familia vivió allí unos años. Natalia y su hermano nacieron en Virginia, en el mismo hospital, con cinco años de diferencia.",
+   "Para un proyecto escolar, Natalia hizo un mapa con una estrella en cada lugar donde nació alguien de su familia. Su prima, que nació en Madrid, también quiso una estrella. Al final, el mapa tenía estrellas en cinco países. La maestra lo colgó en la pared, y los compañeros empezaron a preguntar: «¿Y tus abuelos dónde nacieron?»."
+  ],
+  "comprehension": [
+   {
+    "before": "La abuela de Natalia nació en ",
+    "after": ".",
+    "options": [
+     "El Salvador",
+     "Guatemala",
+     "Virginia"
+    ],
+    "answer": 0,
+    "why": "In El Salvador."
+   },
+   {
+    "before": "Natalia y su hermano nacieron ",
+    "after": ".",
+    "options": [
+     "en el mismo hospital",
+     "en casa",
+     "en Madrid"
+    ],
+    "answer": 0,
+    "why": "In the same hospital."
+   },
+   {
+    "before": "La prima de Natalia nació en ",
+    "after": ".",
+    "options": [
+     "Madrid",
+     "Guatemala",
+     "Virginia"
+    ],
+    "answer": 0,
+    "why": "In Madrid."
+   },
+   {
+    "before": "Al final, el mapa tenía estrellas en ",
+    "after": ".",
+    "options": [
+     "cinco países",
+     "dos países",
+     "diez países"
+    ],
+    "answer": 0,
+    "why": "Five countries."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo fui nacido en Texas.",
+   "right": "Yo nací en Texas.",
+   "why": "Spanish uses the active verb nacer, not a passive."
+  },
+  {
+   "wrong": "Nací en el 5 de abril.",
+   "right": "Nací el 5 de abril.",
+   "why": "With a full date, use el, not en."
+  },
+  {
+   "wrong": "Él nacío en 2001.",
+   "right": "Él nació en 2001.",
+   "why": "The accent goes on the o: nació."
+  },
+  {
+   "wrong": "¿Dónde nacistes?",
+   "right": "¿Dónde naciste?",
+   "why": "The tú preterite never ends in -s."
+  }
+ ],
+ "heritage": "English «I was born» tempts learners to say «fui nacido», but every Spanish speaker says «nací». Heritage speakers who hear «nacistes» at home should write «naciste». The noun is «el nacimiento», and a birth certificate is «el acta de nacimiento».",
+ "teacher": "Have students interview three classmates with ¿Dónde naciste? and ¿Cuándo naciste?, then build a class timeline and map with nació and nacieron.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 3 searches to people in the United States who typed «spanish verb nacer». One suggestion asks for the nacer conjugation, so the page leads with the preterite forms students need to talk about birthdays and birthplaces.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}

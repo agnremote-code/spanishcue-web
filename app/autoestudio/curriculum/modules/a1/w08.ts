@@ -86,6 +86,7 @@ export const a1w08: Module = {
           rows: [
             ["yo", "preparo", "aprendo", "comparto"],
             ["tú", "preparas", "aprendes", "compartes"],
+            ["vos (Río de la Plata, Centroamérica)", "preparás", "aprendés", "compartís"],
             ["él, ella, usted", "prepara", "aprende", "comparte"],
             ["nosotros, nosotras", "preparamos", "aprendemos", "compartimos"],
             ["vosotros, vosotras", "preparáis", "aprendéis", "compartís"],
@@ -120,6 +121,7 @@ export const a1w08: Module = {
           rows: [
             ["yo", "soy", "estoy", "voy", "tengo"],
             ["tú", "eres", "estás", "vas", "tienes"],
+            ["vos (Río de la Plata, Centroamérica)", "sos", "estás", "vas", "tenés"],
             ["él, ella, usted", "es", "está", "va", "tiene"],
             ["nosotros, nosotras", "somos", "estamos", "vamos", "tenemos"],
             ["vosotros, vosotras", "sois", "estáis", "vais", "tenéis"],

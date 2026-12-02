@@ -52,7 +52,7 @@ export const a2w03: Module = {
           head: ["Persona", "jugar", "tener", "ser", "ir", "ver"],
           rows: [
             ["yo", "jugaba", "tenía", "era", "iba", "veía"],
-            ["tú", "jugabas", "tenías", "eras", "ibas", "veías"],
+            ["tú · vos", "jugabas", "tenías", "eras", "ibas", "veías"],
             ["él, ella, usted", "jugaba", "tenía", "era", "iba", "veía"],
             ["nosotros, nosotras", "jugábamos", "teníamos", "éramos", "íbamos", "veíamos"],
             ["vosotros, vosotras", "jugabais", "teníais", "erais", "ibais", "veíais"],

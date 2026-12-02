@@ -1,3 +1,4 @@
+import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 /**
  * Copy for the paid-traffic landings (/lp/spanish-teacher-resources and
  * /lp/online-spanish-teaching-resources). Every product claim maps to a real
@@ -59,7 +60,7 @@ export const paidCopy = {
   howNote: 'Built for one-to-one tutoring, small groups and full classrooms.',
   plansKicker: 'Full library access',
   plansTitle: 'Try it in your next class.',
-  plansLead: 'Founder price: US$19.90/month, kept while that same subscription stays active. That is about 66¢ a day.',
+  plansLead: `Founder price: ${usd(MONTHLY_CENTS, "en")}/month, kept while that same subscription stays active. That is about 66¢ a day.`,
   included: ['Every lesson, A1–C2', '3D worlds, maps, listening, conversation and grammar', 'Autoestudio self-study course', 'Cancel online in My account'],
   secure: 'Card checkout by Paddle. Access unlocks once the payment is verified.',
   faqTitle: 'Questions before you start',
@@ -70,8 +71,8 @@ export const paidCopy = {
    ['Can I try something first?', 'Yes. Several real lessons are free, with no card required.'],
   ],
   finalTitle: 'Your next Spanish class can be the one they remember.',
-  finalCta: 'Subscribe to PRO · US$19.90/month',
-  sticky: 'Unlock PRO · US$19.90/month',
+  finalCta: `Subscribe to PRO · ${usd(MONTHLY_CENTS, "en")}/month`,
+  sticky: `Unlock PRO · ${usd(MONTHLY_CENTS, "en")}/month`,
   stickyNote: 'Cancel online anytime',
   proReady: 'Your PRO library is ready.',
   openLibrary: 'Open the library',
@@ -117,7 +118,7 @@ export const paidCopy = {
   howNote: 'Hecho para clases individuales, grupos pequeños y aulas completas.',
   plansKicker: 'Acceso mensual · sin pago anual',
   plansTitle: 'Lleva experiencias 3D a tus próximas clases.',
-  plansLead: 'Precio de lanzamiento: US$19.90 al mes mientras mantengas activa la suscripción. Sin compromiso anual. Impuestos incluidos.',
+  plansLead: `Precio de lanzamiento: ${usd(MONTHLY_CENTS, "en")} al mes mientras mantengas activa la suscripción. Sin compromiso anual. Impuestos incluidos.`,
   included: ['Todas las clases, A1–C2', 'Mundos 3D, mapas, escucha, conversación y gramática', 'Curso de autoestudio', 'Cancelación online en Mi cuenta'],
   secure: 'Pago con tarjeta mediante Paddle. El acceso se activa cuando el pago queda verificado.',
   faqTitle: 'Preguntas antes de empezar',
@@ -128,8 +129,8 @@ export const paidCopy = {
    ['¿Puedo probar algo antes?', 'Sí. Varias clases reales son gratis, sin tarjeta.'],
   ],
   finalTitle: 'Abre tu próxima clase 3D. Deja los PDF para otra ocasión.',
-  finalCta: 'Suscríbete a PRO · US$19.90/mes',
-  sticky: 'Desbloquea PRO · US$19.90/mes',
+  finalCta: `Suscríbete a PRO · ${usd(MONTHLY_CENTS, "en")}/mes`,
+  sticky: `Desbloquea PRO · ${usd(MONTHLY_CENTS, "en")}/mes`,
   stickyNote: 'Cancela online cuando quieras',
   proReady: 'Tu biblioteca PRO te espera.',
   openLibrary: 'Abrir la biblioteca',

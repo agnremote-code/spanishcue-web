@@ -53,7 +53,7 @@ export const a2w01: Module = {
           head: ["Persona", "haber", "trabajar", "aprender", "salir"],
           rows: [
             ["yo", "he", "he trabajado", "he aprendido", "he salido"],
-            ["tú", "has", "has trabajado", "has aprendido", "has salido"],
+            ["tú · vos", "has", "has trabajado", "has aprendido", "has salido"],
             ["él, ella, usted", "ha", "ha trabajado", "ha aprendido", "ha salido"],
             ["nosotros, nosotras", "hemos", "hemos trabajado", "hemos aprendido", "hemos salido"],
             ["vosotros, vosotras", "habéis", "habéis trabajado", "habéis aprendido", "habéis salido"],

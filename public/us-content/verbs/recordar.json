@@ -1,0 +1,278 @@
+{
+ "verb": "recordar",
+ "meaning": "to remember, to remind",
+ "level": "A2",
+ "title": "Spanish Verb Recordar Practice: Recuerdo, Recordé and Quiz",
+ "description": "Practice the Spanish verb recordar: the o to ue stem change, recordar vs acordarse de, reminding someone and ten questions that explain each answer. Free.",
+ "h1": "Spanish verb recordar: practice",
+ "intro": "Recordar means to remember and also to remind. It changes o to ue in the present (recuerdo, recuerdas) and is regular in the preterite. Learn how it differs from acordarse de and practice with instant feedback.",
+ "demand": {
+  "query": "spanish verb recordar",
+  "source": "Google autocomplete for US searchers (hl=en, gl=us), docs/seo-plan/us1000/suggest-us-20261127b.csv",
+  "date": "2026-11-27"
+ },
+ "uses": [
+  {
+   "use": "To remember",
+   "example": "No recuerdo su nombre.",
+   "meaning": "I don't remember his name."
+  },
+  {
+   "use": "To remind someone",
+   "example": "Recuérdame comprar leche.",
+   "meaning": "Remind me to buy milk."
+  },
+  {
+   "use": "Recordar a alguien: to remind you of",
+   "example": "Este lugar me recuerda a mi pueblo.",
+   "meaning": "This place reminds me of my town."
+  },
+  {
+   "use": "Recordar vs acordarse de",
+   "example": "Recuerdo la fecha. / Me acuerdo de la fecha.",
+   "meaning": "I remember the date (two ways)."
+  },
+  {
+   "use": "Si mal no recuerdo: if I remember correctly",
+   "example": "Si mal no recuerdo, el examen es el lunes.",
+   "meaning": "If I remember correctly, the test is on Monday."
+  }
+ ],
+ "present": [
+  [
+   "yo",
+   "recuerdo"
+  ],
+  [
+   "tú",
+   "recuerdas"
+  ],
+  [
+   "él / ella / usted",
+   "recuerda"
+  ],
+  [
+   "nosotros / nosotras",
+   "recordamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "recuerdan"
+  ]
+ ],
+ "preterite": [
+  [
+   "yo",
+   "recordé"
+  ],
+  [
+   "tú",
+   "recordaste"
+  ],
+  [
+   "él / ella / usted",
+   "recordó"
+  ],
+  [
+   "nosotros / nosotras",
+   "recordamos"
+  ],
+  [
+   "ellos / ellas / ustedes",
+   "recordaron"
+  ]
+ ],
+ "quiz": [
+  {
+   "before": "No ",
+   "after": " dónde dejé mi teléfono.",
+   "options": [
+    "recuerdo",
+    "recordo",
+    "recuerda"
+   ],
+   "answer": 0,
+   "why": "Stem change in yo: recuerdo."
+  },
+  {
+   "before": "¿Tú ",
+   "after": " a tu maestra de primer grado?",
+   "options": [
+    "recuerdas",
+    "recordas",
+    "recuerdes"
+   ],
+   "answer": 0,
+   "why": "Stem change in tú: recuerdas."
+  },
+  {
+   "before": "Mi abuelo ",
+   "after": " todas las canciones de su juventud.",
+   "options": [
+    "recuerda",
+    "recorda",
+    "recuerdan"
+   ],
+   "answer": 0,
+   "why": "Present él: recuerda."
+  },
+  {
+   "before": "Nosotros ",
+   "after": " ese viaje con mucho cariño.",
+   "options": [
+    "recordamos",
+    "recuerdamos",
+    "recuerdan"
+   ],
+   "answer": 0,
+   "why": "Nosotros keeps the o: recordamos."
+  },
+  {
+   "before": "Mis tíos todavía ",
+   "after": " el día de mi bautizo.",
+   "options": [
+    "recuerdan",
+    "recordan",
+    "recuerda"
+   ],
+   "answer": 0,
+   "why": "Stem change in ellos: recuerdan."
+  },
+  {
+   "before": "Por suerte, ",
+   "after": " traer el pasaporte.",
+   "options": [
+    "recordé",
+    "recuerdé",
+    "recordó yo"
+   ],
+   "answer": 0,
+   "why": "Preterite yo: recordé, no stem change."
+  },
+  {
+   "before": "¿",
+   "after": " llamar a la dentista ayer?",
+   "options": [
+    "Recordaste",
+    "Recuerdaste",
+    "Recordastes"
+   ],
+   "answer": 0,
+   "why": "Preterite tú: recordaste."
+  },
+  {
+   "before": "Esta canción me recuerda ",
+   "after": " mi primer año en la universidad.",
+   "options": [
+    "a",
+    "de",
+    "con"
+   ],
+   "answer": 0,
+   "why": "Reminds me of: recordar a."
+  },
+  {
+   "before": "¿Te acuerdas ",
+   "after": " la casa de los abuelos?",
+   "options": [
+    "de",
+    "a",
+    "en"
+   ],
+   "answer": 0,
+   "why": "Acordarse takes de."
+  },
+  {
+   "before": "Si mal no ",
+   "after": ", la tienda abre a las diez.",
+   "options": [
+    "recuerdo",
+    "recordé",
+    "recuerdas"
+   ],
+   "answer": 0,
+   "why": "Fixed phrase: si mal no recuerdo."
+  }
+ ],
+ "reading": {
+  "titleEs": "Lo que recuerda la abuela",
+  "paragraphs": [
+   "Para un proyecto de historia, Camilo entrevistó a su abuela Julia, que llegó a Los Ángeles desde Guatemala en 1985. Le preguntó qué recuerda de su primer año en Estados Unidos. Julia sonrió: «Recuerdo el frío del primer invierno y el miedo de no hablar inglés».",
+   "También recordó a una vecina, la señora Kim, que la ayudó a buscar trabajo y le enseñó a tomar el autobús. «Esa mujer me recuerda que la gente buena está en todas partes», dijo. Camilo grabó la entrevista. Cuando la presentó en clase, sus compañeros también recordaron historias de sus familias, y la profesora decidió hacer un libro con todas."
+  ],
+  "comprehension": [
+   {
+    "before": "La abuela Julia llegó a Los Ángeles en ",
+    "after": ".",
+    "options": [
+     "1985",
+     "1995",
+     "2005"
+    ],
+    "answer": 0,
+    "why": "In 1985."
+   },
+   {
+    "before": "Julia recuerda el frío y ",
+    "after": ".",
+    "options": [
+     "el miedo de no hablar inglés",
+     "su primer trabajo",
+     "la comida"
+    ],
+    "answer": 0,
+    "why": "Fear of not speaking English."
+   },
+   {
+    "before": "La señora Kim la ayudó a ",
+    "after": ".",
+    "options": [
+     "buscar trabajo",
+     "aprender a cocinar",
+     "comprar una casa"
+    ],
+    "answer": 0,
+    "why": "She helped her find work."
+   },
+   {
+    "before": "Al final, la profesora decidió ",
+    "after": ".",
+    "options": [
+     "hacer un libro",
+     "dar un examen",
+     "invitar a Julia"
+    ],
+    "answer": 0,
+    "why": "To make a book."
+   }
+  ]
+ },
+ "mistakes": [
+  {
+   "wrong": "Yo recordo tu cumpleaños.",
+   "right": "Yo recuerdo tu cumpleaños.",
+   "why": "Recordar changes o to ue: recuerdo."
+  },
+  {
+   "wrong": "Me recuerdo de ti.",
+   "right": "Me acuerdo de ti. / Te recuerdo.",
+   "why": "Recordar is not reflexive in standard Spanish; acordarse de is."
+  },
+  {
+   "wrong": "Recuerdo de la fecha.",
+   "right": "Recuerdo la fecha.",
+   "why": "Recordar takes a direct object, no de."
+  },
+  {
+   "wrong": "Ayer recuerdé la contraseña.",
+   "right": "Ayer recordé la contraseña.",
+   "why": "The preterite has no stem change."
+  }
+ ],
+ "heritage": "Heritage speakers often say «me recuerdo de…», mixing recordar and acordarse; in standard Spanish say «recuerdo…» or «me acuerdo de…». «Recordar» also means to remind, as in «recuérdame llamar a mamá», which «acordarse» never does.",
+ "teacher": "Pair students to interview each other with ¿Qué recuerdas de tu primer día de escuela? and write three sentences with recuerdo and recordó.",
+ "figure": {
+  "text": "On 27 November 2026, Google suggested 10 searches to people in the United States who typed «spanish verb recordar». One suggestion asks whether recordar is a Spanish word, so the page explains it plainly and compares it with acordarse de.",
+  "source": "SpanishCue capture of Google autocomplete, United States, 27 November 2026"
+ }
+}
