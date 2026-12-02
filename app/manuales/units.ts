@@ -19,4 +19,3 @@ export const unitDescription = (item: ManualUnit) => {
   const text = `Material ELE compatible con la unidad ${item.number} de ${item.levelLabel} («${item.manualTitle}»): gramática, 3 fichas gratis, un juego de conversación y un error típico.`;
   return text.length <= 165 ? text : `${text.slice(0, 162).trim()}…`;
 };
-
