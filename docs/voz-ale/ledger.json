@@ -2,7 +2,7 @@
 "voice": "UFAA8A9BOXvRf6h1iMtO",
 "note": "Clips recorded with Ale's cloned voice (ElevenLabs); value = sha256 of the spoken text. characters = spent so far this month.",
 "month": "2026-12",
-"characters": 128795,
+"characters": 129304,
 "clips": {
 "grammar-live/239": "81cd09da06be600e9a44da40fbff6cd7a899b028c0e77405daf206e58922bbc8",
 "grammar-live/303": "fe78add15099692e38173df0d4ab4d238a4e858dac67967d3f8845053133503b",
@@ -168,6 +168,7 @@
 "grammar-live/545": "2061f5c8f4863cac0d7a01da1d9dfdd39c147cab53ef3566f9c7a64c6101e658",
 "grammar-live/546": "e585faf3eac8ca6d83604a7025d5dd9575dad1eef62e3e6f3a302d5f5bc23ac1",
 "grammar-live/547": "87acb7bcb9deddebb521d028fe8863d73149196412e989be869240b85fd448f6",
-"grammar-live/549": "2172a7f2ec5a0661c6c6770168e53ef8856e0e074724333dcf14d275e26d3481"
+"grammar-live/549": "2172a7f2ec5a0661c6c6770168e53ef8856e0e074724333dcf14d275e26d3481",
+"grammar-live/550": "de4de30461153250e80f2551847909c7438e6096421122758655a307f4c1d7c7"
 }
 }

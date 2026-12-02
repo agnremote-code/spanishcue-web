@@ -2698,13 +2698,13 @@
       "rate": "-4%",
       "src": "/audio/grammar-live/550.mp3",
       "transcriptSha256": "de4de30461153250e80f2551847909c7438e6096421122758655a307f4c1d7c7",
-      "sha256": "e9e353ef30e47f1437b5ae448088d9ac609f04fe818fceff64c00fbe4a452678",
-      "durationSeconds": 44.74,
+      "sha256": "7546fdb9368a95f6dbbbc6fa9659290933224dbe45989a4afc2a12c014f06861",
+      "durationSeconds": 37.06,
       "codec": "mp3",
       "sampleRate": 24000,
       "channels": 1,
-      "peakPCM": 21470,
-      "rmsPCM": 2660.48
+      "peakPCM": 19952,
+      "rmsPCM": 2808.74
     }
   ]
 }
