@@ -465,7 +465,7 @@ export function LiveBlock({ block, where }: { block: Block; where: Where }) {
     case 'lead': return <div className="gl-lead"><p><Rich text={block.text} /></p><English of={block.text} text={block.en} /></div>;
     case 'concept': return <section className={`gl-concept gl-tone-${block.tone}`} data-block="concept">
       <div className="gl-concept-copy">
-        <header><span className="gl-badge">{block.label}</span><English of={block.label} text={block.en} /></header>
+        <header><span className="gl-badge">{block.label}</span><English of={block.label} text={block.en} gloss /></header>
         <h3>{block.question}<English of={block.question} tight /></h3>
         <p className="gl-meaning"><Rich text={block.meaning} /></p>
         <English of={block.meaning} />
@@ -493,7 +493,7 @@ export function LiveBlock({ block, where }: { block: Block; where: Where }) {
     case 'listen': return <Listen block={block} where={where} />;
     case 'talk': return <Talk block={block} where={where} />;
     case 'write': return <Write block={block} where={where} />;
-    case 'recap': return <div className="gl-recap">{block.items.map((item, r) => <article key={r} className={`gl-tone-${item.tone}`}><span className="gl-badge">{item.label}</span><English of={item.label} text={item.en} /><code>{item.formula}<English of={item.formula} tight /></code><p>{item.example}</p><English of={item.example} tight /><small>{item.caption}<English of={item.caption} tight /></small></article>)}</div>;
+    case 'recap': return <div className="gl-recap">{block.items.map((item, r) => <article key={r} className={`gl-tone-${item.tone}`}><span className="gl-badge">{item.label}</span><English of={item.label} text={item.en} gloss /><code>{item.formula}<English of={item.formula} tight /></code><p>{item.example}</p><English of={item.example} tight /><small>{item.caption}<English of={item.caption} tight /></small></article>)}</div>;
     case 'review': return <Review />;
     case 'restart': return <Restart />;
     case 'link': return <section className="gl-next" data-block="link"><h3>{block.title}<English of={block.title} tight /></h3><p><Rich text={block.text} /></p><English of={block.text} text={block.en} /><a className="gl-primary" href={block.href} data-next-link>{block.label} →<English of={block.label} tight /></a></section>;
