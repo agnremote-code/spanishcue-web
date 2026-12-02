@@ -116,12 +116,25 @@ test('released PRO 3D worlds stay private while their teacher pages stay public'
   const results = await runSmoke('https://spanishcue.com', fixture());
   for (const path of ['/la-feria-de-villaluz', '/audio/escucha-3d/feria-a2-baile.mp3', ...Object.keys(resourcePages)]) assert.ok(results.some(r => r.path === path), path);
   for (const [path, response, message] of [
-    ['/la-feria-de-villaluz', () => new Response('<html>world</html>'), /la-feria-de-villaluz: expected/],
+    ['/la-feria-de-villaluz', () => new Response('<html>world</html>'), /la-feria-de-villaluz: 200 without the public preview/],
     ['/hospital-san-casi-vivo', () => new Response(null, { status: 302, headers: { location: '/ingresar' } }), /wrong protection target/],
     ['/audio/escucha-3d/feria-a2-baile.mp3', () => new Response('mp3'), /feria-a2-baile\.mp3: expected 403, got 200/],
     ['/resources/spanish-conversation-activity-a2-la-feria-de-villaluz', () => new Response('<html><title>Spanish Conversation Activity A2: La feria de Villaluz | SPANISHCUE</title><h2>Inside the 3D world</h2>"BreadcrumbList"</html>'), /must carry its 3D title/],
     ['/resources/spanish-conversation-activity-a0-c2-hospital-san-casi-vivo', () => new Response('404', { status: 404 }), /expected 200, got 404/],
   ]) await assert.rejects(runSmoke('https://spanishcue.com', fixture({ [path]: response })), message, path);
+});
+
+test('a PRO class may answer its gated public preview (200, never cached, with the wall) instead of the redirect', async () => {
+  const preview = (html = '<main data-vista-publica><section data-muro><a href="/acceso?returnTo=%2Ftablero-de-eso-si-hablo">Ya tengo cuenta</a></section></main>', headers = {}) =>
+    () => new Response(html, { headers: { 'x-spanishcue-view': 'preview', 'cache-control': 'private, no-store', ...headers } });
+  const results = await runSmoke('https://spanishcue.com', fixture({ '/tablero-de-eso-si-hablo': preview() }));
+  assert.ok(results.some(r => r.path === '/tablero-de-eso-si-hablo' && r.status === 200));
+  for (const [response, message] of [
+    [() => new Response('<html>class body</html>'), /200 without the public preview/],
+    [preview(undefined, { 'cache-control': 'public, max-age=3600' }), /preview must never be cached/],
+    [preview('<main data-vista-publica>no wall</main>'), /preview without the wall/],
+    [preview('<main><section data-muro><a href="/ingresar?returnTo=x">x</a></section></main>'), /wall must point to \/acceso/],
+  ]) await assert.rejects(runSmoke('https://spanishcue.com', fixture({ '/tablero-de-eso-si-hablo': response })), message);
 });
 
 test('a retired /resources slug must 308 to the current lesson page (404 tolerated on production until released)', async () => {
@@ -174,7 +187,7 @@ test('the Paddle webhook status is reported and never fails the smoke', async ()
 test('the Bosque PRO world stays private and its teacher page public (W47 item 4b)', async () => {
   const results = await runSmoke('https://spanishcue.com', fixture());
   for (const path of ['/bosque-de-los-hongos-gigantes', '/resources/spanish-conversation-activity-a0-c2-el-bosque-de-los-hongos-gigantes']) assert.ok(results.some(r => r.path === path), path);
-  await assert.rejects(runSmoke('https://spanishcue.com', fixture({ '/bosque-de-los-hongos-gigantes': () => new Response('<html>world</html>') })), /bosque-de-los-hongos-gigantes: expected/);
+  await assert.rejects(runSmoke('https://spanishcue.com', fixture({ '/bosque-de-los-hongos-gigantes': () => new Response('<html>world</html>') })), /bosque-de-los-hongos-gigantes: 200 without the public preview/);
   await assert.rejects(runSmoke('https://spanishcue.com', fixture({ '/resources/spanish-conversation-activity-a0-c2-el-bosque-de-los-hongos-gigantes': () => new Response('<html><title>Bosque</title></html>') })), /must carry its 3D title/);
 });
 
