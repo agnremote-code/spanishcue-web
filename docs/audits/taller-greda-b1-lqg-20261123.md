@@ -45,15 +45,21 @@
 - Reviewer: Alejandro or a fresh agent, from the checklist and the diff only. The author does not review this unit.
 - §3.2 attestation (G4 column below, as relayed by the facilitator): all 32 gap words ATTEST, including the 9 ⚑ rows; all 32 correct options ATTEST; torno Q4 (who-said-what) attested as an item type only and **ungated until a VALID speaker seed** for this level.
 - Findings and their state after Sofia's follow-up commit:
-  - **B1 (listening `context` gives away gist answers; `Escucha.tsx:237` always shows `item.context`): NOT APPLIED.** The requested `context` rewrites for greda, torno, secadero, esmaltes (and patio, whose context states Q1's answer, «las cajas» / «la carga») were not made: the edit of `app/escucha-3d/content/taller/b1.json` was refused by the build session's permission check (that file was out of scope in the build brief). The audio hash in `scripts/generate-escucha-3d-audio.py` covers `[VERSION, RATE, speakers, lines]` only, so changing `context` would not regenerate audio. Open: needs an approved edit.
+  - **B1 (listening `context` gives away gist answers; `Escucha.tsx:237` always shows `item.context`): APPLIED 2026-12-02** (Sofia, W49 plan item 2, after merging main into this branch). The original finding: the contexts of greda, torno, secadero, esmaltes (and patio, whose context stated Q1's answer, «las cajas» / «la carga») gave Q1 away; the first attempt on 2026-11-25 was refused by that build session's permission check. The `context` of those five items in `app/escucha-3d/content/taller/b1.json` is now, verbatim:
+    - greda: «Marina le deja un mensaje de voz a Paola, la aprendiz del taller.»
+    - torno: «Por la tarde, Paola encuentra a Gonzalo en el torno.»
+    - secadero: «Emilio, el encargado del horno, te muestra un cuarto del taller.»
+    - esmaltes: «Paola busca a Emilio en la mesa de los esmaltes.»
+    - patio: «Roberto, el transportista, llega al patio del taller, donde Marina lo espera.»
+    Each string was checked by Sofia (text only) against its circle's Q1 and its correct option: none names the carretera (greda), the clienta's call (torno), drying (secadero), what the restaurant said (esmaltes) or the boxes / delivery (patio). **The greda, torno, secadero and esmaltes strings are the G4 reviewer's requested rewrites. The patio string is Sofia's own proposal and still needs G4 review** («transportista» names Roberto's role, which a reviewer may judge narrows Q1 «De la entrega de las cajas» against the distractor «Del precio del transporte»). `context` is not part of the audio hash (`[VERSION, RATE, speakers, lines]`), so this change does not by itself regenerate audio.
   - **B2 (`plazo-envio` at greda and `que-te-dijo` at patio appear nowhere in their circle): FIXED.** Greda words add «el plazo de entrega (para cuándo hay que tener listo el pedido)»; patio talk question 3 now ends «¿Le preguntas a la persona «¿Qué te dijo exactamente?»?». The checker now fails if either exponent disappears from its circle.
   - **B3 (after the esmaltes listening step switches to Comprensión auditiva, later route steps open the listening card instead of the scene): FIXED.** Route buttons go through `openStep()`: the listening step opens the listening; any other step switches back to Conversación and opens its scene directly. Test added.
-  - **B4 (catalog cover): NOT DONE by decision.** Covers are image-model key art; no image model in the build slot. The class test keeps it as a todo.
-  - **B5:** not detailed in the message relayed to the builder; not acted on.
+  - **B4 (catalog cover): OPEN** (state 2026-12-02). Not done by decision: covers are image-model key art; no image model in the build slot. The class test keeps it as a todo.
+  - **B5 (the clips are unheard; no STT run): OPEN** (state 2026-12-02). No person has listened to the clips and no STT workflow run exists (owner request R5 blocks that workflow this week). See open items 6 and §9.2.
   - **NB5 (touch nitro survives `clear()`): FIXED.** **NB6 (misleading dispose comment in `taller3d.ts`): FIXED.**
 
 ## G5 · rendered verification: **PARTIAL (Sofia, build 2026-11-25)**
-- Built as `app/el-taller-de-la-greda` (catalog lesson 285, PRO, B1). Builder's evidence only; G4 still reviews it.
+- Built as `app/el-taller-de-la-greda` (catalog lesson 285, PRO, B1). Builder's evidence only. The G4 review above (at build `61c70f91`) was made from the checklist and the diff; this rendered smoke has not been re-run independently.
 - SwiftShader smoke (headless Chromium, isolated esbuild bundle of the real `TallerGame`, DPR 1): title, walking, the teacher list, circle 3 (wrong then right contrast with its feedback), the relay to circle 4, the listening card at circle 8 (pre-generated `taller-b1-patio.mp3`), the closing round in the yard with all five on-stage characters, «Terminar»: no page errors, no missing files.
 - 2D fallback (reduced motion): the list and the map open with no WebGL. 390 × 844: the circle 7 card fits, no horizontal scroll.
 - Not done: one real-device check; the catalog cover (image-model key art, not a screenshot) is still to make.
@@ -159,6 +165,10 @@ Attestation question: does the correct option differ from **both** distractors b
 | 32 | patio · 4 | Una foto de la factura firmada | foto, factura, firmada | PASS | PENDING | ATTEST |
 
 - **Note a (derived forms).** Three general-idea options also use a noun derived from a spoken verb (llamada ← llamó, entrega ← entregaras, cuenta ← cuento). In each case the option also carries a whole spoken word that neither distractor has (clienta; dijo / restaurante; cajas), so the item does not rest on the derived form. Flagged so G4 can confirm this reading.
+
+## 2026-12-02 refresh (Sofia, W49 plan item 2)
+- `origin/main` was merged into this branch (no rebase). Since 2026-11-25, main regenerated every escucha-3d clip with the es-MX voices Dalia (women) and Jorge (men), generator `VERSION = 3` (PR #529), and added worlds 286 and 287. The manifest keeps the Taller's old `taller/b1-*` entries with stale hashes on purpose, so the push re-runs the audio workflow and the 8 clips are regenerated with the current voices. **Until that bot commit lands, the Taller clips on this branch are the old Emma/Florian ones.** Where open items 3 and 6 below say Emma/Florian, read the current voices once the regeneration lands; nobody has listened to either set.
+- B1 applied (above). B4 and B5 stay OPEN. The CPIO column stays PENDING: this refresh made no row-by-row attestation.
 
 ## Disclosed open items (BOARD-DECISION-006 §3.5; never passes)
 1. **BOARD-DECISION-003 §2 partial and uncovered rows stay open** for every clip of this world: stress shifts mapped back to the right word; artefacts inside a TTS line; a wrong voice declared for a character.

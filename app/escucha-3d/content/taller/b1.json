@@ -46,7 +46,7 @@
       "id": "greda",
       "title": "Un audio desde la carretera",
       "place": "La mesa de la greda",
-      "context": "Marina maneja hacia el mercado y le deja un mensaje de voz a Paola, la aprendiz del taller.",
+      "context": "Marina le deja un mensaje de voz a Paola, la aprendiz del taller.",
       "speakers": [
         { "name": "Marina", "country": "Colombia", "voice": "es-CO-SalomeNeural" }
       ],
@@ -83,7 +83,7 @@
       "id": "torno",
       "title": "¿Qué dijo exactamente?",
       "place": "El torno de Gonzalo",
-      "context": "Por la tarde, Paola encuentra a Gonzalo en el torno y le pregunta por la llamada de la clienta.",
+      "context": "Por la tarde, Paola encuentra a Gonzalo en el torno.",
       "speakers": [
         { "name": "Gonzalo", "country": "Colombia", "voice": "es-CO-GonzaloNeural" },
         { "name": "Paola", "country": "Venezuela", "voice": "es-VE-PaolaNeural" }
@@ -122,7 +122,7 @@
       "id": "secadero",
       "title": "Despacio, que se raja",
       "place": "El secadero",
-      "context": "Emilio, el encargado del horno, te muestra el cuarto donde se secan las piezas antes de hornearlas.",
+      "context": "Emilio, el encargado del horno, te muestra un cuarto del taller.",
       "speakers": [
         { "name": "Emilio", "country": "República Dominicana", "voice": "es-DO-EmilioNeural" }
       ],
@@ -196,7 +196,7 @@
       "id": "esmaltes",
       "title": "Lo que dijo, lo que preguntó y lo que pidió",
       "place": "La mesa de los esmaltes",
-      "context": "Valentina llamó al taller y habló con Paola. Ahora Paola le cuenta a Emilio la llamada.",
+      "context": "Paola busca a Emilio en la mesa de los esmaltes.",
       "speakers": [
         { "name": "Paola", "country": "Venezuela", "voice": "es-VE-PaolaNeural" },
         { "name": "Emilio", "country": "República Dominicana", "voice": "es-DO-EmilioNeural" }
@@ -274,7 +274,7 @@
       "id": "patio",
       "title": "Todo listo para Bogotá",
       "place": "El patio de despacho",
-      "context": "El pedido ya está en cajas. Roberto, el transportista, viene a ver la carga y Marina le da las indicaciones de la clienta.",
+      "context": "Roberto, el transportista, llega al patio del taller, donde Marina lo espera.",
       "speakers": [
         { "name": "Roberto", "country": "Panamá", "voice": "es-PA-RobertoNeural" },
         { "name": "Marina", "country": "Colombia", "voice": "es-CO-SalomeNeural" }
