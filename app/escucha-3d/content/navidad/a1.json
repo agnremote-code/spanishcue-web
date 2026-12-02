@@ -1,0 +1,1867 @@
+{
+ "game": "navidad",
+ "level": "A1",
+ "items": [
+  {
+   "id": "estrella",
+   "title": "Una plaza y una lista",
+   "place": "La plaza de la Estrella",
+   "context": "Doña Pura habla con quien viene a ayudar, en la plaza, al principio de la noche.",
+   "speakers": [
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Hola, qué bien que vienes. Yo soy Pura, la presidenta de la comisión de la calle."
+    },
+    {
+     "s": 0,
+     "text": "Mira, esta es mi lista. Tiene dieciocho tareas: turrón, posada, buñuelos, villancicos, fuegos…"
+    },
+    {
+     "s": 0,
+     "text": "Y allí arriba está la Estrella. Es muy vieja, de 1951. Dicen que a medianoche se enciende sola, pero solo si nadie en la calle está solo o enfadado."
+    },
+    {
+     "s": 0,
+     "text": "Tenemos seis horas. ¿Vamos?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué es Pura en la calle?",
+     "options": [
+      "La cocinera del barrio",
+      "La presidenta",
+      "La cartera de la calle"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas tareas tiene la lista?",
+     "options": [
+      "Catorce",
+      "Quince",
+      "Dieciocho"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué año es la Estrella?",
+     "options": [
+      "Del año 1915",
+      "De 1951",
+      "Del año 2015"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas horas tienen?",
+     "options": [
+      "Seis horas",
+      "Siete",
+      "Ocho horas y media"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tarea de tu lista de diciembre te gusta menos?",
+     "model": "Limpiar la casa antes de la cena."
+    },
+    {
+     "q": "¿Hay un objeto muy viejo en tu calle o en tu barrio?",
+     "model": "Sí, hay una fuente del siglo diecinueve."
+    },
+    {
+     "q": "¿Qué haces tú en las seis horas antes de una fiesta grande?",
+     "model": "Cocino, me ducho y llamo a mi madre."
+    }
+   ],
+   "gaps": "Dicen que a [medianoche] se enciende [sola], pero solo si nadie en la calle está solo o [enfadado]. Tenemos seis [horas].",
+   "glossary": [
+    {
+     "word": "comisión",
+     "meaning": "grupo de vecinos que organiza algo"
+    },
+    {
+     "word": "se enciende",
+     "meaning": "empieza a dar luz"
+    },
+    {
+     "word": "enfadado",
+     "meaning": "con rabia, molesto"
+    }
+   ]
+  },
+  {
+   "id": "turron",
+   "title": "La pedrea de Julián",
+   "place": "Casa 2 · España",
+   "context": "En la casa 2, Don Julián tiene cien euros y una idea. Doña Pura no está muy segura.",
+   "speakers": [
+    {
+     "name": "Julián",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Pura, voy a la tienda de la esquina. Quiero comprar turrón para las dieciséis casas."
+    },
+    {
+     "s": 1,
+     "text": "¿Con los cien euros de la pedrea? Julián, ese dinero es para el abrigo nuevo."
+    },
+    {
+     "s": 0,
+     "text": "Mi abrigo tiene cuarenta años y está perfecto. Además, la tienda cierra a las siete."
+    },
+    {
+     "s": 1,
+     "text": "Bueno. Pero compra turrón blando también. Mis dientes no son de 1975."
+    },
+    {
+     "s": 0,
+     "text": "Duro y blando. Para todos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Para quién es el turrón?",
+     "options": [
+      "Para Pura",
+      "Para sus nietos",
+      "Para toda la calle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para qué es el dinero, según Pura?",
+     "options": [
+      "Para un viaje en tren",
+      "Para la cena de hoy",
+      "Para un abrigo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántos años tiene el abrigo de Julián?",
+     "options": [
+      "Catorce",
+      "Cuarenta",
+      "Cincuenta y cinco"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué turrón pide Pura?",
+     "options": [
+      "Blando también",
+      "Solo duro",
+      "De chocolate"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué prenda vieja no quieres cambiar nunca?",
+     "model": "Una chaqueta de mi abuelo."
+    },
+    {
+     "q": "¿Prefieres los dulces duros o los blandos?",
+     "model": "Los blandos, como el bizcocho."
+    },
+    {
+     "q": "¿Qué vas a comprar para tus vecinos este año?",
+     "model": "Voy a comprar galletas para la vecina del tercero."
+    }
+   ],
+   "gaps": "Mi [abrigo] tiene cuarenta años y está [perfecto]. Además, la tienda [cierra] a las [siete].",
+   "glossary": [
+    {
+     "word": "pedrea",
+     "meaning": "premio pequeño de la lotería de Navidad"
+    },
+    {
+     "word": "turrón",
+     "meaning": "dulce de almendra y miel"
+    },
+    {
+     "word": "blando",
+     "meaning": "suave, no duro"
+    }
+   ]
+  },
+  {
+   "id": "posada",
+   "title": "El posadero cabezota",
+   "place": "Casa 4 · México",
+   "context": "En la casa 4 hay una posada mexicana. Los niños cantan y esperan en la puerta.",
+   "speakers": [
+    {
+     "name": "Lupita",
+     "country": "México",
+     "voice": "es-MX-DaliaNeural"
+    },
+    {
+     "name": "Jorge",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Jorge, ya cantamos la canción tres veces. ¡Abre la puerta!"
+    },
+    {
+     "s": 1,
+     "text": "No, no. Primero tienen que cantar más fuerte. Soy el posadero y no hay lugar."
+    },
+    {
+     "s": 0,
+     "text": "Los niños tienen las manos heladas. En Monterrey nunca hay nieve en diciembre."
+    },
+    {
+     "s": 1,
+     "text": "Está bien. Una vez más y abro. ¡Y luego, el ponche y la piñata!"
+    },
+    {
+     "s": 0,
+     "text": "La piñata tiene siete picos. ¡Vamos, niños, fuerte!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas veces cantan la canción?",
+     "options": [
+      "Tres",
+      "Cinco",
+      "Siete"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere Jorge?",
+     "options": [
+      "Que se vayan",
+      "Que traigan más ponche",
+      "Que canten más fuerte"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasa en Monterrey en diciembre?",
+     "options": [
+      "Llueve",
+      "No hay nieve",
+      "Hace sol"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hay después de abrir la puerta?",
+     "options": [
+      "Una misa muy larga",
+      "Regalos para todos",
+      "Ponche y piñata"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces cuando tienes las manos heladas?",
+     "model": "Las pongo en una taza caliente."
+    },
+    {
+     "q": "¿Hay piñatas en los cumpleaños de tu país?",
+     "model": "Sí, en los cumpleaños de los niños pequeños."
+    },
+    {
+     "q": "¿Qué canción infantil recuerdas de tu escuela?",
+     "model": "«Los pollitos dicen»."
+    }
+   ],
+   "gaps": "Los [niños] tienen las manos [heladas]. En Monterrey nunca hay [nieve] en [diciembre].",
+   "glossary": [
+    {
+     "word": "posadero",
+     "meaning": "dueño de una posada, un hotel antiguo"
+    },
+    {
+     "word": "heladas",
+     "meaning": "muy frías"
+    },
+    {
+     "word": "picos",
+     "meaning": "puntas de una figura"
+    }
+   ]
+  },
+  {
+   "id": "novena",
+   "title": "Una mancha en la receta",
+   "place": "Casa 1 · Colombia",
+   "context": "Doña Rosalba, de Colombia, habla en la cocina de la casa 1.",
+   "speakers": [
+    {
+     "name": "Rosalba",
+     "country": "Colombia",
+     "voice": "es-CO-SalomeNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Hoy es el noveno día de la novena de aguinaldos. Rezamos, cantamos y después comemos buñuelos y natilla."
+    },
+    {
+     "s": 0,
+     "text": "Esta es la receta de mi abuela Ana Julia. Mira: harina, queso costeño, un huevo… y aquí, una mancha de café. ¡Justo en el queso!"
+    },
+    {
+     "s": 0,
+     "text": "Si pongo poco queso, los buñuelos salen planos. Si pongo mucho, explotan en el aceite. Voy a llamar a mi hermana Gloria."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué día de la novena es hoy?",
+     "options": [
+      "El primero",
+      "El noveno día",
+      "El quinto"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tapa la mancha?",
+     "options": [
+      "La cantidad de queso",
+      "El número de huevos",
+      "La temperatura del aceite"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pasa con mucho queso?",
+     "options": [
+      "Salen planos",
+      "Explotan",
+      "Quedan crudos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A quién va a llamar?",
+     "options": [
+      "A su hermana Gloria",
+      "A su abuela",
+      "A Doña Pura"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué receta de tu familia no está escrita en ningún papel?",
+     "model": "La sopa de mi tía; ella lo hace todo a ojo."
+    },
+    {
+     "q": "¿Qué postre intentas hacer y nunca sale bien?",
+     "model": "El flan; siempre se rompe."
+    },
+    {
+     "q": "¿A quién pides una receta por teléfono?",
+     "model": "A mi tía Carmen."
+    }
+   ],
+   "gaps": "Si pongo poco queso, los buñuelos salen [planos]. Si pongo [mucho], explotan en el [aceite]. Voy a [llamar] a mi hermana Gloria.",
+   "glossary": [
+    {
+     "word": "novena",
+     "meaning": "nueve días de oración antes de Navidad"
+    },
+    {
+     "word": "natilla",
+     "meaning": "postre colombiano de leche y maíz"
+    },
+    {
+     "word": "planos",
+     "meaning": "sin volumen, aplastados"
+    }
+   ]
+  },
+  {
+   "id": "hallacas",
+   "title": "Dos cocinas, una pantalla",
+   "place": "Casa 3 · Venezuela",
+   "context": "Andrés, de Venezuela, cocina en la casa 3. Su mamá le habla por el teléfono.",
+   "speakers": [
+    {
+     "name": "Andrés",
+     "country": "Venezuela",
+     "voice": "es-VE-SebastianNeural"
+    },
+    {
+     "name": "Nelly",
+     "country": "Venezuela",
+     "voice": "es-VE-PaolaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Andrés, mi amor, no te veo. ¿Tienes la cámara tapada?"
+    },
+    {
+     "s": 0,
+     "text": "No, mamá, es la señal. Ahora sí. Mira: tengo cuarenta hojas de plátano limpias."
+    },
+    {
+     "s": 1,
+     "text": "Necesitas sesenta, hijo. Una hallaca por persona y más para mañana."
+    },
+    {
+     "s": 0,
+     "text": "Sesenta… Voy a pedir ayuda a los vecinos."
+    },
+    {
+     "s": 1,
+     "text": "Así me gusta. La hallaca se hace en familia. Y tú, allá, tienes una familia nueva."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué no ve la mamá a Andrés?",
+     "options": [
+      "Por la cámara tapada",
+      "Porque es muy tarde",
+      "Por la señal"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas hojas limpias tiene Andrés?",
+     "options": [
+      "Cuarenta",
+      "Sesenta",
+      "Cuarenta y cinco"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas hallacas necesita?",
+     "options": [
+      "Cuatro",
+      "Diez",
+      "Sesenta"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene Andrés allá, según su mamá?",
+     "options": [
+      "Una familia nueva",
+      "Una casa muy grande",
+      "Mucho trabajo y frío"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué plato de tu familia se hace entre muchas personas?",
+     "model": "Las empanadas: una persona corta y otra cierra."
+    },
+    {
+     "q": "¿Qué haces cuando falla la señal en una videollamada?",
+     "model": "Me muevo a la ventana."
+    },
+    {
+     "q": "¿Con qué amigos cenas cuando tus padres están lejos?",
+     "model": "Con mis compañeros de piso."
+    }
+   ],
+   "gaps": "Necesitas [sesenta], hijo. Una hallaca por [persona] y más para [mañana]. Sesenta… Voy a pedir [ayuda] a los vecinos.",
+   "glossary": [
+    {
+     "word": "señal",
+     "meaning": "conexión del teléfono"
+    },
+    {
+     "word": "hojas de plátano",
+     "meaning": "hojas grandes y verdes para envolver"
+    },
+    {
+     "word": "hallaca",
+     "meaning": "comida de Navidad de Venezuela, envuelta en hojas"
+    }
+   ]
+  },
+  {
+   "id": "paquetes",
+   "title": "Treinta cajas sin nombre",
+   "place": "La entrada de la calle",
+   "context": "Dayana, la repartidora, habla en la entrada de la calle con su furgoneta.",
+   "speakers": [
+    {
+     "name": "Dayana",
+     "country": "República Dominicana",
+     "voice": "es-DO-RamonaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Uf, qué noche. Tengo treinta paquetes para esta calle, y con la nieve de la acera izquierda las etiquetas están mojadas."
+    },
+    {
+     "s": 0,
+     "text": "La tinta se corre y no veo los nombres. Este hace ruido, como de juguetes. Este es pesado, puede ser un libro."
+    },
+    {
+     "s": 0,
+     "text": "Y este es muy pequeño y tiene sellos de Guatemala. Mi última entrega es a las ocho. ¿Me ayudas?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué están mojadas las etiquetas?",
+     "options": [
+      "Por el río",
+      "Por el café",
+      "Por la nieve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasa con la tinta?",
+     "options": [
+      "Es muy roja",
+      "Huele mal",
+      "Se corre"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene el paquete pequeño?",
+     "options": [
+      "Juguetes rotos",
+      "Sellos de Guatemala",
+      "Un libro de cocina vieja"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A qué hora es su última entrega?",
+     "options": [
+      "A las siete y media",
+      "A las nueve y media",
+      "A las ocho"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué paquete esperas con más ganas este mes?",
+     "model": "Unas botas para la nieve."
+    },
+    {
+     "q": "¿Cómo adivinas qué hay dentro de un regalo?",
+     "model": "Lo muevo y escucho el ruido."
+    },
+    {
+     "q": "¿Quién trae los paquetes a tu casa?",
+     "model": "Un repartidor muy simpático que siempre silba."
+    }
+   ],
+   "gaps": "La tinta se [corre] y no veo los [nombres]. Este hace ruido, como de [juguetes]. Este es [pesado], puede ser un libro.",
+   "glossary": [
+    {
+     "word": "acera",
+     "meaning": "parte de la calle para caminar"
+    },
+    {
+     "word": "tinta",
+     "meaning": "líquido para escribir"
+    },
+    {
+     "word": "entrega",
+     "meaning": "cuando llevas un paquete a su destino"
+    }
+   ]
+  },
+  {
+   "id": "parranda",
+   "title": "El plan de Wilfredo",
+   "place": "Casa 5 · Puerto Rico",
+   "context": "Wilfredo, de Puerto Rico, le explica a Doña Pura una costumbre de su isla.",
+   "speakers": [
+    {
+     "name": "Wilfredo",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Pura, en Puerto Rico hacemos parrandas. Vamos de noche a una casa, sin avisar, y cantamos en la puerta."
+    },
+    {
+     "s": 1,
+     "text": "¿Sin avisar? ¿Y si la gente duerme?"
+    },
+    {
+     "s": 0,
+     "text": "Ese es el juego. Se llama asalto. La familia abre, nos da comida y se une al grupo. Yo llevo el cuatro y el coquito."
+    },
+    {
+     "s": 1,
+     "text": "¿Y a qué casa vas a ir primero?"
+    },
+    {
+     "s": 0,
+     "text": "A la casa de Don Anselmo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo van a la casa?",
+     "options": [
+      "De noche",
+      "Al alba",
+      "A misa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo se llama el juego?",
+     "options": [
+      "Asalto",
+      "Serenata",
+      "Aguinaldo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué hace la familia que abre?",
+     "options": [
+      "Cierra la puerta",
+      "Da comida y se une",
+      "Llama a la policía"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué lleva Wilfredo?",
+     "options": [
+      "Turrón y sidra",
+      "Una guitarra",
+      "El cuatro y el coquito"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces si un vecino llama a tu puerta con música?",
+     "model": "Abro y escucho, claro."
+    },
+    {
+     "q": "¿Qué das de comer a una visita sorpresa?",
+     "model": "Queso, pan y algo dulce."
+    },
+    {
+     "q": "¿A qué casa irías tú a cantar esta noche?",
+     "model": "A la casa de mi abuela."
+    }
+   ],
+   "gaps": "La familia [abre], nos da [comida] y se une al [grupo]. Yo llevo el cuatro y el [coquito].",
+   "glossary": [
+    {
+     "word": "parranda",
+     "meaning": "grupo de amigos que canta por las casas en Navidad"
+    },
+    {
+     "word": "asalto",
+     "meaning": "aquí, visita musical por sorpresa"
+    },
+    {
+     "word": "coquito",
+     "meaning": "bebida de coco de Puerto Rico"
+    }
+   ]
+  },
+  {
+   "id": "solo",
+   "title": "Nochebuena con Lola",
+   "place": "Casa 7 · Uruguay",
+   "context": "Don Anselmo, de Uruguay, habla con su perra en la casa 7.",
+   "speakers": [
+    {
+     "name": "Anselmo",
+     "country": "Uruguay",
+     "voice": "es-UY-MateoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Lola, escucha: ahí afuera cantan otra vez. Nochebuena, Nochebuena… Nosotros, con el mate y la radio, ¿no?"
+    },
+    {
+     "s": 0,
+     "text": "Teresa sí celebraba. Ponía el arbolito el ocho de diciembre, como en Uruguay. Su caja de adornos está en el armario, cerrada."
+    },
+    {
+     "s": 0,
+     "text": "No tengo ganas de abrirla, Lola. Y no tengo ganas de cenar con nadie."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace Anselmo con Lola?",
+     "options": [
+      "Canta tangos",
+      "Toma mate",
+      "Pasea por la plaza"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuándo ponía Teresa el arbolito?",
+     "options": [
+      "El veinticuatro",
+      "El ocho de diciembre",
+      "El primero de diciembre"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde está la caja?",
+     "options": [
+      "En el armario",
+      "En la cama",
+      "En la cocina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué no tiene ganas de hacer?",
+     "options": [
+      "Dormir la siesta",
+      "Cenar con nadie",
+      "Tomar mate con Lola"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué día pones los adornos de Navidad en tu casa?",
+     "model": "El primer fin de semana de diciembre."
+    },
+    {
+     "q": "¿Qué haces cuando no tienes ganas de ver a nadie?",
+     "model": "Leo una novela y apago el móvil."
+    },
+    {
+     "q": "¿Qué costumbre de una persona querida haces tú ahora?",
+     "model": "Hago el café como mi abuelo, en una cafetera vieja."
+    }
+   ],
+   "gaps": "Teresa sí [celebraba]. Ponía el arbolito el [ocho] de diciembre, como en [Uruguay]. Su caja de adornos está en el armario, [cerrada].",
+   "glossary": [
+    {
+     "word": "arbolito",
+     "meaning": "árbol de Navidad pequeño"
+    },
+    {
+     "word": "adornos",
+     "meaning": "cosas para decorar"
+    },
+    {
+     "word": "tengo ganas",
+     "meaning": "quiero hacer algo"
+    }
+   ]
+  },
+  {
+   "id": "reyes",
+   "title": "Una carta para quién",
+   "place": "Casa 8 · España y Argentina",
+   "context": "Nuria y Facundo, los papás de Leo, discuten en la casa 8. Leo quiere escribir una carta.",
+   "speakers": [
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Facundo",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Leo tiene que escribir la carta a los Reyes Magos. Llegan el seis de enero, como siempre en mi familia."
+    },
+    {
+     "s": 1,
+     "text": "Pero en Argentina los regalos llegan esta noche, a medianoche, con Papá Noel. Y hace calor, y hay fuegos."
+    },
+    {
+     "s": 0,
+     "text": "Aquí, en nuestra acera, nieva. Aquí son los Reyes."
+    },
+    {
+     "s": 1,
+     "text": "Y en la casa de mi hermana, en la acera del verano, es Papá Noel. ¿Qué hacemos?"
+    },
+    {
+     "s": 0,
+     "text": "Le preguntamos a Leo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo llegan los Reyes?",
+     "options": [
+      "El veinticuatro",
+      "Esta noche",
+      "El seis de enero"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hay en Argentina en Nochebuena, según Facundo?",
+     "options": [
+      "Nieve y frío",
+      "Calor y fuegos",
+      "Reyes Magos y nieve"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué pasa en la acera de Nuria?",
+     "options": [
+      "Nieva",
+      "Hace calor",
+      "Llueve"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué deciden al final?",
+     "options": [
+      "Escribir dos",
+      "No hacer nada",
+      "Preguntar a Leo"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Quién trae los regalos en tu familia, y qué día?",
+     "model": "Papá Noel, el veinticinco por la mañana."
+    },
+    {
+     "q": "¿Qué pedías en tus cartas de niño o de niña?",
+     "model": "Pedía libros y una bicicleta roja."
+    },
+    {
+     "q": "¿Qué costumbre de la familia de tu pareja te parece rara?",
+     "model": "Comen pescado en Nochebuena y no carne."
+    }
+   ],
+   "gaps": "Pero en [Argentina] los regalos llegan esta [noche], a medianoche, con Papá [Noel]. Y hace [calor], y hay fuegos.",
+   "glossary": [
+    {
+     "word": "Reyes Magos",
+     "meaning": "los tres reyes que traen regalos el 6 de enero"
+    },
+    {
+     "word": "carta",
+     "meaning": "texto que mandas a alguien"
+    },
+    {
+     "word": "acera",
+     "meaning": "parte de la calle para caminar"
+    }
+   ]
+  },
+  {
+   "id": "nacimiento",
+   "title": "Aserrín de colores",
+   "place": "Casa 6 · Guatemala",
+   "context": "Doña Marta, de Guatemala, enseña su nacimiento en el porche de la casa 6.",
+   "speakers": [
+    {
+     "name": "Marta",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Este es mi nacimiento. El suelo es de aserrín de colores: verde, rojo, amarillo. Y huele a manzanilla y a musgo, como en Guatemala."
+    },
+    {
+     "s": 0,
+     "text": "Tengo el ponche de frutas en la estufa y los tamales en la olla. Pero falta lo más importante: el Niño Dios."
+    },
+    {
+     "s": 0,
+     "text": "En mi casa, el más pequeño pone al Niño a medianoche. Mi nieto Kevin está en Los Ángeles. ¿Quién lo va a poner este año?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué huele el nacimiento?",
+     "options": [
+      "A chocolate caliente y a canela",
+      "A pan recién hecho y a café",
+      "A manzanilla y a musgo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está el ponche?",
+     "options": [
+      "En la mesa",
+      "En la estufa",
+      "En la ventana del porche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué falta?",
+     "options": [
+      "Los tamales",
+      "El musgo",
+      "El Niño Dios"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está Kevin?",
+     "options": [
+      "En Los Ángeles",
+      "En Quetzaltenango",
+      "En la casa de al lado"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué olor tiene la Navidad en tu casa?",
+     "model": "Huele a canela y a naranja."
+    },
+    {
+     "q": "¿Cuántos años tiene el niño más pequeño de tus amigos?",
+     "model": "El hijo de Marta tiene un año."
+    },
+    {
+     "q": "¿Qué adorno es el más importante para ti?",
+     "model": "La estrella del árbol, que es de mi abuela."
+    }
+   ],
+   "gaps": "Tengo el [ponche] de frutas en la [estufa] y los tamales en la [olla]. Pero falta lo más [importante]: el Niño Dios.",
+   "glossary": [
+    {
+     "word": "aserrín",
+     "meaning": "polvo de madera"
+    },
+    {
+     "word": "manzanilla",
+     "meaning": "planta pequeña con flores, para infusiones"
+    },
+    {
+     "word": "olla",
+     "meaning": "recipiente para cocinar"
+    }
+   ]
+  },
+  {
+   "id": "pan",
+   "title": "Tres panes en una bandeja",
+   "place": "Casa 9 · Chile",
+   "context": "Catalina, chilena, saca su pan del horno en la casa 9. Lorenzo, su marido, mira.",
+   "speakers": [
+    {
+     "name": "Catalina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Lorenzo",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¡Lorenzo! El pan de pascua está quemado por abajo."
+    },
+    {
+     "s": 1,
+     "text": "Solo un poco. Y arriba está perfecto. Elena trae pan dulce argentino y Camila trae panetón."
+    },
+    {
+     "s": 0,
+     "text": "Tres panes de Navidad en una calle… Pero el mío está negro."
+    },
+    {
+     "s": 1,
+     "text": "Cortamos la parte negra. Y con la cola de mono, nadie lo va a notar."
+    },
+    {
+     "s": 0,
+     "text": "La cola de mono tiene leche, café y aguardiente. ¡No es para los niños!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está quemado el pan?",
+     "options": [
+      "Por abajo",
+      "Arriba",
+      "Dentro"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué trae Camila?",
+     "options": [
+      "Panetón",
+      "Pan dulce",
+      "Pan de pascua"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué propone Lorenzo?",
+     "options": [
+      "Cortar la parte negra",
+      "Tirar el pan",
+      "Comprar otro en la tienda"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué lleva la cola de mono?",
+     "options": [
+      "Agua, té y limón",
+      "Chocolate y canela",
+      "Leche, café y aguardiente"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces cuando se te quema la comida?",
+     "model": "Abro la ventana y pido una pizza."
+    },
+    {
+     "q": "¿Qué pan especial hay en tu país en diciembre?",
+     "model": "El stollen, con frutas."
+    },
+    {
+     "q": "¿Qué bebida de tu país no es para niños?",
+     "model": "El ponche con ron de mi tío."
+    }
+   ],
+   "gaps": "Cortamos la [parte] negra. Y con la cola de [mono], nadie lo va a [notar]. La cola de mono tiene [leche], café y aguardiente.",
+   "glossary": [
+    {
+     "word": "quemado",
+     "meaning": "negro por mucho fuego"
+    },
+    {
+     "word": "parte",
+     "meaning": "trozo de algo"
+    },
+    {
+     "word": "aguardiente",
+     "meaning": "alcohol fuerte"
+    }
+   ]
+  },
+  {
+   "id": "chocolatada",
+   "title": "Tazas que nadie quiere",
+   "place": "Casa 11 · Perú",
+   "context": "Doña Camila, peruana, está en la acera del verano con una olla grande.",
+   "speakers": [
+    {
+     "name": "Camila",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "En el Perú, la chocolatada es muy importante. Es chocolate caliente con panetón, y lo compartimos con los niños del barrio, sobre todo con los niños que tienen poco."
+    },
+    {
+     "s": 0,
+     "text": "En Lima, en diciembre, también hace calor. Pero aquí… veintiocho grados a las diez de la noche."
+    },
+    {
+     "s": 0,
+     "text": "Tengo cuarenta tazas y ningún niño. ¡Niños, el chocolate no muerde!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Con quién comparten la chocolatada?",
+     "options": [
+      "Con los turistas del centro",
+      "Con los niños del barrio",
+      "Con los abuelos de la calle"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tiempo hace en Lima en diciembre?",
+     "options": [
+      "Calor",
+      "Frío",
+      "Mucho viento"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas tazas tiene?",
+     "options": [
+      "Veinte",
+      "Cuarenta",
+      "Treinta"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos niños hay?",
+     "options": [
+      "Cuarenta",
+      "Ninguno",
+      "Más de diez"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tradición de tu barrio es para compartir con otros?",
+     "model": "Una comida en la plaza para las personas mayores."
+    },
+    {
+     "q": "¿Qué comida caliente comes aunque haga calor?",
+     "model": "Sopa, siempre."
+    },
+    {
+     "q": "¿Qué plato preparas para una cena con vecinos?",
+     "model": "Una ensalada de pasta."
+    }
+   ],
+   "gaps": "Pero aquí… [veintiocho] grados a las diez de la [noche]. Tengo cuarenta [tazas] y ningún [niño].",
+   "glossary": [
+    {
+     "word": "chocolatada",
+     "meaning": "reunión con chocolate caliente para compartir"
+    },
+    {
+     "word": "compartimos",
+     "meaning": "damos parte de lo que tenemos"
+    },
+    {
+     "word": "muerde",
+     "meaning": "de morder, usar los dientes"
+    }
+   ]
+  },
+  {
+   "id": "nino",
+   "title": "Lo sabe desde hace tiempo",
+   "place": "Casa 13 · Costa Rica",
+   "context": "En la casa 13, María habla con su hijo Santi antes de la cena.",
+   "speakers": [
+    {
+     "name": "María",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Santi",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Mamá, ¿por qué hay una pelota y un libro con mi nombre en tu armario?"
+    },
+    {
+     "s": 0,
+     "text": "Bueno… son… para guardar."
+    },
+    {
+     "s": 1,
+     "text": "En Costa Rica los regalos los trae el Niño Dios. Pero el Niño Dios no compra en la tienda de la esquina."
+    },
+    {
+     "s": 0,
+     "text": "Santi, ¿estás triste?"
+    },
+    {
+     "s": 1,
+     "text": "No sé. Un poco. Leo tiene seis años y todavía cree. Yo tengo nueve."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en el armario?",
+     "options": [
+      "Una bicicleta roja",
+      "Una pelota y un libro",
+      "Ropa de verano"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Quién trae los regalos en Costa Rica?",
+     "options": [
+      "Los Reyes",
+      "Papá Noel y los Reyes",
+      "El Niño Dios"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo está Santi?",
+     "options": [
+      "Muy contento hoy",
+      "Enfadado con Leo",
+      "Un poco triste"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántos años tiene Leo?",
+     "options": [
+      "Seis años",
+      "Nueve",
+      "Siete"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A qué edad descubriste la verdad de los regalos?",
+     "model": "A los siete; vi a mi padre con un paquete."
+    },
+    {
+     "q": "¿Qué cosa de la infancia te pone un poco triste ahora?",
+     "model": "La casa de mis abuelos, que ya no existe."
+    },
+    {
+     "q": "¿Dónde escondías tú tus secretos de niño o de niña?",
+     "model": "En una caja debajo de la cama."
+    }
+   ],
+   "gaps": "En Costa Rica los [regalos] los trae el Niño [Dios]. Pero el Niño Dios no [compra] en la tienda de la [esquina].",
+   "glossary": [
+    {
+     "word": "armario",
+     "meaning": "mueble para guardar ropa"
+    },
+    {
+     "word": "guardar",
+     "meaning": "poner algo en un lugar seguro"
+    },
+    {
+     "word": "todavía",
+     "meaning": "aún, hasta ahora"
+    }
+   ]
+  },
+  {
+   "id": "pelea",
+   "title": "Hermanos en la acera del verano",
+   "place": "Casa 15 · Argentina",
+   "context": "Facundo llega a la casa 15, en la acera del verano. Su hermana Elena prepara la cena.",
+   "speakers": [
+    {
+     "name": "Elena",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Facundo",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Hola, Elena. Traigo sidra."
+    },
+    {
+     "s": 0,
+     "text": "Gracias. Ponla en la nevera. Mamá está en la piscina con los pies en el agua."
+    },
+    {
+     "s": 1,
+     "text": "Elena, ¿vamos a hablar o no? No hablamos desde marzo."
+    },
+    {
+     "s": 0,
+     "text": "Ahora no, Facundo. Tengo el vitel toné, el asado, el pan dulce… Todo yo, como siempre."
+    },
+    {
+     "s": 1,
+     "text": "Entonces te ayudo. ¿Dónde está el carbón?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué trae Facundo?",
+     "options": [
+      "Pan dulce",
+      "Carbón",
+      "Sidra"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está la mamá?",
+     "options": [
+      "En la cocina",
+      "En la piscina",
+      "En la calle con Leo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Desde cuándo no hablan?",
+     "options": [
+      "Desde ayer",
+      "Desde mayo",
+      "Desde marzo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué busca Facundo al final?",
+     "options": [
+      "A su madre",
+      "La sidra fría",
+      "El carbón"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces cuando estás en una pelea con alguien de tu familia?",
+     "model": "Espero un día y después llamo."
+    },
+    {
+     "q": "¿Quién hace todo el trabajo en las cenas de tu familia?",
+     "model": "Mi madre, pero este año cocino yo."
+    },
+    {
+     "q": "¿Qué llevas tú cuando te invitan a una cena familiar?",
+     "model": "Llevo un postre o una botella."
+    }
+   ],
+   "gaps": "Ahora no, Facundo. Tengo el vitel toné, el [asado], el pan [dulce]… Todo yo, como [siempre]. Entonces te [ayudo].",
+   "glossary": [
+    {
+     "word": "sidra",
+     "meaning": "bebida de manzana con burbujas"
+    },
+    {
+     "word": "vitel toné",
+     "meaning": "carne fría con salsa, plato de Navidad en Argentina"
+    },
+    {
+     "word": "carbón",
+     "meaning": "lo que se quema para el asado"
+    }
+   ]
+  },
+  {
+   "id": "villancico",
+   "title": "Tres letras para una canción",
+   "place": "El atrio del coro",
+   "context": "Karla, de Honduras, prepara al coro de la calle. Wilfredo es una de las voces.",
+   "speakers": [
+    {
+     "name": "Karla",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Wilfredo",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Bien, coro. Doce voces, tres villancicos. Primero, «Los peces en el río»."
+    },
+    {
+     "s": 1,
+     "text": "Karla, en mi casa cantamos «pero mira cómo beben los peces en el río». ¿Así está bien?"
+    },
+    {
+     "s": 0,
+     "text": "Sí, Wilfredo. Pero la mitad del coro canta otra letra, y Don Julián canta otra."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si cada uno canta su versión?"
+    },
+    {
+     "s": 0,
+     "text": "Va a ser un desastre… o algo muy bonito."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas voces hay en el coro?",
+     "options": [
+      "Dos",
+      "Doce",
+      "Veinte"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuál es el primer villancico?",
+     "options": [
+      "«Los peces en el río»",
+      "«Noche de paz»",
+      "«Feliz Navidad»"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Quién canta otra letra diferente?",
+     "options": [
+      "Don Julián",
+      "La directora",
+      "El cura de la plaza"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué propone Wilfredo?",
+     "options": [
+      "Cantar solo él",
+      "Cambiar todas las canciones",
+      "Cada uno con su versión"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué villancico cantas de memoria?",
+     "model": "«Campana sobre campana»."
+    },
+    {
+     "q": "¿Cantas tú una canción con una letra diferente a la original?",
+     "model": "Sí, el cumpleaños feliz en la versión de mi barrio."
+    },
+    {
+     "q": "¿Qué idea arriesgada tienes para una fiesta?",
+     "model": "Cantar todos juntos en la calle."
+    }
+   ],
+   "gaps": "Sí, Wilfredo. Pero la [mitad] del coro canta otra [letra], y Don Julián [canta] otra. ¿Y si cada uno canta su [versión]?",
+   "glossary": [
+    {
+     "word": "villancico",
+     "meaning": "canción de Navidad"
+    },
+    {
+     "word": "coro",
+     "meaning": "grupo que canta junto"
+    },
+    {
+     "word": "desastre",
+     "meaning": "algo que sale muy mal"
+    }
+   ]
+  },
+  {
+   "id": "aguinaldo",
+   "title": "El sobre que no llega",
+   "place": "La raya del medio",
+   "context": "Don Emilio trabaja en la raya del medio de la calle. Doña Pura pasa con prisa.",
+   "speakers": [
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Buenas noches, Doña Pura. Feliz Nochebuena."
+    },
+    {
+     "s": 1,
+     "text": "¡Emilio! ¿Todavía trabajas? Son las once."
+    },
+    {
+     "s": 0,
+     "text": "Sí, señora. A la izquierda barro nieve, a la derecha barro arena. Veinte años en esta calle."
+    },
+    {
+     "s": 1,
+     "text": "Ay, Emilio… ¡Tu aguinaldo! Todos los años te damos un sobre, y este año… se me olvida."
+    },
+    {
+     "s": 0,
+     "text": "No pasa nada. Pero un plato en la mesa larga me gusta más que un sobre."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hora es?",
+     "options": [
+      "Las once",
+      "La una",
+      "Las dos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué barre a la derecha?",
+     "options": [
+      "Piedras",
+      "Arena",
+      "Hojas secas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos años trabaja en la calle?",
+     "options": [
+      "Doce",
+      "Veinte",
+      "Cuarenta y dos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué prefiere Emilio?",
+     "options": [
+      "Un sobre con dinero",
+      "Irse a dormir",
+      "Un plato en la mesa larga"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A quién le das un regalo de Navidad por su trabajo?",
+     "model": "A la portera de mi edificio."
+    },
+    {
+     "q": "¿Quién de tu familia trabaja en Nochebuena?",
+     "model": "Mi hermano; es enfermero."
+    },
+    {
+     "q": "¿Qué prefieres, un regalo o una invitación a cenar?",
+     "model": "Una invitación a cenar, sin duda."
+    }
+   ],
+   "gaps": "A la izquierda barro [nieve], a la derecha barro [arena]. Veinte [años] en esta [calle].",
+   "glossary": [
+    {
+     "word": "aguinaldo",
+     "meaning": "dinero o regalo de Navidad para un trabajador"
+    },
+    {
+     "word": "barro",
+     "meaning": "de barrer, limpiar con escoba"
+    },
+    {
+     "word": "sobre",
+     "meaning": "papel para guardar una carta o dinero"
+    }
+   ]
+  },
+  {
+   "id": "fuegos",
+   "title": "La caja de Lorenzo",
+   "place": "El fondo del verano",
+   "context": "Al fondo de la acera del verano, Lorenzo abre una caja grande. Catalina llega con prisa.",
+   "speakers": [
+    {
+     "name": "Lorenzo",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    },
+    {
+     "name": "Catalina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mira, Cata: cohetes, bengalas, una rueda de colores… Para medianoche."
+    },
+    {
+     "s": 1,
+     "text": "Lorenzo, la perra de Don Anselmo tiene catorce años y mucho miedo. Y Leo es pequeño."
+    },
+    {
+     "s": 0,
+     "text": "En Argentina hacen fuegos en Nochebuena. Elena quiere fuegos."
+    },
+    {
+     "s": 1,
+     "text": "Y en Chile los grandes fuegos son en Año Nuevo, en Valparaíso. Guarda la mitad para el treinta y uno."
+    },
+    {
+     "s": 0,
+     "text": "Bueno… la mitad."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en la caja?",
+     "options": [
+      "Pan dulce y sidra",
+      "Cohetes y bengalas",
+      "Regalos para los niños"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos años tiene la perra?",
+     "options": [
+      "Catorce",
+      "Cuarenta",
+      "Cuatro años"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde son los grandes fuegos en Chile?",
+     "options": [
+      "En Santiago",
+      "En Valparaíso",
+      "En Mendoza"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué guarda Lorenzo?",
+     "options": [
+      "La mitad",
+      "Todo para Elena",
+      "Los cohetes"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo celebras tú la noche del treinta y uno?",
+     "model": "Con mis amigos y música en casa."
+    },
+    {
+     "q": "¿Qué sonido de diciembre te molesta?",
+     "model": "Los petardos de madrugada."
+    },
+    {
+     "q": "¿Tu perro o tu gato se esconde con los petardos?",
+     "model": "Sí, mi gato se esconde en el armario."
+    }
+   ],
+   "gaps": "Y en Chile los grandes [fuegos] son en Año [Nuevo], en Valparaíso. [Guarda] la mitad para el treinta y [uno].",
+   "glossary": [
+    {
+     "word": "cohetes",
+     "meaning": "fuegos que suben al cielo"
+    },
+    {
+     "word": "bengalas",
+     "meaning": "fuegos pequeños que llevas en la mano"
+    },
+    {
+     "word": "guarda",
+     "meaning": "de guardar, no usar ahora"
+    }
+   ]
+  },
+  {
+   "id": "medianoche",
+   "title": "La pantalla se ilumina",
+   "place": "Bajo la Estrella",
+   "context": "Toda la calle está en la plaza. Pura, Julián y Anselmo miran hacia arriba.",
+   "speakers": [
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Julián",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Anselmo",
+     "country": "Uruguay",
+     "voice": "es-UY-MateoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ya está. Son las doce. Julián, ¡mira!"
+    },
+    {
+     "s": 1,
+     "text": "¡La Estrella! ¡Se enciende! Y la pantalla también: «Gracias por este 2026»."
+    },
+    {
+     "s": 2,
+     "text": "Y ahora dice: «¡Llega 2027!». Teresa… qué bonito."
+    },
+    {
+     "s": 0,
+     "text": "Anselmo, ¿estás bien?"
+    },
+    {
+     "s": 2,
+     "text": "Muy bien, Pura. Feliz Navidad. Y gracias por la silla en la mesa."
+    },
+    {
+     "s": 1,
+     "text": "¡Feliz Navidad a todos! Y dentro de una semana, otra vez aquí, para despedir el año."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué dice primero la pantalla?",
+     "options": [
+      "Feliz cumpleaños",
+      "Gracias por este 2026",
+      "Hola, vecinos de la calle"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice después?",
+     "options": [
+      "¡Llega 2027!",
+      "Silencio",
+      "Feliz día"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué da las gracias Anselmo?",
+     "options": [
+      "Por la silla en la mesa",
+      "Por el mate y la radio vieja",
+      "Por un regalo muy caro y bonito"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuándo vuelven a la plaza?",
+     "options": [
+      "Mañana por la tarde",
+      "El próximo mes de diciembre",
+      "Dentro de una semana"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo le dices adiós a 2026 en una frase?",
+     "model": "Adiós, 2026: gracias por mi trabajo nuevo."
+    },
+    {
+     "q": "¿Qué deseo tienes para tu familia en 2027?",
+     "model": "Salud y un viaje todos juntos."
+    },
+    {
+     "q": "¿A quién quieres agradecer algo de este año?",
+     "model": "A mi profesora de español."
+    }
+   ],
+   "gaps": "¡La [Estrella]! ¡Se [enciende]! Y la [pantalla] también: «[Gracias] por este 2026».",
+   "glossary": [
+    {
+     "word": "pantalla",
+     "meaning": "superficie donde ves imágenes o texto"
+    },
+    {
+     "word": "despedir",
+     "meaning": "decir adiós"
+    },
+    {
+     "word": "silla",
+     "meaning": "mueble para sentarse"
+    }
+   ]
+  }
+ ]
+}

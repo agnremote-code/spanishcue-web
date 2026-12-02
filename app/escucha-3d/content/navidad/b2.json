@@ -1,0 +1,2046 @@
+{
+ "game": "navidad",
+ "level": "B2",
+ "items": [
+  {
+   "id": "estrella",
+   "title": "La presidenta y su papel",
+   "place": "La plaza de la Estrella",
+   "context": "A las seis en punto, en la plaza vacía, Doña Pura despliega un papel larguísimo delante de su marido.",
+   "speakers": [
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Julián",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Te lo digo en serio, Julián: si este año la Estrella vuelve a quedarse apagada, dimito. Veintiocho años de presidenta son suficientes."
+    },
+    {
+     "s": 1,
+     "text": "No vas a dimitir, Pura. Lo dices cada diciembre y cada enero te presentas otra vez sin que nadie te lo pida."
+    },
+    {
+     "s": 0,
+     "text": "Porque nadie más quiere el cargo. Mira la lista: dieciocho tareas, y la más difícil no se puede comprar en ninguna tienda."
+    },
+    {
+     "s": 1,
+     "text": "Que nadie esté solo ni enfadado a medianoche. Eso dice la leyenda desde 1951. Pero las leyendas no organizan cenas; las organizan personas."
+    },
+    {
+     "s": 0,
+     "text": "Por eso he pensado que cada casa se encargue de una tarea. Si cada una cumple la suya, yo solo tengo que coordinar."
+    },
+    {
+     "s": 1,
+     "text": "¿Tú, solo coordinar? Me lo creeré cuando lo vea. Aunque, si quieres un consejo, empieza por preguntar por qué no se encendió el año pasado. Las respuestas no son las que tú crees."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué amenaza con hacer Pura?",
+     "options": [
+      "Dimitir",
+      "Cancelar la cena de la calle",
+      "Irse de vacaciones en enero"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pasa cada enero, según Julián?",
+     "options": [
+      "Nadie quiere ser presidente",
+      "Pura escribe una lista nueva de tareas",
+      "Pura se presenta otra vez"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué opina Julián de las leyendas?",
+     "options": [
+      "Que no sirven para nada",
+      "Que las cenas las organizan personas",
+      "Que son bonitas pero hoy nadie las cree de verdad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le aconseja Julián al final?",
+     "options": [
+      "Coordinar sin hacer nada",
+      "Averiguar qué falló el año pasado",
+      "Repartir las tareas"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Has amenazado alguna vez con dejar una responsabilidad que en el fondo te gustaba? ¿Qué pasó?",
+     "model": "Sí, con el grupo de teatro; al final me quedé porque echaba de menos los ensayos."
+    },
+    {
+     "q": "¿Qué tarea de una celebración no se puede comprar ni encargar?",
+     "model": "Hacer que la gente se sienta bienvenida; eso depende de cada uno."
+    },
+    {
+     "q": "¿Crees que es mejor coordinar a otros o hacer las cosas tú? Explica tu experiencia.",
+     "model": "Coordinar me cuesta, pero cuando lo hago bien todo sale mejor y yo me canso menos."
+    }
+   ],
+   "gaps": "Que nadie esté solo ni [enfadado] a medianoche. Eso dice la [leyenda] desde 1951. Pero las leyendas no [organizan] cenas; las organizan [personas].",
+   "glossary": [
+    {
+     "word": "dimito",
+     "meaning": "dejo mi cargo"
+    },
+    {
+     "word": "cargo",
+     "meaning": "puesto o responsabilidad"
+    },
+    {
+     "word": "coordinar",
+     "meaning": "organizar el trabajo de otros"
+    },
+    {
+     "word": "me lo creeré",
+     "meaning": "no lo creo todavía"
+    }
+   ]
+  },
+  {
+   "id": "turron",
+   "title": "Lo que vale un décimo",
+   "place": "Casa 2 · España",
+   "context": "Don Julián deja dos bolsas en la mesa de la cocina de la casa 2. Doña Pura cierra la puerta para que no oigan los vecinos.",
+   "speakers": [
+    {
+     "name": "Julián",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Julián, ¿cuánto turrón has comprado? Te dije que la tienda cerraba a las siete, no que la vaciaras."
+    },
+    {
+     "s": 0,
+     "text": "Una caja por casa, dieciséis. He gastado casi todo el premio de la pedrea. No me mires así: son cien euros que no esperábamos."
+    },
+    {
+     "s": 1,
+     "text": "No te miro por el dinero. Te miro porque esta mañana habíamos dicho que lo guardaríamos para alguien que trabajara esta noche."
+    },
+    {
+     "s": 0,
+     "text": "Es verdad. Lo olvidé con la emoción. Pero queda algo: veinte euros. Si cada vecino pone un poco, podemos llenar un sobre para Emilio."
+    },
+    {
+     "s": 1,
+     "text": "Eso me parece mejor que el turrón, la verdad. El turrón se acaba en diez minutos; un sobre en Nochebuena se recuerda años."
+    },
+    {
+     "s": 0,
+     "text": "¿Sabes por qué juego ese número desde 1975? Por ti. Y fíjate: cincuenta años después, por fin sirve para algo más que para soñar. Y ese algo es un sobre con nombre."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto dinero les queda?",
+     "options": [
+      "Veinte euros",
+      "Cien euros justos",
+      "Casi nada, solo unas monedas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué habían decidido por la mañana?",
+     "options": [
+      "Comprar turrón para todos",
+      "Guardar el dinero para un trabajador",
+      "No gastar nada hasta después de Reyes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué prefiere Pura el sobre?",
+     "options": [
+      "Porque es barato",
+      "Porque el turrón engorda",
+      "Porque se recuerda durante años"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué propone Julián para llenar el sobre?",
+     "options": [
+      "Devolver el turrón a la tienda",
+      "Ponerlo él solo",
+      "Que cada vecino ponga algo"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué gesto de Navidad que te hicieron recuerdas todavía después de muchos años?",
+     "model": "Una vecina me dejó una carta escrita a mano cuando me mudé."
+    },
+    {
+     "q": "¿Te dejas llevar por la emoción cuando compras regalos o lo planeas todo?",
+     "model": "Me dejo llevar y luego me arrepiento un poco del gasto."
+    },
+    {
+     "q": "Si un grupo de vecinos tuviera que hacer un regalo colectivo, ¿qué regalarías y a quién?",
+     "model": "Una cesta para el portero, con comida y una tarjeta firmada por todos."
+    }
+   ],
+   "gaps": "Eso me parece mejor que el turrón, la [verdad]. El turrón se [acaba] en diez minutos; un sobre en [Nochebuena] se [recuerda] años.",
+   "glossary": [
+    {
+     "word": "vaciar",
+     "meaning": "dejar sin nada"
+    },
+    {
+     "word": "pedrea",
+     "meaning": "premio pequeño de la lotería"
+    },
+    {
+     "word": "con la emoción",
+     "meaning": "por estar muy contento"
+    }
+   ]
+  },
+  {
+   "id": "posada",
+   "title": "Una puerta que no se abre",
+   "place": "Casa 4 · México",
+   "context": "Delante de la casa 4, diez niños con velas cantan sin mucha convicción. Lupita habla con Jorge a través de la puerta.",
+   "speakers": [
+    {
+     "name": "Jorge",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Lupita",
+     "country": "México",
+     "voice": "es-MX-DaliaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Jorge, abre. Llevan cantando un cuarto de hora y la mitad no sabe la letra. Les estás arruinando la última posada."
+    },
+    {
+     "s": 0,
+     "text": "Al contrario. Si abro a la primera, no entienden de qué va. María y José llamaron a muchas puertas antes de que alguien les dejara pasar."
+    },
+    {
+     "s": 1,
+     "text": "Eso lo entiendo, pero esto no es Puebla. Aquí hay niños que nunca han oído una letanía. Algunos ni siquiera son mexicanos."
+    },
+    {
+     "s": 0,
+     "text": "Precisamente por eso. Si solo les damos la piñata, piensan que la posada es una fiesta de dulces. Quiero que sientan lo que es esperar fuera."
+    },
+    {
+     "s": 1,
+     "text": "Con este frío lo están sintiendo de sobra. Mira, hagamos un trato: que cante toda la calle, no solo los niños. Si los adultos también se equivocan, abres."
+    },
+    {
+     "s": 0,
+     "text": "Trato hecho. Pero la piñata la rompen los pequeños primero. Siete picos, siete pecados. Eso también se lo explico yo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo llevan cantando?",
+     "options": [
+      "Más de una hora entera",
+      "Un cuarto de hora",
+      "Casi treinta minutos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué no abre Jorge a la primera?",
+     "options": [
+      "Quiere que entiendan lo que es esperar",
+      "Quiere asustar a los niños",
+      "No oye la letra porque la puerta es gruesa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué teme Jorge que piensen los niños?",
+     "options": [
+      "Que él es antipático",
+      "Que hace demasiado frío",
+      "Que la posada es solo una fiesta de dulces"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué trato le propone Lupita?",
+     "options": [
+      "Que cante toda la calle",
+      "Que abra la puerta ya",
+      "Que los niños rompan la piñata antes de cantar"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tradición de tu infancia entendiste mejor cuando te la explicaron con calma?",
+     "model": "La Semana Santa de mi pueblo; de niño solo veía procesiones."
+    },
+    {
+     "q": "¿Te parece bien hacer esperar a alguien para que valore algo? Pon un ejemplo.",
+     "model": "A veces sí; mi abuela nos hacía esperar el postre y nos sabía mejor."
+    },
+    {
+     "q": "¿Cómo explicarías una costumbre de tu país a un grupo de niños de otros países?",
+     "model": "Con un juego y una historia corta, sin dar demasiados datos."
+    }
+   ],
+   "gaps": "Si solo les damos la [piñata], piensan que la posada es una fiesta de [dulces]. Quiero que [sientan] lo que es [esperar] fuera.",
+   "glossary": [
+    {
+     "word": "letanía",
+     "meaning": "canción de preguntas y respuestas"
+    },
+    {
+     "word": "de sobra",
+     "meaning": "más que suficiente"
+    },
+    {
+     "word": "trato",
+     "meaning": "acuerdo entre dos personas"
+    },
+    {
+     "word": "pecados",
+     "meaning": "faltas contra la religión"
+    }
+   ]
+  },
+  {
+   "id": "novena",
+   "title": "Lo que tapa una mancha",
+   "place": "Casa 1 · Colombia",
+   "context": "Doña Rosalba deja un audio para su hermana mientras la masa descansa en la cocina de la casa 1.",
+   "speakers": [
+    {
+     "name": "Rosalba",
+     "country": "Colombia",
+     "voice": "es-CO-SalomeNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Gloria, soy yo otra vez. Ya sé que en Medellín es tarde, pero escúchame. Los buñuelos me siguen saliendo planos y la novena empieza en una hora."
+    },
+    {
+     "s": 0,
+     "text": "He mirado el cuaderno de la abuela con lupa. La mancha de café está justo donde pone la cantidad de queso. Se ve un dos, o un tres, o quizá un ocho."
+    },
+    {
+     "s": 0,
+     "text": "Tú siempre dices que la abuela cocinaba a ojo, que nunca medía nada. Pero si apuntó una cantidad, sería por algo, ¿no?"
+    },
+    {
+     "s": 0,
+     "text": "Una vecina me ha propuesto que hagamos tres tandas, con cantidades distintas, y que la calle vote cuál sabe más a la abuela. Me parece una locura, pero también me hace gracia."
+    },
+    {
+     "s": 0,
+     "text": "Lo que más me duele no es el queso. Es que cuando la abuela vivía, yo estaba más pendiente de rezar que de aprender. Y ahora la receta es lo único que me queda de esas tardes."
+    },
+    {
+     "s": 0,
+     "text": "Llámame cuando oigas esto, aunque sea a medianoche. Y si no te acuerdas, inventa algo con seguridad. Te voy a creer."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo empieza la novena?",
+     "options": [
+      "En una hora",
+      "A medianoche",
+      "Cuando llegue Gloria"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué número podría haber bajo la mancha?",
+     "options": [
+      "Un cinco o un seis",
+      "Un uno o un siete",
+      "Un dos o un tres o un ocho"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué ha propuesto una vecina?",
+     "options": [
+      "Comprar buñuelos en la tienda",
+      "Hacer tres tandas y votar",
+      "Rezar primero"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le duele de verdad a Rosalba?",
+     "options": [
+      "Que Gloria no conteste",
+      "No haber aprendido de su abuela",
+      "Perder el cuaderno"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué te habría gustado aprender de una persona mayor de tu familia cuando aún podías?",
+     "model": "A tejer, como mi abuela; siempre decía que tenía tiempo."
+    },
+    {
+     "q": "¿Cocinas midiendo todo o a ojo, como muchas abuelas?",
+     "model": "A ojo, y por eso nunca me sale igual dos veces."
+    },
+    {
+     "q": "¿Qué objeto con una marca o un defecto guardas precisamente por esa marca?",
+     "model": "Una taza con el asa pegada; me recuerda a mi primer piso."
+    }
+   ],
+   "gaps": "Lo que más me duele no es el [queso]. Es que cuando la abuela vivía, yo estaba más [pendiente] de rezar que de [aprender]. Y ahora la receta es lo único que me [queda] de esas tardes.",
+   "glossary": [
+    {
+     "word": "lupa",
+     "meaning": "cristal que hace las cosas más grandes"
+    },
+    {
+     "word": "a ojo",
+     "meaning": "sin medir"
+    },
+    {
+     "word": "tandas",
+     "meaning": "grupos que se hacen uno tras otro"
+    },
+    {
+     "word": "pendiente",
+     "meaning": "atento a algo"
+    }
+   ]
+  },
+  {
+   "id": "hallacas",
+   "title": "Una cadena de seis manos",
+   "place": "Casa 3 · Venezuela",
+   "context": "La cocina de la casa 3 está llena de vecinos con delantal. Desde una pantalla, Doña Nelly dirige la operación.",
+   "speakers": [
+    {
+     "name": "Andrés",
+     "country": "Venezuela",
+     "voice": "es-VE-SebastianNeural"
+    },
+    {
+     "name": "Nelly",
+     "country": "Venezuela",
+     "voice": "es-VE-PaolaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Andrés, ¿por qué la hoja de la señora de rojo está al revés? La parte brillante va por dentro, que si no, la masa se pega."
+    },
+    {
+     "s": 0,
+     "text": "Mamá, es Doña Pura. Tiene setenta y cuatro años y nunca ha hecho una hallaca. Déjala que aprenda."
+    },
+    {
+     "s": 1,
+     "text": "Pues que aprenda bien. Y el muchacho del cuatro, Wilfredo, que no ponga tanto guiso, que luego no cierra. Una cucharada, no tres."
+    },
+    {
+     "s": 0,
+     "text": "Mamá, en cuatro años aquí nunca había hecho hallacas con tanta gente. Normalmente las hago solo, viendo tus videos."
+    },
+    {
+     "s": 1,
+     "text": "Ya lo sé, mijo. Por eso estoy un poco mandona hoy. Cuando era joven, las hacíamos veinte mujeres en casa de tu abuela. Me alegra ver otra vez una cocina llena."
+    },
+    {
+     "s": 0,
+     "text": "Sesenta hallacas, seis vecinos y una jefa en Maracaibo. Si salen ricas, el mérito es tuyo. Si no, de Wilfredo. Y si sobran, nos las comemos mañana."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace mal Doña Pura?",
+     "options": [
+      "Amarra flojo",
+      "Pone la hoja al revés",
+      "Echa mucho guiso"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuánto guiso debe poner Wilfredo?",
+     "options": [
+      "Una cucharada",
+      "Tres cucharadas grandes",
+      "Lo que quiera"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo hace Andrés las hallacas normalmente?",
+     "options": [
+      "Él solo con los videos de su madre",
+      "Con sus compañeros",
+      "No las hace nunca"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué está mandona la madre?",
+     "options": [
+      "No le gusta Wilfredo",
+      "Está cansada después de trabajar",
+      "Le alegra ver tanta gente junta"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué receta has aprendido mirando videos de alguien de tu familia?",
+     "model": "La sopa de mi padre; me mandó un video desde el móvil."
+    },
+    {
+     "q": "¿Cómo reaccionas cuando alguien te corrige mientras cocinas?",
+     "model": "Me molesta un poco, pero suelo aprender algo."
+    },
+    {
+     "q": "¿Recuerdas una cocina llena de gente en tu infancia? ¿Qué se preparaba?",
+     "model": "Sí, la de mi tía en verano, cuando hacíamos mermelada."
+    }
+   ],
+   "gaps": "Cuando era joven, las hacíamos veinte [mujeres] en casa de tu [abuela]. Me [alegra] ver otra vez una cocina [llena].",
+   "glossary": [
+    {
+     "word": "al revés",
+     "meaning": "en la posición contraria"
+    },
+    {
+     "word": "mijo",
+     "meaning": "mi hijo, forma cariñosa"
+    },
+    {
+     "word": "mandona",
+     "meaning": "que da muchas órdenes"
+    },
+    {
+     "word": "mérito",
+     "meaning": "reconocimiento por algo bien hecho"
+    }
+   ]
+  },
+  {
+   "id": "paquetes",
+   "title": "Repartir a ciegas",
+   "place": "La entrada de la calle",
+   "context": "Dayana entra en la casa 6 con un carrito de cajas mojadas. Doña Marta la recibe junto a la estufa.",
+   "speakers": [
+    {
+     "name": "Dayana",
+     "country": "República Dominicana",
+     "voice": "es-DO-RamonaNeural"
+    },
+    {
+     "name": "Marta",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Doña Marta, perdone que entre así. La nieve ha borrado casi todas las etiquetas y me quedan treinta paquetes. Me han dicho que su estufa nunca se apaga."
+    },
+    {
+     "s": 1,
+     "text": "Nunca, mija. Ponlos aquí, en fila, con la etiqueta hacia el fuego. En media hora se verá algo, o eso espero."
+    },
+    {
+     "s": 0,
+     "text": "Mientras tanto, voy adivinando. Esta caja tintinea, debe de ser vajilla. Esta huele a pino. Y esta pesa tanto que parece llena de libros."
+    },
+    {
+     "s": 1,
+     "text": "La de los libros es para Nuria, seguro. Siempre pide libros para el niño. ¿Y esa pequeña con sellos de colores?"
+    },
+    {
+     "s": 0,
+     "text": "Viene de Quetzaltenango. El remitente está borrado, pero el destino se lee: casa 6."
+    },
+    {
+     "s": 1,
+     "text": "Ay, Dios. Es de mi hermana. Es el Niño Dios del nacimiento. Llevaba dos semanas esperándolo y ya creía que no llegaría a tiempo para medianoche. Mija, siéntate y toma un ponche."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué entra Dayana en casa de Marta?",
+     "options": [
+      "Para entregarle un paquete",
+      "Para secar las etiquetas",
+      "Para calentarse las manos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué cree Dayana que hay en la caja que tintinea?",
+     "options": [
+      "Vajilla",
+      "Juguetes de madera para Leo",
+      "Botellas de vino"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Para quién cree Marta que son los libros?",
+     "options": [
+      "Para Kevin, su nieto de Los Ángeles",
+      "Para la escuela",
+      "Para Nuria"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué lleva el paquete pequeño?",
+     "options": [
+      "Unos tamales de su hermana",
+      "El Niño Dios del nacimiento",
+      "Una carta de su hermana"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuál ha sido el paquete más esperado de tu vida?",
+     "model": "Mi primer pasaporte, antes de un viaje importante."
+    },
+    {
+     "q": "¿Qué harías si te llegara un paquete sin remitente en Nochebuena?",
+     "model": "Lo abriría con curiosidad, pero antes preguntaría a los vecinos."
+    },
+    {
+     "q": "¿Qué repartidores o comercios de tu barrio no paran en diciembre, y cómo los ayudarías?",
+     "model": "Los de la panadería; les llevaría un café a media tarde."
+    }
+   ],
+   "gaps": "Mientras tanto, voy [adivinando]. Esta caja [tintinea], debe de ser [vajilla]. Esta huele a [pino].",
+   "glossary": [
+    {
+     "word": "tintinea",
+     "meaning": "hace un sonido como de cristal"
+    },
+    {
+     "word": "vajilla",
+     "meaning": "platos, vasos y tazas"
+    },
+    {
+     "word": "remitente",
+     "meaning": "persona que envía algo"
+    },
+    {
+     "word": "mija",
+     "meaning": "mi hija, forma cariñosa"
+    }
+   ]
+  },
+  {
+   "id": "parranda",
+   "title": "Un asalto muy bajito",
+   "place": "Casa 5 · Puerto Rico",
+   "context": "En la acera del verano, Wilfredo reúne a cinco vecinos. Doña Pura llega con dudas.",
+   "speakers": [
+    {
+     "name": "Wilfredo",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Wilfredo, no estoy segura. El año pasado Anselmo llamó a la policía por el ruido de un petardo. Imagínate si le cantamos en la puerta."
+    },
+    {
+     "s": 0,
+     "text": "Por eso cambiamos el plan, Doña Pura. Nada de panderos. El cuatro afinado, dos maracas y voces suaves. Un aguinaldo lento, como una canción de cuna."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si se enfada? La leyenda dice que la Estrella no se enciende si alguien está enfadado."
+    },
+    {
+     "s": 0,
+     "text": "También dice que no se enciende si alguien está solo. Entre un hombre solo y un hombre un poco molesto, prefiero el molesto. Al menos está acompañado."
+    },
+    {
+     "s": 1,
+     "text": "Visto así… Pero no le asaltes a él primero. Empieza por mi casa, así los vecinos ven que es algo tranquilo."
+    },
+    {
+     "s": 0,
+     "text": "Me parece bien. Primero la presidenta, luego Anselmo. Y si no abre, dejamos una botella de coquito en su puerta y una nota. En Puerto Rico, una parranda que no entra también cuenta."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hizo Anselmo el año pasado?",
+     "options": [
+      "Llamó a la policía",
+      "Se fue de la calle en Navidad",
+      "Cantó con el coro"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué instrumentos van a usar?",
+     "options": [
+      "El cuatro y dos maracas",
+      "Panderos y tambores",
+      "Guitarras y una trompeta"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué prefiere Wilfredo?",
+     "options": [
+      "Que nadie se enfade",
+      "Un hombre molesto pero acompañado",
+      "Cantar fuerte para que salga"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué quiere Pura que empiecen por su casa?",
+     "options": [
+      "Porque tiene coquito",
+      "Para salir la primera en las fotos",
+      "Para que vean que es tranquilo"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué riesgo aceptarías por sacar a alguien de su soledad?",
+     "model": "Que me diga que no; prefiero eso a no intentarlo."
+    },
+    {
+     "q": "¿Has participado en una serenata o una visita sorpresa? Cuéntalo.",
+     "model": "Sí, a una amiga que cumplía treinta; lloró de risa."
+    },
+    {
+     "q": "¿Qué dejarías en la puerta de un vecino que no quiere abrir?",
+     "model": "Una nota amable y algo de comida casera."
+    }
+   ],
+   "gaps": "Entre un hombre [solo] y un hombre un poco [molesto], [prefiero] el molesto. Al menos está [acompañado].",
+   "glossary": [
+    {
+     "word": "afinado",
+     "meaning": "con las notas correctas"
+    },
+    {
+     "word": "canción de cuna",
+     "meaning": "canción para dormir a un niño pequeño"
+    },
+    {
+     "word": "visto así",
+     "meaning": "pensándolo de esa manera"
+    },
+    {
+     "word": "parranda",
+     "meaning": "visita con música de casa en casa"
+    }
+   ]
+  },
+  {
+   "id": "solo",
+   "title": "La caja cerrada",
+   "place": "Casa 7 · Uruguay",
+   "context": "En la casa 7 hay una sola lámpara encendida. Don Anselmo le habla a la persona que ha entrado, mientras ceba un mate.",
+   "speakers": [
+    {
+     "name": "Anselmo",
+     "country": "Uruguay",
+     "voice": "es-UY-MateoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Siéntate, siéntate. No hace falta que me convenzas. Ya me han convencido tres vecinos y una perra. Lola lleva toda la tarde llorando en la puerta."
+    },
+    {
+     "s": 0,
+     "text": "Lo que pasa es que la mesa larga me da miedo. No los vecinos; la mesa. Teresa y yo cenamos juntos cuarenta y nueve Nochebuenas, y en todas ella se sentaba a mi izquierda."
+    },
+    {
+     "s": 0,
+     "text": "Esa caja de ahí son sus adornos de Navidad. Bolas azules que compramos en Montevideo cuando nos casamos, en el setenta. Nadie la ha abierto desde que ella murió."
+    },
+    {
+     "s": 0,
+     "text": "A lo mejor, si la abro, me hace bien. O a lo mejor me derrumbo delante de todos. No lo sé. Por eso no salgo."
+    },
+    {
+     "s": 0,
+     "text": "Te propongo algo: tú abres la caja conmigo, aquí, sin público. Si aguanto, llevamos una bola azul a la mesa larga y la colgamos. Y yo voy, solo un ratito."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién lleva toda la tarde llorando en la puerta?",
+     "options": [
+      "Lola",
+      "Una vecina",
+      "Teresa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le da miedo a Anselmo?",
+     "options": [
+      "Los vecinos de la calle",
+      "Los fuegos artificiales de medianoche",
+      "La mesa larga"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde se sentaba Teresa?",
+     "options": [
+      "Justo enfrente de él",
+      "A su izquierda",
+      "En la punta de la mesa larga"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué propone Anselmo?",
+     "options": [
+      "Llevar la caja entera a la mesa larga",
+      "No salir de casa",
+      "Abrir la caja sin público"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto de una persona querida te costaría mucho abrir o tocar?",
+     "model": "Las cartas de mi padre; todavía no las he leído."
+    },
+    {
+     "q": "¿Prefieres enfrentarte a un recuerdo triste solo o acompañado? ¿Por qué?",
+     "model": "Acompañado, porque así no me pierdo en los recuerdos."
+    },
+    {
+     "q": "¿Qué pequeño gesto ayuda a alguien a volver a una celebración después de una pérdida?",
+     "model": "Guardarle su sitio de siempre y no hacerle preguntas."
+    }
+   ],
+   "gaps": "A lo mejor, si la abro, me hace [bien]. O a lo mejor me [derrumbo] delante de todos. No lo [sé]. Por eso no [salgo].",
+   "glossary": [
+    {
+     "word": "convenzas",
+     "meaning": "intentes cambiar mi opinión"
+    },
+    {
+     "word": "me derrumbo",
+     "meaning": "me pongo muy triste de golpe"
+    },
+    {
+     "word": "aguanto",
+     "meaning": "resisto"
+    },
+    {
+     "word": "sin público",
+     "meaning": "sin nadie mirando"
+    }
+   ]
+  },
+  {
+   "id": "reyes",
+   "title": "La teoría de Leo",
+   "place": "Casa 8 · España y Argentina",
+   "context": "En el pasillo de la casa 8, Facundo y Nuria hablan en voz baja. Desde la cocina llega el ruido de unos lápices de colores.",
+   "speakers": [
+    {
+     "name": "Facundo",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Nuria, Leo me acaba de explicar su teoría. Dice que los regalos no los traen ni Papá Noel ni los Reyes. Dice que los trae la abuela."
+    },
+    {
+     "s": 1,
+     "text": "¿La abuela? ¿Cuál de las dos?"
+    },
+    {
+     "s": 0,
+     "text": "Las dos. Dice que la abuela de Rosario manda los de Papá Noel y la de Valencia los de los Reyes. Y que por eso llegan en fechas distintas."
+    },
+    {
+     "s": 1,
+     "text": "Pues no está tan equivocado. Mi madre compra la mitad de sus regalos cada año. Pero no quiero que deje de creer tan pronto. Solo tiene seis años."
+    },
+    {
+     "s": 0,
+     "text": "Yo creo que le estamos dando demasiadas vueltas. Que escriba dos cartas: una para Papá Noel, otra para los Reyes. Y que diga lo que quiera en cada una."
+    },
+    {
+     "s": 1,
+     "text": "De acuerdo. Pero si en la carta de los Reyes pone «querida abuela», no lo corrijo. A lo mejor tiene razón él y los tontos somos nosotros."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién trae los regalos según Leo?",
+     "options": [
+      "Las abuelas",
+      "Papá Noel y los Reyes",
+      "Sus padres y sus tíos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué llegan en fechas distintas, según Leo?",
+     "options": [
+      "Porque viven lejos",
+      "Cada abuela manda los suyos",
+      "Porque los Reyes vienen en camello"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le preocupa a Nuria?",
+     "options": [
+      "Que no haya dinero",
+      "Que Leo llore cuando sepa la verdad",
+      "Que Leo deje de creer tan pronto"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hará Nuria si Leo escribe «querida abuela»?",
+     "options": [
+      "No lo corregirá",
+      "Le explicará la verdad",
+      "Se lo dirá a su madre por teléfono"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué teoría tenías de niño sobre algo que los adultos te escondían?",
+     "model": "Pensaba que el ratón de los dientes era mi tía."
+    },
+    {
+     "q": "¿Crees que los adultos dan demasiadas vueltas a las tradiciones de los niños?",
+     "model": "Sí; los niños se adaptan a casi todo si hay cariño."
+    },
+    {
+     "q": "¿Qué tradición de tu pareja o de tus amigos has adoptado como tuya?",
+     "model": "Cenar sopa de pescado en Nochebuena, como en casa de mi pareja."
+    }
+   ],
+   "gaps": "Pues no está tan [equivocado]. Mi madre [compra] la mitad de sus regalos cada año. Pero no quiero que deje de [creer] tan pronto. Solo tiene seis [años].",
+   "glossary": [
+    {
+     "word": "teoría",
+     "meaning": "explicación de algo"
+    },
+    {
+     "word": "dando demasiadas vueltas",
+     "meaning": "pensando demasiado en algo"
+    },
+    {
+     "word": "corrijo",
+     "meaning": "digo que algo está mal"
+    }
+   ]
+  },
+  {
+   "id": "nacimiento",
+   "title": "Quién pone al Niño",
+   "place": "Casa 6 · Guatemala",
+   "context": "Doña Marta termina una alfombra de colores en el suelo de la casa 6 y habla con la visita sin levantar la vista.",
+   "speakers": [
+    {
+     "name": "Marta",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ya ha llegado el Niño Dios, gracias a Dios y a esa muchacha del correo. Ahora falta lo más difícil: decidir quién lo pone a medianoche."
+    },
+    {
+     "s": 0,
+     "text": "En mi familia siempre lo ha puesto el más pequeño. Primero fui yo, luego mis hijos, luego Kevin, mi nieto. Pero Kevin tiene doce años y vive en Los Ángeles."
+    },
+    {
+     "s": 0,
+     "text": "Ayer me escribió: «Abuela, ya soy mayor para eso». Me dolió un poco, no te voy a mentir. Aunque luego añadió: «Pero quiero verlo por video»."
+    },
+    {
+     "s": 0,
+     "text": "He pensado en Leo, el niño de la casa 8. Tiene seis años y es el más pequeño de la calle. Si sus papás están de acuerdo, claro, porque ellos tienen sus propias costumbres."
+    },
+    {
+     "s": 0,
+     "text": "Así la tradición no se rompe, solo cambia de casa. Kevin mira desde allá, Leo pone al Niño aquí, y yo lloro en medio, como siempre."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién trajo al Niño Dios?",
+     "options": [
+      "La muchacha del correo",
+      "Su hermana en persona",
+      "Kevin desde Los Ángeles"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le escribió Kevin ayer?",
+     "options": [
+      "Que viene en avión mañana",
+      "Que ya es mayor para eso",
+      "Que no puede"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué condición pone Marta para que Leo ponga al Niño?",
+     "options": [
+      "Que sepa rezar",
+      "Que lo vea Kevin",
+      "Que sus papás estén de acuerdo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hará Marta mientras tanto?",
+     "options": [
+      "Cocinar tamales",
+      "Grabar a Leo con su teléfono para Kevin",
+      "Llorar en medio"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tradición familiar ha cambiado de manos o de casa en los últimos años?",
+     "model": "La comida de Navidad; ahora la hace mi hermana y no mi madre."
+    },
+    {
+     "q": "¿Qué le dirías a un nieto adolescente que ya no quiere participar en una costumbre familiar?",
+     "model": "Que puede participar a su manera, sin sentirse infantil."
+    },
+    {
+     "q": "¿Qué tarea te tocaba por ser el más pequeño o el más mayor de tu familia?",
+     "model": "Por ser la mayor, siempre cuidaba a mis primos."
+    }
+   ],
+   "gaps": "Así la tradición no se [rompe], solo cambia de [casa]. Kevin mira desde [allá], Leo pone al Niño aquí, y yo [lloro] en medio, como siempre.",
+   "glossary": [
+    {
+     "word": "muchacha",
+     "meaning": "chica joven"
+    },
+    {
+     "word": "me dolió",
+     "meaning": "me hizo daño, me puso triste"
+    },
+    {
+     "word": "allá",
+     "meaning": "allí, lejos"
+    },
+    {
+     "word": "costumbres",
+     "meaning": "tradiciones"
+    }
+   ]
+  },
+  {
+   "id": "pan",
+   "title": "Del desastre al budín",
+   "place": "Casa 9 · Chile",
+   "context": "Las ventanas de la casa 9 están abiertas de par en par. Catalina mira el horno con los brazos cruzados.",
+   "speakers": [
+    {
+     "name": "Catalina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Lorenzo",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Lorenzo, no te rías. Es el pan de pascua de mi mamá. Lo hago cada año desde que me fui de Chile, y este año lo he quemado por mirar el teléfono."
+    },
+    {
+     "s": 1,
+     "text": "No me río. Bueno, un poco. Pero mira: la parte de arriba está negra, el resto está perfecto. Se puede salvar."
+    },
+    {
+     "s": 0,
+     "text": "¿Salvar cómo? En la mesa larga va a haber turrón español, buñuelos colombianos, hallacas venezolanas. No voy a aparecer con un pan carbonizado."
+    },
+    {
+     "s": 1,
+     "text": "Hacemos un budín. Quitas lo quemado, lo desmenuzas, le echas leche, huevos y un chorrito de cola de mono. Mi abuela lo hacía cuando sobraba pan dulce en enero."
+    },
+    {
+     "s": 0,
+     "text": "¿Con cola de mono? Eso es casi un delito en mi familia."
+    },
+    {
+     "s": 1,
+     "text": "Los mejores platos empezaron siendo un error, Cata. Además, si a alguien no le gusta, le decimos que es una receta antigua de Valparaíso y nadie se atreverá a criticarla."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué se quemó el pan?",
+     "options": [
+      "Ella miraba el teléfono",
+      "El horno está roto",
+      "Lorenzo la distrajo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo está el pan por dentro?",
+     "options": [
+      "Perfecto",
+      "Un poco crudo",
+      "Quemado del todo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué ingrediente sorprende a Catalina?",
+     "options": [
+      "Los huevos frescos",
+      "La cola de mono",
+      "La leche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dirán si a alguien no le gusta?",
+     "options": [
+      "Que lo hizo Lorenzo",
+      "Que es una receta antigua de Valparaíso",
+      "Que es un error de la cocinera"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué error en la cocina se convirtió en una de tus recetas favoritas?",
+     "model": "Unas galletas demasiado finas que ahora hago a propósito."
+    },
+    {
+     "q": "¿Qué plato llevarías a una cena donde cada casa representa un país?",
+     "model": "Una tortilla de patatas, porque gusta a casi todo el mundo."
+    },
+    {
+     "q": "¿Te cuesta enseñar algo que te ha salido mal? ¿Por qué?",
+     "model": "Sí, porque me preocupa lo que piensen los demás."
+    }
+   ],
+   "gaps": "Quitas lo [quemado], lo desmenuzas, le echas leche, [huevos] y un [chorrito] de cola de mono. Mi abuela lo hacía cuando [sobraba] pan dulce en enero.",
+   "glossary": [
+    {
+     "word": "carbonizado",
+     "meaning": "quemado hasta ponerse negro"
+    },
+    {
+     "word": "desmenuzas",
+     "meaning": "rompes en trozos pequeños"
+    },
+    {
+     "word": "chorrito",
+     "meaning": "pequeña cantidad de un líquido"
+    },
+    {
+     "word": "delito",
+     "meaning": "algo prohibido por la ley"
+    }
+   ]
+  },
+  {
+   "id": "chocolatada",
+   "title": "Una olla en la acera equivocada",
+   "place": "Casa 11 · Perú",
+   "context": "Delante de la casa 11, Doña Camila mira cuarenta tazas vacías. Doña Pura se acerca desde la raya del medio.",
+   "speakers": [
+    {
+     "name": "Camila",
+     "country": "Perú",
+     "voice": "es-PE-CamilaNeural"
+    },
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Pura, en Lima la chocolatada es sagrada. Los vecinos se juntan, los niños hacen cola, cada uno recibe su taza y su trozo de panetón. Aquí no ha venido ni uno."
+    },
+    {
+     "s": 1,
+     "text": "No es culpa tuya, Camila. Es que tu casa está en el lado del verano. Con veintiocho grados, los niños prefieren la piscina de Elena."
+    },
+    {
+     "s": 0,
+     "text": "Ya lo sé. En Lima también hace calor en diciembre y nadie deja de tomar chocolate. Pero estos niños no tienen esa costumbre."
+    },
+    {
+     "s": 1,
+     "text": "Entonces llevemos la costumbre adonde haga falta. Al otro lado de la raya está nevando y los niños de la posada llevan una hora congelándose."
+    },
+    {
+     "s": 0,
+     "text": "¿Cruzar con la olla? Pesa como un muerto."
+    },
+    {
+     "s": 1,
+     "text": "La llevamos entre las dos. Y las tazas que sobren, para la gente que trabaja esta noche: Dayana, Emilio y los del hospital de la esquina. Nadie se queda sin su taza esta noche."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué recibe cada niño en la chocolatada de Lima?",
+     "options": [
+      "Un regalo de la parroquia",
+      "Un dulce y una vela para la procesión",
+      "Una taza y un trozo de panetón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué no han venido los niños?",
+     "options": [
+      "Están en la escuela",
+      "No les gusta el chocolate caliente",
+      "Prefieren la piscina"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué dice Camila del calor en Lima?",
+     "options": [
+      "Que no hace calor",
+      "Que la chocolatada se hace en julio",
+      "Que nadie deja de tomar chocolate"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para quién son las tazas que sobren?",
+     "options": [
+      "Para la gente que trabaja",
+      "Para Elena y su familia",
+      "Para los niños del verano"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué costumbre de tu país no tiene sentido en otro clima, pero la mantienes igual?",
+     "model": "Comer sopa caliente en Navidad aunque estemos en la playa."
+    },
+    {
+     "q": "¿Qué haces cuando algo que preparaste con cariño no le interesa a nadie?",
+     "model": "Me siento mal un rato y luego busco a quién le puede servir."
+    },
+    {
+     "q": "¿Qué profesión trabaja en tu ciudad mientras los demás celebran?",
+     "model": "Los médicos de urgencias y los conductores de autobús."
+    }
+   ],
+   "gaps": "Entonces llevemos la [costumbre] adonde haga [falta]. Al otro lado de la raya está [nevando] y los niños de la posada llevan una hora [congelándose].",
+   "glossary": [
+    {
+     "word": "sagrada",
+     "meaning": "muy importante, que se respeta"
+    },
+    {
+     "word": "hacen cola",
+     "meaning": "esperan en fila"
+    },
+    {
+     "word": "pesa como un muerto",
+     "meaning": "pesa muchísimo"
+    }
+   ]
+  },
+  {
+   "id": "nino",
+   "title": "Lo que Santi sabe",
+   "place": "Casa 13 · Costa Rica",
+   "context": "En la escalera de la casa 13, Santi, de nueve años, le habla a María muy serio.",
+   "speakers": [
+    {
+     "name": "Santi",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    },
+    {
+     "name": "María",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mamá, tengo que decirte algo y no quiero que te pongas triste. Sé que el Niño Dios no trae los regalos. Los vi en tu armario en agosto, cuando buscaba mi mochila del colegio."
+    },
+    {
+     "s": 1,
+     "text": "¿En agosto? Santi, ¿y te has callado cuatro meses?"
+    },
+    {
+     "s": 0,
+     "text": "Es que me dio pena. Tú preparas todo con tanta ilusión: el pesebre, la carta, el pasito que pones en la ventana. No quería que se acabara."
+    },
+    {
+     "s": 1,
+     "text": "Ay, mi amor. No se acaba. Solo cambia. Ahora tú sabes un secreto que los pequeños no saben."
+    },
+    {
+     "s": 0,
+     "text": "Por eso te quería proponer algo. Leo duerme hoy en casa y todavía cree. Yo puedo poner sus regalos debajo del árbol sin que me vea. Sería como un trabajo."
+    },
+    {
+     "s": 1,
+     "text": "Un trabajo de mucha responsabilidad. Acepto. Y otra cosa: mañana, cuando abras los tuyos, haz como que te sorprendes. A mí también me hace ilusión."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde vio Santi los regalos?",
+     "options": [
+      "Debajo de su cama",
+      "En el armario de su mamá",
+      "En el maletero del coche viejo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué se calló Santi?",
+     "options": [
+      "Tenía miedo de un castigo",
+      "Se le olvidó por completo",
+      "No quería que se acabara la ilusión"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le propone Santi a su madre?",
+     "options": [
+      "Contarle la verdad a Leo",
+      "Dormir en otra casa",
+      "Poner los regalos de Leo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pide María al final?",
+     "options": [
+      "Que no se lo diga a nadie más en la calle",
+      "Que se acueste",
+      "Que finja sorpresa mañana"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A qué edad descubriste un secreto de la infancia y cómo te sentiste?",
+     "model": "A los ocho; me hice mayor de golpe y me puse un poco triste."
+    },
+    {
+     "q": "¿Qué responsabilidad pequeña le darías a un niño que acaba de descubrir la verdad?",
+     "model": "Ayudar a preparar la sorpresa para los más pequeños."
+    },
+    {
+     "q": "¿Has fingido sorpresa alguna vez para no decepcionar a alguien? ¿Cuándo?",
+     "model": "Sí, en una fiesta de cumpleaños que ya sabía que iba a pasar."
+    }
+   ],
+   "gaps": "Tú preparas todo con tanta [ilusión]: el pesebre, la [carta], el pasito que pones en la [ventana]. No quería que se [acabara].",
+   "glossary": [
+    {
+     "word": "me dio pena",
+     "meaning": "me puso un poco triste"
+    },
+    {
+     "word": "pesebre",
+     "meaning": "nacimiento, belén"
+    },
+    {
+     "word": "pasito",
+     "meaning": "en Costa Rica, figura pequeña del Niño"
+    },
+    {
+     "word": "haz como que",
+     "meaning": "finge que"
+    }
+   ]
+  },
+  {
+   "id": "pelea",
+   "title": "Marzo en la parrilla",
+   "place": "Casa 15 · Argentina",
+   "context": "La piscina de la casa 15 brilla bajo las luces. Elena enciende la parrilla y Facundo se acerca despacio.",
+   "speakers": [
+    {
+     "name": "Elena",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Facundo",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Si vienes a ayudar, el carbón está ahí. Si vienes a explicarte, no es el momento: mamá nos está mirando."
+    },
+    {
+     "s": 1,
+     "text": "Mamá nos mira desde marzo, Elena. Desde que estuvo una semana en el hospital y yo estaba en Lisboa en un congreso."
+    },
+    {
+     "s": 0,
+     "text": "No es Lisboa lo que me molesta. Es que me llamaste el jueves, cuando ya le habían dado el alta, y lo primero que preguntaste fue si podías hablar con ella. Ni una palabra para mí."
+    },
+    {
+     "s": 1,
+     "text": "Lo sé. Lo he pensado mucho. Creo que me daba vergüenza. Si te preguntaba cómo estabas, tenía que escuchar que lo habías hecho todo sola."
+    },
+    {
+     "s": 0,
+     "text": "Pues lo hice todo sola. Siete noches en una silla de plástico."
+    },
+    {
+     "s": 1,
+     "text": "Te lo pregunto ahora, nueve meses tarde: ¿cómo estás? Y déjame encender el fuego. Tú siempre pones demasiado papel y se apaga. Eso no ha cambiado desde que éramos niños."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué estaba haciendo Facundo en marzo?",
+     "options": [
+      "Estaba de vacaciones",
+      "Estaba en un congreso",
+      "Estaba en el hospital"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le molesta de verdad a Elena?",
+     "options": [
+      "Que él no preguntó por ella",
+      "Que él estaba en Lisboa",
+      "Que mandó flores en lugar de venir"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué no preguntó Facundo, según él?",
+     "options": [
+      "No tenía tiempo para llamar",
+      "Pensaba que Elena estaba enfadada con él",
+      "Le daba vergüenza"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué critica Facundo de Elena al final?",
+     "options": [
+      "Pone demasiado papel",
+      "Cocina mal la carne",
+      "Habla mucho"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué conversación difícil has dejado pendiente demasiado tiempo?",
+     "model": "Una con mi hermano sobre la casa de nuestros padres."
+    },
+    {
+     "q": "¿Por qué crees que a veces evitamos preguntar cómo está alguien?",
+     "model": "Porque tenemos miedo de lo que nos va a contar."
+    },
+    {
+     "q": "¿Qué tarea compartida puede ayudar a dos personas a hacer las paces?",
+     "model": "Cocinar juntas, porque las manos están ocupadas y es más fácil hablar."
+    }
+   ],
+   "gaps": "Lo sé. Lo he [pensado] mucho. Creo que me daba [vergüenza]. Si te preguntaba cómo estabas, tenía que [escuchar] que lo habías hecho todo [sola].",
+   "glossary": [
+    {
+     "word": "carbón",
+     "meaning": "material negro para hacer fuego"
+    },
+    {
+     "word": "congreso",
+     "meaning": "reunión grande de profesionales"
+    },
+    {
+     "word": "dado el alta",
+     "meaning": "permitido salir del hospital"
+    },
+    {
+     "word": "vergüenza",
+     "meaning": "sentimiento de incomodidad por algo que hiciste"
+    }
+   ]
+  },
+  {
+   "id": "villancico",
+   "title": "Un coro de doce acentos",
+   "place": "El atrio del coro",
+   "context": "En el atrio del coro, Karla ordena partituras. Don Emilio se detiene con la escoba para escuchar.",
+   "speakers": [
+    {
+     "name": "Karla",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Don Emilio, ¿usted canta? Necesito una voz grave. Tengo once personas y doce versiones distintas de «Los peces en el río»."
+    },
+    {
+     "s": 1,
+     "text": "¿Doce versiones de un villancico? Pues yo me sé la dominicana, que no se parece a ninguna."
+    },
+    {
+     "s": 0,
+     "text": "Ese es el problema. Los españoles dicen «beben y beben», los mexicanos lo cantan más lento, y yo, que soy hondureña, me sé otra melodía. Cuando cantamos juntos, parece una discusión."
+    },
+    {
+     "s": 1,
+     "text": "Pues que sea una discusión bonita. En mi barrio, en Santo Domingo, cada casa cantaba a su manera y nadie se quejaba."
+    },
+    {
+     "s": 0,
+     "text": "Había pensado que cada voz enseñara un villancico de su infancia, uno corto, y luego cantáramos juntos solo el estribillo de «Los peces». Así nadie impone su versión."
+    },
+    {
+     "s": 1,
+     "text": "Me parece justo. Yo enseño uno de los míos, pero cuando termine el turno. A las once y media tengo que barrer la avenida."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué necesita Karla?",
+     "options": [
+      "Más partituras",
+      "Un instrumento de cuerda para el coro",
+      "Una voz grave"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿A qué se parece el coro cuando cantan juntos?",
+     "options": [
+      "A una discusión",
+      "A una fiesta de cumpleaños con niños",
+      "A un concierto de rock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo cantaban en el barrio de Emilio?",
+     "options": [
+      "Todos igual",
+      "Cada casa a su manera",
+      "Solo en la iglesia del barrio"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere evitar Karla?",
+     "options": [
+      "Que el coro llegue tarde",
+      "Cantar en inglés",
+      "Que alguien imponga su versión"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué canción conoces que tiene versiones muy distintas según el país?",
+     "model": "«Cumpleaños feliz», que en cada país tiene otra letra."
+    },
+    {
+     "q": "¿Cómo se pone de acuerdo un grupo cuando cada persona hace algo a su manera?",
+     "model": "Buscando una parte común y dejando libertad en el resto."
+    },
+    {
+     "q": "¿Qué villancico de tu infancia enseñarías a un coro de gente de muchos países?",
+     "model": "Uno catalán muy corto que cantábamos en el colegio."
+    }
+   ],
+   "gaps": "Había pensado que cada voz [enseñara] un villancico de su infancia, uno corto, y luego [cantáramos] juntos solo el [estribillo] de «Los peces». Así nadie [impone] su versión.",
+   "glossary": [
+    {
+     "word": "grave",
+     "meaning": "baja, profunda (una voz)"
+    },
+    {
+     "word": "melodía",
+     "meaning": "la música de una canción"
+    },
+    {
+     "word": "impone",
+     "meaning": "obliga a aceptar"
+    },
+    {
+     "word": "estribillo",
+     "meaning": "parte de la canción que se repite"
+    }
+   ]
+  },
+  {
+   "id": "aguinaldo",
+   "title": "Tres regalos en una noche",
+   "place": "La raya del medio",
+   "context": "En la mesa larga, junto a la raya del medio, Wilfredo sirve un plato y le hace sitio a Don Emilio.",
+   "speakers": [
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    },
+    {
+     "name": "Wilfredo",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Siéntese, Don Emilio. Veinte años limpiando esta calle y nunca le hemos visto sentado. Esto es su aguinaldo."
+    },
+    {
+     "s": 0,
+     "text": "En la República Dominicana, el aguinaldo es el sueldo extra de diciembre. Lo esperamos todo el año para comprar la cena y los zapatos de los niños."
+    },
+    {
+     "s": 1,
+     "text": "En Puerto Rico también es una canción. Y en otros sitios, un regalito para el cartero o el portero. La misma palabra para tres cosas."
+    },
+    {
+     "s": 0,
+     "text": "Pues esta noche me han dado las tres. Don Julián me dio un sobre que han llenado entre todos, usted me canta, y Doña Pura me trajo esta silla."
+    },
+    {
+     "s": 1,
+     "text": "La silla es lo más importante. Dinero da cualquier empresa. Una silla en la mesa de los vecinos, no."
+    },
+    {
+     "s": 0,
+     "text": "Tiene razón. Me quedo hasta las once y media, que luego tengo turno. Pero cánteme algo antes de que me vaya. Y que sea alegre, que esta calle ya ha llorado bastante."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Para qué usa Emilio el aguinaldo?",
+     "options": [
+      "Para viajar a ver a su familia",
+      "Para la cena y los zapatos de los niños",
+      "Para ahorrar y pagar sus deudas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tres cosas significa aguinaldo?",
+     "options": [
+      "Dinero, comida y bebida",
+      "Sueldo extra, canción y regalito",
+      "Un dulce típico"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué es lo más importante para Wilfredo?",
+     "options": [
+      "La silla",
+      "El sobre con el dinero",
+      "La canción de Puerto Rico"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué tipo de canción pide Emilio?",
+     "options": [
+      "Una alegre",
+      "Una triste",
+      "Un villancico de su país que se sabe"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué palabra de tu idioma significa cosas muy distintas según la región?",
+     "model": "En inglés británico y americano, «pants» no es lo mismo."
+    },
+    {
+     "q": "¿Qué vale más para ti: un regalo en dinero o un gesto como una invitación?",
+     "model": "Un gesto, porque el dinero se olvida y la invitación no."
+    },
+    {
+     "q": "¿Qué persona de tu entorno merecería un sitio en tu mesa esta Navidad?",
+     "model": "La señora que limpia mi oficina, que siempre me pregunta por mi madre."
+    }
+   ],
+   "gaps": "La silla es lo más [importante]. Dinero da cualquier [empresa]. Una silla en la mesa de los [vecinos], [no].",
+   "glossary": [
+    {
+     "word": "sueldo",
+     "meaning": "dinero que recibes por trabajar"
+    },
+    {
+     "word": "regalito",
+     "meaning": "regalo pequeño"
+    },
+    {
+     "word": "turno",
+     "meaning": "horario de trabajo"
+    },
+    {
+     "word": "portero",
+     "meaning": "persona que cuida la entrada de un edificio"
+    }
+   ]
+  },
+  {
+   "id": "fuegos",
+   "title": "La otra mitad de las cajas",
+   "place": "El fondo del verano",
+   "context": "Al fondo de la acera del verano, Catalina encuentra a Lorenzo sentado sobre una montaña de cajas.",
+   "speakers": [
+    {
+     "name": "Catalina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Lorenzo",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Lorenzo, ¿todo esto son fuegos artificiales? Esto parece Valparaíso en Año Nuevo."
+    },
+    {
+     "s": 1,
+     "text": "Me dejé llevar. Facundo me dijo que en Argentina los tiran a medianoche del veinticuatro, y yo pensé: ¿por qué no? Ahora no sé qué hacer con tantos."
+    },
+    {
+     "s": 0,
+     "text": "En Chile los grandes son el treinta y uno. Guarda la mitad para entonces. Nos vamos a ver el puerto como cuando éramos novios."
+    },
+    {
+     "s": 1,
+     "text": "¿Y la otra mitad? Anselmo tiene una perra de catorce años que tiembla con cualquier ruido. Y los mellizos de la casa 10 duermen temprano."
+    },
+    {
+     "s": 0,
+     "text": "Pues esta noche, solo los silenciosos: bengalas, fuentes y esas cascadas doradas que no explotan. Y al fondo de todo, lejos de las casas."
+    },
+    {
+     "s": 1,
+     "text": "Me parece bien. Los petardos se quedan en el garaje hasta el treinta y uno. Y si alguien protesta porque no hay ruido, que mire hacia arriba: a medianoche la que tiene que brillar es la Estrella."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué compró tantos fuegos Lorenzo?",
+     "options": [
+      "Estaban de oferta",
+      "Facundo le habló de Argentina",
+      "Se los pidió Leo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué recuerdo les trae el treinta y uno en Valparaíso?",
+     "options": [
+      "Su boda en la playa del puerto",
+      "Cuando eran novios",
+      "Su infancia"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Quiénes duermen temprano en la casa 10?",
+     "options": [
+      "Unos abuelos muy mayores",
+      "Una familia que trabaja de madrugada",
+      "Unos mellizos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué fuegos usarán esta noche?",
+     "options": [
+      "Todos los que compró Lorenzo",
+      "Solo los silenciosos",
+      "Los petardos"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo equilibras la diversión de una fiesta con el descanso de los vecinos?",
+     "model": "Pongo una hora límite para el ruido y aviso antes."
+    },
+    {
+     "q": "¿Qué lugar te gustaría volver a visitar en una fecha especial y con quién?",
+     "model": "Lisboa en junio, con mi pareja, para las fiestas de San Antonio."
+    },
+    {
+     "q": "¿Te has dejado llevar alguna vez comprando algo para una fiesta? ¿Qué pasó?",
+     "model": "Compré globos para cien personas y vinieron veinte."
+    }
+   ],
+   "gaps": "Pues esta noche, solo los [silenciosos]: bengalas, fuentes y esas [cascadas] doradas que no [explotan]. Y al fondo de todo, [lejos] de las casas.",
+   "glossary": [
+    {
+     "word": "me dejé llevar",
+     "meaning": "hice algo sin pensar mucho"
+    },
+    {
+     "word": "tiembla",
+     "meaning": "se mueve por el miedo"
+    },
+    {
+     "word": "bengalas",
+     "meaning": "fuegos de mano que dan luz"
+    },
+    {
+     "word": "protesta",
+     "meaning": "se queja"
+    }
+   ]
+  },
+  {
+   "id": "medianoche",
+   "title": "Doce minutos antes",
+   "place": "Bajo la Estrella",
+   "context": "Faltan doce minutos para las doce. Bajo la Estrella, la pantalla grande se enciende sobre la plaza.",
+   "speakers": [
+    {
+     "name": "Pura",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Julián",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Anselmo",
+     "country": "Uruguay",
+     "voice": "es-UY-MateoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Julián, mira la lista. Dieciocho tareas tachadas. No las he hecho yo: las ha hecho la calle entera. Por primera vez en veintiocho años no estoy agotada."
+    },
+    {
+     "s": 1,
+     "text": "Mira la pantalla. «Gracias por este 2026». Y debajo, los deseos que han mandado los profesores y estudiantes de SpanishCue."
+    },
+    {
+     "s": 2,
+     "text": "Lean este: «Que nadie tenga miedo de equivocarse al hablar». Teresa me corregía todo el día y nunca me hizo sentir tonto. Ojalá todos los profesores fueran así."
+    },
+    {
+     "s": 0,
+     "text": "Don Anselmo, usted dijo «solo un ratito». Ya lleva aquí dos horas."
+    },
+    {
+     "s": 2,
+     "text": "Lo sé. Y he colgado una bola azul en el árbol de la plaza. Lola está debajo de la mesa, comiendo hallaca. Teresa se reiría de mí."
+    },
+    {
+     "s": 1,
+     "text": "Pues ya sabe lo que dice la leyenda: nadie solo, nadie enfadado. Si la Estrella no se enciende esta noche, no será por nosotros. Vamos a brindar."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién ha hecho las dieciocho tareas?",
+     "options": [
+      "Pura sola",
+      "Toda la calle",
+      "Pura y su marido con ayuda"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice la pantalla?",
+     "options": [
+      "«Gracias por este 2026»",
+      "«Feliz Navidad a todos los vecinos»",
+      "«Llega 2026»"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué hacía Teresa sin que Anselmo se sintiera tonto?",
+     "options": [
+      "Le cocinaba",
+      "Le leía cuentos antes de dormir",
+      "Lo corregía"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánto tiempo lleva Anselmo en la plaza?",
+     "options": [
+      "Dos horas",
+      "Un ratito",
+      "Toda la noche"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué deseo para el año que viene te gustaría leer en una pantalla en tu ciudad?",
+     "model": "Que nadie pase la Navidad sin una llamada de alguien."
+    },
+    {
+     "q": "¿Qué profesor o profesora te corregía sin hacerte sentir mal? ¿Cómo lo hacía?",
+     "model": "Mi profesora de inglés; repetía la frase bien, sin decir que estaba mal."
+    },
+    {
+     "q": "¿Qué tarea de este año te ha salido mejor gracias a la ayuda de otros?",
+     "model": "La mudanza; mis amigos la convirtieron en una fiesta."
+    }
+   ],
+   "gaps": "Lo sé. Y he [colgado] una bola azul en el árbol de la plaza. Lola está debajo de la [mesa], comiendo hallaca. Teresa se [reiría] de [mí].",
+   "glossary": [
+    {
+     "word": "tachadas",
+     "meaning": "marcadas con una raya porque ya están hechas"
+    },
+    {
+     "word": "agotada",
+     "meaning": "muy cansada"
+    },
+    {
+     "word": "ojalá",
+     "meaning": "expresa un deseo"
+    },
+    {
+     "word": "leyenda",
+     "meaning": "historia tradicional"
+    }
+   ]
+  }
+ ]
+}

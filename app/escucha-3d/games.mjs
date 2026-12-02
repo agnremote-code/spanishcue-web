@@ -286,6 +286,17 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Nochebuena en la Calle de la Estrella: every circle of the Christmas Eve
+  // street (snow on one side, summer on the other) has its own listening at
+  // each level, voiced by the same neighbours who speak there. PRO lesson (ID 288).
+  navidad: {
+    title: 'Nochebuena en la Calle de la Estrella',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['estrella', 'turron', 'posada', 'novena', 'hallacas', 'paquetes', 'parranda', 'solo', 'reyes', 'nacimiento',
+      'pan', 'chocolatada', 'nino', 'pelea', 'villancico', 'aguinaldo', 'fuegos', 'medianoche'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.
