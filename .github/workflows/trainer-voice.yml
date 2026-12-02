@@ -17,7 +17,7 @@ permissions:
 # counters (which overcount: history recoveries, free retries) said ~104,000. Allowing 40,000 more by the counters
 # keeps the real total near 104,000 even if the dashboard lagged.
 env:
-  VOICE_MONTH_CAP: "145000"
+  VOICE_MONTH_CAP: "146000"
   # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
   VOICE_RECOVER_ONLY: "0"
 
