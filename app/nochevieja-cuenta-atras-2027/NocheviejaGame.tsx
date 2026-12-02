@@ -93,19 +93,19 @@ function WishWall({ state, open, onToggle }: { state: State; open: boolean; onTo
 }
 
 // Midnight: twelve strokes of la Rosario, a farewell to 2026, the toast.
-function Finale({ a0, wishes, ambience, onClose }: { a0: boolean; wishes: { id: string; line: { es: string; en: string } }[]; ambience: Ambience | null; onClose: () => void }) {
+function Finale({ a0, wishes, ambience, onClose }: { a0: boolean; wishes: { id: string; line: { es: string; en: string } }[]; ambience: { current: Ambience | null }; onClose: () => void }) {
   const [stroke, setStroke] = useState(0);
   const [toast, setToast] = useState(0);
   const [showWishes, setShowWishes] = useState(false);
   useEffect(() => {
     let n = 0;
-    const first = window.setTimeout(() => { n = 1; setStroke(1); ambience?.bell(); }, 1800);
+    const first = window.setTimeout(() => { n = 1; setStroke(1); ambience.current?.bell(); }, 1800);
     const timer = window.setInterval(() => {
       if (n < 1) return;
       n++;
-      if (n <= 12) { setStroke(n); ambience?.bell(); }
-      else if (n === 13) { setStroke(13); ambience?.boom(1); }
-      else if (n > 13 && n % 2 === 0) ambience?.boom(0.4 + Math.random() * 0.6);
+      if (n <= 12) { setStroke(n); ambience.current?.bell(); }
+      else if (n === 13) { setStroke(13); ambience.current?.boom(1); }
+      else if (n > 13 && n % 2 === 0) ambience.current?.boom(0.4 + Math.random() * 0.6);
     }, 3000);
     return () => { window.clearTimeout(first); window.clearInterval(timer); };
   }, [ambience]);
@@ -331,7 +331,7 @@ export default function NocheviejaGame() {
     </div>}
     {entered && mode !== 'escucha' && !busy && !near && !list && !map && done.length === 0 && <p className="nv-hint">Los círculos blancos son las escenas. Empieza aquí, delante de la torre: Don Ezequiel, el relojero, mira el reloj parado.</p>}
 
-    {finale && entered && <Finale a0={a0} wishes={logAll} ambience={ambience.current} onClose={() => setFinale(false)} />}
+    {finale && entered && <Finale a0={a0} wishes={logAll} ambience={ambience} onClose={() => setFinale(false)} />}
 
     {/* ------------------------------------------------ anyone in Monteclaro */}
     {guest && <section className="nv-panel nv-person" aria-labelledby="nv-person-h">
