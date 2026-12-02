@@ -13,9 +13,10 @@ on:
 permissions:
   contents: write
 
-# Ale's Creator plan shows 131,000 credits for this month (screenshot 2026-12-02); keep ~11k for retries.
+# Creator plan: 131,000 credits this month (screenshot 2026-12-02). About 25,000 were spent by two runs whose
+# commit step failed (lost clips), so the repository counters may only add up to 98,000 (~8,000 margin).
 env:
-  VOICE_MONTH_CAP: "120000"
+  VOICE_MONTH_CAP: "98000"
 
 concurrency:
   group: trainer-voice
@@ -47,12 +48,30 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: npm ci --ignore-scripts --no-audit --no-fund && python scripts/generate-ale-voice-classes.py
+      - name: Keep a copy of the clips (in case the commit fails)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ale-voice-${{ github.run_id }}
+          retention-days: 30
+          if-no-files-found: ignore
+          path: |
+            public/audio/entrenador
+            public/audio/grammar-live
+            public/audio/grammar-free
+            public/audio/nivelacion
+            public/audio/autoestudio
+            docs/voz-ale
+            app/clase-de-nivelacion/audio-manifest.json
+            app/grammar-classroom/live/audio/manifest.json
+            scripts/autoestudio-audio-state.json
       - name: Commit audio
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add -A public/audio app/clase-de-nivelacion/audio-manifest.json app/grammar-classroom/live/audio/manifest.json scripts/autoestudio-audio-state.json docs/voz-ale
+          mkdir -p docs/voz-ale
+          git add -A public/audio app/clase-de-nivelacion app/grammar-classroom/live/audio scripts/autoestudio-audio-state.json docs
           if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
           git commit -m "Record Ale's voice clips"
           git pull --rebase origin ${GITHUB_REF_NAME}
