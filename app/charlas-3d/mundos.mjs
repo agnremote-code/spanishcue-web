@@ -198,7 +198,7 @@ export const CASTS = {
     r('Una vecina con una bandeja de buñuelos', 'Te ofrece uno caliente: «Cuidado, que queman».', ['comida', 'fiesta']),
     r('Un señor que quita la nieve de su puerta', 'Echa sal en la acera y saluda con la pala.', ['tiempo', 'trabajo']),
     r('Una niña con una vela encendida', 'Protege la llama con la mano y canta bajito.', ['infancia', 'fiesta']),
-    r('Un muchacho en chanclas en la acera del verano', 'Mira la nieve de enfrente como si fuera otro país.', ['viaje', 'naturaleza']),
+    r('Un muchacho que cruza la raya del medio', 'Mira la nieve de una acera y las palmeras de la otra como si fueran dos países.', ['viaje', 'naturaleza']),
     r('Una abuela que teje en el portal', 'Teje una bufanda roja y dice que es para alguien que llega esta noche.', ['familia', 'historia']),
     r('Un hombre que carga sillas para la mesa larga', 'Lleva cuatro sillas a la vez y cuenta en voz alta cuántas faltan.', ['trabajo', 'fiesta']),
     r('Una chica que habla por videollamada', 'Enseña la calle a su familia por el móvil: «¿Ven? Aquí nieva y allí no».', ['familia', 'tecnologia']),

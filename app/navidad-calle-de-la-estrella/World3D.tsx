@@ -130,7 +130,7 @@ export default function World3D(props: WorldProps) {
         composer = new EffectComposer(renderer);
         composer.addPass(new RenderPass(scene, camera));
         // A soft glow on the bulbs, the windows and the Star: only the brightest pixels bloom.
-        composer.addPass(new UnrealBloomPass(new THREE.Vector2(host.clientWidth || 1, host.clientHeight || 1), 0.55, 0.5, 0.82));
+        composer.addPass(new UnrealBloomPass(new THREE.Vector2(host.clientWidth || 1, host.clientHeight || 1), 0.45, 0.45, 0.9));
         composer.addPass(new OutputPass());
       }
     }

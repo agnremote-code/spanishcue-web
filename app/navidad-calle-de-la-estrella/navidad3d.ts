@@ -198,8 +198,10 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   const brick = real ? surface('red_brick_03', '#c88a6a') : std('#a8583a', 0.85);
   const wood = real ? surface('wood_planks', '#8a6a4a') : std('#7a5a3a', 0.8);
   const darkWood = real ? surface('wood_table_001', '#6a4a30') : std('#5a3a22', 0.75);
+  const wallTrim = std('#e8dcc4', 0.8), shutter = std('#2f5a4a', 0.7);
+  const windowWarm = std('#ffcf80', 0.5, 0, { emissive: '#ffb050', emissiveIntensity: 1.1 }), windowDark = std('#1c2230', 0.4, 0.3);
   const stone = real ? surface('concrete_wall_008', '#c8bcaa') : std('#b0a898', 0.92);
-  const snow = std('#eef3fa', 0.75, 0, { emissive: '#1a2438', emissiveIntensity: 0.25 });
+  const snow = std('#cfd8e6', 0.85, 0, { emissive: '#101830', emissiveIntensity: 0.2 });
   const ice = std('#cfe2f0', 0.15, 0.1, { transparent: true, opacity: 0.85 });
   const metal = std('#3a3c40', 0.45, 0.7), dark = std('#141518', 0.7), white = std('#f2f0ea', 0.6);
   const paint = std('#f4f0ea', 0.7), roofTile = std('#8a3a2a', 0.8), roofSlate = std('#3a3a48', 0.8);
@@ -302,7 +304,18 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
       continue;
     }
     add(statics, B(0.4, 3.4, len), stone, mx, 1.7, mz, ang);
+    add(statics, B(0.56, 0.16, len), wallTrim, mx, 3.3, mz, ang).castShadow = false;
     if (mx < 0 || (x0 === x1 && x0 < 0)) add(statics, B(0.5, 0.1, len), snow, mx, 3.45, mz, ang).castShadow = false;
+    // The old plaza walls: a row of shuttered windows facing the plaza, some lit for Nochebuena.
+    const inX = x0 === x1 ? Math.sign(-mx) : 0, inZ = x0 === x1 ? 0 : 1;
+    const bays = Math.floor(len / 3.2);
+    for (let k = 0; k < bays; k++) {
+      const f = (k + 0.5) / bays, px = x0 + (x1 - x0) * f + inX * 0.21, pz = z0 + (z1 - z0) * f + inZ * 0.21;
+      const lit = ((k * 7 + Math.round(len)) % 3) !== 0;
+      add(statics, B(0.04, 1.0, 0.8), lit ? windowWarm : windowDark, px, 2.0, pz, ang).castShadow = false;
+      add(statics, B(0.06, 0.08, 1.0), wallTrim, px + inX * 0.02, 1.46, pz + inZ * 0.02, ang).castShadow = false;
+      for (const s of [-1, 1]) add(statics, B(0.05, 1.0, 0.36), shutter, px + inX * 0.02 + (inZ ? s * 0.6 : 0), 2.0, pz + inZ * 0.02 + (inX ? s * 0.6 : 0), ang).castShadow = false;
+    }
   }
 
   // ------------------------------------------------------------ furniture
@@ -367,8 +380,20 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
       case 'bench': { const inner = new THREE.Group(); inner.rotation.y = face; g.add(inner); add(inner, B(item.w, 0.06, item.d), wood, 0, 0.42); for (let k = -3; k <= 3; k++) add(inner, B(0.06, 0.4, item.d - 0.06), wood, k * (item.w / 6.6), 0.2, 0); if (winter) add(inner, B(item.w, 0.04, item.d), snow, 0, 0.46, 0).castShadow = false; break; }
       case 'chair': { const inner = new THREE.Group(); inner.rotation.y = face; g.add(inner); add(inner, B(0.46, 0.05, 0.46), darkWood, 0, 0.44); add(inner, B(0.46, 0.5, 0.05), darkWood, 0, 0.72, -0.21); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) add(inner, B(0.04, 0.44, 0.04), darkWood, a * 0.2, 0.22, b * 0.2); break; }
       case 'van': {
-        const body = std('#f2f2ee', 0.4, 0.2);
-        add(g, B(w, 1.9, d), body, 0, 1.25, 0); add(g, B(w - 0.1, 0.7, 1.1), std('#1a222b', 0.1, 0.6), 0, 1.65, -d / 2 + 0.3).castShadow = false;
+        // Dayana's delivery van, seen first from behind at the entrance: rear doors, windows, lights and a wreath.
+        const body = std('#2f5a9e', 0.35, 0.3);
+        add(g, B(w, 1.9, d), body, 0, 1.25, 0);
+        const rear = d / 2 + 0.015, glassDark = std('#141c26', 0.1, 0.7);
+        add(g, B(0.03, 1.6, 0.02), dark, 0, 1.25, rear).castShadow = false;
+        for (const s of [-1, 1]) {
+          add(g, B(w / 2 - 0.25, 0.5, 0.02), glassDark, s * w / 4, 1.75, rear).castShadow = false;
+          add(g, B(0.16, 0.34, 0.03), std('#c01818', 0.3, 0, { emissive: '#ff2a1a', emissiveIntensity: 1.4 }), s * (w / 2 - 0.12), 0.95, rear).castShadow = false;
+          add(g, B(0.06, 0.04, 0.05), std('#c8c8c8', 0.3, 0.8), s * 0.12, 1.2, rear + 0.02).castShadow = false;
+        }
+        add(g, B(w + 0.06, 0.2, 0.18), dark, 0, 0.45, rear);
+        add(g, B(0.7, 0.16, 0.02), std('#f2f2ee', 0.5), 0, 0.68, rear + 0.1).castShadow = false;
+        { const wreath = add(g, new THREE.TorusGeometry(0.26, 0.08, 8, 18), std('#1f5a32', 0.8), -w / 4, 1.2, rear + 0.05); wreath.castShadow = false;
+          add(g, new THREE.SphereGeometry(0.06, 8, 6), std('#c81e1e', 0.5), -w / 4, 0.95, rear + 0.1).castShadow = false; } add(g, B(w - 0.1, 0.7, 1.1), std('#1a222b', 0.1, 0.6), 0, 1.65, -d / 2 + 0.3).castShadow = false;
         for (const a of [-1, 1]) for (const b of [-1, 1]) { const wh = add(g, C(0.38, 0.38, 0.26, 14), dark, a * (w / 2 - 0.05), 0.38, b * (d / 2 - 0.9)); wh.rotation.z = Math.PI / 2; }
         add(g, B(w + 0.02, 0.3, d - 1.6), std('#e0a020', 0.6), 0, 1.0, 0.4).castShadow = false;
         add(g, B(w + 0.04, 0.12, d), snow, -0.0, 2.24, 0).castShadow = false;
@@ -486,7 +511,7 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   // A big five-pointed star of iron and glass over the plaza, with bulbs along
   // its edges. Dark all night; at midnight it lights up by itself.
   const star = new THREE.Group(); star.position.set(STAR.x, STAR.y, STAR.z); world.add(star);
-  const starGlass = new THREE.MeshStandardMaterial({ color: '#d8c890', emissive: '#ffd060', emissiveIntensity: 0.0, roughness: 0.3, metalness: 0.3, transparent: true, opacity: 0.85 });
+  const starGlass = new THREE.MeshStandardMaterial({ color: '#c8b078', emissive: '#ffd060', emissiveIntensity: 0.0, roughness: 0.3, metalness: 0.3, transparent: true, opacity: 0.85 });
   const starFrame = std('#2a2a2e', 0.5, 0.8);
   { const m = add(star, starGeometry(2.6, 1.1, 0.35), starGlass, 0, 0, 0); m.castShadow = false; keep.push(m); const fr = add(star, starGeometry(2.75, 1.17, 0.18), starFrame, 0, 0, -0.12); fr.castShadow = false; keep.push(fr); }
   const starBulbs: THREE.Vector3[] = [];
@@ -650,7 +675,7 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
     starGlass.emissiveIntensity = lit ? 2.6 : 0.0;
     starBulbMat.color.set(lit ? '#fff4c0' : '#4a4030');
     (halo.material as THREE.SpriteMaterial).opacity = lit ? 0.75 : 0;
-    starLight.intensity = lit ? 60 : 0;
+    starLight.intensity = lit ? 26 : 0;
     if (scene.fog) { const fog = scene.fog as THREE.Fog; fog.color.set(k < 0.3 ? '#2a3050' : '#141a30'); fog.far = 140 - Math.min(1, k) * 30; }
     if (!lit && screenMat && wish !== -1) { wish = -1; screenMat.map?.dispose(); screenMat.map = screenTexture('Calle de la Estrella', 'Nochebuena 2026'); }
   }
