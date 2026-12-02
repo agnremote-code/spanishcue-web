@@ -5261,6 +5261,96 @@
    "seconds": 36.6,
    "src": "/audio/escucha-3d/navidad-a1-villancico.mp3"
   },
+  "navidad/a2-aguinaldo": {
+   "hash": "e76199f35889b8180e45",
+   "seconds": 40.43,
+   "src": "/audio/escucha-3d/navidad-a2-aguinaldo.mp3"
+  },
+  "navidad/a2-chocolatada": {
+   "hash": "492c7a239e5f8066ff6f",
+   "seconds": 36.89,
+   "src": "/audio/escucha-3d/navidad-a2-chocolatada.mp3"
+  },
+  "navidad/a2-estrella": {
+   "hash": "a049ae91203fc0462a54",
+   "seconds": 48.72,
+   "src": "/audio/escucha-3d/navidad-a2-estrella.mp3"
+  },
+  "navidad/a2-fuegos": {
+   "hash": "ab1f0b901b66fb2b7ddd",
+   "seconds": 42.0,
+   "src": "/audio/escucha-3d/navidad-a2-fuegos.mp3"
+  },
+  "navidad/a2-hallacas": {
+   "hash": "e69ebf4153cc11f660a2",
+   "seconds": 47.25,
+   "src": "/audio/escucha-3d/navidad-a2-hallacas.mp3"
+  },
+  "navidad/a2-medianoche": {
+   "hash": "6a28f1fc3d0b79ab4559",
+   "seconds": 45.96,
+   "src": "/audio/escucha-3d/navidad-a2-medianoche.mp3"
+  },
+  "navidad/a2-nacimiento": {
+   "hash": "917dcb7966a1473e6f90",
+   "seconds": 44.28,
+   "src": "/audio/escucha-3d/navidad-a2-nacimiento.mp3"
+  },
+  "navidad/a2-nino": {
+   "hash": "370e84fbc1c9818997a6",
+   "seconds": 39.05,
+   "src": "/audio/escucha-3d/navidad-a2-nino.mp3"
+  },
+  "navidad/a2-novena": {
+   "hash": "77a0184219fd5c14bff2",
+   "seconds": 41.1,
+   "src": "/audio/escucha-3d/navidad-a2-novena.mp3"
+  },
+  "navidad/a2-pan": {
+   "hash": "76f9606b80020666b6ec",
+   "seconds": 44.81,
+   "src": "/audio/escucha-3d/navidad-a2-pan.mp3"
+  },
+  "navidad/a2-paquetes": {
+   "hash": "5f1eacb8b909d7dc4287",
+   "seconds": 45.67,
+   "src": "/audio/escucha-3d/navidad-a2-paquetes.mp3"
+  },
+  "navidad/a2-parranda": {
+   "hash": "b5b92470c43092837930",
+   "seconds": 39.17,
+   "src": "/audio/escucha-3d/navidad-a2-parranda.mp3"
+  },
+  "navidad/a2-pelea": {
+   "hash": "db97c30888252bd90b18",
+   "seconds": 45.33,
+   "src": "/audio/escucha-3d/navidad-a2-pelea.mp3"
+  },
+  "navidad/a2-posada": {
+   "hash": "7a3f51015d14350afc8c",
+   "seconds": 42.88,
+   "src": "/audio/escucha-3d/navidad-a2-posada.mp3"
+  },
+  "navidad/a2-reyes": {
+   "hash": "ac1d2064b714cc88c1eb",
+   "seconds": 37.32,
+   "src": "/audio/escucha-3d/navidad-a2-reyes.mp3"
+  },
+  "navidad/a2-solo": {
+   "hash": "76521e28ef81ef938e0c",
+   "seconds": 46.41,
+   "src": "/audio/escucha-3d/navidad-a2-solo.mp3"
+  },
+  "navidad/a2-turron": {
+   "hash": "d9b05a015f1a844bf180",
+   "seconds": 48.24,
+   "src": "/audio/escucha-3d/navidad-a2-turron.mp3"
+  },
+  "navidad/a2-villancico": {
+   "hash": "6a1b05a73b9b2f6225e4",
+   "seconds": 39.99,
+   "src": "/audio/escucha-3d/navidad-a2-villancico.mp3"
+  },
   "noche/a1-bar": {
    "hash": "02dc7bd3000b0686410d",
    "seconds": 34.91,
