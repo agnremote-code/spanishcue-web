@@ -9,6 +9,9 @@ export const PADDLE_TRIAL_PRICE_ID = "pri_01m3xv2ybze2yve1phknvm3r4b";
 export const PADDLE_PRODUCT_ID = "pro_01m38sbhv4c8756pat80kfhda0";
 export const PADDLE_MONTHLY_CENTS = REGULAR_MONTHLY_CENTS;
 export const PADDLE_TRIAL_CENTS = 200;
+/** The 1-day US$2 trial (then the legacy US$15.50/month) is closed to new buyers since 2026-12-02: only the
+ * current prices in app/site-facts.ts can be bought. Its price ID stays only to validate subscriptions already on it. */
+export const PADDLE_TRIAL_OFFERED = false;
 /** Catalog annual plan at the previous annual price (PREVIOUS_ANNUAL_CENTS), created by the owner in Paddle Live on 2026-11-03.
  * Since 2026-12-01 new annual checkouts use a non-catalog price at ANNUAL_CENTS; this one stays valid. */
 export const PADDLE_ANNUAL_PRICE_ID = "pri_01m6k19ak3sep13j06ysgrxzp7";
