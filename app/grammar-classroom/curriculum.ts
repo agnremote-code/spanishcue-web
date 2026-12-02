@@ -283,7 +283,7 @@ const rows: Row[] = [
   ["G246",546,"C1","tiempos","El infinitivo como nombre y como orden","/gramatica/el-infinitivo-como-nombre-y-como-orden",[],"live"],
   ["G247",547,"C1","concordancia","Adjetivos de relación y adjetivos que funcionan como adverbios","/gramatica/adjetivos-de-relacion-y-adjetivos-adverbiales",[],"live"],
   ["G248",548,"C2","tiempos","Verbos defectivos: soler, atañer, concernir, abolir","/gramatica/verbos-defectivos-soler-ataner-concernir-abolir",[],"live"],
-  ["G249",549,"A2","cantidad","Números, dinero y monedas del mundo hispano","/gramatica/numeros-dinero-y-monedas-del-mundo-hispano",[],"live"],
+  ["G249",549,"A2","cantidad","Las monedas del mundo hispano","/gramatica/numeros-dinero-y-monedas-del-mundo-hispano",[],"live"],
 ];
 
 /** Extension unit → the unit it is studied after. */
