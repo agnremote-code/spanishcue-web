@@ -240,3 +240,9 @@
   .nv-gracias { font-size: .85rem; }
   .nv-wishes { max-height: 20vh; }
 }
+/* Phones: the wish wall folds to its title until tapped, and the plaza
+   announcements sit below it instead of over the Nivel button. */
+@media (max-width: 760px) {
+  .nv-notes:not(.is-open) > :not(.nv-notes-title) { display: none; }
+  .nv-announce { top: 300px; }
+}

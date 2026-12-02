@@ -1033,7 +1033,7 @@
       ],
       "open": [
         {
-          "q": "¿De qué color se viste la gente en tu país para recibir el año y por qué?",
+          "q": "¿Por qué crees que la gente de tu país elige cierto color de ropa para recibir el año?",
           "model": "En Brasil mucha gente se viste de blanco para tener paz."
         },
         {
@@ -1335,7 +1335,7 @@
         },
         {
           "s": 1,
-          "text": "Vaya. ¿Y eso cómo lo sabes tú?"
+          "text": "Vaya. ¿Y quién te lo ha contado?"
         },
         {
           "s": 0,
@@ -1632,7 +1632,7 @@
           "model": "Lo abrazaría, le hablaría bajito y le pondría música."
         },
         {
-          "q": "¿Qué sonido de la noche del 31 te gusta y cuál no soportas?",
+          "q": "¿Qué sonido de la noche del 31 te pone de buen humor?",
           "model": "Me gustan las campanas, pero no soporto los petardos debajo de la ventana."
         }
       ],
