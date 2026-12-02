@@ -730,6 +730,9 @@ export function buildNochevieja(scene: THREE.Scene, opts: { low: boolean; shadow
     for (const spot of spots) {
       spot.gem.position.y = 2.3 + Math.sin(t * 2 + spot.group.position.x) * 0.12;
       spot.gem.rotation.y += dt * 1.5;
+      // The follow camera can pass right by a gem (2.3 m up): hide it there so it never fills the screen.
+      wp.set(spot.group.position.x, spot.group.position.y + spot.gem.position.y, spot.group.position.z);
+      spot.gem.visible = wp.distanceToSquared(camera.position) > 1.96;
       spot.ring.scale.setScalar(1 + Math.sin(t * 3) * 0.03);
     }
     for (const l of anim.lifts) l.ring.scale.setScalar(1 + Math.sin(t * 2.4) * 0.05);
