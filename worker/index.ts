@@ -315,7 +315,7 @@ const app = {
         'Access-Control-Allow-Origin': '*',
       });
       setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
-      if (search) headers.set('X-Robots-Tag', 'noindex');
+      if (search) { headers.set('X-Robots-Tag', 'noindex'); headers.set('Accept-Query', 'q'); }
       const body = search ? agentSearchMarkdown(url.searchParams.get('q')) : JSON.stringify(apiCatalog(), null, 1);
       return new Response(request.method === 'HEAD' ? null : body, { status: 200, headers });
     }

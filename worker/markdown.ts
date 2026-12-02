@@ -259,6 +259,9 @@ export function markdownDocument(html: string, url: string): string {
     `idioma: ${mainLang ?? meta.language}`,
     `fuente: "SpanishCue"`,
     `cita: ${yaml(`${meta.title.replace(/\s*\|\s*SpanishCue\s*$/i, "")}. SpanishCue. ${meta.url}`)}`,
+    // Search for Agents: where to search the rest of the site (app/agent-search.ts).
+    "agent:",
+    '  endpoint: "https://spanishcue.com/.well-known/search"',
     "---",
     "",
   ].filter((line): line is string => line !== null);
