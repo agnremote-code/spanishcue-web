@@ -50,7 +50,7 @@ export function refusedAgent(request: Request, pathname: string): boolean {
   if (isBlockedCrawlerAgent(agent)) return true;
   if (!isScrapingToolAgent(agent)) return false;
   // Release smokes and uptime checks use plain HTTP clients on these.
-  if (pathname === "/" || OPEN_FILE.test(pathname) || pathname.startsWith("/api/") || pathname === "/s" || pathname.startsWith("/s/")) return false;
+  if (pathname === "/" || OPEN_FILE.test(pathname) || pathname === "/catalogo.json" || pathname.startsWith("/api/") || pathname === "/s" || pathname.startsWith("/s/")) return false;
   if (presentationPath(pathname)) return false;
   return true;
 }

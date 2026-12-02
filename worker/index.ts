@@ -49,6 +49,8 @@ import { bindAttribution } from "../db/partners";
 import { PARTNER_COOKIE, partnerCookieValue, partnerMarketingConsent, verifyReferral } from "../app/partners/referral";
 import { RenderGate, busyResponse, gatedRender } from "./render-gate";
 import { prunedRedirects } from "../app/seo-prune";
+import { MARKDOWN_TYPE, hasMarkdownTwin, markdownDocument, markdownLinkHeader, wantsMarkdown } from "./markdown";
+import { CITATION_PATH, citationTxt } from "../app/citabilidad";
 import { deviceCookieHeader, deviceHash, deviceIdFromCookie, deviceLabel, newDeviceId, recordPremiumOpen } from "../db/account-security";
 
 // vinext's default in-memory ISR cache is unbounded and grew past the isolate's
@@ -296,6 +298,13 @@ const app = {
     }
     if (canonicalRedirect) return Response.redirect(url, 308);
 
+    // Citation policy for assistants and agents (app/citabilidad.ts). Served here because app/ ignores dot folders.
+    if (url.pathname === CITATION_PATH && (request.method === 'GET' || request.method === 'HEAD')) {
+      const headers = new Headers({ 'content-type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*' });
+      setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
+      return new Response(request.method === 'HEAD' ? null : citationTxt(), { status: 200, headers });
+    }
+
     // SEO plan step 4: URLs consolidated into the one URL that owns their intent.
     const prunedTo = prunedRedirects.get(url.pathname);
     if (prunedTo) return Response.redirect(new URL(prunedTo, url), 301);
@@ -481,7 +490,7 @@ const app = {
     const response = rendered;
     const edgeStorable = Boolean(edgeKey) && !immutableAsset && !publicMedia && response.status === 200
       && !response.headers.has('Set-Cookie')
-      && /^text\/html/i.test(response.headers.get('Content-Type') || '');
+      && (/^text\/html/i.test(response.headers.get('Content-Type') || '') || (MACHINE_FILES.has(pathname) && /^(text\/markdown|application\/json)/i.test(response.headers.get('Content-Type') || '')));
     const edgeCopy = edgeStorable ? response.clone() : null;
     const safeResponse=publicMedia
       ? assetResponse(response,url.pathname)
@@ -549,10 +558,55 @@ const app = {
   },
 };
 
+/** Machine-readable files the edge may keep like HTML (same for every visitor; app/citabilidad.ts). */
+const MACHINE_FILES = new Set(['/llms.txt', '/llms-full.txt', '/catalogo.json']);
+
+type HeadRewriter = { on(selector: string, handler: { element(element: { append(content: string, options: { html: boolean }): void }): void }): { transform(response: Response): Response } };
+
+/** Open pages advertise their Markdown twin (worker/markdown.ts) in a Link header and in <head>. */
+function withMarkdownAlternate(response: Response, canonical: string): Response {
+  if (response.status !== 200 || !/^text\/html/i.test(response.headers.get('Content-Type') || '')) return response;
+  const marked = new Response(response.body, response);
+  marked.headers.append('Link', markdownLinkHeader(canonical));
+  marked.headers.append('Vary', 'Accept');
+  const Rewriter = (globalThis as unknown as { HTMLRewriter?: new () => HeadRewriter }).HTMLRewriter;
+  if (!Rewriter) return marked;
+  const tag = `<link rel="alternate" type="text/markdown" href="${canonical.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">`;
+  return new Rewriter().on('head', { element(element) { element.append(tag, { html: true }); } }).transform(marked);
+}
+
+/** Same page as Markdown with frontmatter; refusals, redirects and errors pass through unchanged. */
+async function markdownTwin(request: Request, env: Env, ctx: ExecutionContext, canonical: string): Promise<Response> {
+  const headers = new Headers(request.headers);
+  headers.set('accept', 'text/html');
+  const html = await app.fetch(new Request(request.url, { method: 'GET', headers }), env, ctx);
+  if (html.status !== 200 || !/^text\/html/i.test(html.headers.get('Content-Type') || '')) return html;
+  const body = markdownDocument(await html.text(), canonical);
+  const out = new Headers({
+    'Content-Type': MARKDOWN_TYPE,
+    'Cache-Control': PUBLIC_HTML_CACHE_CONTROL,
+    Vary: 'Accept',
+    Link: `<${canonical}>; rel="canonical"`,
+    'X-Content-Type-Options': 'nosniff',
+    'Access-Control-Allow-Origin': '*',
+  });
+  const robots = html.headers.get('X-Robots-Tag');
+  if (robots) out.set('X-Robots-Tag', robots);
+  return new Response(request.method === 'HEAD' ? null : body, { status: 200, headers: out });
+}
+
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const frozen = writeFreezeResponse(request, env.SPANISHCUE_WRITE_FREEZE);
-    return withDeploymentHeaders(frozen ?? await app.fetch(request, env, ctx), env.SPANISHCUE_DEPLOYMENT);
+    if (frozen) return withDeploymentHeaders(frozen, env.SPANISHCUE_DEPLOYMENT);
+    const url = new URL(request.url);
+    const twin = (request.method === 'GET' || request.method === 'HEAD') && url.search === '' && hasMarkdownTwin(url.pathname);
+    if (!twin) return withDeploymentHeaders(await app.fetch(request, env, ctx), env.SPANISHCUE_DEPLOYMENT);
+    const canonical = `https://spanishcue.com${url.pathname}`;
+    const response = wantsMarkdown(request)
+      ? await markdownTwin(request, env, ctx, canonical)
+      : withMarkdownAlternate(await app.fetch(request, env, ctx), canonical);
+    return withDeploymentHeaders(response, env.SPANISHCUE_DEPLOYMENT);
   },
 };
 
