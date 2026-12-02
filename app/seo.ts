@@ -159,6 +159,9 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path.startsWith("/spanish-grammar-lessons/") ||
     path === "/alternativa-a-profedeele" ||
     path === "/clases-de-espanol-listas-para-dar" ||
+    path === "/que-es-spanishcue" ||
+    path === "/clases-de-espanol-en-3d" ||
+    path === "/mejor-material-para-profesores-de-ele" ||
     path === "/material-ele" ||
     path === "/conjugacion" ||
     path === "/practicar-conjugacion" ||
