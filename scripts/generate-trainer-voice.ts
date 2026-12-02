@@ -1,0 +1,158 @@
+/**
+ * Generates Ale's cloned voice (ElevenLabs) for the conjugation trainer as static MP3s in
+ * public/audio/entrenador, plus manifest.json. Runs in GitHub Actions
+ * (.github/workflows/trainer-voice.yml) with the ELEVENLABS_API_KEY repository secret; needs ffmpeg.
+ *
+ * One MP3 per verb and tense (about 1,300 files instead of 7,800 static assets): each form is
+ * recorded alone, then the forms are joined with short silences and the manifest stores where each
+ * one starts and ends (text → [file, start, end]); the trainer plays it with a media fragment (#t=).
+ *
+ * Safe to re-run: groups already on disk are skipped, and the run reads the account's remaining
+ * characters first and stops before spending more than VOICE_BUDGET_SHARE of them, in priority
+ * order (app/practicar-conjugacion/voice-clips.ts). Audio generated during a paid plan keeps its
+ * commercial licence after the plan is cancelled (ElevenLabs help centre).
+ */
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { voiceClipGroups, type VoiceClipGroup } from "../app/practicar-conjugacion/voice-clips";
+
+const HERE = fileURLToPath(import.meta.url);
+const ROOT = join(dirname(HERE), "..");
+const OUT = join(ROOT, "public/audio/entrenador");
+const MANIFEST = join(OUT, "manifest.json");
+const API = "https://api.elevenlabs.io/v1";
+const KEY = process.env.ELEVENLABS_API_KEY ?? "";
+const VOICE_NAME = process.env.ELEVENLABS_VOICE_NAME || "Ale SpanishCue";
+const MODEL = process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2";
+const LIMIT = Number(process.env.VOICE_LIMIT || 0); // 0 = everything that fits
+const BUDGET_SHARE = Number(process.env.VOICE_BUDGET_SHARE || 0.95);
+const CONCURRENCY = Number(process.env.VOICE_CONCURRENCY || 2);
+
+type Manifest = { voice: string; model: string; groups: Record<string, string>; clips: Record<string, [string, number, number]> };
+const RATE = 44100;
+const GAP = 0.35; // seconds of silence before and after each form
+const PAD = 0.08; // the played window starts and ends this far into the silence
+
+export function groupFile(id: string) {
+  return `${id.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.mp3`;
+}
+
+/** Decodes an MP3 to mono 16-bit PCM at RATE. */
+export function decode(mp3: Buffer, dir: string): Buffer {
+  const input = join(dir, "in.mp3");
+  writeFileSync(input, mp3);
+  return execFileSync("ffmpeg", ["-v", "error", "-i", input, "-ac", "1", "-ar", String(RATE), "-f", "s16le", "-"], { maxBuffer: 64 << 20 });
+}
+
+/** Joins the forms with silences, encodes one MP3 and returns each form's [start, end] in seconds. */
+export function buildGroup(pcms: Buffer[], out: string, dir: string): [number, number][] {
+  const gap = Buffer.alloc(Math.round(GAP * RATE) * 2);
+  const parts: Buffer[] = [];
+  const spans: [number, number][] = [];
+  let samples = 0;
+  for (const pcm of pcms) {
+    parts.push(gap); samples += gap.length / 2;
+    const start = samples / RATE;
+    parts.push(pcm); samples += pcm.length / 2;
+    spans.push([Math.max(0, +(start - PAD).toFixed(2)), +(samples / RATE + PAD).toFixed(2)]);
+  }
+  parts.push(gap);
+  const raw = join(dir, "group.pcm");
+  writeFileSync(raw, Buffer.concat(parts));
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "s16le", "-ar", String(RATE), "-ac", "1", "-i", raw, "-codec:a", "libmp3lame", "-b:a", "64k", "-write_xing", "1", out]);
+  return spans;
+}
+
+async function api(path: string, init: RequestInit = {}) {
+  const response = await fetch(`${API}${path}`, { ...init, headers: { "xi-api-key": KEY, ...(init.headers ?? {}) } });
+  if (!response.ok) throw Object.assign(new Error(`${path}: HTTP ${response.status} ${(await response.text()).slice(0, 300)}`), { status: response.status });
+  return response;
+}
+
+async function findVoice(): Promise<string> {
+  if (process.env.ELEVENLABS_VOICE_ID) return process.env.ELEVENLABS_VOICE_ID;
+  const { voices } = (await (await api("/voices")).json()) as { voices: { voice_id: string; name: string; category: string }[] };
+  const mine = voices.filter((voice) => voice.category === "cloned");
+  const voice = mine.find((item) => item.name.trim().toLowerCase() === VOICE_NAME.toLowerCase()) ?? (mine.length === 1 ? mine[0] : undefined);
+  if (!voice) throw new Error(`No cloned voice named «${VOICE_NAME}». Cloned voices: ${mine.map((item) => item.name).join(", ") || "none"}`);
+  console.log(`Voice: ${voice.name}`);
+  return voice.voice_id;
+}
+
+async function synthesize(voice: string, text: string): Promise<Buffer> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const response = await api(`/text-to-speech/${voice}?output_format=mp3_44100_64`, {
+        method: "POST",
+        headers: { "content-type": "application/json", accept: "audio/mpeg" },
+        body: JSON.stringify({ text, model_id: MODEL, voice_settings: { stability: 0.55, similarity_boost: 0.85, style: 0, use_speaker_boost: true } }),
+      });
+      const audio = Buffer.from(await response.arrayBuffer());
+      if (audio.length < 1000) throw new Error(`Empty audio for «${text}»`);
+      return audio;
+    } catch (error) {
+      const status = (error as { status?: number }).status;
+      if (attempt >= 4 || (status && status < 500 && status !== 429)) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+    }
+  }
+}
+
+async function main() {
+  if (!KEY) throw new Error("ELEVENLABS_API_KEY is missing (repository secret).");
+  mkdirSync(OUT, { recursive: true });
+  const voice = await findVoice();
+  const blank: Manifest = { voice, model: MODEL, groups: {}, clips: {} };
+  const saved: Manifest | null = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : null;
+  const manifest: Manifest = saved && saved.voice === voice && saved.groups ? { ...saved, model: MODEL } : blank;
+
+  const sub = (await (await api("/user/subscription")).json()) as { character_count: number; character_limit: number; tier: string };
+  let budget = Math.floor((sub.character_limit - sub.character_count) * BUDGET_SHARE);
+  console.log(`Plan ${sub.tier}: ${sub.character_count}/${sub.character_limit} characters used; this run may spend ${budget}.`);
+
+  const groups = voiceClipGroups();
+  const todo: VoiceClipGroup[] = [];
+  for (const group of groups) {
+    if (manifest.groups[group.id] === groupFile(group.id) && existsSync(join(OUT, groupFile(group.id)))) continue;
+    const cost = group.texts.reduce((sum, text) => sum + text.length, 0);
+    if (cost > budget || (LIMIT && todo.length >= LIMIT)) break; // priority order: stop, never skip ahead
+    budget -= cost;
+    todo.push(group);
+  }
+  console.log(`${Object.keys(manifest.groups).length}/${groups.length} groups already recorded; generating ${todo.length} now.`);
+
+  let done = 0;
+  const save = () => writeFileSync(MANIFEST, `${JSON.stringify({
+    voice: manifest.voice, model: manifest.model,
+    groups: Object.fromEntries(Object.entries(manifest.groups).sort()),
+    clips: Object.fromEntries(Object.entries(manifest.clips).sort()),
+  })}\n`);
+  const worker = async () => {
+    const dir = mkdtempSync(join(tmpdir(), "voz-"));
+    try {
+      while (todo.length) {
+        const group = todo.shift()!;
+        const pcms: Buffer[] = [];
+        for (const text of group.texts) pcms.push(decode(await synthesize(voice, text), dir));
+        const file = groupFile(group.id);
+        const spans = buildGroup(pcms, join(OUT, file), dir);
+        group.texts.forEach((text, index) => { manifest.clips[text] = [file, ...spans[index]]; });
+        manifest.groups[group.id] = file;
+        if (++done % 25 === 0) { save(); console.log(`${done} groups…`); }
+      }
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  };
+  try {
+    await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+  } finally {
+    save();
+    console.log(`Generated ${done} groups. Manifest holds ${Object.keys(manifest.groups).length}/${groups.length} groups, ${Object.keys(manifest.clips).length} forms.`);
+  }
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === HERE) main().catch((error) => { console.error(error instanceof Error ? error.message : error); process.exit(1); });
