@@ -30,8 +30,11 @@ const MODEL = process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2";
 const LIMIT = Number(process.env.VOICE_LIMIT || 0); // 0 = everything that fits
 const BUDGET_SHARE = Number(process.env.VOICE_BUDGET_SHARE || 0.95);
 const CONCURRENCY = Number(process.env.VOICE_CONCURRENCY || 2);
+/** Creator plan: 100,000 characters a month; 95,000 leaves room for retries. */
+const MONTH_CAP = Number(process.env.VOICE_MONTH_CAP || 95000);
 
-type Manifest = { voice: string; model: string; groups: Record<string, string>; clips: Record<string, [string, number, number]> };
+type Manifest = { voice: string; model: string; month?: string; characters?: number; groups: Record<string, string>; clips: Record<string, [string, number, number]> };
+const MONTH = new Date().toISOString().slice(0, 7);
 const RATE = 44100;
 const GAP = 0.35; // seconds of silence before and after each form
 const PAD = 0.08; // the played window starts and ends this far into the silence
@@ -101,6 +104,25 @@ async function synthesize(voice: string, text: string): Promise<Buffer> {
   }
 }
 
+/** Characters this run may spend: from the account when the key may read it (permission user_read),
+ *  else from MONTH_CAP minus everything already recorded this month (trainer manifest + class ledger). */
+async function remainingBudget(manifest: Manifest): Promise<number> {
+  try {
+    const sub = (await (await api("/user/subscription")).json()) as { character_count: number; character_limit: number; tier: string };
+    console.log(`Plan ${sub.tier}: ${sub.character_count}/${sub.character_limit} characters used.`);
+    return Math.floor((sub.character_limit - sub.character_count) * BUDGET_SHARE);
+  } catch (error) {
+    if ((error as { status?: number }).status !== 401) throw error;
+    const ledgerPath = join(ROOT, "docs/voz-ale/ledger.json");
+    const ledger = existsSync(ledgerPath) ? JSON.parse(readFileSync(ledgerPath, "utf8")) : {};
+    const classChars = ledger.month === MONTH ? Number(ledger.characters ?? 0) : 0;
+    const trainerChars = manifest.month === MONTH ? manifest.characters ?? 0 : 0;
+    const budget = Math.max(0, MONTH_CAP - trainerChars - classChars);
+    console.log(`The key cannot read the plan; using the month cap ${MONTH_CAP} minus ${trainerChars + classChars} already recorded = ${budget}.`);
+    return budget;
+  }
+}
+
 async function main() {
   if (!KEY) throw new Error("ELEVENLABS_API_KEY is missing (repository secret).");
   mkdirSync(OUT, { recursive: true });
@@ -109,9 +131,8 @@ async function main() {
   const saved: Manifest | null = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : null;
   const manifest: Manifest = saved && saved.voice === voice && saved.groups ? { ...saved, model: MODEL } : blank;
 
-  const sub = (await (await api("/user/subscription")).json()) as { character_count: number; character_limit: number; tier: string };
-  let budget = Math.floor((sub.character_limit - sub.character_count) * BUDGET_SHARE);
-  console.log(`Plan ${sub.tier}: ${sub.character_count}/${sub.character_limit} characters used; this run may spend ${budget}.`);
+  if (manifest.month !== MONTH) { manifest.month = MONTH; manifest.characters = 0; }
+  let budget = await remainingBudget(manifest);
 
   const groups = voiceClipGroups();
   const todo: VoiceClipGroup[] = [];
@@ -126,7 +147,7 @@ async function main() {
 
   let done = 0;
   const save = () => writeFileSync(MANIFEST, `${JSON.stringify({
-    voice: manifest.voice, model: manifest.model,
+    voice: manifest.voice, model: manifest.model, month: manifest.month, characters: manifest.characters,
     groups: Object.fromEntries(Object.entries(manifest.groups).sort()),
     clips: Object.fromEntries(Object.entries(manifest.clips).sort()),
   })}\n`);
@@ -141,6 +162,7 @@ async function main() {
         const spans = buildGroup(pcms, join(OUT, file), dir);
         group.texts.forEach((text, index) => { manifest.clips[text] = [file, ...spans[index]]; });
         manifest.groups[group.id] = file;
+        manifest.characters = (manifest.characters ?? 0) + group.texts.reduce((sum, text) => sum + text.length, 0);
         if (++done % 25 === 0) { save(); console.log(`${done} groups…`); }
       }
     } finally {

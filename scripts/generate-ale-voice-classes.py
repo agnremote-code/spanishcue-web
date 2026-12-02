@@ -21,6 +21,7 @@ KEY = os.environ.get('ELEVENLABS_API_KEY', '')
 VOICE_NAME = os.environ.get('ELEVENLABS_VOICE_NAME', 'Ale SpanishCue')
 MODEL = os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2')
 BUDGET_SHARE = float(os.environ.get('VOICE_BUDGET_SHARE', '0.95'))
+MONTH_CAP = int(os.environ.get('VOICE_MONTH_CAP', '95000'))  # Creator: 100,000 characters a month
 LEDGER = ROOT / 'docs/voz-ale/ledger.json'
 SPEED = {'a0': 0.88, 'a1': 0.9, 'a2': 0.94, 'b1': 0.97, 'b2': 1.0, 'c1': 1.0, 'c2': 1.0}
 ORDER = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2']
@@ -56,6 +57,23 @@ def api(path, body=None, accept='application/json'):
             if attempt == 4:
                 raise
         time.sleep(2 * attempt)
+
+
+def remaining_budget():
+    """From the account when the key may read it (user_read), else MONTH_CAP minus what this month already recorded."""
+    try:
+        sub = json.loads(api('/user/subscription'))
+        print(f"Plan: {sub['character_count']}/{sub['character_limit']} characters used.", flush=True)
+        return int((sub['character_limit'] - sub['character_count']) * BUDGET_SHARE)
+    except RuntimeError as error:
+        if 'HTTP 401' not in str(error):
+            raise
+    trainer = json.loads((ROOT / 'public/audio/entrenador/manifest.json').read_text())
+    month = time.strftime('%Y-%m')
+    ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
+    used = (trainer.get('characters', 0) if trainer.get('month') == month else 0) + (ledger.get('characters', 0) if ledger.get('month') == month else 0)
+    print(f'The key cannot read the plan; month cap {MONTH_CAP} minus {used} already recorded.', flush=True)
+    return max(0, MONTH_CAP - used)
 
 
 def find_voice():
@@ -100,13 +118,13 @@ def main():
         if not KEY:
             sys.exit('ELEVENLABS_API_KEY is missing (repository secret).')
         voice = find_voice()
-        sub = json.loads(api('/user/subscription'))
-        budget = int((sub['character_limit'] - sub['character_count']) * BUDGET_SHARE)
-        print(f"Classes: {sub['character_count']}/{sub['character_limit']} characters used; this run may spend {budget}.", flush=True)
+        budget = remaining_budget()
 
     clips = json.loads(subprocess.run(['node', 'scripts/ale-voice-class-clips.mjs'], cwd=ROOT, capture_output=True, check=True, text=True).stdout)
     ae = autoestudio_helpers()
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {'voice': voice, 'clips': {}}
+    if ledger.get('month') != time.strftime('%Y-%m'):
+        ledger['characters'] = 0  # new month, new quota
     niv = json.loads(NIV_MANIFEST.read_text())
     gl = json.loads(GL_MANIFEST.read_text())
     ae_state = json.loads(AE_STATE.read_text())
@@ -170,13 +188,21 @@ def main():
         GL_MANIFEST.write_text(json.dumps(gl, ensure_ascii=False, indent=2) + '\n')
         AE_STATE.write_text(json.dumps(ae_state, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
         LEDGER.parent.mkdir(parents=True, exist_ok=True)
-        LEDGER.write_text(json.dumps({'voice': voice, 'note': "Clips recorded with Ale's cloned voice (ElevenLabs); value = sha256 of the spoken text.", 'clips': dict(sorted(ledger['clips'].items()))}, ensure_ascii=False, indent=0) + '\n')
+        LEDGER.write_text(json.dumps({'voice': voice, 'note': "Clips recorded with Ale's cloned voice (ElevenLabs); value = sha256 of the spoken text. characters = spent so far this month.", 'month': time.strftime('%Y-%m'), 'characters': ledger.get('characters', 0), 'clips': dict(sorted(ledger['clips'].items()))}, ensure_ascii=False, indent=0) + '\n')
 
     done = 0
     try:
         for level, _, ident, text, write in todo:
-            write(synthesize(voice, text, level))
+            try:
+                audio = synthesize(voice, text, level)
+            except RuntimeError as error:
+                if 'quota' in str(error).lower():
+                    print('Quota reached: stopping.', flush=True)
+                    break
+                raise
+            write(audio)
             ledger['clips'][ident] = sha(text)
+            ledger['characters'] = ledger.get('characters', 0) + len(text)
             done += 1
             if done % 50 == 0:
                 save()
