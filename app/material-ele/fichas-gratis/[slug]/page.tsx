@@ -7,6 +7,8 @@ import { fichaContent } from "../../ficha-content";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichaGratisBySlug, fichasGratis, packLevelBySlug, packPath, packSlug } from "../../fichas-gratis";
 import PrintButton from "../../PrintButton";
 import { FichaSheet, FreeBadge, FreeFooter, FreeHeader } from "../free-components";
+import { temaPages } from "../../temas";
+import { isPrunedNoindexPath, isPrunedPath } from "../../../seo-prune";
 import styles from "../../../growth/growth.module.css";
 import print from "../../print.module.css";
 import free from "../fichas-gratis.module.css";
@@ -64,6 +66,22 @@ async function PackPage({ level }: { level: string }) {
   );
 }
 
+/**
+ * The Material ELE grammar topic page that teaches this worksheet's class. Fichas used to receive links from
+ * the topic hubs without linking back (SEO audit, 2026-12-02), so each sheet now points to its topic with the
+ * topic's own name as anchor. Only grammar topics whose classes include the sheet's class qualify (vocabulary
+ * and function hubs list many unrelated classes); a topic that shares a word with the sheet wins, then the
+ * most specific one (fewest classes). No good match, no link.
+ */
+const words = (text: string) => new Set(text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z]+/).filter((word) => word.length > 3));
+function topicFor(lessonId: number, name: string) {
+  const own = words(name);
+  const shared = (topicName: string) => [...words(topicName)].filter((word) => own.has(word)).length;
+  return temaPages
+    .filter((tema) => tema.group === "gramatica" && tema.lessonIds.includes(lessonId) && !isPrunedPath(tema.path) && !isPrunedNoindexPath(tema.path))
+    .sort((a, b) => shared(b.name) - shared(a.name) || a.lessonIds.length - b.lessonIds.length)[0];
+}
+
 // tanda1:start
 /** One contextual link to the PRO class at the end of the sheet (owner copy, 2026-12-01); the variant rotates by level. Never printed. */
 function ClassLink({ level, name, href }: { level: string; name: string; href: string }) {
@@ -88,6 +106,7 @@ export default async function FichaGratisPage({ params }: Props) {
   const page = fichaGratisBySlug.get(slug);
   const content = page ? await fichaContent(page.id, false) : undefined;
   if (!page || !content) notFound();
+  const topic = topicFor(page.id, page.name);
   const siblings = fichasGratis.filter((other) => other.level === page.level && other.slug !== page.slug);
   const faq = [
     { question: "¿Esta ficha es completa y gratis?", answer: "Sí. La ficha está entera, con teoría, errores típicos, ejercicios, escritura, conversación y soluciones. Se abre sin registro y no se paga nada." },
@@ -113,6 +132,7 @@ export default async function FichaGratisPage({ params }: Props) {
         <FichaSheet content={content} />
         {/* tanda1:start */}{page.classLink ? <ClassLink level={page.level} name={page.name} href={page.lessonPath} /> : null}{/* tanda1:end */}
         <div className={print.noPrint}>
+          {topic ? <p data-ficha-tema>Actividades y clases de ELE sobre este tema: <Link href={topic.path}>{topic.name}</Link></p> : null}
           <Section title={`Más fichas ${page.level} completas y gratis`}>
             <div className={styles.cardGrid}>{siblings.map((sibling) => <Link className={styles.levelCard} key={sibling.freePath} href={sibling.freePath}><em><FreeBadge /> {sibling.level}</em><b>{sibling.name}</b></Link>)}</div>
             <p><Link href={FICHAS_GRATIS_PATH}>Todas las fichas completas y gratis (A1–C2)</Link></p>

@@ -1,5 +1,7 @@
 # SPANISHCUE Teacher Library
 
+**[SpanishCue](https://spanishcue.com)**: clases de español listas para enseñar, de A1 a C2. Web: [spanishcue.com](https://spanishcue.com).
+
 SPANISHCUE's teacher-facing Spanish lesson library, running on
 [vinext](https://github.com/cloudflare/vinext) as a Cloudflare Worker with D1
 and Drizzle, currently hosted and released through OpenAI Sites.

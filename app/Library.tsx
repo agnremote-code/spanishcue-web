@@ -70,6 +70,8 @@ type Category =
   "Gramática" | "Conversación" | "Escucha" | "Fonética" | "Vocabulario";
 export type CatalogItem = {
   grammarTopic?: string;
+  /** Public preview page of the class (/recursos/…): where a locked card leads a signed-out visitor. */
+  recursoHref?: string;
   news?:{addedAt:string;featured:boolean};
   familyId?: string;
   legacyLessonIds?: number[];
@@ -859,8 +861,10 @@ export default function Library({
   const lessonPath = (lesson: Lesson, selectedLevel = level) =>
     phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) ||
     (lesson.special ? "/choose-conversation" : `/clase/${lesson.id}`);
+  // A signed-out visitor (and Google) goes to the class's public preview page, which shows the class and the
+  // paywall; signed-in teachers without access go straight to /acceso (SEO audit 2026-12-02).
   const lockedPath = (lesson: Lesson, selectedLevel = level) =>
-    `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
+    !signedIn && lesson.recursoHref ? lesson.recursoHref : `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
   const lessonHref = (lesson: Lesson, selectedLevel = level) =>
     canOpen(lesson)
       ? phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) || phoneticsHref(lesson.id) || (lesson.category === "Gramática" ? `/clase/${lesson.id}` : lesson.id === 38 ? "/clase/38" : null) || (lesson.special ? "/choose-conversation" : null)

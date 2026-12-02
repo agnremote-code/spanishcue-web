@@ -158,9 +158,9 @@ const es = {
   "library.viewNews": "Ver {title}",
 
   "hero.kicker": "Biblioteca visual para profesores de español",
-  "hero.titleStart": "Deja de crear cada clase",
+  "hero.titleStart": "Deja de crear cada clase de español",
   "hero.titleEmphasis": "desde cero.",
-  "hero.lead": "Elige una clase visual, ábrela y empieza a enseñar en minutos. Menos preparación; más conversación real.",
+  "hero.lead": "Con SpanishCue eliges una clase visual, la abres y empiezas a enseñar en minutos. Menos preparación; más conversación real.",
   "hero.choose": "Elige una clase",
   "hero.tryFree": "Probar gratis",
   "hero.explore": "Ver una clase",
