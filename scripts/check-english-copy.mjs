@@ -104,6 +104,7 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/monedas-pagos-modernos-english-additions-20261202.json',
   'docs/audits/guias-ingles-fase7-english-additions-20261201.json',
   'docs/audits/fuente-unica-precios-english-20261201.json',
   'docs/audits/entrenador-verbos-voz-english-additions-20261201.json',
@@ -205,6 +206,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/lluvia-de-estrellas-english-additions-20261123.json',
   'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',
   'docs/audits/la-vendimia-english-additions-20261130.json',
+  'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
 ];
 export function loadApprovedAdditions(root) {
