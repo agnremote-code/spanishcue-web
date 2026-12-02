@@ -58,7 +58,7 @@ export function fichaExtractable(input: { name: string; level: string; path: str
   const answer = shortAnswer(`Ficha ELE ${input.level} de ${lower(noDot(input.name))}: ${list}. ${tail}`);
   const labels = content.theory.map((concept) => clip(concept.label, 40)).slice(0, 3).join(" / ");
   const mistake = content.mistakes[0];
-  // A0–A1 talk cards carry an English gloss after « · »; the sequence keeps the Spanish prompt.
+  // Beginner (A1) bilingual talk cards carry an English gloss after « · »; the sequence keeps the Spanish prompt.
   const spanish = (text: string) => text.split(" · ")[0];
   const produce = content.writing ? `escribir «${clip(content.writing.title, 60)}»` : content.talk[0] ? `conversar: ${clip(spanish(content.talk[0]))}` : "cada alumno escribe tres frases propias con la estructura";
   const warm = content.talk[1] ?? content.talk[0];
