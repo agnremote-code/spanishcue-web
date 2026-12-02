@@ -1,6 +1,6 @@
 /**
  * Generates Ale's cloned voice (ElevenLabs) for the conjugation trainer as static MP3s in
- * public/audio/entrenador, plus manifest.json. Runs in GitHub Actions
+ * public/audio/entrenador, plus public/datos/entrenador-voz.json. Runs in GitHub Actions
  * (.github/workflows/trainer-voice.yml) with the ELEVENLABS_API_KEY repository secret; needs ffmpeg.
  *
  * One MP3 per verb and tense (about 1,300 files instead of 7,800 static assets): each form is
@@ -22,7 +22,7 @@ import { voiceClipGroups, type VoiceClipGroup } from "../app/practicar-conjugaci
 const HERE = fileURLToPath(import.meta.url);
 const ROOT = join(dirname(HERE), "..");
 const OUT = join(ROOT, "public/audio/entrenador");
-const MANIFEST = join(OUT, "manifest.json");
+const MANIFEST = join(ROOT, "public/datos/entrenador-voz.json"); // /audio holds MP3s only
 const API = "https://api.elevenlabs.io/v1";
 const KEY = process.env.ELEVENLABS_API_KEY ?? "";
 const VOICE_NAME = process.env.ELEVENLABS_VOICE_NAME || "Ale SpanishCue";
@@ -30,8 +30,13 @@ const MODEL = process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2";
 const LIMIT = Number(process.env.VOICE_LIMIT || 0); // 0 = everything that fits
 const BUDGET_SHARE = Number(process.env.VOICE_BUDGET_SHARE || 0.95);
 const CONCURRENCY = Number(process.env.VOICE_CONCURRENCY || 2);
+/** VOICE_RECOVER_ONLY=1: only download what the history already has, spend nothing. */
+const RECOVER_ONLY = process.env.VOICE_RECOVER_ONLY === "1";
+/** Creator plan: 100,000 characters a month; 95,000 leaves room for retries. */
+const MONTH_CAP = Number(process.env.VOICE_MONTH_CAP || 95000);
 
-type Manifest = { voice: string; model: string; groups: Record<string, string>; clips: Record<string, [string, number, number]> };
+type Manifest = { voice: string; model: string; month?: string; characters?: number; groups: Record<string, string>; clips: Record<string, [string, number, number]> };
+const MONTH = new Date().toISOString().slice(0, 7);
 const RATE = 44100;
 const GAP = 0.35; // seconds of silence before and after each form
 const PAD = 0.08; // the played window starts and ends this far into the silence
@@ -82,7 +87,35 @@ async function findVoice(): Promise<string> {
   return voice.voice_id;
 }
 
+/** Audio already generated for this voice (ElevenLabs history): downloading it again costs no credits.
+ *  Needs the key permission «History: Read»; without it the run says so and records normally. */
+const history = new Map<string, string>();
+async function loadHistory(voice: string) {
+  let after = "";
+  try {
+    for (let page = 0; page < 100; page++) {
+      const query = `/history?page_size=1000&voice_id=${voice}${after ? `&start_after_history_item_id=${after}` : ""}`;
+      const data = (await (await api(query)).json()) as { history: { history_item_id: string; text: string }[]; has_more: boolean; last_history_item_id: string };
+      for (const item of data.history) if (!history.has(item.text)) history.set(item.text, item.history_item_id);
+      if (!data.has_more || !data.history.length) break;
+      after = data.last_history_item_id;
+    }
+    console.log(`History: ${history.size} texts already generated can be downloaded for free.`);
+  } catch (error) {
+    console.log(`History not readable (${(error as Error).message.slice(0, 120)}): add «History: Read» to the key to recover earlier generations.`);
+  }
+}
+let recovered = 0;
+
 async function synthesize(voice: string, text: string): Promise<Buffer> {
+  const saved = history.get(text);
+  if (saved) {
+    try {
+      const audio = Buffer.from(await (await api(`/history/${saved}/audio`)).arrayBuffer());
+      if (audio.length >= 1000) { recovered += 1; return audio; }
+    } catch { /* fall through to a new generation */ }
+  }
+  if (RECOVER_ONLY) throw Object.assign(new Error(`not in history: ${text}`), { notInHistory: true });
   for (let attempt = 1; ; attempt++) {
     try {
       const response = await api(`/text-to-speech/${voice}?output_format=mp3_44100_64`, {
@@ -101,23 +134,43 @@ async function synthesize(voice: string, text: string): Promise<Buffer> {
   }
 }
 
+/** Characters this run may spend: from the account when the key may read it (permission user_read),
+ *  else from MONTH_CAP minus everything already recorded this month (trainer manifest + class ledger). */
+async function remainingBudget(manifest: Manifest): Promise<number> {
+  try {
+    const sub = (await (await api("/user/subscription")).json()) as { character_count: number; character_limit: number; tier: string };
+    console.log(`Plan ${sub.tier}: ${sub.character_count}/${sub.character_limit} characters used.`);
+    return Math.floor((sub.character_limit - sub.character_count) * BUDGET_SHARE);
+  } catch (error) {
+    if ((error as { status?: number }).status !== 401) throw error;
+    const ledgerPath = join(ROOT, "docs/voz-ale/ledger.json");
+    const ledger = existsSync(ledgerPath) ? JSON.parse(readFileSync(ledgerPath, "utf8")) : {};
+    const classChars = ledger.month === MONTH ? Number(ledger.characters ?? 0) : 0;
+    const trainerChars = manifest.month === MONTH ? manifest.characters ?? 0 : 0;
+    const budget = Math.max(0, MONTH_CAP - trainerChars - classChars);
+    console.log(`The key cannot read the plan; using the month cap ${MONTH_CAP} minus ${trainerChars + classChars} already recorded = ${budget}.`);
+    return budget;
+  }
+}
+
 async function main() {
   if (!KEY) throw new Error("ELEVENLABS_API_KEY is missing (repository secret).");
   mkdirSync(OUT, { recursive: true });
   const voice = await findVoice();
+  await loadHistory(voice);
   const blank: Manifest = { voice, model: MODEL, groups: {}, clips: {} };
   const saved: Manifest | null = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : null;
   const manifest: Manifest = saved && saved.voice === voice && saved.groups ? { ...saved, model: MODEL } : blank;
 
-  const sub = (await (await api("/user/subscription")).json()) as { character_count: number; character_limit: number; tier: string };
-  let budget = Math.floor((sub.character_limit - sub.character_count) * BUDGET_SHARE);
-  console.log(`Plan ${sub.tier}: ${sub.character_count}/${sub.character_limit} characters used; this run may spend ${budget}.`);
+  if (manifest.month !== MONTH) { manifest.month = MONTH; manifest.characters = 0; }
+  let budget = await remainingBudget(manifest);
 
   const groups = voiceClipGroups();
   const todo: VoiceClipGroup[] = [];
   for (const group of groups) {
     if (manifest.groups[group.id] === groupFile(group.id) && existsSync(join(OUT, groupFile(group.id)))) continue;
-    const cost = group.texts.reduce((sum, text) => sum + text.length, 0);
+    const cost = group.texts.reduce((sum, text) => sum + (history.has(text) ? 0 : text.length), 0); // history is free
+    if (RECOVER_ONLY) { if (cost === 0) todo.push(group); continue; }
     if (cost > budget || (LIMIT && todo.length >= LIMIT)) break; // priority order: stop, never skip ahead
     budget -= cost;
     todo.push(group);
@@ -126,7 +179,7 @@ async function main() {
 
   let done = 0;
   const save = () => writeFileSync(MANIFEST, `${JSON.stringify({
-    voice: manifest.voice, model: manifest.model,
+    voice: manifest.voice, model: manifest.model, month: manifest.month, characters: manifest.characters,
     groups: Object.fromEntries(Object.entries(manifest.groups).sort()),
     clips: Object.fromEntries(Object.entries(manifest.clips).sort()),
   })}\n`);
@@ -141,6 +194,7 @@ async function main() {
         const spans = buildGroup(pcms, join(OUT, file), dir);
         group.texts.forEach((text, index) => { manifest.clips[text] = [file, ...spans[index]]; });
         manifest.groups[group.id] = file;
+        manifest.characters = (manifest.characters ?? 0) + group.texts.reduce((sum, text) => sum + (history.has(text) ? 0 : text.length), 0);
         if (++done % 25 === 0) { save(); console.log(`${done} groups…`); }
       }
     } finally {
@@ -151,7 +205,7 @@ async function main() {
     await Promise.all(Array.from({ length: CONCURRENCY }, worker));
   } finally {
     save();
-    console.log(`Generated ${done} groups. Manifest holds ${Object.keys(manifest.groups).length}/${groups.length} groups, ${Object.keys(manifest.clips).length} forms.`);
+    console.log(`Recovered ${recovered} forms from history at no cost. Generated ${done} groups. Manifest holds ${Object.keys(manifest.groups).length}/${groups.length} groups, ${Object.keys(manifest.clips).length} forms.`);
   }
 }
 
