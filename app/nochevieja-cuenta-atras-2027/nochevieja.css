@@ -1,0 +1,242 @@
+/* Nochevieja: la cuenta atrás a 2027 · a winter night in Monteclaro: the
+   deep blue of the sky, the warm gold of the lit windows and the clock faces,
+   the red of the party; the wall of wishes is paper on a washing line, not a
+   score. */
+.nv { --ink: #16202c; --muted: #5a6470; --paper: rgba(246, 244, 238, .96); --blue: #14213d; --red: #8a1c2c; --green: #2e5a4a; --amber: #e8b850; --line: rgba(20, 27, 43, .16);
+  position: fixed; inset: 0; overflow: hidden; background: #05070f; color: var(--ink); font-family: "Helvetica Neue", "Segoe UI", system-ui, sans-serif; }
+.nv button, .nv select { font: inherit; color: inherit; cursor: pointer; }
+.nv kbd { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 .35em; border: 1px solid currentColor; border-radius: 4px; font: 600 .72rem/1 ui-monospace, monospace; opacity: .8; }
+.nv-world, .nv-canvas { position: absolute; inset: 0; }
+.nv-canvas canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+.nv-fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 2; animation: nv-fade .7s ease-out; }
+@keyframes nv-fade { from { opacity: 1; } to { opacity: 0; } }
+.nv-loading { position: absolute; inset: 0; display: grid; place-items: center; color: #dfe8ee; letter-spacing: .08em; }
+.nv-flat { position: absolute; inset: 0; background: linear-gradient(180deg, #05070f, #1a1a2a 70%, #3a2a1a); }
+
+/* Title */
+.nv-title { position: absolute; inset: 0; display: grid; align-items: center; justify-items: start; padding: 4vh 5vw; background: linear-gradient(90deg, rgba(5,7,15,.92) 0%, rgba(5,7,15,.62) 45%, rgba(5,7,15,0) 78%); z-index: 5; overflow-y: auto; color: #eef2f3; }
+.nv-title-card { max-width: 580px; }
+.nv-kicker { display: inline-flex; gap: .5rem; align-items: center; margin: 0 0 .9rem; padding: .3rem .6rem; background: var(--red); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; border-radius: 3px; }
+.nv-title h1 { margin: 0; font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: .95; letter-spacing: -.02em; color: #fff; }
+.nv-tagline { margin: .7rem 0 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); font-style: italic; color: #f4dc9a; }
+.nv-lede { margin: 1rem 0 1.5rem; color: #c3ccd2; font-size: 1rem; line-height: 1.55; max-width: 50ch; }
+.nv-label { margin: 0 0 .5rem; color: #9fb6c8; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; }
+.nv-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem; margin-bottom: 1rem; }
+.nv-levels button { display: grid; gap: .15rem; text-align: left; padding: .6rem .7rem; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); border-radius: 6px; color: #eef2f3; }
+.nv-levels button b { font-size: 1.15rem; }
+.nv-levels button small { color: #a9b5bd; font-size: .72rem; line-height: 1.3; }
+.nv-levels .is-on { background: rgba(138,28,44,.55); border-color: #e8c070; }
+.nv-note { margin: .8rem 0 0; color: #d5e2ea; font-size: .88rem; line-height: 1.45; max-width: 52ch; }
+.nv-enter { margin-top: 1.3rem; padding: .9rem 2rem; border: 0; border-radius: 6px; background: var(--red); color: #fff !important; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; font-size: .9rem; box-shadow: 0 10px 30px rgba(138,28,44,.4); }
+.nv-help { margin: .9rem 0 0; color: #9aa7b0; font-size: .8rem; line-height: 1.45; }
+
+/* HUD */
+.nv-hud { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; padding: 12px 16px; pointer-events: none; z-index: 3; }
+.nv-hud > * { pointer-events: auto; }
+.nv-where { display: grid; padding: .45rem .85rem; background: var(--blue); color: #fff; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,.35); max-width: 46vw; }
+.nv-where span { font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; opacity: .85; font-weight: 700; }
+.nv-where b { font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nv-hud-right { display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.nv-progress { padding: .42rem .7rem; background: var(--paper); border-radius: 4px; font-size: .8rem; color: var(--muted); }
+.nv-hud-right > button, .nv-secondary { padding: .45rem .8rem; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; font-size: .84rem; color: var(--ink); }
+.nv-hud-right > button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.nv-secondary:disabled { opacity: .4; cursor: default; }
+.nv-primary { padding: .55rem 1rem; border: 0; border-radius: 4px; background: var(--green); color: #fff !important; font-weight: 700; }
+.nv-mode { background: var(--paper); border-radius: 4px; }
+.nv-hud .nv-mode small { display: none; }
+.nv-hud .nv-mode button { padding: .4rem .7rem; }
+.nv-prompt { position: absolute; left: 50%; bottom: 9vh; transform: translateX(-50%); z-index: 3; }
+.nv-prompt button { display: flex; gap: .6rem; align-items: center; padding: .7rem 1.15rem; background: var(--paper); border: 2px solid var(--blue); border-radius: 6px; font-size: 1rem; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.nv-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; padding: .4rem .8rem; background: rgba(4,6,10,.62); border-radius: 4px; color: #d0d8de; font-size: .78rem; z-index: 2; white-space: nowrap; max-width: calc(100% - 32px); overflow: hidden; text-overflow: ellipsis; }
+.nv-announce { position: absolute; top: 70px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: .6rem; align-items: center; margin: 0; width: max-content; max-width: min(560px, calc(100% - 32px)); padding: .6rem .9rem; background: #111a22; color: #ffe9a8; border-left: 4px solid #f2b705; border-radius: 4px; font-size: .9rem; line-height: 1.4; animation: nv-in .4s ease both; }
+@keyframes nv-in { from { opacity: 0; transform: translate(-50%, -8px); } }
+
+/* Map */
+.nv-mapbox { position: absolute; right: 16px; bottom: 16px; z-index: 3; padding: 6px; background: var(--paper); border-radius: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.4); cursor: zoom-in; }
+.nv-mapbox.is-big { right: 50%; bottom: 50%; transform: translate(50%, 50%); width: min(720px, calc(100% - 32px)); cursor: default; }
+.nv-mapbox p { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center; margin: .5rem .3rem .2rem; font-size: .84rem; color: var(--muted); }
+.nv-map { display: block; width: 100%; height: auto; }
+.nv-map-spot { fill: #fff; stroke: var(--red); stroke-width: .3; cursor: pointer; }
+.nv-map-done { fill: #b0a69a; stroke: #7a6e62; stroke-width: .2; cursor: pointer; }
+.nv-map-me { fill: var(--red); stroke: #fff; stroke-width: .15; }
+
+/* Panels */
+.nv-panel { position: absolute; z-index: 4; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(540px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow-y: auto; padding: 1.1rem 1.2rem; background: var(--paper); border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.nv-panel h2 { margin: 0 0 .9rem; font-size: 1.4rem; font-weight: 800; }
+.nv-list ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; }
+.nv-list li button { width: 100%; position: relative; display: grid; text-align: left; padding: .5rem .7rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.nv-list li button small { color: var(--muted); font-size: .76rem; }
+.nv-list li button.is-done { border-color: var(--green); background: #eef7f1; }
+.nv-list li button i { position: absolute; right: .6rem; top: .5rem; color: var(--green); font-style: normal; font-weight: 800; }
+.nv-row { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; }
+
+/* Conversation card: a clipboard on the right. */
+.nv-card { position: absolute; z-index: 4; top: 16px; right: 16px; bottom: 16px; width: min(480px, calc(100% - 32px)); display: flex; flex-direction: column; background: var(--paper); border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.55); border-top: 6px solid var(--blue); }
+.nv-card-head { display: flex; justify-content: space-between; gap: .8rem; padding: .8rem 1.1rem .3rem; }
+.nv-card-head p { margin: 0; display: grid; gap: .1rem; }
+.nv-card-head span { color: var(--blue); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 800; }
+.nv-card-head em { font-style: normal; color: var(--muted); font-size: .84rem; }
+.nv-close { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 1.2rem; line-height: 1; flex: none; }
+.nv-card-body { flex: 1; overflow-y: auto; padding: 0 1.1rem 1rem; outline: none; }
+.nv-card-body h2 { margin: .1rem 0 .7rem; font-size: 1.45rem; font-weight: 800; line-height: 1.15; }
+.nv-en { display: block; margin-top: .15rem; color: #6d7a84; font-size: .86em; font-style: italic; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.nv-line { margin: 0 0 .7rem; font-size: 1.03rem; line-height: 1.55; }
+.nv-dialogue { list-style: none; margin: 0 0 .8rem; padding: 0; display: grid; gap: .45rem; }
+.nv-dialogue li { display: grid; gap: .1rem; padding: .5rem .7rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; line-height: 1.45; }
+.nv-dialogue b { color: var(--blue); font-size: .78rem; letter-spacing: .04em; }
+.nv-ask { margin: .2rem 0 .4rem; font-weight: 700; line-height: 1.4; }
+.nv-say { margin: 0 0 .45rem; color: var(--muted); font-size: .8rem; }
+.nv-options { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.nv-options button { width: 100%; display: flex; gap: .7rem; align-items: flex-start; text-align: left; padding: .65rem .8rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; font-size: 1rem; line-height: 1.4; transition: border-color .15s, background .15s; }
+.nv-options button:hover, .nv-options button:focus-visible { border-color: var(--blue); background: #f8eef0; }
+.nv-said { display: grid; gap: .5rem; }
+.nv-chosen { margin: 0; padding: .55rem .8rem; border-left: 4px solid var(--blue); background: #f6e8ea; border-radius: 0 6px 6px 0; }
+.nv-chosen span { display: block; color: var(--blue); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 800; margin-bottom: .1rem; }
+.nv-reply { margin: 0; line-height: 1.55; }
+.nv-end { margin: .4rem 0 0; padding: .7rem .85rem; border-left: 4px solid var(--red); background: #fbecec; border-radius: 0 6px 6px 0; line-height: 1.5; }
+.nv-talk { margin-top: 1.1rem; padding-top: .9rem; border-top: 2px dashed var(--line); }
+.nv-talk h3 { margin: 0 0 .5rem; color: var(--green); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 800; }
+.nv-talk ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem; }
+.nv-talk li button { background: none; border: 0; padding: .2rem 0; text-align: left; color: var(--muted); font-size: .98rem; line-height: 1.45; }
+.nv-talk li.is-now button { color: var(--ink); font-size: 1.12rem; font-weight: 600; }
+.nv-words { margin-top: 1rem; color: var(--muted); }
+.nv-words summary { cursor: pointer; font-size: .8rem; color: var(--blue); font-weight: 700; }
+.nv-words ul { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.nv-words li { padding: .25rem .55rem; border: 1px solid var(--line); background: #fff; border-radius: 999px; font-size: .84rem; color: var(--ink); }
+.nv-words li .nv-en { display: inline; margin-left: .3rem; }
+.nv-card-foot { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; padding: .65rem 1.1rem .85rem; border-top: 1px solid var(--line); }
+.nv-toggle { margin-left: auto; display: flex; gap: .35rem; align-items: center; color: var(--muted); font-size: .8rem; }
+.nv-primary kbd { border-color: currentColor; }
+
+/* Touch */
+.nv-joy { position: absolute; left: 22px; bottom: 26px; width: 120px; height: 120px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: rgba(4,6,10,.35); z-index: 3; touch-action: none; }
+.nv-joy span { position: absolute; left: 35px; top: 35px; width: 50px; height: 50px; border-radius: 50%; background: rgba(255,255,255,.6); }
+.nv-touch-actions { position: absolute; right: 18px; bottom: 150px; z-index: 3; display: flex; gap: 10px; }
+.nv-touch-actions button { width: 60px; height: 60px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(4,6,10,.55); color: #fff; font: 700 1.2rem/1 inherit; display: grid; place-items: center; touch-action: none; }
+.nv-touch-actions small { display: block; font-size: .58rem; letter-spacing: .06em; text-transform: uppercase; margin-top: -10px; }
+
+@media (max-width: 760px) {
+  .nv-title { background: linear-gradient(0deg, rgba(4,6,10,.95) 35%, rgba(4,6,10,.5) 100%); align-items: end; }
+  .nv-levels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nv-card { top: auto; left: 12px; right: 12px; bottom: 12px; width: auto; max-height: 68%; }
+  .nv-list ol { grid-template-columns: 1fr; }
+  .nv-progress, .nv-hint { display: none; }
+  .nv-hud { flex-direction: column; padding: 10px 12px; }
+  .nv-where { max-width: 100%; }
+  .nv-mapbox:not(.is-big) { top: 150px; bottom: auto; right: 12px; padding: 4px; }
+  .nv-hud .nv-mode b { font-size: .8rem; }
+  .nv-hud-right > button { padding: .4rem .6rem; font-size: .8rem; }
+  .nv-announce { top: 140px; font-size: .82rem; }
+}
+
+/* Anyone at the winery: what they tell you when you walk up and press E. */
+.nv-person { top: auto; bottom: 16px; transform: translate(-50%, 0); }
+@media (min-width: 900px) { .nv-person { left: auto; right: 16px; transform: none; width: min(460px, 40%); } }
+.nv-person .nv-kicker { margin: 0 0 .2rem; text-transform: none; letter-spacing: .02em; font-size: .8rem; }
+.nv-person h2 { margin-bottom: .6rem; }
+.nv-person-say { margin: 0 0 .6rem; font-size: 1.08rem; line-height: 1.5; }
+.nv-person-ask { margin: .2rem 0 .3rem; font-size: 1.02rem; }
+.nv-person-en { margin: 0 0 .5rem; color: var(--muted); font-size: .92rem; }
+.nv-person-tip { margin: .6rem 0 .8rem; color: var(--muted); font-size: .85rem; }
+
+/* The clock of the day and the storm */
+.nv-night { display: flex; gap: .5rem; align-items: stretch; }
+.nv-clock { display: grid; place-items: center; padding: .35rem .7rem; background: #2a1a1c; color: var(--amber); border-radius: 4px; font: 700 1.05rem/1 ui-monospace, "SFMono-Regular", monospace; letter-spacing: .08em; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.nv-announce small { display: block; color: #9fd8b0; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+
+
+/* This year's page of the book of the winery, in handwriting. */
+.nv-notes { position: absolute; left: 16px; top: 78px; z-index: 3; display: grid; gap: .3rem; width: min(300px, calc(100% - 32px)); max-height: 60vh; overflow-y: auto; padding: .7rem .9rem .8rem; text-align: left; background: #fbf6e8; border: 0; border-top: 3px solid var(--red); border-radius: 3px; box-shadow: 0 8px 24px rgba(0,0,0,.35); transform: rotate(-1.2deg); font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; color: #2a2a4a; }
+.nv-notes-title { font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--red); font-size: .62rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+.nv-notes ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .25rem; font-size: .82rem; line-height: 1.3; }
+.nv-notes li small, .nv-wrote small, .nv-toast li small { display: block; color: #6a6a7a; font-size: .74em; }
+.nv-notes em { font-size: .8rem; color: #6a5f55; }
+.nv-notes-more { color: #6a5f55; font-size: .74rem; }
+.nv-wrote { margin: .8rem 0 0; padding: .6rem .8rem; background: #fbf6e8; border-left: 4px solid var(--amber); font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; color: #2a2a4a; }
+.nv-wrote span { display: block; font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--red); font-size: .62rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .2rem; }
+.nv-toast { margin: 1rem 0; padding: 1rem 1.1rem; background: #fbf6e8; border: 1px solid #e0d2b0; border-radius: 4px; font-family: Georgia, serif; }
+.nv-toast h3 { margin: 0 0 .5rem; color: var(--red); }
+.nv-toast ol { margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; line-height: 1.4; }
+.nv-toast-end { margin: .8rem 0 0; font-size: 1.2rem; font-weight: 700; color: var(--red); }
+.nv-toast-tip { margin: .4rem 0 0; font-family: "Helvetica Neue", system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
+.nv-list ol { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .4rem; }
+@media (max-width: 720px) { .nv-mapbox .nv-map { width: 96px; height: 114px; } }
+
+/* The valley on the map: fields, the vine rows, the track, the winery, the rooms. */
+.nv-map-field { fill: #2a2a34; }
+.nv-map-plaza { fill: #5a564e; }
+.nv-map-roof { fill: #8a6e58; }
+.nv-map-tower { fill: #c8b89a; stroke: #f4dc9a; stroke-width: .4; }
+.nv-map-crowd { fill: #3a3440; }
+.nv-map-water { fill: #3a6a8a; }
+.nv-map-lift { fill: #ffc860; stroke: #2a2010; stroke-width: .25; cursor: default; }
+.nv-map-wash { stroke: #f4f0e0; stroke-width: .25; stroke-dasharray: .5 .4; }
+.nv-map-house { fill: #7a7068; stroke: #14213d; stroke-width: .4; }
+.nv-map-room { fill: #c8bca8; stroke: #14213d; stroke-width: .3; }
+.nv-map-thing { fill: #4a3a2a; }
+.nv-mapbox .nv-map { width: 150px; height: 178px; }
+.nv-mapbox:not(.is-big) { width: auto; }
+.nv-mapbox.is-big .nv-map { width: auto; height: min(78vh, 118vw); }
+.nv-flash { position: absolute; inset: 0; background: #dfe8ff; opacity: 0; pointer-events: none; z-index: 2; transition: opacity .5s ease-out; }
+
+@media (max-width: 720px) { .nv-mapbox:not(.is-big) .nv-map { width: 96px; height: 114px; } }
+
+/* Phones: the HUD ends near 223px at 390×844, so the book page and the map start below it,
+   and the «E» prompt sits above the joystick and the touch buttons, never on them. */
+@media (max-width: 760px) {
+  .nv-mapbox:not(.is-big) { top: 236px; bottom: auto; }
+  .nv-notes { top: 236px; bottom: auto; left: 12px; width: min(220px, calc(100% - 100px)); max-height: 24vh; }
+  .nv-prompt { bottom: 224px; }
+}
+
+/* While the title card is open, the loading line stays hidden behind it. */
+.nv:has(.nv-title) .nv-loading { display: none; }
+/* Touch screens have no E key: the prompt shows only its words. */
+@media (hover: none) and (pointer: coarse) { .nv-prompt kbd { display: none; } }
+.nv-night .nv-count { display: grid; place-items: center; padding: .35rem .6rem; background: #14213d; color: #f4e8c8; border-radius: 4px; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+
+/* Phones: the clock and the storm share the first row with the place name, so the HUD
+   (place and time, the mode, the buttons) still ends above 236px at 390×844. */
+@media (max-width: 760px) {
+  .nv-hud { flex-direction: row; flex-wrap: wrap; }
+  .nv-where { flex: 1 1 0; min-width: 0; padding: .4rem .65rem; }
+  .nv-night { flex: none; }
+  .nv-night .nv-count { font-size: .64rem; padding: .3rem .45rem; }
+  .nv-hud-right { flex: 1 1 100%; }
+}
+
+/* Phones: while a scene, a person or a listening is open, the HUD keeps only the place
+   and the clock, so the card has the screen; the place name may take two lines. In
+   Comprensión auditiva the listening badge sits under the HUD, left of the map, never
+   on the mode switch or the buttons. */
+@media (max-width: 760px) {
+  .nv[data-busy] .nv-hud-right { display: none; }
+  .nv[data-busy] .nv-card { max-height: calc(100% - 104px); }
+  .nv-where b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.12; font-size: .95rem; }
+  .nv-where span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .58rem; letter-spacing: .08em; }
+  .nv-mapbox:not(.is-big), .nv-notes { top: 244px; }
+  .nv-person { box-sizing: border-box; }
+  body:has(.nv) .e3-badge.e3-badge { box-sizing: border-box; top: 248px; bottom: auto; left: 12px; right: auto; transform: none; max-width: calc(100% - 136px); }
+}
+
+/* The floor switch on the map, the wishes and the midnight. */
+.nv-floors { display: flex; gap: .3rem; margin: 0 0 .35rem; }
+.nv-floors button { padding: .25rem .55rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); font-size: .74rem; }
+.nv-floors .is-on { background: var(--blue); color: #fff; border-color: var(--blue); }
+.nv-finale { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; padding: 16px; pointer-events: none; text-align: center; color: #fff; }
+.nv-finale > div { pointer-events: auto; max-width: 640px; width: 100%; }
+.nv-stroke { font: 800 clamp(4rem, 18vw, 9rem)/1 Georgia, serif; color: #f4dc9a; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+.nv-stroke-label { margin: .4rem 0 0; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; color: #e8eef2; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+.nv-farewell { margin: 0 0 .6rem; font: italic 1.1rem/1.4 Georgia, serif; color: #f4e8c8; text-shadow: 0 2px 12px rgba(0,0,0,.8); }
+.nv-year { margin: 0; font: 800 clamp(2.6rem, 11vw, 5.6rem)/1 Georgia, serif; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.7); }
+.nv-toast-line { margin: .5rem 0 0; font-size: 1.15rem; color: #f4dc9a; text-shadow: 0 2px 12px rgba(0,0,0,.8); min-height: 1.5em; }
+.nv-gracias { margin: 1.2rem auto 0; padding: .8rem 1rem; max-width: 46ch; background: rgba(5,7,15,.72); border-radius: 6px; font-size: .95rem; line-height: 1.45; color: #f4f0e8; }
+.nv-gracias small { display: block; margin-top: .3rem; color: #b8c4d0; }
+.nv-finale .nv-row { justify-content: center; margin-top: 1rem; }
+.nv-wishes { margin: .8rem auto 0; padding: .6rem .9rem; max-width: 52ch; max-height: 24vh; overflow-y: auto; background: rgba(246,244,238,.94); color: var(--ink); border-radius: 6px; text-align: left; font-size: .85rem; }
+.nv-wishes li { margin: .2rem 0; }
+@media (max-width: 760px) {
+  .nv-stroke { font-size: 5rem; }
+  .nv-gracias { font-size: .85rem; }
+  .nv-wishes { max-height: 20vh; }
+}
