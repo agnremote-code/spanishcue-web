@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+# Ale's Creator plan shows 131,000 credits for this month (screenshot 2026-12-02); keep ~11k for retries.
+env:
+  VOICE_MONTH_CAP: "120000"
+
 concurrency:
   group: trainer-voice
   cancel-in-progress: false
