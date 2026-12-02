@@ -26,7 +26,7 @@ const description = `SpanishCue es una biblioteca de ${catalogSummary.total} cla
 
 export const metadata = eleMetadata(QUE_ES_PATH, `${title} | SpanishCue`, description);
 
-const answer = `SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummary.total} clases de español interactivas y listas para dar, de A1 a C2, hecha para profesores de español como lengua extranjera (ELE). El profesor elige una clase, la abre en el navegador y la comparte en pantalla: teoría, práctica corregida, audio y conversación, en orden. Incluye ${WORLDS_3D} mundos 3D de conversación y comprensión auditiva. Hay clases gratis sin tarjeta y un plan PRO de ${PRICE_LABEL} o ${ANNUAL_LABEL}.`;
+export const answer = `SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummary.total} clases de español interactivas y listas para dar, de A1 a C2, hecha para profesores de español como lengua extranjera (ELE). El profesor elige una clase, la abre en el navegador y la comparte en pantalla: teoría, práctica corregida, audio y conversación, en orden. Incluye ${WORLDS_3D} mundos 3D de conversación y comprensión auditiva. Hay clases gratis sin tarjeta y un plan PRO de ${PRICE_LABEL} o ${ANNUAL_LABEL}.`;
 
 const facts: { label: string; value: string }[] = [
   { label: "Qué es", value: "Una biblioteca de clases de español completas, interactivas y listas para compartir en pantalla o proyectar." },
@@ -105,6 +105,7 @@ export default function QueEsSpanishCuePage() {
                 <li><Link className={styles.textLink} href="/mejor-material-para-profesores-de-ele">Qué material ELE elegir</Link> según cómo das clase.</li>
                 <li><Link className={styles.textLink} href={MATERIAL_ELE_PATH}>Material ELE gratis</Link> y <Link className={styles.textLink} href={FICHAS_GRATIS_PATH}>fichas completas con soluciones</Link>.</li>
                 <li><Link className={styles.textLink} href={TEAM_PATH}>Quién hace SpanishCue</Link>.</li>
+                <li><Link className={styles.textLink} href="/prensa">Kit de prensa</Link>: logo, descripción y colores para mencionar SpanishCue.</li>
               </ul>
             </div>
           </Section>

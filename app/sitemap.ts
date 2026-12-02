@@ -39,6 +39,9 @@ import { usCatalog } from "./us-content/catalog.generated";
 type Entry = MetadataRoute.Sitemap[number];
 type Frequency = NonNullable<Entry["changeFrequency"]>;
 
+/** Date the newest class was added to the catalog (YYYY-MM-DD). */
+export const newestLessonDate = lessons.map((lesson) => lesson.news?.addedAt ?? "").reduce((a, b) => (b > a ? b : a), "") || undefined;
+
 /** Public Autoestudio level maps; module bodies are PRO except the free weeks. */
 export const autoestudioLevelPaths = ["a1", "a2", "b1", "b2", "c1", "c2"].map((level) => `/autoestudio/${level}`);
 
@@ -48,7 +51,8 @@ export const autoestudioLevelPaths = ["a1", "a2", "b1", "b2", "c1", "c2"].map((l
  * purchase landings under /lp, and nothing that carries noindex.
  */
 const curatedRoutes: { path: string; priority: number; changeFrequency: Frequency; lastModified?: string }[] = [
-  { path: "/", priority: 1, changeFrequency: "weekly" },
+  // The home page lists the catalog, so it last changed when the newest class was added.
+  { path: "/", priority: 1, changeFrequency: "weekly", lastModified: newestLessonDate },
   { path: "/academias", priority: 0.9, changeFrequency: "monthly" },
   { path: "/para-profesores", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aprender-espanol", priority: 0.8, changeFrequency: "monthly" },
@@ -90,6 +94,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
+  { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/clases-de-espanol-en-3d", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mejor-material-para-profesores-de-ele", priority: 0.85, changeFrequency: "monthly" },
   ...guiaPages.map((page) => ({ path: page.path, priority: 0.85, changeFrequency: "monthly" as Frequency })),
