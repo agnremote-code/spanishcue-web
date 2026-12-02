@@ -1,5 +1,8 @@
 import type { TeachingGuide } from "./types";
 
+const preplySpanishPrices = "https://preply.com/en/online/spanish-tutors";
+const superprofSpanishPrices = "https://www.superprof.com/lessons/spanish/online/";
+
 const businessCommon = {
   pillar: "tutor-business" as const,
   cluster: "pricing-business" as const,
@@ -10,9 +13,15 @@ export const pricingBusinessGuides: TeachingGuide[] = [
   {
     ...businessCommon,
     slug: "online-spanish-tutor-rates",
-    title: "Spanish Tutor Cost: How Much Should an Online Spanish Tutor Charge?",
+    title: "How Much Does a Spanish Tutor Cost? Online Rates Compared",
     description:
-      "Spanish tutor cost, from the tutor's side: set your hourly rate from demand, experience, niche, prep time and capacity instead of copying another teacher.",
+      "Preply lists US$17 per 50-minute Spanish lesson on average and Superprof US lists US$25 per hour. Compare four-lesson costs and a tutor’s pay after prep time.",
+    lastReviewed: "2026-12-02",
+    officialSources: [
+      { label: "Preply online Spanish tutors and average price per lesson", url: preplySpanishPrices },
+      { label: "Preply lesson lengths and subscription cycles", url: "https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work" },
+      { label: "Superprof US online Spanish lessons and average hourly price", url: superprofSpanishPrices },
+    ],
     eyebrow: "PRICING · ONLINE SPANISH TUTORS",
     readingTime: "11 min",
     keywords: [
@@ -30,6 +39,27 @@ export const pricingBusinessGuides: TeachingGuide[] = [
       "price-spanish-lesson-packages",
     ],
     sections: [
+      {
+        heading: "How much do online Spanish lessons cost?",
+        paragraphs: [
+          "In December 2026, Preply’s Spanish tutor directory listed an average of US$17 per lesson. Its standard lesson lasts 50 minutes. Superprof’s US directory listed an average of US$25 per hour for online Spanish lessons. Both figures describe advertised prices on those platforms. Individual tutors set their own rates.",
+          "Check the lesson length before comparing prices. The four-lesson examples below cover teaching time and exclude any platform access fees.",
+        ],
+        table: {
+          caption: "Four online Spanish lessons at the listed averages (USD, December 2026)",
+          columns: ["Source", "Listed price", "Four lessons", "Per 60 minutes"],
+          rows: [
+            { label: "Preply", source: preplySpanishPrices, cells: ["US$17 / 50 minutes", "US$68 for 200 minutes", "US$20.40"] },
+            { label: "Superprof US", source: superprofSpanishPrices, cells: ["US$25 / hour", "US$100 for 240 minutes", "US$25"] },
+          ],
+        },
+      },
+      {
+        heading: "What does the tutor earn for an hour of work?",
+        paragraphs: [
+          "Suppose a student pays US$30 for a 50-minute lesson. With an illustrative 20% platform fee, the tutor receives US$24. If planning and notes take 10 minutes, that is US$24 for an hour of work. If they take 30 minutes, the same lesson pays US$18 per hour of work before tax.",
+        ],
+      },
       {
         heading: "Price the whole job, not only the teaching minute",
         paragraphs: [

@@ -180,6 +180,12 @@
   margin: 0 0 10px;
 }
 
+.tableWrap { max-width: 100%; overflow-x: auto; }
+.tableWrap table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tableWrap caption { text-align: left; font-weight: 700; margin-bottom: 0.5rem; }
+.tableWrap th, .tableWrap td { padding: 0.6rem; text-align: left; border-bottom: 1px solid #ddd; }
+.tableWrap a { color: inherit; text-underline-offset: 3px; }
+
 .articleCta {
   margin-top: 64px;
   align-items: flex-start;

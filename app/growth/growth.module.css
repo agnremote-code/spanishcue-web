@@ -115,6 +115,9 @@
 .question b { font-size: 17px; font-weight: 700; }
 .question span { font-size: 14px; color: var(--g-muted); }
 .question small { font-size: 12px; font-weight: 800; letter-spacing: .6px; color: var(--g-blue-dark); }
+.sampleAnswer { margin-top: 4px; }
+.sampleAnswer summary { width: fit-content; color: var(--g-blue-dark); font-weight: 700; cursor: pointer; }
+.sampleAnswer p { margin: 6px 0 0; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-top: 16px; padding: 14px 16px; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 16px; }
 .filterGroup { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }

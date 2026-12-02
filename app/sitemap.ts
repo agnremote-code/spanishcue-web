@@ -47,17 +47,17 @@ export const autoestudioLevelPaths = ["a1", "a2", "b1", "b2", "c1", "c2"].map((l
  * URLs appear here: no `?lang=` variants, only the two explicitly indexable
  * purchase landings under /lp, and nothing that carries noindex.
  */
-const curatedRoutes: { path: string; priority: number; changeFrequency: Frequency }[] = [
+const curatedRoutes: { path: string; priority: number; changeFrequency: Frequency; lastModified?: string }[] = [
   { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/academias", priority: 0.9, changeFrequency: "monthly" },
   { path: "/para-profesores", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aprender-espanol", priority: 0.8, changeFrequency: "monthly" },
-  { path: "/spanish-teacher-resources", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/spanish-teacher-resources", priority: 0.9, changeFrequency: "weekly", lastModified: "2026-12-02" },
   { path: "/lp/spanish-teacher-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: "/lp/online-spanish-teaching-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: CONVERSATION_HUB_PATH, priority: 0.9, changeFrequency: "weekly" },
   ...conversationLevels.map((level) => ({ path: level.path, priority: 0.8, changeFrequency: "monthly" as Frequency })),
-  { path: CONVERSATION_QUESTIONS_PATH, priority: 0.8, changeFrequency: "monthly" },
+  { path: CONVERSATION_QUESTIONS_PATH, priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/resources", priority: 0.8, changeFrequency: "weekly" },
   { path: RECURSOS_PATH, priority: 0.85, changeFrequency: "weekly" },
   { path: "/guides", priority: 0.8, changeFrequency: "weekly" },
@@ -89,7 +89,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: MATERIAL_ELE_PATH, priority: 0.95, changeFrequency: "weekly" },
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
-  { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/clases-de-espanol-en-3d", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mejor-material-para-profesores-de-ele", priority: 0.85, changeFrequency: "monthly" },
   ...guiaPages.map((page) => ({ path: page.path, priority: 0.85, changeFrequency: "monthly" as Frequency })),
@@ -179,7 +179,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push(item);
   };
 
-  for (const route of curatedRoutes) push(entry(route.path, route.priority, route.changeFrequency, lastModifiedByPath.get(route.path), mediaByPath.get(route.path)));
+  for (const route of curatedRoutes) push(entry(route.path, route.priority, route.changeFrequency, route.lastModified ?? lastModifiedByPath.get(route.path), mediaByPath.get(route.path)));
 
   for (const lesson of lessons) {
     if (!isFreeLesson(lesson.id)) continue;

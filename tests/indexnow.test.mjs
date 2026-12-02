@@ -21,3 +21,21 @@ test('URLs that left the sitemap (301 or noindex) are submitted once, so engines
  assert.deepEqual(removedUrls('',after),[],'a failed capture of the previous sitemap submits no removals');
  assert.deepEqual(changedUrls(after,after),[]);
 });
+
+test('a content edit is submitted alongside additions and removals, without resubmitting stable pages or media', () => {
+  const origin = 'https://spanishcue.com';
+  const snapshot = rows => '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' +
+    rows.map(([path, date]) => `<url><loc>${origin}${path}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}<image:image><image:loc>${origin}/cover.webp</image:loc></image:image></url>`).join('\n') + '</urlset>';
+  const before = snapshot([['/guide', '2026-11-30'], ['/bank'], ['/old'], ['/stable', '2026-11-30'], ['/no-date']]);
+  const after = snapshot([['/bank', '2026-12-02'], ['/guide', '2026-12-02'], ['/new'], ['/stable', '2026-11-30T00:00:00Z'], ['/no-date']]);
+  assert.deepEqual(changedUrls(before, after), ['/bank', '/guide', '/new', '/old'].map(path => origin + path));
+  assert.deepEqual(changedUrls(after, after), []);
+});
+
+test('a missing or incomplete post-release sitemap never announces removals', () => {
+  const before = '<urlset><url><loc>https://spanishcue.com/guide</loc></url></urlset>';
+  for (const broken of ['', '<html>Unavailable</html>', '<urlset></urlset>', before.slice(0, -9), before.replace('</url>', '')]) {
+    assert.throws(() => changedUrls(before, broken), /sitemap/i);
+  }
+  assert.throws(() => changedUrls('<html>Unavailable</html>', before), /sitemap/i);
+});
