@@ -33,6 +33,8 @@ export default function SiteSchema() {
     sameAs: BRAND_PROFILES,
     founder: { "@id": `${SITE_ORIGIN}/equipo#ale` },
     knowsLanguage: ["es", "en"],
+    knowsAbout: ["Enseñanza de español como lengua extranjera (ELE)", "Clases de español online", "Material ELE interactivo", "Clases de español en 3D", "MCER", "Plan Curricular del Instituto Cervantes"],
+    audience: { "@type": "EducationalAudience", educationalRole: "teacher", audienceType: "Profesores de español como lengua extranjera" },
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
