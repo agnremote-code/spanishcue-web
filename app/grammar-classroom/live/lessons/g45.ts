@@ -337,6 +337,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Tus errores y repaso', blocks: [
           { kind: 'review' },
+          { kind: 'link', title: 'Extensión: Clase 251 · Los números cardinales: del 0 a los millones', text: 'Antes de seguir, una clase con **todos los números**: del 0 al 99, un / una / uno, cien y ciento, mil, millones y precios con céntimos y centavos.', en: 'Before moving on, a class with every number: 0 to 99, un / una / uno, cien and ciento, thousands, millions and prices with cents.', href: '/gramatica/numeros-cardinales-del-cero-a-los-millones', label: 'Ir a la clase 251' },
           { kind: 'restart' },
           { kind: 'teacher', text: 'Pregunta de cierre: «Di que hay pocas unidades de “plato”». Respuesta: «Hay pocos platos».' },
         ] },

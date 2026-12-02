@@ -279,4 +279,5 @@ export const thumbnails = [
   { id: 548, level: 'C2', family: 'tiempos', topic: 'Verbos defectivos', example: '*Suele* haber erratas. Eso no me *incumbe*.', chips: ['suelo · solía', 'atañe / atañen', 'llovieron críticas', 'abolió → deroga'], mascot: 'grammar' },
   { id: 549, level: 'A2', family: 'cantidad', topic: 'Números, dinero y monedas', example: '¿*Cuánto cuesta*? Son *tres mil quinientos* pesos.', chips: ['cien · mil · un millón', '¿cuánto cuesta?', 'en efectivo'], mascot: 'explorer' },
   { id: 550, level: 'A2', family: 'pronombres', topic: 'Mix de pronombres', example: '¿La llave? *Se la* doy. ¿Venís *conmigo*?', chips: ['lo · le · se lo', 'me voy', 'el mío · que'], mascot: 'explorer' },
+  { id: 551, level: 'A1', family: 'cantidad', topic: 'Los números cardinales', example: 'Tengo *veintiún* años. Cuesta *uno con treinta*.', chips: ['16 · 22 · 31', 'un · una · uno', 'cien · mil · un millón'], mascot: 'explorer' },
 ];

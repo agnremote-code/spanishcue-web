@@ -16368,6 +16368,18 @@
       "text": "Ya eliges cualquier pronombre con las cuatro preguntas: «Se la doy», «Venís conmigo», «Es la mía», «Me voy». La clase 072 retoma la ruta del curso: «Doble negación: nadie, nada, nunca».",
       "category": "regional-pedagogy",
       "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "¿Cuántos años **tenés**?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
     }
   ]
 }
