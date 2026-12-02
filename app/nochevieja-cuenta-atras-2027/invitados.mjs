@@ -156,7 +156,7 @@ export const INVITADOS = {
     highAsk: '¿De qué manera puede la nostalgia convertirse en algo productivo para una comunidad?',
   },
   '15': {
-    name: 'Don Tomás',
+    name: 'Don Anselmo',
     who: { es: 'Sentado a la mesa larga; cuenta chistes malos', en: 'Sitting at the long table; tells bad jokes' },
     basic: { es: '¿Sabes qué le dice un año a otro año? «Tú y yo no coincidimos nunca». ¡Ja, ja!', en: 'Do you know what one year says to another? «You and I never meet». Ha ha!' },
     basicAsk: { es: '¿Sabes un chiste corto en tu idioma?', en: 'Do you know a short joke in your language?' },

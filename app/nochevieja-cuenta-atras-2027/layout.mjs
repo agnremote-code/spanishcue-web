@@ -224,7 +224,7 @@ export const CROWD = [
   { floor: 'azotea', x: 12.6, z: 12.4, heading: Math.PI, pose: 'point', mood: 'surprised' }, // Celeste
   { floor: 'azotea', x: -5.6, z: 18.4, heading: 0.6, pose: 'phone', mood: 'smile' }, // Rubén
   { floor: 'azotea', x: 5.8, z: 13.6, heading: -2.2, pose: 'dance', mood: 'smile' }, // Mariela
-  { floor: 'azotea', x: 2.0, z: 24.3, heading: 0, pose: 'sit', seat: true, mood: 'tipsy' }, // Don Tomás
+  { floor: 'azotea', x: 2.0, z: 24.3, heading: 0, pose: 'sit', seat: true, mood: 'tipsy' }, // Don Anselmo
   { floor: 'azotea', x: 4.0, z: 26.9, heading: Math.PI, pose: 'sit', seat: true, mood: 'smile' }, // Alba
 ];
 
