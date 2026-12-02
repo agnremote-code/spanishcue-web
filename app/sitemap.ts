@@ -37,6 +37,8 @@ import { RECURSOS_PATH, recursoPathForLesson, resourceLessons, resourcePathForLe
 import { canonicalUrl, isSearchPrivatePath, languageAlternates } from "./seo";
 import { teachingGuides } from "./teaching-guides";
 import { usCatalog } from "./us-content/catalog.generated";
+import { MANUALES_PATH, manualUnits, manualesPublished } from "./manuales/data";
+import { solucionarioPublished, solucionarios } from "./solucionario/data";
 
 type Entry = MetadataRoute.Sitemap[number];
 type Frequency = NonNullable<Entry["changeFrequency"]>;
@@ -115,6 +117,10 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: FICHAS_GRATIS_PATH, priority: 0.9, changeFrequency: "weekly" },
   ...fichasGratis.map((page) => ({ path: page.freePath, priority: 0.8, changeFrequency: "monthly" as Frequency })),
   ...FICHAS_GRATIS_LEVELS.map((level) => ({ path: packPath(level), priority: 0.75, changeFrequency: "monthly" as Frequency })),
+  // Material by coursebook unit and worksheet answer keys (owner, 2026-12-02; batch 1, 20 URLs).
+  { path: MANUALES_PATH, priority: 0.8, changeFrequency: "weekly", lastModified: manualesPublished },
+  ...manualUnits.map((item) => ({ path: item.path, priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: manualesPublished })),
+  ...solucionarios.map((page) => ({ path: page.path, priority: 0.6, changeFrequency: "monthly" as Frequency, lastModified: solucionarioPublished })),
   { path: FICHAS_PATH, priority: 0.85, changeFrequency: "weekly" },
   ...fichaPages.map((page) => ({ path: page.path, priority: 0.75, changeFrequency: "monthly" as Frequency })),
   { path: PLANTILLAS_PATH, priority: 0.85, changeFrequency: "weekly" },

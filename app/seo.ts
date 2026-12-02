@@ -133,6 +133,9 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/equipo" ||
     path === "/datos" ||
     path.startsWith("/datos/") ||
+    path === "/manuales" ||
+    path.startsWith("/aula-internacional/") ||
+    path.startsWith("/solucionario/") ||
     path === "/spanish-reading-comprehension" ||
     path.startsWith("/spanish-reading-comprehension/") ||
     path === "/spanish-grammar-practice" ||
