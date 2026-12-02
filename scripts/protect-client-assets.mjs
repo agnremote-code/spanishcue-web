@@ -73,6 +73,8 @@ const publicRoots = new Set([
   // Entrenador de verbos (/practicar-conjugacion): the public conjugation engine
   // and its verb list (already on every /conjugacion page); PRO only unlocks options.
   "app/practicar-conjugacion/VerbTrainer.tsx",
+  // Entrenador v2 (Spanish page): same public engine plus the spaced-repetition logic (srs.ts).
+  "app/practicar-conjugacion/EntrenadorApp.tsx",
   // /conjugacion/[verbo] (public SEO pages): the España / Río de la Plata table selector and the
   // contextual class block (copy, links and a funnel beacon only). Missing here = error screen on
   // every verb page (incident 2026-12-02).
