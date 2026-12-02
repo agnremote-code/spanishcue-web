@@ -1630,8 +1630,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué canción de tu familia solo existe porque alguien la recuerda?",
-     "model": "Una nana que inventó mi bisabuela; solo la sabemos mi madre y yo."
+     "q": "¿Qué nana o copla inventada por un pariente sobrevive solo en la memoria de unos pocos?",
+     "model": "Una nana de mi bisabuela; solo la sabemos mi madre y yo."
     },
     {
      "q": "¿Por qué crees que defendemos con tanta pasión la versión de una costumbre que aprendimos de niños?",

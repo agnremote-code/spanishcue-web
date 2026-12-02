@@ -93,8 +93,8 @@
      "model": "A mi vecino del quinto, que vive sin familia cerca."
     },
     {
-     "q": "¿Qué haces cuando piensas que algo fue culpa tuya?",
-     "model": "Hablo con alguien y pido perdón si hace falta."
+     "q": "¿Cómo pides perdón cuando una fiesta tuya sale mal?",
+     "model": "Llamo a todos y los invito otra vez."
     }
    ],
    "gaps": "Lo que salió mal fue que Anselmo [cenó] solo en su casa. Nadie lo [invitó], y él no [quiso] venir. Entonces este año no hay [excusas].",
@@ -196,7 +196,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué número usas siempre, y por qué?",
+     "q": "¿Qué número juegas en la lotería o en un sorteo, y por qué?",
      "model": "El siete, porque nací un día siete."
     },
     {
@@ -409,8 +409,8 @@
      "model": "Hice un pastel y se quedó crudo por dentro."
     },
     {
-     "q": "¿Dejas mensajes de voz o prefieres escribir?",
-     "model": "Escribo; los mensajes de voz me dan vergüenza."
+     "q": "¿Mandas audios largos a tu familia?",
+     "model": "Sí, de cinco minutos, a mi madre."
     }
    ],
    "gaps": "Ya hice una [prueba] con una taza y salieron [planos], tristes. Hice otra con dos tazas y uno [explotó] y me quemó la [mano].",
@@ -734,8 +734,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué ruido de tus vecinos te molesta más?",
-     "model": "La música alta los domingos por la mañana."
+     "q": "¿Qué haría tu vecino si cantaras villancicos en su puerta?",
+     "model": "Se reiría y abriría."
     },
     {
      "q": "¿Te rindes fácilmente cuando alguien te dice que no?",
@@ -832,8 +832,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué objeto de tu casa tiene la historia más bonita?",
-     "model": "Un reloj que me regaló mi abuelo cuando terminé la escuela."
+     "q": "¿Qué adorno navideño de tu familia tiene muchos años?",
+     "model": "Una estrella de papel de mi abuelo."
     },
     {
      "q": "¿Cómo ayudas a alguien que está triste en Navidad?",
@@ -1054,8 +1054,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué haces con mucha paciencia y cuidado?",
-     "model": "Pinto figuritas pequeñas de madera."
+     "q": "¿Qué decoración navideña haces despacio y con las manos?",
+     "model": "Pongo luces en la ventana."
     },
     {
      "q": "¿Qué adorno de tu casa no se puede tocar?",
@@ -1169,8 +1169,8 @@
      "model": "El «tinto de verano» de España, que no es tan raro."
     },
     {
-     "q": "¿Qué historia te contaba tu abuela de una comida?",
-     "model": "Que el flan lo inventó una monja despistada."
+     "q": "¿Qué plato de Navidad tiene una historia en tu familia?",
+     "model": "El pavo de mi tío, que se quemó un año."
     },
     {
      "q": "¿Qué tomas tú en un brindis importante?",
@@ -1383,8 +1383,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué secreto de familia descubriste por casualidad?",
-     "model": "Que mi hermano tenía novia; vi un mensaje."
+     "q": "¿Cuándo supiste quién traía los regalos de verdad?",
+     "model": "A los siete años, por mi hermana mayor."
     },
     {
      "q": "¿Te gusta guardar un secreto para que otra persona sea feliz?",
@@ -1498,8 +1498,8 @@
      "model": "Lo visité todos los días y le llevé libros."
     },
     {
-     "q": "¿Es fácil para ti pedir perdón? ¿Por qué?",
-     "model": "No mucho; me cuesta, pero después me siento mejor."
+     "q": "¿Qué primo o tía volvió a hablarte después de mucho tiempo enfadados?",
+     "model": "Mi primo, después de un año sin vernos."
     },
     {
      "q": "¿Qué mandas cuando no sabes qué decir?",
@@ -1605,8 +1605,8 @@
      "model": "Me gusta «Feliz Navidad» de José Feliciano."
     },
     {
-     "q": "¿Qué canción es la favorita de tu madre o de tu padre?",
-     "model": "A mi padre le encanta una canción de los Beatles."
+     "q": "¿Qué canción pone tu familia en las cenas de diciembre?",
+     "model": "Una de Mariah Carey."
     },
     {
      "q": "¿Qué canción enseñarías a una persona que no habla tu idioma?",
@@ -1815,11 +1815,11 @@
      "model": "Son bonitos, pero prefiero los que solo dan luz."
     },
     {
-     "q": "¿Qué haces para ayudar a un animal con miedo?",
+     "q": "¿Cómo calmas a un perro o un gato durante los petardos?",
      "model": "Le pongo música suave y me quedo con él."
     },
     {
-     "q": "¿Qué te recuerda a una persona que ya no está?",
+     "q": "¿Qué olor de diciembre te recuerda a alguien que murió?",
      "model": "El olor del café me recuerda a mi abuelo."
     }
    ],

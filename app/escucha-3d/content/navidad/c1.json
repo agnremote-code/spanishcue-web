@@ -679,8 +679,8 @@
      "model": "Sí, con un árbol de Navidad artificial; al final le cogí cariño."
     },
     {
-     "q": "¿Cómo era la relación con los carteros o repartidores en el lugar donde creciste?",
-     "model": "El cartero conocía a todos y siempre se quedaba a tomar un café."
+     "q": "¿Qué cartero o repartidor de tu infancia conocía a toda la familia por su nombre?",
+     "model": "El de mi pueblo; entraba a tomar café y sabía todos los cumpleaños."
     }
    ],
    "gaps": "Mientras se secan, juego a [adivinar]. Esta [tintinea]: vajilla, seguro. Esta pesa como si llevara [ladrillos]: [libros].",
@@ -1605,16 +1605,16 @@
    ],
    "open": [
     {
-     "q": "¿Qué pregunta has evitado hacer por miedo a la respuesta?",
-     "model": "Le evité preguntar a una amiga por su divorcio porque no sabía qué decirle."
+     "q": "¿A quién de tu familia no le preguntaste cómo estaba en un mal momento, y por qué?",
+     "model": "A mi hermana durante su divorcio; no sabía qué decirle."
     },
     {
      "q": "¿Qué gestos pequeños sirven para empezar una reconciliación sin grandes discursos?",
      "model": "Ofrecer un café, pedir ayuda con algo práctico, sentarse cerca."
     },
     {
-     "q": "¿Cómo se reparte el cuidado de los mayores en tu familia, y es justo?",
-     "model": "Lo hace casi todo mi hermana, y no es justo; estamos intentando cambiarlo."
+     "q": "¿Quién acompaña a los abuelos al médico en tu familia, y lo reconoce alguien?",
+     "model": "Mi hermana, casi siempre; deberíamos darle las gracias más a menudo."
     }
    ],
    "gaps": "Si te preguntaba cómo estabas, tenía que [oír] que lo habías hecho todo tú [sola]. Y eso [dolía] más que no [preguntar].",

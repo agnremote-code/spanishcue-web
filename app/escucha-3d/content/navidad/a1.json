@@ -290,12 +290,12 @@
      "model": "Las pongo en una taza caliente."
     },
     {
-     "q": "¿Has roto una piñata alguna vez?",
-     "model": "Sí, en el cumpleaños de mi sobrina."
+     "q": "¿Hay piñatas en los cumpleaños de tu país?",
+     "model": "Sí, en los cumpleaños de los niños pequeños."
     },
     {
-     "q": "¿Qué canción cantas tú con niños?",
-     "model": "Canto «Los pollitos dicen»."
+     "q": "¿Qué canción infantil recuerdas de tu escuela?",
+     "model": "«Los pollitos dicen»."
     }
    ],
    "gaps": "Los [niños] tienen las manos [heladas]. En Monterrey nunca hay [nieve] en [diciembre].",
@@ -384,12 +384,12 @@
      "model": "La sopa de mi tía; ella lo hace todo a ojo."
     },
     {
-     "q": "¿Qué comida te sale mal siempre?",
-     "model": "El arroz: siempre se me pega."
+     "q": "¿Qué postre intentas hacer y nunca sale bien?",
+     "model": "El flan; siempre se rompe."
     },
     {
-     "q": "¿A quién llamas cuando no sabes cocinar algo?",
-     "model": "Llamo a mi padre."
+     "q": "¿A quién pides una receta por teléfono?",
+     "model": "A mi tía Carmen."
     }
    ],
    "gaps": "Si pongo poco queso, los buñuelos salen [planos]. Si pongo [mucho], explotan en el [aceite]. Voy a [llamar] a mi hermana Gloria.",
@@ -495,8 +495,8 @@
      "model": "Me muevo a la ventana."
     },
     {
-     "q": "¿Quién es tu familia en la ciudad donde vives?",
-     "model": "Mis amigos de la universidad."
+     "q": "¿Con qué amigos cenas cuando tus padres están lejos?",
+     "model": "Con mis compañeros de piso."
     }
    ],
    "gaps": "Necesitas [sesenta], hijo. Una hallaca por [persona] y más para [mañana]. Sesenta… Voy a pedir [ayuda] a los vecinos.",
@@ -688,8 +688,8 @@
    ],
    "open": [
     {
-     "q": "¿Te gusta recibir visitas sin aviso?",
-     "model": "No mucho, prefiero saber antes."
+     "q": "¿Qué haces si un vecino llama a tu puerta con música?",
+     "model": "Abro y escucho, claro."
     },
     {
      "q": "¿Qué das de comer a una visita sorpresa?",
@@ -987,8 +987,8 @@
      "model": "Huele a canela y a naranja."
     },
     {
-     "q": "¿Quién es la persona más pequeña de tu familia?",
-     "model": "Mi sobrina, que tiene dos años."
+     "q": "¿Cuántos años tiene el niño más pequeño de tus amigos?",
+     "model": "El hijo de Marta tiene un año."
     },
     {
      "q": "¿Qué adorno es el más importante para ti?",
@@ -1094,8 +1094,8 @@
      "model": "Abro la ventana y pido una pizza."
     },
     {
-     "q": "¿Qué pan comes tú en las fiestas?",
-     "model": "Un roscón con nata."
+     "q": "¿Qué pan especial hay en tu país en diciembre?",
+     "model": "El stollen, con frutas."
     },
     {
      "q": "¿Qué bebida de tu país no es para niños?",
@@ -1192,8 +1192,8 @@
      "model": "Sopa, siempre."
     },
     {
-     "q": "¿Qué llevas tú a una fiesta del barrio?",
-     "model": "Llevo una tortilla de patatas."
+     "q": "¿Qué plato preparas para una cena con vecinos?",
+     "model": "Una ensalada de pasta."
     }
    ],
    "gaps": "Pero aquí… [veintiocho] grados a las diez de la [noche]. Tengo cuarenta [tazas] y ningún [niño].",
@@ -1513,8 +1513,8 @@
      "model": "Sí, el cumpleaños feliz en la versión de mi barrio."
     },
     {
-     "q": "¿Qué haces cuando un plan puede salir muy bien o muy mal?",
-     "model": "Lo intento y me río si sale mal."
+     "q": "¿Qué idea arriesgada tienes para una fiesta?",
+     "model": "Cantar todos juntos en la calle."
     }
    ],
    "gaps": "Sí, Wilfredo. Pero la [mitad] del coro canta otra [letra], y Don Julián [canta] otra. ¿Y si cada uno canta su [versión]?",
@@ -1616,8 +1616,8 @@
      "model": "A la portera de mi edificio."
     },
     {
-     "q": "¿Trabajas tú en días de fiesta? ¿Cómo es?",
-     "model": "A veces; es tranquilo pero un poco triste."
+     "q": "¿Quién de tu familia trabaja en Nochebuena?",
+     "model": "Mi hermano; es enfermero."
     },
     {
      "q": "¿Qué prefieres, un regalo o una invitación a cenar?",
@@ -1723,12 +1723,12 @@
      "model": "Con mis amigos y música en casa."
     },
     {
-     "q": "¿Qué ruido de las fiestas no te gusta?",
-     "model": "Los petardos debajo de mi ventana."
+     "q": "¿Qué sonido de diciembre te molesta?",
+     "model": "Los petardos de madrugada."
     },
     {
-     "q": "¿Qué animal de tu familia tiene miedo de algo?",
-     "model": "Mi gato tiene miedo de la aspiradora."
+     "q": "¿Tu perro o tu gato se esconde con los petardos?",
+     "model": "Sí, mi gato se esconde en el armario."
     }
    ],
    "gaps": "Y en Chile los grandes [fuegos] son en Año [Nuevo], en Valparaíso. [Guarda] la mitad para el treinta y [uno].",
@@ -1843,7 +1843,7 @@
      "model": "Salud y un viaje todos juntos."
     },
     {
-     "q": "¿A quién das las gracias esta Navidad?",
+     "q": "¿A quién quieres agradecer algo de este año?",
      "model": "A mi profesora de español."
     }
    ],

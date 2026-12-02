@@ -744,7 +744,7 @@
      "model": "Con calma y con algo pequeño, sin obligarlo a nada."
     },
     {
-     "q": "¿Qué instrumento te gustaría tocar en una fiesta de barrio?",
+     "q": "¿Qué instrumento tocarías en una serenata de Navidad para un vecino?",
      "model": "La guitarra, para acompañar a todos."
     }
    ],
@@ -842,8 +842,8 @@
      "model": "Poder irme cuando quiera sin explicar nada."
     },
     {
-     "q": "¿Crees que los animales entienden las fiestas? ¿Por qué?",
-     "model": "Creo que sienten la alegría de la casa, aunque no sepan qué es."
+     "q": "¿Notas que tu mascota cambia en diciembre con tanta gente en casa?",
+     "model": "Sí, mi perro está más nervioso y quiere jugar."
     },
     {
      "q": "¿Qué le dirías a alguien que se siente culpable de algo que no controla?",
@@ -1170,8 +1170,8 @@
      "model": "Un pastel que se rompió y al final hice trufas con él."
     },
     {
-     "q": "¿Qué haces con la comida que sobra después de una fiesta?",
-     "model": "La congelo o se la doy a mis vecinos."
+     "q": "¿Qué haces con el pan duro o los postres que sobran en Navidad?",
+     "model": "Hago torrijas o se los doy a mis vecinos."
     },
     {
      "q": "¿Qué bebida fría o caliente prefieres en diciembre?",
@@ -1614,7 +1614,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué villancico o canción de diciembre te sabes de memoria?",
+     "q": "¿Qué villancico cantabas en el colegio y aún recuerdas entero?",
      "model": "«Noche de paz», en inglés y en alemán."
     },
     {

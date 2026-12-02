@@ -101,9 +101,9 @@
      "model": "En el móvil."
     },
     {
-     "q": "¿Qué haces a las seis de la tarde?",
-     "qEn": "What do you do at six in the evening?",
-     "model": "Vuelvo a casa."
+     "q": "¿Qué haces el veinticuatro de diciembre a las seis?",
+     "qEn": "What do you do on the twenty-fourth of December at six?",
+     "model": "A las seis, compro pan y llamo a mi madre."
     },
     {
      "q": "¿Quién te ayuda a cocinar en diciembre?",
@@ -347,9 +347,9 @@
    ],
    "open": [
     {
-     "q": "¿Qué ropa llevas cuando hay nieve?",
-     "qEn": "What clothes do you wear when there is snow?",
-     "model": "Llevo un abrigo y un gorro."
+     "q": "¿Qué gorro, bufanda o guantes llevas en invierno?",
+     "qEn": "What hat, scarf or gloves do you wear in winter?",
+     "model": "Llevo un gorro rojo y guantes negros."
     },
     {
      "q": "¿Abres la puerta a los vecinos?",
@@ -357,9 +357,9 @@
      "model": "Sí, siempre."
     },
     {
-     "q": "¿Qué hay en tu fiesta favorita?",
-     "qEn": "What is there at your favourite party?",
-     "model": "Hay música y pastel."
+     "q": "¿Qué plato está siempre en la mesa de Nochebuena en tu país?",
+     "qEn": "What dish is always on the Christmas Eve table in your country?",
+     "model": "Pescado y pan."
     }
    ],
    "gaps": "No hay [posada]. No hay [lugar]. ¡Por favor! Los [niños] tienen [frío].",
@@ -460,14 +460,14 @@
    ],
    "open": [
     {
-     "q": "¿Tienes una receta de tu familia?",
-     "qEn": "Do you have a family recipe?",
-     "model": "Sí, la sopa de mi madre."
+     "q": "¿Qué plato dulce de tu abuela recuerdas?",
+     "qEn": "What sweet dish of your grandmother's do you remember?",
+     "model": "Recuerdo un pastel de manzana."
     },
     {
-     "q": "¿Cocinas los domingos?",
-     "qEn": "Do you cook on Sundays?",
-     "model": "Sí, cocino pasta."
+     "q": "¿Para cuántas personas preparas la cena de diciembre?",
+     "qEn": "For how many people do you prepare the December dinner?",
+     "model": "Para diez personas."
     },
     {
      "q": "¿Comes dulces fritos en Navidad?",
@@ -593,9 +593,9 @@
      "model": "La tortilla de mi abuela."
     },
     {
-     "q": "¿Qué comida cocinas con tu madre o tu padre?",
-     "qEn": "What food do you cook with your mother or father?",
-     "model": "Cocino arroz con mi padre."
+     "q": "¿Qué plato preparas en grupo con tu familia?",
+     "qEn": "What dish do you prepare in a group with your family?",
+     "model": "Preparamos empanadas."
     }
    ],
    "gaps": "Primero la [hoja], después la [masa], después el [guiso]. ¿Y [ahora]?",
@@ -706,9 +706,9 @@
      "model": "Sí, un libro."
     },
     {
-     "q": "¿Hay nieve en tu ciudad en Nochebuena?",
-     "qEn": "Is there snow in your city on Christmas Eve?",
-     "model": "No, nunca."
+     "q": "¿Tu ciudad tiene nieve, lluvia o sol en Nochebuena?",
+     "qEn": "Does your city have snow, rain or sun on Christmas Eve?",
+     "model": "Tiene lluvia, casi siempre."
     },
     {
      "q": "¿Qué paquete esperas este mes?",
@@ -824,9 +824,9 @@
    ],
    "open": [
     {
-     "q": "¿Qué instrumento quieres tocar en una fiesta?",
-     "qEn": "What instrument do you want to play at a party?",
-     "model": "La guitarra."
+     "q": "¿Quién toca la guitarra o el piano en tu familia?",
+     "qEn": "Who plays the guitar or the piano in your family?",
+     "model": "Mi padre toca la guitarra."
     },
     {
      "q": "¿Cantas en casa?",
@@ -834,9 +834,9 @@
      "model": "Sí, en la ducha."
     },
     {
-     "q": "¿Qué música te gusta en diciembre?",
-     "qEn": "What music do you like in December?",
-     "model": "Me gusta el jazz."
+     "q": "¿Qué canciones suenan en tu casa en diciembre?",
+     "qEn": "What songs play in your house in December?",
+     "model": "Suenan villancicos en inglés."
     }
    ],
    "gaps": "Vamos a una [casa], cantamos en la [puerta] y [entramos]. ¿Y qué [casa]?",
@@ -937,9 +937,9 @@
    ],
    "open": [
     {
-     "q": "¿Cómo se llama tu perro o tu gato?",
-     "qEn": "What is your dog or cat called?",
-     "model": "Mi gato se llama Max."
+     "q": "¿Qué animal vive en tu casa y cuántos años tiene?",
+     "qEn": "What animal lives in your house and how old is it?",
+     "model": "Un gato. Tiene cinco años."
     },
     {
      "q": "¿Qué tomas tú por la noche en Nochebuena?",
@@ -1296,9 +1296,9 @@
    ],
    "open": [
     {
-     "q": "¿Cocinas pan en casa?",
-     "qEn": "Do you bake bread at home?",
-     "model": "No, lo compro."
+     "q": "¿Haces pan o pasteles en tu horno en diciembre?",
+     "qEn": "Do you make bread or cakes in your oven in December?",
+     "model": "Sí, hago galletas."
     },
     {
      "q": "¿Qué comida quemas a veces?",
@@ -1306,9 +1306,9 @@
      "model": "Las tostadas."
     },
     {
-     "q": "¿Qué bebida fría te gusta?",
-     "qEn": "What cold drink do you like?",
-     "model": "Me gusta la limonada."
+     "q": "¿Qué bebida tomas en verano con mucho hielo?",
+     "qEn": "What drink do you have in summer with a lot of ice?",
+     "model": "Limonada con mucho hielo."
     }
    ],
    "gaps": "Un poco [negro], sí. Pero [huele] bien. ¿Y la [cola] de [mono]?",
@@ -1409,9 +1409,9 @@
      "model": "No, en verano bebo agua."
     },
     {
-     "q": "¿Hace calor en tu ciudad en diciembre?",
-     "qEn": "Is it hot in your city in December?",
-     "model": "No, hace frío."
+     "q": "¿Cuántos grados hay en tu ciudad en diciembre?",
+     "qEn": "How many degrees is it in your city in December?",
+     "model": "Hay cinco grados."
     },
     {
      "q": "¿Qué bebes con un pastel?",
@@ -1532,14 +1532,14 @@
      "model": "Debajo del árbol."
     },
     {
-     "q": "¿Qué regalo te gusta mucho?",
-     "qEn": "What present do you really like?",
-     "model": "Me gustan los libros."
+     "q": "¿Qué juguete de niño guardas todavía?",
+     "qEn": "What childhood toy do you still keep?",
+     "model": "Un osito marrón."
     },
     {
-     "q": "¿Qué tienes en tu armario?",
-     "qEn": "What do you have in your wardrobe?",
-     "model": "Tengo ropa y zapatos."
+     "q": "¿Dónde escondes los regalos antes de Navidad?",
+     "qEn": "Where do you hide the presents before Christmas?",
+     "model": "Debajo de la cama."
     }
    ],
    "gaps": "Sí. Una [pelota] y un [libro]. Con mi [nombre]. Ay, [Santi]…",
@@ -1650,9 +1650,9 @@
    ],
    "open": [
     {
-     "q": "¿Con quién de tu familia hablas poco?",
-     "qEn": "Who in your family do you talk to little?",
-     "model": "Con mi primo."
+     "q": "¿Qué familiar vive lejos y no ves mucho?",
+     "qEn": "Which relative lives far away and you do not see much?",
+     "model": "Mi prima Ana. Vive en Canadá."
     },
     {
      "q": "¿Hay piscina en tu barrio?",
@@ -1660,9 +1660,9 @@
      "model": "Sí, una pequeña."
     },
     {
-     "q": "¿Te gusta la carne a la parrilla?",
-     "qEn": "Do you like grilled meat?",
-     "model": "No, no como carne."
+     "q": "¿Comes carne, pescado o verduras en una barbacoa?",
+     "qEn": "Do you eat meat, fish or vegetables at a barbecue?",
+     "model": "Como verduras y pescado."
     }
    ],
    "gaps": "Bien. [Ocupada]. El [asado] no [espera]. Yo te ayudo con el [fuego].",
@@ -1778,9 +1778,9 @@
      "model": "No, canto en la ducha."
     },
     {
-     "q": "¿Qué canción de Navidad sabes?",
-     "qEn": "What Christmas song do you know?",
-     "model": "Sé «Noche de paz»."
+     "q": "¿Qué villancico cantas en tu idioma?",
+     "qEn": "What Christmas carol do you sing in your language?",
+     "model": "«Jingle Bells»."
     },
     {
      "q": "¿Qué canción canta tu abuela?",
@@ -1886,9 +1886,9 @@
    ],
    "open": [
     {
-     "q": "¿Trabajas en días de fiesta?",
-     "qEn": "Do you work on holidays?",
-     "model": "Sí, a veces."
+     "q": "¿Trabajas tú el veinticuatro o el veinticinco de diciembre?",
+     "qEn": "Do you work on the twenty-fourth or twenty-fifth of December?",
+     "model": "Trabajo el veinticuatro por la mañana."
     },
     {
      "q": "¿Quién limpia tu calle?",
@@ -1896,9 +1896,9 @@
      "model": "Un señor muy simpático."
     },
     {
-     "q": "¿A qué hora cenas los sábados?",
-     "qEn": "What time do you have dinner on Saturdays?",
-     "model": "A las nueve."
+     "q": "¿A qué hora es la cena de Nochebuena en tu casa?",
+     "qEn": "What time is Christmas Eve dinner at your house?",
+     "model": "A las nueve de la noche."
     }
    ],
    "gaps": "A la [izquierda], nieve. A la [derecha], arena. [Trabajo] aquí desde hace [veinte] años.",
@@ -2014,14 +2014,14 @@
      "model": "Sí, desde la ventana."
     },
     {
-     "q": "¿Qué animal tiene miedo en tu casa?",
-     "qEn": "What animal is scared at your home?",
-     "model": "Mi perro."
+     "q": "¿Qué animal de tu barrio tiene miedo de los petardos?",
+     "qEn": "Which animal in your neighbourhood is scared of firecrackers?",
+     "model": "El perro de mi vecina."
     },
     {
-     "q": "¿Dónde estás en Año Nuevo?",
-     "qEn": "Where are you at New Year?",
-     "model": "En casa de mis padres."
+     "q": "¿Con quién celebras el primer día de enero?",
+     "qEn": "Who do you celebrate the first day of January with?",
+     "model": "Con mis amigos de la universidad."
     }
    ],
    "gaps": "¿[Muchos]? La [perra] de Don Anselmo tiene [miedo]. Uy. Y [Leo] también.",
@@ -2142,9 +2142,9 @@
      "model": "Deseo un viaje a México."
     },
     {
-     "q": "¿A quién das un abrazo en Navidad?",
-     "qEn": "Who do you hug at Christmas?",
-     "model": "A mi madre."
+     "q": "¿A quién abrazas primero en Nochebuena?",
+     "qEn": "Who do you hug first on Christmas Eve?",
+     "model": "A mi abuela."
     },
     {
      "q": "¿Qué haces a medianoche en Nochebuena?",

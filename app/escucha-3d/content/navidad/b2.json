@@ -659,8 +659,8 @@
      "model": "Lo abriría con curiosidad, pero antes preguntaría a los vecinos."
     },
     {
-     "q": "¿Qué trabajo te parece más duro en diciembre y por qué?",
-     "model": "El de repartidor, porque todo el mundo tiene prisa."
+     "q": "¿Qué repartidores o comercios de tu barrio no paran en diciembre, y cómo los ayudarías?",
+     "model": "Los de la panadería; les llevaría un café a media tarde."
     }
    ],
    "gaps": "Mientras tanto, voy [adivinando]. Esta caja [tintinea], debe de ser [vajilla]. Esta huele a [pino].",
