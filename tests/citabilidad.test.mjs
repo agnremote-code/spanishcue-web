@@ -79,4 +79,5 @@ test('machine files: edge-cached, readable by plain HTTP clients, citation serve
  assert.ok(worker.includes('url.pathname === CITATION_PATH'));
  assert.ok(worker.includes('withMarkdownAlternate'),'HTML advertises its Markdown twin');
  assert.ok(worker.includes('rel="alternate" type="text/markdown"'));
+ assert.ok(readFileSync('scripts/build-verified.sh','utf8').includes('generate-llms-full.mjs'),'llms-full.txt is built from source, not per request (subrequest limit)');
 });

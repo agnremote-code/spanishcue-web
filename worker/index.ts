@@ -509,7 +509,9 @@ const app = {
       setSecurityHeaders(busy.headers, url, verifiedLocale);
       return busy;
     }
-    const response = rendered;
+    // /llms-full.txt is a static file built from source (scripts/generate-llms-full.mjs): served as Markdown and edge-stored like the other machine files.
+    const response = pathname === '/llms-full.txt' && rendered.status === 200 ? new Response(rendered.body, rendered) : rendered;
+    if (response !== rendered) { response.headers.set('Content-Type', 'text/markdown; charset=utf-8'); response.headers.set('Access-Control-Allow-Origin', '*'); }
     const edgeStorable = Boolean(edgeKey) && !immutableAsset && !publicMedia && response.status === 200
       && !response.headers.has('Set-Cookie')
       && (/^text\/html/i.test(response.headers.get('Content-Type') || '') || (MACHINE_FILES.has(pathname) && /^(text\/markdown|application\/json)/i.test(response.headers.get('Content-Type') || '')));
