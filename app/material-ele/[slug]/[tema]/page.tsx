@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
+import { ListoParaClase, NivelesTabla, Respuesta } from "../../ListoParaClase";
+import { temaExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema } from "../../../growth/schema";
@@ -7,7 +9,7 @@ import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, el
 import { pageDates } from "../../indice";
 import { MATERIAL_ELE_PATH, elePageBySlug } from "../../data";
 import { ejercicioBySlug } from "../../actividades";
-import { livePath } from "../../../seo-prune";
+import { isPrunedPath, livePath } from "../../../seo-prune";
 import { TemaCards, TemaGroupCards, TemaLevelLinks } from "../../tema-components";
 import { relatedTemas, temaGroupById, temaLevelsOf, temaPageByPath, temaPages } from "../../temas";
 import ShareSnippet from "../../ShareSnippet";
@@ -44,6 +46,7 @@ export default async function TemaPageRoute({ params }: Props) {
   const levelPages = temaLevelsOf(page);
   const lower = page.name.toLowerCase();
   const dates = pageDates(page.path);
+  const extract = temaExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
   const rewrite = pageRewrites.get(page.path);
   const fill = (text: string) => fillCount(text, page.lessonIds.length);
@@ -61,6 +64,7 @@ export default async function TemaPageRoute({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{group.label} · {page.parent} · {page.levels.join(" · ")}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{fill(rewrite?.intro ?? page.intro)}</p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="#clases">Ver las clases</Link>
@@ -113,6 +117,8 @@ export default async function TemaPageRoute({ params }: Props) {
             </Section>
           ) : null}
 
+          <NivelesTabla name={page.name} total={page.lessonIds.length} free={page.freeCount} rows={levelPages.filter((level) => !isPrunedPath(level.path)).map((level) => ({ level: level.level, classes: level.lessonIds.length, free: level.freeCount, href: livePath(level.path) }))} />
+          <ListoParaClase lines={extract.listo} path={page.path} />
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           <Section title="Compartir">
             <ShareSnippet path={page.path} title={`${page.name}: clases y actividades de español`} description={description} />

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { EleNewsletterInline } from "../../../PopularLinks";
+import { ListoParaClase, Respuesta } from "../../../ListoParaClase";
+import { temaLevelExtractable } from "../../../listo-para-clase";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../../growth/components";
 import { faqPageSchema, webPageSchema } from "../../../../growth/schema";
@@ -50,6 +52,7 @@ export default async function TemaLevelRoute({ params }: Props) {
   const audios = page.group === "formatos" && page.slug === "comprension-auditiva" ? freeAudiosForLevel(page.level) : [];
   const topicGuide = topic?.kind === "topic" ? topic : null;
   const dates = pageDates(page.path);
+  const extract = temaLevelExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
   return (
     <>
@@ -62,6 +65,7 @@ export default async function TemaLevelRoute({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{group.label} · {page.parent} · {page.level}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{fill(rewrite?.intro ?? page.intro)}</p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="#clases">Ver las clases</Link>
@@ -93,6 +97,7 @@ export default async function TemaLevelRoute({ params }: Props) {
               </div>
             </Section>
           ) : null}
+          <ListoParaClase lines={extract.listo} path={page.path} />
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           {otherLevels.length ? (
             <Section title={`${page.name} en otros niveles`}>

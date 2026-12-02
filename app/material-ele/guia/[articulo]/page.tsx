@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { guiaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd } from "../../../growth/components";
 import { articleSchema, faqPageSchema, webPageSchema } from "../../../growth/schema";
 import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, EleTopicCards, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata, elePreviewLesson, pageImage } from "../../components";
@@ -38,6 +40,7 @@ export default async function GuiaPage({ params }: Props) {
   const dates = pageDates(page.path);
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
+  const extract = guiaExtractable(page, respuesta);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -54,6 +57,7 @@ export default async function GuiaPage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.kicker}</p>
             <h1 className={styles.title}>{page.h1}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{page.intro}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href={MATERIAL_ELE_PATH}>Ver Material ELE</Link>
@@ -99,6 +103,8 @@ export default async function GuiaPage({ params }: Props) {
               <p><Link className={styles.textLink} href={PRICING_PATH}>Desbloquear todas las clases →</Link></p>
             </article>
           </div>
+
+          <ListoParaClase lines={extract.listo} path={page.path} />
 
           <article className={styles.section} id="faq" aria-labelledby="faq-title">
             <h2 id="faq-title">Preguntas frecuentes</h2>

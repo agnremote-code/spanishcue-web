@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { plantillaExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema } from "../../../growth/schema";
@@ -22,6 +24,7 @@ export default async function PlantillaPage({ params }: Props) {
   if (!page) notFound();
   const files = plantillaFiles(page.slug);
   const dates = pageDates(page.path);
+  const extract = plantillaExtractable(page);
   const faq = [
     ...page.faq,
     { question: "¿Es gratis? ¿Hay que registrarse?", answer: "Es gratis y se descarga sin registro. Puedes imprimirla y usarla con tus alumnos las veces que quieras; solo pedimos no venderla ni quitarle el pie de SpanishCue." },
@@ -40,6 +43,7 @@ export default async function PlantillaPage({ params }: Props) {
             <section className={styles.hero}>
               <p className={styles.eyebrow}>Plantilla gratis · {page.kind}</p>
               <h1 className={styles.title}>{page.h1}</h1>
+              <Respuesta text={extract.answer} />
               <p className={styles.lead}>{page.intro}</p>
               <ul className={own.facts}>
                 <li><b>Formato:</b> PDF, {page.sheets === 1 ? "una hoja" : `${page.sheets} hojas`}, {page.landscape ? "horizontal" : "vertical"}</li>
@@ -73,6 +77,7 @@ export default async function PlantillaPage({ params }: Props) {
             <p><Link href={PLANTILLAS_PATH}>Todas las plantillas para profesores de español</Link></p>
           </Section>
           <Section title="Compartir"><ShareSnippet path={page.path} title={page.h1} description={page.description} /></Section>
+          <ListoParaClase lines={extract.listo} path={page.path} />
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           <EleBuyBand />
         </div>

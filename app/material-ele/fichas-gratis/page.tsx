@@ -1,3 +1,4 @@
+import { Respuesta } from "../ListoParaClase";
 import Link from "next/link";
 import { Faq, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema } from "../../growth/schema";
@@ -28,6 +29,7 @@ export default function FichasGratisPage() {
         <section className={styles.hero}>
           <p className={styles.eyebrow}>100 % gratis · sin registro · A1–C2</p>
           <h1 className={styles.title}>{fichasGratis.length} fichas ELE completas y gratis, con soluciones</h1>
+          <Respuesta text={`${fichasGratis.length} fichas ELE de gramática completas y gratis, de A1 a C2: teoría, errores típicos, ejercicios y soluciones. Se descargan en PDF, sin registro, una a una o por nivel.`} />
           <p className={styles.lead}>Fichas de gramática enteras para profesores de español: teoría, errores típicos, ejercicios, escritura, conversación y soluciones explicadas. Se descargan completas en PDF, sin cuenta y sin pagar nada.</p>
           <ul className={free.promise}>
             <li><b>Completas, no muestras</b>Cada ficha está entera: nada se queda bloqueado ni recortado.</li>
@@ -38,6 +40,17 @@ export default function FichasGratisPage() {
           <p className={free.notice}><strong>Esta sección es 100 % gratuita.</strong> No hay precios, ni suscripciones, ni enlaces de compra, ni ninguna insinuación de pago: solo fichas completas para usar en clase.</p>
           <div className={`${free.packs} ${print.noPrint}`}>
             {FICHAS_GRATIS_LEVELS.map((level) => <Link className={styles.secondaryButton} key={level} href={packPath(level)}>Pack {level} completo (PDF)</Link>)}
+          </div>
+        </section>
+
+        <section className={styles.section} id="por-nivel" data-tabla-niveles>
+          <h2>Fichas gratis por nivel</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table>
+              <caption>Fichas completas por nivel del MCER</caption>
+              <thead><tr><th scope="col">Nivel</th><th scope="col">Fichas</th><th scope="col">Pack en PDF</th></tr></thead>
+              <tbody>{FICHAS_GRATIS_LEVELS.map((level) => <tr key={level}><th scope="row">{level}</th><td>{fichasGratis.filter((page) => page.level === level).length}</td><td><Link href={packPath(level)}>Pack {level}</Link></td></tr>)}</tbody>
+            </table>
           </div>
         </section>
 

@@ -1,3 +1,5 @@
+import { ListoParaClase, Respuesta } from "./ListoParaClase";
+import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
 import { faqPageSchema, webPageSchema } from "../growth/schema";
@@ -12,8 +14,10 @@ import print from "./print.module.css";
 import type { ReactNode } from "react";
 
 /** Shared frame of every activity-bank page: metadata, breadcrumbs, print line, hero, parent guide and classes. */
-export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about }: {
+export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about, extract }: {
   path: string; title: string; description: string; h1: string; level: string; kicker: string; parent: ElePage; faq: { question: string; answer: string }[]; children: ReactNode; about: string[];
+  /** Phase 2 (citability): literal answer under the H1 and the «Listo para clase» block. */
+  extract?: Extractable;
 }) {
   const lessons = eleLessonCards(parent.lessonIds);
   const featured = featuredGrammarLesson(parent.lessonIds);
@@ -33,6 +37,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{kicker} · {level}</p>
             <h1 className={styles.title}>{h1}</h1>
+            {extract ? <Respuesta text={extract.answer} /> : null}
             <p className={styles.lead}>{description}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <PrintButton />
@@ -48,6 +53,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
             </Section>
           ) : null}
           <div className={print.noPrint}><ElePopularLinks current={path} /></div>
+          {extract ? <ListoParaClase lines={extract.listo} path={path} /> : null}
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={path} title={h1} description={description} /></Section></div>
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           <div className={print.noPrint}><EleBuyBand /></div>

@@ -64,6 +64,8 @@ const publicRoots = new Set([
   "app/newsletter/EmailGiftPopup.tsx",
   // «Descargar ficha en PDF» on the public /material-ele pages.
   "app/material-ele/PrintButton.tsx",
+  // «Copiar el bloque» of «Listo para clase» on public resource and topic pages (citability phase 2).
+  "app/material-ele/CopyBlock.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
   // «¿Indicativo o subjuntivo?» chooser (public mini-apps).

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { fichaExtractable } from "../../listo-para-clase";
 import { Faq, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema, collectionPageSchema } from "../../../growth/schema";
 import { eleMetadata } from "../../components";
@@ -90,6 +92,7 @@ export default async function FichaGratisPage({ params }: Props) {
   const content = page ? await fichaContent(page.id, false) : undefined;
   if (!page || !content) notFound();
   const topic = topicFor(page.id, page.name);
+  const extract = fichaExtractable({ name: page.name, level: page.level, path: page.freePath, free: true }, content);
   const siblings = fichasGratis.filter((other) => other.level === page.level && other.slug !== page.slug);
   const faq = [
     { question: "¿Esta ficha es completa y gratis?", answer: "Sí. La ficha está entera, con teoría, errores típicos, ejercicios, escritura, conversación y soluciones. Se abre sin registro y no se paga nada." },
@@ -106,6 +109,7 @@ export default async function FichaGratisPage({ params }: Props) {
         <section className={styles.hero}>
           <p className={styles.eyebrow}><FreeBadge /> Ficha ELE {page.level} · 100 % gratis</p>
           <h1 className={styles.title}>{page.freeH1}</h1>
+          <Respuesta text={extract.answer} />
           <p className={styles.lead}>{content.subtitle}</p>
           <div className={`${styles.heroActions} ${print.noPrint}`}>
             <PrintButton label="Descargar ficha completa en PDF" />
@@ -113,6 +117,7 @@ export default async function FichaGratisPage({ params }: Props) {
           </div>
         </section>
         <FichaSheet content={content} />
+        <ListoParaClase lines={extract.listo} path={page.freePath} />
         {/* tanda1:start */}{page.classLink ? <ClassLink level={page.level} name={page.name} href={page.lessonPath} /> : null}{/* tanda1:end */}
         <div className={print.noPrint}>
           {topic ? <p data-ficha-tema>Actividades y clases de ELE sobre este tema: <Link href={topic.path}>{topic.name}</Link></p> : null}

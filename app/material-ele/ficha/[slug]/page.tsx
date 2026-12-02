@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { fichaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../../../growth/schema";
 import { EleBuyBand, EleTopbar, eleMetadata } from "../../components";
@@ -36,6 +38,7 @@ export default async function FichaPage({ params }: Props) {
   const ejercicios = [...new Map(temaPages.filter((tema) => tema.group === "gramatica" && tema.lessonIds.includes(page.id) && tema.guide).map((tema) => ejercicioBySlug.get(tema.guide!)).filter((item) => item !== undefined).map((item) => [item.path, item])).values()].slice(0, 2);
   const lessonHref = lessonCards([page.id], "es")[0]?.href ?? page.lessonPath;
   const complete = fichaGratisById.get(page.id);
+  const extract = fichaExtractable({ name: page.name, level: page.level, path: page.path, free: false }, content);
   const faq = [
     { question: "¿La ficha es gratis?", answer: "Sí. Se abre sin registro, se imprime o se guarda en PDF con el botón de la página y se puede proyectar en pantalla compartida." },
     page.sample
@@ -56,6 +59,7 @@ export default async function FichaPage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.sample ? "Ficha ELE de muestra" : "Ficha ELE de gramática"} · {page.level}</p>
             <h1 className={styles.title}>{page.h1}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{content.subtitle}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <PrintButton />
@@ -153,6 +157,7 @@ export default async function FichaPage({ params }: Props) {
               </Section>
             </div>
           ) : null}
+          <ListoParaClase lines={extract.listo} path={page.path} />
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={page.path} title={page.h1} description={page.description} /></Section></div>
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           <div className={print.noPrint}><EleBuyBand /></div>
