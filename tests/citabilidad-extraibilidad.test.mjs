@@ -60,3 +60,22 @@ test('pages render the answer right under the H1 and the copyable block with its
  assert.ok(block.includes('<pre')&&block.includes('sourceLine(path)'),'source line inside the <pre>');
  assert.ok(readFileSync('scripts/protect-client-assets.mjs','utf8').includes('"app/material-ele/CopyBlock.tsx"'),'copy button is a public client root');
 });
+
+test('every teaching guide links three worksheets and every worksheet its guide, never with «aquí»',async()=>{
+ const g=await build({stdin:{contents:'export * from "./app/material-ele/guia-fichas.ts"; export {fichaPages} from "./app/material-ele/fichas.ts"; export {fichasGratis} from "./app/material-ele/fichas-gratis.ts"; export {guiaPages} from "./app/material-ele/guias.ts";',resolveDir:process.cwd(),loader:'ts'},bundle:true,write:false,format:'esm',platform:'node',logLevel:'error'});
+ const x=await import('data:text/javascript;base64,'+Buffer.from(g.outputFiles[0].text).toString('base64'));
+ const guidePaths=new Set(x.guiaPages.map(p=>p.path));
+ for(const [slug,links] of x.fichasByGuia){
+  assert.equal(links.length,3,slug);
+  assert.equal(new Set(links.map(l=>l.href)).size,3,`${slug}: three different sheets`);
+  assert.equal(new Set(links.map(l=>l.anchor.split(/\s/)[0])).size>1,true,`${slug}: varied anchors`);
+ }
+ const anchors=new Set();
+ for(const page of [...x.fichaPages,...x.fichasGratis]){
+  const link=x.guiaForFicha(page.id);
+  assert.ok(link&&guidePaths.has(link.href),String(page.id));
+  assert.doesNotMatch(link.anchor,/\baquí\b|click|clic/i);
+  anchors.add(link.anchor.split(':')[0].split(',')[0].slice(0,12));
+ }
+ assert.ok(anchors.size>=3,'anchor wording varies');
+});

@@ -3,7 +3,8 @@ import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
 import { faqPageSchema, webPageSchema } from "../growth/schema";
-import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, EleTopbar, eleLessonCards, featuredGrammarLesson } from "./components";
+import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredGrammarLesson } from "./components";
+import { pageDates } from "./indice";
 import { ACTIVIDADES_PATH, MATERIAL_ELE_PATH } from "./actividades";
 import type { ElePage } from "./data";
 import PrintButton from "./PrintButton";
@@ -26,7 +27,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={webPageSchema({ pathname: path, name: title, description, about, inLanguage: "es", ...(/^[ABC][12]$/.test(level) ? { educationalLevel: level } : {}) })} />
+          <JsonLd data={webPageSchema({ pathname: path, name: title, description, about, inLanguage: "es", dates: pageDates(path), ...(/^[ABC][12]$/.test(level) ? { educationalLevel: level } : {}) })} />
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Banco de actividades", href: ACTIVIDADES_PATH }, { name: h1, href: path }]} />
@@ -38,6 +39,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
             <p className={styles.eyebrow}>{kicker} · {level}</p>
             <h1 className={styles.title}>{h1}</h1>
             {extract ? <Respuesta text={extract.answer} /> : null}
+            <ElePageDates dates={pageDates(path)} />
             <p className={styles.lead}>{description}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <PrintButton />

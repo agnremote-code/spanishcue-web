@@ -99,6 +99,10 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
+  // Coverage audit 2026-12-02 (citabilidad phase 6): indexable pages linked from the home that the sitemap missed.
+  { path: "/clase-gratis", priority: 0.5, changeFrequency: "monthly" },
+  { path: "/partners", priority: 0.4, changeFrequency: "monthly" },
+  ...["/legal", "/subscription-terms", "/refunds"].map((path) => ({ path, priority: 0.2, changeFrequency: "yearly" as Frequency })),
   { path: "/clases-de-espanol-en-3d", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mejor-material-para-profesores-de-ele", priority: 0.85, changeFrequency: "monthly" },
   ...guiaPages.map((page) => ({ path: page.path, priority: 0.85, changeFrequency: "monthly" as Frequency })),

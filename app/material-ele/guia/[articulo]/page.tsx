@@ -11,6 +11,7 @@ import { guiaBySlug, guiaPages } from "../../guias";
 import { guiaWithBody } from "../../../guide-bodies";
 import { guiaRespuestas } from "../../guia-respuestas";
 import { pageDates } from "../../indice";
+import { fichasByGuia } from "../../guia-fichas";
 import { MATERIAL_ELE_PATH } from "../../data";
 import { pageRewrites } from "../../seo-rewrites";
 import { RewriteSections } from "../../rewrite-components";
@@ -103,6 +104,13 @@ export default async function GuiaPage({ params }: Props) {
               <p><Link className={styles.textLink} href={PRICING_PATH}>Desbloquear todas las clases →</Link></p>
             </article>
           </div>
+
+          {fichasByGuia.get(page.slug)?.length ? (
+            <article className={styles.section} id="fichas" aria-labelledby="fichas-title">
+              <h2 id="fichas-title">Tres fichas para llevar esta guía a clase</h2>
+              <ul>{fichasByGuia.get(page.slug)!.map((ficha) => <li key={ficha.href}><Link className={styles.textLink} href={ficha.href}>{ficha.anchor}</Link></li>)}</ul>
+            </article>
+          ) : null}
 
           <ListoParaClase lines={extract.listo} path={page.path} />
 

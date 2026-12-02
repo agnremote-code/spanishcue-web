@@ -2,7 +2,8 @@ import { Respuesta } from "../ListoParaClase";
 import Link from "next/link";
 import { Faq, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema } from "../../growth/schema";
-import { eleMetadata } from "../components";
+import { ElePageDates, eleMetadata } from "../components";
+import { pageDates } from "../indice";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, fichasGratisDescription, fichasGratisTitle, packPath } from "../fichas-gratis";
 import { FreeBadge, FreeFooter, FreeHeader } from "./free-components";
 import styles from "../../growth/growth.module.css";
@@ -30,6 +31,7 @@ export default function FichasGratisPage() {
           <p className={styles.eyebrow}>100 % gratis · sin registro · A1–C2</p>
           <h1 className={styles.title}>{fichasGratis.length} fichas ELE completas y gratis, con soluciones</h1>
           <Respuesta text={`${fichasGratis.length} fichas ELE de gramática completas y gratis, de A1 a C2: teoría, errores típicos, ejercicios y soluciones. Se descargan en PDF, sin registro, una a una o por nivel.`} />
+          <ElePageDates dates={pageDates(FICHAS_GRATIS_PATH)} />
           <p className={styles.lead}>Fichas de gramática enteras para profesores de español: teoría, errores típicos, ejercicios, escritura, conversación y soluciones explicadas. Se descargan completas en PDF, sin cuenta y sin pagar nada.</p>
           <ul className={free.promise}>
             <li><b>Completas, no muestras</b>Cada ficha está entera: nada se queda bloqueado ni recortado.</li>

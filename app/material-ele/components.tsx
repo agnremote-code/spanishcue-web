@@ -114,7 +114,7 @@ export function EleLessonGrid({ lessons, compact = false }: { lessons: LessonCar
     <div className={styles.lessonGrid}>
       {lessons.map((lesson) => (
         <Link className={styles.lessonCard} href={lesson.href} key={lesson.id}>
-          <Image src={lesson.image} alt={`Vista previa de la clase interactiva ${lesson.title}`} width={720} height={450} loading="lazy" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 45vw, 25vw" />
+          <Image src={lesson.image} alt={`Portada de la clase interactiva de español «${lesson.title}», ${lesson.category.toLowerCase()} de nivel ${lesson.level}`} width={720} height={450} loading="lazy" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 45vw, 25vw" />
           <div className={styles.lessonBody}>
             <div className={styles.lessonMeta}>
               <span className={lesson.free ? styles.badgeFree : styles.badgePro}>{lesson.free ? "GRATIS" : "PRO"}</span>
@@ -219,7 +219,7 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
   return (
     <section className={ele.featured} aria-label="Clase completa lista para dar">
       <Link href={lesson.href}>
-        <Image src={lesson.image} alt={`Vista previa de la clase ${lesson.title}`} width={720} height={450} sizes="(max-width: 760px) 92vw, 45vw" />
+        <Image src={lesson.image} alt={`Pantalla de la clase de español «${lesson.title}» (${lesson.level}) lista para compartir en videollamada`} width={720} height={450} sizes="(max-width: 760px) 92vw, 45vw" />
       </Link>
       <div>
         <span className={ele.featuredKicker}>Clase completa lista para dar · {lesson.level} · {lesson.free ? "GRATIS" : "PRO"}</span>
