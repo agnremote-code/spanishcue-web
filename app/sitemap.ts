@@ -1,3 +1,4 @@
+import { COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPaths } from "./comparativas/data";
 import { isPrunedNoindexPath, isPrunedPath } from "./seo-prune";
 import type { MetadataRoute } from "next";
 import { isFreeLesson, localLessonPath } from "./access-policy";
@@ -92,6 +93,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/datos/que-autocompleta-google-en-gramatica", priority: 0.6, changeFrequency: "monthly" },
   { path: MATERIAL_ELE_PATH, priority: 0.95, changeFrequency: "weekly" },
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
+  ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },

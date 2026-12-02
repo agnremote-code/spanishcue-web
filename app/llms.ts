@@ -1,3 +1,4 @@
+import { COMPARATIVAS_PATH, comparativas } from "./comparativas/data";
 import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
@@ -76,6 +77,7 @@ export function llmsTxt(): string {
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
     link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
+    link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
     link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),

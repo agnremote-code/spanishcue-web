@@ -86,7 +86,7 @@ export default function AlternativePage() {
                 </tbody>
               </table>
             </div>
-            <p className={styles.footnote}>Fuente del precio: <a className={styles.textLink} href={OTHER_PRICE_SOURCE} rel="nofollow noopener" target="_blank">página de la membresía individual</a>. SpanishCue no tiene relación con ProfeDeELE.</p>
+            <p className={styles.footnote}>Fuente del precio: <a className={styles.textLink} href={OTHER_PRICE_SOURCE} rel="nofollow noopener" target="_blank">página de la membresía individual</a>. SpanishCue no tiene relación con ProfeDeELE. Más comparaciones con otros sitios en <Link className={styles.textLink} href="/comparativas">comparativas de material ELE</Link>.</p>
           </Section>
 
           <Section title="Cuándo conviene cada uno">
