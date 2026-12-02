@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replaces the teacher's voice (and male characters) in class audio with Ale's cloned voice
+"""Replaces every voice in class audio with Ale's cloned voice
 (ElevenLabs) until the month's characters run out: grammar classes first (A0 to C2), then the
 nivelación class, then Autoestudio, lowest level first. Women and deliberate country accents keep
 their voices. The legacy grammar-classroom listenings are not touched (their word-timing metadata
