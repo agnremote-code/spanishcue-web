@@ -1524,8 +1524,8 @@
           "model": "Me cantaban una canción de la luna."
         },
         {
-          "q": "¿Dónde se esconde tu gato o tu perro con los truenos?",
-          "model": "Mi gato se esconde debajo de la cama."
+          "q": "¿Cómo ayudas a un animal asustado?",
+          "model": "Le hablo bajito y le doy agua."
         },
         {
           "q": "¿Qué haces para dormir con petardos en la calle?",

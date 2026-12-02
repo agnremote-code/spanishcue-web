@@ -364,7 +364,7 @@ export default {
       { say: "¿Y si pone tres relojes en la mesa? Uno por cada ciudad de su familia.", reply: "¡Qué buena idea! Así dejo de hacer cuentas con los dedos.", end: "Andrés puso tres relojes en la mesa: Ciudad de México, Monteclaro y Sídney.", mood: "love" },
     ],
     talk: [
-      "¿Cómo se mantiene unida una familia repartida por varios países?",
+      "¿Qué costumbre ayuda a una familia a sentirse cerca aunque viva lejos?",
       "¿Qué ventajas y desventajas tiene vivir en un huso horario distinto al de tu familia?",
       "¿Qué comida prepararía tu familia si hoy estuvieran todos en la misma mesa?",
       "¿Qué país te gustaría que fuera el primero en recibirte el año algún día?",

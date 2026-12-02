@@ -17,7 +17,7 @@ export default {
     talk: [
       "¿Hasta qué punto nuestra identidad depende de sentirnos imprescindibles en algo?",
       "¿Por qué crees que una ciudad entera puede inquietarse por un reloj que no funciona?",
-      "¿Qué saber artesanal de tu entorno corre el riesgo de perderse con la próxima generación?",
+      "¿Qué oficio en vías de desaparición rescatarías si estuviera en tu mano?",
       "¿Cuándo te ha costado más ceder el protagonismo a alguien con más energía que tú?",
       "¿Qué rituales colectivos dependen, sin que lo sepamos, de una sola persona?",
     ],
@@ -412,7 +412,7 @@ export default {
     ],
     talk: [
       "¿Por qué necesitamos marcar el paso del tiempo con rituales colectivos?",
-      "¿Qué balance harías de 2026 en una sola frase honesta?",
+      "¿Con qué palabra despedirías 2026 si solo pudieras elegir una?",
       "¿Por quién brindarías esta noche aunque no pudiera saberlo nunca?",
       "¿Qué convierte a un grupo de desconocidos en una comunidad, aunque sea por una noche?",
       "¿Qué expresión en español te gustaría haber incorporado a tu vida en 2027?",

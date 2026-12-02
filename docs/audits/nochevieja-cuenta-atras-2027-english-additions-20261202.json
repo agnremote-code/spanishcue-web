@@ -240,7 +240,7 @@
     },
     {
       "path": "app/escucha-3d/content/nochevieja/a0.json",
-      "text": "Which relative of yours lives in another country or continent?"
+      "text": "What clothes do you pack for a winter trip?"
     },
     {
       "path": "app/escucha-3d/content/nochevieja/a0.json",
@@ -832,11 +832,11 @@
     },
     {
       "path": "app/escucha-3d/content/nochevieja/a0.json",
-      "text": "Is your dog or cat afraid of firecrackers?"
+      "text": "What does a dog do when it hears a loud noise?"
     },
     {
       "path": "app/escucha-3d/content/nochevieja/a0.json",
-      "text": "Do you watch the New Year fireworks in the street?"
+      "text": "Which colour of fireworks do you find prettiest?"
     },
     {
       "path": "app/escucha-3d/content/nochevieja/a0.json",
@@ -1224,7 +1224,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
-      "text": "What dish do you take to a dinner with friends?"
+      "text": "What typical sweet from your country do you offer your guests?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
@@ -1468,7 +1468,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "What shop is open very late in your neighbourhood?"
+      "text": "What fruit do you take to your grandparents' house?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
@@ -2076,7 +2076,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "How many songs are there on your phone?"
+      "text": "Which band have you followed for years?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
@@ -2664,7 +2664,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "Which animal in your neighbourhood is afraid of thunder?"
+      "text": "What do you do to calm a nervous animal?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
@@ -2764,7 +2764,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "What do you say in your language to apologise?"
+      "text": "Which old friend do you want to write to today?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
@@ -2864,7 +2864,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "Which relative of yours lives on another continent?"
+      "text": "How many hours' difference is there between your country and Spain?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
@@ -3080,7 +3080,7 @@
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
-      "text": "What do you wish for the year 2027?"
+      "text": "What do you do in the first minute of the year?"
     },
     {
       "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",

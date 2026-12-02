@@ -112,7 +112,7 @@ export default {
       "¿Qué comida te ha mandado tu familia por correo o con alguien?",
       "¿Qué olor de cocina te devuelve a tu país en un segundo?",
       "¿Qué haces para no sentir la soledad cuando pasas una fecha especial sin tu familia?",
-      "¿Qué profesión admiras porque trabaja mientras los demás celebran?",
+      "¿Qué detalle alegra la noche de alguien que trabaja el 31?",
     ],
     words: ["el chaleco reflectante", "el mareo", "el tobillo", "aplastado", "la nostalgia"],
   },

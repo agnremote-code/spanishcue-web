@@ -42,7 +42,7 @@ export default {
     talk: [
       t("¿Qué fruta pones en la mesa en invierno?", "What fruit do you put on the table in winter?"),
       t("¿Cuántas personas hay en tu fiesta ideal?", "How many people are there at your ideal party?"),
-      t("¿Qué tienda abre hasta muy tarde en tu barrio?", "What shop is open very late in your neighbourhood?"),
+      t("¿Qué fruta llevas a casa de tus abuelos?", "What fruit do you take to your grandparents' house?"),
       t("¿Comes las uvas con piel y pepitas?", "Do you eat grapes with the skin and seeds?"),
       t("¿Qué fruta comen en tu país el último día del año?", "What fruit do people eat in your country on the last day of the year?"),
     ],
@@ -184,7 +184,7 @@ export default {
       t("¿Qué instrumento musical tiene alguien de tu familia?", "What musical instrument does someone in your family have?"),
       t("¿Quién pone la música en las fiestas de tu familia?", "Who puts on the music at your family parties?"),
       t("¿Qué aparato de tu casa no funciona bien?", "What device in your home doesn't work well?"),
-      t("¿Cuántas canciones hay en tu teléfono?", "How many songs are there on your phone?"),
+      t("¿Qué grupo de música sigues desde hace años?", "Which band have you followed for years?"),
     ],
     words: [t("la canción", "the song"), t("el portátil", "the laptop"), t("el disco", "the record"), t("la guitarra", "the guitar"), t("la lista", "the list")],
   },
@@ -322,7 +322,7 @@ export default {
     ],
     talk: [
       t("¿Cómo se llama el perro o el gato de tu familia?", "What is the name of your family's dog or cat?"),
-      t("¿Qué animal de tu barrio tiene miedo de los truenos?", "Which animal in your neighbourhood is afraid of thunder?"),
+      t("¿Qué haces para calmar a un animal nervioso?", "What do you do to calm a nervous animal?"),
       t("¿Ves los fuegos artificiales desde casa o en la calle?", "Do you watch fireworks from home or in the street?"),
       t("¿Dónde está la lavadora en tu casa?", "Where is the washing machine in your home?"),
       t("¿Qué canción suave te gusta antes de dormir?", "What soft song do you like before sleeping?"),
@@ -345,7 +345,7 @@ export default {
     ],
     talk: [
       t("¿Qué palabra usas para pedir perdón a un amigo de la infancia?", "What word do you use to say sorry to a childhood friend?"),
-      t("¿Qué dices en tu idioma para pedir perdón?", "What do you say in your language to apologise?"),
+      t("¿A qué amigo antiguo quieres escribir hoy?", "Which old friend do you want to write to today?"),
       t("¿Con quién quieres hablar antes de fin de año?", "Who do you want to talk to before the end of the year?"),
       t("¿Qué bebes para brindar?", "What do you drink to make a toast?"),
       t("¿Qué haces cuando hablas con alguien difícil?", "What do you do when you talk to someone difficult?"),
@@ -368,7 +368,7 @@ export default {
     ],
     talk: [
       t("¿Qué hora es en tu ciudad cuando en Sídney es mediodía?", "What time is it in your city when it is midday in Sydney?"),
-      t("¿Qué familiar tuyo vive en otro continente?", "Which relative of yours lives on another continent?"),
+      t("¿Cuántas horas de diferencia hay entre tu país y España?", "How many hours' difference is there between your country and Spain?"),
       t("¿A quién llamas por teléfono el día de Año Nuevo?", "Who do you phone on New Year's Day?"),
       t("¿Qué ciudad muy lejana quieres ver un día?", "What very faraway city do you want to see one day?"),
       t("¿Cuántos relojes hay en tu casa?", "How many clocks are there in your home?"),
@@ -419,7 +419,7 @@ export default {
       t("¿Cuántas uvas comes a medianoche en tu casa?", "How many grapes do you eat at midnight at home?"),
       t("¿A quién abrazas primero a medianoche?", "Who do you hug first at midnight?"),
       t("¿Qué palabra en español aprendes esta noche?", "What Spanish word do you learn tonight?"),
-      t("¿Qué deseas para el año 2027?", "What do you wish for the year 2027?"),
+      t("¿Qué haces en el primer minuto del año?", "What do you do in the first minute of the year?"),
     ],
     words: [t("la campanada", "the chime"), t("el escenario", "the stage"), t("el brindis", "the toast"), t("el minuto", "the minute"), t("el muro", "the wall")],
   },

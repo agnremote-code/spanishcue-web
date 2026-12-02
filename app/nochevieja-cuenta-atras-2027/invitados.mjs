@@ -109,7 +109,7 @@ export const INVITADOS = {
     name: 'Inma',
     who: { es: 'Ha preparado la tortilla de la mesa larga', en: 'Made the tortilla on the long table' },
     basic: { es: 'Hice tres tortillas de patatas. Una tiene cebolla y dos no. Prueba la de cebolla.', en: 'I made three potato omelettes. One has onion and two do not. Try the one with onion.' },
-    basicAsk: { es: '¿Qué plato llevas tú a una cena con amigos?', en: 'What dish do you take to a dinner with friends?' },
+    basicAsk: { es: '¿Qué dulce típico de tu país ofreces a tus invitados?', en: 'What typical sweet from your country do you offer your guests?' },
     mid: 'En este edificio hay una guerra antigua: tortilla con cebolla o sin cebolla. Hace diez años hubo una discusión tan fuerte que dos vecinos dejaron de hablarse hasta Semana Santa. Desde entonces hago dos tipos y las pongo en lados opuestos de la mesa, como una frontera. Esta noche, por primera vez, he visto a gente de los dos bandos probando la del otro.',
     midAsk: '¿Sobre qué comida discute la gente de tu país con mucha pasión?',
     high: 'Me hace gracia que los debates más apasionados de una comunidad de vecinos no sean sobre política, sino sobre la cebolla de la tortilla. Creo que funcionan como un desahogo inofensivo: permiten discrepar con vehemencia sin poner en riesgo nada importante. Si aprendiéramos a discutir los asuntos graves con el mismo humor con que discutimos los de la cocina, la convivencia sería mucho más llevadera.',

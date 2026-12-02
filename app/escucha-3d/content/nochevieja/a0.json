@@ -455,9 +455,9 @@
           "qEn": "Does your travel suitcase have wheels, a name or stickers?"
         },
         {
-          "q": "¿Qué familiar tuyo vive en otro país o en otro continente?",
-          "model": "Mi tío vive en Canadá.",
-          "qEn": "Which relative of yours lives in another country or continent?"
+          "q": "¿Qué ropa pones en la maleta para un viaje de invierno?",
+          "model": "Pongo un abrigo, guantes y una bufanda.",
+          "qEn": "What clothes do you pack for a winter trip?"
         }
       ],
       "gaps": "Una [vuelta] a la [manzana] y, en el año [nuevo], [viajo].",
@@ -1615,14 +1615,14 @@
       ],
       "open": [
         {
-          "q": "¿Tu perro o tu gato tiene miedo de los petardos?",
-          "model": "Sí, mi gata tiene mucho miedo.",
-          "qEn": "Is your dog or cat afraid of firecrackers?"
+          "q": "¿Qué hace un perro cuando oye un ruido fuerte?",
+          "model": "Se esconde debajo de la mesa.",
+          "qEn": "What does a dog do when it hears a loud noise?"
         },
         {
-          "q": "¿Ves los fuegos artificiales de Año Nuevo en la calle?",
-          "model": "No, los veo en la tele.",
-          "qEn": "Do you watch the New Year fireworks in the street?"
+          "q": "¿Qué color de fuegos artificiales te parece más bonito?",
+          "model": "El dorado me parece el más bonito.",
+          "qEn": "Which colour of fireworks do you find prettiest?"
         },
         {
           "q": "¿Dónde se esconde un animal de tu casa cuando hay tormenta?",
