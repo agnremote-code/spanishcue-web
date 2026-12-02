@@ -193,6 +193,21 @@ export const CASTS = {
     r('Un niño que corre entre las hileras', 'Lleva un racimo en cada mano y la cara manchada.', ['infancia', 'juego']),
     r('Un temporero que habla con su familia', 'Habla por el móvil en voz baja, de espaldas a todos.', ['familia', 'viaje']),
   ],
+  // Nochebuena en la Calle de la Estrella: the neighbours, the children and the passers-by without a scene of their own.
+  navidad: [
+    r('Una vecina con una bandeja de buñuelos', 'Te ofrece uno caliente: «Cuidado, que queman».', ['comida', 'fiesta']),
+    r('Un señor que quita la nieve de su puerta', 'Echa sal en la acera y saluda con la pala.', ['tiempo', 'trabajo']),
+    r('Una niña con una vela encendida', 'Protege la llama con la mano y canta bajito.', ['infancia', 'fiesta']),
+    r('Un muchacho en chanclas en la acera del verano', 'Mira la nieve de enfrente como si fuera otro país.', ['viaje', 'naturaleza']),
+    r('Una abuela que teje en el portal', 'Teje una bufanda roja y dice que es para alguien que llega esta noche.', ['familia', 'historia']),
+    r('Un hombre que carga sillas para la mesa larga', 'Lleva cuatro sillas a la vez y cuenta en voz alta cuántas faltan.', ['trabajo', 'fiesta']),
+    r('Una chica que habla por videollamada', 'Enseña la calle a su familia por el móvil: «¿Ven? Aquí nieva y allí no».', ['familia', 'tecnologia']),
+    r('Un niño que persigue luciérnagas', 'Tiene un frasco vacío y muchas ganas.', ['infancia', 'animales']),
+    r('Una vecina que cuelga una guirnalda', 'Busca dónde se fundió una bombilla, una por una.', ['fiesta', 'tiempo']),
+    r('Un señor que mira la Estrella apagada', 'Dice que la vio encendida una sola vez, de niño.', ['historia', 'noche']),
+    r('Una mujer que reparte ponche', 'Sirve vasitos humeantes con canela.', ['comida', 'familia']),
+    r('Un joven que prueba la guitarra', 'Afina para los villancicos y desafina a propósito para hacer reír.', ['arte', 'fiesta']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),

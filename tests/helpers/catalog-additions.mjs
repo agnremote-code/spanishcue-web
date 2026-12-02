@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-02: Nochebuena en la Calle de la Estrella (A0–C2), a PRO 3D Christmas Eve on a street half in snow and half in summer, wired like La vendimia.
+    id:288,path:'/navidad-calle-de-la-estrella',files:/^(?:app\/navidad-calle-de-la-estrella\/|app\/escucha-3d\/content\/navidad\/|public\/navidad-calle-de-la-estrella\/|public\/audio\/escucha-3d\/navidad-|tests\/navidad-calle-de-la-estrella\.test\.mjs$|scripts\/check-navidad-calle-de-la-estrella\.mjs$|scripts\/covers\/art\/navidad-calle-de-la-estrella\.webp$|public\/conversation-previews\/288\.mp4$|docs\/audits\/navidad-calle-de-la-estrella-english-additions-20261202\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:288,')&&line.includes('path:"/navidad-calle-de-la-estrella"')?[i]:[]);
+        assert.equal(at.length,1,'one Nochebuena catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288],',',284,286,287],']],
+      'app/conversation-preview-videos.ts':[[',284,286,287,288]);',',284,286,287]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/navidad-calle-de-la-estrella.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 370);','assert.equal(lessons.length, 369);'],['261,264,263,286,287,288].includes(lesson.id)','261,264,263,286,287].includes(lesson.id)'],["l.levels?.includes('A0')).length,41);","l.levels?.includes('A0')).length,40);"],['assert.equal(a1Lessons.length, 121);','assert.equal(a1Lessons.length, 120);'],["relative.startsWith('app/navidad-calle-de-la-estrella/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/363(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/362(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-11-30: La vendimia (A0–C2), a PRO 3D family winery on the last day of the grape harvest with a storm coming, wired like Lluvia de estrellas.
     id:287,path:'/la-vendimia',files:/^(?:app\/la-vendimia\/|app\/escucha-3d\/content\/vendimia\/|public\/la-vendimia\/|public\/audio\/escucha-3d\/vendimia-|tests\/la-vendimia\.test\.mjs$|scripts\/check-la-vendimia\.mjs$|scripts\/covers\/art\/la-vendimia\.webp$|public\/conversation-previews\/287\.mp4$|docs\/audits\/la-vendimia-english-additions-20261130\.json$)/,
     edits:{
@@ -811,7 +827,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -822,7 +838,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

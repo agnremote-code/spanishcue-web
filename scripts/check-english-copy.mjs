@@ -205,6 +205,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/lluvia-de-estrellas-english-additions-20261123.json',
   'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',
   'docs/audits/la-vendimia-english-additions-20261130.json',
+  'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

@@ -36,6 +36,7 @@ try{
  await run(['--test','tests/estudio-de-tatuajes.test.mjs']);
  await run(['--test','tests/roleplays-hispanos.test.mjs']);
  await run(['--test','tests/la-vendimia.test.mjs']);
+ await run(['--test','tests/navidad-calle-de-la-estrella.test.mjs']);
  await run(['--test','tests/clase-de-nivelacion.test.mjs']);
  await run(['--test','tests/clasicas-conversacion.test.mjs']);
  await run(['--test','tests/grammar-classroom.test.mjs','tests/grammar-classroom-ui.test.mjs','tests/observatory-ui.test.mjs','tests/noun-studio-ui.test.mjs', 'tests/adjective-studio-ui.test.mjs', 'tests/article-studio-ui.test.mjs','tests/article-world.test.mjs','tests/duration-studio.test.mjs','tests/duration-world.test.mjs','tests/grammar-classroom-content.test.mjs','tests/grammar-classroom-audio.test.mjs']);
