@@ -43,6 +43,7 @@ import { ownsLesson } from "../db/lesson-purchases";
 import { GIFT_LANDING_PATH } from "../app/newsletter/gift";
 import { rateLimitKey, rateLimited, rateLimitResponse, type RateLimitBinding } from "./rate-limit";
 import { pageReadKey, pageReadLimitResponse, refusedAgent, refusedAgentResponse } from "./anti-scrape";
+import { verifiedAiSearchAgent } from "./ai-search-verify";
 import { watermarkDay, watermarkToken, withWatermark, type Rewriter } from "../app/license-watermark";
 import { bindAttribution } from "../db/partners";
 import { PARTNER_COOKIE, partnerCookieValue, partnerMarketingConsent, verifyReferral } from "../app/partners/referral";
@@ -329,7 +330,9 @@ const app = {
       setSecurityHeaders(refused.headers, url, localeFromHeaders(request.headers));
       return refused;
     }
-    if (await rateLimited(rscPayload ? env.PAYLOAD_LIMITER : env.SCRAPE_LIMITER, pageReadKey(request, pathname, env.SPANISHCUE_DEPLOYMENT, rscPayload))) {
+    const pageKey = pageReadKey(request, pathname, env.SPANISHCUE_DEPLOYMENT, rscPayload);
+    // Verified AI search agents (ChatGPT, Perplexity) read like Google and Bing: no per-IP page limit.
+    if (pageKey && !(await verifiedAiSearchAgent(request)) && await rateLimited(rscPayload ? env.PAYLOAD_LIMITER : env.SCRAPE_LIMITER, pageKey)) {
       const slowed = pageReadLimitResponse();
       setSecurityHeaders(slowed.headers, url, localeFromHeaders(request.headers));
       return slowed;

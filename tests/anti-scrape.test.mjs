@@ -149,8 +149,9 @@ test("robots.txt, the Worker and the build agree", async () => {
   const worker = await readFile("worker/index.ts", "utf8");
   assert.ok(worker.indexOf("refusedAgent(request, pathname)") > 0);
   assert.ok(worker.indexOf("refusedAgent(request, pathname)") < worker.indexOf("getFirebaseUserFromHeaders(routedHeaders)"), "refusals run before identity work");
-  assert.ok(worker.indexOf("env.SCRAPE_LIMITER, pageReadKey(") > 0);
-  assert.ok(worker.indexOf("env.SCRAPE_LIMITER, pageReadKey(") < worker.indexOf("store.match(edgeKey)"), "the page limiter runs before the edge cache");
+  assert.ok(worker.indexOf("env.SCRAPE_LIMITER, pageKey)") > 0);
+  assert.ok(worker.indexOf("const pageKey = pageReadKey(") > 0);
+  assert.ok(worker.indexOf("env.SCRAPE_LIMITER, pageKey)") < worker.indexOf("store.match(edgeKey)"), "the page limiter runs before the edge cache");
   const config = await readFile("vite.config.ts", "utf8");
   assert.match(config, /name: "SCRAPE_LIMITER"/);
   assert.match(config, /name: "PAYLOAD_LIMITER"/);
