@@ -20,9 +20,11 @@ export function spokenText(card: Card, answer: string) {
 }
 
 /** Generation priority: what free users hear first, then the most taught PRO tenses. */
-export const VOICE_TENSE_PRIORITY: PracticeTense[] = [
-  "presente", "indefinido", "imperfecto", "futuro", "perfecto", "condicional", "subjPresente", "imperativo", "gerundio", "participio",
-  "imperativoNegativo", "pluscuamperfecto", "subjImperfecto",
+/** Month 1 (Ale, 2026-12-02): basic levels first, so only the A1–A2 tenses; the rest of the quota goes to A0–A1 classes. */
+export const VOICE_TENSE_PRIORITY: PracticeTense[] = ["presente", "indefinido", "imperfecto", "futuro", "perfecto"];
+/** Next in line when there is more quota (B1+). */
+export const VOICE_TENSE_LATER: PracticeTense[] = [
+  "condicional", "subjPresente", "imperativo", "gerundio", "participio", "imperativoNegativo", "pluscuamperfecto", "subjImperfecto",
 ];
 
 export type VoiceClipGroup = { id: string; verb: string; tense: PracticeTense; texts: string[] };
