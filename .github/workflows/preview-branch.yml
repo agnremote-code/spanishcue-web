@@ -58,7 +58,7 @@ jobs:
           curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/scripts/spanishcue-staging/subdomain" \
             -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
             --data '{"enabled":true,"previews_enabled":true}' | tee subdomain.json | head -c 600; echo
-          grep -q '"success":true' subdomain.json
+          grep -qE '"success": ?true' subdomain.json
       - name: Upload preview version (no deploy)
         run: |
           npx wrangler versions upload --config dist/server/wrangler.json --preview-alias "$ALIAS" --tag "${GITHUB_SHA:0:12}" --message "preview ${GITHUB_REF_NAME} ${GITHUB_SHA}" | tee upload.log

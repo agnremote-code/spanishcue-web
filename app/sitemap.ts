@@ -187,9 +187,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const route of curatedRoutes) push(entry(route.path, route.priority, route.changeFrequency, route.lastModified ?? lastModifiedByPath.get(route.path), mediaByPath.get(route.path)));
 
   for (const lesson of lessons) {
-    if (!isFreeLesson(lesson.id)) continue;
     const path = localLessonPath(lesson);
-    if (path) push(entry(path, 0.7, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));
+    // PRO classes answer with their public block (statement, objective, level, two examples) and the wall
+    // (app/vista-previa, citability phase 3), so their clean URLs are indexable too.
+    if (path) push(entry(path, isFreeLesson(lesson.id) ? 0.7 : 0.5, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));
   }
 
   for (const lesson of resourceLessons) push(entry(resourcePathForLesson(lesson), 0.6, "monthly", undefined, { images: [canonicalUrl(lesson.image)] }));

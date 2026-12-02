@@ -51,6 +51,7 @@ import { RenderGate, busyResponse, gatedRender } from "./render-gate";
 import { prunedRedirects } from "../app/seo-prune";
 import { MARKDOWN_TYPE, hasMarkdownTwin, markdownDocument, markdownLinkHeader, wantsMarkdown } from "./markdown";
 import { CITATION_PATH, citationTxt } from "../app/citabilidad";
+import { PREVIEW_PREFIX, previewInternalPath, previewLesson } from "../app/vista-previa/data";
 import { deviceCookieHeader, deviceHash, deviceIdFromCookie, deviceLabel, newDeviceId, recordPremiumOpen } from "../db/account-security";
 
 // vinext's default in-memory ISR cache is unbounded and grew past the isolate's
@@ -305,6 +306,13 @@ const app = {
       return new Response(request.method === 'HEAD' ? null : citationTxt(), { status: 200, headers });
     }
 
+    // The public block of a PRO class only exists under the class URL (app/vista-previa/data.ts).
+    if (url.pathname === PREVIEW_PREFIX || url.pathname.startsWith(`${PREVIEW_PREFIX}/`)) {
+      const previewed = previewLesson(Number(url.pathname.slice(PREVIEW_PREFIX.length + 1)));
+      const target = previewed ? localLessonPath(previewed) : null;
+      return target ? Response.redirect(new URL(target, url), 301) : new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8', 'Cache-Control': 'private, no-store' } });
+    }
+
     // SEO plan step 4: URLs consolidated into the one URL that owns their intent.
     const prunedTo = prunedRedirects.get(url.pathname);
     if (prunedTo) return Response.redirect(new URL(prunedTo, url), 301);
@@ -443,6 +451,20 @@ const app = {
       // The student has a valid pass, but the teacher's free plan stops at the preview weeks.
       if(premiumAutoestudio&&!rscPayload&&shareSession&&!shareFull&&shareAllowsPath(pathname,shareSession)) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}&profe=gratis`,url),verifiedLocale);
       if(premiumAutoestudio&&!rscPayload) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}`,url),verifiedLocale);
+      // «Abrir el muro» (citability phase 3): the clean URL of a PRO class shows its public block and the wall,
+      // rendered from app/vista-previa under the class URL. Query variants, client navigation and APIs keep the redirect.
+      if(lesson&&!rscPayload&&!request.headers.has('rsc')&&(request.method==='GET'||request.method==='HEAD')&&url.search===''&&previewLesson(lesson.id)){
+        const previewRequest=new Request(new URL(previewInternalPath(lesson.id),url),verifiedRequest);
+        const preview=await renderGate.run(()=>handler.fetch(previewRequest,env,ctx));
+        if(!preview){const busy=busyResponse();setSecurityHeaders(busy.headers,url,verifiedLocale);return busy;}
+        if(preview.status===200){
+          const shown=new Response(preview.body,preview);
+          shown.headers.set('Cache-Control','private, no-store');
+          shown.headers.set('X-SpanishCue-View','preview');
+          setSecurityHeaders(shown.headers,url,verifiedLocale);
+          return shown;
+        }
+      }
       return noStoreRedirect(new URL(`/acceso?returnTo=${encodeURIComponent(pagePath+pageSearch(url))}`,url),verifiedLocale);
     }
     // PRO visitors skip the free demos: answer before any page render.

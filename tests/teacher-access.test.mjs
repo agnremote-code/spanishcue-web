@@ -1,3 +1,4 @@
+import { deniesPaidLesson } from './helpers/paywall.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile,readdir,access } from 'node:fs/promises';
@@ -28,7 +29,7 @@ test('Instagram demo is anonymous, complete for six levels, and cannot retrieve 
  }
  const demo=await get('/demo/noche-abierta');assert.equal(demo.status,200);
  assert.doesNotMatch(await demo.text(),/El bolso de Lidia|El choque de la avenida/);
- const paid=await get('/noche-abierta',forgedOwner);assert.equal(paid.status,302);await paid.arrayBuffer();
+ const paid=await get('/noche-abierta',forgedOwner);assert.ok(deniesPaidLesson(paid));assert.doesNotMatch(await paid.text(),/El bolso de Lidia|El choque de la avenida/);
 });
 test('Instagram experiment is opt-in and preserves campaign attribution on both variants',async()=>{
  for(const variant of ['a','b']){
@@ -182,7 +183,7 @@ test('offer remains configurable and invalid values are rejected',()=>{
 });
 
 test('all free routes open and all paid routes deny anonymous access without cacheable redirects',async()=>{
- for(const l of p.lessons.filter(l=>route(l))){const path=route(l);const anon=await get(path);await anon.arrayBuffer();const retiredUSA=path==='/estados-unidos-basico';assert.equal(anon.status,retiredUSA?308:p.isFreeLesson(l.id)?200:302,`anonymous ${path}`);if(!p.isFreeLesson(l.id)&&!retiredUSA)assert.match(anon.headers.get('cache-control')||'',/private, no-store/,path)}
+ for(const l of p.lessons.filter(l=>route(l))){const path=route(l);const anon=await get(path);await anon.arrayBuffer();const retiredUSA=path==='/estados-unidos-basico';if(retiredUSA||p.isFreeLesson(l.id))assert.equal(anon.status,retiredUSA?308:200,`anonymous ${path}`);else assert.ok(deniesPaidLesson(anon),`anonymous ${path}: ${anon.status}`);if(!p.isFreeLesson(l.id)&&!retiredUSA)assert.match(anon.headers.get('cache-control')||'',/private, no-store/,path)}
 });
 
 test('the retired USA A1 landing redirects visitors to the A2-B1 flagship before the paid lesson gate',async()=>{
@@ -198,10 +199,11 @@ test('standalone board routes deny anonymous access without exposing their conte
  for(const path of ['/tablero-de-eso-si-hablo','/tablero-no-es-tan-simple']){
   const response=await get(path);
   const body=await response.text();
-  assert.equal(response.status,302,path);
-  assert.equal(new URL(response.headers.get('location')).pathname,'/acceso',path);
+  assert.ok(deniesPaidLesson(response),path);
   assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);
-  assert.doesNotMatch(body,/DE ESO SÍ HABLO|NO ES TAN SIMPLE/i,path);
+  // The public block may name the class (its title is public); the board's cards never leave it.
+  if(response.status===302)assert.doesNotMatch(body,/DE ESO SÍ HABLO|NO ES TAN SIMPLE/i,path);
+  else assert.ok(body.includes('data-muro')&&!/¿Qué detalle te hizo notar|¿Cómo se lo contarías a alguien/.test(body),path);
  }
 });
 
@@ -250,8 +252,7 @@ test('Spanish Mouth Lab is local, complete and protected by the premium gate',as
  assert.ok(lesson.speaking.length>=4);
  assert.ok(lesson.homework.length>0);
  const response=await get('/clase/38');
- assert.equal(response.status,302);
- assert.equal(new URL(response.headers.get('location')).pathname,'/acceso');
+ assert.ok(deniesPaidLesson(response));
  await response.arrayBuffer();
 });
 
@@ -260,7 +261,7 @@ test('the D1 export is owner-only and forged owner headers get nothing',async()=
 });
 
 test('forged browser identity headers cannot unlock paid routes or admin',async()=>{
- for(const path of ['/past-b1','/admin']){const response=await get(path,forgedOwner);assert.equal(response.status,302,path);assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);await response.arrayBuffer()}
+ for(const path of ['/past-b1','/admin']){const response=await get(path,forgedOwner);if(path==='/admin')assert.equal(response.status,302,path);else assert.ok(deniesPaidLesson(response),path);assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);await response.arrayBuffer()}
  const api=await get('/api/settings',forgedOwner);assert.equal(api.status,403);assert.match(api.headers.get('cache-control')||'',/private, no-store/);await api.arrayBuffer();
 });
 
