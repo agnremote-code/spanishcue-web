@@ -51,6 +51,7 @@ import { RenderGate, busyResponse, gatedRender } from "./render-gate";
 import { prunedRedirects } from "../app/seo-prune";
 import { MARKDOWN_TYPE, hasMarkdownTwin, markdownDocument, markdownLinkHeader, wantsMarkdown } from "./markdown";
 import { CITATION_PATH, citationTxt } from "../app/citabilidad";
+import { AGENT_SEARCH_PATH, API_CATALOG_PATH, agentSearchMarkdown, apiCatalog } from "../app/agent-search";
 import { PREVIEW_PREFIX, previewInternalPath, previewLesson } from "../app/vista-previa/data";
 import { deviceCookieHeader, deviceHash, deviceIdFromCookie, deviceLabel, newDeviceId, recordPremiumOpen } from "../db/account-security";
 
@@ -304,6 +305,19 @@ const app = {
       const headers = new Headers({ 'content-type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*' });
       setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
       return new Response(request.method === 'HEAD' ? null : citationTxt(), { status: 200, headers });
+    }
+    // Agent discovery (app/agent-search.ts): Search for Agents and the RFC 9727 API catalog.
+    if ((url.pathname === AGENT_SEARCH_PATH || url.pathname === API_CATALOG_PATH) && (request.method === 'GET' || request.method === 'HEAD')) {
+      const search = url.pathname === AGENT_SEARCH_PATH;
+      const headers = new Headers({
+        'content-type': search ? MARKDOWN_TYPE : 'application/linkset+json; charset=utf-8',
+        'Cache-Control': 'public, max-age=3600',
+        'Access-Control-Allow-Origin': '*',
+      });
+      setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
+      if (search) headers.set('X-Robots-Tag', 'noindex');
+      const body = search ? agentSearchMarkdown(url.searchParams.get('q')) : JSON.stringify(apiCatalog(), null, 1);
+      return new Response(request.method === 'HEAD' ? null : body, { status: 200, headers });
     }
 
     // The public block of a PRO class only exists under the class URL (app/vista-previa/data.ts).
@@ -592,17 +606,23 @@ function withMarkdownAlternate(response: Response, canonical: string): Response 
   if (response.status !== 200 || !/^text\/html/i.test(response.headers.get('Content-Type') || '')) return response;
   const marked = new Response(response.body, response);
   marked.headers.append('Link', markdownLinkHeader(canonical));
+  marked.headers.append('Link', `<https://spanishcue.com${API_CATALOG_PATH}>; rel="api-catalog"`);
   marked.headers.append('Vary', 'Accept');
   const Rewriter = (globalThis as unknown as { HTMLRewriter?: new () => HeadRewriter }).HTMLRewriter;
   if (!Rewriter) return marked;
-  const tag = `<link rel="alternate" type="text/markdown" href="${canonical.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">`;
+  const tag = `<link rel="alternate" type="text/markdown" href="${canonical.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"><meta name="agent:endpoint" content="https://spanishcue.com${AGENT_SEARCH_PATH}">`;
   return new Rewriter().on('head', { element(element) { element.append(tag, { html: true }); } }).transform(marked);
 }
 
 /** Same page as Markdown with frontmatter; refusals, redirects and errors pass through unchanged. */
 async function markdownTwin(request: Request, env: Env, ctx: ExecutionContext, canonical: string): Promise<Response> {
+  // Markdown is always the anonymous public page: no session, Spanish, so one copy fits every caller.
   const headers = new Headers(request.headers);
-  headers.set('accept', 'text/html');
+  // Still a Markdown request for the anti-copy check (worker/anti-scrape.ts), HTML for the renderer.
+  headers.set('accept', 'text/markdown, text/html;q=0.9');
+  headers.delete('cookie');
+  headers.delete('authorization');
+  headers.set('accept-language', 'es');
   const html = await app.fetch(new Request(request.url, { method: 'GET', headers }), env, ctx);
   if (html.status !== 200 || !/^text\/html/i.test(html.headers.get('Content-Type') || '')) return html;
   const body = markdownDocument(await html.text(), canonical);

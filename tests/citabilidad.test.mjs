@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {build} from 'esbuild';
 
 // Owner plan «máxima citabilidad por LLM y agentes» (2026-12-02), phase 1: machine-readable layer.
-const r=await build({stdin:{contents:'export * from "./worker/markdown.ts"; export {llmsFullTxt,fichaMarkdown,guiaMarkdown} from "./app/llms-full.ts"; export * from "./app/citabilidad.ts"; export {llmsTxt} from "./app/llms.ts"; export {fichasGratis} from "./app/material-ele/fichas-gratis.ts"; export {guiaPages} from "./app/material-ele/guias.ts"; export {isEdgeCacheablePath} from "./app/seo.ts"; export {refusedAgent} from "./worker/anti-scrape.ts";',resolveDir:process.cwd(),loader:'ts'},bundle:true,write:false,format:'esm',platform:'node',logLevel:'error'});
+const r=await build({stdin:{contents:'export * from "./worker/markdown.ts"; export {llmsFullTxt,fichaMarkdown,guiaMarkdown} from "./app/llms-full.ts"; export * from "./app/citabilidad.ts"; export {llmsTxt} from "./app/llms.ts"; export {fichasGratis} from "./app/material-ele/fichas-gratis.ts"; export {guiaPages} from "./app/material-ele/guias.ts"; export {isEdgeCacheablePath} from "./app/seo.ts"; export {refusedAgent} from "./worker/anti-scrape.ts"; export * from "./app/agent-search.ts";',resolveDir:process.cwd(),loader:'ts'},bundle:true,write:false,format:'esm',platform:'node',logLevel:'error'});
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 
 const req=(accept,method='GET')=>new Request('https://spanishcue.com/material-ele',{method,headers:accept?{accept}:{}});
@@ -19,8 +19,8 @@ test('only an explicit text/markdown Accept gets Markdown',()=>{
 });
 
 test('Markdown twins exist for open pages only, never for lessons, accounts or files',()=>{
- for(const path of ['/material-ele','/material-ele/fichas-gratis/la-galeria-de-los-articulos','/material-ele/guia/materiales-para-ensenar-espanol','/conjugacion/ser','/prensa','/datos'])assert.equal(m.hasMarkdownTwin(path),true,path);
- for(const path of ['/','/pricing','/cuenta','/acceso','/pro','/admin','/api/progress','/la-galeria-de-los-articulos','/noche-abierta','/sitemap.xml','/robots.txt','/llms.txt','/catalogo.json','/material-ele/feed.xml'])assert.equal(m.hasMarkdownTwin(path),false,path);
+ for(const path of ['/','/material-ele','/material-ele/fichas-gratis/la-galeria-de-los-articulos','/material-ele/guia/materiales-para-ensenar-espanol','/conjugacion/ser','/prensa','/datos'])assert.equal(m.hasMarkdownTwin(path),true,path);
+ for(const path of ['/pricing','/cuenta','/acceso','/pro','/admin','/api/progress','/la-galeria-de-los-articulos','/noche-abierta','/sitemap.xml','/robots.txt','/llms.txt','/catalogo.json','/material-ele/feed.xml'])assert.equal(m.hasMarkdownTwin(path),false,path);
 });
 
 test('HTML becomes clean Markdown with frontmatter (title, date, level, canonical URL)',()=>{
@@ -75,9 +75,31 @@ test('machine files: edge-cached, readable by plain HTTP clients, citation serve
  const curl=(path)=>m.refusedAgent(new Request(`https://spanishcue.com${path}`,{headers:{'user-agent':'curl/8.5.0'}}),path);
  for(const path of ['/llms.txt','/llms-full.txt','/catalogo.json','/.well-known/citation.txt'])assert.equal(curl(path),false,path);
  assert.equal(curl('/material-ele'),true,'anti-copy rule unchanged for pages');
+ const md=(path,ua)=>m.refusedAgent(new Request(`https://spanishcue.com${path}`,{headers:{'user-agent':ua,accept:'text/markdown'}}),path);
+ assert.equal(md('/material-ele','curl/8.5.0'),false,'curl with Accept: text/markdown reads the Markdown twin');
+ assert.equal(md('/pricing','curl/8.5.0'),true,'no twin, no exemption');
+ assert.equal(md('/material-ele','GPTBot/1.2'),true,'training crawlers stay refused');
  const worker=readFileSync('worker/index.ts','utf8');
  assert.ok(worker.includes('url.pathname === CITATION_PATH'));
  assert.ok(worker.includes('withMarkdownAlternate'),'HTML advertises its Markdown twin');
  assert.ok(worker.includes('rel="alternate" type="text/markdown"'));
  assert.ok(readFileSync('scripts/build-verified.sh','utf8').includes('generate-llms-full.mjs'),'llms-full.txt is built from source, not per request (subrequest limit)');
+});
+
+test('agent search answers in Markdown with canonical URLs; the API catalog is an RFC 9727 linkset',()=>{
+ const hits=m.agentSearch('subjuntivo');
+ assert.ok(hits.length>0&&hits.length<=10);
+ assert.ok(hits.some(h=>/subjuntivo/i.test(h.title)));
+ const out=m.agentSearchMarkdown('fichas gratis a2');
+ assert.match(out,/^# Resultados/);
+ assert.match(out,/\]\(https:\/\/spanishcue\.com\//);
+ assert.match(m.agentSearchMarkdown(null),/\?q=/,'no query: usage instructions');
+ assert.deepEqual(m.agentSearch(''),[]);
+ const cat=m.apiCatalog();
+ assert.ok(Array.isArray(cat.linkset)&&cat.linkset.every(l=>/^https:\/\/spanishcue\.com\//.test(l.anchor)));
+ const worker=readFileSync('worker/index.ts','utf8');
+ assert.ok(worker.includes('application/linkset+json'));
+ assert.ok(worker.includes('rel="api-catalog"'));
+ assert.ok(worker.includes('agent:endpoint'));
+ assert.ok(worker.includes("headers.delete('cookie')"),'Markdown twins are always anonymous');
 });

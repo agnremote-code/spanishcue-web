@@ -1,3 +1,4 @@
+import { hasMarkdownTwin, wantsMarkdown } from "./markdown";
 /**
  * Worker-side enforcement of app/crawler-policy.ts.
  *
@@ -52,6 +53,9 @@ export function refusedAgent(request: Request, pathname: string): boolean {
   // Release smokes and uptime checks use plain HTTP clients on these.
   if (pathname === "/" || OPEN_FILE.test(pathname) || pathname === "/catalogo.json" || pathname.startsWith("/api/") || pathname === "/s" || pathname.startsWith("/s/")) return false;
   if (presentationPath(pathname)) return false;
+  // An explicit Markdown request for an open page is an agent reading it to cite it (owner plan «máxima
+  // citabilidad»): plain HTTP clients get it; training crawlers stay refused above and rate limits still apply.
+  if (wantsMarkdown(request) && hasMarkdownTwin(pathname)) return false;
   return true;
 }
 
