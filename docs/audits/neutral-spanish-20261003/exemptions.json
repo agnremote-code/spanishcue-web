@@ -15726,6 +15726,30 @@
       "text": "O quedate el año por",
       "reason": "Fase 4 (Ale, 2026-12-01): texto literal del bloque A/B del conjugador dictado por Ale («Los textos van literales»), incluida su forma rioplatense.",
       "category": "neutral-context"
+    },
+    {
+      "path": "app/practicar-conjugacion/EntrenadorApp.tsx",
+      "text": "Vos",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/page.tsx",
+      "text": "Sí. En Ajustes eliges la variante: Latinoamérica (tú, ustedes), España (tú, vosotros), Río de la Plata (vos hablás, ustedes) o Chile. La variante decide las personas que salen; puedes sumar otras a mano.",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/srs.ts",
+      "text": "vos",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/srs.ts",
+      "text": "vos hablás · ustedes hablan",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
     }
   ]
 }

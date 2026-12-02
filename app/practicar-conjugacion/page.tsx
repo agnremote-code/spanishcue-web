@@ -6,12 +6,13 @@ import { ConjugacionFrame, VerbLinks } from "../conjugacion/components";
 import { CONJUGACION_PATH, TOP_VERBS, verbos } from "../conjugacion/verbos";
 import { IRREGULARES_PATH, tiempoPages } from "../conjugacion/tiempos";
 import { HUB_PATH } from "../jugar/worlds.mjs";
-import { DRILL_TENSES, FREE_LIST_LIMIT, formatCount, FREE_VERBS, TRAINER_PATH } from "./drill";
-import VerbTrainer from "./VerbTrainer";
+import { DRILL_TENSES, formatCount, TRAINER_PATH } from "./drill";
+import { FREE_FREQUENCY_MAX, FREE_LIST_MAX } from "./srs";
+import EntrenadorApp from "./EntrenadorApp";
 import "./trainer.css";
 
 const title = "Practicar conjugación de verbos en español: entrenador gratis | SpanishCue";
-const description = "Entrenador de verbos en español: eliges tiempos y verbos, escribes la forma y se corrige al momento. Repite lo que fallas hasta dominarlo. Gratis y sin registro.";
+const description = "Entrenador de verbos en español con repetición espaciada: tarjetas Difícil / Fácil o respuesta escrita, España, Latinoamérica o voseo rioplatense, meta diaria y estadísticas. Gratis y sin registro.";
 
 export const metadata = eleMetadata(TRAINER_PATH, title, description);
 
@@ -19,12 +20,14 @@ const freeTenses = DRILL_TENSES.filter((tense) => !tense.pro);
 const proTenses = DRILL_TENSES.filter((tense) => tense.pro);
 
 const faq = [
-  { question: "¿Cómo funciona el entrenador de verbos?", answer: "Eliges uno o varios tiempos y un grupo de verbos. Aparece un verbo con una persona (por ejemplo, pedir · ellos · indefinido) y escribes la forma. La corrección es inmediata: si fallas, ves la forma correcta con la parte que cambia marcada y la conjugación completa de ese tiempo, y el verbo vuelve a salir unas preguntas después." },
-  { question: "¿Qué es la repetición espaciada?", answer: "Cada forma que aciertas tarda más en volver: diez minutos, un día, tres días, una semana, tres semanas. Las que fallas vuelven enseguida. Así repasas justo lo que se te olvida y no pierdes tiempo con lo que ya sabes." },
-  { question: "¿Necesito una cuenta?", answer: "No. El entrenador es gratis y guarda tu progreso en este navegador: racha de días, aciertos por tiempo y los verbos que más te cuestan." },
-  { question: "¿Qué incluye la versión gratis?", answer: `${freeTenses.map((tense) => tense.label.toLowerCase()).join(", ")}, con los ${FREE_VERBS.length} verbos más usados en clase y listas propias de hasta ${FREE_LIST_LIMIT} verbos. Con SpanishCue PRO se abren además ${proTenses.map((tense) => tense.label.toLowerCase()).join(", ")} y los ${formatCount(verbos.length)} verbos del diccionario.` },
-  { question: "¿Las tildes cuentan?", answer: "Por defecto sí, porque en español una tilde cambia la palabra (hablo y habló no son lo mismo). Si escribes desde un teclado sin tildes, usa los botones á é í ó ú ñ o desactiva la opción «Las tildes cuentan»: el entrenador te avisará igual de la tilde que falta." },
-  { question: "¿Puedo usarlo con mis alumnos?", answer: "Sí. Elige los tiempos y los verbos de tu clase y pulsa «Copiar enlace para tus alumnos»: el enlace abre el entrenador con esa misma práctica. Si tienes SpanishCue PRO, tus alumnos con tu enlace de alumno tienen todos los tiempos abiertos." },
+  { question: "¿Cómo funciona el entrenador de verbos?", answer: "Cada tarjeta es una sola forma: un verbo, un tiempo y una persona (por ejemplo, comer · indefinido · nosotros). En modo Tarjetas piensas la respuesta, la muestras y marcas Difícil o Fácil. En modo Escribir la escribes o la dices en voz alta y se corrige sola, con la parte que cambia marcada." },
+  { question: "¿Qué es la repetición espaciada?", answer: "Cada forma tiene su propio historial. Las que marcas Fácil vuelven cada vez más tarde: 30 minutos, un día, tres días, una semana, dos semanas, un mes, dos meses. Las que marcas Difícil vuelven después de unas pocas tarjetas, sin repetirse seguidas. Saber «tengo» no marca como sabido «tuve»: cada forma avanza sola." },
+  { question: "¿En qué orden salen los verbos?", answer: "Primero los repasos que tocan hoy, después las formas que te costaron y, por último, formas nuevas de los verbos más usados (ser, estar, tener, hacer, ir…). Cada pocas tarjetas entra una forma nueva aunque haya repasos." },
+  { question: "¿Puedo practicar el voseo o el español de España?", answer: "Sí. En Ajustes eliges la variante: Latinoamérica (tú, ustedes), España (tú, vosotros), Río de la Plata (vos hablás, ustedes) o Chile. La variante decide las personas que salen; puedes sumar otras a mano." },
+  { question: "¿Necesito una cuenta?", answer: "No. El entrenador es gratis y guarda en este navegador tu progreso, tu meta diaria, tu racha, tus ajustes y los verbos o formas que excluyes." },
+  { question: "¿Qué incluye la versión gratis?", answer: `${freeTenses.map((tense) => tense.label.toLowerCase()).join(" y ")}, con los ${FREE_FREQUENCY_MAX} verbos más usados y listas propias de hasta ${FREE_LIST_MAX} verbos. Con SpanishCue PRO se abren además ${proTenses.map((tense) => tense.label.toLowerCase()).join(", ")}, el gerundio, el participio, estar + gerundio y los ${formatCount(verbos.length)} verbos del diccionario.` },
+  { question: "¿Las tildes cuentan?", answer: "Por defecto sí, porque en español una tilde cambia la palabra (hablo y habló no son lo mismo). Si escribes desde un teclado sin tildes, desactiva «Las tildes cuentan» en Ajustes: el entrenador te avisará igual de la tilde que falta. Al responder hablando, las tildes no se oyen y no cuentan." },
+  { question: "¿Puedo usarlo con mis alumnos?", answer: "Sí. Elige los tiempos, la variante y tu lista de verbos y pulsa «Copiar enlace para tus alumnos»: el enlace abre el entrenador con esa misma práctica. Si tienes SpanishCue PRO, tus alumnos con tu enlace de alumno tienen todos los tiempos abiertos." },
 ];
 
 export default function PracticarConjugacion() {
@@ -33,13 +36,13 @@ export default function PracticarConjugacion() {
       path={TRAINER_PATH} title={title} description={description} h1="Entrenador de verbos"
       kicker="Practicar conjugación · Gratis" crumbs={[{ name: "Entrenador de verbos", href: TRAINER_PATH }]} faq={faq}
       about={["practicar conjugación de verbos en español", "ejercicios de conjugación", "verbos irregulares", "repetición espaciada", "ELE"]}
-      hero={<VerbTrainer />}
+      hero={<EntrenadorApp />}
     >
-      <Section title="Cómo se practica" intro="Una pregunta cada vez, corrección al instante y repaso de lo que fallas.">
+      <Section title="Cómo se practica" intro="Una forma por tarjeta, repaso espaciado y progreso por cada forma.">
         <ol className="vt-how">
-          <li><b>Eliges</b> los tiempos y los verbos: los 30 imprescindibles, los 100 más usados, solo irregulares o tu propia lista.</li>
-          <li><b>Escribes</b> la forma que corresponde a la persona. Sin opciones múltiples: así se fija de verdad.</li>
-          <li><b>Repasas</b> lo que fallas: vuelve unas preguntas después y, cuando lo aciertas, cada vez más tarde.</li>
+          <li><b>Eliges</b> la variante (Latinoamérica, España, Río de la Plata o Chile), los tiempos, las personas y los verbos: por frecuencia, por terminación, regulares o irregulares, o tu propia lista.</li>
+          <li><b>Respondes</b> con tarjetas (muestras la respuesta y marcas Difícil o Fácil) o escribiendo y hablando, con corrección automática.</li>
+          <li><b>Repasas</b> justo a tiempo: lo difícil vuelve pronto, lo fácil cada vez más tarde. Tu meta diaria, tu racha y tus estadísticas se guardan en este navegador.</li>
         </ol>
       </Section>
       <Section title="Tiempos que puedes practicar" intro={`Gratis: ${freeTenses.map((tense) => tense.label.toLowerCase()).join(", ")}. Con SpanishCue PRO, además: ${proTenses.map((tense) => tense.label.toLowerCase()).join(", ")}.`}>
