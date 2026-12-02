@@ -37,7 +37,7 @@ const facts: { label: string; value: string }[] = [
   { label: "Gratis", value: `${catalogSummary.free} clases completas marcadas GRATIS; cuenta gratuita sin tarjeta con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D; ${fichasGratis.length} fichas ELE enteras con soluciones; conjugador de más de 1.200 verbos y entrenador de verbos.` },
   { label: "Precio PRO", value: `${ANNUAL_LABEL} (plan destacado) o ${PRICE_LABEL}, sin permanencia. Pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Pago con tarjeta o PayPal.` },
   { label: "Quién lo hace", value: "Ale, profesor de español como lengua extranjera con más de diez años dando clases. SpanishCue es un proyecto independiente." },
-  { label: "Idiomas", value: "Clases en español; interfaz en español e inglés. Las clases A0-A1 tienen apoyo en inglés que el profesor activa si lo necesita." },
+  { label: "Idiomas", value: "Clases en español; interfaz en español e inglés. Las clases de nivel inicial tienen apoyo en inglés que el profesor activa si lo necesita." },
 ];
 
 const notWhat = [

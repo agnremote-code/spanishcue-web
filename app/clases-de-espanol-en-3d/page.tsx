@@ -16,11 +16,11 @@ import styles from "../growth/growth.module.css";
 export const CLASES_3D_PATH = "/clases-de-espanol-en-3d";
 const WORLD_IDS = [...immersiveWorldGameByLessonId.keys()];
 const title = "Clases de español en 3D: mundos para hablar en clase";
-const description = `Qué es una clase de español en 3D, cómo se da por videollamada y los ${WORLD_IDS.length} mundos 3D de SpanishCue, de A0 a C2, con modo conversación y modo comprensión auditiva.`;
+const description = `Qué es una clase de español en 3D, cómo se da por videollamada y los ${WORLD_IDS.length} mundos 3D de SpanishCue, del nivel inicial a C2, con modo conversación y modo comprensión auditiva.`;
 
 export const metadata = eleMetadata(CLASES_3D_PATH, `${title} | SpanishCue`, description);
 
-const answer = `Una clase de español en 3D es una escena que el profesor abre en el navegador y comparte en pantalla: el alumno recorre un lugar (un hospital, una boda, un tren de noche, una ciudad de otro país), se encuentra con personajes y tiene que hablar en español para resolver lo que pasa. SpanishCue tiene ${WORLD_IDS.length} mundos 3D para profesores de ELE, de A0 a C2, y cada uno tiene dos modos en el mismo mundo: Conversación y Comprensión auditiva. No hace falta instalar nada ni usar gafas de realidad virtual.`;
+const answer = `Una clase de español en 3D es una escena que el profesor abre en el navegador y comparte en pantalla: el alumno recorre un lugar (un hospital, una boda, un tren de noche, una ciudad de otro país), se encuentra con personajes y tiene que hablar en español para resolver lo que pasa. SpanishCue tiene ${WORLD_IDS.length} mundos 3D para profesores de ELE, del nivel inicial a C2, y cada uno tiene dos modos en el mismo mundo: Conversación y Comprensión auditiva. No hace falta instalar nada ni usar gafas de realidad virtual.`;
 
 const steps = [
   "Eliges el mundo y el nivel del alumno (los mundos ajustan las tareas y el lenguaje a cada nivel).",
@@ -34,12 +34,12 @@ const why = [
   { title: "Un motivo para hablar", text: "El alumno no contesta una lista de preguntas: habla para pedir algo, explicar un problema o tomar una decisión dentro de la escena." },
   { title: "Funciona por videollamada", text: "Todo pasa en el navegador del profesor; el alumno no instala nada ni necesita una computadora potente." },
   { title: "Escucha en el mismo lugar", text: "El modo Comprensión auditiva usa el mismo mundo, así que el vocabulario de la conversación vuelve en la escucha." },
-  { title: "Para todos los niveles", text: "Hay mundos desde A0, con apoyo en inglés que el profesor puede activar, hasta C1-C2, con tareas más exigentes." },
+  { title: "Para todos los niveles", text: "Hay mundos desde el nivel inicial, con apoyo en inglés que el profesor puede activar, hasta C1-C2, con tareas más exigentes." },
 ];
 
 const faq = [
   { question: "¿Qué es una clase de español en 3D?", answer },
-  { question: "¿Dónde encuentro clases de español en 3D para mis alumnos?", answer: `En SpanishCue hay ${WORLD_IDS.length} mundos 3D listos para dar en clase, de A0 a C2. La cuenta gratuita, sin tarjeta, incluye ${FREE_PLAN_3D_WORLDS} mundo 3D para probar; el resto está en el plan PRO.` },
+  { question: "¿Dónde encuentro clases de español en 3D para mis alumnos?", answer: `En SpanishCue hay ${WORLD_IDS.length} mundos 3D listos para dar en clase, del nivel inicial a C2. La cuenta gratuita, sin tarjeta, incluye ${FREE_PLAN_3D_WORLDS} mundo 3D para probar; el resto está en el plan PRO.` },
   { question: "¿Necesito gafas de realidad virtual o instalar algo?", answer: "No. Los mundos se abren en el navegador y se comparten en pantalla. El alumno solo necesita la videollamada." },
   { question: "¿Sirven para clases online por Preply o italki?", answer: "Sí. Cualquier plataforma que permita compartir pantalla sirve: Preply, italki, Zoom, Google Meet o Teams." },
   { question: "¿Cuánto cuesta?", answer: `${PRICE_LABEL} o el plan anual, con tarjeta o PayPal, sin permanencia. Las clases marcadas GRATIS se abren sin pagar.` },

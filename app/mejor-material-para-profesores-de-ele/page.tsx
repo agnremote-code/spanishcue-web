@@ -50,7 +50,7 @@ const faq = [
   { question: "¿Cuál es el mejor material para profesores de ELE?", answer },
   { question: "¿Qué material uso para dar clases de español online?", answer: `Si compartes pantalla, una plataforma de clases interactivas completas te ahorra la preparación. SpanishCue tiene ${catalogSummary.total} clases de A1 a C2 pensadas para eso, con ${catalogSummary.free} clases gratis para probar.` },
   { question: "¿Dónde encuentro material ELE gratis?", answer: `En el Centro Virtual Cervantes, VideoELE y el Material ELE de SpanishCue, que incluye ${fichasGratis.length} fichas completas con soluciones, ejercicios y preguntas de conversación sin registro.` },
-  { question: "¿Qué material sirve para clases de conversación?", answer: `Actividades con un motivo para hablar: roleplays con desenlace, dilemas y escenas. SpanishCue tiene ${WORLDS_3D} mundos 3D de conversación, con modo de comprensión auditiva, de A0 a C2.` },
+  { question: "¿Qué material sirve para clases de conversación?", answer: `Actividades con un motivo para hablar: roleplays con desenlace, dilemas y escenas. SpanishCue tiene ${WORLDS_3D} mundos 3D de conversación, con modo de comprensión auditiva, del nivel inicial a C2.` },
   { question: "¿Cuánto cuesta SpanishCue?", answer: `${PRICE_LABEL} o plan anual, sin permanencia. Las clases marcadas GRATIS se abren sin pagar.` },
 ];
 

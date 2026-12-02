@@ -41,7 +41,7 @@ export function llmsTxt(): string {
     `- Qué incluye: ${catalogSummary.grammar} clases de gramática por uso, ${catalogSummary.conversation} clases de conversación (incluidos mundos 3D inmersivos con modo de comprensión auditiva), fichas imprimibles, ejercicios con soluciones y preguntas de conversación por nivel.`,
     "- Niveles: A1, A2, B1, B2, C1 y C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia.",
     `- Precio: ${catalogSummary.free} clases completas son gratis y se abren sin pagar. La suscripción PRO cuesta ${LLMS_PRICE} (también hay plan anual), sin permanencia.`,
-    `- Mundos 3D: ${worlds3d} mundos 3D de conversación, de A0 a C2, cada uno con modo Conversación y modo Comprensión auditiva en el mismo mundo. Se abren en el navegador y se comparten en pantalla; no hace falta realidad virtual.`,
+    `- Mundos 3D: ${worlds3d} mundos 3D de conversación, del nivel inicial a C2, cada uno con modo Conversación y modo Comprensión auditiva en el mismo mundo. Se abren en el navegador y se comparten en pantalla; no hace falta realidad virtual.`,
     `- Gratis sin tarjeta: cuenta gratuita con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, además de las clases marcadas GRATIS y todo el Material ELE abierto.`,
     `- Planes: anual ${annual} (plan destacado), mensual ${LLMS_PRICE}, pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Pago con tarjeta o PayPal.`,
     "- Quién lo hace: Ale, profesor de español como lengua extranjera con más de diez años dando clases.",
