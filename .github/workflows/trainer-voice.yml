@@ -13,12 +13,13 @@ on:
 permissions:
   contents: write
 
-# Creator plan: 131,000 credits this month (screenshot 2026-12-02). About 25,000 were spent by two runs whose
-# commit step failed (lost clips), so the repository counters may only add up to 98,000 (~8,000 margin).
+# Creator plan: 131,000 credits this month (screenshot 2026-12-02). About 18,000 were spent by runs whose commit
+# step failed; their audio was recovered from the history for free but is not in the counters, so the counters
+# may add up to 105,000 (~8,000 margin).
 env:
-  VOICE_MONTH_CAP: "98000"
+  VOICE_MONTH_CAP: "105000"
   # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
-  VOICE_RECOVER_ONLY: "1"
+  VOICE_RECOVER_ONLY: "0"
 
 concurrency:
   group: trainer-voice
