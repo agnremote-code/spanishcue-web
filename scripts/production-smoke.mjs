@@ -148,7 +148,7 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
   if (origin === "https://spanishcue.com") {
     assert.equal(founder.mode, "live", "billing must run in Live mode");
     assert.equal(founder.paddleCheckoutAvailable, true, "Paddle monthly checkout must be available");
-    assert.equal(founder.trialCheckoutAvailable, true, "Paddle US$2 trial checkout must be available");
+    assert.equal(founder.trialCheckoutAvailable, false, "the legacy US$2 trial (then US$15.50) must stay closed");
     // A ready Live Paddle webhook rejects a forged signature (503 = not configured).
     await check("/api/billing/paddle/webhook", 401, { method: "POST", headers: { "content-type": "application/json", "paddle-signature": "ts=1;h1=release-smoke" }, body: "{}" });
     // Report only, never fail: whether Paddle's notification destination points

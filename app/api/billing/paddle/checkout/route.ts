@@ -2,7 +2,7 @@ import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, fullAccessFromHeaders, safeRelativeReturnPath } from "../../../../access-policy";
 import { billingConfig, billingReadiness } from "../../../../billing-config";
 import { legalOperator } from "../../../../legal/operator";
-import { paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
+import { PADDLE_TRIAL_OFFERED, paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
 import { createPaddleCheckoutTransaction, getPaddleTransaction, paddleOffer, sanitizePaddleAttribution, type PaddleAttribution } from "../../../../paddle-server";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../../db/billing";
 import { DISCOUNT_10_OFFERED, promoWeekActive } from "../../../../promo-config";
@@ -59,6 +59,9 @@ export async function POST(request: Request) {
     if (offer === "discount10" && !DISCOUNT_10_OFFERED) offer = "monthly";
     returnTo = safeRelativeReturnPath(typeof requested.returnTo === "string" && requested.returnTo.length <= 300 ? requested.returnTo : null);
   } catch { return Response.json({ error: "Solicitud no válida." }, { status: 400 }); }
+
+  // Legacy 1-day trial (then US$15.50/month): closed, never sold again (app/paddle-config.ts).
+  if (offer === "trial" && !PADDLE_TRIAL_OFFERED) return Response.json({ error: "Esta oferta ya no está disponible.", code: "offer_closed" }, { status: 410 });
 
   if (offer === "promo") {
     // The promo week needs an account: it is only for teachers who never paid before.

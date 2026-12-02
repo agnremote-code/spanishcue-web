@@ -8,7 +8,7 @@ import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_1
 import { legalOperator } from "../../../legal/operator";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
 import { annualPassOfferSource } from "../../../../db/day-pass";
-import { paddleAnnualReady, paddleConfig, paddleReady } from "../../../paddle-config";
+import { PADDLE_TRIAL_OFFERED, paddleAnnualReady, paddleConfig, paddleReady } from "../../../paddle-config";
 
 export const dynamic = "force-dynamic";
 
@@ -67,7 +67,7 @@ export async function GET(request: Request) {
       paypalPriceUsd: config.founderOffer.priceUsd,
       trialPriceUsd: 2,
       trialDays: 1,
-      trialCheckoutAvailable: paddleCheckoutAvailable,
+      trialCheckoutAvailable: PADDLE_TRIAL_OFFERED && paddleCheckoutAvailable,
       annualPriceUsd: ANNUAL_CENTS / 100,
       featuredPlan: FEATURED_PLAN,
       annualCheckoutAvailable: paddleCheckoutAvailable && paddleAnnualReady(paddleConfig(env)),
