@@ -21,3 +21,4 @@
 .pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 32px 0 0; font-weight: 800; }
 .source { margin: 32px 0 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; border: 1px solid #d8e0ec; font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
 .source p { margin: 0 0 6px; }
+.level { margin: 22px 0 0; }

@@ -45,7 +45,7 @@ export default function ManualesPage() {
               {series.levels.length ? series.levels.map((level) => {
                 const units = manualUnits.filter((item) => item.level === level.slug);
                 return (
-                  <div key={level.slug} id={level.slug}>
+                  <div key={level.slug} id={level.slug} className={man.level}>
                     <h3>{level.label} · {level.cefr}</h3>
                     {level.live && units.length ? (
                       <ul className={man.units}>
