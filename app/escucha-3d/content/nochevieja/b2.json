@@ -1340,7 +1340,7 @@
         },
         {
           "q": "¿Qué papel tienen los vecinos en tu vida cuando llegan fechas difíciles?",
-          "model": "Mis vecinos de abajo siempre me invitan a su mesa si estoy solo en diciembre."
+          "model": "Mis vecinos de abajo siempre me invitan a su mesa si paso diciembre sin mi familia."
         }
       ],
       "gaps": "Le hemos guardado la [silla] de Elvira, al lado de las [macetas] que ella [plantó]. Nadie le va a pedir que [baile] ni que sonría.",
@@ -1844,7 +1844,7 @@
         },
         {
           "q": "¿Qué te gustaría que alguien te hubiera dicho a tiempo durante este año?",
-          "model": "Me habría gustado que mi jefe me dijera antes que estaba contento con mi trabajo."
+          "model": "Me habría gustado que mi jefe me dijera antes que valoraba mi trabajo."
         },
         {
           "q": "¿Qué haces para no poner el trabajo por delante de las personas que quieres?",

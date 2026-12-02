@@ -568,7 +568,7 @@
           "qEn": "Who looks after sick people in your city on the night of the 31st?"
         },
         {
-          "q": "¿Qué comida te manda tu familia?",
+          "q": "¿Qué comida casera viaja contigo en la maleta?",
           "model": "Mi abuela me manda galletas.",
           "qEn": "What food does your family send you?"
         },
@@ -1148,7 +1148,7 @@
       ],
       "open": [
         {
-          "q": "¿Cuántos años tiene tu vecino o vecina más mayor del edificio?",
+          "q": "¿Cuántos años tiene el vecino más mayor de tu calle?",
           "model": "Tiene noventa y cinco años.",
           "qEn": "How old is the oldest neighbour in your building?"
         },
@@ -1497,7 +1497,7 @@
       ],
       "open": [
         {
-          "q": "¿Cuál es tu propósito para el año nuevo?",
+          "q": "¿Qué idioma quieres estudiar en 2027?",
           "model": "Quiero leer más.",
           "qEn": "What is your resolution for the new year?"
         },

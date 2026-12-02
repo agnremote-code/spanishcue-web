@@ -1187,7 +1187,7 @@
       ],
       "open": [
         {
-          "q": "¿Qué vecino de tu edificio vive solo o sola?",
+          "q": "¿Qué vecino mayor de tu edificio pasa las fiestas sin familia?",
           "model": "El señor del quinto vive solo."
         },
         {

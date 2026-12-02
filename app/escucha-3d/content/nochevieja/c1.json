@@ -573,7 +573,7 @@
       ],
       "open": [
         {
-          "q": "¿Qué gesto de alguien lejano te ha hecho sentir acompañado o acompañada en un momento de soledad?",
+          "q": "¿Qué gesto de alguien lejano te ha hecho sentir compañía en un momento de soledad?",
           "model": "Mi hermano me mandó una carta escrita a mano cuando estaba de Erasmus."
         },
         {
@@ -1092,7 +1092,7 @@
       "open": [
         {
           "q": "Si alguien analizara tu elección entre suerte y amor, ¿qué crees que descubriría de ti este año?",
-          "model": "Descubriría que estoy cansado de trabajar tanto y que necesito suerte con el dinero."
+          "model": "Descubriría que me agota trabajar tanto y que necesito suerte con el dinero."
         },
         {
           "q": "¿Por qué crees que a la gente le cuesta reconocer en público lo que quiere para el año nuevo?",
@@ -2120,7 +2120,7 @@
           "options": [
             "Llevarlas de viaje a otros países lejanos",
             "Olvidarlas poco a poco",
-            "Adaptarlas a un nuevo contexto"
+            "Adaptarlas a otro contexto"
           ],
           "answer": 2
         },
