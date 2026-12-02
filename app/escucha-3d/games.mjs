@@ -297,6 +297,18 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Nochevieja: la cuenta atrás a 2027: every circle of the last night of 2026
+  // in the Plaza del Reloj and on the rooftop of the edificio Aurora has its
+  // own listening at each level, voiced by the same people who speak there.
+  // PRO lesson (ID 289).
+  nochevieja: {
+    title: 'Nochevieja: la cuenta atrás a 2027',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['reloj', 'uvas', 'barrer', 'maleta', 'enfermera', 'anioviejo', 'lentejas', 'dj', 'amarillo', 'abuela',
+      'vecino', 'deseos', 'propositos', 'perro', 'ex', 'husos', 'cubo', 'campanadas'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.

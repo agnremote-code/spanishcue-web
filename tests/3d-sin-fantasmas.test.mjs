@@ -32,6 +32,7 @@ const estrellas = await import('../app/lluvia-de-estrellas/layout.mjs');
 const tatuajes = await import('../app/estudio-de-tatuajes/layout.mjs');
 const vendimia = await import('../app/la-vendimia/layout.mjs');
 const navidad = await import('../app/navidad-calle-de-la-estrella/layout.mjs');
+const nochevieja = await import('../app/nochevieja-cuenta-atras-2027/layout.mjs');
 const bosque = await import('../app/bosque-de-los-hongos-gigantes/engine.mjs');
 const { pushOut } = await import('../app/escucha-3d/bump.mjs');
 
@@ -359,7 +360,31 @@ function navidadWorld() {
     spots: [{ id: 'spawn', ...navidad.SPAWN }, ...navidad.SCENES.map(s => ({ id: s.id, ...s.spot })), ...navidad.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
   };
 }
-const WORLDS = [papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
+
+// Nochevieja: la Plaza del Reloj and its streets, and the roof of the Aurora
+// building (its own floor, reached by the stairs circle).
+function nocheviejaFloors() {
+  const seated = (p, pose) => Boolean(p.seat || p.lying || /sit|lie|sleep/.test(pose ?? ''));
+  return nochevieja.FLOORS.map(floor => {
+    const scenes = nochevieja.SCENES.filter(s => s.floor === floor);
+    const scenePeople = scenes.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: seated(p, i === 0 ? s.pose : p.pose), lying: Boolean(p.lying) })));
+    const party = (list, tag) => list.filter(c => c.floor === floor).map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: seated(c, c.pose), lying: /lie|fallen/.test(c.pose) }));
+    return {
+      id: `nochevieja:${floor}`, solids: nochevieja.solidsFor(floor).filter(b => !b.person), bounds: nochevieja.boundsFor(floor), staticWalkers: true,
+      people: [...scenePeople, ...party(nochevieja.CROWD, 'vecino'), ...party(nochevieja.FILLERS, 'fiesta')],
+      walkers: nochevieja.WALKERS.filter(w => w.floor === floor).map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(nochevieja.walkerAt(w, t)); return { id: `walker-${i}`, r: w.carry ? 0.4 : BODY, points: pts }; }),
+      spots: [
+        ...(floor === nochevieja.SPAWN.floor ? [{ id: 'spawn', ...nochevieja.SPAWN }] : []),
+        ...scenes.map(s => ({ id: s.id, ...s.spot })),
+        ...nochevieja.LIFTS.filter(l => l.floor === floor).map(l => ({ id: `escalera-${l.id}`, x: l.x, z: l.z })),
+        ...nochevieja.LIFTS.filter(l => l.to === floor).map(l => ({ id: `llegada-${l.id}`, ...l.arrive })),
+        ...nochevieja.LANDMARKS.filter(l => l.floor === floor).map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z })),
+      ],
+    };
+  });
+}
+
+const WORLDS = [...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
 
 // ------------------------------------------------------------------ checks
 test('every world in the list has solids, people or walkers to check', () => {

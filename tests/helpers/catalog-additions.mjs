@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-02: Nochevieja: la cuenta atrás a 2027 (A0–C2), a PRO 3D New Year's Eve from the clock-tower square to a neighbours' rooftop, wired like La vendimia.
+    id:289,path:'/nochevieja-cuenta-atras-2027',files:/^(?:app\/nochevieja-cuenta-atras-2027\/|app\/escucha-3d\/content\/nochevieja\/|public\/nochevieja-cuenta-atras-2027\/|public\/audio\/escucha-3d\/nochevieja-|tests\/nochevieja-cuenta-atras-2027\.test\.mjs$|scripts\/check-nochevieja-cuenta-atras-2027\.mjs$|scripts\/nochevieja-questions\.mjs$|scripts\/covers\/art\/nochevieja-cuenta-atras-2027\.webp$|public\/conversation-previews\/289\.mp4$|docs\/audits\/nochevieja-cuenta-atras-2027-english-additions-20261202\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:289,')&&line.includes('path:"/nochevieja-cuenta-atras-2027"')?[i]:[]);
+        assert.equal(at.length,1,'one nochevieja catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289],',',284,286,287,288],']],
+      'app/conversation-preview-videos.ts':[[',284,286,287,288,289]);',',284,286,287,288]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/nochevieja-cuenta-atras-2027.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 371);','assert.equal(lessons.length, 370);'],['261,264,263,286,287,288,289].includes(lesson.id)','261,264,263,286,287,288].includes(lesson.id)'],["l.levels?.includes('A0')).length,42);","l.levels?.includes('A0')).length,41);"],['assert.equal(a1Lessons.length, 122);','assert.equal(a1Lessons.length, 121);'],["relative.startsWith('app/nochevieja-cuenta-atras-2027/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/364(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/363(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-02: Nochebuena en la Calle de la Estrella (A0–C2), a PRO 3D Christmas Eve on a street half in snow and half in summer, wired like La vendimia.
     id:288,path:'/navidad-calle-de-la-estrella',files:/^(?:app\/navidad-calle-de-la-estrella\/|app\/escucha-3d\/content\/navidad\/|public\/navidad-calle-de-la-estrella\/|public\/audio\/escucha-3d\/navidad-|tests\/navidad-calle-de-la-estrella\.test\.mjs$|scripts\/check-navidad-calle-de-la-estrella\.mjs$|scripts\/covers\/art\/navidad-calle-de-la-estrella\.webp$|public\/conversation-previews\/288\.mp4$|docs\/audits\/navidad-calle-de-la-estrella-english-additions-20261202\.json$)/,
     edits:{
@@ -827,7 +843,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -838,7 +854,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

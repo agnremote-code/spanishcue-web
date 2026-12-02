@@ -35,6 +35,7 @@ export const HUB_WORLDS = [
   { id: 286, slug: 'estudio-de-tatuajes', kind: 'historia', save: { key: 'spanishcue:estudio-de-tatuajes:v1', shape: 'levels' }, total: 18, tint: '#b8232f' },
   { id: 287, slug: 'la-vendimia', kind: 'historia', save: { key: 'spanishcue:la-vendimia:v1', shape: 'levels' }, total: 18, tint: '#7a2a3a' },
   { id: 288, slug: 'navidad-calle-de-la-estrella', kind: 'historia', save: { key: 'spanishcue:navidad-calle-de-la-estrella:v1', shape: 'levels' }, total: 18, tint: '#1c2a5a' },
+  { id: 289, slug: 'nochevieja-cuenta-atras-2027', kind: 'historia', save: { key: 'spanishcue:nochevieja-cuenta-atras-2027:v1', shape: 'levels' }, total: 18, tint: '#14213d' },
   { id: 243, slug: 'mas-alla', kind: 'historia', save: { key: 'spanishcue:mas-alla:v1', shape: 'levels' }, total: 12, tint: '#e0b84f' },
   { id: 237, slug: 'marketing-de-casinos', kind: 'historia', save: { key: 'spanishcue:gran-meridiano:v1', shape: 'levels' }, total: 30, tint: '#c23b4a' },
   { id: 260, slug: 'la-casa-del-reality', kind: 'historia', save: { key: 'spanishcue:la-casa-del-reality:v1', shape: 'levels' }, total: 18, tint: '#c4232f' },

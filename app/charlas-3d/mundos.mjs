@@ -208,6 +208,21 @@ export const CASTS = {
     r('Una mujer que reparte ponche', 'Sirve vasitos humeantes con canela.', ['comida', 'familia']),
     r('Un joven que prueba la guitarra', 'Afina para los villancicos y desafina a propósito para hacer reír.', ['arte', 'fiesta']),
   ],
+  // Nochevieja: the neighbours of the edificio Aurora and the people of the Plaza del Reloj without a scene of their own.
+  nochevieja: [
+    r('Una vecina que baila sin música', 'Baila sola junto al escenario y te invita con la mano.', ['fiesta', 'noche']),
+    r('Un vecino con un gorro de fiesta', 'Lleva un gorro dorado y una bolsa de uvas.', ['fiesta', 'comida']),
+    r('Una señora sentada a la mesa larga', 'Pela sus doce uvas una a una, con mucha paciencia.', ['comida', 'familia']),
+    r('Un abuelo con bufanda', 'Se frota las manos: «Qué frío, pero qué bonito».', ['tiempo', 'historia']),
+    r('Una chica que hace fotos de la torre', 'Busca el mejor ángulo para la foto del año.', ['arte', 'tecnologia']),
+    r('Un señor que mira la plaza', 'Señala abajo: «Nunca había visto tanta gente».', ['calle', 'fiesta']),
+    r('Una pareja con dos copas', 'Brindan en voz baja por algo que solo ellos saben.', ['amor', 'fiesta']),
+    r('Un chico que habla con su familia', 'Habla por videollamada con alguien que está muy lejos.', ['familia', 'viaje']),
+    r('Una mujer que espera a su hijo', 'Mira el móvil cada minuto: el tren llega tarde.', ['familia', 'transporte']),
+    r('Un hombre con un termo de café', 'Te ofrece un vaso de café caliente.', ['comida', 'noche']),
+    r('Una abuela que cuenta Nocheviejas antiguas', 'Recuerda una Nochevieja sin luz y con mucha risa.', ['historia', 'familia']),
+    r('Un niño dormido en un banco', 'Se ha quedado dormido con el gorro puesto antes de las doce.', ['infancia', 'noche']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),
