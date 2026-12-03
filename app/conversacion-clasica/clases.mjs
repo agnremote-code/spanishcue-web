@@ -14,4 +14,6 @@ export const CLASES = [
   // Weekly new classics (from 2026-12-03), on the escenas engine.
   { id: 290, slug: 'mi-mascota-manda', title: 'Mi mascota manda' },
   { id: 291, slug: 'dormir-es-un-lujo', title: 'Dormir es un lujo' },
+  // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
+  { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
 ];

@@ -237,3 +237,37 @@ main.es{color:var(--es-ink)}
 .es[data-escena="noche"] .es-screen .es-btn:not(.is-primary){background:transparent;color:var(--es-screen-ink);border-color:rgba(253,248,234,.5)}
 .es[data-escena="noche"] .es-btn.is-ghost{color:#fdf8ea}
 .es[data-escena="noche"] .es-frame{box-shadow:0 0 70px -10px rgba(255,243,196,.45),0 40px 90px -40px rgba(0,0,0,.8)}
+
+/* Circuito (2026-12-03): six gym stations with five reps each and a rep meter */
+.es-circuito,.es-circuito-open{display:grid;gap:clamp(14px,2vw,22px)}
+.es-circuito-meter{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:12px 16px 12px 22px;border-radius:999px;background:var(--es-surface);color:var(--es-surface-ink);font:700 17px/1.1 var(--es-label);box-shadow:0 18px 40px -26px rgba(0,0,0,.6)}
+.es-circuito-meter b{font-size:1.25em}
+.es-circuito-bar{flex:1 1 160px;height:14px;border-radius:999px;background:var(--es-surface-line);overflow:hidden}
+.es-circuito-bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--es-c1),var(--es-c2));transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.es-circuito-meter .es-btn{min-height:42px;padding:8px 16px;color:var(--es-surface-ink)}
+.es-estaciones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+.es .es-estacion{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:clamp(190px,22vw,250px);padding:44px 18px 22px;border-radius:24px;border:0;border-bottom:10px solid rgba(0,0,0,.22);color:#fff;text-align:center;box-shadow:0 24px 44px -24px rgba(0,0,0,.6);animation:es-deal .55s cubic-bezier(.2,.8,.2,1.1) both;transition:transform .2s,box-shadow .2s}
+.es-estacion:hover{transform:translateY(-6px);box-shadow:0 34px 54px -24px rgba(0,0,0,.7)}
+.es-estacion:active{transform:translateY(2px);border-bottom-width:4px}
+.es-estacion b{font-family:var(--es-display);font-weight:700;font-size:clamp(19px,1.9vw,26px);line-height:1.12;text-wrap:balance;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.es-reps{display:flex;gap:7px}
+.es-reps i{width:16px;height:16px;border-radius:50%;border:3px solid #fff;background:transparent;transition:background .25s}
+.es-reps i.is-on{background:#fff}
+.es-estacion.is-done::after{content:"✔";position:absolute;top:12px;right:16px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#10264a;font-size:19px;font-weight:800}
+@media (max-width:860px){.es-estaciones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.es-circuito-meter{border-radius:22px}.es .es-estacion{min-height:170px;padding-top:40px}.es-estacion b{font-size:17px}}
+
+/* Gimnasio: a bright modern gym, coral energy on mint and navy */
+.es[data-escena="gimnasio"]{
+  --es-ink:#10264a;--es-ink-2:#24406b;--es-shadow:none;--es-scrim:rgba(255,255,255,.6);
+  --es-frame:linear-gradient(135deg,#ff5a3c,#ffb400 50%,#1fb5a6);--es-frame-pad:12px;
+  --es-screen:#ffffff;--es-screen-ink:#10264a;--es-screen-2:#33557f;
+  --es-primary:#ff5a3c;--es-primary-ink:#fff;--es-ring:#ff5a3c;
+  --es-display:"Lilita One","Bricolage Grotesque",sans-serif;--es-label:"Space Grotesk",var(--cx-body);
+  --es-chip:#10264a;--es-chip-ink:#fff;
+  --es-c1:#ff5a3c;--es-c2:#ffb400;--es-c3:#1fa596;--es-c4:#2b8fe0;--es-c5:#7b61ff;--es-c6:#10264a
+}
+.es[data-escena="gimnasio"]{background:#7fe0d2}
+.es[data-escena="gimnasio"] .es-hero h1{font-weight:400;letter-spacing:.01em}
+.es[data-escena="gimnasio"] .es-cover{transform:rotate(1.5deg);border-radius:22px}
+.es[data-escena="gimnasio"] .es-starters-line li{border-color:#ffd2c7}
