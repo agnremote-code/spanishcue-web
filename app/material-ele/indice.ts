@@ -1,4 +1,5 @@
 import { isPrunedPath } from "../seo-prune";
+import { pageRewrites } from "./seo-rewrites";
 import { MATERIAL_ELE_PATH, eleLevels, eleTopics } from "./data";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages, preguntasPages } from "./actividades";
 import { temaGroups, temaLevelPages, temaPages } from "./temas";
@@ -26,7 +27,9 @@ export function modifiedDate(publishedDay: string, lessonIds: readonly number[] 
 /** Day every resource page got its short answer under the H1 and its «Listo para clase» block (citabilidad phase 2): a real content change. */
 export const EXTRACTABLE_DAY = "2026-12-02";
 const latest = (a: string, b: string) => (a > b ? a : b);
-const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = [], extractable = true): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: extractable ? latest(modifiedDate(publishedDay, lessonIds), EXTRACTABLE_DAY) : modifiedDate(publishedDay, lessonIds) });
+/** A hand-written rewrite that sets its own day (seo-rewrites `modified`) is a real content change too. */
+const rewriteDay = (path: string) => pageRewrites.get(path)?.modified ?? "";
+const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = [], extractable = true): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: latest(extractable ? latest(modifiedDate(publishedDay, lessonIds), EXTRACTABLE_DAY) : modifiedDate(publishedDay, lessonIds), rewriteDay(path)) });
 const temaPublished = (group: string) => (group === "formatos" ? published.formatos : published.temas);
 const levelPublished = (group: string) => (group === "gramatica" ? published.niveles : group === "formatos" ? published.formatos : published.otherLevels);
 

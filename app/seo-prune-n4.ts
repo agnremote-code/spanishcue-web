@@ -144,7 +144,6 @@ export const noindexLevelPaths: ReadonlySet<string> = new Set([
   "/material-ele/gramatica/oraciones-simples/a1",
   "/material-ele/gramatica/oraciones-sustantivas/b2",
   "/material-ele/gramatica/pluscuamperfecto-de-subjuntivo/b2",
-  "/material-ele/gramatica/presente-de-subjuntivo/b1",
   "/material-ele/gramatica/presente-de-subjuntivo/b2",
   "/material-ele/gramatica/presente-de-subjuntivo/c1",
   "/material-ele/gramatica/preterito-imperfecto/a2",
