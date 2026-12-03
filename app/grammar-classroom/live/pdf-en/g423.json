@@ -1,0 +1,94 @@
+{
+ "vocab": [
+  {
+   "es": "la concordancia",
+   "en": "agreement"
+  },
+  {
+   "es": "el nombre colectivo",
+   "en": "collective noun"
+  },
+  {
+   "es": "la gente",
+   "en": "people"
+  },
+  {
+   "es": "la mayoría",
+   "en": "majority"
+  },
+  {
+   "es": "la mitad",
+   "en": "half"
+  },
+  {
+   "es": "el grupo",
+   "en": "group"
+  },
+  {
+   "es": "el porcentaje",
+   "en": "percentage"
+  },
+  {
+   "es": "el núcleo",
+   "en": "head (of a phrase)"
+  },
+  {
+   "es": "el complemento",
+   "en": "complement"
+  },
+  {
+   "es": "la votación",
+   "en": "vote"
+  },
+  {
+   "es": "votar",
+   "en": "to vote"
+  },
+  {
+   "es": "la reunión",
+   "en": "meeting"
+  },
+  {
+   "es": "el acta",
+   "en": "minutes"
+  },
+  {
+   "es": "el administrador",
+   "en": "property manager"
+  },
+  {
+   "es": "la tesorera",
+   "en": "treasurer"
+  },
+  {
+   "es": "las quejas",
+   "en": "complaints"
+  },
+  {
+   "es": "los vecinos",
+   "en": "residents"
+  },
+  {
+   "es": "contento",
+   "en": "happy"
+  }
+ ],
+ "en": {
+  "Concordancia compleja con colectivos y cantidades": "Complex agreement with collective nouns and quantities",
+  "Informar de una votación o una reunión con la concordancia correcta: «la gente dice», «la mitad votó/votaron», «Elena y yo vamos».": "Reporting on a vote or a meeting with correct agreement: “la gente dice”, “la mitad votó/votaron”, “Elena y yo vamos”.",
+  "«Gente» significa muchas personas, pero es un nombre singular: el verbo va en singular.": "“Gente” means many people, but it’s a singular noun: the verb goes in the singular.",
+  "CANTIDAD + DE + PLURAL · las dos": "QUANTITY + DE + PLURAL · both",
+  "El verbo puede concordar con «mayoría» (singular) o con «los vecinos» (plural). Las dos son correctas.": "The verb can agree with “mayoría” (singular) or with “los vecinos” (plural). Both are correct.",
+  "Dos personas unidas con «y»: el verbo va en plural.": "Two people joined with “y”: the verb goes in the plural.",
+  "Un **nombre colectivo** (collective noun) habla de muchas personas, pero su forma es **singular**. Por eso el verbo y los adjetivos van en singular: «la gente **está contenta**», no «la gente están contentos». Lo mismo con «la mayoría» o «la mitad» cuando van solas: «la mayoría **votó**».": "A **collective noun** talks about many people, but its form is **singular**. That’s why the verb and adjectives go in the singular: “la gente **está contenta**”, not “la gente están contentos”. The same with “la mayoría” or “la mitad” when they stand alone: “la mayoría **votó**”.",
+  "En «la mayoría de la gente» el complemento (la gente) también es singular: no hay ningún plural en el sujeto, así que el verbo va en singular.": "In “la mayoría de la gente” the complement (la gente) is also singular: there’s no plural in the subject, so the verb goes in the singular.",
+  "CANTIDAD + DE + PLURAL → SINGULAR O PLURAL": "QUANTITY + DE + PLURAL → SINGULAR OR PLURAL",
+  "Cuando un colectivo o una cantidad lleva **de + un nombre en plural**, la norma acepta **las dos concordancias**: en singular, con el núcleo (mayoría, mitad, grupo); en plural, con el significado (los vecinos). El plural es muy frecuente. Si el complemento es **singular** (de la gente, del dinero), el verbo va en singular.": "When a collective noun or quantity takes **de + a plural noun**, the standard accepts **both agreements**: singular, with the head (mayoría, mitad, grupo); plural, with the meaning (los vecinos). The plural is very common. If the complement is **singular** (de la gente, del dinero), the verb goes in the singular.",
+  "Con porcentajes se dice «el 70 %» o «un 70 %», y se escribe con un espacio antes de %. Con «ser» o «estar» + un adjetivo o un nombre en plural, lo normal es el plural: «La mayoría de los vecinos **estaban** contentos».": "With percentages you say “el 70 %” or “un 70 %”, and you write a space before %. With “ser” or “estar” + a plural adjective or noun, the plural is normal: “La mayoría de los vecinos **estaban** contentos”.",
+  "Si hay un «yo» en el grupo, el verbo va en «nosotros»; si hay un «tú» (y no hay «yo»), va en «vosotros» o «ustedes». Cuando «ni… ni» va detrás del verbo, se usan las dos: «No vino ni el administrador ni la tesorera» / «No vinieron ni el administrador ni la tesorera».": "If there’s a “yo” in the group, the verb goes in “nosotros”; if there’s a “tú” (and no “yo”), it goes in “vosotros” or “ustedes”. When “ni… ni” comes after the verb, both are used: “No vino ni el administrador ni la tesorera” / “No vinieron ni el administrador ni la tesorera”.",
+  "En «uno de los que más ayudan», «que» se refiere a «los» (las personas que más ayudan): por eso el plural. En el habla también se oye el singular («uno de los que más ayuda»), pero la norma recomienda el plural.": "In “uno de los que más ayudan”, “que” refers to “los” (the people who help most): hence the plural. In speech you also hear the singular (“uno de los que más ayuda”), but the standard recommends the plural.",
+  "Haber impersonal no tiene sujeto: «muchas quejas» es el complemento. Por eso no concuerda.": "Impersonal haber has no subject: “muchas quejas” is the complement. That’s why it doesn’t agree.",
+  "Se oye mucho en muchos países de América y en algunas zonas de España, pero la norma culta recomienda el singular.": "It’s heard a lot in many Latin American countries and in some areas of Spain, but the educated standard recommends the singular.",
+  "¿Qué pongo en el acta?": "What do I put in the minutes?"
+ }
+}

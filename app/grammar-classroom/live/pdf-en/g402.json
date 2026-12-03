@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "si",
+   "en": "if"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "real",
+   "en": "real"
+  },
+  {
+   "es": "posible",
+   "en": "possible"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "la nota",
+   "en": "note"
+  },
+  {
+   "es": "avisar",
+   "en": "to let know"
+  },
+  {
+   "es": "prometer",
+   "en": "to promise"
+  },
+  {
+   "es": "el permiso",
+   "en": "permission"
+  },
+  {
+   "es": "la obligación",
+   "en": "obligation"
+  },
+  {
+   "es": "tener que",
+   "en": "to have to"
+  },
+  {
+   "es": "las llaves",
+   "en": "keys"
+  },
+  {
+   "es": "la gata",
+   "en": "cat"
+  },
+  {
+   "es": "comer",
+   "en": "to eat"
+  },
+  {
+   "es": "el veterinario",
+   "en": "vet"
+  },
+  {
+   "es": "volver antes",
+   "en": "to come back early"
+  },
+  {
+   "es": "si no",
+   "en": "if not"
+  }
+ ],
+ "en": {
+  "Condiciones reales: si + presente y futuro": "Real conditions: si + present and future",
+  "Dejar instrucciones claras para cuando no estás: si pasa algo, qué pasa siempre, qué pasará, qué hacer y qué se puede hacer.": "Leaving clear instructions for when you’re away: if something happens, what always happens, what will happen, what to do and what can be done.",
+  "LA CONDICIÓN · SI + PRESENTE": "THE CONDITION · SI + PRESENT",
+  "«Si» presenta una condición **real o posible**: puede pasar o no. Aunque hable del futuro (mañana, el lunes), después de «si» va el **presente de indicativo**: «si Canela no **come**», «si **vuelvo** antes». Lo que cambia según tu intención es la otra parte: la consecuencia.": "“Si” presents a **real or possible** condition: it may or may not happen. Even when it talks about the future (tomorrow, on Monday), after “si” comes the **present indicative**: “si Canela no **come**”, “si **vuelvo** antes”. What changes depending on your intention is the other part: the consequence.",
+  "En inglés, «if» + presente también habla del futuro («if I come back»). En español pasa lo mismo: «si vuelvo», nunca «si volveré».": "In English, “if” + present also talks about the future (“if I come back”). The same happens in Spanish: “si vuelvo”, never “si volveré”.",
+  "En la conversación, el presente también da instrucciones o promete: «Si no come, **me llamas**», «Si vuelvo antes, **te aviso**». Es muy frecuente y suena natural.": "In conversation, the present also gives instructions or promises: “Si no come, **me llamas**”, “Si vuelvo antes, **te aviso**”. It’s very common and sounds natural.",
+  "Coma después de la condición. Es el orden típico de las notas e instrucciones.": "Comma after the condition. It’s the typical order of notes and instructions.",
+  "Normalmente sin coma. La condición llega al final, como un detalle.": "Usually without a comma. The condition comes at the end, like a detail.",
+  "No es seguro: tal vez vuelve antes, tal vez no.": "It isn’t certain: maybe she comes back early, maybe not.",
+  "Es seguro que vuelve; solo habla del momento (clase 098).": "It’s certain she’s coming back; it only talks about the moment (class 098).",
+  "SI = IF · condición": "SI = IF · condition",
+  "Condición real: presente. Nunca «si volverá».": "Real condition: present. Never “si volverá”.",
+  "Es una pregunta escondida (¿volverá o no?). Aquí el futuro es correcto; también el presente: «no sé si vuelve».": "It’s a hidden question (will she come back or not?). Here the future is correct; so is the present: “no sé si vuelve”.",
+  "Si no / sino": "Si no / sino",
+  "Truco: en «si no», puedes quitar el «no» y la frase sigue siendo una condición («si puedes estar…»). «Sino» va después de una frase con «no» y presenta la idea correcta.": "Trick: in “si no”, you can remove the “no” and the sentence is still a condition (“si puedes estar…”). “Sino” comes after a sentence with “no” and presents the correct idea.",
+  "Te dejo las llaves": "I’m leaving you the keys",
+  "Condición real: nunca futuro después de «si». El futuro puede ir en la otra parte.": "Real condition: never future after “si”. The future can go in the other part.",
+  "Es la mezcla con «cuando vuelva». Con «si» de condición: presente de indicativo.": "It’s mixed up with “cuando vuelva”. With conditional “si”: present indicative.",
+  "La consecuencia de permiso va en indicativo: «puedes».": "A permission consequence goes in the indicative: “puedes”.",
+  "Obligación: «tener que» + infinitivo. No olvides el «que».": "Obligation: “tener que” + infinitive. Don’t forget the “que”.",
+  "Aquí no hay condición: corriges una idea. «Sino», una palabra.": "There’s no condition here: you’re correcting an idea. “Sino”, one word."
+ }
+}

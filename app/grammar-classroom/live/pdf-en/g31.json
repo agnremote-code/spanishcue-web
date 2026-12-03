@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "el consejo",
+   "en": "piece of advice"
+  },
+  {
+   "es": "si + presente",
+   "en": "if + present"
+  },
+  {
+   "es": "yo que tú",
+   "en": "if I were you"
+  },
+  {
+   "es": "yo en tu lugar",
+   "en": "in your place"
+  },
+  {
+   "es": "deberías",
+   "en": "you should"
+  },
+  {
+   "es": "podrías",
+   "en": "you could"
+  },
+  {
+   "es": "te recomiendo",
+   "en": "I recommend you"
+  },
+  {
+   "es": "la previsión",
+   "en": "forecast, expectation"
+  },
+  {
+   "es": "el plan acordado",
+   "en": "agreed plan"
+  },
+  {
+   "es": "la regla",
+   "en": "rule"
+  },
+  {
+   "es": "cumplirse",
+   "en": "to come true"
+  },
+  {
+   "es": "el plazo",
+   "en": "deadline"
+  },
+  {
+   "es": "el retraso",
+   "en": "delay"
+  },
+  {
+   "es": "la reunión",
+   "en": "meeting"
+  },
+  {
+   "es": "el documento",
+   "en": "document"
+  }
+ ],
+ "en": {
+  "Condiciones y consejos": "Conditions and advice",
+  "Plantear condiciones reales, acordar qué hacer en cada caso y dar consejos sin imponer.": "Setting out real conditions, agreeing what to do in each case and giving advice without imposing.",
+  "SI + PRESENTE → FUTURO / PRESENTE": "Si + present → future / present",
+  "«Si» presenta una **condición real o posible**: puede cumplirse o no. Aunque hable del futuro, después de «si» va el **presente**. La consecuencia va en **futuro** (una previsión o decisión) o en **presente** (un plan acordado).": "“Si” introduces a real or possible condition: it may or may not come true. Even when it refers to the future, after “si” comes the present. The consequence goes in the future (a forecast or a decision) or in the present (an agreed plan).",
+  "El orden puede cambiar. Si la condición va primero, ponemos coma; si va al final, normalmente no.": "The order can change. If the condition comes first, we use a comma; if it comes at the end, normally not.",
+  "Nunca futuro ni condicional después de «si»": "Never the future or the conditional after “si”",
+  "Con **presente en las dos partes**, la frase expresa una **regla** o una costumbre: una situación que se repite y la reacción práctica que la acompaña.": "With the present in both parts, the sentence expresses a rule or a habit: a situation that repeats and the practical reaction that goes with it.",
+  "Una situación concreta: esta reunión, esta semana.": "A specific situation: this meeting, this week.",
+  "Lo que hacemos siempre que pasa.": "What we always do when it happens.",
+  "Para aconsejar **sin dar una orden**, decimos lo que **haríamos nosotros**. La otra persona decide. Es una forma muy natural y educada de proponer soluciones.": "To give advice without giving an order, we say what we would do. The other person decides. It’s a very natural and polite way to suggest solutions.",
+  "Compara: «Envía los documentos hoy» (orden) / «Yo enviaría los documentos hoy» (consejo).": "Compare: “Envía los documentos hoy” (order) / “Yo enviaría los documentos hoy” (advice).",
+  "Las tres conjugaciones tienen las mismas terminaciones y todas llevan tilde en la í.": "All three conjugations have the same endings and all have an accent on the í.",
+  "Son las mismas raíces que en el futuro: haré → haría, tendré → tendría, podré → podría.": "They are the same stems as in the future: haré → haría, tendré → tendría, podré → podría.",
+  "Otras formas de aconsejar": "Other ways to give advice",
+  "Qué pasará en ese caso.": "What will happen in that case.",
+  "Lo que hacemos siempre.": "What we always do.",
+  "Lo que yo haría: tú decides.": "What I would do: you decide.",
+  "Una llamada el lunes": "A phone call on Monday",
+  "Dos reglas de oro": "Two golden rules",
+  "Después de «si», presente, aunque hablemos del futuro.": "After “si”, the present, even when we talk about the future.",
+  "Condición real: nunca condicional después de «si».": "Real condition: never the conditional after “si”.",
+  "«Hacer» es irregular en condicional: «haría».": "“Hacer” is irregular in the conditional: “haría”.",
+  "«Tener» → «tendría», como en el futuro «tendré».": "“Tener” → “tendría”, as in the future “tendré”.",
+  "Es una regla habitual: presente en las dos partes.": "It’s a habitual rule: present in both parts.",
+  "Todas las formas del condicional llevan tilde en la «í».": "All conditional forms have an accent on the “í”."
+ }
+}

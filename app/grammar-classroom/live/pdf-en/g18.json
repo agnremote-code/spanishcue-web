@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el imperfecto",
+   "en": "imperfect"
+  },
+  {
+   "es": "el indefinido",
+   "en": "preterite"
+  },
+  {
+   "es": "la escena",
+   "en": "scene"
+  },
+  {
+   "es": "el hecho",
+   "en": "event"
+  },
+  {
+   "es": "el balance",
+   "en": "overview, taking stock"
+  },
+  {
+   "es": "la costumbre",
+   "en": "habit"
+  },
+  {
+   "es": "mientras",
+   "en": "while"
+  },
+  {
+   "es": "cuando",
+   "en": "when"
+  },
+  {
+   "es": "de repente",
+   "en": "suddenly"
+  },
+  {
+   "es": "desde entonces",
+   "en": "since then"
+  },
+  {
+   "es": "sonar",
+   "en": "to ring"
+  },
+  {
+   "es": "interrumpir",
+   "en": "to interrupt"
+  },
+  {
+   "es": "la beca",
+   "en": "scholarship"
+  },
+  {
+   "es": "el intercambio",
+   "en": "exchange"
+  },
+  {
+   "es": "echar de menos",
+   "en": "to miss"
+  },
+  {
+   "es": "acostumbrarse",
+   "en": "to get used to"
+  }
+ ],
+ "en": {
+  "Imperfecto e indefinido": "Imperfect and preterite",
+  "Contar una experiencia pasada: describir la escena, narrar los hechos y hacer un balance de lo que ha cambiado hasta hoy.": "Telling a past experience: describing the scene, narrating the events and taking stock of what has changed up to today.",
+  "Describe cómo eran las cosas. No dice cuándo empezaron ni cuándo terminaron.": "It describes how things were. It doesn’t say when they started or ended.",
+  "Cuenta qué pasó. Cada hecho está cerrado y lleva al siguiente.": "It tells what happened. Each event is closed and leads to the next.",
+  "Piensa en una película": "Think of a film",
+  "Presenta una acción **completa**, con principio y final. Sirve para contar **una secuencia de hechos**: primero esto, después aquello.": "It presents a complete action, with a beginning and an end. It’s used to tell a sequence of events: first this, then that.",
+  "Un período largo también puede ir en indefinido si lo ves cerrado: «[[Estuve|blue]] tres semanas allí» (y ya no estoy).": "A long period can also go in the preterite if you see it as closed: “Estuve tres semanas allí” (and I’m not there any more).",
+  "Los verbos en -er y en -ir tienen las mismas terminaciones. Cuidado con el acento: «trabajo» (presente) y «trabajó» (indefinido) son dos formas distintas.": "-er and -ir verbs have the same endings. Watch the stress: “trabajo” (present) and “trabajó” (preterite) are two different forms.",
+  "Estos irregulares no llevan tilde: «hice», «tuvo», «dijo». «Ser» e «ir» comparten las formas; el contexto dice cuál es.": "These irregular forms have no accent: “hice”, “tuvo”, “dijo”. “Ser” and “ir” share their forms; the context tells you which one it is.",
+  "No marca el principio ni el final de la acción. Sirve para **describir** lugares, personas y situaciones, y para contar **costumbres** del pasado: lo que pasaba normalmente.": "It doesn’t mark the beginning or end of the action. It’s used to describe places, people and situations, and to tell past habits: what usually happened.",
+  "Palabras que suelen acompañar al hábito: **cada** mañana, **siempre**, **normalmente**, **todos los** días, **a menudo**, **soler** + infinitivo.": "Words that often go with habits: cada mañana, siempre, normalmente, todos los días, a menudo, soler + infinitive.",
+  "La forma de «yo» y la de «él / ella / usted» son iguales: el contexto o el sujeto aclaran quién es.": "The “yo” form and the “él / ella / usted” form are the same: the context or the subject makes it clear who it is.",
+  "Solo tres irregulares": "Only three irregular verbs",
+  "IMPERFECTO + CUANDO + INDEFINIDO": "Imperfect + cuando + preterite",
+  "El imperfecto muestra una acción **en desarrollo**, sin final. El indefinido presenta el **hecho** que ocurre en medio de esa acción y la interrumpe o la cambia.": "The imperfect shows an action in progress, with no end. The preterite presents the event that happens in the middle of that action and interrupts or changes it.",
+  "Con **mientras** solemos usar el imperfecto: «Mientras [[hablaba|teal]]…». Con **cuando** va el hecho nuevo: «… cuando [[sonó|blue]]».": "With mientras we usually use the imperfect: “Mientras hablaba…”. With cuando comes the new event: “… cuando sonó”.",
+  "El grupo ya estaba cenando: yo llegué en medio de la cena.": "The group was already having dinner: I arrived in the middle of dinner.",
+  "Primero llegué; después el grupo empezó a cenar. Son dos hechos seguidos.": "First I arrived; then the group started dinner. They are two events one after the other.",
+  "Hace un **balance** desde el presente: experiencias o resultados que todavía importan hoy. Va con marcos que llegan hasta ahora: **hoy, esta semana, este año, desde entonces, todavía no, ya**.": "It takes stock from the present: experiences or results that still matter today. It goes with time frames that reach now: hoy, esta semana, este año, desde entonces, todavía no, ya.",
+  "Participios irregulares frecuentes: hacer → **hecho**, ver → **visto**, escribir → **escrito**, decir → **dicho**, poner → **puesto**, volver → **vuelto**, abrir → **abierto**, romper → **roto**.": "Common irregular participles: hacer → hecho, ver → visto, escribir → escrito, decir → dicho, poner → puesto, volver → vuelto, abrir → abierto, romper → roto.",
+  "Vas a escuchar las dos opciones": "You will hear both options",
+  "Los marcadores ayudan, pero la última palabra la tiene lo que quieres contar: ¿escena, hecho o balance?": "Markers help, but what you want to tell has the last word: scene, event or overview?",
+  "En la cafetería": "In the café",
+  "¿Qué te pasó?": "What happened to you?",
+  "Una pregunta para elegir": "A question to choose",
+  "Es una descripción del lugar: imperfecto.": "It’s a description of the place: imperfect.",
+  "Es una secuencia de hechos completos: indefinido.": "It’s a sequence of complete events: preterite.",
+  "«Cada verano» marca un hábito: imperfecto.": "“Cada verano” marks a habit: imperfect.",
+  "La lectura estaba en curso cuando llegó la llamada: imperfecto.": "The reading was in progress when the call came: imperfect.",
+  "«El año pasado» es un período cerrado: indefinido.": "“El año pasado” is a closed period: preterite.",
+  "Los indefinidos irregulares como «hizo», «tuvo» o «dijo» no llevan tilde.": "Irregular preterites like “hizo”, “tuvo” or “dijo” have no accent."
+ }
+}
