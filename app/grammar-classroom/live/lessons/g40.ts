@@ -281,7 +281,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Hay', 'tres', 'lápices', 'en', 'la', 'caja'], accept: ['Hay tres lápices en la caja', 'En la caja hay tres lápices'], en: 'There are three pencils in the box.' },
-            { tiles: ['El', 'mapa', 'está', 'en', 'la', 'pared'], accept: ['El mapa está en la pared', 'En la pared está el mapa'], en: 'The map is on the wall.' },
             { tiles: ['Las', 'fotos', 'están', 'en', 'el', 'escritorio'], accept: ['Las fotos están en el escritorio', 'En el escritorio están las fotos'], en: 'The photos are on the desk.' },
             { tiles: ['Mañana', 'hay', 'dos', 'reuniones'], accept: ['Mañana hay dos reuniones', 'Hay dos reuniones mañana'], en: 'Tomorrow there are two meetings.' },
           ] },

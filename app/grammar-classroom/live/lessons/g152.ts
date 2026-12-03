@@ -236,7 +236,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Encuentra el error', blocks: [
           { kind: 'fix', items: [
-            { sentence: 'Si habría estudiado más, habría aprobado.', ok: false, options: ['Si hubiera estudiado más, habría aprobado.', 'Si estudiaría más, habría aprobado.', 'Si habría estudiado más, aprobaría.'], answer: 0, why: 'La condición pasada va con «si + hubiera».' },
             { sentence: 'Sin tu ayuda, no lo habría conseguido.', ok: true, why: 'Correcta: condición implícita («sin tu ayuda») y resultado irreal.' },
             { sentence: 'Creí que a las nueve habremos terminado.', ok: false, options: ['Creí que a las nueve habríamos terminado.', 'Creí que a las nueve hemos terminado.', 'Creí que a las nueve terminaremos.'], answer: 0, why: 'Con un verbo de pensamiento en pasado, el futuro compuesto pasa a condicional compuesto.' },
             { sentence: 'Los vecinos habrían protestados si lo hubieran sabido.', ok: false, options: ['Los vecinos habrían protestado si lo hubieran sabido.', 'Los vecinos habrían protestados si lo habrían sabido.', 'Los vecinos habían protestado si lo hubieran sabido.'], answer: 0, why: 'El participio con «haber» no lleva plural.' },
@@ -246,7 +245,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['habría', 'Si', 'lo', 'hubiera', 'sabido', 'te', 'llamado'], accept: ['Si lo hubiera sabido te habría llamado', 'Te habría llamado si lo hubiera sabido'], en: 'If I had known, I would have called you.' },
             { tiles: ['para', 'Pensé', 'que', 'junio', 'habría', 'terminado'], accept: ['Pensé que para junio habría terminado'], en: 'I thought I would have finished by June.' },
             { tiles: ['podido', 'Habrías', 'avisar', 'antes'], accept: ['Habrías podido avisar antes'], en: 'You could have warned us earlier.' },
             { tiles: ['tu', 'Sin', 'ayuda', 'no', 'habríamos', 'lo', 'conseguido'], accept: ['Sin tu ayuda no lo habríamos conseguido', 'No lo habríamos conseguido sin tu ayuda'], en: 'Without your help, we wouldn’t have managed it.' },

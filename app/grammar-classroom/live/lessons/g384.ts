@@ -258,7 +258,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['vivió', 'Julián', 'un', 'año', 'y', 'medio', 'en', 'Toronto'], accept: ['Julián vivió un año y medio en Toronto', 'Julián vivió en Toronto un año y medio'], en: 'Julián lived in Toronto for a year and a half.' },
-            { tiles: ['organizaba', 'Cada', 'sábado', 'un', 'paseo'], accept: ['Cada sábado organizaba un paseo', 'Organizaba un paseo cada sábado'], en: 'Every Saturday he organised a walk.' },
             { tiles: ['hace', 'Volví', 'a', 'Cartagena', 'dos', 'meses'], accept: ['Volví a Cartagena hace dos meses', 'Hace dos meses volví a Cartagena'], en: 'I came back to Cartagena two months ago.' },
             { tiles: ['fue', 'Marta', 'a', 'Lisboa', 'dos', 'veces'], accept: ['Marta fue a Lisboa dos veces', 'Marta fue dos veces a Lisboa'], en: 'Marta went to Lisbon twice.' },
           ] },

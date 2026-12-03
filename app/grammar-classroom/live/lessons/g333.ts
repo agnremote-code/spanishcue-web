@@ -233,7 +233,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['conmigo', '¿Vienes', 'a la tienda?'], accept: ['¿Vienes conmigo a la tienda?'], en: 'Are you coming to the shop with me?' },
             { tiles: ['para ella', 'un libro', 'Compramos'], accept: ['Compramos un libro para ella', 'Para ella compramos un libro'], en: 'We’re buying a book for her.' },
             { tiles: ['no hay', 'Sin ti', 'fiesta'], accept: ['Sin ti no hay fiesta', 'No hay fiesta sin ti'], en: 'Without you there’s no party.' },
           ] },

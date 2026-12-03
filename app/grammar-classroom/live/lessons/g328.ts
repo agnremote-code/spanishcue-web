@@ -336,7 +336,6 @@ export const lesson: LiveLesson = {
             { prompt: 'Ingrid vuelve ___ playa a las seis.', options: ['de el', 'de la', 'del'], answer: 1, why: 'La playa → de la.' },
             { prompt: 'El café está cerca ___ puerto.', options: ['del', 'de el', 'en el'], answer: 0, why: 'Cerca de + el puerto → del puerto.' },
             { prompt: 'Las llaves son ___, de Felipe.', options: ['del', 'de el', 'de él'], answer: 2, why: 'Él pronombre: de él, separado.' },
-            { prompt: 'Ahora Ingrid está ___ mercado.', options: ['al', 'del', 'en el'], answer: 2, why: 'Estar + lugar: en el. No hay movimiento.' },
           ] },
         ] },
         { title: 'Ahora en otra ciudad · Now in another city', mascot: '/brand/mascot/walking.webp', coach: 'Las mismas palabras, otro viaje.', blocks: [

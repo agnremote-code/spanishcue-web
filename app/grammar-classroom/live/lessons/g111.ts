@@ -215,7 +215,6 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'Hablas de tus dos amigas.', prompt: 'Mis amigas ___ en casa.', options: ['trabaja', 'trabajan', 'trabajamos'], answer: 1, why: 'Sujeto plural: trabajan.' },
             { context: 'Ana y Luis son de Buenos Aires.', prompt: 'Ana y Luis ___ argentinos.', options: ['es', 'son', 'somos'], answer: 1, why: 'Dos personas: son.' },
             { context: 'Hablas de ti y de tu hermana.', prompt: 'Mi hermana y yo ___ en Bogotá.', options: ['viven', 'vivimos', 'vive'], answer: 1, why: '«Mi hermana y yo» = nosotros: vivimos.' },
             { context: 'Quieres saber el lugar.', prompt: '¿___ estudia Luis?', options: ['Dónde', 'Cuándo', 'Quién'], answer: 0, why: 'Para un lugar: ¿Dónde?' },

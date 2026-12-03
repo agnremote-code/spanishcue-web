@@ -226,8 +226,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye y transforma · Build and transform', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Esperaba', 'que', 'todos', 'pudieran', 'participar'], accept: ['Esperaba que todos pudieran participar'], en: 'I was hoping everyone would be able to take part.' },
-            { tiles: ['Me', 'alegra', 'que', 'hayamos', 'encontrado', 'una', 'solución'], accept: ['Me alegra que hayamos encontrado una solución'], en: 'I’m glad we’ve found a solution.' },
             { tiles: ['Me', 'molestó', 'que', 'no', 'me', 'hubieran', 'avisado'], accept: ['Me molestó que no me hubieran avisado'], en: 'It annoyed me that they hadn’t told me.' },
             { tiles: ['Quiero', 'que', 'el', 'equipo', 'pruebe', 'la', 'solución'], accept: ['Quiero que el equipo pruebe la solución'], en: 'I want the team to try out the solution.' },
           ] },

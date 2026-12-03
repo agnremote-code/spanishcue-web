@@ -227,7 +227,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['que', 'Hay', 'antes', 'pagar', 'de', 'entrar.'], accept: ['Hay que pagar antes de entrar.'], en: 'You have to pay before going in.' },
             { tiles: ['tiene', 'Rosa', 'que', 'llegar', 'a', 'las', 'ocho.'], accept: ['Rosa tiene que llegar a las ocho.'], en: 'Rosa has to arrive at eight.' },
             { tiles: ['debes', 'No', 'dar', 'comida', 'a', 'los', 'animales.'], accept: ['No debes dar comida a los animales.'], en: 'You mustn’t feed the animals.' },
             { tiles: ['no', 'Hoy', 'hay', 'que', 'reservar', 'la', 'visita.'], accept: ['Hoy no hay que reservar la visita.', 'No hay que reservar hoy la visita.'], en: 'Today you don’t have to book the tour.' },

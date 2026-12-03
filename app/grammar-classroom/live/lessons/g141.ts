@@ -186,9 +186,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'Eres profesor y haces el balance de tu semana.', prompt: 'Esta semana ___ tres clases nuevas.', options: ['he dado', 'daba', 'han dado'], answer: 0, why: 'Yo + esta semana: he dado.' },
             { context: 'Nunca has comido comida japonesa.', prompt: 'Nunca ___ sushi.', options: ['he probado', 'probaba', 'ha probado'], answer: 0, why: '«Nunca» + experiencia, con yo: he probado.' },
-            { context: 'Tu familia y tú, hoy por la mañana.', prompt: 'Hoy nosotros ___ tarde.', options: ['han llegado', 'hemos llegado', 'llegábamos'], answer: 1, why: 'Nosotros → hemos llegado.' },
             { context: 'Le preguntas a tu amiga por una película.', prompt: '¿___ la última película de Almodóvar?', options: ['Has visto', 'Has vido', 'He visto'], answer: 0, why: 'Tú → has + visto (irregular).' },
             { context: 'Tus compañeros acaban de entregar el trabajo.', prompt: 'Mis compañeros ya ___ el trabajo.', options: ['ha entregado', 'han entregado', 'hemos entregado'], answer: 1, why: 'Ellos → han entregado.' },
             { context: 'Todavía falta una parte del proyecto.', prompt: 'Todavía no ___ la introducción.', options: ['he escrito', 'he escribido', 'escribo ya'], answer: 0, why: 'Escribir → escrito (irregular).' },
@@ -226,7 +224,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['he', 'Nunca', 'en Japón', 'estado'], accept: ['Nunca he estado en Japón'], en: 'I have never been to Japan.' },
-            { tiles: ['hemos', 'Esta semana', 'mucho', 'trabajado'], accept: ['Esta semana hemos trabajado mucho', 'Hemos trabajado mucho esta semana'], en: 'We have worked a lot this week.' },
             { tiles: ['no', 'Todavía', 'escrito', 'he', 'la introducción'], accept: ['Todavía no he escrito la introducción', 'No he escrito la introducción todavía'], en: 'I haven’t written the introduction yet.' },
           ] },
           { kind: 'rewrite', title: 'Escribe la frase de otra forma', items: [

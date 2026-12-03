@@ -198,7 +198,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['Si', 'llueve,', 'el autobús', 'tomamos'], accept: ['Si llueve, tomamos el autobús'], en: 'If it rains, we take the bus.' },
             { tiles: ['te llamo', 'si', 'salgo', 'pronto'], accept: ['te llamo si salgo pronto'], en: 'I’ll call you if I leave early.' },
             { tiles: ['Sí,', 'voy', 'si', 'tengo tiempo'], accept: ['Sí, voy si tengo tiempo'], en: 'Yes, I’ll go if I have time.' },
           ] },

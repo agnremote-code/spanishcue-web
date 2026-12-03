@@ -253,7 +253,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Venía', 'a', 'preguntarte', 'si', 'podrías', 'ayudarme', 'con', 'el', 'decorado'], accept: ['Venía a preguntarte si podrías ayudarme con el decorado'], en: 'I came to ask whether you could help me with the set.' },
             { tiles: ['Mañana', 'me', 'iba', 'de', 'viaje,', 'pero', 'se', 'canceló', 'el', 'vuelo'], accept: ['Mañana me iba de viaje, pero se canceló el vuelo'], en: 'I was supposed to go on a trip tomorrow, but the flight was cancelled.' },
             { tiles: ['Yo', 'era', 'el', 'director', 'y', 'tú', 'venías', 'a', 'pedirme', 'un', 'papel'], accept: ['Yo era el director y tú venías a pedirme un papel', 'Tú venías a pedirme un papel y yo era el director'], en: 'I’m the director and you come to ask me for a part (a game).' },
           ] },

@@ -230,7 +230,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['ni', 'Ni', 'el precio', 'la distancia', 'son un problema'], accept: ['Ni el precio ni la distancia son un problema', 'Ni la distancia ni el precio son un problema'], en: 'Neither the price nor the distance is a problem.' },
             { tiles: ['Sin embargo,', 'Es caro.', 'ahorra tiempo'], accept: ['Es caro. Sin embargo, ahorra tiempo'], en: 'It’s expensive. However, it saves time.' },
             { tiles: ['aunque', 'La biblioteca', 'es pequeña,', 'cómoda'], accept: ['La biblioteca es pequeña, aunque cómoda'], en: 'The library is small, though comfortable.' },
           ] },

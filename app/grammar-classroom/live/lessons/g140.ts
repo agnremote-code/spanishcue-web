@@ -198,9 +198,7 @@ export const lesson: LiveLesson = {
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
             { context: 'Es la rutina de Ana.', prompt: 'Todos los días Ana ___ a las siete.', options: ['sale', 'salió', 'saldrá'], answer: 0, why: '«Todos los días» indica una rutina: presente. Ella: sale.' },
-            { context: 'Tú y tu familia, cada mañana.', prompt: 'Nosotros ___ café por la mañana.', options: ['tomamos', 'toman', 'tomemos'], answer: 0, why: 'Nosotros: tom + amos.' },
             { context: 'Hablas de tu trabajo.', prompt: 'Yo ___ en una oficina todos los días.', options: ['trabajo', 'trabaja', 'trabajamos'], answer: 0, why: 'Yo: trabaj + o.' },
-            { context: 'Preguntas a un amigo.', prompt: '¿Tú ___ cerca del centro?', options: ['viven', 'vives', 'vivimos'], answer: 1, why: 'Tú: viv + es.' },
             { context: 'Tus padres y el idioma.', prompt: 'Mis padres ___ portugués en casa.', options: ['hablan', 'hablo', 'habla'], answer: 0, why: 'Mis padres = ellos: habl + an.' },
             { context: 'Tu hermano, en este momento.', prompt: 'Ahora mi hermano ___ en la cocina.', options: ['comes', 'come', 'comen'], answer: 1, why: 'Mi hermano = él: com + e.' },
           ] },
@@ -326,7 +324,6 @@ export const lesson: LiveLesson = {
             { prompt: 'Mi hermano ___ en un hospital.', options: ['trabaja', 'trabajo', 'trabajan'], answer: 0, why: 'Mi hermano = él: trabaja.' },
             { prompt: 'Nosotros ___ en un apartamento pequeño.', options: ['viven', 'vivimos', 'vivemos'], answer: 1, why: 'Vivir, nosotros: vivimos.' },
             { prompt: 'Los domingos yo ___ la comida.', options: ['hago', 'haco', 'hace'], answer: 0, why: 'Hacer es especial con yo: hago.' },
-            { prompt: '«Ahora escribo un mensaje.» ¿Qué expresa?', options: ['Un hábito.', 'Una acción de este momento.', 'Un hecho general.'], answer: 1, why: '«Ahora» marca el momento actual.' },
           ] },
         ] },
         { title: 'Tus errores y repaso', blocks: [

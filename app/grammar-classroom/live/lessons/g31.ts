@@ -230,7 +230,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Si', 'Marta confirma,', 'la sala', 'reservaremos'], accept: ['Si Marta confirma, reservaremos la sala'], en: 'If Marta confirms, we’ll book the room.' },
             { tiles: ['enviaría', 'Yo', 'el resumen', 'hoy'], accept: ['Yo enviaría el resumen hoy', 'Yo enviaría hoy el resumen'], en: 'I’d send the summary today.' },
-            { tiles: ['hacemos', 'si', 'una pausa', 'la reunión dura mucho'], accept: ['hacemos una pausa si la reunión dura mucho'], en: 'We take a break if the meeting goes on too long.' },
           ] },
           { kind: 'rewrite', title: 'Transforma la frase · Transform the sentence', items: [
             { prompt: 'Si todos confirman, reservaremos la sala.', instruction: 'Empieza con «Reservaremos…».', accept: ['Reservaremos la sala si todos confirman'] },

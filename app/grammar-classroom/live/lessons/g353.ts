@@ -227,7 +227,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['Todavía', 'no', 'llegó', 'Paula'], accept: ['Todavía no llegó Paula', 'Paula todavía no llegó', 'Paula no llegó todavía'], en: 'Paula hasn’t arrived yet.' },
-            { tiles: ['ya', 'Hugo', 'no', 'vive', 'en', 'Zapopan'], accept: ['Hugo ya no vive en Zapopan'], en: 'Hugo no longer lives in Zapopan.' },
             { tiles: ['¿Ya', 'pusiste', 'los', 'vasos?'], accept: ['¿Ya pusiste los vasos?'], en: 'Have you put the glasses out yet?' },
             { tiles: ['Antes', 'cumbia', 'bailábamos', 'todos', 'los', 'sábados'], accept: ['Antes bailábamos cumbia todos los sábados', 'Antes todos los sábados bailábamos cumbia'], en: 'We used to dance cumbia every Saturday.' },
           ] },

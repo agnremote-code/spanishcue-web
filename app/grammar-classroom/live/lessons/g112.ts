@@ -258,7 +258,6 @@ export const lesson: LiveLesson = {
             { tiles: ['es', 'La primera sala', 'más tranquila', 'que la segunda'], accept: ['La primera sala es más tranquila que la segunda'], en: 'The first room is quieter than the second.' },
             { tiles: ['está', 'El equipo', 'preparado'], accept: ['El equipo está preparado'], en: 'The team is ready.' },
             { tiles: ['son', 'Las sillas', 'tan cómodas', 'como los sillones'], accept: ['Las sillas son tan cómodas como los sillones'], en: 'The chairs are as comfortable as the armchairs.' },
-            { tiles: ['ordenadas', 'Las mesas', 'están'], accept: ['Las mesas están ordenadas'], en: 'The tables are tidy.' },
           ] },
           { kind: 'rewrite', title: 'Escribe la frase de otra forma', items: [
             { prompt: 'un restaurante recomendado y conocido', instruction: 'Pásalo a plural con «unos».', accept: ['unos restaurantes recomendados y conocidos'] },

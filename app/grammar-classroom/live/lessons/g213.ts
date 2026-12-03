@@ -165,7 +165,6 @@ export const lesson: LiveLesson = {
             { context: 'Primero me pongo la crema. Luego tomo el sol.', prompt: '___ tomar el sol, me pongo crema.', options: ['Antes de', 'Después de', 'Cuando'], answer: 0, why: 'Tomar el sol pasa en segundo lugar: «antes de».' },
             { context: 'Primero termino la clase. Luego tomo un café.', prompt: '___ la clase, tomo un café.', options: ['Antes de', 'Después de', 'Cuando'], answer: 1, why: 'La clase va primero: «después de».' },
             { context: 'Pasa todos los días: llueve y Ana lleva paraguas.', prompt: '___ llueve, Ana lleva paraguas.', options: ['Antes de', 'Después de', 'Cuando'], answer: 2, why: '«Llueve» está conjugado y es una situación que se repite.' },
-            { context: 'Tu rutina de la noche.', prompt: 'Siempre leo un poco antes de ___.', options: ['dormir', 'duermo', 'durmiendo'], answer: 0, why: 'Después de «antes de» va el infinitivo.' },
             { context: 'Tu costumbre los lunes.', prompt: 'Cuando ___ a la oficina, saludo a todos.', options: ['llegar', 'llego', 'llegaré'], answer: 1, why: 'Costumbre: «cuando» + presente.' },
             { context: 'Un consejo en el gimnasio.', prompt: 'Bebe agua después ___ entrenar.', options: ['de', 'que', 'a'], answer: 0, why: '«Después de» + infinitivo: falta «de».' },
           ] },
@@ -202,7 +201,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['Antes de', 'reviso', 'abrir el correo,', 'la lista'], accept: ['Antes de abrir el correo, reviso la lista'], en: 'Before opening my email, I check the list.' },
             { tiles: ['camino', 'Después de', 'comer,', 'un poco'], accept: ['Después de comer, camino un poco'], en: 'After lunch, I walk a little.' },
             { tiles: ['Cuando', 'llego a casa,', 'una ducha', 'me doy'], accept: ['Cuando llego a casa, me doy una ducha'], en: 'When I get home, I have a shower.' },
           ] },

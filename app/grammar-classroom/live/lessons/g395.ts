@@ -254,7 +254,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['mamá', 'Espero', 'nada.', 'sospeche', 'que', 'no'], accept: ['Espero que mamá no sospeche nada.'], en: 'I hope Mum doesn’t suspect anything.' },
             { tiles: ['deja', 'su', 'La', 'usar', 'nos', 'jardín.', 'tía'], accept: ['La tía nos deja usar su jardín.'], en: 'Our aunt lets us use her garden.' },
             { tiles: ['vengas', 'Me', 'desde', 'que', 'alegra', 'Monterrey.'], accept: ['Me alegra que vengas desde Monterrey.'], en: 'I’m glad you’re coming from Monterrey.' },
           ] },

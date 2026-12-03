@@ -236,9 +236,7 @@ export const lesson: LiveLesson = {
         { title: 'Construye y transforma · Build and transform', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Se', 'habilitarán', 'veinte', 'puestos', 'nuevos'], accept: ['Se habilitarán veinte puestos nuevos'], en: 'Twenty new study places will be set up.' },
-            { tiles: ['Se', 'atenderá', 'a', 'los', 'usuarios', 'con', 'cita'], accept: ['Se atenderá a los usuarios con cita'], en: 'Users with an appointment will be seen.' },
             { tiles: ['Las', 'ventanas', 'serán', 'instaladas', 'por', 'la', 'empresa'], accept: ['Las ventanas serán instaladas por la empresa'], en: 'The windows will be fitted by the company.' },
-            { tiles: ['Aquí', 'se', 'trabaja', 'en', 'silencio'], accept: ['Aquí se trabaja en silencio', 'Se trabaja en silencio aquí'], en: 'People work in silence here.' },
           ] },
           { kind: 'rewrite', title: 'Cambia el foco', items: [
             { prompt: 'El personal publicará las fechas mañana.', instruction: 'Pon las fechas en primer plano y no nombres al personal. Usa «se».', accept: ['Se publicarán las fechas mañana', 'Mañana se publicarán las fechas', 'Las fechas se publicarán mañana'] },
