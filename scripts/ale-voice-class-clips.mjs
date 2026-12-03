@@ -1,5 +1,5 @@
 // Lists the class clips that Ale's cloned voice can replace, lowest level first, for
-// scripts/generate-ale-voice-classes.py. Prints JSON: { nivelacion, grammarLive, autoestudio }.
+// scripts/generate-ale-voice-classes.py. Prints JSON: { nivelacion, grammarLive, grammarClassroom, autoestudio }.
 // Every voice, women and country accents included (Ale, 2026-12-02: «todo mi voz en TODOS lados»).
 import { readFileSync, readdirSync } from "node:fs";
 import { build } from "esbuild";
@@ -24,6 +24,10 @@ const grammarLive = JSON.parse(readFileSync(new URL("../app/grammar-classroom/li
   .filter((clip) => levels[clip.id])
   .map((clip) => ({ id: clip.id, text: clip.text, level: levels[clip.id] }));
 
+// Main listening of each grammar class (/audio/grammar-classroom and the two free ones), with word timings.
+const contexts = { ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/legacy-contexts.json", import.meta.url), "utf8")), ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/new-lessons.json", import.meta.url), "utf8")) };
+const grammarClassroom = Object.entries(contexts).map(([id, lesson]) => ({ id: Number(id), text: lesson.listening.transcript, level: levels[id] ?? "b1" }));
+
 const course = await load(`export { modulesByLevel } from './app/autoestudio/curriculum/course'; export { moduleClips } from './app/autoestudio/curriculum/audio-clips';`);
 const seen = new Set();
 const autoestudio = [];
@@ -38,4 +42,4 @@ for (const [level, modules] of Object.entries(course.modulesByLevel)) {
     }
   }
 }
-process.stdout.write(JSON.stringify({ nivelacion, grammarLive, autoestudio }));
+process.stdout.write(JSON.stringify({ nivelacion, grammarLive, grammarClassroom, autoestudio }));
