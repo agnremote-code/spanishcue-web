@@ -55,9 +55,9 @@ export default {
         '¿Qué verdura te obligaban a comer en el colegio?',
         '¿Qué dieta de moda probaste tú o alguien de tu familia?',
         '¿Qué comías cuando estabas nervioso antes de un examen?',
-        '¿Qué receta de tu familia aprendiste a cocinar y quién te la enseñó?',
+        '¿Qué receta de tu familia aprendiste a cocinar con alguien mayor?',
       ],
-      starters: ['Los domingos comíamos…', 'En el colegio me obligaban a…', 'Me la enseñó…'],
+      starters: ['Los domingos comíamos…', 'En el colegio me obligaban a…', 'Me ayudaba a cocinarla…'],
     },
     {
       icon: '📣', title: 'Tú das las órdenes',

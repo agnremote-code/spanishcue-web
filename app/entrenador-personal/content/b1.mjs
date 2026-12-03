@@ -41,7 +41,7 @@ export default {
       icon: '🤳', title: 'Vidas perfectas en las redes',
       questions: [
         '¿Qué tipo de publicaciones te hacen sentir peor contigo mismo?',
-        '¿A quién sigues en internet que te inspira de verdad y por qué?',
+        '¿Qué persona de internet te inspira de verdad a cambiar algo de tu vida?',
         '¿Cómo afectan los filtros a la imagen que tenemos de nosotros mismos?',
         '¿Qué parte de tu vida no compartirías nunca en las redes?',
         '¿Por qué crees que los retos de internet se hacen virales tan rápido?',
@@ -54,7 +54,7 @@ export default {
         '¿Qué significa para ti comer bien en una semana normal?',
         '¿Qué comida asocias con un momento feliz de tu vida?',
         '¿Qué opinas de la gente que cuenta cada caloría con una aplicación?',
-        '¿Qué costumbre de comida de tu familia te gustaría conservar y cuál cambiar?',
+        '¿Qué costumbre de comida de tu familia te gustaría conservar siempre?',
         '¿Qué le dirías a alguien que se siente culpable por comerse un postre?',
       ],
       starters: ['Para mí, comer bien es…', 'Esa comida me recuerda…', 'Le diría que…'],
