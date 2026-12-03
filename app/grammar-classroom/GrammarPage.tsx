@@ -34,7 +34,7 @@ export function grammarPageMetadata(id:number):Metadata{
   if(!lesson)return {};
   const free=freeGrammarClass(id);
   if(free){
-    const lead=`Clase gratis de español ${free.level}, lista para proyectar, con teoría, audio y práctica: `;
+    const lead=`Clase gratis de español ${free.level}, lista para proyectar, con teoría y práctica: `;
     const subtitle=free.subtitle.charAt(0).toLowerCase()+free.subtitle.slice(1);
     return {title:`${lesson.title} · clase gratis ${free.level} | SPANISHCUE`,description:`${lead}${clip(subtitle,160-lead.length)}`};
   }
