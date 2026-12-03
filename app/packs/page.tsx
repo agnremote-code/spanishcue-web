@@ -34,6 +34,6 @@ export default function PacksPage() {
       </Link>)}
     </section>
     <PackFaq items={faq} />
-    <p className="pase-legal">Pago único con tarjeta a través de Paddle. Si prefieres toda la biblioteca, mira los <Link href="/pricing">planes</Link>.</p>
+    <p className="pase-legal">Pago único con tarjeta a través de Paddle. Si prefieres toda la biblioteca, mira los <Link href="/pricing">planes</Link> o compara <Link href="/comparativas/pack-de-gramatica-vs-suscripcion">pack o suscripción</Link>.</p>
   </PassShell>;
 }

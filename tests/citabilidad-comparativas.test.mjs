@@ -36,3 +36,12 @@ test('comparison pages are edge-cached, in llms.txt, and never pose as another b
  assert.ok(m.llmsTxt().includes('https://spanishcue.com/comparativas'));
  for(const p of m.comparativas)assert.match(p.title,/SpanishCue/);
 });
+
+test('pack vs subscription page and alternatives to every compared site (Ale 2026-12-03)',()=>{
+ assert.ok(m.comparativaPaths.includes(m.PACK_VS_SUB_PATH));
+ assert.equal(m.PACK_VS_SUB_PATH,'/comparativas/pack-de-gramatica-vs-suscripcion');
+ assert.ok(m.llmsTxt().includes('https://spanishcue.com/comparativas/pack-de-gramatica-vs-suscripcion'));
+ const alt=new Set(m.comparativas.filter(p=>p.kind==='alternativas').map(p=>p.other));
+ for(const site of m.others)assert.ok(alt.has(site.key),`alternativas a ${site.key}`);
+ assert.match(m.spanishcue.facts.precio,/pack de gramática/);
+});
