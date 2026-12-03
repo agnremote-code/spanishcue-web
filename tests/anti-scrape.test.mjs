@@ -64,7 +64,7 @@ test("Google and Bing are never in the blocked lists", () => {
   for (const token of [...policy.BLOCKED_CRAWLERS, ...policy.SCRAPING_TOOLS]) {
     assert.doesNotMatch(token, /^(googlebot|bingbot|applebot|duckduckbot|adsbot-google|facebookexternalhit)$/i, token);
   }
-  assert.ok(policy.BLOCKED_CRAWLERS.includes("Google-Extended"), "AI-training opt-out that leaves Googlebot alone");
+  assert.ok(!policy.BLOCKED_CRAWLERS.includes("Google-Extended"), "Google-Extended allowed since 2026-12-03 (Ale)");
   assert.ok(!policy.AI_CRAWLERS.includes("OAI-AdsBot"), "the ad landing-page check stays allowed");
 });
 
@@ -75,16 +75,18 @@ test("live AI search agents are served but still counted by the page limiter", (
     assert.equal(pageReadKey(get("/material-ele", agents[name]), "/material-ele", undefined), "production:pages:203.0.113.7", name);
   }
   for (const token of policy.AI_SEARCH_AGENTS) assert.ok(!policy.BLOCKED_CRAWLERS.includes(token), token);
-  for (const token of ["GPTBot", "ClaudeBot", "CCBot", "Bytespider", "Google-Extended", "MistralAI-Training"]) assert.ok(policy.BLOCKED_CRAWLERS.includes(token), token);
+  for (const token of ["Bytespider", "FirecrawlAgent", "archive.org_bot"]) assert.ok(policy.BLOCKED_CRAWLERS.includes(token), token);
+  for (const token of ["GPTBot", "ClaudeBot", "CCBot", "Google-Extended", "MistralAI-Training"]) assert.ok(!policy.BLOCKED_CRAWLERS.includes(token) && policy.AI_MODEL_CRAWLERS.includes(token), token);
   for (const [token, agent] of [["Claude-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Claude-Agent/1.0"], ["DuckAssistBot", "DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)"], ["MistralAI-User", "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)"], ["MistralAI-Index", "Mozilla/5.0 (compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)"]]) {
     assert.ok(policy.AI_SEARCH_AGENTS.includes(token), token);
     for (const path of ["/", "/material-ele", "/material-ele/fichas"]) assert.equal(refused(path, agent), false, `${token} ${path}`);
   }
-  assert.equal(refused("/material-ele", "Mozilla/5.0 (compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)"), true);
+  assert.equal(refused("/material-ele", "Mozilla/5.0 (compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)"), false, "model crawlers allowed since 2026-12-03");
 });
 
-test("AI and SEO-tool crawlers are refused everywhere except robots.txt", () => {
-  for (const name of ["gptbot", "claudebot", "bytespider", "ahrefs"]) {
+test("model crawlers (GPTBot, ClaudeBot) read the site; Bytespider and SEO tools are refused except robots.txt", () => {
+  for (const name of ["gptbot", "claudebot"]) for (const path of ["/", "/material-ele", "/material-ele/fichas", "/clase-gratis"]) assert.equal(refused(path, UA[name]), false, `${name} ${path}`);
+  for (const name of ["bytespider", "ahrefs"]) {
     for (const path of ["/", "/material-ele", "/material-ele/fichas", "/clase-gratis", "/demo/noche-abierta", "/noche-abierta/demo-calle.json", "/sitemap.xml", "/assets/app.js"]) {
       assert.equal(refused(path, UA[name]), true, `${name} ${path}`);
     }
@@ -101,7 +103,7 @@ test("scraping libraries may load presentation files (link previews), not conten
       assert.equal(refused(path, ua), true, `${ua} ${path}`);
     }
   }
-  assert.equal(refused("/assets/app.js", UA.gptbot), true, "AI crawlers stay refused on static files");
+  assert.equal(refused("/assets/app.js", UA.bytespider), true, "blocked crawlers stay refused on static files");
 });
 
 test("scraping libraries are refused on content, never on smokes, APIs, webhooks or student links", () => {
