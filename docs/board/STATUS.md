@@ -113,7 +113,12 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Escucha 3D audio: 2 failures; Trainer voice: 2; Preview Branch: 1. All on feature branches.
     - No `automation/merge-lock` at 02:20Z.
     - **Paddle `lastEventAt` is still `1793797447` = 2026-11-04 13:04Z** (smoke 46792949343): 28 days with no stored live Paddle webhook, now including the single-class sale launch. `destination: unavailable`, `paddle_api_403` unchanged. Owner item (i) stands.
-  - **Checks (local, Linux):** see the release lines below.
+  - **Checks (local, Linux):**
+    - Full `npm test` at `88f88366` (the fix; later commits are docs only): exit 0, **2,267 pass, 0 fail** across 46 test runs. Full history was fetched and `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000` was set.
+    - The new test fails against main's `private-asset-auth.ts` and passes with the fix.
+    - Related suites (`jugar-student-pass`, `newsletter`, `autoestudio-pass-boundary`, `security-hardening`, `billing-entitlement`): 47/47.
+    - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: the same 3 errors as main. `validate:artifact` was not run.
+    - `tests/wave3-preservation.test.mjs` (not in `npm test`) fails on main in this checkout too, so it is unrelated.
   - **Next action:**
     1. Billing owner: M1 (now also the US$88 annual), N2, L1. Close or decide #360/#283 (rule 6). Paddle delivery-log check (28 days silent, through the single-class launch).
     2. When #556 merges: review note b/d (shared sold-audio helper, plus a comment on the Worker branch) and L4.
