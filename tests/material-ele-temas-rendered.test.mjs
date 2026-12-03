@@ -20,7 +20,7 @@ for(const path of paths)test(`topic index serves Spanish HTML with the right rob
  assert.ok(d.querySelector('a[href="/pricing"]'),'buy link');
  // Rewrites with a printable (seo-rewrites `artifact`): the ficha is the first hero button and a free LearningResource.
  if(path==='/material-ele/gramatica/presente-de-subjuntivo/b1'){assert.ok(schemas.some(s=>s['@type']==='LearningResource'&&s.isAccessibleForFree===true&&s.educationalLevel==='B1'),'LearningResource');assert.ok(d.querySelector('a[href="/material-ele/ficha/deseos-querer-que-esperar-que-ojala"]'),'ficha link');}
- assert.match(d.querySelector('main').textContent,/US\$12,90 al mes/);
+ assert.match(d.querySelector('main').textContent,/US\$19,90 al mes/);
  assert.ok(d.querySelector('a[href="/material-ele"]'),'links the hub');
  if(path.split('/').length>=4)assert.ok(d.querySelectorAll('main a[href^="/"]').length>=12,'topic page links its classes and related topics');
  if(path.split('/').length>=4)assert.match(d.querySelector('main').textContent,/Compartir en tu aula virtual/);

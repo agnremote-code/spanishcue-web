@@ -236,7 +236,7 @@ test('account welcome carries a single offer: US$0,99 week until 30-nov, then th
   assert.doesNotMatch(week.text, /10 %|17,91/);
   const discount = mod.accountWelcomeEmail('https://spanishcue.test', 'a'.repeat(48), afterEnd);
   assert.match(discount.text, /PRO anual por US\$89/);
-  assert.match(discount.text, /O US\$12,90\/mes con tarjeta o PayPal/);
+  assert.match(discount.text, /O US\$19,90\/mes con tarjeta o PayPal/);
   assert.match(discount.text, /utm_campaign=cuenta_d0_anual/);
   assert.doesNotMatch(discount.text, /10 %|17,91/);
   assert.doesNotMatch(discount.text, /0,99/);
