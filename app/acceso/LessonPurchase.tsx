@@ -2,15 +2,15 @@
 
 import { useRef, useState } from "react";
 
-type PaddleEvent = { name?: string; data?: { transaction_id?: string } };
+export type PaddleEvent = { name?: string; data?: { transaction_id?: string } };
 type PaddleApi = {
   Initialize: (options: { token: string; eventCallback?: (event: PaddleEvent) => void }) => void;
   Update?: (options: { eventCallback?: (event: PaddleEvent) => void }) => void;
   Checkout: { open: (options: { transactionId: string; settings?: Record<string, string> }) => void };
 };
-type PaddleWindow = Window & { Paddle?: PaddleApi; __spanishcuePaddleInitialized?: boolean };
+export type PaddleWindow = Window & { Paddle?: PaddleApi; __spanishcuePaddleInitialized?: boolean };
 
-function loadPaddle(): Promise<PaddleApi> {
+export function loadPaddle(): Promise<PaddleApi> {
   const w = window as PaddleWindow;
   if (w.Paddle) return Promise.resolve(w.Paddle);
   return new Promise((resolve, reject) => {

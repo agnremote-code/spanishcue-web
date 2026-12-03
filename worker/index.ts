@@ -38,7 +38,8 @@ import { withDeploymentHeaders } from "./deployment-headers";
 import { writeFreezeActive, writeFreezeResponse } from "./write-freeze";
 import { pagePathname, pageSearch } from "./page-path";
 import { giftCoversPath, hasGift } from "../app/newsletter/server";
-import { OWNED_LESSON_HEADER, lessonOnSale } from "../app/lesson-sale";
+import { OWNED_LESSON_HEADER } from "../app/lesson-sale";
+import { lessonPurchasable } from "../app/lesson-packs";
 import { ownsLesson } from "../db/lesson-purchases";
 import { GIFT_LANDING_PATH } from "../app/newsletter/gift";
 import { rateLimitKey, rateLimited, rateLimitResponse, type RateLimitBinding } from "./rate-limit";
@@ -381,7 +382,7 @@ const app = {
     const audioPrefix = pathname.match(/^\/audio\/([^/]+)\//)?.[1] || null;
     const premiumAudio = Boolean(audioPrefix && !freeAudioPrefixes.has(audioPrefix));
     const administrative=(pathname==='/admin'||pathname.startsWith('/admin/'))||pathname.startsWith('/api/settings')||pathname.startsWith('/api/admin/');
-    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
+    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname==='/packs'||pathname.startsWith('/packs/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
     // Pages only learn the visitor's session where it is resolved; elsewhere the
     // layout must not treat "no verified user" as "signed out" (AuthSessionSync).
     if(identityAware)routedHeaders.set("x-spanishcue-identity-checked","1");
@@ -415,11 +416,11 @@ const app = {
     applyStudentPassHeaders(verifiedHeaders,studentPass);
     const studentWorld=Boolean(studentPass)&&isStudentWorldLesson(lesson?.id);
     const studentAudio=Boolean(studentPass)&&isStudentAudioPath(pathname);
-    // «Clase suelta · US$4,90»: a class bought alone opens that page and its audio, permanently, nothing else.
+    // «Clase suelta · US$4,90» / «Pack de gramática por nivel»: a bought class (alone or in its level pack) opens that page and its audio, permanently, nothing else.
     verifiedHeaders.delete(OWNED_LESSON_HEADER);
-    const ownedCandidate=!fullAccess?(lessonOnSale(lesson?.id)?lesson!.id:Number(pathname.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1]??NaN)):NaN;
+    const ownedCandidate=!fullAccess?(lessonPurchasable(lesson?.id)?lesson!.id:Number(pathname.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1]??NaN)):NaN;
     const buyerId=accountIdFromHeaders(verifiedHeaders);
-    const ownedLesson=buyerId&&lessonOnSale(ownedCandidate)&&await ownsLesson(env.DB,{userId:buyerId,email:emailFromHeaders(verifiedHeaders)},ownedCandidate).catch(()=>false);
+    const ownedLesson=buyerId&&lessonPurchasable(ownedCandidate)&&await ownsLesson(env.DB,{userId:buyerId,email:emailFromHeaders(verifiedHeaders)},ownedCandidate).catch(()=>false);
     if(ownedLesson)verifiedHeaders.set(OWNED_LESSON_HEADER,String(ownedCandidate));
     const verifiedRequest=new Request(routedRequest,{headers:verifiedHeaders});
     const verifiedLocale=localeFromHeaders(verifiedHeaders);
