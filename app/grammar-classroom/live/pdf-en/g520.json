@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el tema",
+   "en": "theme (given information)"
+  },
+  {
+   "es": "el rema",
+   "en": "rheme (new information)"
+  },
+  {
+   "es": "el orden marcado",
+   "en": "marked word order"
+  },
+  {
+   "es": "la progresión temática",
+   "en": "thematic progression"
+  },
+  {
+   "es": "el tema constante",
+   "en": "constant theme"
+  },
+  {
+   "es": "la progresión lineal",
+   "en": "linear progression"
+  },
+  {
+   "es": "el hipertema",
+   "en": "hypertheme"
+  },
+  {
+   "es": "el constituyente pesado",
+   "en": "heavy constituent"
+  },
+  {
+   "es": "la anteposición",
+   "en": "fronting"
+  },
+  {
+   "es": "el énfasis",
+   "en": "emphasis"
+  },
+  {
+   "es": "el enlace",
+   "en": "link"
+  },
+  {
+   "es": "el clítico",
+   "en": "clitic"
+  },
+  {
+   "es": "el marcador",
+   "en": "marker"
+  },
+  {
+   "es": "la bisagra",
+   "en": "hinge"
+  },
+  {
+   "es": "grandilocuente",
+   "en": "grandiloquent"
+  },
+  {
+   "es": "el cauce",
+   "en": "riverbed"
+  },
+  {
+   "es": "la nutria",
+   "en": "otter"
+  },
+  {
+   "es": "el ensayo",
+   "en": "essay"
+  }
+ ],
+ "en": {
+  "Tema, rema y orden marcado en textos complejos": "Theme, rheme and marked word order in complex texts",
+  "Hacer avanzar un texto de lo conocido a lo nuevo, marcar los cambios de tema y usar un orden marcado solo cuando aporta.": "Move a text forward from the known to the new, mark changes of topic and use marked word order only when it adds something.",
+  "Cada frase arranca con un elemento distinto, a menudo nuevo: el lector no sabe de qué trata el párrafo.": "Each sentence starts with a different element, often a new one: the reader does not know what the paragraph is about.",
+  "VERSIÓN 2 · CON HILO": "VERSION 2 · WITH A THREAD",
+  "Cada frase parte de algo ya dicho y termina con lo nuevo, que pasa a ser el punto de partida de la siguiente.": "Each sentence starts from something already said and ends with the new information, which becomes the starting point of the next one.",
+  "La **progresión temática** explica de dónde sale el tema de cada frase. Con **tema constante**, el mismo tema recorre varias frases y cada una añade algo sobre él (descripciones, retratos). En la **progresión lineal**, el rema de una frase se convierte en el tema de la siguiente (explicaciones de causas y procesos). Con **temas derivados**, se anuncia un tema general, el **hipertema**, y cada frase desarrolla una de sus partes (clasificaciones, «tres efectos»). Los textos reales las combinan; el problema aparece cuando un párrafo no sigue ninguna.": "**Thematic progression** explains where the theme of each sentence comes from. With a **constant theme**, the same theme runs through several sentences and each one adds something about it (descriptions, portraits). In **linear progression**, the rheme of one sentence becomes the theme of the next (explanations of causes and processes). With **derived themes**, a general theme is announced, the **hypertheme**, and each sentence develops one of its parts (classifications, «three effects»). Real texts combine them; the problem appears when a paragraph follows none.",
+  "Un buen párrafo expositivo suele abrir con un hipertema o un tema constante y usar la progresión lineal para explicar causas y consecuencias.": "A good expository paragraph usually opens with a hypertheme or a constant theme and uses linear progression to explain causes and consequences.",
+  "A lo largo de un texto, lo que el lector ya conoce o puede deducir va **delante** y lo nuevo, **detrás**. Tres recursos sirven a ese principio. **1.** El sujeto nuevo va **detrás del verbo**, sobre todo con verbos de aparición, existencia o llegada: «Han vuelto las nutrias», «Surgió entonces un problema». **2.** La **voz** se elige para que el tema siga siendo sujeto: si el párrafo trata del cauce, «El cauce fue cubierto / se cubrió en 1968» lo mantiene en primer lugar (clase 183). **3.** Los **constituyentes pesados** (oraciones, listas largas) van al final, para que el verbo llegue pronto: «Sorprende que…», «Se proponen tres medidas: …».": "Throughout a text, what the reader already knows or can deduce goes **first** and what is new goes **last**. Three devices serve this principle. **1.** A new subject goes **after the verb**, especially with verbs of appearance, existence or arrival: «Han vuelto las nutrias» (The otters have come back), «Surgió entonces un problema» (Then a problem arose). **2.** The **voice** is chosen so that the theme remains the subject: if the paragraph is about the riverbed, «El cauce fue cubierto / se cubrió en 1968» (The riverbed was covered in 1968) keeps it in first place (class 183). **3.** **Heavy constituents** (clauses, long lists) go at the end, so that the verb arrives early: «Sorprende que…» (It is surprising that…), «Se proponen tres medidas: …» (Three measures are proposed: …).",
+  "El tema es la política municipal: la activa mantiene al ayuntamiento como sujeto.": "The theme is municipal policy: the active voice keeps the council as subject.",
+  "El tema es el río: la pasiva lo mantiene como sujeto y el agente deja de ser protagonista.": "The theme is the river: the passive keeps it as subject and the agent stops being the protagonist.",
+  "El ensayo y la prensa de opinión usan órdenes marcados con dos funciones. **Énfasis**: el atributo va delante, lleva el acento y la valoración, y el sujeto pasa detrás del verbo, sin pausa ni pronombre: «**Graves son** las consecuencias». **Enlace**: un elemento antepuesto apunta a la frase anterior y deja lo nuevo al final: «**De ello se deduce** que…», «**A ello se suma**…», «**Prueba de ello es** que…». El tema retomado con clítico («**La solución, nadie la esperaba**», clase 185) recoge algo recién contado. Úsalos con medida, uno por párrafo aproximadamente: en cada frase suenan grandilocuentes.": "Essays and opinion journalism use marked orders with two functions. **Emphasis**: the predicate goes first, carries the stress and the evaluation, and the subject moves after the verb, with no pause or pronoun: «**Graves son** las consecuencias» (Serious are the consequences). **Linking**: a fronted element points back to the previous sentence and leaves the new information at the end: «**De ello se deduce** que…» (From this it follows that…), «**A ello se suma**…» (Added to this is…), «**Prueba de ello es** que…» (Proof of this is that…). A theme picked up with a clitic («**La solución, nadie la esperaba**» = The solution, nobody expected it; class 185) gathers something just mentioned. Use them in moderation, about one per paragraph: in every sentence they sound grandiloquent.",
+  "En la anteposición enfática no hay pausa ni pronombre, y el verbo va justo detrás: «Graves son las consecuencias», no «Graves las consecuencias son». Con pausa y «lo» la estructura es otra: un tema («Graves, lo son», clase 185).": "In emphatic fronting there is no pause or pronoun, and the verb comes right after: «Graves son las consecuencias», not «Graves las consecuencias son». With a pause and «lo» the structure is different: a theme («Graves, lo son», class 185).",
+  "MARCADORES DE CAMBIO DE TEMA": "TOPIC-CHANGE MARKERS",
+  "En la clase 185 usaste estos marcadores dentro de la frase. En el texto funcionan como **bisagras** entre bloques: abren un **subtema nuevo** (a menudo una parte del hipertema) o **recuperan** uno ya mencionado. Todos son formales; «en cuanto a» es el más neutro. «**Respecto de**» y «**respecto a**» son correctas las dos. «**Por su parte**» pasa a otro participante. Donde el tema es constante o la progresión es lineal, el marcador sobra y suena torpe.": "In class 185 you used these markers within the sentence. In a text they work as **hinges** between blocks: they open a **new subtopic** (often a part of the hypertheme) or **bring back** one already mentioned. They are all formal; «en cuanto a» (as for) is the most neutral. «**Respecto de**» and «**respecto a**» (with regard to) are both correct. «**Por su parte**» (for its part) moves on to another participant. Where the theme is constant or the progression is linear, the marker is unnecessary and sounds clumsy.",
+  "Videollamada. Clara Ferrer revisa con Óscar Medina el párrafo de resultados de su ensayo sobre el Sauce.": "Video call. Clara Ferrer reviews the results paragraph of her essay on the Sauce river with Óscar Medina.",
+  "Con el atributo antepuesto, el verbo va justo detrás y el sujeto después. Sin esa inversión la frase no es aceptable.": "With the fronted predicate, the verb comes right after and the subject later. Without that inversion the sentence is not acceptable.",
+  "Adelantar lo nuevo solo se justifica con un contraste explícito; aquí lo conocido (el año, el río) va primero.": "Putting the new information first is only justified by an explicit contrast; here the known information (the year, the river) goes first.",
+  "El tema es constante: el marcador de cambio de tema sobra y rompe el hilo en lugar de mantenerlo.": "The theme is constant: the topic-change marker is unnecessary and breaks the thread instead of keeping it.",
+  "El sujeto oracional es pesado: va detrás del verbo para que el lector no espere tanto.": "The clausal subject is heavy: it goes after the verb so the reader does not have to wait so long.",
+  "Un orden marcado en cada frase anula el efecto y suena grandilocuente: resérvalo para un punto del párrafo.": "Marked order in every sentence cancels the effect and sounds grandiloquent: save it for one point in the paragraph."
+ }
+}

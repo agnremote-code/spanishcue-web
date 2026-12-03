@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {
+   "es": "el sesgo",
+   "en": "bias"
+  },
+  {
+   "es": "la presuposición",
+   "en": "presupposition"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "la responsabilidad",
+   "en": "responsibility"
+  },
+  {
+   "es": "la nominalización",
+   "en": "nominalisation"
+  },
+  {
+   "es": "el verbo de acontecimiento",
+   "en": "event verb"
+  },
+  {
+   "es": "el epíteto",
+   "en": "epithet"
+  },
+  {
+   "es": "la modalidad epistémica",
+   "en": "epistemic modality"
+  },
+  {
+   "es": "la modalidad deóntica",
+   "en": "deontic modality"
+  },
+  {
+   "es": "el eufemismo",
+   "en": "euphemism"
+  },
+  {
+   "es": "el disfemismo",
+   "en": "dysphemism"
+  },
+  {
+   "es": "inflar",
+   "en": "to inflate"
+  },
+  {
+   "es": "la entradilla",
+   "en": "lead (of a news story)"
+  },
+  {
+   "es": "el acta del pleno",
+   "en": "minutes of the council meeting"
+  },
+  {
+   "es": "la supresión",
+   "en": "cancellation, removal"
+  },
+  {
+   "es": "el tranvía nocturno",
+   "en": "night tram"
+  },
+  {
+   "es": "la federación vecinal",
+   "en": "residents' federation"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  }
+ ],
+ "en": {
+  "Análisis crítico de sesgos sintácticos y presuposiciones": "Critical analysis of syntactic bias and presuppositions",
+  "Leer cómo la sintaxis reparte la responsabilidad, detectar sesgos y presuposiciones, y reescribir un texto de forma neutral y exacta.": "Read how syntax distributes responsibility, detect bias and presuppositions, and rewrite a text in a neutral, accurate way.",
+  "Nadie decide: el «se» borra al agente, y «reajustar» suena a mantenimiento, no a cierre.": "Nobody decides: «se» erases the agent, and «reajustar» (readjust) sounds like maintenance, not closure.",
+  "Hay responsable, pero «dejar sin» presenta a los vecinos como víctimas y «miles» infla el dato.": "There is someone responsible, but «dejar sin» (leave without) presents the residents as victims and «miles» (thousands) inflates the figure.",
+  "Quién, qué, cuándo y para qué, con el verbo exacto y la cifra oficial.": "Who, what, when and what for, with the exact verb and the official figure.",
+  "LA ESCALA DE LA RESPONSABILIDAD": "THE SCALE OF RESPONSIBILITY",
+  "En la clase 483 elegiste entre activa, pasiva e impersonal según el tema y el registro. La lectura crítica hace otra pregunta: **¿cuánta responsabilidad atribuye cada forma?** La **activa** pone al agente de sujeto; la **pasiva con «por»** lo deja en segundo plano; la **pasiva sin «por»** y el **se** lo eliminan, aunque el lector aún supone que alguien actuó; los **verbos de acontecimiento** (producirse, registrarse) y los **intransitivos** (morir, desaparecer, subir) borran incluso esa idea. Los hechos son los mismos; el reparto de la culpa, no.": "In class 483 you chose between active, passive and impersonal according to topic and register. Critical reading asks another question: **how much responsibility does each form assign?** The **active** makes the agent the subject; the **passive with «por»** puts it in the background; the **passive without «por»** and **se** remove it, although the reader still assumes someone acted; **event verbs** (producirse, registrarse = to occur, to be recorded) and **intransitives** (morir, desaparecer, subir = to die, to disappear, to rise) erase even that idea. The facts are the same; the distribution of blame is not.",
+  "Ninguna de estas formas es incorrecta. Lo que se analiza es **qué deja ver** cada una y si esa elección encaja con lo que se sabe.": "None of these forms is incorrect. What is analysed is **what each one reveals** and whether that choice fits what is known.",
+  "NOMINALIZACIÓN: EL HECHO SIN DUEÑO": "NOMINALISATION: A FACT WITHOUT AN OWNER",
+  "La **nominalización** convierte una acción en una cosa: «**la subida de precios**», «**la supresión del servicio**». Desaparecen el agente, el tiempo y a menudo la causa, y, como viste en la clase 519, el artículo definido presenta el hecho como **ya establecido**. Es normal en titulares e informes; la lectura crítica solo pregunta **quién hay detrás**.": "**Nominalisation** turns an action into a thing: «**la subida de precios**» (the price rise), «**la supresión del servicio**» (the cancellation of the service). The agent, the time and often the cause disappear, and, as you saw in class 519, the definite article presents the fact as **already established**. It is normal in headlines and reports; critical reading only asks **who is behind it**.",
+  "TEMA: QUIEN DECIDE": "TOPIC: WHOEVER DECIDES",
+  "La frase trata de quien decide: el lector lo juzga a él.": "The sentence is about whoever decides: the reader judges them.",
+  "TEMA: QUIEN LO SUFRE": "TOPIC: WHOEVER SUFFERS IT",
+  "La frase trata de los afectados: el foco está en la pérdida y quien decide no aparece.": "The sentence is about those affected: the focus is on the loss and whoever decides does not appear.",
+  "«Hasta un 50 %» indica el **máximo**: puede que casi todo baje un 5 %. «Cada vez más» afirma una tendencia sin cifras ni periodo.": "«Hasta un 50 %» (up to 50%) indicates the **maximum**: almost everything might drop by 5%. «Cada vez más» (more and more) claims a trend without figures or a period.",
+  "EL ADJETIVO Y SU SITIO": "THE ADJECTIVE AND ITS PLACE",
+  "Antepuesto, el adjetivo valorativo tiende a leerse como una cualidad **ya sabida** (epíteto): «la **polémica** supresión» da la polémica por hecha y la esconde dentro del sintagma, donde casi nadie la discute. Pospuesto, el adjetivo **clasifica** de forma más visible y la valoración se percibe mejor. En una noticia, lo neutro suele ser **no usar el adjetivo** y dar el dato que lo justificaría: «criticada por la federación vecinal».": "Placed before the noun, an evaluative adjective tends to be read as an **already known** quality (epithet): «la **polémica** supresión» (the controversial cancellation) takes the controversy for granted and hides it inside the phrase, where almost nobody questions it. Placed after, the adjective **classifies** more visibly and the evaluation is easier to notice. In a news story, the neutral option is usually **not to use the adjective** and to give the fact that would justify it: «criticada por la federación vecinal» (criticised by the residents' federation).",
+  "MODALIDAD: INSINUAR Y OBLIGAR": "MODALITY: INSINUATING AND OBLIGING",
+  "La modalidad **epistémica** permite sugerir sin afirmar: «**podría**», «**al parecer**», «**no se descarta que**» dejan la idea en la cabeza del lector sin que nadie se comprometa. La **deóntica** hace lo contrario: «**hay que**», «**es necesario**», «**no hay alternativa**» presentan una elección como una necesidad, y la forma impersonal oculta quién decidió que era necesaria y quién la paga.": "**Epistemic** modality makes it possible to suggest without asserting: «**podría**» (could), «**al parecer**» (apparently), «**no se descarta que**» (it is not ruled out that) leave the idea in the reader's head without anyone committing to it. **Deontic** modality does the opposite: «**hay que**» (we must), «**es necesario**» (it is necessary), «**no hay alternativa**» (there is no alternative) present a choice as a necessity, and the impersonal form hides who decided it was necessary and who pays for it.",
+  "Los dos lados del debate los usan: el eufemismo suele venir de quien decide; el disfemismo, de quien se opone. La versión neutra nombra **el hecho y la cifra**.": "Both sides of the debate use them: euphemism usually comes from whoever decides; dysphemism, from whoever opposes. The neutral version names **the fact and the figure**.",
+  "Incluye al público: reparte el sacrificio entre todos, aunque lo paguen unos pocos.": "It includes the public: it spreads the sacrifice among everyone, even if only a few pay for it.",
+  "Solo el gobierno: se queda con el mérito.": "Only the government: it keeps the credit.",
+  "«¿Aprobado por quién?»": "«Approved by whom?»",
+  "Biblioteca Central de Montesur, sala de talleres. Elena Barrios ha proyectado las entradillas de «Crónica de Montesur» y «Montesur Hoy» sobre la supresión del tranvía nocturno. Óscar, Lucía y Daniel tienen delante el acta del pleno.": "Montesur Central Library, workshop room. Elena Barrios has projected the leads from «Crónica de Montesur» and «Montesur Hoy» on the cancellation of the night tram. Óscar, Lucía and Daniel have the council meeting minutes in front of them.",
+  "Se analiza si la omisión esconde algo que se sabe y que importa, no la forma en sí.": "What is analysed is whether the omission hides something that is known and that matters, not the form itself.",
+  "Una versión neutra no inventa responsables: si el agente no se conoce, se dice lo que se sabe.": "A neutral version does not invent responsible parties: if the agent is not known, say what is known.",
+  "Con «a» + personas el se es impersonal y el verbo va en singular (clase 483).": "With «a» + people the se is impersonal and the verb is singular (class 483).",
+  "Quitar adjetivos no basta: el sesgo sintáctico no está solo en las palabras valorativas.": "Removing adjectives is not enough: syntactic bias is not only in evaluative words.",
+  "Personalizar en una figura conocida es otra forma de sesgo: el agente debe ser el real.": "Personalising in a well-known figure is another form of bias: the agent must be the real one."
+ }
+}

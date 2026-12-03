@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la modalización",
+   "en": "modalisation"
+  },
+  {
+   "es": "la certeza",
+   "en": "certainty"
+  },
+  {
+   "es": "la reserva",
+   "en": "reservation, caveat"
+  },
+  {
+   "es": "la insinuación",
+   "en": "insinuation"
+  },
+  {
+   "es": "la preterición",
+   "en": "paralipsis (preterition)"
+  },
+  {
+   "es": "el compromiso",
+   "en": "commitment"
+  },
+  {
+   "es": "la inferencia",
+   "en": "inference"
+  },
+  {
+   "es": "el indicio",
+   "en": "sign, clue"
+  },
+  {
+   "es": "no cabe excluir que",
+   "en": "it cannot be ruled out that"
+  },
+  {
+   "es": "descartable",
+   "en": "that can be ruled out"
+  },
+  {
+   "es": "deber de",
+   "en": "must (supposition)"
+  },
+  {
+   "es": "la acusación encubierta",
+   "en": "veiled accusation"
+  },
+  {
+   "es": "el elogio",
+   "en": "praise"
+  },
+  {
+   "es": "la auditoría",
+   "en": "audit"
+  },
+  {
+   "es": "el asesor",
+   "en": "adviser"
+  },
+  {
+   "es": "el despiste",
+   "en": "slip, oversight"
+  },
+  {
+   "es": "presumiblemente",
+   "en": "presumably"
+  },
+  {
+   "es": "presuntamente",
+   "en": "allegedly"
+  }
+ ],
+ "en": {
+  "Modalización sutil: certeza, reserva e insinuación": "Subtle modalisation: certainty, reservation and insinuation",
+  "Graduar con precisión cuánto te comprometes con lo que dices y sugerir sin afirmar: reservas, insinuaciones, pretericiones e ironía.": "Grade precisely how committed you are to what you say and suggest without asserting: reservations, insinuations, paralipsis and irony.",
+  "Compromiso total: si no puedes probarlo, te expones.": "Total commitment: if you cannot prove it, you expose yourself.",
+  "Inferencia sólida apoyada en un indicio, sin presentarla como prueba.": "A solid inference based on a sign, without presenting it as proof.",
+  "No afirma nada; deja que el oyente saque la conclusión.": "It asserts nothing; it lets the listener draw the conclusion.",
+  "El **modo** acompaña al compromiso: con lo que se **afirma** o se **concluye**, indicativo; con lo que solo se **deja abierto**, subjuntivo. Si niegas una fórmula de certeza o de inferencia, el modo cambia: **nada indica que** haya habido fraude; **no está claro que** lo supieran.": "**Mood** goes with commitment: with what is **asserted** or **concluded**, indicative; with what is only **left open**, subjunctive. If you negate a formula of certainty or inference, the mood changes: **nada indica que** haya habido fraude (nothing suggests there has been fraud); **no está claro que** lo supieran (it is not clear they knew).",
+  "La escala es **orientativa**: el contexto, la entonación y lo que se añade («pero sería muy raro») también pesan. **No cabe excluir que** suena formal (informes, juzgados, ciencia); en conversación es más frecuente **no se puede descartar que**.": "The scale is **approximate**: context, intonation and what is added («pero sería muy raro» = but it would be very strange) also count. **No cabe excluir que** sounds formal (reports, courts, science); in conversation **no se puede descartar que** (we can't rule out that) is more common.",
+  "Con el verbo principal en presente y un hecho pasado, el subjuntivo puede ir en pretérito perfecto o imperfecto: «No es descartable que **haya sido** / **fuera** un despiste».": "With the main verb in the present and a past event, the subjunctive can be in the present perfect or the imperfect: «No es descartable que **haya sido** / **fuera** un despiste» (It cannot be ruled out that it was an oversight).",
+  "Estas expresiones no cambian el contenido, sino la **garantía** que das: hasta dónde llega tu conocimiento, si lo que dices puede cambiar o si lo das por evidente.": "These expressions do not change the content, but the **guarantee** you give: how far your knowledge goes, whether what you say may change or whether you take it as obvious.",
+  "Como **deber** sin «de» también se usa para suponer, «Luis **debía conocer** las cuentas» admite dos lecturas: «era su obligación conocerlas» o «probablemente las conocía». Si quieres que se entienda la suposición sin ambigüedad, usa **deber de**: «Luis **debía de conocerlas**».": "Since **deber** without «de» is also used for supposition, «Luis **debía conocer** las cuentas» allows two readings: «it was his duty to know them» or «he probably knew them». If you want the supposition to be understood without ambiguity, use **deber de**: «Luis **debía de conocerlas**» (Luis must have known them).",
+  "La insinuación **comunica sin afirmar**: el contenido sospechoso no está en las palabras, sino en lo que el oyente **infiere**. Por eso quien insinúa puede decir después «yo no he dicho eso». Es un recurso eficaz y también arriesgado: si se usa sin indicios, es una acusación encubierta.": "Insinuation **communicates without asserting**: the suspicious content is not in the words, but in what the listener **infers**. That is why whoever insinuates can later say «I didn't say that». It is an effective device and also a risky one: if it is used without evidence, it is a veiled accusation.",
+  "La **preterición** introduce un tema fingiendo que se omite: el oyente lo recibe igual, y quien habla evita desarrollarlo o probarlo. La **ironía por exceso** exagera el elogio o la certeza («sin duda», «impecable», «todo un ejemplo») hasta que choca con lo que todos saben.": "**Paralipsis** introduces a topic while pretending to leave it out: the listener receives it anyway, and the speaker avoids developing or proving it. **Irony by excess** exaggerates praise or certainty («sin duda» = without a doubt, «impecable» = flawless, «todo un ejemplo» = a real example) until it clashes with what everyone knows.",
+  "«Ahí te pasas»": "«That's going too far»",
+  "Oficina de la cooperativa, nueve de la noche. Mercedes Aranda lee en voz alta el borrador de su discurso. Daniel Robles, su asesor, lo escucha con el informe de auditoría en la mano.": "The cooperative's office, nine at night. Mercedes Aranda reads the draft of her speech aloud. Daniel Robles, her adviser, listens with the audit report in his hand.",
+  "Las fórmulas de certeza afirman: piden indicativo.": "Formulas of certainty assert: they require the indicative.",
+  "«No es descartable que» solo abre una posibilidad: subjuntivo.": "«No es descartable que» only opens a possibility: subjunctive.",
+  "La fórmula es fija y va en subjuntivo: «que yo sepa», «que yo recuerde».": "The formula is fixed and goes in the subjunctive: «que yo sepa», «que yo recuerde».",
+  "«En un principio» significa ‘al comienzo’ y mira al pasado. Para lo provisional, «en principio».": "«En un principio» means ‘at the beginning’ and looks to the past. For something provisional, «en principio» (in principle).",
+  "Es una obligación: la norma recomienda «deber» sin «de». «Deber de» se reserva para la suposición.": "It is an obligation: the norm recommends «deber» without «de». «Deber de» is kept for supposition.",
+  "«Presuntamente» atribuye a alguien un delito o un hecho que otros le imputan. Para una suposición, «presumiblemente».": "«Presuntamente» attributes to someone a crime or an act that others accuse them of. For a supposition, «presumiblemente» (presumably)."
+ }
+}
