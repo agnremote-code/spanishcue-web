@@ -9,10 +9,12 @@ import { accountIdFromHeaders, emailFromHeaders, fullAccessFromHeaders, localLes
 import { billingConfig, billingReadiness } from "../../billing-config";
 import { legalOperator } from "../../legal/operator";
 import { LESSON_SALE_CENTS } from "../../lesson-sale";
-import { LEVEL_PACK_CENTS, PACKS_PATH, PACK_LEVELS, packId, packLessons, packLevelFromSlug, packName, packPath, packPriceLabel } from "../../lesson-packs";
+import { LEVEL_PACK_CENTS, PACKS_PATH, PACK_LEVELS, packFaq, packId, packLessons, packLevelFromSlug, packName, packPath, packPriceLabel } from "../../lesson-packs";
 import { usd } from "../../site-facts";
 import { ownsLesson } from "../../../db/lesson-purchases";
 import "../../acceso/style.css";
+import { faqPageSchema } from "../../growth/schema";
+import PackFaq from "../PackFaq";
 import "../packs.css";
 
 export const dynamic = "force-dynamic";
@@ -23,8 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const level = packLevelFromSlug((await params).nivel);
   if (!level) return {};
   const count = packLessons(level).length;
-  const title = `${packName(level)}: ${count} clases PRO · ${packPriceLabel()}`;
-  const description = `Las ${count} clases PRO de gramática ${level} de SpanishCue por ${packPriceLabel()}, pago único y acceso permanente. Listas para proyectar en tu clase de español.`;
+  const title = `${packName(level)} en PDF: ${count} clases ELE · ${packPriceLabel()}`;
+  const description = `Pack de gramática ${level} para profes de español: ${count} clases para proyectar y descargar en PDF por ${packPriceLabel()}. Pago único, acceso permanente.`;
   const url = `https://spanishcue.com${packPath(level)}`;
   return { title, description, alternates: { canonical: url }, openGraph: { title, description, url }, robots: { index: true, follow: true } };
 }
@@ -52,10 +54,12 @@ export default async function PackPage({ params }: Props) {
     offers: { "@type": "Offer", price: (LEVEL_PACK_CENTS / 100).toFixed(2), priceCurrency: "USD", availability: "https://schema.org/InStock", url: `https://spanishcue.com${packPath(level)}` },
   };
 
+  const faq = packFaq(level);
   return <PassShell>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageSchema(faq, "es")).replace(/</g, "\\u003c") }} />
     <section className="pase-hero" aria-labelledby="pack-title">
-      <h1 id="pack-title">{packName(level)}: {lessons.length} clases por {price}.</h1>
+      <h1 id="pack-title">{packName(level)} en PDF y online: {lessons.length} clases por {price}.</h1>
       <p>Todas las clases PRO de gramática {level} de SpanishCue, listas para proyectar en tu clase. Pagas una vez y quedan en tu cuenta para siempre. Sale a {perClass} por clase; una clase suelta cuesta {usd(LESSON_SALE_CENTS)}.</p>
       <div className="pase-cta">
         {fullAccess ? <p className="pase-micro">Tu cuenta ya tiene PRO: todas estas clases ya están abiertas.</p>
@@ -88,6 +92,7 @@ export default async function PackPage({ params }: Props) {
       <h2 id="pack-list-title">Las {lessons.length} clases del pack {level}</h2>
       <ol>{lessons.map(lesson => <li key={lesson.id}><Link href={localLessonPath(lesson) || PACKS_PATH}>{lesson.title}</Link></li>)}</ol>
     </section>
+    <PackFaq items={faq} />
     <p className="pase-legal">Otros niveles: {others.map((item, index) => <span key={item}>{index ? " · " : ""}<Link href={packPath(item)}>{item}</Link></span>)}. ¿Quieres toda la biblioteca? Mira los <Link href="/pricing">planes</Link>. <Link href="/refunds">Reembolsos</Link>.</p>
   </PassShell>;
 }
