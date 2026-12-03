@@ -17,13 +17,15 @@
  * (rutas de clase reales: 372). Es la cifra elegida por Ale el 2026-12-01. */
 export const SITE_CLASS_COUNT: number = 367;
 
-/** Mensual de lanzamiento (test de un mes, desde el 2026-12-01). */
-export const MONTHLY_CENTS: number = 1290;
-/** Fin del test del mensual: desde ese día el mensual nuevo vuelve a REGULAR_MONTHLY_CENTS. */
-export const MONTHLY_TEST_ENDS_AT = "2027-01-01";
-/** Mensual habitual (vigente del 2026-11-04 al 2026-12-01). Las suscripciones creadas a este
- * precio lo conservan; también es el precio al que vuelve el mensual al terminar el test. */
+/** Mensual habitual (desde el 2026-11-04; Ale, 2026-12-03: «el precio base es 19,90»). El test de
+ * US$12,90 (2026-12-01 a 2026-12-03) terminó: quienes se suscribieron a ese precio lo conservan. */
 export const REGULAR_MONTHLY_CENTS: number = 1990;
+/** Mensual que se vende hoy. */
+export const MONTHLY_CENTS: number = REGULAR_MONTHLY_CENTS;
+/** Plan de 3 meses (Ale, 2026-12-03: para el profe que no quiere anual ni compromiso mensual; precio
+ * elegido por Claude entre el mensual y el anual). Solo con tarjeta (Paddle), sin cambios en el catálogo. */
+export const QUARTERLY_CENTS: number = 3990;
+export const QUARTERLY_MONTHS = 3;
 
 /** Anual: el plan destacado. */
 export const ANNUAL_CENTS: number = 8900;
@@ -72,6 +74,10 @@ export const FEATURED_PLAN = "annual" as const;
 export const ANNUAL_SAVING_PERCENT = Math.round((1 - ANNUAL_CENTS / (12 * MONTHLY_CENTS)) * 100);
 /** El anual por mes, en centavos (redondeado). */
 export const ANNUAL_PER_MONTH_CENTS = Math.round(ANNUAL_CENTS / 12);
+/** El ancla del anual (Ale, 2026-12-03): el año dividido por las clases que abre, en centavos. */
+export const ANNUAL_PER_CLASS_CENTS = Math.round(ANNUAL_CENTS / SITE_CLASS_COUNT);
+/** Ahorro del plan de 3 meses frente a 3 meses del mensual, en %. */
+export const QUARTERLY_SAVING_PERCENT = Math.round((1 - QUARTERLY_CENTS / (QUARTERLY_MONTHS * MONTHLY_CENTS)) * 100);
 
 export type Locale = "es" | "en";
 
@@ -105,6 +111,9 @@ export const PRICE_LABELS = {
     saveUpper: `AHORRAS ${ANNUAL_SAVING_PERCENT} %`,
     free: `${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin tarjeta`,
     classes: `${SITE_CLASS_COUNT} clases`,
+    quarterly: `${usd(QUARTERLY_CENTS, "es")}/3 meses`,
+    quarterlyLong: `${usd(QUARTERLY_CENTS, "es")} cada 3 meses`,
+    perClass: `${usd(ANNUAL_PER_CLASS_CENTS, "es")} por clase`,
   },
   en: {
     monthly: `${usd(MONTHLY_CENTS, "en")}/month`,
@@ -117,6 +126,9 @@ export const PRICE_LABELS = {
     saveUpper: `SAVE ${ANNUAL_SAVING_PERCENT}%`,
     free: `${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world, no card`,
     classes: `${SITE_CLASS_COUNT} lessons`,
+    quarterly: `${usd(QUARTERLY_CENTS, "en")}/3 months`,
+    quarterlyLong: `${usd(QUARTERLY_CENTS, "en")} every 3 months`,
+    perClass: `${usd(ANNUAL_PER_CLASS_CENTS, "en")} per lesson`,
   },
 } as const;
 

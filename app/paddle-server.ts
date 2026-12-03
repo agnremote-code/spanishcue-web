@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, usd } from "./site-facts";
+import { ANNUAL_CENTS, QUARTERLY_CENTS, QUARTERLY_MONTHS, usd } from "./site-facts";
 import { CURRENT_MONTHLY_CENTS, NONCATALOG_MONTHLY_CENTS } from "./promo-config";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_CODE, ANNUAL_PASS_THEN_CENTS, DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
 import { paddleDayPassPrice } from "./day-pass";
@@ -109,6 +109,7 @@ export async function createPaddleCheckoutTransaction(
         : input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
         : input.offer === "discount10" ? { price: paddleDiscount10Price(), quantity: 1 }
         : input.offer === "annual" ? { price: paddleAnnualPrice(), quantity: 1 }
+        : input.offer === "quarterly" ? { price: paddleQuarterlyPrice(), quantity: 1 }
         : input.offer === "trial" ? { price_id: config.trialPriceId, quantity: 1 }
         : CURRENT_MONTHLY_CENTS === PADDLE_MONTHLY_CENTS ? { price_id: config.priceId, quantity: 1 }
         : { price: paddleMonthlyPrice(), quantity: 1 }],
@@ -154,6 +155,20 @@ export function paddleAnnualPrice() {
     tax_mode: "internal",
     quantity: { minimum: 1, maximum: 1 },
     custom_data: { spanishcue_promo: `anual-${ANNUAL_CENTS}` },
+  };
+}
+
+/** The 3-month plan (Ale, 2026-12-03): a non-catalog price billed every 3 months, no trial. */
+export function paddleQuarterlyPrice() {
+  return {
+    product_id: PADDLE_PRODUCT_ID,
+    name: `SpanishCue PRO 3 meses ${usd(QUARTERLY_CENTS, "en")}`,
+    description: `SpanishCue PRO: ${usd(QUARTERLY_CENTS, "en")} every ${QUARTERLY_MONTHS} months until cancelled`,
+    unit_price: { amount: String(QUARTERLY_CENTS), currency_code: "USD" },
+    billing_cycle: { interval: "month", frequency: QUARTERLY_MONTHS },
+    tax_mode: "internal",
+    quantity: { minimum: 1, maximum: 1 },
+    custom_data: { spanishcue_promo: `trimestral-${QUARTERLY_CENTS}` },
   };
 }
 
@@ -329,6 +344,10 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
   if (price && item?.quantity === 1 && nonCatalog && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
       && price.unit_price?.amount === String(ANNUAL_CENTS) && price.unit_price.currency_code === "USD"
       && price.billing_cycle?.interval === "year" && price.billing_cycle.frequency === 1 && price.trial_period == null) return "annual";
+  // The 3-month plan: non-catalog, QUARTERLY_CENTS every QUARTERLY_MONTHS months, no trial.
+  if (price && item?.quantity === 1 && nonCatalog && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
+      && price.unit_price?.amount === String(QUARTERLY_CENTS) && price.unit_price.currency_code === "USD"
+      && price.billing_cycle?.interval === "month" && price.billing_cycle.frequency === QUARTERLY_MONTHS && price.trial_period == null) return "quarterly";
   // The monthly of a new checkout while the launch price is on sale (and every subscription created on it):
   // non-catalog, one of NONCATALOG_MONTHLY_CENTS, no trial.
   if (price && item?.quantity === 1 && nonCatalog && price.product_id === PADDLE_PRODUCT_ID && price.tax_mode === "internal"
@@ -410,7 +429,8 @@ export function paddleCompletedPayment(transaction: PaddleTransaction, subscript
   const end = typeof period?.ends_at === "string" ? Math.floor(Date.parse(period.ends_at) / 1000) : NaN;
   if (!Number.isInteger(start) || !Number.isInteger(end) || end <= start
       || (isTrial && !trialLengthValid(end - start))
-      || (!isTrial && offer !== "annual" && offer !== "annual88" && (end - start < 28 * 86400 || end - start > 31 * 86400))
+      || (!isTrial && offer !== "annual" && offer !== "annual88" && offer !== "quarterly" && (end - start < 28 * 86400 || end - start > 31 * 86400))
+      || (offer === "quarterly" && (end - start < 89 * 86400 || end - start > 92 * 86400))
       || ((offer === "annual" || offer === "annual88") && (end - start < 365 * 86400 || end - start > 366 * 86400))
       || (subscription.status === "trialing" && !isTrial)
       || !["active", "trialing", "canceled", "paused", "past_due"].includes(String(subscription.status))) return null;

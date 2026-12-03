@@ -30,6 +30,13 @@ manifest.pricing = {
     renews: 'monthly',
     terms: `Card or PayPal subscription: ${f.usd(f.MONTHLY_CENTS, 'en')} now and monthly until cancelled. Founder offer for the first ${f.FOUNDER_LIMIT.toLocaleString('en-US')} eligible subscriptions. Preserve founder price while the same subscription remains active. Provider amounts must match checkout.`,
   },
+  quarterly: {
+    name: '3-month plan',
+    amount: f.QUARTERLY_CENTS / 100,
+    taxIncluded: true,
+    renews: 'every 3 months',
+    terms: `Card subscription: ${f.usd(f.QUARTERLY_CENTS, 'en')} now and every ${f.QUARTERLY_MONTHS} months until cancelled. Provider amounts must match checkout.`,
+  },
   dayPass: {
     amount: f.DAY_PASS_CENTS / 100,
     hours: f.DAY_PASS_HOURS,

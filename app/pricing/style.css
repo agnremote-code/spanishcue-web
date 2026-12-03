@@ -17,3 +17,4 @@
 /* «El pack de su nivel»: one quiet line under the plan cards. */
 .pricing-packs{max-width:1080px;margin:18px auto 0;padding:0 16px;text-align:center;font-size:15px}
 .pricing-packs a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pricing-other-plans{margin:6px 0 0;font-size:14px;opacity:.85}
