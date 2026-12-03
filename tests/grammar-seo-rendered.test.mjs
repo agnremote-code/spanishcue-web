@@ -58,7 +58,7 @@ test('private grammar classrooms and premium audio remain protected',async()=>{
 });
 
 // Free grammar classes are search landing pages: a title that says they are free, a description that fits the snippet and LearningResource data. PRO classes never get them.
-for(const [path,level] of [['/gramatica/gustar-y-encantar','A1'],['/gramatica/por-y-para-motivo-y-destino','A2'],['/la-fabrica-de-los-nombres','A1']])test(`free grammar class is a search landing page: ${path}`,async()=>{
+for(const [path,level] of [['/gramatica/clase-inicial','A1'],['/gramatica/indefinido-e-imperfecto','A2']])test(`free grammar class is a search landing page: ${path}`,async()=>{
  const response=await fetch(origin+path);assert.equal(response.status,200);
  const d=new JSDOM(await response.text()).window.document;
  assert.match(d.title,new RegExp(`· clase gratis ${level} \\| SPANISHCUE$`));

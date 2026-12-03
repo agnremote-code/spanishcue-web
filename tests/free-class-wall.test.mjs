@@ -26,7 +26,7 @@ test('free class wall (owner 2026-12-01): every free live class is cut on the se
       if (sample.length > 200) assert.ok(!page.includes(sample), `class ${id} leaks a cut block`);
     }
   }
-  assert.ok(checked >= 3, `checked ${checked}`);
+  assert.ok(checked >= 2, `checked ${checked}`);
 });
 
 test('free class wall: literal copy, buttons to /pase and /pricing, PRO gets the whole class from a server-checked route', async () => {

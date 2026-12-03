@@ -39,7 +39,7 @@ test('cookies never bypass the public cache; each UI language has its own copy; 
  const head=await fetch(origin+path,{method:'HEAD'});assert.equal(head.headers.get('cache-control'),'private, no-store');
 });
 test('identity-aware and private surfaces stay private, no-store even for anonymous requests',async()=>{
- for(const path of ['/','/pricing','/la-fabrica-de-los-nombres','/lp/spanish-grammar-lessons','/sistema-verbal','/free-spanish-lesson']){
+ for(const path of ['/','/pricing','/gramatica/clase-inicial','/lp/spanish-grammar-lessons','/sistema-verbal','/free-spanish-lesson']){
   const response=await fetch(origin+path);assert.equal(response.status,200,path);
   assert.equal(response.headers.get('cache-control'),'private, no-store',path);assert.equal(response.headers.get('x-spanishcue-cache'),null,path);await response.arrayBuffer();
  }
