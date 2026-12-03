@@ -93,3 +93,57 @@ test('the purchase block and thank-you page ship public client chunks (no lesson
   const script = await readFile('scripts/protect-client-assets.mjs', 'utf8');
   for (const file of ['app/acceso/LessonPurchase.tsx', 'app/clase-suelta/gracias/ThankYou.tsx']) assert.ok(script.includes(`"${file}"`), file);
 });
+
+test('the private-media gate opens a bought class audio to its buyer only (Thursday 2026-12-03, N1)', async () => {
+  // The build wrapper (scripts/protect-client-assets.mjs) answers every encrypted /audio/* file through
+  // mayReadPrivateMedia before the Worker runs, so the Worker's ownedLesson branch alone never reached the buyer.
+  const { DatabaseSync } = await import('node:sqlite');
+  const { readdir } = await import('node:fs/promises');
+  const g = await load('export { mayReadPrivateMedia, hasFullLibraryAccess } from "./worker/private-asset-auth"; export { lessonAudioPath, lessonOnSale } from "./app/lesson-sale";');
+  const sqlite = new DatabaseSync(':memory:');
+  for (const name of (await readdir('drizzle')).filter(f => f.endsWith('.sql')).sort()) sqlite.exec((await readFile(`drizzle/${name}`, 'utf8')).replaceAll('--> statement-breakpoint', ''));
+  const statement = (sql, args = []) => ({
+    bind: (...values) => statement(sql, values),
+    run: async () => ({ meta: { changes: Number(sqlite.prepare(sql).run(...args).changes) } }),
+    first: async () => sqlite.prepare(sql).get(...args) ?? null,
+    all: async () => ({ results: sqlite.prepare(sql).all(...args) }),
+  });
+  const env = { DB: { prepare: sql => statement(sql) }, CHESPANISH_OWNER_UID: 'uid-owner', CHESPANISH_OWNER_EMAIL: 'owner@example.test' };
+  const seed = (name, status = 'active') => {
+    sqlite.prepare(`INSERT INTO users (id, email, normalized_email, role, status, created_at, updated_at, last_sign_in_at) VALUES (?, ?, ?, 'teacher', ?, 1, 1, 1)`).run(name, `${name}@example.test`, `${name}@example.test`, status);
+    sqlite.prepare(`INSERT INTO auth_identities (user_id, provider, provider_subject, provider_email, email_verified, created_at, last_seen_at) VALUES (?, 'firebase', ?, ?, 1, 1, 1)`).run(name, `uid-${name}`, `${name}@example.test`);
+  };
+  for (const name of ['buyer', 'mailbuyer', 'stranger', 'pro']) seed(name);
+  seed('disabled', 'disabled');
+  sqlite.prepare(`INSERT INTO access_grants (user_id, product_code, access_level, status, source, starts_at, created_at, updated_at) VALUES ('pro', 'teacher_library', 'full', 'active', 'manual', 1, 1, 1)`).run();
+  const [bought, other] = [110, 46];
+  assert.ok(g.lessonOnSale(bought) && g.lessonOnSale(other));
+  const buy = (txn, lessonId, email, userId) => sqlite.prepare(`INSERT INTO lesson_purchases (provider_transaction_id, lesson_id, email, user_id, amount_cents, paid_at, created_at, updated_at) VALUES (?, ?, ?, ?, 490, 1, 1, 1)`).run(txn, lessonId, email, userId);
+  buy('txn_buyer', bought, 'buyer@example.test', 'buyer');
+  buy('txn_mail', bought, 'mailbuyer@example.test', null); // paid before the account existed: bound by verified email
+  buy('txn_disabled', bought, 'disabled@example.test', 'disabled');
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (url, init) => {
+    if (!String(url).startsWith('https://identitytoolkit.googleapis.com/')) throw new Error(`unexpected fetch ${url}`);
+    const name = JSON.parse(init.body).idToken.replace(/^token-/, '').replace(/-x+$/, '');
+    return new Response(JSON.stringify({ users: [{ localId: `uid-${name}`, email: `${name}@example.test`, emailVerified: true }] }), { status: 200 });
+  };
+  const as = (name) => new Request('https://spanishcue.test/x', { headers: name ? { cookie: `__session=token-${name}-${'x'.repeat(40)}` } : {} });
+  const may = (name, path) => g.mayReadPrivateMedia(as(name), env, path);
+  try {
+    assert.equal(await may('buyer', g.lessonAudioPath(bought)), true, 'the buyer hears the class bought');
+    assert.equal(await may('mailbuyer', g.lessonAudioPath(bought)), true, 'a purchase made with the verified email before sign-up opens it too');
+    assert.equal(await may('buyer', g.lessonAudioPath(other)), false, 'another class on sale stays closed');
+    assert.equal(await may('buyer', '/audio/grammar-classroom/231.mp3'), false, 'a class not on sale stays closed');
+    assert.equal(await may('buyer', `/audio/grammar-live/${bought}.mp3`), false, 'other media with the same id stays closed');
+    assert.equal(await may('buyer', `/assets/${bought}.js`), false, 'a purchase never opens private chunks');
+    assert.equal(await g.hasFullLibraryAccess(as('buyer'), env), false, 'a purchase is never full library access');
+    assert.equal(await may('stranger', g.lessonAudioPath(bought)), false, 'a free account that did not buy it');
+    assert.equal(await may('disabled', g.lessonAudioPath(bought)), false, 'a disabled account');
+    assert.equal(await may(null, g.lessonAudioPath(bought)), false, 'anonymous');
+    assert.equal(await may('pro', g.lessonAudioPath(other)), true, 'PRO keeps every class audio');
+    assert.equal(await g.hasFullLibraryAccess(as('pro'), env), true);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
