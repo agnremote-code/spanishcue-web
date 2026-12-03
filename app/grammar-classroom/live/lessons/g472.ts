@@ -85,11 +85,6 @@ export const lesson: LiveLesson = {
               { es: 'Si llegas tarde, Carmen [[se enfadará|violet]].', en: 'If you arrive late, Carmen will be annoyed: «de llegar tarde» would mean Carmen is the one arriving late, so «si» is clearer.' },
             ],
             note: 'En la conversación, «de ser yo tú» se sustituye por **yo que tú** (general) o **yo de ti** (frecuente en España): «Yo que tú, cambiaría el orden». Algunas hablas caribeñas anteponen el sujeto al infinitivo con otras preposiciones («para yo entenderlo»); en la lengua estándar, con «de» condicional, el sujeto va detrás.' },
-          { kind: 'decide', title: '¿Puedo quitar el «si»? · Can I drop the «si»?', steps: [
-            { q: '¿El «si» introduce de verdad una condición? (En «No sé si vendrá», «si» introduce una pregunta indirecta.)', yes: 'next', no: 'No se reduce: «No sé si vendrá» se queda como está.' },
-            { q: '¿La condición y la oración principal tienen el mismo sujeto, o la condición es impersonal (llover, ser necesario)?', yes: 'Reduce sin más: «**De seguir** así, perderemos el patrocinio».', no: 'next' },
-            { q: '¿Puedes poner el sujeto detrás del infinitivo y la frase se entiende sin dudas?', yes: 'Reduce con sujeto expreso: «**De retrasarse el vuelo**, Raúl irá al aeropuerto».', no: 'Mantén «si»: «Si llegas tarde, Carmen se enfadará».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«De llegar tarde, Carmen empezará sin nosotros». ¿Quién llega tarde, según la frase?', options: ['No se sabe: es ambigua', 'Nosotros', 'Carmen'], answer: 2, why: 'Sin sujeto expreso, el infinitivo comparte el sujeto de la oración principal: Carmen. Si llegamos tarde nosotros, hay que decir «Si llegamos tarde, Carmen empezará sin nosotros».', en: 'Who is late, according to the sentence?' },
             { prompt: '¿Qué versión es correcta en la lengua estándar?', options: ['De ella confirmar la asistencia, la incluiremos en el panel.', 'De confirmar ella la asistencia, la incluiremos en el panel.', 'De confirmando ella la asistencia, la incluiremos en el panel.'], answer: 1, why: 'Cuando el sujeto es distinto, va detrás del infinitivo: de confirmar ella…', en: 'If she confirms, we’ll include her in the panel: which version is standard?' },

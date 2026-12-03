@@ -126,11 +126,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Tú, vos o usted? · Which one?', mascot: '/brand/mascot/seated.webp', coach: '¿Con quién hablas? Who are you talking to?', blocks: [
-          { kind: 'decide', title: 'Vas a dar una instrucción. Responde · You are going to give an instruction', steps: [
-            { q: '¿Hablas con alguien con respeto o distancia? (una persona mayor que no conoces bien, un cliente, un médico)', yes: 'Usa **usted**: «Venga», «Haga», «Corte».', no: 'next' },
-            { q: '¿Vives en una zona de vos, o la otra persona y tú usan vos?', yes: 'Puedes usar **vos**: «Vení», «Hacé», «Cortá».', no: 'next' },
-            { q: '¿Hablas con un amigo, un compañero, la familia?', yes: 'Usa **tú**: «Ven», «Haz», «Corta».', no: 'Si dudas, empieza con usted: la otra persona te dice si prefiere tú.' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Variedades · Varieties', text: 'El **voseo** es normal en Argentina, Uruguay y Paraguay, y en muchas zonas de Centroamérica. En algunas zonas, por ejemplo en partes de Colombia y en Costa Rica, mucha gente usa **usted** también con amigos y familia. Las tres formas son correctas.', en: 'Voseo is normal in Argentina, Uruguay and Paraguay, and in many parts of Central America. In some areas, for example parts of Colombia and Costa Rica, many people use usted with friends and family too. All three forms are correct.' },
           { kind: 'table', title: 'Otras variedades: vos, ustedes, vosotros · Other varieties', head: ['Infinitivo', 'VOS (Río de la Plata, Centroamérica…)', 'USTEDES (América: todos · España: respeto)', 'VOSOTROS (España, con confianza)'], rows: [
             ['hablar', 'hablá', 'hablen', 'hablad'],

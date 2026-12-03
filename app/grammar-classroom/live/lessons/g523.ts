@@ -125,11 +125,6 @@ export const lesson: LiveLesson = {
               { es: 'Y ahora se va la luz en todo el barrio. [[¡Lo que faltaba!|orange]]', en: 'And now there’s a power cut in the whole neighbourhood. That’s all we needed!' },
             ],
             note: '**Encima** también tiene su uso literal de lugar («Déjalo encima de la mesa»). Y **¡Qué bien!** es sincero cuando la noticia es buena: «—¡Hemos vendido todas las entradas! —¡Qué bien!». La forma no decide: decide el contexto.' },
-          { kind: 'decide', title: '¿Es irónico? · Is it ironic?', steps: [
-            { q: '¿Las palabras chocan con hechos que los dos conocen?', yes: 'Probable **ironía**: entiende lo contrario de lo que se dice.', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Hay exageración o una marca como «encima», «muy bonito», «precisamente» o «que digamos»?', yes: 'La ironía es casi segura.', no: 'Sigue.' },
-            { q: '¿La entonación es alargada, demasiado entusiasta o muy plana?', yes: 'En la voz, esa suele ser la pista definitiva.', no: 'Probablemente es una frase **literal**.' },
-          ] },
           { kind: 'tip', icon: '✍', title: 'Ironía por escrito · Irony in writing', text: 'En un correo profesional, una reclamación o un mensaje a alguien que no te conoce, la ironía es arriesgada: sin voz ni gesto, el lector puede entenderla al pie de la letra o sentirse despreciado. Para criticar con suavidad, la **lítote atenuadora** («no nos parece del todo adecuado») suele funcionar mejor. Si usas ironía, que el contexto la haga evidente.', en: 'In a work email, a complaint or a message to someone who doesn’t know you, irony is risky: without voice or gesture it may be read literally or as contempt. A softening understatement usually works better.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Nerea pierde el tren y dice: «¡Estupendo! Hoy todo me sale de maravilla».', options: ['Habla del tren siguiente.', 'Está contenta con su día.', 'Está fastidiada: el contexto y la exageración lo dicen.'], answer: 2, why: 'Acaba de perder el tren: «¡Estupendo!» y «de maravilla» chocan con los hechos. Es ironía.', en: 'The words clash with what has just happened.' },

@@ -39,6 +39,7 @@ const WORLDS = [
   ['estudio-de-tatuajes', 'public/estudio-de-tatuajes/portada.webp'],
   ['la-vendimia', 'public/la-vendimia/portada.webp'],
   ['nochevieja-cuenta-atras-2027', 'public/nochevieja-cuenta-atras-2027/portada.webp'],
+  ['gimnasio-la-estacion', 'public/gimnasio-la-estacion/portada.webp'],
   ['noche-abierta', 'public/noche-abierta/portada.webp', ''], // 16:9 kept (tests/noche-abierta)
   ['hospital-san-casi-vivo', 'public/hospital-san-casi-vivo/portada.webp'],
   ['madrid-infectada', 'public/madrid-infectada/portada.webp'],

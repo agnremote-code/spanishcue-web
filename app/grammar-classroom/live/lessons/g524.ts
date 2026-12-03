@@ -146,11 +146,6 @@ export const lesson: LiveLesson = {
             { wrong: 'Correo a una distribuidora que no conoces: «Dale, le envío el contrato».', right: '«De acuerdo, le envío el contrato».', why: '«Dale» es coloquial y regional: en un correo formal, «de acuerdo».' },
             { wrong: 'O sea, que no quieres trabajar. (para comprobar si has entendido)', right: '¿O sea que prefieres esperar a mayo?', why: 'Para comprobar, se pregunta y se recoge bien la propuesta; afirmar y exagerar suena a acusación.' },
           ] },
-          { kind: 'decide', title: 'Antes de tomar la palabra · Before you speak', steps: [
-            { q: '¿Estás de acuerdo del todo? (Do you fully agree?)', yes: 'De acuerdo, vale, claro, por supuesto; si hay una condición, añade «eso sí».', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Vas a discrepar? (Are you going to disagree?)', yes: 'Prepara el terreno: bueno, mira, hombre (España), no sé; o recibe con «ya, pero…». Cierra buscando consenso con «¿no?».', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Necesitas el turno o defenderlo? (Do you need the floor?)', yes: 'Perdona que te interrumpa, si me permites; déjame terminar. Ajusta tú / usted / ustedes.', no: 'Escucha y cede: «Sigue, sigue».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué intervención negocia mejor un desacuerdo con un compañero?', options: ['Ya, ya. Eso no va a funcionar.', 'Bueno, no sé, yo lo veo arriesgado. ¿Y si lo probamos solo con un título?', 'Vamos, que quieres arruinar la colección.'], answer: 1, why: 'Atenúa (bueno, no sé), presenta la opinión como propia y ofrece una salida.', en: 'It softens, frames the view as personal and offers a way out.' },
             { prompt: 'Una colega de Madrid te propone una hora. ¿Qué respuesta suena más natural en su variedad, entre colegas?', options: ['Por supuesto que no, a las cinco me viene bien.', 'Vale, a las cinco me viene bien.', 'Sale, a las cinco me viene bien.'], answer: 1, why: '«Vale» es el acuerdo coloquial típico de España; «sale» es de México.', en: 'Vale is the everyday yes in Spain; sale belongs to Mexican colloquial speech.' },

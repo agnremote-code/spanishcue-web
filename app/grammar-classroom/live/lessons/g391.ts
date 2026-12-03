@@ -99,11 +99,6 @@ export const lesson: LiveLesson = {
               { es: '[[Es obvio que Lorena sabe|orange]] mucho de rutas.', en: 'It’s obvious that Lorena knows a lot about routes.' },
               { es: '[[Es cierto que la subida es|orange]] dura.', en: 'It’s true that the climb is hard.' },
             ] },
-          { kind: 'decide', title: '¿Infinitivo, subjuntivo o indicativo?', steps: [
-            { q: '¿Hablas en general, sin una persona concreta? (Es importante… beber agua)', yes: 'Usa el **infinitivo**: «Es importante beber agua».', no: 'next' },
-            { q: '¿Valoras algo: importante, necesario, mejor, normal, una pena, bien? (También cuando es real.)', yes: 'Usa **que + subjuntivo**: «Es una pena que llueva».', no: 'next' },
-            { q: '¿Afirmas que algo es verdad: es verdad, está claro, es obvio, es evidente?', yes: 'Usa **que + indicativo**: «Está claro que llueve».', no: 'Lee la frase otra vez: ¿valoras o afirmas?' },
-          ] },
           { kind: 'tip', icon: '💡', title: '«Me parece que» y «me parece bien que»', text: '«**Me parece que** Óscar **viene**» es una opinión sobre un hecho (I think Óscar is coming): indicativo. «**Me parece bien que** Óscar **venga**» es una valoración (I think it’s good that he’s coming): subjuntivo. Una palabra cambia todo: **bien**, **mal**, **genial**, **normal**.', en: '“Me parece que” = I think (an opinion about a fact): indicative. “Me parece bien que” = I think it’s good that (a judgement): subjunctive.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Está claro que la ruta ___ preciosa.', options: ['es', 'ser', 'sea'], answer: 0, why: '«Está claro que» afirma un hecho: indicativo, es.', en: 'Clearly the route is beautiful.' },

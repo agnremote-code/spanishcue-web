@@ -97,11 +97,6 @@ export const lesson: LiveLesson = {
             { tone: 'teal', label: 'DESPUÉS DEL VERBO → no + verbo', sentence: '[[No|teal]] vino [[nadie|orange]]. [[No|teal]] pasó [[nada|orange]].', idea: 'Nada o nadie van después del verbo: pon **no** antes del verbo.', en: 'Nobody came. Nothing happened. (after the verb: put no before the verb)' },
             { tone: 'orange', label: 'ANTES DEL VERBO → sin «no»', sentence: '[[Nadie|orange]] vino. [[Nadie|orange]] contestó.', idea: 'Nadie va primero: la frase ya es negativa.', en: 'Nobody came. Nobody answered. (first in the sentence: no “no”)' },
           ] },
-          { kind: 'decide', title: '¿Pongo «no»? · Do I add “no”?', steps: [
-            { q: '¿La frase es negativa y «nada» o «nadie» va **después** del verbo?', yes: 'Pon **no** antes del verbo: «No vino nadie», «No hay nada».', no: 'next' },
-            { q: '¿«Nadie» va **antes** del verbo, al principio?', yes: 'No pongas «no»: «Nadie vino».', no: 'next' },
-            { q: '¿Es una frase afirmativa o una pregunta normal?', yes: 'Usa **algo / alguien**, sin «no»: «Alguien llamó», «¿Hay algo?».', no: 'Lee la frase otra vez: ¿es una cosa o una persona? ¿Sí o no?' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Las dos frases son correctas · Both are correct', text: '«No vino nadie» y «Nadie vino» dicen lo mismo. En la conversación, «No vino nadie» es muy frecuente. Lo que no funciona es «Nadie no vino» (sobra el no) o «Vino nadie» (falta el no). En la clase 072 practicas más con **nunca** y otras palabras negativas.', en: '“No vino nadie” and “Nadie vino” mean the same. In conversation, “No vino nadie” is very common. What doesn’t work is “Nadie no vino” (extra no) or “Vino nadie” (missing no). In class 072 you practise more with nunca and other negative words.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ llamó para Marta esta tarde.', options: ['Nadie no', 'No nadie', 'Nadie'], answer: 2, why: '**Nadie** al principio, antes del verbo: sin «no».', en: 'Nobody called for Marta this afternoon.' },

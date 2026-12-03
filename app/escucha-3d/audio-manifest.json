@@ -3316,6 +3316,636 @@
    "seconds": 62.9,
    "src": "/audio/escucha-3d/feria-a2-tombola.mp3"
   },
+  "gimnasio/a0-banco": {
+   "hash": "e38b67a0e2f6a941dc31",
+   "seconds": 24.15,
+   "src": "/audio/escucha-3d/gimnasio-a0-banco.mp3"
+  },
+  "gimnasio/a0-bascula": {
+   "hash": "5fb962cae4e2d65eae7f",
+   "seconds": 24.9,
+   "src": "/audio/escucha-3d/gimnasio-a0-bascula.mp3"
+  },
+  "gimnasio/a0-batidos": {
+   "hash": "7838706c71a4064062fe",
+   "seconds": 31.84,
+   "src": "/audio/escucha-3d/gimnasio-a0-batidos.mp3"
+  },
+  "gimnasio/a0-boxeo": {
+   "hash": "f2d6b23982dcb22cb8d9",
+   "seconds": 29.37,
+   "src": "/audio/escucha-3d/gimnasio-a0-boxeo.mp3"
+  },
+  "gimnasio/a0-ciclo": {
+   "hash": "0cc2f813b897e707030e",
+   "seconds": 25.1,
+   "src": "/audio/escucha-3d/gimnasio-a0-ciclo.mp3"
+  },
+  "gimnasio/a0-cinta": {
+   "hash": "bca3fc8eb68e2079daa4",
+   "seconds": 26.62,
+   "src": "/audio/escucha-3d/gimnasio-a0-cinta.mp3"
+  },
+  "gimnasio/a0-clasefinal": {
+   "hash": "388d06483bdb9a4e7d7f",
+   "seconds": 26.08,
+   "src": "/audio/escucha-3d/gimnasio-a0-clasefinal.mp3"
+  },
+  "gimnasio/a0-embarazo": {
+   "hash": "0c0c9d8f4af1e7197baf",
+   "seconds": 29.08,
+   "src": "/audio/escucha-3d/gimnasio-a0-embarazo.mp3"
+  },
+  "gimnasio/a0-influencer": {
+   "hash": "f86f2d8fd1a88a62fcd3",
+   "seconds": 24.68,
+   "src": "/audio/escucha-3d/gimnasio-a0-influencer.mp3"
+  },
+  "gimnasio/a0-madrugadores": {
+   "hash": "24e57c39d082b2faced2",
+   "seconds": 35.88,
+   "src": "/audio/escucha-3d/gimnasio-a0-madrugadores.mp3"
+  },
+  "gimnasio/a0-maraton": {
+   "hash": "ace922aca8fcfd5d6e12",
+   "seconds": 31.99,
+   "src": "/audio/escucha-3d/gimnasio-a0-maraton.mp3"
+  },
+  "gimnasio/a0-poleas": {
+   "hash": "8bbdf54558fb39a358b9",
+   "seconds": 25.53,
+   "src": "/audio/escucha-3d/gimnasio-a0-poleas.mp3"
+  },
+  "gimnasio/a0-ramiro": {
+   "hash": "43dde3b18122cd3e71d7",
+   "seconds": 28.87,
+   "src": "/audio/escucha-3d/gimnasio-a0-ramiro.mp3"
+  },
+  "gimnasio/a0-recepcion": {
+   "hash": "f7ec00361a3d093d2602",
+   "seconds": 25.47,
+   "src": "/audio/escucha-3d/gimnasio-a0-recepcion.mp3"
+  },
+  "gimnasio/a0-rocodromo": {
+   "hash": "b2d73241f9aa904669bc",
+   "seconds": 28.63,
+   "src": "/audio/escucha-3d/gimnasio-a0-rocodromo.mp3"
+  },
+  "gimnasio/a0-rodilla": {
+   "hash": "5ed2a2fbf8da779f9a7a",
+   "seconds": 33.72,
+   "src": "/audio/escucha-3d/gimnasio-a0-rodilla.mp3"
+  },
+  "gimnasio/a0-sentadilla": {
+   "hash": "71026dbddd85288d77c7",
+   "seconds": 30.29,
+   "src": "/audio/escucha-3d/gimnasio-a0-sentadilla.mp3"
+  },
+  "gimnasio/a0-yoga": {
+   "hash": "46a5d42f3533be2e711c",
+   "seconds": 23.94,
+   "src": "/audio/escucha-3d/gimnasio-a0-yoga.mp3"
+  },
+  "gimnasio/a1-banco": {
+   "hash": "f0383b7823a89283e95f",
+   "seconds": 36.58,
+   "src": "/audio/escucha-3d/gimnasio-a1-banco.mp3"
+  },
+  "gimnasio/a1-bascula": {
+   "hash": "f0c69cfce771380adb52",
+   "seconds": 41.42,
+   "src": "/audio/escucha-3d/gimnasio-a1-bascula.mp3"
+  },
+  "gimnasio/a1-batidos": {
+   "hash": "a4aa9f95e5db63798885",
+   "seconds": 45.6,
+   "src": "/audio/escucha-3d/gimnasio-a1-batidos.mp3"
+  },
+  "gimnasio/a1-boxeo": {
+   "hash": "0c252309630514cfe986",
+   "seconds": 34.17,
+   "src": "/audio/escucha-3d/gimnasio-a1-boxeo.mp3"
+  },
+  "gimnasio/a1-ciclo": {
+   "hash": "9f742e13061bc2d1a928",
+   "seconds": 38.04,
+   "src": "/audio/escucha-3d/gimnasio-a1-ciclo.mp3"
+  },
+  "gimnasio/a1-cinta": {
+   "hash": "475f909023934dd5a588",
+   "seconds": 33.53,
+   "src": "/audio/escucha-3d/gimnasio-a1-cinta.mp3"
+  },
+  "gimnasio/a1-clasefinal": {
+   "hash": "1dff4f93f3f2da667c8f",
+   "seconds": 32.54,
+   "src": "/audio/escucha-3d/gimnasio-a1-clasefinal.mp3"
+  },
+  "gimnasio/a1-embarazo": {
+   "hash": "196234f7584a176e72ff",
+   "seconds": 45.84,
+   "src": "/audio/escucha-3d/gimnasio-a1-embarazo.mp3"
+  },
+  "gimnasio/a1-influencer": {
+   "hash": "2c17d51df83d1b6c8639",
+   "seconds": 34.1,
+   "src": "/audio/escucha-3d/gimnasio-a1-influencer.mp3"
+  },
+  "gimnasio/a1-madrugadores": {
+   "hash": "badf4104fbb2ec26dbc7",
+   "seconds": 38.86,
+   "src": "/audio/escucha-3d/gimnasio-a1-madrugadores.mp3"
+  },
+  "gimnasio/a1-maraton": {
+   "hash": "0322450f17897530957b",
+   "seconds": 42.34,
+   "src": "/audio/escucha-3d/gimnasio-a1-maraton.mp3"
+  },
+  "gimnasio/a1-poleas": {
+   "hash": "ffbfb450f4289318cc50",
+   "seconds": 36.34,
+   "src": "/audio/escucha-3d/gimnasio-a1-poleas.mp3"
+  },
+  "gimnasio/a1-ramiro": {
+   "hash": "c21c23d51b902e0569e1",
+   "seconds": 38.3,
+   "src": "/audio/escucha-3d/gimnasio-a1-ramiro.mp3"
+  },
+  "gimnasio/a1-recepcion": {
+   "hash": "f599e203a928e5a552c5",
+   "seconds": 39.4,
+   "src": "/audio/escucha-3d/gimnasio-a1-recepcion.mp3"
+  },
+  "gimnasio/a1-rocodromo": {
+   "hash": "4bb690da12c8decb8201",
+   "seconds": 35.3,
+   "src": "/audio/escucha-3d/gimnasio-a1-rocodromo.mp3"
+  },
+  "gimnasio/a1-rodilla": {
+   "hash": "c98307eceee2a2b6beb2",
+   "seconds": 38.09,
+   "src": "/audio/escucha-3d/gimnasio-a1-rodilla.mp3"
+  },
+  "gimnasio/a1-sentadilla": {
+   "hash": "230a42bdf1d838638de4",
+   "seconds": 34.5,
+   "src": "/audio/escucha-3d/gimnasio-a1-sentadilla.mp3"
+  },
+  "gimnasio/a1-yoga": {
+   "hash": "dc88aa86760fca0e80f8",
+   "seconds": 35.54,
+   "src": "/audio/escucha-3d/gimnasio-a1-yoga.mp3"
+  },
+  "gimnasio/a2-banco": {
+   "hash": "4592bdda1898ee89aac2",
+   "seconds": 45.07,
+   "src": "/audio/escucha-3d/gimnasio-a2-banco.mp3"
+  },
+  "gimnasio/a2-bascula": {
+   "hash": "eec861962cadf47b4728",
+   "seconds": 45.42,
+   "src": "/audio/escucha-3d/gimnasio-a2-bascula.mp3"
+  },
+  "gimnasio/a2-batidos": {
+   "hash": "9ce7dfa08b40345307ab",
+   "seconds": 50.66,
+   "src": "/audio/escucha-3d/gimnasio-a2-batidos.mp3"
+  },
+  "gimnasio/a2-boxeo": {
+   "hash": "40cbd1772e74b5b11c9a",
+   "seconds": 44.19,
+   "src": "/audio/escucha-3d/gimnasio-a2-boxeo.mp3"
+  },
+  "gimnasio/a2-ciclo": {
+   "hash": "a19279a287152570862f",
+   "seconds": 43.02,
+   "src": "/audio/escucha-3d/gimnasio-a2-ciclo.mp3"
+  },
+  "gimnasio/a2-cinta": {
+   "hash": "9272b3b48f404eb5b7c2",
+   "seconds": 42.0,
+   "src": "/audio/escucha-3d/gimnasio-a2-cinta.mp3"
+  },
+  "gimnasio/a2-clasefinal": {
+   "hash": "e20cf9e37b6450d277b0",
+   "seconds": 47.25,
+   "src": "/audio/escucha-3d/gimnasio-a2-clasefinal.mp3"
+  },
+  "gimnasio/a2-embarazo": {
+   "hash": "a71a08d9e6fc87eb8b38",
+   "seconds": 39.21,
+   "src": "/audio/escucha-3d/gimnasio-a2-embarazo.mp3"
+  },
+  "gimnasio/a2-influencer": {
+   "hash": "e6feaa1cec4e8d1cab2a",
+   "seconds": 43.2,
+   "src": "/audio/escucha-3d/gimnasio-a2-influencer.mp3"
+  },
+  "gimnasio/a2-madrugadores": {
+   "hash": "c9caa2e41cf8b3cc6033",
+   "seconds": 46.22,
+   "src": "/audio/escucha-3d/gimnasio-a2-madrugadores.mp3"
+  },
+  "gimnasio/a2-maraton": {
+   "hash": "a68fa5c9d32508c70839",
+   "seconds": 53.49,
+   "src": "/audio/escucha-3d/gimnasio-a2-maraton.mp3"
+  },
+  "gimnasio/a2-poleas": {
+   "hash": "5141287965b8fcb082d6",
+   "seconds": 46.97,
+   "src": "/audio/escucha-3d/gimnasio-a2-poleas.mp3"
+  },
+  "gimnasio/a2-ramiro": {
+   "hash": "2a352c9a069f2c8035a6",
+   "seconds": 39.65,
+   "src": "/audio/escucha-3d/gimnasio-a2-ramiro.mp3"
+  },
+  "gimnasio/a2-recepcion": {
+   "hash": "d66089bf5298a012ddf7",
+   "seconds": 44.69,
+   "src": "/audio/escucha-3d/gimnasio-a2-recepcion.mp3"
+  },
+  "gimnasio/a2-rocodromo": {
+   "hash": "3a147e0ccb4d679685f9",
+   "seconds": 43.73,
+   "src": "/audio/escucha-3d/gimnasio-a2-rocodromo.mp3"
+  },
+  "gimnasio/a2-rodilla": {
+   "hash": "cae765d964a458c9539e",
+   "seconds": 44.39,
+   "src": "/audio/escucha-3d/gimnasio-a2-rodilla.mp3"
+  },
+  "gimnasio/a2-sentadilla": {
+   "hash": "f07037c6084bad3924e2",
+   "seconds": 45.26,
+   "src": "/audio/escucha-3d/gimnasio-a2-sentadilla.mp3"
+  },
+  "gimnasio/a2-yoga": {
+   "hash": "0b8f0dbda391686769b4",
+   "seconds": 36.5,
+   "src": "/audio/escucha-3d/gimnasio-a2-yoga.mp3"
+  },
+  "gimnasio/b1-banco": {
+   "hash": "565dccc0c4e1b5945212",
+   "seconds": 64.52,
+   "src": "/audio/escucha-3d/gimnasio-b1-banco.mp3"
+  },
+  "gimnasio/b1-bascula": {
+   "hash": "5ceb184d1aa0772fa515",
+   "seconds": 68.96,
+   "src": "/audio/escucha-3d/gimnasio-b1-bascula.mp3"
+  },
+  "gimnasio/b1-batidos": {
+   "hash": "eeaeecdd4403cc72e6f6",
+   "seconds": 67.69,
+   "src": "/audio/escucha-3d/gimnasio-b1-batidos.mp3"
+  },
+  "gimnasio/b1-boxeo": {
+   "hash": "e708406dea748c5e7c44",
+   "seconds": 67.01,
+   "src": "/audio/escucha-3d/gimnasio-b1-boxeo.mp3"
+  },
+  "gimnasio/b1-ciclo": {
+   "hash": "12cb6eaa4d3783a43ea8",
+   "seconds": 70.49,
+   "src": "/audio/escucha-3d/gimnasio-b1-ciclo.mp3"
+  },
+  "gimnasio/b1-cinta": {
+   "hash": "210ef358f1f03678b631",
+   "seconds": 69.03,
+   "src": "/audio/escucha-3d/gimnasio-b1-cinta.mp3"
+  },
+  "gimnasio/b1-clasefinal": {
+   "hash": "b9cd7b2c316a55d48d99",
+   "seconds": 73.77,
+   "src": "/audio/escucha-3d/gimnasio-b1-clasefinal.mp3"
+  },
+  "gimnasio/b1-embarazo": {
+   "hash": "b0611cbf73fc84442039",
+   "seconds": 66.41,
+   "src": "/audio/escucha-3d/gimnasio-b1-embarazo.mp3"
+  },
+  "gimnasio/b1-influencer": {
+   "hash": "804cce43eca47a88b2cb",
+   "seconds": 72.3,
+   "src": "/audio/escucha-3d/gimnasio-b1-influencer.mp3"
+  },
+  "gimnasio/b1-madrugadores": {
+   "hash": "0b7ac18f19bb644a4524",
+   "seconds": 80.37,
+   "src": "/audio/escucha-3d/gimnasio-b1-madrugadores.mp3"
+  },
+  "gimnasio/b1-maraton": {
+   "hash": "680287cf7ca731e35685",
+   "seconds": 66.89,
+   "src": "/audio/escucha-3d/gimnasio-b1-maraton.mp3"
+  },
+  "gimnasio/b1-poleas": {
+   "hash": "fad09f708108ff5b3af9",
+   "seconds": 66.8,
+   "src": "/audio/escucha-3d/gimnasio-b1-poleas.mp3"
+  },
+  "gimnasio/b1-ramiro": {
+   "hash": "0774578d49786a8eb998",
+   "seconds": 69.56,
+   "src": "/audio/escucha-3d/gimnasio-b1-ramiro.mp3"
+  },
+  "gimnasio/b1-recepcion": {
+   "hash": "9a7150997f0da46790e2",
+   "seconds": 70.95,
+   "src": "/audio/escucha-3d/gimnasio-b1-recepcion.mp3"
+  },
+  "gimnasio/b1-rocodromo": {
+   "hash": "28f0efb0db4142191fdf",
+   "seconds": 65.55,
+   "src": "/audio/escucha-3d/gimnasio-b1-rocodromo.mp3"
+  },
+  "gimnasio/b1-rodilla": {
+   "hash": "17bbedf27b7e6c7cf666",
+   "seconds": 68.11,
+   "src": "/audio/escucha-3d/gimnasio-b1-rodilla.mp3"
+  },
+  "gimnasio/b1-sentadilla": {
+   "hash": "279c989b7a4d5c4fd91a",
+   "seconds": 69.92,
+   "src": "/audio/escucha-3d/gimnasio-b1-sentadilla.mp3"
+  },
+  "gimnasio/b1-yoga": {
+   "hash": "b28ffee36cdf61ec99d6",
+   "seconds": 63.68,
+   "src": "/audio/escucha-3d/gimnasio-b1-yoga.mp3"
+  },
+  "gimnasio/b2-banco": {
+   "hash": "65aa73d051c9d194d85b",
+   "seconds": 80.36,
+   "src": "/audio/escucha-3d/gimnasio-b2-banco.mp3"
+  },
+  "gimnasio/b2-bascula": {
+   "hash": "bac1a22742b99c90ff85",
+   "seconds": 88.94,
+   "src": "/audio/escucha-3d/gimnasio-b2-bascula.mp3"
+  },
+  "gimnasio/b2-batidos": {
+   "hash": "a01051d4eae41c87946a",
+   "seconds": 87.8,
+   "src": "/audio/escucha-3d/gimnasio-b2-batidos.mp3"
+  },
+  "gimnasio/b2-boxeo": {
+   "hash": "d461525f454fed63768b",
+   "seconds": 85.43,
+   "src": "/audio/escucha-3d/gimnasio-b2-boxeo.mp3"
+  },
+  "gimnasio/b2-ciclo": {
+   "hash": "5d9ea4e4d09b26ace7ec",
+   "seconds": 91.65,
+   "src": "/audio/escucha-3d/gimnasio-b2-ciclo.mp3"
+  },
+  "gimnasio/b2-cinta": {
+   "hash": "913ed73ae58fe0b0e089",
+   "seconds": 80.85,
+   "src": "/audio/escucha-3d/gimnasio-b2-cinta.mp3"
+  },
+  "gimnasio/b2-clasefinal": {
+   "hash": "8c974781dca90d4ea5a6",
+   "seconds": 93.09,
+   "src": "/audio/escucha-3d/gimnasio-b2-clasefinal.mp3"
+  },
+  "gimnasio/b2-embarazo": {
+   "hash": "74262c9d51b6781d4ec9",
+   "seconds": 90.64,
+   "src": "/audio/escucha-3d/gimnasio-b2-embarazo.mp3"
+  },
+  "gimnasio/b2-influencer": {
+   "hash": "b7b2ee39f69b754c99a2",
+   "seconds": 81.23,
+   "src": "/audio/escucha-3d/gimnasio-b2-influencer.mp3"
+  },
+  "gimnasio/b2-madrugadores": {
+   "hash": "efd3349d2a723a5006c0",
+   "seconds": 86.66,
+   "src": "/audio/escucha-3d/gimnasio-b2-madrugadores.mp3"
+  },
+  "gimnasio/b2-maraton": {
+   "hash": "fb1f4ff8b34f49e53cbd",
+   "seconds": 86.36,
+   "src": "/audio/escucha-3d/gimnasio-b2-maraton.mp3"
+  },
+  "gimnasio/b2-poleas": {
+   "hash": "7d1f23345b70a32abe4c",
+   "seconds": 87.51,
+   "src": "/audio/escucha-3d/gimnasio-b2-poleas.mp3"
+  },
+  "gimnasio/b2-ramiro": {
+   "hash": "53bf0969289280053eac",
+   "seconds": 88.67,
+   "src": "/audio/escucha-3d/gimnasio-b2-ramiro.mp3"
+  },
+  "gimnasio/b2-recepcion": {
+   "hash": "f20aaceebaca602d9414",
+   "seconds": 87.38,
+   "src": "/audio/escucha-3d/gimnasio-b2-recepcion.mp3"
+  },
+  "gimnasio/b2-rocodromo": {
+   "hash": "8ac41444a16f13efa757",
+   "seconds": 82.33,
+   "src": "/audio/escucha-3d/gimnasio-b2-rocodromo.mp3"
+  },
+  "gimnasio/b2-rodilla": {
+   "hash": "7c28d12fd0c32161ac25",
+   "seconds": 81.83,
+   "src": "/audio/escucha-3d/gimnasio-b2-rodilla.mp3"
+  },
+  "gimnasio/b2-sentadilla": {
+   "hash": "a3b98249941f8394d585",
+   "seconds": 76.22,
+   "src": "/audio/escucha-3d/gimnasio-b2-sentadilla.mp3"
+  },
+  "gimnasio/b2-yoga": {
+   "hash": "6ec8758a22ef33373434",
+   "seconds": 81.38,
+   "src": "/audio/escucha-3d/gimnasio-b2-yoga.mp3"
+  },
+  "gimnasio/c1-banco": {
+   "hash": "13d50903e8be81672a74",
+   "seconds": 88.87,
+   "src": "/audio/escucha-3d/gimnasio-c1-banco.mp3"
+  },
+  "gimnasio/c1-bascula": {
+   "hash": "2fc5b921c2b0b83b4f82",
+   "seconds": 86.35,
+   "src": "/audio/escucha-3d/gimnasio-c1-bascula.mp3"
+  },
+  "gimnasio/c1-batidos": {
+   "hash": "d376515c432511c3c52b",
+   "seconds": 94.84,
+   "src": "/audio/escucha-3d/gimnasio-c1-batidos.mp3"
+  },
+  "gimnasio/c1-boxeo": {
+   "hash": "b702711fd54744c24d62",
+   "seconds": 85.61,
+   "src": "/audio/escucha-3d/gimnasio-c1-boxeo.mp3"
+  },
+  "gimnasio/c1-ciclo": {
+   "hash": "ff960e6535d954c28d20",
+   "seconds": 93.17,
+   "src": "/audio/escucha-3d/gimnasio-c1-ciclo.mp3"
+  },
+  "gimnasio/c1-cinta": {
+   "hash": "db5ac73ab51bb87c37cd",
+   "seconds": 93.6,
+   "src": "/audio/escucha-3d/gimnasio-c1-cinta.mp3"
+  },
+  "gimnasio/c1-clasefinal": {
+   "hash": "eb7ee5f01b9a399e032a",
+   "seconds": 94.98,
+   "src": "/audio/escucha-3d/gimnasio-c1-clasefinal.mp3"
+  },
+  "gimnasio/c1-embarazo": {
+   "hash": "ac874fd9ed053c1906fa",
+   "seconds": 91.41,
+   "src": "/audio/escucha-3d/gimnasio-c1-embarazo.mp3"
+  },
+  "gimnasio/c1-influencer": {
+   "hash": "41d827bc09ff9c1fecef",
+   "seconds": 94.08,
+   "src": "/audio/escucha-3d/gimnasio-c1-influencer.mp3"
+  },
+  "gimnasio/c1-madrugadores": {
+   "hash": "b69734aa6f48acae1f1e",
+   "seconds": 90.6,
+   "src": "/audio/escucha-3d/gimnasio-c1-madrugadores.mp3"
+  },
+  "gimnasio/c1-maraton": {
+   "hash": "ea2b3847c40436a751fa",
+   "seconds": 96.63,
+   "src": "/audio/escucha-3d/gimnasio-c1-maraton.mp3"
+  },
+  "gimnasio/c1-poleas": {
+   "hash": "93a923b009223f9a9d24",
+   "seconds": 100.58,
+   "src": "/audio/escucha-3d/gimnasio-c1-poleas.mp3"
+  },
+  "gimnasio/c1-ramiro": {
+   "hash": "21bd2480512be0902a33",
+   "seconds": 94.05,
+   "src": "/audio/escucha-3d/gimnasio-c1-ramiro.mp3"
+  },
+  "gimnasio/c1-recepcion": {
+   "hash": "3b4893ed8fa87fa08a63",
+   "seconds": 94.17,
+   "src": "/audio/escucha-3d/gimnasio-c1-recepcion.mp3"
+  },
+  "gimnasio/c1-rocodromo": {
+   "hash": "b99703b7af8c3983a3fc",
+   "seconds": 92.49,
+   "src": "/audio/escucha-3d/gimnasio-c1-rocodromo.mp3"
+  },
+  "gimnasio/c1-rodilla": {
+   "hash": "db1960d9306c2c0baa34",
+   "seconds": 98.01,
+   "src": "/audio/escucha-3d/gimnasio-c1-rodilla.mp3"
+  },
+  "gimnasio/c1-sentadilla": {
+   "hash": "3cb6fe162721558d5e97",
+   "seconds": 90.96,
+   "src": "/audio/escucha-3d/gimnasio-c1-sentadilla.mp3"
+  },
+  "gimnasio/c1-yoga": {
+   "hash": "3d38dab26b12736761f3",
+   "seconds": 95.06,
+   "src": "/audio/escucha-3d/gimnasio-c1-yoga.mp3"
+  },
+  "gimnasio/c2-banco": {
+   "hash": "b3e0244b1a09d7426e37",
+   "seconds": 100.8,
+   "src": "/audio/escucha-3d/gimnasio-c2-banco.mp3"
+  },
+  "gimnasio/c2-bascula": {
+   "hash": "715c77c7284a73f03c09",
+   "seconds": 108.47,
+   "src": "/audio/escucha-3d/gimnasio-c2-bascula.mp3"
+  },
+  "gimnasio/c2-batidos": {
+   "hash": "051b86bdaa8df3a2b346",
+   "seconds": 113.29,
+   "src": "/audio/escucha-3d/gimnasio-c2-batidos.mp3"
+  },
+  "gimnasio/c2-boxeo": {
+   "hash": "c50f8ee0b1b39c6f39ef",
+   "seconds": 98.52,
+   "src": "/audio/escucha-3d/gimnasio-c2-boxeo.mp3"
+  },
+  "gimnasio/c2-ciclo": {
+   "hash": "effcfb6ef426ea0ad2cc",
+   "seconds": 104.82,
+   "src": "/audio/escucha-3d/gimnasio-c2-ciclo.mp3"
+  },
+  "gimnasio/c2-cinta": {
+   "hash": "a2832b5bdabd77590f2f",
+   "seconds": 106.58,
+   "src": "/audio/escucha-3d/gimnasio-c2-cinta.mp3"
+  },
+  "gimnasio/c2-clasefinal": {
+   "hash": "68db22bc98da1155a272",
+   "seconds": 114.75,
+   "src": "/audio/escucha-3d/gimnasio-c2-clasefinal.mp3"
+  },
+  "gimnasio/c2-embarazo": {
+   "hash": "c084293f7b7fb7fe9160",
+   "seconds": 99.72,
+   "src": "/audio/escucha-3d/gimnasio-c2-embarazo.mp3"
+  },
+  "gimnasio/c2-influencer": {
+   "hash": "729419d79415ae6bcd64",
+   "seconds": 109.53,
+   "src": "/audio/escucha-3d/gimnasio-c2-influencer.mp3"
+  },
+  "gimnasio/c2-madrugadores": {
+   "hash": "95ffd157815b2a0b8319",
+   "seconds": 108.81,
+   "src": "/audio/escucha-3d/gimnasio-c2-madrugadores.mp3"
+  },
+  "gimnasio/c2-maraton": {
+   "hash": "87b01cc6efb7624874b2",
+   "seconds": 107.58,
+   "src": "/audio/escucha-3d/gimnasio-c2-maraton.mp3"
+  },
+  "gimnasio/c2-poleas": {
+   "hash": "92fd582e9476a04500e3",
+   "seconds": 117.06,
+   "src": "/audio/escucha-3d/gimnasio-c2-poleas.mp3"
+  },
+  "gimnasio/c2-ramiro": {
+   "hash": "b1be3a7b8fb4b646539d",
+   "seconds": 109.79,
+   "src": "/audio/escucha-3d/gimnasio-c2-ramiro.mp3"
+  },
+  "gimnasio/c2-recepcion": {
+   "hash": "e84275ad030d624a4a65",
+   "seconds": 104.85,
+   "src": "/audio/escucha-3d/gimnasio-c2-recepcion.mp3"
+  },
+  "gimnasio/c2-rocodromo": {
+   "hash": "6d9613433894768c9df5",
+   "seconds": 102.56,
+   "src": "/audio/escucha-3d/gimnasio-c2-rocodromo.mp3"
+  },
+  "gimnasio/c2-rodilla": {
+   "hash": "2fd922582d76f3b89721",
+   "seconds": 107.36,
+   "src": "/audio/escucha-3d/gimnasio-c2-rodilla.mp3"
+  },
+  "gimnasio/c2-sentadilla": {
+   "hash": "32487966b7ec14d687d7",
+   "seconds": 99.66,
+   "src": "/audio/escucha-3d/gimnasio-c2-sentadilla.mp3"
+  },
+  "gimnasio/c2-yoga": {
+   "hash": "685cc1400965e9de8209",
+   "seconds": 102.24,
+   "src": "/audio/escucha-3d/gimnasio-c2-yoga.mp3"
+  },
   "hospital/a0-ambulancias": {
    "hash": "c447d35cc4682a00a497",
    "seconds": 36.62,
@@ -5003,353 +5633,423 @@
   },
   "mexico/a0-cdmx": {
    "hash": "6e0e64b492f440c8ff15",
-   "seconds": 28.84,
-   "src": "/audio/escucha-3d-libre/mexico-a0-cdmx.mp3"
+   "seconds": 15.52,
+   "src": "/audio/escucha-3d-libre/mexico-a0-cdmx.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-jalisco": {
    "hash": "5c54d565bb5568babc22",
-   "seconds": 29.54,
-   "src": "/audio/escucha-3d-libre/mexico-a0-jalisco.mp3"
+   "seconds": 15.57,
+   "src": "/audio/escucha-3d-libre/mexico-a0-jalisco.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-oaxaca": {
    "hash": "55bc9f52aa171f063be1",
-   "seconds": 29.1,
-   "src": "/audio/escucha-3d-libre/mexico-a0-oaxaca.mp3"
+   "seconds": 14.59,
+   "src": "/audio/escucha-3d-libre/mexico-a0-oaxaca.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-quintana-roo": {
    "hash": "a39e6a5d3e9634bc6a90",
-   "seconds": 34.42,
-   "src": "/audio/escucha-3d-libre/mexico-a0-quintana-roo.mp3"
+   "seconds": 17.69,
+   "src": "/audio/escucha-3d-libre/mexico-a0-quintana-roo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-cdmx": {
    "hash": "c3b07e95b6ff2ab0e3d5",
-   "seconds": 32.47,
-   "src": "/audio/escucha-3d-libre/mexico-a1-cdmx.mp3"
+   "seconds": 23.52,
+   "src": "/audio/escucha-3d-libre/mexico-a1-cdmx.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-jalisco": {
    "hash": "5a2ca575ef4695424561",
-   "seconds": 40.49,
-   "src": "/audio/escucha-3d-libre/mexico-a1-jalisco.mp3"
+   "seconds": 25.78,
+   "src": "/audio/escucha-3d-libre/mexico-a1-jalisco.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-oaxaca": {
    "hash": "1a71c7d55c764dcc717a",
-   "seconds": 40.61,
-   "src": "/audio/escucha-3d-libre/mexico-a1-oaxaca.mp3"
+   "seconds": 27.56,
+   "src": "/audio/escucha-3d-libre/mexico-a1-oaxaca.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-quintana-roo": {
    "hash": "821d612c096057f41d8c",
-   "seconds": 41.16,
-   "src": "/audio/escucha-3d-libre/mexico-a1-quintana-roo.mp3"
+   "seconds": 24.35,
+   "src": "/audio/escucha-3d-libre/mexico-a1-quintana-roo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-cdmx": {
    "hash": "eca19a8e08897b3d5b16",
-   "seconds": 42.83,
-   "src": "/audio/escucha-3d-libre/mexico-a2-cdmx.mp3"
+   "seconds": 29.35,
+   "src": "/audio/escucha-3d-libre/mexico-a2-cdmx.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-jalisco": {
    "hash": "95817424537f42edc37a",
-   "seconds": 45.09,
-   "src": "/audio/escucha-3d-libre/mexico-a2-jalisco.mp3"
+   "seconds": 31.59,
+   "src": "/audio/escucha-3d-libre/mexico-a2-jalisco.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-oaxaca": {
    "hash": "24fa39bcd5b6beef3578",
-   "seconds": 51.88,
-   "src": "/audio/escucha-3d-libre/mexico-a2-oaxaca.mp3"
+   "seconds": 34.68,
+   "src": "/audio/escucha-3d-libre/mexico-a2-oaxaca.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-quintana-roo": {
    "hash": "2f37f04c461b74ba9db1",
-   "seconds": 45.17,
-   "src": "/audio/escucha-3d-libre/mexico-a2-quintana-roo.mp3"
+   "seconds": 33.05,
+   "src": "/audio/escucha-3d-libre/mexico-a2-quintana-roo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-cdmx": {
    "hash": "3f1d108d78ad1f0fa50d",
-   "seconds": 55.65,
-   "src": "/audio/escucha-3d-libre/mexico-b1-cdmx.mp3"
+   "seconds": 43.35,
+   "src": "/audio/escucha-3d-libre/mexico-b1-cdmx.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-jalisco": {
    "hash": "d121cecb1e5fac7921ca",
-   "seconds": 49.87,
-   "src": "/audio/escucha-3d-libre/mexico-b1-jalisco.mp3"
+   "seconds": 40.55,
+   "src": "/audio/escucha-3d-libre/mexico-b1-jalisco.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-oaxaca": {
    "hash": "5b8ccb0b85ca6f154863",
-   "seconds": 53.22,
-   "src": "/audio/escucha-3d-libre/mexico-b1-oaxaca.mp3"
+   "seconds": 41.78,
+   "src": "/audio/escucha-3d-libre/mexico-b1-oaxaca.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-quintana-roo": {
    "hash": "4f2dbc5dd74b2d9e70b3",
-   "seconds": 51.84,
-   "src": "/audio/escucha-3d-libre/mexico-b1-quintana-roo.mp3"
+   "seconds": 43.03,
+   "src": "/audio/escucha-3d-libre/mexico-b1-quintana-roo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-aguinaldo": {
    "hash": "9745f2ce29401ccd55de",
-   "seconds": 22.32,
-   "src": "/audio/escucha-3d/navidad-a0-aguinaldo.mp3"
+   "seconds": 12.15,
+   "src": "/audio/escucha-3d/navidad-a0-aguinaldo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-chocolatada": {
    "hash": "76aa49c222773313ecdf",
-   "seconds": 20.12,
-   "src": "/audio/escucha-3d/navidad-a0-chocolatada.mp3"
+   "seconds": 10.68,
+   "src": "/audio/escucha-3d/navidad-a0-chocolatada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-estrella": {
    "hash": "c6292f68e0261d99c82e",
-   "seconds": 33.58,
-   "src": "/audio/escucha-3d/navidad-a0-estrella.mp3"
+   "seconds": 17.37,
+   "src": "/audio/escucha-3d/navidad-a0-estrella.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-fuegos": {
    "hash": "55b7f30410a5d0bd136f",
-   "seconds": 29.73,
-   "src": "/audio/escucha-3d/navidad-a0-fuegos.mp3"
+   "seconds": 15.86,
+   "src": "/audio/escucha-3d/navidad-a0-fuegos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-hallacas": {
    "hash": "f80a185db8899007a86b",
-   "seconds": 27.57,
-   "src": "/audio/escucha-3d/navidad-a0-hallacas.mp3"
+   "seconds": 14.4,
+   "src": "/audio/escucha-3d/navidad-a0-hallacas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-medianoche": {
    "hash": "e443b73fa7ccafd7ecbf",
-   "seconds": 30.43,
-   "src": "/audio/escucha-3d/navidad-a0-medianoche.mp3"
+   "seconds": 17.27,
+   "src": "/audio/escucha-3d/navidad-a0-medianoche.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-nacimiento": {
    "hash": "70b912ce4acdf19bc418",
-   "seconds": 24.91,
-   "src": "/audio/escucha-3d/navidad-a0-nacimiento.mp3"
+   "seconds": 15.0,
+   "src": "/audio/escucha-3d/navidad-a0-nacimiento.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-nino": {
    "hash": "c329c157b544ce7d7abb",
-   "seconds": 25.51,
-   "src": "/audio/escucha-3d/navidad-a0-nino.mp3"
+   "seconds": 13.43,
+   "src": "/audio/escucha-3d/navidad-a0-nino.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-novena": {
    "hash": "ff4f791347ca6ed125eb",
-   "seconds": 25.13,
-   "src": "/audio/escucha-3d/navidad-a0-novena.mp3"
+   "seconds": 14.08,
+   "src": "/audio/escucha-3d/navidad-a0-novena.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-pan": {
    "hash": "352d4b3911f09bf347e9",
-   "seconds": 27.91,
-   "src": "/audio/escucha-3d/navidad-a0-pan.mp3"
+   "seconds": 14.92,
+   "src": "/audio/escucha-3d/navidad-a0-pan.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-paquetes": {
    "hash": "d9150e6bf505b29dffee",
-   "seconds": 22.82,
-   "src": "/audio/escucha-3d/navidad-a0-paquetes.mp3"
+   "seconds": 13.91,
+   "src": "/audio/escucha-3d/navidad-a0-paquetes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-parranda": {
    "hash": "f287875ff70dc9bd4092",
-   "seconds": 23.8,
-   "src": "/audio/escucha-3d/navidad-a0-parranda.mp3"
+   "seconds": 15.03,
+   "src": "/audio/escucha-3d/navidad-a0-parranda.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-pelea": {
    "hash": "73bc7cd70a70a084d97f",
-   "seconds": 24.76,
-   "src": "/audio/escucha-3d/navidad-a0-pelea.mp3"
+   "seconds": 12.47,
+   "src": "/audio/escucha-3d/navidad-a0-pelea.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-posada": {
    "hash": "028ce20aa4e2d32ccf1a",
-   "seconds": 29.71,
-   "src": "/audio/escucha-3d/navidad-a0-posada.mp3"
+   "seconds": 15.0,
+   "src": "/audio/escucha-3d/navidad-a0-posada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-reyes": {
    "hash": "8bb30a14ed0ab448c270",
-   "seconds": 28.41,
-   "src": "/audio/escucha-3d/navidad-a0-reyes.mp3"
+   "seconds": 15.91,
+   "src": "/audio/escucha-3d/navidad-a0-reyes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-solo": {
    "hash": "7539eee815da0d9ea5d8",
-   "seconds": 23.28,
-   "src": "/audio/escucha-3d/navidad-a0-solo.mp3"
+   "seconds": 11.5,
+   "src": "/audio/escucha-3d/navidad-a0-solo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-turron": {
    "hash": "4117f2cc294f34e52c7b",
-   "seconds": 29.4,
-   "src": "/audio/escucha-3d/navidad-a0-turron.mp3"
+   "seconds": 15.65,
+   "src": "/audio/escucha-3d/navidad-a0-turron.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a0-villancico": {
    "hash": "98e8bf13055078401304",
-   "seconds": 22.84,
-   "src": "/audio/escucha-3d/navidad-a0-villancico.mp3"
+   "seconds": 13.38,
+   "src": "/audio/escucha-3d/navidad-a0-villancico.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-aguinaldo": {
    "hash": "855dca8a0ab1f65938cb",
-   "seconds": 41.59,
-   "src": "/audio/escucha-3d/navidad-a1-aguinaldo.mp3"
+   "seconds": 26.44,
+   "src": "/audio/escucha-3d/navidad-a1-aguinaldo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-chocolatada": {
    "hash": "c5114c890cc12c0b4405",
-   "seconds": 30.08,
-   "src": "/audio/escucha-3d/navidad-a1-chocolatada.mp3"
+   "seconds": 24.18,
+   "src": "/audio/escucha-3d/navidad-a1-chocolatada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-estrella": {
    "hash": "fe22d040275876f56f41",
-   "seconds": 39.5,
-   "src": "/audio/escucha-3d/navidad-a1-estrella.mp3"
+   "seconds": 26.39,
+   "src": "/audio/escucha-3d/navidad-a1-estrella.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-fuegos": {
    "hash": "6afced98a662210909bb",
-   "seconds": 37.44,
-   "src": "/audio/escucha-3d/navidad-a1-fuegos.mp3"
+   "seconds": 26.41,
+   "src": "/audio/escucha-3d/navidad-a1-fuegos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-hallacas": {
    "hash": "f4be46be4638a553b3e0",
-   "seconds": 41.01,
-   "src": "/audio/escucha-3d/navidad-a1-hallacas.mp3"
+   "seconds": 26.7,
+   "src": "/audio/escucha-3d/navidad-a1-hallacas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-medianoche": {
    "hash": "84110699c9d6f40a9499",
-   "seconds": 45.74,
-   "src": "/audio/escucha-3d/navidad-a1-medianoche.mp3"
+   "seconds": 27.46,
+   "src": "/audio/escucha-3d/navidad-a1-medianoche.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-nacimiento": {
    "hash": "8e39436c9e22c4987350",
-   "seconds": 34.52,
-   "src": "/audio/escucha-3d/navidad-a1-nacimiento.mp3"
+   "seconds": 28.83,
+   "src": "/audio/escucha-3d/navidad-a1-nacimiento.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-nino": {
    "hash": "3212ab4281692263c8d0",
-   "seconds": 33.55,
-   "src": "/audio/escucha-3d/navidad-a1-nino.mp3"
+   "seconds": 23.59,
+   "src": "/audio/escucha-3d/navidad-a1-nino.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-novena": {
    "hash": "d4e2f2cc76295355adfd",
-   "seconds": 35.34,
-   "src": "/audio/escucha-3d/navidad-a1-novena.mp3"
+   "seconds": 27.66,
+   "src": "/audio/escucha-3d/navidad-a1-novena.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-pan": {
    "hash": "ee2358a917c0a1f0965b",
-   "seconds": 38.71,
-   "src": "/audio/escucha-3d/navidad-a1-pan.mp3"
+   "seconds": 25.84,
+   "src": "/audio/escucha-3d/navidad-a1-pan.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-paquetes": {
    "hash": "2f04577fe8b5f17d2e70",
-   "seconds": 32.1,
-   "src": "/audio/escucha-3d/navidad-a1-paquetes.mp3"
+   "seconds": 23.35,
+   "src": "/audio/escucha-3d/navidad-a1-paquetes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-parranda": {
    "hash": "dd78da3bf49d86987158",
-   "seconds": 35.52,
-   "src": "/audio/escucha-3d/navidad-a1-parranda.mp3"
+   "seconds": 24.46,
+   "src": "/audio/escucha-3d/navidad-a1-parranda.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-pelea": {
    "hash": "3f793d1b7ac360ca8b02",
-   "seconds": 37.27,
-   "src": "/audio/escucha-3d/navidad-a1-pelea.mp3"
+   "seconds": 21.9,
+   "src": "/audio/escucha-3d/navidad-a1-pelea.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-posada": {
    "hash": "b0262c681e9f19904f30",
-   "seconds": 40.41,
-   "src": "/audio/escucha-3d/navidad-a1-posada.mp3"
+   "seconds": 24.72,
+   "src": "/audio/escucha-3d/navidad-a1-posada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-reyes": {
    "hash": "d270940c967fbb8af460",
-   "seconds": 38.54,
-   "src": "/audio/escucha-3d/navidad-a1-reyes.mp3"
+   "seconds": 28.35,
+   "src": "/audio/escucha-3d/navidad-a1-reyes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-solo": {
    "hash": "11de301ac784a79a3526",
-   "seconds": 31.45,
-   "src": "/audio/escucha-3d/navidad-a1-solo.mp3"
+   "seconds": 22.2,
+   "src": "/audio/escucha-3d/navidad-a1-solo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-turron": {
    "hash": "00dcdbf94f3d27b77fbb",
-   "seconds": 39.84,
-   "src": "/audio/escucha-3d/navidad-a1-turron.mp3"
+   "seconds": 27.36,
+   "src": "/audio/escucha-3d/navidad-a1-turron.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a1-villancico": {
    "hash": "38cabe9188853986c049",
-   "seconds": 36.6,
-   "src": "/audio/escucha-3d/navidad-a1-villancico.mp3"
+   "seconds": 24.01,
+   "src": "/audio/escucha-3d/navidad-a1-villancico.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-aguinaldo": {
    "hash": "e76199f35889b8180e45",
-   "seconds": 40.43,
-   "src": "/audio/escucha-3d/navidad-a2-aguinaldo.mp3"
+   "seconds": 31.86,
+   "src": "/audio/escucha-3d/navidad-a2-aguinaldo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-chocolatada": {
    "hash": "492c7a239e5f8066ff6f",
-   "seconds": 36.89,
-   "src": "/audio/escucha-3d/navidad-a2-chocolatada.mp3"
+   "seconds": 26.72,
+   "src": "/audio/escucha-3d/navidad-a2-chocolatada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-estrella": {
    "hash": "a049ae91203fc0462a54",
-   "seconds": 48.72,
-   "src": "/audio/escucha-3d/navidad-a2-estrella.mp3"
+   "seconds": 34.88,
+   "src": "/audio/escucha-3d/navidad-a2-estrella.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-fuegos": {
    "hash": "ab1f0b901b66fb2b7ddd",
-   "seconds": 42.0,
-   "src": "/audio/escucha-3d/navidad-a2-fuegos.mp3"
+   "seconds": 31.19,
+   "src": "/audio/escucha-3d/navidad-a2-fuegos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-hallacas": {
    "hash": "e69ebf4153cc11f660a2",
-   "seconds": 47.25,
-   "src": "/audio/escucha-3d/navidad-a2-hallacas.mp3"
+   "seconds": 34.18,
+   "src": "/audio/escucha-3d/navidad-a2-hallacas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-medianoche": {
    "hash": "6a28f1fc3d0b79ab4559",
-   "seconds": 45.96,
-   "src": "/audio/escucha-3d/navidad-a2-medianoche.mp3"
+   "seconds": 31.72,
+   "src": "/audio/escucha-3d/navidad-a2-medianoche.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-nacimiento": {
    "hash": "917dcb7966a1473e6f90",
-   "seconds": 44.28,
-   "src": "/audio/escucha-3d/navidad-a2-nacimiento.mp3"
+   "seconds": 33.26,
+   "src": "/audio/escucha-3d/navidad-a2-nacimiento.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-nino": {
    "hash": "370e84fbc1c9818997a6",
-   "seconds": 39.05,
-   "src": "/audio/escucha-3d/navidad-a2-nino.mp3"
+   "seconds": 27.3,
+   "src": "/audio/escucha-3d/navidad-a2-nino.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-novena": {
    "hash": "77a0184219fd5c14bff2",
-   "seconds": 41.1,
-   "src": "/audio/escucha-3d/navidad-a2-novena.mp3"
+   "seconds": 33.7,
+   "src": "/audio/escucha-3d/navidad-a2-novena.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-pan": {
    "hash": "76f9606b80020666b6ec",
-   "seconds": 44.81,
-   "src": "/audio/escucha-3d/navidad-a2-pan.mp3"
+   "seconds": 30.83,
+   "src": "/audio/escucha-3d/navidad-a2-pan.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-paquetes": {
    "hash": "5f1eacb8b909d7dc4287",
-   "seconds": 45.67,
-   "src": "/audio/escucha-3d/navidad-a2-paquetes.mp3"
+   "seconds": 30.7,
+   "src": "/audio/escucha-3d/navidad-a2-paquetes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-parranda": {
    "hash": "b5b92470c43092837930",
-   "seconds": 39.17,
-   "src": "/audio/escucha-3d/navidad-a2-parranda.mp3"
+   "seconds": 27.5,
+   "src": "/audio/escucha-3d/navidad-a2-parranda.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-pelea": {
    "hash": "db97c30888252bd90b18",
-   "seconds": 45.33,
-   "src": "/audio/escucha-3d/navidad-a2-pelea.mp3"
+   "seconds": 29.58,
+   "src": "/audio/escucha-3d/navidad-a2-pelea.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-posada": {
    "hash": "7a3f51015d14350afc8c",
-   "seconds": 42.88,
-   "src": "/audio/escucha-3d/navidad-a2-posada.mp3"
+   "seconds": 33.15,
+   "src": "/audio/escucha-3d/navidad-a2-posada.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-reyes": {
    "hash": "ac1d2064b714cc88c1eb",
-   "seconds": 37.32,
-   "src": "/audio/escucha-3d/navidad-a2-reyes.mp3"
+   "seconds": 28.97,
+   "src": "/audio/escucha-3d/navidad-a2-reyes.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-solo": {
    "hash": "76521e28ef81ef938e0c",
-   "seconds": 46.41,
-   "src": "/audio/escucha-3d/navidad-a2-solo.mp3"
+   "seconds": 30.49,
+   "src": "/audio/escucha-3d/navidad-a2-solo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-turron": {
    "hash": "d9b05a015f1a844bf180",
-   "seconds": 48.24,
-   "src": "/audio/escucha-3d/navidad-a2-turron.mp3"
+   "seconds": 32.24,
+   "src": "/audio/escucha-3d/navidad-a2-turron.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/a2-villancico": {
    "hash": "6a1b05a73b9b2f6225e4",
-   "seconds": 39.99,
-   "src": "/audio/escucha-3d/navidad-a2-villancico.mp3"
+   "seconds": 26.38,
+   "src": "/audio/escucha-3d/navidad-a2-villancico.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "navidad/b1-aguinaldo": {
    "hash": "26ab009c0c01de3bb47b",
@@ -5953,223 +6653,267 @@
   },
   "nochevieja/a0-abuela": {
    "hash": "b6afe2bd79a932104d33",
-   "seconds": 24.65,
-   "src": "/audio/escucha-3d/nochevieja-a0-abuela.mp3"
+   "seconds": 14.68,
+   "src": "/audio/escucha-3d/nochevieja-a0-abuela.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-amarillo": {
    "hash": "1675d6f49e76cfe29e00",
-   "seconds": 21.86,
-   "src": "/audio/escucha-3d/nochevieja-a0-amarillo.mp3"
+   "seconds": 12.13,
+   "src": "/audio/escucha-3d/nochevieja-a0-amarillo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-anioviejo": {
    "hash": "7f58f712f0803cb74bbe",
-   "seconds": 23.34,
-   "src": "/audio/escucha-3d/nochevieja-a0-anioviejo.mp3"
+   "seconds": 12.78,
+   "src": "/audio/escucha-3d/nochevieja-a0-anioviejo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-barrer": {
    "hash": "02314ea9ff115028c661",
-   "seconds": 23.2,
-   "src": "/audio/escucha-3d/nochevieja-a0-barrer.mp3"
+   "seconds": 12.42,
+   "src": "/audio/escucha-3d/nochevieja-a0-barrer.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-campanadas": {
    "hash": "14856d55e5081c9288a4",
-   "seconds": 28.8,
-   "src": "/audio/escucha-3d/nochevieja-a0-campanadas.mp3"
+   "seconds": 14.01,
+   "src": "/audio/escucha-3d/nochevieja-a0-campanadas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-cubo": {
    "hash": "bcbbeda1baac48b23c64",
-   "seconds": 26.18,
-   "src": "/audio/escucha-3d/nochevieja-a0-cubo.mp3"
+   "seconds": 13.33,
+   "src": "/audio/escucha-3d/nochevieja-a0-cubo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-deseos": {
    "hash": "2683947d1e8416ecde38",
-   "seconds": 19.92,
-   "src": "/audio/escucha-3d/nochevieja-a0-deseos.mp3"
+   "seconds": 11.84,
+   "src": "/audio/escucha-3d/nochevieja-a0-deseos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-dj": {
    "hash": "bcb6bc92ba2ef2c3e075",
-   "seconds": 19.84,
-   "src": "/audio/escucha-3d/nochevieja-a0-dj.mp3"
+   "seconds": 11.66,
+   "src": "/audio/escucha-3d/nochevieja-a0-dj.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-enfermera": {
    "hash": "0346d3aabffb607384db",
-   "seconds": 21.5,
-   "src": "/audio/escucha-3d/nochevieja-a0-enfermera.mp3"
+   "seconds": 12.31,
+   "src": "/audio/escucha-3d/nochevieja-a0-enfermera.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-ex": {
    "hash": "d6223a07bb08880fe368",
-   "seconds": 24.98,
-   "src": "/audio/escucha-3d/nochevieja-a0-ex.mp3"
+   "seconds": 12.65,
+   "src": "/audio/escucha-3d/nochevieja-a0-ex.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-husos": {
    "hash": "0e9db1981d9fcb3ab37b",
-   "seconds": 22.26,
-   "src": "/audio/escucha-3d/nochevieja-a0-husos.mp3"
+   "seconds": 13.31,
+   "src": "/audio/escucha-3d/nochevieja-a0-husos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-lentejas": {
    "hash": "c1ec82bbe41540d08a46",
-   "seconds": 21.57,
-   "src": "/audio/escucha-3d/nochevieja-a0-lentejas.mp3"
+   "seconds": 11.76,
+   "src": "/audio/escucha-3d/nochevieja-a0-lentejas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-maleta": {
    "hash": "5261234ab090acd033e2",
-   "seconds": 23.45,
-   "src": "/audio/escucha-3d/nochevieja-a0-maleta.mp3"
+   "seconds": 13.4,
+   "src": "/audio/escucha-3d/nochevieja-a0-maleta.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-perro": {
    "hash": "9395ca9112323df65aa5",
-   "seconds": 20.06,
-   "src": "/audio/escucha-3d/nochevieja-a0-perro.mp3"
+   "seconds": 11.32,
+   "src": "/audio/escucha-3d/nochevieja-a0-perro.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-propositos": {
    "hash": "18acb7326c7b3cfbe008",
-   "seconds": 23.22,
-   "src": "/audio/escucha-3d/nochevieja-a0-propositos.mp3"
+   "seconds": 13.62,
+   "src": "/audio/escucha-3d/nochevieja-a0-propositos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-reloj": {
    "hash": "6e7fb0da133f6cbea7f6",
-   "seconds": 22.41,
-   "src": "/audio/escucha-3d/nochevieja-a0-reloj.mp3"
+   "seconds": 12.44,
+   "src": "/audio/escucha-3d/nochevieja-a0-reloj.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-uvas": {
    "hash": "4dde7ca55fbdca5d59f2",
-   "seconds": 32.4,
-   "src": "/audio/escucha-3d/nochevieja-a0-uvas.mp3"
+   "seconds": 16.14,
+   "src": "/audio/escucha-3d/nochevieja-a0-uvas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a0-vecino": {
    "hash": "229043398c344af3036a",
-   "seconds": 27.86,
-   "src": "/audio/escucha-3d/nochevieja-a0-vecino.mp3"
+   "seconds": 13.83,
+   "src": "/audio/escucha-3d/nochevieja-a0-vecino.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-abuela": {
    "hash": "e9139b33896b25fedf4e",
-   "seconds": 35.81,
-   "src": "/audio/escucha-3d/nochevieja-a1-abuela.mp3"
+   "seconds": 23.09,
+   "src": "/audio/escucha-3d/nochevieja-a1-abuela.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-amarillo": {
    "hash": "347bdd5a1e246f241e24",
-   "seconds": 38.02,
-   "src": "/audio/escucha-3d/nochevieja-a1-amarillo.mp3"
+   "seconds": 21.92,
+   "src": "/audio/escucha-3d/nochevieja-a1-amarillo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-anioviejo": {
    "hash": "3f7b5594a2d40bb8aed7",
-   "seconds": 35.14,
-   "src": "/audio/escucha-3d/nochevieja-a1-anioviejo.mp3"
+   "seconds": 22.47,
+   "src": "/audio/escucha-3d/nochevieja-a1-anioviejo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-barrer": {
    "hash": "fe5995ca4347961f5630",
-   "seconds": 33.07,
-   "src": "/audio/escucha-3d/nochevieja-a1-barrer.mp3"
+   "seconds": 23.1,
+   "src": "/audio/escucha-3d/nochevieja-a1-barrer.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-campanadas": {
    "hash": "1091eccefe0adffa62d6",
-   "seconds": 32.64,
-   "src": "/audio/escucha-3d/nochevieja-a1-campanadas.mp3"
+   "seconds": 20.43,
+   "src": "/audio/escucha-3d/nochevieja-a1-campanadas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-cubo": {
    "hash": "5cbf8916b2adb22c2155",
-   "seconds": 32.42,
-   "src": "/audio/escucha-3d/nochevieja-a1-cubo.mp3"
+   "seconds": 20.64,
+   "src": "/audio/escucha-3d/nochevieja-a1-cubo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-deseos": {
    "hash": "7f2a3897d3243373a398",
-   "seconds": 33.89,
-   "src": "/audio/escucha-3d/nochevieja-a1-deseos.mp3"
+   "seconds": 21.71,
+   "src": "/audio/escucha-3d/nochevieja-a1-deseos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-dj": {
    "hash": "0462a77c28c441f99ba5",
-   "seconds": 35.06,
-   "src": "/audio/escucha-3d/nochevieja-a1-dj.mp3"
+   "seconds": 21.21,
+   "src": "/audio/escucha-3d/nochevieja-a1-dj.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-enfermera": {
    "hash": "29d6376ef0d41fa0f94f",
-   "seconds": 37.34,
-   "src": "/audio/escucha-3d/nochevieja-a1-enfermera.mp3"
+   "seconds": 23.82,
+   "src": "/audio/escucha-3d/nochevieja-a1-enfermera.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-ex": {
    "hash": "7a1a2dd72ff1644b8c45",
-   "seconds": 34.7,
-   "src": "/audio/escucha-3d/nochevieja-a1-ex.mp3"
+   "seconds": 19.88,
+   "src": "/audio/escucha-3d/nochevieja-a1-ex.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-husos": {
    "hash": "70c2d846f1b898217f3b",
-   "seconds": 32.48,
-   "src": "/audio/escucha-3d/nochevieja-a1-husos.mp3"
+   "seconds": 21.41,
+   "src": "/audio/escucha-3d/nochevieja-a1-husos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-lentejas": {
    "hash": "4bcdcf8f503e140d5731",
-   "seconds": 29.4,
-   "src": "/audio/escucha-3d/nochevieja-a1-lentejas.mp3"
+   "seconds": 19.41,
+   "src": "/audio/escucha-3d/nochevieja-a1-lentejas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-maleta": {
    "hash": "3bdd7444cd5a2031bf09",
-   "seconds": 35.54,
-   "src": "/audio/escucha-3d/nochevieja-a1-maleta.mp3"
+   "seconds": 22.52,
+   "src": "/audio/escucha-3d/nochevieja-a1-maleta.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-perro": {
    "hash": "da6bc788d139b19594cf",
-   "seconds": 35.26,
-   "src": "/audio/escucha-3d/nochevieja-a1-perro.mp3"
+   "seconds": 23.69,
+   "src": "/audio/escucha-3d/nochevieja-a1-perro.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-propositos": {
    "hash": "974b9fe5c64058ab7ec0",
-   "seconds": 34.13,
-   "src": "/audio/escucha-3d/nochevieja-a1-propositos.mp3"
+   "seconds": 22.73,
+   "src": "/audio/escucha-3d/nochevieja-a1-propositos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-reloj": {
    "hash": "7d7259ed6f8931b0c71e",
-   "seconds": 43.49,
-   "src": "/audio/escucha-3d/nochevieja-a1-reloj.mp3"
+   "seconds": 28.58,
+   "src": "/audio/escucha-3d/nochevieja-a1-reloj.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-uvas": {
    "hash": "0c16b9a4f1f629a88eb9",
-   "seconds": 36.94,
-   "src": "/audio/escucha-3d/nochevieja-a1-uvas.mp3"
+   "seconds": 25.42,
+   "src": "/audio/escucha-3d/nochevieja-a1-uvas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a1-vecino": {
    "hash": "70ca39527bd56cba7d47",
-   "seconds": 38.38,
-   "src": "/audio/escucha-3d/nochevieja-a1-vecino.mp3"
+   "seconds": 22.68,
+   "src": "/audio/escucha-3d/nochevieja-a1-vecino.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-abuela": {
    "hash": "fd91581d080122a5af15",
-   "seconds": 43.65,
-   "src": "/audio/escucha-3d/nochevieja-a2-abuela.mp3"
+   "seconds": 33.02,
+   "src": "/audio/escucha-3d/nochevieja-a2-abuela.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-amarillo": {
    "hash": "a6032d663a53ca39e7d5",
-   "seconds": 40.25,
-   "src": "/audio/escucha-3d/nochevieja-a2-amarillo.mp3"
+   "seconds": 29.24,
+   "src": "/audio/escucha-3d/nochevieja-a2-amarillo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-anioviejo": {
    "hash": "cb5c176573c54c6f705e",
-   "seconds": 45.67,
-   "src": "/audio/escucha-3d/nochevieja-a2-anioviejo.mp3"
+   "seconds": 31.93,
+   "src": "/audio/escucha-3d/nochevieja-a2-anioviejo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-barrer": {
    "hash": "a7797cb2324202c0ac06",
-   "seconds": 45.91,
-   "src": "/audio/escucha-3d/nochevieja-a2-barrer.mp3"
+   "seconds": 31.09,
+   "src": "/audio/escucha-3d/nochevieja-a2-barrer.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-campanadas": {
    "hash": "1cab21998efabc06a9d6",
-   "seconds": 39.53,
-   "src": "/audio/escucha-3d/nochevieja-a2-campanadas.mp3"
+   "seconds": 28.92,
+   "src": "/audio/escucha-3d/nochevieja-a2-campanadas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-cubo": {
    "hash": "8ad19f8e3d872565661b",
-   "seconds": 38.52,
-   "src": "/audio/escucha-3d/nochevieja-a2-cubo.mp3"
+   "seconds": 27.85,
+   "src": "/audio/escucha-3d/nochevieja-a2-cubo.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-deseos": {
    "hash": "ec2e2d500b47bebd8c0b",
-   "seconds": 34.25,
-   "src": "/audio/escucha-3d/nochevieja-a2-deseos.mp3"
+   "seconds": 26.07,
+   "src": "/audio/escucha-3d/nochevieja-a2-deseos.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-dj": {
    "hash": "5ab74767ca5b79d12204",
-   "seconds": 38.57,
-   "src": "/audio/escucha-3d/nochevieja-a2-dj.mp3"
+   "seconds": 30.09,
+   "src": "/audio/escucha-3d/nochevieja-a2-dj.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "nochevieja/a2-enfermera": {
    "hash": "4858e340b0210c11718c",
@@ -9763,123 +10507,147 @@
   },
   "usa/a0-california": {
    "hash": "3ce9d8360d26712207c9",
-   "seconds": 30.84,
-   "src": "/audio/escucha-3d-libre/usa-a0-california.mp3"
+   "seconds": 16.04,
+   "src": "/audio/escucha-3d-libre/usa-a0-california.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-colorado": {
    "hash": "2da37bda0e944fa6db54",
-   "seconds": 33.57,
-   "src": "/audio/escucha-3d-libre/usa-a0-colorado.mp3"
+   "seconds": 19.52,
+   "src": "/audio/escucha-3d-libre/usa-a0-colorado.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-florida": {
    "hash": "592a959eeae6a1a29bb0",
-   "seconds": 29.97,
-   "src": "/audio/escucha-3d-libre/usa-a0-florida.mp3"
+   "seconds": 16.15,
+   "src": "/audio/escucha-3d-libre/usa-a0-florida.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-hawai": {
    "hash": "ef65214f7207c532d733",
-   "seconds": 28.65,
-   "src": "/audio/escucha-3d-libre/usa-a0-hawai.mp3"
+   "seconds": 16.04,
+   "src": "/audio/escucha-3d-libre/usa-a0-hawai.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-nueva-york": {
    "hash": "4fca84684389cd80091e",
-   "seconds": 27.81,
-   "src": "/audio/escucha-3d-libre/usa-a0-nueva-york.mp3"
+   "seconds": 14.92,
+   "src": "/audio/escucha-3d-libre/usa-a0-nueva-york.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-texas": {
    "hash": "73b97e5d1fbad77eb1e6",
-   "seconds": 22.14,
-   "src": "/audio/escucha-3d-libre/usa-a0-texas.mp3"
+   "seconds": 13.05,
+   "src": "/audio/escucha-3d-libre/usa-a0-texas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-california": {
    "hash": "2796e57fed04facc1cf2",
-   "seconds": 37.75,
-   "src": "/audio/escucha-3d-libre/usa-a1-california.mp3"
+   "seconds": 22.31,
+   "src": "/audio/escucha-3d-libre/usa-a1-california.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-colorado": {
    "hash": "e64a4226932f2ffdc111",
-   "seconds": 31.46,
-   "src": "/audio/escucha-3d-libre/usa-a1-colorado.mp3"
+   "seconds": 20.8,
+   "src": "/audio/escucha-3d-libre/usa-a1-colorado.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-florida": {
    "hash": "b77810425577a5c8fed0",
-   "seconds": 40.75,
-   "src": "/audio/escucha-3d-libre/usa-a1-florida.mp3"
+   "seconds": 24.45,
+   "src": "/audio/escucha-3d-libre/usa-a1-florida.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-hawai": {
    "hash": "eff999a02f90948b1c7f",
-   "seconds": 38.54,
-   "src": "/audio/escucha-3d-libre/usa-a1-hawai.mp3"
+   "seconds": 23.31,
+   "src": "/audio/escucha-3d-libre/usa-a1-hawai.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-nueva-york": {
    "hash": "1dfef462de3021fa2f94",
-   "seconds": 28.83,
-   "src": "/audio/escucha-3d-libre/usa-a1-nueva-york.mp3"
+   "seconds": 18.49,
+   "src": "/audio/escucha-3d-libre/usa-a1-nueva-york.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-texas": {
    "hash": "0006c4e3e137b577f443",
-   "seconds": 25.4,
-   "src": "/audio/escucha-3d-libre/usa-a1-texas.mp3"
+   "seconds": 19.9,
+   "src": "/audio/escucha-3d-libre/usa-a1-texas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-california": {
    "hash": "5ff75a7bce6f7baaf727",
-   "seconds": 38.98,
-   "src": "/audio/escucha-3d-libre/usa-a2-california.mp3"
+   "seconds": 30.17,
+   "src": "/audio/escucha-3d-libre/usa-a2-california.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-colorado": {
    "hash": "c3526ed241e3481eb8e8",
-   "seconds": 44.28,
-   "src": "/audio/escucha-3d-libre/usa-a2-colorado.mp3"
+   "seconds": 34.43,
+   "src": "/audio/escucha-3d-libre/usa-a2-colorado.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-florida": {
    "hash": "5a5d9415c8c6ff885bb1",
-   "seconds": 41.5,
-   "src": "/audio/escucha-3d-libre/usa-a2-florida.mp3"
+   "seconds": 30.53,
+   "src": "/audio/escucha-3d-libre/usa-a2-florida.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-hawai": {
    "hash": "b0b366d9e2e1c1085c11",
-   "seconds": 37.1,
-   "src": "/audio/escucha-3d-libre/usa-a2-hawai.mp3"
+   "seconds": 30.57,
+   "src": "/audio/escucha-3d-libre/usa-a2-hawai.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-nueva-york": {
    "hash": "60a98dd599e1d778c01a",
-   "seconds": 39.93,
-   "src": "/audio/escucha-3d-libre/usa-a2-nueva-york.mp3"
+   "seconds": 31.72,
+   "src": "/audio/escucha-3d-libre/usa-a2-nueva-york.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-texas": {
    "hash": "bbeaabeef8724e83cdd6",
-   "seconds": 40.23,
-   "src": "/audio/escucha-3d-libre/usa-a2-texas.mp3"
+   "seconds": 29.67,
+   "src": "/audio/escucha-3d-libre/usa-a2-texas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-california": {
    "hash": "38cc9f17bd0311e7089e",
-   "seconds": 40.31,
-   "src": "/audio/escucha-3d-libre/usa-b1-california.mp3"
+   "seconds": 39.46,
+   "src": "/audio/escucha-3d-libre/usa-b1-california.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-colorado": {
    "hash": "11bf52ab97b60b8147a7",
-   "seconds": 49.74,
-   "src": "/audio/escucha-3d-libre/usa-b1-colorado.mp3"
+   "seconds": 40.35,
+   "src": "/audio/escucha-3d-libre/usa-b1-colorado.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-florida": {
    "hash": "ae92a5583144621cad30",
-   "seconds": 53.87,
-   "src": "/audio/escucha-3d-libre/usa-b1-florida.mp3"
+   "seconds": 43.9,
+   "src": "/audio/escucha-3d-libre/usa-b1-florida.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-hawai": {
    "hash": "cbeabab549fb996bbe2c",
-   "seconds": 54.39,
-   "src": "/audio/escucha-3d-libre/usa-b1-hawai.mp3"
+   "seconds": 45.81,
+   "src": "/audio/escucha-3d-libre/usa-b1-hawai.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-nueva-york": {
    "hash": "5046d841b11752b7ae20",
-   "seconds": 50.47,
-   "src": "/audio/escucha-3d-libre/usa-b1-nueva-york.mp3"
+   "seconds": 37.07,
+   "src": "/audio/escucha-3d-libre/usa-b1-nueva-york.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-texas": {
    "hash": "305e1a43ebf0229edf0d",
-   "seconds": 53.18,
-   "src": "/audio/escucha-3d-libre/usa-b1-texas.mp3"
+   "seconds": 38.67,
+   "src": "/audio/escucha-3d-libre/usa-b1-texas.mp3",
+   "voice": "Ale (ElevenLabs)"
   },
   "vendimia/a0-abuela": {
    "hash": "5e6b49bdfb7919cbb073",

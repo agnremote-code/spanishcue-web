@@ -102,10 +102,6 @@ export const lesson: LiveLesson = {
             ['[[Tú|orange]] vas a la tienda.', 'Diego va [[contigo|violet]].', 'You go to the shop / Diego goes with you.'],
             ['Es [[tu regalo|orange]].', 'El regalo es [[para ti|blue]].', 'It’s your present / The present is for you.'],
           ], note: 'Yo y tú van **antes del verbo** (sujeto). Mí, ti, conmigo y contigo van **después de una preposición**.' },
-          { kind: 'decide', title: 'Antes de escribir, piensa · Before you write', steps: [
-            { q: '¿Hay una preposición justo antes (para, sin, de, a, con…)? (Is there a preposition just before?)', yes: 'next', no: 'Es el sujeto: **yo, tú**. O un posesivo con nombre: **mi, tu** + nombre.' },
-            { q: '¿La preposición es «con» y la persona es yo o tú? (Is it “con” + me / you?)', yes: 'Una palabra: **conmigo, contigo**.', no: 'Usa **mí, ti**, o él, ella, nosotros… igual que el sujeto.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Es ___ mesa. (my)', options: ['yo', 'mí', 'mi'], answer: 2, why: 'Hay un nombre después (mesa): posesivo **mi**, sin tilde.', en: 'It’s my desk.' },
             { prompt: 'La invitación es para ___. (me)', options: ['me', 'mi', 'mí'], answer: 2, why: 'Después de «para», sin nombre: **mí**, con tilde.', en: 'The invitation is for me.' },
@@ -237,7 +233,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['conmigo', '¿Vienes', 'a la tienda?'], accept: ['¿Vienes conmigo a la tienda?'], en: 'Are you coming to the shop with me?' },
             { tiles: ['para ella', 'un libro', 'Compramos'], accept: ['Compramos un libro para ella', 'Para ella compramos un libro'], en: 'We’re buying a book for her.' },
             { tiles: ['no hay', 'Sin ti', 'fiesta'], accept: ['Sin ti no hay fiesta', 'No hay fiesta sin ti'], en: 'Without you there’s no party.' },
           ] },

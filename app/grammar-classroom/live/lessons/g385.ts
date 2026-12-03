@@ -86,11 +86,6 @@ export const lesson: LiveLesson = {
             ['¿Qué hacías antes? (old habit)', 'solía + infinitivo o imperfecto · antes, siempre', 'Antes [[solía ir|blue]] en bici.'],
             ['¿Qué has hecho hoy? (today, up to now)', 'perfecto · hoy, esta semana, ya, todavía no', 'Hoy ya [[he hablado|teal]] con la clienta.'],
           ], note: 'Elisa vive en España: para hoy usa el perfecto («hoy he hablado»). En gran parte de América es muy frecuente «hoy hablé»: las dos formas son correctas (clase 051). Con **ayer**, la norma general es el indefinido: «ayer hablé».' },
-          { kind: 'decide', title: '¿Qué pasado uso? · Which past tense?', steps: [
-            { q: '¿Hablas de hoy o de esta semana, o usas ya / todavía no?', yes: '**Perfecto** (frecuente en España): «Hoy he hablado con ella». En gran parte de América también: «Hoy hablé con ella».', no: 'next' },
-            { q: '¿Es un hecho de ayer, del lunes, de hace dos semanas, o un período con límites (veinte minutos)?', yes: '**Indefinido**: «Ayer tomé el autobús», «Estuvo parado veinte minutos».', no: 'next' },
-            { q: '¿Describes la escena, la causa o una costumbre de antes?', yes: '**Imperfecto** o **solía + infinitivo**: «Llovía», «Antes solía ir en bici».', no: 'Haz la pregunta: ¿qué pasó?, ¿cómo era?, ¿qué has hecho hoy?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Hoy Elisa ya ___ con la clienta por teléfono.', options: ['solía hablar', 'hablaba', 'ha hablado'], answer: 2, why: '«Hoy» y «ya»: un balance de hoy. Perfecto (en gran parte de América también «ya habló»).', en: 'Today Elisa has already spoken to the client on the phone.' },
             { prompt: 'Antes Elisa ___ venir al estudio en bici.', options: ['ha solido', 'solía', 'suele'], answer: 1, why: 'Una costumbre de otra época, con «antes»: solía + infinitivo.', en: 'Elisa used to come to the studio by bike.' },

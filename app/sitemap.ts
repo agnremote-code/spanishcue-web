@@ -9,9 +9,10 @@ import { grammarLevels } from './growth/grammar';
 import { grammarTopicPages } from './growth/grammar-topics';
 import { guideModifiedDate } from "./guides/guide-format";
 import { lessons } from "./lesson-catalog";
+import { PACK_LEVELS, PACKS_PATH, packPath as levelPackPath } from "./lesson-packs";
 import { MATERIAL_ELE_PATH, elePages } from "./material-ele/data";
 import { temaGroups, temaLevelPages, temaPages } from "./material-ele/temas";
-import { ACTIVIDADES_PATH, bancoPaths } from "./material-ele/actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, bancoPaths } from "./material-ele/actividades";
 import { INDICE_PATH, lastModifiedByPath } from "./material-ele/indice";
 import { elePreviewLesson } from "./material-ele/media";
 import { guiaPages } from "./material-ele/guias";
@@ -71,6 +72,8 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/guides", priority: 0.8, changeFrequency: "weekly" },
   { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
   { path: "/pase", priority: 0.7, changeFrequency: "monthly" },
+  { path: PACKS_PATH, priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-03" },
+  ...PACK_LEVELS.map(level => ({ path: levelPackPath(level), priority: 0.6, changeFrequency: "monthly" as Frequency, lastModified: "2026-12-03" })),
   { path: "/spanish-grammar-lessons", priority: 0.9, changeFrequency: "weekly" },
   ...grammarLevels.map(level => ({path: level.path, priority: 0.8, changeFrequency: "monthly" as Frequency})),
   ...grammarTopicPages.filter(topic => topic.path.startsWith("/spanish-grammar-lessons/")).map(topic => ({path: topic.path, priority: 0.7, changeFrequency: "monthly" as Frequency})),
@@ -113,6 +116,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   ...temaPages.map((page) => ({ path: page.path, priority: 0.75, changeFrequency: "monthly" as Frequency })),
   ...temaLevelPages.map((page) => ({ path: page.path, priority: 0.7, changeFrequency: "monthly" as Frequency })),
   { path: ACTIVIDADES_PATH, priority: 0.85, changeFrequency: "weekly" },
+  { path: CORTAS_PATH, priority: 0.85, changeFrequency: "monthly" },
   ...bancoPaths.map((path) => ({ path, priority: 0.7, changeFrequency: "monthly" as Frequency })),
   { path: FICHAS_GRATIS_PATH, priority: 0.9, changeFrequency: "weekly" },
   ...fichasGratis.map((page) => ({ path: page.freePath, priority: 0.8, changeFrequency: "monthly" as Frequency })),

@@ -134,12 +134,6 @@ export const lesson: LiveLesson = {
             { wrong: 'La obra fue cara, sin embargo se terminó a tiempo.', right: 'La obra fue cara; sin embargo, se terminó a tiempo.', why: 'Dos oraciones completas: punto y coma (o punto) delante del conector y coma detrás.' },
             { wrong: 'En conclusión, como he dicho antes, la semana de cuatro días es la mejor opción.', right: 'En definitiva, merece la pena probar este modelo antes de decidir.', why: 'La conclusión no copia la tesis ni la exagera: la reformula y propone.' },
           ] },
-          { kind: 'decide', title: 'Cuatro pasadas de revisión · Four revision passes', steps: [
-            { q: '¿Se entiende tu tesis en las dos primeras frases?', yes: 'Pasa a los párrafos.', no: 'Escríbela arriba, en una sola frase con un verbo de propuesta o de opinión.' },
-            { q: '¿Cada párrafo tiene una sola idea, anunciada en su primera frase?', yes: 'Pasa a la cohesión.', no: 'Divide, reordena o elimina lo que no sostiene la tesis.' },
-            { q: '¿Repites un mismo nombre o un mismo conector más de dos veces?', yes: 'Cámbialo por un encapsulador, un pronombre o nada; deja solo los conectores que marcan una relación exacta.', no: 'Pasa al matiz.' },
-            { q: '¿Hay afirmaciones que nadie podría comprobar, o palabras de otro registro?', yes: 'Atenúalas o atribúyelas a su fuente; sustituye lo coloquial.', no: 'Revisa la puntuación de los conectores: el texto está listo.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'En la primera pasada solo miras una cosa. ¿Cuál?', options: ['Si la tesis se entiende pronto.', 'Si las comas están bien.', 'Si hay sinónimos suficientes.'], answer: 0, why: 'Se revisa de lo grande a lo pequeño: primero el plan, al final la puntuación.', en: 'Revise from big to small: plan first, punctuation last.' },
           ] },

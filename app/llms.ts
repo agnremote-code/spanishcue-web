@@ -119,7 +119,7 @@ export function llmsTxt(): string {
     "",
     "## Uso",
     "",
-    "Los asistentes de búsqueda con IA pueden leer, citar y enlazar estas páginas abiertas para responder a una persona. El contenido no está disponible para entrenar modelos (ver /robots.txt).",
+    "El contenido abierto se puede leer, citar y usar como contexto en respuestas de IA, con enlace a la página. Solo se excluye el entrenamiento de modelos (ver /robots.txt).",
     "",
   ];
   return lines.join("\n");

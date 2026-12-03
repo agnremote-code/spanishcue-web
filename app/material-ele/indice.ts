@@ -1,6 +1,7 @@
 import { isPrunedPath } from "../seo-prune";
+import { pageRewrites } from "./seo-rewrites";
 import { MATERIAL_ELE_PATH, eleLevels, eleTopics } from "./data";
-import { ACTIVIDADES_PATH, actividadPages, ejercicioPages, preguntasPages } from "./actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, actividadPages, cortasDescription, cortasPublished, cortasTitle, ejercicioPages, preguntasPages } from "./actividades";
 import { temaGroups, temaLevelPages, temaPages } from "./temas";
 import { lessons } from "../lesson-catalog";
 import { guiaPages } from "./guias";
@@ -26,7 +27,9 @@ export function modifiedDate(publishedDay: string, lessonIds: readonly number[] 
 /** Day every resource page got its short answer under the H1 and its «Listo para clase» block (citabilidad phase 2): a real content change. */
 export const EXTRACTABLE_DAY = "2026-12-02";
 const latest = (a: string, b: string) => (a > b ? a : b);
-const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = [], extractable = true): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: extractable ? latest(modifiedDate(publishedDay, lessonIds), EXTRACTABLE_DAY) : modifiedDate(publishedDay, lessonIds) });
+/** A hand-written rewrite that sets its own day (seo-rewrites `modified`) is a real content change too. */
+const rewriteDay = (path: string) => pageRewrites.get(path)?.modified ?? "";
+const row = (path: string, title: string, description: string, section: string, publishedDay: string, lessonIds: readonly number[] = [], extractable = true): IndiceEntry => ({ path, title, description, section, published: publishedDay, modified: latest(extractable ? latest(modifiedDate(publishedDay, lessonIds), EXTRACTABLE_DAY) : modifiedDate(publishedDay, lessonIds), rewriteDay(path)) });
 const temaPublished = (group: string) => (group === "formatos" ? published.formatos : published.temas);
 const levelPublished = (group: string) => (group === "gramatica" ? published.niveles : group === "formatos" ? published.formatos : published.otherLevels);
 
@@ -34,6 +37,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
   { id: "portadas", title: "Portadas", entries: [
     row(MATERIAL_ELE_PATH, "Material ELE: clases listas para profesores de español | SpanishCue", "La portada de Material ELE: niveles, guías, temas y banco de actividades.", "Portadas", published.hub, lessons.map((lesson) => lesson.id), false),
     row(ACTIVIDADES_PATH, "Banco de actividades ELE: fichas, ejercicios y preguntas | SpanishCue", "Todas las fichas, ejercicios con soluciones y preguntas de conversación, cada una en su página.", "Portadas", published.banco, [], false),
+    row(CORTAS_PATH, cortasTitle, cortasDescription, "Portadas", cortasPublished, [], false),
   ] },
   { id: "niveles", title: "Material ELE por nivel", entries: eleLevels.map((page) => row(page.path, page.title, page.description, "Por nivel", published.levels, page.lessonIds)) },
   { id: "guias-largas", title: "Guías completas para profesores", entries: guiaPages.map((page) => row(page.path, page.title, page.description, "Guías completas", page.published, page.lessonIds)) },

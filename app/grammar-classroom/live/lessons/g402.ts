@@ -89,10 +89,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SI + INDICATIVO · posible', sentence: '[[Si vuelvo antes|blue]], te [[avisaré|orange]].', idea: 'No es seguro: tal vez vuelve antes, tal vez no.', en: 'If I come back earlier, I’ll tell you. (maybe)' },
             { tone: 'orange', label: 'CUANDO + SUBJUNTIVO · seguro', sentence: 'Cuando vuelva, te [[traeré|orange]] un regalo de Lima.', idea: 'Es seguro que vuelve; solo habla del momento (clase 098).', en: 'When I come back, I’ll bring you a present from Lima. (it will happen)' },
           ] },
-          { kind: 'decide', title: 'Piensa en tu frase · Think about your sentence', steps: [
-            { q: '¿Es seguro que va a pasar y solo dices el momento?', yes: 'Usa **cuando + subjuntivo**: «Cuando vuelva, te traeré un regalo».', no: 'next' },
-            { q: '¿Puede pasar o no?', yes: 'Usa **si + presente de indicativo**: «[[Si vuelvo antes|blue]], te aviso». Nunca «si vuelva».', no: 'Quizá no es una condición: mira el paso siguiente («no sé si…»).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía no sabe si va a terminar pronto: «___ termino pronto, iré a ver el mar».', options: ['Sino', 'Cuando', 'Si'], answer: 2, why: 'Es posible, no seguro: «si» + presente de indicativo.', en: 'Lucía doesn’t know if she’ll finish early: “If I finish early, I’ll go and see the sea.”' },
             { prompt: 'Si ___ antes del lunes, te escribo.', options: ['vuelva', 'volveré', 'vuelvo'], answer: 2, why: 'Con «si» de condición: presente de indicativo. «Vuelva» va con «cuando».', en: 'If I come back before Monday, I’ll write to you.' },
@@ -238,8 +234,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Si', 'oye', 'el', 'timbre,', 'Canela', 'se', 'esconde'], accept: ['Si oye el timbre, Canela se esconde', 'Si Canela oye el timbre, se esconde'], en: 'If she hears the doorbell, Canela hides.' },
-            { tiles: ['Llámame', 'si', 'Canela', 'no', 'come'], accept: ['Llámame si Canela no come'], en: 'Call me if Canela doesn’t eat.' },
             { tiles: ['Si', 'riegas', 'mucho', 'los', 'cactus,', 'se', 'van', 'a', 'pudrir'], accept: ['Si riegas mucho los cactus, se van a pudrir'], en: 'If you water the cacti a lot, they’re going to rot.' },
             { tiles: ['No', 'sé', 'si', 'podré', 'llamarte', 'mañana'], accept: ['No sé si podré llamarte mañana', 'Mañana no sé si podré llamarte'], en: 'I don’t know whether I’ll be able to call you tomorrow.' },
           ] },

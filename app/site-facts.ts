@@ -14,8 +14,8 @@
  */
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
- * (rutas de clase reales: 369). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 364;
+ * (rutas de clase reales: 372). Es la cifra elegida por Ale el 2026-12-01. */
+export const SITE_CLASS_COUNT: number = 367;
 
 /** Mensual de lanzamiento (test de un mes, desde el 2026-12-01). */
 export const MONTHLY_CENTS: number = 1290;
@@ -35,6 +35,10 @@ export const PREVIOUS_ANNUAL_CENTS: number = 15000;
 /** Pase de un día: un pago, 24 horas, sin renovación. */
 export const DAY_PASS_CENTS: number = 100;
 export const DAY_PASS_HOURS: number = 24;
+
+/** «Pack de gramática por nivel» (Ale 2026-12-03, «hacé packs, precios elegilo vos»): every PRO grammar
+ * class of one CEFR level, one payment, permanent. Sits between the single class (US$4,90) and the year. */
+export const LEVEL_PACK_CENTS: number = 2490;
 
 /** Plan Centro: anual, hasta 5 docentes, licencia para 300 alumnos. */
 export const CENTRO_ANNUAL_CENTS: number = 24900;

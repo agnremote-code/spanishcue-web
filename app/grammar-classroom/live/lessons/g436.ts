@@ -97,11 +97,6 @@ export const lesson: LiveLesson = {
               { es: '¿Por qué esa cara? ¡[[Ni que hubieras visto|orange]] un fantasma!', en: 'Why that face? Anyone would think you’d seen a ghost!' },
             ] },
           { kind: 'tip', icon: '🔎', title: 'Para reconocer · To recognise', text: '**Igual que si** y **lo mismo que si** funcionan como «como si»: «Nos trató **igual que si** fuéramos desconocidos». **Como si nada** es una expresión fija: «Llegó tarde y se sentó **como si nada**». **Hacer como si** significa fingir: «Hice **como si** no lo hubiera visto».', en: '“Igual que si” and “lo mismo que si” work like “como si” (just as if). “Como si nada” is a set phrase: as if nothing had happened. “Hacer como si” means to pretend: “I pretended I hadn’t seen him”.' },
-          { kind: 'decide', title: '¿Como, como si o ni que?', steps: [
-            { q: '¿Hablas de una manera real y conocida (como lo ensayamos, como te dije)?', yes: '**Como + indicativo**: «Hazlo como te dije».', no: 'next' },
-            { q: '¿Es una exclamación suelta para protestar por una exageración?', yes: '**¡Ni que + subjuntivo!** (coloquial): «¡Ni que fueras mi jefe!».', no: 'next' },
-            { q: '¿Lo imaginado habría ocurrido antes que la acción principal?', yes: '**Como si + pluscuamperfecto**: «como si hubiera visto un fantasma».', no: '**Como si + imperfecto**: «como si fuera el jefe».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía, coloca las sillas ___ las colocó Rosa en el último ensayo.', options: ['como si', 'ni que', 'como'], answer: 2, why: 'Rosa ya las colocó: es una manera real y conocida → como + indicativo.', en: 'Lucía, set the chairs the way Rosa set them at the last rehearsal.' },
             { prompt: 'Marcos se queja porque su camerino es pequeño. Lucía: «¡Ni que ___ una estrella de cine!».', options: ['fueras', 'eres', 'seas'], answer: 0, why: '«¡Ni que…!» pide imperfecto (o pluscuamperfecto) de subjuntivo: fueras.', en: 'It’s not as if you were a film star!' },

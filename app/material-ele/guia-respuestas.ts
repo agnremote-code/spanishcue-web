@@ -190,4 +190,31 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Busca en español: en inglés los resultados se inclinan hacia material escolar de Estados Unidos.",
     ],
   },
+  "actividades-de-navidad-para-clase-de-espanol": {
+    answer:
+      "Para la última semana antes de Navidad funcionan mejor las actividades que repasan lo del trimestre con un tema que apetece: la mesa de Nochebuena con gustar en A1, regalos con pronombres en A2, deseos con subjuntivo en B1 y un debate sobre Papá Noel o los Reyes en B2.",
+    steps: [
+      "Elige tres actividades de tu nivel: una corta de entrada, una larga y una de cierre.",
+      "Imprime la guía o comparte en pantalla la ficha de cada actividad.",
+      "Dedica los tres últimos minutos a los tres errores más repetidos.",
+    ],
+  },
+  "actividades-de-reyes-magos-en-clase-de-espanol": {
+    answer:
+      "El Día de Reyes, el 6 de enero, sirve para la primera clase del año: la carta a los Reyes practica deseos (quiero y me gustaría en A2, quiero que + subjuntivo en B1), el roscón y la cabalgata dan para describir, y las costumbres de España, México y Puerto Rico para comparar.",
+    steps: [
+      "Empieza con «¿Qué te trajeron los Reyes?» para recuperar el ritmo.",
+      "Haz escribir la carta en el nivel del grupo y léanla en voz alta.",
+      "Cierra comparando las costumbres de tres países con la del alumno.",
+    ],
+  },
+  "propositos-de-ano-nuevo-actividades-ele": {
+    answer:
+      "Los propósitos de año nuevo son el tema ideal para practicar el futuro en enero: ir a + infinitivo en A2, futuro y condicionales reales en B1, ojalá + subjuntivo para lo que no depende del alumno, e hipótesis sobre por qué fallan los propósitos en B2 y C1.",
+    steps: [
+      "Haz primero el balance del año en pasado.",
+      "Pide tres propósitos, cada uno con su condición.",
+      "Guarda lo que escriban para recuperarlo en marzo con el pretérito perfecto.",
+    ],
+  },
 };

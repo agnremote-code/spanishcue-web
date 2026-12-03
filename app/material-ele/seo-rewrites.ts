@@ -30,6 +30,10 @@ export type PageRewrite = {
   sections: RewriteSection[];
   /** Shown before the page's generated questions, and in its FAQPage schema. */
   faq?: { question: string; answer: string }[];
+  /** The printable the page is built around: first button of the hero and a LearningResource in the schema. */
+  artifact?: { href: string; label: string; resourceType: string; free: boolean };
+  /** Day the rewrite went live (YYYY-MM-DD): the page's visible and sitemap modified date. */
+  modified?: string;
 };
 
 const syntheticVoices = {
@@ -1016,6 +1020,121 @@ const rewrites: Record<string, PageRewrite> = {
     faq: [
       { question: "¿En qué orden conviene enseñar los usos del subjuntivo?", answer: "Primero el deseo con otro sujeto («quiero que vengas»), porque el alumno ve claro el cambio de sujeto. Después la valoración («es importante que») y la reacción («me alegro de que»), luego «cuando» con futuro y, al final, la duda y la opinión negada, que son las que más se confunden con el indicativo." },
       { question: "¿Con «quizá» y «tal vez» va siempre subjuntivo?", answer: "No. Admiten los dos modos: «quizá llegan tarde» presenta la posibilidad como más probable que «quizá lleguen tarde». Por eso en el ejercicio esa frase acepta las dos respuestas." },
+    ],
+  },
+  "/material-ele/gramatica/presente-de-subjuntivo/b1": {
+    lote: "L3",
+    modified: "2026-12-03",
+    title: "Subjuntivo B1: ficha con soluciones y actividades ELE",
+    description: "Ficha de presente de subjuntivo para B1 con soluciones: deseos, recomendaciones y reacciones, secuencia de 45 minutos en 4 pasos y 10 frases para clase.",
+    h1: "Subjuntivo B1: ficha imprimible con soluciones y {n} clases",
+    intro: "Ficha de presente de subjuntivo para B1 en PDF, con soluciones: deseos, recomendaciones y reacciones con otro sujeto, una secuencia de 45 minutos en 4 pasos y {n} clases para proyectar.",
+    artifact: { href: "/material-ele/ficha/deseos-querer-que-esperar-que-ojala", label: "Ficha B1 en PDF con soluciones", resourceType: "Worksheet", free: true },
+    sections: [
+      {
+        id: "ficha-subjuntivo-b1",
+        title: "La ficha: qué trae y para qué clase sirve",
+        intro: "Una ficha gratis, sin registro, para imprimir o proyectar. Sale de una clase real del nivel, así que la teoría, los ejemplos y las soluciones hablan el mismo idioma que la clase.",
+        blocks: [
+          { type: "table", caption: "Datos de la ficha de subjuntivo B1", head: ["Dato", "Detalle"], rows: [
+            ["Ficha", "[Deseos: querer que, esperar que, ojalá](/material-ele/ficha/deseos-querer-que-esperar-que-ojala), en PDF A4 con soluciones al final."],
+            ["Nivel", "B1 del MCER. El alumno ya maneja el presente de indicativo con irregulares y el imperativo afirmativo."],
+            ["Objetivo", "Expresar deseos, recomendaciones y reacciones sobre otra persona: «quiero que vengas», «te recomiendo que pidas», «me alegra que estés aquí»."],
+            ["Duración", "45 minutos con la secuencia de abajo; 20 minutos si solo usas el ejercicio y la corrección."],
+            ["Formato", "Clase particular online o grupo presencial. Las variantes para cada caso están más abajo."],
+          ] },
+          { type: "p", text: "Si el grupo necesita más práctica de formas, el [ejercicio de subjuntivo con soluciones](/material-ele/ejercicio/subjuntivo) tiene 22 frases que se corrigen solas. Para la clase completa en pantalla, abre [Presente de subjuntivo: expresar deseos y recomendaciones](/sistema-verbal/presente-de-subjuntivo)." },
+        ],
+      },
+      {
+        id: "secuencia-4-pasos",
+        title: "Secuencia de 45 minutos en 4 pasos",
+        intro: "El orden importa: primero la necesidad, después la forma. Si la tabla de terminaciones llega antes que la situación, el alumno la memoriza y no la usa.",
+        blocks: [
+          { type: "ol", items: [
+            "**Situación (5 minutos).** Plantea un problema cotidiano: «Tu compañero de piso nunca friega los platos». Pide tres frases que empiecen por «quiero que…». Apunta en la pizarra lo que digan, con errores incluidos, y subraya los dos sujetos de cada frase: yo quiero, él friega.",
+            "**Forma (10 minutos).** Con la teoría de la ficha: se parte del «yo» del presente (friego, tengo, pido) y se cambia la vocal (friegue, tenga, pida). Marca aparte los seis que no siguen la regla: sea, esté, vaya, haya, sepa, dé.",
+            "**Práctica controlada (15 minutos).** Las 10 frases de la tabla siguiente, en parejas o en voz alta en la clase particular. La corrección se hace con la columna «Por qué», no solo con la respuesta.",
+            "**Producción (15 minutos).** Cada alumno escribe una nota para un compañero de piso nuevo: tres deseos, dos recomendaciones y una reacción («me alegra que…»). Después, en parejas, negocian las normas de la casa. Los dos últimos minutos son para los tres errores más repetidos, sin nombres.",
+          ] },
+        ],
+      },
+      {
+        id: "frases-b1",
+        title: "10 frases de subjuntivo B1 para clase, con soluciones",
+        intro: "Escritas para esta página. Dos de ellas piden indicativo o infinitivo a propósito: el alumno de B1 tiene que decidir, no rellenar con subjuntivo todo lo que lleve «que».",
+        blocks: [
+          { type: "table", caption: "Diez frases de presente de subjuntivo B1 con solución y explicación", head: ["Frase", "Solución", "Por qué"], rows: [
+            ["1. Mi jefa quiere que (yo, terminar) ___ el informe hoy.", "termine", "Deseo y dos sujetos distintos: subjuntivo."],
+            ["2. Quiero (salir) ___ temprano el viernes.", "salir", "El mismo sujeto quiere y sale: infinitivo, sin «que»."],
+            ["3. Es normal que los primeros días (tú, estar) ___ cansado.", "estés", "Valoración de una situación: subjuntivo."],
+            ["4. Me alegra que mis padres (venir) ___ a la boda.", "vengan", "Reacción ante lo que hace otra persona: subjuntivo."],
+            ["5. Te recomiendo que (pedir) ___ la sopa del día.", "pidas", "Recomendación. Pedir cambia la e por i en todas las personas."],
+            ["6. Ojalá (haber) ___ entradas para el concierto.", "haya", "«Ojalá» siempre va con subjuntivo. Haber es uno de los seis especiales."],
+            ["7. Te dejo las llaves para que (poder) ___ entrar.", "puedas", "Finalidad con otro sujeto: «para que» + subjuntivo."],
+            ["8. Sé que el examen (ser) ___ difícil, pero vamos a aprobar.", "es", "«Saber que» afirma un hecho: indicativo."],
+            ["9. ¿Prefieres que (nosotros, ir) ___ en tren o en coche?", "vayamos", "Preferencia sobre otro sujeto. Ir es irregular: vaya, vayamos."],
+            ["10. Es verdad que el piso (tener) ___ mucha luz.", "tiene", "«Es verdad que» constata: indicativo, aunque empiece como una valoración."],
+          ] },
+        ],
+      },
+      {
+        id: "errores-tipicos-b1",
+        title: "Errores típicos del alumno de B1 con el subjuntivo",
+        blocks: [
+          { type: "ul", items: [
+            "**«Es importante que todos hablan»:** la valoración pide subjuntivo, «que todos hablen». El alumno la confunde con «es verdad que», que sí lleva indicativo (frases 3 y 10).",
+            "**«Quiero que yo vaya»:** con el mismo sujeto no hay «que»: «quiero ir». Este error aparece justo después de aprender la regla, por exceso de celo.",
+            "**«Me alegro que vengas»:** con «alegrarse» falta la preposición, «me alegro de que vengas». Con «me alegra que» no hace falta: conviene presentar las dos formas juntas.",
+            "**«Para que no llueve»:** «para que» va siempre con subjuntivo; no hay alternancia, así que se corrige sin explicaciones largas.",
+            "**«Hacemos → hacamos»:** el alumno aplica el cambio de vocal sobre el infinitivo y no sobre el «yo». La pista que funciona: «¿cómo dices yo? hago; entonces haga, hagamos».",
+          ] },
+        ],
+      },
+      {
+        id: "subjuntivo-por-nivel",
+        title: "Qué cambia en el subjuntivo del A1 al C2",
+        intro: "Para situar esta ficha: lo que se enseña antes, lo que toca en B1 y lo que se deja para después.",
+        blocks: [
+          { type: "table", caption: "El subjuntivo por niveles del MCER, de A1 a C2", head: ["Nivel", "Qué se trabaja", "En esta ficha"], rows: [
+            ["A1", "No aplica como sistema. Solo «quiero + infinitivo» y fórmulas sueltas como «que aproveche».", "No"],
+            ["A2", "Fórmulas fijas sin análisis («ojalá», «que te vaya bien») y el imperativo negativo, que ya usa estas formas: «no hables».", "Sirve de repaso de formas"],
+            ["B1", "Presente de subjuntivo con deseo, recomendación, valoración, reacción y finalidad; perfecto de subjuntivo para reaccionar a lo que ha pasado.", "Sí: es el nivel de la ficha"],
+            ["B2", "Opinión negada, relativas con antecedente desconocido, «cuando» con futuro, imperfecto de subjuntivo y condicionales irreales.", "No"],
+            ["C1", "Concesivas con «aunque» según lo que se presupone, correlación de tiempos en estilo indirecto, «el hecho de que».", "No"],
+            ["C2", "Elección fina y de registro: «quizá» con los dos modos, fórmulas reduplicadas como «digan lo que digan».", "No"],
+          ] },
+        ],
+      },
+      {
+        id: "grupo-y-1-a-1",
+        title: "Variantes para grupo grande y para clase particular",
+        blocks: [
+          { type: "ul", items: [
+            "**Grupo de más de 15 alumnos:** el paso 3 se hace en cadena por filas. El primero lee la frase, el segundo da la forma, el tercero explica por qué. Proyecta la tabla de soluciones solo al final.",
+            "**Clase particular online:** el alumno escribe sus frases del paso 1 en el chat y tú reaccionas con otra frase en subjuntivo («me sorprende que nunca friegue»). Así oye la forma en contexto antes de la regla.",
+            "**Como tarea:** la ficha en PDF sin la página de soluciones; en la clase siguiente, el alumno corrige con las soluciones y trae solo las dudas.",
+          ] },
+        ],
+      },
+      {
+        id: "notas-de-aula",
+        title: "Notas de aula según la lengua del alumno",
+        blocks: [
+          { type: "ul", items: [
+            "**Hablantes de portugués:** tienen presente de subjuntivo con los mismos usos y avanzan rápido, pero trasladan su futuro de subjuntivo: «cuando llegar» en lugar de «cuando llegue».",
+            "**Hablantes de inglés:** calcan «I want you to come» y dicen «quiero tú venir». La frase 1 de la tabla ataca justo esa estructura.",
+            "**Hablantes de alemán:** «Ich will, dass du kommst» va en indicativo, así que «quiero que vienes» les suena correcto. Necesitan más repetición en voz alta que explicación.",
+          ] },
+          { type: "p", text: "Para el método completo, con los usos de B2 y C1, lee [cómo enseñar el subjuntivo](/material-ele/guia/como-ensenar-el-subjuntivo). Todas las clases del tema, por nivel, están en [presente de subjuntivo](/material-ele/gramatica/presente-de-subjuntivo), y el resto del nivel en [material ELE B1](/material-ele/b1)." },
+        ],
+      },
+    ],
+    faq: [
+      { question: "¿Cómo se enseña el subjuntivo a un alumno de B1 sin que se bloquee?", answer: "Empezando por un solo uso, el deseo sobre otra persona («quiero que vengas»), y con una situación en la que lo necesite. La regla de formación llega después y se apoya en el «yo» del presente, que el alumno ya conoce." },
+      { question: "¿La ficha de subjuntivo B1 es gratis y trae soluciones?", answer: "Sí. La ficha en PDF es gratis, no pide registro y lleva las soluciones al final. Las 10 frases de esta página también tienen la solución y la explicación al lado." },
+      { question: "¿Qué hago en los últimos 10 minutos de la clase de subjuntivo?", answer: "Una producción corta: tres deseos y dos recomendaciones para un compañero de piso nuevo, y una negociación en parejas. Termina con los tres errores más repetidos en la pizarra, sin decir quién los cometió." },
+      { question: "¿Sirve esta ficha para preparar el DELE B1?", answer: "Sirve para la gramática que el examen da por sabida en B1, pero no es un modelo de examen. Para la expresión oral, combina el paso 4 con las preguntas de conversación de B1." },
     ],
   },
 };

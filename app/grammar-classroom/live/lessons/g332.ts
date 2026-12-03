@@ -116,10 +116,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'Gustar · today', sentence: 'Me [[gusta|blue]] el café.', idea: 'El café «me gusta»: el verbo va con la cosa (gusta).', en: 'I like coffee.' },
             { tone: 'orange', label: 'Gustar · plural', sentence: 'Me [[gustan|orange]] los libros.', idea: 'Los libros: plural. Nunca «me gusto».', en: 'I like books.' },
           ] },
-          { kind: 'decide', title: 'Antes de decir gusta o gustan · Before you choose', steps: [
-            { q: '¿Después viene un infinitivo (cenar, viajar, bailar)? (an action)', yes: 'Usa **gusta / encanta**: «Me gusta cenar tarde».', no: 'next' },
-            { q: '¿Viene un nombre en plural o dos cosas (los postres, la pasta y la pizza)? (plural)', yes: 'Usa **gustan / encantan**: «Me gustan los postres».', no: 'Una cosa en singular: **gusta / encanta**: «Me encanta el mar».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Diego: «¡Me ___ la pizza!» (I love it)', options: ['encantan', 'encanto', 'encanta'], answer: 2, why: 'La pizza: una cosa, encanta.', en: 'Diego: “I love pizza!”' },
             { prompt: 'Diego: «No me gusta ___ el ruido».', options: ['muy', 'mucho no', 'nada'], answer: 2, why: 'No me gusta nada = I don’t like it at all.', en: 'Diego: “I don’t like noise at all.”' },

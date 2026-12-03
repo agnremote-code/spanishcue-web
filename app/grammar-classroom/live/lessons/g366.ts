@@ -98,11 +98,6 @@ export const lesson: LiveLesson = {
             { tone: 'neutral', label: 'QUÉ · con tilde (clase 023)', sentence: '¿**Qué** paquete buscas?', idea: 'Pregunta. Lleva tilde y signos ¿?', en: 'Which parcel are you looking for?' },
             { tone: 'teal', label: 'QUE · nunca desaparece', sentence: 'La caja [[que compré|teal]] es grande.', idea: 'En inglés puedes decir «the box I bought». En español, «que» siempre aparece.', en: 'The box (that) I bought is big.' },
           ] },
-          { kind: 'decide', title: '¿Qué escribo? · What do I write?', steps: [
-            { q: '¿Haces una pregunta? (¿… paquete?, ¿a … hora?)', yes: '**Qué**, con tilde: «¿Qué paquete buscas?».', no: 'next' },
-            { q: '¿Hay un nombre antes (la vecina, el paquete) y después un dato para saber cuál?', yes: '**Que**, sin tilde y sin comas.', no: 'Mira la frase otra vez: ¿hay un antecedente?' },
-            { q: '¿El antecedente hace la acción del dato?', yes: 'Que + verbo: «la vecina [[que vive aquí|blue]]».', no: 'Que + otra persona + verbo, sin lo / la: «el paquete [[que compré|teal]]».' },
-          ] },
           { kind: 'tip', icon: '💡', title: '¿Y «quien»? · What about “quien”?', text: 'En este tipo de frase (nombre + dato, sin comas) usa **que**, también para personas: «la mujer **que** vive aquí», no «la mujer quien vive aquí». «Quien» tiene otros usos que ves más adelante, en la clase 100.', en: 'In this kind of sentence (noun + information, no commas) use “que”, also for people: “la mujer que vive aquí”, not “la mujer quien vive aquí”. “Quien” has other uses you will see later, in class 100.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿___ vecina recogió tu paquete?', options: ['Que', 'Qué', 'Quien'], answer: 1, why: 'Es una pregunta: qué, con tilde.', en: 'Which neighbour picked up your parcel?' },

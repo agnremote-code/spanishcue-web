@@ -9,8 +9,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "5ab640fad553cbf927dc96b8e7878a9844b2fa79b7a4f5c515e186970ec53027",
-      "sha256": "0ba3f8181a91a6a673cbee3b304a7a7dcc914d5d921c3330324b330a93145b8a",
-      "durationSeconds": 1.87
+      "sha256": "b89dc6977d4d257324afd8a9843a94f0cac723d7d5d71bc6ce6e95c47253cea6",
+      "durationSeconds": 0.86
     },
     {
       "id": "abc-02",
@@ -18,8 +18,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "cfd1903a2ddc0c29b6be1abbce7fa3f484cd45a298ff7c326107ace53d271ea4",
-      "sha256": "20388ebb9f3ef8fe5f485b20b328f713367871abef9b2559412b087ce5dbd791",
-      "durationSeconds": 1.87
+      "sha256": "75e235c42cd943d01295a666479c8303d8d1d540bc945f9e110453bf666025e2",
+      "durationSeconds": 0.89
     },
     {
       "id": "abc-03",
@@ -27,8 +27,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "3454ff6c55684c5f85826b7f6f91f8067afa33272c776b78de0bf6b2a66409aa",
-      "sha256": "37ebb9e6737f659d8049f866c0d99bd02376ee985ef1033af89d696ca96c160d",
-      "durationSeconds": 1.94
+      "sha256": "bbe143e9cd4f76c87c5002c9df3b79c5c28e4cea742e3062fef8e3a5160ee475",
+      "durationSeconds": 1.01
     },
     {
       "id": "abc-04",
@@ -36,8 +36,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "da5669bf60aa27fc8acc745ca55ce4cc8931f95ac5d767663f49026bfa06688b",
-      "sha256": "f741a06b7e29a4c11e4a0bbbab18082014e9589b14884be926b4cf1c81ef01d2",
-      "durationSeconds": 1.87
+      "sha256": "08e44b2a75a4b61e21963f9fd89bcca0b4ab3abe3a7308b3a8d409bd3643ba51",
+      "durationSeconds": 0.96
     },
     {
       "id": "abc-05",
@@ -45,8 +45,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "4b237bf5b4c1ddd9abaa359dfdf4cbbd86f16b8571427e935f006e7c9291c48c",
-      "sha256": "40e4741af022092210359d4589db55dcd3cfa44f093e34be11148a6176dce7c3",
-      "durationSeconds": 1.87
+      "sha256": "00458b67b685d909ef33fab50423dac0e77ff7d91f4432ef860df4b19968ffe1",
+      "durationSeconds": 0.89
     },
     {
       "id": "abc-06",
@@ -54,8 +54,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "9c5b093a8921e8dbe50bfb05861f2a6ccf5f4ff1a236b6d1d2dcdd644f7a4426",
-      "sha256": "85a5d23ad3cea57d607d128304edb3a0e7f6feed5e63bf6508bd73e04e978170",
-      "durationSeconds": 1.87
+      "sha256": "d8b6df5187fee92018b7307c93cf8d7459b0075c0a8eebdcf93f1a516acb1e0f",
+      "durationSeconds": 1.1
     },
     {
       "id": "abc-07",
@@ -63,8 +63,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "a55a343e4572ecd2af004b889092a40522297e096cc7c776e8f9e1420e7da5d5",
-      "sha256": "7ad80dabf82983f5813f7850bcfa1a22e6bdcc1854320d410d64012a01ccf852",
-      "durationSeconds": 1.87
+      "sha256": "a7a34856692b1b30d0705f541c2ebf9aa4980796900b4fd95786482c805dcb19",
+      "durationSeconds": 0.96
     },
     {
       "id": "abc-08",
@@ -72,8 +72,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "d50d2a67079e91872696880ba5ab65bb4f39a0e12331f4e01b4cf5273eb517e0",
-      "sha256": "e891b814b132d5d22cdb1e5ef4d0cb0a4ee2c5464487929703eb28751c9986b5",
-      "durationSeconds": 1.87
+      "sha256": "01f3235d1650ae99ef1ec64674ea5e578bbed5071b9c865c9760f9f682d119e0",
+      "durationSeconds": 1.3
     },
     {
       "id": "abc-09",
@@ -81,8 +81,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "4c83460fa84a82bdfb87719c82726d7e3c0f60deebce523ecff333e422a04fe1",
-      "sha256": "3bc4433eb301916444ad121442bc1b707bf6dd6e9c54a5167e59c0b8377a97c4",
-      "durationSeconds": 1.87
+      "sha256": "39c20f362c7030a19ce5fde825aa1adeaaea190db68fbf696f75efebb4eedd0d",
+      "durationSeconds": 0.58
     },
     {
       "id": "abc-10",
@@ -90,8 +90,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "edd2c55b30688eacbfc2d53290cfa7be2f04a0650d3b8325e0ac5d745b532239",
-      "sha256": "4ac08b7e6393d57b93811a44bc5cac778bbd68fea88c599a27ae0cb8e9f1f1b9",
-      "durationSeconds": 1.87
+      "sha256": "67218bdf657d9386b1d6f36e4d652dde0b83e3655a7d18b73264a7db44b9c6d3",
+      "durationSeconds": 1.18
     },
     {
       "id": "abc-11",
@@ -99,8 +99,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "dee51d74cd1a782b634b68abe8163f605f75620a71ad81d1f776f716aa3afed7",
-      "sha256": "60e87668c42350b8d7b7198b302aa05db32fbb5586cfed97874abb3949c64cb3",
-      "durationSeconds": 1.87
+      "sha256": "d112fe3795e44404506c85d684332f277f68119032144aaa6d335ce2d8c186e0",
+      "durationSeconds": 1.01
     },
     {
       "id": "abc-12",
@@ -108,8 +108,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "c9a66cb6069402139a72ff009fb9d62be5e8af4727a429eb924eb6e1c9909c22",
-      "sha256": "e7509f83617154d5c4bdd9eca299d29159865ec4705d37d7ff97e0be63995b16",
-      "durationSeconds": 1.87
+      "sha256": "0600baa8f7c02114c6429c376e151710682a7eefb53b793ec57fc9ce3d2f13bb",
+      "durationSeconds": 1.06
     },
     {
       "id": "abc-13",
@@ -117,8 +117,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "ab3a23e909093b8aef78ef3c7dea6aac17d7381f143c71a86fe518fe0583ee09",
-      "sha256": "cba325ce4ae03fb7fd56486fde76648a5684ad0f903c9d8a02d6324a80d63769",
-      "durationSeconds": 1.87
+      "sha256": "f2f8876ac4e319e55335ea85ec87a6b4bb1e0250c1a6b5d617a66d9d01c912d2",
+      "durationSeconds": 1.13
     },
     {
       "id": "abc-14",
@@ -126,8 +126,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "5f1fe57c0be9255579927d6920e206938316902b23399d4883ef90e45f9bf9e8",
-      "sha256": "70f5734dc0ad125438a8c836b0d10a768923c041acc01d3a3d777e850a0b87e4",
-      "durationSeconds": 1.87
+      "sha256": "2348e3a324ab1d1ba24a1683d268effa394251e85bc3fae12f40aace1de21aad",
+      "durationSeconds": 1.13
     },
     {
       "id": "abc-15",
@@ -135,8 +135,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "ea6d052a75eaa2d76d2f21f74210f45c64de55174e7acdf90c05b7725413c01d",
-      "sha256": "d3ceaf22e7fca8d182bbdd55a3ba78d85ea97ead352bd9375e4893c032293cc5",
-      "durationSeconds": 1.87
+      "sha256": "509fd36d56729f516bc35780ee93756763299058a4a35cd5281cde878e12f4d5",
+      "durationSeconds": 1.18
     },
     {
       "id": "abc-16",
@@ -144,8 +144,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "ec3916f8cd89c7b5c6807f8ffd73c67465296dc69479d90e6b83070d7e296636",
-      "sha256": "4fd2099dc851e589ddf0bb2189f3afec9f863dc53d451b8e149f2838a8c76a16",
-      "durationSeconds": 1.87
+      "sha256": "b1e6b92e338ba6a1d6b75204cc54a477d894fba24cc1af9f86c371a6319cab44",
+      "durationSeconds": 0.82
     },
     {
       "id": "abc-17",
@@ -153,8 +153,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "7ca1884ed4e0c6f1532cb975bb9441add06e8e61358eb3e6ae79b9ac15ea44ba",
-      "sha256": "4d1876dceef919d1c799c595651ebda878ac49a0045b68c9f8ab74fa24e4eacf",
-      "durationSeconds": 1.87
+      "sha256": "9712be874e6f07168fdeb3c60173db85b396bece120a79981c0e6b7338190046",
+      "durationSeconds": 1.06
     },
     {
       "id": "abc-18",
@@ -162,8 +162,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "e2b8b894350740337526561a377a186042bd82a89bf9124deb8736e5d0b9fd5b",
-      "sha256": "a714b56996ee4dead71179aa34117f8c8d225c0911692c061a252742e8bb7203",
-      "durationSeconds": 1.94
+      "sha256": "89cde43fe7eaccf62981a2a2ca90fac64d1b7edd8577a3e0f71e026dc7672909",
+      "durationSeconds": 1.06
     },
     {
       "id": "abc-19",
@@ -171,8 +171,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "9e3b7672b1bbf5f0c8cbc9b8b7b8331d9071d139edf2ef813bc88b22fcdd58d4",
-      "sha256": "fbdeb4b9d0252940f58d6b28f3348ebf31fec71d78170209c80c2184c4b5d14a",
-      "durationSeconds": 1.87
+      "sha256": "a3c8b261d8637fa7454c1b5c2b829e89e2ce7b93ea232b72231b404a022dd8c8",
+      "durationSeconds": 1.1
     },
     {
       "id": "abc-20",
@@ -180,8 +180,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "69bf0dee48f4d60e9e9cfbcb23a18bf0ea5b1adc959bf9dc208f85b81bc4ffae",
-      "sha256": "b33bf718479f75ca3a71edd99c43ea91f18b30d8cdc621ece3a39eda5d9f1029",
-      "durationSeconds": 1.87
+      "sha256": "24bd67196daf310a53a89b618776af255cc50fa41caab7c2b62afe3d9db203dd",
+      "durationSeconds": 1.06
     },
     {
       "id": "abc-21",
@@ -189,8 +189,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "c8514b7ce92b87fb94de0ce3afd82f66977a47f6649085b9c1dfcf93476d2428",
-      "sha256": "298a171a25151a7e5aaea0e655151694e72771e7eefc4a5c5208820c00fb1726",
-      "durationSeconds": 1.87
+      "sha256": "24c8f9872921d9fb0b986f01d2a49bf5a6c2e5ba88eb64a0db2610a8df678130",
+      "durationSeconds": 0.89
     },
     {
       "id": "abc-22",
@@ -198,8 +198,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "c1caec8b528ff5eccde828ec7b8a6be3111b98fbd9dbb3b2163da215c3422cab",
-      "sha256": "3437d978cf7f3a607decd823bbbdbffc3926f981fd2f7ef607c90570506f502c",
-      "durationSeconds": 1.87
+      "sha256": "88492e145fa2831a309680ae1b142a165c215d5761798a076e42013141f501bc",
+      "durationSeconds": 0.96
     },
     {
       "id": "abc-23",
@@ -207,8 +207,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "f412e6a232ca27f95284f810aa113d4e637e9e6c93e16891207372ab5e092f46",
-      "sha256": "9e8edffb1e253ed60f459f91995b50ac663661b865a8323e84733f077d75cdb2",
-      "durationSeconds": 1.87
+      "sha256": "3e1231e5b986134f6a67ec5b4b7aea6689bd64d7dd78a34f6591ae8c873bf9a7",
+      "durationSeconds": 1.18
     },
     {
       "id": "abc-24",
@@ -216,8 +216,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "c1c3fdf1995dab2154243ad25f444e6bcc2c37dcc2107d746687693dffafc73b",
-      "sha256": "fc03ca3315b2c78fda982958d04ef66f511dfdc6bf89f0bb2a9e0d633567af66",
-      "durationSeconds": 2.02
+      "sha256": "c4164e1eb25ed6a6e11016036afb20824b09a3348d06e92b7b2df519f3a8ec0c",
+      "durationSeconds": 1.32
     },
     {
       "id": "abc-25",
@@ -225,8 +225,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "4a840bc4563edd11705f57b60b57900122ded98ea1b5461b59ed95bce6ed4373",
-      "sha256": "0ab425844e248ac44c574e6b9d8652527d4cff693878ad66f27a63cda0c44b08",
-      "durationSeconds": 1.94
+      "sha256": "2ad33fc986c0360cd4f69893c186442754d776bc17b5f0b8f7884581a18f40fa",
+      "durationSeconds": 1.13
     },
     {
       "id": "abc-26",
@@ -234,8 +234,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "6a3ca600214aa4da1baa6f47844fc39f39e26feb369b336db37248286b015c53",
-      "sha256": "5d2be79f6e33f1bdf05e7dcac2ebd83477b6d230742cb8e9c69e296d1070b0eb",
-      "durationSeconds": 1.87
+      "sha256": "bf20402141cdf51cb99049122da6e519e77205484a65b51480960e727e4a7e7c",
+      "durationSeconds": 0.89
     },
     {
       "id": "abc-27",
@@ -243,8 +243,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "519763b8dfa580b35c52ceeb6809063fc9df2da84976ac4b402e55d4e04d00b2",
-      "sha256": "2df2ef2032912d8d95041d8009936ea50065935dd7745c1fd8997c7a3d0fa322",
-      "durationSeconds": 1.9
+      "sha256": "3dba52da62c03e760d612bf7de13f82884a9fb907f5c8d0bdc859d8c6f7bd590",
+      "durationSeconds": 1.1
     },
     {
       "id": "acento-ar",
@@ -252,8 +252,8 @@
       "voice": "es-AR-TomasNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "ee78b66eef20eee5ca7d752caa09cc15c5bb4ce78240912c6d8b6c1aabe73344",
-      "durationSeconds": 7.42
+      "sha256": "07d69c4af00511a839f0278096415e4ec43c7d25a05edb22c6eab183b7d3eb9e",
+      "durationSeconds": 5.71
     },
     {
       "id": "acento-cl",
@@ -261,8 +261,8 @@
       "voice": "es-CL-LorenzoNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "d01c5c30054514b2aa00d95ec7f5637e994295371312566938a693a702e6412b",
-      "durationSeconds": 7.03
+      "sha256": "f3c3d02760a60ac0d257ab1e29ca68d74aeb9f99d7a570cdc5e57fee7d470160",
+      "durationSeconds": 5.88
     },
     {
       "id": "acento-co",
@@ -270,8 +270,8 @@
       "voice": "es-CO-GonzaloNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "4bcf3acc8dfdcd5eb8cd466db8fe6ce127a0c2bdff2235c56f5485aafc955761",
-      "durationSeconds": 7.22
+      "sha256": "d8719d6ded089ccdcd232215e02d3a70fcc146bad7a770a35e492d75e1e01245",
+      "durationSeconds": 6.58
     },
     {
       "id": "acento-cu",
@@ -279,8 +279,8 @@
       "voice": "es-CU-ManuelNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "f74d867fc8dadd2770c0bfaf011c7908c8c8f7b11526f1291b1da11213c3e5ee",
-      "durationSeconds": 8.64
+      "sha256": "c96bf7e2cf48725482981a7504c3bf62caa90fc79d62c487ef336e72a445e1e8",
+      "durationSeconds": 6.72
     },
     {
       "id": "acento-es",
@@ -288,8 +288,8 @@
       "voice": "es-ES-AlvaroNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "266badb83e8e615b0f30389d203a1ec977efef0c9e624f9b8c0f8b9cc92d04e5",
-      "durationSeconds": 7.68
+      "sha256": "00ce2c49b8da70934ab99c50a8635d63a173703f78142f9d4ae99e1a0b50df90",
+      "durationSeconds": 6.62
     },
     {
       "id": "acento-mx",
@@ -297,8 +297,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "bca0a0e275a38bc56aa74047de68f75b6af0c04b81a918afd4b2528f539a6d4c",
-      "durationSeconds": 7.75
+      "sha256": "96055637dc153bd2f81d93dd6cb4dee97a9720b4fe5b127df63f88a9544f1d6c",
+      "durationSeconds": 6.26
     },
     {
       "id": "acento-pe",
@@ -306,8 +306,8 @@
       "voice": "es-PE-AlexNeural",
       "rate": "-6%",
       "textSha256": "3ab796ac275768a4d24220af55932a82f6bcc27e36b9f81e60432f6c25e99f4b",
-      "sha256": "791dcd229f7a3dcd59e6e1171277b79db532e42a33d55e9ace043d255df9ea36",
-      "durationSeconds": 8.42
+      "sha256": "337d575c3dd30b6e74b39b82b2b05e9ff252df998b30e4fccb41db56e48e799e",
+      "durationSeconds": 6.48
     },
     {
       "id": "b-v-frase",
@@ -315,8 +315,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "697ff34eca7207bd0c850dcc3a48e73ec6eeecf23ee9fce6c81acf76a6e863f2",
-      "sha256": "afbd183c7af59034dbd0a8ecf5a0b3ffd6e747d7b06e588878da2eeeb6c544b0",
-      "durationSeconds": 3.79
+      "sha256": "27233ac6ad2f665e4836f55a47d81b91fb021fffca6f5b2a5052f978b650aad9",
+      "durationSeconds": 2.74
     },
     {
       "id": "b-v-palabras",
@@ -324,8 +324,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "f7351f6d8699c5f4d50655698efce56c6b4cb97e8686914ad2613775f0a5c8f7",
-      "sha256": "0e116b7d300fada0a838359cc752a8fc846aff399130dffd4e942c090fbdf8a3",
-      "durationSeconds": 11.5
+      "sha256": "6ddbf9cab429d9c66dd047c216b7f49f62a0bdc5a196b8f2596a13b9680507ba",
+      "durationSeconds": 3.05
     },
     {
       "id": "b-v-silabas",
@@ -333,8 +333,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "c0f4ab4e311e34afa866b8c86878764fd39fa64e569a8110e24a5cd4627a08bb",
-      "sha256": "b5cf63f42568119864292dff0043299c47d86d59e0922cdb3ef3ab49187e150d",
-      "durationSeconds": 8.47
+      "sha256": "f387da462438a9cd21c95588e06cb27fc75eab964843010064b6a498bdb4f4e9",
+      "durationSeconds": 2.74
     },
     {
       "id": "c-k-q-frase",
@@ -342,8 +342,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "1e2405a56149b1a4019e9009b5d9e3cc4668b94808f0edf1c6de7a21465a58a9",
-      "sha256": "d87c5d29577cb388e48cfd9536634b64b374e1581d9f72b06ee7aeff3d573832",
-      "durationSeconds": 3.96
+      "sha256": "cd0b8ee700b609f6411ddceb7c322ae525f1918373f99f37aa5064adbcf21199",
+      "durationSeconds": 3.05
     },
     {
       "id": "c-k-q-palabras",
@@ -351,8 +351,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "d9f6eec303eac2bde848dce2c4dfd8d7393b60d2e1d074728605147ca551bc3c",
-      "sha256": "154ae05c7538d800f8a4765c6eea7b06a6d36498f8308837616af9819f92b308",
-      "durationSeconds": 11.11
+      "sha256": "b50a92c4bd11fccdcbf43ea5dc627fbb7a4d17ece773a30bc02c76aeb2019332",
+      "durationSeconds": 3.05
     },
     {
       "id": "c-k-q-silabas",
@@ -360,8 +360,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "9ad4660ff5b0f0b1bb3fc7a1fc7fe0ec694e891e3650e3c63e55fe6dfabed92e",
-      "sha256": "748bfe7fc36f3c7053e60871d24e52d91cff261f605008465698dd2c5e216e38",
-      "durationSeconds": 4.34
+      "sha256": "44003ed280b6e7bc7c605c5cb06480e9fd6fb822d9c763a4d5549574421e0a24",
+      "durationSeconds": 1.66
     },
     {
       "id": "c-z-distincion",
@@ -369,8 +369,8 @@
       "voice": "es-ES-AlvaroNeural",
       "rate": "-15%",
       "textSha256": "2eb41179b99c5cf7ca723c51ba66e975b98d68f641a9989742810180173636e2",
-      "sha256": "fba75bb41205ab9337dd1574257b5d40dbe47380c841d755f49891aad5494d66",
-      "durationSeconds": 12.91
+      "sha256": "b1cdc244c2a89d7cc1a056a673e0c67463cdcb2cb5d7420b00fc9955f1fd103b",
+      "durationSeconds": 7.58
     },
     {
       "id": "c-z-palabras",
@@ -378,8 +378,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "6229c9a8b1eedbc7e007446781e0273a25638d0435d44a3ebf391e691a378fd8",
-      "sha256": "a0d7a7636c9ba53b97c31159f0bffa5e12e9a1beb529bcaa7c460dab5a3ad3d0",
-      "durationSeconds": 10.27
+      "sha256": "39ec0b400d029177b3a56ab00d742de22021d229905950d3a5c9e6fa05dfcb98",
+      "durationSeconds": 2.98
     },
     {
       "id": "c-z-seseo",
@@ -387,8 +387,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "2eb41179b99c5cf7ca723c51ba66e975b98d68f641a9989742810180173636e2",
-      "sha256": "7bf631a74b8d869cf7b53cac57469d658c986fa1e719cc90402836d62e720985",
-      "durationSeconds": 13.25
+      "sha256": "fc47f81e31b42ff8945dc85f53edc173e0f653623ed191814fcf4ecf75919a4a",
+      "durationSeconds": 5.35
     },
     {
       "id": "ch-frase",
@@ -396,8 +396,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "fed21721167fe82bd2134620457412797a4524bd157ca22cea34ee471e065545",
-      "sha256": "64841b1234b2859f3c76bee475a07747a2d495efd640fdeeefe63a88754054eb",
-      "durationSeconds": 4.44
+      "sha256": "3f8fbea5e9e47fa66f5181f709e464473cc80b6e5fc989f947f15a8a184dbba1",
+      "durationSeconds": 3.34
     },
     {
       "id": "ch-palabras",
@@ -405,8 +405,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "c6f125b38142b5af71afbacb822e16b2234f1a6f21263845b7c05ceeb7422582",
-      "sha256": "28c2a464b7b9b1f1021aec1b8c0d835601ae331b83cdf0f38cd98544977965bd",
-      "durationSeconds": 8.42
+      "sha256": "dfe9b82391e827e00f782131869cc60fe67096d12b16bb76af6025225049d4d9",
+      "durationSeconds": 2.66
     },
     {
       "id": "ch-silabas",
@@ -414,8 +414,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "50a10b0f635c284948e29e79f27cc3a2c1816a973681db69e847e7712dfa9cfe",
-      "sha256": "428fa97ae28a11787bc14485f4bfcb15d227094697fb858a930c0c58873668a7",
-      "durationSeconds": 3.98
+      "sha256": "29b636faec83b4a874f5b0441a2000482dfb778004eb21245edaad73b8cd06b5",
+      "durationSeconds": 1.56
     },
     {
       "id": "d-t-p-frase",
@@ -423,8 +423,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "6eaef9f991b138a326da5506d5547bb527994e813449a723299204a81283b4d0",
-      "sha256": "45b06485f91b12819fef3f848ad1105d84716cc1e31b9f2627d0675f8670be3b",
-      "durationSeconds": 3.89
+      "sha256": "5f4933ce5e4c0bcc5c265e2310483f81a2d2e30df81ba4637ca461b731b4cb3c",
+      "durationSeconds": 2.81
     },
     {
       "id": "d-t-p-palabras",
@@ -432,8 +432,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "da818e1d9094648f263ff04acf2e03dc334b3ef1f9412cfa899bc240b7c4aea2",
-      "sha256": "5d827104d818bc211597fc1b84ed26ea62e1c878394d6ea82f228fa09087d2ef",
-      "durationSeconds": 11.11
+      "sha256": "c33ab2b906578b42c9934053ee13df2b7a257a36d86f73417e0fb8789a82c855",
+      "durationSeconds": 3.38
     },
     {
       "id": "d-t-p-silabas",
@@ -441,8 +441,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "0d0d435e1dd6b687794bcb1d6a91e8f9d8126151695b26b2649cb0b8504cc074",
-      "sha256": "7b2a77bd23a55a1d930aeb229f4af7772f24d05a04fb6c95fda9309205172d96",
-      "durationSeconds": 11.45
+      "sha256": "476f3ada3251137f67c7b4373b2038064c1942b8a9feec7321b1cf159827be7d",
+      "durationSeconds": 3.26
     },
     {
       "id": "g-gu-frase",
@@ -450,8 +450,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "e3b3a521942f3d0f415dba600cbd0f56aee5273b5e8b5cee12cc31b84d78ee5f",
-      "sha256": "fa60928db2b6ae56efb1070f8be267ae542e70e74922ddda463d6425b70a18ee",
-      "durationSeconds": 4.13
+      "sha256": "c027fe38e42c2259ba9a0eaee970b07b054c1b0efbd7bb3b26480ea76dd8fc16",
+      "durationSeconds": 2.62
     },
     {
       "id": "g-gu-palabras",
@@ -459,8 +459,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "20e6be9b73b5691f7ea59130089c08ec1a5f1c663f0a57c9b532badeb086cde7",
-      "sha256": "eb158df041e3956f1491a63864199f1cf068b6a65847f20601b333703f171ea2",
-      "durationSeconds": 11.95
+      "sha256": "449de9158520de333d0429e4d110b78817e28648a0e30ff5162d5d105369196f",
+      "durationSeconds": 3.38
     },
     {
       "id": "g-gu-silabas",
@@ -468,8 +468,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "92e59063a069427ab64cf30488316e2ae1d353033e9e5770c25014a7ca2f4939",
-      "sha256": "0bac061641205d69cbe57e2a2d12ad46c1a979647aa2f5cac761a1bbc8407977",
-      "durationSeconds": 5.95
+      "sha256": "5496e8c6515ac7a002a71a1e0f7bba73159b9290a452c92dd52752af3b31e070",
+      "durationSeconds": 2.66
     },
     {
       "id": "g-j-frase",
@@ -477,8 +477,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "5f5798257f183dd6003403eaa5e9d1cc935d114b0bb2e1ba3cf381a645ff5443",
-      "sha256": "fab106b1e7204e090574a199f38670d978b0f3c6559d1c7ab6dbe87a5768480a",
-      "durationSeconds": 4.13
+      "sha256": "9fe343dd84c0d195373895c2f6ba952797d423761074846c8399ca0e14aa0923",
+      "durationSeconds": 2.78
     },
     {
       "id": "g-j-palabras",
@@ -486,8 +486,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "81292759da78e604e512b07a9b479b80f8c234526dcbf91178604c899f510a36",
-      "sha256": "491991af7f8b33993b09cead73e1b414e0bb8736ce45434315e05404cda96d0d",
-      "durationSeconds": 11.81
+      "sha256": "5894e32931a9313c0cf91f7193497cfa503a671a99aee62568d014b2c5cd457f",
+      "durationSeconds": 3.98
     },
     {
       "id": "g-j-silabas",
@@ -495,8 +495,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "8a3d2b569032c3917c67f0808736d9cb9171f3c209e038aefd292d6183359853",
-      "sha256": "139d1fb5990ea6f2be52ed70c6f160275a5b0992f72bb8534d7155835d5cd684",
-      "durationSeconds": 5.33
+      "sha256": "e61a8f90a4f68155ed90485e11a34d6913ce098c241541c0d1f43c740fb7e5f3",
+      "durationSeconds": 2.21
     },
     {
       "id": "h-frase",
@@ -504,8 +504,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "7c00a78a86961cbc4eb8376b33b5ba1a3985491070edcce0d1d7e1f12529976f",
-      "sha256": "c81519d625590d1ef7cfb7519450b07cc1d44187c8aa09e6fd3457a8ccb276ea",
-      "durationSeconds": 3.1
+      "sha256": "0d616720b62b6d0cffd57c355d1fe8dc13f29ccac4317167c64a949a6f360d3a",
+      "durationSeconds": 2.3
     },
     {
       "id": "h-palabras",
@@ -513,8 +513,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "2227ef92cf4b5570267e06f6648edafe85a92e28e9725971f4bf517ac8445de3",
-      "sha256": "32f06ee069a751e7fafd95a6f42590b6dcf35a26a3d75982aacba8a162ac62bc",
-      "durationSeconds": 9.6
+      "sha256": "894b04ff8309e4e15b471c337a310a1aca7b2bbfd9ae2843bdc36a2fa81d989c",
+      "durationSeconds": 3.38
     },
     {
       "id": "h-silabas",
@@ -522,8 +522,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "7b42e9f8725e3f6e74ddca4da7b8735bbf72d69de31ea90190c260fd8f2b9a28",
-      "sha256": "fd2d8edd14a4b2f3bdbc1707907611c1a0411f71ecc0cfd1e00a73c3ca49ec48",
-      "durationSeconds": 3.79
+      "sha256": "10f50b60aa666440553c09f8cd67cb88da3cb71b3fe8bcb614f5c9d31ec66557",
+      "durationSeconds": 1.46
     },
     {
       "id": "ll-y-frase",
@@ -531,8 +531,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "e7f0812444165d1e15028f5069eaee4c42ccd719f7a7367ab3867a4c93f24fd8",
-      "sha256": "a3be1d8986a142823e7e0aa5855784312b40b38ddcebd56858a0192cbb5f5a26",
-      "durationSeconds": 3.65
+      "sha256": "5286b8cb0025e17e6eac3bec668a675094139d9e8214ce905bd72fe2e687218e",
+      "durationSeconds": 2.95
     },
     {
       "id": "ll-y-palabras",
@@ -540,8 +540,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "7e008c98ca5cd71859e79f13f8ba4295228f196c3b0c552e0815f82ba94bc1d7",
-      "sha256": "b44bc9058b9410a1290492fbb517b6d62bd251cd4aa888cf361756eef178901f",
-      "durationSeconds": 11.11
+      "sha256": "bb2afd2fab8e8ce6a3a59ed796fe7e12feb387ea03ed49efd1831a5b3e199640",
+      "durationSeconds": 4.58
     },
     {
       "id": "ll-y-rioplatense",
@@ -549,8 +549,8 @@
       "voice": "es-AR-TomasNeural",
       "rate": "-15%",
       "textSha256": "79627cd0eab3926cd4f77d288f068ff0048a9c362f37b92af63e9f00f5fd3746",
-      "sha256": "998c30c2d336d3f68de3ee2a76745e11f3657c657c3220996ad4038d41d56f97",
-      "durationSeconds": 14.26
+      "sha256": "96244ddc25fe815759ddb51bcecce1646868a2b1a48a18a8fb94032caaa7238c",
+      "durationSeconds": 9.46
     },
     {
       "id": "n-frase",
@@ -558,8 +558,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "828ea1079647c64c4a319e1b5a1d3c45051fff10eb9df15ebfeb9ca9415cdb89",
-      "sha256": "767b2f8e07fd406db44eaaa83056fb817c4b9694257efb6ab0edeeb574e7272b",
-      "durationSeconds": 4.54
+      "sha256": "0bbcc486cbea333d5276e0d5f4eac4d4d4327a7a928573a4561b2717fa40eeee",
+      "durationSeconds": 3.74
     },
     {
       "id": "n-palabras",
@@ -567,8 +567,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "c4b258cc2150cda4bbbfd1ebc09d40e0549412e0a4a312f72ab1ab7cdba50eff",
-      "sha256": "df522730db8e26fe47dd4d4e5d941eab2af8aa2fba1672454f986cf46b9ce3d3",
-      "durationSeconds": 10.32
+      "sha256": "ed9b48d5c0549aa39fc856cb76cfa3487f72d8aa69bc068227c3fb8f2f3cdfc9",
+      "durationSeconds": 3.1
     },
     {
       "id": "n-silabas",
@@ -576,8 +576,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "b97e4c4c5ada6b4d594ef6d5f19aefbe60bce6625176bb4a4aab816f80250c1f",
-      "sha256": "0e485b1c5f726004b9d4b3c436d28043b8514cd2259c6a827c644107185bed2b",
-      "durationSeconds": 4.08
+      "sha256": "969d105bd52fffa9ef669795e9cf8af9414fb405d1dfb4dc816d7f074255f758",
+      "durationSeconds": 1.66
     },
     {
       "id": "pais-ar",
@@ -585,8 +585,8 @@
       "voice": "es-AR-TomasNeural",
       "rate": "-8%",
       "textSha256": "377d8fcb31a1c86cc215400222c03182493fa89042bd23c358fc2102ff027b6f",
-      "sha256": "6677ecf1db300659596ab18cb845e54957f07639392d23357326fadfd284f11f",
-      "durationSeconds": 7.97
+      "sha256": "49dd046bce01ea727ed227eeab847e0cba975b704d5baba7eaf045ab89ea1d7d",
+      "durationSeconds": 5.71
     },
     {
       "id": "pais-bo",
@@ -594,8 +594,8 @@
       "voice": "es-BO-MarceloNeural",
       "rate": "-8%",
       "textSha256": "050ffb4a60c5c44fe3a2bce86cba56384dfab4c51dae6cfb6d18fa4dbc08bfbb",
-      "sha256": "ce5c4318aa3b08137e0f1c98d55e0f9225cf6722f83f695874675bff001b75c8",
-      "durationSeconds": 7.27
+      "sha256": "6720d0d9a6297c15f2317af157b09014daae03ed51612696a573015ee81ac5c1",
+      "durationSeconds": 4.82
     },
     {
       "id": "pais-cl",
@@ -603,8 +603,8 @@
       "voice": "es-CL-LorenzoNeural",
       "rate": "-8%",
       "textSha256": "92937801c82182a77bd6011e143b644497cf8a04160fe03f49894776137d1573",
-      "sha256": "e67234804e553a3e26e77b057dad2c3f783dd12fda6ebfdc88600ae24fa7143a",
-      "durationSeconds": 7.03
+      "sha256": "cd8b810a2657c5cd099d0eb069e9a0c7e5146960a2a277797589d51948c52b72",
+      "durationSeconds": 4.34
     },
     {
       "id": "pais-co",
@@ -612,8 +612,8 @@
       "voice": "es-CO-GonzaloNeural",
       "rate": "-8%",
       "textSha256": "7fa60b0ca06fb2af6d455e6b8fbfdf727e307ccd55d3f5a2c3be97259c81c372",
-      "sha256": "5fbf344694ceebc613bb67a5dcfaaae7066cf77738da6e96c7d40408864bb2df",
-      "durationSeconds": 7.08
+      "sha256": "e05d09e0a868bace7362ff6723f3286c5ecf184e110dcc5505661023cc4a9da3",
+      "durationSeconds": 5.09
     },
     {
       "id": "pais-cr",
@@ -621,8 +621,8 @@
       "voice": "es-CR-JuanNeural",
       "rate": "-8%",
       "textSha256": "9672bcfc95de1a5b1743285d7d2d3cd0a1c558106d515c198091d86ba0c36b9a",
-      "sha256": "09c19403142eef85bc58294f8fda83848759aa6692f160d654ae597d87d7565e",
-      "durationSeconds": 9.07
+      "sha256": "350abadb8402cdb224de3d6dbf15bba3695f46586a14af470c0bc3bfad09c19b",
+      "durationSeconds": 4.99
     },
     {
       "id": "pais-cu",
@@ -630,8 +630,8 @@
       "voice": "es-CU-ManuelNeural",
       "rate": "-8%",
       "textSha256": "2976989992da14747c2ceec6a0288b03eced278c92ffa6866124f8bb705a77ab",
-      "sha256": "58438803047c4a24739f50bc77e35e2ff203dfde450f48764e7f61fa6c423c24",
-      "durationSeconds": 8.45
+      "sha256": "cfe54046a632ad4ce6b664194661f71bf852e3a1d90be66cf02e315e32a5640a",
+      "durationSeconds": 4.99
     },
     {
       "id": "pais-do",
@@ -639,8 +639,8 @@
       "voice": "es-DO-EmilioNeural",
       "rate": "-8%",
       "textSha256": "4bf7e09aede1df591ed5f57baa2f8fa0d80e1c695289cb1d9188fa25b2d29158",
-      "sha256": "6614a3a68b30048e416afdf59b759c865a854cf5fca86c8070b5b76c92bd2099",
-      "durationSeconds": 9.77
+      "sha256": "cdc45ad90ca917f999c33cac845a5fdb6b862822ed7f601455705c59a59f011f",
+      "durationSeconds": 6.67
     },
     {
       "id": "pais-ec",
@@ -648,8 +648,8 @@
       "voice": "es-EC-LuisNeural",
       "rate": "-8%",
       "textSha256": "c81f0751354797099057dc54be5c7bd05e0ca0156100b78f47156280fdac58f7",
-      "sha256": "c13a69df369c250b69151de577f3adb1dff5e3586df6f3f913746fd918d6a1a6",
-      "durationSeconds": 8.16
+      "sha256": "55a40237dd7ed140996c547e5ff9630fade3c1302b8447ae62bbdd8adff657cd",
+      "durationSeconds": 4.87
     },
     {
       "id": "pais-es",
@@ -657,8 +657,8 @@
       "voice": "es-ES-AlvaroNeural",
       "rate": "-8%",
       "textSha256": "96c297f5e8d5ad85d1bb8f946925e715a3d96fd4b262b7b7232eeb7d68f0a3bd",
-      "sha256": "5b8fa516ac4cb6f9e8006369897828f08571a86599c78b6c55b095bdeb0b4a6e",
-      "durationSeconds": 7.39
+      "sha256": "d5ff68116a0192cebcaaa25566161e7d844e17f7635d27129579b65b6a36eedc",
+      "durationSeconds": 4.22
     },
     {
       "id": "pais-gq",
@@ -666,8 +666,8 @@
       "voice": "es-GQ-JavierNeural",
       "rate": "-8%",
       "textSha256": "3f85a3ce86d80d4defae4e64e36565c34bb4dba7d36addd9d03bd40a5b855134",
-      "sha256": "b40db6ff36f1cac4188472c213f3a4d9806ba405093fd986af0660105a76f446",
-      "durationSeconds": 9.46
+      "sha256": "375f5eff2686e31756af6f6abde8abd0ed6be585aaf40a4a992c93aafdaf8b12",
+      "durationSeconds": 6.31
     },
     {
       "id": "pais-gt",
@@ -675,8 +675,8 @@
       "voice": "es-GT-AndresNeural",
       "rate": "-8%",
       "textSha256": "dcceab033f95ca59f58744f26468fbcf6e16af94e21fc732930e8f4969fb3a92",
-      "sha256": "471953fdf79d2a7be4a441714215ada23ca731db4432240521dd7787aa25fba5",
-      "durationSeconds": 7.99
+      "sha256": "560c6c555115a241ae38c9069cb26356fcf610e83964ccde8696466ced2c62e9",
+      "durationSeconds": 5.3
     },
     {
       "id": "pais-hn",
@@ -684,8 +684,8 @@
       "voice": "es-HN-CarlosNeural",
       "rate": "-8%",
       "textSha256": "a364bc897efdd90bd7f4fbab1db4c442c3d63558db6057530225ca5e8019e746",
-      "sha256": "ef2d3e46df111d846245b0d0c269464ff119123e8cdad578cc140addb7b9e1f5",
-      "durationSeconds": 7.49
+      "sha256": "a940367bcbbc775eb8944f1c85006e413981184dcad574794243b3c7addd0899",
+      "durationSeconds": 5.54
     },
     {
       "id": "pais-mx",
@@ -693,8 +693,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-8%",
       "textSha256": "36296269936c8df649e6f6aaa7e9ab049b0f7c080ce5a20cac6f8af5924fa14f",
-      "sha256": "e95525fa0357ec66a5bc1d3e89535022f131eafdcf0d00254cbd1b33e2fdbcdf",
-      "durationSeconds": 8.18
+      "sha256": "708b94c91c8ddc3c5b17eb48b1dc7c2522936732350738027ee8df97c4956639",
+      "durationSeconds": 4.87
     },
     {
       "id": "pais-ni",
@@ -702,8 +702,8 @@
       "voice": "es-NI-FedericoNeural",
       "rate": "-8%",
       "textSha256": "4623b0b6afd30d1c4865495710136271dde69c21c38b0a8cadc9992b96974a2b",
-      "sha256": "0d23bf7683ccbf3acdd675ad33e4643c9fe26971a8ff41c9f671c46241d9a2bf",
-      "durationSeconds": 7.66
+      "sha256": "86006760b3e2ef221198d335e01e79cbcc4607a1050aba938f38194c1fd80068",
+      "durationSeconds": 5.47
     },
     {
       "id": "pais-pa",
@@ -711,8 +711,8 @@
       "voice": "es-PA-RobertoNeural",
       "rate": "-8%",
       "textSha256": "19d459bb59c5ace086e0998d44a479c0f3bca0ea3dc3ebd6ce6cdf5c603d807c",
-      "sha256": "fb0396312025ccc784240412f9100ba8917726017845d2f86e029b42312ff2e8",
-      "durationSeconds": 8.83
+      "sha256": "2ecec02132e60f7c128aad37c40bda1d32e241cceab656c7cfa6fa451ecda8f2",
+      "durationSeconds": 5.59
     },
     {
       "id": "pais-pe",
@@ -720,8 +720,8 @@
       "voice": "es-PE-AlexNeural",
       "rate": "-8%",
       "textSha256": "ed5f83d372c0c8ad9ab99992932720384ff4348ef70fb85142a537b057bc3492",
-      "sha256": "fa045cd886bd171fd1e0e51a22bcc89557bb406160bd6eabaed58e7a8350016b",
-      "durationSeconds": 7.97
+      "sha256": "10428eac8329a7154d0c5b0329ee979b8f898252645eae2ca159450e72ae46ea",
+      "durationSeconds": 4.06
     },
     {
       "id": "pais-pr",
@@ -729,8 +729,8 @@
       "voice": "es-PR-VictorNeural",
       "rate": "-8%",
       "textSha256": "4d9250f89198df89166375f0b896610c88887df55ffc0c10588a46325736a15b",
-      "sha256": "c37639357cf1822b3099f979250cd97a7c7ef9e5096946bb4ae9c4860e0843ae",
-      "durationSeconds": 8.74
+      "sha256": "45c24129bbe6a861b4a7f78acc12064f29a29be1d97f07f97a85654886caa442",
+      "durationSeconds": 5.09
     },
     {
       "id": "pais-py",
@@ -738,8 +738,8 @@
       "voice": "es-PY-MarioNeural",
       "rate": "-8%",
       "textSha256": "e3340929abf92c8bb6c66b9cea20d61a5aba1e313d4118d79cdc0345d8657ff1",
-      "sha256": "51367e19da89bc7b9f922d8ac1c9f691e4044ed90ed6ca3a79fab7890ed250a5",
-      "durationSeconds": 6.96
+      "sha256": "5ea1dfa20e776d10bd5ffea65265c942afafd03f1139e7e5573c48cdf356b20e",
+      "durationSeconds": 5.47
     },
     {
       "id": "pais-sv",
@@ -747,8 +747,8 @@
       "voice": "es-SV-RodrigoNeural",
       "rate": "-8%",
       "textSha256": "a3b9c97317bdc9d24d95db3604f282745418d8168517a227b06f7cfb42eae8a8",
-      "sha256": "4438bb839850121b3b33ffeeebb969dc0ef2c16232f0ddbfec76988e570d5f18",
-      "durationSeconds": 7.8
+      "sha256": "93d196936dc6766d0e6c316c8e6686ecc36a117b0da652046bb3d0e2c2e2c6d9",
+      "durationSeconds": 5.74
     },
     {
       "id": "pais-uy",
@@ -756,8 +756,8 @@
       "voice": "es-UY-MateoNeural",
       "rate": "-8%",
       "textSha256": "a53da5aff31c5ac202db523fc12a6026f7f14f283a385a126520bbeb5d1b8cdf",
-      "sha256": "e9107f7c225ada73fd91677d9c8d8e663f24412055133a0d13138275f6868a68",
-      "durationSeconds": 7.3
+      "sha256": "d470e63fd68114e052e92543eb7f6f6531e2a4375ba7f544d0aa559780a8f97a",
+      "durationSeconds": 5.5
     },
     {
       "id": "pais-ve",
@@ -765,8 +765,8 @@
       "voice": "es-VE-SebastianNeural",
       "rate": "-8%",
       "textSha256": "6071343402b1a46aa0702f16a36d8093672317070194c264b8d106eb24f4c955",
-      "sha256": "c82f7ca334b7e517a270b4ae7d3d00b243de5acf38d84563a9ae6fc713649e07",
-      "durationSeconds": 7.51
+      "sha256": "d3741895263a4680b6f0f19d13464e5e679c05e7f47e3f95e248cae4d555c2eb",
+      "durationSeconds": 5.42
     },
     {
       "id": "palabra-animal",
@@ -774,8 +774,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "af208d67b22305c073adff84320e817364421820265d891cae118c553f17fde2",
-      "sha256": "d4a030e119fac04538c43a9daf1386434ab14b689fbf16087d36ddda5f95db1e",
-      "durationSeconds": 1.92
+      "sha256": "1a8d49e7403e7d4335329d51e6e9c09dcc718e080548b4b5ab08bc26b21a4e83",
+      "durationSeconds": 1.13
     },
     {
       "id": "palabra-banana",
@@ -783,8 +783,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "33301543a1040f5a700c6bfc12eb07bd386f154fbacf291c385c404a551487e7",
-      "sha256": "771c256585eb902d6ce86b48b9d944a5c49ac3d9c14ea905883e3f62ea29ae75",
-      "durationSeconds": 1.87
+      "sha256": "81e740846102785001cf31f4127ef30905ad59dde3ee5df3951543441ed3a88e",
+      "durationSeconds": 1.25
     },
     {
       "id": "palabra-casa",
@@ -792,8 +792,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "251c95d52d96c908990de4c76ed8d522fc54e6873106b78a63ca6edc5f1da89e",
-      "sha256": "7cd7463ef51270fdfae9c93d81af09c2fa629b0a4e7ec3747dac83fb07497f1d",
-      "durationSeconds": 1.87
+      "sha256": "cf5407ed025c93214d9e37e5d7d44e6f783ff3eea13b5c937505cbb8a5783a04",
+      "durationSeconds": 1.1
     },
     {
       "id": "palabra-chocolate",
@@ -801,8 +801,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "c8dc0198146e8c8dc73093134b3547f55bab4380171837ce94fafff453f43b24",
-      "sha256": "26066ecbfe212bd14c7b4fb18f4ebde89a515e24c309c29253c33b7cef387230",
-      "durationSeconds": 1.92
+      "sha256": "5d08ce030ebb06e7e51cd195136dbdea41f8589b0c721e71549b5b9cdc3683ff",
+      "durationSeconds": 1.3
     },
     {
       "id": "palabra-doctor",
@@ -810,8 +810,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "9fda03d11c5db7482abf85f41b40c4881f453a347056c2e3f7ad5dc02eceef06",
-      "sha256": "300446b78ae2dbe1978409b2b31c4a82434500795c6c981545c88a5834fb4925",
-      "durationSeconds": 1.87
+      "sha256": "bdbb4c4c1983d0a81400fcc69b4b2f80652baf0913d42fd2456e5b82ca75b263",
+      "durationSeconds": 1.06
     },
     {
       "id": "palabra-hospital",
@@ -819,8 +819,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "7930dbcc9ff96c043343fe043343fca5736d4816e6927ccb2d36511e076e8824",
-      "sha256": "20bd92a53e1446bc2a945044a00ddec4bab51ed32b5c7e95855bcd2ba1251fe8",
-      "durationSeconds": 1.94
+      "sha256": "38a4dfdebd01bb235f5c5d017aae6891deb1c0f31d25804d8c60d88dcfae13b4",
+      "durationSeconds": 1.42
     },
     {
       "id": "palabra-idea",
@@ -828,8 +828,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "1c36b752c79a1f0ae4a0d04685694b32ef469fcb81402fc162649e0a53fb74be",
-      "sha256": "5ab1c4e120d162aeac78974ec0e8dbcb0f2ad39ef54d158b98206ddf2150287b",
-      "durationSeconds": 1.87
+      "sha256": "42eed0a5869d4cc39008a448f8e82e1f5a785f1465b70e7681a0703b2001e716",
+      "durationSeconds": 1.13
     },
     {
       "id": "palabra-luna",
@@ -837,8 +837,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "f7059ce246ece7daef0851296e1967e02ed4ce0291eb9f98fee122e33a2a597c",
-      "sha256": "6799627a17211c7bd95a102588b1c171fa3283a84b260603e265944e13637aea",
-      "durationSeconds": 1.87
+      "sha256": "2e5229e730b9743a9f897dff62dde7284dc45d70882030791205cf50586b0e67",
+      "durationSeconds": 1.01
     },
     {
       "id": "palabra-mesa",
@@ -846,8 +846,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "78d0f3ed231a1a3bae5f20ddaf28ec55d8b3c0294283bbf198f2a4475ea71cb3",
-      "sha256": "52b646b960c1fb8f2d01ccd2fcbff9d061b5996452fc410a5a3789b125fba6e1",
-      "durationSeconds": 1.87
+      "sha256": "7f9d304761dea0aa13415cdd2da9bfbc96b367344b8390bcf9bb9443b49d05c8",
+      "durationSeconds": 1.13
     },
     {
       "id": "palabra-poco",
@@ -855,8 +855,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "6889a55238a5e58cefd804a385f86f793d3855bb5bcd4375b9f8f0a5b25ac8d2",
-      "sha256": "e5aa1b0be567b3d8b2bb4b022e1953ca91df582289ca5149d38850a9870c2979",
-      "durationSeconds": 1.87
+      "sha256": "a93c8ba73238937509cfcabe038d674cdc0e5c4a7d00e644f00f53997fa42a9d",
+      "durationSeconds": 1.25
     },
     {
       "id": "palabra-popular",
@@ -864,8 +864,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "2614af9117a4b8352b837b821a2cd9b9cb28ed76c3deedb3e032d921a29f1e6c",
-      "sha256": "19cee89d0e9f563ab9a0daa958cd811e2a53bc6e98c77912cd852a164c7cec03",
-      "durationSeconds": 1.87
+      "sha256": "a5f6faac3eee9aaf944daf7c06d726dc231c754310a8381ad6e6ee44c7c5a5cd",
+      "durationSeconds": 1.25
     },
     {
       "id": "palabra-radio",
@@ -873,8 +873,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "e9609ef5652d2a2d877c0734dd28b7b55a3a85b98033d3ed0777b2d7a2d5e27d",
-      "sha256": "91ec0d87767cf41f813279a4e9a964473d7593d85861061b49c180e13ca6c46a",
-      "durationSeconds": 1.87
+      "sha256": "85ecd034a1c934826d7056233e17b266aab0c83f03a1ea31bf1e27d58cdaacda",
+      "durationSeconds": 1.18
     },
     {
       "id": "palabra-vino",
@@ -882,8 +882,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "609d1f4c18bdccf7892e17c7a8e7a38a82189c0fa3b3d157de434e2ab0678897",
-      "sha256": "9449bdb74681b1f54daa83cd33ab34f863766979e9ded50113e67f799b3a9275",
-      "durationSeconds": 1.87
+      "sha256": "831506116341dcea3b1a2d5c9eb75fff8d0f3839a54b751c4cec9209098dc914",
+      "durationSeconds": 1.1
     },
     {
       "id": "r-rr-frase",
@@ -891,8 +891,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "52edd9ea2ace43d5b0f2fe210f464f73ed672b8c52abd5c8437d54baeeb99be4",
-      "sha256": "1bc4f341670745702a5d470c26c28df0624c2ccf142c3ba67be5cc6b5ab55223",
-      "durationSeconds": 4.22
+      "sha256": "bf0072ae6c5c10eaca6cd6abe6ebfcbf1e967b921334b02de833e195f9d1de70",
+      "durationSeconds": 3.05
     },
     {
       "id": "r-rr-fuerte",
@@ -900,8 +900,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "85ba90a15ec1f48d2239e07029aea74433f90157c18ca3aef57326a1feece4eb",
-      "sha256": "470c5cf99ec968ed595f9ddbca00fb4bae485dcea9b76ef222a4fc97c963a9c6",
-      "durationSeconds": 10.22
+      "sha256": "ab1fd1a5eec0a8387efa86dc9b71d90b7341d387b963ae0f383eb45c0d252660",
+      "durationSeconds": 3.38
     },
     {
       "id": "r-rr-pares",
@@ -909,8 +909,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "af937aa20e1857da545988c1c0275614e5417aa981597145f43f3b3ba5c908ea",
-      "sha256": "9ebed467eab82f4f646fb284ea7e1e8ab92dd7f1e9a706bbe9baf04b52dde0f2",
-      "durationSeconds": 7.27
+      "sha256": "9518d100ece45cacca9558720e39f05d310b613e409aac6df96b8c0f64a5fa86",
+      "durationSeconds": 2.74
     },
     {
       "id": "r-rr-suave",
@@ -918,8 +918,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "80f2480ceedcf12f139bcd668fb21ce65fe8cd0f0b73cc0a39b3925500561eb2",
-      "sha256": "d6db7c2f7d32babf5787a42644a15f36e18ae44ca1ca5c69de7022412cd4b87d",
-      "durationSeconds": 9.48
+      "sha256": "f0fd881270568b9e5f5cbd0d56a40668e09ddbb4867695859078aeb6b2db0aaa",
+      "durationSeconds": 2.78
     },
     {
       "id": "vocal-a-frase",
@@ -927,8 +927,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-12%",
       "textSha256": "4ba9f84bdd161e8185a3fb20abd31ef9cacb1912896c89cc69d721d93224c26b",
-      "sha256": "724a650850622a51fd71db2e739b90071e2b8c4d16c3da7ca1d73eab587bc01e",
-      "durationSeconds": 3.98
+      "sha256": "021524a504194e05cce94df29beebd6f7eab5b673f12dbc547be4385c7276360",
+      "durationSeconds": 2.9
     },
     {
       "id": "vocal-a-letra",
@@ -936,8 +936,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "c82b91e6aa0a242e8a7c9809f16ca4ced31fc5295723c6d7d22f075ec74eb58e",
-      "sha256": "c2812f4c56ffd9e82e9c5a7852819a48968bbe3c1ab8095a83e4f6fefbdda361",
-      "durationSeconds": 2.42
+      "sha256": "ab9138528afbcd374892c81136600c76c75fc59d965d2b2b19cb3798d054d610",
+      "durationSeconds": 1.13
     },
     {
       "id": "vocal-a-palabras",
@@ -945,8 +945,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "76de97958bf177a8f3ae8038fb2524e63027cbcf818af9ff98e516b3873e7f30",
-      "sha256": "be0deab00a27701bcdf3e13fa2693a91e935d74f192632e69ab46ef4865f96a1",
-      "durationSeconds": 6.79
+      "sha256": "2214e0f59904c873e95af9a96785715754b420028960923d383a94b4473dfc08",
+      "durationSeconds": 2.81
     },
     {
       "id": "vocal-a-silabas",
@@ -954,8 +954,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "3522e4a3bcadfc18f03576ec117951ff8231497e916c1e1643f94812a919b40b",
-      "sha256": "bc478dd3a938e58ad01207aa1ed8145ad53aaaac006ec10ac79ccfe4338bfffe",
-      "durationSeconds": 5.04
+      "sha256": "499f6a30636766461d32d1c08026a8720c3769ea2740f67870f1c8e6461ccf0a",
+      "durationSeconds": 1.51
     },
     {
       "id": "vocal-e-frase",
@@ -963,8 +963,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-12%",
       "textSha256": "f325424a0ecd86da2f6cc0760f31b45fe5387e8f64fbd8305846756233952095",
-      "sha256": "46654a78594e8d6f3c12f41660aed873617f8498f015e76e402f38ce2d9d0724",
-      "durationSeconds": 3.67
+      "sha256": "659d213988e08be75d3ab3c100ec42836ce710f83336cdc8c99b0feb032782ae",
+      "durationSeconds": 2.81
     },
     {
       "id": "vocal-e-letra",
@@ -972,8 +972,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "896273552e6c435c1558e7b2982f47c92d9e05ae0100c3a7adb551deba33038a",
-      "sha256": "1645b00960bbf730679f4f4080edf96f34b79c18c5dac424b4ccbbbbbebc839e",
-      "durationSeconds": 2.47
+      "sha256": "937b3e210382f9296f76b04dc2819dda39e0e4948974679b73e99dba7ceb8d8a",
+      "durationSeconds": 1.06
     },
     {
       "id": "vocal-e-palabras",
@@ -981,8 +981,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "478ec8fd8960f6cfea124a4c45b58f3406a55aacdb31a22165fcde9a51030393",
-      "sha256": "735f36f2c77de542e80f6efffbf7a3fc060dfdcfff6f2627ae4a09a2ef7bf938",
-      "durationSeconds": 6.55
+      "sha256": "49ec4f089675bb11580b26150819018d36df07c7411b7bb859ef1c7f427bd17f",
+      "durationSeconds": 2.14
     },
     {
       "id": "vocal-e-silabas",
@@ -990,8 +990,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "70365f733e6e22d6fdd5a720d6af7abe857876f6de0497b78a6e909963de6cc5",
-      "sha256": "f77e528df3a55abd223c716d301a3a00129d290bca38e48088f11bb79a223b88",
-      "durationSeconds": 4.9
+      "sha256": "5bdc237242cad784f06c62fff4ccf4a3fbae7e13f7f8edcced67674299613eda",
+      "durationSeconds": 1.66
     },
     {
       "id": "vocal-i-frase",
@@ -999,8 +999,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-12%",
       "textSha256": "6d6e8d482a94801c1285dc4f481e9b33f28eb0573c618c3a5841119a8755054c",
-      "sha256": "606bbdcf0ee992a046a6a7e7f9f145fc660945123875a707c72771b2016f46b1",
-      "durationSeconds": 3.94
+      "sha256": "52539cf990e1711bf1a8c646e9e6878d52741ecc4ad3246e98b618066ceb44a0",
+      "durationSeconds": 2.98
     },
     {
       "id": "vocal-i-letra",
@@ -1008,8 +1008,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "66de08173accab68314e190a7b3a5c59c63d773d4be986f36ecef1ed00041bec",
-      "sha256": "3a0bd03f43c2bf1b5094359eacd37d64447377253a71a6b92491f242eec1a17c",
-      "durationSeconds": 2.42
+      "sha256": "5c87afdeb9e930ef72d52dfb97d674949e5d997f8953a4cd99f0d6d734359a8c",
+      "durationSeconds": 1.32
     },
     {
       "id": "vocal-i-palabras",
@@ -1017,8 +1017,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "d06e6ec8d22edf998a9f499f2c5d5e0ef9bf052e8c63c748db9b22d7dc2a1c95",
-      "sha256": "721a0184740a7b6658ce8809072e290e86f46d6d29c2fc359a684a4b1e537374",
-      "durationSeconds": 6.82
+      "sha256": "4518758b879ad50147c37f8cbec20094e845247ee46bd587b18863766bb2aab9",
+      "durationSeconds": 2.57
     },
     {
       "id": "vocal-i-silabas",
@@ -1026,8 +1026,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "c81b41e566d22c2e43a3150c770babf4eceec2eb086aca82955ba13ef4f024b6",
-      "sha256": "a353bae70daea3c53ca5de54d901ea364d7d5c79d42b751705cc95a67610d5aa",
-      "durationSeconds": 4.7
+      "sha256": "688aae24597b8ce44228b57013d1e386be151778969e920df6f4aa03c33112ee",
+      "durationSeconds": 1.56
     },
     {
       "id": "vocal-o-frase",
@@ -1035,8 +1035,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-12%",
       "textSha256": "33e0cf1a4012a9de2bedbc26523f95f64a7f53df88ebbcbbad48d57172270658",
-      "sha256": "ff07cacac39b8214f98b4f0470245ba9769280fa71ae83f9e4f733740f87aa0c",
-      "durationSeconds": 3.86
+      "sha256": "3dadd8bee57f2f5803ff48f4cf13d4634deff352698078e898e8c8f8ae9227a9",
+      "durationSeconds": 2.78
     },
     {
       "id": "vocal-o-letra",
@@ -1044,8 +1044,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "98e1136b407b183130788e1a984412881656c9726bdfa33699fdac4531f41e76",
-      "sha256": "17046d3e326e77d473def7f2b7a2fb7ff67bbcac7420c5705e3b5e2cd54b93f6",
-      "durationSeconds": 2.52
+      "sha256": "79a0f887ec22fae613b0205764a964233a1c061d4c0285fa35246269b57d76ce",
+      "durationSeconds": 1.18
     },
     {
       "id": "vocal-o-palabras",
@@ -1053,8 +1053,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "0fe9307398b5c773a61a5a1ffcce5141c4f881c741d9b88d908b31f6052cab5e",
-      "sha256": "6292a14556824415994b90932bf21fc61433d492099aa423f1ba34debf72fd1b",
-      "durationSeconds": 6.36
+      "sha256": "aa67fa1b7686375d7e744429c0e867f1389cd84832de3cb16e22376e44ce6f1e",
+      "durationSeconds": 2.14
     },
     {
       "id": "vocal-o-silabas",
@@ -1062,8 +1062,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "72fa5b5bbe967d6df4b7c2e1fe748532abce31664d9399f38f3a0b65037f24ae",
-      "sha256": "92b1328c23c1df068b9507b689a4d38526aa0563926e3d0bb685c25b0df516d6",
-      "durationSeconds": 4.94
+      "sha256": "6ebf5709caba92127b3990019bf97882989a364de9d6b23ff5509d7b96a9951b",
+      "durationSeconds": 1.61
     },
     {
       "id": "vocal-u-frase",
@@ -1071,8 +1071,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-12%",
       "textSha256": "c2541baf6a6e4bb0aacc65f3f0f9827bec266294dc2d8ceb7ababd08234ebd26",
-      "sha256": "709a2bbeefbc2ec702a5a51b71647274c560f70be274d7fa019cb71173f504d2",
-      "durationSeconds": 3.24
+      "sha256": "bbe57bee526a8a778511d0feb2136f8f2f69a928e9585b1415d5206ac880888c",
+      "durationSeconds": 2.62
     },
     {
       "id": "vocal-u-letra",
@@ -1080,8 +1080,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "24150aeb54e2cd1889be99a6424724b62c2ed7b5e37b1cbab8766b984ae1f21e",
-      "sha256": "0134fcba426b8958040631b59161b3eb58e3c51fd03e3bcf36bbaead69fecf7f",
-      "durationSeconds": 2.4
+      "sha256": "655c243d31119e924141e2e5fd0c2cbf4568ce41d771c868878d2489b27adc23",
+      "durationSeconds": 1.3
     },
     {
       "id": "vocal-u-palabras",
@@ -1089,8 +1089,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "0693e2ac776f9785f52802758b8d0a463809f25415e499bfb1a72af0f997c269",
-      "sha256": "78850221d6bc2c0528b773dc3512a8e291db8261ebeb0a81a2d1394c8fe227c0",
-      "durationSeconds": 6.65
+      "sha256": "23617cb261ce90a90ea6cf8ba7f6c1e0d7c1b401ae568f5979aae08cfde6ed5f",
+      "durationSeconds": 2.5
     },
     {
       "id": "vocal-u-silabas",
@@ -1098,8 +1098,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-18%",
       "textSha256": "224a6d93c7cbc0865036fad5b56f66fd154a3ef190e44aae75c929f2223732c8",
-      "sha256": "098530c49382e537d2dd3cc01c182aa8d38b16357f76bb263b0c311ae59ae0b3",
-      "durationSeconds": 4.66
+      "sha256": "9133b13572b53bccd3d438b95bbb22ca6d949299cf0cc6a9792373557b5f7229",
+      "durationSeconds": 1.85
     },
     {
       "id": "vocales-todas",
@@ -1107,8 +1107,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-20%",
       "textSha256": "f2db73469370926293d9e59f6787bec84c7e6da7192b9efbf50dd6cd31eebb1d",
-      "sha256": "6888d1058664582c35fce6f6038fcdee0e4f11a71860351f59a659299b15da33",
-      "durationSeconds": 3.24
+      "sha256": "2c58876407e3c59e79ea814b3ad7c0497a2856bee71fc10df23676d47dbe8420",
+      "durationSeconds": 1.7
     },
     {
       "id": "w-x-frase",
@@ -1116,8 +1116,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "c8f2228fbb5d5e1eb0a97086d77fa5416b075b02e0b4a571c303ff63e4a176a2",
-      "sha256": "c301558c4c2f90f4effb3c44233b7a78a23b9d6bea48cd91cc1b5a650fb78180",
-      "durationSeconds": 4.34
+      "sha256": "0a41a89f689c7012b6532faf88f4ece2f6080d7e5c7abb6c18cd1f8a2c35eaf3",
+      "durationSeconds": 2.98
     },
     {
       "id": "w-x-w",
@@ -1125,8 +1125,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "50ad18dc527272d225406d2105438398f8c6513fea61476fc6b48aa5ed172172",
-      "sha256": "18a72b96748f3e19eb112a4a5836c102eb87ee6a57a621bb61ad63b841df1fb3",
-      "durationSeconds": 8.45
+      "sha256": "44ebfde12974b343128241d790a976dc8a051b07a03ceaf6c5c9f58915e49a4c",
+      "durationSeconds": 3.26
     },
     {
       "id": "w-x-x",
@@ -1134,8 +1134,8 @@
       "voice": "es-MX-JorgeNeural",
       "rate": "-15%",
       "textSha256": "b717d2cdd769cdf4e7d93d5810d10835b6f527c2c399bfb82343554f134c1a2c",
-      "sha256": "c191dc9ceb0edb589b94864ccf110224fbcbdb284d2f55a95418ea2c7c1f2834",
-      "durationSeconds": 12.24
+      "sha256": "2cb2302f205e815f6fefcd9bc4edbc3235ddc73dad6a76cf4866fa548c96b9f2",
+      "durationSeconds": 4.99
     }
   ]
 }

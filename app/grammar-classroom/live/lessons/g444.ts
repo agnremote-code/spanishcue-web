@@ -68,10 +68,6 @@ export const lesson: LiveLesson = {
             ['La ruta duró nueve horas. Eso agotó a todo el grupo.', 'La ruta duró nueve horas, [[lo cual|orange]] agotó a todo el grupo.', 'más formal; muy frecuente por escrito'],
             ['Marta solo puso tres estrellas. Eso es comprensible.', 'Marta solo puso tres estrellas, [[lo cual|orange]] es comprensible.', 'comentario o valoración del hecho'],
           ], note: 'Con un **nombre** antes, el relativo concuerda con él (clase 112): «la caldera, **que / la cual** tiene veinte años». Con **un hecho entero**, siempre neutro: «…, **lo que / lo cual** nos dejó sin agua».' },
-          { kind: 'decide', title: '¿Qué relativo uso tras la coma? · Which relative after the comma?', steps: [
-            { q: '¿Retomas un hecho entero (todo lo que acabas de decir)?', yes: 'Usa **, lo que** o **, lo cual**: «Se rompió la caldera, lo cual nos dejó sin agua».', no: 'next' },
-            { q: '¿Retomas un nombre concreto (la caldera, el técnico)?', yes: 'Usa **que** o **el cual / la cual / los cuales / las cuales**: «la caldera, que tiene veinte años».', no: 'Hablas de una cosa sin nombre y sin antecedente: **lo que** (nunca «lo cual»). «Lo que necesitamos es una caldera nueva».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Llovió toda la noche, ___ dejó los caminos llenos de barro.', options: ['lo cual', 'que', 'el cual'], answer: 0, why: 'Retomas todo el hecho (que lloviera toda la noche): neutro, **lo cual**.', en: 'It rained all night, which left the paths full of mud.' },
             { prompt: 'Cambiamos la caldera, ___ tenía veinte años.', options: ['lo que', 'lo cual', 'que'], answer: 2, why: 'Aquí retomas un nombre (la caldera tenía veinte años): **que** o «la cual», no el neutro.', en: 'We replaced the boiler, which was twenty years old.' },

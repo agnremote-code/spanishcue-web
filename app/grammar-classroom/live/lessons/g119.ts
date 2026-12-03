@@ -106,19 +106,12 @@ export const lesson: LiveLesson = {
             ['dejar + participio', 'concuerda con el objeto', 'Marta dejó **resueltas** las dudas.'],
             ['estar + participio', 'concuerda con el sujeto', 'Las fotos están **revisadas**.'],
           ], note: '«Llevo revisadas cincuenta» implica que sigo revisando; «He revisado cincuenta» solo informa de lo hecho.' },
+          { kind: 'tip', icon: '📊', title: 'Un informe sin trampas · A report without tricks', text: 'Combina perspectivas sin confundirlas: «**Llevo revisadas** cincuenta fotos, pero solo treinta **están clasificadas** definitivamente». Cada perífrasis responde a una pregunta distinta del lector.', en: 'Combine perspectives without mixing them up: «I’ve reviewed fifty photos so far, but only thirty are definitively sorted». Each periphrasis answers a different question the reader might have.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'En «Llevo revisadas cincuenta fotos», «revisadas» expresa…', options: ['un participio invariable porque aparece «llevar».', 'un hábito sin cantidad acumulada.', 'un resultado acumulado que concuerda con «fotos».'], answer: 2, why: 'Llevar + participio cuantifica el progreso y el participio concuerda con fotos.', en: 'In «Llevo revisadas cincuenta fotos», what does «revisadas» express?' },
             { prompt: 'Tengo ___ la presentación para mañana.', options: ['preparado', 'preparada', 'preparados'], answer: 1, why: 'Tener + participio: concuerda con «la presentación».', en: 'I have the presentation ready for tomorrow.' },
             { prompt: 'He ___ las tres cartas.', options: ['escrito', 'escritas', 'escrita'], answer: 0, why: 'Con «haber», el participio es invariable.', en: 'I have written the three letters.' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: '¿Qué quieres que vea tu lector?', blocks: [
-          { kind: 'decide', title: 'Antes de redactar un informe de avance, decide qué perspectiva necesitas · Decide which perspective you need', steps: [
-            { q: '¿El proceso progresa por etapas, hacia delante?', yes: 'Usa **ir + gerundio**: «[[Vamos entendiendo|blue]] las fechas».', no: 'next' },
-            { q: '¿El proceso empezó antes y llega hasta ahora?', yes: 'Usa **venir + gerundio**: «[[Venimos comparando|teal]] catálogos desde agosto».', no: 'next' },
-            { q: '¿Quieres cuantificar lo hecho o presentar un resultado listo?', yes: 'Usa **llevar** (cantidad) o **tener** (disponible): «[[Llevo revisadas|violet]] cincuenta fotos», «[[Tengo preparada|violet]] la tabla».', no: 'Describe el **estado**: «La sala [[está ordenada|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '📊', title: 'Un informe sin trampas · A report without tricks', text: 'Combina perspectivas sin confundirlas: «**Llevo revisadas** cincuenta fotos, pero solo treinta **están clasificadas** definitivamente». Cada perífrasis responde a una pregunta distinta del lector.', en: 'Combine perspectives without mixing them up: «I’ve reviewed fifty photos so far, but only thirty are definitively sorted». Each periphrasis answers a different question the reader might have.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Concordancia y perspectiva: aquí fallan hasta los nativos.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno identifica si el problema es de concordancia, de auxiliar o de perspectiva antes de que muestres la corrección.', self: 'Lee cada frase y decide: ¿falla la concordancia, el auxiliar o la perspectiva? Después toca para ver la corrección.' } },
@@ -251,10 +244,8 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Llevo', 'revisadas', 'cincuenta', 'fotos'], accept: ['Llevo revisadas cincuenta fotos'], en: 'I’ve reviewed fifty photos so far.' },
             { tiles: ['El', 'equipo', 'viene', 'revisando', 'las', 'carpetas', 'desde', 'agosto'], accept: ['El equipo viene revisando las carpetas desde agosto', 'Desde agosto el equipo viene revisando las carpetas'], en: 'The team has been going through the folders since August.' },
             { tiles: ['Tengo', 'preparada', 'una', 'lista', 'de', 'dudas'], accept: ['Tengo preparada una lista de dudas'], en: 'I have a list of questions ready.' },
-            { tiles: ['Vamos', 'entendiendo', 'mejor', 'las', 'fechas'], accept: ['Vamos entendiendo mejor las fechas'], en: 'We are gradually understanding the dates better.' },
           ] },
         ] },
         { title: 'Escribe la misma idea de otra forma · Say the same idea another way', blocks: [

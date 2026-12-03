@@ -134,11 +134,6 @@ export const lesson: LiveLesson = {
             { wrong: '¡Si yo te contaría lo de la junta!', right: '¡Si yo te contara lo de la junta!', why: 'Detrás de este «si» va imperfecto de subjuntivo, nunca condicional.' },
             { wrong: 'Estimada señora: Total, que el ascensor sigue roto y encima nadie nos dice nada.', right: 'Estimada señora: En definitiva, el ascensor sigue averiado y, además, no hemos recibido ninguna información.', why: 'Registro: en un correo formal no se usan total que, encima ni frases suspendidas.' },
           ] },
-          { kind: 'decide', title: '¿Encaja aquí? · Does it fit here?', steps: [
-            { q: '¿Hablas o escribes un mensaje a alguien de confianza? (Talking or texting someone close?)', yes: 'Adelante: va y, con lo… que, es que, total que, frases suspendidas.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Es un texto formal: correo a una administración, informe, reclamación? (A formal text?)', yes: 'Evítalos: en definitiva, además, a pesar de que, ya que (clase 198).', no: 'Registro intermedio: o sea y es más pueden funcionar; va y, encima y la suspensión, con cuidado.' },
-            { q: '¿Es un rasgo de una zona (¡anda que…!, coge y…)? (Is it regional?)', yes: 'Úsalo si es tu variedad o la de tu interlocutor; si no, elige una forma general.', no: 'Es general: sirve en todo el mundo hispanohablante.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué frase está bien?', options: ['Con lo simpática que sea, va y no me saluda.', 'Con lo simpática que es, fue y no me saluda.', 'Con lo simpática que es, va y no me saluda.'], answer: 2, why: 'Indicativo tras «con lo… que» y los dos verbos de «ir y» en el mismo tiempo.', en: 'Indicative after con lo… que, and both verbs of the ir y pattern in the same tense.' },
             { prompt: 'Correo a la empresa de mantenimiento: ¿qué frase encaja?', options: ['Les informo de que el portero automático no funciona desde el lunes.', 'O sea, que el portero automático está fatal.', 'Es que el portero automático no va…'], answer: 0, why: 'Registro formal: sin es que, o sea ni suspensión.', en: 'A formal email to a company needs neutral, complete sentences.' },

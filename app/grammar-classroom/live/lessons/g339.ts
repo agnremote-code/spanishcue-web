@@ -88,10 +88,6 @@ export const lesson: LiveLesson = {
             ['Los sábados [[cocinamos|teal]] pasta.', 'Este sábado [[vamos a cocinar|blue]] pescado.', 'On Saturdays we cook pasta. / This Saturday we are going to cook fish.'],
             ['Marta [[camina|teal]] por el parque todos los días.', 'Mañana Marta [[va a caminar|blue]] con Lucía.', 'Marta walks in the park every day. / Tomorrow Marta is going to walk with Lucía.'],
           ], note: 'Las palabras de tiempo ayudan. **Todos los días, los sábados, siempre, normalmente** → hábito. **Esta noche, mañana, este sábado, la próxima semana** → plan.' },
-          { kind: 'decide', title: '¿Presente o ir a + infinitivo? · Which one?', steps: [
-            { q: '¿Es lo normal, algo de todas las semanas o de todos los días? (Is it a habit?)', yes: 'Usa el **presente**: «Los sábados trabajo».', no: 'next' },
-            { q: '¿Es un plan para después: esta noche, mañana, el sábado? (Is it a plan for later?)', yes: 'Usa **ir a + infinitivo**: «Mañana voy a trabajar».', no: 'Si pasa ahora, usa el presente: «Ahora como».' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Para reconocer · To recognise', text: 'También vas a oír el presente para un plan fijo: «Mañana trabajo». Es correcto. Hoy practicas **ir a + infinitivo**, la forma más clara para contar un plan.', en: 'You will also hear the present for a fixed plan: “Mañana trabajo”. It is correct. Today you practise ir a + infinitive, the clearest way to tell a plan.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Todos los días Lucía ___ café a las ocho.', options: ['tomamos', 'toma', 'va tomar'], answer: 1, why: '«Todos los días» = hábito: presente, ella toma. «Va tomar» no existe: falta la a.', en: 'Every day Lucía has coffee at eight.' },

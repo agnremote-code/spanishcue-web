@@ -140,11 +140,6 @@ export const lesson: LiveLesson = {
             ['Anoche [[me dormí|blue]] a la una.', 'Anoche [[dormí|orange]] cinco horas.', 'I fell asleep at one / I slept five hours.'],
           ], note: 'Con otra persona, el verbo va sin se y con **a**: despertó **a** Nuria. Dormirse es el momento de empezar a dormir; dormir es el tiempo que duermes.' },
           { kind: 'tip', icon: '💡', title: '«Te despiertas» o «te despierto»', text: '«Te» no siempre es reflexivo. «**Te despiertas** a las seis» = tú misma abres los ojos. «Yo **te despierto** a las seis» = Valeria hace la acción y Nuria la recibe. Mira el verbo: si la persona del verbo y el pronombre son la misma persona, es reflexivo.', en: '“Te” is not always reflexive. “Te despiertas a las seis” = you wake up yourself. “Yo te despierto a las seis” = Valeria does the action and Nuria receives it. Look at the verb: if the verb’s person and the pronoun are the same person, it is reflexive.' },
-          { kind: 'decide', title: 'Antes de hablar, piensa · Before you speak', steps: [
-            { q: '¿La acción o el cambio queda en la misma persona? (Does it stay in the same person?)', yes: 'Usa **me, te, se, nos**: me desperté, se puso nerviosa.', no: 'next' },
-            { q: '¿Otra persona o cosa recibe la acción? (Does someone or something else receive it?)', yes: 'Sin se, con **a** + persona: despertó a Nuria, asustó a los niños.', no: 'next' },
-            { q: '¿Solo describes cómo estaba alguien? (Are you only describing a state?)', yes: '**Estar** + adjetivo, sin se: estaba nerviosa.', no: 'Lee otra vez: ¿quién cambia y quién recibe la acción?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Valeria ___ a Nuria a las seis.', options: ['se despierta', 'despertó', 'se despertó'], answer: 1, why: 'Nuria recibe la acción (a Nuria): despertó, sin se.', en: 'Valeria woke Nuria up at six.' },
             { prompt: 'Con el ruido del metro, Nuria ___.', options: ['se asustó', 'asustó', 'se asusta'], answer: 0, why: 'El cambio queda en Nuria, en un momento del pasado: se asustó.', en: 'With the noise of the metro, Nuria got scared.' },
