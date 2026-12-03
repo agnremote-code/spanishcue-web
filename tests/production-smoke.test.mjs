@@ -34,7 +34,7 @@ function fixture(overrides = {}) {
     if (path === legacyResource) return new Response(null, { status: 308, headers: { location: '/resources/spanish-grammar-lesson-a1-ser-estar-y-hay-describir-personas-y-lugares' } });
     if (resourcePages[path]) return new Response(`<html><title>${resourcePages[path]} | SPANISHCUE</title><h2>Inside the 3D world</h2><script type="application/ld+json">{"@type":"BreadcrumbList"}</script></html>`);
     if (path.startsWith('/does-not-exist')) return new Response('404', { status: 404 });
-    if (path === '/la-fabrica-de-los-nombres') return new Response('<html>La Fábrica de los Nombres</html>');
+    if (path === '/gramatica/clase-inicial') return new Response('<html>Clase inicial: tu primer «hola» en español</html>');
     if (path === '/para-profesores' || path === '/aprender-espanol') return new Response(`<html><link rel="canonical" href="https://spanishcue.com${path}"/><nav class="audience-switch"></nav></html>`);
     return new Response('<html>SPANISHCUE</html>');
   };
