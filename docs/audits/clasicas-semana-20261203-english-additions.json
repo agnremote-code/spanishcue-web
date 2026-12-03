@@ -1,0 +1,886 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), chose «Apruebo» on the decision card «¿Aprobás las 220 frases en inglés de A0 y A1 de las dos clásicas nuevas?» on 2026-12-03 09:07Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhAWcVZZ6x3UNuPdtuavrF4XH) in the thread «Clásicas nuevas semanales (2 por semana)»: English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the classic classes Mi mascota manda (290) and Dormir es un lujo (291).",
+  "additions": [
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In this house the pet is the boss. You talk about your animals, your friends' animals or the animal you want to have."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who lives in your house?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal sleeps in your house or your friend's house?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Does your pet have long hair, short hair or feathers?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "How old is the oldest dog or cat you know?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What do you prefer: a huge dog or a mini dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which animal do you want at home: dog, cat, fish or bird?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In my house lives…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "It has … hair"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I want a…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "The name"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What name does your ideal pet wear on its collar?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What nice name do you give a white cat?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What person's name is funny for a dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What food name is good for an animal?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Does your pet answer to its name or not?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Its name is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "For a white cat…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "A funny name is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "The animal's food"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What does your pet eat in the morning?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Does your dog or cat eat people food?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What fruit does a dog eat, in your opinion?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Does your cat or dog ask for food in the kitchen?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who fills the dog's or the cat's bowl?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In the morning it eats…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "It eats twice…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In my house, my…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "The boss of the house"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Where does your pet sleep: in your bed or in its bed?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which armchair or sofa belongs to your cat?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What thing does your pet break at home?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Does your cat jump onto your bed at six in the morning?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What does your pet decide at home: the bed, the sofa, the time?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "It sleeps in…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "It breaks…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My pet decides…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In the park"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animals do you see in the park in your neighbourhood?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who walks your dog or your neighbour's dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What game does a dog like in the park?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Are there cats in your street? What are they like?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What birds sing near your window?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In the park there are…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In my street I see…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "It likes to play with…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My favourite animal"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What unusual animal do you want at home: a tortoise, a snake, a rabbit?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What small animal scares you a lot: a spider, a mouse?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Are you more dog, more cat or more fish?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal is the symbol of your country?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which dog or cat from a film is your favourite?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I want a…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… scares me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I am more…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A normal day with a pet has walks, food, games and the odd surprise. You talk about your animal, the animal of someone you know or the animal of your dreams."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "The morning with my pet"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your pet do when you get up?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "At what time do you go out to walk the dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your cat do while you have breakfast?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Who cleans the cat litter or the bird cage?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How does your pet say goodbye when you leave home?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When I get up, my…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I go for a walk at…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Normally … cleans"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Games and habits"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What is your pet's favourite toy?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What strange thing does your animal do every day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What household noise can your pet not stand?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What can your dog do when you give it a command?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Where does your cat hide when a visitor arrives?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Its favourite toy is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Every day…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When someone arrives, it hides…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Photos and videos"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which animal appears most in the photos in your gallery?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal video do you watch to laugh?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Does your pet have a social media account?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What pet photo do you send when someone is sad?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Do you send photos of your pet to your family? Why?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "On my phone I have…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I watch videos of…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When someone is sad, I send…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How much a pet costs"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How much does your pet's food cost every month?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What dog or cat item do you buy without needing it?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Does your dog wear clothes when it is cold?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What present do you buy an animal on its birthday?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which pet costs little money and which costs a lot?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Every month I spend…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "At the shop I buy…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "An expensive animal is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "The vet"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your pet do when it goes to the vet?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you take your cat to the vet?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you know that your dog or cat does not feel well?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How many times a year does your pet go to the animal doctor?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your pet do when you spend the day in bed?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "At the vet, my…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I take it in…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When it is ill…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "The holidays"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which friend or relative do you leave your animals with on holiday?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What transport is best for travelling with a cat?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which hotel or house accepts animals in your city?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which of your dog's things go in your travel backpack?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your animal do when you come home after a trip?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When I travel, my pet…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "The best is the…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When I come back…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Sleeping well is a luxury today. You talk about your bed, your night and your morning."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My bed"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you prefer: a hard mattress or a soft mattress?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which pillow is the best: high, low or none?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What is on top of your bed: a cushion, a blanket, clothes?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Who sleeps with you: nobody, your partner, a teddy, a cat?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you sleep on the left side or the right side?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I prefer a … mattress"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My pillow is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I sleep with…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Bedtime"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "At what time do you go to bed from Monday to Friday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Six, seven or eight hours: what is your number?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do in bed before sleeping: read, look at your phone?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What hot drink do you have before going to bed?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Is your bedroom very dark or does light come in from the street?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I go to bed at…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My number is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Before bed I have…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "The alarm clock"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you use a real alarm clock or your phone?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "One alarm or five alarms: what do you do?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What music or sound does your alarm have?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you get up quickly or stay five more minutes?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you look at first when you open your eyes: your phone, the window?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I use the…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I set five alarms…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "First I look at…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Dreams"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What animal appears in your dreams?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you dream in colour or in black and white?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What famous person appears in your dreams?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you sometimes dream that you fly?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Are your dreams nice, strange or ugly?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "In the morning I remember…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "In my dreams…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I dream about…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "The nap"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "A nap in bed, on the sofa or on the beach?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "How many minutes does your perfect nap last?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What strange place is good for a nap?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Who has a nap in your family?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What day of the week do you need a nap?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "The best nap is on…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "A strange place is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "On Monday I need…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Clothes and noises"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Long pyjamas, short pyjamas or an old T-shirt?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Are your feet cold or warm in bed?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What sound comes through your window at midnight?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Do you sleep with a fan, with heating or with nothing?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Who makes the most noise in your house at night?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "To sleep I use…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "At midnight … comes in"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "… makes the most noise"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Some people sleep like a log and others count sheep all night. Today you talk about your nights, your weekends and your mornings."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My night routine"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do in the last hour before sleeping?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you have for dinner when you want to sleep well?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Does your phone sleep on your bedside table or in another room?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you prepare at night for the next day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What series or podcast do you listen to for sleeping?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Before sleeping…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "To sleep well I have…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My phone sleeps on…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Tired days"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How do you feel after sleeping only five hours?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How many coffees do you drink when you sleep little?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What part of the day makes you most sleepy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Where do you fall asleep without wanting to?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do at work or in class so you do not fall asleep?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "When I sleep little…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I am sleepiest at…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "So as not to fall asleep…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Sleeping at the weekend"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Until what time do you sleep on Sunday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do on a Saturday morning in bed?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you have breakfast in bed some days? What do you eat?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you sleep more or less on holiday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which day of the week do you go to bed after midnight?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "On Sunday I sleep until…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "In bed…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "On holiday…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Sleeping away from home"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which bed away from home is uncomfortable for you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you travel with your pillow, an eye mask or earplugs?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Can you sleep on a plane or a long bus ride?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "At whose house do you sleep when you visit your family?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What hotel or country-house bed do you remember?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "The bed at … is uncomfortable"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I travel with…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I sleep at … house"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Tricks for sleeping"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you get up or stay in bed when you are not sleepy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you count sheep or do you have another trick?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Rain, sea or total silence for sleeping?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What food or drink keeps you awake?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you use an app for sleeping or for waking up?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "When I am not sleepy…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My trick is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "… keeps me awake"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Good morning"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What kind of mood are you in when you get up?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you have for breakfast on very sleepy days?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Do you talk to anyone before having coffee?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How long do you need to be really awake?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What music do you play in the morning to have energy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "In the morning I am…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I have … for breakfast"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I need half an hour…"
+    }
+  ]
+}

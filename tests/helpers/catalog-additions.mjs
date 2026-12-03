@@ -22,6 +22,7 @@ const additions = [
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:291,')&&line.includes('path:"/dormir-es-un-lujo"')?[i]:[]);
         assert.equal(at.length,1,'one dormir-es-un-lujo catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',284,286,287,288,289,290,291],',',284,286,287,288,289,290],']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/clasicas-semana-20261203-english-additions.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 373);','assert.equal(lessons.length, 372);'],['261,264,263,286,287,288,289,290,291].includes(lesson.id)','261,264,263,286,287,288,289,290].includes(lesson.id)'],["l.levels?.includes('A0')).length,44);","l.levels?.includes('A0')).length,43);"],['assert.equal(a1Lessons.length, 124);','assert.equal(a1Lessons.length, 123);'],["relative.startsWith('app/dormir-es-un-lujo/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);']],
     },
