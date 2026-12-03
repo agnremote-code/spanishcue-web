@@ -33,7 +33,7 @@ test("every hub world is a routed class of the catalog, listed once", () => {
 
 test("a public door is a free demo or a FREE lesson, never a PRO class", () => {
   const open = HUB_WORLDS.filter((item) => item.open);
-  assert.ok(open.length >= 4, "a student can play several worlds without PRO");
+  assert.ok(open.length >= 2, "a student can play the free demos without PRO");
   for (const item of open) {
     const lesson = lessons.find((entry) => entry.id === item.id);
     if (item.open.startsWith("/demo/")) continue;

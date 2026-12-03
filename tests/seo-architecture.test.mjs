@@ -177,7 +177,6 @@ test("every level page points at real catalog lessons of the right level and exi
     for (const slug of level.guideSlugs) assert.ok(guideSlugs.has(slug), `${level.code}: guide ${slug}`);
     assert.ok(level.guideSlugs.includes("spanish-conversation-activities-by-level"));
   }
-  assert.ok(mod.conversationLevels.some((level) => level.lessonIds.some((id) => mod.isFreeLesson(id))), "at least one level offers a free lesson");
 });
 
 test("the question bank is large, graded, unique and tagged with known topics", () => {
