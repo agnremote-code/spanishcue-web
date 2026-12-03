@@ -16,7 +16,11 @@ import NounScene from './studio/NounScene';
 import {getClassroomLesson} from './lessons';
 import {isFreeLesson} from '../access-policy';
 import {headers} from 'next/headers';
-import {lessonOnSale,ownedLessonFromHeaders} from '../lesson-sale';
+import {ownedLessonFromHeaders} from '../lesson-sale';
+import {lessonPurchasable} from '../lesson-packs';
+
+/** The class this visitor bought (alone or in its pack); null outside a request (static render, tests). */
+async function ownedLessonInRequest(){try{return ownedLessonFromHeaders(await headers());}catch(error){if(String((error as Error)?.message).includes("outside a request scope"))return null;throw error;}}
 import {lessons as catalogLessons} from '../lesson-catalog';
 import {SITE_NAME,SITE_ORIGIN} from '../seo';
 import {serializeJsonLd} from '../growth/schema';
@@ -35,7 +39,7 @@ export function grammarPageMetadata(id:number):Metadata{
   if(!lesson)return {};
   const free=freeGrammarClass(id);
   if(free){
-    const lead=`Clase gratis de español ${free.level}, lista para proyectar, con teoría, audio y práctica: `;
+    const lead=`Clase gratis de español ${free.level}, lista para proyectar, con teoría y práctica: `;
     const subtitle=free.subtitle.charAt(0).toLowerCase()+free.subtitle.slice(1);
     return {title:`${lesson.title} · clase gratis ${free.level} | SPANISHCUE`,description:`${lead}${clip(subtitle,160-lead.length)}`};
   }
@@ -54,7 +58,7 @@ const liveScenes:Record<number,Partial<Record<VisualKey,ReactNode>>>={40:{'noun-
 export default async function GrammarPage({id,reference=false,children}:{id:number;reference?:boolean;children?:ReactNode}){
   // A class bought alone (app/lesson-sale.ts) offers its PDF; the Worker sets this header only for the buyer.
   // Only sale-batch classes (all PRO, rendered per request) read headers; free pages stay static.
-  const ownedPdf=lessonOnSale(id)&&ownedLessonFromHeaders(await headers())===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
+  const ownedPdf=lessonPurchasable(id)&&await ownedLessonInRequest()===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
   const lesson=getClassroomLesson(id);
   // Live-only classes (239 onwards) carry everything in their live lesson: no legacy classroom context.
   const full=await loadLiveLesson(id);

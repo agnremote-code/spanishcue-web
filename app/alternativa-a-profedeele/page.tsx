@@ -40,7 +40,7 @@ const howYouTeach: { situation: string; pick: string }[] = [
 const rows: { feature: string; spanishcue: string; other: string }[] = [
   { feature: "Formato principal", spanishcue: "Clases interactivas para compartir en pantalla: teoría, práctica, audio, conversación y escritura en el mismo lugar.", other: "Materiales didácticos y actividades, muchos pensados para descargar e imprimir." },
   { feature: "Precio individual", spanishcue: `${PRICE_LABEL}, sin permanencia.`, other: `Membresía individual de 95,88 € al año en su página de pago (consultado el ${CHECKED}).` },
-  { feature: "Probar sin pagar", spanishcue: "Clases completas gratis en cada nivel, de A1 a C2, y actividades gratis en /material-ele.", other: "Publica materiales gratuitos en su web." },
+  { feature: "Probar sin pagar", spanishcue: "Tres clases gratis (Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído), vista previa del resto y actividades gratis en /material-ele.", other: "Publica materiales gratuitos en su web." },
   { feature: "Conversación", spanishcue: "Mundos 3D de conversación donde cada escena da un motivo para hablar, con modo de comprensión auditiva.", other: "Consulta su catálogo." },
   { feature: "Seguimiento de alumnos", spanishcue: "Eliges el alumno antes de la clase y su progreso queda guardado en tu cuenta.", other: "Consulta su web." },
   { feature: "Ideal para", spanishcue: "Clases particulares online y grupos pequeños de adultos.", other: "Profesores que buscan fichas y material para el aula." },
@@ -54,7 +54,7 @@ const faq = [
 ];
 
 export default function AlternativePage() {
-  const free = eleLessonCards([239, 40, 41, 332, 350, 358, 374, 389, 390, 402, 436, 439, 461, 468, 480, 481, 507, 515, 523]);
+  const free = eleLessonCards([239, 350, 28]);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -137,7 +137,7 @@ export default function AlternativePage() {
             </p>
           </Section>
 
-          <Section id="gratis" title="Prueba una clase completa, gratis" intro="Una clase por nivel, sin tarjeta. Ábrela y compártela con tu alumno hoy.">
+          <Section id="gratis" title="Prueba una clase gratis" intro="Tres clases gratis, sin tarjeta. Ábrelas y compártelas con tu alumno hoy.">
             <EleLessonGrid lessons={free} />
           </Section>
 

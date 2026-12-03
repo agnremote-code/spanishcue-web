@@ -9,7 +9,7 @@ import { GIFT_AUDIO_PATH } from "../app/newsletter/gift";
 import { hasGift } from "../app/newsletter/server";
 import { isStudentAudioPath, studentWorldPass } from "../app/jugar/student-pass";
 import { isHomeworkTopicAudio } from "../app/autoestudio/topics";
-import { lessonOnSale } from "../app/lesson-sale";
+import { lessonPurchasable } from "../app/lesson-packs";
 import { ownsLesson } from "../db/lesson-purchases";
 
 type PrivateAssetEnv = {
@@ -29,7 +29,7 @@ export async function hasFullLibraryAccess(
 /** A sold class's own audio file (lessonAudioPath in app/lesson-sale.ts). */
 function soldLessonAudioId(path: string): number | null {
   const id = Number(path.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1] ?? NaN);
-  return lessonOnSale(id) ? id : null;
+  return lessonPurchasable(id) ? id : null;
 }
 
 /**

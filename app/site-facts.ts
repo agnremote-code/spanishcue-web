@@ -36,6 +36,10 @@ export const PREVIOUS_ANNUAL_CENTS: number = 15000;
 export const DAY_PASS_CENTS: number = 100;
 export const DAY_PASS_HOURS: number = 24;
 
+/** «Pack de gramática por nivel» (Ale 2026-12-03, «hacé packs, precios elegilo vos»): every PRO grammar
+ * class of one CEFR level, one payment, permanent. Sits between the single class (US$4,90) and the year. */
+export const LEVEL_PACK_CENTS: number = 2490;
+
 /** Plan Centro: anual, hasta 5 docentes, licencia para 300 alumnos. */
 export const CENTRO_ANNUAL_CENTS: number = 24900;
 export const CENTRO_TEACHERS: number = 5;

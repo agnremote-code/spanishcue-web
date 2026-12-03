@@ -16,7 +16,7 @@ export function TemaGroupIndexPage({ group }: { group: TemaGroup }) {
   const faq = [
     { question: `¿Cómo está organizado el índice de ${group.label.toLowerCase()}?`, answer: `Por el orden en que un profesor de ELE lo busca: ${[...new Set(pages.map((page) => page.parent))].join(", ")}. Cada tema enlaza las clases interactivas que lo enseñan, con su nivel MCER y si es gratis o PRO.` },
     { question: "¿Qué incluye cada clase?", answer: group.method.join(" ") },
-    { question: "¿Puedo probar antes de suscribirme?", answer: free > 0 ? `Sí. En este índice hay ${free === 1 ? "una clase gratis" : `${free} clases gratis`} que se abren sin registro, y en Material ELE por nivel hay una clase de gramática gratis por cada nivel.` : "Sí: en Material ELE por nivel hay una clase de gramática gratis por cada nivel, y el mundo 3D Noche abierta se prueba sin registro." },
+    { question: "¿Puedo probar antes de suscribirme?", answer: free > 0 ? `Sí. En este índice hay ${free === 1 ? "una clase gratis" : `${free} clases gratis`} que se abren sin registro.` : "Sí: la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído son gratis, y el mundo 3D Noche abierta se prueba sin registro." },
   ];
   return (
     <>

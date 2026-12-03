@@ -156,7 +156,7 @@ export const guiaPages: GuiaPage[] = [
             "**Conversar (10 min)**: una tarea donde el alumno necesita el punto de la clase para decir lo que quiere decir. Un roleplay, una decisión, una historia.",
             "**Cerrar (5 min)**: el alumno resume en tres frases qué puede hacer ahora que antes no podía. Esa es tu evaluación.",
           ] },
-          { type: "p", text: "Las clases de gramática de SpanishCue siguen exactamente este orden en siete pasos, en una sola pantalla que avanza contigo. Puedes ver tres completas gratis en cada nivel desde [Material ELE por nivel](/material-ele#niveles)." },
+          { type: "p", text: "Las clases de gramática de SpanishCue siguen exactamente este orden en siete pasos, en una sola pantalla que avanza contigo. Puedes abrir gratis la [clase inicial](/gramatica/clase-inicial) y la de [indefinido e imperfecto](/gramatica/indefinido-e-imperfecto)." },
         ],
       },
       {
@@ -169,7 +169,7 @@ export const guiaPages: GuiaPage[] = [
     ],
     faq: [
       { question: "¿Qué materiales necesito para empezar a enseñar español online?", answer: "Una clase inicial lista, una lista de preguntas de conversación por nivel y un material de gramática secuenciado para A1 y A2. Con eso cubres las primeras semanas con cualquier alumno." },
-      { question: "¿Hay materiales para enseñar español gratis de verdad?", answer: `Sí. En Material ELE todas las fichas, ejercicios y preguntas son gratis sin registro, y hay ${free} clases interactivas gratis, incluidas tres de gramática por nivel. Los sitios de la lista de arriba también tienen parte gratuita.` },
+      { question: "¿Hay materiales para enseñar español gratis de verdad?", answer: `Sí. En Material ELE todas las fichas, ejercicios y preguntas son gratis sin registro, y hay ${free} clases interactivas gratis: la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído. Los sitios de la lista de arriba también tienen parte gratuita.` },
       { question: "¿Cuánto cuesta tener todas las clases?", answer: `En SpanishCue, ${usd(MONTHLY_CENTS, "es")} al mes o ${usd(ANNUAL_CENTS)} al año, con tarjeta o PayPal, y se cancela cuando quieras. Se prueban primero las clases marcadas GRATIS.` },
       { question: "¿Dónde hay ejercicios de español con soluciones gratis?", answer: "En las páginas de tema de Material ELE: cada una trae un ejercicio con soluciones explicadas y cinco actividades de clase. Los temas más buscados, como gustar, ser y estar o por y para, tienen más de veinte frases." },
       { question: "¿Sirven para clases presenciales?", answer: "Sí: cada guía tiene una ficha imprimible, y las clases interactivas se proyectan igual que se comparten por pantalla." },
@@ -267,7 +267,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Sirve el mismo método para clases presenciales?", answer: "Sí. Los seis pasos son los mismos; cambia solo el soporte: proyectas en vez de compartir pantalla, y las fichas se imprimen desde cada guía." },
       { question: "¿Qué hago si el alumno no sabe su nivel?", answer: "Empieza por la pregunta de entrada de un nivel por debajo del que crees. Si responde con soltura, sube. La respuesta a tres preguntas de conversación te dice más que un test de huecos." },
       { question: "¿Puedo preparar varias clases de golpe?", answer: "Sí, y es lo más eficiente: elige el objetivo de las próximas cuatro sesiones en la página de nivel de tu alumno y guarda las clases como favoritas. Cada día solo ajustas la pregunta de entrada según lo que pasó en la clase anterior." },
-      { question: "¿Las clases de SpanishCue son gratis?", answer: `Hay ${free} clases gratis, incluidas tres de gramática en cada nivel, y todas las fichas, ejercicios y preguntas de Material ELE son gratis sin registro. El resto de clases está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes.` },
+      { question: "¿Las clases de SpanishCue son gratis?", answer: `Hay ${free} clases gratis (la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído) y todas las fichas, ejercicios y preguntas de Material ELE son gratis sin registro. El resto de clases está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes.` },
     ],
     related: ["primera-clase-de-espanol", "a1", "a2", "b1", "indefinido-e-imperfecto", "subjuntivo"],
   },
@@ -433,7 +433,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "Es el diferencial de SpanishCue y lo que más engancha a los adultos: el alumno camina por un lugar real (un aeropuerto con el vuelo cancelado, un hospital, un edificio de Buenos Aires en plena reunión de consorcio, una ciudad de noche) y cada persona con la que se cruza abre una conversación. El profesor elige el nivel dentro del mundo: la misma situación pide frases mínimas a un principiante y leer el subtexto a un C2. Cada mundo tiene también su modo de comprensión auditiva, con escuchas por zona." },
           { type: "ul", items: [
-            "[Estados Unidos](/estados-unidos-a2-b1), gratis: seis estados, cinco lugares cada uno y escuchas cortas; ideal para probar el formato.",
+            "[Estados Unidos](/estados-unidos-a2-b1), en PRO: seis estados, cinco lugares cada uno y escuchas cortas.",
             "[Vuelo cancelado](/recursos/actividad-de-conversacion-a0-c2-vuelo-cancelado): un aeropuerto cerrado, decisiones con tiempo y dinero, quejas y negociación.",
             "[El consorcio](/recursos/actividad-de-conversacion-a0-c2-el-consorcio): la reunión de vecinos donde hay que convencer, ceder y votar.",
             "[Hospital San Casi Vivo](/recursos/actividad-de-conversacion-a0-c2-hospital-san-casi-vivo): pacientes, médicos y familiares con más de cien audios de voz.",
@@ -501,7 +501,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Qué actividades de conversación funcionan con adultos principiantes?", answer: "Preguntas cerradas sobre su vida con apoyo visual, roleplays de una situación cotidiana (pedir en un bar, presentarse) y un mundo 3D en nivel principiante, donde cada escena trae cuatro o seis palabras clave. La Clase inicial gratis termina con el alumno diciendo diez frases sobre sí mismo." },
       { question: "¿Cómo evito que el alumno conteste con monosílabos?", answer: "Pregunta por decisiones y razones, no por hechos: «¿qué harías?» y «¿por qué?» en vez de «¿te gusta?». Y responde tú primero: el modelo baja la tensión y marca la longitud esperada." },
       { question: "¿Sirven estas actividades para clases presenciales en grupo?", answer: "Sí. Las preguntas y los roleplays se reparten en parejas sin cambios; los mundos 3D se proyectan y el grupo decide adónde ir y qué responder." },
-      { question: "¿Las actividades de conversación son gratis?", answer: `Las preguntas de conversación, las fichas y los ejercicios de Material ELE son gratis sin registro. De los mundos 3D, Estados Unidos es gratis completo y Noche abierta tiene el centro gratis; el resto está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes, que incluye las ${total} clases.` },
+      { question: "¿Las actividades de conversación son gratis?", answer: `Las preguntas de conversación, las fichas y los ejercicios de Material ELE son gratis sin registro. De los mundos 3D, Noche abierta tiene el centro gratis; el resto está en la suscripción de ${usd(MONTHLY_CENTS, "es")} al mes, que incluye las ${total} clases.` },
       { question: "¿Cómo practico gramática con conversación en clases de adultos?", answer: "Elige una situación de su vida en la que necesite el tema: planes para el futuro, consejos para el condicional, anécdotas para el pasado. Las páginas de tema de Material ELE traen actividades así, con modelo y corrección." },
       { question: "¿Cuánto dura una actividad de conversación?", answer: "Una lista de preguntas, de cinco a diez minutos; un roleplay, de diez a quince; un mundo 3D, la clase entera de 45 minutos, con su escucha incluida." },
     ],
@@ -635,7 +635,7 @@ export const guiaPages: GuiaPage[] = [
         title: "Del ejercicio a la clase completa",
         blocks: [
           { type: "p", text: "Un ejercicio dura diez minutos; una clase, cuarenta y cinco. El error habitual es encadenar cuatro ejercicios y llamarlo clase. Lo que funciona es la secuencia **entender, practicar, usar**: una explicación corta con ejemplos, el ejercicio con soluciones y una tarea de producción en la que el alumno use la forma para decir algo suyo." },
-          { type: "p", text: "Las clases de gramática de SpanishCue ya vienen con esa secuencia montada en siete pasos (entender, explorar, practicar, escuchar, conversar, escribir, cerrar), con el modo profesor que oculta las respuestas en la pantalla del alumno. La [clase inicial](/gramatica/clase-inicial) es gratis y muestra el formato; las de [A1](/material-ele/a1), [A2](/material-ele/a2), [B1](/material-ele/b1), [B2](/material-ele/b2), [C1](/material-ele/c1) y [C2](/material-ele/c2) tienen tres clases gratis por nivel para probar antes de pagar." },
+          { type: "p", text: "Las clases de gramática de SpanishCue ya vienen con esa secuencia montada en siete pasos (entender, explorar, practicar, escuchar, conversar, escribir, cerrar), con el modo profesor que oculta las respuestas en la pantalla del alumno. La [clase inicial](/gramatica/clase-inicial) y la de [indefinido e imperfecto](/gramatica/indefinido-e-imperfecto) son gratis y muestran el formato; las de [A1](/material-ele/a1), [A2](/material-ele/a2), [B1](/material-ele/b1), [B2](/material-ele/b2), [C1](/material-ele/c1) y [C2](/material-ele/c2) tienen vista previa para probar antes de pagar." },
           { type: "p", text: "Si prefieres montar la clase tú, la guía [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) explica cómo elegir el ejercicio, la explicación y la producción para cada nivel, y [fichas ELE para imprimir y proyectar](/material-ele/guia/fichas-ele-para-imprimir-y-proyectar) cubre la versión en papel." },
         ],
       },
@@ -661,7 +661,7 @@ export const guiaPages: GuiaPage[] = [
       },
     ],
     faq: [
-      { question: "¿Los ejercicios ELE con soluciones son gratis?", answer: `Sí. Los ${exercises} ejercicios del banco de actividades se abren sin registro, se pueden imprimir en PDF y cada frase muestra su solución. Las clases completas de gramática a las que enlazan son de pago, salvo tres gratis por nivel y la clase inicial.` },
+      { question: "¿Los ejercicios ELE con soluciones son gratis?", answer: `Sí. Los ${exercises} ejercicios del banco de actividades se abren sin registro, se pueden imprimir en PDF y cada frase muestra su solución. Las clases completas de gramática a las que enlazan son de pago, salvo la clase inicial y la de indefinido e imperfecto.` },
       { question: "¿Para qué niveles hay ejercicios?", answer: "De A1 a B2 por nivel y de A1 a C1 por tema (conectores, subjuntivo). Para C1 y C2 el material recomendado son las preguntas de conversación y las clases de esos niveles, porque el error ya no es de forma." },
       { question: "¿Cómo se ven las soluciones?", answer: "Cada frase del ejercicio se abre al tocarla o al hacer clic y muestra la respuesta. El alumno puede corregirse solo y el profesor puede abrirlas una por una en pantalla compartida." },
       { question: "¿Puedo usar los ejercicios en una clase online?", answer: "Sí. Están pensados para pantalla compartida: una página, una consigna de una línea y soluciones que se abren a voluntad. También se pueden mandar como PDF por el chat de la clase." },
@@ -720,7 +720,7 @@ export const guiaPages: GuiaPage[] = [
             "**Conversar (10 minutos).** Preguntas abiertas que obligan a usar lo aprendido para decir algo propio.",
             "**Cerrar (5 minutos).** Tres frases que el alumno escribe en el chat. Te las quedas: son el punto de partida de la próxima clase.",
           ] },
-          { type: "p", text: "Si quieres montar esta secuencia con tus propios materiales, la guía [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) explica cómo elegir cada pieza. Si prefieres no montarla, las [clases de gramática en vivo](/material-ele/formatos/clases-de-gramatica-en-vivo) ya la traen hecha, con tres gratis en cada nivel." },
+          { type: "p", text: "Si quieres montar esta secuencia con tus propios materiales, la guía [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) explica cómo elegir cada pieza. Si prefieres no montarla, las [clases de gramática en vivo](/material-ele/formatos/clases-de-gramatica-en-vivo) ya la traen hecha, con la clase inicial y la de indefinido e imperfecto gratis." },
         ],
       },
       {
@@ -770,7 +770,7 @@ export const guiaPages: GuiaPage[] = [
         title: "Lo que solo se puede hacer online: escenarios para recorrer",
         blocks: [
           { type: "p", text: "Una ventaja de la clase online que casi nadie aprovecha es que el alumno puede **recorrer un lugar**. En lugar de describir un aeropuerto con una ficha, el alumno camina por uno, encuentra a una persona con un problema y tiene que resolverlo hablando. Es la diferencia entre practicar el vocabulario del viaje y vivir un vuelo cancelado." },
-          { type: "p", text: "SpanishCue tiene varios [mundos 3D](/material-ele/formatos/mundos-3d) pensados para eso: el alumno se mueve por la escena y cada punto de conversación abre preguntas para su nivel. Puedes probar la [demo gratis de Noche abierta](/demo/noche-abierta), una ciudad de noche con locales para conversar, o la clase gratis de [Estados Unidos](/estados-unidos-a2-b1). Para escuchar, [Latinoamérica al Oído](/latinoamerica-al-oido) es gratis y trabaja acentos de distintos países." },
+          { type: "p", text: "SpanishCue tiene varios [mundos 3D](/material-ele/formatos/mundos-3d) pensados para eso: el alumno se mueve por la escena y cada punto de conversación abre preguntas para su nivel. Puedes probar la [demo gratis de Noche abierta](/demo/noche-abierta), una ciudad de noche con locales para conversar, o ver la vista previa de [Estados Unidos](/estados-unidos-a2-b1). Para escuchar, [Latinoamérica al Oído](/latinoamerica-al-oido) es gratis y trabaja acentos de distintos países." },
         ],
       },
       {
@@ -798,7 +798,7 @@ export const guiaPages: GuiaPage[] = [
     faq: [
       { question: "¿Qué necesito para dar clases de español online?", answer: "Una plataforma de videollamada que permita compartir una pestaña con sonido, un navegador con el material abierto en el orden de la clase y un material pensado para la pantalla compartida, con las respuestas ocultas para el alumno." },
       { question: "¿Cuánto debe durar una clase de español online?", answer: "Lo habitual son 45 o 60 minutos. Con 45 minutos y una secuencia fija (entrada, explicación, práctica, escucha, conversación y cierre) el alumno no pierde la atención y hay tiempo para que hable." },
-      { question: "¿Qué material uso para clases de español online?", answer: "Material pensado para pantalla compartida: clases que ocupan la pantalla y avanzan contigo, ejercicios con soluciones que se abren a voluntad y preguntas de conversación por nivel. En Material ELE todo eso es gratis y sin registro, y hay tres clases de gramática completas gratis en cada nivel." },
+      { question: "¿Qué material uso para clases de español online?", answer: "Material pensado para pantalla compartida: clases que ocupan la pantalla y avanzan contigo, ejercicios con soluciones que se abren a voluntad y preguntas de conversación por nivel. En Material ELE todo eso es gratis y sin registro, y la Clase inicial y la de indefinido e imperfecto se abren gratis." },
       { question: "¿Cómo hago que el alumno hable más en una clase online?", answer: "Pregunta en segunda persona desde el primer minuto, da tareas con un motivo para hablar (juegos, roleplays, escenarios), espera antes de reformular y corrige al final del bloque, no en mitad de cada frase." },
     ],
     related: ["primera-clase-de-espanol", "preguntas-de-conversacion", "juegos-para-clase-de-espanol", "comprension-auditiva", "a1", "b1"],
@@ -823,7 +823,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "Un profesor de ELE necesita, casi siempre, las mismas seis cosas: una **clase completa** para cuando no hay tiempo de preparar, **fichas** para una actividad suelta, **ejercicios con soluciones** para practicar una forma, **preguntas de conversación** para hacer hablar, **audios** para entrenar el oído y **guías** para pensar la clase. Material ELE tiene las seis gratis, organizadas por nivel y por tema." },
           { type: "ol", items: [
-            `**Clases completas gratis**: ${free} clases interactivas, entre ellas tres de gramática en cada nivel de A1 a C2 y la Clase inicial.`,
+            `**Clases completas gratis**: ${free} clases interactivas, la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído.`,
             `**Fichas de actividades**: ${activities} fichas con consigna, pasos y respuesta modelo, en el [banco de actividades](/material-ele/actividades).`,
             `**Ejercicios con soluciones**: ${exercises} ejercicios por nivel y por tema, cada frase con su solución.`,
             `**Preguntas de conversación**: ${questions} preguntas ordenadas de A1 a C2.`,
@@ -835,9 +835,9 @@ export const guiaPages: GuiaPage[] = [
       },
       {
         id: "clases-gratis",
-        title: "Clases completas gratis, nivel por nivel",
+        title: "Clases completas, nivel por nivel",
         blocks: [
-          { type: "p", text: "Una clase completa es el recurso que más tiempo ahorra: trae explicación, práctica, audio, conversación y escritura en una secuencia de unos 45 minutos, con un modo profesor que oculta las respuestas en la pantalla del alumno. Estas son las de gramática que se abren gratis:" },
+          { type: "p", text: "Una clase completa es el recurso que más tiempo ahorra: trae explicación, práctica, audio, conversación y escritura en una secuencia de unos 45 minutos, con un modo profesor que oculta las respuestas en la pantalla del alumno. Se abren gratis la Clase inicial y la de indefinido e imperfecto; estas son las de gramática por nivel, en PRO y con vista previa sin registro:" },
         ],
         subsections: [
           {
@@ -890,7 +890,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "ol", items: [
             "**Preguntas de conversación por nivel.** Preguntas personales y de actualidad, de [A1](/material-ele/preguntas/a1) a [C2](/material-ele/preguntas/c2), que obligan a usar la gramática del nivel. Todas juntas en [preguntas de conversación](/material-ele/preguntas-de-conversacion).",
             "**Juegos de conversación.** Dinámicas con un motivo para hablar, explicadas en [juegos para la clase de español](/material-ele/juegos-para-clase-de-espanol) y en la guía [actividades de conversación para adultos](/material-ele/guia/actividades-de-conversacion-en-espanol-para-adultos).",
-            "**Escenarios para recorrer.** La [demo gratis de Noche abierta](/demo/noche-abierta) es una ciudad 3D donde el alumno camina hasta cada local y conversa según su nivel; la clase de [Estados Unidos](/estados-unidos-a2-b1) también es gratis.",
+            "**Escenarios para recorrer.** La [demo gratis de Noche abierta](/demo/noche-abierta) es una ciudad 3D donde el alumno camina hasta cada local y conversa según su nivel; la de [Estados Unidos](/estados-unidos-a2-b1) está en PRO.",
           ] },
         ],
       },
@@ -903,7 +903,7 @@ export const guiaPages: GuiaPage[] = [
             "**Clase de escucha gratis**: [Latinoamérica al Oído](/latinoamerica-al-oido), una clase de escucha gratis con acentos de distintos países, pensada para A2.",
             "**Ejercicio de comprensión auditiva**: el [ejercicio de escucha](/material-ele/ejercicio/comprension-auditiva) es un mensaje de voz con seis preguntas y sus soluciones, más la página del tema [comprensión auditiva](/material-ele/comprension-auditiva) con actividades por nivel.",
           ] },
-          { type: "p", text: "Las clases de gramática gratis también traen su propio audio en el paso «Escuchar», así que cada una sirve como recurso de escucha para su tema." },
+          { type: "p", text: "Las clases de gramática de PRO también traen su propio audio en el paso «Escuchar», así que cada una sirve como recurso de escucha para su tema." },
         ],
       },
       {
@@ -913,7 +913,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "p", text: "Con lo anterior se puede dar una clase de 45 minutos sin pagar nada. Un ejemplo para B1, sobre recomendaciones:" },
           { type: "ol", items: [
             "**Entrada (5 minutos):** dos [preguntas de conversación B1](/material-ele/preguntas/b1) sobre un problema real del alumno.",
-            "**Clase (30 minutos):** la clase gratis de [recomendaciones](/gramatica/recomendaciones-sugerir-que-aconsejar-que), en pantalla compartida y con el modo profesor.",
+            "**Clase (30 minutos):** la clase de [recomendaciones](/gramatica/recomendaciones-sugerir-que-aconsejar-que), en pantalla compartida y con el modo profesor.",
             "**Práctica extra (5 minutos):** el [ejercicio de subjuntivo](/material-ele/ejercicio/subjuntivo) con corrección en voz alta.",
             "**Cierre (5 minutos):** el alumno escribe en el chat tres consejos para un amigo que se muda a otro país.",
           ] },
@@ -924,14 +924,14 @@ export const guiaPages: GuiaPage[] = [
         id: "gratis-y-pro",
         title: "Qué es gratis y qué no",
         blocks: [
-          { type: "p", text: "Para que no haya sorpresas: son gratis y sin registro todas las fichas, todos los ejercicios, todas las preguntas, las guías, las tres clases de gramática por nivel, la Clase inicial y las clases y demos marcadas como gratis. El resto de las clases interactivas, incluidos la mayoría de los mundos 3D y el resto de la gramática, son de la suscripción de SpanishCue, cuyos detalles están en [precios](/pricing)." },
+          { type: "p", text: "Para que no haya sorpresas: son gratis y sin registro todas las fichas, todos los ejercicios, todas las preguntas, las guías, la Clase inicial, Indefinido e imperfecto, Latinoamérica al Oído y la demo de Noche abierta. El resto de las clases interactivas, incluidos la mayoría de los mundos 3D y el resto de la gramática, son de la suscripción de SpanishCue, cuyos detalles están en [precios](/pricing)." },
           { type: "p", text: "Si estás comparando sitios de material ELE, la guía [materiales para enseñar español](/material-ele/guia/materiales-para-ensenar-espanol) repasa los principales y qué ofrece gratis cada uno." },
         ],
       },
     ],
     faq: [
       { question: "¿Dónde encuentro recursos ELE gratis?", answer: `En Material ELE de SpanishCue hay ${activities} fichas, ${exercises} ejercicios con soluciones, ${questions} preguntas de conversación, guías y ${free} clases interactivas gratis, todo sin registro y ordenado por nivel y tema.` },
-      { question: "¿Hay clases de español completas gratis para profesores?", answer: "Sí. Tres clases de gramática por nivel, de A1 a C2, y la Clase inicial se abren gratis, con explicación, práctica, audio, conversación y escritura, y un modo profesor que oculta las respuestas." },
+      { question: "¿Hay clases de español completas gratis para profesores?", answer: "Sí. La Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído se abren gratis, con un modo profesor que oculta las respuestas. El resto de las clases está en PRO y cada una tiene vista previa." },
       { question: "¿Los recursos gratis se pueden imprimir?", answer: "Las fichas y los ejercicios tienen un botón para descargarlos en PDF. Las clases interactivas están pensadas para proyectar o compartir en pantalla." },
       { question: "¿Necesito registrarme para usar los recursos?", answer: "No. Todos los recursos gratis de Material ELE se abren sin cuenta. La cuenta solo hace falta para la suscripción y para guardar el progreso de tus alumnos." },
     ],
@@ -1052,7 +1052,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "ol", items: [
             "**Entrada (5 minutos):** «¿Qué quieres hacer este año?». Respuestas con infinitivo, sin corregir nada.",
             "**Contraste (5 minutos):** «Quiero viajar» frente a «Quiero que mi hermano viaje conmigo». ¿Qué cambia?",
-            "**Clase (25 minutos):** la clase gratis de [deseos con querer que, esperar que y ojalá](/gramatica/deseos-querer-que-esperar-que-ojala), con el modo profesor en pantalla compartida.",
+            "**Clase (25 minutos):** la clase de [deseos con querer que, esperar que y ojalá](/gramatica/deseos-querer-que-esperar-que-ojala), con el modo profesor en pantalla compartida.",
             "**Producción (10 minutos):** cinco deseos para alguien importante, con una pregunta de seguimiento para cada uno.",
           ] },
           { type: "p", text: "Si la clase es por videollamada, la guía [cómo dar clases de español online](/material-ele/guia/como-dar-clases-de-espanol-online) explica cómo preparar la pantalla; si tienes poco tiempo, [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) da el paso a paso." },
@@ -1062,7 +1062,7 @@ export const guiaPages: GuiaPage[] = [
         id: "gratis",
         title: "Qué material de subjuntivo es gratis",
         blocks: [
-          { type: "p", text: "Se abren gratis y sin registro las clases de [deseos](/gramatica/deseos-querer-que-esperar-que-ojala) y [recomendaciones](/gramatica/recomendaciones-sugerir-que-aconsejar-que) de B1, las de [temporales con subjuntivo](/gramatica/temporales-con-subjuntivo-para-futuro-incierto) y [como si](/gramatica/como-si-imperfecto-pluscuamperfecto-subjuntivo) de B2, la de alternancia de C1 y la de selección fina de C2. También son gratis todas las fichas, ejercicios y preguntas. El resto de clases de subjuntivo forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene una ficha de muestra gratis." },
+          { type: "p", text: "Son gratis y sin registro todas las fichas, ejercicios y preguntas. Las clases de [deseos](/gramatica/deseos-querer-que-esperar-que-ojala) y [recomendaciones](/gramatica/recomendaciones-sugerir-que-aconsejar-que) de B1, las de [temporales con subjuntivo](/gramatica/temporales-con-subjuntivo-para-futuro-incierto) y [como si](/gramatica/como-si-imperfecto-pluscuamperfecto-subjuntivo) de B2, la de alternancia de C1, la de selección fina de C2 y el resto de clases de subjuntivo forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene una ficha de muestra gratis." },
           { type: "p", text: "Para ver todo lo gratuito ordenado por tipo y nivel, consulta la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis)." },
         ],
       },
@@ -1071,7 +1071,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿En qué nivel se enseña el subjuntivo?", answer: "El presente de subjuntivo se enseña en B1, con funciones como deseos, consejos, valoraciones y opinión negada. El imperfecto y las oraciones complejas llegan en B2, y en C1 y C2 se trabaja la elección entre indicativo y subjuntivo según la intención." },
       { question: "¿Cuál es la mejor forma de explicar el subjuntivo?", answer: "Partir de una idea general (el indicativo informa; el subjuntivo desea, valora, pide o duda) y contrastar pares mínimos como «creo que viene» y «no creo que venga», enseñando una función por clase en lugar de una lista de verbos." },
       { question: "¿Qué se enseña primero, la forma o el uso?", answer: "La forma regular del presente de subjuntivo va primero, en una sesión corta, y enseguida se aplica a una función concreta como los deseos. Los irregulares se incorporan poco a poco en las clases siguientes." },
-      { question: "¿Hay clases de subjuntivo gratis?", answer: "Sí. En Material ELE de SpanishCue hay clases gratis de subjuntivo en B1, B2, C1 y C2, además de fichas, ejercicios con soluciones y preguntas de conversación, todo sin registro." },
+      { question: "¿Hay clases de subjuntivo gratis?", answer: "Sí. En Material ELE de SpanishCue hay fichas, ejercicios con soluciones y preguntas de conversación de subjuntivo, todo sin registro. Las clases interactivas de subjuntivo están en PRO y cada una tiene vista previa." },
     ],
     related: ["subjuntivo", "b1", "b2", "c1"],
   },
@@ -1348,11 +1348,11 @@ export const guiaPages: GuiaPage[] = [
     path: `${GUIAS_PATH}/como-ensenar-por-y-para`,
     title: "Cómo enseñar por y para en ELE: secuencia de A1 a B1 con fichas",
     description:
-      "Cómo enseñar por y para paso a paso: una idea que el alumno puede usar al hablar, qué va en cada nivel, errores típicos, actividades y una clase gratis de A2.",
+      "Cómo enseñar por y para paso a paso: una idea que el alumno puede usar al hablar, qué va en cada nivel, errores típicos, actividades y una clase interactiva de A2.",
     h1: "Cómo enseñar por y para en ELE: una secuencia clara de A1 a B1",
     kicker: "Guía para profesores de ELE",
     intro:
-      "Por y para es el error de preposición que más se repite en clase de español, y uno de los que más dura: hay alumnos de C1 que todavía dudan entre «gracias por» y «gracias para». Las listas de usos tienen diez o doce entradas por preposición y no ayudan a decidir en medio de una frase. Esta guía propone una secuencia concreta de A1 a B1, una idea que el alumno puede aplicar al hablar, los errores que vas a ver en cada etapa y las clases, fichas y ejercicios de Material ELE para cada paso, con una clase completa gratis.",
+      "Por y para es el error de preposición que más se repite en clase de español, y uno de los que más dura: hay alumnos de C1 que todavía dudan entre «gracias por» y «gracias para». Las listas de usos tienen diez o doce entradas por preposición y no ayudan a decidir en medio de una frase. Esta guía propone una secuencia concreta de A1 a B1, una idea que el alumno puede aplicar al hablar, los errores que vas a ver en cada etapa y las clases, fichas y ejercicios de Material ELE para cada paso, con fichas y ejercicios gratis.",
     keywords: ["cómo enseñar por y para", "por y para ELE", "por y para para extranjeros", "actividades por y para", "diferencia entre por y para", "ejercicios por y para", "fichas por y para"],
     published: "2026-11-11",
     lessonIds: [374, 231, 212, 327, 373, 117],
@@ -1386,7 +1386,7 @@ export const guiaPages: GuiaPage[] = [
           {
             title: "A2: el primer contraste",
             blocks: [
-              { type: "p", text: "Con la base de A1 llega la clase gratis de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino), que trabaja los usos más frecuentes: para + destino, destinatario y finalidad; por + motivo y lugar de paso. Al lado, la ficha de [preposiciones de movimiento y ubicación](/material-ele/ficha/preposiciones-de-movimiento-y-ubicacion) ayuda con «por el centro» frente a «al centro»." },
+              { type: "p", text: "Con la base de A1 llega la clase de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino), que trabaja los usos más frecuentes: para + destino, destinatario y finalidad; por + motivo y lugar de paso. Al lado, la ficha de [preposiciones de movimiento y ubicación](/material-ele/ficha/preposiciones-de-movimiento-y-ubicacion) ayuda con «por el centro» frente a «al centro»." },
             ],
           },
           {
@@ -1453,7 +1453,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "ol", items: [
             "**Entrada (5 minutos):** «¿Por qué estudias español? ¿Para qué?». Respuestas libres, sin corregir.",
             "**Contraste (5 minutos):** la flecha en la pantalla y tres pares mínimos.",
-            "**Clase (25 minutos):** la clase gratis de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino), con el modo profesor en pantalla compartida.",
+            "**Clase (25 minutos):** la clase de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino), con el modo profesor en pantalla compartida.",
             "**Producción (10 minutos):** el alumno cuenta un viaje que quiere hacer: para dónde sale, por dónde pasa, para qué va y por qué ese lugar.",
           ] },
           { type: "p", text: "Si la clase es por videollamada, la guía [cómo dar clases de español online](/material-ele/guia/como-dar-clases-de-espanol-online) explica cómo preparar la pantalla; si tienes poco tiempo, [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) da el paso a paso." },
@@ -1463,7 +1463,7 @@ export const guiaPages: GuiaPage[] = [
         id: "gratis",
         title: "Qué material de por y para es gratis",
         blocks: [
-          { type: "p", text: "Se abre gratis y sin registro la clase interactiva de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino), con su ficha completa, además de todas las fichas de esta guía, el ejercicio de por y para y las preguntas de conversación. El resto de clases forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
+          { type: "p", text: "Se abren gratis y sin registro todas las fichas de esta guía, el ejercicio de por y para y las preguntas de conversación. La clase interactiva de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino) y el resto de clases forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
           { type: "p", text: "Para preparar el resto del nivel, la página de [A2](/material-ele/a2) ordena todo el material, y la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne lo gratuito por tipo. Las otras guías de esta serie son [cómo enseñar ser y estar](/material-ele/guia/como-ensenar-ser-y-estar), [cómo enseñar el indefinido y el imperfecto](/material-ele/guia/como-ensenar-indefinido-e-imperfecto) y [cómo enseñar el subjuntivo](/material-ele/guia/como-ensenar-el-subjuntivo)." },
         ],
       },
@@ -1472,7 +1472,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿En qué nivel se enseña por y para?", answer: "El primer contraste llega en A2, con los usos más frecuentes: para + meta, destino y destinatario; por + motivo y lugar de paso. En A1 conviene trabajar antes porque y para + infinitivo. En B1 se añaden plazo, precio, medio y partes del día." },
       { question: "¿Cuál es la mejor forma de explicar la diferencia entre por y para?", answer: "Con una flecha: para mira hacia delante, a la meta o al destinatario; por mira hacia atrás, al motivo, o señala el camino. Los usos que no encajan, como el precio o el medio, se enseñan como bloques fijos." },
       { question: "¿Por qué los alumnos dicen «gracias para»?", answer: "Porque en muchas lenguas la misma preposición sirve para causa y finalidad. La solución más eficaz es enseñar «gracias por» como expresión fija desde el primer día, separada de la regla general." },
-      { question: "¿Hay una clase gratis de por y para?", answer: "Sí. La clase interactiva de por y para de A2 de SpanishCue se abre gratis, con su ficha completa, y en Material ELE hay fichas, un ejercicio con soluciones y preguntas de conversación, todo sin registro." },
+      { question: "¿Hay una clase gratis de por y para?", answer: "En Material ELE hay fichas, un ejercicio con soluciones y preguntas de conversación de por y para, todo gratis y sin registro. La clase interactiva de A2 está en PRO y tiene vista previa." },
     ],
     related: ["por-y-para", "conectores", "a2", "b1"],
   },
@@ -1481,11 +1481,11 @@ export const guiaPages: GuiaPage[] = [
     path: `${GUIAS_PATH}/como-ensenar-gustar`,
     title: "Cómo enseñar gustar en ELE: secuencia de A1 a B1 con fichas",
     description:
-      "Cómo enseñar gustar y los verbos como gustar: la idea que evita «yo gusto», qué va en cada nivel, errores típicos, actividades y una clase gratis de A1.",
+      "Cómo enseñar gustar y los verbos como gustar: la idea que evita «yo gusto», qué va en cada nivel, errores típicos, actividades y una clase interactiva de A1.",
     h1: "Cómo enseñar gustar en ELE: una secuencia clara de A1 a B1",
     kicker: "Guía para profesores de ELE",
     intro:
-      "Gustar es de los primeros verbos que un alumno quiere usar y de los que más tarda en dominar: «yo gusto el café», «me gusta los libros» o «a mí me gusto» aparecen en A1 y siguen apareciendo en B1. El problema casi nunca es la forma, que es sencilla, sino que la frase está construida al revés de lo que el alumno espera. Esta guía propone una secuencia concreta de A1 a B1, una idea que el alumno puede aplicar al hablar, los errores que vas a ver en cada etapa y las clases, fichas y ejercicios de Material ELE para cada paso, con una clase completa gratis.",
+      "Gustar es de los primeros verbos que un alumno quiere usar y de los que más tarda en dominar: «yo gusto el café», «me gusta los libros» o «a mí me gusto» aparecen en A1 y siguen apareciendo en B1. El problema casi nunca es la forma, que es sencilla, sino que la frase está construida al revés de lo que el alumno espera. Esta guía propone una secuencia concreta de A1 a B1, una idea que el alumno puede aplicar al hablar, los errores que vas a ver en cada etapa y las clases, fichas y ejercicios de Material ELE para cada paso, con fichas y ejercicios gratis.",
     keywords: ["cómo enseñar gustar", "gustar ELE", "verbos como gustar", "actividades gustar", "gustar para extranjeros", "ejercicios gustar", "fichas gustar"],
     published: "2026-11-12",
     lessonIds: [332, 362, 363, 333, 392, 463],
@@ -1510,7 +1510,7 @@ export const guiaPages: GuiaPage[] = [
             title: "A1: me gusta, me gustan y me encanta",
             blocks: [
               { type: "ol", items: [
-                "**Gustar y encantar con nombre e infinitivo**: la clase gratis de [gustar y encantar](/gramatica/gustar-y-encantar). «Me gusta el cine», «me gustan las series», «me encanta cocinar».",
+                "**Gustar y encantar con nombre e infinitivo**: la clase de [gustar y encantar](/gramatica/gustar-y-encantar). «Me gusta el cine», «me gustan las series», «me encanta cocinar».",
                 "**Pronombres tras preposición**: [ficha de a mí, a ti, conmigo](/material-ele/ficha/pronombres-tras-preposicion), para que «a mí también» y «a mí tampoco» lleguen con la forma correcta.",
               ] },
               { type: "p", text: "En A1 conviene trabajar sobre todo la primera y la segunda persona: el alumno habla de sus gustos y pregunta por los del otro. Le y les pueden esperar unas semanas." },
@@ -1586,7 +1586,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "ol", items: [
             "**Entrada (5 minutos):** fotos de comida, deportes y lugares en pantalla. El alumno señala lo que prefiere, sin estructura todavía.",
             "**Contraste (5 minutos):** la flecha al revés y tres pares de frases en singular y plural.",
-            "**Clase (25 minutos):** la clase gratis de [gustar y encantar](/gramatica/gustar-y-encantar), con el modo profesor en pantalla compartida.",
+            "**Clase (25 minutos):** la clase de [gustar y encantar](/gramatica/gustar-y-encantar), con el modo profesor en pantalla compartida.",
             "**Producción (10 minutos):** el alumno describe un fin de semana perfecto: qué le gusta hacer, qué le encanta comer y qué no le gusta nada. El profesor responde con a mí también o a mí no.",
           ] },
           { type: "p", text: "Si la clase es por videollamada, la guía [cómo dar clases de español online](/material-ele/guia/como-dar-clases-de-espanol-online) explica cómo preparar la pantalla; si tienes poco tiempo, [cómo preparar una clase de español en 10 minutos](/material-ele/guia/preparar-una-clase-de-espanol-rapido) da el paso a paso." },
@@ -1596,7 +1596,7 @@ export const guiaPages: GuiaPage[] = [
         id: "gratis",
         title: "Qué material de gustar es gratis",
         blocks: [
-          { type: "p", text: "Se abre gratis y sin registro la clase interactiva de [gustar y encantar](/gramatica/gustar-y-encantar), con su ficha completa, además de todas las fichas de esta guía, el ejercicio de gustar y las preguntas de conversación. El resto de clases forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
+          { type: "p", text: "Se abren gratis y sin registro todas las fichas de esta guía, el ejercicio de gustar y las preguntas de conversación. La clase interactiva de [gustar y encantar](/gramatica/gustar-y-encantar) y el resto de clases forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
           { type: "p", text: "Para preparar el resto del nivel, la página de [A1](/material-ele/a1) ordena todo el material, y la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne lo gratuito por tipo. Las otras guías de esta serie son [cómo enseñar por y para](/material-ele/guia/como-ensenar-por-y-para), [cómo enseñar ser y estar](/material-ele/guia/como-ensenar-ser-y-estar) y [cómo enseñar el indefinido y el imperfecto](/material-ele/guia/como-ensenar-indefinido-e-imperfecto)." },
         ],
       },
@@ -1605,7 +1605,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿En qué nivel se enseña gustar?", answer: "Desde A1, con me gusta, me gustan y me encanta con nombres e infinitivos. En A2 se amplía a la tercera persona y a verbos como interesar, doler y faltar. En B1 llega me gusta que + subjuntivo." },
       { question: "¿Cuál es la mejor forma de explicar gustar?", answer: "Con la idea de que la cosa es el sujeto: en «me gusta el café», el café produce algo en la persona. Por eso el verbo concuerda con la cosa y la persona va con me, te, le, nos, os o les." },
       { question: "¿Por qué los alumnos dicen «yo gusto»?", answer: "Porque en muchas lenguas la persona es el sujeto del verbo equivalente. La solución más eficaz es la pregunta «¿qué es lo que gusta?», que obliga a buscar el sujeto real de la frase." },
-      { question: "¿Hay una clase gratis de gustar?", answer: "Sí. La clase interactiva de gustar y encantar de A1 de SpanishCue se abre gratis, con su ficha completa, y en Material ELE hay fichas, un ejercicio con soluciones y preguntas de conversación, todo sin registro." },
+      { question: "¿Hay una clase gratis de gustar?", answer: "En Material ELE hay fichas, un ejercicio con soluciones y preguntas de conversación de gustar, todo gratis y sin registro. La clase interactiva de A1 está en PRO y tiene vista previa." },
     ],
     related: ["gustar", "pronombres-de-objeto", "a1", "a2"],
   },
@@ -1644,7 +1644,7 @@ export const guiaPages: GuiaPage[] = [
             blocks: [
               { type: "ol", items: [
                 "**Objeto directo e indirecto, primera vuelta**: [ficha de evitar repeticiones](/material-ele/ficha/la-estacion-de-los-dos-destinos). «¿El billete? Lo tengo». Siempre con el pronombre delante del verbo conjugado.",
-                "**Me, te, le con gustar**: la clase gratis de [gustar y encantar](/gramatica/gustar-y-encantar) deja practicados los pronombres de persona antes de llamarlos «indirectos».",
+                "**Me, te, le con gustar**: la clase de [gustar y encantar](/gramatica/gustar-y-encantar) deja practicados los pronombres de persona antes de llamarlos «indirectos».",
                 "**A mí, a ti, conmigo**: [ficha de pronombres tras preposición](/material-ele/ficha/pronombres-tras-preposicion), para no mezclarlos con me y te.",
               ] },
             ],
@@ -1653,7 +1653,7 @@ export const guiaPages: GuiaPage[] = [
             title: "A2: le y les, se lo y la posición",
             blocks: [
               { type: "p", text: "A2 es el nivel de los pronombres. Tres clases, en este orden: la ficha de [objeto indirecto: le, les, me, te, nos](/material-ele/ficha/objeto-indirecto-le-les-me-te), la de [dos pronombres: se lo, me lo, te la](/material-ele/ficha/dos-pronombres-se-lo-me-lo) y la de [posición con infinitivo e imperativo](/material-ele/ficha/posicion-de-pronombres-con-infinitivo-e): «voy a comprarlo» o «lo voy a comprar», «dámelo». La página de [pronombres de objeto en A2](/material-ele/gramatica/pronombres-de-objeto/a2) las ordena." },
-              { type: "p", text: "La posición con imperativo se apoya en el material de [imperativo](/material-ele/imperativo), que incluye una clase gratis de imperativo afirmativo: conviene que el alumno domine «compra», «pon» y «di» antes de pegarles un pronombre." },
+              { type: "p", text: "La posición con imperativo se apoya en el material de [imperativo](/material-ele/imperativo), que incluye una clase de imperativo afirmativo: conviene que el alumno domine «compra», «pon» y «di» antes de pegarles un pronombre." },
             ],
           },
           {
@@ -1665,7 +1665,7 @@ export const guiaPages: GuiaPage[] = [
           {
             title: "B2 y C1: duplicación, foco y leísmo",
             blocks: [
-              { type: "p", text: "En los niveles altos el tema deja de ser la forma y pasa a ser el uso: la ficha de [redundancia, duplicación y foco](/material-ele/ficha/pronombres-redundancia-duplicacion-y-foco) explica «a Juan le di el libro» y «el libro lo compré ayer», y la clase gratis de [leísmo, laísmo y loísmo](/gramatica/pronombres-atonos-leismo-laismo-loismo-y) trabaja la variación entre países. La página de [pronombres de objeto en C1](/material-ele/gramatica/pronombres-de-objeto/c1) reúne ese material." },
+              { type: "p", text: "En los niveles altos el tema deja de ser la forma y pasa a ser el uso: la ficha de [redundancia, duplicación y foco](/material-ele/ficha/pronombres-redundancia-duplicacion-y-foco) explica «a Juan le di el libro» y «el libro lo compré ayer», y la clase de [leísmo, laísmo y loísmo](/gramatica/pronombres-atonos-leismo-laismo-loismo-y) trabaja la variación entre países. La página de [pronombres de objeto en C1](/material-ele/gramatica/pronombres-de-objeto/c1) reúne ese material." },
             ],
           },
         ],
@@ -1732,7 +1732,7 @@ export const guiaPages: GuiaPage[] = [
         id: "gratis",
         title: "Qué material de pronombres es gratis",
         blocks: [
-          { type: "p", text: "Se abren gratis y sin registro las clases interactivas de [gustar y encantar](/gramatica/gustar-y-encantar), la de imperativo afirmativo que está en [imperativo](/material-ele/imperativo) y la de [leísmo, laísmo y loísmo](/gramatica/pronombres-atonos-leismo-laismo-loismo-y), además de todas las fichas de esta guía, el ejercicio de pronombres de objeto y las dos actividades del banco. Las clases de pronombres de A2 y B1 forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
+          { type: "p", text: "Se abren gratis y sin registro todas las fichas de esta guía, el ejercicio de pronombres de objeto y las dos actividades del banco. Las clases interactivas de [gustar y encantar](/gramatica/gustar-y-encantar), la de imperativo afirmativo que está en [imperativo](/material-ele/imperativo), la de [leísmo, laísmo y loísmo](/gramatica/pronombres-atonos-leismo-laismo-loismo-y) y las de pronombres de A2 y B1 forman parte de la suscripción, cuyos detalles están en [precios](/pricing), y cada una tiene su ficha abierta." },
           { type: "p", text: "Para preparar el resto del nivel, la página de [A2](/material-ele/a2) ordena todo el material, y la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne lo gratuito por tipo. Las otras guías de esta serie son [cómo enseñar gustar](/material-ele/guia/como-ensenar-gustar), [cómo enseñar por y para](/material-ele/guia/como-ensenar-por-y-para) y [cómo enseñar ser y estar](/material-ele/guia/como-ensenar-ser-y-estar)." },
         ],
       },
@@ -1741,7 +1741,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿En qué nivel se enseñan los pronombres de objeto?", answer: "Lo, la, los y las aparecen en A1 para evitar repeticiones. En A2 se trabajan le y les, la combinación se lo y la posición con infinitivo e imperativo. En B1 se consolidan el orden y las combinaciones largas, y en B2 y C1 llegan la duplicación y el leísmo." },
       { question: "¿Cómo se explica «se lo»?", answer: "Como una regla de sonido: le lo y les lo no se dicen, así que le y les cambian a se delante de lo, la, los y las. Funciona mejor una línea en la pantalla y mucha práctica oral que una explicación larga." },
       { question: "¿Dónde va el pronombre con dos verbos?", answer: "Delante del verbo conjugado o pegado al infinitivo o al gerundio: «lo quiero ver» o «quiero verlo». Nunca en el medio. Con imperativo afirmativo va siempre pegado: «dámelo»." },
-      { question: "¿Hay material gratis para practicar los pronombres de objeto?", answer: "Sí. En Material ELE de SpanishCue hay fichas con soluciones, un ejercicio y dos actividades de pronombres de objeto, todo sin registro, y se abren gratis las clases de gustar, de imperativo afirmativo y de leísmo, laísmo y loísmo." },
+      { question: "¿Hay material gratis para practicar los pronombres de objeto?", answer: "Sí. En Material ELE de SpanishCue hay fichas con soluciones, un ejercicio y dos actividades de pronombres de objeto, todo sin registro. Las clases interactivas de gustar, de imperativo afirmativo y de leísmo, laísmo y loísmo están en PRO y tienen vista previa." },
     ],
     related: ["pronombres-de-objeto", "gustar", "imperativo", "a2"],
   },
@@ -1889,7 +1889,7 @@ export const guiaPages: GuiaPage[] = [
     path: `${GUIAS_PATH}/como-ensenar-el-imperativo`,
     title: "Cómo enseñar el imperativo en ELE: secuencia, errores y actividades",
     description:
-      "Cómo enseñar el imperativo afirmativo y negativo: qué va primero, tú y usted, pronombres pegados, errores típicos, actividades y una clase gratis de A2.",
+      "Cómo enseñar el imperativo afirmativo y negativo: qué va primero, tú y usted, pronombres pegados, errores típicos, actividades y una clase interactiva de A2.",
     h1: "Cómo enseñar el imperativo en ELE: de «pasa, siéntate» al imperativo negativo",
     kicker: "Guía para profesores de ELE",
     intro:
@@ -2017,7 +2017,7 @@ export const guiaPages: GuiaPage[] = [
             "**Producción (12 min).** La receta en directo o los consejos para un viaje.",
             "**Cierre (3 min).** Cada alumno da un consejo al grupo para aprender español.",
           ] },
-          { type: "p", text: "En SpanishCue hay una clase gratis de imperativo afirmativo de A2 que se abre sin registro desde la página de [imperativo](/material-ele/imperativo#clases), con teoría, audio y práctica para proyectar. Para preparar el resto del nivel, la página de [A2](/material-ele/a2) ordena todo el material, las [fichas de gramática](/material-ele/fichas) se imprimen o se proyectan, y la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne lo gratuito por tipo." },
+          { type: "p", text: "En SpanishCue hay una clase de imperativo afirmativo de A2, con vista previa sin registro desde la página de [imperativo](/material-ele/imperativo#clases), con teoría, audio y práctica para proyectar. Para preparar el resto del nivel, la página de [A2](/material-ele/a2) ordena todo el material, las [fichas de gramática](/material-ele/fichas) se imprimen o se proyectan, y la guía [recursos ELE gratis](/material-ele/guia/recursos-ele-gratis) reúne lo gratuito por tipo." },
         ],
       },
     ],
@@ -2026,7 +2026,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Qué se enseña primero, el imperativo afirmativo o el negativo?", answer: "El afirmativo de tú, porque es igual a la tercera persona del presente y el alumno ya la conoce. El negativo llega después de usted, porque el negativo de tú es la forma de usted con una -s." },
       { question: "¿Cómo explicar el imperativo con pronombres?", answer: "Con dos modelos juntos: en afirmativo el pronombre va pegado detrás, como en dímelo o siéntate; en negativo va delante y separado, como en no me lo digas o no te sientes." },
       { question: "¿Cuáles son los imperativos irregulares de tú?", answer: "Ocho formas cortas y muy frecuentes: di, haz, ve, pon, sal, sé, ten y ven. Se aprenden mejor dentro de frases útiles que en una lista." },
-      { question: "¿Hay una clase gratis de imperativo?", answer: "Sí. La clase interactiva de imperativo afirmativo de A2 de SpanishCue se abre gratis, y en Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra, todo sin registro." },
+      { question: "¿Hay una clase gratis de imperativo?", answer: "En Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra, todo sin registro." },
     ],
     related: ["imperativo", "pronombres-de-objeto", "subjuntivo", "a2"],
   },
@@ -2217,7 +2217,7 @@ export const guiaPages: GuiaPage[] = [
           {
             title: "B1: el futuro dentro de frases más largas",
             blocks: [
-              { type: "p", text: "En B1 el futuro deja de ir solo. Aparece en las **condiciones reales** («si llueve, nos quedaremos en casa») y junto a las **temporales** («cuando llegues, cenaremos»), donde el alumno descubre que después de «cuando» no va futuro, sino subjuntivo. La clase gratis de [condiciones reales con si + presente y futuro](/gramatica/condiciones-reales-si-presente-y-futuro) se abre sin registro, y la ficha de [temporales futuras con cuando, en cuanto y hasta que](/material-ele/ficha/temporales-futuras-cuando-en-cuanto-hasta) cubre el segundo punto." },
+              { type: "p", text: "En B1 el futuro deja de ir solo. Aparece en las **condiciones reales** («si llueve, nos quedaremos en casa») y junto a las **temporales** («cuando llegues, cenaremos»), donde el alumno descubre que después de «cuando» no va futuro, sino subjuntivo. La clase de [condiciones reales con si + presente y futuro](/gramatica/condiciones-reales-si-presente-y-futuro) tiene vista previa sin registro, y la ficha de [temporales futuras con cuando, en cuanto y hasta que](/material-ele/ficha/temporales-futuras-cuando-en-cuanto-hasta) cubre el segundo punto." },
               { type: "p", text: "Las clases están en [futuro simple para B1](/material-ele/gramatica/futuro-simple/b1) y el tema de [oraciones temporales](/material-ele/gramatica/oraciones-temporales) amplía el contraste." },
             ],
           },
@@ -2225,7 +2225,7 @@ export const guiaPages: GuiaPage[] = [
             title: "B2: probabilidad y futuro compuesto",
             blocks: [
               { type: "p", text: "En B2 el futuro cambia de significado: **«serán las diez»** no habla de después, sino de ahora, y quiere decir «creo que son las diez». Es el futuro de probabilidad, muy frecuente en la conversación y casi ausente en lo que produce el alumno. Se completa con el **futuro compuesto** para suponer algo ya terminado («habrá salido tarde») o prever un resultado («en junio habremos terminado»)." },
-              { type: "p", text: "La clase gratis de [futuro y condicional de probabilidad](/gramatica/futuro-y-condicional-de-probabilidad) presenta el contraste completo. Para practicar están la ficha de [futuro y condicional de probabilidad](/material-ele/ficha/futuro-y-condicional-de-probabilidad), la de [futuro compuesto](/material-ele/ficha/futuro-compuesto-indicativo) y las clases de [futuro simple para B2](/material-ele/gramatica/futuro-simple/b2)." },
+              { type: "p", text: "La clase de [futuro y condicional de probabilidad](/gramatica/futuro-y-condicional-de-probabilidad) presenta el contraste completo. Para practicar están la ficha de [futuro y condicional de probabilidad](/material-ele/ficha/futuro-y-condicional-de-probabilidad), la de [futuro compuesto](/material-ele/ficha/futuro-compuesto-indicativo) y las clases de [futuro simple para B2](/material-ele/gramatica/futuro-simple/b2)." },
             ],
           },
         ],
@@ -2308,7 +2308,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Cuáles son los verbos irregulares en futuro?", answer: "Doce muy frecuentes, en tres grupos: poder, saber, querer, haber y caber pierden la vocal; tener, poner, salir, venir y valer la cambian por una d; decir y hacer tienen raíz corta. Las terminaciones no cambian." },
       { question: "¿Cómo explicar la diferencia entre «voy a» y el futuro simple?", answer: "Con tres frases sobre el mismo día. Ir a + infinitivo presenta una intención ya tomada, el presente algo ya acordado y el futuro simple una predicción, una promesa o una suposición." },
       { question: "¿Qué es el futuro de probabilidad?", answer: "Es el uso del futuro simple para suponer algo del presente: «serán las diez» significa «creo que son las diez». Se trabaja en B2, junto con el futuro compuesto para suposiciones sobre algo ya terminado." },
-      { question: "¿Hay una clase gratis sobre el futuro?", answer: "Sí. En SpanishCue se abren gratis la clase de condiciones reales con si + presente y futuro, de B1, y la de futuro y condicional de probabilidad, de B2. En Material ELE hay además actividades, un ejercicio con soluciones y fichas de muestra sin registro." },
+      { question: "¿Hay una clase gratis sobre el futuro?", answer: "En Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro. Las clases de condiciones reales con si + presente y futuro, de B1, y de futuro y condicional de probabilidad, de B2, están en PRO y tienen vista previa." },
     ],
     related: ["futuro", "condicional", "a2", "b1"],
   },
@@ -2358,7 +2358,7 @@ export const guiaPages: GuiaPage[] = [
             title: "B2: si + imperfecto de subjuntivo, probabilidad y condicional compuesto",
             blocks: [
               { type: "p", text: "En B2 llega la estructura completa: **si tuviera tiempo, estudiaría más**. El alumno ya domina el condicional, así que toda la atención va al imperfecto de subjuntivo. Después se añaden el **condicional compuesto** para lo que ya no puede cambiarse («si lo hubiera sabido, habría venido») y el **condicional de probabilidad** para suponer algo del pasado («serían las tres cuando llegó»)." },
-              { type: "p", text: "La clase gratis de [futuro y condicional de probabilidad](/gramatica/futuro-y-condicional-de-probabilidad) se abre sin registro, igual que la de [como si + imperfecto de subjuntivo](/gramatica/como-si-imperfecto-pluscuamperfecto-subjuntivo). Para practicar están las fichas de [condicionales](/material-ele/ficha/condicionales), de [condicional compuesto](/material-ele/ficha/condicional-compuesto-indicativo) y de [condicionales mixtas](/material-ele/ficha/condicionales-mixtas-pasado-y-consecuencia-presente). Las clases están en [condicional simple para B2](/material-ele/gramatica/condicional-simple/b2) y en el tema de [oraciones condicionales](/material-ele/gramatica/oraciones-condicionales)." },
+              { type: "p", text: "La clase de [futuro y condicional de probabilidad](/gramatica/futuro-y-condicional-de-probabilidad) tiene vista previa sin registro, igual que la de [como si + imperfecto de subjuntivo](/gramatica/como-si-imperfecto-pluscuamperfecto-subjuntivo). Para practicar están las fichas de [condicionales](/material-ele/ficha/condicionales), de [condicional compuesto](/material-ele/ficha/condicional-compuesto-indicativo) y de [condicionales mixtas](/material-ele/ficha/condicionales-mixtas-pasado-y-consecuencia-presente). Las clases están en [condicional simple para B2](/material-ele/gramatica/condicional-simple/b2) y en el tema de [oraciones condicionales](/material-ele/gramatica/oraciones-condicionales)." },
             ],
           },
           {
@@ -2438,7 +2438,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Cómo se forma el condicional simple?", answer: "Con el infinitivo completo más las terminaciones -ía, -ías, -ía, -íamos, -íais, -ían. Los irregulares usan la misma raíz que el futuro: tendría, pondría, saldría, vendría, podría, sabría, querría, habría, diría y haría." },
       { question: "¿Por qué los alumnos dicen «si tendría»?", answer: "Porque en muchas lenguas la condición y la consecuencia llevan la misma forma. En español, después de «si» nunca va condicional: va imperfecto de subjuntivo, y el condicional queda en la otra mitad de la frase." },
       { question: "¿Qué se enseña primero, el condicional o el imperfecto de subjuntivo?", answer: "El condicional. Se puede usar solo durante todo B1 para aconsejar, pedir con cortesía e imaginar, y así en B2 la atención se concentra en el imperfecto de subjuntivo." },
-      { question: "¿Hay una clase gratis de condicional?", answer: "Sí. La clase interactiva de futuro y condicional de probabilidad, de B2, se abre gratis en SpanishCue, y en Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro." },
+      { question: "¿Hay una clase gratis de condicional?", answer: "En Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro. La clase interactiva de futuro y condicional de probabilidad, de B2, está en PRO y tiene vista previa." },
     ],
     related: ["condicional", "futuro", "subjuntivo", "b1"],
   },
@@ -2493,7 +2493,7 @@ export const guiaPages: GuiaPage[] = [
           {
             title: "A2–B1: por y para",
             blocks: [
-              { type: "p", text: "Por y para merecen su propio espacio, porque muchas lenguas usan una sola palabra para las dos. Conviene presentarlas después de las preposiciones de movimiento, cuando el alumno ya asocia «por» con el camino y «para» con el destino. La guía de [cómo enseñar por y para](/material-ele/guia/como-ensenar-por-y-para) desarrolla la secuencia completa, y la clase gratis de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino) se abre sin registro." },
+              { type: "p", text: "Por y para merecen su propio espacio, porque muchas lenguas usan una sola palabra para las dos. Conviene presentarlas después de las preposiciones de movimiento, cuando el alumno ya asocia «por» con el camino y «para» con el destino. La guía de [cómo enseñar por y para](/material-ele/guia/como-ensenar-por-y-para) desarrolla la secuencia completa, y la clase de [por y para: motivo y destino](/gramatica/por-y-para-motivo-y-destino) tiene vista previa sin registro." },
             ],
           },
           {
@@ -2507,7 +2507,7 @@ export const guiaPages: GuiaPage[] = [
             title: "B2: relativos con preposición y régimen",
             blocks: [
               { type: "p", text: "En B2 la preposición viaja con el relativo: «la ciudad **en la que** nací», «el amigo **con quien** hablo», «el tema **del que** discutimos». Es difícil porque el alumno debe recordar la preposición del verbo antes de terminar la frase. La ficha de [relativos con preposición](/material-ele/ficha/relativos-con-preposicion) lo practica paso a paso, y las clases están en [preposiciones para B2](/material-ele/gramatica/preposiciones/b2)." },
-              { type: "p", text: "Para niveles altos, la clase gratis de [queísmo y dequeísmo](/gramatica/queismo-y-dequeismo-regimen-y-norma) explica cuándo «de que» es obligatorio y cuándo sobra, con su [ficha](/material-ele/ficha/queismo-y-dequeismo-regimen-y-norma)." },
+              { type: "p", text: "Para niveles altos, la clase de [queísmo y dequeísmo](/gramatica/queismo-y-dequeismo-regimen-y-norma) explica cuándo «de que» es obligatorio y cuándo sobra, con su [ficha](/material-ele/ficha/queismo-y-dequeismo-regimen-y-norma)." },
             ],
           },
         ],
@@ -2581,7 +2581,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Cómo enseñar las preposiciones de lugar?", answer: "Con objetos o un dibujo, sin traducir. El alumno mueve un objeto y dice dónde está: encima de, debajo de, al lado de, entre, delante de, detrás de. Después describe una habitación o su barrio." },
       { question: "¿Cómo se aprenden los verbos con preposición?", answer: "Junto con el verbo, como una sola unidad: «depender de», no «depender». Funciona presentar cinco o seis por clase, crear una frase personal con cada uno y repasarlos en la clase siguiente." },
       { question: "¿Por qué los alumnos se equivocan tanto con las preposiciones?", answer: "Porque traducen la preposición de su lengua, y las preposiciones casi nunca coinciden entre lenguas. Ayuda distinguir cuándo la preposición tiene significado propio, cuándo forma parte de una expresión y cuándo la exige el verbo." },
-      { question: "¿Hay una clase gratis sobre preposiciones?", answer: "Sí. La clase interactiva de por y para de A2 se abre gratis en SpanishCue, y en Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro." },
+      { question: "¿Hay una clase gratis sobre preposiciones?", answer: "En Material ELE hay actividades, un ejercicio con soluciones y fichas de muestra sin registro. La clase interactiva de por y para de A2 está en PRO y tiene vista previa." },
     ],
     related: ["preposiciones", "por-y-para", "a1", "b1"],
   },
