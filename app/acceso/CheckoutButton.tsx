@@ -8,10 +8,11 @@ import "./payment-options.css";
 import { checkoutAttribution, trackMarketingEvent } from "../marketing/analytics";
 import { consentFor } from "../privacy/consent";
 import ArsPrice from "../marketing/ArsPrice";
-import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
+import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, founderCountdownCopy, usd } from "../site-facts";
 
 type FounderStatus = {
   dayPass?: { cardAvailable?: boolean; priceUsd?: number };
+  founderClose?: { closesAt?: string; open?: boolean; thenPriceUsd?: number };
   annualPass?: { cardAvailable?: boolean; priceUsd?: number; thenPriceUsd?: number; eligible?: boolean | null };
   limit: number;
   remaining: number;
@@ -339,9 +340,10 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
     {founder.mode === "sandbox" && <strong className="checkout-availability closed">{locale === "es" ? "PRUEBA SANDBOX · no es un cobro real" : "SANDBOX TEST · not a real charge"}</strong>}
     <strong className={`checkout-availability ${founder.available ? "" : "closed"}`}>
       {founder.available
-        ? locale === "es" ? `${founder.remaining} de ${founder.limit} lugares disponibles` : `${founder.remaining} of ${founder.limit} places available`
+        ? locale === "es" ? founder.founderClose?.open ? founderCountdownCopy(founder.remaining).counter : `${founder.remaining} de ${founder.limit} lugares disponibles` : `${founder.remaining} of ${founder.limit} places available`
         : locale === "es" ? "Oferta fundadora completa" : "Founder offer fully claimed"}
     </strong>
+    {founder.available && locale === "es" && founder.founderClose?.open && <small className="checkout-founder-rise">{founderCountdownCopy(founder.remaining).rise}</small>}
 
     {waiverBox()}
 
