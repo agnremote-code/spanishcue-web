@@ -1,0 +1,4054 @@
+{
+  "version": 1,
+  "authorization": "Owner approval PENDING (decision card cmsg_01Gr5R4j3t2Yet65UcmhcVhAW2rhS1ryt9GvZXvGvHc4ED, 2026-12-03): «Gimnasio La Estación» (ID 290), a new A0–C2 3D conversation and listening class in a gym inside a 1912 railway station, whose A0 level is fully bilingual (conversation, trainer corrections, regulars, the departures board and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "A gym inside a 1912 railway station, in 3D: the student is the personal trainer who gives instructions, corrects and motivates eighteen clients, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Nerea speaks over the station loudspeakers."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Good morning, members. It is seven o’clock. The gym is already open."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Today is Monday, the fourth of January. There are one hundred and eighty new members."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "The towels and the keys are at reception. Today the water is free."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What day is today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many new members are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where are the towels?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is free today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What time does your alarm go off on the first day of the week?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What things do you put in your bag when you go swimming or running?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many bottles of water do you drink on a normal day?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "members"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "towels"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "keys"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Don Aníbal answers the phone on platform one."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hello, Aníbal. It’s Marcelo. How many Early Birds are there today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Twelve. All here. And your leg?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Bad. Listen, first ten minutes of warm-up."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "No, no. Today I lift weights, like in 1968."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Aníbal! Please."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many Early Birds are there today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How is Marcelo’s leg?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Aníbal want to do today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Marcelo ask for first?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which person in your family calls you for no special reason?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "With which group of friends or neighbours do you do sport?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many steps do you take on a normal work day?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "leg"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "weights"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Doctor Lagos greets Camila at the racks."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Good morning, Camila. What is wrong?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "My back hurts. Here, low down."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Since when?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Since Friday. I work nights at the hospital."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "And do you sleep well?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "No. I sleep four hours."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What hurts Camila?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Since when has it hurt?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where does Camila work?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many hours does she sleep?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do when your back hurts?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which quiet place in your neighbourhood do you prefer for reading or thinking?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which person in your family or neighbourhood works while everyone sleeps?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "back"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "it hurts me"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "at night"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Óscar talks to his team on his phone."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Good morning, team. Sorry, I am at the gym."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Yes, I run and I talk. Phew. Today we talk about the January sales."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "One moment. I can’t breathe. Thirty people are looking at me. Water, please!"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where is Óscar?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does the team talk about today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many people are looking at him?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Óscar ask for at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What two things do you do at the same time almost every morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which meeting of your week is the longest and most boring?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do when you cannot breathe well?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "team"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "sales"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "to breathe"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Bruno records a message for his friends in the weights area."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hi, guys. I am at the gym. My record is ninety kilos."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Today I want to lift one hundred and twenty. Without help."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "The phone is on the floor. Watch the video tonight. Let’s go!"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is Bruno’s record?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many kilos does he want to lift today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where is the phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "When can they watch the video?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What heavy object do you lift at home every week?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who do you send voice messages to?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do well without anyone’s help?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "record"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "to lift"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "without help"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Ramiro arrives at the door and talks to Nerea."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hello. My name is Ramiro Ledesma. I want to sign up."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Very good. How old are you?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Forty-five. It is my first day in a gym."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "And those shoes?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "They are dress shoes. I don’t have any others."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Ramiro want to do?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How old is he?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Is it his first gym?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What are his shoes like?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What clothes do you wear to do sport?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What new thing are you trying this January for the first time in your life?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many pairs of trainers do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "to sign up"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "first day"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "dress (shoes)"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Lucía talks to Doctor Lagos in the floor room."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Doctor, I am six months pregnant. It is a girl."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Congratulations! What exercise do you do?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Weights. Before, forty kilos."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Not now. Light weights, five kilos. And lots of water."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many months pregnant is Lucía?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is Lucía going to have?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many kilos did she lift before?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What weights does the doctor say?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who in your family has just been born or will be born soon?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What advice from a doctor do you not follow?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What gentle exercise do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "pregnant"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "light"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "congratulations"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Marcelo calls reception from the sofa."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hi, Nerea. It’s Marcelo. Is the footballer with the knee here?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Yes, in physiotherapy. He wants to run and jump."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "No! Today bike. Twenty minutes."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "He says the bike is boring."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I have a broken leg. He and I, slowly."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where is the footballer?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does he want to do?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many minutes of bike does Marcelo say?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is the bike like for the footballer?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What exercise seems boring to you?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do slowly and very carefully?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Do you have a knee or an ankle with problems?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "knee"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "to jump"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "slowly"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Nerea speaks over the loudspeakers before the class."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Attention, please. The yoga class starts now."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Today Valentina cannot speak. Her throat hurts."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "There are twenty-five people. Bring a mat and a bottle of water. Thank you."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "When does the class start?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What hurts Valentina?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many people are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do they need to bring?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What hot drink do you have when your throat is bad?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What thing in your life needs months of patience?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many classmates or colleagues do you have in your Spanish class or office?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "throat"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "mat"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "attention"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Doctor Lagos sees Doña Pilar."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Doña Pilar, do your hands hurt?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Yes, my wrists. A lot."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Do you use gloves?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "No. Neither gloves nor wraps. I am very angry, doctor."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Ice, now. And tomorrow, with gloves."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What hurts Pilar?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Pilar not use?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How is Pilar?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does she need now?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do when you feel a lot of rage?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What contact sport do you like to watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where do you put ice when you hurt yourself?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "wrists"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "gloves"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "ice"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Kevin calls reception from the cycling room."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Nerea, it’s Kevin. The speaker does not work."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Oh! How many people are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Thirty, on the bikes. Do you have another speaker?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I have one, but it is small. It is my son’s."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does not work?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many people are on the bikes?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is Nerea’s speaker like?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Whose is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What music do you listen to for sport?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which appliance in your kitchen is very old?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What object of another person do you sometimes use?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "speaker"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "does not work"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "small"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Paloma, from Radio Monteclaro, interviews Amara on the track."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hello. What is your name and where are you from?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "My name is Amara. I am from Malabo."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is your resolution for this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "To run my first marathon, on the seventh of March."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "And today how many kilometres do you run?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Fifteen. Ouch! My leg!"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where is Amara from?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "When is the marathon?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many kilometres does she run today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What happens at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is your most important resolution for this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many kilometres do you travel in a week to go to work or study?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What popular race is there in your city?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "resolution"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "marathon"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "kilometres"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Sofi and her father look at the locomotive before climbing."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Dad, the locomotive is very tall."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "It is six metres, Sofi. It is easy."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "It is my first time. I am scared."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "You have a harness and a rope. When I was young, I climbed mountains."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "You do. I don’t."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How tall is the locomotive?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Is it Sofi’s first time?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Sofi have to climb?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What did Gerardo climb when he was young?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What animal or insect scares you a lot?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What do you do well thanks to your father or mother?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What high place do you like to look at?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "locomotive"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "fear"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "rope"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Joaquín arrives at the café."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hi, Joaquín. A strawberry shake?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "No, protein. Double, please."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I don’t have protein. I have banana, milk and oats."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "But I want muscles in six weeks."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "In six weeks, no. With patience, yes."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What shake does Rosa offer first?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Joaquín ask for?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does Rosa have?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "In how many weeks does he want muscles?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is your favourite shake or juice?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What snack do you eat when you leave the gym or work?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which recipe of your grandmother or mother can you make?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "shake"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "oats"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "patience"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Daniela records a video in front of the big mirror."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hello, family! I am Daniela. Today I train in an old train station."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I do three exercises on three machines. Legs, legs and more legs."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "We are three hundred thousand. Hit like and comment!"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where does Daniela train today?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many machines does she use?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What part of the body does she train?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many followers does she have?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which cooking or sports video account do you watch on your phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What videos do you watch before sleeping?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who takes the best photos of you on holiday?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I train"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "machines"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "comment"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Marcos talks to Inés in the cable area."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Inés, the adapted machine is broken again."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I know, Marcos. I am very sorry. The technician comes on Thursday."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "And the lift to the gallery?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "It is broken too. Today is a terrible day."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is broken?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "When does the technician come?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What else is broken?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is the day like for Inés?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How many floors do you climb on foot to get home?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who do you call first when the tap or the light breaks?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which day of the week do you have more work and less time?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "adapted"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "technician"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "lift"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Gloria records a voice message."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Hi, darling. I am at the gym, in the changing room."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "The scales are here, but I don’t want to look. I feel embarrassed."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "I am a cook. I cook all day and I eat badly. Today I start. I love you."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Where is Gloria?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does she not want to look at?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What is her job?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who is the message for?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Who do you say “I love you” to on the phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which kitchen appliance do you use the most?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What thing are you starting today or this week?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "scales"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "embarrassment"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "changing room"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Inés and Ramiro are under the big clock."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Ramiro, it is half past eight. How are you?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Tired, but happy. My legs hurt."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Are you coming on Monday?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Yes. And Wednesday too. Tomorrow I buy trainers."
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "How is Ramiro?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What hurts him?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which days is he coming?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What does he buy tomorrow?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which days of the week do you exercise?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "What are you buying tomorrow or this week?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "Which muscle hurts today after so many stairs?"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/escucha-3d/content/gimnasio/a0.json",
+      "text": "trainers"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Receptionist; hands out towels and locker keys"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Hello. Here is a towel and the key to your locker: number forty. There are a lot of people today. There are no blue towels left."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What lucky number do you choose when you can choose?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "He was stationmaster until 1998; comes every day to look at the clock"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I was the stationmaster. I worked here for thirty years. That clock is from 1912. It still works. I come every day to look at it."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Which old building in your city do you often visit?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "One of the Early Birds; 74 years old; does push-ups better than anyone"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I am seventy-four years old. I do thirty push-ups every morning. Aníbal does twelve. Don’t tell him!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "How many push-ups can you do without stopping?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Cleans the machines and sings zarzuela while he works"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I clean the machines. I use a cloth and soapy water. And I sing a lot. My mother was a zarzuela singer."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What cleaning job do you do while you listen to music?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "New member; has signed up with her three sisters"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "We are four sisters. Today we all signed up together. I am the eldest. My little sister is already tired."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "How many siblings or cousins do you have and who is the eldest?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Veteran bodybuilder; won Mister Monteclaro in 1999"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I won Mister Monteclaro in 1999. I have the photo on my phone. Look at these arms. Now I am fifty-eight years old."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What prize or certificate do you keep at home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Runs on the track every day at two; her dog waits for her at the door"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I run here every day at two. My dog is called Turrón. He waits for me at the door. He is very good."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Which dog or cat on your street do you greet by name?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Delivery rider; trains between one order and the next"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I am a delivery rider. I carry food by bike. Between orders, I do squats here. I have ten minutes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What food do you order for delivery when you don’t feel like cooking?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Climbing wall instructor; belays the ropes"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I work at the climbing wall. I check the ropes and the harnesses. Today twenty children climbed. None of them fell."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What do you often forget when you leave in a hurry?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Plays dominoes in the café; has never trained"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I play dominoes here. I never train. Doña Rosa makes me a white coffee every morning. That’s enough."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Who taught you to play dominoes, ludo or draughts?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Medical student; studies on the exercise bike"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I study Medicine. I have an exam on Friday. I read my notes on the bike. I pedal and study at the same time."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Where in your city do you read or study without distractions?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Professional dancer; stretches in the floor room"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I am a dancer. I stretch for an hour every day. Look at my leg: it reaches my head. You can stretch a little too."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What kind of music or dance makes you move your feet?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Physiotherapist; works with Facundo"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I am a physiotherapist. I work with Facundo, the footballer. His knee is better. But he has to go slowly."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What part of your body needs a massage after a long day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Loyal yoga student since 2015"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I have done yoga here since 2015. I come on Mondays and Thursdays. My mat is purple. Today the class was in silence."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What activity do you do two days a week without fail?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Goes to every cycling class in a different T-shirt"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I go to every cycling class. I have one hundred and fifty T-shirts. Today I am wearing a rock band one. Do you like it?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What item of clothing do you have in many colours?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Neighbour; comes to the gym only for the sauna and a chat"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I come for the sauna and to talk. I live opposite. I don’t like the gym. I love the sauna."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Which neighbour on your street do you often talk to?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "Japanese tourist who speaks Spanish; came to see the station and has signed up"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "I am from Osaka. I have studied Spanish for four years. I came to see the station. Now I am a member. It is very beautiful."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/invitados.mjs",
+      "text": "What famous place in another country do you want to visit?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "First day, a hundred and eighty members"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is seven o'clock. It is Monday, 4 January. You are at the gym reception. Above, there is a huge clock."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello! I am Inés. Today is your first day here."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today there are a hundred and eighty new members. A hundred and eighty!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcelo has a broken leg. And he phones every ten minutes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés is talking very fast. What do you say to her?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Every member has a plan. I help everybody."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everybody? Thank you, thank you!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today all hundred and eighty members have a trainer."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés, rest for an hour. I am here."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "An hour? I have not rested since 2015."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés has a coffee in her office. A whole hour, for the first time."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcelo can call, but twice a day."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ha! Two calls. I will tell him now."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcelo calls twice. Only twice. Everybody breathes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés talks and does not breathe."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe, Inés. Slowly."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés has her shoulders up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lower your shoulders."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés has not drunk water since six."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Drink some water, Inés!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What noise wakes you up on Mondays: an alarm, a dog or a child?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you wear a watch on your wrist or check the time on your phone?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What thing are you starting this month for the first time?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who phones you more than three times a day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your body asks for more movement?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the clock"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the reception"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the members"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the leg"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the phone"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The Early Birds"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is half past seven. On platform one there are twelve retired people. The captain is Don Aníbal. He is 78."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Good morning! We are the Early Birds. Weights now!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Warm up? No. In 1968 I lift a hundred kilos without warming up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Don Aníbal does not want to warm up. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ten minutes of warm-up. Then, weights."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ten minutes... OK. And I do not complain."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Don Aníbal warms up for ten minutes. He does not complain. Well, a little."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you like salsa? Music and let's dance!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Salsa! That is Cuba. Let's go!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The Early Birds dance salsa to warm up. Now, every Monday."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "In 1968, a hundred kilos. Today, twenty. Step by step."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Twenty? Oh! Well... a hundred in 2028."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Don Aníbal has a goal: to lift like in 1968, but in 2028."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Don Aníbal lifts the weight without warming up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop! Warm up first."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Yolanda has a rounded back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back straight, Yolanda."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A retired man lifts his arms very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Slower: one, two, three."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which person over seventy do you admire for their energy?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What music do you put on to get moving in the morning?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What sport does your grandfather or grandmother do?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many minutes do you walk from your home to buy bread?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your body is stiff when you wake up?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the warm-up"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the platform"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the retired people"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to lift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "salsa"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Knees out"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is eight o'clock. Camila is a nurse. She comes off the night shift and trains. She does squats."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello. I work nights at the hospital. I am very sleepy."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look at my squat. Is it OK? My back hurts."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Here, low down. The lower back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila's knees go inwards. What do you say to her?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Knees out. Back straight. Very good!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Oh! Like this it does not hurt."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila goes down with her knees out and her back straight."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila, not today. Sleep first."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sleep? Yes... eight hours, please."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila sleeps first. Tomorrow she trains."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look, a chair. You go down, touch the chair, come up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "With a chair? It is easy... and it does not hurt."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila does squats to a chair. Until April."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila turns her knees inwards."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Knees out, Camila!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila looks at the floor."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look ahead."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Camila has a rounded back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back straight. Chest out."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you do at three in the morning if you cannot sleep?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your back hurts after a long day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many hours do you spend on a chair every day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you do at home when your back hurts?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What helps you sleep: a tea, a book or music?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the squat"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the knee"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the back"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the night shift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "straight"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Running and talking, no"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is half past eight. Óscar runs on the treadmill. He has a meeting on his phone with thirty people."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Yes, boss... the numbers... phew... are good."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The treadmill is at sixteen kilometres an hour. I am red. I cannot breathe."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Help! But I am not stopping the meeting."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar is red and cannot breathe. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop the treadmill. The meeting, on a chair."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "OK... chair, water, meeting."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar finishes the meeting on a chair. Afterwards, he runs."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Eight kilometres an hour. And breathe: one, two."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Eight... phew... yes, now I can talk."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The treadmill is at eight kilometres an hour. Óscar breathes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello, Óscar's boss. Do you run too?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Me? I am signing up tomorrow!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar's boss is joining the gym too."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar runs and talks non-stop."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Run first, talk afterwards."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar does not drink water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Drink some water, Óscar!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Óscar looks at his phone, not ahead."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look ahead, not at your phone."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many meetings do you have on a normal Monday?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you answer work messages in bed?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How fast do you walk when you are late?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Where do you breathe clean air near your home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your body sweats first with exercise?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the treadmill"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the meeting"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to breathe"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "kilometres an hour"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the boss"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A hundred and twenty kilos"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is nine o'clock. In the weights area, Bruno is on the bench. He is 24 and has a phone."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today, a hundred and twenty kilos! My friends are watching the video."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A spotter? No, thanks. I can do it without help."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno has no spotter. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Eighty kilos. And I help you with the bar."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Eighty... OK. With help."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno lifts eighty kilos with a spotter. No problems."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A safe video is a good video too."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A boring video? Well... OK."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno records the most boring video of the day. And the safest."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look at Ramiro. It is his first day. Will you help him?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Help? Yes, of course. I have strong arms."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno helps Ramiro on Mondays. Now he has a training partner."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno lifts his back off the bench."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back on the bench, Bruno."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno lowers the bar very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lower it slowly: one, two, three."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bruno looks at his phone."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Leave the phone. Look at the bar."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What heavy thing do you lift at home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who do you call to move a sofa?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What videos do you watch on your phone before sleeping?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you do to impress your friends?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What heavy bag do you carry home from the supermarket?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the bench"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the bar"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the spotter"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "a hundred and twenty"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the video"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro, at last"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is half past nine. Ramiro is at the door. He is wearing smart shoes and carrying a notebook."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello! I am Ramiro. It is my first day in a gym. In my whole life!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "My resolutions: gym, English and giving up sugar. Since 2009."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I am scared. There are lots of machines."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro is scared. What do you say to him?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro, one goal: come on Mondays. Just that."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Just Mondays? I can do that!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro writes in his notebook: «Come on Mondays». Just that."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "First, trainers. There are some at reception."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Trainers? Ah, of course. Not wedding shoes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro buys trainers. At last."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today you cross out one resolution from 2009. Which one?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The gym! I am here. I am crossing it out!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro crosses out a resolution from 2009 in his notebook. He cries a little."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro runs in smart shoes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop. Trainers, please."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro bends his back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back straight, Ramiro."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro does not breathe on the bike."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe, Ramiro. Again."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What resolution do you repeat every January?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What shoes are you wearing on your feet today?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What sport are you trying this year for the first time?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you write in your notebook or in your phone notes?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What machine or device are you scared to use?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the notebook"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the resolution"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the trainers"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to cross out"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "fear"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía and her baby girl"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is ten o'clock. In the floor room, Lucía is lifting weights. She is six months pregnant."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello. It is a girl. She moves a lot!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "My doctor says: moderate exercise. My mother says: rest."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I want to lift weights like before."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you say to Lucía?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Light weights, yes. And lots of water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Light? OK. And I drink water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía trains with light weights and drinks lots of water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "And your mother? Walking is good exercise for both of you."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "My mother and me? She loves walking!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía and her mother walk together on Thursdays."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you like swimming? Water is good for you."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Swimming! My baby and me, in the water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía swims two days a week, until May."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía lifts a lot of weight."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Less weight, Lucía."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía does not breathe when she lifts the weight."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe when you lift."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lucía is hot and does not drink."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A little water, please!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which person in your family gives opinions about your food or your exercise?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What advice from your mother or your father do you still follow today?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What exercise do you do in the water in summer?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which little one in your family makes you smile with a single word?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What bottle do you drink water from at work?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "pregnant"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the weights"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "light"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the doctor"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to swim"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo's knee"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is half past ten. Facundo is a footballer. His right knee was operated on four months ago."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I want to run and jump now! The team plays on 14 February."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look: I jump. Ouch! Well... a little."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo jumps and it hurts. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop. Today, bike. No jumps. Does it hurt?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "On the bike... no, it does not hurt."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo rides the bike without jumps until February."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Listen to your knee. What does it say today?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It says... «slowly, Facundo»."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo listens to his knee every day. And he smiles."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The doctor decides. If he says yes, you play."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "OK. I ask the doctor on Friday."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo wants to play on 14 February. The doctor decides."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo jumps on his right knee."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "No jumps, Facundo."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo bends his knee a lot."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Less. Like that, very good."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Facundo does not warm up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "First, warm up for ten minutes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "On which part of your body do you have a mark from an accident?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which football team is the favourite in your home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you do when your body says «stop»?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you go to the doctor early or very late?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What important match do you watch with your family on TV?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to jump"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the bike"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the team"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Yoga without a voice"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is eleven o'clock. Valentina is a yoga teacher. Today she has no voice. There are twenty-five people in her class."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello... I have no voice."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I do the poses. You give the instructions, OK?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Twenty-five people are waiting. What do you do?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello, everyone. Breathe. Arms up. Very good."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Valentina smiles and gives a thumbs up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Your voice is the voice of the class. Valentina does the poses."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today, yoga in silence. Look at Valentina."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone watches. Nobody talks. It works!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The class does yoga in silence. And it works."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Valentina, go home. Tea with honey. I do the class."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Thank you... tea with honey."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Valentina drinks tea with honey and rests."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A woman raises her shoulders."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A man breathes through his mouth."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe through your nose."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inma bends her knees in the pose."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Legs straight, Inma."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What home remedy do you use for your throat?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "At what time of day do you look for silence?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Can you touch the floor with your hands without bending your knees?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What position do you use to read on the sofa?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which person in your home sings or shouts in the shower?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the voice"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the pose"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "silence"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "tea with honey"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the arms"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar and the bag"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is twelve o'clock. Doña Pilar hits the punching bag. She has no gloves. She hits with a lot of rage."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bam! My husband leaves in December. With his bachata teacher!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bam! Bam! Ow... my wrists hurt."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar has pain and rage. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop, Doña Pilar. First, wraps and gloves."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloves? Well... red ones, please."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar hits with gloves and wraps. Always."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "There is a boxing class on Wednesdays. Will you come?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "On Wednesdays? I will be there!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar goes to the boxing class on Wednesdays."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "And bachata? You can dance too."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Dance without him? ...Yes! Alone and happy!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar dances bachata, alone and happy."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar hits without gloves."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloves, please!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar bends her wrists."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Wrists straight."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Pilar does not breathe when she hits."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hit and breathe out."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you do with your hands when you feel rage?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What dance from your country can you dance?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your body is tired at the end of your week?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What present do you give yourself in a bad month?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who makes you laugh on a bad day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the bag"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the gloves"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the wraps"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the wrist"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "rage"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "bachata"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "No speaker"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is one o'clock. In the cycling room there are thirty people on the bikes. The speaker does not work."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "No music, no cycling! What do I do?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Thirty people are waiting. Help!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Kevin has no music. What do you suggest?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Let's sing! One song, thirty voices."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A cappella! I love it!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Kevin gives the class a cappella. Thirty voices sing."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Rosa has music on her phone."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Boleros? ...OK, boleros!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Kevin plays the music from Doña Rosa's phone: boleros."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone counts out loud: one, two, three, four."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "One, two, three, four! Louder!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone counts out loud. Thirty voices together."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Jonathan pedals with a rounded back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back straight, Jonathan."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A girl pedals very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Slower. One, two."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A man does not drink water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Water, please!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What song gives you energy to exercise?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many bikes are there in your home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Up to what number can you count in Spanish without mistakes?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What music does your grandmother listen to?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What speaker or radio do you have at home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the speaker"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "music"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "out loud"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to sing"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "A cramp in the calf"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is two o'clock. Amara runs on the platform track. She is preparing her first marathon: 7 March."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ow! My leg! My left calf!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is a cramp. It hurts a lot!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara has a cramp. What do you do?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Stop. Leg straight. Stretch your calf. And drink water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Phew... yes... better. Thank you."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara stretches her calf and drinks water. The cramp goes away."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Easy. There are twelve weeks. A plan, no hurry."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Twelve weeks? OK. No hurry."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara has a twelve-week plan. No hurry."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "7 March? You reach the finish line."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Yes? I reach the finish line!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara looks at the date: 7 March. She is going to reach the finish line."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara runs without warming up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Warm up for ten minutes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara runs with her shoulders up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Lower your shoulders, Amara."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Amara does not drink during the whole run."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Drink a little every twenty minutes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many kilometres do you walk on a normal Sunday?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your leg gets cramps at night?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which street in your city is good for running?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What goal do you have for March?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you eat an hour before doing sport?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the cramp"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the calf"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to stretch"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the finish line"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the marathon"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi on the locomotive"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is three o'clock. Sofi is ten. She is on the locomotive, four metres up. She does not go up or down."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I am scared. I am not looking down."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi! Do not be a scaredy-cat! Go up!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Dad, do not shout..."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi is scared and her father is shouting. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi, look at your hand. A red hold. Another one. Very good!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "One... two! I am doing it!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi climbs two more holds and comes down happy."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gerardo, quieter, please. Cheer without shouting."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sorry... Very good, Sofi! You can do it!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gerardo cheers without shouting from today."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gerardo, what about you? Will you climb with Sofi on Saturday?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Me? Again? Yes!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi and Gerardo climb the locomotive on Saturday."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi looks down."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look up, Sofi."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Sofi does not breathe."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe. One, two, three."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gerardo shouts from below."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gerardo, speak softly."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "From what height are you scared to look down?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who encourages you when you are scared?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What sport do you learn from your father or your mother?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What clothes do you wear to exercise at home?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What sentence from your father gives you strength?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the hold"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to climb"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to come down"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to shout"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Muscles in six weeks"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is four o'clock. In the café, Joaquín orders a protein shake. Doña Rosa makes fruit shakes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I want muscles in six weeks. For the end-of-year school trip."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "On the internet there is a miracle diet: only shakes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Oh, Joaquín. And real food?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín wants a miracle diet. What do you say to him?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Real food: rice, eggs, fruit. And patience."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Patience? Phew... OK."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín eats real food. And he is patient."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Doña Rosa, a banana shake for Joaquín."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Coming up! Banana, milk and oats."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín drinks Doña Rosa's banana shake. He loves it!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Six weeks, no. Three days a week, six months."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Six months? Well... the trip is in June."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín trains three days a week for six months."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín lifts the weight with his back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Use your arms, not your back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín does the exercise very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Slowly: one, two, three, four."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Joaquín eats nothing before training."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Eat a piece of fruit before."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What food from your grandmother gives you strength?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What shake or juice do you order in a café?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What strange internet diet do you know?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What change in your body do you want to see in six months?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What thing do you have no patience for?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the shake"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the diet"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "real food"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "patience"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the banana"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Three hundred thousand followers"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is five o'clock. Daniela records a video in front of the big mirror. She is using three machines. Her technique is bad."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Hello, followers! Today, back exercise."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "And you? Be in my video! Look: three hundred thousand people."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela is doing the exercise wrong. What do you say?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela, back straight, elbows back. Like that, yes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Oh! That is better. Again!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "In her next video, Daniela has the correct technique."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "One machine, Daniela. Not three. There are more people."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "OK, OK... one machine."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela uses one machine, not three."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Yes, I will be in your video. But no filters."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "No filters? How scary! OK."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela records a video with you. No filters."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela has a rounded back."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Back straight, Daniela."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela opens her elbows wide."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Elbows close to your body."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Daniela looks at her phone, not the mirror."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look in the mirror."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What photo of yourself do you never post online?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What sports account do you follow on your phone?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What filter do you use on your photos?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which part of your body do you like looking at in the mirror?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What exercise do you learn from internet videos?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the mirror"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the machine"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the filters"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "technique"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The broken machine"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is six o'clock. Marcos uses a wheelchair. He is training for a race in May. The adapted cable machine is broken."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The machine does not work. And neither does the lift."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Today I want to train my arms. What do I do?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcos wants to train. What do you suggest?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look: elastic bands. Arms up, arms down."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Bands! Perfect. I start now."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcos does a routine with bands today."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The May race... and the whole gym with you?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everybody? How lovely!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "In May, the whole gym goes to the race with Marcos."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés, please: the lift and the machine, this week."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Thank you. This week? Really?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés promises to fix the lift this week."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcos pulls the band very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Slowly, Marcos. One, two."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcos has his shoulders up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Shoulders down."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Marcos does not drink water."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Drink water between sets."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which street in your neighbourhood is difficult for a wheelchair?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which stairs in your building or your workplace do you climb every day?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which person in your life is an example of strength?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "How many push-ups do you do without stopping?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What do you carry in your arms every morning?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the wheelchair"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the lift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the bands"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The changing-room scales"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is seven o'clock. In the changing room, Gloria is crying in front of the scales. She is a cook. She is fifty."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "My doctor says: risk of diabetes."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I am ashamed. Everyone here is young and thin."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria is crying. What do you say to her?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria, step by step. Walk thirty minutes every day."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Just walking? I can do that."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria walks thirty minutes every day."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Away with the scales. A month without numbers."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "No scales? What a relief!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria does not use the scales for a whole month."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Do you cook well? Cook for the gym on Fridays!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "My food? Healthy soup for everyone!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria cooks for the gym on Fridays."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria looks at the floor."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Look up, Gloria."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria walks very fast on the first day."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Slower. Walk and talk."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Gloria breathes very fast."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Breathe deeply: one, two, three."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What exercise do you do at home with the door closed?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What healthy recipe from your country do you recommend?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Which number do you look at a lot: weight, money or the time?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who do you go for a walk with when you need to talk about something sad?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What lovely word does a person who loves you say to you?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the scales"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the changing room"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "shame"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to walk"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "to cook"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "The class under the clock"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "It is half past eight. Everyone is in the great hall, under the clock. It is the last class of the day."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Attention, everyone! The final class is yours."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I am here! In trainers."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "And me, with a warm-up!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Afterwards I read the board. And I have a contract for you."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone is watching. How do you start the class?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Arms up! One, two, three... Very good, team!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Very good! Look at the board: all the goals."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone raises their arms. Inés reads the board and gives you the contract."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "First, breathe. Ten seconds. Look at the clock."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "I am breathing... How peaceful!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Everyone breathes under the clock. Then Inés offers you a permanent contract."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro, come here. Count the reps."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Me? One, two, three...!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro counts to twenty. Everyone laughs. Inés gives you the contract."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Ramiro raises one arm, not two."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Both arms, Ramiro."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Don Aníbal jumps without warming up."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Warm up first, Don Aníbal."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Inés is not smiling."
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Smile, Inés!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What are you doing for your health this week?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What exercise are you doing next week?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "Who do you invite to do sport with you?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What Spanish word do you use to encourage someone?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "What resolution are you crossing out this year?"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the hall"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the contract"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the class"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a0.mjs",
+      "text": "the board"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the whistle"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the stopwatch"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the queue"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to rest"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the leg"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the warm-up"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to warm up"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the shoulders"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to complain"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the bar"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "retired"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the squat"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the knees"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the back"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the night shift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the chest"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the treadmill"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the video call"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to breathe"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the nose"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the boss (f)"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the bench"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the plates"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the spotter"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the arms"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the notebook"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "dress shoes"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "trainers"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to cross out"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the resolution"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "pregnant"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the weights"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "light"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the pool"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to swim"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the knee"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the scar"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to jump"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "ice"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to pedal"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the mat"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "voiceless"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the pose"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the throat"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "honey"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the punchbag"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the gloves"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the hand wraps"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the wrists"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to punch"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "anger"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the speaker"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the bike"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to sing"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "out loud"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the bolero (song)"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the cramp"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the calf"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to stretch"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the finish line"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the lap"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the climbing wall"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the hold"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "fear"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to shout"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "height"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the shake"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "protein"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "patience"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the banana"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "oats"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the mirror"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the lunge"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the filter"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the wheelchair"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the cable machine"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "resistance bands"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the lift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to pull"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the scales"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the changing rooms"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "embarrassment"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to cry"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to cook"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the hall"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "the permanent contract"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to lift"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/levels/a1.mjs",
+      "text": "to smile"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Inés · 180 new members · all with their trainer"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Inés · one hour off · for the first time since 2015"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Marcelo · advice by phone · only two a day"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Don Aníbal · ten minutes of warm-up · without complaining"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Los Madrugadores · dance salsa to warm up · every Monday"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Don Aníbal · lift like in 1968 · but in 2028"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Camila · knees out · back straight"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Camila · sleep first · train afterwards"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Camila · squat to a chair · until April"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Óscar · meeting on a chair · run afterwards"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Óscar · eight kilometres an hour · and breathe"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Óscar’s boss · is joining the gym too"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Bruno · eighty kilos · with a spotter"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Bruno · the most boring video · and the safest"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Bruno · help Ramiro · on Mondays"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Ramiro · come on Mondays · just that"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Ramiro · trainers · at last"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Ramiro · cross out one resolution · from 2009"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Lucía · light weights · and plenty of water"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Lucía and her mother · walk together · on Thursdays"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Lucía · swimming · until May"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Facundo · bike without jumps · until February"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Facundo · listen to his knee · every day"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Facundo · play on 14 February · if the doctor says yes"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Valentina · a new voice · the trainer’s"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Eleven o’clock class · silent yoga · and it works"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Valentina · tea with honey · and rest"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Doña Pilar · gloves and wraps · always"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Doña Pilar · boxing class · on Wednesdays"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Doña Pilar · dance bachata · alone and happy"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Kevin · a cappella class · thirty voices"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Kevin · music from Rosa’s phone · boleros"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Kevin · count out loud · all together"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Amara · stretch her calf · and drink water"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Amara · twelve-week plan · no hurry"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Amara · 7 March · reach the finish line"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Sofi · two more holds · and come down happy"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Gerardo · cheer without shouting · from today"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Sofi and Gerardo · climb together · on Saturday"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Joaquín · real food · and patience"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Joaquín · banana shake · by Doña Rosa"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Joaquín · three days a week · six months"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Daniela · correct technique · in her next video"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Daniela · one machine · not three"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Daniela · video with the trainer · no filters"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Marcos · routine with bands · today"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Marcos · the May race · with the whole gym"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Inés · fix the lift · this week"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Gloria · walk thirty minutes · every day"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Gloria · no scales · a whole month"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Gloria · cook for the gym · on Fridays"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Very good, team!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "One more and we are done!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "See you on Monday!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Welcome, 2027!"
+    },
+    {
+      "path": "app/gimnasio-la-estacion/story.mjs",
+      "text": "Thank you for training with SpanishCue. See you in the next class."
+    }
+  ]
+}
