@@ -6729,7 +6729,7 @@ export const hubDescription =
 
 export const hubFaq = [
   { question: "¿Qué es el material ELE?", answer: "Es el material para enseñar español como lengua extranjera: actividades, ejercicios, fichas, audios y clases pensadas para alumnos que no tienen el español como lengua materna." },
-  { question: "¿Este material ELE es gratis?", answer: `Todas las actividades, ejercicios y preguntas de estas páginas son gratis. En la biblioteca hay clases interactivas gratis en cada nivel; el acceso completo cuesta ${usd(MONTHLY_CENTS, "es")} al mes.` },
+  { question: "¿Este material ELE es gratis?", answer: `Todas las actividades, ejercicios y preguntas de estas páginas son gratis. En la biblioteca se abren gratis la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído; el acceso completo cuesta ${usd(MONTHLY_CENTS, "es")} al mes.` },
   { question: "¿En qué se diferencia de una ficha en PDF?", answer: "Las clases de SpanishCue se comparten en pantalla y tienen lectura, audio, conversación y escritura en el mismo lugar, con una guía para el profesor y respuestas ocultas para el alumno." },
   { question: "¿Sirve para clases online por videollamada?", answer: "Sí. Está pensado para clases particulares y grupos pequeños por Zoom, Meet, Preply o italki, y también funciona en el aula con un proyector." },
   { question: "¿Puedo guardar el progreso de cada alumno?", answer: "Sí. Con PRO puedes elegir el alumno antes de empezar una clase y su progreso queda guardado en tu cuenta." },

@@ -44,7 +44,7 @@ test('every PRO grammar class is in exactly its level pack; free and non-grammar
       assert.equal(s.packIdForLesson(lesson.id), null, `${lesson.id} must not be in a pack`);
     }
   }
-  assert.equal(s.lessonPurchasable(40), false, 'a free class is never sold');
+  assert.equal(s.lessonPurchasable(239), false, 'a free class is never sold');
 });
 
 const level = 'B1';
