@@ -1,0 +1,27 @@
+name: Voz Ale saldo (solo lectura)
+on:
+  push:
+    branches: ['claude/voz-ale-saldo']
+permissions:
+  contents: read
+jobs:
+  saldo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Leer uso del ciclo desde el historial (no genera audio)
+        env:
+          KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          curl -sf -H "xi-api-key: $KEY" "https://api.elevenlabs.io/v1/history?page_size=1000" -o h.json
+          python3 - <<'P'
+          import json,datetime
+          h=json.load(open('h.json'))['history']
+          print('items',len(h))
+          for x in h[:3]+h[-3:]:
+              print(datetime.datetime.utcfromtimestamp(x['date_unix']).isoformat(), x.get('character_count_change_from'), x.get('character_count_change_to'), len(x.get('text','')))
+          days={}
+          for x in h:
+              d=datetime.datetime.utcfromtimestamp(x['date_unix']).date().isoformat()
+              days[d]=days.get(d,0)+(x['character_count_change_to']-x['character_count_change_from'])
+          print('por dia',days, 'total', sum(days.values()))
+          P
