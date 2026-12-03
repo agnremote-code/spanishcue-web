@@ -10,7 +10,7 @@ test('free resources carry LearningResource markup', async () => {
   assert.match(await src('app/material-ele/fichas-gratis/[slug]/page.tsx'), /learningResourceSchema\(\{ pathname: page\.freePath[^)]*learningResourceType: "worksheet"/);
   assert.match(await src('app/material-ele/banco-components.tsx'), /resource \? <JsonLd data=\{learningResourceSchema\(/);
   for (const [file, type] of [['ejercicio/[slug]', 'exercise'], ['actividad/[slug]', 'activity'], ['preguntas/[nivel]', 'conversation prompts']]) {
-    assert.match(await src(`app/material-ele/${file}/page.tsx`), new RegExp(`<BancoFrame resource=\\{\\{ type: "${type}"`), file);
+    assert.match(await src(`app/material-ele/${file}/page.tsx`), new RegExp(`<BancoFrame [^>]*resource=\\{\\{ type: "${type}"`), file);
   }
 });
 
