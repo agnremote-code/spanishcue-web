@@ -24,4 +24,5 @@ jobs:
               d=datetime.datetime.utcfromtimestamp(x['date_unix']).date().isoformat()
               days[d]=days.get(d,0)+(x['character_count_change_to']-x['character_count_change_from'])
           print('por dia',days, 'total', sum(days.values()))
+          tl=sum(len(x.get('text','')) for x in h); print('chars texto',tl,'ratio',round(sum(days.values())/tl,3)); print('ultimo contador',h[0]['character_count_change_to'])
           P
