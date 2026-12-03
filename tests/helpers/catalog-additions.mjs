@@ -591,7 +591,7 @@ const repairs = [
     id: 216,
     path: '/entrenador-personal',
     latest: true,
-    files: /^(?:app\/entrenador-personal\/|public\/conversation-classics\/entrenador-personal\.webp$|scripts\/covers\/clasicas\.mjs$)/,
+    files: /^(?:app\/entrenador-personal\/|public\/conversation-classics\/entrenador-personal\.webp$|public\/conversation-previews\/216\.mp4$|scripts\/covers\/clasicas\.mjs$)/,
     restore: {
       subtitle: ["Un circuito de seis estaciones para hablar de deporte, gimnasio, dietas, excusas y clientes difíciles. En la última estación, el alumno es el entrenador", "Conviértete en entrenador y dirige una sesión completa con decenas de imperativos afirmativos y negativos"],
       warmup: ["¿Qué hiciste hoy para moverte? Cuéntalo como si fuera tu primer informe para tu entrenador personal.", "Soy tu cliente y acabo de llegar al gimnasio. Prepárame para entrenar usando solamente órdenes."],
