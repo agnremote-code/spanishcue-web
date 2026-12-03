@@ -15,7 +15,8 @@ import NounScene from './studio/NounScene';
 import {getClassroomLesson} from './lessons';
 import {isFreeLesson} from '../access-policy';
 import {headers} from 'next/headers';
-import {lessonOnSale,ownedLessonFromHeaders} from '../lesson-sale';
+import {ownedLessonFromHeaders} from '../lesson-sale';
+import {lessonPurchasable} from '../lesson-packs';
 import {lessons as catalogLessons} from '../lesson-catalog';
 import {SITE_NAME,SITE_ORIGIN} from '../seo';
 import {serializeJsonLd} from '../growth/schema';
@@ -53,7 +54,7 @@ const liveScenes:Record<number,Partial<Record<VisualKey,ReactNode>>>={40:{'noun-
 export default async function GrammarPage({id,reference=false,children}:{id:number;reference?:boolean;children?:ReactNode}){
   // A class bought alone (app/lesson-sale.ts) offers its PDF; the Worker sets this header only for the buyer.
   // Only sale-batch classes (all PRO, rendered per request) read headers; free pages stay static.
-  const ownedPdf=lessonOnSale(id)&&ownedLessonFromHeaders(await headers())===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
+  const ownedPdf=lessonPurchasable(id)&&ownedLessonFromHeaders(await headers())===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
   const lesson=getClassroomLesson(id);
   // Live-only classes (239 onwards) carry everything in their live lesson: no legacy classroom context.
   const loaded=await loadLiveLesson(id);
