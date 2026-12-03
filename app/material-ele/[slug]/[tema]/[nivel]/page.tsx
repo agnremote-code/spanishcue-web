@@ -4,7 +4,7 @@ import { ListoParaClase, Respuesta } from "../../../ListoParaClase";
 import { temaLevelExtractable } from "../../../listo-para-clase";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../../growth/components";
-import { faqPageSchema, webPageSchema } from "../../../../growth/schema";
+import { courseSchema, faqPageSchema, webPageSchema } from "../../../../growth/schema";
 import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, pageImage } from "../../../components";
 import { pageDates } from "../../../indice";
 import { MATERIAL_ELE_PATH, eleLevels, elePageBySlug } from "../../../data";
@@ -59,6 +59,7 @@ export default async function TemaLevelRoute({ params }: Props) {
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
           <JsonLd data={webPageSchema({ pathname: page.path, name: title, description, about: [page.name, page.level, group.label, "ELE"], inLanguage: "es", educationalLevel: page.level, image: pageImage(page.lessonIds), dates })} />
+          {lessons.length ? <JsonLd data={courseSchema({ pathname: page.path, name: title, description, educationalLevel: page.level, lessons: lessons.map((lesson) => ({ name: lesson.title, href: lesson.href })) })} /> : null}
           <JsonLd data={faqPageSchema(faq, "es")} />
           {rewrite?.artifact ? <JsonLd data={{ "@context": "https://schema.org", "@type": "LearningResource", name: rewrite.artifact.label, url: `https://spanishcue.com${rewrite.artifact.href}`, learningResourceType: rewrite.artifact.resourceType, educationalLevel: page.level, inLanguage: "es", isAccessibleForFree: rewrite.artifact.free, dateModified: dates.dateModified, isPartOf: { "@type": "WebPage", url: `https://spanishcue.com${page.path}` } }} /> : null}
           <EleTopbar current={MATERIAL_ELE_PATH} />

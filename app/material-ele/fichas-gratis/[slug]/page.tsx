@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { fichaExtractable } from "../../listo-para-clase";
 import { Faq, JsonLd, Section } from "../../../growth/components";
-import { faqPageSchema, webPageSchema, collectionPageSchema } from "../../../growth/schema";
+import { faqPageSchema, learningResourceSchema, webPageSchema, collectionPageSchema } from "../../../growth/schema";
 import { ElePageDates, eleMetadata } from "../../components";
 import { pageDates } from "../../indice";
 import { fichaContent } from "../../ficha-content";
@@ -108,6 +108,7 @@ export default async function FichaGratisPage({ params }: Props) {
     <main className={styles.page} lang="es">
       <div className={styles.shell}>
         <JsonLd data={webPageSchema({ pathname: page.freePath, name: page.freeTitle, description: page.freeDescription, inLanguage: "es", educationalLevel: page.level, dates: pageDates(page.freePath), about: ["ficha ELE gratis", page.name, page.level] })} />
+        <JsonLd data={learningResourceSchema({ pathname: page.freePath, name: page.freeTitle, description: page.freeDescription, learningResourceType: "worksheet", interactivityType: "mixed", educationalLevel: page.level, teaches: [page.name] })} />
         <JsonLd data={faqPageSchema(faq, "es")} />
         <FreeHeader />
         {printHeader(page.level)}

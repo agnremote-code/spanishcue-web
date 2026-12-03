@@ -20,7 +20,7 @@ export default async function ActividadPage({ params }: Props) {
   if (!page) notFound();
   const { activity } = page;
   return (
-    <BancoFrame extract={actividadExtractable(page)} path={page.path} title={page.title} description={page.description} h1={page.h1} level={page.level} kicker="Actividad ELE" parent={page.parent} faq={page.faq} about={[activity.name, page.parent.label, "actividad ELE", page.level]}>
+    <BancoFrame resource={{ type: "activity", interactivity: "active", teaches: [activity.name] }} extract={actividadExtractable(page)} path={page.path} title={page.title} description={page.description} h1={page.h1} level={page.level} kicker="Actividad ELE" parent={page.parent} faq={page.faq} about={[activity.name, page.parent.label, "actividad ELE", page.level]}>
       <Section id="ficha" title={`La actividad paso a paso (${activity.minutes} minutos)`} intro={`Objetivo: ${activity.goal}`}>
         <article className={grammar.activity}>
           <div className={grammar.activityBody}>
