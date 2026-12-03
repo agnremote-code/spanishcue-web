@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "cuyo/a/os/as",
+   "en": "whose"
+  },
+  {
+   "es": "el relativo posesivo",
+   "en": "possessive relative"
+  },
+  {
+   "es": "el poseedor",
+   "en": "possessor"
+  },
+  {
+   "es": "lo poseído",
+   "en": "thing possessed"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "la preposición",
+   "en": "preposition"
+  },
+  {
+   "es": "el quesuismo",
+   "en": "using «que su» for «cuyo»"
+  },
+  {
+   "es": "la autora",
+   "en": "author"
+  },
+  {
+   "es": "la novela",
+   "en": "novel"
+  },
+  {
+   "es": "el poeta",
+   "en": "poet"
+  },
+  {
+   "es": "la feria",
+   "en": "fair"
+  },
+  {
+   "es": "la plaza",
+   "en": "square"
+  },
+  {
+   "es": "el festival",
+   "en": "festival"
+  },
+  {
+   "es": "la nota de prensa",
+   "en": "press release"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "el discurso",
+   "en": "speech"
+  },
+  {
+   "es": "normativo",
+   "en": "standard"
+  },
+  {
+   "es": "¿de quién?",
+   "en": "whose?"
+  }
+ ],
+ "en": {
+  "Cuyo/a/os/as y relativos de posesión": "Cuyo/a/os/as and possessive relatives",
+  "Unir un nombre con lo que le pertenece en textos cuidados («la autora cuyos libros adoro») y reformularlo con naturalidad al hablar.": "Linking a noun with what belongs to it in careful texts (“la autora cuyos libros adoro”) and rephrasing it naturally when speaking.",
+  "Dos frases independientes; «sus» indica de quién son los libros.": "Two independent sentences; “sus” shows whose the books are.",
+  "«Cuyos» une las dos ideas y sustituye a «sus»: es un relativo y un posesivo a la vez.": "“Cuyos” joins the two ideas and replaces “sus”: it’s a relative and a possessive at the same time.",
+  "CUYO / CUYA / CUYOS / CUYAS": "CUYO / CUYA / CUYOS / CUYAS",
+  "«Cuyo» funciona como «su», pero también une frases. Por eso concuerda como un adjetivo con el **nombre que va detrás**: «una autora **cuyo** padre», «un poeta **cuyas** novelas». El poseedor puede ser masculino o femenino, singular o plural: no influye. Sirve para **personas y cosas**.": "“Cuyo” works like “su”, but it also joins clauses. That’s why it agrees like an adjective with the **noun that follows**: “una autora **cuyo** padre”, “un poeta **cuyas** novelas”. The possessor can be masculine or feminine, singular or plural: it makes no difference. It works for **people and things**.",
+  "Detrás de «cuyo» nunca va artículo: «cuyos libros», nunca «cuyos los libros».": "No article goes after “cuyo”: “cuyos libros”, never “cuyos los libros”.",
+  "Lee cada fila: el poseedor no cambia nada; lo que cambia es el nombre de la derecha.": "Read each row: the possessor changes nothing; what changes is the noun on the right.",
+  "PREPOSICIÓN + CUYO + NOMBRE": "PREPOSITION + CUYO + NOUN",
+  "Ya sabes que en español la preposición no se queda al final (clase 142). Con «cuyo» pasa lo mismo: la preposición que pide el verbo (**hablar de**, **trabajar para**, **conocer a**, **contar con**) se coloca **delante de «cuyo»**, y el grupo entero va al principio de la relativa.": "You already know that in Spanish the preposition doesn’t stay at the end (class 142). The same happens with “cuyo”: the preposition the verb requires (**hablar de**, **trabajar para**, **conocer a**, **contar con**) goes **before “cuyo”**, and the whole group goes at the start of the relative clause.",
+  "Busca primero la preposición en la frase original. Después, «cuyo» concuerda con el nombre que va detrás (ayuda → cuya; libro → cuyo).": "First look for the preposition in the original sentence. Then “cuyo” agrees with the noun that follows (ayuda → cuya; libro → cuyo).",
+  "Programas, prensa, informes, discursos: «cuyo» es lo esperado.": "Programmes, press, reports, speeches: “cuyo” is expected.",
+  "Al hablar, lo más frecuente es hacer dos frases y usar «su». «Cuyo» casi no se oye en la conversación diaria.": "When speaking, the most common thing is to make two sentences and use “su”. “Cuyo” is hardly heard in everyday conversation.",
+  "«Que su» (el llamado **quesuismo**) se oye en el habla informal de muchas zonas, pero la norma lo rechaza.": "“Que su” (so-called **quesuismo**) is heard in informal speech in many areas, but the standard rejects it.",
+  "Con «del que / de la que», lo poseído va detrás del verbo y con artículo: «de la que conozco **las** novelas». No añadas «sus»: «de la que conozco sus novelas» repite la posesión.": "With “del que / de la que”, the thing possessed goes after the verb and with an article: “de la que conozco **las** novelas”. Don’t add “sus”: “de la que conozco sus novelas” repeats the possession.",
+  "Sirve al hablar y al escribir.": "It works when speaking and writing.",
+  "Variante formal (clase 112): notas de prensa, informes, textos académicos.": "Formal variant (class 112): press releases, reports, academic texts.",
+  "Jueves, dos días antes del festival": "Thursday, two days before the festival",
+  "«Cuyo» concuerda con lo poseído (libros), no con el poseedor (autora).": "“Cuyo” agrees with the thing possessed (libros), not with the possessor (autora).",
+  "Detrás de «cuyo» no va artículo: ya cumple esa función.": "No article goes after “cuyo”: it already does that job.",
+  "La feria se celebra **en** la plaza: la preposición va delante de «cuya».": "The fair is held **in** the square: the preposition goes before “cuya”.",
+  "«Que sus» (quesuismo) no es normativo; en un texto escrito, «cuyos».": "“Que sus” (quesuismo) isn’t standard; in a written text, “cuyos”.",
+  "«Cuyas» ya expresa la posesión: «sus» la repite.": "“Cuyas” already expresses possession: “sus” repeats it.",
+  "«Cuyo» no sirve para preguntar; para preguntar por el dueño, «de quién».": "“Cuyo” can’t be used to ask; to ask about the owner, “de quién”."
+ }
+}

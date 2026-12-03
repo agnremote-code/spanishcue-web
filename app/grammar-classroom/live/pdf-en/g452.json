@@ -1,0 +1,111 @@
+{
+ "vocab": [
+  {
+   "es": "la oración sustantiva",
+   "en": "noun clause"
+  },
+  {
+   "es": "el hecho de que",
+   "en": "the fact that"
+  },
+  {
+   "es": "la noticia de que",
+   "en": "the news that"
+  },
+  {
+   "es": "la posibilidad de que",
+   "en": "the possibility that"
+  },
+  {
+   "es": "lo de que",
+   "en": "the business about"
+  },
+  {
+   "es": "eso de que",
+   "en": "this idea that"
+  },
+  {
+   "es": "el tema",
+   "en": "topic"
+  },
+  {
+   "es": "el comentario",
+   "en": "comment"
+  },
+  {
+   "es": "demostrar",
+   "en": "to show"
+  },
+  {
+   "es": "significar",
+   "en": "to mean"
+  },
+  {
+   "es": "el queísmo",
+   "en": "dropping a required «de»"
+  },
+  {
+   "es": "el dequeísmo",
+   "en": "adding an unneeded «de»"
+  },
+  {
+   "es": "el infinitivo compuesto",
+   "en": "perfect infinitive"
+  },
+  {
+   "es": "rechazar",
+   "en": "to turn down"
+  },
+  {
+   "es": "preocupar",
+   "en": "to worry"
+  },
+  {
+   "es": "casarse",
+   "en": "to get married"
+  },
+  {
+   "es": "el sustantivo",
+   "en": "noun"
+  },
+  {
+   "es": "los clientes",
+   "en": "customers"
+  }
+ ],
+ "en": {
+  "Oraciones sustantivas complejas: el hecho de que": "Complex noun clauses: el hecho de que",
+  "Comentar un hecho al principio de la frase y usar bien «de que»: «El hecho de que no llamara me preocupa», «la noticia de que ganamos».": "Commenting on a fact at the start of the sentence and using “de que” correctly: “El hecho de que no llamara me preocupa”, “la noticia de que ganamos”.",
+  "Información nueva: indicativo.": "New information: indicative.",
+  "Todos conocen ya el dato; ahora se comenta. Toda la parte con «el hecho de que» es el sujeto de «sorprende».": "Everyone already knows the fact; now it’s being commented on. The whole part with “el hecho de que” is the subject of “sorprende”.",
+  "«Que» solo también puede abrir la frase. «El hecho de que» subraya que se habla de un hecho real.": "“Que” alone can also open the sentence. “El hecho de que” stresses that we’re talking about a real fact.",
+  "EL HECHO DE QUE / QUE + SUBJUNTIVO + COMENTARIO": "EL HECHO DE QUE / QUE + SUBJUNCTIVE + COMMENT",
+  "Ya sabes decir «Me sorprende **que** + subjuntivo» (clase 092). Ahora el orden cambia: el hecho va **primero**, como tema, y el comentario después. Lo normal es el **subjuntivo**, también con verbos como **demostrar**, **explicar** o **significar**. El tiempo depende del verbo principal: presente (**me preocupa** que no llame), perfecto (**nos sorprende** que lo haya rechazado) o imperfecto (**me preocupó** que no llamara).": "You already know how to say “Me sorprende **que** + subjunctive” (class 092). Now the order changes: the fact comes **first**, as the topic, and the comment after. The normal form is the **subjunctive**, also with verbs like **demostrar**, **explicar** or **significar**. The tense depends on the main verb: present (**me preocupa** que no llame), perfect (**nos sorprende** que lo haya rechazado) or imperfect (**me preocupó** que no llamara).",
+  "El verbo principal va en **singular**, porque su sujeto es toda la oración: «El hecho de que tus padres vengan me **alegra**», no «me alegran».": "The main verb goes in the **singular**, because its subject is the whole clause: “El hecho de que tus padres vengan me **alegra**”, not “me alegran”.",
+  "LO NORMAL: SUBJUNTIVO": "THE NORM: SUBJUNCTIVE",
+  "El hecho se presenta como tema conocido y se comenta. Con valoraciones y emociones (me molesta, es raro) es la opción esperada.": "The fact is presented as a known topic and commented on. With assessments and emotions (me molesta, es raro) it’s the expected option.",
+  "POSIBLE: INDICATIVO": "POSSIBLE: INDICATIVE",
+  "Quien habla afirma el hecho como información verdadera. Es menos frecuente y nunca obligatorio.": "The speaker asserts the fact as true information. It’s less common and never compulsory.",
+  "«Que…, lo sabe todo el mundo»": "“Que…, lo sabe todo el mundo”",
+  "Un sustantivo que habla de algo **posible, deseado o temido** pide subjuntivo; uno que **transmite un contenido** (una noticia, una impresión) pide indicativo. Manda el sustantivo: «Me alegró **la noticia de que** te **casabas**».": "A noun that talks about something **possible, wished for or feared** requires the subjunctive; one that **conveys content** (a piece of news, an impression) requires the indicative. The noun decides: “Me alegró **la noticia de que** te **casabas**”.",
+  "LO DE QUE · ESO DE QUE": "LO DE QUE · ESO DE QUE",
+  "**Lo de que** y **eso de que** son muy frecuentes en la conversación para retomar algo que se dijo. «Eso de que» suele mostrar distancia o duda.": "**Lo de que** and **eso de que** are very common in conversation to pick up something that was said. “Eso de que” often shows distance or doubt.",
+  "«Que» sustituye a «la noticia»: leí la noticia. No hay «de».": "“Que” replaces “la noticia”: I read the news. There’s no “de”.",
+  "La oración dice cuál es la noticia: hace falta «de». Sin «de» sería queísmo.": "The clause says what the news is: “de” is needed. Without “de” it would be queísmo.",
+  "Truco de la clase 110: cambia la oración por **eso**. «Pienso **eso**» → que. «Estoy seguro **de eso**» → de que. «Es seguro **eso**» → es seguro que.": "Trick from class 110: replace the clause with **eso**. “Pienso **eso**” → que. “Estoy seguro **de eso**” → de que. “Es seguro **eso**” → es seguro que.",
+  "En la clase 129 lo viste en pasado con decir, escribir e insistir. Lo nuevo: **sentir** y **entender** también cambian de significado según el modo.": "In class 129 you saw it in the past with decir, escribir and insistir. What’s new: **sentir** and **entender** also change meaning depending on the mood.",
+  "HABER + PARTICIPIO · INFINITIVO COMPUESTO": "HABER + PARTICIPLE · PERFECT INFINITIVE",
+  "Con el mismo sujeto no se usa «que» (clase 095). Si la acción es **anterior** al verbo principal, el infinitivo es **compuesto**: **haber + participio**. Los pronombres van detrás de «haber»: haber**te** conocido, haber**lo** dicho.": "With the same subject “que” isn’t used (class 095). If the action is **earlier** than the main verb, the infinitive is **perfect**: **haber + participle**. Pronouns go after “haber”: haber**te** conocido, haber**lo** dicho.",
+  "Viernes, cinco de la tarde": "Friday, five in the afternoon",
+  "SE AFIRMA O ES NOTICIA": "ASSERTED OR NEWS",
+  "NI DE MÁS NI DE MENOS": "NEITHER TOO MUCH NOR TOO LITTLE",
+  "DOBLE VALOR Y FORMAS COMPUESTAS": "DOUBLE MEANING AND PERFECT FORMS",
+  "Una oración con «que» que se valora (es raro) va en subjuntivo.": "A “que” clause that is assessed (es raro) goes in the subjunctive.",
+  "El sujeto es toda la oración, no «los clientes»: verbo en singular.": "The subject is the whole clause, not “los clientes”: singular verb.",
+  "«La posibilidad de que» siempre pide subjuntivo.": "“La posibilidad de que” always requires the subjunctive.",
+  "Dequeísmo: pienso eso → que.": "Dequeísmo: pienso eso → que.",
+  "Queísmo: me di cuenta de eso → de que.": "Queísmo: me di cuenta de eso → de que.",
+  "Mismo sujeto (yo siento, yo no llamé): infinitivo compuesto, sin «que».": "Same subject (I feel, I didn’t call): perfect infinitive, without “que”.",
+  "Si «insistir en que» transmite una petición, subjuntivo.": "If “insistir en que” passes on a request, subjunctive."
+ }
+}

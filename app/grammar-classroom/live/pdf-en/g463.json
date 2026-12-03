@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la redundancia",
+   "en": "redundancy"
+  },
+  {
+   "es": "la duplicación",
+   "en": "doubling"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "el tema",
+   "en": "topic"
+  },
+  {
+   "es": "el pronombre átono",
+   "en": "unstressed pronoun"
+  },
+  {
+   "es": "el pronombre tónico",
+   "en": "stressed pronoun"
+  },
+  {
+   "es": "obligatorio",
+   "en": "compulsory"
+  },
+  {
+   "es": "opcional",
+   "en": "optional"
+  },
+  {
+   "es": "el objeto directo definido",
+   "en": "definite direct object"
+  },
+  {
+   "es": "el objeto indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "contrastar",
+   "en": "to contrast"
+  },
+  {
+   "es": "aclarar",
+   "en": "to clarify"
+  },
+  {
+   "es": "el énfasis",
+   "en": "emphasis"
+  },
+  {
+   "es": "el acento principal",
+   "en": "main stress"
+  },
+  {
+   "es": "las llaves de repuesto",
+   "en": "spare keys"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "estimate"
+  },
+  {
+   "es": "el premio",
+   "en": "prize"
+  },
+  {
+   "es": "el ganador",
+   "en": "winner"
+  }
+ ],
+ "en": {
+  "Pronombres: redundancia, duplicación y foco": "Pronouns: redundancy, doubling and focus",
+  "Decidir cuándo el pronombre es obligatorio, recomendable o imposible: A Ana la llamé; le di la llave a Luis; ESO te dije.": "Deciding when the pronoun is compulsory, recommended or impossible: A Ana la llamé; le di la llave a Luis; ESO te dije.",
+  "El objeto va detrás del verbo: no se repite.": "The object goes after the verb: it isn’t repeated.",
+  "Ana es el tema, algo ya conocido que se contrasta con Luis. El pronombre «la» la retoma.": "Ana is the topic, something already known that is contrasted with Luis. The pronoun “la” picks her up.",
+  "«Eso mismo» no es el tema: es lo que Daniel destaca con énfasis. No lleva pronombre.": "“Eso mismo” isn’t the topic: it’s what Daniel highlights with emphasis. It takes no pronoun.",
+  "Si el objeto directo **definido** (con artículo, demostrativo, posesivo o nombre propio) va **delante** como tema, el pronombre es **obligatorio**: «Ese libro ya **lo** leí», nunca «*Ese libro ya leí». El indirecto delante lleva casi siempre **le / les**. Para contrastar dos temas, el segundo suele ir sin verbo.": "If the **definite** direct object (with an article, demonstrative, possessive or proper name) goes **first** as the topic, the pronoun is **compulsory**: “Ese libro ya **lo** leí”, never “*Ese libro ya leí”. The indirect object in front almost always takes **le / les**. To contrast two topics, the second usually goes without a verb.",
+  "Recuerda la excepción de B1: con un nombre **sin artículo** delante no hay pronombre: «Llaves de repuesto no tengo».": "Remember the B1 exception: with a noun **without an article** in front there’s no pronoun: “Llaves de repuesto no tengo”.",
+  "Detrás del verbo, el objeto directo no se repite en la norma general: «*Lo firmé el presupuesto» es un error.": "After the verb, the direct object isn’t repeated by the general standard: “*Lo firmé el presupuesto” is a mistake.",
+  "Detrás del verbo, «le / les» con el indirecto es **opcional**, pero **muy frecuente** y lo más natural en la lengua hablada: «**Le** di el regalo a Juan». Con verbos como **gustar, doler, parecer, pasar o quedar**, está **siempre**. Sin «le», la frase suena más formal o escrita: «Entregó el premio al ganador».": "After the verb, “le / les” with the indirect object is **optional**, but **very common** and the most natural in spoken language: “**Le** di el regalo a Juan”. With verbs like **gustar, doler, parecer, pasar or quedar**, it’s **always** there. Without “le”, the sentence sounds more formal or written: “Entregó el premio al ganador”.",
+  "Un pronombre tónico como objeto (**a mí, a ti, a ella, a usted…**) **nunca va solo**: el átono es obligatorio. Sirve para **contrastar** (a mí, no a otros) o para **aclarar** a quién se refiere «le / se». No es una redundancia incorrecta: «a mí me» es español impecable.": "A stressed pronoun as an object (**a mí, a ti, a ella, a usted…**) **never goes alone**: the unstressed one is compulsory. It’s used to **contrast** (me, not others) or to **clarify** who “le / se” refers to. It isn’t incorrect redundancy: “a mí me” is impeccable Spanish.",
+  "SUJETO: YO": "SUBJECT: YO",
+  "«Creer, pensar, opinar»: la persona es el sujeto.": "“Creer, pensar, opinar”: the person is the subject.",
+  "A QUIEN LE AFECTA: A MÍ": "THE PERSON AFFECTED: A MÍ",
+  "«Parecer» funciona como «gustar»: a mí + me. Nunca «*Yo me parece».": "“Parecer” works like “gustar”: a mí + me. Never “*Yo me parece”.",
+  "FOCO DELANTE: SIN PRONOMBRE": "FOCUS IN FRONT: NO PRONOUN",
+  "No todo lo que va delante es tema. Si es el **foco** (lo que destacas, corriges o subrayas), lleva el **acento principal**, el verbo va justo detrás, el sujeto se coloca **después del verbo** y **no hay pronombre**: «ESO te dije yo» = eso exactamente, no otra cosa.": "Not everything that goes in front is the topic. If it’s the **focus** (what you highlight, correct or stress), it carries the **main stress**, the verb comes right after, the subject goes **after the verb** and **there’s no pronoun**: “ESO te dije yo” = exactly that, nothing else.",
+  "¿Quién avisó a quién?": "Who told whom?",
+  "Objeto directo definido delante como tema: el pronombre es obligatorio.": "Definite direct object in front as the topic: the pronoun is compulsory.",
+  "El tónico «a mí» nunca va solo: exige «me».": "Stressed “a mí” never goes alone: it requires “me”.",
+  "«Parecer» funciona como «gustar»: a mí + me.": "“Parecer” works like “gustar”: a mí + me.",
+  "Con «parecer» la persona va con «a»: a mí me parece. Con «yo», usa «creo» o «pienso».": "With “parecer” the person goes with “a”: a mí me parece. With “yo”, use “creo” or “pienso”.",
+  "Detrás del verbo, el objeto directo no se duplica en la norma general.": "After the verb, the direct object isn’t doubled by the general standard.",
+  "Delante de lo / la / los / las, le y les cambian a «se».": "Before lo / la / los / las, le and les change to “se”.",
+  "«Le» con plural es muy frecuente al hablar, pero la norma recomienda «les», sobre todo por escrito.": "“Le” with a plural is very common in speech, but the standard recommends “les”, especially in writing."
+ }
+}

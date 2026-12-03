@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "el futuro compuesto",
+   "en": "future perfect"
+  },
+  {
+   "es": "habrá + participio",
+   "en": "will have done"
+  },
+  {
+   "es": "prever",
+   "en": "to foresee"
+  },
+  {
+   "es": "el balance",
+   "en": "review, taking stock"
+  },
+  {
+   "es": "la conjetura",
+   "en": "conjecture"
+  },
+  {
+   "es": "suponer",
+   "en": "to suppose"
+  },
+  {
+   "es": "la suposición",
+   "en": "assumption"
+  },
+  {
+   "es": "la evidencia",
+   "en": "evidence"
+  },
+  {
+   "es": "el punto de referencia",
+   "en": "point of reference"
+  },
+  {
+   "es": "acumulado",
+   "en": "accumulated"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "comprobar",
+   "en": "to check"
+  },
+  {
+   "es": "la inauguración",
+   "en": "opening"
+  },
+  {
+   "es": "el centro cultural",
+   "en": "cultural centre"
+  },
+  {
+   "es": "la coordinadora",
+   "en": "coordinator"
+  },
+  {
+   "es": "confirmar",
+   "en": "to confirm"
+  },
+  {
+   "es": "probable",
+   "en": "likely"
+  },
+  {
+   "es": "el dato",
+   "en": "piece of data"
+  }
+ ],
+ "en": {
+  "Futuro compuesto": "Future perfect",
+  "Prever qué estará terminado antes de un momento futuro, hacer balance hasta una fecha y formular conjeturas sobre lo que ya pasó.": "Predicting what will be finished before a future moment, taking stock up to a date and making guesses about what has already happened.",
+  "Futuro de «haber» + participio": "Future of “haber” + participle",
+  "«Haber» es irregular en futuro: **habr-** (no «haberé»). El participio no cambia: «habrán comprobado», nunca «comprobados».": "“Haber” is irregular in the future: **habr-** (not “haberé”). The participle doesn’t change: “habrán comprobado”, never “comprobados”.",
+  "Participios irregulares que vas a necesitar": "Irregular participles you’re going to need",
+  "Elegimos un **momento futuro** y presentamos una acción como **ya terminada** en ese momento. La acción ocurre antes del punto de referencia.": "We choose a **future moment** and present an action as **already finished** at that moment. The action happens before the point of reference.",
+  "Después de «cuando» con valor futuro va el **presente de subjuntivo** («cuando lleguen»), nunca el futuro.": "After “cuando” with a future meaning comes the **present subjunctive** (“cuando lleguen”), never the future.",
+  "Futuro simple o compuesto": "Simple or perfect future",
+  "La acción ocurre el jueves.": "The action happens on Thursday.",
+  "El jueves la acción ya está terminada.": "On Thursday the action is already finished.",
+  "Busca el punto de referencia": "Look for the point of reference",
+  "Hace **balance** de lo acumulado desde antes hasta un momento futuro: tiempo vivido, kilómetros, páginas, visitantes. La acción puede seguir después.": "It **takes stock** of what has built up from before until a future moment: time lived, kilometres, pages, visitors. The action may continue afterwards.",
+  "Muy útil en informes": "Very useful in reports",
+  "El mismo tiempo sirve para **suponer** qué ocurrió hace poco. No hay punto futuro: hay una **evidencia** (alguien no contesta, algo no aparece) y una explicación probable, sin confirmar.": "The same tense is used to **guess** what happened recently. There’s no future point: there’s **evidence** (someone doesn’t answer, something doesn’t turn up) and a probable explanation, unconfirmed.",
+  "Misma forma, dos lecturas": "Same form, two readings",
+  "Una tarea que estará hecha antes de un punto futuro.": "A task that will be done before a future point.",
+  "Una explicación probable de algo que ya pasó.": "A probable explanation of something that has already happened.",
+  "Una suposición no es un dato": "An assumption isn’t a fact",
+  "Como extensión": "As an extension",
+  "Reunión del martes": "Tuesday meeting",
+  "Paula, la coordinadora del centro cultural, repasa con Marta las tareas para la inauguración del viernes.": "Paula, the cultural centre’s coordinator, goes over the tasks for Friday’s opening with Marta.",
+  "En la puerta del cine": "At the cinema door",
+  "Elena y Sergio esperan a su amigo Luis. La película empieza en diez minutos.": "Elena and Sergio are waiting for their friend Luis. The film starts in ten minutes.",
+  "La pregunta clave": "The key question",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «cuando» con valor futuro va el presente de subjuntivo.": "After “cuando” with a future meaning comes the present subjunctive.",
+  "«Haber» tiene raíz irregular en futuro: habr-.": "“Haber” has an irregular future stem: habr-.",
+  "El participio con «haber» es invariable.": "The participle with “haber” is invariable.",
+  "Con «ya» y un punto futuro, la acción se presenta como terminada: futuro compuesto.": "With “ya” and a future point, the action is presented as finished: future perfect.",
+  "Para suponer sobre un pasado reciente, desde hoy, se usa el futuro compuesto.": "To guess about a recent past, from today, the future perfect is used.",
+  "Una conjetura no confirma nada: no la presentes como un hecho.": "A conjecture confirms nothing: don’t present it as a fact."
+ }
+}

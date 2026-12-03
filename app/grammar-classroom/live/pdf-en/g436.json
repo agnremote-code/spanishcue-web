@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "como si",
+   "en": "as if"
+  },
+  {
+   "es": "la comparación",
+   "en": "comparison"
+  },
+  {
+   "es": "irreal",
+   "en": "unreal"
+  },
+  {
+   "es": "imaginado",
+   "en": "imagined"
+  },
+  {
+   "es": "no comprobado",
+   "en": "unverified"
+  },
+  {
+   "es": "la causa anterior",
+   "en": "earlier cause"
+  },
+  {
+   "es": "el fantasma",
+   "en": "ghost"
+  },
+  {
+   "es": "el jefe",
+   "en": "boss"
+  },
+  {
+   "es": "el director",
+   "en": "director"
+  },
+  {
+   "es": "la reacción",
+   "en": "reaction"
+  },
+  {
+   "es": "exagerado",
+   "en": "exaggerated"
+  },
+  {
+   "es": "¡ni que…!",
+   "en": "as if…!"
+  },
+  {
+   "es": "la protesta",
+   "en": "protest"
+  },
+  {
+   "es": "coloquial",
+   "en": "colloquial"
+  },
+  {
+   "es": "el cansancio",
+   "en": "tiredness"
+  },
+  {
+   "es": "la cara",
+   "en": "face"
+  },
+  {
+   "es": "comportarse",
+   "en": "to behave"
+  },
+  {
+   "es": "la entrada",
+   "en": "entrance"
+  }
+ ],
+ "en": {
+  "Como si + imperfecto / pluscuamperfecto subjuntivo": "Como si + imperfect / pluperfect subjunctive",
+  "Describir cómo actúa alguien comparándolo con algo imaginado: «como si fuera el jefe», «como si hubiera visto un fantasma».": "Describing how someone acts by comparing them with something imagined: “como si fuera el jefe”, “como si hubiera visto un fantasma”.",
+  "Marcos no es el director. Lo imaginado (ser el director) ocurre al mismo tiempo que «habla».": "Marcos isn’t the director. What is imagined (being the director) happens at the same time as “habla”.",
+  "No vio ningún fantasma. Lo imaginado (ver el fantasma) es anterior a «entró».": "He didn’t see any ghost. What is imagined (seeing the ghost) is earlier than “entró”.",
+  "COMO SI + IMPERFECTO DE SUBJUNTIVO": "COMO SI + IMPERFECT SUBJUNCTIVE",
+  "Comparas lo que ves con una situación **irreal o no comprobada** que imaginas **en ese mismo momento**.": "You compare what you see with an **unreal or unverified** situation that you imagine **at that same moment**.",
+  "La forma en -se también es correcta: «como si **fuese**», «como si **tuviese**». En la lengua oral, sobre todo en América, domina la forma en -ra.": "The -se form is also correct: “como si **fuese**”, “como si **tuviese**”. In spoken language, especially in Latin America, the -ra form dominates.",
+  "COMO SI + PLUSCUAMPERFECTO DE SUBJUNTIVO": "COMO SI + PLUPERFECT SUBJUNCTIVE",
+  "Imaginas una **causa anterior** que explicaría lo que ves: el cansancio, la cara, la reacción.": "You imagine an **earlier cause** that would explain what you see: the tiredness, the face, the reaction.",
+  "A diferencia de «quiero que venga / quería que viniera» (clase 130), aquí no hay correlación: tras «como si» solo van el **imperfecto** y el **pluscuamperfecto de subjuntivo**. Nunca presente ni perfecto de subjuntivo, ni indicativo, ni condicional.": "Unlike “quiero que venga / quería que viniera” (class 130), there’s no sequence of tenses here: after “como si” only the **imperfect** and **pluperfect subjunctive** go. Never the present or present perfect subjunctive, nor the indicative, nor the conditional.",
+  "La manera existe y se conoce: Irene ya se la explicó.": "The way exists and is known: Irene already explained it to her.",
+  "No es un lunes cualquiera: es una comparación imaginada.": "It isn’t just any Monday: it’s an imagined comparison.",
+  "PROTESTA · ¡ni que…!": "PROTEST · ¡ni que…!",
+  "Exclamación coloquial: rechazas una reacción exagerada.": "Colloquial exclamation: you reject an exaggerated reaction.",
+  "¡NI QUE + SUBJUNTIVO!": "¡NI QUE + SUBJUNCTIVE!",
+  "Va sola, como reacción, sin verbo principal. Significa «te comportas como si…, pero no es así». Es **coloquial** y muy frecuente en España y en muchos países de América; no la uses en un texto formal.": "It stands alone, as a reaction, with no main verb. It means “you’re behaving as if…, but it isn’t so”. It’s **colloquial** and very common in Spain and in many Latin American countries; don’t use it in a formal text.",
+  "Otra vez desde la entrada": "Again from the entrance",
+  "Aunque «habla» esté en presente, «como si» no admite el presente de subjuntivo.": "Although “habla” is in the present, “como si” doesn’t allow the present subjunctive.",
+  "Para lo imaginado anterior, pluscuamperfecto, también con un verbo principal en presente. El perfecto de subjuntivo no va tras «como si».": "For what is imagined as earlier, the pluperfect, also with a main verb in the present. The present perfect subjunctive doesn’t go after “como si”.",
+  "Igual que tras «si» condicional, tras «como si» no va el condicional.": "Just as after conditional “si”, the conditional doesn’t go after “como si”.",
+  "Lo imaginado es anterior a «entró» y no es real: pluscuamperfecto de subjuntivo, no indefinido.": "What is imagined is earlier than “entró” and isn’t real: pluperfect subjunctive, not preterite.",
+  "Es una manera real y conocida: «como» + indicativo, sin «si».": "It’s a real, known way: “como” + indicative, without “si”."
+ }
+}

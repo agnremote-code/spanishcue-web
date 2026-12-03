@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "a pesar de que",
+   "en": "even though"
+  },
+  {
+   "es": "por mucho que",
+   "en": "however much"
+  },
+  {
+   "es": "por más que",
+   "en": "however much"
+  },
+  {
+   "es": "por muy… que",
+   "en": "however…"
+  },
+  {
+   "es": "si bien",
+   "en": "although (formal)"
+  },
+  {
+   "es": "aun cuando",
+   "en": "even if, even though"
+  },
+  {
+   "es": "aun + gerundio",
+   "en": "even (doing)"
+  },
+  {
+   "es": "aun así",
+   "en": "even so"
+  },
+  {
+   "es": "la insistencia",
+   "en": "insistence"
+  },
+  {
+   "es": "el obstáculo",
+   "en": "obstacle"
+  },
+  {
+   "es": "quitar importancia",
+   "en": "to play down"
+  },
+  {
+   "es": "la oferta",
+   "en": "offer"
+  },
+  {
+   "es": "las ventas",
+   "en": "sales"
+  },
+  {
+   "es": "rentable",
+   "en": "profitable"
+  },
+  {
+   "es": "el negocio",
+   "en": "business"
+  },
+  {
+   "es": "la paciencia",
+   "en": "patience"
+  },
+  {
+   "es": "comprobado",
+   "en": "proven"
+  },
+  {
+   "es": "mantener una decisión",
+   "en": "to stick to a decision"
+  }
+ ],
+ "en": {
+  "A pesar de que, por mucho que, por más que": "A pesar de que, por mucho que, por más que",
+  "Mantener una decisión frente a la insistencia con a pesar de que, por mucho que, por muy… que, si bien y aun cuando.": "Sticking to a decision in the face of insistence with a pesar de que, por mucho que, por muy… que, si bien and aun cuando.",
+  "Rubén informa: las ventas han bajado de verdad. El negocio sigue siendo rentable.": "Rubén informs: sales really have fallen. The business is still profitable.",
+  "Lola no sabe cuánto ofrecerán. Cualquier cantidad: la respuesta es no.": "Lola doesn’t know how much they’ll offer. Any amount: the answer is no.",
+  "La intensidad recae en un adjetivo: aunque la oferta sea buenísima.": "The intensity falls on an adjective: even if the offer is excellent.",
+  "A PESAR DE QUE + INDICATIVO": "A PESAR DE QUE + INDICATIVE",
+  "Funciona como **aunque**, con un tono algo más marcado: subraya que el obstáculo existe y, aun así, no impide el resultado. Con **indicativo** el hablante **afirma** el obstáculo: lo cuenta como información.": "It works like **aunque**, with a somewhat stronger tone: it stresses that the obstacle exists and, even so, doesn’t prevent the result. With the **indicative** the speaker **asserts** the obstacle: they report it as information.",
+  "Nadie sabe si subirá. En cualquier caso, los precios no cambian.": "Nobody knows whether it will go up. Either way, prices aren’t changing.",
+  "Rubén ya lo ha dicho. Lola no lo niega: le quita importancia.": "Rubén has already said it. Lola doesn’t deny it: she plays it down.",
+  "Equivalen a «**da igual cuánto**…». Lo normal es el **subjuntivo**, tanto para una posibilidad («por mucho que insistas» = insistas lo que insistas) como para un hecho conocido al que quitas valor. El **indicativo** aparece cuando cuentas un hecho **real y comprobado**, sobre todo repetido o pasado.": "They’re equivalent to “**no matter how much**…”. The normal form is the **subjunctive**, both for a possibility (“por mucho que insistas” = however much you insist) and for a known fact you play down. The **indicative** appears when you report a **real, proven** fact, especially a repeated or past one.",
+  "«Mucho» y «más» no cambian cuando van con un verbo: «por mucho que **insistan**», «por más que **insistan**». Las dos formas significan lo mismo; «por más que» es muy frecuente en el habla de muchos países.": "“Mucho” and “más” don’t change when they go with a verb: “por mucho que **insistan**”, “por más que **insistan**”. Both forms mean the same; “por más que” is very common in the speech of many countries.",
+  "Con un adjetivo o un adverbio va **muy** (no «mucho»): *por mucho cansado → **por muy cansado**. El adjetivo concuerda: por muy cansad**a**, por muy barat**os**.": "With an adjective or an adverb you use **muy** (not “mucho”): *por mucho cansado → **por muy cansado**. The adjective agrees: por muy cansad**a**, por muy barat**os**.",
+  "**Si bien** concede un hecho real, siempre con **indicativo**; es propio de informes y correos formales. **Aun cuando** es un «incluso si» formal con **subjuntivo**, o un «aunque» formal con **indicativo**. **Aun + gerundio** resume la concesión en pocas palabras: «aun sabiéndolo» = aunque lo sabía.": "**Si bien** concedes a real fact, always with the **indicative**; it belongs to reports and formal emails. **Aun cuando** is a formal “even if” with the **subjunctive**, or a formal “although” with the **indicative**. **Aun + gerund** sums up the concession in a few words: “aun sabiéndolo” = although I knew it.",
+  "**Aun** sin tilde significa «incluso» (aun sabiendo, aun cuando, aun así). **Aún** con tilde significa «todavía»: «Aún no hemos decidido».": "**Aun** without an accent means “even” (aun sabiendo, aun cuando, aun así). **Aún** with an accent means “still”: “Aún no hemos decidido”.",
+  "Todos se construyen como «aunque»: la concesión delante (con coma) o detrás de la idea principal.": "They’re all built like “aunque”: the concession in front (with a comma) or after the main idea.",
+  "La oferta sube otra vez": "The offer goes up again",
+  "Con un adjetivo va «muy». «Mucho» va con verbos y nombres. (Adjectives take “muy”.)": "With an adjective you use “muy”. “Mucho” goes with verbs and nouns.",
+  "Con un nombre va «mucho/a/os/as» o «más», nunca «muy».": "With a noun you use “mucho/a/os/as” or “más”, never “muy”.",
+  "«Mucho» concuerda con el nombre: la paciencia → mucha.": "“Mucho” agrees with the noun: la paciencia → mucha.",
+  "Es una posibilidad futura: subjuntivo. El indicativo solo encaja con un hecho real.": "It’s a future possibility: subjunctive. The indicative only fits a real fact.",
+  "«Si bien» va siempre con indicativo.": "“Si bien” always takes the indicative.",
+  "Como con «aunque», el resultado no lleva «pero».": "As with “aunque”, the result doesn’t take “pero”.",
+  "«A pesar que» se oye en muchas zonas, pero la norma culta pide «a pesar de que».": "“A pesar que” is heard in many areas, but the educated standard requires “a pesar de que”.",
+  "«Aun» = incluso, sin tilde. «Aún» con tilde = todavía.": "“Aun” = even, no accent. “Aún” with an accent = still."
+ }
+}
