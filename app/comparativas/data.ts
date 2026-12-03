@@ -1,4 +1,4 @@
-import { FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, PRICE_LABELS, SITE_CLASS_COUNT } from "../site-facts";
+import { FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, LEVEL_PACK_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 
 /**
  * Comparison pages (owner plan «máxima citabilidad», phase 4, 2026-12-02). One data file, one template.
@@ -41,7 +41,7 @@ export const spanishcue: Site = {
     pantalla: "Sí: cada clase está pensada para compartir pantalla en Zoom, Meet, Preply o italki.",
     imprimir: "Sí: fichas ELE en PDF con soluciones, 100 de ellas completas y gratis.",
     conversacion: "Sí: tareas de conversación al final de cada clase y mundos 3D donde hablar sirve para resolver algo.",
-    precio: `Suscripción para el profesor: ${p.monthly} o ${p.annual}, y pase de ${p.dayPass}.`,
+    precio: `Suscripción para el profesor: ${p.monthly} o ${p.annual}, pase de ${p.dayPass} o pack de gramática de un nivel por ${usd(LEVEL_PACK_CENTS)}, en un solo pago.`,
     gratis: `Plan gratis con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin tarjeta, más todo Material ELE.`,
   },
   bestFor: "Dar clases de español online sin preparar cada clase desde cero.",
@@ -231,8 +231,34 @@ export const comparativas: Comparativa[] = [
     answer: "Las alternativas a Wordwall para clases de español son Liveworksheets si quieres seguir creando tus ejercicios, y SpanishCue si prefieres abrir una clase de español ya hecha, con teoría, práctica y conversación.",
     chooseOther: ["Quieres crear juegos con tu propio vocabulario.", "Te sirven actividades sueltas de repaso."], chooseUs: commonUs,
   },
+  {
+    slug: "alternativas-a-liveworksheets", kind: "alternativas", other: "liveworksheets", alternatives: ["spanishcue", "wordwall", "tpt", "twinkl"],
+    h1: "Alternativas a Liveworksheets para clases de español",
+    title: "Alternativas a Liveworksheets para profesores de español | SpanishCue",
+    description: "Alternativas a Liveworksheets para enseñar español: clases completas, herramientas para crear actividades y recursos descargables, en una tabla.",
+    answer: "Si Liveworksheets se te queda corto para la clase en vivo, SpanishCue da clases de español completas con conversación; Wordwall sirve para crear juegos propios, y TpT o Twinkl para fichas descargables.",
+    chooseOther: ["Necesitas deberes que se corrijan solos.", "Ya tienes tus fichas y quieres hacerlas interactivas."], chooseUs: commonUs,
+  },
+  {
+    slug: "alternativas-a-senor-wooly", kind: "alternativas", other: "senor-wooly", alternatives: ["spanishcue", "rockalingua", "tpt", "wordwall"],
+    h1: "Alternativas a Señor Wooly para profesores de español",
+    title: "Alternativas a Señor Wooly para profesores de español | SpanishCue",
+    description: "Alternativas a Señor Wooly: clases de español completas para adultos, canciones para niños, recursos sueltos y juegos propios, comparados.",
+    answer: "Las alternativas a Señor Wooly dependen de tus alumnos: SpanishCue para adolescentes y adultos con clases completas de A1 a C2, Rockalingua para niños con canciones, TpT para recursos sueltos y Wordwall para crear juegos.",
+    chooseOther: ["Das español en una escuela secundaria.", "Tu clase aprende con canciones e historias en vídeo."], chooseUs: commonUs,
+  },
+  {
+    slug: "alternativas-a-rockalingua", kind: "alternativas", other: "rockalingua", alternatives: ["spanishcue", "senor-wooly", "twinkl", "wordwall"],
+    h1: "Alternativas a Rockalingua para clases de español",
+    title: "Alternativas a Rockalingua para profesores de español | SpanishCue",
+    description: "Alternativas a Rockalingua: clases de español para adolescentes y adultos, canciones para la escuela, recursos escolares y juegos propios.",
+    answer: "Cuando tus alumnos dejan de ser niños, SpanishCue ofrece clases de español completas para adolescentes y adultos; Señor Wooly sigue con canciones para la escuela, Twinkl reúne recursos escolares y Wordwall crea juegos.",
+    chooseOther: ["Tus alumnos son niños de primaria.", "Enseñas vocabulario básico con canciones y juegos."], chooseUs: commonUs,
+  },
 ];
 
 export const comparativaBySlug = new Map(comparativas.map((page) => [page.slug, page]));
 export const comparativaPath = (page: Comparativa) => `${COMPARATIVAS_PATH}/${page.slug}`;
-export const comparativaPaths = [COMPARATIVAS_PATH, ...comparativas.map(comparativaPath)];
+/** «Pack de gramática o suscripción» (Ale, 2026-12-03): SpanishCue's own ways to pay, compared. */
+export const PACK_VS_SUB_PATH = `${COMPARATIVAS_PATH}/pack-de-gramatica-vs-suscripcion`;
+export const comparativaPaths = [COMPARATIVAS_PATH, ...comparativas.map(comparativaPath), PACK_VS_SUB_PATH];
