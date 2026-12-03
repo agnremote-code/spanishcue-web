@@ -19,6 +19,10 @@ import styles from "../../../growth/growth.module.css";
 import PrintButton from "../../PrintButton";
 import print from "../../print.module.css";
 import gd from "../../guia.module.css";
+import { PACKS_PATH } from "../../../lesson-packs";
+
+/** Varied anchors toward /packs (Ale 2026-12-03: never the same keyword anchor on every page). */
+const PACK_ANCHORS = ["O compra solo la gramática de un nivel, pago único →", "Packs de gramática por nivel →", "Ver los packs A1–C2 con PDF →", "Prefiero pagar una vez por nivel →"];
 import type { GuiaBlock } from "../../guias";
 
 const blockWords = (blocks: GuiaBlock[]) => blocks.reduce((sum, block) => sum + (block.type === "p" ? block.text : block.items.join(" ")).split(/\s+/).length, 0);
@@ -138,6 +142,7 @@ export default async function GuiaPage({ params }: Props) {
               <p className={styles.sectionIntro}>Las clases GRATIS se abren ya. Las PRO están incluidas en la suscripción de {PRICE_LABEL}.</p>
               <EleLessonGrid lessons={lessons} />
               <p><Link className={styles.textLink} href={PRICING_PATH}>Desbloquear todas las clases →</Link></p>
+              <p><Link className={styles.textLink} href={PACKS_PATH}>{PACK_ANCHORS[page.slug.length % PACK_ANCHORS.length]}</Link></p>
             </article>
           </div>
 
