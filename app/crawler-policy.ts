@@ -30,7 +30,7 @@ export const AI_CRAWLERS = [
   "Diffbot", "ImagesiftBot", "Omgilibot", "Omgili", "Webzio-Extended",
   "Timpibot", "YouBot", "AI2Bot", "MistralAI-Training", "DeepSeekBot",
   "PanguBot", "ICC-Crawler", "iaskspider", "Kangaroo Bot", "img2dataset",
-  "FirecrawlAgent", "Crawl4AI", "Google-CloudVertexBot", "Google-NotebookLM",
+  "FirecrawlAgent", "Crawl4AI", "Google-CloudVertexBot",
   // 2026-12-01: more dataset and archive crawlers that copy whole sites (none is a search engine).
   "Brightbot", "Novellum", "Cotoyogi", "SBIntuitionsBot", "QualifiedBot", "Awario",
   "archive.org_bot", "ia_archiver",
@@ -49,6 +49,10 @@ export const AI_SEARCH_AGENTS = [
   // task for a person; DuckAssistBot fetches pages for DuckDuckGo's cited answers and is not used for training;
   // MistralAI-User and MistralAI-Index serve Mistral's cited answers (MistralAI-Training stays blocked above).
   "Claude-Agent", "DuckAssistBot", "MistralAI-User", "MistralAI-Index",
+  // 2026-12-03 (Ale's SEO plan v3, fase 0): Google-NotebookLM only fetches a URL a person added to their own
+  // notebook, the way a teacher would open the page; it is not a training or bulk crawler. FirecrawlAgent,
+  // Crawl4AI and the archive crawlers stay blocked above (scraping and Wayback copies, anti-copy rule).
+  "Google-NotebookLM",
 ] as const;
 
 /**
