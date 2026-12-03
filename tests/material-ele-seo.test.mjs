@@ -41,7 +41,7 @@ test('linked lessons exist (the free plan is three classes, owner 2026-12-03)',(
 
 test('copy keeps the published price and never invents customers or rankings',()=>{
  const text=JSON.stringify(m.elePages)+m.hubDescription+JSON.stringify(m.hubFaq);
- assert.doesNotMatch(text,/US\$\s?(?!12,90|89 al año)\d/);
+ assert.doesNotMatch(text,/US\$\s?(?!19,90|89 al año)\d/);
  assert.doesNotMatch(text,/profede+le|miles de profesores|n\.º 1|número uno|\d+\s?(?:profesores|clientes) (?:ya|confían)/i);
 });
 
