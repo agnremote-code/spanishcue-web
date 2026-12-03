@@ -20,7 +20,7 @@
   justify-self: start; margin: 0; padding: 6px 12px; border-radius: 999px; background: rgba(103, 232, 223, .16);
   border: 1px solid rgba(103, 232, 223, .45); color: var(--gd-cyan); font-size: 12px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
 }
-.title { margin: 0; font-size: clamp(32px, 5vw, 54px); line-height: 1.04; letter-spacing: -1.2px; font-weight: 900; color: #fff; }
+.heroInner > h1 { margin: 0; font-size: clamp(32px, 5vw, 54px); line-height: 1.04; letter-spacing: -1.2px; font-weight: 900; color: #fff; }
 .heroInner > p.lead { margin: 0; max-width: 760px; color: #d4e2f4; font-size: clamp(16px, 1.8vw, 19px); line-height: 1.6; }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 0; padding: 0; list-style: none; }
 .meta li { padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .1); color: #e7f0fb; font-size: 13px; font-weight: 700; }
@@ -110,7 +110,7 @@
 }
 @media (max-width: 560px) {
   .hero { border-radius: 22px; margin-top: 12px; padding: 24px 20px; }
-  .title { font-size: 30px; letter-spacing: -.6px; line-height: 1.1; }
+  .heroInner > h1 { font-size: 30px; letter-spacing: -.6px; line-height: 1.1; }
   .meta li { padding: 5px 10px; font-size: 12px; }
   .kicker { font-size: 11px; letter-spacing: 1px; }
   .card { border-radius: 18px; }
@@ -121,7 +121,7 @@
 @media print {
   .hero { background: none; color: #000; box-shadow: none; padding: 0; }
   .hero::after, .toc { display: none; }
-  .title, .lead, .meta li, .kicker, .heroInner > p { color: #000; background: none; border: 0; }
+  .heroInner > h1, .heroInner > p.lead, .meta li, .kicker, .heroInner > p { color: #000; background: none; border: 0; }
   .layout { display: block; }
   .card { box-shadow: none; border: 0; padding: 0; }
   .prose ul > li { background: none; border: 0; }

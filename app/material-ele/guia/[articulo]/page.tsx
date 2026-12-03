@@ -70,14 +70,14 @@ export default async function GuiaPage({ params }: Props) {
           <section className={gd.hero}>
             <div className={gd.heroInner}>
             <p className={gd.kicker}>{page.kicker}</p>
-            <h1 className={gd.title}>{page.h1}</h1>
+            <h1 className={styles.title}>{page.h1}</h1>
+            <Respuesta text={extract.answer} />
             <ul className={gd.meta} aria-label="Sobre esta guía">
               <li>{minutes} min de lectura</li>
               <li>{page.sections.length} secciones</li>
               <li>{lessons.length} clases citadas</li>
               {page.faq.length ? <li>{page.faq.length} preguntas frecuentes</li> : null}
             </ul>
-            <Respuesta text={extract.answer} />
             <p className={gd.lead}>{page.intro}</p>
             <div className={`${gd.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href={MATERIAL_ELE_PATH}>Ver Material ELE</Link>
