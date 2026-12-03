@@ -79,7 +79,7 @@ test('checkout route: the 10% offer needs no account (pay first, account after) 
   assert.doesNotMatch(route, /discount_account_required/);
   const button = await readFile('app/acceso/CheckoutButton.tsx', 'utf8');
   assert.doesNotMatch(button, /Inicia sesión para reclamar tu 10/);
-  assert.match(route, /offer === "promo" \|\| offer === "discount10" \|\| offer === "daypass" \|\| offer === "annual88" \? null : referralCode/);
+  assert.match(route, /offer === "promo" \|\| offer === "discount10" \|\| offer === "daypass" \|\| offer === "annual88" \|\| offer === "quarterly" \? null : referralCode/);
 });
 
 test('card: hidden while the better US$0.99 week is open to the teacher, and for PRO accounts', async () => {

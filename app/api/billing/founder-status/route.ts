@@ -3,7 +3,7 @@ import { accountIdFromHeaders, fullAccessFromHeaders } from "../../../access-pol
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing";
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
-import { ANNUAL_CENTS, FEATURED_PLAN, FOUNDER_PRICE_CLOSES_AT, FOUNDER_PRICE_CLOSES_AT_MS, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
+import { annualCentsAt, FEATURED_PLAN, FOUNDER_PRICE_CLOSES_AT, FOUNDER_PRICE_CLOSES_AT_MS, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
 import { legalOperator } from "../../../legal/operator";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
@@ -70,7 +70,8 @@ export async function GET(request: Request) {
       trialPriceUsd: 2,
       trialDays: 1,
       trialCheckoutAvailable: PADDLE_TRIAL_OFFERED && paddleCheckoutAvailable,
-      annualPriceUsd: ANNUAL_CENTS / 100,
+      // The annual the checkout charges right now (US$99 for new buyers after the founder close).
+      annualPriceUsd: annualCentsAt() / 100,
       featuredPlan: FEATURED_PLAN,
       annualCheckoutAvailable: paddleCheckoutAvailable && paddleAnnualReady(paddleConfig(env)),
       checkoutLive,
