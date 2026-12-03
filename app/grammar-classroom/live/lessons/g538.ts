@@ -119,13 +119,7 @@ export const lesson: LiveLesson = {
             { prompt: 'Empezó vendiendo periódicos y, treinta años después, ___ dueño de la editorial.', options: ['se puso', 'se quedó', 'llegó a ser'], answer: 2, why: 'La meta al final de un camino largo y con esfuerzo: llegar a ser.', en: 'He started out selling newspapers and, thirty years later, went on to own the publishing house.' },
           ] },
         ] },
-        { title: '¿Qué verbo elijo? · Which verb do I choose?', mascot: '/brand/mascot/seated.webp', coach: 'Hazte estas preguntas. Ask yourself these questions.', blocks: [
-          { kind: 'decide', title: 'Cuatro preguntas para elegir · Four questions to choose', steps: [
-            { q: '¿Es una reacción rápida (cuerpo, ánimo) o el estado en que te deja un hecho? (A quick reaction or the result of an event?)', yes: 'ponerse (se puso rojo) o quedarse (se quedó sin palabras).', no: 'Sigue con la pregunta 2.' },
-            { q: '¿Después viene un nombre y algo se transforma en otra cosa? (A noun, and a transformation?)', yes: 'convertirse en (se convirtió en una biblioteca).', no: 'Sigue con la pregunta 3.' },
-            { q: '¿Es la meta de un camino largo, o un nuevo puesto o categoría? (A long-term goal, or a new post or category?)', yes: 'llegar a ser (meta, esfuerzo) o pasar a ser (cambio neutro).', no: 'Sigue con la pregunta 4.' },
-            { q: '¿Es una profesión, unas ideas, una decisión o un proceso en el que la persona participa? (A profession, beliefs, a decision?)', yes: 'hacerse (se hizo enfermera, vegetariano).', no: 'Si es un rasgo de carácter que cambia sin querer: volverse (se volvió desconfiado).' },
-          ] },
+        { title: '¿Qué verbo elijo? · Which verb do I choose?', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El pequeño grupo de amigos ___ una asociación con cien miembros.', options: ['se hizo en', 'se convirtió en', 'se puso'], answer: 1, why: 'Nombre con artículo y transformación: convertirse en.', en: 'The small group of friends turned into an association with a hundred members.' },
             { prompt: 'Al oír la noticia, Clara ___ muy preocupada.', options: ['se hizo', 'se puso', 'llegó a ser'], answer: 1, why: 'Una reacción del momento: ponerse.', en: 'When she heard the news, Clara got very worried.' },

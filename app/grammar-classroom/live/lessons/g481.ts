@@ -66,11 +66,6 @@ export const lesson: LiveLesson = {
             ['Indirecto plural', 'A ellos **les** di el libro.', 'A ellas **les** di el libro.'],
             ['Neutro', 'Eso ya **lo** sé.', '—'],
           ], note: 'El indirecto no distingue género: «le» vale igual para Juan que para Ana. Justo ahí nacen el laísmo y el loísmo, que intentan marcar el género donde el sistema no lo marca.' },
-          { kind: 'decide', title: '¿Directo o indirecto? · Direct or indirect?', steps: [
-            { q: '¿Puedes poner la frase en pasiva? (Vieron a Juan → Juan fue visto)', yes: 'Es objeto directo: lo, la, los, las.', no: 'Sigue con la pregunta 2.' },
-            { q: '¿Hay ya otra cosa que se da, se dice, se pide o se regala?', yes: 'La persona es objeto indirecto: le, les (masculino y femenino).', no: 'Sigue con la pregunta 3.' },
-            { q: '¿Es «doler, gustar, preocupar, molestar» con una cosa como sujeto?', yes: 'La persona es indirecto: le duele, le preocupa.', no: 'Mira el verbo: algunos alternan (llamar, avisar), lo verás en el paso 5.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Sistema etimológico: «A Rosario ___ llamé ayer por teléfono».', options: ['la', 'lo', 'le'], answer: 0, why: 'Llamar por teléfono: Rosario es directo (Rosario fue llamada), femenino: la.', en: 'Etymological system: “I phoned Rosario yesterday.”' },
             { prompt: '«A mis tías ___ escribí una postal desde Segovia».', options: ['los', 'les', 'las'], answer: 1, why: 'Lo escrito es la postal (directo); las tías reciben: indirecto plural, les.', en: '“I wrote my aunts a postcard from Segovia.”' },

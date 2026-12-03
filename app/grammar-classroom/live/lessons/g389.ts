@@ -116,12 +116,7 @@ export const lesson: LiveLesson = {
             { prompt: 'Tus amigos se van de vacaciones. Les dices (ustedes): «¡Que les ___ muy bien!»', options: ['va', 'vaya', 'vayan'], answer: 1, why: 'El sujeto de «ir» es la situación (singular): «que les vaya bien». «Ir» → vaya.', en: 'Your friends are going on holiday. You say: “Have a great time!”' },
           ] },
         ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', coach: 'Tres preguntas. Three questions.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu deseo y responde · Think about your wish', steps: [
-            { q: '¿Empiezas con «ojalá»? (Do you start with ojalá?)', yes: 'Subjuntivo, siempre: «[[Ojalá|orange]] [[encuentres|orange]] piso», «[[Ojalá|orange]] [[apruebe|orange]]».', no: 'next' },
-            { q: '¿Es un deseo corto de despedida con «que» al principio? (A short goodbye wish?)', yes: 'Subjuntivo: «[[¡Que te vaya bien!|teal]]», «[[¡Que descanses!|teal]]».', no: 'next' },
-            { q: '¿La persona que desea es la misma que hace la acción? (Same person?)', yes: 'Infinitivo: «[[Quiero ir|violet]]», «[[Espero verte|violet]]».', no: 'Que + subjuntivo: «[[Quiero que|blue]] [[vengas|blue]]», «[[Espero que|blue]] te [[guste|blue]]».' },
-          ] },
+        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', blocks: [
           { kind: 'tip', icon: '💡', title: 'Esperar: dos significados · Esperar: two meanings', text: '«**Te espero** en la puerta» = te espero allí, sin moverme. «**Espero que** llegues bien» = deseo que llegues bien. Con el significado de desear, «esperar que» siempre lleva subjuntivo, nunca futuro: «Espero que **llegues**», no «espero que llegarás».', en: '“Te espero en la puerta” means I’ll wait for you at the door. “Espero que llegues bien” means I hope you arrive safely. When esperar means hope, esperar que takes the subjunctive, never the future.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Espero que mi hermana ___ a verme en diciembre.', options: ['vendrá', 'venga', 'viene'], answer: 1, why: 'Esperar que + otro sujeto (mi hermana): subjuntivo. No el futuro. Venir → vengo → venga.', en: 'I hope my sister comes to see me in December.' },

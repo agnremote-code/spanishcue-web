@@ -40,7 +40,7 @@ export default function LiveClassroom({ lesson: served, scenes, course, homework
   const mode: Mode = homework ? 'self' : preferred;
   const [student, setStudent] = usePreference<string>(`student:${lesson.id}`, '');
   const studentId = mode === 'teacher' && student ? student : null;
-  return <LessonStoreProvider lessonId={lesson.id} studentId={studentId}>
+  return <LessonStoreProvider lessonId={lesson.id} stageIds={lesson.stages.map(s => s.id)} studentId={studentId}>
     <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} />
   </LessonStoreProvider>;
 }

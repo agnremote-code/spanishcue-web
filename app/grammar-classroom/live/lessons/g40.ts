@@ -120,22 +120,12 @@ export const lesson: LiveLesson = {
           ], note: 'El género no cambia en plural: «el mapa» → «los mapas», «la mano» → «las manos».' },
           { kind: 'tip', icon: '✏️', title: 'Atención a la tilde', text: '«Canción» lleva tilde, pero «**canciones**» no. Lo mismo: «reunión» → «**reuniones**», «estación» → «**estaciones**». La sílaba fuerte no cambia; la tilde, sí.', en: 'canción → canciones: the accent mark disappears.' },
           { kind: 'tip', icon: '🔗', title: 'Todo cambia junto', text: 'Si el sustantivo va en plural, las palabras que lo acompañan también: «la casa blanca» → «**las** casa**s** blanca**s**».', en: 'Words that go with the noun change too.' },
+          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Algunas palabras cambian de significado con el artículo: **el capital** (el dinero) y **la capital** (la ciudad principal de un país). No es necesario aprenderlas ahora.', en: 'el capital = money · la capital = capital city' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Plural de «canción»', options: ['cancións', 'canciones', 'canciónes'], answer: 1, why: 'Termina en consonante: agrega -es. Y la tilde desaparece: canciones.' },
             { prompt: 'Plural de «luz»', options: ['luzes', 'luzs', 'luces'], answer: 2, why: 'La z cambia a c antes de -es: luces.' },
             { prompt: 'Plural de «el día»', options: ['las días', 'los días', 'los dias'], answer: 1, why: '«Día» es masculino también en plural, y la tilde se queda: los días.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas para cualquier plural.', blocks: [
-          { kind: 'decide', title: 'Piensa en un sustantivo y responde', steps: [
-            { q: '¿Termina en vocal (a, e, i, o, u)?', yes: 'Agrega **-s**: «la mesa» → «[[las mesas|teal]]», «el café» → «[[los cafés|teal]]».', no: 'next' },
-            { q: '¿Termina en **-z**?', yes: 'Cambia z por c y agrega **-es**: «el lápiz» → «[[los lápices|teal]]».', no: 'Agrega **-es**: «el papel» → «[[los papeles|teal]]», «la reunión» → «[[las reuniones|teal]]».' },
-          ] },
-          { kind: 'decide', title: '¿El o la?', steps: [
-            { q: '¿Es una palabra rebelde (día, mapa, problema, mano, foto)?', yes: 'Recuerda su artículo: «[[el día|violet]]», «[[la mano|violet]]».', no: 'next' },
-            { q: '¿Termina en -o?', yes: 'Normalmente **el**: «[[el libro|blue]]».', no: 'Termina en -a, -ción o -dad: normalmente **la**: «[[la mesa|orange]]», «[[la ciudad|orange]]». Con otra letra, búscala en el diccionario.' },
-          ] },
-          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Algunas palabras cambian de significado con el artículo: **el capital** (el dinero) y **la capital** (la ciudad principal de un país). No es necesario aprenderlas ahora.', en: 'el capital = money · la capital = capital city' },
         ] },
         { title: 'Taller: nombrar y contar', mascot: '/brand/mascot/walking.webp', coach: 'Toca un objeto: mira su artículo y su plural.', blocks: [
           { kind: 'guide', text: { teacher: 'Abran el taller juntos. Elige un objeto y tu alumno dice el artículo y el plural antes de que lo muestres.', self: 'Toca cada objeto. Di en voz alta el artículo y el plural antes de mirar la respuesta.' } },

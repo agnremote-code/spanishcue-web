@@ -92,10 +92,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero la persona, después la forma.', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase de tu rutina', steps: [
-            { q: '¿Quieres contrastar dos personas o aclarar quién es?', yes: 'Usa el pronombre sujeto: «[[Yo|blue]] me levanto temprano; [[tú|blue]], tarde».', no: 'No hace falta: «Me levanto temprano».' },
-            { q: '¿El verbo es reflexivo (levantarse, ducharse, llamarse…)?', yes: 'Pon **me, te, se, nos** antes del verbo: «[[nos sentamos|teal]]».', no: 'Solo el verbo: «Trabajo», «Desayunamos».' },
-          ] },
           { kind: 'compare', title: '«Se» para una persona y para varias', columns: [
             { tone: 'teal', label: 'UNA PERSONA', sentence: 'Diego [[se acuesta|teal]] a las doce.', idea: 'Se + verbo en singular.', en: 'Diego goes to bed at twelve.' },
             { tone: 'teal', label: 'VARIAS PERSONAS', sentence: 'Lucía y Diego [[se acuestan|teal]] a las once.', idea: 'Se + verbo en plural.', en: 'Lucía and Diego go to bed at eleven.' },

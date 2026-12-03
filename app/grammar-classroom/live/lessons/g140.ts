@@ -118,17 +118,11 @@ export const lesson: LiveLesson = {
             ['ir', '**voy**', 'vas', 'vas', 'va'],
           ], note: 'Hoy solo necesitas reconocerlos y usar la forma de **yo** en tu rutina: «**Salgo** de casa a las ocho».' },
           { kind: 'tip', icon: '👀', title: 'Para más adelante', text: 'Otros verbos cambian la vocal de la raíz: c**ie**rro, emp**ie**zo, p**ue**do. Los vas a ver en el audio de hoy, pero los estudiamos en otra clase.', en: 'Stem-changing verbs come later.' },
+          { kind: 'tip', icon: '✋', title: 'Sin pronombre', text: 'En español el pronombre no es obligatorio: la terminación ya dice la persona. «**Trabajo** en una tienda» = «Yo trabajo en una tienda».', en: 'The ending shows the person, so “yo” is optional.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Todos los días yo ___ de casa a las siete.', options: ['salgo', 'salo', 'sale'], answer: 0, why: 'Salir es especial con yo: salgo.' },
             { prompt: 'Los domingos ___ la comida para toda la semana.', options: ['haco', 'hago', 'hace'], answer: 1, why: 'Hacer es especial con yo: hago.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero la persona, después la idea.', blocks: [
-          { kind: 'decide', title: 'Para cada frase en presente, responde', steps: [
-            { q: '¿Sabes quién hace la acción (yo, tú, ella, nosotros…)?', yes: 'next', no: 'Busca el sujeto. La terminación depende de la persona: habl**o**, habl**as**, habl**a**…' },
-            { q: '¿La acción pasa muchas veces?', yes: 'Es una **rutina**: «Los sábados [[visito|blue]] a mi familia».', no: 'Si pasa en este momento, es **ahora**: «Ahora [[escribo|teal]] un mensaje». Si es verdad siempre, es un **hecho general**: «El agua [[hierve|violet]] a cien grados».' },
-          ] },
-          { kind: 'tip', icon: '✋', title: 'Sin pronombre', text: 'En español el pronombre no es obligatorio: la terminación ya dice la persona. «**Trabajo** en una tienda» = «Yo trabajo en una tienda».', en: 'The ending shows the person, so “yo” is optional.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Mira la terminación.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

@@ -110,10 +110,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: '¿Prevés, describes una regla o aconsejas?', blocks: [
-          { kind: 'decide', title: 'Piensa en lo que quieres decir · Think about what you want to say', steps: [
-            { q: '¿Quieres aconsejar sin dar una orden?', yes: 'Usa **yo + condicional**: «[[Yo enviaría|orange]] el resumen hoy».', no: 'next' },
-            { q: '¿Es una situación que se repite siempre?', yes: 'Usa **si + presente, presente**: «[[Si dura mucho|blue]], [[hacemos|teal]] una pausa».', no: 'Para una condición concreta, usa **si + presente, futuro / presente**: «[[Si Marta confirma|blue]], [[reservaremos|teal]] la sala».' },
-          ] },
           { kind: 'compare', title: 'Tres frases sobre la misma reunión · Three sentences about the same meeting', columns: [
             { tone: 'blue', label: 'CONDICIÓN', sentence: '[[Si Marta no viene|blue]], [[haremos|teal]] una videollamada.', idea: 'Qué pasará en ese caso.', en: 'What will happen in that case.' },
             { tone: 'teal', label: 'REGLA', sentence: '[[Si alguien no puede venir|blue]], [[lo conectamos|teal]] por llamada.', idea: 'Lo que hacemos siempre.', en: 'What we always do.' },

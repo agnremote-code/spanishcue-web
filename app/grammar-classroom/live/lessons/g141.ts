@@ -108,17 +108,11 @@ export const lesson: LiveLesson = {
             ['abrir', '**abierto**', 'Han [[abierto|orange]] una cafetería nueva.'],
             ['romper', '**roto**', 'Se ha [[roto|orange]] la impresora.'],
           ], note: 'Primero aprende los regulares (-ado, -ido). Estos ocho irregulares son muy frecuentes: apréndelos de memoria.' },
+          { kind: 'tip', icon: '🧭', title: 'Palabras que ayudan', text: 'Con el perfecto: **hoy**, **esta mañana**, **esta semana**, **este año**, **alguna vez**, **nunca**, **ya**, **todavía no**, **dos veces**.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'El participio de **hacer** es…', options: ['hecho', 'hacido', 'hago'], answer: 0, why: 'Hacer → hecho (irregular).' },
             { prompt: '¿Has ___ el último mensaje de Leo?', options: ['vido', 'visto', 'veído'], answer: 1, why: 'Ver → visto (irregular).' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Mira la palabra de tiempo.', blocks: [
-          { kind: 'decide', title: 'Quieres contar algo pasado. Responde', steps: [
-            { q: '¿Dices una fecha cerrada (ayer, el lunes pasado, en 2019)?', yes: 'No uses el perfecto: con ayer o en 2019 va el **indefinido** («Ayer **hablé** con Ana»). Lo vemos en otra clase.', no: 'next' },
-            { q: '¿Hablas de hoy, esta semana o este año, de una experiencia de tu vida, o de un resultado que se ve ahora?', yes: 'Usa el **perfecto**: «[[Hoy he hablado|blue]] con Ana» · «[[Nunca he probado|teal]] el sushi» · «[[He perdido|orange]] las llaves».', no: 'Si es una rutina o algo de ahora, usa el **presente**: «Hablo con Ana todos los días».' },
-          ] },
-          { kind: 'tip', icon: '🧭', title: 'Palabras que ayudan', text: 'Con el perfecto: **hoy**, **esta mañana**, **esta semana**, **este año**, **alguna vez**, **nunca**, **ya**, **todavía no**, **dos veces**.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Haber, participio y nada en medio.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

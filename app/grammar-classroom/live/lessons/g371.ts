@@ -106,11 +106,6 @@ export const lesson: LiveLesson = {
             { tone: 'teal', label: 'verbo + MUCHO', sentence: 'Me gusta [[mucho|teal]].', idea: 'Mucho va con un verbo y no cambia.', en: 'I like it a lot.' },
             { tone: 'orange', label: 'MUCHO + sustantivo', sentence: 'Hay [[mucho|orange]] espacio.', idea: 'Mucho va con un sustantivo y concuerda.', en: 'There’s a lot of space.' },
           ] },
-          { kind: 'decide', title: '¿Muy, mucho o demasiado?', steps: [
-            { q: '¿Va delante de un adjetivo o de un adverbio? (caro, bonito, cerca, tarde)', yes: 'Usa **muy** (neutro) o **demasiado** (un problema). No cambian: «muy caros», «demasiado caros».', no: 'next' },
-            { q: '¿Va con un sustantivo? (mesas, gente, ruido)', yes: '**Mucho, poco, demasiado** concuerdan: muchas mesas, poca gente, demasiado ruido.', no: 'next' },
-            { q: '¿Va con un verbo? (trabaja, come, cuesta)', yes: '**Mucho, poco, demasiado** no cambian: «cuesta mucho».', no: 'Mira otra vez: ¿qué palabra acompaña?' },
-          ] },
           { kind: 'tip', icon: '🔑', title: 'Mucho mejor, mucho más · An exception', text: 'Delante de **mejor, peor, mayor, menor, más** y **menos** usas **mucho**, no «muy»: «El salón es **mucho mejor** para un grupo», «Es **mucho más** barato». Y recuerda: «muy caro» es solo una descripción; «**demasiado** caro» dice que es un problema.', en: 'Before mejor, peor, mayor, menor, más and menos you use mucho, not muy: “El salón es mucho mejor para un grupo”, “Es mucho más barato”. And remember: “muy caro” is just a description; “demasiado caro” says it is a problem.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Los platos del menú son ___ buenos.', options: ['mucho', 'muy', 'muchos'], answer: 1, why: 'Delante de un adjetivo (buenos): muy, no cambia.', en: 'The dishes on the menu are very good.' },

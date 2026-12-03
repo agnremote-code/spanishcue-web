@@ -104,11 +104,6 @@ export const lesson: LiveLesson = {
             { tone: 'neutral', label: 'CUÁL + es / son', sentence: '¿[[Cuál|blue]] es el precio? · ¿[[Cuáles|blue]] son las salas nuevas?', idea: 'Con «es / son» y un dato concreto: cuál.', en: 'What is the price? · Which are the new rooms?' },
             { tone: 'teal', label: 'CUÁL · una opción', sentence: 'Hay dos visitas. ¿[[Cuál|blue]] prefiere?', idea: 'Elegir entre opciones que ya conoces.', en: 'There are two tours. Which one do you prefer?' },
           ] },
-          { kind: 'decide', title: '¿Qué o cuál? Responde · Answer', steps: [
-            { q: 'Justo después, ¿hay un nombre? (¿___ sala?, ¿___ día?)', yes: 'Usa **qué**: ¿qué sala?, ¿qué día?', no: 'next' },
-            { q: '¿Sigue «es / son» y pides un dato concreto? (la dirección, el precio, el nombre)', yes: 'Usa **cuál / cuáles**: ¿cuál es la dirección?', no: 'next' },
-            { q: '¿Eliges entre opciones que ya conoces? (la visita corta o la completa)', yes: 'Usa **cuál**: ¿cuál prefiere?', no: 'Usa **qué** para una cosa o una información en general: ¿qué quiere?, ¿qué hay?' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Una tendencia, no una ley · A tendency, not a law', text: 'Es la regla general y la más útil para empezar. En algunas zonas de América también se oye «¿cuál sala?» en la conversación. Y cuidado: «¿**Qué** es…?» pide una definición: «¿Qué es un museo?».', en: 'This is the general rule and the most useful one to start with. In some parts of Latin America you also hear “¿cuál sala?” in conversation. And careful: “¿Qué es…?” asks for a definition: “What is a museum?”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿___ es el teléfono del museo?', options: ['Cuál', 'Quién', 'Qué'], answer: 0, why: 'Un dato concreto con «es»: cuál.', en: 'What is the museum’s phone number?' },

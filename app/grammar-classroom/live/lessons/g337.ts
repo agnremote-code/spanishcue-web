@@ -109,10 +109,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'DIFERENTES · different', sentence: 'El museo (5 €) es [[más barato que|blue]] el acuario (12 €).', idea: 'No cuestan lo mismo: más … que.', en: 'The museum is cheaper than the aquarium.' },
             { tone: 'teal', label: 'IGUALES · the same', sentence: 'El museo (5 €) es [[tan barato como|teal]] el castillo (5 €).', idea: 'Cuestan lo mismo: tan … como.', en: 'The museum is as cheap as the castle.' },
           ] },
-          { kind: 'decide', title: 'Antes de comparar, piensa · Before you compare', steps: [
-            { q: '¿A y B son iguales en esa característica? (Are they the same?)', yes: 'Usa **tan + adjetivo + como**: tan barato como.', no: 'next' },
-            { q: '¿A tiene más? (Does A have more?)', yes: 'Usa **más + adjetivo + que**: más caro que.', no: 'A tiene menos: **menos + adjetivo + que**, o **no es tan … como**.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El castillo (5 €) es ___ el museo (5 €).', options: ['más barato que', 'tan barato que', 'tan barato como'], answer: 2, why: 'El mismo precio: tan + barato + como.', en: 'The castle is as cheap as the museum.' },
             { prompt: 'El acuario (12 €) es ___ el museo (5 €).', options: ['más caro que', 'tan caro como', 'menos caro que'], answer: 0, why: '12 € es más que 5 €: más caro que.', en: 'The aquarium is more expensive than the museum.' },

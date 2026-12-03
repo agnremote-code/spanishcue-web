@@ -92,18 +92,11 @@ export const lesson: LiveLesson = {
               { es: 'El que [[causare|violet]] un daño a otro estará obligado a repararlo. (texto legal)', en: 'Whoever causes harm to another is obliged to repair it. (Legal text.)' },
             ] },
           { kind: 'tip', icon: '⚖', title: 'En los textos legales · In legal texts', text: 'Varios códigos legales todavía redactan así: «El que **matare** a otro…», «Si el deudor **no pagare**…». Al leerlos, piensa en «el que mate», «si no paga».', en: 'Several legal codes are still drafted this way («El que matare…», «Si el deudor no pagare…»). When you read them, think «el que mate», «si no paga».' },
+          { kind: 'tip', icon: '🗂', title: 'Conservar y explicar · Keep and explain', text: 'Al publicar una fuente, lo habitual es **conservar** la forma original en la imagen o la cita y **explicar** al lado su sentido en español actual.', en: 'When publishing a source, the usual practice is to keep the original form in the image or quotation and explain its meaning in modern Spanish alongside it.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Sea como fuere, mañana empezamos.» ¿Qué significa?', options: ['De todos modos, mañana empezamos.', 'Si es posible, mañana empezamos.', 'Ayer empezamos.'], answer: 0, why: '«Sea como fuere» = sea como sea, de cualquier manera.', en: 'What does «sea como fuere» mean in this sentence?' },
             { prompt: '«Adonde fueres, haz lo que vieres» aconseja…', options: ['adaptarse a las costumbres del lugar', 'no viajar', 'mirar antes de cruzar'], answer: 0, why: 'Es un refrán: donde vayas, haz lo que veas hacer.', en: 'What does this proverb advise?' },
           ] },
-        ] },
-        { title: 'Cómo leerlo y reformularlo · How to read and reword it', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas antes de modernizar.', blocks: [
-          { kind: 'decide', title: 'Encuentras una forma en -re en un texto · You find a form ending in -re in a text', steps: [
-            { q: '¿Lleva tilde en la última sílaba (-rá)?', yes: 'Es **futuro de indicativo**: «[[llegará|blue]]». Afirma o predice.', no: 'next' },
-            { q: '¿Es una fórmula fija o un refrán (sea cual fuere, sea como fuere)?', yes: 'Interprétala en bloque: «[[sea cual fuere|orange]]» = sea cual sea.', no: 'next' },
-            { q: '¿Va tras «quien», «el que», «cuando» o «donde»?', yes: 'Moderniza con **presente de subjuntivo**: quien [[tenga|teal]], cuando [[llegue|teal]].', no: 'Si va tras «si», moderniza con **presente de indicativo**: «si alguien infringe la norma».' },
-          ] },
-          { kind: 'tip', icon: '🗂', title: 'Conservar y explicar · Keep and explain', text: 'Al publicar una fuente, lo habitual es **conservar** la forma original en la imagen o la cita y **explicar** al lado su sentido en español actual.', en: 'When publishing a source, the usual practice is to keep the original form in the image or quotation and explain its meaning in modern Spanish alongside it.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Errores de lectura y de modernización.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno explica qué información cambia en cada versión incorrecta antes de que muestres la corrección.', self: 'Lee cada frase, piensa qué falla y después toca para ver la corrección.' } },

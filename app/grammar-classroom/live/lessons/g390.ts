@@ -124,10 +124,6 @@ export const lesson: LiveLesson = {
             ['«No cambies dinero en el aeropuerto».', 'Carolina dice que no [[cambie|orange]] dinero en el aeropuerto.'],
             ['«Tu jefa es muy puntual».', 'Carolina dice que mi jefa [[es|violet]] muy puntual.'],
           ], note: 'Si la frase original es un **imperativo** (trae, no cambies), al contarla usamos **subjuntivo**. Si es una **información**, indicativo.' },
-          { kind: 'decide', title: 'Piensa en una frase con «dice que» · Think of a sentence with “dice que”', steps: [
-            { q: '¿Cuenta un hecho, una opinión o una noticia? (Is it a fact or news?)', yes: 'Indicativo: «dice que el metro **es** rápido».', no: 'next' },
-            { q: '¿Transmite lo que alguien tiene que hacer: un consejo, una orden, una petición? (Is it what someone should do?)', yes: 'Subjuntivo: «dice que **compre** una tarjeta».', no: 'Revisa la frase: con «decir que» siempre es una de las dos cosas.' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Pedir o preguntar · “Ask” has two verbs', text: '**Pedir** = quieres que alguien haga algo: «Le **pido** que me ayude». **Preguntar** = quieres una información: «Le **pregunto** si hay metro». En inglés las dos son «ask».', en: '“Pedir” = ask someone to do something. “Preguntar” = ask a question. In English both are “ask”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía: «¿Qué dice Carolina del clima?» Rafael: «Dice que en la noche ___ frío».', options: ['hacer', 'hace', 'haga'], answer: 1, why: 'Es una información sobre el clima: indicativo, hace.', en: '“She says it’s cold at night.”' },

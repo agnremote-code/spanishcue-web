@@ -16,7 +16,7 @@ const Page=require('../node_modules/.cache/grammar-live-page.cjs').default;
 const {getLiveLesson,getLiveLessonInfo,liveLessonIds}=require('../node_modules/.cache/grammar-live/registry.js');
 await build({entryPoints:['app/grammar-classroom/lessons.ts'],bundle:true,platform:'node',format:'cjs',external:['react','react-dom','next/*'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-lessons.cjs',logLevel:'error'});
 const {classroomIds}=require('../node_modules/.cache/grammar-live-lessons.cjs');
-const {targets}=require('../node_modules/.cache/grammar-live/store.js');
+const {targets,migrateSaved}=require('../node_modules/.cache/grammar-live/store.js');
 const {reviewWriting,reviewWithRules}=require('../node_modules/.cache/grammar-live/writing.js');
 const wait=ms=>act(async()=>{await new Promise(r=>setTimeout(r,ms));});
 
@@ -97,10 +97,10 @@ test('the class always opens on Entender at the top: no fragment jump, no rememb
 test('free navigation: sidebar sections and steps, footer and arrow keys',async()=>{
   const v=await mount();try{
     await v.click('[data-stage="conversar"]');assert.equal(v.current(),'conversar');
-    await v.click('[data-stage="entender"]');await v.click('[data-step="3"]');assert.equal(v.step(),'3');
-    await v.key('ArrowRight');assert.equal(v.step(),'4');
+    await v.click('[data-stage="entender"]');await v.click('[data-step="2"]');assert.equal(v.step(),'2');
+    await v.key('ArrowRight');assert.equal(v.step(),'3');
     await v.click('[data-next]');await v.click('[data-next]');assert.equal(v.current(),'explorar');
-    await v.key('ArrowLeft');assert.equal(v.current(),'entender');assert.equal(v.step(),'5');
+    await v.key('ArrowLeft');assert.equal(v.current(),'entender');assert.equal(v.step(),'4');
   }finally{await v.close();}
 });
 
@@ -125,7 +125,7 @@ test('the mode selector only changes guidance: teacher notes and reveal buttons 
   const v=await mount();try{
     await v.click('[data-mode-option="self"]');
     assert.equal(v.$('[data-guide]').dataset.guide,'self');assert.ok(!v.$('[data-reveal-all]'));
-    await v.click('[data-step="5"]');assert.ok(!v.$('[data-teacher-note]'));
+    await v.click('[data-step="4"]');assert.ok(!v.$('[data-teacher-note]'));
     await v.click('[data-mode-option="teacher"]');
     assert.ok(v.$('[data-teacher-note]'));
     await v.click('[data-step="0"]');assert.equal(v.$('[data-guide]').dataset.guide,'teacher');assert.ok(v.$('[data-reveal-all]'));
@@ -336,4 +336,22 @@ test('a Homework topic shows the class in self-study only, with the way back to 
     assert.equal(frame.querySelector('a').getAttribute('href'),'/autoestudio/a2');
     assert.ok(!calls.some(url=>url.startsWith('/api/students')||url.startsWith('/api/live-class')),'no teacher API calls');
   }finally{await act(async()=>root.unmount());dom.window.close();}
+});
+
+test('no grammar class keeps the yes/no «Cómo elegir» quiz; answers saved before it left move with their blocks',()=>{
+  for(const id of liveLessonIds){
+    for(const stage of getLiveLesson(id).stages) for(const step of stage.steps){
+      assert.ok(!step.blocks.some(b=>b.kind==='decide'),`${id} ${stage.id} ${step.title}`);
+      assert.ok(!/^Cómo elegir$|^Cómo elegir ·/.test(step.title)||step.blocks.some(b=>b.kind!=='tip'&&b.kind!=='guide'&&b.kind!=='teacher'),`${id}: empty «Cómo elegir» step`);
+    }
+  }
+  // Lesson 44: Entender lost step 3 («Cómo elegir»); its tip went to step 2 before the check; step 4 is now 3.
+  const stages=getLiveLesson(44).stages.map(s=>s.id);
+  const old={values:{'entender:2:2:picked':{0:1},'entender:4:1:open':{0:true},'explorar:0:1:x':1},results:{'entender:4:1':{ok:true,first:true,prompt:'p',right:'r',stage:0,step:4}},pos:{stage:0,step:3}};
+  const moved=migrateSaved(44,stages,old);
+  assert.deepEqual(moved.values,{'entender:2:3:picked':{0:1},'entender:3:1:open':{0:true},'explorar:0:1:x':1});
+  assert.equal(moved.results['entender:3:1'].step,3);
+  assert.deepEqual(moved.pos,{stage:0,step:2});
+  assert.equal(moved.layout,2);
+  assert.deepEqual(migrateSaved(44,stages,moved),moved,'a save made after the change is never moved again');
 });

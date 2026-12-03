@@ -117,11 +117,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'POR + NOMBRE', sentence: 'No trabajo [[por la boda|blue]].', idea: 'Después de «por» viene un nombre: la boda, la lluvia, el tráfico.', en: 'I’m not working because of the wedding.' },
             { tone: 'neutral', label: 'PORQUE + VERBO', sentence: 'No trabajo **porque** mi hermana **se casa**.', idea: 'Después de «porque» viene un verbo conjugado: se casa, llueve, hay tráfico.', en: 'I’m not working because my sister is getting married.' },
           ] },
-          { kind: 'decide', title: '¿Por, para o porque?', steps: [
-            { q: '¿Después viene un verbo conjugado con la causa? (llueve, tengo, está…) · Is a conjugated verb coming next?', yes: 'Usa **porque**: «porque llueve», «porque tengo una boda».', no: 'next' },
-            { q: '¿Hablas del objetivo, del destino, de quién recibe algo o del plazo? · Goal, destination, recipient or deadline?', yes: 'Usa **para**: «[[para comprar|orange]]», «[[para Valencia|orange]]», «[[para Marta|violet]]», «[[para el jueves|violet]]».', no: 'next' },
-            { q: '¿Hablas de la causa, del camino, de una zona, de la parte del día o del precio? · Cause, route, area, time of day or price?', yes: 'Usa **por**: «[[por la lluvia|blue]]», «[[por el parque|teal]]», «[[por aquí|teal]]», «[[por la tarde|teal]]», «[[por diez euros|teal]]».', no: 'Quizá no necesitas ninguna: «Voy **a** casa», «Entrego el horario **el** jueves».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Pablo está nervioso ___ tiene que hablar en la boda.', options: ['por', 'porque', 'para'], answer: 1, why: 'Después viene un verbo conjugado (tiene): porque.', en: 'Pablo is nervous because he has to speak at the wedding.' },
             { prompt: 'Pablo está nervioso ___ la boda.', options: ['para', 'por', 'porque'], answer: 1, why: 'La boda es un nombre y es la causa: por.', en: 'Pablo is nervous because of the wedding.' },

@@ -108,10 +108,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'AHORA · now', sentence: '¿Qué hora es? [[Son las seis|blue]].', idea: 'El reloj, en este momento.', en: 'What time is it? It’s six.' },
             { tone: 'orange', label: 'UN EVENTO · an event', sentence: 'El tren sale [[a las seis|orange]].', idea: 'La hora de una acción.', en: 'The train leaves at six.' },
           ] },
-          { kind: 'decide', title: 'Antes de decir la hora, piensa · Before you say the time', steps: [
-            { q: '¿Dices la hora de este momento? (Is it the time right now?)', yes: 'Usa **es la una** o **son las** + hora.', no: 'next' },
-            { q: '¿Dices cuándo pasa algo: sale, llega, empieza, es la cena…? (When something happens?)', yes: 'Usa **a la una** o **a las** + hora.', no: 'Quizás es un día o una fecha: **el viernes**, **el 23 de octubre**.' },
-          ] },
           { kind: 'tip', icon: '🔊', title: 'En la pantalla, 18:30 · On the screen, 18:30', text: 'Los billetes y las pantallas usan el reloj de 24 horas: **18:30**. En una conversación normal decimos «las seis y media **de la tarde**». En los anuncios de la estación vas a oír «las dieciocho treinta».', en: 'Tickets and screens use the 24-hour clock: 18:30. In normal conversation we say “las seis y media de la tarde”. In station announcements you will hear “las dieciocho treinta”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El tren de Elena sale ___ seis y media.', options: ['son las', 'es las', 'a las'], answer: 2, why: 'Una salida: a las + hora.', en: 'Elena’s train leaves at half past six.' },

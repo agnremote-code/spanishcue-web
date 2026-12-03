@@ -93,10 +93,6 @@ export const lesson: LiveLesson = {
             ['[[después de|teal]]', 'infinitivo', 'esta acción', '[[Después de comer|teal]], camino.'],
             ['[[cuando|orange]]', 'presente (conjugado)', 'las dos se repiten juntas', '[[Cuando llego|orange]], reviso el correo.'],
           ], note: 'Con «antes de» y «después de», normalmente la persona de las dos acciones es la misma: «Antes de salir, (yo) desayuno».' },
-          { kind: 'decide', title: 'Piensa en dos acciones de tu día', steps: [
-            { q: '¿Hablas de una situación que se repite y de lo que haces cada vez?', yes: 'Usa **cuando + presente**: «[[Cuando recibo|orange]] un mensaje, respondo después».', no: 'next' },
-            { q: '¿Quieres empezar con la acción que pasa primero?', yes: 'Usa **después de + infinitivo**: «[[Después de comer|teal]], camino».', no: 'Usa **antes de + infinitivo**: «[[Antes de caminar|blue]], como».' },
-          ] },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

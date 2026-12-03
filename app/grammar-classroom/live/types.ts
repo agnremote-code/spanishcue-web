@@ -17,7 +17,6 @@ export type Block =
   | { kind: 'lead'; text: string; en?: string }
   | { kind: 'concept'; tone: Tone; label: string; question: string; en?: string; formula: string[]; meaning: string; examples: Example[]; note?: string; art?: ArtKey }
   | { kind: 'compare'; title: string; columns: { tone: Tone; label: string; sentence: string; idea: string; en?: string }[] }
-  | { kind: 'decide'; title: string; steps: { q: string; yes: string; no: string }[] }
   | { kind: 'tip'; icon: string; title: string; text: string; en?: string }
   /** A small reference table (conjugations, forms by person, contrasts). Cells accept **bold** and [[marks|tone]]. */
   | { kind: 'table'; title?: string; head: string[]; rows: string[][]; note?: string }

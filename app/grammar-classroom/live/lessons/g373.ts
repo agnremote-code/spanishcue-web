@@ -113,12 +113,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'HACIA · la dirección', sentence: 'Vamos [[hacia|blue]] el lago.', idea: 'Vamos en esa dirección. No dice si llegamos.', en: 'We are heading towards the lake.' },
             { tone: 'blue', label: 'HASTA · el final', sentence: 'Vamos [[hasta|blue]] el lago.', idea: 'El lago es el final: no vamos más lejos.', en: 'We go as far as the lake.' },
           ] },
-          { kind: 'decide', title: '¿Qué preposición? · Which preposition?', steps: [
-            { q: '¿Hay movimiento? (ir, salir, llegar, pasar, seguir, caminar…)', yes: 'next', no: 'Es un lugar fijo: **en** o una expresión de lugar (delante de, entre…).' },
-            { q: '¿Hablas del punto de salida?', yes: 'Usa **de** o **desde**: «Salimos desde la estación».', no: 'next' },
-            { q: '¿Hablas del lugar que atraviesas o recorres?', yes: 'Usa **por**: «Pasamos por el túnel».', no: 'next' },
-            { q: '¿Es el final del recorrido, donde paras?', yes: 'Usa **hasta**: «Seguimos hasta el lago».', no: '¿Solo la dirección? **hacia**. ¿El destino? **a**: «Llegamos a San Miguel».' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Entrar en, entrar a · Two correct options', text: 'Con **llegar** el destino lleva **a**: «Llegamos **a** San Miguel» (no «en San Miguel»). Con **entrar** hay variación: «Entramos **en** el túnel» es frecuente en España; «Entramos **al** túnel» es frecuente en América. Las dos formas son correctas.', en: 'With “llegar”, the destination takes “a”: “Llegamos a San Miguel” (not “en San Miguel”). With “entrar” there is variation: “Entramos en el túnel” is common in Spain; “Entramos al túnel” is common in Latin America. Both are correct.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Hay mucha niebla. No sabemos si llegamos, pero vamos ___ el pueblo.', options: ['hacia', 'en', 'hasta'], answer: 0, why: 'Solo sabemos la dirección, no si llegamos: hacia.', en: 'It is very foggy. We don’t know if we will get there, but we are heading towards the village.' },

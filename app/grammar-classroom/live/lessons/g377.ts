@@ -104,11 +104,6 @@ export const lesson: LiveLesson = {
             ['[[por eso|orange]]', 'causa, por eso + consecuencia', 'No había ascensor, **por eso** subimos a pie.'],
             ['[[así que|orange]]', 'causa, así que + consecuencia', 'No había ascensor, **así que** subimos a pie.'],
           ], note: 'Las cuatro frases cuentan lo mismo. Cambia el orden de las ideas: la causa primero (como, por eso, así que) o la consecuencia primero (porque).' },
-          { kind: 'decide', title: '¿Qué conector uso? · Which connector?', steps: [
-            { q: '¿Ya dijiste lo que pasó y ahora das la razón? (Did you say what happened, and now you give the reason?)', yes: 'Usa **porque**: «Subimos a pie porque no había ascensor».', no: 'next' },
-            { q: '¿Empiezas la frase con la razón? (Do you start with the reason?)', yes: 'Usa **como** + razón + coma: «Como no había ascensor, subimos a pie».', no: 'next' },
-            { q: '¿Ya dijiste la razón y ahora das el resultado? (Did you give the reason, and now the result?)', yes: 'Usa **por eso** o **así que**: «No había ascensor, así que subimos a pie».', no: 'Si dices la misma idea con otras palabras, usa **es decir** u **o sea** (siguiente paso).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El ascensor no funcionaba, ___ subimos por la escalera.', options: ['porque', 'como', 'así que'], answer: 2, why: 'Primero la causa (no funcionaba), después el resultado: «así que».', en: 'The lift wasn’t working, so we went up the stairs.' },
             { prompt: 'Hoy estoy cansada. ___ tomo tanto café.', options: ['Por eso', 'Porque', 'Como'], answer: 0, why: 'La causa ya está en la frase anterior; ahora va el resultado: «Por eso».', en: 'I’m tired today. That’s why I’m drinking so much coffee.' },

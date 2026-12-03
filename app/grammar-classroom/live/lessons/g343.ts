@@ -108,11 +108,6 @@ export const lesson: LiveLesson = {
               { es: '—¿Ana compra queso? —[[No|violet]], [[no|violet]] [[compra|teal]] queso.', en: '“Is Ana buying cheese?” “No, she isn’t buying cheese.”' },
             ],
             note: 'En «No, no compra queso», el primer **no** es la respuesta y el segundo niega el verbo. Sin verbo, «no» va solo: «¿El jueves? No».' },
-          { kind: 'decide', title: 'Antes de hablar · Before you speak', steps: [
-            { q: '¿Buscas una información: quién, qué, cuándo, dónde? (Are you asking for information?)', yes: 'La palabra de pregunta va primero y el verbo después: «¿Qué compra Ana?».', no: 'next' },
-            { q: '¿Esperas un sí o un no? (Do you expect yes or no?)', yes: 'Usa la frase normal con **¿ ?** y la voz arriba: «¿Ana compra pan?».', no: 'next' },
-            { q: '¿Dices que algo no es así? (Are you saying something is not so?)', yes: 'Pon **no** justo antes del verbo: «Ana no compra queso».', no: 'Es una afirmación: quién + verbo + qué + cuándo. «Ana compra pan hoy».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Elena ___ esta semana.', options: ['no trabajan', 'no trabaja', 'trabaja no'], answer: 1, why: '«No» antes del verbo; Elena es una persona: no trabaja.', en: 'Elena is not working this week.' },
             { prompt: '¿El pan? Ana ___ mañana: lo compra hoy.', options: ['no compra lo', 'lo no compra', 'no lo compra'], answer: 2, why: 'No + lo + verbo: no lo compra.', en: 'The bread? Ana is not buying it tomorrow: she is buying it today.' },

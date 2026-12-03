@@ -89,11 +89,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'TEMA · pausa + pronombre', sentence: '[[Esas llaves, las tengo|blue]] yo.', idea: 'Se habla de esas llaves; entonación normal, pausa tras el tema.', en: 'We are talking about those keys: normal intonation, a pause after the topic and a pronoun.' },
             { tone: 'orange', label: 'FOCO · acento + sin pronombre', sentence: '[[ESAS llaves tengo|orange]] yo, no las otras.', idea: 'Se corrige: acento fuerte en «esas», sin pausa, sin «las», sujeto detrás.', en: 'A correction: heavy stress on “esas”, no pause, no “las”, subject after the verb. With “a” + person (A ELENA le di las llaves), “le” often stays even in focus.' },
           ] },
-          { kind: 'decide', title: '¿Pronombre o no? · Pronoun or not?', steps: [
-            { q: '¿Lo dices con acento fuerte para corregir o contrastar?', yes: 'Foco: sin pronombre de objeto directo y con el sujeto detrás («ESAS llaves tengo yo»).', no: 'Es un tema: sigue.' },
-            { q: '¿Lleva una preposición distinta de la «a» del objeto (de, con, en, para, por…)?', yes: 'Sin pronombre: «De eso, no hablo», «Con Gonzalo, hablo yo».', no: 'Sigue.' },
-            { q: '¿Es un objeto directo o indirecto definido (con artículo, demostrativo, posesivo o nombre propio)?', yes: 'Pronombre obligatorio: lo, la, los, las, le, les.', no: 'Oración o atributo → «lo» neutro. Nombre sin artículo → normalmente sin pronombre.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«___, no he vuelto a saber nada».', options: ['A la antigua secretaria, le', 'De la antigua secretaria', 'La antigua secretaria, la'], answer: 1, why: '«Saber de alguien» lleva «de»: el tema va con su preposición y sin pronombre.', en: 'About our former secretary, I haven’t heard anything since.' },
             { prompt: '«En el barrio nuevo, ___ de todo».', options: ['lo hay', 'hay', 'allí lo hay'], answer: 1, why: 'Un lugar con «en» va delante sin pronombre. «Lo hay» retomaría un objeto que no existe.', en: 'In the new neighbourhood, there’s everything.' },

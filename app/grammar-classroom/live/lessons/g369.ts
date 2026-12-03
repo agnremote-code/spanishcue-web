@@ -118,11 +118,6 @@ export const lesson: LiveLesson = {
               { es: '[[¡Qué vista tan bonita!|blue]] = [[¡Qué vista más bonita!|blue]]', en: 'What a beautiful view!' },
               { es: '[[¡Qué rico está el café!|blue]]', en: 'This coffee is so good!' },
             ] },
-          { kind: 'decide', title: '¿Qué estructura necesitas? · Which structure do you need?', steps: [
-            { q: '¿Comparas dos cosas? (la torre y la iglesia)', yes: 'Usa el **comparativo**: «La torre es más alta que la iglesia».', no: 'next' },
-            { q: '¿Dices que algo es el número uno de un grupo? (de la ciudad, del barrio)', yes: 'Usa el **superlativo relativo**: «Es el edificio más alto de la ciudad», «el mejor café del barrio».', no: 'next' },
-            { q: '¿Solo dices que algo es muy, muy…, sin grupo?', yes: 'Usa **-ísimo**: «Es altísima». Si es una reacción espontánea: «¡Qué alta!».', no: 'Lee la frase otra vez: ¿hay dos cosas, un grupo o ninguna comparación?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Irene ve la playa desde la torre. Dice: «___»', options: ['¡Qué playa tan bonito!', '¡Qué playa tan bonita!', '¡Que playa tan bonita!'], answer: 1, why: 'Qué con tilde, y bonita concuerda con «playa».', en: 'Irene sees the beach from the tower. She says: “What a beautiful beach!”' },
             { prompt: 'Sofía compara dos cafés: «El café de la plaza es ___ el café del puerto».', options: ['el más barato de', 'baratísimo que', 'más barato que'], answer: 2, why: 'Dos cosas: comparativo, más barato que. El superlativo es para un grupo.', en: 'Sofía compares two cafés: “The café on the square is cheaper than the one at the port”.' },

@@ -117,10 +117,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/kneeling.webp', coach: '¿Afirmas o reaccionas? ¿Ya pasó o no?', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde · Think about your sentence', steps: [
-            { q: '¿Afirmas el hecho como verdad (sé que, creo que, es verdad que)?', yes: 'Usa el **indicativo**: «[[Creo que|violet]] [[ha llegado|violet]]».', no: 'next' },
-            { q: '¿La acción ya ha ocurrido (o pudo ocurrir) antes de tu reacción, duda o hipótesis?', yes: 'Usa **haya + participio**: «[[Me alegra que|blue]] [[hayas venido|blue]]» · «[[Dudo que|teal]] [[haya llegado|teal]]».', no: 'Si la acción es presente o futura, usa el **presente de subjuntivo**: «Me alegra que **vengas** el sábado».' },
-          ] },
           { kind: 'table', title: 'Tres miradas, la misma acción · Three views, the same action', head: ['frase', 'idea'], rows: [
             ['Sé que Marta **ha revisado** las fotos.', 'Certeza: un hecho.'],
             ['[[Me alegra que|blue]] Marta [[haya revisado|blue]] las fotos.', 'Reacción a un hecho anterior.'],

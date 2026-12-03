@@ -112,19 +112,12 @@ export const lesson: LiveLesson = {
             ['bueno', '[[mejor|orange]] que', 'Esta opción es [[mejor que|orange]] la otra.'],
             ['malo', '[[peor|orange]] que', 'El ruido aquí es [[peor que|orange]] en casa.'],
           ], note: 'No decimos «más bueno» para la calidad: **mejor**. En plural: mejores, peores.' },
+          { kind: 'tip', icon: '🔑', title: 'Que y como', text: '**Más** y **menos** van con **que**. **Tan** va con **como**. Nunca «tan… que» para comparar.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué comparación está completa?', options: ['Es tan tranquila que esa.', 'Es tan tranquila como esa.', 'Es más tranquila como esa.'], answer: 1, why: 'Igualdad: tan + adjetivo + como.' },
             { prompt: 'Mi casa es ___ grande que la tuya: la tuya tiene cinco habitaciones y la mía, dos.', options: ['más', 'menos', 'tan'], answer: 1, why: 'Mi casa tiene menos habitaciones: menos grande que.' },
             { prompt: 'Este café es ___ que el de ayer: está delicioso.', options: ['más bueno', 'mejor', 'tan bueno'], answer: 1, why: 'El comparativo de «bueno» es «mejor».' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas para una descripción precisa.', blocks: [
-          { kind: 'decide', title: 'Revisa tu descripción', steps: [
-            { q: '¿Usas un participio (ordenado, abierto) para describir?', yes: 'Hazlo concordar con el nombre: «las mesas [[ordenadas|blue]]», «la ventana [[abierta|blue]]».', no: 'next' },
-            { q: '¿El sujeto es gente, equipo, familia o grupo?', yes: 'Verbo y adjetivo en **singular**: «[[El equipo está|teal]] preparado».', no: 'next' },
-            { q: '¿Comparas dos cosas?', yes: 'Diferentes: **más / menos + adjetivo + que**. Iguales: **tan + adjetivo + como**: «[[tan tranquila como|orange]]».', no: 'Tu descripción ya está completa: revisa solo la concordancia.' },
-          ] },
-          { kind: 'tip', icon: '🔑', title: 'Que y como', text: '**Más** y **menos** van con **que**. **Tan** va con **como**. Nunca «tan… que» para comparar.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección. Pregunta: «¿Con qué palabra concuerda?».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

@@ -116,11 +116,6 @@ export const lesson: LiveLesson = {
             { tone: 'teal', label: 'AL FINAL · el resultado', sentence: '[[Al final|teal]] [[perdí|orange]] el tren. / [[Al final|teal]] todo [[salió|orange]] bien.', idea: 'Cómo terminó la historia, bien o mal (in the end).', en: 'In the end I missed the train. / In the end everything went well.' },
             { tone: 'teal', label: 'POR FIN · el alivio', sentence: 'Después de una hora, [[por fin|teal]] [[llegó|orange]] el tren.', idea: 'Algo que esperabas y deseabas pasa, después de mucho tiempo (at last).', en: 'After an hour, the train finally arrived.' },
           ] },
-          { kind: 'decide', title: '¿Qué tiempo va con el marcador? · Which tense goes with the marker?', steps: [
-            { q: '¿Describes lo que estaba pasando (mientras, cuando… estaba…)?', yes: '**Imperfecto** o **estaba + gerundio**: «Mientras desayunaba…», «Estaba desayunando cuando…».', no: 'next' },
-            { q: '¿Cuentas algo que pasa de golpe o el hecho siguiente (de repente, en ese momento, al rato, entonces)?', yes: '**Indefinido**: «De repente sonó el timbre», «Al rato llegó el taxi».', no: 'next' },
-            { q: '¿Vuelves atrás, a algo que pasó antes del momento de la historia (ya, antes, nunca)?', yes: '**Pluscuamperfecto**: «El tren ya había salido».', no: 'Piensa: ¿escena, hecho o algo anterior?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Mientras Clara ___ la lavadora, su vecina secaba el suelo del baño.', options: ['desconectó', 'desconectaba', 'había desconectado'], answer: 1, why: 'Dos acciones en curso a la vez, con «mientras»: imperfecto.', en: 'While Clara was unplugging the washing machine, her neighbour was drying the bathroom floor.' },
             { prompt: 'Después de tres semanas de lluvia, ___ salió el sol el día de la boda.', options: ['de repente', 'por fin', 'al rato'], answer: 1, why: 'Algo esperado y deseado después de mucho tiempo: por fin.', en: 'After three weeks of rain, the sun finally came out on the wedding day.' },

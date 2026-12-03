@@ -119,11 +119,6 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'LO QUE · una idea', sentence: '[[Lo que|violet]] dijo el técnico no está claro.', idea: 'No hay ningún nombre: unas palabras, una idea.', en: 'What the technician said isn’t clear.' },
             { tone: 'blue', label: 'QUÉ · una pregunta', sentence: '¿[[Qué|blue]] dijo el técnico?', idea: 'Pregunta o exclamación: con tilde.', en: 'What did the technician say?' },
           ] },
-          { kind: 'decide', title: '¿Qué palabra uso? · Which word do I use?', steps: [
-            { q: '¿Es una pregunta o una exclamación? (¿…?, ¡…!)', yes: 'Usa **qué** con tilde: «¿Qué dijo el técnico?».', no: 'next' },
-            { q: '¿Hay un nombre justo antes? (el técnico, la vecina)', yes: 'Usa **que**: «el técnico que vino ayer».', no: 'next' },
-            { q: '¿Hablas de un nombre conocido sin repetirlo? (el ascensor, la propuesta)', yes: 'Usa **el que / la que / los que / las que**: «la propuesta de Hugo → la que hizo Hugo».', no: 'Usa **lo que**: una idea o una cosa sin nombre. «Lo que dijo no está claro».' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'No sé qué / No sé lo que · Both are fine', text: 'Después de **saber, entender, preguntar** o **explicar**, las dos son correctas: «No sé **qué** quiere» y «No sé **lo que** quiere». En las demás frases, la regla de arriba funciona.', en: 'After saber, entender, preguntar or explicar, both are correct: “No sé qué quiere” and “No sé lo que quiere”. In other sentences, the rule above works.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '—¿Qué propuesta prefieres? —___ hizo Hugo.', options: ['Que', 'Lo que', 'La que'], answer: 2, why: 'Hablas de **la propuesta** (femenino) sin repetirla: la que.', en: '“Which proposal do you prefer?” “The one Hugo made.”' },
