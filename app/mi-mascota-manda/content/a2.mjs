@@ -1,73 +1,74 @@
-// Mi mascota manda · A2: stories with animals, from childhood to last week.
+// Mi mascota manda · A2: stories with animals and people, from childhood to last week:
+// funny moments, first times in nature, neighbours, life lessons and how things changed.
 // Past tenses (indefinido and imperfecto) and simple comparisons.
 export default {
-  intro: 'Todos tenemos una historia con un animal: la mascota de la infancia, el perro del vecino, el gato que apareció un día en la puerta. Hoy cuentas esas historias.',
+  intro: 'Todos tenemos una historia con un animal, un vecino o un paisaje que no olvidamos. Hoy cuentas esas historias y lo que te enseñaron.',
   categorias: [
     {
-      icon: '🧸', title: 'La mascota de mi infancia',
+      icon: '🧸', title: 'Infancia y animales',
       questions: [
-        '¿Qué animal había en tu casa cuando eras pequeño o pequeña?',
-        '¿Quién eligió el nombre de tu primera mascota y por qué?',
+        '¿Qué animal formó parte de tu infancia, aunque no fuera tuyo?',
         '¿Qué animal pediste de niño o niña y tus padres dijeron que no?',
-        '¿Cómo era un día normal con tu primera mascota?',
-        '¿Qué animal de tu abuela o de tu abuelo recuerdas mejor?',
+        '¿Qué responsabilidad te dieron de pequeño o pequeña en casa?',
+        '¿Qué leyenda o cuento con animales escuchaste en tu familia?',
+        '¿Qué animal te daba miedo de niño o niña, y por qué?',
       ],
-      starters: ['Cuando era pequeño o pequeña, teníamos…', 'Mis padres no querían porque…', 'Recuerdo que siempre…'],
+      starters: ['Cuando era pequeño o pequeña…', 'Mis padres no querían porque…', 'En mi familia se contaba que…'],
     },
     {
-      icon: '😼', title: 'Travesuras famosas',
+      icon: '😂', title: 'Momentos divertidos',
       questions: [
-        '¿Qué fue lo peor que rompió o comió una mascota en tu casa?',
+        '¿Qué fue lo más gracioso que hizo un animal delante de ti?',
         '¿Qué hizo un animal en una fiesta o una comida familiar?',
-        '¿Qué escapada de una mascota terminó bien, o mal?',
-        '¿Qué animal te robó la comida del plato alguna vez?',
         '¿Qué travesura de un animal te hizo reír aunque estabas enfadado o enfadada?',
+        '¿Qué situación ridícula viviste por culpa de un animal?',
+        '¿Qué animal te robó la comida del plato alguna vez?',
       ],
-      starters: ['Una vez mi perro…', 'Todos se rieron cuando…', 'Al final lo encontramos en…'],
+      starters: ['Una vez un perro…', 'Todos se rieron cuando…', 'Qué vergüenza cuando…'],
     },
     {
-      icon: '🏠', title: 'Cómo llegó a casa',
+      icon: '🌲', title: 'Primeras veces en la naturaleza',
       questions: [
-        '¿Cómo llegó a tu vida la mascota que tienes o la última que tuviste?',
-        '¿Qué perro o gato perdido ayudaste a volver a casa, o intentaste ayudar?',
-        '¿Fuiste alguna vez a un refugio de animales? ¿Cómo fue la visita?',
-        '¿Qué animal te regalaron sin preguntar y qué pasó después?',
-        '¿Cómo fue la primera noche de un animal nuevo en tu casa?',
-      ],
-      starters: ['Lo encontramos en…', 'La primera noche lloró…', 'En el refugio vi…'],
-    },
-    {
-      icon: '🐶', title: 'Animales de otras personas',
-      questions: [
-        '¿Qué mascota de un amigo o de un vecino te cae mejor que muchas personas?',
-        '¿Qué desastre o sorpresa viviste mientras paseabas el perro de otra persona?',
-        '¿Qué perro del barrio conoce todo el mundo y por qué?',
-        '¿Qué loro, perro o gato de una visita te hizo pasar vergüenza?',
-        '¿Qué mascota de un famoso o de internet recuerdas?',
-      ],
-      starters: ['El perro de mi vecina es…', 'Mientras lo paseaba…', 'Qué vergüenza cuando…'],
-    },
-    {
-      icon: '🐄', title: 'Animales de campo y de ciudad',
-      questions: [
-        '¿Qué animales viste en el campo o en un pueblo durante tus vacaciones?',
-        '¿Qué animal de granja tocaste por primera vez y qué sentiste?',
-        '¿Qué animales había en tu barrio antes y ya no hay?',
-        '¿Qué diferencias ves entre un perro de ciudad y un perro de pueblo?',
+        '¿Qué noche bajo las estrellas, en una tienda o una terraza, recuerdas?',
         '¿Qué animal salvaje viste cerca de una casa o de una carretera?',
+        '¿Qué excursión a la montaña o al mar recuerdas con cariño?',
+        '¿Qué animal de granja tocaste por primera vez y qué sentiste?',
+        '¿Qué paisaje te dejó sin palabras en un viaje?',
       ],
-      starters: ['En el pueblo de mis abuelos había…', 'Antes en mi barrio…', 'Un perro de ciudad es más…'],
+      starters: ['Esa noche…', 'De repente vimos…', 'Me quedé sin palabras cuando…'],
     },
     {
-      icon: '💛', title: 'Lo que me enseñó un animal',
+      icon: '🏘️', title: 'Vecinos y amigos',
+      questions: [
+        '¿Qué vecino tuyo era famoso en el barrio, y por qué?',
+        '¿Qué desastre o sorpresa viviste mientras paseabas el perro de otra persona?',
+        '¿Cómo conociste a un buen amigo de forma inesperada?',
+        '¿Cómo te ayudó un vecino en un momento complicado?',
+        '¿Qué loro, perro o gato de una visita te hizo pasar vergüenza?',
+      ],
+      starters: ['En mi barrio todos conocían a…', 'Nos conocimos cuando…', 'Un día mi vecino…'],
+    },
+    {
+      icon: '💛', title: 'Lecciones de vida',
       questions: [
         '¿Qué aprendiste de niño o niña cuidando a un animal?',
-        '¿Cómo te ayudó una mascota en un momento triste?',
+        '¿Cómo te ayudó una mascota, o una persona, en un momento triste?',
         '¿Qué hábito nuevo empezaste por tener un perro o un gato?',
         '¿Cómo te despediste de una mascota que ya no está?',
+        '¿Qué persona te enseñó a ser más paciente, y cómo lo hizo?',
+      ],
+      starters: ['Me enseñó a ser más…', 'Cuando estaba triste…', 'Desde entonces…'],
+    },
+    {
+      icon: '🔄', title: 'Antes y ahora',
+      questions: [
+        '¿Qué hacían tus abuelos con sus animales que hoy te parece impensable?',
+        '¿Qué animales había en tu barrio antes y ya no hay?',
+        '¿Qué cambió en tu casa cuando llegó un animal o un compañero de piso?',
+        '¿Qué opinión sobre los animales cambiaste con los años?',
         '¿Qué animal sueñas con tener algún día?',
       ],
-      starters: ['Me enseñó a ser más…', 'Cuando estaba triste, mi gato…', 'Todavía no lo tengo porque…'],
+      starters: ['Mis abuelos…, yo en cambio…', 'Antes en mi barrio…', 'Antes pensaba que…, ahora…'],
     },
   ],
 };
