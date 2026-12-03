@@ -121,3 +121,20 @@ export const bancoPaths = [...actividadPages, ...ejercicioPages, ...preguntasPag
 
 export const bancoTitle = "Banco de actividades ELE: fichas, ejercicios y preguntas | SpanishCue";
 export const bancoDescription = `${actividadPages.length} actividades, ${ejercicioPages.length} ejercicios con soluciones y preguntas de conversación por nivel, listos para imprimir o compartir en pantalla.`;
+
+/**
+ * «Cubrir un hueco» hub (2026-12-03): every activity of the bank that fits in ten minutes or less,
+ * grouped by the first level it serves. Search Console showed 0 impressions for last-minute and filler
+ * searches while 200+ short activities with their own printable page already existed.
+ */
+export const CORTAS_PATH = `${MATERIAL_ELE_PATH}/actividades-de-10-minutos`;
+export const CORTAS_MAX_MINUTES = 10;
+export const cortasPublished = "2026-12-03";
+export const cortasPages: ActividadPage[] = actividadPages.filter((page) => page.activity.minutes <= CORTAS_MAX_MINUTES);
+/** «A1», «A2»…: the first level an activity serves («A2–B1» → «A2»). */
+export const startLevel = (level: string) => level.slice(0, 2);
+export const cortasLevels: { level: string; pages: ActividadPage[] }[] = ["A1", "A2", "B1", "B2", "C1", "C2"]
+  .map((level) => ({ level, pages: cortasPages.filter((page) => startLevel(page.level) === level).sort((a, b) => a.activity.minutes - b.activity.minutes || a.activity.name.localeCompare(b.activity.name, "es")) }))
+  .filter((group) => group.pages.length > 0);
+export const cortasTitle = `Actividades de 10 minutos para clase de ELE (A1–B2)`;
+export const cortasDescription = `${cortasPages.length} actividades de español de 5 a 10 minutos, por nivel, para empezar, cerrar o cubrir un hueco: con pasos, frases modelo y ficha en PDF.`;
