@@ -1,5 +1,5 @@
 // Gimnasio La Estación · C1 · health culture and the body: body image, social pressure, social media, discipline versus self-care, connectors, idioms, irony and tactful correction at an adult level
-export default {
+const SCENES = {
   recepcion: {
     title: "El Día de la Marmota del fitness",
     line: "Son las siete en punto. Bajo el gran reloj de la antigua Estación del Norte, que lleva marcando las horas desde 1912, la cola de socios llega hasta la puerta de hierro. Inés Carrasco, que fue atleta de vallas, sostiene una carpeta con ciento ochenta fichas y un móvil que no deja de vibrar.",
@@ -508,3 +508,5 @@ export default {
     words: ["la nave", "el contrato fijo", "al grano", "rechistar", "las agujetas"],
   },
 };
+
+export default SCENES;

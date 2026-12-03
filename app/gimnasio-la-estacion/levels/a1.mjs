@@ -1,6 +1,6 @@
 // Gimnasio La Estación · A1 · affirmative tú imperative (regular + pon, haz, ven, ten, sal, di), body parts, doler/gustar, series and repetitions, the time; present tense (past only in fixed formulas); scene words bilingual
 const w = (es, en) => ({ es, en });
-export default {
+const SCENES = {
   recepcion: {
     title: "Ciento ochenta socios y un silbato",
     line: "Son las siete de la mañana. En la recepción, bajo el gran reloj de la estación, hay una cola muy larga. Inés te da un silbato y un cronómetro.",
@@ -506,3 +506,5 @@ export default {
     words: [w("la nave", "the hall"), w("el silbato", "the whistle"), w("el contrato fijo", "the permanent contract"), w("levantar", "to lift"), w("sonreír", "to smile")],
   },
 };
+
+export default SCENES;

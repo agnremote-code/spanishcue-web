@@ -1,6 +1,6 @@
 // Gimnasio La Estación · A0 · fully bilingual; survival trainer commands (levanta, baja, mira, respira, para, bebe agua), body parts, numbers 1–20 and fixed formulas («¡Muy bien!», «Otra vez», «¿Te duele?») in very short present-tense sentences
 const t = (es, en) => ({ es, en });
-export default {
+const SCENES = {
   recepcion: {
     title: t("Primer día, ciento ochenta socios", "First day, a hundred and eighty members"),
     line: t("Son las siete. Es lunes, 4 de enero. Estás en la recepción del gimnasio. Arriba hay un reloj enorme.", "It is seven o'clock. It is Monday, 4 January. You are at the gym reception. Above, there is a huge clock."),
@@ -497,3 +497,5 @@ export default {
     words: [t("el reloj", "the clock"), t("la nave", "the hall"), t("el contrato", "the contract"), t("la clase", "the class"), t("el tablero", "the board")],
   },
 };
+
+export default SCENES;

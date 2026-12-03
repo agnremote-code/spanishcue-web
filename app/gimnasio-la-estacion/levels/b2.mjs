@@ -1,5 +1,5 @@
 // Gimnasio La Estación · B2 · conditionals and si-clauses (si yo fuera tú, si hubieras calentado, yo en tu lugar), correcting with tact, persuading, nuance and conflict
-export default {
+const SCENES = {
   recepcion: {
     title: "El despacho del jefe de estación",
     line: "Son las siete y cinco. Las puertas de hierro de la antigua Estación del Norte se abren y la cola de socios nuevos entra como en una hora punta de 1950. Inés Carrasco, la dueña, te recibe con el móvil en altavoz: al otro lado, Marcelo, el entrenador jefe, dicta instrucciones desde su sofá con la pierna escayolada.",
@@ -510,3 +510,5 @@ export default {
     words: ["que conste en acta", "las agujetas", "la gorra", "la valla", "el silbato"],
   },
 };
+
+export default SCENES;

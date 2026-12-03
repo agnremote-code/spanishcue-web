@@ -1,5 +1,5 @@
 // Gimnasio La Estación · A2 · negative tú imperative (no dobles, no mires), imperative + pronouns (siéntate, apóyate, dámela), tener que / hay que, pretérito indefinido for past injuries and habits, frequency (cada día, dos veces por semana)
-export default {
+const SCENES = {
   recepcion: {
     title: "Un lunes con cola hasta la calle",
     line: "Son las siete en punto. La cola de socios llega hasta la calle y el gran reloj de la estación marca la hora sobre la recepción. Inés baja corriendo la escalera de hierro de su despacho con un montón de carpetas.",
@@ -509,3 +509,5 @@ export default {
     words: ["la nave", "sostener", "el contrato", "la repetición", "el silbato"],
   },
 };
+
+export default SCENES;

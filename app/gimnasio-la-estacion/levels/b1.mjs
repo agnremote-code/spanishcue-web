@@ -1,5 +1,5 @@
 // Gimnasio La Estación · B1 · present subjunctive to advise, correct and motivate (te recomiendo que, es mejor que, no creo que, quiero que, ojalá), giving reasons and talking about habits and change
-export default {
+const SCENES = {
   recepcion: {
     title: "Ciento ochenta propósitos y un silbato",
     line: "Son las siete en punto. Bajo el gran reloj de la antigua Estación del Norte, la cola de socios llega hasta la puerta de la calle. Inés Carrasco, la dueña, te da un cronómetro y una lista interminable. Su móvil no deja de vibrar sobre el mostrador: es Marcelo, otra vez, desde el sofá y con la pierna escayolada.",
@@ -508,3 +508,5 @@ export default {
     words: ["el silbato", "las agujetas", "la nave", "la valla", "el tablero de salidas"],
   },
 };
+
+export default SCENES;

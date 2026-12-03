@@ -1,5 +1,5 @@
 // Gimnasio La Estación · C2 · the day told by El Reloj, the big station clock alive since 1912: literary narration, theses about the body and time, register shifts, irony, idiom and implicit meaning
-export default {
+const SCENES = {
   recepcion: {
     title: "Ciento ochenta relojes de arena",
     line: "Son las siete en punto, y la luz de enero entra a regañadientes por la bóveda acristalada. Bajo la esfera gigantesca que preside la nave, una serpiente humana de propósitos recién estrenados se enrosca desde el mostrador hasta el portón. Inés Carrasco, antigua vallista, despacha formularios con una mano y silencia llamadas con la otra.",
@@ -526,3 +526,5 @@ export default {
     words: ["centenario", "la arenga", "el tañido", "al unísono", "el contrato indefinido"],
   },
 };
+
+export default SCENES;
