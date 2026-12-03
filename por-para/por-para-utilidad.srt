@@ -1,0 +1,24 @@
+1
+00:00:00,505 --> 00:00:02,625
+¿Por o para?
+
+2
+00:00:03,102 --> 00:00:07,364
+Necesita unas pastillas para el dolor de cabeza.
+
+3
+00:00:08,312 --> 00:00:11,302
+Esta crema es para el sol.
+
+4
+00:00:13,506 --> 00:00:15,611
+¿Sabes ___ qué sirve este botón?
+¿Por o para?
+
+5
+00:00:17,500 --> 00:00:21,220
+¿Sabes para qué sirve este botón?
+
+6
+00:00:21,911 --> 00:00:25,400
+Practica gratis en SpanishCue.

@@ -1,0 +1,24 @@
+1
+00:00:00,501 --> 00:00:03,878
+¿Ser abierto o estar abierto?
+
+2
+00:00:03,894 --> 00:00:07,925
+Mi jefa es muy abierta a nuevas ideas.
+
+3
+00:00:09,115 --> 00:00:12,874
+La farmacia está abierta toda la noche.
+
+4
+00:00:14,305 --> 00:00:16,666
+Las puertas ___ abiertas.
+¿Ser o estar?
+
+5
+00:00:18,304 --> 00:00:22,028
+Las puertas están abiertas.
+
+6
+00:00:22,715 --> 00:00:26,200
+Practica gratis en SpanishCue.

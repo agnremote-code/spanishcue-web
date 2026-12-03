@@ -1,0 +1,24 @@
+1
+00:00:00,494 --> 00:00:04,456
+Anoche: ¿indefinido o imperfecto?
+
+2
+00:00:04,504 --> 00:00:08,758
+Anoche vieron una película muy buena en la tele.
+
+3
+00:00:09,708 --> 00:00:12,684
+¿A qué hora volviste anoche?
+
+4
+00:00:14,925 --> 00:00:17,019
+Anoche Pedro no ___ nada.
+¿Cuál es?
+
+5
+00:00:18,904 --> 00:00:22,616
+Anoche Pedro no cenó nada.
+
+6
+00:00:23,315 --> 00:00:26,800
+Practica gratis en SpanishCue.

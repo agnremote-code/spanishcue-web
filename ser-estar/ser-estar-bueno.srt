@@ -1,0 +1,24 @@
+1
+00:00:00,493 --> 00:00:03,497
+¿Ser bueno o estar bueno?
+
+2
+00:00:03,541 --> 00:00:08,068
+Mi vecino es muy bueno, siempre ayuda a todos.
+
+3
+00:00:08,766 --> 00:00:12,385
+Prueba la paella, está buenísima.
+
+4
+00:00:13,945 --> 00:00:16,306
+Este diccionario ___ muy bueno para estudiantes.
+¿Ser o estar?
+
+5
+00:00:17,944 --> 00:00:22,592
+Este diccionario es muy bueno para estudiantes.
+
+6
+00:00:22,673 --> 00:00:26,167
+Practica gratis en SpanishCue.

@@ -1,0 +1,24 @@
+1
+00:00:00,505 --> 00:00:02,625
+¿Por o para?
+
+2
+00:00:03,094 --> 00:00:06,009
+Este regalo es para ti.
+
+3
+00:00:08,316 --> 00:00:11,375
+Compró flores para su madre.
+
+4
+00:00:13,506 --> 00:00:15,611
+¿Sabes ___ quién es este paquete?
+¿Por o para?
+
+5
+00:00:17,500 --> 00:00:21,316
+¿Sabes para quién es este paquete?
+
+6
+00:00:21,911 --> 00:00:25,400
+Practica gratis en SpanishCue.

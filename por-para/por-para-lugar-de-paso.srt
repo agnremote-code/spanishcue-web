@@ -1,0 +1,24 @@
+1
+00:00:00,505 --> 00:00:02,625
+¿Por o para?
+
+2
+00:00:03,097 --> 00:00:06,275
+Me gusta pasear por el centro.
+
+3
+00:00:08,308 --> 00:00:11,542
+El ladrón entró por la ventana.
+
+4
+00:00:13,506 --> 00:00:15,611
+En el viaje a Bolivia pasaron ___ Perú.
+¿Por o para?
+
+5
+00:00:17,500 --> 00:00:21,608
+En el viaje a Bolivia pasaron por Perú.
+
+6
+00:00:21,911 --> 00:00:25,400
+Practica gratis en SpanishCue.

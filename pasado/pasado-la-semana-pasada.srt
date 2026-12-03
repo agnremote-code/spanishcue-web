@@ -1,0 +1,24 @@
+1
+00:00:00,490 --> 00:00:04,925
+La semana pasada: ¿indefinido o imperfecto?
+
+2
+00:00:04,975 --> 00:00:09,021
+La semana pasada empezó un curso de cocina.
+
+3
+00:00:10,144 --> 00:00:13,544
+¿Dónde estuviste la semana pasada?
+
+4
+00:00:15,405 --> 00:00:17,499
+La semana pasada mis amigos ___ a Lisboa.
+¿Cuál es?
+
+5
+00:00:19,384 --> 00:00:24,097
+La semana pasada mis amigos viajaron a Lisboa.
+
+6
+00:00:24,161 --> 00:00:27,667
+Practica gratis en SpanishCue.

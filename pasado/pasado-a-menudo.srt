@@ -1,0 +1,24 @@
+1
+00:00:00,493 --> 00:00:05,902
+A menudo / a veces: ¿indefinido o imperfecto?
+
+2
+00:00:05,963 --> 00:00:09,507
+A menudo visitaba a sus abuelos.
+
+3
+00:00:11,159 --> 00:00:14,323
+De vez en cuando iban al cine.
+
+4
+00:00:16,389 --> 00:00:18,483
+¿Con qué frecuencia ___ deporte en el colegio?
+¿Cuál es?
+
+5
+00:00:20,368 --> 00:00:24,906
+¿Con qué frecuencia hacías deporte en el colegio?
+
+6
+00:00:24,977 --> 00:00:28,500
+Practica gratis en SpanishCue.

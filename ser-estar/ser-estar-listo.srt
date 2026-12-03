@@ -1,0 +1,24 @@
+1
+00:00:00,491 --> 00:00:03,678
+¿Ser listo o estar listo?
+
+2
+00:00:03,709 --> 00:00:08,387
+Tu hija es muy lista: aprende todo rapidísimo.
+
+3
+00:00:08,891 --> 00:00:13,134
+¿Ya estás listo? Nos vamos.
+
+4
+00:00:14,113 --> 00:00:16,443
+La comida ___ lista, a la mesa.
+¿Ser o estar?
+
+5
+00:00:18,112 --> 00:00:22,241
+La comida está lista, a la mesa.
+
+6
+00:00:22,523 --> 00:00:26,010
+Practica gratis en SpanishCue.

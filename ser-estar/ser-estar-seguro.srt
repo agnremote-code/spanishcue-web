@@ -1,0 +1,24 @@
+1
+00:00:00,499 --> 00:00:03,690
+¿Ser seguro o estar seguro?
+
+2
+00:00:03,708 --> 00:00:06,801
+Este barrio es muy seguro.
+
+3
+00:00:08,921 --> 00:00:12,071
+¿Tú estás seguro de que es aquí?
+
+4
+00:00:14,113 --> 00:00:16,442
+El avión ___ un medio de transporte seguro.
+¿Ser o estar?
+
+5
+00:00:18,112 --> 00:00:22,397
+El avión es un medio de transporte seguro.
+
+6
+00:00:22,523 --> 00:00:26,010
+Practica gratis en SpanishCue.

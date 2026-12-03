@@ -1,0 +1,24 @@
+1
+00:00:00,505 --> 00:00:02,625
+¿Por o para?
+
+2
+00:00:03,096 --> 00:00:06,791
+El Quijote fue escrito por Cervantes.
+
+3
+00:00:08,291 --> 00:00:12,506
+La casa fue diseñada por un arquitecto famoso.
+
+4
+00:00:13,506 --> 00:00:15,611
+El ladrón fue detenido ___ la policía.
+¿Por o para?
+
+5
+00:00:17,500 --> 00:00:21,624
+El ladrón fue detenido por la policía.
+
+6
+00:00:21,911 --> 00:00:25,400
+Practica gratis en SpanishCue.
