@@ -1,6 +1,7 @@
 import { CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, FOUNDER_LIMIT, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
 import { headers } from "next/headers";
 import CheckoutButton from "../acceso/CheckoutButton";
 import { emailFromHeaders, fullAccessFromHeaders, signedInFromHeaders } from "../access-policy";
@@ -107,6 +108,8 @@ export default async function PricingPage() {
         <Link className="pricing-centro-cta" href="/contact">Escribirnos por el plan Centro →</Link>
       </article>}
     </section>
+    {/* «El pack de su nivel» (Ale, 2026-12-03): one payment for every PRO grammar class of one level. Spanish only until Ale approves its English. */}
+    {es && <p className="pricing-packs"><Link href={PACKS_PATH} data-pack-offer="pricing">{`¿Solo necesitas la gramática de un nivel? El pack de gramática por nivel trae todas sus clases PRO por ${packPriceLabel()}, en un solo pago. Ver packs →`}</Link></p>}
 
     <section className="pricing-explainer" aria-labelledby="pricing-explainer-title"><span>{es ? "SIN COMPLICACIONES" : "NO COMPLEXITY"}</span><h2 id="pricing-explainer-title">{es ? "Una cuenta gratis. Un plan PRO." : "One free account. One PRO plan."}</h2><div><article><b>01</b><h3>{es ? "Prueba" : "Try"}</h3><p>{es ? "Abre clases completas de cada categoría." : "Open complete lessons from every category."}</p></article><article><b>02</b><h3>{es ? "Decide" : "Decide"}</h3><p>{es ? "Comprueba si encaja con tu manera de enseñar." : "See whether it fits the way you teach."}</p></article><article><b>03</b><h3>{checkoutLive ? (es ? "Desbloquea" : "Unlock") : (es ? "Reserva" : "Reserve")}</h3><p>{checkoutLive ? (es ? "Pasa a PRO solo cuando quieras toda la biblioteca." : "Move to PRO only when you want the full library.") : (es ? "Guarda tu lugar sin pago y recibe aviso antes del lanzamiento." : "Save your place with no payment and get notice before launch.")}</p></article></div></section>
 

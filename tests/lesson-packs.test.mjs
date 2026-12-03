@@ -140,3 +140,18 @@ test('Worker, webhook, status, PDF and pages are wired to packs', async () => {
   const fichas = await readFile('app/material-ele/fichas-gratis.ts', 'utf8');
   assert.doesNotMatch(fichas, /lesson-packs/, 'fichas gratis stay free of payment signals');
 });
+
+test('the paywall of a PRO grammar class offers «el pack de su nivel», and /pricing names the packs', async () => {
+  const preview = await readFile('app/vista-previa/[id]/page.tsx', 'utf8');
+  assert.match(preview, /packLevelFromId\(packIdForLesson\(lesson\.id\)\)/);
+  assert.match(preview, /href=\{packPath\(packLevel\)\}/);
+  const acceso = await readFile('app/acceso/page.tsx', 'utf8');
+  assert.match(acceso, /packLevelFromId\(packIdForLesson\(requestedLesson\.id\)\)/);
+  assert.equal((acceso.match(/href=\{packPath\(packLevel\)\}/g) ?? []).length, 2, 'sale and subscription paywalls both offer the pack');
+  const pricing = await readFile('app/pricing/page.tsx', 'utf8');
+  assert.match(pricing, /href=\{PACKS_PATH\}/);
+  // A PRO grammar class has a pack; a free class does not.
+  const pro = s.packLessons('B1')[0];
+  assert.equal(s.packLevelFromId(s.packIdForLesson(pro.id)), 'B1');
+  assert.equal(s.packIdForLesson(350), null);
+});

@@ -9,6 +9,7 @@ import { fichasForLessons } from "../../material-ele/fichas";
 import { fichaGratisById } from "../../material-ele/fichas-gratis";
 import { Respuesta } from "../../material-ele/ListoParaClase";
 import { recursoPathForLesson } from "../../resource-seo";
+import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../../lesson-packs";
 import { monthlyLabel, passLabel, previewAnswer, previewCourseSchema, previewDescription, previewExamples, previewLesson, previewLessons, previewLevel } from "../data";
 import styles from "../../growth/growth.module.css";
 
@@ -34,6 +35,8 @@ export default async function VistaPreviaPage({ params }: Props) {
   const examples = previewExamples(lesson, sample);
   const level = previewLevel(lesson);
   const returnTo = `/acceso?returnTo=${encodeURIComponent(path)}`;
+  // «El pack de su nivel» (Ale, 2026-12-03): a PRO grammar class also opens with its level pack.
+  const packLevel = packLevelFromId(packIdForLesson(lesson.id));
   const crumbs = [{ name: "SpanishCue", href: "/" }, { name: "Clases", href: "/recursos" }, { name: lesson.title, href: path }];
   return (
     <>
@@ -75,6 +78,7 @@ export default async function VistaPreviaPage({ params }: Props) {
             <p className={styles.sectionIntro}>La clase completa, con toda la teoría, la práctica con corrección, el audio y la conversación, se abre con una cuenta PRO ({monthlyLabel}) o con el pase de 24 horas ({passLabel}).</p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
+              {packLevel ? <Link className={styles.secondaryButton} href={packPath(packLevel)} data-pack-offer={packLevel}>{`Pack de gramática ${packLevel}: todas las clases del nivel (${packPriceLabel()})`}</Link> : null}
               <Link className={styles.secondaryButton} href="/pricing">Ver planes</Link>
               <Link className={styles.secondaryButton} href={returnTo}>Ya tengo cuenta</Link>
             </div>
