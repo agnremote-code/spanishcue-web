@@ -17,7 +17,7 @@ permissions:
 # counters (which overcount: history recoveries, free retries) said ~104,000. Allowing 40,000 more by the counters
 # keeps the real total near 104,000 even if the dashboard lagged.
 env:
-  VOICE_MONTH_CAP: "146000"
+  VOICE_MONTH_CAP: "212000"
   # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
   VOICE_RECOVER_ONLY: "0"
 
@@ -75,7 +75,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           mkdir -p docs/voz-ale
-          git add -A public/audio public/datos/entrenador-voz.json app/clase-de-nivelacion app/grammar-classroom/live/audio scripts/autoestudio-audio-state.json docs
+          git add -A public/audio public/datos/entrenador-voz.json app/clase-de-nivelacion app/grammar-classroom/live/audio app/grammar-classroom/audio-manifest.json scripts/autoestudio-audio-state.json docs
           if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
           git commit -m "Record Ale's voice clips"
           git pull --rebase origin ${GITHUB_REF_NAME}

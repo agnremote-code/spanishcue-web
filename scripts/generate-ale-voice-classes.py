@@ -13,7 +13,7 @@ over it. If a clip's text changes later, the edge-tts generator records it again
 (the fallback) until there is quota for Ale's voice. docs/voz-ale/ledger.json lists every clip
 recorded with Ale's voice. Audio generated during a paid ElevenLabs plan keeps its commercial licence.
 """
-import array, hashlib, json, os, pathlib, subprocess, sys, time, urllib.error, urllib.request
+import array, base64, hashlib, json, os, pathlib, subprocess, sys, time, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 API = 'https://api.elevenlabs.io/v1'
@@ -28,6 +28,7 @@ ORDER = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2']
 
 NIV_MANIFEST = ROOT / 'app/clase-de-nivelacion/audio-manifest.json'
 GL_MANIFEST = ROOT / 'app/grammar-classroom/live/audio/manifest.json'
+GC_MANIFEST = ROOT / 'app/grammar-classroom/audio-manifest.json'
 AE_STATE = ROOT / 'scripts/autoestudio-audio-state.json'
 
 
@@ -96,6 +97,37 @@ def synthesize(voice, text, level):
     return audio
 
 
+def synthesize_timed(voice, text, level):
+    """Same voice and settings, plus character timings (same price) for the word metadata the listening pages keep."""
+    body = json.loads(api(f'/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128', {
+        'text': text, 'model_id': MODEL,
+        'voice_settings': {'stability': 0.55, 'similarity_boost': 0.85, 'style': 0, 'use_speaker_boost': True, 'speed': SPEED[level]},
+    }))
+    audio = base64.b64decode(body['audio_base64'])
+    if len(audio) < 1000:
+        raise RuntimeError(f'Empty audio for {text[:40]!r}')
+    align = body.get('alignment') or {}
+    starts, ends = align.get('character_start_times_seconds') or [], align.get('character_end_times_seconds') or []
+    if len(starts) != len(text):  # never expected; spread the words evenly rather than fail
+        total = (ends[-1] if ends else len(text) / 14)
+        starts = [total * i / len(text) for i in range(len(text))]
+        ends = [total * (i + 1) / len(text) for i in range(len(text))]
+    words, i = [], 0
+    while i < len(text):
+        if text[i].isspace():
+            i += 1
+            continue
+        j = i
+        while j < len(text) and not text[j].isspace():
+            j += 1
+        offset = int(round(starts[i] * 1e7))
+        words.append({'offset': offset, 'duration': max(1, int(round(ends[j - 1] * 1e7)) - offset), 'text': text[i:j]})
+        i = j
+    for k in range(1, len(words)):
+        words[k]['offset'] = max(words[k]['offset'], words[k - 1]['offset'])
+    return audio, words
+
+
 def encode(mp3, bitrate):
     """24 kHz mono MP3, the format every class family already uses."""
     return subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-ar', '24000', '-ac', '1', '-codec:a', 'libmp3lame', '-b:a', bitrate, '-f', 'mp3', 'pipe:1'],
@@ -127,6 +159,8 @@ def main():
         ledger['characters'] = 0  # new month, new quota
     niv = json.loads(NIV_MANIFEST.read_text())
     gl = json.loads(GL_MANIFEST.read_text())
+    gc = json.loads(GC_MANIFEST.read_text())
+    gc_by_id = {c['id']: c for c in gc['clips']}
     ae_state = json.loads(AE_STATE.read_text())
     niv_by_id = {c['id']: c for c in niv['clips']}
     gl_by_id = {c['id']: c for c in gl['clips']}
@@ -153,6 +187,20 @@ def main():
             duration, peak, rms = signal(path)
             entry.update(sha256=hashlib.sha256(path.read_bytes()).hexdigest(), durationSeconds=round(duration, 2), codec='mp3', sampleRate=24000, channels=1, peakPCM=peak, rmsPCM=round(rms, 2))
         jobs.append((clip['level'], 1, f"grammar-live/{clip['id']}", clip['text'], write))
+    for clip in clips['grammarClassroom']:
+        entry = gc_by_id.get(clip['id'])
+        if not entry or entry.get('transcriptSha256') != sha(clip['text']):
+            continue
+        path = ROOT / 'public' / entry['src'].lstrip('/')
+        def write(timed, entry=entry, path=path):
+            mp3, words = timed
+            path.write_bytes(encode(mp3, '48k'))
+            probe = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'json', str(path)]))
+            _, peak, rms = signal(path)
+            (ROOT / entry['wordMetadata']).write_text(json.dumps(words, ensure_ascii=False) + '\n')
+            # voice keeps the edge-tts key so that generator still treats the file as current.
+            entry.update(sha256=hashlib.sha256(path.read_bytes()).hexdigest(), durationSeconds=float(probe['format']['duration']), codec='mp3', sampleRate=24000, channels=1, peakPCM=peak, rmsPCM=round(rms, 2), recordedWith="Ale's own cloned voice (ElevenLabs)")
+        jobs.append((clip['level'], 0, f"grammar-classroom/{clip['id']}", clip['text'], write))
     for clip in clips['autoestudio']:
         path = ROOT / 'public/audio/autoestudio' / f"{clip['key']}.mp3"
         if ae_state.get(clip['key']) != ae['digest'](clip) or not path.exists():
@@ -163,7 +211,8 @@ def main():
         jobs.append((clip['level'], 2 if clip['role'] == 'teacher' else 3, f"autoestudio/{clip['key']}", ae['spoken'](clip['text']), write))
 
     # Ale, 2026-12-02: grammar classes first (A0 to C2), then nivelación, then Autoestudio lowest level first.
-    family = lambda job: 0 if job[2].startswith('grammar-live/') else 1 if job[2].startswith('nivelacion/') else 2
+    # Ale, 2026-12-03: the main listening of every grammar class first (they were left out before).
+    family = lambda job: -1 if job[2].startswith('grammar-classroom/') else 0 if job[2].startswith('grammar-live/') else 1 if job[2].startswith('nivelacion/') else 2
     jobs.sort(key=lambda job: (family(job), ORDER.index(job[0]) if family(job) != 1 else 0, job[1]))
     todo = []
     for job in jobs:
@@ -186,6 +235,7 @@ def main():
     def save():
         NIV_MANIFEST.write_text(json.dumps(niv, ensure_ascii=False, indent=2) + '\n')
         GL_MANIFEST.write_text(json.dumps(gl, ensure_ascii=False, indent=2) + '\n')
+        GC_MANIFEST.write_text(json.dumps(gc, ensure_ascii=False, indent=2) + '\n')
         AE_STATE.write_text(json.dumps(ae_state, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
         LEDGER.parent.mkdir(parents=True, exist_ok=True)
         LEDGER.write_text(json.dumps({'voice': voice, 'note': "Clips recorded with Ale's cloned voice (ElevenLabs); value = sha256 of the spoken text. characters = spent so far this month.", 'month': time.strftime('%Y-%m'), 'characters': ledger.get('characters', 0), 'clips': dict(sorted(ledger['clips'].items()))}, ensure_ascii=False, indent=0) + '\n')
@@ -194,7 +244,7 @@ def main():
     try:
         for level, _, ident, text, write in todo:
             try:
-                audio = synthesize(voice, text, level)
+                audio = (synthesize_timed if ident.startswith('grammar-classroom/') else synthesize)(voice, text, level)
             except RuntimeError as error:
                 if 'quota' in str(error).lower():
                     print('Quota reached: stopping.', flush=True)
