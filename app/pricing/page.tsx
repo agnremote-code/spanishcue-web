@@ -1,4 +1,4 @@
-import { FOUNDER_LIMIT, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, FOUNDER_LIMIT, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { headers } from "next/headers";
@@ -96,11 +96,21 @@ export default async function PricingPage() {
         {checkoutLive && !fullAccess && <p className="pricing-guarantee"><b>{es ? "Garantía de 30 días." : "30-day guarantee."}</b> {es ? "Si SPANISHCUE PRO no te sirve, te devolvemos tu primer pago." : "If SPANISHCUE PRO isn’t right for you, we refund your first payment."} <Link href="/refunds">{es ? "Cómo funciona" : "How it works"}</Link></p>}
         <nav className="pricing-legal-links" aria-label={es ? "Información legal y de privacidad" : "Legal and privacy information"}><Link href="/terms">{es ? "Términos" : "Terms"}</Link><Link href="/privacy">{es ? "Privacidad" : "Privacy"}</Link><Link href="/contact">{es ? "Contacto" : "Contact"}</Link><Link href="/subscription-terms">{es ? "Estado de suscripción" : "Subscription status"}</Link></nav>
       </article>
+
+      {/* Plan Centro on the right, larger and dearer: the decoy (owner, 2026-12-01). Spanish only until Ale approves its English. */}
+      {es && <article className="pricing-centro">
+        <div className="pricing-card-label">CENTRO · EQUIPOS</div>
+        <h2>Plan Centro</h2>
+        <div className="pricing-amount"><b>{usd(CENTRO_ANNUAL_CENTS, "es")}</b><span>/ año</span></div>
+        <p>{`PRO para todo un centro: hasta ${CENTRO_TEACHERS} docentes y ${CENTRO_STUDENTS} alumnos.`}</p>
+        <ul><li>✓ {`Hasta ${CENTRO_TEACHERS} docentes, cada uno con su cuenta`}</li><li>✓ {`Licencia para ${CENTRO_STUDENTS} alumnos`}</li><li>✓ Toda la biblioteca PRO para cada docente</li></ul>
+        <Link className="pricing-centro-cta" href="/contact">Escribirnos por el plan Centro →</Link>
+      </article>}
     </section>
 
     <section className="pricing-explainer" aria-labelledby="pricing-explainer-title"><span>{es ? "SIN COMPLICACIONES" : "NO COMPLEXITY"}</span><h2 id="pricing-explainer-title">{es ? "Una cuenta gratis. Un plan PRO." : "One free account. One PRO plan."}</h2><div><article><b>01</b><h3>{es ? "Prueba" : "Try"}</h3><p>{es ? "Abre clases completas de cada categoría." : "Open complete lessons from every category."}</p></article><article><b>02</b><h3>{es ? "Decide" : "Decide"}</h3><p>{es ? "Comprueba si encaja con tu manera de enseñar." : "See whether it fits the way you teach."}</p></article><article><b>03</b><h3>{checkoutLive ? (es ? "Desbloquea" : "Unlock") : (es ? "Reserva" : "Reserve")}</h3><p>{checkoutLive ? (es ? "Pasa a PRO solo cuando quieras toda la biblioteca." : "Move to PRO only when you want the full library.") : (es ? "Guarda tu lugar sin pago y recibe aviso antes del lanzamiento." : "Save your place with no payment and get notice before launch.")}</p></article></div></section>
 
-    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las diez clases incluidas no piden tarjeta." : "No. The free account and its ten included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Cuando PRO esté disponible, permitirá abrir cualquier clase mientras la suscripción siga activa." : "When PRO becomes available, it will let you open any lesson while the subscription stays active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
+    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las tres clases incluidas no piden tarjeta." : "No. The free account and its ten included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Cuando PRO esté disponible, permitirá abrir cualquier clase mientras la suscripción siga activa." : "When PRO becomes available, it will let you open any lesson while the subscription stays active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
   ? cardCheckoutLive
     ? (es ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. PayPal muestra su precio antes de confirmar. Tu primer pago tiene garantía de 30 días.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. PayPal shows its price before confirmation. Your first payment has a 30-day guarantee.`)
     : (es ? `Sí. Puedes suscribirte mediante PayPal por ${priceLabel}/mes; el importe final se muestra antes de confirmar.` : `Yes. You can subscribe via PayPal for ${priceLabel}/month; the final amount is shown before confirmation.`)

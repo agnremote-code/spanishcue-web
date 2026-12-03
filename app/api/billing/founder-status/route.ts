@@ -3,7 +3,7 @@ import { accountIdFromHeaders, fullAccessFromHeaders } from "../../../access-pol
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing";
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
-import { ANNUAL_CENTS, FEATURED_PLAN, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
+import { ANNUAL_CENTS, FEATURED_PLAN, FOUNDER_PRICE_CLOSES_AT, FOUNDER_PRICE_CLOSES_AT_MS, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
 import { legalOperator } from "../../../legal/operator";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
@@ -55,6 +55,8 @@ export async function GET(request: Request) {
       },
       // «Pase de un día · US$1»: card only, no account needed before paying.
       dayPass: { cardAvailable: paddleCheckoutAvailable, priceUsd: DAY_PASS_CENTS / 100 },
+      // The founder price closes on a date the server decides (owner, 2026-12-01).
+      founderClose: { closesAt: FOUNDER_PRICE_CLOSES_AT, open: Date.now() < FOUNDER_PRICE_CLOSES_AT_MS },
       // The year at US$88 after a pass: once, signed in, never subscribed before.
       annualPass: {
         cardAvailable: paddleCheckoutAvailable,
