@@ -31,13 +31,17 @@ export const AI_CRAWLERS = [
   "Timpibot", "YouBot", "AI2Bot", "MistralAI-Training", "DeepSeekBot",
   "PanguBot", "ICC-Crawler", "iaskspider", "Kangaroo Bot", "img2dataset",
   "FirecrawlAgent", "Crawl4AI", "Google-CloudVertexBot", "Google-NotebookLM",
+  // 2026-12-01: more dataset and archive crawlers that copy whole sites (none is a search engine).
+  "Brightbot", "Novellum", "Cotoyogi", "SBIntuitionsBot", "QualifiedBot", "Awario",
+  "archive.org_bot", "ia_archiver",
 ] as const;
 
 /**
  * AI search agents that answer a person's question live and can recommend
  * SpanishCue with a link (owner decision 2026-11-14). They are allowed, never
- * listed in robots.txt, and counted by the per-IP page limiter like any
- * visitor. Training crawlers of the same companies stay blocked above.
+ * listed in robots.txt. When their request is proven (published IP ranges or
+ * Cloudflare's verified-bot flag, worker/ai-search-verify.ts) the per-IP page
+ * limiter skips them like Google and Bing; unproven copies stay counted. Training crawlers of the same companies stay blocked above.
  */
 export const AI_SEARCH_AGENTS = [
   "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "Claude-SearchBot", "Claude-User",
@@ -62,6 +66,11 @@ export const SCRAPING_TOOLS = [
   "python-requests", "python-urllib", "python-httpx", "aiohttp", "Scrapy", "curl/", "Wget", "HTTrack",
   "Go-http-client", "Java/", "libwww-perl", "okhttp", "node-fetch", "axios/", "got (", "colly",
   "PhantomJS", "WebCopier", "SiteSucker", "Offline Explorer", "WebZIP", "Teleport",
+  // 2026-12-01: more HTTP libraries, scraping services and automated browsers. A headless browser that keeps its
+  // default User-Agent (HeadlessChrome, Puppeteer, Playwright, Selenium) is a deep scraper, not a teacher;
+  // Google and Bing render with their own Googlebot/bingbot User-Agents and stay exempt above all of this.
+  "HeadlessChrome", "Puppeteer", "Playwright", "Selenium", "Apache-HttpClient", "Guzzle", "Faraday", "Mechanize",
+  "Crawlee", "ScrapingBee", "Apify", "ZenRows", "lwp-", "Nutch", "heritrix", "Bun/", "Deno/",
 ] as const;
 
 /** Search engines and link previews that must never be refused or slowed down. */

@@ -60,6 +60,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Presente: verbos regulares', head: ['Persona', 'estudiar', 'leer', 'escribir'], rows: [
             ['yo', 'estudi[[o|blue]]', 'le[[o|blue]]', 'escrib[[o|blue]]'],
             ['tú', 'estudi[[as|blue]]', 'le[[es|blue]]', 'escrib[[es|blue]]'],
+            ['vos', 'estudi[[ás|blue]]', 'le[[és|blue]]', 'escrib[[ís|blue]]'],
             ['él, ella, usted', 'estudi[[a|blue]]', 'le[[e|blue]]', 'escrib[[e|blue]]'],
             ['nosotros, nosotras', 'estudi[[amos|blue]]', 'le[[emos|blue]]', 'escrib[[imos|blue]]'],
             ['vosotros, vosotras', 'estudi[[áis|blue]]', 'le[[éis|blue]]', 'escrib[[ís|blue]]'],

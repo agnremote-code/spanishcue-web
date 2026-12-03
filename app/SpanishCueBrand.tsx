@@ -7,6 +7,7 @@ import type { MessageKey } from "./i18n/messages";
 import { trackMarketingEvent } from "./marketing/analytics";
 import { CookieSettingsButton } from "./privacy/CookieConsent";
 import ArsPrice from "./marketing/ArsPrice";
+import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
 
 /** Where «Probar una clase gratis» goes: a free grammar class (ID 350), which asks for a free account after 30 s. The 3D demos stay one tap away. */
 const FREE_DEMO_PATH = "/gramatica/indefinido-e-imperfecto";
@@ -119,7 +120,7 @@ export function SpanishCueHero({ kicker, kickerInHeading = false, pricing = fals
               </div>
             </div>
             <p className="sc-hero-reassurance">
-              {locale === "es" ? "Luego US$19,90/mes · Cancelas cuando quieras · " : "Then US$19.90/month · Cancel anytime · "}
+              {locale === "es" ? `Luego ${usd(REGULAR_MONTHLY_CENTS, "es")}/mes · Cancelas cuando quieras · ` : `Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month · Cancel anytime · `}
               <a href={FREE_DEMO_PATH} className="sc-hero-free-link" onClick={openSamples}>{locale === "es" ? "O prueba una clase gratis" : "Or try a free lesson"}</a>
             </p>
           </>
@@ -150,9 +151,9 @@ export function SpanishCueHero({ kicker, kickerInHeading = false, pricing = fals
         {pricing && !promo && (
           <p className="sc-hero-price">
             {locale === "es"
-              ? <>Todo PRO: <b>US$19,90/mes</b> o <b>US$150/año</b> <span className="sc-hero-save">Ahorras 37 %</span></>
-              : <>Full PRO: <b>US$19.90/month</b> or <b>US$150/year</b> <span className="sc-hero-save">Save 37%</span></>}
-            <ArsPrice usd={19.9} className="sc-hero-ars" />
+              ? <>Todo PRO: <b>{PRICE_LABELS.es.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.es.save}</span> o <b>{PRICE_LABELS.es.monthly}</b></>
+              : <>Full PRO: <b>{PRICE_LABELS.en.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.en.save}</span> or <b>{PRICE_LABELS.en.monthly}</b></>}
+            <ArsPrice usd={ANNUAL_CENTS / 100} className="sc-hero-ars" />
           </p>
         )}
         {pricing && !promo && (
@@ -215,7 +216,7 @@ export function SpanishCueFooter() {
     <footer className="sc-site-footer">
       <div className="sc-footer-brand"><SpanishCueWordmark compact /><p>{t("footer.tagline")}</p><small>CHOOSE. OPEN. TEACH.</small></div>
       <div className="sc-footer-links">
-        <nav aria-label={es ? "Producto" : "Product"}><b>{es ? "Producto" : "Product"}</b><Link href="/#library-results">{es ? "Biblioteca" : "Library"}</Link><Link href="/#how-it-works">{es ? "Cómo funciona" : "How it works"}</Link><Link href="/para-profesores">{es ? "Para profesores" : "For teachers"}</Link><Link href="/aprender-espanol">{es ? "Aprender español" : "Learn Spanish"}</Link><Link href="/pricing">{es ? "Precios" : "Pricing"}</Link><Link href="/cuenta">{es ? "Mi cuenta" : "My account"}</Link><Link href="/about">{es ? "Sobre SpanishCue" : "About SpanishCue"}</Link><Link href="/equipo">Equipo</Link>{es ? <Link href="/datos">Datos</Link> : <Link href="/spanish-reading-comprehension">Reading practice</Link>}<Link href="/partners">Partners</Link><Link href="/zeely">{es ? "Kit de marca" : "Brand kit"}</Link></nav>
+        <nav aria-label={es ? "Producto" : "Product"}><b>{es ? "Producto" : "Product"}</b><Link href="/#library-results">{es ? "Biblioteca" : "Library"}</Link><Link href="/#how-it-works">{es ? "Cómo funciona" : "How it works"}</Link><Link href="/para-profesores">{es ? "Para profesores" : "For teachers"}</Link><Link href="/aprender-espanol">{es ? "Aprender español" : "Learn Spanish"}</Link><Link href="/pricing">{es ? "Precios" : "Pricing"}</Link>{es && <Link href="/pase">Pase de un día · $1</Link>}<Link href="/cuenta">{es ? "Mi cuenta" : "My account"}</Link><Link href="/about">{es ? "Sobre SpanishCue" : "About SpanishCue"}</Link><Link href="/equipo">Equipo</Link>{es ? <Link href="/datos">Datos</Link> : <Link href="/spanish-reading-comprehension">Reading practice</Link>}<Link href="/partners">Partners</Link><Link href="/zeely">{es ? "Kit de marca" : "Brand kit"}</Link></nav>
         <nav aria-label={es ? "Recursos" : "Resources"}><b>{es ? "Recursos" : "Resources"}</b><Link href="/material-ele">Material ELE</Link><Link href="/ele-recursos-profesores">{es ? "Recursos ELE" : "ELE resources"}</Link><Link href="/spanish-teacher-resources">{es ? "Recursos docentes" : "Teacher resources"}</Link><Link href="/spanish-conversation-activities">{es ? "Conversación" : "Conversation"}</Link><Link href="/spanish-conversation-questions">{es ? "Preguntas de conversación" : "Conversation questions"}</Link><Link href="/spanish-grammar-lessons">{es ? "Gramática" : "Grammar"}</Link><Link href={es ? "/recursos" : "/resources"}>{es ? "Biblioteca de clases" : "Lesson library"}</Link><Link href="/guides">{es ? "Guías para profes" : "Teaching guides"}</Link><Link href="/autoestudio">Autoestudio</Link></nav>
         <nav aria-label={es ? "Cuenta" : "Account"}><b>{es ? "Cuenta" : "Account"}</b><Link href="/ingresar?modo=registro">{es ? "Crear cuenta gratis" : "Create free account"}</Link><Link href="/ingresar?modo=entrar">{es ? "Iniciar sesión" : "Sign in"}</Link><Link href="/cuenta">{es ? "Gestionar suscripción" : "Manage subscription"}</Link></nav>
         <nav aria-label={es ? "Legal y privacidad" : "Legal and privacy"}><b>{es ? "Legal y privacidad" : "Legal and privacy"}</b><Link href="/terms">{es ? "Términos" : "Terms"}</Link><Link href="/privacy">{es ? "Privacidad" : "Privacy"}</Link><Link href="/cookies">Cookies</Link><Link href="/contact">{es ? "Contacto / Soporte" : "Contact / Support"}</Link><Link href="/subscription-terms">{es ? "Suscripción" : "Subscription"}</Link><Link href="/refunds">{es ? "Reembolsos" : "Refunds"}</Link><Link href="/legal">{es ? "Aviso legal" : "Legal notice"}</Link><Link href="/refunds#arrepentimiento">{es ? "Botón de arrepentimiento" : "Revoke a purchase"}</Link><CookieSettingsButton /></nav>

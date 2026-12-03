@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { guiaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd } from "../../../growth/components";
 import { articleSchema, faqPageSchema, webPageSchema } from "../../../growth/schema";
 import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, EleTopicCards, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata, elePreviewLesson, pageImage } from "../../components";
@@ -9,6 +11,7 @@ import { guiaBySlug, guiaPages } from "../../guias";
 import { guiaWithBody } from "../../../guide-bodies";
 import { guiaRespuestas } from "../../guia-respuestas";
 import { pageDates } from "../../indice";
+import { fichasByGuia } from "../../guia-fichas";
 import { MATERIAL_ELE_PATH } from "../../data";
 import { pageRewrites } from "../../seo-rewrites";
 import { RewriteSections } from "../../rewrite-components";
@@ -38,6 +41,7 @@ export default async function GuiaPage({ params }: Props) {
   const dates = pageDates(page.path);
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
+  const extract = guiaExtractable(page, respuesta);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -54,6 +58,7 @@ export default async function GuiaPage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.kicker}</p>
             <h1 className={styles.title}>{page.h1}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{page.intro}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href={MATERIAL_ELE_PATH}>Ver Material ELE</Link>
@@ -99,6 +104,15 @@ export default async function GuiaPage({ params }: Props) {
               <p><Link className={styles.textLink} href={PRICING_PATH}>Desbloquear todas las clases →</Link></p>
             </article>
           </div>
+
+          {fichasByGuia.get(page.slug)?.length ? (
+            <article className={styles.section} id="fichas" aria-labelledby="fichas-title">
+              <h2 id="fichas-title">Tres fichas para llevar esta guía a clase</h2>
+              <ul>{fichasByGuia.get(page.slug)!.map((ficha) => <li key={ficha.href}><Link className={styles.textLink} href={ficha.href}>{ficha.anchor}</Link></li>)}</ul>
+            </article>
+          ) : null}
+
+          <ListoParaClase lines={extract.listo} path={page.path} />
 
           <article className={styles.section} id="faq" aria-labelledby="faq-title">
             <h2 id="faq-title">Preguntas frecuentes</h2>

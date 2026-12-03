@@ -4,6 +4,7 @@ import {notFound} from 'next/navigation';
 import Classroom from './Classroom';
 import {coursePosition} from './curriculum';
 import LiveClassroom from './live/LiveClassroom';
+import {freeWallCut} from './live/free-wall';
 import {getLiveLessonInfo,loadLiveLesson} from './live/registry';
 import type {VisualKey} from './live/types';
 import Observatory from './observatory/Observatory';
@@ -13,6 +14,8 @@ import ArticleScene from './studio/ArticleScene';
 import NounScene from './studio/NounScene';
 import {getClassroomLesson} from './lessons';
 import {isFreeLesson} from '../access-policy';
+import {headers} from 'next/headers';
+import {lessonOnSale,ownedLessonFromHeaders} from '../lesson-sale';
 import {lessons as catalogLessons} from '../lesson-catalog';
 import {SITE_NAME,SITE_ORIGIN} from '../seo';
 import {serializeJsonLd} from '../growth/schema';
@@ -48,9 +51,16 @@ function FreeClassSchema({id}:{id:number}){
 /** Interactive studio scenes kept inside the live class. Passed from the server so they stay out of the shared live-class chunk. */
 const liveScenes:Record<number,Partial<Record<VisualKey,ReactNode>>>={40:{'noun-workbench':<NounScene/>},41:{'adjective-workbench':<AdjectiveScene/>},42:{'article-gallery':<ArticleScene/>}};
 export default async function GrammarPage({id,reference=false,children}:{id:number;reference?:boolean;children?:ReactNode}){
+  // A class bought alone (app/lesson-sale.ts) offers its PDF; the Worker sets this header only for the buyer.
+  // Only sale-batch classes (all PRO, rendered per request) read headers; free pages stay static.
+  const ownedPdf=lessonOnSale(id)&&ownedLessonFromHeaders(await headers())===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
   const lesson=getClassroomLesson(id);
   // Live-only classes (239 onwards) carry everything in their live lesson: no legacy classroom context.
-  const live=await loadLiveLesson(id);if(!lesson){if(!live)notFound();return <><FreeClassSchema id={id}/><LiveClassroom lesson={live} course={coursePosition(id)}/></>;}
+  const loaded=await loadLiveLesson(id);
+  // A free class opens up to 60 %: the rest never reaches this page (owner plan 2026-12-01, phase 3).
+  const cut=loaded&&isFreeLesson(id)?freeWallCut(loaded):undefined;
+  const live=cut?cut.lesson:loaded;const freeWall=cut?.wall;
+  if(!lesson){if(!live)notFound();return <><FreeClassSchema id={id}/>{ownedPdf}<LiveClassroom lesson={live} course={coursePosition(id)} freeWall={freeWall}/></>;}
   if(reference&&children)return <><div className="gc-reference"><a href={lesson.originalPath}>← Volver a la clase guiada de 60 minutos</a><p>Banco de consulta anterior. Contiene actividades adicionales y extensiones fuera del recorrido de hoy.</p></div>{children}</>;
-  return <><FreeClassSchema id={id}/>{live?<LiveClassroom lesson={live} scenes={liveScenes[id]} course={coursePosition(id)}/>:id===42?<ArticleClassroom lesson={lesson}/>:id===43?<Observatory lesson={lesson}/>:<Classroom key={id} lesson={lesson}/>}{children&&<details className="gc-reference"><summary>Material de consulta y ampliación</summary><p>El banco original conserva explicaciones y ejercicios adicionales. Su duración y alcance corresponden al material de referencia, fuera de esta clase de 60 minutos.</p><a href={`${lesson.originalPath}?reference=1`}>Abrir banco de referencia →</a></details>}</>;
+  return <><FreeClassSchema id={id}/>{ownedPdf}{live?<LiveClassroom lesson={live} scenes={liveScenes[id]} course={coursePosition(id)} freeWall={freeWall}/>:id===42?<ArticleClassroom lesson={lesson}/>:id===43?<Observatory lesson={lesson}/>:<Classroom key={id} lesson={lesson}/>}{children&&<details className="gc-reference"><summary>Material de consulta y ampliación</summary><p>El banco original conserva explicaciones y ejercicios adicionales. Su duración y alcance corresponden al material de referencia, fuera de esta clase de 60 minutos.</p><a href={`${lesson.originalPath}?reference=1`}>Abrir banco de referencia →</a></details>}</>;
 }

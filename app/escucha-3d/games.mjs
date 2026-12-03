@@ -286,6 +286,29 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Nochebuena en la Calle de la Estrella: every circle of the Christmas Eve
+  // street (snow on one side, summer on the other) has its own listening at
+  // each level, voiced by the same neighbours who speak there. PRO lesson (ID 288).
+  navidad: {
+    title: 'Nochebuena en la Calle de la Estrella',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['estrella', 'turron', 'posada', 'novena', 'hallacas', 'paquetes', 'parranda', 'solo', 'reyes', 'nacimiento',
+      'pan', 'chocolatada', 'nino', 'pelea', 'villancico', 'aguinaldo', 'fuegos', 'medianoche'],
+    ownListening: true,
+    bilingualA0: true,
+  },
+  // Nochevieja: la cuenta atrás a 2027: every circle of the last night of 2026
+  // in the Plaza del Reloj and on the rooftop of the edificio Aurora has its
+  // own listening at each level, voiced by the same people who speak there.
+  // PRO lesson (ID 289).
+  nochevieja: {
+    title: 'Nochevieja: la cuenta atrás a 2027',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['reloj', 'uvas', 'barrer', 'maleta', 'enfermera', 'anioviejo', 'lentejas', 'dj', 'amarillo', 'abuela',
+      'vecino', 'deseos', 'propositos', 'perro', 'ex', 'husos', 'cubo', 'campanadas'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.

@@ -114,7 +114,7 @@ export const a1w18: Module = {
           head: ["Persona", "ir", "+ a + infinitivo"],
           rows: [
             ["yo", "voy", "a subir"],
-            ["tú", "vas", "a subir"],
+            ["tú · vos", "vas", "a subir"],
             ["él, ella, usted", "va", "a subir"],
             ["nosotros, nosotras", "vamos", "a subir"],
             ["vosotros, vosotras", "vais", "a subir"],
@@ -147,6 +147,7 @@ export const a1w18: Module = {
           rows: [
             ["yo", "tengo que", "madrugar"],
             ["tú", "tienes que", "madrugar"],
+            ["vos (Río de la Plata, Centroamérica)", "tenés que", "madrugar"],
             ["él, ella, usted", "tiene que", "madrugar"],
             ["nosotros, nosotras", "tenemos que", "madrugar"],
             ["vosotros, vosotras", "tenéis que", "madrugar"],

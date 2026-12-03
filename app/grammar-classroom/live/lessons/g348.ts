@@ -60,7 +60,7 @@ export const lesson: LiveLesson = {
               { es: 'El domingo [[hice|blue]] una sopa y Marta [[dijo|blue]]: «¡Gracias!».', en: 'On Sunday I made a soup and Marta said: “Thank you!”.' },
             ],
             note: 'Compara con un verbo regular: lleg**ué**, lleg**ó** llevan tilde; **tuve, tuvo** no llevan tilde.' },
-          { kind: 'table', title: 'Seis verbos · Six verbs', head: ['Infinitivo', 'yo', 'tú', 'él · ella · usted', 'nosotros', 'ellos · ustedes'], rows: [
+          { kind: 'table', title: 'Seis verbos · Six verbs', head: ['Infinitivo', 'yo', 'tú · vos', 'él · ella · usted', 'nosotros', 'ellos · ustedes'], rows: [
             ['ir · ser (to go · to be)', '**fui**', 'fuiste', '**fue**', 'fuimos', 'fueron'],
             ['hacer (to do, to make)', '**hice**', 'hiciste', '**hizo**', 'hicimos', 'hicieron'],
             ['tener (to have)', '**tuve**', 'tuviste', '**tuvo**', 'tuvimos', 'tuvieron'],
@@ -107,7 +107,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Pidió, durmió · busqué, llegué · Two more changes', mascot: '/autoestudio/mascot/noting.webp', coach: 'Él y ellos cambian; yo cambia la letra.', blocks: [
           { kind: 'lead', text: 'Clara sigue contando: «El sábado Marta [[durmió|blue]] casi todo el día. Yo [[busqué|blue]] una farmacia y ella solo [[pidió|blue]] una sopa». Hay dos cambios más: unos verbos en **-ir** cambian la vocal con **él** y **ellos**, y unos verbos en **-car, -gar, -zar** cambian una letra con **yo**.', en: 'Clara goes on: “On Saturday Marta slept almost all day. I looked for a pharmacy and she only asked for a soup”. There are two more changes: some -ir verbs change their vowel with “él” and “ellos”, and some verbs in -car, -gar, -zar change one letter with “yo”.' },
-          { kind: 'table', title: 'Verbos en -ir: e → i, o → u (solo él / ellos)', head: ['Infinitivo', 'tú', 'él · ella · usted', 'nosotros', 'ellos · ustedes'], rows: [
+          { kind: 'table', title: 'Verbos en -ir: e → i, o → u (solo él / ellos)', head: ['Infinitivo', 'tú · vos', 'él · ella · usted', 'nosotros', 'ellos · ustedes'], rows: [
             ['pedir (to ask for, order)', 'pediste', '[[pidió|blue]]', 'pedimos', '[[pidieron|blue]]'],
             ['sentir (to feel)', 'sentiste', '[[sintió|blue]]', 'sentimos', '[[sintieron|blue]]'],
             ['dormir (to sleep)', 'dormiste', '[[durmió|blue]]', 'dormimos', '[[durmieron|blue]]'],

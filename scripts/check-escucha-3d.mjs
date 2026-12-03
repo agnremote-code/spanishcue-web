@@ -19,6 +19,8 @@ import { CAST as PERDIDOS_CAST } from '../app/objetos-perdidos/story.mjs';
 import { CAST as ESTRELLAS_CAST } from '../app/lluvia-de-estrellas/story.mjs';
 import { CAST as TATUAJES_CAST } from '../app/estudio-de-tatuajes/story.mjs';
 import { CAST as VENDIMIA_CAST } from '../app/la-vendimia/story.mjs';
+import { CAST as NAVIDAD_CAST } from '../app/navidad-calle-de-la-estrella/story.mjs';
+import { CAST as NOCHEVIEJA_CAST } from '../app/nochevieja-cuenta-atras-2027/story.mjs';
 
 const voices = JSON.parse(readFileSync('app/escucha-3d/voices.json', 'utf8'));
 const [onlyGame, onlyLevel] = process.argv.slice(2);
@@ -111,6 +113,16 @@ export function checkFile(game, level, data, path) {
       if (!member) bad(at, `${speaker.name} is not in the La vendimia cast (story.mjs)`);
       else if (member.voice !== speaker.voice) bad(at, `${speaker.name} speaks with ${member.voice} in this class, not ${speaker.voice}`);
     }
+    if (game === 'navidad') for (const speaker of speakers) {
+      const member = Object.values(NAVIDAD_CAST).find(c => c.name === speaker.name);
+      if (!member) bad(at, `${speaker.name} is not in the Nochebuena en la Calle de la Estrella cast (story.mjs)`);
+      else if (member.voice !== speaker.voice) bad(at, `${speaker.name} speaks with ${member.voice} in this class, not ${speaker.voice}`);
+    }
+    if (game === 'nochevieja') for (const speaker of speakers) {
+      const member = Object.values(NOCHEVIEJA_CAST).find(c => c.name === speaker.name);
+      if (!member) bad(at, `${speaker.name} is not in the Nochevieja cast (story.mjs)`);
+      else if (member.voice !== speaker.voice) bad(at, `${speaker.name} speaks with ${member.voice} in this class, not ${speaker.voice}`);
+    }
     if (game === 'vuelo') for (const speaker of speakers) {
       const member = Object.values(VUELO_CAST).find(c => c.name === speaker.name);
       if (!member) bad(at, `${speaker.name} is not in the Vuelo cancelado cast (story.mjs)`);
@@ -178,7 +190,7 @@ export function checkFile(game, level, data, path) {
 // at most 40% of the time, and from C1 every item asks at least two
 // inference questions (intention, irony, register, what is implied), marked
 // `infer: true`.
-export const STRICT_KEYS = ['tren', 'boda', 'papel', 'hr', 'reality', 'crucero', 'perdidos', 'estrellas', 'tatuajes', 'vendimia'];
+export const STRICT_KEYS = ['tren', 'boda', 'papel', 'hr', 'reality', 'crucero', 'perdidos', 'estrellas', 'tatuajes', 'vendimia', 'navidad', 'nochevieja'];
 export function strictKey(level, items) {
   const out = [];
   const qs = items.flatMap(item => (item.choice ?? []).map(q => ({ item: item.id, ...q })));
@@ -202,7 +214,7 @@ export function strictKey(level, items) {
 // option gives nothing away. The right option is the middle-length one at
 // most 45% of the time, and no option has three words or fewer while the
 // other two have seven or more.
-export const LENGTH_KEYS = ['reality', 'perdidos', 'estrellas', 'tatuajes', 'vendimia'];
+export const LENGTH_KEYS = ['reality', 'perdidos', 'estrellas', 'tatuajes', 'vendimia', 'navidad', 'nochevieja'];
 export function lengthKey(items) {
   const out = [];
   const qs = items.flatMap(item => (item.choice ?? []).map(q => ({ item: item.id, ...q })));
@@ -224,7 +236,7 @@ export function lengthKey(items) {
 // Opt-in from La vendimia: the right option is not the shortest one (ties
 // count as shortest) more than 40% of the time, so a student who always picks
 // the shortest answer does not pass without listening.
-export const SHORTEST_KEYS = ['vendimia'];
+export const SHORTEST_KEYS = ['vendimia', 'navidad', 'nochevieja'];
 export function shortestKey(items) {
   const qs = items.flatMap(item => (item.choice ?? []).map(q => ({ item: item.id, ...q })));
   if (!qs.length) return [];

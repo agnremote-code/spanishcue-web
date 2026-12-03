@@ -63,6 +63,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'El presente de los cuatro verbos · The present of the four verbs', head: ['Persona', 'ser', 'estar', 'ir', 'tener'], rows: [
             ['yo', '**soy**', '**estoy**', '[[voy|orange]]', '**tengo**'],
             ['tú', 'eres', 'estás', '[[vas|orange]]', 'tienes'],
+            ['vos', 'sos', 'estás', '[[vas|orange]]', 'tenés'],
             ['él · ella · usted', 'es', 'está', '[[va|orange]]', 'tiene'],
             ['nosotros · nosotras', 'somos', 'estamos', '[[vamos|orange]]', 'tenemos'],
             ['vosotros · vosotras (España)', 'sois', 'estáis', '[[vais|orange]]', 'tenéis'],

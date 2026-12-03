@@ -88,6 +88,7 @@ export const lesson: LiveLesson = {
             ['yo', '**tengo que**', '**debo**', 'llegar'],
             ['tú', '**tienes que**', '**debes**', 'llegar'],
             ['vos', '**tenés que**', '**debés**', 'llegar'],
+            ['vos', '**tenés que**', '**debés**', 'llegar'],
             ['usted, él, ella', '**tiene que**', '**debe**', 'llegar'],
             ['nosotros, nosotras', '**tenemos que**', '**debemos**', 'llegar'],
             ['vosotros, vosotras', '**tenéis que**', '**debéis**', 'llegar'],

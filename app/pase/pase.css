@@ -1,0 +1,21 @@
+.pase-page .pase-hero{width:min(980px,calc(100% - 40px));margin:0 auto;padding:clamp(56px,8vw,104px) 0 34px;text-align:center}
+.pase-page .pase-hero h1{max-width:900px;margin:0 auto 20px;font-family:Arial Black,Inter,sans-serif;font-size:clamp(40px,5.6vw,72px);line-height:.95;letter-spacing:-3px}
+.pase-page .pase-hero>p{max-width:700px;margin:0 auto;color:var(--pp-muted);font-size:18px;line-height:1.6}
+.pase-page .pase-cta{width:min(460px,100%);margin:28px auto 0}
+.pase-page .pase-cta .checkout-action{margin:0}
+.pase-page .pase-micro{margin:12px 0 0;color:#b8cae0;font-size:13px}
+.pase-page .pase-blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:min(1050px,calc(100% - 40px));margin:24px auto 0}
+.pase-page .pase-block{padding:clamp(24px,3.4vw,40px);border:1px solid #ffffff1d;border-radius:24px;background:#081b3cdb}
+.pase-page .pase-block h2{margin:0 0 16px;font-size:24px}
+.pase-page .pase-block ul{display:grid;gap:12px;margin:0;padding:0;list-style:none;color:#d6e3f2;font-size:15px;line-height:1.5}
+.pase-page .pase-block li::before{content:"✓ ";color:var(--pp-cyan);font-weight:900}
+.pase-page .pase-block.pase-no li::before{content:"✕ ";color:#9fb3cc}
+.pase-page .pase-close{width:min(1050px,calc(100% - 40px));margin:16px auto 0;padding:clamp(24px,3.4vw,40px);border:1px solid #54ceff8f;border-radius:24px;background:linear-gradient(145deg,#0b3b81,#071b3c);font-size:17px;line-height:1.6}
+.pase-page .pase-close p{margin:0}
+.pase-page .pase-close p+p,.pase-page .pase-close .pase-cta{margin-top:14px}
+.pase-page .pase-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+.pase-page .pase-buttons a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid #54ceff8f;border-radius:999px;background:#0b3b81;color:#fff;font-weight:850;text-decoration:none}
+.pase-page .pase-buttons a.pase-secondary{background:transparent;border-color:#ffffff33;color:#c6d7e8}
+.pase-page .pase-note{margin:14px 0 0;color:#b8cae0;font-size:14px;line-height:1.5}
+.pase-page .pase-legal{width:min(1050px,calc(100% - 40px));margin:22px auto 60px;color:#9fb3cc;font-size:12px;line-height:1.6;text-align:center}
+@media(max-width:720px){.pase-page .pase-blocks{grid-template-columns:1fr}}

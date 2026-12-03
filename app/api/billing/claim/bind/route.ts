@@ -1,8 +1,10 @@
 import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-policy";
-import { billingConfig } from "../../../../billing-config";
+import { PAYPAL_ALLOWED_CENTS, billingConfig } from "../../../../billing-config";
 import { getPaddleTransaction, validatePaddleClaimTransaction } from "../../../../paddle-server";
 import { paddleConfig } from "../../../../paddle-config";
+import { DAY_PASS_CENTS, guestPaddleFirstCharge } from "../../../../promo-config";
+import { isPaddleDayPassCheckout, validPaddleDayPassTransaction } from "../../../../day-pass";
 import { authorizePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { processReferrals } from "../../../../referrals-server";
 import { bindPurchaseToUser } from "../../../../../db/purchase-binding";
@@ -30,7 +32,7 @@ export async function POST(request: Request) {
     ?? await purchaseClaimByVerifiedEmail(env.DB, provider, config.paypalEnv, email, userId);
   if (!cookieClaim || cookieClaim.provider !== provider) return Response.json({ error: "No encontramos esta compra en el navegador." }, { status: 404 });
   if (cookieClaim.environment !== config.paypalEnv || cookieClaim.offerCode !== config.founderOffer.code ||
-      !(provider === "paddle" ? [200, 1500, 1550, 1990, 12900, 15000].includes(cookieClaim.amountCents ?? 0) : [1500, 1990].includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
+      !(provider === "paddle" ? guestPaddleFirstCharge(cookieClaim.amountCents) : (PAYPAL_ALLOWED_CENTS as readonly number[]).includes(cookieClaim.amountCents ?? 0)) || cookieClaim.currency !== "USD") {
     return Response.json({ error: "La compra no coincide con la oferta." }, { status: 409 });
   }
   if (cookieClaim.normalizedEmail !== email.trim().toLowerCase()) {
@@ -41,12 +43,15 @@ export async function POST(request: Request) {
     let priceId = paddle.priceId;
     if (provider === "paddle") {
       const transaction = await getPaddleTransaction(paddle, cookieClaim.providerPaymentId || "");
-      if (!validatePaddleClaimTransaction(transaction, paddle, cookieClaim.claimId, cookieClaim.offerCode)) throw new Error("paddle_claim_mismatch");
+      const valid = isPaddleDayPassCheckout(transaction)
+        ? validPaddleDayPassTransaction(transaction, paddle, cookieClaim.claimId, "spanishcue_claim_id")
+        : validatePaddleClaimTransaction(transaction, paddle, cookieClaim.claimId, cookieClaim.offerCode);
+      if (!valid) throw new Error("paddle_claim_mismatch");
       priceId = String(transaction.items![0].price!.id);
     }
     const result = await bindPurchaseToUser(env.DB, cookieClaim.claimId, userId, email, config, priceId);
     if (!result) return Response.json({ error: "Estamos esperando la confirmación del pago." }, { status: 409 });
-    if (provider === "paddle") await processReferrals(env.DB, paddle, { userId, subscriptionId: result.subscriptionId });
+    if (provider === "paddle" && cookieClaim.amountCents !== DAY_PASS_CENTS) await processReferrals(env.DB, paddle, { userId, subscriptionId: result.subscriptionId });
     return Response.json({ accessConfirmed: true, ...result },
       { headers: { "cache-control": "private, no-store" } });
   } catch {

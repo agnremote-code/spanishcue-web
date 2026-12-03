@@ -1,13 +1,15 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
+import { createPortal } from "react-dom";
 import { verbPath, verbSlug } from "../conjugacion/verbos";
 import { TRAINER_COPY, VERB_GLOSS, type TrainerCopy, type TrainerLocale } from "./copy";
+import { THEORY } from "./theory";
 import { promoWeekActive } from "../promo-config";
 import {
   DEFAULT_SETTINGS, DRILL_TENSES, FREE_LIST_LIMIT, ROUND_LENGTHS, TENSE_BY_KEY, TRAINER_ACCESS_PATH,
-  TRAINER_PATH, TRAINER_PATH_EN, TRAINER_STORAGE_KEY, VERB_SETS, VERB_TOTAL, formatCount, allowedSettings, answerPrefix, cardKey, checkAnswer, diffMarks,
-  dueCards, emptyMemory, nextCard, parseMemory, parseVerbList, personLabel, poolOf, remember, settingsFromQuery,
+  TRAINER_PATH, TRAINER_PATH_EN, TRAINER_STORAGE_KEY, VERB_SETS, VERB_TOTAL, formatCount, allowedSettings, answerPrefix, cardKey, checkAnswer, checkSpoken, diffMarks,
+  dueCards, emptyMemory, theoryRows, nextCard, parseMemory, parseVerbList, personLabel, poolOf, remember, settingsFromQuery,
   shareQuery, statsOf, tenseRow, verbsForSet, type Card, type Memory, type Mood, type Result, type Settings,
 } from "./drill";
 import type { TenseKey } from "../conjugacion/engine";
@@ -18,7 +20,20 @@ type Round = { done: number; right: number; combo: number; bestCombo: number; mi
 type Retry = { card: Card; wait: number };
 
 const MOODS: Mood[] = ["indicativo", "compuesto", "subjuntivo", "imperativo"];
-const ACCENT_KEYS = ["á", "é", "í", "ó", "ú", "ñ", "ü"];
+/** Web Speech API recognizer: Chrome, Edge, Safari (macOS and iOS). Firefox has none, and the mic button hides. */
+type Recognizer = {
+  lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean;
+  start(): void; abort(): void;
+  onresult: ((event: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null;
+  onerror: ((event: { error: string }) => void) | null;
+  onend: (() => void) | null;
+};
+const noSubscribe = () => () => {};
+function recognizerClass(): (new () => Recognizer) | null {
+  if (typeof window === "undefined") return null;
+  const w = window as unknown as { SpeechRecognition?: new () => Recognizer; webkitSpeechRecognition?: new () => Recognizer };
+  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
+}
 const newRound = (startedAt = 0): Round => ({ done: 0, right: 0, combo: 0, bestCombo: 0, misses: [], startedAt });
 
 function shuffle<T>(items: T[]): T[] {
@@ -66,6 +81,16 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
   const advanceTimer = useRef<number | undefined>(undefined);
   const doneRef = useRef(0);
   const memoryRef = useRef(memory);
+  const [theoryOpen, setTheoryOpen] = useState(false);
+  /** Opening the theory before answering is help: the card then comes back like a miss. */
+  const peeked = useRef(false);
+  // false on the server and during hydration, then the browser's real answer.
+  const canSpeak = useSyncExternalStore(noSubscribe, () => Boolean(recognizerClass()), () => false);
+  const [listening, setListening] = useState(false);
+  const [micNote, setMicNote] = useState("");
+  const [spoken, setSpoken] = useState(false);
+  const recognizer = useRef<Recognizer | null>(null);
+  useEffect(() => () => recognizer.current?.abort(), []);
   const [limit, setLimit] = useState(0);
   const [endedAt, setEndedAt] = useState(0);
 
@@ -140,9 +165,14 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
   }, [pool]);
 
   const show = useCallback((next: Card | null) => {
+    recognizer.current?.abort();
     setCard(next);
     setTyped("");
     setResult(null);
+    setSpoken(false);
+    setMicNote("");
+    setTheoryOpen(false);
+    peeked.current = false;
     if (next) {
       recent.current = [cardKey(next), ...recent.current].slice(0, 6);
       window.setTimeout(() => input.current?.focus(), 30);
@@ -175,6 +205,7 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
 
   const toSummary = useCallback(() => {
     window.clearTimeout(advanceTimer.current);
+    recognizer.current?.abort();
     setEndedAt(Date.now());
     setScreen("summary");
     setCard(null);
@@ -189,26 +220,30 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
     show(pick(memoryRef.current));
   }, [pick, show, toSummary]);
 
-  const submit = (event?: FormEvent, giveUp = false) => {
+  const submit = (event?: FormEvent, giveUp = false, voice?: { result: Result; heard: string }) => {
     event?.preventDefault();
     if (!card) return;
     if (result) { advance(); return; }
-    if (!giveUp && !typed.trim()) { input.current?.focus(); return; }
-    const outcome = giveUp ? { ...checkAnswer(card, "", true), verdict: "wrong" as const, counted: false } : checkAnswer(card, typed, settings.strictAccents);
+    if (!giveUp && !voice && !typed.trim()) { input.current?.focus(); return; }
+    recognizer.current?.abort();
+    setSpoken(Boolean(voice));
+    const answer = voice ? voice.heard : typed;
+    const outcome = voice ? voice.result : giveUp ? { ...checkAnswer(card, "", true), verdict: "wrong" as const, counted: false } : checkAnswer(card, typed, settings.strictAccents);
     setResult(outcome);
-    const combo = outcome.counted ? round.combo + 1 : 0;
-    const recorded = remember(memory, card, outcome.counted);
+    const learned = outcome.counted && !peeked.current;
+    const combo = learned ? round.combo + 1 : 0;
+    const recorded = remember(memory, card, learned);
     commitMemory({ ...recorded, best: Math.max(recorded.best, combo) });
     doneRef.current += 1;
     setRound({
       ...round,
       done: round.done + 1,
-      right: round.right + (outcome.counted ? 1 : 0),
+      right: round.right + (learned ? 1 : 0),
       combo,
       bestCombo: Math.max(round.bestCombo, combo),
-      misses: outcome.counted ? round.misses : [...round.misses, { card, typed: giveUp ? "" : typed.trim(), expected: outcome.expected }],
+      misses: learned ? round.misses : [...round.misses, { card, typed: giveUp ? "" : answer.trim(), expected: outcome.expected }],
     });
-    if (!outcome.counted) {
+    if (!learned) {
       if (!queue.current) retry.current.push({ card, wait: 3 });
       else queue.current.splice(Math.min(3, queue.current.length), 0, card);
     } else if (outcome.verdict === "correct") {
@@ -216,14 +251,38 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
     }
   };
 
-  const insertAccent = (letter: string) => {
-    const field = input.current;
-    if (!field || result) return;
-    const from = field.selectionStart ?? typed.length;
-    const to = field.selectionEnd ?? typed.length;
-    const next = typed.slice(0, from) + letter + typed.slice(to);
-    setTyped(next);
-    window.requestAnimationFrame(() => { field.focus(); field.setSelectionRange(from + 1, from + 1); });
+  /** Answer out loud: interim words fill the field, the final guesses are checked at once. */
+  const listen = () => {
+    const Speech = recognizerClass();
+    if (!Speech || !card || result) return;
+    if (listening) { recognizer.current?.abort(); return; }
+    const rec = new Speech();
+    rec.lang = "es-ES";
+    rec.interimResults = true;
+    rec.maxAlternatives = 5;
+    rec.continuous = false;
+    let finished = false;
+    rec.onresult = (event) => {
+      const last = event.results[event.results.length - 1];
+      const guesses = Array.from({ length: last.length }, (_, index) => last[index].transcript);
+      setTyped((guesses[0] ?? "").trim().toLowerCase());
+      if (last.isFinal && !finished) {
+        finished = true;
+        const voice = checkSpoken(card, guesses);
+        setTyped(voice.heard);
+        submit(undefined, false, voice);
+      }
+    };
+    rec.onerror = (event) => {
+      if (event.error === "not-allowed" || event.error === "service-not-allowed") setMicNote(t.micBlocked);
+      else if (event.error === "no-speech") setMicNote(t.micNothing);
+      else if (event.error !== "aborted") setMicNote(t.micError);
+    };
+    rec.onend = () => { setListening(false); recognizer.current = null; };
+    recognizer.current = rec;
+    setMicNote("");
+    setTyped("");
+    try { rec.start(); setListening(true); } catch { setMicNote(t.micError); }
   };
 
   const copyLink = async () => {
@@ -325,6 +384,12 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
 
           <form className="vt-card" data-mood={tense.mood} data-verdict={result?.verdict} onSubmit={submit}>
             <span className="vt-tense">{tenseName(t, card.tense).label}</span>
+            {t.theory && (
+              <button type="button" className="vt-theory-btn" onClick={() => { if (!result) peeked.current = true; setTheoryOpen(true); }} aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H7.5a.5.5 0 0 0 0 1H19a1 1 0 1 1 0 2H7.5A2.5 2.5 0 0 1 5 19.5v-15Z"/></svg>
+                {t.theory}
+              </button>
+            )}
             <p className="vt-verb" lang="es">{card.verb}</p>
             {en && VERB_GLOSS[card.verb] && <p className="vt-gloss">{VERB_GLOSS[card.verb]}</p>}
             <p className="vt-person" lang="es">{personLabel(card.tense, card.person)}</p>
@@ -333,15 +398,19 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
               <input
                 ref={input} value={typed} onChange={(event) => !result && setTyped(event.target.value)} readOnly={Boolean(result)}
                 aria-label={`${card.verb}, ${tenseName(t, card.tense).label}, ${personLabel(card.tense, card.person)}`}
-                lang="es" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} enterKeyHint="go" placeholder={t.placeholder} size={8}
+                lang="es" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} enterKeyHint="go" placeholder={listening ? t.listening : t.placeholder} size={8}
               />
+              {canSpeak && (
+                <button type="button" className="vt-mic" data-on={listening || undefined} onClick={listen} disabled={Boolean(result)} aria-pressed={listening} aria-label={listening ? t.listening : t.speak} title={t.speak}>
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.5a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.91V20H8.5a1 1 0 1 0 0 2h7a1 1 0 1 0 0-2H13v-2.59a6 6 0 0 0 5-5.91Z"/></svg>
+                </button>
+              )}
             </div>
-            <div className="vt-keys" aria-label={t.specialKeys}>
-              {ACCENT_KEYS.map((letter) => <button type="button" key={letter} tabIndex={-1} onMouseDown={(event) => event.preventDefault()} onClick={() => insertAccent(letter)} disabled={Boolean(result)}>{letter}</button>)}
-            </div>
-
+            {canSpeak && !result && !listening && !micNote && <p className="vt-hint">{t.speakHint}</p>}
+            {micNote && !result && <p className="vt-mic-note" role="status">{micNote}</p>}
             <div className="vt-feedback" aria-live="polite">
-              {result?.verdict === "correct" && <p className="vt-ok">{t.great}</p>}
+              {result?.verdict === "correct" && <p className="vt-ok"><span className="vt-ok-icon" aria-hidden="true">✓</span>{t.great}</p>}
+              {result && result.verdict !== "correct" && spoken && typed && <p className="vt-heard">{t.heard} <s lang="es">{typed}</s></p>}
               {result && result.verdict !== "correct" && (
                 <>
                   <p className="vt-bad">
@@ -368,6 +437,7 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
               <button type="submit" className="vt-primary">{result ? (result.verdict === "correct" ? t.next : t.continue) : t.check}</button>
             </div>
           </form>
+          {theoryOpen && t.theory && <TheorySheet t={t} card={card} vosotros={settings.vosotros} label={tenseName(t, card.tense).label} mood={tense.mood} onClose={() => { setTheoryOpen(false); window.setTimeout(() => input.current?.focus(), 30); }} />}
         </section>
       )}
 
@@ -406,6 +476,42 @@ export default function VerbTrainer({ locale = "es" }: { locale?: TrainerLocale 
   );
 }
 
+function TheorySheet({ t, card, vosotros, label, mood, onClose }: { t: TrainerCopy; card: Card; vosotros: boolean; label: string; mood: Mood; onClose: () => void }) {
+  const theory = THEORY[card.tense === "subjImperfectoSe" ? "subjImperfecto" : card.tense];
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") onClose(); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
+  // Portal: the trainer is a size container, which would trap a fixed overlay inside it.
+  return createPortal(
+    <div className="vt-sheet-wrap" onClick={onClose}>
+      <div className="vt-sheet" data-mood={mood} role="dialog" aria-modal="true" aria-labelledby="vt-sheet-title" lang="es" onClick={(event) => event.stopPropagation()}>
+        <div className="vt-sheet-grip" aria-hidden="true" />
+        <button type="button" className="vt-sheet-close" onClick={onClose} aria-label={t.close}>×</button>
+        <p className="vt-sheet-kicker">Teoría</p>
+        <h2 id="vt-sheet-title" className="vt-h">{label}</h2>
+        <table className="vt-theory-table">
+          <caption>{card.verb}</caption>
+          <tbody>
+            {theoryRows(card.verb, card.tense, vosotros).map((row) => (
+              <tr key={row.person} data-vos={row.vos || undefined}><th scope="row">{row.person}</th><td>{row.form}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <h3 className="vt-h3">Cuándo se usa</h3>
+        <p className="vt-theory-p">{theory.use}</p>
+        <h3 className="vt-h3">Cómo se forma</h3>
+        <p className="vt-theory-p">{theory.form}</p>
+        {theory.endings && <ul className="vt-endings">{theory.endings.map((line) => <li key={line}>{line}</li>)}</ul>}
+        <p className="vt-theory-vos"><b>Vos</b> {theory.vos}</p>
+        <button type="button" className="vt-primary vt-sheet-back" onClick={onClose}>{t.theoryBack}</button>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 function ProNote({ t, what, onClose }: { t: TrainerCopy; what?: string; onClose?: () => void }) {
   const promo = promoWeekActive();
   return (
@@ -415,8 +521,8 @@ function ProNote({ t, what, onClose }: { t: TrainerCopy; what?: string; onClose?
       <p className="vt-pro-title">{what ? t.proLocked(what) : t.proTitle}</p>
       <ul>{t.proPoints.map((point) => <li key={point}>{point}</li>)}</ul>
       <div className="vt-pro-cta">
-        <a className="vt-primary" href="/pricing?from=entrenador-verbos">{promo ? t.proPromo : t.proSee}</a>
-        <span>{promo ? t.proPromoThen : t.proPrice}</span>
+        <a className="vt-primary" href={promo || !t.proOffer ? "/pricing?from=entrenador-verbos" : `/acceso?oferta=descuento10&returnTo=${encodeURIComponent(t === TRAINER_COPY.en ? TRAINER_PATH_EN : TRAINER_PATH)}`}>{promo ? t.proPromo : t.proOffer ?? t.proSee}</a>
+        <span>{promo ? t.proPromoThen : t.proOfferThen ?? t.proPrice}</span>
       </div>
       <p className="vt-pro-student">{t.proStudent}</p>
     </aside>

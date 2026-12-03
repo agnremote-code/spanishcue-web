@@ -16,6 +16,10 @@ test('the embeddable conjugator can be framed, is script-free and links back',as
  assert.equal(d.querySelector('h1').textContent,'Conjugación de hacer');
  assert.ok([...d.querySelectorAll('td.i')].some(td=>td.textContent==='hice'));
  assert.ok(d.querySelector('a[href="https://spanishcue.com/conjugacion/hacer"]'));
+ // Fase 5: the automatic credit is nofollow and reads «Conjugador por SpanishCue».
+ const credit=d.querySelector('a[href="https://spanishcue.com/conjugacion"]');
+ assert.equal(credit?.textContent,'Conjugador por SpanishCue');
+ assert.match(credit.getAttribute('rel'),/\bnofollow\b/);
  const unknown=new JSDOM(await (await fetch(origin+'/embed/conjugador?v=%3Cscript%3E')).text()).window.document;
  assert.equal(unknown.querySelectorAll('script').length,0);
 });

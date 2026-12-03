@@ -54,6 +54,7 @@ export const a1w09: Module = {
           rows: [
             ["yo", "hago", "pongo", "salgo"],
             ["tú", "haces", "pones", "sales"],
+            ["vos (Río de la Plata, Centroamérica)", "hacés", "ponés", "salís"],
             ["él, ella, usted", "hace", "pone", "sale"],
             ["nosotros, nosotras", "hacemos", "ponemos", "salimos"],
             ["vosotros, vosotras", "hacéis", "ponéis", "salís"],
@@ -88,6 +89,7 @@ export const a1w09: Module = {
           rows: [
             ["yo", "tengo", "vengo"],
             ["tú", "tienes", "vienes"],
+            ["vos (Río de la Plata, Centroamérica)", "tenés", "venís"],
             ["él, ella, usted", "tiene", "viene"],
             ["nosotros, nosotras", "tenemos", "venimos"],
             ["vosotros, vosotras", "tenéis", "venís"],
@@ -121,6 +123,7 @@ export const a1w09: Module = {
           rows: [
             ["yo", "quiero", "puedo", "pido"],
             ["tú", "quieres", "puedes", "pides"],
+            ["vos (Río de la Plata, Centroamérica)", "querés", "podés", "pedís"],
             ["él, ella, usted", "quiere", "puede", "pide"],
             ["nosotros, nosotras", "queremos", "podemos", "pedimos"],
             ["vosotros, vosotras", "queréis", "podéis", "pedís"],

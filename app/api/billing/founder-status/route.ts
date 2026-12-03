@@ -3,9 +3,12 @@ import { accountIdFromHeaders, fullAccessFromHeaders } from "../../../access-pol
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing";
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
-import { DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
+import { ANNUAL_CENTS, FEATURED_PLAN, FOUNDER_PRICE_CLOSES_AT, FOUNDER_PRICE_CLOSES_AT_MS, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS } from "../../../site-facts";
+import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_ENDS_AT, PROMO_WEEK_THEN_CENTS, promoWeekActive } from "../../../promo-config";
 import { legalOperator } from "../../../legal/operator";
-import { paddleAnnualReady, paddleConfig, paddleReady } from "../../../paddle-config";
+import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS, DAY_PASS_CENTS } from "../../../promo-config";
+import { annualPassOfferSource } from "../../../../db/day-pass";
+import { PADDLE_TRIAL_OFFERED, paddleAnnualReady, paddleConfig, paddleReady } from "../../../paddle-config";
 
 export const dynamic = "force-dynamic";
 
@@ -43,19 +46,32 @@ export async function GET(request: Request) {
       },
       // «10% de descuento en tu próxima suscripción»: card only, for signed-in teachers without PRO.
       discount10: {
-        cardAvailable: status.available && paddleCheckoutAvailable,
+        cardAvailable: DISCOUNT_10_OFFERED && status.available && paddleCheckoutAvailable,
         percent: DISCOUNT_10_PERCENT,
         priceUsd: DISCOUNT_10_CENTS / 100,
         thenPriceUsd: DISCOUNT_10_THEN_CENTS / 100,
         // null: not signed in yet.
         eligible: userId ? !fullAccessFromHeaders(request.headers) : null,
       },
-      priceUsd: 19.9,
+      // «Pase de un día · US$1»: card only, no account needed before paying.
+      dayPass: { cardAvailable: paddleCheckoutAvailable, priceUsd: DAY_PASS_CENTS / 100 },
+      // The founder price closes on a date the server decides (owner, 2026-12-01).
+      founderClose: { closesAt: FOUNDER_PRICE_CLOSES_AT, open: Date.now() < FOUNDER_PRICE_CLOSES_AT_MS },
+      // The year at US$88 after a pass: once, signed in, never subscribed before.
+      annualPass: {
+        cardAvailable: paddleCheckoutAvailable,
+        priceUsd: ANNUAL_PASS_CENTS / 100,
+        thenPriceUsd: ANNUAL_PASS_THEN_CENTS / 100,
+        eligible: userId ? Boolean(await annualPassOfferSource(env.DB, userId)) : null,
+      },
+      priceUsd: MONTHLY_CENTS / 100,
+      regularPriceUsd: REGULAR_MONTHLY_CENTS / 100,
       paypalPriceUsd: config.founderOffer.priceUsd,
       trialPriceUsd: 2,
       trialDays: 1,
-      trialCheckoutAvailable: paddleCheckoutAvailable,
-      annualPriceUsd: 150,
+      trialCheckoutAvailable: PADDLE_TRIAL_OFFERED && paddleCheckoutAvailable,
+      annualPriceUsd: ANNUAL_CENTS / 100,
+      featuredPlan: FEATURED_PLAN,
       annualCheckoutAvailable: paddleCheckoutAvailable && paddleAnnualReady(paddleConfig(env)),
       checkoutLive,
       checkoutAvailable: checkoutLive || paddleCheckoutAvailable,

@@ -4,11 +4,14 @@ import {
   APPROVED_PRICE_CENTS,
   PAYPAL_ALLOWED_CENTS,
   PAYPAL_LIVE_PROMO_LEGACY_PLAN_ID,
+  PAYPAL_LIVE_PREVIOUS_PLANS,
   PAYPAL_LIVE_PROMO_PLAN_ID,
   PAYPAL_PROMO_PLAN_NAME,
+  paypalPreviousPlanCents,
   type BillingRuntimeConfig,
 } from "./billing-config";
 import { PROMO_LEGACY_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
+import { usd } from "./site-facts";
 
 type PaypalLink = { href?: unknown; rel?: unknown };
 export type PaypalSubscription = {
@@ -51,15 +54,25 @@ function cents(value: unknown) {
 }
 
 /** A payment carries the current plan price, or US$15 for a subscription still on the legacy Founder plan.
- * A subscription on the verified promo plan (`planId`) pays US$0.99 for its paid trial and then US$19.90. */
+ * A subscription on the verified promo plan (`planId`) pays US$0.99 for its paid trial and then the regular price.
+ * A subscription on an earlier Live monthly plan keeps paying that plan's own price (owner, 2026-12-01). */
 export function validatePaypalPayment(money: PaypalMoney, config: BillingRuntimeConfig, planId?: unknown) {
   const amount = cents(money.value);
   if (config.promoPlanId && planId === config.promoPlanId) {
     return money.currency_code === APPROVED_CURRENCY && (amount === PROMO_WEEK_CENTS || amount === PROMO_WEEK_THEN_CENTS);
   }
+  const previous = config.paypalEnv === "live" ? paypalPreviousPlanCents(planId) : null;
+  if (previous !== null) return money.currency_code === APPROVED_CURRENCY && amount === previous;
   return money.currency_code === APPROVED_CURRENCY
-    && (amount === Math.round(config.founderOffer.priceUsd * 100) || amount === APPROVED_PRICE_CENTS)
+    && (amount === Math.round(config.founderOffer.priceUsd * 100) || amount === APPROVED_PRICE_CENTS
+      // Without a plan to look at (guest claims), any earlier Live plan price is still a valid first charge.
+      || (planId === undefined && config.paypalEnv === "live" && PAYPAL_LIVE_PREVIOUS_PLANS.some((plan) => plan.cents === amount)))
     && (PAYPAL_ALLOWED_CENTS as readonly number[]).includes(amount ?? -1);
+}
+
+/** True for an earlier Live monthly plan whose subscribers keep their price. */
+function previousLivePlan(config: BillingRuntimeConfig, planId: unknown) {
+  return config.paypalEnv === "live" && paypalPreviousPlanCents(planId) !== null;
 }
 
 /** The configured plan itself must carry exactly the current price. */
@@ -88,6 +101,7 @@ export function validatePaypalSubscription(
   return subscription.id === expected.subscriptionId
     && (subscription.plan_id === expected.config.founderPlanId
       || (Boolean(expected.config.legacyFounderPlanId) && subscription.plan_id === expected.config.legacyFounderPlanId)
+      || previousLivePlan(expected.config, subscription.plan_id)
       || (Boolean(expected.config.promoPlanId) && subscription.plan_id === expected.config.promoPlanId))
     && subscription.custom_id === expected.userId;
 }
@@ -154,11 +168,11 @@ export async function setupPaypalBilling(config: BillingRuntimeConfig, origin: s
 }
 
 /** Length in days of a promo plan's paid trial: 10 days (current terms) or one week (the original
- * plan of 2026-11-17), at US$0.99, then US$19.90 every month, on the PRO product, no setup fee.
+ * plan of 2026-11-17), at US$0.99, then the regular price every month, on the PRO product, no setup fee.
  * Any other terms return null. */
 export function paypalPromoPlanDays(plan: PaypalPlan, config: BillingRuntimeConfig): number | null {
   if (typeof plan.id !== "string" || !plan.id.startsWith("P-") || plan.product_id !== config.productId || plan.status !== "ACTIVE"
-      || plan.id === config.founderPlanId || plan.id === config.legacyFounderPlanId) return null;
+      || plan.id === config.founderPlanId || plan.id === config.legacyFounderPlanId || previousLivePlan(config, plan.id)) return null;
   if (!Array.isArray(plan.billing_cycles) || plan.billing_cycles.length !== 2) return null;
   const trial = plan.billing_cycles.find((cycle) => cycle.tenure_type === "TRIAL");
   const regular = plan.billing_cycles.find((cycle) => cycle.tenure_type === "REGULAR");
@@ -209,7 +223,7 @@ export async function paypalPromoPlanVerified(config: BillingRuntimeConfig, plan
 /** The same configuration with `promoPlanId` (and its trial length) set when `planId` is a verified promo
  * plan. Regular plans never cost a PayPal request, and a lookup failure only leaves the promo plan unrecognized. */
 export async function withPaypalPromoPlan(config: BillingRuntimeConfig, planId: unknown): Promise<BillingRuntimeConfig> {
-  if (typeof planId !== "string" || planId === config.founderPlanId || planId === config.legacyFounderPlanId) return config;
+  if (typeof planId !== "string" || planId === config.founderPlanId || planId === config.legacyFounderPlanId || previousLivePlan(config, planId)) return config;
   try {
     const days = await paypalPromoPlanVerifiedDays(config, planId);
     return days ? { ...config, promoPlanId: planId as string, promoPlanDays: days } : config;
@@ -255,7 +269,7 @@ async function findOrCreatePaypalPromoPlan(config: BillingRuntimeConfig) {
       body: JSON.stringify({
         product_id: config.productId,
         name: PAYPAL_PROMO_PLAN_NAME,
-        description: `SpanishCue PRO: first ${PROMO_WEEK_DAYS} days US$0.99, then US$19.90 every month until cancelled.`,
+        description: `SpanishCue PRO: first ${PROMO_WEEK_DAYS} days US$0.99, then ${usd(PROMO_WEEK_THEN_CENTS, "en")} every month until cancelled.`,
         status: "ACTIVE",
         billing_cycles: [
           { frequency: { interval_unit: "DAY", interval_count: PROMO_WEEK_DAYS }, tenure_type: "TRIAL", sequence: 1, total_cycles: 1,

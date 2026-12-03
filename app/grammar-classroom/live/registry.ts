@@ -250,9 +250,57 @@ import { lesson as g547 } from './lessons/g547';
 import { lesson as g548 } from './lessons/g548';
 import { lesson as g549 } from './lessons/g549';
 import type { LiveLesson } from './types';
+import g3English from './english/g3.json';
+import g40English from './english/g40.json';
+import g41English from './english/g41.json';
+import g42English from './english/g42.json';
+import g43English from './english/g43.json';
+import g44English from './english/g44.json';
+import g45English from './english/g45.json';
+import g46English from './english/g46.json';
+import g47English from './english/g47.json';
+import g48English from './english/g48.json';
+import g106English from './english/g106.json';
+import g107English from './english/g107.json';
+import g110English from './english/g110.json';
+import g111English from './english/g111.json';
+import g140English from './english/g140.json';
+import g211English from './english/g211.json';
+import g212English from './english/g212.json';
+import g239English from './english/g239.json';
+import g303English from './english/g303.json';
+import g305English from './english/g305.json';
+import g307English from './english/g307.json';
+import g311English from './english/g311.json';
+import g312English from './english/g312.json';
+import g314English from './english/g314.json';
+import g318English from './english/g318.json';
+import g319English from './english/g319.json';
+import g320English from './english/g320.json';
+import g323English from './english/g323.json';
+import g324English from './english/g324.json';
+import g327English from './english/g327.json';
+import g328English from './english/g328.json';
+import g330English from './english/g330.json';
+import g331English from './english/g331.json';
+import g332English from './english/g332.json';
+import g333English from './english/g333.json';
+import g335English from './english/g335.json';
+import g336English from './english/g336.json';
+import g337English from './english/g337.json';
+import g338English from './english/g338.json';
+import g339English from './english/g339.json';
+import g340English from './english/g340.json';
+import g341English from './english/g341.json';
+import g343English from './english/g343.json';
+import g344English from './english/g344.json';
+
+/** EN help for beginner classes: every Spanish line of the class, keyed by its exact text. */
+const englishHelp: Record<number, Record<string, string>> = { 3: g3English, 40: g40English, 41: g41English, 42: g42English, 43: g43English, 44: g44English, 45: g45English, 46: g46English, 47: g47English, 48: g48English, 106: g106English, 107: g107English, 110: g110English, 111: g111English, 140: g140English, 211: g211English, 212: g212English, 239: g239English, 303: g303English, 305: g305English, 307: g307English, 311: g311English, 312: g312English, 314: g314English, 318: g318English, 319: g319English, 320: g320English, 323: g323English, 324: g324English, 327: g327English, 328: g328English, 330: g330English, 331: g331English, 332: g332English, 333: g333English, 335: g335English, 336: g336English, 337: g337English, 338: g338English, 339: g339English, 340: g340English, 341: g341English, 343: g343English, 344: g344English };
+const withEnglish = (lesson: LiveLesson): LiveLesson => englishHelp[lesson.id] ? { ...lesson, english: englishHelp[lesson.id] } : lesson;
 
 /** Grammar classes migrated to the live-class system, by catalog id. */
-const liveLessons: Record<number, LiveLesson> = Object.fromEntries([desdeHace, g3, g18, g23, g31, g37, g40, g41, g42, g43, g44, g45, g46, g47, g48, g106, g107, g110, g111, g112, g113, g114, g115, g116, g117, g118, g119, g140, g141, g142, g143, g144, g145, g146, g147, g148, g149, g150, g151, g152, g153, g154, g155, g156, g211, g212, g213, g214, g217, g218, g219, g220, g231, g232, g233, g234, g235, g239, g303, g305, g307, g311, g312, g314, g318, g319, g320, g323, g324, g327, g328, g330, g331, g332, g333, g335, g336, g337, g338, g339, g340, g341, g343, g344, g346, g348, g350, g351, g352, g353, g356, g358, g360, g361, g362, g363, g364, g365, g366, g367, g369, g370, g371, g372, g373, g374, g375, g376, g377, g379, g380, g382, g383, g384, g385, g389, g390, g391, g392, g393, g394, g395, g396, g398, g399, g401, g402, g406, g408, g409, g410, g411, g412, g413, g415, g416, g417, g418, g419, g420, g421, g422, g423, g425, g426, g427, g429, g430, g435, g436, g438, g439, g440, g441, g443, g444, g445, g447, g449, g450, g452, g453, g455, g456, g457, g458, g459, g461, g463, g464, g465, g466, g468, g469, g470, g471, g472, g473, g474, g476, g477, g478, g479, g480, g481, g482, g483, g484, g485, g487, g488, g489, g490, g491, g492, g493, g494, g495, g496, g497, g498, g499, g500, g503, g504, g506, g507, g508, g509, g510, g511, g512, g513, g514, g515, g516, g517, g518, g519, g520, g521, g522, g523, g524, g525, g526, g527, g528, g529, g530, g531, g532, g533, g534, g535, g536, g537, g538, g539, g540, g541, g542, g543, g544, g545, g546, g547, g548, g549].map(lesson => [lesson.id, lesson]));
+const liveLessons: Record<number, LiveLesson> = Object.fromEntries([desdeHace, g3, g18, g23, g31, g37, g40, g41, g42, g43, g44, g45, g46, g47, g48, g106, g107, g110, g111, g112, g113, g114, g115, g116, g117, g118, g119, g140, g141, g142, g143, g144, g145, g146, g147, g148, g149, g150, g151, g152, g153, g154, g155, g156, g211, g212, g213, g214, g217, g218, g219, g220, g231, g232, g233, g234, g235, g239, g303, g305, g307, g311, g312, g314, g318, g319, g320, g323, g324, g327, g328, g330, g331, g332, g333, g335, g336, g337, g338, g339, g340, g341, g343, g344, g346, g348, g350, g351, g352, g353, g356, g358, g360, g361, g362, g363, g364, g365, g366, g367, g369, g370, g371, g372, g373, g374, g375, g376, g377, g379, g380, g382, g383, g384, g385, g389, g390, g391, g392, g393, g394, g395, g396, g398, g399, g401, g402, g406, g408, g409, g410, g411, g412, g413, g415, g416, g417, g418, g419, g420, g421, g422, g423, g425, g426, g427, g429, g430, g435, g436, g438, g439, g440, g441, g443, g444, g445, g447, g449, g450, g452, g453, g455, g456, g457, g458, g459, g461, g463, g464, g465, g466, g468, g469, g470, g471, g472, g473, g474, g476, g477, g478, g479, g480, g481, g482, g483, g484, g485, g487, g488, g489, g490, g491, g492, g493, g494, g495, g496, g497, g498, g499, g500, g503, g504, g506, g507, g508, g509, g510, g511, g512, g513, g514, g515, g516, g517, g518, g519, g520, g521, g522, g523, g524, g525, g526, g527, g528, g529, g530, g531, g532, g533, g534, g535, g536, g537, g538, g539, g540, g541, g542, g543, g544, g545, g546, g547, g548, g549].map(lesson => [lesson.id, withEnglish(lesson)]));
 export const liveLessonIds = Object.keys(liveLessons).map(Number);
 export const getLiveLesson = (id: number): LiveLesson | undefined => liveLessons[id];
 /** Metadata only. The Worker build replaces this module with an index and

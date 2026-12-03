@@ -7,6 +7,8 @@ import styles from './newsletter.module.css';
 const SNOOZE_DAYS = 14;
 
 function shouldAsk() {
+  // The fichas have their own exit modal (day pass, owner 2026-12-01).
+  if (/^\/material-ele\/(fichas-gratis|fichas-para-profes|ficha|fichas)(\/|$)/.test(window.location.pathname)) return false;
   try {
     const value = window.localStorage.getItem(GIFT_POPUP_STORAGE_KEY);
     if (value === 'joined') return false;

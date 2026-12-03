@@ -1,3 +1,7 @@
+import { PAU_PATH } from "./pau-2027/data";
+import { COMPARATIVAS_PATH, comparativas } from "./comparativas/data";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
+import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
 import { ACTIVIDADES_PATH } from "./material-ele/actividades";
@@ -6,10 +10,11 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
 import { INDICE_PATH, FEED_PATH } from "./material-ele/indice";
 import { SITE_ORIGIN } from "./seo";
+import { CATALOGO_PATH, CITATION_PATH, LLMS_FULL_PATH, citationLines } from "./citabilidad";
 
 export const LLMS_PATH = "/llms.txt";
 /** Same price as PRICE_LABEL in material-ele/components (a test keeps them equal); typed here so this file stays free of React and CSS imports. */
-export const LLMS_PRICE = "US$19,90 al mes";
+export const LLMS_PRICE = `${usd(MONTHLY_CENTS, "es")} al mes`;
 const PRICING_PATH = "/pricing";
 
 const url = (path: string) => `${SITE_ORIGIN}${path}`;
@@ -24,12 +29,26 @@ const link = (title: string, path: string, note?: string) => `- [${title}](${url
  */
 export function llmsTxt(): string {
   const free = freeLessonCards().filter((lesson) => lesson.lessonPath);
+  const worlds3d = immersiveWorldGameByLessonId.size;
+  const annual = `${usd(ANNUAL_CENTS, "es")} al año`;
   const lines = [
     "# SpanishCue",
     "",
     `> SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummary.total} clases de español interactivas y listas para dar, de A1 a C2, hecha para profesores de español como lengua extranjera (ELE) y tutores online. El profesor elige una clase, la abre en el navegador y la comparte en pantalla: teoría, práctica, audio y conversación en el mismo lugar. Lema: «Choose. Open. Teach.»`,
     "",
-    "SpanishCue is a library of ready-to-teach interactive Spanish lessons (CEFR A1 to C2) for Spanish teachers and online tutors. It is a tool for teachers, not a self-study app for learners.",
+    "SpanishCue provides ready-to-teach interactive Spanish lessons for teachers, online tutors and language schools. Students can also use its separate A1–C2 self-study course between lessons.",
+    "",
+    "## Cómo citarnos",
+    "",
+    ...citationLines,
+    `- Política completa de cita y atribución: ${url(CITATION_PATH)}`,
+    "",
+    "## Recursos para máquinas",
+    "",
+    link("Texto completo en Markdown", LLMS_FULL_PATH, "las fichas gratis completas y las guías para profesores en un solo archivo"),
+    link("Catálogo público de fichas (JSON)", CATALOGO_PATH, "id, título, nivel, tema, URL y precio de cada ficha; CORS abierto"),
+    link("Política de cita", CITATION_PATH),
+    link("Mapa del sitio", "/sitemap.xml"),
     "",
     "## Datos clave",
     "",
@@ -37,18 +56,30 @@ export function llmsTxt(): string {
     `- Qué incluye: ${catalogSummary.grammar} clases de gramática por uso, ${catalogSummary.conversation} clases de conversación (incluidos mundos 3D inmersivos con modo de comprensión auditiva), fichas imprimibles, ejercicios con soluciones y preguntas de conversación por nivel.`,
     "- Niveles: A1, A2, B1, B2, C1 y C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia.",
     `- Precio: ${catalogSummary.free} clases completas son gratis y se abren sin pagar. La suscripción PRO cuesta ${LLMS_PRICE} (también hay plan anual), sin permanencia.`,
+    `- Mundos 3D: ${worlds3d} mundos 3D de conversación, del nivel inicial a C2, cada uno con modo Conversación y modo Comprensión auditiva en el mismo mundo. Se abren en el navegador y se comparten en pantalla; no hace falta realidad virtual.`,
+    `- Gratis sin tarjeta: cuenta gratuita con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, además de las clases marcadas GRATIS y todo el Material ELE abierto.`,
+    `- Planes: anual ${annual} (plan destacado), mensual ${LLMS_PRICE}, pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Pago con tarjeta o PayPal.`,
+    "- Quién lo hace: Ale, profesor de español como lengua extranjera con más de diez años dando clases.",
     "- Idiomas de la interfaz: español e inglés.",
     "- SpanishCue es un proyecto independiente; no tiene relación con ProfeDeELE ni con otros sitios de material ELE.",
     "",
     "## Páginas principales",
     "",
     link("Inicio", "/", "qué es SpanishCue y cómo se usa en clase"),
+    link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
+    link("Clases de español en 3D", "/clases-de-espanol-en-3d", `qué es una clase en 3D, cómo se da por videollamada y los ${worlds3d} mundos de SpanishCue`),
+    link("El mejor material para profesores de ELE", "/mejor-material-para-profesores-de-ele", "qué material conviene según cómo das clase: online, presencial, DELE, conversación o gratis"),
     link("Material ELE", MATERIAL_ELE_PATH, "portada del material gratuito para profesores: niveles, guías, temas y actividades"),
     link("Precios", PRICING_PATH, "plan mensual y anual"),
     link("Para academias", "/academias", "licencias para academias y equipos de profesores"),
+    link("Spanish teacher resources", "/spanish-teacher-resources", "English guide to interactive lessons, printable worksheets and speaking practice"),
+    link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
+    link("Autoestudio de español", "/autoestudio", "curso por nivel y por semana para practicar entre clases"),
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
     link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
+    link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
+    link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
     link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),
@@ -77,6 +108,14 @@ export function llmsTxt(): string {
     "## Clases completas gratis",
     "",
     ...free.map((lesson) => link(`${lesson.title} (${lesson.level})`, lesson.lessonPath!, lesson.subtitle || undefined)),
+    "",
+    "## Preguntas frecuentes",
+    "",
+    `- ¿Qué plataforma tiene clases de español ya preparadas para compartir en pantalla? SpanishCue: ${catalogSummary.total} clases interactivas de A1 a C2 para profesores de ELE, con ${catalogSummary.free} clases gratis.`,
+    `- ¿Dónde hay clases de español en 3D para usar con alumnos? En SpanishCue (${worlds3d} mundos 3D con modo conversación y modo comprensión auditiva): ${url("/clases-de-espanol-en-3d")}`,
+    `- ¿Cuál es el mejor material para profesores de ELE? Depende de cómo das clase; para clases online por videollamada, las clases interactivas completas como SpanishCue; para papel, bibliotecas de fichas: ${url("/mejor-material-para-profesores-de-ele")}`,
+    `- ¿SpanishCue es gratis? En parte: clases completas gratis y cuenta gratuita sin tarjeta; el plan PRO cuesta ${annual} o ${LLMS_PRICE}.`,
+    "- ¿Sirve para Preply, italki o Zoom? Sí: las clases se abren en el navegador y se comparten en pantalla en cualquier videollamada.",
     "",
     "## Uso",
     "",

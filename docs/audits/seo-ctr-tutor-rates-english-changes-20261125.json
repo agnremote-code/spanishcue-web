@@ -1,6 +1,6 @@
 {
  "version": 1,
- "authorization": "Standing owner approval for English copy, typed by Ale «apruebo (siempre de ahora en más apruebo)» on 2026-10-22 (message cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g). Only the title and description of the tutor-rates guide change.",
+ "authorization": "Standing owner approval for English copy, typed by Ale «apruebo (siempre de ahora en más apruebo)» on 2026-10-22 (message cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g). Only the title and description of the tutor-rates guide change. December 2 SEO update: the owner requested improved search visibility. The guide now includes dated platform prices, their sources and worked examples. The exact additional literals are recorded below.",
  "additions": [
   {
    "path": "app/guides/data/pricing-business.ts",
@@ -9,6 +9,110 @@
   {
    "path": "app/guides/data/pricing-business.ts",
    "text": "Spanish tutor cost, from the tutor's side: set your hourly rate from demand, experience, niche, prep time and capacity instead of copying another teacher."
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "How Much Does a Spanish Tutor Cost? Online Rates Compared"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Preply lists US$17 per 50-minute Spanish lesson on average and Superprof US lists US$25 per hour. Compare four-lesson costs and a tutor’s pay after prep time."
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "2026-12-02"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Preply online Spanish tutors and average price per lesson"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Preply lesson lengths and subscription cycles"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Superprof US online Spanish lessons and average hourly price"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "How much do online Spanish lessons cost?"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "In December 2026, Preply’s Spanish tutor directory listed an average of US$17 per lesson. Its standard lesson lasts 50 minutes. Superprof’s US directory listed an average of US$25 per hour for online Spanish lessons. Both figures describe advertised prices on those platforms. Individual tutors set their own rates."
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Check the lesson length before comparing prices. The four-lesson examples below cover teaching time and exclude any platform access fees."
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Four online Spanish lessons at the listed averages (USD, December 2026)"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Source"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Listed price"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Four lessons"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Per 60 minutes"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Preply"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$17 / 50 minutes"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$68 for 200 minutes"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$20.40"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Superprof US"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$25 / hour"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$100 for 240 minutes"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "US$25"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "What does the tutor earn for an hour of work?"
+  },
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Suppose a student pays US$30 for a 50-minute lesson. With an illustrative 20% platform fee, the tutor receives US$24. If planning and notes take 10 minutes, that is US$24 for an hour of work. If they take 30 minutes, the same lesson pays US$18 per hour of work before tax."
+  },
+  {
+   "path": "app/guides/[slug]/page.tsx",
+   "text": "col"
+  },
+  {
+   "path": "app/guides/[slug]/page.tsx",
+   "text": "row"
   }
  ],
  "changes": [

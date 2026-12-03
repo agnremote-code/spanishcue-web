@@ -128,7 +128,7 @@ test("the Worker, the build and the hub wire the pass and nothing wider", () => 
   assert.match(worker, /const studentPass=!fullAccess&&studentPassScope\(pathname,lesson\?\.id\)\s*\? await studentWorldPass\(routedHeaders\.get\("cookie"\),env\)\.catch\(\(\)=>null\)\s*: null;/);
   assert.match(worker, /applyStudentPassHeaders\(verifiedHeaders,studentPass\);/);
   assert.match(worker, /const studentWorld=Boolean\(studentPass\)&&isStudentWorldLesson\(lesson\?\.id\);/);
-  assert.match(worker, /\(lesson&&!isFreeLesson\(lesson\.id\)&&!fullAccess&&!gifted&&!studentWorld\)/);
+  assert.match(worker, /\(lesson&&!isFreeLesson\(lesson\.id\)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson\)/);
   assert.match(worker, /premiumAudio && !fullAccess && !gifted && !\(topicAudio && shareFull\) && !studentAudio/);
   assert.match(worker, /\|\|Boolean\(lesson\)\|\|pathname==='\/jugar';/, "the hub is never served from the shared HTML cache");
   assert.doesNotMatch(worker, /VERIFIED_ACCESS_HEADER|set\(['"]x-chespanish-access-level/, "a pass never becomes a full-access header");

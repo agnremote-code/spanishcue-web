@@ -8,20 +8,22 @@ const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0]
 test('llms.txt follows the convention and only links open pages that exist in the sitemap',()=>{
  const text=m.llmsTxt();
  assert.match(text,/^# SpanishCue\n\n> /);
- assert.ok(text.length<20000,'short enough to be read whole');
+ assert.ok(text.length<24000,'short enough to be read whole');
  const urls=[...text.matchAll(/\]\((https:\/\/spanishcue\.com[^)]*)\)/g)].map(x=>x[1]);
  assert.ok(urls.length>=25);
  const known=new Set(m.sitemap().map(x=>x.url.replace(/\/$/,'')));
  for(const url of urls){
   const path=new URL(url).pathname;
   assert.equal(m.isSearchPrivatePath(path),false,url);
-  if(path==='/material-ele/feed.xml')continue;
+  if(['/material-ele/feed.xml','/llms-full.txt','/catalogo.json','/.well-known/citation.txt','/sitemap.xml'].includes(path))continue;
   assert.ok(known.has(url.replace(/\/$/,''))||known.has(url),`${url} is not in the sitemap`);
  }
  for(const g of m.guiaPages)assert.ok(text.includes(`https://spanishcue.com${g.path}`),g.slug);
  assert.doesNotMatch(text,/testimoni|mejor plataforma|n\.º 1|número uno/i,'facts only, no self-praise');
  assert.equal(m.isSearchPrivatePath(m.LLMS_PATH),false);
- assert.ok(readFileSync('app/material-ele/components.tsx','utf8').includes(`PRICE_LABEL = "${m.LLMS_PRICE}"`),'llms.txt price matches the site price');
+ // Both labels come from the single source (app/site-facts.ts).
+ assert.equal(m.LLMS_PRICE,'US$12,90 al mes','llms.txt price matches the site price');
+ assert.ok(readFileSync('app/material-ele/components.tsx','utf8').includes('PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`'),'material ELE price from the single source');
 });
 
 test('every long guide opens with a short quotable answer and steps',()=>{
@@ -58,4 +60,21 @@ test('the «clases listas para dar» answer page is indexed, Spanish-first and l
  assert.ok(page.indexOf('en-pocas-palabras')<page.indexOf('lado a lado'),'short answer first');
  assert.doesNotMatch(page,/\d+ ?€|US?\$\d|\$\d/,'no hand-typed prices; PRICE_LABEL only');
  assert.match(page,/const CHECKED = "/,'facts about other sites carry their check date');
+});
+
+test('the 2026-12-02 answer pages (entity, 3D, best material) are indexed, short-answer-first and free of hand-typed numbers',async()=>{
+ const {build}=await import('esbuild');
+ const r2=await build({stdin:{contents:'export {isEdgeCacheablePath,isEnglishDefaultPath,isSearchPrivatePath} from "./app/seo.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {llmsTxt} from "./app/llms.ts";',resolveDir:process.cwd(),loader:'ts'},bundle:true,write:false,format:'esm',platform:'node'});
+ const s=await import('data:text/javascript;base64,'+Buffer.from(r2.outputFiles[0].text).toString('base64'));
+ for(const path of ['/que-es-spanishcue','/clases-de-espanol-en-3d','/mejor-material-para-profesores-de-ele']){
+  assert.ok(s.sitemap().some(x=>x.url==='https://spanishcue.com'+path),path);
+  assert.ok(s.llmsTxt().includes('https://spanishcue.com'+path),path);
+  assert.equal(s.isEdgeCacheablePath(path),true,path);assert.equal(s.isEnglishDefaultPath(path),false,path);assert.equal(s.isSearchPrivatePath(path),false,path);
+  const page=readFileSync(`app${path}/page.tsx`,'utf8');
+  assert.ok(page.indexOf('en-pocas-palabras')>0&&page.indexOf('en-pocas-palabras')<page.indexOf('Preguntas frecuentes'),`${path}: short answer before the FAQ`);
+  assert.match(page,/faqPageSchema\(faq, "es"\)/,path);
+  assert.doesNotMatch(page,/\d+ ?€|US?\$ ?\d|\$\d/,`${path}: prices only from site-facts`);
+  assert.doesNotMatch(page,/\+ ?\d+ (profesores|academias)|\d+ (profesores|alumnos) (usan|confían)|reseñas|testimonio/i,`${path}: no invented social proof`);
+  assert.doesNotMatch(page,/"\d{2,} (clases|mundos)/,`${path}: counts come from the catalog`);
+ }
 });

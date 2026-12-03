@@ -1,4 +1,5 @@
 "use client";
+import { MONTHLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
 
 import { useEffect, useState } from "react";
 import { promoWeekActive } from "../promo-config";
@@ -7,7 +8,7 @@ import "./promo-sticky-bar.css";
 
 const CLOSED_KEY = "sc-promo-bar-closed";
 /** The free worksheets sections stay free of offers (outreach promise); the social twin keeps only its soft CTA. */
-const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-profes"];
+const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-profes", "/material-ele/ficha/", "/material-ele/fichas"];
 
 /**
  * Fixed offer bar at the bottom of the public SEO pages (owner, 2026-11-27: more aggressive CTAs).
@@ -46,8 +47,8 @@ export default function PromoStickyBar() {
     ? (es ? "SpanishCue PRO: 10 días por US$0,99" : "SpanishCue PRO: 10 days for US$0.99")
     : (es ? "Todas las clases listas para dar" : "Every lesson ready to teach");
   const copy = promo
-    ? (es ? "Todas las clases, todos los niveles. Luego US$19,90 al mes · Cancelas cuando quieras." : "Every lesson, every level. Then US$19.90/month · Cancel anytime.")
-    : (es ? "Gramática, conversación y comprensión auditiva de A1 a C2 por US$19,90 al mes." : "Grammar, conversation and listening from A1 to C2 for US$19.90/month.");
+    ? (es ? `Todas las clases, todos los niveles. Luego ${usd(REGULAR_MONTHLY_CENTS, "es")} al mes · Cancelas cuando quieras.` : `Every lesson, every level. Then ${usd(REGULAR_MONTHLY_CENTS, "en")}/month · Cancel anytime.`)
+    : (es ? `Gramática, conversación y comprensión auditiva de A1 a C2 por ${usd(MONTHLY_CENTS, "es")} al mes.` : `Grammar, conversation and listening from A1 to C2 for ${usd(MONTHLY_CENTS, "en")}/month.`);
   const button = promo ? (es ? "Probar por US$0,99 →" : "Try it for US$0.99 →") : (es ? "Ver planes →" : "See plans →");
   return (
     <aside className="promo-sticky-bar" aria-label="SpanishCue PRO">

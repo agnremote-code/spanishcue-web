@@ -212,7 +212,7 @@ test("every tutor-business guide participates in a valid internal graph", () => 
 test("current branch guide count matches the expansions actually present", () => {
   const expectedTotal = teachingGuides.some((guide) =>
     guide.slug === "spanish-present-tense-activities"
-  ) ? 113 : 63;
+  ) ? 118 : 68; // +5 Fase 7 pages (app/guides/data/lesson-plans.ts)
 
   assert.equal(teachingGuides.length, expectedTotal);
 });

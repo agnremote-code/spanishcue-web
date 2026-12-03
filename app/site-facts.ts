@@ -1,0 +1,121 @@
+/**
+ * FUENTE ÚNICA de precios y cifras públicas de SpanishCue (Ale, 2026-12-01).
+ *
+ * Todo número que ve un profesor —cantidad de clases, precio mensual, anual, pase, plan Centro,
+ * plan gratuito, plazas y cierre del precio fundador— sale de este archivo. No escribas importes
+ * ni conteos a mano en páginas, textos, mails o configuración de cobro: importá de acá.
+ *
+ * Reglas del dueño (2026-12-01):
+ * - El plan destacado es el ANUAL; el mensual va como alternativa secundaria.
+ * - El anual nunca baja de US$79 (ANNUAL_FLOOR_CENTS).
+ * - Nada de mes de prueba gratis mientras exista el pase de US$1.
+ * - El mensual de US$12,90 es un TEST de un mes: al terminar vuelve al precio mensual habitual
+ *   (REGULAR_MONTHLY_CENTS). Las suscripciones ya creadas conservan el precio con el que se crearon.
+ */
+
+/** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
+ * (rutas de clase reales: 369). Es la cifra elegida por Ale el 2026-12-01. */
+export const SITE_CLASS_COUNT: number = 364;
+
+/** Mensual de lanzamiento (test de un mes, desde el 2026-12-01). */
+export const MONTHLY_CENTS: number = 1290;
+/** Fin del test del mensual: desde ese día el mensual nuevo vuelve a REGULAR_MONTHLY_CENTS. */
+export const MONTHLY_TEST_ENDS_AT = "2027-01-01";
+/** Mensual habitual (vigente del 2026-11-04 al 2026-12-01). Las suscripciones creadas a este
+ * precio lo conservan; también es el precio al que vuelve el mensual al terminar el test. */
+export const REGULAR_MONTHLY_CENTS: number = 1990;
+
+/** Anual: el plan destacado. */
+export const ANNUAL_CENTS: number = 8900;
+/** Suelo del anual: ninguna oferta lo deja por debajo de esto. */
+export const ANNUAL_FLOOR_CENTS: number = 7900;
+/** Anual anterior (2026-11-04 a 2026-12-01). Solo para validar suscripciones ya creadas. */
+export const PREVIOUS_ANNUAL_CENTS: number = 15000;
+
+/** Pase de un día: un pago, 24 horas, sin renovación. */
+export const DAY_PASS_CENTS: number = 100;
+export const DAY_PASS_HOURS: number = 24;
+
+/** Plan Centro: anual, hasta 5 docentes, licencia para 300 alumnos. */
+export const CENTRO_ANNUAL_CENTS: number = 24900;
+export const CENTRO_TEACHERS: number = 5;
+export const CENTRO_STUDENTS: number = 300;
+
+/** Plan gratuito: sin tarjeta. */
+export const FREE_PLAN_CLASSES: number = 3;
+export const FREE_PLAN_3D_WORLDS: number = 1;
+
+/** Precio fundador: hasta 1.000 plazas por entorno (las restantes las calcula el servidor con
+ * este límite: /api/billing/founder-status → remaining) y fecha de cierre. */
+export const FOUNDER_LIMIT: number = 1000;
+export const FOUNDER_PRICE_CLOSES_AT = "2026-12-15";
+/** Fin del precio fundador: medianoche del 15/12 en Buenos Aires (el negocio opera desde CABA). */
+export const FOUNDER_PRICE_CLOSES_AT_MS = Date.parse(`${FOUNDER_PRICE_CLOSES_AT}T00:00:00-03:00`);
+/** «15/12». */
+export function founderClosesLabel() {
+  const [, month, day] = FOUNDER_PRICE_CLOSES_AT.split("-");
+  return `${day}/${month}`;
+}
+/** Owner copy (2026-12-01, literal): the founder counter. The «sube a $24,90» line of the same plan
+ * was superseded the same day (the monthly returns to REGULAR_MONTHLY_CENTS after the test). */
+export function founderCountdownCopy(remaining: number) {
+  return { counter: `Quedan ${remaining} plazas a precio fundador. Se cierran el ${founderClosesLabel()}.` };
+}
+
+export const FEATURED_PLAN = "annual" as const;
+
+/** Ahorro del anual frente a 12 meses del mensual vigente, en %. */
+export const ANNUAL_SAVING_PERCENT = Math.round((1 - ANNUAL_CENTS / (12 * MONTHLY_CENTS)) * 100);
+/** El anual por mes, en centavos (redondeado). */
+export const ANNUAL_PER_MONTH_CENTS = Math.round(ANNUAL_CENTS / 12);
+
+export type Locale = "es" | "en";
+
+/** Importe sin prefijo: «12,90» (es) / «12.90» (en); los enteros van sin decimales: «89». */
+export function amount(cents: number, locale: Locale = "es") {
+  const whole = cents % 100 === 0;
+  const text = whole ? String(cents / 100) : (cents / 100).toFixed(2);
+  return locale === "es" ? text.replace(".", ",") : text;
+}
+
+/** «US$12,90» (es) / «US$12.90» (en). */
+export function usd(cents: number, locale: Locale = "es") {
+  return `US$${amount(cents, locale)}`;
+}
+
+/** «$1», «$89»: la forma corta de los textos literales del pase. */
+export function dollars(cents: number, locale: Locale = "es") {
+  return `$${amount(cents, locale)}`;
+}
+
+/** Etiquetas listas para usar en el sitio. */
+export const PRICE_LABELS = {
+  es: {
+    monthly: `${usd(MONTHLY_CENTS, "es")}/mes`,
+    monthlyLong: `${usd(MONTHLY_CENTS, "es")} al mes`,
+    annual: `${usd(ANNUAL_CENTS, "es")}/año`,
+    annualLong: `${usd(ANNUAL_CENTS, "es")} al año`,
+    dayPass: `${dollars(DAY_PASS_CENTS, "es")} / ${DAY_PASS_HOURS} horas`,
+    centro: `${usd(CENTRO_ANNUAL_CENTS, "es")}/año`,
+    save: `Ahorras ${ANNUAL_SAVING_PERCENT} %`,
+    saveUpper: `AHORRAS ${ANNUAL_SAVING_PERCENT} %`,
+    free: `${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin tarjeta`,
+    classes: `${SITE_CLASS_COUNT} clases`,
+  },
+  en: {
+    monthly: `${usd(MONTHLY_CENTS, "en")}/month`,
+    monthlyLong: `${usd(MONTHLY_CENTS, "en")} a month`,
+    annual: `${usd(ANNUAL_CENTS, "en")}/year`,
+    annualLong: `${usd(ANNUAL_CENTS, "en")} a year`,
+    dayPass: `${dollars(DAY_PASS_CENTS, "en")} / ${DAY_PASS_HOURS} hours`,
+    centro: `${usd(CENTRO_ANNUAL_CENTS, "en")}/year`,
+    save: `Save ${ANNUAL_SAVING_PERCENT}%`,
+    saveUpper: `SAVE ${ANNUAL_SAVING_PERCENT}%`,
+    free: `${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world, no card`,
+    classes: `${SITE_CLASS_COUNT} lessons`,
+  },
+} as const;
+
+export function priceLabels(locale: Locale) {
+  return PRICE_LABELS[locale];
+}

@@ -13,6 +13,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
+import { putMascot } from '../mundo-real/mascota';
 import { enableRealPeople } from '../mundo-real/persona';
 import { CEILING, ELEVATOR, ELEVATOR_ARRIVAL, SPAWN, STAIRS_ARRIVAL, atElevator, atStairs, cameraBlockers, circleStep, floorById, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
 import { buildAirport, talking as talkingNow, type Airport, type Npc, type Mover } from './aeropuerto3d';
@@ -93,7 +94,7 @@ export default function World3D(props: WorldProps) {
     const realParam = new URLSearchParams(window.location.search).get('real');
     enableRealPeople(!low && realParam !== '0');
     // The photographic scenery waits for ?real=2 until the office version is measured stable on the owner's laptop.
-    try { airport = buildAirport(scene, { low, shadows: !low, real: !low && realParam === '2', cries: CRIES, onCry: (cry, volume) => { if (live.current.paused || live.current.sceneId || live.current.personId) return; if (cry) shout(cry, volume); live.current.onCry(volume); }, onThunder: (delay, strength) => live.current.onThunder(delay, strength) }); hero = createHero(!low); }
+    try { airport = buildAirport(scene, { low, shadows: !low, real: !low && realParam === '2', cries: CRIES, onCry: (cry, volume) => { if (live.current.paused || live.current.sceneId || live.current.personId) return; if (cry) shout(cry, volume); live.current.onCry(volume); }, onThunder: (delay, strength) => live.current.onThunder(delay, strength) }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();

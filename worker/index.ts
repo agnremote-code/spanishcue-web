@@ -1,5 +1,6 @@
 import {
   accountIdFromHeaders,
+  emailFromHeaders,
   freeAudioPrefixes,
   fullAccessFromHeaders,
   isFreeLesson,
@@ -37,14 +38,21 @@ import { withDeploymentHeaders } from "./deployment-headers";
 import { writeFreezeActive, writeFreezeResponse } from "./write-freeze";
 import { pagePathname, pageSearch } from "./page-path";
 import { giftCoversPath, hasGift } from "../app/newsletter/server";
+import { OWNED_LESSON_HEADER, lessonOnSale } from "../app/lesson-sale";
+import { ownsLesson } from "../db/lesson-purchases";
 import { GIFT_LANDING_PATH } from "../app/newsletter/gift";
 import { rateLimitKey, rateLimited, rateLimitResponse, type RateLimitBinding } from "./rate-limit";
 import { pageReadKey, pageReadLimitResponse, refusedAgent, refusedAgentResponse } from "./anti-scrape";
+import { verifiedAiSearchAgent } from "./ai-search-verify";
 import { watermarkDay, watermarkToken, withWatermark, type Rewriter } from "../app/license-watermark";
 import { bindAttribution } from "../db/partners";
 import { PARTNER_COOKIE, partnerCookieValue, partnerMarketingConsent, verifyReferral } from "../app/partners/referral";
 import { RenderGate, busyResponse, gatedRender } from "./render-gate";
 import { prunedRedirects } from "../app/seo-prune";
+import { MARKDOWN_TYPE, hasMarkdownTwin, markdownDocument, markdownLinkHeader, wantsMarkdown } from "./markdown";
+import { CITATION_PATH, citationTxt } from "../app/citabilidad";
+import { AGENT_SEARCH_PATH, API_CATALOG_PATH, agentSearchMarkdown, apiCatalog } from "../app/agent-search";
+import { PREVIEW_PREFIX, previewInternalPath, previewLesson } from "../app/vista-previa/data";
 import { deviceCookieHeader, deviceHash, deviceIdFromCookie, deviceLabel, newDeviceId, recordPremiumOpen } from "../db/account-security";
 
 // vinext's default in-memory ISR cache is unbounded and grew past the isolate's
@@ -292,6 +300,33 @@ const app = {
     }
     if (canonicalRedirect) return Response.redirect(url, 308);
 
+    // Citation policy for assistants and agents (app/citabilidad.ts). Served here because app/ ignores dot folders.
+    if (url.pathname === CITATION_PATH && (request.method === 'GET' || request.method === 'HEAD')) {
+      const headers = new Headers({ 'content-type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*' });
+      setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
+      return new Response(request.method === 'HEAD' ? null : citationTxt(), { status: 200, headers });
+    }
+    // Agent discovery (app/agent-search.ts): Search for Agents and the RFC 9727 API catalog.
+    if ((url.pathname === AGENT_SEARCH_PATH || url.pathname === API_CATALOG_PATH) && (request.method === 'GET' || request.method === 'HEAD')) {
+      const search = url.pathname === AGENT_SEARCH_PATH;
+      const headers = new Headers({
+        'content-type': search ? MARKDOWN_TYPE : 'application/linkset+json; charset=utf-8',
+        'Cache-Control': 'public, max-age=3600',
+        'Access-Control-Allow-Origin': '*',
+      });
+      setSecurityHeaders(headers, url, localeFromHeaders(request.headers));
+      if (search) { headers.set('X-Robots-Tag', 'noindex'); headers.set('Accept-Query', 'q'); }
+      const body = search ? agentSearchMarkdown(url.searchParams.get('q')) : JSON.stringify(apiCatalog(), null, 1);
+      return new Response(request.method === 'HEAD' ? null : body, { status: 200, headers });
+    }
+
+    // The public block of a PRO class only exists under the class URL (app/vista-previa/data.ts).
+    if (url.pathname === PREVIEW_PREFIX || url.pathname.startsWith(`${PREVIEW_PREFIX}/`)) {
+      const previewed = previewLesson(Number(url.pathname.slice(PREVIEW_PREFIX.length + 1)));
+      const target = previewed ? localLessonPath(previewed) : null;
+      return target ? Response.redirect(new URL(target, url), 301) : new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8', 'Cache-Control': 'private, no-store' } });
+    }
+
     // SEO plan step 4: URLs consolidated into the one URL that owns their intent.
     const prunedTo = prunedRedirects.get(url.pathname);
     if (prunedTo) return Response.redirect(new URL(prunedTo, url), 301);
@@ -326,7 +361,9 @@ const app = {
       setSecurityHeaders(refused.headers, url, localeFromHeaders(request.headers));
       return refused;
     }
-    if (await rateLimited(rscPayload ? env.PAYLOAD_LIMITER : env.SCRAPE_LIMITER, pageReadKey(request, pathname, env.SPANISHCUE_DEPLOYMENT, rscPayload))) {
+    const pageKey = pageReadKey(request, pathname, env.SPANISHCUE_DEPLOYMENT, rscPayload);
+    // Verified AI search agents (ChatGPT, Perplexity) read like Google and Bing: no per-IP page limit.
+    if (pageKey && !(await verifiedAiSearchAgent(request)) && await rateLimited(rscPayload ? env.PAYLOAD_LIMITER : env.SCRAPE_LIMITER, pageKey)) {
       const slowed = pageReadLimitResponse();
       setSecurityHeaders(slowed.headers, url, localeFromHeaders(request.headers));
       return slowed;
@@ -344,7 +381,7 @@ const app = {
     const audioPrefix = pathname.match(/^\/audio\/([^/]+)\//)?.[1] || null;
     const premiumAudio = Boolean(audioPrefix && !freeAudioPrefixes.has(audioPrefix));
     const administrative=(pathname==='/admin'||pathname.startsWith('/admin/'))||pathname.startsWith('/api/settings')||pathname.startsWith('/api/admin/');
-    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
+    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/favorites'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
     // Pages only learn the visitor's session where it is resolved; elsewhere the
     // layout must not treat "no verified user" as "signed out" (AuthSessionSync).
     if(identityAware)routedHeaders.set("x-spanishcue-identity-checked","1");
@@ -378,6 +415,12 @@ const app = {
     applyStudentPassHeaders(verifiedHeaders,studentPass);
     const studentWorld=Boolean(studentPass)&&isStudentWorldLesson(lesson?.id);
     const studentAudio=Boolean(studentPass)&&isStudentAudioPath(pathname);
+    // «Clase suelta · US$4,90»: a class bought alone opens that page and its audio, permanently, nothing else.
+    verifiedHeaders.delete(OWNED_LESSON_HEADER);
+    const ownedCandidate=!fullAccess?(lessonOnSale(lesson?.id)?lesson!.id:Number(pathname.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1]??NaN)):NaN;
+    const buyerId=accountIdFromHeaders(verifiedHeaders);
+    const ownedLesson=buyerId&&lessonOnSale(ownedCandidate)&&await ownsLesson(env.DB,{userId:buyerId,email:emailFromHeaders(verifiedHeaders)},ownedCandidate).catch(()=>false);
+    if(ownedLesson)verifiedHeaders.set(OWNED_LESSON_HEADER,String(ownedCandidate));
     const verifiedRequest=new Request(routedRequest,{headers:verifiedHeaders});
     const verifiedLocale=localeFromHeaders(verifiedHeaders);
     const edgeKey = !identityAware && !lesson && !premiumBoard && !premiumAutoestudio && !autoestudio && !administrative && !shareApi && !premiumAudio && !rscPayload
@@ -401,12 +444,12 @@ const app = {
     }
     // Newsletter gift: an authentic email-signup cookie opens one PRO grammar class and its audio, nothing else.
     const gifted=!fullAccess&&giftCoversPath(pathname,lesson?.id??null)&&await hasGift(request.headers.get('cookie'),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>false);
-    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareFull) && !studentAudio) {
+    if (premiumAudio && !fullAccess && !gifted && !(topicAudio && shareFull) && !studentAudio && !ownedLesson) {
       const headers = new Headers({'Cache-Control':'private, no-store'});
       setSecurityHeaders(headers,url,verifiedLocale);
       return new Response('Forbidden',{status:403,headers});
     }
-    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
+    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
       if(pathname.startsWith('/api/')) {
         const headers = new Headers({'content-type':'application/json','Cache-Control':'private, no-store'});
         setSecurityHeaders(headers,url,verifiedLocale);
@@ -422,6 +465,20 @@ const app = {
       // The student has a valid pass, but the teacher's free plan stops at the preview weeks.
       if(premiumAutoestudio&&!rscPayload&&shareSession&&!shareFull&&shareAllowsPath(pathname,shareSession)) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}&profe=gratis`,url),verifiedLocale);
       if(premiumAutoestudio&&!rscPayload) return noStoreRedirect(new URL(`/autoestudio/claim?semana=${encodeURIComponent(pagePath)}`,url),verifiedLocale);
+      // «Abrir el muro» (citability phase 3): the clean URL of a PRO class shows its public block and the wall,
+      // rendered from app/vista-previa under the class URL. Query variants, client navigation and APIs keep the redirect.
+      if(lesson&&!rscPayload&&!request.headers.has('rsc')&&(request.method==='GET'||request.method==='HEAD')&&url.search===''&&previewLesson(lesson.id)){
+        const previewRequest=new Request(new URL(previewInternalPath(lesson.id),url),verifiedRequest);
+        const preview=await renderGate.run(()=>handler.fetch(previewRequest,env,ctx));
+        if(!preview){const busy=busyResponse();setSecurityHeaders(busy.headers,url,verifiedLocale);return busy;}
+        if(preview.status===200){
+          const shown=new Response(preview.body,preview);
+          shown.headers.set('Cache-Control','private, no-store');
+          shown.headers.set('X-SpanishCue-View','preview');
+          setSecurityHeaders(shown.headers,url,verifiedLocale);
+          return shown;
+        }
+      }
       return noStoreRedirect(new URL(`/acceso?returnTo=${encodeURIComponent(pagePath+pageSearch(url))}`,url),verifiedLocale);
     }
     // PRO visitors skip the free demos: answer before any page render.
@@ -466,10 +523,12 @@ const app = {
       setSecurityHeaders(busy.headers, url, verifiedLocale);
       return busy;
     }
-    const response = rendered;
+    // /llms-full.txt is a static file built from source (scripts/generate-llms-full.mjs): served as Markdown and edge-stored like the other machine files.
+    const response = pathname === '/llms-full.txt' && rendered.status === 200 ? new Response(rendered.body, rendered) : rendered;
+    if (response !== rendered) { response.headers.set('Content-Type', 'text/markdown; charset=utf-8'); response.headers.set('Access-Control-Allow-Origin', '*'); }
     const edgeStorable = Boolean(edgeKey) && !immutableAsset && !publicMedia && response.status === 200
       && !response.headers.has('Set-Cookie')
-      && /^text\/html/i.test(response.headers.get('Content-Type') || '');
+      && (/^text\/html/i.test(response.headers.get('Content-Type') || '') || (MACHINE_FILES.has(pathname) && /^(text\/markdown|application\/json)/i.test(response.headers.get('Content-Type') || '')));
     const edgeCopy = edgeStorable ? response.clone() : null;
     const safeResponse=publicMedia
       ? assetResponse(response,url.pathname)
@@ -537,10 +596,61 @@ const app = {
   },
 };
 
+/** Machine-readable files the edge may keep like HTML (same for every visitor; app/citabilidad.ts). */
+const MACHINE_FILES = new Set(['/llms.txt', '/llms-full.txt', '/catalogo.json']);
+
+type HeadRewriter = { on(selector: string, handler: { element(element: { append(content: string, options: { html: boolean }): void }): void }): { transform(response: Response): Response } };
+
+/** Open pages advertise their Markdown twin (worker/markdown.ts) in a Link header and in <head>. */
+function withMarkdownAlternate(response: Response, canonical: string): Response {
+  if (response.status !== 200 || !/^text\/html/i.test(response.headers.get('Content-Type') || '')) return response;
+  const marked = new Response(response.body, response);
+  marked.headers.append('Link', markdownLinkHeader(canonical));
+  marked.headers.append('Link', `<https://spanishcue.com${API_CATALOG_PATH}>; rel="api-catalog"`);
+  marked.headers.append('Vary', 'Accept');
+  const Rewriter = (globalThis as unknown as { HTMLRewriter?: new () => HeadRewriter }).HTMLRewriter;
+  if (!Rewriter) return marked;
+  const tag = `<link rel="alternate" type="text/markdown" href="${canonical.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"><meta name="agent:endpoint" content="https://spanishcue.com${AGENT_SEARCH_PATH}">`;
+  return new Rewriter().on('head', { element(element) { element.append(tag, { html: true }); } }).transform(marked);
+}
+
+/** Same page as Markdown with frontmatter; refusals, redirects and errors pass through unchanged. */
+async function markdownTwin(request: Request, env: Env, ctx: ExecutionContext, canonical: string): Promise<Response> {
+  // Markdown is always the anonymous public page: no session, Spanish, so one copy fits every caller.
+  const headers = new Headers(request.headers);
+  // Still a Markdown request for the anti-copy check (worker/anti-scrape.ts), HTML for the renderer.
+  headers.set('accept', 'text/markdown, text/html;q=0.9');
+  headers.delete('cookie');
+  headers.delete('authorization');
+  headers.set('accept-language', 'es');
+  const html = await app.fetch(new Request(request.url, { method: 'GET', headers }), env, ctx);
+  if (html.status !== 200 || !/^text\/html/i.test(html.headers.get('Content-Type') || '')) return html;
+  const body = markdownDocument(await html.text(), canonical);
+  const out = new Headers({
+    'Content-Type': MARKDOWN_TYPE,
+    'Cache-Control': PUBLIC_HTML_CACHE_CONTROL,
+    Vary: 'Accept',
+    Link: `<${canonical}>; rel="canonical"`,
+    'X-Content-Type-Options': 'nosniff',
+    'Access-Control-Allow-Origin': '*',
+  });
+  const robots = html.headers.get('X-Robots-Tag');
+  if (robots) out.set('X-Robots-Tag', robots);
+  return new Response(request.method === 'HEAD' ? null : body, { status: 200, headers: out });
+}
+
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const frozen = writeFreezeResponse(request, env.SPANISHCUE_WRITE_FREEZE);
-    return withDeploymentHeaders(frozen ?? await app.fetch(request, env, ctx), env.SPANISHCUE_DEPLOYMENT);
+    if (frozen) return withDeploymentHeaders(frozen, env.SPANISHCUE_DEPLOYMENT);
+    const url = new URL(request.url);
+    const twin = (request.method === 'GET' || request.method === 'HEAD') && url.search === '' && hasMarkdownTwin(url.pathname);
+    if (!twin) return withDeploymentHeaders(await app.fetch(request, env, ctx), env.SPANISHCUE_DEPLOYMENT);
+    const canonical = `https://spanishcue.com${url.pathname}`;
+    const response = wantsMarkdown(request)
+      ? await markdownTwin(request, env, ctx, canonical)
+      : withMarkdownAlternate(await app.fetch(request, env, ctx), canonical);
+    return withDeploymentHeaders(response, env.SPANISHCUE_DEPLOYMENT);
   },
 };
 

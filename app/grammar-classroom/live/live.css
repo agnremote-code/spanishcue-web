@@ -118,6 +118,12 @@
 .gl-hint{margin:0;color:var(--gl-muted);font-size:15px;line-height:1.55}
 .gl-muted{color:var(--gl-muted);font-weight:400}
 .gl-en{display:block;margin-top:8px;padding-top:6px;border-top:1px dashed rgba(98,117,142,.28);color:#62758e;font-style:italic;font-size:.86em;line-height:1.45}
+.gl-en-tight{margin-top:2px;padding-top:0;border-top:0;font-size:.74em;font-weight:500;letter-spacing:0;text-transform:none;line-height:1.3;overflow-wrap:anywhere}
+button .gl-en-tight,a .gl-en-tight,.gl-badge .gl-en-tight{color:inherit;opacity:.78}
+.gl-feedback .gl-en-tight b{font-weight:700}
+.gl-guide span.gl-guide-text{flex:1 1 auto;min-width:0;font-size:1em;line-height:inherit}
+.gl-stage-head h2 .gl-en-tight,.gl-hero h1 .gl-en-tight{display:block;margin-top:4px;font-size:.42em;font-weight:500;letter-spacing:0;text-transform:none;color:#62758e;font-style:italic}
+.gl-hero h1 .gl-en-tight{font-size:.5em}
 .gl-answer{margin:6px 0 0;padding:8px 0 0 14px;border-left:3px solid var(--gl-ok);color:#0b4f3c}
 .gl-badge{display:inline-block;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600;line-height:1.2;letter-spacing:.05em;color:var(--gl-tone,var(--gl-navy));background:var(--gl-tone-soft,var(--gl-soft))}
 .gl-tone-blue{--gl-tone:var(--gl-blue);--gl-tone-soft:var(--gl-blue-soft)}
@@ -464,3 +470,6 @@
 .gl-student-error{color:#a24f0d}
 .gl-student-confirm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--gl-navy)}
 @media (max-width:720px){.gl-student-state{margin-left:0;flex-basis:100%}}
+
+/* Free class wall at 60 % (owner plan 2026-12-01). */
+.gl-free-wall{margin:22px 0 4px;padding:22px clamp(18px,3vw,28px);border:1px solid #075de733;border-radius:18px;background:linear-gradient(135deg,#eef5ff,#f7fbff)}.gl-free-wall p{margin:0 0 16px;font-size:17px;font-weight:700;line-height:1.5;color:#0b1f3f}.gl-free-wall div{display:flex;flex-wrap:wrap;gap:10px}.gl-free-wall a{text-decoration:none}.gl-locked-stage button{opacity:.62}.gl-locked-stage small{font-weight:800}

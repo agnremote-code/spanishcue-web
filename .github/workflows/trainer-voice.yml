@@ -1,0 +1,91 @@
+name: Trainer voice (ElevenLabs)
+
+# Records Ale's cloned voice: trainer forms (scripts/generate-trainer-voice.ts), then class audio lowest level
+# first (scripts/generate-ale-voice-classes.py) until the month's characters run out.
+# Runs only when docs/voz-ale/RUN changes on a claude/voz-ale-* branch, so a normal PR never
+# spends ElevenLabs characters. Re-runs skip clips already recorded.
+on:
+  push:
+    branches: ["claude/voz-ale-*"]
+    paths: ["docs/voz-ale/RUN"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Creator plan: 131,000 credits this month. Ale's dashboard showed 64,244 used at 07:16 UTC while the repository
+# counters (which overcount: history recoveries, free retries) said ~104,000. Allowing 40,000 more by the counters
+# keeps the real total near 104,000 even if the dashboard lagged.
+env:
+  VOICE_MONTH_CAP: "260000"
+  # Real cycle counter read from the history (credits in the plan as the dashboard shows).
+  VOICE_PLAN_LIMIT: "131000"
+  # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
+  VOICE_RECOVER_ONLY: "0"
+
+concurrency:
+  group: trainer-voice
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 30
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Generate clips
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: npx --yes tsx@4 scripts/generate-trainer-voice.ts
+      - uses: actions/setup-python@v5
+        if: (success() || failure()) && env.VOICE_RECOVER_ONLY != '1'
+        with:
+          python-version: "3.12"
+      - name: Replace class audio with Ale's voice (lowest level first, rest of the quota)
+        if: (success() || failure()) && env.VOICE_RECOVER_ONLY != '1'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: npm ci --ignore-scripts --no-audit --no-fund && python scripts/generate-ale-voice-classes.py
+      - name: Keep a copy of the clips (in case the commit fails)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ale-voice-${{ github.run_id }}
+          retention-days: 30
+          if-no-files-found: ignore
+          path: |
+            public/audio/entrenador
+            public/datos/entrenador-voz.json
+            public/audio/grammar-live
+            public/audio/grammar-free
+            public/audio/nivelacion
+            public/audio/autoestudio
+            public/audio/grammar-classroom
+            public/audio/escucha-3d
+            public/audio/escucha-3d-libre
+            docs/voz-ale
+            docs/audits/grammar-audio-words
+            app/grammar-classroom/audio-manifest.json
+            app/escucha-3d/audio-manifest.json
+            app/clase-de-nivelacion/audio-manifest.json
+            app/grammar-classroom/live/audio/manifest.json
+            scripts/autoestudio-audio-state.json
+      - name: Commit audio
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          mkdir -p docs/voz-ale
+          node scripts/build-ele-free-audios.mjs || true
+          git add -A public/audio public/datos/entrenador-voz.json app/clase-de-nivelacion app/grammar-classroom/live/audio app/grammar-classroom/audio-manifest.json app/escucha-3d/audio-manifest.json app/material-ele/audios-gratis.json scripts/autoestudio-audio-state.json docs
+          if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
+          git commit -m "Record Ale's voice clips"
+          git pull --rebase origin ${GITHUB_REF_NAME}
+          git push origin HEAD:${GITHUB_REF_NAME}

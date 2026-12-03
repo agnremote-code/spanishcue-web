@@ -1,3 +1,4 @@
+import { SITE_CLASS_COUNT } from "../site-facts";
 import type { Metadata } from 'next';
 import { env } from 'cloudflare:workers';
 import { headers } from 'next/headers';
@@ -7,7 +8,6 @@ import LanguageSwitcher from '../i18n/LanguageSwitcher';
 import { SpanishCueBrand, SpanishCueFooter } from '../SpanishCueBrand';
 import AudienceSwitch from '../audience/AudienceSwitch';
 import TrackedLink from '../audience/TrackedLink';
-import { catalogLessons } from '../conversation-families/catalog';
 import { canonicalUrl } from '../seo';
 import DemoForm from './DemoForm';
 import WhatsAppFloat from './WhatsAppFloat';
@@ -35,7 +35,7 @@ export default async function Academias() {
   const formReady = await demoStorageReady(env.DB);
   const panelReady = await institutionsReady(env.DB);
   const contactEmail = publicContactEmail(env);
-  const lessonCount = catalogLessons.filter(lesson => !lesson.path?.startsWith('http')).length;
+  const lessonCount = SITE_CLASS_COUNT;
   const grammarCount = lessons.filter(lesson => lesson.category === 'Gramática').length;
   const worlds = [
     { href: '/demo/noche-abierta', image: '/noche-abierta/portada.webp', title: 'Noche abierta', free: true, body: es ? 'Una ciudad de noche para conversar y escuchar. El centro es gratis.' : 'A city at night for speaking and listening. The centre is free.' },
@@ -55,6 +55,8 @@ export default async function Academias() {
     { href: '/lluvia-de-estrellas', image: '/lluvia-de-estrellas/portada.webp', title: 'Lluvia de estrellas', free: false, body: es ? 'Una noche en un camping del desierto bajo la mayor lluvia de estrellas en sesenta años, en 3D: miedos, deseos y humor, en español.' : 'A night at a desert campsite under the biggest meteor shower in sixty years, in 3D: fears, wishes and humour, in Spanish.' },
     { href: '/estudio-de-tatuajes', image: '/estudio-de-tatuajes/portada.webp', title: 'Tinta Brava', free: false, body: es ? 'Un sábado en la recepción de un estudio de tatuajes en 3D: clientes con historias, decisiones para siempre y mucho humor, en español.' : 'A Saturday at the front desk of a tattoo studio in 3D: clients with stories, decisions for life and plenty of humour, all in Spanish.' },
     { href: '/la-vendimia', image: '/la-vendimia/portada.webp', title: 'La vendimia', free: false, body: es ? 'El último día de la vendimia en una bodega familiar, en 3D, con una tormenta en camino: trabajo, familia y decisiones, en español.' : 'The last day of the grape harvest at a family winery in 3D, with a storm on the way: work, family and hard choices, in Spanish.' },
+    { href: '/navidad-calle-de-la-estrella', image: '/navidad-calle-de-la-estrella/portada.webp', title: 'Nochebuena en la Calle de la Estrella', free: false, body: es ? 'Una Nochebuena en 3D en una calle mágica, mitad nevada y mitad en verano, donde cada casa celebra como un país distinto, en español.' : 'Christmas Eve in 3D on a magical street, half snowy and half summer, where every house celebrates like a different country, in Spanish.' },
+    { href: '/nochevieja-cuenta-atras-2027', image: '/nochevieja-cuenta-atras-2027/portada.webp', title: 'Nochevieja', free: false, body: es ? 'La última noche de 2026 en 3D, de la plaza del reloj a la azotea de los vecinos: tradiciones, deseos y despedidas hasta las doce campanadas, en español.' : 'The last night of 2026 in 3D, from the clock-tower square to the neighbours’ rooftop: traditions, wishes and farewells until the twelve chimes, in Spanish.' },
   ];
   const benefits = es ? [
     ['Una base común para tu equipo', 'Cada profesor encuentra los materiales en la misma biblioteca, organizados por nivel y tema.'],

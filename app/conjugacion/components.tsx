@@ -10,9 +10,11 @@ import cj from "./conjugacion.module.css";
 import { CONJUGACION_PATH } from "./verbos";
 
 /** Shared frame of the /conjugacion hub and verb pages. */
-export function ConjugacionFrame({ path, title, description, h1, kicker, crumbs, faq, about, hero, children }: {
+export function ConjugacionFrame({ path, title, description, h1, kicker, crumbs, faq, about, hero, children, buyBand = true }: {
   path: string; title: string; description: string; h1: string; kicker: string; crumbs: { name: string; href: string }[];
   faq: { question: string; answer: string }[]; about: string[]; hero?: ReactNode; children: ReactNode;
+  /** Verb pages carry their own contextual block (ClaseBlock) instead of the generic band. */
+  buyBand?: boolean;
 }) {
   return (
     <>
@@ -31,7 +33,7 @@ export function ConjugacionFrame({ path, title, description, h1, kicker, crumbs,
           {children}
           <ElePopularLinks current={path} />
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
-          <EleBuyBand />
+          {buyBand ? <EleBuyBand /> : null}
         </div>
       </main>
       <GrowthFooter />

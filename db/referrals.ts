@@ -42,7 +42,7 @@ export async function qualifyReferral(db: D1Database, referredUserId: string) {
   if (!referral) return null;
   if (!referral.qualifiedAt) {
     const paid = await db.prepare(
-      `SELECT 1 AS found FROM billing_payments WHERE user_id = ? AND provider = 'paddle' AND status = 'COMPLETED' AND amount_cents >= 1500 LIMIT 1`,
+      `SELECT 1 AS found FROM billing_payments WHERE user_id = ? AND provider = 'paddle' AND status = 'COMPLETED' AND amount_cents >= 1000 LIMIT 1`,
     ).bind(referredUserId).first<{ found: number }>();
     if (!paid) return null;
     const stamp = now();

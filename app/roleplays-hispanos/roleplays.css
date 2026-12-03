@@ -149,3 +149,5 @@
   .rph-scene-title>i{font-size:44px}
 }
 @media (prefers-reduced-motion:reduce){.rph-bubble{animation:none}}
+.rph-ui-en{display:block;font-size:.78em;font-weight:500;line-height:1.25;color:var(--cx-muted);margin-top:2px;letter-spacing:0;text-transform:none}
+.cx-btn .rph-ui-en,.cx-seg .rph-ui-en,.cx-chip .rph-ui-en{color:inherit;opacity:.78}

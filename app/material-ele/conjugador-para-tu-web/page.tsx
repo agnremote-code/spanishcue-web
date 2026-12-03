@@ -5,6 +5,7 @@ import styles from "../../growth/growth.module.css";
 import { EleTopbar, eleMetadata } from "../components";
 import { MATERIAL_ELE_PATH } from "../data";
 import EmbedSnippet from "../EmbedSnippet";
+import MentionSnippet from "../MentionSnippet";
 import { CONJUGACION_PATH, TOP_VERBS } from "../../conjugacion/verbos";
 
 export const EMBED_PAGE_PATH = `${MATERIAL_ELE_PATH}/conjugador-para-tu-web`;
@@ -13,7 +14,7 @@ const description = "Inserta gratis un conjugador de verbos en español en tu bl
 export const metadata = eleMetadata(EMBED_PAGE_PATH, title, description);
 
 const faq = [
-  { question: "¿Es gratis?", answer: "Sí. El conjugador se puede insertar sin registro y sin coste en cualquier web, blog o aula virtual. Solo pedimos mantener el enlace de crédito que acompaña al código." },
+  { question: "¿Es gratis?", answer: "Sí. El conjugador se puede insertar sin registro y sin coste en cualquier web, blog o aula virtual. Solo pedimos mantener el enlace de crédito que acompaña al código y, si te sirve, mencionarlo con tus palabras." },
   { question: "¿Dónde funciona?", answer: "En cualquier sitio que acepte un iframe: WordPress, Google Sites, Wix, Blogger, Moodle, Canvas o la web de tu academia. Si tu plataforma no admite iframes, enlaza directamente a la página del verbo." },
   { question: "¿Recoge datos de mis alumnos?", answer: "No. Es una página sin cookies, sin scripts y sin cuentas: solo muestra las tablas del verbo que el alumno escribe." },
   { question: "¿Qué verbos incluye?", answer: "Más de 1.200 verbos frecuentes con presente, indefinido, imperfecto, futuro, presente de subjuntivo e imperativo, y las formas irregulares en rojo. El enlace lleva a la conjugación completa con notas y ejercicio." },
@@ -38,6 +39,9 @@ export default function EmbedLanding() {
           </Section>
           <Section title="Cópialo en tu sitio" intro="Elige el verbo con el que se abre, copia el código y pégalo en el editor HTML de tu web, blog o curso de Moodle.">
             <EmbedSnippet verbs={TOP_VERBS} />
+          </Section>
+          <Section id="mencion" title="¿Te sirve? Menciónalo con tus palabras" intro="Una frase tuya en tu web ayuda a que otros profesores lo encuentren.">
+            <MentionSnippet />
           </Section>
           <Section title="Para qué sirve en clase">
             <ul>

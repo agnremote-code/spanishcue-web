@@ -175,6 +175,24 @@ jobs:
           npx wrangler d1 execute DB --remote --config dist/server/wrangler.json --command "SELECT name FROM sqlite_master WHERE type='table' AND name IN ('account_devices','account_daily_usage')" --json > account-security-schema.json
           node scripts/verify-account-security-schema.mjs account-security-schema.json
 
+      # Owner authorization 2026-12-01 (Ale, thread «Vender clases sueltas a US$4,90»: «Estado nuevo en la
+      # base: compra de clase individual»): idempotent CREATE-only SQL; existing tables and rows untouched.
+      - name: Prepare lesson purchases table
+        if: github.event_name == 'push' || inputs.action == 'deploy'
+        run: |
+          npx wrangler d1 execute DB --remote --config dist/server/wrangler.json --file drizzle/0021_lesson_purchases.sql --yes
+          npx wrangler d1 execute DB --remote --config dist/server/wrangler.json --command "SELECT name FROM sqlite_master WHERE type='table' AND name='lesson_purchases'" --json > lesson-purchases-schema.json
+          node scripts/verify-lesson-purchases-schema.mjs lesson-purchases-schema.json
+
+      # Owner authorization 2026-12-01 (Ale, «Fase 2: cinco eventos del embudo… Usá lo que ya tiene el repo (D1/analytics)»):
+      # idempotent CREATE-only SQL for anonymous funnel counts; existing tables and rows untouched.
+      - name: Prepare funnel events table
+        if: github.event_name == 'push' || inputs.action == 'deploy'
+        run: |
+          npx wrangler d1 execute DB --remote --config dist/server/wrangler.json --file drizzle/0022_funnel_events.sql --yes
+          npx wrangler d1 execute DB --remote --config dist/server/wrangler.json --command "SELECT name FROM sqlite_master WHERE type='table' AND name='funnel_events'" --json > funnel-events-schema.json
+          node scripts/verify-funnel-events-schema.mjs funnel-events-schema.json
+
       - name: Record current staging version
         if: github.event_name == 'push' || inputs.action == 'deploy'
         id: previous

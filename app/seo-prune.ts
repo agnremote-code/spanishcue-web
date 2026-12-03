@@ -111,12 +111,24 @@ export const prunedRedirects: ReadonlyMap<string, string> = new Map([
  * (owner decision, 26/11/2026). The pages stay available and linkable for visitors;
  * they only leave search results, the sitemap and the hreflang pairs.
  */
+/**
+ * Title-test pages taken back into the index (owner decision 2026-12-02): the 15 subjunctive
+ * expressions of MODO_TITLE_TEST (app/indicativo-o-subjuntivo/data.ts, priority) and the 20 verbs of
+ * TITLE_TEST (app/conjugacion/verbos.ts). They must be indexed for the CTR test to mean anything; the
+ * winning title formula then goes to /material-ele. Judge by CTR per query on 2026-12-30
+ * (docs/seo-plan/titulos-subjuntivo.md). Kept in sync with both sets by tests/seo-prune.test.mjs.
+ */
+export const TITLE_TEST_INDEXED_PATHS: ReadonlySet<string> = new Set([
+  ...["aunque", "ojala", "tal-vez", "a-menos-que", "despues-de-que", "el-hecho-de-que", "en-cuanto", "es-importante-que", "es-necesario-que", "es-verdad-que", "espero-que", "estoy-seguro-de-que", "hasta-que", "me-alegra-que", "para-que"].map((slug) => `/indicativo-o-subjuntivo/${slug}`),
+  ..."empezar comenzar priorizar cotizar sentir participar aterrizar saltar sugerir mover gemir arreglar organizar crecer confiar armar rezar visualizar amenazar utilizar".split(" ").map((verb) => `/conjugacion/${verb}`),
+]);
+
 const NOINDEX_FAMILIES: readonly { prefix: string; keep?: (path: string) => boolean }[] = [
   // Lote N1: English conjugation pages (1,259 URLs, no internal links, SERP owned by dictionaries).
   { prefix: "/spanish-verbs" },
   // Lote N2: one template table per verb (1,258 URLs, SERP owned by WordReference, Reverso and the RAE).
   // The hub and the irregular-verb guides by tense stay indexable.
-  { prefix: "/conjugacion", keep: (path) => path === "/conjugacion" || path === "/conjugacion/irregulares" || path.startsWith("/conjugacion/irregulares/") },
+  { prefix: "/conjugacion", keep: (path) => path === "/conjugacion" || path === "/conjugacion/irregulares" || path.startsWith("/conjugacion/irregulares/") || TITLE_TEST_INDEXED_PATHS.has(path) },
   // Lote N3: one page per rule under each exercise mini-app (181 URLs, 0 impressions in 90 days,
   // 55–65% template). The hub owns the exercise intent and stays indexable; /dudas-del-espanol/* stays too.
   ...[
@@ -128,7 +140,7 @@ const NOINDEX_FAMILIES: readonly { prefix: string; keep?: (path: string) => bool
     "/ejercicios-de-gustar",
     "/ejercicios-de-imperativo",
     "/ejercicios-de-pronombres",
-  ].map((prefix) => ({ prefix, keep: (path: string) => path === prefix })),
+  ].map((prefix) => ({ prefix, keep: (path: string) => path === prefix || TITLE_TEST_INDEXED_PATHS.has(path) })),
 ];
 
 /**

@@ -53,31 +53,46 @@
       "es": "Explora Modo Play, Universos y actividades por países."
     },
     {
-      "en": "Try 10 complete free lessons across five categories without a card.",
-      "es": "Prueba 10 clases completas gratuitas de cinco categorías sin tarjeta."
+      "en": "Try 3 complete free lessons and 1 3D world without a card.",
+      "es": "Prueba 3 clases completas y 1 mundo 3D gratis, sin tarjeta."
     }
   ],
   "pricing": {
     "currency": "USD",
+    "featured": "annual",
+    "annual": {
+      "name": "Founder annual plan",
+      "amount": 89,
+      "taxIncluded": true,
+      "renews": "yearly",
+      "terms": "Card subscription: US$89 now and yearly until cancelled. Featured plan. Provider amounts must match checkout."
+    },
     "monthly": {
       "name": "Founder monthly plan",
-      "amount": 19.9,
+      "amount": 12.9,
       "taxIncluded": true,
       "renews": "monthly",
-      "terms": "Card subscription: US$19.90 now and monthly until cancelled. Founder offer for the first 1,000 eligible subscriptions. Preserve founder price while the same subscription remains active. Provider amounts must match checkout."
+      "terms": "Card or PayPal subscription: US$12.90 now and monthly until cancelled. Founder offer for the first 1,000 eligible subscriptions. Preserve founder price while the same subscription remains active. Provider amounts must match checkout."
     },
-    "paidTrial": {
-      "amount": 2,
-      "days": 1,
-      "thenMonthly": 15.5,
-      "provider": "Paddle / card",
-      "terms": "Optional paid trial: US$2 for 1 day, then US$15.50/month, automatically renewing until cancelled. Do not call this a free trial."
+    "dayPass": {
+      "amount": 1,
+      "hours": 24,
+      "renews": false,
+      "terms": "One card payment of $1: the whole library for 24 hours, no renewal."
+    },
+    "centro": {
+      "amount": 249,
+      "renews": "yearly",
+      "teachers": 5,
+      "students": 300
     },
     "free": {
       "amount": 0,
-      "lessons": 10,
+      "lessons": 3,
+      "worlds3d": 1,
       "cardRequired": false
     },
+    "lessons": 364,
     "source": "https://spanishcue.com/pricing"
   },
   "copy": [

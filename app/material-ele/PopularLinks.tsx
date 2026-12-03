@@ -10,6 +10,7 @@ const popular = [
   { href: "/material-ele/formatos/comprension-auditiva/a2", label: "Comprensión auditiva A2: audios con preguntas" },
   { href: "/material-ele/formatos/comprension-auditiva/b1", label: "Comprensión auditiva B1: audios con preguntas" },
   { href: "/material-ele/guia/materiales-para-ensenar-espanol", label: "Materiales para enseñar español: guía para profes" },
+  { href: "/manuales", label: "Material por unidad de manual: Aula Internacional Plus 1" },
   { href: "/material-ele/preguntas-de-conversacion", label: "Preguntas de conversación en español por nivel" },
   { href: "/spanish-conversation-questions", label: "Banco de preguntas de conversación de A1 a C2, con glosa en inglés" },
   { href: "/conjugacion", label: "Conjugación de más de 1.200 verbos" },

@@ -10,8 +10,10 @@ for(const [path,h1,items] of [['/indicativo-o-subjuntivo','¿Indicativo o subjun
  assert.equal(d.documentElement.lang,'es');
  assert.equal(d.querySelector('h1').textContent,h1);assert.equal(d.querySelectorAll('h1').length,1);
  assert.equal(d.querySelector('link[rel="canonical"]').href,'https://spanishcue.com'+path);
- // Lote N3 of the SEO plan: one page per rule stays available but out of the index; the hub stays indexable.
- if(path!=='/indicativo-o-subjuntivo'){assert.match(d.querySelector('meta[name="robots"]').content,/noindex/);assert.equal(response.headers.get('x-robots-tag'),'noindex, follow');}
+ // Lote N3 of the SEO plan: one page per rule stays available but out of the index; the hub stays indexable,
+ // and so do the 15 title-test expressions until the 30/12 verdict (owner, 2026-12-02), e.g. «aunque».
+ const indexable=path==='/indicativo-o-subjuntivo'||path==='/indicativo-o-subjuntivo/aunque';
+ if(!indexable){assert.match(d.querySelector('meta[name="robots"]').content,/noindex/);assert.equal(response.headers.get('x-robots-tag'),'noindex, follow');}
  else{assert.ok(!d.querySelector('meta[name="robots"]')?.content.includes('noindex'));assert.equal(response.headers.get('x-robots-tag'),null);}
  const ld=[...d.querySelectorAll('script[type="application/ld+json"]')].map(s=>s.textContent).join(' ');
  assert.ok(ld.includes('FAQPage'));

@@ -64,6 +64,8 @@ const publicRoots = new Set([
   "app/newsletter/EmailGiftPopup.tsx",
   // «Descargar ficha en PDF» on the public /material-ele pages.
   "app/material-ele/PrintButton.tsx",
+  // «Copiar el bloque» of «Listo para clase» on public resource and topic pages (citability phase 2).
+  "app/material-ele/CopyBlock.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
   // «¿Indicativo o subjuntivo?» chooser (public mini-apps).
@@ -73,6 +75,13 @@ const publicRoots = new Set([
   // Entrenador de verbos (/practicar-conjugacion): the public conjugation engine
   // and its verb list (already on every /conjugacion page); PRO only unlocks options.
   "app/practicar-conjugacion/VerbTrainer.tsx",
+  // Entrenador v2 (Spanish page): same public engine plus the spaced-repetition logic (srs.ts).
+  "app/practicar-conjugacion/EntrenadorApp.tsx",
+  // /conjugacion/[verbo] (public SEO pages): the España / Río de la Plata table selector and the
+  // contextual class block (copy, links and a funnel beacon only). Missing here = error screen on
+  // every verb page (incident 2026-12-02).
+  "app/conjugacion/RegionTables.tsx",
+  "app/conjugacion/ClaseBlock.tsx",
   // Copy button of the embeddable conjugator page (public, no account data).
   "app/material-ele/EmbedSnippet.tsx",
   "app/newsletter/GiftSignup.tsx",
@@ -130,6 +139,9 @@ const publicRoots = new Set([
   "app/PasswordResetButton.tsx",
   "app/acceso/CheckoutButton.tsx",
   "app/acceso/FounderAccessForm.tsx",
+  // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
+  "app/acceso/LessonPurchase.tsx",
+  "app/clase-suelta/gracias/ThankYou.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",

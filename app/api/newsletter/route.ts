@@ -1,5 +1,6 @@
 import { env } from 'cloudflare:workers';
 import { GIFT_LESSON_PATH } from '../../newsletter/gift';
+import { recordFunnelEvent } from '../../../db/funnel-events';
 import { deliverWelcome, giftCookie, NewsletterError, subscribe, type NewsletterEnvironment } from '../../newsletter/server';
 
 export const dynamic = 'force-dynamic';
@@ -21,6 +22,8 @@ export async function POST(request: Request) {
     // Without the signing secret the class cannot be opened: refuse before storing the email.
     if ((environment.AUTOESTUDIO_SHARE_SECRET ?? '').length < 32) throw new NewsletterError('El regalo no está disponible ahora.', 503);
     const subscriber = await subscribe(environment.DB, value);
+    // Funnel count (anonymous): a teacher left an email for the first time.
+    if (subscriber.created) await recordFunnelEvent(environment.DB, { event: 'teacher_lead', sourcePage: typeof value.source === 'string' ? value.source : null, variant: typeof value.variant === 'string' ? value.variant : null });
     // Wrapped so the Workers runtime always calls fetch with the global receiver.
     await deliverWelcome(environment, (input, init) => fetch(input, init), new URL(request.url).origin, subscriber);
     return Response.json({ ok: true, href: GIFT_LESSON_PATH }, { status: 201, headers: { ...noStore, 'Set-Cookie': await giftCookie(environment, subscriber.id) } });

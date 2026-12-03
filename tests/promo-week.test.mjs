@@ -55,7 +55,9 @@ test('Paddle: the promo checkout sends a non-catalog price of the PRO product an
   assert.equal(promo.items[0].price.product_id, p.PADDLE_PRODUCT_ID);
   assert.equal(promo.items[0].price.tax_mode, 'internal');
   assert.equal(promo.custom_data.spanishcue_checkout_offer, 'promo');
-  assert.equal(regular.items[0].price_id, monthly);
+  // Since 2026-12-01 the regular monthly is the launch price, also non-catalog (app/site-facts.ts).
+  assert.equal(regular.items[0].price_id, undefined);
+  assert.deepEqual(regular.items[0].price.unit_price, { amount: '1290', currency_code: 'USD' });
 });
 
 test('Paddle: the US$0.99 trial grants exactly ten days and the first month bills US$19.90', () => {
@@ -296,13 +298,13 @@ test('checkout states the renewal next to every promo button and keeps the regul
   assert.match(ui, /checkoutPaddle\("promo"\)/);
   assert.match(ui, /startPayPal\("promo"\)/);
   // Short App Store style notice (owner, 2026-11-18): price now, automatic renewal price, cancel anytime.
-  assert.match(ui, /US\$0,99 los primeros 10 días\. Luego se renueva automáticamente a US\$19,90\/mes\. Cancelas cuando quieras\./);
-  assert.match(ui, /US\$0\.99 for the first 10 days\. Then renews automatically at US\$19\.90\/month\. Cancel anytime\./);
+  assert.match(ui, /US\$0,99 los primeros 10 días\. Luego se renueva automáticamente a \$\{usd\(REGULAR_MONTHLY_CENTS, "es"\)\}\/mes\. Cancelas cuando quieras\./);
+  assert.match(ui, /US\$0\.99 for the first 10 days\. Then renews automatically at \$\{usd\(REGULAR_MONTHLY_CENTS, "en"\)\}\/month\. Cancel anytime\./);
   assert.doesNotMatch(ui, /PROMO_WEEK_UNTIL/);
   const brand = await readFile('app/SpanishCueBrand.tsx', 'utf8');
   // Clean hero (owner, 2026-11-18, EnglishCue style): one button, one small line with the free lesson as a link.
   assert.match(brand, /PROBAR PRO · US\$0,99 LOS PRIMEROS 10 DÍAS/);
-  assert.match(brand, /Luego US\$19,90\/mes · Cancelas cuando quieras · /);
+  assert.match(brand, /Luego \$\{usd\(REGULAR_MONTHLY_CENTS, "es"\)\}\/mes · Cancelas cuando quieras · /);
   assert.match(brand, /O prueba una clase gratis/);
   const cta = await readFile('app/marketing/PromoHeroCta.tsx', 'utf8');
   assert.match(cta, /PROBAR PRO · US\$0,99 LOS PRIMEROS 10 DÍAS/);

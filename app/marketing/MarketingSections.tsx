@@ -7,6 +7,7 @@ import { subscriptionCtaFor, type MarketingAudience, type MarketingCta } from ".
 import { markFreeLessonCompleted, trackMarketingEvent, type MarketingEvent } from "./analytics";
 import { selectHomeFeatured, type FreeSampleLesson } from "./free-sample-selector";
 import ArsPrice from "./ArsPrice";
+import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, usd } from "../site-facts";
 
 type MarketingLesson = FreeSampleLesson & {
   title: string;
@@ -81,7 +82,7 @@ const copy = {
     ],
     launchBillingFacts: [
       ["Estado", "Lanzamiento próximo"],
-      ["Precio previsto", "US$19.90/mes con tarjeta"],
+      ["Precio previsto", `${PRICE_LABELS.es.monthly} con tarjeta`],
       ["Pago hoy", "Ninguno"],
       ["Aviso", "Antes de activar cobros"],
     ],
@@ -183,7 +184,7 @@ const copy = {
     ],
     launchBillingFacts: [
       ["Status", "Launching soon"],
-      ["Planned price", "US$19.90/month by card"],
+      ["Planned price", `${PRICE_LABELS.en.monthly} by card`],
       ["Payment today", "None"],
       ["Notice", "Before charges start"],
     ],
@@ -350,7 +351,7 @@ export function FounderOffer({ audience, primary, primaryLabel }: { audience: Ma
   const checkoutLive = Boolean(status?.available && status.mode === "live" && status.publicCheckoutAvailable);
   const priceLabel = checkoutLive && !status?.paddleCheckoutAvailable
     ? `US$${(status?.paypalPriceUsd ?? 15).toFixed(2)}`
-    : "US$19.90";
+    : usd(MONTHLY_CENTS, "en");
   const subscriptionCta = subscriptionCtaFor(audience);
   const launchCta: MarketingCta = { href: "/pricing", labelKey: "nav.subscribe", event: "cta_click", intent: "subscribe" };
   const availability = status && !status.publicCheckoutAvailable
@@ -366,11 +367,11 @@ export function FounderOffer({ audience, primary, primaryLabel }: { audience: Ma
     <div className="mk-founder-offer">
       <small className={status && !status.available ? "closed" : ""}><i />{availability}</small>
       {audience !== "pro" && <div className="mk-founder-price"><b>{priceLabel}</b><span>/ {locale === "es" ? "mes" : "month"}</span></div>}
-      {audience !== "pro" && priceLabel === "US$19.90" && <ArsPrice usd={19.9} />}
-      {audience !== "pro" && status?.annualCheckoutAvailable && <p className="mk-founder-annual">{locale === "es" ? <>o <b>US$150/año</b> <span className="sc-hero-save">Ahorras 37 %</span></> : <>or <b>US$150/year</b> <span className="sc-hero-save">Save 37%</span></>}<ArsPrice usd={150} /></p>}
+      {audience !== "pro" && priceLabel === usd(MONTHLY_CENTS, "en") && <ArsPrice usd={MONTHLY_CENTS / 100} />}
+      {audience !== "pro" && status?.annualCheckoutAvailable && <p className="mk-founder-annual">{locale === "es" ? <>o <b>{PRICE_LABELS.es.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.es.save}</span></> : <>or <b>{PRICE_LABELS.en.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.en.save}</span></>}<ArsPrice usd={ANNUAL_CENTS / 100} /></p>}
       {audience !== "pro" && checkoutLive && status?.promoWeek?.available && status.promoWeek.eligible !== false && <p className="mk-founder-promo">{locale === "es"
-        ? <>10 días por <b>US$0,99</b>. Luego US$19,90/mes. Cancelas cuando quieras.</>
-        : <>10 days for <b>US$0.99</b>. Then US$19.90/month. Cancel anytime.</>}</p>}
+        ? <>10 días por <b>US$0,99</b>. Luego {PRICE_LABELS.es.monthly}. Cancelas cuando quieras.</>
+        : <>10 days for <b>US$0.99</b>. Then {PRICE_LABELS.en.monthly}. Cancel anytime.</>}</p>}
       {audience === "pro" ? <MarketingLink cta={primary} className="mk-founder-cta" placement="home_founder_offer">{primaryLabel}<span>→</span></MarketingLink> : checkoutLive ? <MarketingLink cta={subscriptionCta} className="mk-founder-cta" placement="home_founder_offer">{status?.promoWeek?.available && status.promoWeek.eligible !== false ? (locale === "es" ? "Probar PRO US$0,99" : "Try PRO US$0.99") : c.subscribe}<span>→</span></MarketingLink> : <MarketingLink cta={launchCta} className="mk-founder-cta" placement="home_founder_reservation">{c.reserve}<span>→</span></MarketingLink>}
       {audience !== "pro" && <em>{checkoutLive ? c.payment : c.launchPayment}</em>}
     </div>
@@ -440,9 +441,9 @@ export function FAQ() {
     return () => controller.abort();
   }, []);
   const paymentAnswer = billing === "both"
-    ? (locale === "es" ? "Sí. Con tarjeta pagas US$19.90/mes o US$150/año (ahorras 37 %), o eliges PayPal. Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras." : "Yes. By card you pay US$19.90/month or US$150/year (save 37%), or choose PayPal. Your first payment has a 30-day guarantee and you can cancel anytime.")
+    ? (locale === "es" ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}, o eliges PayPal. Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}, or choose PayPal. Your first payment has a 30-day guarantee and you can cancel anytime.`)
     : billing === "card"
-      ? (locale === "es" ? "Sí. Con tarjeta pagas US$19.90/mes o US$150/año (ahorras 37 %). Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras." : "Yes. By card you pay US$19.90/month or US$150/year (save 37%). Your first payment has a 30-day guarantee and you can cancel anytime.")
+      ? (locale === "es" ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. Your first payment has a 30-day guarantee and you can cancel anytime.`)
       : billing === "paypal"
         ? (locale === "es" ? "Sí. Puedes suscribirte con PayPal. Su precio se muestra antes del pago." : "Yes. You can subscribe with PayPal; its price is shown before payment.")
         : billing === "offline"

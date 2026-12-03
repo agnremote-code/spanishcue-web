@@ -4,7 +4,7 @@ import { createContext, Fragment, useContext, type ReactNode } from 'react';
 import type { ByMode, Tone, VisualKey } from './types';
 
 export type Mode = 'teacher' | 'self';
-export type LiveSettings = { english: boolean; mode: Mode; legend: { tone: Tone; label: string }[]; optionNotes: Record<string, string>; go: (stage: number, step: number) => void; scenes?: Partial<Record<VisualKey, ReactNode>> };
+export type LiveSettings = { english: boolean; dict?: Readonly<Record<string, string>>; mode: Mode; legend: { tone: Tone; label: string }[]; optionNotes: Record<string, string>; go: (stage: number, step: number) => void; scenes?: Partial<Record<VisualKey, ReactNode>> };
 export const LiveContext = createContext<LiveSettings>({ english: false, mode: 'teacher', legend: [], optionNotes: {}, go: () => {} });
 export const useLive = () => useContext(LiveContext);
 
@@ -25,10 +25,48 @@ export function Rich({ text, marks = true, onMark, active }: { text: string; mar
 /** Plain text of a rich string (for labels and comparisons). */
 export const plain = (text: string) => text.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\[\[([^\]|]+)\|[a-z]+\]\]/g, '$1');
 
-/** Optional English support, shown only when the learner turns it on. */
-export function English({ text }: { text?: string }) {
-  const { english } = useLive();
-  return english && text ? <small className="gl-en" lang="en">{text}</small> : null;
+/** Fixed interface words of the live class, for the EN help. */
+export const UI_EN: Readonly<Record<string, string>> = {
+  '✓ Correcto.': '✓ Correct.', 'Todavía no.': 'Not yet.', 'Mostrar respuestas': 'Show answers', 'Ocultar respuestas': 'Hide answers',
+  'Vuelve a leer la frase y prueba otra opción.': 'Read the sentence again and try another option.',
+  'Está bien': 'It is correct', 'Tiene un error': 'It has a mistake', '¿Cómo se corrige?': 'How do you correct it?',
+  'Esa corrección no resuelve el problema. Prueba otra.': 'That correction does not fix the problem. Try another one.',
+  'Toca las palabras en orden.': 'Tap the words in order.', 'Deshacer': 'Undo', 'Empezar de nuevo': 'Start again',
+  'El orden no funciona todavía. Empieza por el verbo o por la expresión de tiempo.': 'The order does not work yet. Start with the verb or the time expression.',
+  'Siguiente oración →': 'Next sentence →', 'Comprobar': 'Check', 'Bien escrito.': 'Well written.',
+  'Revisa la expresión de tiempo y el verbo.': 'Check the time expression and the verb.', 'Ver una respuesta posible': 'See a possible answer',
+  'Expresión': 'Expression', 'Antes de escuchar': 'Before you listen', 'Las preguntas se abren cuando termina el audio.': 'The questions open when the audio ends.',
+  'Abrir las preguntas ahora': 'Open the questions now', 'No puedo escuchar el audio: abrir las preguntas': 'I can’t listen to the audio: open the questions',
+  'Primera escucha: la idea general': 'First listening: the general idea', 'Segunda escucha: los detalles': 'Second listening: the details',
+  'Ver transcripción': 'See the transcript', 'Ocultar transcripción': 'Hide the transcript', 'Y ahora tú': 'Now it’s your turn',
+  '＋ Otra pregunta sobre esto': '＋ Another question about this', 'Pista': 'Hint', 'Ejemplo de respuesta': 'Sample answer',
+  'Responde en voz alta y, si quieres, escribe tu respuesta aquí.': 'Answer aloud and, if you like, write your answer here.',
+  'Para el profesor': 'For the teacher', 'Siguiente pregunta →': 'Next question →', 'Terminar la conversación': 'Finish the conversation', '✓ Conversada': '✓ Done',
+  'Comienzos de frase': 'Sentence starters', 'Palabras útiles': 'Useful words', 'Ver un ejemplo': 'See an example', 'Revisar mi texto': 'Check my text',
+  'Después, léanlo juntos y corrijan lo que la revisión no ve.': 'Then read it together and correct what the review doesn’t catch.',
+  'Revisión de las estructuras de la clase': 'Review of this class’s structures', 'Revisa estas frases': 'Check these sentences',
+  'Esta revisión busca solo las estructuras de la clase y sus errores típicos. No corrige la ortografía ni el resto del texto.': 'This review only looks for the structures of this class and their typical mistakes. It doesn’t correct spelling or the rest of the text.',
+  'Tus errores en esta clase': 'Your mistakes in this class', 'Repasar': 'Review',
+  'No hay errores registrados: todas tus respuestas fueron correctas al primer intento.': 'No mistakes recorded: all your answers were right the first time.',
+  'Todavía no hay respuestas registradas. Cuando hagas los ejercicios, aquí verás los errores para repasarlos.': 'No answers recorded yet. When you do the exercises, your mistakes will appear here so you can review them.',
+  'Repetir la práctica': 'Repeat the practice', 'Empezar la clase de nuevo': 'Start the class again', 'Sí, empezar de nuevo': 'Yes, start again', 'Cancelar': 'Cancel',
+  'Se borran tus respuestas de esta clase en este navegador.': 'Your answers for this class in this browser will be deleted.',
+  '¿Dónde está el error?': 'Where is the mistake?', 'Sí': 'Yes', 'No': 'No', 'Probar con otra frase': 'Try another sentence',
+  'Con profesor': 'With a teacher', 'Por mi cuenta': 'On my own', 'Anterior': 'Previous', 'Siguiente': 'Next', 'Gramática': 'Grammar',
+  'Volver a la biblioteca': 'Back to the library', 'Ver el curso en orden': 'See the course in order', 'Continuar donde quedé': 'Continue where I left off',
+  '¡Bien! Eso es.': 'Great! That’s it.', 'Casi. Lee la pista y prueba otra vez.': 'Almost. Read the hint and try again.',
+};
+
+/** The English for a Spanish line of this lesson (its own `en`, the lesson dictionary or the interface words). */
+export function useEnglish() {
+  const { english, dict } = useLive();
+  return (spanish?: string, own?: string) => english && spanish !== undefined ? own ?? dict?.[spanish] ?? UI_EN[spanish] : english ? own : undefined;
+}
+
+/** Optional English support, shown only when the learner turns it on. `of` looks the Spanish up; `tight` sits inside buttons, titles and cells. */
+export function English({ text, of, tight }: { text?: string; of?: string; tight?: boolean }) {
+  const line = useEnglish()(of, text);
+  return line ? <small className={tight ? 'gl-en gl-en-tight' : 'gl-en'} lang="en"><Rich text={line} marks={false} /></small> : null;
 }
 
 /** The variant of a text for the current mode. */

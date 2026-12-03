@@ -31,3 +31,11 @@
 .tenseList { display: grid; gap: 4px 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
 .tenseList p { margin: 0; font-size: 15px; line-height: 1.45; }
 .tenseList a { color: var(--g-blue-dark); font-weight: 800; text-decoration: none; }
+
+/* Fase 8: España / Río de la Plata selector (tables only). */
+.regionSelector { display: inline-flex; gap: 6px; margin: 0 0 12px; }
+.regionSelector button { border: 1px solid #c9d6e8; background: #fff; border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
+.regionSelector button[aria-pressed="true"] { background: #0a2c66; border-color: #0a2c66; color: #fff; }
+.regionNote { margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: #eef4ff; font-size: 15px; line-height: 1.5; }
+.vosRow { display: none; }
+.regionScope[data-region="rp"] .vosRow { display: table-row; }

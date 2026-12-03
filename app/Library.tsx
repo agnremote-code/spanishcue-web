@@ -1,4 +1,5 @@
 "use client";
+import { SITE_CLASS_COUNT } from "./site-facts";
 import Link from "next/link";
 import HowItWorksVideos from "./marketing/HowItWorksVideos";
 import TrustStats from "./marketing/TrustStats";
@@ -69,6 +70,8 @@ type Category =
   "Gramática" | "Conversación" | "Escucha" | "Fonética" | "Vocabulario";
 export type CatalogItem = {
   grammarTopic?: string;
+  /** Public preview page of the class (/recursos/…): where a locked card leads a signed-out visitor. */
+  recursoHref?: string;
   news?:{addedAt:string;featured:boolean};
   familyId?: string;
   legacyLessonIds?: number[];
@@ -858,8 +861,10 @@ export default function Library({
   const lessonPath = (lesson: Lesson, selectedLevel = level) =>
     phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) ||
     (lesson.special ? "/choose-conversation" : `/clase/${lesson.id}`);
+  // A signed-out visitor (and Google) goes to the class's public preview page, which shows the class and the
+  // paywall; signed-in teachers without access go straight to /acceso (SEO audit 2026-12-02).
   const lockedPath = (lesson: Lesson, selectedLevel = level) =>
-    `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
+    !signedIn && lesson.recursoHref ? lesson.recursoHref : `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
   const lessonHref = (lesson: Lesson, selectedLevel = level) =>
     canOpen(lesson)
       ? phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) || phoneticsHref(lesson.id) || (lesson.category === "Gramática" ? `/clase/${lesson.id}` : lesson.id === 38 ? "/clase/38" : null) || (lesson.special ? "/choose-conversation" : null)
@@ -1594,7 +1599,9 @@ export default function Library({
             <nav className="topbar-navigation" aria-label={t("nav.main")}>
               <a href="#library-results">{t("common.library")}</a>
               <a href="#how-it-works">{t("nav.howItWorks")}</a>
+              <a href={locale === "es" ? "/practicar-conjugacion" : "/spanish-conjugation-practice"}>{t("nav.verbTrainer")}</a>
               {!fullAccess && <a href="#pricing">{t("nav.plans")}</a>}
+              {!fullAccess && locale === "es" && <a href="/pase">Pase de un día · $1</a>}
             </nav>
             <div className="topbar-actions">
               <LanguageSwitcher className="topbar-language" />
@@ -1976,7 +1983,7 @@ export default function Library({
             <NewsCarousel lessons={lessons} onOpen={openLesson} hrefFor={lessonHref} onNavigate={prepareLessonNavigation} />
             <ProblemSolution primary={primaryCta} primaryLabel={primaryCtaLabel} />
             <BenefitSection primary={primaryCta} primaryLabel={primaryCtaLabel} />
-            <SocialProof lessonCount={lessons.length} routeCount={routeCount} levelRange={levelRange} cultureCount={SPANISH_SPEAKING_COUNTRY_COUNT} />
+            <SocialProof lessonCount={SITE_CLASS_COUNT} routeCount={routeCount} levelRange={levelRange} cultureCount={SPANISH_SPEAKING_COUNTRY_COUNT} />
             <Pricing audience={audience} primary={subscriptionCta} primaryLabel={subscriptionCtaLabel} />
             <FAQ />
             <CTASection

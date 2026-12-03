@@ -5,12 +5,13 @@ import { isFreeLesson } from "../access-policy";
 import { GrowthFooter } from "../growth/components";
 import { canonicalUrl, languageAlternates } from "../seo";
 import styles from "../resources/resources.module.css";
+import { SITE_CLASS_COUNT } from "../site-facts";
 import { RECURSOS_PATH, recursoPathForLesson, recursoTypePluralLabel, resourceLessons } from "../resource-seo";
 
 export const metadata: Metadata = {
   title: "Recursos para profesores de español: clases listas de A1 a C2 | SPANISHCUE",
   description:
-    "Más de 300 clases de español listas para dar: gramática, conversación, comprensión auditiva, pronunciación y vocabulario de A1 a C2, para compartir en pantalla.",
+    `${SITE_CLASS_COUNT} clases de español listas para dar: gramática, conversación, comprensión auditiva, pronunciación y vocabulario de A1 a C2, para compartir en pantalla.`,
   alternates: { canonical: canonicalUrl(RECURSOS_PATH), languages: languageAlternates(RECURSOS_PATH) },
   robots: { index: true, follow: true },
 };

@@ -78,6 +78,7 @@ export const lesson: LiveLesson = {
           { kind: 'table', title: 'Levantarse', head: ['Persona', 'Pronombre reflexivo', 'Verbo'], rows: [
             ['yo', '[[me|teal]]', 'levanto'],
             ['tú', '[[te|teal]]', 'levantas'],
+            ['vos', '[[te|teal]]', 'levantás'],
             ['él, ella, usted', '[[se|teal]]', 'levanta'],
             ['nosotros, nosotras', '[[nos|teal]]', 'levantamos'],
             ['vosotros, vosotras', '[[os|teal]]', 'levantáis'],

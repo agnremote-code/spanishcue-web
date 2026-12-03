@@ -1,7 +1,8 @@
+import { REGULAR_MONTHLY_CENTS } from "../site-facts";
 import { DemoRequestError } from '../academias/demo-service';
 export { readDemoRequest as readPartnerRequest, demoErrorResponse as partnerErrorResponse } from '../academias/demo-service';
 export const audiences = { agency:'Agencia de captación', mentoring:'Mentoría o consultoría', branding:'Marca personal para docentes', creator:'Creación de contenido ELE', community:'Comunidad de profesores' } as const;
-export const MONTHLY_CENTS=1990;
+export const MONTHLY_CENTS=REGULAR_MONTHLY_CENTS;
 export const COMMISSION_PERCENT=30;
 export const MAX_PAID_MONTHS=6;
 export const partnerMoney=(cents:number)=>`US$${(cents/100).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})}`;

@@ -50,12 +50,29 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
     assert.equal(location.origin, origin, `${path}: foreign redirect`);
     assert.equal(location.pathname, target, `${path}: wrong protection target`);
   }
+  // A PRO class denies a visitor without access either with the redirect to its wall or, since the citability
+  // release (2026-12-02), with the public preview on its clean URL: 200, X-SpanishCue-View preview, never cached,
+  // and the wall (data-muro) pointing to the protection target. Query variants and other protected pages keep the redirect.
+  async function protectedLesson(path, target) {
+    const r = await check(path, [200, 302, 303, 307, 308]);
+    if (r.status !== 200) {
+      const location = new URL(r.headers.get("location") || "", origin);
+      assert.equal(location.origin, origin, `${path}: foreign redirect`);
+      assert.equal(location.pathname, target, `${path}: wrong protection target`);
+      return;
+    }
+    assert.equal(r.headers.get("x-spanishcue-view"), "preview", `${path}: 200 without the public preview`);
+    assert.match(r.headers.get("cache-control") || "", /private, no-store/i, `${path}: preview must never be cached`);
+    const html = await r.text();
+    assert.ok(html.includes("data-muro"), `${path}: preview without the wall`);
+    assert.ok(html.includes(`href="${target}?returnTo=`), `${path}: wall must point to ${target}`);
+  }
   assert.match(await (await check("/", 200)).text(), /SPANISHCUE/i);
   assert.match(await (await check("/ingresar", 200)).text(), /SPANISHCUE/i);
   assert.match(await (await check("/does-not-exist-automated-smoke", 404)).text(), /404|no está disponible/i);
   assert.match(await (await check("/la-fabrica-de-los-nombres", 200)).text(), /Fábrica|Fábrica de los Nombres|fabrica-de-los-nombres/i);
   await protectedRedirect("/cuenta", "/ingresar");
-  await protectedRedirect("/tablero-de-eso-si-hablo", "/acceso");
+  await protectedLesson("/tablero-de-eso-si-hablo", "/acceso");
   for (const level of ["A1", "B2", "C1"]) {
     await protectedRedirect(`/noche-abierta?level=${level}`, "/acceso");
   }
@@ -67,7 +84,7 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
     ["/bosque-de-los-hongos-gigantes", null, "/resources/spanish-conversation-activity-a0-c2-el-bosque-de-los-hongos-gigantes", "3D Spanish Conversation Activity A0–C2: El bosque de los hongos gigantes"],
     ["/la-feria-de-villaluz", "/audio/escucha-3d/feria-a2-baile.mp3", "/resources/spanish-conversation-activity-a2-la-feria-de-villaluz", "3D Spanish Conversation Activity A2: La feria de Villaluz"],
   ]) {
-    await protectedRedirect(world, "/acceso");
+    await protectedLesson(world, "/acceso");
     if (audio) await check(audio, 403);
     const html = await (await check(resource, 200)).text();
     assert.ok(html.includes(`<title>${title}`), `${resource} must carry its 3D title`);
@@ -140,14 +157,15 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
   }
   assert.match(await (await check("/acceso", 200)).text(), /SPANISHCUE/i);
   const founder = await (await check("/api/billing/founder-status", 200)).json();
-  assert.equal(founder.priceUsd, 19.9);
+  // Monthly price comes from app/site-facts.ts: US$12.90 one-month test, back to US$19.90 on 2027-01-01 (manual switch).
+  assert.ok([12.9, 19.9].includes(founder.priceUsd), `unexpected monthly price ${founder.priceUsd}`);
   assert.equal(founder.trialPriceUsd, 2);
   // Only spanishcue.com runs Live billing; staging and inert workers.dev
   // deploys use PayPal Sandbox and have no Paddle.
   if (origin === "https://spanishcue.com") {
     assert.equal(founder.mode, "live", "billing must run in Live mode");
     assert.equal(founder.paddleCheckoutAvailable, true, "Paddle monthly checkout must be available");
-    assert.equal(founder.trialCheckoutAvailable, true, "Paddle US$2 trial checkout must be available");
+    assert.equal(founder.trialCheckoutAvailable, false, "the legacy US$2 trial (then US$15.50) must stay closed");
     // A ready Live Paddle webhook rejects a forged signature (503 = not configured).
     await check("/api/billing/paddle/webhook", 401, { method: "POST", headers: { "content-type": "application/json", "paddle-signature": "ts=1;h1=release-smoke" }, body: "{}" });
     // Report only, never fail: whether Paddle's notification destination points

@@ -52,7 +52,7 @@ export const a2w02: Module = {
           head: ["Persona", "hablar", "comer", "salir"],
           rows: [
             ["yo", "hablé", "comí", "salí"],
-            ["tú", "hablaste", "comiste", "saliste"],
+            ["tú · vos", "hablaste", "comiste", "saliste"],
             ["él, ella, usted", "habló", "comió", "salió"],
             ["nosotros, nosotras", "hablamos", "comimos", "salimos"],
             ["vosotros, vosotras", "hablasteis", "comisteis", "salisteis"],
@@ -111,7 +111,7 @@ export const a2w02: Module = {
         ],
         table: {
           caption: "Irregulares de alta frecuencia",
-          head: ["Infinitivo", "yo", "tú", "él, ella, usted", "nosotros", "vosotros", "ellos, ustedes"],
+          head: ["Infinitivo", "yo", "tú · vos", "él, ella, usted", "nosotros", "vosotros", "ellos, ustedes"],
           rows: [
             ["ir / ser", "fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"],
             ["hacer", "hice", "hiciste", "hizo", "hicimos", "hicisteis", "hicieron"],

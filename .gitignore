@@ -46,3 +46,4 @@ next-env.d.ts
 
 # Python bytecode (the BOARD-DECISION-006 checker imports the audio generator in tests)
 __pycache__/
+/public/llms-full.txt

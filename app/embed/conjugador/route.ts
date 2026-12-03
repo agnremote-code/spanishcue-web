@@ -45,7 +45,7 @@ footer{margin-top:10px;font-size:13px}a{color:#0759b8;font-weight:700}
 ${asked && !found ? `<p>No encontramos «${esc(asked)}». Mostramos tener.</p>` : ""}
 <h1>Conjugación de ${esc(verb)}</h1><p>Gerundio: <b>${esc(cj.gerund)}</b> · Participio: <b>${esc(cj.participle)}</b>${h.presente.some(Boolean) || h.indefinido.some(Boolean) ? ' · <span class="i">en rojo, formas irregulares</span>' : ""}</p>
 <div class="g">${tables}</div>
-<footer><a href="${link}" target="_blank" rel="noopener">Todos los tiempos de ${esc(verb)}, notas y ejercicio en SpanishCue</a> · <a href="https://spanishcue.com${CONJUGACION_PATH}" target="_blank" rel="noopener">Conjugador de SpanishCue</a></footer>
+<footer><a href="${link}" target="_blank" rel="noopener">Todos los tiempos de ${esc(verb)}, notas y ejercicio en SpanishCue</a> · <a href="https://spanishcue.com${CONJUGACION_PATH}" target="_blank" rel="nofollow noopener">Conjugador por SpanishCue</a></footer>
 </main></body></html>`;
   return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=3600", "x-robots-tag": "noindex, follow" } });
 }

@@ -65,7 +65,7 @@ export const lesson: LiveLesson = {
           { kind: 'lead', text: 'Ya conoces «me levanto, te duchas, se viste» (clase 031) y los pasados (clases 045–050). Hoy los juntas. El pronombre **no cambia de sitio** con el tiempo verbal: va antes del verbo conjugado. Con el perfecto, va antes de **he, has, ha**.', en: 'You already know “me levanto, te duchas, se viste” (class 031) and the past tenses (classes 045–050). Today you put them together. The pronoun does not move when the tense changes: it goes before the conjugated verb. With the present perfect, it goes before he, has, ha.' },
           { kind: 'table', title: 'Indefinido · lo que pasó ayer (what happened yesterday)', head: ['Persona', 'despertarse (wake up)', 'acostarse (go to bed)', 'vestirse (get dressed)', 'ponerse (put on · get)'], rows: [
             ['yo', '[[me desperté|blue]]', '[[me acosté|blue]]', '[[me vestí|blue]]', '[[me puse|blue]]'],
-            ['tú', 'te despertaste', 'te acostaste', 'te vestiste', 'te pusiste'],
+            ['tú · vos', 'te despertaste', 'te acostaste', 'te vestiste', 'te pusiste'],
             ['él · ella · usted', '[[se despertó|blue]]', '[[se acostó|blue]]', '[[se vistió|blue]]', '[[se puso|blue]]'],
             ['nosotros · nosotras', 'nos despertamos', 'nos acostamos', 'nos vestimos', 'nos pusimos'],
             ['ellos · ellas · ustedes', 'se despertaron', 'se acostaron', 'se vistieron', 'se pusieron'],
@@ -95,7 +95,7 @@ export const lesson: LiveLesson = {
             note: 'Con el pronombre pegado, a veces hace falta tilde para guardar el acento: vist**ie**ndo → vist**ié**ndome, lev**a**nta → lev**á**ntate. Con el infinitivo, no: acostarme, ponerme.' },
           { kind: 'table', title: 'El pronombre pegado también cambia con la persona · It still changes with the person', head: ['Persona', 'Antes del verbo conjugado', 'Pegado al infinitivo'], rows: [
             ['yo', '[[me voy a acostar|blue]]', 'voy a [[acostarme|teal]]'],
-            ['tú', 'te vas a acostar', 'vas a [[acostarte|teal]]'],
+            ['tú · vos', 'te vas a acostar', 'vas a [[acostarte|teal]]'],
             ['él · ella · usted', 'se va a acostar', 'va a [[acostarse|teal]]'],
             ['nosotros · nosotras', 'nos vamos a acostar', 'vamos a [[acostarnos|teal]]'],
             ['ellos · ellas · ustedes', 'se van a acostar', 'van a [[acostarse|teal]]'],

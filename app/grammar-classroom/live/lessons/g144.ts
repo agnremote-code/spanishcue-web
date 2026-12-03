@@ -55,7 +55,7 @@ export const lesson: LiveLesson = {
         { title: 'Cómo se forma', mascot: '/brand/mascot/studying.webp', coach: 'Infinitivo completo + terminación.', blocks: [
           { kind: 'table', title: 'Futuro regular', head: ['Persona', 'hablar', 'comer', 'vivir'], rows: [
             ['yo', 'hablar**é**', 'comer**é**', 'vivir**é**'],
-            ['tú', 'hablar**ás**', 'comer**ás**', 'vivir**ás**'],
+            ['tú · vos', 'hablar**ás**', 'comer**ás**', 'vivir**ás**'],
             ['él / ella / usted', 'hablar**á**', 'comer**á**', 'vivir**á**'],
             ['nosotros / nosotras', 'hablar**emos**', 'comer**emos**', 'vivir**emos**'],
             ['vosotros / vosotras', 'hablar**éis**', 'comer**éis**', 'vivir**éis**'],

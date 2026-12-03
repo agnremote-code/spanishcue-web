@@ -14,12 +14,15 @@ import free from "./fichas-gratis.module.css";
  */
 export function FreeHeader() {
   return (
+    <>
+    <p className={free.passLine}>Estas 100 fichas son gratis y lo seguirán siendo. <Link href="/pase">Las clases enteras, $1 por 24 horas.</Link></p>
     <header className={free.header}>
       <Link className={free.brand} href={FICHAS_GRATIS_PATH}>SPANISHCUE · Fichas gratis</Link>
       <nav className={free.nav} aria-label="Fichas gratis por nivel">
         {FICHAS_GRATIS_LEVELS.map((level) => <Link key={level} href={`${FICHAS_GRATIS_PATH}#${level.toLowerCase()}`}>{level}</Link>)}
       </nav>
     </header>
+    </>
   );
 }
 
