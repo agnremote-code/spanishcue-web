@@ -66,6 +66,10 @@ export function founderClosesLabel() {
  * desde FOUNDER_PRICE_CLOSES_AT_MS el anual NUEVO cuesta esto; quien se suscribió a ANNUAL_CENTS lo conserva. */
 export const POST_FOUNDER_ANNUAL_CENTS: number = 9900;
 /** El anual que se cobra en un momento dado (reloj del servidor en el checkout): el cierre es automático. */
+/** True until the founder price closes (server clock). */
+export function founderPriceOpen(nowMs: number = Date.now()) {
+  return nowMs < FOUNDER_PRICE_CLOSES_AT_MS;
+}
 export function annualCentsAt(nowMs: number = Date.now()) {
   return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : ANNUAL_CENTS;
 }

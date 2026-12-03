@@ -1,4 +1,4 @@
-import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, FOUNDER_LIMIT, FOUNDER_PRICE_CLOSES_AT_MS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, FOUNDER_LIMIT, founderPriceOpen, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
@@ -88,7 +88,7 @@ export default async function PricingPage() {
       </article>
 
       <article className="pricing-pro">
-        <div className="pricing-card-label">{Date.now() >= FOUNDER_PRICE_CLOSES_AT_MS && checkoutLive ? "PRO" : <>FOUNDING TEACHERS · {checkoutLive ? (es ? `PRIMEROS ${FOUNDER_LIMIT.toLocaleString("es-AR")}` : `FIRST ${FOUNDER_LIMIT.toLocaleString("en-US")}`) : (es ? "LANZAMIENTO PRÓXIMO" : "LAUNCHING SOON")}</>}</div>
+        <div className="pricing-card-label">{!founderPriceOpen() && checkoutLive ? "PRO" : <>FOUNDING TEACHERS · {checkoutLive ? (es ? `PRIMEROS ${FOUNDER_LIMIT.toLocaleString("es-AR")}` : `FIRST ${FOUNDER_LIMIT.toLocaleString("en-US")}`) : (es ? "LANZAMIENTO PRÓXIMO" : "LAUNCHING SOON")}</>}</div>
         <h2>SPANISHCUE PRO</h2>
         {/* The annual first and by default, anchored per lesson; the 3-month and monthly plans follow (Ale, 2026-12-03). */}
         {cardCheckoutLive ? <>
