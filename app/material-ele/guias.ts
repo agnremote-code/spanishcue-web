@@ -197,6 +197,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "La preparación se come el tiempo en tres sitios: buscar (abrir diez pestañas para encontrar una actividad decente), adaptar (recortar un PDF pensado para un grupo de veinte y convertirlo en algo que sirva para un alumno por videollamada) y montar (pegar la explicación, los ejercicios, el audio y las preguntas en un documento que puedas compartir en pantalla). Ninguno de los tres es enseñar." },
           { type: "p", text: "Cuando el material ya viene secuenciado, el único trabajo real es decidir **qué** necesita tu alumno hoy. Ese es el paso que vale tu tiempo, y es el único que esta guía te pide hacer con cuidado. El resto se resuelve con enlaces." },
+          { type: "p", text: "Si solo te falta llenar un hueco de la clase, un calentamiento o un cierre, elige una de las [actividades de 10 minutos por nivel](/material-ele/actividades-de-10-minutos)." },
         ],
       },
       {

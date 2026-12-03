@@ -11,7 +11,7 @@ import { guideModifiedDate } from "./guides/guide-format";
 import { lessons } from "./lesson-catalog";
 import { MATERIAL_ELE_PATH, elePages } from "./material-ele/data";
 import { temaGroups, temaLevelPages, temaPages } from "./material-ele/temas";
-import { ACTIVIDADES_PATH, bancoPaths } from "./material-ele/actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, bancoPaths } from "./material-ele/actividades";
 import { INDICE_PATH, lastModifiedByPath } from "./material-ele/indice";
 import { elePreviewLesson } from "./material-ele/media";
 import { guiaPages } from "./material-ele/guias";
@@ -113,6 +113,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   ...temaPages.map((page) => ({ path: page.path, priority: 0.75, changeFrequency: "monthly" as Frequency })),
   ...temaLevelPages.map((page) => ({ path: page.path, priority: 0.7, changeFrequency: "monthly" as Frequency })),
   { path: ACTIVIDADES_PATH, priority: 0.85, changeFrequency: "weekly" },
+  { path: CORTAS_PATH, priority: 0.85, changeFrequency: "monthly" },
   ...bancoPaths.map((path) => ({ path, priority: 0.7, changeFrequency: "monthly" as Frequency })),
   { path: FICHAS_GRATIS_PATH, priority: 0.9, changeFrequency: "weekly" },
   ...fichasGratis.map((page) => ({ path: page.freePath, priority: 0.8, changeFrequency: "monthly" as Frequency })),
