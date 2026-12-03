@@ -10,3 +10,7 @@
 .pase-page .pack-card:hover{border-color:#54ceff8f}
 .pase-page .pack-buy{display:grid;gap:8px}
 @media(max-width:720px){.pase-page .pack-list ol,.pase-page .pack-grid{grid-template-columns:1fr}}
+.pase-page .pack-faq details{border-top:1px solid #ffffff1d;padding:14px 0}
+.pase-page .pack-faq details:first-of-type{border-top:0}
+.pase-page .pack-faq summary{cursor:pointer;color:#fff;font-weight:800;font-size:16px}
+.pase-page .pack-faq p{margin:10px 0 0;color:#d6e3f2;font-size:15px;line-height:1.55}
