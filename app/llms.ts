@@ -1,6 +1,6 @@
 import { PAU_PATH } from "./pau-2027/data";
 import { COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativas } from "./comparativas/data";
-import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, LEVEL_PACK_CENTS, MONTHLY_CENTS, usd } from "./site-facts";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
