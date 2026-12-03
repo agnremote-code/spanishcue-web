@@ -25,3 +25,4 @@ The 57 main listenings of the grammar classes (`/audio/grammar-classroom/<id>.mp
 recorded with ElevenLabs `with-timestamps` so `docs/audits/grammar-audio-words/<id>.json` keeps real
 word timings. Measured cost on this account: about 0.44 credits per character (history 2026-12-02:
 62,884 credits for 142,926 characters). Cycle counter on 2026-12-03: 82,627 of 131,000 used.
+- 2026-12-03T04:01:48Z checkpoint
