@@ -78,7 +78,7 @@ test('machine files: edge-cached, readable by plain HTTP clients, citation serve
  const md=(path,ua)=>m.refusedAgent(new Request(`https://spanishcue.com${path}`,{headers:{'user-agent':ua,accept:'text/markdown'}}),path);
  assert.equal(md('/material-ele','curl/8.5.0'),false,'curl with Accept: text/markdown reads the Markdown twin');
  assert.equal(md('/pricing','curl/8.5.0'),true,'no twin, no exemption');
- assert.equal(md('/material-ele','GPTBot/1.2'),true,'training crawlers stay refused');
+ assert.equal(md('/material-ele','Bytespider'),true,'Bytespider stays refused');
  const worker=readFileSync('worker/index.ts','utf8');
  assert.ok(worker.includes('url.pathname === CITATION_PATH'));
  assert.ok(worker.includes('withMarkdownAlternate'),'HTML advertises its Markdown twin');
