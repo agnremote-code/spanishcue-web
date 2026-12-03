@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "la concesiva",
+   "en": "concessive clause"
+  },
+  {
+   "es": "el valor pragmático",
+   "en": "pragmatic value"
+  },
+  {
+   "es": "ceder",
+   "en": "to give in"
+  },
+  {
+   "es": "quitar peso",
+   "en": "to downplay"
+  },
+  {
+   "es": "la relevancia",
+   "en": "relevance"
+  },
+  {
+   "es": "la réplica",
+   "en": "retort"
+  },
+  {
+   "es": "polémico",
+   "en": "confrontational"
+  },
+  {
+   "es": "dar por sabido",
+   "en": "to take as known"
+  },
+  {
+   "es": "desactivar",
+   "en": "to defuse"
+  },
+  {
+   "es": "improbable",
+   "en": "unlikely"
+  },
+  {
+   "es": "rehacer el pasado",
+   "en": "to rewrite the past"
+  },
+  {
+   "es": "el grado de realidad",
+   "en": "degree of reality"
+  },
+  {
+   "es": "la reduplicación",
+   "en": "reduplication"
+  },
+  {
+   "es": "sea como sea",
+   "en": "be that as it may"
+  },
+  {
+   "es": "dijeran lo que dijeran",
+   "en": "whatever they said"
+  },
+  {
+   "es": "estrenar",
+   "en": "to premiere"
+  },
+  {
+   "es": "el monólogo",
+   "en": "monologue"
+  },
+  {
+   "es": "el acuerdo",
+   "en": "agreement"
+  }
+ ],
+ "en": {
+  "Alternancias en concesivas con valor pragmático": "Alternation in concessive clauses with pragmatic value",
+  "Discutir con concesivas: informar, quitar peso a un dato conocido, imaginar lo improbable o rehacer el pasado sin ceder.": "Arguing with concessive clauses: informing, downplaying a known fact, imagining the unlikely or rewriting the past without giving in.",
+  "Inés se lo explica a una periodista que no conoce el acuerdo: los dos datos son información nueva.": "Inés explains it to a journalist who doesn’t know about the agreement: both facts are new information.",
+  "LO SÉ, ¿Y QUÉ?": "I KNOW, SO WHAT?",
+  "Julián acaba de decirlo. Inés no lo discute: lo da por sabido y le quita toda relevancia.": "Julián has just said it. Inés doesn’t dispute it: she takes it as known and strips it of all relevance.",
+  "Inés lo ve poco probable; aun en ese caso, no cedería.": "Inés sees it as unlikely; even in that case, she wouldn’t give in.",
+  "Nadie se lo pidió entonces: Inés imagina un pasado distinto con el mismo final.": "Nobody asked her then: Inés imagines a different past with the same ending.",
+  "AUNQUE + SUBJUNTIVO CON UN HECHO CONOCIDO": "AUNQUE + SUBJUNCTIVE WITH A KNOWN FACT",
+  "Con el subjuntivo el hablante **no informa**: retoma un dato que el otro acaba de usar o que todos conocen, lo admite y le niega relevancia. Por eso suena a réplica, a veces tensa. Con el **indicativo**, el mismo dato se **afirma** o se **recuerda** como información. Las dos frases son correctas: cambia lo que haces con el dato.": "With the subjunctive the speaker **isn’t informing**: they pick up a fact the other person has just used or that everyone knows, admit it and deny it any relevance. That’s why it sounds like a retort, sometimes a tense one. With the **indicative**, the same fact is **asserted** or **recalled** as information. Both sentences are correct: what changes is what you do with the fact.",
+  "Pista práctica: si delante cabe «ya lo sé», «de acuerdo» o «sí, ¿y qué?», el subjuntivo polémico encaja. Si estás dando la noticia, lo natural es el indicativo: con un dato que el oyente no conoce, el subjuntivo sonaría extraño, porque daría por sabido algo nuevo.": "Practical clue: if “ya lo sé”, “de acuerdo” or “sí, ¿y qué?” fits in front, the confrontational subjunctive works. If you’re breaking the news, the indicative is natural: with a fact the listener doesn’t know, the subjunctive would sound odd, because it would take something new as known.",
+  "Pones el dato en primer plano: «es tu jefe, sí, te lo recuerdo», y aun así no tiene derecho.": "You put the fact in the foreground: “he’s your boss, yes, I’m reminding you”, and even so he has no right.",
+  "Tu amiga usa «es mi jefe» como excusa; tú la aceptas y la desactivas.": "Your friend uses “es mi jefe” as an excuse; you accept it and defuse it.",
+  "TIEMPO DEL SUBJUNTIVO = GRADO DE REALIDAD": "SUBJUNCTIVE TENSE = DEGREE OF REALITY",
+  "Cuanto más bajas en la escalera, más te alejas de la realidad. El **imperfecto de subjuntivo** presenta lo **poco probable** o lo **irreal en el presente**; el **pluscuamperfecto**, un **pasado que no ocurrió**. La oración principal acompaña: condicional o condicional compuesto.": "The further down the ladder you go, the further from reality you get. The **imperfect subjunctive** presents what is **unlikely** or **unreal in the present**; the **pluperfect**, a **past that didn’t happen**. The main clause follows suit: conditional or conditional perfect.",
+  "En la oración principal también es correcto el pluscuamperfecto de subjuntivo: «no hubiera sido la misma» = «no habría sido la misma». Ojo: «Aunque fuera su jefe, no tenía derecho a gritarle» puede ser un dato pasado conocido al que se quita peso, no una hipótesis. El contexto decide.": "In the main clause the pluperfect subjunctive is also correct: “no hubiera sido la misma” = “no habría sido la misma”. Careful: “Aunque fuera su jefe, no tenía derecho a gritarle” may be a known past fact being downplayed, not a hypothesis. The context decides.",
+  "Las formas en -se son igual de correctas: aunque lloviese, aunque hubiese llovido. Son más frecuentes por escrito y en España.": "The -se forms are just as correct: aunque lloviese, aunque hubiese llovido. They’re more frequent in writing and in Spain.",
+  "CONCESIVAS QUE CIERRAN LA DISCUSIÓN": "CONCESSIVES THAT CLOSE THE DISCUSSION",
+  "Ya conoces «pase lo que pase» (clase 145) y «por muy… que» (clase 138). En C1 los usas para **cerrar** una discusión. **Por + adjetivo + que**, sin «muy», suena más cuidado. En pasado, el verbo va en imperfecto de subjuntivo: «**dijeran lo que dijeran**, estrenamos». Y si cuentas un hecho real, «por más que» admite indicativo.": "You already know “pase lo que pase” (class 145) and “por muy… que” (class 138). At C1 you use them to **close** a discussion. **Por + adjective + que**, without “muy”, sounds more careful. In the past, the verb goes in the imperfect subjunctive: “**dijeran lo que dijeran**, estrenamos”. And if you report a real fact, “por más que” allows the indicative.",
+  "«Sea como sea» resume la discusión y pasa a otra cosa (= en cualquier caso). Con un hecho pasado, «por más que insistiera» también es correcto: el subjuntivo le quita peso al hecho en vez de contarlo.": "“Sea como sea” sums up the discussion and moves on (= in any case). With a past fact, “por más que insistiera” is also correct: the subjunctive downplays the fact instead of reporting it.",
+  "«Aun» sin tilde = incluso (aun sabiéndolo, aun si). «Aún» con tilde = todavía.": "“Aun” without an accent = even (aun sabiéndolo, aun si). “Aún” with an accent = still.",
+  "El monólogo se queda": "The monologue stays",
+  "La reduplicación repite el mismo verbo en el mismo tiempo del subjuntivo.": "Reduplication repeats the same verb in the same subjunctive tense.",
+  "Es un hecho pasado: indicativo si lo cuentas, imperfecto de subjuntivo si le quitas peso. El presente de subjuntivo no encaja con «ayer».": "It’s a past fact: indicative if you report it, imperfect subjunctive if you downplay it. The present subjunctive doesn’t fit with “ayer”.",
+  "«Si bien» solo admite indicativo. Para quitar peso con subjuntivo, usa «aunque sea».": "“Si bien” only allows the indicative. To downplay with the subjunctive, use “aunque sea”.",
+  "«Y eso que» presenta un hecho real: siempre indicativo.": "“Y eso que” presents a real fact: always indicative.",
+  "Con indicativo, «así» significa «de esta manera»; el valor concesivo pide subjuntivo.": "With the indicative, “así” means “in this way”; the concessive meaning requires the subjunctive.",
+  "«Aun» = incluso, sin tilde.": "“Aun” = even, no accent."
+ }
+}

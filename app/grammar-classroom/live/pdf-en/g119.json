@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el aspecto",
+   "en": "aspect"
+  },
+  {
+   "es": "la perífrasis",
+   "en": "verbal periphrasis"
+  },
+  {
+   "es": "ir + gerundio",
+   "en": "to be gradually doing"
+  },
+  {
+   "es": "venir + gerundio",
+   "en": "to have been doing"
+  },
+  {
+   "es": "estar + participio",
+   "en": "to be (in a resulting state)"
+  },
+  {
+   "es": "tener + participio",
+   "en": "to have (something) done"
+  },
+  {
+   "es": "llevar + participio",
+   "en": "to have done so far"
+  },
+  {
+   "es": "dejar + participio",
+   "en": "to leave (something) done"
+  },
+  {
+   "es": "gradual",
+   "en": "gradual"
+  },
+  {
+   "es": "el proceso",
+   "en": "process"
+  },
+  {
+   "es": "el estado resultante",
+   "en": "resulting state"
+  },
+  {
+   "es": "el progreso acumulado",
+   "en": "accumulated progress"
+  },
+  {
+   "es": "poco a poco",
+   "en": "little by little"
+  },
+  {
+   "es": "a medida que",
+   "en": "as"
+  },
+  {
+   "es": "la huella",
+   "en": "trace"
+  },
+  {
+   "es": "la insistencia",
+   "en": "insistence"
+  },
+  {
+   "es": "revisar",
+   "en": "to review"
+  },
+  {
+   "es": "resolver",
+   "en": "to resolve"
+  }
+ ],
+ "en": {
+  "Aspecto y perífrasis": "Aspect and periphrases",
+  "Mostrar cómo avanza una acción: proceso gradual, proceso que viene de antes, estado resultante y progreso acumulado.": "Showing how an action progresses: gradual process, process coming from earlier, resulting state and accumulated progress.",
+  "Presenta una acción que **avanza poco a poco**, por etapas. Suele combinarse con expresiones de progresión: **poco a poco**, **cada vez más**, **a medida que**. No indica movimiento físico.": "It presents an action that **advances little by little**, in stages. It’s often combined with expressions of progression: **poco a poco**, **cada vez más**, **a medida que**. It doesn’t indicate physical movement.",
+  "«Voy entendiendo» ≠ «Entiendo»: la perífrasis muestra el proceso por dentro, todavía incompleto.": "“Voy entendiendo” ≠ “Entiendo”: the periphrasis shows the process from inside, still incomplete.",
+  "Recuerda los gerundios irregulares: **yendo, leyendo, diciendo, durmiendo, pidiendo, viniendo**.": "Remember the irregular gerunds: **yendo, leyendo, diciendo, durmiendo, pidiendo, viniendo**.",
+  "Conecta un proceso que **empezó en un tramo anterior** con el **momento de referencia** (normalmente, ahora). A menudo se usa para hechos repetidos o persistentes y para justificar una situación presente.": "It connects a process that **started in an earlier stretch** with the **moment of reference** (usually now). It’s often used for repeated or persistent events and to justify a present situation.",
+  "«Te vengo diciendo» añade un matiz de insistencia: lo he dicho varias veces y hasta ahora.": "“Te vengo diciendo” adds a nuance of insistence: I’ve said it several times, up to now.",
+  "Mira **hacia delante**: el avance progresa por etapas.": "It looks **forward**: progress advances in stages.",
+  "Mira **hacia atrás**: el proceso viene de antes y llega hasta hoy.": "It looks **back**: the process comes from before and reaches today.",
+  "«Han ordenado la sala» cuenta una **acción** (con agentes implícitos). «La sala **está ordenada**» describe el **estado** que resultó. El participio **concuerda** con el nombre, y el estado **no dice** quién actuó ni cuándo.": "“Han ordenado la sala” reports an **action** (with implicit agents). “La sala **está ordenada**” describes the resulting **state**. The participle **agrees** with the noun, and the state **doesn’t say** who acted or when.",
+  "TENER · LLEVAR · DEJAR + PARTICIPIO": "TENER · LLEVAR · DEJAR + PARTICIPLE",
+  "Estas perífrasis conservan la **huella** de una acción. **Tener** presenta un resultado listo o bajo control; **llevar** cuantifica cuánto se ha hecho **hasta ahora** (y sugiere que el proceso continúa); **dejar** enfoca el estado en que una acción deja algo. En las tres, el participio **concuerda** con el objeto.": "These periphrases keep the **trace** of an action. **Tener** presents a result that is ready or under control; **llevar** quantifies how much has been done **so far** (and suggests the process continues); **dejar** focuses on the state an action leaves something in. In all three, the participle **agrees** with the object.",
+  "«Llevo revisadas cincuenta» implica que sigo revisando; «He revisado cincuenta» solo informa de lo hecho.": "“Llevo revisadas cincuenta” implies I’m still reviewing; “He revisado cincuenta” only reports what has been done.",
+  "TENER · LLEVAR · DEJAR": "TENER · LLEVAR · DEJAR",
+  "Con «llevar», el participio concuerda con el objeto.": "With “llevar”, the participle agrees with the object.",
+  "Con «haber», el participio es invariable.": "With “haber”, the participle is invariable.",
+  "Un estado resultante se expresa con «estar».": "A resulting state is expressed with “estar”.",
+  "Con «dejar», el participio concuerda: dudas → resueltas.": "With “dejar”, the participle agrees: dudas → resueltas.",
+  "«Ir + gerundio» no lleva «a». «Ir a + infinitivo» es otra perífrasis (futuro).": "“Ir + gerund” takes no “a”. “Ir a + infinitive” is another periphrasis (future).",
+  "Un estado parcial no equivale a un trabajo terminado.": "A partial state isn’t the same as finished work."
+ }
+}

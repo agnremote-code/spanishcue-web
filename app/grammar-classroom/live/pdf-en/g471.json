@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "la hipótesis remota",
+   "en": "remote hypothesis"
+  },
+  {
+   "es": "la contrafactualidad",
+   "en": "counterfactuality"
+  },
+  {
+   "es": "retórico",
+   "en": "rhetorical"
+  },
+  {
+   "es": "el imprevisto",
+   "en": "unforeseen event"
+  },
+  {
+   "es": "en caso de que",
+   "en": "in case"
+  },
+  {
+   "es": "siempre y cuando",
+   "en": "provided that"
+  },
+  {
+   "es": "a menos que",
+   "en": "unless"
+  },
+  {
+   "es": "salvo que",
+   "en": "unless"
+  },
+  {
+   "es": "con tal de",
+   "en": "as long as"
+  },
+  {
+   "es": "como + subjuntivo",
+   "en": "if (warning)"
+  },
+  {
+   "es": "llegar a",
+   "en": "to actually (happen)"
+  },
+  {
+   "es": "si llego a saberlo",
+   "en": "if I’d known"
+  },
+  {
+   "es": "¡ni que fuera…!",
+   "en": "as if I were…!"
+  },
+  {
+   "es": "yo que tú",
+   "en": "if I were you"
+  },
+  {
+   "es": "la advertencia",
+   "en": "warning"
+  },
+  {
+   "es": "la amenaza",
+   "en": "threat"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "la tormenta",
+   "en": "storm"
+  }
+ ],
+ "en": {
+  "Hipótesis remotas y contrafactualidad retórica": "Remote hypotheses and rhetorical counterfactuals",
+  "Poner condiciones, prever imprevistos y hablar de lo improbable o de lo que no pasó, también para quejarte, advertir o aconsejar.": "Setting conditions, planning for the unexpected and talking about the unlikely or what didn’t happen, also to complain, warn or advise.",
+  "Nuria cuenta con la lluvia como una posibilidad real: es un plan.": "Nuria counts on rain as a real possibility: it’s a plan.",
+  "La misma situación futura, presentada como menos probable o solo imaginada.": "The same future situation, presented as less likely or only imagined.",
+  "«Llegar a» subraya que sería raro o extremo: «si, en el peor de los casos…».": "“Llegar a” stresses that it would be rare or extreme: “if, in the worst case…”.",
+  "A diferencia de «si», estos conectores **siempre** llevan subjuntivo cuando expresan condición, también con el presente: «si llueve», pero «en caso de que **llueva**». Si la oración principal va en condicional o en pasado, el subjuntivo pasa al imperfecto: «Aceptaría siempre que me **dejaran** elegir el horario».": "Unlike “si”, these connectors **always** take the subjunctive when they express a condition, also with the present: “si llueve”, but “en caso de que **llueva**”. If the main clause is in the conditional or the past, the subjunctive switches to the imperfect: “Aceptaría siempre que me **dejaran** elegir el horario”.",
+  "«A no ser que», «a menos que» y «salvo que» equivalen a «si no»; por eso no se añade otro «no»: «No empezamos a menos que **llegue** Valeria». Con un sustantivo o un infinitivo: «en caso de lluvia», «en caso de duda»; «con tal de llegar a tiempo» (mismo sujeto).": "“A no ser que”, “a menos que” and “salvo que” are equivalent to “si no”; that’s why no other “no” is added: “No empezamos a menos que **llegue** Valeria”. With a noun or an infinitive: “en caso de lluvia”, “en caso de duda”; “con tal de llegar a tiempo” (same subject).",
+  "«Siempre y cuando» es algo más enfático que «siempre que» y solo tiene valor condicional. «Como» condicional va casi siempre al principio de la frase.": "“Siempre y cuando” is somewhat more emphatic than “siempre que” and only has conditional meaning. Conditional “como” almost always goes at the start of the sentence.",
+  "SIEMPRE QUE + INDICATIVO · cada vez que": "SIEMPRE QUE + INDICATIVE · every time",
+  "Una costumbre: todas las veces que llueve pasa lo mismo.": "A habit: every time it rains the same thing happens.",
+  "SIEMPRE QUE + SUBJUNTIVO · con la condición de que": "SIEMPRE QUE + SUBJUNCTIVE · on condition that",
+  "Una condición: solo si no hay mercadillo.": "A condition: only if there’s no street market.",
+  "Un hecho: el técnico no llegó, y por eso ensayamos sin sonido.": "A fact: the technician didn’t arrive, so we rehearsed without sound.",
+  "COMO + SUBJUNTIVO · condición con advertencia": "COMO + SUBJUNCTIVE · condition with a warning",
+  "Algo que todavía no ha pasado, dicho como aviso o amenaza.": "Something that hasn’t happened yet, said as a warning or threat.",
+  "LLEGAR A EN LA CONDICIÓN": "LLEGAR A IN THE CONDITION",
+  "Con «llegar a», la condición se presenta como **poco esperable** o **extrema**. En presente, sobre el futuro, significa «si por casualidad»; en imperfecto de subjuntivo, «si, en el peor de los casos». En la conversación, «si llego a saberlo» habla del **pasado**: «si lo hubiera sabido».": "With “llegar a”, the condition is presented as **unexpected** or **extreme**. In the present, about the future, it means “if by chance”; in the imperfect subjunctive, “if, in the worst case”. In conversation, “si llego a saberlo” talks about the **past**: “if I had known”.",
+  "En el registro cuidado, la misma queja se dice con «si lo hubiera sabido, la habría traído». La forma con «de» («de haberlo sabido») la estudias en la clase 172; hoy solo la reconoces.": "In careful usage, the same complaint is said with “si lo hubiera sabido, la habría traído”. You’ll study the form with “de” (“de haberlo sabido”) in class 172; today you only recognize it.",
+  "En la columna coloquial, el **presente de indicativo** de las dos partes habla de un pasado que no fue. Es propio de la conversación, sobre todo en España, y suele decirse en primera persona, como queja o en broma. No lo uses en un texto formal.": "In the colloquial column, the **present indicative** in both parts talks about a past that never was. It belongs to conversation, especially in Spain, and is usually said in the first person, as a complaint or a joke. Don’t use it in a formal text.",
+  "¡NI QUE + SUBJUNTIVO!": "¡NI QUE + SUBJUNCTIVE!",
+  "La exclamación rechaza la idea que haría lógica la situación: «¿Me pides que trabaje gratis el domingo? [[¡Ni que fuera|orange]] millonario!» (no lo soy, así que no tiene sentido). Siempre en subjuntivo pasado, aunque hablemos del presente.": "The exclamation rejects the idea that would make the situation logical: “¿Me pides que trabaje gratis el domingo? ¡Ni que fuera millonario!” (I’m not, so it makes no sense). Always in the past subjunctive, even when we’re talking about the present.",
+  "No confundas con «como si» (clase 136), que compara dentro de una frase: «Habla **como si fuera** la directora». «¡Ni que fuera la directora!» es una exclamación que protesta.": "Don’t confuse it with “como si” (class 136), which compares within a sentence: “Habla **como si fuera** la directora”. “¡Ni que fuera la directora!” is an exclamation of protest.",
+  "Tras «yo que tú» no va verbo conjugado («*yo que tú fueras»): la fórmula ya equivale a «si yo fuera tú». En la oración principal, «quisiera» (= querría, más cortés; también «debiera», «pudiera») y «hubiera + participio» (= habría + participio) son correctos; la forma en -se no se usa ahí: «quisiera», no «quisiese».": "After “yo que tú” no conjugated verb follows (“*yo que tú fueras”): the formula already means “si yo fuera tú”. In the main clause, “quisiera” (= querría, more polite; also “debiera”, “pudiera”) and “hubiera + participle” (= habría + participle) are correct; the -se form isn’t used there: “quisiera”, not “quisiese”.",
+  "Previsión de tormenta": "Storm forecast",
+  "EL MODO CAMBIA EL SENTIDO": "THE MOOD CHANGES THE MEANING",
+  "A diferencia de «si», «en caso de que» lleva siempre subjuntivo, también cuando la situación es probable.": "Unlike “si”, “en caso de que” always takes the subjunctive, even when the situation is likely.",
+  "«A menos que» ya significa «si no»: el segundo «no» invierte el sentido.": "“A menos que” already means “si no”: the second “no” reverses the meaning.",
+  "Para advertir o amenazar, «como» lleva subjuntivo. Con indicativo, «como» expresa causa (un hecho).": "To warn or threaten, “como” takes the subjunctive. With the indicative, “como” expresses cause (a fact).",
+  "«Siempre y cuando» solo es condicional y lleva siempre subjuntivo.": "“Siempre y cuando” is only conditional and always takes the subjunctive.",
+  "Tras «si» condicional nunca va el condicional: si no fuera por…": "After conditional “si” the conditional never goes: si no fuera por…",
+  "«¡Ni que…!» lleva imperfecto de subjuntivo, aunque hable del presente.": "“¡Ni que…!” takes the imperfect subjunctive, even when it talks about the present.",
+  "En la oración principal, la forma de cortesía es «quisiera»; la forma en -se no se usa ahí.": "In the main clause, the polite form is “quisiera”; the -se form isn’t used there."
+ }
+}

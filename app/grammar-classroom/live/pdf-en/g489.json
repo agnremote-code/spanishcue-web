@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el conector de reformulación",
+   "en": "reformulation marker"
+  },
+  {
+   "es": "es decir",
+   "en": "that is"
+  },
+  {
+   "es": "esto es",
+   "en": "that is"
+  },
+  {
+   "es": "o sea",
+   "en": "I mean, in other words"
+  },
+  {
+   "es": "a saber",
+   "en": "namely"
+  },
+  {
+   "es": "mejor dicho",
+   "en": "or rather"
+  },
+  {
+   "es": "más bien",
+   "en": "rather"
+  },
+  {
+   "es": "o mejor",
+   "en": "or better"
+  },
+  {
+   "es": "digo",
+   "en": "I mean (correction)"
+  },
+  {
+   "es": "en cualquier caso",
+   "en": "in any case"
+  },
+  {
+   "es": "en todo caso",
+   "en": "in any case"
+  },
+  {
+   "es": "de todos modos",
+   "en": "anyway"
+  },
+  {
+   "es": "en resumen",
+   "en": "in short"
+  },
+  {
+   "es": "en suma",
+   "en": "in sum"
+  },
+  {
+   "es": "en definitiva",
+   "en": "ultimately"
+  },
+  {
+   "es": "en fin",
+   "en": "well, anyway"
+  },
+  {
+   "es": "al fin y al cabo",
+   "en": "after all"
+  },
+  {
+   "es": "el lapsus",
+   "en": "slip"
+  }
+ ],
+ "en": {
+  "Conectores de reformulación: es decir, a saber, mejor dicho": "Reformulation markers: es decir, a saber, mejor dicho",
+  "Explicar, corregir, relativizar y resumir lo que acabas de decir eligiendo el conector exacto para cada función y registro.": "Explaining, correcting, relativizing and summing up what you’ve just said, choosing the exact marker for each function and register.",
+  "Lo segundo dice lo mismo que lo primero, pero de forma más clara.": "The second says the same as the first, but more clearly.",
+  "Lo segundo sustituye a lo primero porque es más exacto.": "The second replaces the first because it’s more accurate.",
+  "Lo dicho antes deja de ser decisivo: lo que sigue vale sea como sea.": "What was said before stops being decisive: what follows holds either way.",
+  "Lo segundo resume o valora todo lo anterior.": "The second sums up or assesses everything before.",
+  "«Esto es» (reformula) ≠ «eso es» (confirma: «—¿Tres fases? —Eso es»). «A saber» va detrás de una palabra que anuncia un conjunto: «tres fases», «dos excepciones», «los siguientes requisitos».": "“Esto es” (reformulates) ≠ “eso es” (confirms: “—¿Tres fases? —Eso es”). “A saber” goes after a word that announces a set: “tres fases”, “dos excepciones”, “los siguientes requisitos”.",
+  "Equivale a «es decir»: concreta lo anterior. Coma delante y detrás.": "It’s equivalent to “es decir”: it makes what came before specific. Comma before and after.",
+  "CONCLUYE: O SEA QUE": "CONCLUDES: O SEA QUE",
+  "Introduce una consecuencia, como «así que». Sin coma después.": "It introduces a consequence, like “así que”. No comma after.",
+  "No une nada: el hablante gana tiempo. Muy frecuente al hablar; evítalo en una charla o un texto.": "It joins nothing: the speaker is buying time. Very common in speech; avoid it in a talk or a text.",
+  "Los **rectificativos** retiran la primera formulación y la sustituyen por otra mejor. **Mejor dicho** es neutro: corrige un dato o un matiz. **Más bien** propone una descripción más ajustada, a menudo para matizar («no…, sino más bien…»). **O mejor** mejora una propuesta. **Digo** es coloquial y corrige al momento un lapsus: una fecha, un nombre, una cifra.": "**Corrective** markers withdraw the first wording and replace it with a better one. **Mejor dicho** is neutral: it corrects a fact or a nuance. **Más bien** proposes a more accurate description, often to qualify (“no…, sino más bien…”). **O mejor** improves a proposal. **Digo** is colloquial and corrects a slip on the spot: a date, a name, a figure.",
+  "Los conectores de **distanciamiento** quitan relevancia a lo dicho antes: sea cual sea la respuesta a esa duda u opinión, lo que sigue **vale igualmente**. **En cualquier caso** y **en todo caso** son neutros y frecuentes en discursos; **de todos modos** y **de todas formas** son muy habituales también al conversar. A diferencia de «sin embargo» (clase 190), no oponen dos ideas: hacen que la primera deje de importar.": "**Distancing** markers take relevance away from what was said before: whatever the answer to that doubt or opinion, what follows **holds anyway**. **En cualquier caso** and **en todo caso** are neutral and common in speeches; **de todos modos** and **de todas formas** are also very common in conversation. Unlike “sin embargo” (class 190), they don’t oppose two ideas: they make the first one stop mattering.",
+  "**En resumen** resume; **en suma** hace lo mismo en registro formal; **en definitiva** da la valoración final. **En fin** cierra un tema y a menudo añade **resignación** o cansancio; no es «por fin». **Total, que…** cierra una historia en la conversación. **Al fin y al cabo** y **después de todo** introducen la razón que, en el fondo, decide la cuestión, muchas veces para justificar o tranquilizar.": "**En resumen** sums up; **en suma** does the same in a formal register; **en definitiva** gives the final assessment. **En fin** closes a topic and often adds **resignation** or weariness; it isn’t “por fin”. **Total, que…** wraps up a story in conversation. **Al fin y al cabo** and **después de todo** introduce the reason that, deep down, settles the matter, often to justify or reassure.",
+  "Casi todos estos conectores pueden ir al principio de su enunciado; algunos (en cualquier caso, en definitiva, al fin y al cabo) también en medio, entre comas: «El plan, en cualquier caso, es obligatorio». «Digo» y «o mejor» van siempre justo antes de la corrección.": "Almost all these markers can go at the start of their utterance; some (en cualquier caso, en definitiva, al fin y al cabo) also in the middle, between commas: “El plan, en cualquier caso, es obligatorio”. “Digo” and “o mejor” always go right before the correction.",
+  "Nuria revisa la presentación de Héctor": "Nuria reviews Héctor’s presentation",
+  "Despacho del Centro de Estudios del Agua, la víspera de la charla.": "An office at the Water Studies Centre, the day before the talk.",
+  "«Es decir» mantiene lo dicho y lo explica; si el primer dato es falso, hay que rectificar.": "“Es decir” keeps what was said and explains it; if the first figure is false, you have to correct it.",
+  "«O sea» se escribe siempre en dos palabras.": "“O sea” is always written as two words.",
+  "«A saber» solo enumera los elementos de un conjunto anunciado; para parafrasear, «es decir».": "“A saber” only lists the members of an announced set; to paraphrase, “es decir”.",
+  "Es una conclusión que se afirma: indicativo. «Es decir» no pide subjuntivo.": "It’s a conclusion being asserted: indicative. “Es decir” doesn’t require the subjunctive.",
+  "«Por fin» = «at last», tras una espera. Para cerrar con resignación: «en fin».": "“Por fin” = “at last”, after a wait. To close with resignation: “en fin”.",
+  "«Eso es» confirma lo que ha dicho otro; el reformulador es «esto es».": "“Eso es” confirms what someone else said; the reformulation marker is “esto es”."
+ }
+}

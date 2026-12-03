@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "la construcción absoluta",
+   "en": "absolute construction"
+  },
+  {
+   "es": "el participio absoluto",
+   "en": "absolute participle"
+  },
+  {
+   "es": "la reducción",
+   "en": "reduction"
+  },
+  {
+   "es": "condensar",
+   "en": "to condense"
+  },
+  {
+   "es": "la nominalización",
+   "en": "nominalization"
+  },
+  {
+   "es": "una vez + participio",
+   "en": "once (done)"
+  },
+  {
+   "es": "apenas",
+   "en": "scarcely, just"
+  },
+  {
+   "es": "tras + infinitivo",
+   "en": "after"
+  },
+  {
+   "es": "al + infinitivo",
+   "en": "on (doing)"
+  },
+  {
+   "es": "dicho esto",
+   "en": "that said"
+  },
+  {
+   "es": "dadas las circunstancias",
+   "en": "given the circumstances"
+  },
+  {
+   "es": "llegado el momento",
+   "en": "when the time comes"
+  },
+  {
+   "es": "el acta",
+   "en": "minutes"
+  },
+  {
+   "es": "el convenio",
+   "en": "agreement"
+  },
+  {
+   "es": "la rueda de prensa",
+   "en": "press conference"
+  },
+  {
+   "es": "el borrador",
+   "en": "draft"
+  },
+  {
+   "es": "la ley",
+   "en": "law"
+  },
+  {
+   "es": "el Congreso",
+   "en": "Congress"
+  }
+ ],
+ "en": {
+  "Absolutas de participio y reducción de subordinadas": "Absolute participles and reducing subordinate clauses",
+  "Condensar «cuando se aprobó…» en «Aprobada la ley…» o «Tras la aprobación…», y saber cuándo no se puede, en textos formales.": "Condensing “cuando se aprobó…” into “Aprobada la ley…” or “Tras la aprobación…”, and knowing when you can’t, in formal texts.",
+  "La misma información, tres formas": "The same information, three forms",
+  "Explícita: dice el tiempo y la relación (cuando). Natural al hablar.": "Explicit: it states the time and the relationship (cuando). Natural in speech.",
+  "Compacta: el participio concuerda con «el contrato» y presenta la acción como terminada antes.": "Compact: the participle agrees with “el contrato” and presents the action as finished earlier.",
+  "La acción convertida en sustantivo: la opción más densa, típica de informes y noticias.": "The action turned into a noun: the densest option, typical of reports and news.",
+  "La construcción absoluta es un participio con **su propio sustantivo**, separada por coma de la oración principal. Presenta una acción **terminada antes** que la principal. El participio **concuerda en género y número** con ese sustantivo, que normalmente va **detrás**. Con un verbo transitivo, el sustantivo es lo que recibe la acción (el acuerdo se firmó), y el agente puede añadirse con **por**: «Aprobada la ley por el Congreso, …». Ese sustantivo no tiene que ser el sujeto de la principal. Es propia de informes, actas, noticias y textos académicos; en la conversación se prefiere «cuando…».": "The absolute construction is a participle with **its own noun**, separated by a comma from the main clause. It presents an action **finished before** the main one. The participle **agrees in gender and number** with that noun, which usually goes **after** it. With a transitive verb, the noun is what receives the action (the agreement was signed), and the agent can be added with **por**: “Aprobada la ley por el Congreso, …”. That noun doesn’t have to be the subject of the main clause. It belongs to reports, minutes, news and academic texts; in conversation “cuando…” is preferred.",
+  "«Llegado el momento» o «muerto el perro» no son excepciones caprichosas: llegar, morir, nacer, pasar (el tiempo), caer o desaparecer expresan un cambio, y su participio sí presenta un resultado. Los verbos de actividad no; para ellos se usa tras + infinitivo: «Tras trabajar toda la noche, el equipo…».": "“Llegado el momento” or “muerto el perro” aren’t whimsical exceptions: llegar, morir, nacer, pasar (time), caer or desaparecer express a change, and their participle does present a result. Activity verbs don’t; for them tras + infinitive is used: “Tras trabajar toda la noche, el equipo…”.",
+  "Como la absoluta no tiene nexo, puede quedar ambigua. Si quieres dejar claro que hablas de tiempo, añade **una vez**: «Una vez aprobado el presupuesto, …». Con **apenas** («Apenas terminada la reunión, …») subrayas que lo segundo ocurrió enseguida.": "Since the absolute has no linking word, it can be ambiguous. If you want to make clear you’re talking about time, add **una vez**: “Una vez aprobado el presupuesto, …”. With **apenas** (“Apenas terminada la reunión, …”) you stress that the second thing happened straight away.",
+  "El sujeto: con **después de / tras + infinitivo**, lo normal es que coincida con el de la principal («Tras firmar el convenio, la directora dio una rueda de prensa»). Con **al + infinitivo** es frecuente un sujeto propio, detrás del verbo: «Al llegar la directora, empezó la reunión». La absoluta de participio siempre lleva su propio sustantivo.": "The subject: with **después de / tras + infinitive**, it normally coincides with that of the main clause (“Tras firmar el convenio, la directora dio una rueda de prensa”). With **al + infinitive** its own subject is common, after the verb: “Al llegar la directora, empezó la reunión”. The absolute participle always has its own noun.",
+  "Tres maneras de decir «inmediatamente después»": "Three ways of saying “immediately after”",
+  "Formal y escrita; el sujeto de la absoluta (las puertas) es distinto del de la principal.": "Formal and written; the subject of the absolute (las puertas) is different from that of the main clause.",
+  "Neutra: sirve en la crónica y en la conversación.": "Neutral: it works in a report and in conversation.",
+  "Subraya la inmediatez; muy habitual en España.": "It stresses immediacy; very common in Spain.",
+  "«Dicho esto» no cambia porque «esto» es neutro. «Dado» sí concuerda: «dadas las circunstancias», no «dado las circunstancias». Y el refrán «Muerto el perro, se acabó la rabia» es también una absoluta: si se elimina la causa, desaparece el problema.": "“Dicho esto” doesn’t change because “esto” is neuter. “Dado” does agree: “dadas las circunstancias”, not “dado las circunstancias”. And the proverb “Muerto el perro, se acabó la rabia” is also an absolute: remove the cause and the problem disappears.",
+  "Revisión del borrador": "Reviewing the draft",
+  "El participio concuerda con su sustantivo: los contratos → firmados.": "The participle agrees with its noun: los contratos → firmados.",
+  "«Una vez» + participio; «una vez que» + verbo conjugado. No se mezclan.": "“Una vez” + participle; “una vez que” + conjugated verb. They don’t mix.",
+  "«Dado» es un participio absoluto y concuerda con «las circunstancias».": "“Dado” is an absolute participle and agrees with “las circunstancias”.",
+  "Trabajar es un verbo de actividad, sin resultado: no forma absolutas. Usa tras + infinitivo.": "Trabajar is an activity verb, with no result: it doesn’t form absolutes. Use tras + infinitive.",
+  "Para una acción ya acabada antes de la principal, participio; el gerundio la presenta en curso.": "For an action finished before the main one, participle; the gerund presents it as ongoing."
+ }
+}

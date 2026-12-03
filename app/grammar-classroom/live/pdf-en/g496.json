@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "la pregunta retórica",
+   "en": "rhetorical question"
+  },
+  {
+   "es": "la exclamativa",
+   "en": "exclamation"
+  },
+  {
+   "es": "la polaridad invertida",
+   "en": "reversed polarity"
+  },
+  {
+   "es": "acaso",
+   "en": "by any chance (implying no)"
+  },
+  {
+   "es": "¿qué más da?",
+   "en": "what does it matter?"
+  },
+  {
+   "es": "¿y qué?",
+   "en": "so what?"
+  },
+  {
+   "es": "¿para qué?",
+   "en": "what’s the point?"
+  },
+  {
+   "es": "¿a quién le importa?",
+   "en": "who cares?"
+  },
+  {
+   "es": "¡cómo + verbo!",
+   "en": "how…!"
+  },
+  {
+   "es": "¡cuánto/a/os/as!",
+   "en": "how much / many!"
+  },
+  {
+   "es": "¡quién pudiera!",
+   "en": "if only I could!"
+  },
+  {
+   "es": "¡quién lo hubiera dicho!",
+   "en": "who would have thought!"
+  },
+  {
+   "es": "la entonación",
+   "en": "intonation"
+  },
+  {
+   "es": "la tilde",
+   "en": "written accent"
+  },
+  {
+   "es": "el jurado",
+   "en": "jury"
+  },
+  {
+   "es": "el equipo rival",
+   "en": "opposing team"
+  },
+  {
+   "es": "la réplica",
+   "en": "rebuttal"
+  },
+  {
+   "es": "el discurso de cierre",
+   "en": "closing speech"
+  }
+ ],
+ "en": {
+  "Interrogativas retóricas y exclamativas complejas": "Rhetorical questions and complex exclamations",
+  "Afirmar preguntando y exclamar con matiz: ¿Quién no querría…?, ¿Acaso…?, ¡Cómo ha cambiado!, ¡Quién pudiera…!, con tildes y signos.": "Asserting by asking and exclaiming with nuance: ¿Quién no querría…?, ¿Acaso…?, ¡Cómo ha cambiado!, ¡Quién pudiera…!, with accents and marks.",
+  "Cuatro afirmaciones correctas; el jurado las escucha y las olvida.": "Four correct statements; the jury hears them and forgets them.",
+  "Las preguntas obligan al oyente a darse la respuesta él mismo; la exclamativa transmite asombro.": "The questions force listeners to give themselves the answer; the exclamation conveys amazement.",
+  "La pregunta retórica **no pide información: afirma**, y lo hace con la **polaridad invertida**. Si la pregunta es afirmativa, afirma algo negativo: «¿**Quién** se cree eso?» = nadie se lo cree. Si es negativa, afirma algo positivo: «¿**Quién no** querría vivir mejor?» = todos querrían. **Acaso** orienta hacia un «no» evidente: «¿**Acaso** te he pedido algo?» = no te he pedido nada. Fórmulas muy frecuentes: «¿**A quién le importa**…?» (a nadie), «¿**Qué más da**?» (da igual), «¿**Y qué**?» (eso no cambia nada), «¿**Para qué**…?» (no sirve de nada).": "The rhetorical question **doesn’t ask for information: it asserts**, and does so with **reversed polarity**. If the question is affirmative, it asserts something negative: “¿**Quién** se cree eso?” = nobody believes it. If it’s negative, it asserts something positive: “¿**Quién no** querría vivir mejor?” = everyone would. **Acaso** points to an obvious “no”: “¿**Acaso** te he pedido algo?” = I haven’t asked you for anything. Very common formulas: “¿**A quién le importa**…?” (nobody), “¿**Qué más da**?” (it doesn’t matter), “¿**Y qué**?” (that changes nothing), “¿**Para qué**…?” (it’s no use).",
+  "La entonación ayuda: la retórica suele terminar con la voz baja, como una afirmación, y con fuerza en la palabra interrogativa.": "Intonation helps: the rhetorical question usually ends with the voice falling, like a statement, and with stress on the question word.",
+  "El hablante cree saber la respuesta, pero la pide: la voz sube al final y el otro contesta.": "The speaker thinks they know the answer, but asks for it: the voice rises at the end and the other person answers.",
+  "Nadie contesta: la respuesta está implícita («para nada»; «no importa»). La voz suele bajar.": "Nobody answers: the answer is implied (“not at all”; “it doesn’t matter”). The voice usually falls.",
+  "Ya usaste en la clase 192 **¡qué… tan / más…!**, **¡cuánto…!** y **¡lo… que…!** para intensificar. Aquí completas el sistema. **Cuánto** concuerda con el nombre: ¡cuánt**a** gente!, ¡cuánt**os** coches! **¡Cómo + verbo!** pondera la intensidad o la manera de una acción: ¡Cómo llueve! **¡Quién + imperfecto de subjuntivo!** expresa un deseo que el hablante ve lejano para sí mismo: ¡Quién pudiera vivir junto al mar! (= ojalá yo pudiera). **¡Quién lo hubiera dicho!** expresa sorpresa ante algo que nadie esperaba. Y, como viste en la clase 184, el sujeto va **detrás del verbo**: ¡Qué bien habla Valeria!": "In class 192 you used **¡qué… tan / más…!**, **¡cuánto…!** and **¡lo… que…!** to intensify. Here you complete the system. **Cuánto** agrees with the noun: ¡cuánt**a** gente!, ¡cuánt**os** coches! **¡Cómo + verb!** emphasizes the intensity or manner of an action: ¡Cómo llueve! **¡Quién + imperfect subjunctive!** expresses a wish the speaker sees as remote for themselves: ¡Quién pudiera vivir junto al mar! (= if only I could). **¡Quién lo hubiera dicho!** expresses surprise at something nobody expected. And, as you saw in class 184, the subject goes **after the verb**: ¡Qué bien habla Valeria!",
+  "En un discurso ante un jurado, en un artículo o en una reseña publicada, quedan mejor qué… tan, cuánto, cómo o quién pudiera.": "In a speech before a jury, in an article or in a published review, qué… tan, cuánto, cómo or quién pudiera work better.",
+  "También llevan tilde en las indirectas: «No sabes cómo llueve», «Me pregunto quién vendrá».": "They also take an accent in indirect forms: “No sabes cómo llueve”, “Me pregunto quién vendrá”.",
+  "Aula 3, miércoles por la tarde": "Room 3, Wednesday afternoon",
+  "Faltan dos días para la final. Elena hace de equipo rival para que Valeria y Pablo practiquen réplicas y el discurso de cierre.": "Two days to go before the final. Elena plays the opposing team so that Valeria and Pablo can practise rebuttals and the closing speech.",
+  "El qué exclamativo es tónico y lleva tilde. Sin tilde, «¡Que…!» expresa un deseo: «¡Que te vaya bien!».": "Exclamative qué is stressed and takes an accent. Without the accent, “¡Que…!” expresses a wish: “¡Que te vaya bien!”.",
+  "El signo de apertura es obligatorio en español.": "The opening mark is compulsory in Spanish.",
+  "Ante un nombre, cuánto concuerda en género y número: cuánta gente, cuántos coches.": "Before a noun, cuánto agrees in gender and number: cuánta gente, cuántos coches.",
+  "Polaridad invertida: para afirmar «nadie», la pregunta es afirmativa. «¿Quién no…?» afirmaría «todos».": "Reversed polarity: to assert “nobody”, the question is affirmative. “¿Quién no…?” would assert “everybody”.",
+  "El deseo con «quién» va en imperfecto de subjuntivo.": "The wish with “quién” goes in the imperfect subjunctive.",
+  "En las exclamativas el sujeto va detrás del verbo (clase 184).": "In exclamations the subject goes after the verb (class 184)."
+ }
+}

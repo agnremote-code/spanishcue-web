@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "el registro coloquial",
+   "en": "colloquial register"
+  },
+  {
+   "es": "la frase suspendida",
+   "en": "unfinished (suspended) sentence"
+  },
+  {
+   "es": "encima",
+   "en": "on top of that"
+  },
+  {
+   "es": "y eso que",
+   "en": "even though, and that's despite"
+  },
+  {
+   "es": "total, que",
+   "en": "so anyway, in the end"
+  },
+  {
+   "es": "el agravio",
+   "en": "grievance, offence"
+  },
+  {
+   "es": "concesivo",
+   "en": "concessive"
+  },
+  {
+   "es": "causal",
+   "en": "causal"
+  },
+  {
+   "es": "la entonación",
+   "en": "intonation"
+  },
+  {
+   "es": "los puntos suspensivos",
+   "en": "ellipsis (…)"
+  },
+  {
+   "es": "es que…",
+   "en": "it's just that…"
+  },
+  {
+   "es": "¡si yo te contara!",
+   "en": "if only I could tell you!"
+  },
+  {
+   "es": "o sea",
+   "en": "I mean, so"
+  },
+  {
+   "es": "pues nada",
+   "en": "oh well, anyway"
+  },
+  {
+   "es": "es más",
+   "en": "what's more"
+  },
+  {
+   "es": "el diminutivo",
+   "en": "diminutive"
+  },
+  {
+   "es": "el rellano",
+   "en": "landing (of stairs)"
+  },
+  {
+   "es": "el vecino",
+   "en": "neighbour"
+  },
+  {
+   "es": "despistado",
+   "en": "absent-minded"
+  },
+  {
+   "es": "tener cara",
+   "en": "to have a nerve"
+  }
+ ],
+ "en": {
+  "Estilo coloquial: estructuras expresivas y suspensión": "Colloquial style: expressive structures and unfinished sentences",
+  "Contar y reaccionar como en la conversación real (va y…, con lo… que, frases suspendidas) y saber cuándo no usarlo.": "Tell stories and react as in real conversation (va y…, con lo… que, unfinished sentences) and know when not to use it.",
+  "Correcto, pero suena a informe: los conectores son de texto escrito.": "Correct, but it sounds like a report: the connectors belong to written texts.",
+  "El grado se vuelve sorpresa, la acción parece inesperada, la frase queda abierta y el cierre resume.": "The degree becomes surprise, the action seems unexpected, the sentence is left open and the closing sums it up.",
+  "IR Y + VERBO · ENCIMA · Y ESO QUE · TOTAL, QUE": "IR Y + VERB · ENCIMA · Y ESO QUE · TOTAL, QUE",
+  "**Ir y + verbo** no significa desplazarse: convierte la acción en algo **repentino o inesperado**. Los dos verbos comparten **tiempo y persona**: «va y se pone» (presente narrativo), «fue y se puso» (pasado). **Encima** suma un agravio más. Ya conoces **y eso que** (clases 156 y 170): añade, como de pasada, un dato que hace más sorprendente lo anterior, siempre con **indicativo**. Y **total, que** (clase 125) cierra el relato y salta al resultado.": "**Ir y + verb** does not mean moving somewhere: it turns the action into something **sudden or unexpected**. Both verbs share **tense and person**: «va y se pone» (narrative present = and he just goes and starts), «fue y se puso» (past). **Encima** (on top of that) adds one more grievance. You already know **y eso que** (classes 156 and 170): it adds, in passing, a fact that makes the previous one more surprising, always with the **indicative**. And **total, que** (class 125) closes the story and jumps to the result.",
+  "Sin pausa entre «va» y «y»: si alguien de verdad se desplaza («Va al portal y llama»), no es esta estructura.": "No pause between «va» and «y»: if someone really moves («Va al portal y llama» = He goes to the front door and rings), it is not this structure.",
+  "CON LO + ADJETIVO / ADVERBIO + QUE · DE + ADJETIVO + QUE": "CON LO + ADJECTIVE / ADVERB + QUE · DE + ADJECTIVE + QUE",
+  "En la clase 192 viste el grado ponderado: «No sabes **lo tarde que era**». Con **con** delante, ese grado se convierte en el **marco** de otra frase. Si lo que sigue es lo **contrario** de lo esperable, el valor es **concesivo**: «**Con lo tarde que era**, va y se pone a llamar» (aunque era tan tarde). Si lo que sigue es la **consecuencia** lógica, es **causal**: «**Con lo cansada que estoy**, hoy no salgo». El adjetivo **concuerda** y el verbo va en **indicativo**. Con verbos: «**Con lo que** has estudiado, aprobarás». En **de + adjetivo + que**, el grado es la causa: «**De despistado que es**, llamó a su propia puerta».": "In class 192 you saw emphatic degree: «No sabes **lo tarde que era**» (You have no idea how late it was). With **con** in front, that degree becomes the **frame** for another sentence. If what follows is the **opposite** of what you would expect, the value is **concessive**: «**Con lo tarde que era**, va y se pone a llamar» (even though it was so late). If what follows is the logical **consequence**, it is **causal**: «**Con lo cansada que estoy**, hoy no salgo» (I'm so tired that I'm not going out today). The adjective **agrees** and the verb is in the **indicative**. With verbs: «**Con lo que** has estudiado, aprobarás» (With all you've studied, you'll pass). In **de + adjective + que**, the degree is the cause: «**De despistado que es**, llamó a su propia puerta» (He's so absent-minded he knocked on his own door).",
+  "Lo esperable sería un piso perfecto: lo que sigue sorprende.": "You would expect a perfect flat: what follows is surprising.",
+  "CAUSAL (como)": "CAUSAL (like «como»)",
+  "El precio explica la consecuencia: es la razón.": "The price explains the consequence: it is the reason.",
+  "La conversación deja muchas frases **sin terminar a propósito**: la entonación y el contexto bastan. **Es que…** justifica o excusa sin decir «no»: «—¿Vienes a la junta? —**Es que** tengo turno de noche…». **¡Si yo te contara!** (imperfecto de subjuntivo) anuncia que hay mucho y muy fuerte que contar. **Como no** + presente de subjuntivo es una condición negativa («si no…») cuya consecuencia se calla: «**Como no te des prisa**…». **Un(a) + nombre** con entonación suspendida intensifica: «Tiene **un genio**…», «Había **una cola**…». Y **Con lo que yo** + verbo… reprocha.": "Conversation leaves many sentences **unfinished on purpose**: intonation and context are enough. **Es que…** justifies or excuses without saying «no»: «—¿Vienes a la junta? —**Es que** tengo turno de noche…» (—Are you coming to the meeting? —Well, I'm on the night shift…). **¡Si yo te contara!** (imperfect subjunctive) announces that there is a lot of strong stuff to tell. **Como no** + present subjunctive is a negative condition («if not…») whose consequence is left unsaid: «**Como no te des prisa**…» (If you don't hurry up…). **Un(a) + noun** with suspended intonation intensifies: «Tiene **un genio**…» (He has such a temper…), «Había **una cola**…» (There was such a queue…). And **Con lo que yo** + verb… is a reproach.",
+  "Por escrito se marca con puntos suspensivos (…). En España es muy frecuente también «Tiene una cara…» (tener cara = no tener vergüenza).": "In writing it is marked with an ellipsis (…). In Spain «Tiene una cara…» is also very common (tener cara = to have a nerve, to be shameless).",
+  "O SEA · PUES NADA · ES MÁS · QUE INICIAL · DIMINUTIVOS": "O SEA · PUES NADA · ES MÁS · INITIAL QUE · DIMINUTIVES",
+  "**O sea (que)** reformula o saca la conclusión: «**O sea, que** no vienes». **Pues nada** cierra un tema o acepta con resignación: «**Pues nada**, me voy». **Es más** sube el argumento: «No me apetece. **Es más**, no pienso ir». **Que** al principio repite una orden («¡**Que te calles**!»), transmite una pregunta («**Que si** vienes mañana», dice tu madre) o devuelve con sorpresa lo que se ha oído («¿**Que** no lo sabías?»). La **repetición** insiste: «**Que sí, que sí**, que ya voy». El **diminutivo** muchas veces no indica tamaño: **suaviza** una petición o una crítica: «¿Me esperas **un momentito**?», «La sopa está **un poquito** sosa».": "**O sea (que)** rephrases or draws the conclusion: «**O sea, que** no vienes» (So you're not coming). **Pues nada** closes a topic or accepts with resignation: «**Pues nada**, me voy» (Oh well, I'm off). **Es más** raises the argument: «No me apetece. **Es más**, no pienso ir» (I don't feel like it. What's more, I'm not going). **Que** at the start repeats an order («¡**Que te calles**!» = I said be quiet!), passes on a question («**Que si** vienes mañana», dice tu madre = Your mum's asking if you're coming tomorrow) or echoes with surprise what was heard («¿**Que** no lo sabías?» = You didn't know?). **Repetition** insists: «**Que sí, que sí**, que ya voy» (Yes, yes, I'm coming). The **diminutive** often does not indicate size: it **softens** a request or a criticism: «¿Me esperas **un momentito**?» (Can you wait just a sec?), «La sopa está **un poquito** sosa» (The soup is a little bland).",
+  "Un rellano de un edificio antiguo de Madrid, a las nueve de la mañana. Encarna, del tercero, sube cargada con la compra; Dani, el vecino joven del segundo, baja con prisa.": "A landing in an old building in Madrid, at nine in the morning. Encarna, from the third floor, comes up loaded with shopping; Dani, the young neighbour from the second floor, rushes down.",
+  "En «ir y + verbo» los dos verbos comparten tiempo y persona.": "In «ir y + verb» both verbs share tense and person.",
+  "«Con lo… que» presenta un hecho: indicativo.": "«Con lo… que» presents a fact: indicative.",
+  "El adjetivo concuerda con la persona de la que se habla.": "The adjective agrees with the person being talked about.",
+  "«Y eso que» añade un hecho: indicativo.": "«Y eso que» adds a fact: indicative.",
+  "Detrás de este «si» va imperfecto de subjuntivo, nunca condicional.": "After this «si» comes the imperfect subjunctive, never the conditional.",
+  "Registro: en un correo formal no se usan total que, encima ni frases suspendidas.": "Register: in a formal email you do not use total que, encima or unfinished sentences."
+ }
+}

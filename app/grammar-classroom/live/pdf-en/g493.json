@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {
+   "es": "la polifonía",
+   "en": "polyphony"
+  },
+  {
+   "es": "la atribución",
+   "en": "attribution"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  },
+  {
+   "es": "según",
+   "en": "according to"
+  },
+  {
+   "es": "supuestamente",
+   "en": "supposedly"
+  },
+  {
+   "es": "presunto",
+   "en": "alleged"
+  },
+  {
+   "es": "al parecer",
+   "en": "apparently"
+  },
+  {
+   "es": "por lo visto",
+   "en": "apparently"
+  },
+  {
+   "es": "aparentemente",
+   "en": "seemingly"
+  },
+  {
+   "es": "reconocer que",
+   "en": "to admit that"
+  },
+  {
+   "es": "negar que",
+   "en": "to deny that"
+  },
+  {
+   "es": "advertir que",
+   "en": "to warn that"
+  },
+  {
+   "es": "pretender",
+   "en": "to claim, to intend"
+  },
+  {
+   "es": "fingir",
+   "en": "to pretend"
+  },
+  {
+   "es": "a juicio de",
+   "en": "in the opinion of"
+  },
+  {
+   "es": "las comillas",
+   "en": "quotation marks"
+  },
+  {
+   "es": "el concejal",
+   "en": "councillor"
+  },
+  {
+   "es": "el tesorero",
+   "en": "treasurer"
+  }
+ ],
+ "en": {
+  "Polifonía y atribución: según, supuestamente, se dice": "Polyphony and attribution: según, supuestamente, se dice",
+  "Atribuir cada dato a su voz y decidir cuánto te comprometes con él: reconoce que, niega que, según ella, supuestamente.": "Attributing each fact to its voice and deciding how far you commit to it: reconoce que, niega que, según ella, supuestamente.",
+  "El concejal admite algo que no le favorece; el periódico lo presenta como verdad.": "The councillor admits something that doesn’t favour him; the newspaper presents it as true.",
+  "El dato es del concejal; el periódico no se pronuncia.": "The fact is the councillor’s; the newspaper takes no position.",
+  "El periódico transmite la afirmación y deja ver que no se la cree.": "The newspaper passes on the claim and lets it show that it doesn’t believe it.",
+  "Con el sentido de ‘avisar’, **advertir** admite «advertir que» y «advertir de que»: las dos son correctas. «Dijo», «reconoció» y «pretende» pueden contar el mismo dato con tres posturas distintas.": "Meaning ‘to warn’, **advertir** allows “advertir que” and “advertir de que”: both are correct. “Dijo”, “reconoció” and “pretende” can report the same fact with three different stances.",
+  "«Pretender» no es «to pretend»": "“Pretender” isn’t “to pretend”",
+  "Elegir el modo no depende de si **tú** te lo crees, sino de lo que hace la fuente: si **transmite** un contenido, indicativo; si lo **rechaza**, subjuntivo.": "Choosing the mood doesn’t depend on whether **you** believe it, but on what the source does: if it **conveys** content, indicative; if it **rejects** it, subjunctive.",
+  "Con **negar**, el indicativo es posible en registro cuidado cuando quien escribe presenta el hecho como verdadero: «Negó que **había** estado allí» (lo negó, pero estuvo). Es un uso marcado: en caso de duda, subjuntivo.": "With **negar**, the indicative is possible in careful usage when the writer presents the fact as true: “Negó que **había** estado allí” (he denied it, but he was there). It’s a marked use: if in doubt, subjunctive.",
+  "ADVERTIR QUE + IND. · AVISO": "ADVERTIR QUE + IND. · WARNING",
+  "Informan de un riesgo.": "They report a risk.",
+  "ADVERTIR QUE + SUBJ. · ORDEN": "ADVERTIR QUE + SUBJ. · ORDER",
+  "Equivale a «ordenó que».": "It’s equivalent to “ordenó que”.",
+  "PRETENDER QUE + IND. · AFIRMAR": "PRETENDER QUE + IND. · CLAIM",
+  "Lo afirma, pero quien escribe duda.": "They claim it, but the writer doubts it.",
+  "PRETENDER QUE + SUBJ. · QUERER": "PRETENDER QUE + SUBJ. · WANT",
+  "Querer que otro haga algo, con reproche.": "Wanting someone else to do something, reproachfully.",
+  "«Según» es una preposición especial: va con **tú** y **yo** («según tú»), nunca con *mí* o *ti*, y nunca lleva «que» detrás de la fuente. Para dar tu propia opinión, lo más natural es «para mí» o «a mi juicio». **Para** y **a juicio de** presentan opiniones, no datos: «**Según** el informe, cuesta cuatro millones», no «Para el informe…». Ojo: «según» también significa ‘depending on’: «según el día».": "“Según” is a special preposition: it goes with **tú** and **yo** (“según tú”), never with *mí* or *ti*, and never takes “que” after the source. To give your own opinion, the most natural is “para mí” or “a mi juicio”. **Para** and **a juicio de** present opinions, not data: “**Según** el informe, cuesta cuatro millones”, not “Para el informe…”. Careful: “según” also means ‘depending on’: “según el día”.",
+  "Con estas marcas, quien escribe deja claro que **la palabra o el dato no son suyos**. «Supuestamente» y las comillas suelen añadir duda o ironía; «presunto» solo protege a alguien que no ha sido juzgado.": "With these markers, the writer makes it clear that **the word or the fact isn’t theirs**. “Supuestamente” and quotation marks usually add doubt or irony; “presunto” only protects someone who hasn’t been tried.",
+  "«Aparentemente» no es «apparently»": "“Aparentemente” isn’t “apparently”",
+  "Este **que** inicial, sin tilde, es propio de la lengua oral en todo el mundo hispánico. No lo uses en un texto formal.": "This initial **que**, without an accent, belongs to spoken language throughout the Spanish-speaking world. Don’t use it in a formal text.",
+  "El artículo del diario del distrito": "The article in the district paper",
+  "El día después de la asamblea. Rubén Salgado, tesorero de la asociación, llega al local con el diario del distrito. Natalia Cifuentes ya lo ha leído.": "The day after the assembly. Rubén Salgado, the association’s treasurer, arrives at the premises with the district paper. Natalia Cifuentes has already read it.",
+  "«Según» va directamente con la fuente. Detrás de un verbo tampoco lleva «que»: «según dicen».": "“Según” goes directly with the source. After a verb it doesn’t take “que” either: “según dicen”.",
+  "«Según» no se combina con «mí» ni «ti». Para tu propia opinión, lo general es «para mí» o «a mi juicio».": "“Según” doesn’t combine with “mí” or “ti”. For your own opinion, the general form is “para mí” or “a mi juicio”.",
+  "«Negar que» rechaza el contenido y pide normalmente subjuntivo.": "“Negar que” rejects the content and normally requires the subjunctive.",
+  "«Reconocer que» presenta el contenido como cierto: indicativo.": "“Reconocer que” presents the content as true: indicative.",
+  "Falso amigo: ‘to pretend’ es «fingir». «Pretender» + infinitivo es ‘tener la intención de’.": "False friend: ‘to pretend’ is “fingir”. “Pretender” + infinitive is ‘to intend to’.",
+  "Un informe aporta datos, no opiniones personales: «según». «Para» y «a juicio de» van con personas que opinan.": "A report provides data, not personal opinions: “según”. “Para” and “a juicio de” go with people who give opinions.",
+  "Para lo que te han contado, «al parecer» o «por lo visto». «Aparentemente» habla de la apariencia.": "For what you’ve been told, “al parecer” or “por lo visto”. “Aparentemente” talks about appearance."
+ }
+}
