@@ -104,6 +104,7 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/entrenador-personal-english-additions-20261203.json',
   'docs/audits/clasicas-semana-20261203-english-additions.json',
   'docs/audits/monedas-pagos-modernos-english-additions-20261202.json',
   'docs/audits/guias-ingles-fase7-english-additions-20261201.json',

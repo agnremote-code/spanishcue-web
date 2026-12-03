@@ -591,7 +591,7 @@ const repairs = [
     id: 216,
     path: '/entrenador-personal',
     latest: true,
-    files: /^(?:app\/entrenador-personal\/|public\/conversation-classics\/entrenador-personal\.webp$|public\/conversation-previews\/216\.mp4$|scripts\/covers\/clasicas\.mjs$)/,
+    files: /^(?:app\/entrenador-personal\/|public\/conversation-classics\/entrenador-personal\.webp$|public\/conversation-previews\/216\.mp4$|scripts\/covers\/clasicas\.mjs$|docs\/audits\/entrenador-personal-english-additions-20261203\.json$)/,
     restore: {
       subtitle: ["Un circuito de seis estaciones para hablar de deporte, gimnasio, dietas, excusas y clientes difíciles. En la última estación, el alumno es el entrenador", "Conviértete en entrenador y dirige una sesión completa con decenas de imperativos afirmativos y negativos"],
       warmup: ["¿Qué hiciste hoy para moverte? Cuéntalo como si fuera tu primer informe para tu entrenador personal.", "Soy tu cliente y acabo de llegar al gimnasio. Prepárame para entrenar usando solamente órdenes."],
@@ -605,6 +605,7 @@ const repairs = [
     },
     edits: {
       'app/lesson-catalog.ts': [[NEW_216_ROW, OLD_216_ROW]],
+      'scripts/check-english-copy.mjs': [["\n  'docs/audits/entrenador-personal-english-additions-20261203.json',", '']],
       'tests/level-cleanup.test.mjs': [
         ["261,264,263,286,287,288,289,290,291,216].includes(lesson.id)", "261,264,263,286,287,288,289,290,291].includes(lesson.id)"],
         ["l.levels?.includes('A0')).length,45);", "l.levels?.includes('A0')).length,44);"],
