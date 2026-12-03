@@ -98,10 +98,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Exacto, aproximado o todo?', blocks: [
-          { kind: 'decide', title: 'Piensa en una cosa de tu lista de compras', steps: [
-            { q: '¿Sabes el número exacto?', yes: 'Usa **un número** o **un envase**: «[[cuatro manzanas|blue]]», «[[una botella de agua|blue]]».', no: 'next' },
-            { q: '¿Hablas del grupo completo?', yes: 'Usa **todo + artículo**: «[[todas las servilletas|orange]]».', no: 'Usa **poco, mucho** o **bastante** y mira el sustantivo: «[[pocos platos|teal]]», «[[mucha fruta|teal]]».' },
-          ] },
           { kind: 'compare', title: 'Tres formas de hablar de los platos', columns: [
             { tone: 'blue', label: 'EXACTO', sentence: 'Tengo [[cuatro platos|blue]].', idea: 'Sé el número.', en: 'four plates' },
             { tone: 'teal', label: 'APROXIMADO', sentence: 'Tengo [[pocos platos|teal]].', idea: 'No es suficiente.', en: 'few plates' },

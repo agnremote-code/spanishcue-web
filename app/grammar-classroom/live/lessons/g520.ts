@@ -114,11 +114,6 @@ export const lesson: LiveLesson = {
               { es: 'La fauna ha superado todas las previsiones. [[En cuanto al presupuesto|teal]], la obra costó un 30 % más de lo previsto.', en: 'A real change of subtopic, from wildlife to money: the marker tells the reader to switch.' },
               { es: 'Los técnicos defendieron el trazado original. [[Los vecinos, por su parte|teal]], pedían más zonas de sombra.', en: '“Por su parte” moves to another group of participants and sets them against the previous one.' },
             ] },
-          { kind: 'decide', title: '¿Hace falta un marcador? · Do you need a marker?', steps: [
-            { q: '¿El tema de la frase es el mismo que antes o sale del rema anterior?', yes: 'No hace falta marcador: el hilo ya está.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Es una parte de un hipertema ya anunciado (los efectos, los actores)?', yes: 'Basta con el ordinal o el nombre de la parte («El segundo efecto…»); añade un marcador si el bloque anterior ha sido largo.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Cambias a otro asunto o vuelves a uno anterior?', yes: 'Marca el cambio: «En cuanto a…», «Por lo que respecta a…», «Respecto de…».', no: 'Revisa el párrafo: quizá esa frase pertenece a otro.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«El río recibe dos arroyos. ___ se ensancha al entrar en la ciudad.» ¿Qué va en el hueco?', options: ['(nada: «Después se ensancha…»)', 'En cuanto al río,', 'Por lo que respecta al río,'], answer: 0, why: 'El tema es constante: un marcador de cambio de tema sobra.', en: 'What goes in the gap?' },
             { prompt: '¿Qué frase está bien formada?', options: ['En cuanto la financiación, el 60 % procedió de fondos europeos.', 'En cuanto a la financiación, el 60 % procedió de fondos europeos.', 'Respecto la financiación, el 60 % procedió de fondos europeos.'], answer: 1, why: '«En cuanto a» introduce un tema; «en cuanto», sin «a», es temporal («en cuanto llegó»). «Respecto» necesita «de» o «a».', en: 'Which sentence is well formed?' },

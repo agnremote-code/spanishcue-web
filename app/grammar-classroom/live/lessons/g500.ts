@@ -127,12 +127,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo descubrir el valor y errores frecuentes · Finding the use, and common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Tiempo real, relación, intención. Real time, relationship, intention.', blocks: [
-          { kind: 'decide', title: '¿Uso literal o no literal? · Literal or not?', steps: [
-            { q: '¿El tiempo del verbo coincide con el momento real del que hablas?', yes: 'Uso literal: «Ayer quería ir, pero llovía».', no: 'Uso no literal: sigue preguntando.' },
-            { q: '¿Pides algo o das una opinión ahora?', yes: 'Cortesía o atenuación: quería, venía a, ¿podrías?, yo diría.', no: 'Sigue.' },
-            { q: '¿Hay una relación de autoridad o una norma?', yes: 'Mandato: tú te callas, harás lo que te digo, no matarás.', no: 'Sigue.' },
-            { q: '¿Juego, sueño, plan que cambió, dato ya dicho, anécdota o exclamación?', yes: 'Lúdico, onírico, prospectivo, citativo, histórico o de sorpresa.', no: 'Revisa: quizá es una conjetura (estará, estaría).' },
-          ] },
           { kind: 'mistakes', title: '¿Dónde está el error? · Where is the mistake?', items: [
             { wrong: '(Al entrar en el despacho) Quise pedirle la sala también los sábados.', right: 'Quería (o Quisiera) pedirle la sala también los sábados.', why: 'El indefinido no tiene valor de cortesía: «quise pedirle» cuenta un intento pasado y terminado.' },
             { wrong: 'Si sería posible, querríamos ensayar también los sábados.', right: 'Si fuera posible, querríamos ensayar también los sábados.', why: 'La cortesía no cambia la regla: detrás del «si» condicional no va condicional.' },

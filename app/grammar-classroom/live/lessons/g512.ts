@@ -142,11 +142,6 @@ export const lesson: LiveLesson = {
             { wrong: 'Elena, los créditos, y Joaquín revisa el tráiler.', right: 'Elena revisa los créditos y Joaquín, el tráiler.', why: 'El hueco va después del verbo completo, nunca antes.' },
             { wrong: '—¿Vienen Ramón y Pilar al estreno? —Ramón no; Pilar, también.', right: '—¿Vienen Ramón y Pilar al estreno? —Ramón no; Pilar, sí.', why: '«También» coincide con un sí; tras un «no» y con contraste, «sí».' },
           ] },
-          { kind: 'decide', title: '¿Omitir o escribir? · Drop it or write it?', steps: [
-            { q: '¿El hueco está en una coordinación o yuxtaposición, después del verbo completo?', yes: 'next', no: 'Escribe el verbo: «porque Ramón **llevaba** las cuentas».' },
-            { q: '¿El verbo copiado tendría el mismo tiempo y modo?', yes: 'next', no: 'Escribe el verbo: «Ramón **la cerrará** mañana».' },
-            { q: '¿Cambia o se mantiene la polaridad de forma clara?', yes: 'Omite con la marca: «[[Pilar, sí|teal]]», «[[Ramón, tampoco|teal]]», «[[pero no sé quién|orange]]».', no: 'Añade «sí», «no», «también» o «tampoco», o repite el verbo.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué versión es correcta?', options: ['Ramón nunca quiso salir en el documental, pero Pilar sí.', 'Ramón nunca quiso salir en el documental, pero Pilar.', 'Ramón nunca quiso salir en el documental, pero Pilar también.'], answer: 0, why: '«Nunca» es negativo; Pilar contrasta: sí. Sin marca la frase queda incompleta.', en: 'Which version is correct?' },
             { prompt: 'Subtítulo: «Alguien ha pedido cambios, pero no sé ___».', options: ['quien', 'quiénes los', 'quién'], answer: 2, why: 'Interrogativo con tilde y solo: la pregunta reducida no repite el verbo ni sus pronombres.', en: 'Subtitle: “Someone has asked for changes, but I don’t know who.”' },

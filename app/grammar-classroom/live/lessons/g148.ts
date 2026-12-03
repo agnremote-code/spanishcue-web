@@ -131,17 +131,11 @@ export const lesson: LiveLesson = {
               { es: 'Hablo despacio [[para que|orange]] me [[entiendas|orange]].', en: 'I speak slowly so that you understand me.' },
               { es: 'Elena llega temprano [[para preparar|violet]] la sala.', en: 'Elena arrives early to set up the room.' },
             ] },
+          { kind: 'tip', icon: '🔭', title: 'Más adelante', text: 'El subjuntivo aparece también en otras estructuras, por ejemplo con **cuando** + futuro: «Cuando **llegues**, llámame». Hoy nos concentramos en deseos, recomendaciones, valoraciones y finalidad.', en: 'The subjunctive also appears in other structures, for example “cuando” + a future idea: “When you arrive, call me.” Today we focus on wishes, recommendations, reactions and purpose.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Te llamo para que me ___.', options: ['ayudes', 'ayudas', 'ayudaste'], answer: 0, why: '«Para que» expresa finalidad con otro sujeto: subjuntivo.', en: 'I’m calling you so that you ___ (help) me.' },
             { prompt: 'Estudio español para ___ con mis clientes.', options: ['que hable', 'hablar', 'hablo'], answer: 1, why: 'El mismo sujeto (yo estudio / yo hablo): para + infinitivo.', en: 'I study Spanish in order ___ (speak) with my clients.' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/standing.webp', coach: 'Dos preguntas y ya sabes qué forma usar.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde', steps: [
-            { q: '¿La segunda acción la hace otra persona (o algo concreto)?', yes: 'next', no: 'Usa el **infinitivo**: «[[Quiero participar|violet]]» · «Vengo [[para aprender|violet]]» · «Es importante descansar».' },
-            { q: '¿El primer verbo expresa un deseo, una petición, una recomendación, una valoración o una finalidad?', yes: 'Usa **que + subjuntivo**: «[[Quiero que|blue]] [[vengas|blue]]» · «[[Me alegra que|teal]] [[estés|teal]] aquí» · «[[para que|orange]] [[entiendas|orange]]».', no: 'Si solo informas o cuentas algo (creo, sé, digo, veo que…), usa el **indicativo**: «Sé que **vienes**».' },
-          ] },
-          { kind: 'tip', icon: '🔭', title: 'Más adelante', text: 'El subjuntivo aparece también en otras estructuras, por ejemplo con **cuando** + futuro: «Cuando **llegues**, llámame». Hoy nos concentramos en deseos, recomendaciones, valoraciones y finalidad.', en: 'The subjunctive also appears in other structures, for example “cuando” + a future idea: “When you arrive, call me.” Today we focus on wishes, recommendations, reactions and purpose.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error y dice cuántos sujetos hay en la frase antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y cuenta cuántos sujetos hay. Después toca para ver la corrección.' } },

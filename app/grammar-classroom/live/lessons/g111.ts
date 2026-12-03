@@ -113,17 +113,11 @@ export const lesson: LiveLesson = {
             ['Preguntar sí o no', '[[¿Leo trabaja hoy?|violet]]'],
             ['Preguntar una información', '¿[[Cuándo|violet]] [[trabaja|teal]] [[Leo|blue]]?'],
           ] },
+          { kind: 'tip', icon: '✔', title: 'Revisa siempre el verbo', text: 'En las tres oraciones, el verbo tiene que concordar con el sujeto: «Ana trabaj**a**», «Ana y Leo no trabaj**an**», «¿Dónde trabaj**an** Ana y Leo?».' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Cuál es la pregunta más natural?', options: ['¿Dónde trabaja Ana?', '¿Ana trabaja dónde?', '¿Trabaja dónde Ana?'], answer: 0, why: 'La palabra de pregunta va al principio, después el verbo.' },
             { prompt: 'La respuesta es «A las seis». ¿Cuál es la pregunta?', options: ['¿Dónde empieza la clase?', '¿Cuándo empieza la clase?', '¿Quién empieza la clase?'], answer: 1, why: '«A las seis» es un momento: ¿Cuándo?' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Qué quieres hacer con tu frase?', blocks: [
-          { kind: 'decide', title: 'Piensa en lo que quieres decir', steps: [
-            { q: '¿Quieres dar una información?', yes: '¿Es positiva? Afirma: «[[Ana|blue]] [[trabaja|teal]] hoy». ¿Es negativa? Pon **no** delante del verbo: «Ana [[no|orange]] trabaja hoy».', no: 'next' },
-            { q: '¿Quieres saber si algo es verdad (sí o no)?', yes: 'Usa la misma oración con **¿…?**: «[[¿Ana trabaja hoy?|violet]]».', no: 'Quieres una información concreta: empieza con **qué, dónde, cuándo, quién, cómo**: «¿[[Dónde|violet]] trabaja Ana?».' },
-          ] },
-          { kind: 'tip', icon: '✔', title: 'Revisa siempre el verbo', text: 'En las tres oraciones, el verbo tiene que concordar con el sujeto: «Ana trabaj**a**», «Ana y Leo no trabaj**an**», «¿Dónde trabaj**an** Ana y Leo?».' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección. Pregunta: «¿Dónde está el verbo? ¿Quién es el sujeto?».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

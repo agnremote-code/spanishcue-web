@@ -101,18 +101,11 @@ export const lesson: LiveLesson = {
             ],
             note: 'Muchas veces «de» va pegado al nombre porque forman una unidad: «un libro de cocina interesante» también es correcto.' },
           { kind: 'tip', icon: '👀', title: 'En inglés es al revés', text: 'En inglés dices «a big table». En español, el adjetivo va normalmente **después**: «una mesa grande».', en: 'a big table → una mesa grande' },
+          { kind: 'tip', icon: '✔', title: 'Revisa al final', text: 'Cuando el grupo está completo, mira el **núcleo**: ¿es masculino o femenino? ¿Uno o varios? El determinante y el adjetivo tienen que ir igual.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué opción describe con naturalidad?', options: ['una casa con muy jardín', 'una muy casa grande', 'una casa muy grande con jardín'], answer: 2, why: '«Muy» va delante de «grande» y «con jardín» va al final.' },
             { prompt: '¿Qué orden es el normal?', options: ['un rojo coche', 'un coche rojo', 'coche un rojo'], answer: 1, why: 'Determinante + nombre + adjetivo.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿De, con o para? Pregunta qué información das.', blocks: [
-          { kind: 'decide', title: 'Piensa en el detalle que quieres añadir', steps: [
-            { q: '¿Dices la finalidad o para cuántas personas es?', yes: 'Usa **para**: «una mesa [[para cuatro personas|orange]]».', no: 'next' },
-            { q: '¿Dices que tiene una parte o algo especial (jardín, luz, patas)?', yes: 'Usa **con**: «una casa [[con jardín|orange]]».', no: 'next' },
-            { q: '¿Dices el tema, el material, el dueño o el momento?', yes: 'Usa **de**: «un libro [[de español|orange]]», «la mesa [[de Marta|orange]]», «la clase [[de hoy|orange]]».', no: 'Quizás necesitas un adjetivo: «una mesa [[grande|teal]]».' },
-          ] },
-          { kind: 'tip', icon: '✔', title: 'Revisa al final', text: 'Cuando el grupo está completo, mira el **núcleo**: ¿es masculino o femenino? ¿Uno o varios? El determinante y el adjetivo tienen que ir igual.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección. Pregunta: «¿Cuál es el núcleo?».', self: 'Lee cada grupo, busca el error y después toca para ver la corrección.' } },

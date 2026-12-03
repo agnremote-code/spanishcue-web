@@ -96,18 +96,11 @@ export const lesson: LiveLesson = {
             ],
             note: 'Respuesta natural: «¿Té o café?» → «**Café**, por favor». «¿Antes o después de comer?» → «**Después**».' },
           { kind: 'tip', icon: '🎵', title: 'Escucha la entonación', text: 'La voz **sube** en la primera opción y **baja** en la segunda: «¿Prefieres té ↗ o café ↘?». Así la otra persona sabe que tiene que elegir.', en: 'The voice rises on the first option and falls on the second.' },
+          { kind: 'tip', icon: '⚖', title: 'No pongas todo al principio', text: 'Una o dos piezas al principio está bien. Si pones todas, el mensaje se vuelve difícil: «Tranquilamente, el martes, en la biblioteca, por la tarde, estudiamos» es raro. Mejor: «El martes por la tarde estudiamos tranquilamente en la biblioteca».', en: 'Don’t put every piece at the start.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Quieres ofrecer dos días para la reunión. ¿Qué preguntas?', options: ['¿Prefieres el martes y el miércoles?', '¿No prefieres el martes ni el miércoles?', '¿Prefieres el martes o el miércoles?'], answer: 2, why: '«O» presenta dos opciones para elegir una.' },
             { prompt: '«¿Vienes en bus o en metro?» ¿Qué respuesta es natural?', options: ['Sí.', 'En metro.', 'Bus y metro no.'], answer: 1, why: 'Se elige una de las opciones: «En metro».' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Piensa en lo que quiere saber la otra persona.', blocks: [
-          { kind: 'decide', title: 'Antes de escribir tu mensaje, responde', steps: [
-            { q: '¿La otra persona pregunta «¿cuándo?»?', yes: 'Empieza por el **tiempo**: «[[El martes por la tarde|blue]] estudiamos en la biblioteca».', no: 'next' },
-            { q: '¿La otra persona pregunta «¿dónde?»?', yes: 'Empieza por el **lugar**: «[[En la biblioteca|teal]] estudiamos el martes por la tarde».', no: 'next' },
-            { q: '¿Quieres que la otra persona elija entre dos cosas?', yes: 'Haz una pregunta con **o**: «¿Nos vemos [[el martes o el miércoles|violet]]?».', no: 'Usa el **orden normal**: verbo + modo + lugar + tiempo. «Estudiamos [[tranquilamente|orange]] [[en la biblioteca|teal]] [[el martes|blue]]».' },
-          ] },
-          { kind: 'tip', icon: '⚖', title: 'No pongas todo al principio', text: 'Una o dos piezas al principio está bien. Si pones todas, el mensaje se vuelve difícil: «Tranquilamente, el martes, en la biblioteca, por la tarde, estudiamos» es raro. Mejor: «El martes por la tarde estudiamos tranquilamente en la biblioteca».', en: 'Don’t put every piece at the start.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección. Después lee la versión correcta en voz alta.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

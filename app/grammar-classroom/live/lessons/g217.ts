@@ -94,10 +94,6 @@ export const lesson: LiveLesson = {
             ['[[sin embargo|teal]]', 'contrapeso entre dos ideas completas', '. / ; antes y , después', 'Es caro. [[Sin embargo|teal]], ahorra tiempo.'],
             ['[[aunque|orange]]', 'matiz breve en la misma frase', ', antes', 'Es útil, [[aunque cara|orange]].'],
           ] },
-          { kind: 'decide', title: 'Piensa en lo que quieres decir · Think about what you want to say', steps: [
-            { q: '¿Quieres descartar dos cosas del mismo tipo?', yes: 'Usa **ni… ni**: «[[Ni el lunes ni el martes|blue]] me sirven».', no: 'next' },
-            { q: '¿La segunda idea es una frase completa que corrige o equilibra la primera?', yes: 'Usa **sin embargo**: «La sala es cómoda. [[Sin embargo|teal]], solo abre por la mañana».', no: 'Si es una reserva corta, usa **aunque**: «Es cómoda, [[aunque pequeña|orange]]».' },
-          ] },
         ] },
         { title: 'Pero, sino, sino que · Contrast or correction?', mascot: '/autoestudio/mascot/noting.webp', coach: '¿Añades un contraste o corriges un error?', blocks: [
           { kind: 'lead', text: 'Martín cree que la reunión es el lunes. Julia lo corrige: «No es el lunes, **sino** el martes». Y añade: «La biblioteca no es grande, **pero** es muy tranquila». En inglés las dos frases usan «but»; en español no.', en: 'Martín thinks the meeting is on Monday. Julia corrects him: “It isn’t on Monday, it’s on Tuesday.” Then she adds: “The library isn’t big, but it’s very quiet.” English uses “but” in both sentences; Spanish doesn’t.' },

@@ -67,10 +67,6 @@ export const lesson: LiveLesson = {
               { es: 'Mañana [[tengo que abrir|orange]] el centro de visitantes.', en: 'Tomorrow I have to open the visitor centre.' },
               { es: 'Los visitantes con perro [[tienen que llevarlo|orange]] con correa.', en: 'Visitors with a dog have to keep it on a lead.' },
             ] },
-          { kind: 'decide', title: '¿Hay que o tener que?', steps: [
-            { q: '¿Dices quién tiene la obligación? (yo, tú, Rosa, los niños…)', yes: 'Usa **tener que**, conjugado: «Rosa tiene que llegar a las ocho».', no: 'next' },
-            { q: '¿Es una norma o una necesidad para todos, en general?', yes: 'Usa **hay que**: «Hay que pagar antes de entrar».', no: 'Piensa otra vez: ¿quién tiene que hacerlo? (Who has to do it?)' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Para ver los lagos ___ subir dos horas.', options: ['tienes', 'hay que', 'hay'], answer: 1, why: 'Una necesidad general, sin persona: hay que + infinitivo. «Tienes» necesita «que».', en: 'To see the lakes you have to climb for two hours.' },
             { prompt: 'Ignacio ___ hablar con el grupo del colegio.', options: ['tiene', 'hay que', 'tiene que'], answer: 2, why: 'Hay una persona concreta, Ignacio: tiene que. «Hay que» no puede llevar sujeto.', en: 'Ignacio has to talk to the school group.' },
@@ -107,10 +103,6 @@ export const lesson: LiveLesson = {
             { tone: 'teal', label: 'NO DEBES · no está bien', sentence: '[[No debes dar|teal]] comida a los animales.', idea: 'No es correcto, es malo: es mejor no hacerlo.', en: 'You mustn’t feed the animals. (it is wrong)' },
           ] },
           { kind: 'tip', icon: '🔑', title: '«No tienes que» no es «mustn’t»', text: '**No tienes que** pagar = no es necesario (don’t have to). **No debes** tocar las plantas = no está bien (mustn’t, shouldn’t). Para una prohibición clara también tienes **no se puede** (clase 076): «Aquí no se puede fumar». Ojo: en consejos generales, «no hay que» a veces significa «no es buena idea»: «No hay que tener miedo» (there is no need to be afraid / you shouldn’t be afraid).', en: '“No tienes que pagar” = it is not necessary. “No debes tocar las plantas” = it is not right. For a clear prohibition you also have “no se puede” (class 076). Careful: in general advice, “no hay que” sometimes means “it is not a good idea”: “No hay que tener miedo”.' },
-          { kind: 'decide', title: '¿Qué negativa uso? · Which negative?', steps: [
-            { q: '¿Quieres decir que algo no es necesario? (It is optional, there is no need.)', yes: 'Usa **no hay que** (en general) o **no tener que** (una persona): «No tienes que reservar».', no: 'next' },
-            { q: '¿Quieres decir que algo no está bien o está prohibido?', yes: 'Usa **no deber** («No debes tocar las plantas») o **no se puede** («Aquí no se puede fumar»).', no: 'Piensa en el sentido: ¿opcional o malo? (Optional or wrong?)' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Rosa vive cerca del parque, así que ___ tomar el autobús: va a pie.', options: ['no hay', 'no tiene que', 'no debe'], answer: 1, why: 'No es necesario para Rosa: no tiene que. «No debe» significa que no está bien.', en: 'Rosa lives near the park, so she doesn’t have to take the bus: she walks.' },
             { prompt: 'Las flores del parque son para todos: ___ cortarlas.', options: ['no tienes que', 'no debes', 'no hay'], answer: 1, why: 'Cortar flores no está bien: no debes. «No tienes que» = no es necesario.', en: 'The park flowers are for everyone: you mustn’t pick them.' },

@@ -67,10 +67,6 @@ export const lesson: LiveLesson = {
             { tone: 'neutral', label: 'HABER IMPERSONAL', sentence: '**Hubo** una reunión en la sala.', idea: 'Presenta la existencia de algo: después va un nombre. Siempre en singular: «hubo dos reuniones».', en: 'Impersonal haber states that something existed or happened (English «there was / there were»): a noun follows, and it is always singular.' },
             { tone: 'violet', label: 'AUXILIAR', sentence: '[[Apenas|orange]] [[hubo terminado|violet]] la lectura, salió.', idea: 'Forma un tiempo compuesto: después va un participio. Concuerda con el sujeto: «hubieron revisado».', en: 'Auxiliary: it forms a compound tense, so a participle follows, and it agrees with the subject.' },
           ] },
-          { kind: 'decide', title: 'Lee la palabra que sigue a «hubo / hubieron» · Look at the word after «hubo / hubieron»', steps: [
-            { q: '¿Es un participio (-ado, -ido, dicho, hecho…)?', yes: 'Es el **auxiliar** del pretérito anterior: busca el sujeto y el conector.', no: 'next' },
-            { q: '¿Es un nombre o un grupo nominal (una reunión, protestas)?', yes: 'Es **haber impersonal**: indica que algo existió u ocurrió. Va en singular.', no: 'Revisa la frase: quizá es «haber de + infinitivo» («hubo de aceptar» = tuvo que aceptar).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿En qué frase «hubo» es auxiliar?', options: ['Hubo un apagón en el barrio.', 'Cuando hubo cerrado la tienda, volvió a casa.', 'Hubo muchas preguntas.'], answer: 1, why: 'Después de «hubo» va un participio: «cerrado».', en: 'In which sentence is «hubo» an auxiliary?' },
             { prompt: '¿Cuál es correcta?', options: ['Hubieron muchas protestas', 'Hubo muchas protestas'], answer: 1, why: 'El «haber» impersonal no tiene plural.', en: 'Which one is correct?' },
@@ -92,17 +88,11 @@ export const lesson: LiveLesson = {
               { es: 'Cuando entregó los documentos, la lectura ya [[había terminado|blue]].', en: 'When she handed over the documents, the reading had already finished.' },
             ] },
           { kind: 'tip', icon: '🧭', title: 'Lo que nunca debe cambiar · What must never change', text: 'Ninguna versión puede presentar las acciones como **simultáneas** («mientras revisaban, salían») ni cambiar **quién** hace cada acción. Y no añadas un intervalo largo que la fuente no indica.', en: 'No version may present the actions as simultaneous or change who does each action. And do not add a long interval that the source does not mention.' },
+          { kind: 'tip', icon: '✂', title: 'Revisa el contexto · Check the context', text: 'Antes de exagerar la inmediatez, lee el párrafo anterior: si la fuente describe una pausa, «enseguida» o «inmediatamente» serían una sobreinterpretación.', en: 'Before exaggerating the immediacy, read the previous paragraph: if the source describes a pause, «at once» or «immediately» would be an over-interpretation.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Para conservar la inmediatez de «Tan pronto como hubo hablado, comenzó la votación»:', options: ['Tan pronto como habló, comenzó la votación.', 'Mientras hablaba, comenzaba la votación.', 'Había hablado mucho antes de la votación.'], answer: 0, why: 'El indefinido con el mismo conector mantiene orden y proximidad.', en: 'Which version keeps the immediacy of the original?' },
             { prompt: '«Cuando salieron, ya habían revisado la lista.» ¿Qué destaca?', options: ['Que la revisión estaba completa antes de salir.', 'Que salieron mientras revisaban.', 'Que no revisaron la lista.'], answer: 0, why: 'El pluscuamperfecto con «ya» destaca el estado previo.', en: 'What does this version highlight?' },
           ] },
-        ] },
-        { title: 'Cómo elegir la reformulación · How to choose the rewording', mascot: '/brand/mascot/seated.webp', coach: 'Piensa en el lector.', blocks: [
-          { kind: 'decide', title: 'Vas a reformular una frase con «hubo + participio» · You are rewording a sentence with «hubo + participle»', steps: [
-            { q: '¿El texto es una cita que el lector debe ver tal cual?', yes: 'Conserva la cita entre comillas y añade una **explicación** breve en español actual.', no: 'next' },
-            { q: '¿Importa sobre todo la rapidez de la secuencia?', yes: 'Usa **apenas / en cuanto + indefinido**: «Apenas [[terminó|teal]] la lectura, entregó los documentos».', no: 'Si importa que algo ya estaba hecho, usa el **pluscuamperfecto**: «Cuando salieron, ya [[habían revisado|blue]] la lista».' },
-          ] },
-          { kind: 'tip', icon: '✂', title: 'Revisa el contexto · Check the context', text: 'Antes de exagerar la inmediatez, lee el párrafo anterior: si la fuente describe una pausa, «enseguida» o «inmediatamente» serían una sobreinterpretación.', en: 'Before exaggerating the immediacy, read the previous paragraph: if the source describes a pause, «at once» or «immediately» would be an over-interpretation.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Errores de lectura y de reformulación.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno explica qué información cambia en cada versión incorrecta antes de que muestres la corrección.', self: 'Lee cada frase, piensa qué falla y después toca para ver la corrección.' } },

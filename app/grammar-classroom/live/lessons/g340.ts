@@ -82,11 +82,6 @@ export const lesson: LiveLesson = {
             ['[[Puedo salir|teal]] temprano.', 'Es **posible**: tengo tiempo o permiso.', 'I can leave early.'],
             ['[[Tengo que salir|blue]] temprano.', 'Es **necesario**: no hay otra opción.', 'I have to leave early.'],
           ], note: 'Muchas veces van juntos: «**Quiero** salir, pero **tengo que** estudiar». «**Quiero** ir a las islas, pero no **puedo** pagar el barco».' },
-          { kind: 'decide', title: '¿Qué verbo uso? · Which verb do I use?', steps: [
-            { q: '¿Es algo que deseas, que te gusta? (Is it a wish?)', yes: 'Usa **querer**: «Quiero ver el mar».', no: 'next' },
-            { q: '¿Es algo necesario, una obligación? (Is it necessary?)', yes: 'Usa **tener que**: «Tengo que trabajar».', no: 'next' },
-            { q: '¿Es posible: hay tiempo, dinero o permiso? (Is it possible?)', yes: 'Usa **poder**: «Puedo pagar el hotel».', no: 'Si no es posible, usa **no poder**: «No puedo pagar el barco».' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Para pedir y preguntar · To ask', text: 'Con **poder** también pides permiso o un favor: «¿**Puedo** salir a las dos?» (permission), «¿**Puedes** reservar el hotel?» (a favour). Con **querer** invitas: «¿**Quieres** venir a la playa?».', en: 'With poder you also ask for permission or a favour: “¿Puedo salir a las dos?”, “¿Puedes reservar el hotel?”. With querer you invite: “¿Quieres venir a la playa?”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Laura tiene poco dinero: no ___ pagar un hotel caro.', options: ['quiere a', 'puede', 'tiene'], answer: 1, why: 'Poco dinero = no es posible: no puede pagar.', en: 'Laura has little money: she cannot pay for an expensive hotel.' },

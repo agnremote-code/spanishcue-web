@@ -91,10 +91,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SI', sentence: '[[Si llueve|blue]], tomamos el autobús.', idea: 'Es posible: no sabemos si va a llover.', en: 'if (maybe)' },
             { tone: 'teal', label: 'CUANDO', sentence: 'Cuando llueve, tomamos el autobús.', idea: 'Es una costumbre: llueve a veces y siempre hacemos eso.', en: 'when (always)' },
           ] },
-          { kind: 'decide', title: 'Piensa en tu frase', steps: [
-            { q: '¿Respondes «yes» o confirmas?', yes: 'Escribe **sí**, con tilde: «[[Sí|orange]], voy».', no: 'next' },
-            { q: '¿Hablas de algo posible, que no sabes si va a pasar?', yes: 'Usa **si + presente**: «[[Si hay sitio|blue]], comemos allí».', no: 'Si es una costumbre que se repite siempre, usa **cuando**: «Cuando llego, ceno».' },
-          ] },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

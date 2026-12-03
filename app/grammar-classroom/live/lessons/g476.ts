@@ -128,11 +128,6 @@ export const lesson: LiveLesson = {
             ['Verbos de percepción o representación + objeto', 'La foto muestra a la alcaldesa cortando la cinta.', 'Correcto: el gerundio se refiere al objeto de ver, oír, mostrar, pintar…'],
             ['Gerundio que clasifica a un sustantivo', '«una foto mostrando el mercado»; «un decreto reglamentando…»', 'Frecuentes, pero desaconsejados: **que muestra**, **que regula**.'],
           ] },
-          { kind: 'decide', title: '¿Puedo usar el gerundio? · Can I use the gerund?', steps: [
-            { q: '¿La acción del gerundio es simultánea a la principal o anterior a ella?', yes: 'next', no: 'Si es claramente posterior, usa «y» + verbo conjugado: «cerró en marzo y reabrió en septiembre».' },
-            { q: '¿El gerundio acompaña a un verbo o a toda la oración, y no clasifica a un sustantivo?', yes: 'next', no: 'Usa una relativa: «una caja que contiene libros». Excepciones: hirviendo, ardiendo y los pies de foto descriptivos.' },
-            { q: '¿Su sujeto es el de la oración principal, o está expreso detrás del gerundio?', yes: 'Adelante: el gerundio es correcto.', no: 'Usa un verbo conjugado: «Como Sofía era nueva, el director le presentó a todo el equipo».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué frase es correcta según la norma?', options: ['Se busca diseñador teniendo experiencia en prensa.', 'Pie de foto: «Vecinos haciendo cola ante el mercado».', 'Recibimos un paquete conteniendo las acreditaciones.'], answer: 1, why: 'Los pies de foto que describen la escena admiten el gerundio. Las otras dos son gerundios especificativos: que contenía, que tenga.', en: 'Which sentence follows the norm?' },
             { prompt: '«El mercado cerró en marzo, reabriendo en septiembre». ¿Por qué se corrige?', options: ['Porque un gerundio nunca puede ir después de una coma.', 'Porque «reabrir» no tiene gerundio.', 'Porque el gerundio presenta un hecho seis meses posterior.'], answer: 2, why: 'Es un gerundio de posterioridad: la reapertura ocurre mucho después del cierre. Se dice «y reabrió en septiembre».', en: 'Why does this sentence need correcting?' },

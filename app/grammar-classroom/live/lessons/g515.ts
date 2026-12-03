@@ -108,11 +108,6 @@ export const lesson: LiveLesson = {
               { es: '[[Usted me ha engañado|violet]], señor Ortiz.', en: 'You have deceived me, Mr Ortiz: back to usted and the surname after weeks of tú, so it sounds cold and hurt.' },
               { es: 'Si no le importa, [[prefiero que sigamos de usted|violet]].', en: 'If you don’t mind, I’d rather we kept to usted (a polite refusal).' },
             ] },
-          { kind: 'decide', title: '¿Cómo interpreto el cambio? · How do I read a switch?', steps: [
-            { q: '¿El hablante usa usted también con su familia y sus amigos?', yes: 'Probablemente es **ustedeo de confianza**: no hay distancia. Mira el tono antes de interpretar nada.', no: 'next' },
-            { q: '¿Alguien propone dejar el usted y el otro acepta?', yes: '**Acercamiento pactado**: «[[¿Nos tuteamos?|violet]]» · «Claro, tutéame».', no: 'next' },
-            { q: '¿Vuelve al usted alguien que ya tuteaba o voseaba?', yes: '**Distancia buscada**: enfado, reproche, ironía o formalidad delante de otros. Fíjate en el tono y en si añade el apellido.', no: 'El trato no cambia: no hay mensaje extra.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía y su hijo se tutean siempre. Un día ella le dice: «Usted se va a su cuarto ahora mismo». ¿Qué comunica?', options: ['Enfado y autoridad: el usted rompe el trato habitual.', 'Más cariño del habitual.', 'Respeto porque el hijo ha crecido.'], answer: 0, why: 'Volver al usted dentro de una relación de tú marca distancia: aquí, enfado.', en: 'A mother who always uses tú suddenly says usted. What does it convey?' },
             { prompt: 'Una cliente nueva le dice a Elena: «¿Le importa si nos tuteamos?». Elena prefiere mantener el usted. ¿Qué respuesta es cortés?', options: ['«No, gracias.»', '«Tú no me tutees.»', '«Si no le importa, prefiero que sigamos de usted.»'], answer: 2, why: 'Rechaza con suavidad y mantiene el usted en la propia respuesta.', en: 'Which reply politely declines the switch to tú?' },

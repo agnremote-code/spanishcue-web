@@ -87,11 +87,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Solo con «el» · Only with «el»', mascot: '/brand/mascot/standing.webp', coach: '¿Hay «el» justo después? Is «el» right after it?', blocks: [
           { kind: 'lead', text: 'La contracción solo pasa con **a** o **de** + **el**. Con otras preposiciones (en, con, por), con la, los, las o sin artículo, todo queda igual.', en: 'Contraction only happens with “a” or “de” + “el”. With other prepositions (en, con, por), with la, los, las, or with no article, everything stays the same.' },
-          { kind: 'decide', title: '¿Al / del o separado? · Contract or not?', steps: [
-            { q: '¿Después de «a» o «de» viene el artículo **el**, sin tilde? (Is the next word the article el?)', yes: 'Une las dos palabras: **a + el = al**, **de + el = del**. «Voy al puerto», «Salgo del hotel».', no: 'next' },
-            { q: '¿Viene **la**, **los** o **las**? (la, los or las?)', yes: 'No hay contracción: «a la plaza», «de los miradores», «a las tiendas».', no: 'next' },
-            { q: '¿Viene **él** con tilde, el pronombre? (he / him)', yes: 'Tampoco hay contracción: «a él», «de él».', no: 'Sin artículo no hay contracción: «Voy a casa», «Soy de Dinamarca».' },
-          ] },
           { kind: 'compare', title: 'Otras preposiciones · Other prepositions', columns: [
             { tone: 'blue', label: 'A + EL', sentence: 'Voy [[al|blue]] mercado.', idea: 'Se une: al.', en: 'I am going to the market.' },
             { tone: 'orange', label: 'EN + EL', sentence: 'Estoy [[en el|orange]] mercado.', idea: 'No se une: en el.', en: 'I am at the market.' },
