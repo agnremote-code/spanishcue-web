@@ -14,6 +14,32 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-03: Dormir es un lujo (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
+    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:291,')&&line.includes('path:"/dormir-es-un-lujo"')?[i]:[]);
+        assert.equal(at.length,1,'one dormir-es-un-lujo catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289,290,291],',',284,286,287,288,289,290],']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 373);','assert.equal(lessons.length, 372);'],['261,264,263,286,287,288,289,290,291].includes(lesson.id)','261,264,263,286,287,288,289,290].includes(lesson.id)'],["l.levels?.includes('A0')).length,44);","l.levels?.includes('A0')).length,43);"],['assert.equal(a1Lessons.length, 124);','assert.equal(a1Lessons.length, 123);'],["relative.startsWith('app/dormir-es-un-lujo/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-12-03: Mi mascota manda (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
+    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:290,')&&line.includes('path:"/mi-mascota-manda"')?[i]:[]);
+        assert.equal(at.length,1,'one mi-mascota-manda catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289,290],',',284,286,287,288,289],']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 372);','assert.equal(lessons.length, 371);'],['261,264,263,286,287,288,289,290].includes(lesson.id)','261,264,263,286,287,288,289].includes(lesson.id)'],["l.levels?.includes('A0')).length,43);","l.levels?.includes('A0')).length,42);"],['assert.equal(a1Lessons.length, 123);','assert.equal(a1Lessons.length, 122);'],["relative.startsWith('app/mi-mascota-manda/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/364(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-02: Nochevieja: la cuenta atrás a 2027 (A0–C2), a PRO 3D New Year's Eve from the clock-tower square to a neighbours' rooftop, wired like La vendimia.
     id:289,path:'/nochevieja-cuenta-atras-2027',files:/^(?:app\/nochevieja-cuenta-atras-2027\/|app\/escucha-3d\/content\/nochevieja\/|public\/nochevieja-cuenta-atras-2027\/|public\/audio\/escucha-3d\/nochevieja-|tests\/nochevieja-cuenta-atras-2027\.test\.mjs$|scripts\/check-nochevieja-cuenta-atras-2027\.mjs$|scripts\/nochevieja-questions\.mjs$|scripts\/covers\/art\/nochevieja-cuenta-atras-2027\.webp$|public\/conversation-previews\/289\.mp4$|docs\/audits\/nochevieja-cuenta-atras-2027-english-additions-20261202\.json$)/,
     edits:{
@@ -843,7 +869,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -854,7 +880,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

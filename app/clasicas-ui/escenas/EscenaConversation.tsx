@@ -8,6 +8,7 @@
 // and one game format:
 //  · ruleta  — spin the wheel, it lands on a category and serves one question;
 //  · cartas  — face-down cards, flip one and talk about what it says;
+//  · dado    — roll a six-faced die, each face is a category (2026-12-03);
 //  · timer   — «3 minutos»: one topic per screen and three minutes to talk
 //              (only for a couple of classes: Ale finds it slow as a default).
 // Only one question is ever on screen, big. The full bank stays one tap away
@@ -19,7 +20,7 @@ import { Escena, type EscenaId } from './Escena';
 import '../clasicas.css';
 import './escenas.css';
 
-export type Formato = 'ruleta' | 'cartas' | 'timer';
+export type Formato = 'ruleta' | 'cartas' | 'dado' | 'timer';
 export type EscenaMeta = ClassicMeta & { escena: EscenaId; formato: Formato };
 const SECONDS = 180;
 const es = (v: Bi) => (typeof v === 'string' ? v : v.es);
@@ -147,6 +148,38 @@ function Ruleta({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof use
   </div>;
 }
 
+// Each face of the die turned to the front: [rotateX, rotateY].
+const FACE: [number, number][] = [[0, 0], [0, 180], [0, -90], [0, 90], [-90, 0], [90, 0]];
+
+function Dado({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof useDeck> }) {
+  const [rot, setRot] = useState<[number, number]>([-18, 24]);
+  const [rolling, setRolling] = useState(false);
+  const [landed, setLanded] = useState<number | null>(null);
+  const roll = () => {
+    if (rolling) return;
+    if (landed !== null) deck.next(landed);
+    const target = Math.floor(Math.random() * cats.length);
+    const [fx, fy] = FACE[target % FACE.length];
+    setRot(([x, y]) => [x - (x % 360) + 360 * 3 + fx, y - (y % 360) + 360 * 4 + fy]);
+    setLanded(null); setRolling(true);
+    window.setTimeout(() => { setRolling(false); setLanded(target); }, reduced() ? 50 : 2300);
+  };
+  return <div className={`es-game es-dado${landed !== null ? ' has-card' : ''}`}>
+    <div className="es-dado-wrap">
+      <div className="es-cubo" style={{ transform: `rotateX(${rot[0]}deg) rotateY(${rot[1]}deg)`, transitionDuration: reduced() ? '0s' : '2.2s' }} aria-hidden="true">
+        {cats.slice(0, 6).map((c, i) => <span key={i} className={`es-cara es-cara-${i} es-seg-${i % 6}`}>{c.icon}</span>)}
+      </div>
+      <span className="es-dado-shadow" aria-hidden="true" />
+      <button type="button" className="es-btn is-primary es-tirar" onClick={roll} disabled={rolling}>{rolling ? 'Rodando…' : landed === null ? '🎲 ¡Tirar el dado!' : '🎲 Tirar otra vez'}</button>
+    </div>
+    <div className="es-ruleta-side" aria-live="polite">
+      {landed !== null
+        ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel="Otra de este tema" onBack={roll} backLabel="Tirar otra vez" />
+        : <div className="es-dado-hint"><b>{rolling ? '…' : 'Tira el dado'}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
+    </div>
+  </div>;
+}
+
 function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typeof useDeck>; level: LevelId }) {
   const [open, setOpen] = useState<number | null>(null);
   const [seen, setSeen] = useState<number[]>([]);
@@ -217,6 +250,7 @@ function Timer({ cats, level }: { cats: Categoria[]; level: LevelId }) {
 const FORMATO: Record<Formato, { label: string; cta: string }> = {
   ruleta: { label: '🎡 Ruleta', cta: 'Girar la ruleta' },
   cartas: { label: '🃏 Cartas', cta: 'Dar vuelta una carta' },
+  dado: { label: '🎲 Dado', cta: 'Tirar el dado' },
   timer: { label: '⏱ 3 minutos', cta: '¡A hablar 3 minutos!' },
 };
 
@@ -258,6 +292,7 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
     <section className="es-play-area" id="es-juego" aria-label="Juego de conversación">
       {meta.formato === 'ruleta' && <Ruleta key={level} cats={cats} deck={deck} />}
       {meta.formato === 'cartas' && <Cartas cats={cats} deck={deck} level={level} />}
+      {meta.formato === 'dado' && <Dado key={level} cats={cats} deck={deck} />}
       {meta.formato === 'timer' && <Timer cats={cats} level={level} />}
     </section>
 

@@ -2,7 +2,7 @@
 // classes. Each theme is a flat, modern illustration drawn in SVG (no photos,
 // no screenshots) that sits behind the hero and the topic stage. Colours come
 // from the theme tokens in escenas.css, so one drawing works in every size.
-export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine'] as const;
+export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine', 'parque', 'noche'] as const;
 export type EscenaId = (typeof ESCENAS)[number];
 
 function Arcade() {
@@ -110,7 +110,52 @@ function Cine() {
   </svg>;
 }
 
-const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine };
+// Parque (2026-12-03, Mi mascota manda): a sunny city park, round trees, a bench,
+// a ball, a kite and a trail of paw prints across the grass.
+function Parque() {
+  const paw = (x: number, y: number, r: number, k: number) => <g key={k} transform={`translate(${x} ${y}) rotate(${r})`} fill="#2f7d4f" opacity=".32">
+    <ellipse cx="0" cy="8" rx="13" ry="11" /><circle cx="-13" cy="-8" r="5.5" /><circle cx="-4" cy="-14" r="5.5" /><circle cx="6" cy="-14" r="5.5" /><circle cx="14" cy="-7" r="5.5" />
+  </g>;
+  return <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="es-pa-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7cd3ff" /><stop offset=".7" stopColor="#c9f0ff" /><stop offset="1" stopColor="#eafbe6" /></linearGradient></defs>
+    <rect width="1600" height="900" fill="url(#es-pa-sky)" />
+    <circle cx="1380" cy="150" r="90" fill="#ffd84a" /><circle cx="1380" cy="150" r="128" fill="#ffd84a" opacity=".25" />
+    <g fill="#fff" opacity=".9"><ellipse cx="260" cy="130" rx="110" ry="34" /><ellipse cx="330" cy="108" rx="70" ry="40" /><ellipse cx="960" cy="90" rx="120" ry="30" /><ellipse cx="1030" cy="70" rx="64" ry="34" /></g>
+    <g><path d="M1120 260 l46 -60 l46 60 l-46 60z" fill="#ff6b6b" /><path d="M1166 200 v120 M1120 260 h92" stroke="#fff" strokeWidth="3" /><path d="M1166 320 C1150 400 1200 460 1170 560" fill="none" stroke="#5b6b7a" strokeWidth="2" /></g>
+    <path d="M0 560 C260 500 520 540 800 520 C1080 500 1340 540 1600 510 V900 H0Z" fill="#8fd694" />
+    <path d="M0 650 C320 600 640 660 960 630 C1240 605 1420 640 1600 620 V900 H0Z" fill="#5cc27a" />
+    {[[180, 520, 70], [330, 500, 54], [1270, 500, 80], [1460, 520, 60]].map(([x, y, r], i) => <g key={i}><rect x={x - 9} y={y} width="18" height={r * 1.4} rx="6" fill="#8a5a3c" /><circle cx={x} cy={y - r * 0.2} r={r} fill={i % 2 ? '#3fae63' : '#2f9a55'} /><circle cx={x - r * 0.35} cy={y - r * 0.5} r={r * 0.45} fill="#5cc27a" opacity=".55" /></g>)}
+    <g transform="translate(560 600)"><rect x="0" y="0" width="220" height="16" rx="6" fill="#c46b3c" /><rect x="0" y="-36" width="220" height="14" rx="6" fill="#c46b3c" /><rect x="18" y="16" width="12" height="44" fill="#5b3a29" /><rect x="190" y="16" width="12" height="44" fill="#5b3a29" /></g>
+    <g transform="translate(1530 860)"><circle r="34" fill="#ffb400" /><path d="M-34 0 C-12 -16 12 16 34 0 M0 -34 C-14 -10 14 10 0 34" stroke="#fff" strokeWidth="5" fill="none" /></g>
+    <path d="M0 790 C400 760 800 810 1600 770 V900 H0Z" fill="#3fae63" />
+    {[[80, 860, -20], [190, 820, -10], [300, 850, 0], [420, 800, 10], [880, 845, 20], [990, 800, 15], [1110, 835, 25]].map(([x, y, r], i) => paw(x, y, r, i))}
+  </svg>;
+}
+
+// Noche (2026-12-03, Dormir es un lujo): a quiet night over the rooftops, a big
+// crescent moon, soft clouds, stars and a few windows still lit.
+function Noche() {
+  return <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="es-no-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0f1240" /><stop offset=".6" stopColor="#2b2f7a" /><stop offset="1" stopColor="#6b5bb8" /></linearGradient>
+      <radialGradient id="es-no-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stopColor="#fff3c4" stopOpacity=".45" /><stop offset="1" stopColor="#fff3c4" stopOpacity="0" /></radialGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#es-no-sky)" />
+    <g fill="#fff">{Array.from({ length: 46 }, (_, i) => <circle key={i} cx={(i * 337) % 1600} cy={(i * 151) % 520} r={i % 5 ? 2 : 3.6} opacity={i % 3 ? 0.55 : 0.95} />)}</g>
+    <g fill="#ffe9a8">{[[300, 120], [760, 210], [1460, 330]].map(([x, y], i) => <path key={i} d={`M${x} ${y - 16} L${x + 5} ${y - 5} L${x + 16} ${y} L${x + 5} ${y + 5} L${x} ${y + 16} L${x - 5} ${y + 5} L${x - 16} ${y} L${x - 5} ${y - 5}Z`} />)}</g>
+    <circle cx="1180" cy="230" r="230" fill="url(#es-no-glow)" />
+    <path d="M1250 120 A140 140 0 1 0 1250 340 A112 112 0 1 1 1250 120Z" fill="#fff3c4" />
+    <g fill="#8f86d6" opacity=".55"><ellipse cx="420" cy="330" rx="170" ry="34" /><ellipse cx="500" cy="306" rx="96" ry="40" /><ellipse cx="1000" cy="420" rx="150" ry="28" /></g>
+    <g fill="#1b1d52">
+      {[[0, 600, 140], [140, 560, 120], [260, 630, 110], [370, 540, 150], [520, 610, 120], [640, 570, 130], [770, 640, 100], [870, 590, 150], [1020, 620, 120], [1140, 550, 140], [1280, 610, 110], [1390, 570, 120], [1510, 620, 90]].map(([x, y, w], i) => <rect key={i} x={x} y={y} width={w} height={900 - y} />)}
+    </g>
+    <g fill="#ffd36b">{[[30, 640], [60, 700], [170, 600], [400, 580], [430, 650], [560, 660], [690, 610], [900, 630], [940, 700], [1170, 590], [1200, 660], [1420, 610]].map(([x, y], i) => <rect key={i} x={x} y={y} width="22" height="28" rx="3" opacity={i % 4 ? 0.85 : 0.4} />)}</g>
+    <path d="M0 820 C400 790 800 840 1600 800 V900 H0Z" fill="#121440" />
+    <g fill="#fff" opacity=".8" fontFamily="Georgia, serif" fontWeight="700"><text x="1330" y="460" fontSize="40">z</text><text x="1370" y="420" fontSize="54">z</text><text x="1420" y="370" fontSize="70">Z</text></g>
+  </svg>;
+}
+
+const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine, parque: Parque, noche: Noche };
 
 export function Escena({ id, className = 'es-art' }: { id: EscenaId; className?: string }) {
   const Draw = DRAW[id];
