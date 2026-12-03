@@ -15,7 +15,7 @@ const additions = [
   ...courseLessons,
   {
     // 2026-12-03: Dormir es un lujo (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
-    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$)/,
+    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|public\/conversation-previews\/291\.mp4$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
@@ -23,19 +23,21 @@ const additions = [
         assert.equal(at.length,1,'one dormir-es-un-lujo catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',284,286,287,288,289,290,291],',',284,286,287,288,289,290],']],
       'scripts/check-english-copy.mjs':[["\n  'docs/audits/clasicas-semana-20261203-english-additions.json',",'']],
+      'app/conversation-preview-videos.ts':[[',288,289,290,291]);',',288,289,290]);']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 373);','assert.equal(lessons.length, 372);'],['261,264,263,286,287,288,289,290,291].includes(lesson.id)','261,264,263,286,287,288,289,290].includes(lesson.id)'],["l.levels?.includes('A0')).length,44);","l.levels?.includes('A0')).length,43);"],['assert.equal(a1Lessons.length, 124);','assert.equal(a1Lessons.length, 123);'],["relative.startsWith('app/dormir-es-un-lujo/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);']],
     },
   },
   {
     // 2026-12-03: Mi mascota manda (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
-    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$)/,
+    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$|public\/conversation-previews\/290\.mp4$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:290,')&&line.includes('path:"/mi-mascota-manda"')?[i]:[]);
         assert.equal(at.length,1,'one mi-mascota-manda catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',284,286,287,288,289,290],',',284,286,287,288,289],']],
+      'app/conversation-preview-videos.ts':[[',288,289,290]);',',288,289]);']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 372);','assert.equal(lessons.length, 371);'],['261,264,263,286,287,288,289,290].includes(lesson.id)','261,264,263,286,287,288,289].includes(lesson.id)'],["l.levels?.includes('A0')).length,43);","l.levels?.includes('A0')).length,42);"],['assert.equal(a1Lessons.length, 123);','assert.equal(a1Lessons.length, 122);'],["relative.startsWith('app/mi-mascota-manda/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/364(?:<!-- -->|\\s)+clases totales/);']],
     },
