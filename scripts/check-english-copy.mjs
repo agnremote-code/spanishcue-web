@@ -208,6 +208,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/la-vendimia-english-additions-20261130.json',
   'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
+  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

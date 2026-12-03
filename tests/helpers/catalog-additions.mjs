@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-03: Gimnasio La Estación (A0–C2), a PRO 3D gym in a 1912 railway station where the student is the personal trainer, wired like Nochevieja.
+    id:290,path:'/gimnasio-la-estacion',files:/^(?:app\/gimnasio-la-estacion\/|app\/escucha-3d\/content\/gimnasio\/|public\/gimnasio-la-estacion\/|public\/audio\/escucha-3d\/gimnasio-|public\/mundo-real\/mascota\/entrenador\.glb$|tests\/gimnasio-la-estacion\.test\.mjs$|scripts\/check-gimnasio-la-estacion\.mjs$|scripts\/gimnasio-questions\.mjs$|scripts\/mundo-real\/mascota\/entrenador\.py$|scripts\/covers\/art\/gimnasio-la-estacion\.webp$|public\/conversation-previews\/290\.mp4$|docs\/audits\/gimnasio-la-estacion-english-additions-20261203\.json$|docs\/clases-3d\/brief-gimnasio-20261203\.md$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:290,')&&line.includes('path:"/gimnasio-la-estacion"')?[i]:[]);
+        assert.equal(at.length,1,'one gimnasio catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289,290],',',284,286,287,288,289],']],
+      'app/conversation-preview-videos.ts':[[',284,286,287,288,289,290]);',',284,286,287,288,289]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/gimnasio-la-estacion.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 372);','assert.equal(lessons.length, 371);'],['261,264,263,286,287,288,289,290].includes(lesson.id)','261,264,263,286,287,288,289].includes(lesson.id)'],["l.levels?.includes('A0')).length,43);","l.levels?.includes('A0')).length,42);"],['assert.equal(a1Lessons.length, 123);','assert.equal(a1Lessons.length, 122);'],["relative.startsWith('app/gimnasio-la-estacion/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/364(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-02: Nochevieja: la cuenta atrás a 2027 (A0–C2), a PRO 3D New Year's Eve from the clock-tower square to a neighbours' rooftop, wired like La vendimia.
     id:289,path:'/nochevieja-cuenta-atras-2027',files:/^(?:app\/nochevieja-cuenta-atras-2027\/|app\/escucha-3d\/content\/nochevieja\/|public\/nochevieja-cuenta-atras-2027\/|public\/audio\/escucha-3d\/nochevieja-|tests\/nochevieja-cuenta-atras-2027\.test\.mjs$|scripts\/check-nochevieja-cuenta-atras-2027\.mjs$|scripts\/nochevieja-questions\.mjs$|scripts\/covers\/art\/nochevieja-cuenta-atras-2027\.webp$|public\/conversation-previews\/289\.mp4$|docs\/audits\/nochevieja-cuenta-atras-2027-english-additions-20261202\.json$)/,
     edits:{

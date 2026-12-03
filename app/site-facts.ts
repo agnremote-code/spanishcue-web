@@ -14,8 +14,8 @@
  */
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
- * (rutas de clase reales: 369). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 364;
+ * (rutas de clase reales: 370). Es la cifra elegida por Ale el 2026-12-01. */
+export const SITE_CLASS_COUNT: number = 365;
 
 /** Mensual de lanzamiento (test de un mes, desde el 2026-12-01). */
 export const MONTHLY_CENTS: number = 1290;
