@@ -1,12 +1,12 @@
 'use client';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { LiveStage } from './types';
-import { STEP_MOVES } from './step-moves';
+import { ITEM_MOVES, STEP_MOVES } from './step-moves';
 
 /** One checked answer. `first` keeps the first attempt so real mistakes can be reviewed at the end. */
 export type Result = { ok: boolean; first: boolean; prompt: string; right: string; stage: number; step: number };
 export type Position = { stage: number; step: number };
-/** `layout` 2 = saved after the yes/no quizzes left the classes (step-moves.ts); older saves are moved once. */
+/** `layout` 2 = saved after the yes/no quizzes left the classes, 3 = after repeated items left (step-moves.ts); older saves are moved once. */
 type Saved = { values: Record<string, unknown>; results: Record<string, Result>; pos?: Position; layout?: number };
 export type SyncState = 'local' | 'loading' | 'saving' | 'saved' | 'error';
 
@@ -26,14 +26,21 @@ type Store = {
   reset: () => Promise<void>;
 };
 
-const LAYOUT = 2;
+const LAYOUT = 3;
 const empty: Saved = { values: {}, results: {}, layout: LAYOUT };
 
-/** Moves answers saved before 2026-12-03 to the block positions they have now. */
+/** Moves answers saved before 2026-12-03 to the block and item positions they have now. */
 export function migrateSaved(lessonId: number, stageIds: string[], data: Partial<Saved>): Saved {
-  const saved: Saved = { values: data.values ?? {}, results: data.results ?? {}, pos: data.pos, layout: LAYOUT };
+  let saved: Saved = { values: data.values ?? {}, results: data.results ?? {}, pos: data.pos };
+  const layout = typeof data.layout === 'number' ? data.layout : 1;
+  if (layout < 2) saved = moveSteps(lessonId, stageIds, saved);
+  if (layout < 3) saved = moveItems(lessonId, saved);
+  return { ...saved, layout: LAYOUT };
+}
+
+function moveSteps(lessonId: number, stageIds: string[], saved: Saved): Saved {
   const moves = STEP_MOVES[lessonId];
-  if (data.layout === LAYOUT || !moves) return saved;
+  if (!moves) return saved;
   const moveStep = (stage: string, step: number) => {
     const move = moves[stage]?.[step];
     return move ? move[0] : step;
@@ -63,8 +70,37 @@ export function migrateSaved(lessonId: number, stageIds: string[], data: Partial
     const step = moveStep(stageIds[pos.stage], pos.step);
     pos = { stage: pos.stage, step: step ?? Math.max(0, (moveStep(stageIds[pos.stage], pos.step - 1) ?? pos.step - 1)) };
   }
-  return { values, results, pos, layout: LAYOUT };
+  return { values, results, pos };
 }
+
+/** Item answers live in records keyed by item (`block:picked` = { item: answer }) and in results `block:item`. */
+function moveItems(lessonId: number, saved: Saved): Saved {
+  const moves = ITEM_MOVES[lessonId];
+  if (!moves) return saved;
+  const blockOf = (key: string) => key.split(':').slice(0, 3).join(':');
+  const values: Record<string, unknown> = {};
+  for (const [key, value] of Object.entries(saved.values)) {
+    const map = moves[blockOf(key)];
+    if (!map || key.split(':').length !== 4 || !value || typeof value !== 'object' || Array.isArray(value)) { values[key] = value; continue; }
+    const next: Record<string, unknown> = {};
+    for (const [item, answer] of Object.entries(value as Record<string, unknown>)) {
+      const to = map[Number(item)];
+      if (to !== null && to !== undefined) next[to] = answer;
+    }
+    values[key] = next;
+  }
+  const results: Record<string, Result> = {};
+  for (const [key, result] of Object.entries(saved.results)) {
+    const parts = key.split(':');
+    const map = moves[blockOf(key)];
+    if (!map || parts.length !== 4) { results[key] = result; continue; }
+    const to = map[Number(parts[3])];
+    if (to === null || to === undefined) continue;
+    results[[...parts.slice(0, 3), String(to)].join(':')] = result;
+  }
+  return { ...saved, values, results };
+}
+
 const LessonStore = createContext<Store | null>(null);
 const storageKey = (id: number) => `spanishcue:gramatica:${id}:v1`;
 

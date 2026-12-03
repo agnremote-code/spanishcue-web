@@ -256,7 +256,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Publicaremos', 'el', 'retrato', 'de', 'Marta', 'realizado', 'por', 'Laura'], accept: ['Publicaremos el retrato de Marta realizado por Laura'], en: 'We will publish the portrait of Marta taken by Laura.' },
-            { tiles: ['Los', 'voluntarios', 'que', 'trabajan', 'los', 'sábados', 'recibirán', 'una', 'copia'], accept: ['Los voluntarios que trabajan los sábados recibirán una copia'], en: 'Only the volunteers who work on Saturdays will get a copy.' },
             { tiles: ['Revisen', 'los', 'informes', 'de', 'las', 'visitas'], accept: ['Revisen los informes de las visitas'], en: 'Please review the visit reports.' },
             { tiles: ['Prefiero', 'los', 'productos', 'locales', 'a', 'los', 'importados'], accept: ['Prefiero los productos locales a los importados'], en: 'I prefer local products to imported ones.' },
           ] },

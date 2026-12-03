@@ -281,7 +281,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['está', 'La biblioteca', 'muy', 'lejos'], accept: ['La biblioteca está muy lejos'], en: 'The library is very far.' },
             { tiles: ['leo', 'Primero', 'y después', 'escribo'], accept: ['Primero leo y después escribo'], en: 'First I read and then I write.' },
             { tiles: ['trabajo', 'Hoy', 'mucho', 'no'], accept: ['Hoy no trabajo mucho', 'No trabajo mucho hoy'], en: 'I’m not working much today.' },
             { tiles: ['están', 'Los libros', 'allí', 'al fondo'], accept: ['Los libros están allí al fondo'], en: 'The books are over there, at the back.' },

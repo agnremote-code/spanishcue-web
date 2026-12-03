@@ -230,7 +230,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['trabajo', 'Por la mañana', 'en casa'], accept: ['Por la mañana trabajo en casa', 'Trabajo en casa por la mañana', 'En casa trabajo por la mañana'], en: 'I work at home in the morning.' },
             { tiles: ['Prefieres', 'el martes', 'o', 'el miércoles'], accept: ['Prefieres el martes o el miércoles', 'Prefieres el miércoles o el martes'], en: 'Do you prefer Tuesday or Wednesday?' },
-            { tiles: ['despacio', 'Caminamos', 'por el parque', 'los domingos'], accept: ['Caminamos despacio por el parque los domingos', 'Los domingos caminamos despacio por el parque'], en: 'We walk slowly in the park on Sundays.' },
             { tiles: ['nos reunimos', 'Mañana', 'en la biblioteca'], accept: ['Mañana nos reunimos en la biblioteca', 'Nos reunimos en la biblioteca mañana', 'En la biblioteca nos reunimos mañana'], en: 'Tomorrow we meet at the library.' },
           ] },
         ] },

@@ -229,7 +229,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['me', 'No', 'levanto', 'temprano'], accept: ['No me levanto temprano'], en: 'I don’t get up early.' },
-            { tiles: ['se', 'Lucía', 'el uniforme', 'pone'], accept: ['Lucía se pone el uniforme'], en: 'Lucía puts on her uniform.' },
             { tiles: ['nos', 'a las diez', 'acostamos', 'Raúl y yo'], accept: ['Raúl y yo nos acostamos a las diez', 'A las diez Raúl y yo nos acostamos'], en: 'Raúl and I go to bed at ten.' },
           ] },
         ] },

@@ -224,7 +224,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Reformula · Reword', blocks: [
           { kind: 'build', title: 'Ordena la versión actual · Put the modern version in order', items: [
-            { tiles: ['Quien', 'tenga', 'dudas', 'que', 'pregunte'], accept: ['Quien tenga dudas que pregunte'], en: 'Anyone who has questions should ask.' },
             { tiles: ['Cuando', 'llegue', 'el', 'catálogo', 'se', 'colocará', 'en', 'la', 'mesa'], accept: ['Cuando llegue el catálogo se colocará en la mesa', 'El catálogo se colocará en la mesa cuando llegue'], en: 'When the catalogue arrives, it will be placed on the table.' },
             { tiles: ['Sea', 'cual', 'sea', 'el', 'motivo'], accept: ['Sea cual sea el motivo'], en: 'Whatever the reason.' },
             { tiles: ['Si', 'el', 'deudor', 'no', 'paga', 'habrá', 'intereses'], accept: ['Si el deudor no paga habrá intereses', 'Habrá intereses si el deudor no paga'], en: 'If the debtor doesn’t pay, there will be interest.' },

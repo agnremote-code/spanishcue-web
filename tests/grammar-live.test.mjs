@@ -352,6 +352,26 @@ test('no grammar class keeps the yes/no «Cómo elegir» quiz; answers saved bef
   assert.deepEqual(moved.values,{'entender:2:3:picked':{0:1},'entender:3:1:open':{0:true},'explorar:0:1:x':1});
   assert.equal(moved.results['entender:3:1'].step,3);
   assert.deepEqual(moved.pos,{stage:0,step:2});
-  assert.equal(moved.layout,2);
+  assert.equal(moved.layout,3);
   assert.deepEqual(migrateSaved(44,stages,moved),moved,'a save made after the change is never moved again');
+});
+
+test('repeated exercise items left; answers saved before move with their items',()=>{
+  const stages=getLiveLesson(45).stages.map(s=>s.id);
+  const old={values:{'practicar:0:0:picked':{0:0,1:0,3:0,4:1}},results:{'practicar:0:0:0':{ok:true,first:true,prompt:'a',right:'b',stage:1,step:0},'practicar:0:0:4':{ok:true,first:true,prompt:'c',right:'d',stage:1,step:0}},layout:2};
+  const moved=migrateSaved(45,stages,old);
+  assert.deepEqual(moved.values['practicar:0:0:picked'],{0:0,2:1});
+  assert.deepEqual(Object.keys(moved.results),['practicar:0:0:2']);
+  for(const id of liveLessonIds){
+    const seen=new Map();
+    for(const stage of getLiveLesson(id).stages) for(const step of stage.steps) for(const block of step.blocks){
+      if(!['choice','fix','classify','rewrite'].includes(block.kind)) continue;
+      for(const item of block.items){
+        const text=block.kind==='choice'?`${item.prompt}|${item.options[item.answer]}`:(item.sentence??item.text??item.prompt);
+        const key=`${block.kind}:${text}`;
+        if(id!==239) assert.ok(!seen.has(key),`${id}: «${text}» repeats in ${seen.get(key)} and ${stage.id}`);
+        seen.set(key,stage.id);
+      }
+    }
+  }
 });

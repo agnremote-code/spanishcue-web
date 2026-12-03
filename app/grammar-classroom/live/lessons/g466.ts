@@ -239,7 +239,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['No', 'es', 'que', 'estemos', 'en', 'contra,', 'sino', 'que', 'faltan', 'datos.'], accept: ['No es que estemos en contra, sino que faltan datos.'], en: 'It’s not that we’re against it; it’s that there isn’t enough data.' },
             { tiles: ['Si', 'se', 'hubiera', 'restaurado', 'antes,', 'hoy', 'no', 'estaría', 'en', 'ruinas.'], accept: ['Si se hubiera restaurado antes, hoy no estaría en ruinas.'], en: 'If it had been restored earlier, it wouldn’t be in ruins today.' },
-            { tiles: ['Es', 'un', 'edificio', 'cuya', 'fachada', 'está', 'protegida'], accept: ['Es un edificio cuya fachada está protegida'], en: 'It’s a building whose façade is listed.' },
           ] },
         ] },
         { title: 'Reformula para el acta · Rephrase for the minutes', blocks: [

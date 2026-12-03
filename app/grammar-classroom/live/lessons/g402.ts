@@ -234,8 +234,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Si', 'oye', 'el', 'timbre,', 'Canela', 'se', 'esconde'], accept: ['Si oye el timbre, Canela se esconde', 'Si Canela oye el timbre, se esconde'], en: 'If she hears the doorbell, Canela hides.' },
-            { tiles: ['Llámame', 'si', 'Canela', 'no', 'come'], accept: ['Llámame si Canela no come'], en: 'Call me if Canela doesn’t eat.' },
             { tiles: ['Si', 'riegas', 'mucho', 'los', 'cactus,', 'se', 'van', 'a', 'pudrir'], accept: ['Si riegas mucho los cactus, se van a pudrir'], en: 'If you water the cacti a lot, they’re going to rot.' },
             { tiles: ['No', 'sé', 'si', 'podré', 'llamarte', 'mañana'], accept: ['No sé si podré llamarte mañana', 'Mañana no sé si podré llamarte'], en: 'I don’t know whether I’ll be able to call you tomorrow.' },
           ] },

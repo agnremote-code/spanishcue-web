@@ -188,7 +188,6 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'Ana llegó a las siete de la mañana.', prompt: 'Ayer Ana ___ temprano.', options: ['llegó', 'llegaba siempre', 'ha llegado mañana'], answer: 0, why: '«Ayer»: tiempo cerrado. Ella → llegó.' },
             { context: 'Un viaje de tu familia.', prompt: 'Nosotros ___ a Chile en 2024.', options: ['viajamos', 'viajábamos ahora', 'hemos viajar'], answer: 0, why: '«En 2024» fija el pasado: viajamos.' },
             { context: 'Le preguntas a tu amigo por el sábado.', prompt: '¿Qué ___ el sábado?', options: ['hiciste', 'haciste', 'hizo'], answer: 0, why: 'Hacer, tú: hiciste.' },
             { context: 'Tus padres, el verano pasado.', prompt: 'Mis padres ___ en la playa dos semanas.', options: ['estuvieron', 'estuvimos', 'estuvió'], answer: 0, why: 'Ellos → estuvieron.' },

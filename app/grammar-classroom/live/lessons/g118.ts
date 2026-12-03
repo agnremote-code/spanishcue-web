@@ -232,7 +232,6 @@ export const lesson: LiveLesson = {
             { tiles: ['La', 'evaluación', 'que', 'hizo', 'la', 'directora', 'fue', 'decisiva'], accept: ['La evaluación que hizo la directora fue decisiva'], en: 'The assessment the director made was decisive.' },
             { tiles: ['El', 'informe', 'breve', 'y', 'el', 'informe', 'de', 'ayer', 'coinciden'], accept: ['El informe breve y el informe de ayer coinciden', 'El informe de ayer y el informe breve coinciden'], en: 'The short report and yesterday’s report agree.' },
             { tiles: ['Tengo', 'miedo', 'de', 'equivocarme'], accept: ['Tengo miedo de equivocarme'], en: 'I’m afraid of making a mistake.' },
-            { tiles: ['Las', 'críticas', 'de', 'la', 'prensa', 'a', 'la', 'directora', 'fueron', 'duras'], accept: ['Las críticas de la prensa a la directora fueron duras'], en: 'The press’s criticism of the director was harsh.' },
           ] },
         ] },
         { title: 'Reescribe con precisión · Rewrite precisely', blocks: [

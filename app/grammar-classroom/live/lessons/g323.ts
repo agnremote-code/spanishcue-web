@@ -355,7 +355,6 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Cinco preguntas, sin ayuda · Five questions, no help', items: [
             { prompt: '¿___ cuesta el mapa del museo?', options: ['Cuánto', 'Cuanto', 'Cuántos'], answer: 0, why: 'Precio + costar: cuánto, con tilde.' },
             { prompt: '¿___ personas hay en la visita de hoy?', options: ['Cuántos', 'Cuánta', 'Cuántas'], answer: 2, why: 'Personas: femenino plural → cuántas.' },
-            { prompt: '¿___ es el correo del museo?', options: ['Qué', 'Quién', 'Cuál'], answer: 2, why: 'Un dato concreto con «es»: cuál.' },
             { prompt: '¿___ son las dos personas de la recepción?', options: ['Quiénes', 'Cuál', 'Quién'], answer: 0, why: 'Varias personas: quiénes.' },
             { prompt: 'Paola dice ___ la tienda cierra a las siete.', options: ['cuándo', 'que', 'qué'], answer: 1, why: 'No hay pregunta: «dice que», sin tilde.' },
           ] },

@@ -205,7 +205,6 @@ export const lesson: LiveLesson = {
         { title: 'La web de Sofía · Sofía’s website', blocks: [
           { kind: 'choice', items: [
             { context: 'Sofía escribe la página de sus paseos. (Sofía writes her tours page.)', prompt: 'La calle del Agua es ___ calle más estrecha de Puerto Alba.', options: ['una', 'el', 'la'], answer: 2, why: 'El superlativo relativo necesita el artículo definido, y concuerda con «calle»: la.', en: 'Calle del Agua is the narrowest street in Puerto Alba.' },
-            { context: 'Sofía escribe la página de sus paseos. (Sofía writes her tours page.)', prompt: 'El mercado de San Juan es el más antiguo ___ la ciudad.', options: ['como', 'de', 'que'], answer: 1, why: 'El grupo va con de: de la ciudad. Que y como son para comparar dos cosas.', en: 'The San Juan market is the oldest in the city.' },
             { context: 'Sobre la comida del barrio. (About the food in the area.)', prompt: 'Las empanadas de la plaza son ___ de la ciudad.', options: ['las mejores', 'las más mejores', 'los mejores'], answer: 0, why: 'Las empanadas: artículo femenino plural. Mejores, sin «más».', en: 'The empanadas on the square are the best in the city.' },
             { context: 'Marcos tiene 62 años; Irene, 25; Sofía, 34. (Ages in the group.)', prompt: 'Marcos es ___ del grupo.', options: ['el mayor', 'el menor', 'mayor que'], answer: 0, why: 'Tiene más años que todos: el mayor. «Mayor que» compara solo dos personas.', en: 'Marcos is the oldest in the group.' },
             { context: 'Irene prueba el flan del café. (Irene tries the café’s flan.)', prompt: '¡Prueba el flan! Está ___.', options: ['buenísimo', 'el más bueno', 'muy buenísimo'], answer: 0, why: 'No hay grupo: solo «muy, muy bueno». -ísimo, sin «muy».', en: 'Try the flan! It is really, really good.' },
@@ -251,8 +250,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['el', 'edificio', 'Es', 'más', 'alto', 'de', 'la', 'ciudad'], accept: ['Es el edificio más alto de la ciudad'], en: 'It is the tallest building in the city.' },
             { tiles: ['aquí', 'Las', 'empanadas', 'están', 'buenísimas'], accept: ['Las empanadas están buenísimas aquí', 'Aquí las empanadas están buenísimas', 'Las empanadas aquí están buenísimas'], en: 'The empanadas here are really good.' },
-            { tiles: ['tan', '¡Qué', 'bonita!', 'vista'], accept: ['¡Qué vista tan bonita!'], en: 'What a beautiful view!' },
-            { tiles: ['menor', 'Irene', 'es', 'la', 'de', 'tres', 'hermanas'], accept: ['Irene es la menor de tres hermanas'], en: 'Irene is the youngest of three sisters.' },
           ] },
         ] },
         { title: 'Transforma · Transform', blocks: [

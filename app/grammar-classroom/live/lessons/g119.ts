@@ -244,10 +244,8 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Llevo', 'revisadas', 'cincuenta', 'fotos'], accept: ['Llevo revisadas cincuenta fotos'], en: 'I’ve reviewed fifty photos so far.' },
             { tiles: ['El', 'equipo', 'viene', 'revisando', 'las', 'carpetas', 'desde', 'agosto'], accept: ['El equipo viene revisando las carpetas desde agosto', 'Desde agosto el equipo viene revisando las carpetas'], en: 'The team has been going through the folders since August.' },
             { tiles: ['Tengo', 'preparada', 'una', 'lista', 'de', 'dudas'], accept: ['Tengo preparada una lista de dudas'], en: 'I have a list of questions ready.' },
-            { tiles: ['Vamos', 'entendiendo', 'mejor', 'las', 'fechas'], accept: ['Vamos entendiendo mejor las fechas'], en: 'We are gradually understanding the dates better.' },
           ] },
         ] },
         { title: 'Escribe la misma idea de otra forma · Say the same idea another way', blocks: [

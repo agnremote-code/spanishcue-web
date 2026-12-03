@@ -237,7 +237,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['No', 'sé', 'dónde', 'está', 'la', 'farmacia.'], accept: ['No sé dónde está la farmacia.'], en: 'I don’t know where the pharmacy is.' },
             { tiles: ['¿Sabes', 'si', 'hay', 'ascensor?'], accept: ['¿Sabes si hay ascensor?'], en: 'Do you know if there is a lift?' },
             { tiles: ['Dime', 'qué', 'día', 'tienes', 'libre.'], accept: ['Dime qué día tienes libre.'], en: 'Tell me which day you are free.' },
             { tiles: ['¿Me', 'puede', 'decir', 'a', 'qué', 'hora', 'abre', 'el', 'banco?'], accept: ['¿Me puede decir a qué hora abre el banco?'], en: 'Can you tell me what time the bank opens?' },

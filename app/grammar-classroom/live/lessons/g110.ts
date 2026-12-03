@@ -211,7 +211,6 @@ export const lesson: LiveLesson = {
             { context: 'En la mesa comen dos personas.', prompt: 'Una mesa ___ dos.', options: ['de', 'con', 'para'], answer: 2, why: 'Para cuántas personas: para.' },
             { context: 'Hablas de tus zapatos nuevos.', prompt: 'Mis zapatos ___ son muy cómodos.', options: ['nuevo', 'nuevas', 'nuevos'], answer: 2, why: '«Zapatos»: masculino plural, nuevos.' },
             { context: 'Hablas de una ventana.', prompt: 'La ventana ___ está abierta.', options: ['grande', 'grando', 'grandes'], answer: 0, why: '«Grande» termina en -e: igual en masculino y femenino singular.' },
-            { context: 'Marta busca una página en su libro.', prompt: 'La página diez ___ libro.', options: ['de el', 'del', 'con el'], answer: 1, why: 'De + el = del.' },
           ] },
         ] },
         { title: 'Compara los significados', blocks: [

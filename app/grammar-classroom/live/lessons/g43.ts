@@ -306,7 +306,6 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Cuatro frases, sin ayuda', items: [
             { prompt: '___ gafas que tengo aquí son nuevas.', options: ['Esas', 'Estas', 'Estos'], answer: 1, why: 'Cerca, femenino plural: estas.' },
             { prompt: '¿Ves ___ castillo en la montaña?', options: ['este', 'aquel', 'aquella'], answer: 1, why: 'Lejos, masculino singular: aquel.' },
-            { prompt: 'Tu amiga tiene algo raro en la mano. «¿Qué es ___?»', options: ['esto', 'eso', 'esa'], answer: 1, why: 'Cerca de la otra persona, sin sustantivo: eso.' },
             { prompt: '___ silla de ahí está libre.', options: ['Ese', 'Esa', 'Eso'], answer: 1, why: 'Media distancia, femenino: esa.' },
           ] },
         ] },
