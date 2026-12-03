@@ -12,8 +12,11 @@ const load = async (contents) => {
 };
 const f = await load('export * from "./app/site-facts"; export { catalogLessons } from "./app/conversation-families/catalog"; export * as promo from "./app/promo-config"; export * as billing from "./app/billing-config";');
 
-test('owner values of 2026-12-01: monthly 12,90, annual 89, pass 1, Centro 249 (5 teachers, 300 students), free 3 + one 3D world', () => {
-  assert.equal(f.MONTHLY_CENTS, 1290);
+test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month plan): annual 89, pass 1, Centro 249 (5 teachers, 300 students), free 3 + one 3D world', () => {
+  assert.equal(f.MONTHLY_CENTS, 1990);
+  assert.equal(f.QUARTERLY_CENTS, 3990);
+  assert.ok(f.QUARTERLY_CENTS < 3 * f.MONTHLY_CENTS && f.QUARTERLY_CENTS > f.ANNUAL_CENTS / 4, 'the 3-month plan sits between the month and the year');
+  assert.equal(f.PRICE_LABELS.es.perClass, 'US$0,24 por clase');
   assert.equal(f.ANNUAL_CENTS, 8900);
   assert.equal(f.DAY_PASS_CENTS, 100);
   assert.equal(f.DAY_PASS_HOURS, 24);
@@ -23,7 +26,7 @@ test('owner values of 2026-12-01: monthly 12,90, annual 89, pass 1, Centro 249 (
   assert.equal(f.FREE_PLAN_CLASSES, 3);
   assert.equal(f.FREE_PLAN_3D_WORLDS, 1);
   assert.equal(f.FEATURED_PLAN, 'annual');
-  assert.equal(f.PRICE_LABELS.es.monthly, 'US$12,90/mes');
+  assert.equal(f.PRICE_LABELS.es.monthly, `US$${'19,90'}/mes`);
   assert.equal(f.PRICE_LABELS.en.annual, 'US$89/year');
 });
 
@@ -41,13 +44,13 @@ test('the public class count is the home catalog count', () => {
 });
 
 test('existing subscribers keep their price: the earlier PayPal plan and the regular Paddle amount stay valid', () => {
-  assert.equal(f.billing.PAYPAL_LIVE_MONTHLY_PLAN_ID, 'P-3BD325196L6259056NMHLFBI');
+  assert.equal(f.billing.PAYPAL_LIVE_MONTHLY_PLAN_ID, 'P-6KF00654VL845614NNLVQQNY');
   assert.equal(f.billing.PAYPAL_LIVE_PRICE_CENTS, f.MONTHLY_CENTS);
-  assert.equal(f.billing.paypalPreviousPlanCents('P-6KF00654VL845614NNLVQQNY'), 1990);
+  assert.equal(f.billing.paypalPreviousPlanCents('P-3BD325196L6259056NMHLFBI'), 1290);
   assert.ok(f.billing.PAYPAL_ALLOWED_CENTS.includes(1990));
   assert.ok(f.billing.PAYPAL_ALLOWED_CENTS.includes(1500));
-  for (const cents of [1990, 15000, 1290, 8900]) assert.ok(f.promo.PADDLE_FULL_CHARGE_CENTS.includes(cents), String(cents));
-  for (const cents of [1290, 8900, 100]) assert.ok(f.promo.guestPaddleFirstCharge(cents), String(cents));
+  for (const cents of [1990, 15000, 1290, 8900, 3990]) assert.ok(f.promo.PADDLE_FULL_CHARGE_CENTS.includes(cents), String(cents));
+  for (const cents of [1290, 1990, 8900, 3990, 100]) assert.ok(f.promo.guestPaddleFirstCharge(cents), String(cents));
 });
 
 test('generated public files are in sync with the single source', () => {

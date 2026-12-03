@@ -115,7 +115,8 @@ test('pass pages carry the owner copy literally (amounts from app/site-facts.ts)
 test('founder close (owner copy 2026-12-01): real counter and 15/12, no US$24,90 promise, Centro last on /pricing', async () => {
   const facts = await load('export * from "./app/site-facts";');
   const copy = facts.founderCountdownCopy(998);
-  assert.equal(copy.counter, 'Quedan 998 plazas a precio fundador. Se cierran el 15/12.');
+  // Completed 2026-12-03 (Ale's card «El anual sube a US$99 el 15/12»): the counter says what really changes.
+  assert.equal(copy.counter, 'Quedan 998 plazas a precio fundador: US$89/año para siempre. El 15/12 el anual pasa a US$99.');
   assert.equal(copy.rise, undefined);
   assert.ok(!(await readFile('app/acceso/CheckoutButton.tsx', 'utf8')).includes('24,90'));
   assert.equal(facts.FOUNDER_PRICE_CLOSES_AT_MS, Date.parse('2026-12-15T03:00:00Z'));
