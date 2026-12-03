@@ -1,5 +1,5 @@
 // Dormir es un lujo · C1: rest in depth: class, digital disconnection,
-// dreams, the creative night, pills and boredom.
+// dreams, the creative night, friendship and boredom.
 export default {
   intro: 'Dormir parece lo más natural del mundo y, sin embargo, cada vez más gente necesita aprender a hacerlo. Hablamos del descanso como privilegio, de la noche como refugio y de lo que los sueños dicen, o no dicen, de nosotros.',
   categorias: [
@@ -48,15 +48,15 @@ export default {
       starters: ['La noche tiene algo de…', 'A esas horas uno se atreve a…', 'Recuerdo una madrugada en que…'],
     },
     {
-      icon: '💊', title: 'Pastillas y atajos',
+      icon: '🤝', title: 'Vínculos sin tiempo',
       questions: [
-        '¿Qué opinas del aumento del consumo de somníferos y de la melatonina sin receta?',
-        '¿Dónde está la frontera entre ayudarse a dormir y depender de algo para hacerlo?',
-        '¿Qué papel tienen la ansiedad y el estrés en el insomnio de la gente que conoces?',
-        '¿Por qué buscamos una solución rápida para algo que a menudo exige cambiar de vida?',
-        '¿Qué terapias o hábitos te parecen más serios que una pastilla?',
+        '¿Por qué las amistades adultas se sostienen con tan poco tiempo compartido, y qué se pierde por el camino?',
+        '¿Qué vínculo de tu vida se enfrió por falta de tiempo, y qué harías hoy para recuperarlo?',
+        '¿Hasta qué punto la agenda llena se ha convertido en una forma elegante de esconder la soledad?',
+        '¿Qué significa para ti estar presente de verdad con otra persona en una época de distracción constante?',
+        '¿Qué ritual compartido con alguien defenderías aunque te costara horas de trabajo o de sueño?',
       ],
-      starters: ['Me preocupa que…', 'La frontera está en…', 'Me parece más serio…'],
+      starters: ['Se pierde, sobre todo,…', 'Para recuperarlo, yo…', 'Estar presente implica…'],
     },
     {
       icon: '🫧', title: 'El elogio de no hacer nada',

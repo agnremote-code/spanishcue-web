@@ -31,14 +31,14 @@ const additions = [
   },
   {
     // 2026-12-03: Dormir es un lujo (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
-    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|public\/conversation-previews\/291\.mp4$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$)/,
+    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|public\/conversation-previews\/291\.mp4$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$|docs\/audits\/clasicas-preguntas-profundas-20261203-english-additions\.json$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:291,')&&line.includes('path:"/dormir-es-un-lujo"')?[i]:[]);
         assert.equal(at.length,1,'one dormir-es-un-lujo catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',284,286,287,288,289,290,291],',',284,286,287,288,289,290],']],
-      'scripts/check-english-copy.mjs':[["\n  'docs/audits/clasicas-semana-20261203-english-additions.json',",'']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',\n  'docs/audits/clasicas-semana-20261203-english-additions.json',",'']],
       'app/conversation-preview-videos.ts':[[',288,289,290,291]);',',288,289,290]);']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 373);','assert.equal(lessons.length, 372);'],['261,264,263,286,287,288,289,290,291].includes(lesson.id)','261,264,263,286,287,288,289,290].includes(lesson.id)'],["l.levels?.includes('A0')).length,44);","l.levels?.includes('A0')).length,43);"],['assert.equal(a1Lessons.length, 124);','assert.equal(a1Lessons.length, 123);'],["relative.startsWith('app/dormir-es-un-lujo/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);']],

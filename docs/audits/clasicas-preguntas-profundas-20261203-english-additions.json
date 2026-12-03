@@ -1,0 +1,874 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), chose «Apruebo» on the decision card «¿Aprobás las 217 frases en inglés nuevas de A0 y A1 de las dos clásicas?» on 2026-12-03 12:44Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhA8nfSpL6sBaCYrKKchKnNuJ) in the thread «Clásicas nuevas semanales (2 por semana)»: English support for the rewritten, deeper A0 and A1 questions (intro, topic titles, questions, sentence starters) of Mi mascota manda (290) and Dormir es un lujo (291).",
+  "additions": [
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In many homes the pet is the boss. Today you talk about animals, the people you look after, your city and nature."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Animals and me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal always makes you smile?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What insect or bug at home bothers you most?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What pets do your family and friends have?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Dogs, cats or neither: what kind of person are you?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What pet do you want in your future and with what name?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… makes me smile"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I am a … person"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In the future I want…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "An animal like me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal has your personality? Why?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal are you on a Monday morning?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal is just like your boss, your teacher or your brother?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal are you when you are very hungry?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal is perfect for your family?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I am like a … because…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "On a Monday I am a…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My family is like…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Animals in my city"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animals do you see in your street every day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Where do dogs go for walks in your city?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What birds do you hear near your home in the morning?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal in your city needs help?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What place in your city is good for seeing animals?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Dogs go for walks in…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "In the morning I hear…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Taking care"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which person in your family needs your help now?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What do you do to look after your friends?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What plant or animal do you look after at home?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What does a dog need to be happy?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What do you need to be happy?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I help…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "To look after my friends…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "To be happy I need…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Nature"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Sea, mountains or forest: where are you happiest?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal do you see on your favourite holidays?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal lives in the countryside near your city?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What fish, turtle or dolphin do you like to see in the sea?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What day of the year is perfect for a picnic in the countryside?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I am happiest in…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "On holiday I see…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "A perfect day is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Famous animals"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What cartoon animal is your favourite?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What film animal is your hero?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What cat or dog from the internet brightens your day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What animal from a children's story is your favourite?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My favourite is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "The symbol of my country is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… brightens my day"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Animals keep us company, make us laugh and give us work. Today you talk about animals, friendship, responsibilities and nature."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A day with animals"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does your pet, or a friend's pet, do while you work?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What daily routine do you have with an animal or a plant?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How does the atmosphere of a home change with a dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which animal in your family or among your friends do you visit often?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which animal in your neighbourhood does everybody know?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "While I work…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "With a dog, the home…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Four-legged friends"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Why is a dog a good friend, in your opinion?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does an animal do when its owner is sad?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal is good company for an older person?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A cat on the sofa or a friend at a café: what do you prefer?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which friend of yours is loyal like a dog?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A dog is a good friend because…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "For an older person…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "My most loyal friend is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Responsibilities"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What housework do you do and which do you hate?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What does a child need to know before having a pet?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What costs more with a pet: money or time?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Who waters your plants or looks after your animals when you travel?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What plant, animal or person depends on you?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "At home I…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A child needs to know that…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "… depends on me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Animals and feelings"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal calms you when you look at it?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What makes you happy when you get home?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How does your family greet you when you come back from a trip?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you cheer up a friend after a horrible week?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal makes you sad at the zoo or in the street?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "… calms me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When I get home…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "To cheer up a friend…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Animals and culture"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What expression with animals is there in your language?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal brings good luck in your country?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal is eaten in your country but not in other countries?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal film do you recommend to a child?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What animal appears on the badge of your city or your team?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "In my language we say…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "In my country … brings luck"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Escapes to nature"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What escape to nature do you take when you need air?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What wild animal do you want to see at some point in your life?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What forest or river animal are you excited to come across?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What hiking companion is perfect for you, and why?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What natural place in your country do you recommend to a tourist?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "When I need air, I go to…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I want to see…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Resting well is a luxury today. You talk about what gives you calm, your nights, your mornings and your dreams."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My calm place"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "In which corner of your home do you forget about the world?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Next to which person do you feel at peace?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What smell reminds you of a calm moment?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What park, street or café in your city calms you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What walk or outdoor place clears your mind?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I forget about the world in…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I feel calm with…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "… relaxes me"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My nights"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you prefer on Fridays: dinner at home or going out with friends?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What night-time conversation is your favourite, and with whom?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What good things from the day do you remember when you go to bed?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What cheap night plan is there in your city?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What ingredients does a perfect night have for you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "On Fridays I prefer…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "When I go to bed I remember…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My perfect night is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My mornings"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What first coffee, tea or breakfast would you not change for anything?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which morning of the week is your favourite? Why?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Who do you have breakfast with on Sundays?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What routine do you have to start Monday with energy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you see in the street when you go out early?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I would not change my … for anything"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My favourite morning is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "On Mondays I start with…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Dreams and wishes"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What dream do you have for this year?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What long trip is on your list of dreams?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What profession do you choose if you start another life tomorrow?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you want to learn before you are fifty?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What surprise do you want to get on your next birthday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "This year I want…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My big dream is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "On my birthday I wish for…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Tiredness and energy"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What moment of your week leaves you with no batteries?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What activity gives you a lot of energy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What makes you smile on a difficult day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do when you do not feel like doing anything?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which person in your life fills you with energy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "… leaves me with no batteries"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I smile when…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My small luxury is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Things that relax me"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What song do you play to relax?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Cooking, walking or reading: what relaxes you most?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What film do you watch when you are sad?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do on a Sunday to really rest?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What small luxury do you treat yourself to when you work a lot?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "To relax I play…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What relaxes me most is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "A small pleasure is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "We work, rush and look at screens all day. When do you really rest? Today you talk about your time, your home, your plans and what is good for you."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My free time"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How many really free hours do you have on a normal day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do when you have a whole afternoon for yourself?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What new hobby would you like to try this year?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Who do you usually spend your free time with?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you always do even when you are very busy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "On a normal day I have…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "An afternoon for me is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "This year I want to start…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My home, my refuge"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What corner of your neighbourhood feels like your second home?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What object in your room tells something about your life?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you change in your home to feel better?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Who do you live with and how do you organise yourselves?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What does your home need to be perfect?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My second home is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "This object tells that…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My home needs…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Switching off"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What social network or app takes the most hours from you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do without screens to rest your head?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "At what moment of the day do you switch off screens?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you notice in yourself after a day without social media?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What helps you leave work at the office?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "… takes the most hours from me"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Without screens, I…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "To leave work at the office…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My plans"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What important thing do you want to do in the next five years?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "In what city or country do you want to live one day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What instrument, language or sport is on your list for the future?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Who in your family believes in your plans the most?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What small thing can you do today for your big dream?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "In five years I want…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "One day I want to live in…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Today I can…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Night in my city"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What atmosphere does your city have on a Saturday at midnight?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which neighbourhood in your city has the most nightlife?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How do you get home after a dinner with friends?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What noises from your street do you hear at night?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What night plan do you recommend to a tourist in your city?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "At midnight my city…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I get home by…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I recommend him or her…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Looking after myself"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do when you feel stressed?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What food makes you feel good inside?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What sport or activity helps you stay calm?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What healthy habit do you already have and which one is difficult for you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Who do you talk to when you need advice?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "When I am stressed…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "A healthy habit I have is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "When I need advice, I talk to…"
+    }
+  ]
+}
