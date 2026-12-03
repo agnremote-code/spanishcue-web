@@ -49,7 +49,7 @@ export default {
     ],
     talk: [
       t("¿Qué persona de más de setenta años admiras por su energía?", "Which person over seventy do you admire for their energy?"),
-      t("¿Qué música pones para moverte por la mañana?", "What music do you put on to get moving in the morning?"),
+      t("¿Con qué canciones te mueves al despertar?", "What music do you put on to get moving in the morning?"),
       t("¿Qué deporte practica tu abuelo o tu abuela?", "What sport does your grandfather or grandmother do?"),
       t("¿Cuántos minutos caminas de tu casa al pan?", "How many minutes do you walk from your home to buy bread?"),
       t("¿Qué parte de tu cuerpo está rígida al despertar?", "Which part of your body is stiff when you wake up?"),

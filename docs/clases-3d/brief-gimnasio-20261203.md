@@ -1,4 +1,4 @@
-# Brief · Gimnasio La Estación (ID 290) · 2026-12-03
+# Brief · Gimnasio La Estación (ID 292) · 2026-12-03
 
 Ale (owner, Spanish teacher) asked for a NEW 3D conversation class set in a gym
 where «el profe vaya interactuando, corrigiendo»: the student plays the new

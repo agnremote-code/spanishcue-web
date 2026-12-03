@@ -311,7 +311,7 @@ export const GAMES = {
   },
   // Gimnasio La Estación: every circle of the first Monday of 2027 in the old
   // railway station turned gym has its own listening at each level, voiced by
-  // the same people who speak there. PRO lesson (ID 290).
+  // the same people who speak there. PRO lesson (ID 292).
   gimnasio: {
     title: 'Gimnasio La Estación',
     levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],

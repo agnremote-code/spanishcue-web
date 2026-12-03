@@ -66,7 +66,7 @@ test('the Paddle item is a non-catalog one-time product named after the class', 
 test('purchase block uses Ale\'s literal texts and the offer lines wait for their offers', async () => {
   const block = await readFile('app/acceso/LessonPurchase.tsx', 'utf8');
   for (const text of ['Esta clase · $4,90 · para siempre', 'Comprar esta clase', 'Pago único. Acceso permanente. No es una suscripción. 30 días de garantía.', 'Tuya', 'Abrir clase', 'Acceso permanente. No caduca.']) assert.ok(block.includes(text), text);
-  assert.equal(s.SITE_CLASS_COUNT, 365);
+  assert.equal(s.SITE_CLASS_COUNT, 367);
   const copy = s.lessonSaleCopy();
   assert.equal(copy.dayPassLine === null, !s.DAY_PASS_LIVE);
   assert.equal(copy.annualLine === null, !s.ANNUAL_89_LIVE);

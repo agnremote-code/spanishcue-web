@@ -1,4 +1,4 @@
-// Gimnasio La Estación (ID 290, /gimnasio-la-estacion): the first Monday of
+// Gimnasio La Estación (ID 292, /gimnasio-la-estacion): the first Monday of
 // 2027 in the old Estación del Norte of Monteclaro, an iron-and-glass railway
 // hall of 1912 turned into a gym. Two floors in 3D: the hall (nave) with the
 // track on the old platforms, the locomotive climbing wall and the rooms under

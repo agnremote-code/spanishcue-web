@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner approval PENDING (decision card cmsg_01Gr5R4j3t2Yet65UcmhcVhAW2rhS1ryt9GvZXvGvHc4ED, 2026-12-03): «Gimnasio La Estación» (ID 290), a new A0–C2 3D conversation and listening class in a gym inside a 1912 railway station, whose A0 level is fully bilingual (conversation, trainer corrections, regulars, the departures board and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "authorization": "Owner approval: Ale chose «Sí, aprobado» on decision card cmsg_01Gr5R4j3t2Yet65UcmhcVhAW2rhS1ryt9GvZXvGvHc4ED (2026-12-03): «Gimnasio La Estación» (ID 292), a new A0–C2 3D conversation and listening class in a gym inside a 1912 railway station, whose A0 level is fully bilingual (conversation, trainer corrections, regulars, the departures board and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
   "additions": [
     {
       "path": "app/academias/page.tsx",
