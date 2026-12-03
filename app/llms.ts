@@ -79,7 +79,7 @@ export function llmsTxt(): string {
     link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
     link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
-    link("SpanishCue en cifras", "/datos/catalogo-spanishcue-en-cifras", "datos propios citables: clases por categoría y nivel A0–C2, qué abre cada pack de gramática, fichas gratis por nivel y CSV; con el contexto del Instituto Cervantes (24.069.206 estudiantes de español en 2025)"),
+    link("SpanishCue en cifras", "/datos/catalogo-spanishcue-en-cifras", "datos propios citables: clases por categoría y nivel, qué abre cada pack de gramática, fichas gratis por nivel y CSV; con el contexto del Instituto Cervantes (24.069.206 estudiantes de español en 2025)"),
     link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
