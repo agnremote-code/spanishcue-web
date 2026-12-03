@@ -180,7 +180,8 @@ test('the barrio mission works with the cards, without loading 3D',async()=>{
 test('the noun, adjective and article studios stay inside their live classes as an Entender workshop',async()=>{
   for(const [id,scene,studio] of [[40,'noun-workbench','[data-noun-studio]'],[41,'adjective-workbench','[data-adjective-studio]'],[42,'article-gallery','[data-article-studio]']]){
     const v=await mount(page(),id);try{
-      assert.equal(v.$$('[data-stage]').length,7);
+      // 40 and 41 are free: the page carries theory + two exercises and shows the rest as locked PRO stages.
+      assert.equal(v.$$('[data-stage]').length+v.$$('[data-locked-stage]').length,7);
       const step=getLiveLesson(id).stages[0].steps.findIndex(s=>s.blocks.some(b=>b.kind==='visual'&&b.visual===scene));
       assert.ok(step>0,`${id} has a workshop step`);
       await v.click(`[data-step="${step}"]`);
@@ -279,9 +280,14 @@ test('the A0 first class: bilingual by default, the grandparents story, the real
   const v=await mount(dom,239);try{
     assert.equal(v.$('[data-tool="english"]').getAttribute('aria-pressed'),'true','English help opens by default at A0');
     assert.ok(v.$('.gl-en'),'English lines are visible');
-    assert.equal(v.$$('[data-stage]').length,7);
-    await v.click('[data-stage="cerrar"]');await v.click('[data-step="2"]');
-    const link=v.$('[data-next-link]');assert.equal(link.getAttribute('href'),'/noche-abierta?level=A0');
+    // Free class: theory and two exercises on the page, the rest locked behind the wall (owner plan 2026-12-01).
+    assert.equal(v.$$('[data-stage]').length,3);assert.ok(v.$('[data-locked-stage="cerrar"]'));
+    await v.click('[data-stage="practicar"]');await v.click('[data-step="1"]');
+    const wall=v.$('[data-free-wall]');assert.ok(wall,'the wall closes the free part');
+    assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.'));
+    assert.equal(wall.querySelector('a[href="/pase"]').textContent,'Pase de un día · $1');
+    assert.equal(wall.querySelector('a[href="/pricing"]').textContent,'Ver planes');
+    assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the PRO part');
   }finally{await v.close();}
 });
 
