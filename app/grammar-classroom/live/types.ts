@@ -75,4 +75,6 @@ export type LiveLesson = {
   stages: LiveStage[];
   /** Optional EN help for every Spanish line of the class, keyed by the exact Spanish text (live/english/g<id>.json). */
   english?: Record<string, string>;
+  /** The downloadable topic sheet's own vocabulary and English (live/pdf-en/g<id>.json). Never sent with the page: only /api/grammar/pdf returns it. */
+  pdf?: { vocab: { es: string; en: string; note?: string }[]; en: Record<string, string> };
 };

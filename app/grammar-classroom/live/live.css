@@ -29,6 +29,13 @@
 .gl-tools{display:flex;align-items:center;gap:6px;flex:0 1 auto;min-width:0}
 .gl-tools>button{border:1px solid var(--gl-line);background:#fff;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;color:var(--gl-navy);white-space:nowrap;min-height:36px}
 .gl-tools>button[aria-pressed="true"]{background:var(--gl-navy);color:#fff;border-color:var(--gl-navy)}
+.gl-pdf{position:relative;display:inline-flex}
+.gl-pdf>button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gl-line);background:#fff;border-radius:999px;padding:6px 12px 6px 9px;font-size:13px;font-weight:700;color:var(--gl-navy);white-space:nowrap;min-height:36px;cursor:pointer}
+.gl-pdf>button:hover{border-color:#d93f3f}
+.gl-pdf>button[aria-busy="true"]{opacity:.7;cursor:progress}
+.gl-pdf-pop{position:absolute;right:0;top:calc(100% + 8px);z-index:40;display:grid;gap:8px;width:min(280px,86vw);padding:14px 16px;border:1px solid var(--gl-line);border-radius:14px;background:#fff;box-shadow:0 12px 30px #04132726;font-size:13px;line-height:1.4;color:var(--gl-navy)}
+.gl-pdf-pop .gl-primary,.gl-pdf-pop .gl-ghost{justify-content:center;text-align:center}
+.gl-pdf-close{position:absolute;top:4px;right:6px;border:0;background:none;font-size:18px;line-height:1;color:#5b6b7c;cursor:pointer;padding:4px}
 .gl-mode{display:flex;padding:3px;border-radius:999px;background:var(--gl-soft);border:1px solid var(--gl-line)}
 .gl-mode button{border:0;background:transparent;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500;color:var(--gl-muted);white-space:nowrap;min-height:30px}
 .gl-mode button[aria-checked="true"]{background:#fff;color:var(--gl-navy);font-weight:600;box-shadow:0 1px 3px #0b1f3f1f}
@@ -409,6 +416,8 @@ button .gl-en-tight,a .gl-en-tight,.gl-badge .gl-en-tight{color:inherit;opacity:
   .gl-brand .sc-brand-name{display:none}
   .gl-mode button{padding:6px 9px;font-size:12px}
   .gl-tools>button{padding:6px 9px;font-size:12px;min-height:34px}
+  .gl-pdf>button{padding:6px 8px;font-size:12px;min-height:34px}
+  .gl-pdf>button>span{display:none}
   .gl-hero{margin:16px 0 4px}
   .gl-hero h1{font-size:26px}
   .gl-hero-sub{font-size:15px}
