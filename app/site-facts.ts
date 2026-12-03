@@ -62,10 +62,23 @@ export function founderClosesLabel() {
   const [, month, day] = FOUNDER_PRICE_CLOSES_AT.split("-");
   return `${day}/${month}`;
 }
-/** Owner copy (2026-12-01, literal): the founder counter. The «sube a $24,90» line of the same plan
- * was superseded the same day (the monthly returns to REGULAR_MONTHLY_CENTS after the test). */
+/** Anual después del cierre del precio fundador (Ale, 2026-12-03, tarjeta «El anual sube a US$99 el 15/12»):
+ * desde FOUNDER_PRICE_CLOSES_AT_MS el anual NUEVO cuesta esto; quien se suscribió a ANNUAL_CENTS lo conserva. */
+export const POST_FOUNDER_ANNUAL_CENTS: number = 9900;
+/** El anual que se cobra en un momento dado (reloj del servidor en el checkout): el cierre es automático. */
+export function annualCentsAt(nowMs: number = Date.now()) {
+  return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : ANNUAL_CENTS;
+}
+/** Owner copy (2026-12-01): the founder counter, completed 2026-12-03 with what really changes on the close. */
 export function founderCountdownCopy(remaining: number) {
-  return { counter: `Quedan ${remaining} plazas a precio fundador. Se cierran el ${founderClosesLabel()}.` };
+  return { counter: `Quedan ${remaining} plazas a precio fundador: ${usd(ANNUAL_CENTS)}/año para siempre. El ${founderClosesLabel()} el anual pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
+}
+/** Annual labels at a given annual price (the checkout and /pricing use the price the server charges now). */
+export function annualLabels(cents: number, locale: Locale = "es") {
+  const saving = Math.round((1 - cents / (12 * MONTHLY_CENTS)) * 100);
+  return locale === "es"
+    ? { annual: `${usd(cents, "es")}/año`, perClass: `${usd(Math.round(cents / SITE_CLASS_COUNT), "es")} por clase`, save: `Ahorras ${saving} %`, saveUpper: `AHORRAS ${saving} %` }
+    : { annual: `${usd(cents, "en")}/year`, perClass: `${usd(Math.round(cents / SITE_CLASS_COUNT), "en")} per lesson`, save: `Save ${saving}%`, saveUpper: `SAVE ${saving}%` };
 }
 
 export const FEATURED_PLAN = "annual" as const;

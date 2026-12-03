@@ -8,7 +8,7 @@ import "./payment-options.css";
 import { checkoutAttribution, trackMarketingEvent } from "../marketing/analytics";
 import { consentFor } from "../privacy/consent";
 import ArsPrice from "../marketing/ArsPrice";
-import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, founderCountdownCopy, usd } from "../site-facts";
+import { MONTHLY_CENTS, PRICE_LABELS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, annualCentsAt, annualLabels, founderCountdownCopy, usd } from "../site-facts";
 
 type FounderStatus = {
   dayPass?: { cardAvailable?: boolean; priceUsd?: number };
@@ -22,6 +22,8 @@ type FounderStatus = {
   paddleCheckoutAvailable?: boolean;
   trialCheckoutAvailable?: boolean;
   annualCheckoutAvailable?: boolean;
+  /** The annual the server charges right now (US$99 for new buyers after the founder close, 2026-12-15). */
+  annualPriceUsd?: number;
   paypalPriceUsd?: number;
   /** «Primera semana por US$0,99»; `eligible` is null until the teacher signs in. */
   promoWeek?: { available?: boolean; cardAvailable?: boolean; paypalAvailable?: boolean; endsAt?: number; eligible?: boolean | null };
@@ -29,6 +31,12 @@ type FounderStatus = {
   discount10?: { cardAvailable?: boolean; percent?: number; priceUsd?: number; thenPriceUsd?: number; eligible?: boolean | null };
   mode: "sandbox" | "live";
 };
+
+/** The annual the checkout charges: the server's figure once loaded, else the price by this clock. */
+function annualNow(status: { annualPriceUsd?: number } | null | undefined) {
+  const fromServer = Math.round((status?.annualPriceUsd ?? 0) * 100);
+  return fromServer > 0 ? fromServer : annualCentsAt();
+}
 
 type PaddleEvent = {
   name?: string;
@@ -190,7 +198,7 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
     starting.current = true;
     // One checkout_start per opened checkout; `plan` tells the trial apart and
     // `value` is the first real charge. Starting a checkout is not a purchase.
-    trackMarketingEvent("checkout_start", { plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? ANNUAL_CENTS / 100 : offer === "quarterly" ? QUARTERLY_CENTS / 100 : MONTHLY_CENTS / 100, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : offer === "daypass" ? { value: 1 } : offer === "annual88" ? { value: 88 } : {}), currency: "USD", method: "paddle" });
+    trackMarketingEvent("checkout_start", { plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? annualNow(founder) / 100 : offer === "quarterly" ? QUARTERLY_CENTS / 100 : MONTHLY_CENTS / 100, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : offer === "daypass" ? { value: 1 } : offer === "annual88" ? { value: 88 } : {}), currency: "USD", method: "paddle" });
     setStatus("paddle");
     setMessage("");
     try {
@@ -352,11 +360,11 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
     {/* The annual is the featured plan; the monthly is the secondary alternative (owner, 2026-12-01). */}
     {founder.annualCheckoutAvailable && (
       <button className="checkout-card-button checkout-annual-button" type="button" onClick={() => checkoutPaddle("annual")} disabled={busy || !founder.available}>
-        {locale === "es" ? `Plan anual · ${PRICE_LABELS.es.annual} · ${PRICE_LABELS.es.perClass}` : `Annual plan · ${PRICE_LABELS.en.annual} · ${PRICE_LABELS.en.perClass}`} <span className="checkout-save-badge">{PRICE_LABELS[locale === "es" ? "es" : "en"].saveUpper}</span>
+        {locale === "es" ? `Plan anual · ${annualLabels(annualNow(founder), "es").annual} · ${annualLabels(annualNow(founder), "es").perClass}` : `Annual plan · ${annualLabels(annualNow(founder), "en").annual} · ${annualLabels(annualNow(founder), "en").perClass}`} <span className="checkout-save-badge">{annualLabels(annualNow(founder), locale === "es" ? "es" : "en").saveUpper}</span>
         <PaymentBrands /><span className="sr-only">Visa, Mastercard, American Express</span>
       </button>
     )}
-    {founder.annualCheckoutAvailable && <p className="checkout-price-note">{locale === "es" ? `Tarjeta: ${usd(ANNUAL_CENTS, "es")} ahora y cada año. Precio final, impuestos incluidos.` : `Card: ${usd(ANNUAL_CENTS, "en")} now and every year. Final price, taxes included.`}<ArsPrice usd={ANNUAL_CENTS / 100} /></p>}
+    {founder.annualCheckoutAvailable && <p className="checkout-price-note">{locale === "es" ? `Tarjeta: ${usd(annualNow(founder), "es")} ahora y cada año. Precio final, impuestos incluidos.` : `Card: ${usd(annualNow(founder), "en")} now and every year. Final price, taxes included.`}<ArsPrice usd={annualNow(founder) / 100} /></p>}
 
     {/* The 3-month plan (Ale, 2026-12-03): between the year and the month, card only. */}
     {founder.annualCheckoutAvailable && (
@@ -407,9 +415,9 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
         {/* The annual first and by default, with its per-lesson anchor (Ale, 2026-12-03). */}
         {offer.paddleCheckoutAvailable && (pending || loaded?.annualCheckoutAvailable) && <div className="checkout-landing-plan checkout-landing-annual">
           <button className="checkout-card-button checkout-annual-button" type="button" onClick={() => checkoutPaddle("annual")} disabled={busy || !offer.available}>
-            {paddleBusy ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? `Plan anual · ${PRICE_LABELS.es.annual} · ${PRICE_LABELS.es.perClass}` : `Annual plan · ${PRICE_LABELS.en.annual} · ${PRICE_LABELS.en.perClass}`)}
+            {paddleBusy ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? `Plan anual · ${annualLabels(annualNow(loaded), "es").annual} · ${annualLabels(annualNow(loaded), "es").perClass}` : `Annual plan · ${annualLabels(annualNow(loaded), "en").annual} · ${annualLabels(annualNow(loaded), "en").perClass}`)}
           </button>
-          <span>{es ? `Tarjeta: ${usd(ANNUAL_CENTS, "es")} ahora y cada año. Precio final, impuestos incluidos.` : `Card: ${usd(ANNUAL_CENTS, "en")} now and every year. Final price, taxes included.`}<ArsPrice usd={ANNUAL_CENTS / 100} /></span>
+          <span>{es ? `Tarjeta: ${usd(annualNow(loaded), "es")} ahora y cada año. Precio final, impuestos incluidos.` : `Card: ${usd(annualNow(loaded), "en")} now and every year. Final price, taxes included.`}<ArsPrice usd={annualNow(loaded) / 100} /></span>
         </div>}
         {offer.paddleCheckoutAvailable && <div className="checkout-landing-plan checkout-landing-monthly">
           <button className="checkout-card-button" type="button" onClick={() => checkoutPaddle("monthly")} disabled={busy || !offer.available}>

@@ -1,5 +1,5 @@
 "use client";
-import { ANNUAL_CENTS, MONTHLY_CENTS, PREVIOUS_ANNUAL_CENTS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
+import { ANNUAL_CENTS, MONTHLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "../site-facts";
 import { LAUNCH_MONTHLY_CENTS } from "../promo-config";
 
 import Link from "next/link";
@@ -24,7 +24,7 @@ type Subscription = {
 };
 
 /** Paddle amounts shown as yearly or monthly prices (every price a subscription may still carry). */
-const YEARLY_CENTS: number[] = [ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, 12900];
+const YEARLY_CENTS: number[] = [ANNUAL_CENTS, POST_FOUNDER_ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, 12900];
 const MONTHLY_KNOWN_CENTS: number[] = [MONTHLY_CENTS, REGULAR_MONTHLY_CENTS, LAUNCH_MONTHLY_CENTS];
 
 export default function SubscriptionManager({ fullAccess }: { fullAccess: boolean }) {

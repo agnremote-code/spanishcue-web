@@ -189,7 +189,7 @@ test('annual plan stays off until the owner-created Paddle price ID is pinned',a
 test('annual checkout is server-gated and labelled as a yearly charge',async()=>{
  const route=await readFile('app/api/billing/paddle/checkout/route.ts','utf8');assert.match(route,/paddleAnnualReady/);
  const status=await readFile('app/api/billing/founder-status/route.ts','utf8');assert.match(status,/annualCheckoutAvailable/);
- const ui=await readFile('app/acceso/CheckoutButton.tsx','utf8');assert.match(ui,/annualCheckoutAvailable/);assert.match(ui,/PRICE_LABELS\.es\.annual/);
+ const ui=await readFile('app/acceso/CheckoutButton.tsx','utf8');assert.match(ui,/annualCheckoutAvailable/);assert.match(ui,/annualLabels\(annualNow\(founder\), "es"\)\.annual/);
 });
 
 // 2026-12-01 (owner): new checkouts use non-catalog prices from app/site-facts.ts; catalog prices stay valid for existing subscribers.

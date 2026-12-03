@@ -348,3 +348,15 @@ test('Paddle: the 3-month plan (2026-12-03) is a non-catalog quarterly price tha
   assert.equal(p.paddleOffer(cheap, cfg), null);
   assert.ok(p.PADDLE_FULL_CHARGE_CENTS.includes(3990));
 });
+
+test('the founder close is real (Ale, 2026-12-03): new annual checkouts cost US$99 from 15/12, US$89 subscribers stay valid', () => {
+  const close = Date.parse('2026-12-15T00:00:00-03:00');
+  assert.equal(p.paddleAnnualPrice(close - 1000).unit_price.amount, '8900');
+  assert.equal(p.paddleAnnualPrice(close).unit_price.amount, '9900');
+  for (const amount of ['8900', '9900']) {
+    const price = { ...p.paddleAnnualPrice(), id: 'pri_01annualnoncatalog00000000', unit_price: { amount, currency_code: 'USD' } };
+    assert.equal(p.paddleOffer({ items: [{ quantity: 1, price }] }, cfg), 'annual', amount);
+  }
+  assert.ok(p.PADDLE_FULL_CHARGE_CENTS.includes(9900) && p.PADDLE_FULL_CHARGE_CENTS.includes(8900));
+  assert.ok(p.guestPaddleFirstCharge(9900));
+});
