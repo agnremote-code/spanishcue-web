@@ -27,7 +27,7 @@ test('day pass price: one payment of US$1 on the PRO product, no billing cycle, 
   assert.equal(price.billing_cycle, undefined);
   assert.equal(price.trial_period, undefined);
   assert.equal(price.name, 'Pase de un día · SpanishCue');
-  assert.equal(price.description, '24 horas de acceso a las 364 clases. Pago único, sin renovación.');
+  assert.equal(price.description, '24 horas de acceso a las 366 clases. Pago único, sin renovación.');
 });
 
 test('day pass transaction: only a completed US$1 one-time non-catalog price owned by the claim counts', () => {
