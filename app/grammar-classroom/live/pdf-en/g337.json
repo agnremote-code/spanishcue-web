@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "más … que",
+   "en": "more … than"
+  },
+  {
+   "es": "menos … que",
+   "en": "less … than"
+  },
+  {
+   "es": "tan … como",
+   "en": "as … as"
+  },
+  {
+   "es": "mejor",
+   "en": "better"
+  },
+  {
+   "es": "peor",
+   "en": "worse"
+  },
+  {
+   "es": "la habitación",
+   "en": "room"
+  },
+  {
+   "es": "el precio",
+   "en": "price"
+  },
+  {
+   "es": "el ruido",
+   "en": "noise"
+  },
+  {
+   "es": "ruidoso / ruidosa",
+   "en": "noisy"
+  },
+  {
+   "es": "tranquilo / tranquila",
+   "en": "quiet"
+  },
+  {
+   "es": "amplio / amplia",
+   "en": "spacious"
+  },
+  {
+   "es": "dar a la calle",
+   "en": "to face the street"
+  },
+  {
+   "es": "el patio",
+   "en": "inner courtyard"
+  },
+  {
+   "es": "elegir",
+   "en": "to choose"
+  }
+ ],
+ "en": {
+  "«Da a la calle» = the window faces the street. «Da al patio» = it faces the inner courtyard.": "“Da a la calle”: the window faces the street. “Da al patio”: it faces the inner courtyard.",
+  "Con **tan**, la pareja es **como**. (Tan … como = as … as.)": "With tan, the partner word is como: tan … como = as … as."
+ }
+}

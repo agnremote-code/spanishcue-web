@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "estar",
+   "en": "to be (state, place)"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "nervioso / nerviosa",
+   "en": "nervous"
+  },
+  {
+   "es": "enfermo / enferma",
+   "en": "ill, sick"
+  },
+  {
+   "es": "contento / contenta",
+   "en": "happy"
+  },
+  {
+   "es": "aburrido / aburrida",
+   "en": "bored"
+  },
+  {
+   "es": "ocupado / ocupada",
+   "en": "busy"
+  },
+  {
+   "es": "el hotel",
+   "en": "hotel"
+  },
+  {
+   "es": "la habitación",
+   "en": "room"
+  },
+  {
+   "es": "las llaves",
+   "en": "keys"
+  },
+  {
+   "es": "aquí",
+   "en": "here"
+  },
+  {
+   "es": "ahí",
+   "en": "there"
+  },
+  {
+   "es": "allí",
+   "en": "over there"
+  },
+  {
+   "es": "el hermano / la hermana",
+   "en": "brother / sister"
+  }
+ ],
+ "en": {
+  "«Hoy» dice que es un estado de ahora: estar. «Es nerviosa» habla de su carácter. (Today: estar.)": "“Hoy” shows it is a state right now: estar. “Es nerviosa” talks about her personality."
+ }
+}

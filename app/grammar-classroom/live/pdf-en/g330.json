@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "siempre",
+   "en": "always"
+  },
+  {
+   "es": "casi siempre",
+   "en": "nearly always"
+  },
+  {
+   "es": "a menudo",
+   "en": "often"
+  },
+  {
+   "es": "a veces",
+   "en": "sometimes"
+  },
+  {
+   "es": "nunca",
+   "en": "never"
+  },
+  {
+   "es": "todos los días",
+   "en": "every day"
+  },
+  {
+   "es": "los lunes",
+   "en": "on Mondays"
+  },
+  {
+   "es": "una vez a la semana",
+   "en": "once a week"
+  },
+  {
+   "es": "dos veces",
+   "en": "twice"
+  },
+  {
+   "es": "entrenar",
+   "en": "to train"
+  },
+  {
+   "es": "el gimnasio",
+   "en": "gym"
+  },
+  {
+   "es": "correr",
+   "en": "to run"
+  },
+  {
+   "es": "el hábito",
+   "en": "habit"
+  },
+  {
+   "es": "normalmente",
+   "en": "usually"
+  }
+ ],
+ "en": {
+  "Plural de vez: veces, con c. (Twice = dos veces.)": "The plural of vez is veces, with c. Twice = dos veces."
+ }
+}

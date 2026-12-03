@@ -304,7 +304,7 @@ function shuffle(tiles: string[]): string[] {
 /** Every Spanish line of the theory that the sheet shows with English; what has none is missing. */
 export function missingEnglish(sheet: PdfSheet): string[] {
   const out = new Set<string>();
-  const need = (p: Pair | undefined) => { if (p && p.es && !p.en && /[a-záéíóúñ]/i.test(p.es) && !isFormOnly(p.es)) out.add(p.es); };
+  const need = (p: Pair | undefined) => { if (p && p.es && !p.en && /[a-záéíóúñ]/i.test(p.es) && !isFormOnly(p.es) && !carriesEnglish(p.es)) out.add(p.es); };
   sheet.intro.forEach(need);
   need(sheet.title); need(sheet.subtitle);
   for (const t of sheet.theory) {
@@ -325,4 +325,20 @@ export function missingEnglish(sheet: PdfSheet): string[] {
 function isFormOnly(text: string) {
   const t = plain(text).trim();
   return t.length <= 40 && t === t.toUpperCase() && !/[.?!:]/.test(t) && t.split(/\s+/).length <= 4;
+}
+
+const EN_WORD = /\b(the|is|are|a|an|to|and|or|not|with|without|of|for|in|on|at|by|from|you|your|he|she|it|we|they|i|my|his|her|him|this|that|what|when|where|who|how|which|one|two|does|do|still|always|never|after|before|only|here|there|be|has|have|goes|needs|stays|add|write|drop|every|day|plural|accent|like|already|says|whose|options|clue|faces|street|morning|afternoon|evening|night|calls|phones)\b/gi;
+const ES_WORD = /\b(el|la|los|las|es|y|que|del|una|un|para|por|con|se|su|sus|lleva|va|son|está|están)\b/gi;
+const count = (re: RegExp, text: string) => (text.match(re) ?? []).length;
+/** Lines the class already writes in both languages: «Texto. (English.)» or «LABEL · english». */
+export function carriesEnglish(text: string) {
+  const t = plain(text).trim();
+  const paren = t.match(/\(([^()]+)\)[.!?]?$/);
+  if (paren && paren[1].trim().split(/\s+/).length >= 2 && count(EN_WORD, paren[1]) >= 1 && count(EN_WORD, paren[1]) >= count(ES_WORD, paren[1])) return true;
+  const dot = t.lastIndexOf(' · ');
+  if (dot > 0) {
+    const right = t.slice(dot + 3);
+    if (!/[áéíóúñ¿¡]/i.test(right) && (count(EN_WORD, right) > count(ES_WORD, right) || (right === right.toLowerCase() && /[a-z]/.test(right) && count(ES_WORD, right) === 0))) return true;
+  }
+  return false;
 }

@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "qué",
+   "en": "what"
+  },
+  {
+   "es": "quién / quiénes",
+   "en": "who"
+  },
+  {
+   "es": "cuál / cuáles",
+   "en": "which, what"
+  },
+  {
+   "es": "cuánto / cuánta",
+   "en": "how much"
+  },
+  {
+   "es": "cuántos / cuántas",
+   "en": "how many"
+  },
+  {
+   "es": "dónde",
+   "en": "where"
+  },
+  {
+   "es": "cuándo",
+   "en": "when"
+  },
+  {
+   "es": "cómo",
+   "en": "how"
+  },
+  {
+   "es": "por qué",
+   "en": "why"
+  },
+  {
+   "es": "el museo",
+   "en": "museum"
+  },
+  {
+   "es": "el horario",
+   "en": "opening hours"
+  },
+  {
+   "es": "la entrada",
+   "en": "ticket, entrance"
+  },
+  {
+   "es": "la sala",
+   "en": "room, gallery"
+  },
+  {
+   "es": "el mostrador de información",
+   "en": "information desk"
+  }
+ ],
+ "en": {
+  "DÓNDE · CUÁNDO · CÓMO": "Where · when · how"
+ }
+}

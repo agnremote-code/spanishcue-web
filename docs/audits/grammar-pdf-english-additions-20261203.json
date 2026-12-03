@@ -341,6 +341,2614 @@
     {
       "path": "app/grammar-classroom/live/pdf/model.ts",
       "text": "Writing"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "it, him / her"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "them"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "(to) him, her, them"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to give"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to send"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to buy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to give (as a present)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "present, gift"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "parcel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "letter"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "email, post"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to see"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to call"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g106.json",
+      "text": "to help"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "verb"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "subject"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "tense"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "mood"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "present"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "past"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "future"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "person (grammar)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "ending"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "to inform, to state"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "to ask for, to request"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "to wish"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "order, command"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g107.json",
+      "text": "wish"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "table"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "lamp"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "folder"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "chair"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "shelf"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "document"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "light"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "white"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "wooden"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "metal"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "for"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "with"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "without"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "of the"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g110.json",
+      "text": "Of the (de + el)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "sentence"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "question"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "answer"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "timetable, schedule"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "to open"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "to close"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "to start"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "to finish"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "at what time?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "who?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "where?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "yes"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "no, not"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g111.json",
+      "text": "also, too"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to speak"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to eat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to live"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to work"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to study"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to read"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to write"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "to drink"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "normally, usually"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "now"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "every day"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "in the morning"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "in the afternoon"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g140.json",
+      "text": "at night"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "and"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "or"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "but"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "neither … nor"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "also, too"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "not … either"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "option"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "plan"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "coffee"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "tea"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "expensive"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "cheap"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g211.json",
+      "text": "free (not busy)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "I think (that)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "because"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "(in order) to, for"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "why?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "what for?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "opinion"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "reason"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "aim, goal"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "to learn"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "to practise"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "to improve"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "work, job"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "to travel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g212.json",
+      "text": "useful"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "hello, hi"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "goodbye"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "good morning"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "good evening, good night"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "my name is"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "I am (identity)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "I am (state, place)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "grandfather / grandmother"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "family"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "well, fine"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "letter (of the alphabet)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g239.json",
+      "text": "alphabet"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "routine"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "breakfast"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "city bus (Argentina)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "underground, metro (Buenos Aires)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "work, job (Argentina, informal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to work"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to live"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to have"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to want"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to be able to, can"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to say"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "to go out, to leave"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "early"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g3.json",
+      "text": "late"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "problem"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "hand"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "water"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "day"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "map"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "city"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "song"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "parcel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "box"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "warehouse"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "card, record card"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "supervisor, person in charge"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "cold"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g303.json",
+      "text": "ending"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "pencil / pencils"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "clock, watch / clocks, watches"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "folder"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "lamp"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "map"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "supplies, materials"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "order"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "list"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "red"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "blue"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "white"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "black"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "big"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "small"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "Singular → plural"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g305.json",
+      "text": "Today’s colours, size and age words, with their English in brackets."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "flat, apartment"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "kitchen"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "living room"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "bedroom"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "bathroom"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "terrace"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "bright, full of light"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "modern"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "great, big (before a noun)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "big"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "old"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "only, unique"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "good"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g307.json",
+      "text": "agency"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "name"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "profession, job"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "origin"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "nationality"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "personality"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "teacher"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "doctor"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "engineer"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "Colombian"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "Mexican"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "kind"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "shy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "recording"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "guest"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "New people"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g311.json",
+      "text": "Where you are from is identity: ser de. “Estoy” doesn’t tell your origin."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "to be (state, place)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "nervous"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "ill, sick"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "bored"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "busy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "hotel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "room"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "keys"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "here"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "over there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "brother / sister"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g312.json",
+      "text": "“Hoy” shows it is a state right now: estar. “Es nerviosa” talks about her personality."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be … years old"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be cold"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be hot"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be hungry"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be thirsty"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be sleepy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "to be afraid"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "age"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "form"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "doctor’s office"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "receptionist"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "weather"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "it’s cold (weather)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "it’s hot (weather)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "Age goes with tener + años, not with ser."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g314.json",
+      "text": "Cansada is an adjective: it goes with estar."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "to be (identity)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "to be (place, state)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "to go"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "to have"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "week"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "meeting"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "diary, schedule"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "client"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "studio"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "shared"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "late"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "early"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "on Monday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g318.json",
+      "text": "trip"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to do, to make"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to put, to set (the table)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to go out, to leave"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to come"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to bring"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "dinner"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "task"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "to set the table"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "dessert"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "drink"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "group chat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "on Saturday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "where from"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "at what time"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "Four verbs"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "“I’m coming!” = ¡Ya voy!"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g319.json",
+      "text": "Salir with yo: salgo."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "to want"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "to be able to, can"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "to order, to ask for"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "to pay"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "breakfast"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "beach"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "plan"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "trip, excursion"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "boat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "price"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "the bill"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "expensive"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "cheap"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "day off"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "Nosotros is outside the boot: the stress falls on -RE-, so the stem doesn’t change."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "Yo is inside the boot: the o changes to ue, puedo."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g320.json",
+      "text": "After querer or poder, the second verb is in the infinitive."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "what"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "who"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "which, what"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "how much"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "how many"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "where"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "when"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "how"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "why"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "museum"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "opening hours"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "ticket, entrance"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "room, gallery"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "information desk"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g323.json",
+      "text": "Where · when · how"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "no, not"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "nothing"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "never"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "time"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "hour"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "presentation"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "client"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "travel agency"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "can"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "to work"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "to have time"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "free"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "busy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "meeting"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "“No, puedo” (No, I can) ≠ “No, no puedo” (No, I can’t)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g324.json",
+      "text": "“No” goes between the subject and the verb: yo no trabajo."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "from, of"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "in, at, on"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "with"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "without"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "branch (office)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "courier company"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "delivery round"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "parcel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "customer"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "address"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "van"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "to arrive"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g327.json",
+      "text": "to come from"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "to the"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "of the, from the"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "reception"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "hotel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "port"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "museum"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "viewpoint"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "route, journey"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "bus"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "to walk"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "near"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "far from"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "on the right"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g328.json",
+      "text": "on the left"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "always"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "nearly always"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "often"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "sometimes"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "never"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "every day"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "on Mondays"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "once a week"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "twice"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "to train"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "gym"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "to run"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "habit"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "usually"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g330.json",
+      "text": "The plural of vez is veces, with c. Twice = dos veces."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to have a shower"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to get dressed"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to brush your teeth"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to comb your hair"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to go to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "to wake up"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "shift"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "early"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "break room"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "alarm clock"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "uniform"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "hospital"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g331.json",
+      "text": "“No” comes first, then the pronoun and the verb."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "to like"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "to love"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "I like"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "he / she likes"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "me too"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "me neither"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "restaurant"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "food"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "fish"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "meat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "spicy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "terrace"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "menu"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "to choose"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "La Huerta (“The Vegetable Garden”)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "El Puerto (“The Harbour”)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "Casa Rosa (“The Pink House”)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g332.json",
+      "text": "Me · te · le · nos: to me, to you, to him / her, to us"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "for me"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "for you"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "with him / with her"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "with me"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "with you"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "invitation"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "present"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "task"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "envelope"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "party"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "birthday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "to hand out, to share out"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "between"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "without"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "Me: Carmen"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "You: Diego"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g333.json",
+      "text": "Her: Nuria"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "head"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "foot / feet"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "back"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "stomach"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "throat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "to hurt, to ache"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "it hurts / they hurt"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "to put on (clothes)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "to take off (clothes)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "coat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "scarf"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "shoes"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "hat, woolly hat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "gloves"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g335.json",
+      "text": "Article: with me, te, se…"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "clue"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "object"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "folder"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "shelf"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "drawer"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "on top of"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "under"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "next to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "blue"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "small"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "big"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "plastic"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "the one that"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "to find"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g336.json",
+      "text": "For where a thing is, use estar."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "more … than"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "less … than"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "as … as"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "better"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "worse"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "room"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "price"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "noise"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "noisy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "quiet"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "spacious"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "to face the street"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "inner courtyard"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "to choose"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "“Da a la calle”: the window faces the street. “Da al patio”: it faces the inner courtyard."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g337.json",
+      "text": "With tan, the partner word is como: tan … como = as … as."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "what time is it?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "it’s one o’clock"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "it’s two o’clock"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "half past"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "quarter past"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "quarter to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "date"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "ticket"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "departure"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "arrival"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "platform"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "on Tuesday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "on Tuesdays"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "at eight"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "Singular: la una (one o’clock)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "Plural: las dos… las doce (two to twelve o’clock)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "A la · a las: at … o’clock"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g338.json",
+      "text": "Es la · son las: it is … o’clock"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "to be going to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "plan"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "on Saturday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "weekend"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "tonight"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "tomorrow"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "to arrange to meet"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "cinema"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "day trip"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "party"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "to rest"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "to visit"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "usually"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g339.json",
+      "text": "this Saturday"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to want to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to be able to, can"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to have to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "trip"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "budget"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "flight"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "hotel"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to book"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to pay"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "limit"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "travel agency"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "to organise"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "ticket"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g340.json",
+      "text": "beach"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "to be doing"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "right now"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "at the moment"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "usually"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "gerund (-ing form)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "speaking"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "eating"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "writing"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "sleeping"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "reading"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "to have a shower"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "cinema"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "to phone"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g341.json",
+      "text": "to wait"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "subject"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "verb"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "order"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "sentence"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "to state"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "to deny, to say no"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "to ask"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "what?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "who?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "when?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "not"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "schedule"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "meeting"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g343.json",
+      "text": "shop"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "there is, there are"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "to be (place)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "house"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "living room"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "kitchen"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "bedroom"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "bathroom"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "chair"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "sofa"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "window"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "on top of"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "next to"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "where is…?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "what is there…?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "Hay: what there is"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g344.json",
+      "text": "Estar: where it is"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "person"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "place"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "thing"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "book"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "table"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "house, home"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "car"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "city"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "problem"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "hand"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "day"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "photo"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "masculine"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g40.json",
+      "text": "feminine"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "tall"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "short"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "big"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "small"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "new"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "old"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "pretty, nice"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "friendly, nice"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "interesting"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "expensive"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "cheap"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "red"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g41.json",
+      "text": "blue"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "a, an"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "the"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "some"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "the (plural)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "backpack"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "umbrella"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "key"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "phone"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "diary, planner"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "bag"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "wallet, purse"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "coat"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "office"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g42.json",
+      "text": "table"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "this"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "that"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "that (over there)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "this (thing)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "that (thing)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "that (over there, thing)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "here"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "over there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "near"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "far"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "What is this?"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "market"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g43.json",
+      "text": "fruit"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "my"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "your"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "his, her, their, your (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "our"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "owner"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "suitcase"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "glasses"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "mobile phone"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "jacket"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "keys"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "charger"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "passport"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "whose"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g44.json",
+      "text": "family"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "little, not much"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "a lot of, much"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "quite a lot, enough"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "all the, the whole"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "kilo"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "half a kilo"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "dozen"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "litre"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "bottle"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "packet"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "shopping list"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "bread"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "eggs"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g45.json",
+      "text": "milk"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "I"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "you"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "he / she"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "we"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "they"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "you (formal)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to get up"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to shower"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to get dressed"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to go to bed"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to be called"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "to wake up"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "routine"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g46.json",
+      "text": "early"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "here"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "over there"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "today"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "tomorrow"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "afterwards, later"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "before"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "now"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "always"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "very"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "a lot"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "well"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "badly"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g47.json",
+      "text": "quickly"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "to be (identity, description)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "to be (location, state)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "there is, there are"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "neighbourhood"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "square"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "park"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "chemist’s, pharmacy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "supermarket"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "quiet, calm"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "tired"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "open"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "closed"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g48.json",
+      "text": "far from"
     }
   ]
 }

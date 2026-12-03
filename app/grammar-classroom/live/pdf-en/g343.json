@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "el verbo",
+   "en": "verb"
+  },
+  {
+   "es": "el orden",
+   "en": "order"
+  },
+  {
+   "es": "la frase",
+   "en": "sentence"
+  },
+  {
+   "es": "afirmar",
+   "en": "to state"
+  },
+  {
+   "es": "negar",
+   "en": "to deny, to say no"
+  },
+  {
+   "es": "preguntar",
+   "en": "to ask"
+  },
+  {
+   "es": "¿qué?",
+   "en": "what?"
+  },
+  {
+   "es": "¿quién?",
+   "en": "who?"
+  },
+  {
+   "es": "¿cuándo?",
+   "en": "when?"
+  },
+  {
+   "es": "no",
+   "en": "not"
+  },
+  {
+   "es": "el horario",
+   "en": "schedule"
+  },
+  {
+   "es": "la reunión",
+   "en": "meeting"
+  },
+  {
+   "es": "la tienda",
+   "en": "shop"
+  }
+ ],
+ "en": {}
+}
