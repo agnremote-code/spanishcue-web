@@ -1,0 +1,87 @@
+{
+ "vocab": [
+  {
+   "es": "se lo / se la",
+   "en": "it to him, her, them, you"
+  },
+  {
+   "es": "me lo / me la",
+   "en": "it to me"
+  },
+  {
+   "es": "te lo / te la",
+   "en": "it to you"
+  },
+  {
+   "es": "nos lo / nos la",
+   "en": "it to us"
+  },
+  {
+   "es": "dar",
+   "en": "to give"
+  },
+  {
+   "es": "devolver",
+   "en": "to give back"
+  },
+  {
+   "es": "enseñar",
+   "en": "to show"
+  },
+  {
+   "es": "explicar",
+   "en": "to explain"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "el álbum",
+   "en": "album"
+  },
+  {
+   "es": "la tarjeta",
+   "en": "card"
+  },
+  {
+   "es": "las flores",
+   "en": "flowers"
+  },
+  {
+   "es": "el pastel",
+   "en": "cake"
+  },
+  {
+   "es": "la sorpresa",
+   "en": "surprise"
+  },
+  {
+   "es": "el cumpleaños",
+   "en": "birthday"
+  },
+  {
+   "es": "todo listo",
+   "en": "all ready"
+  }
+ ],
+ "en": {
+  "Dos pronombres: se lo, me lo, te la": "Two pronouns: se lo, me lo, te la",
+  "Decir quién da qué a quién sin repetir nada: «¿El álbum? Se lo di a Rosa», «¿La tarjeta? Te la doy ahora».": "Saying who gives what to whom without repeating anything: “¿El álbum? Se lo di a Rosa”, “¿La tarjeta? Te la doy ahora”.",
+  "La cosa y la persona con su nombre: la primera vez que hablamos de ellas.": "The thing and the person by name: the first time we talk about them.",
+  "**se** = a Rosa · **lo** = el álbum. Ya sabemos de qué hablamos: no repetimos.": "Se = to Rosa · lo = the album. We already know what we’re talking about: we don’t repeat it.",
+  "EL ORDEN · PERSONA + COSA": "The order · person + thing",
+  "Ya conoces los dos pronombres por separado: **lo, la, los, las** para la cosa (clase 042) y **me, te, le, nos, les** para la persona (clase 063). Cuando van juntos, el orden es fijo: **primero la persona, después la cosa**. Los dos van juntos, delante del verbo conjugado.": "You already know the two pronouns separately: lo, la, los, las for the thing (class 042) and me, te, le, nos, les for the person (class 063). When they go together, the order is fixed: first the person, then the thing. Both go together, before the conjugated verb.",
+  "En España, con vosotros: **os lo, os la** («Os lo explico ahora»). En América se usa ustedes: «Se lo explico ahora».": "In Spain, with vosotros: os lo, os la (“Os lo explico ahora”). In Latin America ustedes is used: “Se lo explico ahora”.",
+  "Lee la tabla así: la fila dice **a quién** (the person), la columna dice **qué** (the thing). La primera palabra cambia con la persona; la segunda, con la cosa.": "Read the table like this: the row says to whom (the person), the column says what (the thing). The first word changes with the person; the second, with the thing.",
+  "LE / LES → SE": "Le / les → se",
+  "Delante de **lo, la, los, las**, los pronombres **le** y **les** cambian a **se**. No es el «se» de los verbos reflexivos (levantarse, ducharse): es el mismo «le» de la clase 063 con otra forma. Por eso «se» puede ser a él, a ella, a usted, a ellos, a ellas o a ustedes.": "Before lo, la, los, las, the pronouns le and les change to se. It isn’t the “se” of reflexive verbs (levantarse, ducharse): it’s the same “le” from class 063 in another form. That’s why “se” can mean to him, to her, to you, to them.",
+  "UNA PERSONA · VARIAS COSAS": "One person · several things",
+  "**las** = las flores (femenino, plural). Rosa es una persona, pero las flores son varias.": "Las = the flowers (feminine, plural). Rosa is one person, but the flowers are several.",
+  "VARIAS PERSONAS · UNA COSA": "Several people · one thing",
+  "**se** es igual para una persona o para varias. **lo** = el álbum (masculino, singular).": "Se is the same for one person or several. Lo = the album (masculine, singular).",
+  "Todo listo para Rosa": "All ready for Rosa",
+  "Le + lo no existe: le cambia a se. (le + lo → se lo)": "Le + lo doesn’t exist: le changes to se.",
+  "«No» va delante de los dos pronombres; no se separan. (No + me lo + verb.)": "“No” goes before both pronouns; they aren’t separated."
+ }
+}

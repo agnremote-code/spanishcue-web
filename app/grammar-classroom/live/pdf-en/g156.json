@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "el futuro perfecto de subjuntivo",
+   "en": "future perfect subjunctive"
+  },
+  {
+   "es": "la circular",
+   "en": "circular (official notice)"
+  },
+  {
+   "es": "el testamento",
+   "en": "will (testament)"
+  },
+  {
+   "es": "el texto normativo",
+   "en": "regulatory text"
+  },
+  {
+   "es": "el auxiliar",
+   "en": "auxiliary verb"
+  },
+  {
+   "es": "el participio",
+   "en": "participle"
+  },
+  {
+   "es": "invariable",
+   "en": "invariable"
+  },
+  {
+   "es": "la anterioridad",
+   "en": "prior occurrence"
+  },
+  {
+   "es": "eventual",
+   "en": "possible, contingent"
+  },
+  {
+   "es": "el requisito",
+   "en": "requirement"
+  },
+  {
+   "es": "la reformulación",
+   "en": "rephrasing"
+  },
+  {
+   "es": "la paráfrasis",
+   "en": "paraphrase"
+  },
+  {
+   "es": "la solemnidad",
+   "en": "solemnity"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "vigente",
+   "en": "in force"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "la conjetura",
+   "en": "conjecture"
+  },
+  {
+   "es": "el tecnicismo",
+   "en": "technical term"
+  }
+ ],
+ "en": {
+  "Futuro perfecto de subjuntivo": "Future perfect subjunctive",
+  "Interpretar «hubiere + participio» en circulares, testamentos y textos normativos antiguos, distinguirlo de «habrá» y «habría» y explicarlo con precisión en español actual.": "Interpret «hubiere + participle» in circulars, wills and old regulatory texts, distinguish it from «habrá» and «habría» and explain it precisely in present-day Spanish.",
+  "El auxiliar concuerda con el sujeto («hubieren concluido las demostraciones»); el participio es **invariable** y conserva sus irregularidades: hubiere hecho, dicho, puesto, vuelto, resuelto.": "The auxiliary agrees with the subject («hubieren concluido las demostraciones» = should the demonstrations have concluded); the participle is **invariable** and keeps its irregularities: hubiere hecho, dicho, puesto, vuelto, resuelto.",
+  "ANTERIORIDAD EN UNA SITUACIÓN EVENTUAL": "PRIOR COMPLETION IN A POSSIBLE SITUATION",
+  "Presenta una acción **completada** que debe darse **antes** de una consecuencia futura, dentro de una situación **eventual**: puede cumplirse o no, y el texto no afirma que se haya cumplido. Es propia de textos normativos, testamentarios e históricos.": "It presents a **completed** action that must happen **before** a future consequence, within a **possible** situation: it may or may not happen, and the text does not state that it has happened. It is typical of regulatory, testamentary and historical texts.",
+  "Condición eventual y completada: define un requisito.": "A possible, completed condition: it defines a requirement.",
+  "Indicativo: prevé una acción terminada antes de un punto futuro, o hace una conjetura.": "Indicative: it foresees an action finished before a future point, or it makes a conjecture.",
+  "Resultado alternativo que no se produjo, o previsión desde el pasado.": "An alternative result that did not happen, or a forecast from the past.",
+  "La reformulación más fiel es **haya + participio** (pretérito perfecto de subjuntivo): mantiene la eventualidad y el **carácter completado**. Tras «si», el español actual usa el pretérito perfecto de indicativo. Para un público no especializado, una paráfrasis con «primero… después…» explica el orden sin tecnicismos.": "The most faithful rephrasing is **haya + participle** (present perfect subjunctive): it keeps the possibility and the **completed nature**. After «si», present-day Spanish uses the present perfect indicative. For a non-specialist audience, a paraphrase with «primero… después…» (first… then…) explains the order without technical terms.",
+  "Destaca que la entrega ya está hecha: es un requisito cumplido.": "It highlights that the delivery has already been made: it is a fulfilled requirement.",
+  "Sigue siendo eventual, pero el resultado completado queda menos explícito.": "It is still possible, but the completed result is less explicit.",
+  "La forma aporta **solemnidad** y **distancia**. Al presentarla hoy hay que aclarar su **alcance**: reconstruye cómo funcionaba algo en otra época, pero no demuestra que siga vigente. La interpretación gramatical no sustituye la consulta a quien gestiona hoy la institución.": "The form adds **solemnity** and **distance**. When presenting it today you have to clarify its **scope**: it reconstructs how something worked in another era, but it does not prove that it is still in force. Grammatical interpretation does not replace consulting whoever runs the institution today.",
+  "El condicional compuesto plantea un resultado alternativo; la fuente define una condición eventual.": "The conditional perfect presents an alternative result; the source defines a possible condition.",
+  "La fuente exige anterioridad completada, no simultaneidad.": "The source requires prior completion, not simultaneity.",
+  "El participio de la forma compuesta es invariable.": "The participle of the compound form is invariable.",
+  "«Hubiera asistido» suele indicar una condición pasada no cumplida; «hubiere asistido» contempla una que puede cumplirse.": "«Hubiera asistido» usually indicates a past condition that was not fulfilled; «hubiere asistido» considers one that may be fulfilled.",
+  "En una comunicación actual no se produce la forma histórica.": "In a present-day communication the historical form is not produced.",
+  "La fuente es histórica: no demuestra una norma vigente.": "The source is historical: it does not prove a rule in force."
+ }
+}

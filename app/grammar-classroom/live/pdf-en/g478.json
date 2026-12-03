@@ -1,0 +1,104 @@
+{
+ "vocab": [
+  {
+   "es": "el infinitivo dependiente",
+   "en": "dependent infinitive"
+  },
+  {
+   "es": "el sujeto implícito",
+   "en": "implicit subject"
+  },
+  {
+   "es": "el verbo de influencia",
+   "en": "verb of influence"
+  },
+  {
+   "es": "el verbo causativo",
+   "en": "causative verb"
+  },
+  {
+   "es": "el verbo de percepción",
+   "en": "verb of perception"
+  },
+  {
+   "es": "permitir",
+   "en": "to allow"
+  },
+  {
+   "es": "prohibir",
+   "en": "to forbid"
+  },
+  {
+   "es": "obligar a",
+   "en": "to force to"
+  },
+  {
+   "es": "hacer + infinitivo",
+   "en": "to make (someone) do"
+  },
+  {
+   "es": "dejar + infinitivo",
+   "en": "to let"
+  },
+  {
+   "es": "el infinitivo compuesto",
+   "en": "perfect infinitive"
+  },
+  {
+   "es": "el gerundio compuesto",
+   "en": "perfect gerund"
+  },
+  {
+   "es": "el complemento",
+   "en": "object, complement"
+  },
+  {
+   "es": "el cuaderno",
+   "en": "notebook"
+  },
+  {
+   "es": "el archivo",
+   "en": "archive"
+  },
+  {
+   "es": "el armario",
+   "en": "cupboard"
+  },
+  {
+   "es": "el registro",
+   "en": "register, log"
+  },
+  {
+   "es": "el vigilante",
+   "en": "security guard"
+  }
+ ],
+ "en": {
+  "Infinitivos dependientes y sujetos implícitos": "Dependent infinitives and implicit subjects",
+  "Elegir entre infinitivo y «que» + verbo conjugado según quién hace la acción, y situar hechos anteriores con haber y habiendo.": "Choosing between the infinitive and “que” + conjugated verb according to who does the action, and placing earlier events with haber and habiendo.",
+  "Marcos quiere y Marcos revisa: un solo sujeto, infinitivo.": "Marcos wants and Marcos checks: one subject, infinitive.",
+  "Elena quiere, Marcos revisa: dos sujetos, «que» + subjuntivo.": "Elena wants, Marcos checks: two subjects, “que” + subjunctive.",
+  "Elena permite, Marcos (le) revisa: con verbos de influencia, el infinitivo es posible con otro sujeto.": "Elena allows, Marcos checks: with verbs of influence, the infinitive is possible with another subject.",
+  "¿QUIÉN HACE LA ACCIÓN?": "WHO DOES THE ACTION?",
+  "El infinitivo no tiene persona, pero casi nunca es ambiguo: **el verbo principal** decide quién hace la acción. Con querer, prometer o intentar la hace el **sujeto**; con los verbos de **influencia** (permitir, prohibir, obligar, aconsejar), los **causativos** (hacer, dejar) y los de **percepción** (ver, oír), la hace el **complemento** (me, te, lo, le, a + persona). Si ninguna de estas opciones encaja, se usa **que + verbo conjugado**.": "The infinitive has no person, but it’s hardly ever ambiguous: **the main verb** decides who does the action. With querer, prometer or intentar the **subject** does it; with verbs of **influence** (permitir, prohibir, obligar, aconsejar), **causatives** (hacer, dejar) and verbs of **perception** (ver, oír), the **object** does it (me, te, lo, le, a + person). If none of these options fits, **que + conjugated verb** is used.",
+  "Querer, esperar, preferir, desear y necesitar **no** admiten infinitivo con otro sujeto: «Quiero que vengas», nunca «*Te quiero venir». Con **pedir**, el infinitivo se entiende normalmente referido al sujeto: «Pedí salir antes» = pedí permiso para salir yo. Para pedir a otra persona que haga algo, lo claro es «Te pedí que me ayudaras».": "Querer, esperar, preferir, desear and necesitar **don’t** allow the infinitive with another subject: “Quiero que vengas”, never “*Te quiero venir”. With **pedir**, the infinitive is normally understood as referring to the subject: “Pedí salir antes” = I asked permission to leave myself. To ask another person to do something, the clear form is “Te pedí que me ayudaras”.",
+  "En los cuatro últimos grupos, el complemento hace dos papeles: es el objeto del verbo principal y el sujeto del infinitivo.": "In the last four groups, the object plays two roles: it’s the object of the main verb and the subject of the infinitive.",
+  "Lo que se percibe es el **complemento** de ver u oír y, a la vez, el **sujeto** del infinitivo. La persona lleva «a» y puede ir antes o después del infinitivo: «Vi **a Clara** salir» / «Vi salir **a Clara**». Con pronombre: «**La** vi salir».": "What is perceived is the **object** of ver or oír and, at the same time, the **subject** of the infinitive. The person takes “a” and can go before or after the infinitive: “Vi **a Clara** salir” / “Vi salir **a Clara**”. With a pronoun: “**La** vi salir”.",
+  "No se pone «que» delante del infinitivo: «*Vi que salir». Si quieres un verbo conjugado, cambia el sentido: «Vi que Clara salía» = me di cuenta de que salía.": "“Que” doesn’t go before the infinitive: “*Vi que salir”. If you want a conjugated verb, the meaning changes: “Vi que Clara salía” = I realized she was leaving.",
+  "Con «oír» y «escuchar», «que» + indicativo suele significar «me enteré»: «Oí que habían cerrado el archivo» = me dijeron que lo habían cerrado.": "With “oír” and “escuchar”, “que” + indicative usually means “I heard (= found out)”: “Oí que habían cerrado el archivo” = I was told they had closed it.",
+  "El infinitivo simple presenta la acción **a la vez** o **después**: «Recuerda **cerrar** el armario» (luego). El compuesto la presenta **terminada antes**: «Recuerda **haber cerrado** el armario» (ya lo hizo). Lo mismo con el gerundio: «**Revisando** el registro» (mientras) / «**Habiendo revisado** el registro» (después de revisarlo). Los pronombres van pegados: **haberlo**, **habiéndola**.": "The simple infinitive presents the action **at the same time** or **afterwards**: “Recuerda **cerrar** el armario” (later). The perfect presents it as **finished earlier**: “Recuerda **haber cerrado** el armario” (they already did). The same with the gerund: “**Revisando** el registro” (while) / “**Habiendo revisado** el registro” (after checking it). Pronouns attach: **haberlo**, **habiéndola**.",
+  "Con «después de» y «tras», que ya indican anterioridad, el infinitivo simple es lo más frecuente y significa lo mismo: «Después de **leer** el informe» = «Después de **haber leído** el informe». El compuesto subraya que la acción quedó terminada.": "With “después de” and “tras”, which already indicate anteriority, the simple infinitive is most common and means the same: “Después de **leer** el informe” = “Después de **haber leído** el informe”. The perfect stresses that the action was completed.",
+  "El gerundio compuesto es propio de la lengua escrita y formal. En la conversación se dice «Después de revisar…», «Cuando revisó…» o «Como ya había revisado…».": "The perfect gerund belongs to written and formal language. In conversation people say “Después de revisar…”, “Cuando revisó…” or “Como ya había revisado…”.",
+  "En la lengua estándar, el sujeto propio del infinitivo va **detrás** del verbo: «Al entrar **la directora**, todos se callaron». Con «antes de» y «para», lo más frecuente con otro sujeto es **que + subjuntivo**: «antes de que llegaras», «para que lo entiendas».": "In standard language, the infinitive’s own subject goes **after** the verb: “Al entrar **la directora**, todos se callaron”. With “antes de” and “para”, the most common choice with another subject is **que + subjunctive**: “antes de que llegaras”, “para que lo entiendas”.",
+  "Cuidado con el sujeto implícito: «Al entrar en la sala, el vigilante nos saludó» se entiende como «cuando **el vigilante** entró». Si entramos nosotros: «Al entrar nosotros…» o «Cuando entramos…».": "Watch out for the implicit subject: “Al entrar en la sala, el vigilante nos saludó” is understood as “when **the guard** came in”. If we came in: “Al entrar nosotros…” or “Cuando entramos…”.",
+  "El infinitivo con artículo sigue siendo verbo: admite complementos y negación («el no saber nada», «el haberlo dicho tú»). Con un adjetivo delante («el continuo quejarse») se acerca más al sustantivo.": "The infinitive with an article is still a verb: it allows complements and negation (“el no saber nada”, “el haberlo dicho tú”). With an adjective in front (“el continuo quejarse”) it moves closer to a noun.",
+  "El cuaderno de 1887": "The 1887 notebook",
+  "«Que» nunca introduce un infinitivo. Mismo sujeto (yo espero, yo llego): solo infinitivo.": "“Que” never introduces an infinitive. Same subject (I hope, I arrive): only infinitive.",
+  "«Antes de que» pide subjuntivo; con el mismo sujeto basta «antes de» + infinitivo.": "“Antes de que” requires the subjunctive; with the same subject “antes de” + infinitive is enough.",
+  "Mismo sujeto: infinitivo. Para insistir en la persona, «yo mismo» detrás del infinitivo.": "Same subject: infinitive. To stress the person, “yo mismo” after the infinitive.",
+  "«Obligar» lleva «a», con infinitivo o con «que» + subjuntivo.": "“Obligar” takes “a”, with an infinitive or with “que” + subjunctive.",
+  "Se niega un hecho anterior y concreto: infinitivo compuesto.": "An earlier, specific event is denied: perfect infinitive.",
+  "«Recordar» no lleva «de»; «acordarse» sí.": "“Recordar” doesn’t take “de”; “acordarse” does.",
+  "«Para yo entender» es frecuente en el habla coloquial del Caribe (Puerto Rico, República Dominicana, Cuba, Venezuela, la costa colombiana) y se oye en otras zonas, pero no es la forma estándar: con otro sujeto, «para que» + subjuntivo.": "“Para yo entender” is common in colloquial Caribbean speech (Puerto Rico, the Dominican Republic, Cuba, Venezuela, the Colombian coast) and heard elsewhere, but it isn’t the standard form: with another subject, “para que” + subjunctive."
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "deber + infinitivo",
+   "en": "must, should (obligation)"
+  },
+  {
+   "es": "deber de + infinitivo",
+   "en": "must (supposition)"
+  },
+  {
+   "es": "tener que",
+   "en": "to have to"
+  },
+  {
+   "es": "haber de",
+   "en": "to have to (formal)"
+  },
+  {
+   "es": "hay que",
+   "en": "one has to"
+  },
+  {
+   "es": "venir a + infinitivo",
+   "en": "to come to, to amount to"
+  },
+  {
+   "es": "la obligación",
+   "en": "obligation"
+  },
+  {
+   "es": "la inferencia",
+   "en": "inference"
+  },
+  {
+   "es": "deducir",
+   "en": "to deduce"
+  },
+  {
+   "es": "la suposición",
+   "en": "supposition"
+  },
+  {
+   "es": "la pista",
+   "en": "clue"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "la reforma",
+   "en": "refurbishment"
+  },
+  {
+   "es": "la mancha",
+   "en": "stain"
+  },
+  {
+   "es": "el techo",
+   "en": "ceiling"
+  },
+  {
+   "es": "la fuga",
+   "en": "leak"
+  },
+  {
+   "es": "la tubería",
+   "en": "pipe"
+  },
+  {
+   "es": "aproximado",
+   "en": "approximate"
+  }
+ ],
+ "en": {
+  "Perífrasis de obligación e inferencia": "Periphrases of obligation and inference",
+  "Planificar una reforma y deducir lo que no se ve: distinguir «debe» y «debe de», y usar haber de, hay que y venir a.": "Planning a refurbishment and deducing what can’t be seen: telling “debe” from “debe de”, and using haber de, hay que and venir a.",
+  "Es una norma: no hay opción.": "It’s a rule: there’s no choice.",
+  "Irene no lo sabe: lo supone a partir de una pista.": "Irene doesn’t know: she assumes it from a clue.",
+  "Hugo está casi seguro: la prueba es muy clara.": "Hugo is almost sure: the evidence is very clear.",
+  "DEBER + INFINITIVO / DEBER DE + INFINITIVO": "DEBER + INFINITIVE / DEBER DE + INFINITIVE",
+  "La norma separa los dos sentidos: **deber + infinitivo** expresa obligación o lo que es correcto; **deber de + infinitivo** expresa una suposición: lo que probablemente es verdad. Funciona en todos los tiempos.": "The standard separates the two meanings: **deber + infinitive** expresses obligation or what is right; **deber de + infinitive** expresses a supposition: what is probably true. It works in all tenses.",
+  "Para deducir algo **anterior** desde el presente: **debe de haber + participio** («debe de haber salido» = probablemente ha salido).": "To deduce something **earlier** from the present: **debe de haber + participle** (“debe de haber salido” = he has probably left).",
+  "Con el condicional, «deber» casi siempre aconseja: «deberías» = te recomiendo. Con valor de suposición se usan sobre todo el presente, el imperfecto y el indefinido.": "With the conditional, “deber” almost always advises: “deberías” = I recommend you. With a suppositional meaning, the present, imperfect and preterite are used most.",
+  "TENER QUE: DEDUCCIÓN CASI SEGURA": "TENER QUE: ALMOST CERTAIN DEDUCTION",
+  "**Tener que** no solo obliga: con verbos como ser, estar, haber o venir puede expresar una **conclusión casi segura**, más firme que «deber de». «**Tenía que ser** él / hoy» comenta que algo era previsible, a menudo con resignación o ironía.": "**Tener que** doesn’t only oblige: with verbs like ser, estar, haber or venir it can express an **almost certain conclusion**, firmer than “deber de”. “**Tenía que ser** él / hoy” comments that something was predictable, often with resignation or irony.",
+  "El contexto decide: «**Tienes que estar** aquí a las ocho» es una obligación; «**Tiene que estar** en casa: hay luz» es una deducción.": "The context decides: “**Tienes que estar** aquí a las ocho” is an obligation; “**Tiene que estar** en casa: hay luz” is a deduction.",
+  "El futuro de probabilidad («vendrá» = probablemente viene) lo estudiarás en la clase 161. Hoy basta con reconocerlo.": "You’ll study the future of probability (“vendrá” = he’s probably coming) in class 161. Today it’s enough to recognize it.",
+  "Expresa obligación o necesidad en **registro formal o escrito**: reglamentos, instrucciones oficiales, literatura. En la conversación de España y de muchos países se prefiere «tener que». En México y en parte de Centroamérica, en cambio, es muy frecuente en el habla diaria para **suponer**: «Ha de estar en su casa».": "It expresses obligation or need in a **formal or written register**: regulations, official instructions, literature. In conversation in Spain and many countries “tener que” is preferred. In Mexico and parts of Central America, on the other hand, it’s very common in everyday speech for **supposing**: “Ha de estar en su casa”.",
+  "Siempre en **tercera persona del singular** y sin sujeto: *habían que, *hubieron que, *habrán que son errores. Lo mismo con «haber» existencial dentro de una perífrasis: «**debe de haber** dos fugas», «**tiene que haber** varias tuberías» (nunca *deben de haber dos fugas).": "Always in the **third person singular** and with no subject: *habían que, *hubieron que, *habrán que are mistakes. The same with existential “haber” inside a periphrasis: “**debe de haber** dos fugas”, “**tiene que haber** varias tuberías” (never *deben de haber dos fugas).",
+  "**Venir a** + infinitivo da una **cifra aproximada** o dice a qué **equivale** algo. Suele ir con costar, tener, durar, medir, ser y decir, y a menudo con «unos», «más o menos», «casi».": "**Venir a** + infinitive gives an **approximate figure** or says what something **amounts to**. It usually goes with costar, tener, durar, medir, ser and decir, and often with “unos”, “más o menos”, “casi”.",
+  "No encaja con datos exactos: *«viene a costar exactamente 412». Si la cifra es exacta, «cuesta 412».": "It doesn’t fit exact data: *“viene a costar exactamente 412”. If the figure is exact, “cuesta 412”.",
+  "Necesidad clara; suena firme, casi una orden.": "Clear necessity; it sounds firm, almost an order.",
+  "Condicional: recomiendas sin imponer.": "Conditional: you recommend without imposing.",
+  "No señalas a nadie: propones algo para todos.": "You don’t point at anyone: you propose something for everyone.",
+  "Una mancha en el techo": "A stain on the ceiling",
+  "Es una obligación: deber sin «de». «Deber de» con este valor se oye, pero la norma lo desaconseja.": "It’s an obligation: deber without “de”. “Deber de” with this meaning is heard, but the standard advises against it.",
+  "«Haber que» es impersonal: siempre en singular.": "“Haber que” is impersonal: always singular.",
+  "«Haber» existencial no tiene sujeto, y el verbo que lo acompaña tampoco concuerda: debe de haber, tiene que haber.": "Existential “haber” has no subject, and the verb with it doesn’t agree either: debe de haber, tiene que haber.",
+  "«Haber de» lleva «de». Con «que» solo existe la forma impersonal «hay que».": "“Haber de” takes “de”. With “que” only the impersonal form “hay que” exists.",
+  "Tener que deduce con mucha seguridad; con duda real, «debe de» o «puede que esté».": "Tener que deduces with great certainty; with real doubt, “debe de” or “puede que esté”.",
+  "«Venir a» aproxima: no combina con cifras exactas.": "“Venir a” approximates: it doesn’t combine with exact figures."
+ }
+}

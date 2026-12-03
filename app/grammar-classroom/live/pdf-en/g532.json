@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "la ortografía",
+   "en": "spelling, orthography"
+  },
+  {
+   "es": "la tilde",
+   "en": "written accent"
+  },
+  {
+   "es": "la tilde diacrítica",
+   "en": "diacritic accent"
+  },
+  {
+   "es": "el monosílabo",
+   "en": "monosyllable"
+  },
+  {
+   "es": "tónico",
+   "en": "stressed"
+  },
+  {
+   "es": "átono",
+   "en": "unstressed"
+  },
+  {
+   "es": "la variante",
+   "en": "variant"
+  },
+  {
+   "es": "la coherencia",
+   "en": "consistency"
+  },
+  {
+   "es": "el corrector",
+   "en": "proofreader"
+  },
+  {
+   "es": "el prefijo",
+   "en": "prefix"
+  },
+  {
+   "es": "la coma decimal",
+   "en": "decimal comma"
+  },
+  {
+   "es": "el punto decimal",
+   "en": "decimal point"
+  },
+  {
+   "es": "los miles",
+   "en": "thousands"
+  },
+  {
+   "es": "la pregunta indirecta",
+   "en": "indirect question"
+  },
+  {
+   "es": "la hoja de estilo",
+   "en": "style sheet"
+  },
+  {
+   "es": "las segundas pruebas",
+   "en": "second proofs"
+  },
+  {
+   "es": "la falta",
+   "en": "mistake"
+  },
+  {
+   "es": "reformular",
+   "en": "to rephrase"
+  }
+ ],
+ "en": {
+  "Ortografía académica y variación admisible": "Academic orthography and acceptable variation",
+  "Corregir un texto académico según la Ortografía de 2010 y elegir con coherencia entre las variantes que la norma admite.": "Correct an academic text according to the 2010 Orthography and choose consistently between the variants the norm accepts.",
+  "Desde 2010, «guion» es monosílabo ortográfico: la tilde es hoy una falta.": "Since 2010, «guion» is a monosyllable for spelling purposes: the accent is now a mistake.",
+  "Las dos formas son correctas: el corrector no la cambia, solo vigila la coherencia.": "Both forms are correct: the proofreader does not change it, only checks consistency.",
+  "Coma y punto decimales son válidos; la revista usa la coma en todos sus artículos.": "Decimal comma and decimal point are both valid; the journal uses the comma in all its articles.",
+  "Por regla general, **los monosílabos no llevan tilde**. La **tilde diacrítica** es la excepción: distingue dos palabras que se escriben igual, una normalmente tónica y otra normalmente átona. La lista es **cerrada**: no se extiende a otros monosílabos, así que **ti, fue, dio, vio, fe** o **pie** nunca llevan tilde. Con la misma lógica se distinguen **aún** (= todavía, tónico) y **aun** (= incluso, hasta, siquiera, átono).": "As a general rule, **monosyllables do not take an accent**. The **diacritic accent** is the exception: it distinguishes two words spelled the same, one normally stressed and the other normally unstressed. The list is **closed**: it does not extend to other monosyllables, so **ti, fue, dio, vio, fe** or **pie** never take an accent. By the same logic **aún** (= still, stressed) and **aun** (= even, unstressed) are distinguished.",
+  "Las mayúsculas también llevan tilde: «Él», «ÉPOCA», «Álvaro». Quitarla en las mayúsculas es un error frecuente.": "Capital letters also take accents: «Él», «ÉPOCA», «Álvaro». Leaving them off capitals is a common mistake.",
+  "Los interrogativos y exclamativos **conservan la tilde sin signos de interrogación** cuando introducen una pregunta o exclamación **indirecta**, tras verbos como saber, preguntar, explicar, ignorar o depender. Prueba: si puedes convertir la oración en una pregunta directa, lleva tilde. Los relativos y las conjunciones (**que, donde, cuando, como**) son átonos y no la llevan. Y atención a las cuatro formas de **porque**: la conjunción causal, el interrogativo **por qué**, el sustantivo **el porqué** y la secuencia **por que** (preposición + relativo o conjunción).": "Question and exclamation words **keep their accent without question marks** when they introduce an **indirect** question or exclamation, after verbs like saber, preguntar, explicar, ignorar or depender. Test: if you can turn the sentence into a direct question, it takes an accent. Relatives and conjunctions (**que, donde, cuando, como**) are unstressed and take none. And watch the four forms of **porque**: the causal conjunction (because), the question word **por qué** (why), the noun **el porqué** (the reason) and the sequence **por que** (preposition + relative or conjunction).",
+  "CINCO CAMBIOS QUE UN CORRECTOR APLICA": "FIVE CHANGES A PROOFREADER APPLIES",
+  "**1.** El adverbio **solo** y los **demostrativos** (este, ese, aquel y sus formas) se escriben **sin tilde**, incluso cuando hay doble interpretación (hasta 2010 la tilde era obligatoria en caso de ambigüedad). En 2023 la RAE precisó que, si quien escribe percibe un **riesgo real de ambigüedad**, puede tildar el adverbio; sin ese riesgo, la tilde no se justifica. Para los demostrativos, la regla general es también escribirlos sin tilde. Lo más elegante suele ser **reformular**. **2.** Palabras como **guion, truhan, fie, hui, rio** se consideran **monosílabos ortográficos** y no llevan tilde, aunque alguien las pronuncie en dos sílabas (antes eso permitía escribir «guión»). **3.** La **o** entre cifras ya no lleva tilde: «3 o 4». **4.** Los **prefijos** se escriben unidos a la base: «exdirector». **5.** Los miles se separan con **espacio**: «12 500».": "**1.** The adverb **solo** and the **demonstratives** (este, ese, aquel and their forms) are written **without an accent**, even when there is a double interpretation (until 2010 the accent was compulsory in case of ambiguity). In 2023 the RAE clarified that, if the writer perceives a **real risk of ambiguity**, they may accent the adverb; without that risk, the accent is not justified. For the demonstratives, the general rule is also to write them without an accent. The most elegant solution is usually to **rephrase**. **2.** Words like **guion, truhan, fie, hui, rio** are considered **monosyllables for spelling purposes** and take no accent, even if someone pronounces them as two syllables (before, that allowed writing «guión»). **3.** **O** between numbers no longer takes an accent: «3 o 4». **4.** **Prefixes** are written joined to the base: «exdirector» (former director). **5.** Thousands are separated with a **space**: «12 500».",
+  "Antes de 2010 se recomendaba separar «ex» («ex director»). Hoy funciona como los demás prefijos.": "Before 2010 separating «ex» was recommended («ex director»). Today it works like other prefixes.",
+  "La coma decimal es la tradicional en España y en buena parte de América; el punto es el habitual en México y en otros países de su entorno. La Ortografía de 2010 admite los dos. Lo que no se recomienda es separar los miles con punto o coma (12.500, 12,500): con dos sistemas decimales en uso, cualquiera de los dos se puede confundir con un decimal.": "The decimal comma is traditional in Spain and much of Latin America; the point is usual in Mexico and other countries in its region. The 2010 Orthography accepts both. What is not recommended is separating thousands with a point or comma (12.500, 12,500): with two decimal systems in use, either could be mistaken for a decimal.",
+  "Ante dos variantes válidas, el corrector respeta la elección del autor y solo exige **coherencia** dentro del texto. La hoja de estilo de una revista puede unificar, pero eso no convierte la otra forma en un error.": "Faced with two valid variants, the proofreader respects the author's choice and only requires **consistency** within the text. A journal's style sheet can standardise, but that does not make the other form a mistake.",
+  "Lucía y Mateo repasan las correcciones": "Lucía and Mateo go over the corrections",
+  "Martes, por la tarde en Valencia y por la mañana en Veracruz. Lucía Ferrer comparte en pantalla las segundas pruebas del artículo de Mateo Rivas.": "Tuesday, afternoon in Valencia and morning in Veracruz. Lucía Ferrer shares on screen the second proofs of Mateo Rivas's article.",
+  "«Fue», «dio», «vio» y «fui» son monosílabos sin pareja diacrítica: nunca llevan tilde.": "«Fue», «dio», «vio» and «fui» are monosyllables with no diacritic pair: they never take an accent.",
+  "No hay ambigüedad posible: la tilde no se justifica ni con la nota de 2023.": "There is no possible ambiguity: the accent is not justified, even with the 2023 note.",
+  "Base de una palabra: el prefijo se une (norma de 2010).": "The base is a single word: the prefix is joined (2010 rule).",
+  "La tilde de «o» entre cifras se suprimió en 2010.": "The accent on «o» between numbers was removed in 2010.",
+  "Pregunta indirecta («¿Dónde se instaló?»): el interrogativo conserva la tilde.": "Indirect question («¿Dónde se instaló?»): the question word keeps its accent.",
+  "Las dos formas son válidas; mezclarlas en el mismo texto, no.": "Both forms are valid; mixing them in the same text is not."
+ }
+}

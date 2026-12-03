@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "alto / alta",
+   "en": "tall"
+  },
+  {
+   "es": "bajo / baja",
+   "en": "short"
+  },
+  {
+   "es": "grande",
+   "en": "big"
+  },
+  {
+   "es": "pequeño / pequeña",
+   "en": "small"
+  },
+  {
+   "es": "nuevo / nueva",
+   "en": "new"
+  },
+  {
+   "es": "viejo / vieja",
+   "en": "old"
+  },
+  {
+   "es": "bonito / bonita",
+   "en": "pretty, nice"
+  },
+  {
+   "es": "simpático / simpática",
+   "en": "friendly, nice"
+  },
+  {
+   "es": "feliz",
+   "en": "happy"
+  },
+  {
+   "es": "interesante",
+   "en": "interesting"
+  },
+  {
+   "es": "caro / cara",
+   "en": "expensive"
+  },
+  {
+   "es": "barato / barata",
+   "en": "cheap"
+  },
+  {
+   "es": "rojo / roja",
+   "en": "red"
+  },
+  {
+   "es": "azul",
+   "en": "blue"
+  }
+ ],
+ "en": {}
+}

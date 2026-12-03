@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "el pluscuamperfecto de subjuntivo",
+   "en": "pluperfect subjunctive"
+  },
+  {
+   "es": "hubiera + participio",
+   "en": "had done"
+  },
+  {
+   "es": "habría + participio",
+   "en": "would have done"
+  },
+  {
+   "es": "el arrepentimiento",
+   "en": "regret"
+  },
+  {
+   "es": "arrepentirse",
+   "en": "to regret"
+  },
+  {
+   "es": "irreal",
+   "en": "unreal"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "ojalá hubiera",
+   "en": "I wish I had"
+  },
+  {
+   "es": "la confirmación",
+   "en": "confirmation"
+  },
+  {
+   "es": "detectar",
+   "en": "to detect"
+  },
+  {
+   "es": "el panel",
+   "en": "panel"
+  },
+  {
+   "es": "el catálogo antiguo",
+   "en": "old catalogue"
+  },
+  {
+   "es": "inaugurar",
+   "en": "to open"
+  },
+  {
+   "es": "rechazar",
+   "en": "to turn down"
+  },
+  {
+   "es": "la propuesta",
+   "en": "offer, proposal"
+  },
+  {
+   "es": "justificar",
+   "en": "to justify"
+  },
+  {
+   "es": "cumplirse",
+   "en": "to come true"
+  }
+ ],
+ "en": {
+  "Pluscuamperfecto de subjuntivo": "Pluperfect subjunctive",
+  "Reaccionar a lo que había pasado antes, imaginar cómo habría sido el pasado con otra decisión y expresar arrepentimiento.": "Reacting to what had happened earlier, imagining how the past would have been with another decision and expressing regret.",
+  "Futuro posible o pasado imaginado": "Possible future or imagined past",
+  "Una condición real para la próxima vez.": "A real condition for next time.",
+  "No pidió la confirmación y no detectó la confusión. Elena imagina otro pasado.": "She didn’t ask for confirmation and didn’t spot the confusion. Elena imagines another past.",
+  "Se forma con **haber en imperfecto de subjuntivo** y el **participio**. En las frases con «si», la consecuencia suele ir en **condicional compuesto**: habría + participio.": "It’s formed with **haber in the imperfect subjunctive** and the **past participle**. In sentences with “si”, the consequence usually goes in the **conditional perfect**: habría + participle.",
+  "[[Ojalá no hubiera dicho|orange]] eso.": "I wish I hadn’t said that.",
+  "Las formas en -ra y en -se son equivalentes. «Nosotros» lleva tilde: **hubiéramos**.": "The -ra and -se forms are equivalent. “Nosotros” takes an accent: **hubiéramos**.",
+  "Para la consecuencia: condicional compuesto": "For the consequence: conditional perfect",
+  "Participios irregulares: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, descubierto, resuelto.": "Irregular participles: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, descubierto, resuelto.",
+  "Al mismo tiempo o antes": "At the same time or before",
+  "La sorpresa y el uso se ven en el mismo momento.": "The surprise and the use happen at the same moment.",
+  "Lo usaron **antes**; la sorpresa llegó después, al descubrirlo.": "They used it **before**; the surprise came later, when it was discovered.",
+  "Imagina una **condición que no se cumplió** en el pasado y su **consecuencia**, que tampoco ocurrió. Sirve para analizar errores, justificar decisiones o imaginar otras vidas.": "It imagines a **condition that wasn’t met** in the past and its **consequence**, which didn’t happen either. It’s used to analyse mistakes, justify decisions or imagine other lives.",
+  "En la consecuencia, en la lengua hablada también se oye «hubiera»: «Si lo hubiera sabido, te **hubiera** llamado». Es correcto. Lo que **nunca** va después de «si» es el condicional.": "In the consequence, in spoken language you also hear “hubiera”: “Si lo hubiera sabido, te **hubiera** llamado”. It’s correct. What **never** goes after “si” is the conditional.",
+  "Expresa **arrepentimiento** o pena por algo del pasado que **ya no se puede cambiar**.": "It expresses **regret** or sorrow about something in the past that **can no longer be changed**.",
+  "Tres «ojalá»": "Three “ojalá”",
+  "Todavía es posible.": "It’s still possible.",
+  "Lo veo difícil, ahora o en el futuro.": "I see it as difficult, now or in the future.",
+  "Ya no es posible: no llegó.": "It’s no longer possible: it didn’t arrive.",
+  "Del presente al pasado": "From the present to the past",
+  "Después de la exposición": "After the exhibition",
+  "La exposición ya se inauguró. Elena, Joaquín y Lucía revisan por qué dos compañeros prepararon sus paneles con un catálogo antiguo.": "The exhibition has already opened. Elena, Joaquín and Lucía review why two colleagues prepared their panels with an old catalogue.",
+  "Una propuesta rechazada": "A rejected offer",
+  "Hace cinco años, a Clara le ofrecieron un trabajo en Santiago de Chile y no lo aceptó. Lo habla con su amigo Bruno.": "Five years ago, Clara was offered a job in Santiago de Chile and didn’t accept it. She talks about it with her friend Bruno.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «si» no va el condicional.": "After “si” the conditional doesn’t go.",
+  "«Ayer» es pasado: la condición irreal va en pluscuamperfecto de subjuntivo.": "“Ayer” is past: the unreal condition goes in the pluperfect subjunctive.",
+  "Después de «ojalá» no va el condicional.": "After “ojalá” the conditional doesn’t go.",
+  "Con una reacción en pasado sobre algo anterior: hubieran + participio.": "With a past reaction to something earlier: hubieran + participle.",
+  "El participio no cambia.": "The participle doesn’t change.",
+  "El pasado irreal solo funciona si la condición **no** ocurrió.": "The unreal past only works if the condition **didn’t** happen."
+ }
+}

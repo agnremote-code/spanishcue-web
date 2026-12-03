@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {createRequire} from 'node:module';
 import {readFileSync} from 'node:fs';
+// The grammar topic-sheet PDF suite runs with this file so it needs no slot in package.json.
+import './grammar-pdf.test.mjs';
 import {createHash} from 'node:crypto';
 import {JSDOM} from 'jsdom';
 import React,{act} from 'react';

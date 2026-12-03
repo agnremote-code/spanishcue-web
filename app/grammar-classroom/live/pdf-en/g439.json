@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "en cuanto",
+   "en": "as soon as"
+  },
+  {
+   "es": "tan pronto como",
+   "en": "as soon as"
+  },
+  {
+   "es": "apenas",
+   "en": "as soon as"
+  },
+  {
+   "es": "una vez que",
+   "en": "once"
+  },
+  {
+   "es": "nada más + infinitivo",
+   "en": "as soon as"
+  },
+  {
+   "es": "al + infinitivo",
+   "en": "on (doing)"
+  },
+  {
+   "es": "cada vez que",
+   "en": "every time"
+  },
+  {
+   "es": "mientras",
+   "en": "while, as long as"
+  },
+  {
+   "es": "antes de que",
+   "en": "before"
+  },
+  {
+   "es": "hasta que",
+   "en": "until"
+  },
+  {
+   "es": "incierto",
+   "en": "uncertain"
+  },
+  {
+   "es": "pendiente",
+   "en": "pending"
+  },
+  {
+   "es": "el barco",
+   "en": "ship"
+  },
+  {
+   "es": "aterrizar",
+   "en": "to land"
+  },
+  {
+   "es": "firmar",
+   "en": "to sign"
+  },
+  {
+   "es": "anochecer",
+   "en": "to get dark"
+  },
+  {
+   "es": "avisar",
+   "en": "to let know"
+  },
+  {
+   "es": "la promesa",
+   "en": "promise"
+  }
+ ],
+ "en": {
+  "Temporales con subjuntivo para futuro incierto": "Time clauses with the subjunctive for an uncertain future",
+  "Hablar de lo que pasará, o iba a pasar, cuando ocurra algo incierto: «en cuanto llegara», «una vez que tengamos», «nada más llegar».": "Talking about what will happen, or was going to happen, when something uncertain occurs: “en cuanto llegara”, “una vez que tengamos”, “nada más llegar”.",
+  "Hoy el barco todavía no ha llegado: presente de subjuntivo.": "Today the ship still hasn’t arrived: present subjunctive.",
+  "En marzo, la llegada era futura: imperfecto de subjuntivo.": "In March, the arrival was in the future: imperfect subjunctive.",
+  "Cuentas lo que pasó: indicativo.": "You report what happened: indicative.",
+  "CONECTOR + IMPERFECTO DE SUBJUNTIVO": "CONNECTOR + IMPERFECT SUBJUNCTIVE",
+  "Si el momento futuro se mira **desde un punto del pasado**, el conector lleva **imperfecto de subjuntivo**. Normalmente el verbo principal está en **condicional** (futuro del pasado) o es un verbo de plan, orden o promesa en pasado. Es la correlación de la clase 130 aplicada a las temporales.": "If the future moment is seen **from a point in the past**, the connector takes the **imperfect subjunctive**. Normally the main verb is in the **conditional** (future in the past) or is a past verb of planning, ordering or promising. It’s the sequence of tenses from class 130 applied to time clauses.",
+  "Compara: «Esperamos hasta que se **fueron**» cuenta el hecho, con indicativo. En narraciones también se encuentra «Esperamos hasta que se **fueran**», que presenta el final como algo previsto o buscado; para contar sin más lo que pasó, lo normal es el indicativo.": "Compare: “Esperamos hasta que se **fueron**” reports the fact, with the indicative. In narratives you also find “Esperamos hasta que se **fueran**”, which presents the end as something planned or sought; to simply report what happened, the indicative is normal.",
+  "Las formas en -se también son correctas: aterrizase, llegase, firmasen, anocheciese. En la lengua oral, y sobre todo en América, domina la forma en -ra.": "The -se forms are also correct: aterrizase, llegase, firmasen, anocheciese. In spoken language, and especially in Latin America, the -ra form dominates.",
+  "TAN PRONTO COMO · UNA VEZ QUE · APENAS": "TAN PRONTO COMO · UNA VEZ QUE · APENAS",
+  "**Tan pronto como** y **apenas** significan lo mismo que «en cuanto». **Una vez que** subraya que la primera acción tiene que estar **terminada**. Con un momento futuro van con **subjuntivo**; con hechos o costumbres, con **indicativo**.": "**Tan pronto como** and **apenas** mean the same as “en cuanto”. **Una vez que** stresses that the first action has to be **finished**. With a future moment they take the **subjunctive**; with facts or habits, the **indicative**.",
+  "Con indicativo cuentas lo que pasa o pasaba cada vez. Con subjuntivo hablas de veces futuras que todavía no conoces.": "With the indicative you report what happens or used to happen each time. With the subjunctive you talk about future times you don’t know yet.",
+  "AL MISMO TIEMPO · HECHO": "AT THE SAME TIME · FACT",
+  "Dos acciones simultáneas y reales: indicativo.": "Two simultaneous, real actions: indicative.",
+  "AL MISMO TIEMPO · FUTURO": "AT THE SAME TIME · FUTURE",
+  "Un periodo futuro: subjuntivo.": "A future period: subjunctive.",
+  "Mientras = con tal de que, «as long as»: siempre subjuntivo.": "Mientras = provided that, “as long as”: always subjunctive.",
+  "ANTES DE QUE · SIEMPRE SUBJUNTIVO": "ANTES DE QUE · ALWAYS SUBJUNCTIVE",
+  "Lo que sigue a **antes de que** todavía no había ocurrido en ese momento, por eso va **siempre en subjuntivo**, también cuando cuentas el pasado: «Salimos **antes de que llegaras**», nunca «antes de que llegaste».": "What follows **antes de que** hadn’t happened yet at that moment, so it’s **always in the subjunctive**, also when you report the past: “Salimos **antes de que llegaras**”, never “antes de que llegaste”.",
+  "Sirven para el pasado, el presente y el futuro: el tiempo lo da el otro verbo. «Nada más» + infinitivo es especialmente frecuente en España; en América se oye más «apenas» o «en cuanto» con verbo conjugado. «Al» + infinitivo puede llevar un sujeto propio detrás: «al salir el sol».": "They work for the past, present and future: the other verb gives the tense. “Nada más” + infinitive is especially common in Spain; in Latin America you hear “apenas” or “en cuanto” with a conjugated verb more often. “Al” + infinitive can take its own subject after it: “al salir el sol”.",
+  "Todo pendiente": "Everything pending",
+  "Cuando Rodrigo habló, la llegada era futura: imperfecto de subjuntivo. «Llegó» solo si cuentas el hecho: «Nos avisó cuando llegó».": "When Rodrigo spoke, the arrival was in the future: imperfect subjunctive. “Llegó” only if you report the fact: “Nos avisó cuando llegó”.",
+  "Tras un conector temporal no va el futuro: presente de subjuntivo.": "After a time connector the future doesn’t go: present subjunctive.",
+  "Veces futuras: cada vez que + subjuntivo, nunca futuro.": "Future occasions: cada vez que + subjunctive, never future.",
+  "«Al» va con infinitivo, no con un verbo conjugado.": "“Al” goes with an infinitive, not with a conjugated verb.",
+  "«Nada más que» significa «solo». Para «inmediatamente después» se dice «nada más» + infinitivo.": "“Nada más que” means “only”. For “immediately after” you say “nada más” + infinitive.",
+  "Infinitivo compuesto: «haber» + participio (comido), como en el pretérito perfecto.": "Perfect infinitive: “haber” + participle (comido), as in the present perfect."
+ }
+}

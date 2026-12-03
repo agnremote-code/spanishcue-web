@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "la valoración",
+   "en": "assessment, opinion"
+  },
+  {
+   "es": "valorar",
+   "en": "to assess"
+  },
+  {
+   "es": "es importante que",
+   "en": "it’s important that"
+  },
+  {
+   "es": "es bueno que",
+   "en": "it’s good that"
+  },
+  {
+   "es": "es necesario que",
+   "en": "it’s necessary that"
+  },
+  {
+   "es": "es mejor que",
+   "en": "it’s better that"
+  },
+  {
+   "es": "es una pena que",
+   "en": "it’s a pity that"
+  },
+  {
+   "es": "está claro que",
+   "en": "it’s clear that"
+  },
+  {
+   "es": "es verdad que",
+   "en": "it’s true that"
+  },
+  {
+   "es": "es evidente que",
+   "en": "it’s obvious that"
+  },
+  {
+   "es": "la certeza",
+   "en": "certainty"
+  },
+  {
+   "es": "me parece bien que",
+   "en": "I think it’s fine that"
+  },
+  {
+   "es": "la ruta",
+   "en": "route"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "todo el mundo",
+   "en": "everyone"
+  },
+  {
+   "es": "concreto",
+   "en": "specific"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "salir",
+   "en": "to leave, to set off"
+  }
+ ],
+ "en": {
+  "Valoraciones: es importante que, es bueno que": "Assessments: es importante que, es bueno que",
+  "Valorar planes y hechos con «es importante que» + subjuntivo, hablar en general con infinitivo y afirmar con «está claro que».": "Assessing plans and facts with “es importante que” + subjunctive, speaking in general with the infinitive and stating with “está claro que”.",
+  "VALORACIÓN + subjuntivo": "ASSESSMENT + subjunctive",
+  "Lorena no informa: dice qué le parece importante. Después de «que», subjuntivo.": "Lorena isn’t informing: she says what seems important to her. After “que”, subjunctive.",
+  "CERTEZA + indicativo": "CERTAINTY + indicative",
+  "Lorena afirma un hecho: la ruta es larga. Después de «que», indicativo.": "Lorena states a fact: the route is long. After “que”, indicative.",
+  "VALORACIÓN + QUE + SUBJUNTIVO": "ASSESSMENT + QUE + SUBJUNCTIVE",
+  "Con estas expresiones das tu **valoración** sobre una acción de otra persona o del grupo. El verbo que va después de «que» está en **presente de subjuntivo** (las formas de la clase 088). Ojo: también cuando la acción es real. «Es una pena que Nuria no pueda venir»: es un hecho, pero tú lo valoras.": "With these expressions you give your **assessment** of an action by another person or the group. The verb after “que” is in the **present subjunctive** (the forms from class 088). Careful: also when the action is real. “Es una pena que Nuria no pueda venir”: it’s a fact, but you’re assessing it.",
+  "La raíz sale de la forma «yo» del presente: traigo → traig- → traigan; salgo → salg- → salgamos.": "The stem comes from the “yo” form of the present: traigo → traig- → traigan; salgo → salg- → salgamos.",
+  "Si no hablas de una persona concreta sino de lo que vale **para todo el mundo**, usa la misma expresión + **infinitivo**. Cuando aparece una persona concreta (tú, Óscar, todos, nosotros), usa **que + subjuntivo**.": "If you aren’t talking about a specific person but about what applies **to everyone**, use the same expression + **infinitive**. When a specific person appears (tú, Óscar, todos, nosotros), use **que + subjunctive**.",
+  "En la clase 095 ves el mismo contraste con verbos como querer: «quiero salir» / «quiero que salgas».": "In class 095 you see the same contrast with verbs like querer: “quiero salir” / “quiero que salgas”.",
+  "CERTEZA + QUE + INDICATIVO": "CERTAINTY + QUE + INDICATIVE",
+  "Estas expresiones no valoran: **afirman** que algo es verdad. Por eso el verbo va en **indicativo**, como en una frase normal.": "These expressions don’t assess: they **state** that something is true. That’s why the verb goes in the **indicative**, as in a normal sentence.",
+  "«Me parece que» y «me parece bien que»": "“Me parece que” and “me parece bien que”",
+  "Mi primera ruta": "My first route",
+  "VALORACIÓN · QUE + SUBJUNTIVO": "ASSESSMENT · QUE + SUBJUNCTIVE",
+  "CERTEZA · QUE + INDICATIVO": "CERTAINTY · QUE + INDICATIVE",
+  "O infinitivo sin «que» (en general) o «que» + subjuntivo (persona concreta). Nunca «que» + infinitivo.": "Either the infinitive without “que” (in general) or “que” + subjunctive (a specific person). Never “que” + infinitive.",
+  "Con «bien» es una valoración: subjuntivo. Sin «bien» («me parece que vienes») es una opinión: indicativo.": "With “bien” it’s an assessment: subjunctive. Without “bien” (“me parece que vienes”) it’s an opinion: indicative."
+ }
+}

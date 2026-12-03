@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "no porque… sino porque",
+   "en": "not because… but because"
+  },
+  {
+   "es": "no es que… es que",
+   "en": "it’s not that… it’s that"
+  },
+  {
+   "es": "desmentir",
+   "en": "to deny, to refute"
+  },
+  {
+   "es": "la causa falsa",
+   "en": "false cause"
+  },
+  {
+   "es": "la causa verdadera",
+   "en": "real cause"
+  },
+  {
+   "es": "la negativa",
+   "en": "refusal"
+  },
+  {
+   "es": "suavizar",
+   "en": "to soften"
+  },
+  {
+   "es": "el motivo",
+   "en": "reason"
+  },
+  {
+   "es": "el enfado",
+   "en": "anger"
+  },
+  {
+   "es": "la excusa",
+   "en": "excuse"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "debido a que",
+   "en": "because, owing to the fact that"
+  },
+  {
+   "es": "ya que",
+   "en": "since"
+  },
+  {
+   "es": "puesto que",
+   "en": "since"
+  },
+  {
+   "es": "multar",
+   "en": "to fine"
+  },
+  {
+   "es": "aparcar",
+   "en": "to park"
+  },
+  {
+   "es": "el rumor",
+   "en": "rumour"
+  },
+  {
+   "es": "el club",
+   "en": "club"
+  }
+ ],
+ "en": {
+  "Oraciones causales avanzadas: no porque + subjuntivo": "Advanced causal clauses: no porque + subjunctive",
+  "Desmentir una causa falsa y dar la verdadera, suavizar una negativa con «no es que» y elegir el conector causal según el registro.": "Refuting a false cause and giving the real one, softening a refusal with “no es que” and choosing the causal connector by register.",
+  "No viene. ¿Por qué? Porque está con su padre: una causa real, en indicativo.": "He isn’t coming. Why? Because he’s with his father: a real cause, in the indicative.",
+  "Sí lo deja. Lo que se niega es la causa: el enfado no es el motivo.": "He is leaving it. What is denied is the cause: anger isn’t the reason.",
+  "NO PORQUE + SUBJUNTIVO, SINO PORQUE + INDICATIVO": "NO PORQUE + SUBJUNCTIVE, SINO PORQUE + INDICATIVE",
+  "La causa que niegas no es un hecho para ti: por eso va en **subjuntivo**, y sigue la correlación temporal de la clase 130: marco presente → **esté, haya pasado**; marco pasado → **estuviera**. La causa verdadera sí es un hecho: **indicativo**. Recuerda (clase 117): **sino** corrige después de una negación. Con un nombre o un infinitivo basta **por**: «no por miedo, sino por respeto».": "The cause you deny isn’t a fact for you: that’s why it goes in the **subjunctive**, and it follows the sequence of tenses from class 130: present frame → **esté, haya pasado**; past frame → **estuviera**. The real cause is a fact: **indicative**. Remember (class 117): **sino** corrects after a negation. With a noun or an infinitive, **por** is enough: “no por miedo, sino por respeto”.",
+  "La coma o la pausa antes de «no porque» ayuda: la acción se afirma y solo se discute la causa.": "The comma or pause before “no porque” helps: the action is affirmed and only the cause is disputed.",
+  "NO ES QUE + SUBJUNTIVO": "NO ES QUE + SUBJUNCTIVE",
+  "«No es que» no niega un hecho concreto: rechaza la **explicación** que el otro imagina, y por eso lleva siempre **subjuntivo**. Después das la explicación real con **es que** (coloquial; la excusa de la clase 115) o con **sino que** (más cuidado). Sirve mucho para suavizar una negativa: «**No es que no** me **guste** la idea, **es que** no **tengo** tiempo».": "“No es que” doesn’t deny a specific fact: it rejects the **explanation** the other person imagines, so it always takes the **subjunctive**. Then you give the real explanation with **es que** (colloquial; the excuse from class 115) or with **sino que** (more careful). It’s very useful for softening a refusal: “**No es que no** me **guste** la idea, **es que** no **tengo** tiempo”.",
+  "ES QUE + INDICATIVO · la explicación": "ES QUE + INDICATIVE · the explanation",
+  "Das la razón de algo en tono coloquial, como excusa.": "You give the reason for something in a colloquial tone, as an excuse.",
+  "NO ES QUE + SUBJUNTIVO · la idea que rechazas": "NO ES QUE + SUBJUNCTIVE · the idea you reject",
+  "Primero rechazas lo que el otro puede pensar; después explicas.": "First you reject what the other person may think; then you explain.",
+  "Con «no» delante del verbo y «porque» + indicativo, lo normal es entender que la acción **no** ocurre. Para negar solo la causa, usa el subjuntivo y, mejor aún, sepáralo: «…, pero no porque…».": "With “no” before the verb and “porque” + indicative, the normal reading is that the action **doesn’t** happen. To deny only the cause, use the subjunctive and, better still, separate it: “…, pero no porque…”.",
+  "«Como» delante y «porque» detrás son el patrón básico. «Porque» abre la frase sobre todo cuando respondes a «¿por qué?».": "“Como” in front and “porque” after are the basic pattern. “Porque” opens the sentence mainly when you’re answering “¿por qué?”.",
+  "QUE COLOQUIAL · POR + INFINITIVO": "COLLOQUIAL QUE · POR + INFINITIVE",
+  "En la conversación, tras un imperativo o una exclamación, **que + indicativo** da la causa: «Date prisa, **que** cierran». Va siempre **detrás**. Con subjuntivo cambia el sentido: «Ven, **que te vea**» es finalidad. **Por + infinitivo** da la causa con el mismo sujeto: «Me multaron **por aparcar** mal»; el **infinitivo compuesto** subraya que la causa es anterior: «Gracias **por haber venido**».": "In conversation, after an imperative or an exclamation, **que + indicative** gives the cause: “Date prisa, **que** cierran”. It always goes **after**. With the subjunctive the meaning changes: “Ven, **que te vea**” is purpose. **Por + infinitive** gives the cause with the same subject: “Me multaron **por aparcar** mal”; the **perfect infinitive** stresses that the cause is earlier: “Gracias **por haber venido**”.",
+  "Rumores en el club": "Rumours at the club",
+  "«No es que» rechaza una interpretación: siempre subjuntivo. La explicación real («es que…») va en indicativo.": "“No es que” rejects an interpretation: always subjunctive. The real explanation (“es que…”) goes in the indicative.",
+  "Después de una negación, la causa correcta se introduce con «sino» (clase 117), no con «pero».": "After a negation, the correct cause is introduced with “sino” (class 117), not with “pero”.",
+  "«Como» causal solo va delante. Detrás, usa «porque», «ya que» o «puesto que».": "Causal “como” only goes in front. After, use “porque”, “ya que” or “puesto que”.",
+  "Solo «porque» se puede negar y corregir con «sino». «Ya que» presenta una causa ya sabida.": "Only “porque” can be negated and corrected with “sino”. “Ya que” presents a cause already known.",
+  "El «que» que da la causa lleva indicativo. Con subjuntivo, «que» tras una orden expresa finalidad.": "The “que” giving the cause takes the indicative. With the subjunctive, “que” after an order expresses purpose.",
+  "«Debido a» va con un nombre (debido al cierre); con un verbo conjugado, «debido a que».": "“Debido a” goes with a noun (debido al cierre); with a conjugated verb, “debido a que”."
+ }
+}

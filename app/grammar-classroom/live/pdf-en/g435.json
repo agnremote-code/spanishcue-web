@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "la condicional mixta",
+   "en": "mixed conditional"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "el resultado",
+   "en": "result"
+  },
+  {
+   "es": "la consecuencia presente",
+   "en": "present consequence"
+  },
+  {
+   "es": "el rasgo",
+   "en": "trait"
+  },
+  {
+   "es": "la característica estable",
+   "en": "stable trait"
+  },
+  {
+   "es": "despistado",
+   "en": "absent-minded"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "el lamento",
+   "en": "lament, regret"
+  },
+  {
+   "es": "la polaridad",
+   "en": "polarity"
+  },
+  {
+   "es": "no tener remedio",
+   "en": "to be beyond repair"
+  },
+  {
+   "es": "de haberlo sabido",
+   "en": "had I known"
+  },
+  {
+   "es": "el infinitivo compuesto",
+   "en": "perfect infinitive"
+  },
+  {
+   "es": "aceptar un trabajo",
+   "en": "to accept a job"
+  },
+  {
+   "es": "el vuelo",
+   "en": "flight"
+  },
+  {
+   "es": "quedarse",
+   "en": "to stay"
+  },
+  {
+   "es": "el carácter",
+   "en": "character"
+  },
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  }
+ ],
+ "en": {
+  "Condicionales mixtas: pasado y consecuencia presente": "Mixed conditionals: past and present consequence",
+  "Explicar cómo sería tu vida hoy con otra decisión pasada y cómo un rasgo tuyo cambió lo que pasó, también con reproches y lamentos.": "Explaining how your life would be today with another past decision and how a trait of yours changed what happened, also with reproaches and regrets.",
+  "Felipe vive en Montreal hoy; el resultado imaginado también es de hoy (clase 131).": "Felipe lives in Montreal today; the imagined result is also about today (class 131).",
+  "Todo pasó esta mañana y ya no tiene remedio (clases 132–134).": "It all happened this morning and there’s nothing to be done (classes 132–134).",
+  "La decisión es de hace diez años; la consecuencia se ve esta noche. Es una condicional mixta.": "The decision is from ten years ago; the consequence shows tonight. It’s a mixed conditional.",
+  "MIXTA 1 · PASADO → AHORA": "MIXED 1 · PAST → NOW",
+  "La condición es un **hecho pasado** imaginado al revés; el resultado es una situación **actual** que sería distinta. Suelen aparecer marcadores de presente: **ahora, hoy, todavía, ya no**.": "The condition is a **past event** imagined the other way round; the result is a **current** situation that would be different. Present-time markers often appear: **ahora, hoy, todavía, ya no**.",
+  "El orden puede cambiar, y entonces no hace falta coma: «Ahora viviría en Bogotá si no hubiera aceptado aquel trabajo». En la condición, **hubiera** y **hubiese** son equivalentes.": "The order can change, and then no comma is needed: “Ahora viviría en Bogotá si no hubiera aceptado aquel trabajo”. In the condition, **hubiera** and **hubiese** are equivalent.",
+  "Fíjate en la polaridad: lo que **pasó** se niega en la hipótesis («si no hubiera aceptado») y lo que **no pasó** se afirma («si hubiera seguido»).": "Notice the polarity: what **happened** is denied in the hypothesis (“si no hubiera aceptado”) and what **didn’t happen** is affirmed (“si hubiera seguido”).",
+  "MIXTA 2 · RASGO O SITUACIÓN ACTUAL → PASADO": "MIXED 2 · CURRENT TRAIT OR SITUATION → PAST",
+  "La condición no señala un momento del pasado: es una **característica estable** o una **situación que dura** (cómo eres, qué sabes, dónde vives). El resultado es un **hecho pasado** que habría sido distinto. Sirve para explicar errores y para hacer reproches suaves.": "The condition doesn’t point to a moment in the past: it’s a **stable characteristic** or a **lasting situation** (what you’re like, what you know, where you live). The result is a **past event** that would have been different. It’s used to explain mistakes and to make gentle reproaches.",
+  "Con verbos de estado (**ser, estar, tener, saber, vivir**…) el imperfecto de subjuntivo describe algo que es verdad ahora y que también lo era cuando pasó el hecho.": "With stative verbs (**ser, estar, tener, saber, vivir**…) the imperfect subjunctive describes something true now that was also true when the event happened.",
+  "Daniel es despistado siempre: la causa es su carácter.": "Daniel is always absent-minded: the cause is his character.",
+  "Solo habla de lo que hizo anoche, no de su carácter.": "It only talks about what he did last night, not about his character.",
+  "Las dos primeras filas son las hipótesis «puras» (clases 131 a 134); las dos últimas son las mixtas de esta clase.": "The first two rows are the “pure” hypotheses (classes 131 to 134); the last two are the mixed ones from this class.",
+  "DE + HABER + PARTICIPIO": "DE + HABER + PARTICIPLE",
+  "El infinitivo compuesto con **de** equivale a «si hubiera…». Es frecuente en la lengua escrita y en el habla cuidada. Los pronombres van pegados a **haber**: «de haber**lo** sabido», «de haber**se** quedado».": "The perfect infinitive with **de** is equivalent to “si hubiera…”. It’s common in written language and careful speech. Pronouns attach to **haber**: “de haber**lo** sabido”, “de haber**se** quedado”.",
+  "Si aparece el sujeto, va detrás: «De haberlo sabido **yo**…». Con infinitivo simple equivale a si + imperfecto de subjuntivo: «De ser así, …» (if that were the case). Hoy solo tienes que reconocerlo.": "If the subject appears, it goes after: “De haberlo sabido **yo**…”. With the simple infinitive it’s equivalent to si + imperfect subjunctive: “De ser así, …” (if that were the case). Today you only need to recognize it.",
+  "En la oración principal lo más frecuente es «habría» o «hubiera»; la forma en -se («no hubiese venido») se oye menos allí, así que en tus textos usa las dos primeras. Y tras «si» nunca va el condicional: «si hubiera sabido», no «si habría sabido».": "In the main clause the most common forms are “habría” or “hubiera”; the -se form (“no hubiese venido”) is heard less there, so in your texts use the first two. And after “si” the conditional never goes: “si hubiera sabido”, not “si habría sabido”.",
+  "Quince años después": "Fifteen years later",
+  "MIXTA 2 · RASGO → PASADO": "MIXED 2 · TRAIT → PAST",
+  "EL RESULTADO PASADO Y SUS REGISTROS": "THE PAST RESULT AND ITS REGISTERS",
+  "Tras «si» condicional no va el condicional: la condición pasada lleva hubiera + participio.": "After conditional “si” the conditional doesn’t go: the past condition takes hubiera + participle.",
+  "Con «ahora» el resultado es actual: condicional simple, sería.": "With “ahora” the result is current: simple conditional, sería.",
+  "El vuelo ya salió («esta mañana»): el resultado es pasado, condicional compuesto.": "The flight has already left (“esta mañana”): the result is past, conditional perfect.",
+  "«Hace diez años» sitúa la condición en el pasado: pluscuamperfecto de subjuntivo.": "“Hace diez años” places the condition in the past: pluperfect subjunctive.",
+  "Con infinitivo, el pronombre va pegado detrás: haberlo.": "With an infinitive, the pronoun attaches after it: haberlo."
+ }
+}

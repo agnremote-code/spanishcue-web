@@ -6,6 +6,7 @@ import {coursePosition} from './curriculum';
 import LiveClassroom from './live/LiveClassroom';
 import {freeWallCut} from './live/free-wall';
 import {getLiveLessonInfo,loadLiveLesson} from './live/registry';
+import {withoutPdf} from './live/without-pdf';
 import type {VisualKey} from './live/types';
 import Observatory from './observatory/Observatory';
 import ArticleClassroom from './studio/ArticleClassroom';
@@ -60,11 +61,14 @@ export default async function GrammarPage({id,reference=false,children}:{id:numb
   const ownedPdf=lessonPurchasable(id)&&await ownedLessonInRequest()===id?<a href={`/api/billing/lesson/pdf?id=${id}`} target="_blank" rel="noopener" style={{position:'fixed',right:14,bottom:14,zIndex:40,padding:'9px 14px',borderRadius:999,background:'#041327',color:'#fff',font:'700 13px/1 system-ui,sans-serif',textDecoration:'none',boxShadow:'0 6px 18px #0004'}}>Descargar PDF</a>:null;
   const lesson=getClassroomLesson(id);
   // Live-only classes (239 onwards) carry everything in their live lesson: no legacy classroom context.
-  const loaded=await loadLiveLesson(id);
+  const full=await loadLiveLesson(id);
+  // The topic PDF button shows once the class's sheet (vocabulary + English) is written.
+  const pdfReady=Boolean(full?.pdf);
+  const loaded=withoutPdf(full);
   // A free class opens up to 60 %: the rest never reaches this page (owner plan 2026-12-01, phase 3).
   const cut=loaded&&isFreeLesson(id)?freeWallCut(loaded):undefined;
   const live=cut?cut.lesson:loaded;const freeWall=cut?.wall;
-  if(!lesson){if(!live)notFound();return <><FreeClassSchema id={id}/>{ownedPdf}<LiveClassroom lesson={live} course={coursePosition(id)} freeWall={freeWall}/></>;}
+  if(!lesson){if(!live)notFound();return <><FreeClassSchema id={id}/>{ownedPdf}<LiveClassroom lesson={live} course={coursePosition(id)} freeWall={freeWall} pdf={pdfReady}/></>;}
   if(reference&&children)return <><div className="gc-reference"><a href={lesson.originalPath}>← Volver a la clase guiada de 60 minutos</a><p>Banco de consulta anterior. Contiene actividades adicionales y extensiones fuera del recorrido de hoy.</p></div>{children}</>;
-  return <><FreeClassSchema id={id}/>{ownedPdf}{live?<LiveClassroom lesson={live} scenes={liveScenes[id]} course={coursePosition(id)} freeWall={freeWall}/>:id===42?<ArticleClassroom lesson={lesson}/>:id===43?<Observatory lesson={lesson}/>:<Classroom key={id} lesson={lesson}/>}{children&&<details className="gc-reference"><summary>Material de consulta y ampliación</summary><p>El banco original conserva explicaciones y ejercicios adicionales. Su duración y alcance corresponden al material de referencia, fuera de esta clase de 60 minutos.</p><a href={`${lesson.originalPath}?reference=1`}>Abrir banco de referencia →</a></details>}</>;
+  return <><FreeClassSchema id={id}/>{ownedPdf}{live?<LiveClassroom lesson={live} scenes={liveScenes[id]} course={coursePosition(id)} freeWall={freeWall} pdf={pdfReady}/>:id===42?<ArticleClassroom lesson={lesson}/>:id===43?<Observatory lesson={lesson}/>:<Classroom key={id} lesson={lesson}/>}{children&&<details className="gc-reference"><summary>Material de consulta y ampliación</summary><p>El banco original conserva explicaciones y ejercicios adicionales. Su duración y alcance corresponden al material de referencia, fuera de esta clase de 60 minutos.</p><a href={`${lesson.originalPath}?reference=1`}>Abrir banco de referencia →</a></details>}</>;
 }

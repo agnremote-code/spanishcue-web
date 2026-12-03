@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "tener … años",
+   "en": "to be … years old"
+  },
+  {
+   "es": "tener frío",
+   "en": "to be cold"
+  },
+  {
+   "es": "tener calor",
+   "en": "to be hot"
+  },
+  {
+   "es": "tener hambre",
+   "en": "to be hungry"
+  },
+  {
+   "es": "tener sed",
+   "en": "to be thirsty"
+  },
+  {
+   "es": "tener sueño",
+   "en": "to be sleepy"
+  },
+  {
+   "es": "tener miedo",
+   "en": "to be afraid"
+  },
+  {
+   "es": "la edad",
+   "en": "age"
+  },
+  {
+   "es": "el formulario",
+   "en": "form"
+  },
+  {
+   "es": "la consulta",
+   "en": "doctor’s office"
+  },
+  {
+   "es": "la recepcionista",
+   "en": "receptionist"
+  },
+  {
+   "es": "el tiempo",
+   "en": "weather"
+  },
+  {
+   "es": "hace frío",
+   "en": "it’s cold (weather)"
+  },
+  {
+   "es": "hace calor",
+   "en": "it’s hot (weather)"
+  }
+ ],
+ "en": {
+  "La edad va con tener + años, no con ser. (Age: tener.)": "Age goes with tener + años, not with ser.",
+  "Cansada es un adjetivo: va con estar. (Adjective → estar.)": "Cansada is an adjective: it goes with estar."
+ }
+}

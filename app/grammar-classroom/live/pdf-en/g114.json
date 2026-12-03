@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "repetir",
+   "en": "to repeat"
+  },
+  {
+   "es": "la aposición",
+   "en": "apposition"
+  },
+  {
+   "es": "el posesivo",
+   "en": "possessive"
+  },
+  {
+   "es": "el mío / la mía",
+   "en": "mine"
+  },
+  {
+   "es": "el tuyo / la tuya",
+   "en": "yours"
+  },
+  {
+   "es": "el suyo / la suya",
+   "en": "his, hers, theirs"
+  },
+  {
+   "es": "el de Ana",
+   "en": "Ana’s (one)"
+  },
+  {
+   "es": "la que abre",
+   "en": "the one that opens"
+  },
+  {
+   "es": "el cartel",
+   "en": "poster"
+  },
+  {
+   "es": "el diseñador / la diseñadora",
+   "en": "designer"
+  },
+  {
+   "es": "la exposición",
+   "en": "exhibition"
+  },
+  {
+   "es": "el archivo",
+   "en": "file"
+  },
+  {
+   "es": "imprimir",
+   "en": "to print"
+  },
+  {
+   "es": "la boda",
+   "en": "wedding"
+  },
+  {
+   "es": "el primo / la prima",
+   "en": "cousin"
+  },
+  {
+   "es": "identificar",
+   "en": "to identify"
+  }
+ ],
+ "en": {
+  "Decir más sin repetir": "Saying more without repeating",
+  "Evitar repeticiones sin perder claridad, explicar quién es alguien y distinguir a una persona o cosa entre varias.": "Avoiding repetition without losing clarity, explaining who someone is and picking out one person or thing among several.",
+  "Si el nombre ya apareció y el contexto deja claro cuál es, **no lo repetimos**. Quedan el **artículo** y el **complemento**, que funcionan como señales: concuerdan en género y número con el nombre que falta.": "If the noun has already appeared and the context makes clear which one it is, we don’t repeat it. The article and the complement remain and act as signals: they agree in gender and number with the missing noun.",
+  "Con «de» y con «que» se usa el artículo, no «este» ni «ese»: «la de Ana», «la que abre el garaje».": "With “de” and with “que” you use the article, not “este” or “ese”: “la de Ana”, “la que abre el garaje”.",
+  "«Mi», «tu», «su» solo van **delante de un nombre**. Cuando el nombre desaparece, usamos el **posesivo largo** con artículo: el mío, la tuya, los suyos.": "“Mi”, “tu”, “su” only go before a noun. When the noun disappears, we use the long possessive with an article: el mío, la tuya, los suyos.",
+  "Posesivos con artículo": "Possessives with an article",
+  "«Vuestro» se usa en España con «vosotros». En América se dice «el de ustedes» o «el suyo».": "“Vuestro” is used in Spain with “vosotros”. In Latin America people say “el de ustedes” or “el suyo”.",
+  "«Suyo» puede ser de muchos": "“Suyo” can belong to many people",
+  "La aposición añade un **dato extra** sobre alguien o algo que **ya está identificado**. Si la quitamos, seguimos sabiendo de quién hablamos. Al escribir va **entre dos comas**; al hablar, hacemos una pequeña pausa.": "Apposition adds an extra detail about someone or something that is already identified. If we take it out, we still know who we’re talking about. In writing it goes between two commas; in speech, we make a short pause.",
+  "Si la aposición está al final de la frase, basta una coma: «Mañana viene Juan, mi hermano».": "If the apposition is at the end of the sentence, one comma is enough: “Mañana viene Juan, mi hermano”.",
+  "La prueba de quitar": "The removal test",
+  "Cuando hay **varios** del mismo tipo, el modificador **elige uno** (o una parte). **No lleva comas**. Si lo quitamos, ya no sabemos exactamente cuál.": "When there are several of the same kind, the modifier picks one (or a part). It has no commas. If we take it out, we no longer know exactly which one.",
+  "Hay dos diseñadores: «el diseñador **que preparó el cartel**» dice de cuál hablamos.": "There are two designers: “el diseñador que preparó el cartel” says which one we mean.",
+  "Con comas o sin comas: cambia el significado": "With or without commas: the meaning changes",
+  "Salieron **todos** los estudiantes. El dato explica: todos trabajaban.": "All the students left. The detail explains: they all worked.",
+  "SIN COMAS · UNA PARTE": "Without commas · a part",
+  "Salieron **solo** los que trabajaban. Los otros se quedaron.": "Only the ones who worked left. The others stayed.",
+  "Omitir no siempre ayuda": "Leaving things out doesn’t always help",
+  "Antes de imprimir": "Before printing",
+  "Elena coordina una exposición. Daniel, su compañero, revisa los archivos en la oficina.": "Elena coordinates an exhibition. Daniel, her colleague, checks the files in the office.",
+  "¿Quién es quién?": "Who’s who?",
+  "Lucía le enseña a su amigo Iván una foto de la boda de su prima.": "Lucía shows her friend Iván a photo of her cousin’s wedding.",
+  "Piensa en quien lee": "Think of your reader",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Sin nombre, el posesivo es largo: el tuyo.": "Without a noun, the possessive is long: el tuyo.",
+  "Para indicar de quién es, hace falta «de».": "To say whose it is, you need “de”.",
+  "El artículo concuerda con el nombre que falta: falda, femenino.": "The article agrees with the missing noun: falda, feminine.",
+  "Con «que» no se pone «de».": "With “que” you don’t add “de”.",
+  "La aposición explicativa va entre dos comas.": "A non-defining apposition goes between two commas.",
+  "Hay dos: el dato selecciona a uno y no lleva comas.": "There are two: the detail picks one and has no commas."
+ }
+}

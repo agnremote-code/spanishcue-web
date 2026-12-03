@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "la condicional elíptica",
+   "en": "elliptical conditional"
+  },
+  {
+   "es": "de + infinitivo",
+   "en": "if (+ verb)"
+  },
+  {
+   "es": "de haberlo sabido",
+   "en": "had I known"
+  },
+  {
+   "es": "de ser así",
+   "en": "if so"
+  },
+  {
+   "es": "de ser necesario",
+   "en": "if necessary"
+  },
+  {
+   "es": "de no + infinitivo",
+   "en": "if not"
+  },
+  {
+   "es": "en caso de",
+   "en": "in case of"
+  },
+  {
+   "es": "el gerundio condicional",
+   "en": "conditional gerund"
+  },
+  {
+   "es": "el sujeto compartido",
+   "en": "shared subject"
+  },
+  {
+   "es": "el sujeto expreso",
+   "en": "explicit subject"
+  },
+  {
+   "es": "yo de ti",
+   "en": "if I were you (Spain)"
+  },
+  {
+   "es": "sin + infinitivo",
+   "en": "without"
+  },
+  {
+   "es": "con + infinitivo",
+   "en": "just by"
+  },
+  {
+   "es": "la secretaría",
+   "en": "office"
+  },
+  {
+   "es": "el ponente",
+   "en": "speaker"
+  },
+  {
+   "es": "la sesión",
+   "en": "session"
+  },
+  {
+   "es": "el código",
+   "en": "code"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  }
+ ],
+ "en": {
+  "Condicionales elípticas: de + infinitivo / gerundio": "Elliptical conditionals: de + infinitive / gerund",
+  "Expresar condiciones sin «si» (de saberlo, siguiendo así, en caso de, sin avisar) y elegir la forma según el sujeto y el registro.": "Expressing conditions without “si” (de saberlo, siguiendo así, en caso de, sin avisar) and choosing the form according to the subject and the register.",
+  "La forma completa: sirve en cualquier registro y siempre es clara.": "The full form: it works in any register and is always clear.",
+  "Más compacta y más cuidada; muy propia de textos escritos y del habla formal.": "More compact and more careful; very typical of written texts and formal speech.",
+  "EN CASO DE + SUSTANTIVO": "EN CASO DE + NOUN",
+  "La fórmula de los avisos, normas e instrucciones.": "The formula of notices, rules and instructions.",
+  "El infinitivo **no tiene tiempo propio**: el verbo principal indica si la condición es posible (**será**, **avise**) o irreal (**sería**). Con **haber + participio**, la condición es pasada y normalmente contraria a los hechos. La negación va delante: **de no + infinitivo**.": "The infinitive **has no tense of its own**: the main verb shows whether the condition is possible (**será**, **avise**) or unreal (**sería**). With **haber + participle**, the condition is past and usually contrary to fact. The negation goes in front: **de no + infinitive**.",
+  "Los pronombres van pegados al infinitivo: **de saberlo**, **de haberlo sabido**, **de confirmarse**. En instrucciones formales, «de + haber + participio» también puede equivaler a «si + pretérito perfecto»: «De no haber recibido el correo el lunes, escriba a la secretaría» (= si no lo ha recibido).": "Pronouns attach to the infinitive: **de saberlo**, **de haberlo sabido**, **de confirmarse**. In formal instructions, “de + haber + participle” can also be equivalent to “si + present perfect”: “De no haber recibido el correo el lunes, escriba a la secretaría” (= if you haven’t received it).",
+  "«De ser así» (if so), «de ser necesario» (if necessary) y «de haberlo sabido» (had I known) son tan frecuentes que se oyen también en la conversación.": "“De ser así” (if so), “de ser necesario” (if necessary) and “de haberlo sabido” (had I known) are so common that they’re also heard in conversation.",
+  "SUJETO COMPARTIDO O SUJETO EXPRESO": "SHARED OR EXPLICIT SUBJECT",
+  "Sin sujeto expreso, entendemos que el sujeto del infinitivo es **el mismo** que el de la oración principal (o uno general: «de seguir así…»). Si es **otro**, se escribe **detrás del infinitivo**, nunca delante: **de llegar ella tarde**, no «de ella llegar tarde».": "With no explicit subject, we understand that the subject of the infinitive is **the same** as that of the main clause (or a general one: “de seguir así…”). If it’s **different**, it goes **after the infinitive**, never before: **de llegar ella tarde**, not “de ella llegar tarde”.",
+  "En la conversación, «de ser yo tú» se sustituye por **yo que tú** (general) o **yo de ti** (frecuente en España): «Yo que tú, cambiaría el orden». Algunas hablas caribeñas anteponen el sujeto al infinitivo con otras preposiciones («para yo entenderlo»); en la lengua estándar, con «de» condicional, el sujeto va detrás.": "In conversation, “de ser yo tú” is replaced by **yo que tú** (general) or **yo de ti** (common in Spain): “Yo que tú, cambiaría el orden”. Some Caribbean varieties put the subject before the infinitive with other prepositions (“para yo entenderlo”); in standard language, with conditional “de”, the subject goes after.",
+  "El gerundio condicional suele ir **delante** y su sujeto es normalmente el de la oración principal. Solo tiene valor de condición si el resultado **no ha pasado todavía** o es general (**llegará**, **llegaría**, **se llega**). Con un hecho pasado, el gerundio indica modo, tiempo o causa.": "The conditional gerund usually goes **first** and its subject is normally that of the main clause. It only has conditional meaning if the result **hasn’t happened yet** or is general (**llegará**, **llegaría**, **se llega**). With a past event, the gerund indicates manner, time or cause.",
+  "En «Reservando con el código, el hotel sale más barato» el sujeto del gerundio es general («uno», «quien reserva»): es un uso frecuente en consejos e instrucciones.": "In “Reservando con el código, el hotel sale más barato” the subject of the gerund is general (“one”, “whoever books”): it’s a common use in advice and instructions.",
+  "El resultado es futuro: «si salimos a las siete».": "The result is future: “if we leave at seven”.",
+  "El resultado ya pasó: «cuando salía del hotel». No es una condición.": "The result already happened: “as I was leaving the hotel”. It isn’t a condition.",
+  "Son fórmulas fijas, frecuentes en la conversación y en el ensayo. Las construcciones absolutas de participio en general («Terminada la sesión, …») se estudian en la clase 177; hoy solo tienes que reconocerlas.": "They’re fixed formulas, common in conversation and essays. Absolute participle constructions in general (“Terminada la sesión, …”) are studied in class 177; today you only need to recognize them.",
+  "«Sin» y «con» + infinitivo son condiciones cuando el resultado es futuro, hipotético o general; en «Salió sin despedirse» «sin» solo indica modo. Fuera de las fórmulas fijas, «a + infinitivo» condicional es hoy sobre todo literario.": "“Sin” and “con” + infinitive are conditions when the result is future, hypothetical or general; in “Salió sin despedirse” “sin” only indicates manner. Outside fixed formulas, conditional “a + infinitive” is mostly literary today.",
+  "Las últimas horas": "The last hours",
+  "Con infinitivo, el pronombre va detrás y pegado: haberlo.": "With an infinitive, the pronoun goes after and attached: haberlo.",
+  "Tras «de» va siempre infinitivo; el subjuntivo va con «si»: si hubiéramos sabido.": "After “de” always comes an infinitive; the subjunctive goes with “si”: si hubiéramos sabido.",
+  "En la lengua estándar, el sujeto distinto va detrás del infinitivo.": "In standard language, a different subject goes after the infinitive.",
+  "Una condición pasada no cumplida pide infinitivo compuesto.": "An unmet past condition requires the perfect infinitive.",
+  "«En caso de que» va siempre con subjuntivo.": "“En caso de que” always takes the subjunctive.",
+  "Sin sujeto expreso, se entiende que trabajan los ponentes. Con sujetos distintos, «si» es más claro.": "With no explicit subject, the speakers are understood to be working. With different subjects, “si” is clearer."
+ }
+}

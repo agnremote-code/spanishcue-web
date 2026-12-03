@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito perfecto compuesto",
+   "en": "present perfect"
+  },
+  {
+   "es": "el pretérito perfecto simple",
+   "en": "preterite"
+  },
+  {
+   "es": "la evidencialidad",
+   "en": "evidentiality"
+  },
+  {
+   "es": "el valor mirativo",
+   "en": "mirative value (surprise)"
+  },
+  {
+   "es": "el uso hodiernal",
+   "en": "hodiernal use (events of today)"
+  },
+  {
+   "es": "la fuente del dato",
+   "en": "source of information"
+  },
+  {
+   "es": "de oídas",
+   "en": "by hearsay"
+  },
+  {
+   "es": "no presenciado",
+   "en": "not witnessed"
+  },
+  {
+   "es": "el descubrimiento",
+   "en": "discovery"
+  },
+  {
+   "es": "el español andino",
+   "en": "Andean Spanish"
+  },
+  {
+   "es": "la antología",
+   "en": "anthology"
+  },
+  {
+   "es": "el testimonio",
+   "en": "testimony"
+  },
+  {
+   "es": "el adaptador",
+   "en": "adapter"
+  },
+  {
+   "es": "la correctora",
+   "en": "proofreader (female)"
+  },
+  {
+   "es": "por lo visto",
+   "en": "apparently"
+  },
+  {
+   "es": "al parecer",
+   "en": "it seems"
+  },
+  {
+   "es": "resulta que",
+   "en": "it turns out that"
+  },
+  {
+   "es": "el pasado de referencia",
+   "en": "reference past"
+  }
+ ],
+ "en": {
+  "Variación regional del pasado perfecto y evidencialidad": "Regional variation of the present perfect and evidentiality",
+  "Reconocer la variedad de un texto por sus pasados, adaptarlo a un público de España o de América e interpretar los matices evidenciales andinos.": "Recognise the variety of a text by its past tenses, adapt it for an audience in Spain or Latin America and interpret Andean evidential nuances.",
+  "MARTA · Madrid": "MARTA · Madrid",
+  "Compuesto para un hecho de hoy: lo habitual en la mayor parte de España.": "Present perfect for something that happened today: the usual choice in most of Spain.",
+  "ERNESTO · Monterrey": "ERNESTO · Monterrey",
+  "Simple para un hecho de hoy: lo habitual en México y en gran parte de América.": "Preterite for something that happened today: the usual choice in Mexico and much of Latin America.",
+  "VALERIA · Cusco": "VALERIA · Cusco",
+  "No es un pasado anterior: Valeria acaba de descubrirlo y le sorprende.": "It is not a past before another past: Valeria has just discovered it and is surprised.",
+  "Todas las variedades comparten el compuesto para la **experiencia** y la **continuidad**. La frontera regional está en los hechos **de hoy** (uso hodiernal) y de periodos como **esta semana** o **este año**: ahí la norma centro-norte peninsular prefiere el compuesto, y gran parte de América, el simple.": "All varieties share the present perfect for **experience** and **continuity**. The regional boundary lies in events **of today** (hodiernal use) and periods like **esta semana** or **este año**: there the north-central Peninsular norm prefers the present perfect, and much of Latin America, the preterite.",
+  "Son **preferencias de uso**, no fronteras cerradas: dentro de cada zona hay variación, y las dos formas se entienden en todas partes. Con un tiempo cerrado (ayer, en 2019), la norma culta general es el simple.": "These are **usage preferences**, not closed borders: there is variation within each area, and both forms are understood everywhere. With a closed time (ayer, en 2019), the general educated standard is the preterite.",
+  "En el español general, la fuente del dato y la sorpresa se expresan con **recursos léxicos**: «por lo visto», «al parecer», «resulta que», «¡pero si…!». En el **español andino** (zonas de Bolivia, el Perú y el Ecuador, por ejemplo) se ha descrito además un **pluscuamperfecto** con valor de descubrimiento y de información no presenciada. Las descripciones mencionan también usos del compuesto ligados a lo sabido de oídas; aquí solo los reconoces.": "In general Spanish, the source of information and surprise are expressed with **lexical means**: «por lo visto» (apparently), «al parecer» (it seems), «resulta que» (it turns out that), «¡pero si…!» (but…!). In **Andean Spanish** (areas of Bolivia, Peru and Ecuador, for example) a **pluperfect** has also been described with the value of discovery and of information not witnessed. Descriptions also mention uses of the present perfect linked to hearsay; here you only recognise them.",
+  "Ojo: «Cuando llegué, ya habían cerrado» es el pluscuamperfecto **general** (un pasado anterior a otro). Decide el contexto: si no hay otro pasado de referencia y hay sorpresa, piensa en el valor mirativo.": "Careful: «Cuando llegué, ya habían cerrado» (When I arrived, they had already closed) is the **general** pluperfect (a past before another past). Context decides: if there is no other reference past and there is surprise, think of the mirative value.",
+  "Exclamativa con «pero si» o imperfecto de sorpresa.": "Exclamation with «pero si» or imperfect of surprise.",
+  "Pluscuamperfecto de descubrimiento.": "Pluperfect of discovery.",
+  "«Adaptamos lo nuestro»": "«We adapt our own»",
+  "Lunes, tres de la tarde en Madrid y primera hora de la mañana en Cusco y en Monterrey. Marta Llorente, editora de la antología, revisa por videollamada con Valeria Quispe, correctora, y Ernesto Salgado, adaptador, los cambios que un corrector externo ha propuesto en los testimonios.": "Monday, three in the afternoon in Madrid and early morning in Cusco and Monterrey. Marta Llorente, editor of the anthology, reviews by video call with Valeria Quispe, proofreader, and Ernesto Salgado, adapter, the changes an external proofreader has proposed in the testimonies.",
+  "En una cita se respeta la variedad. Además, el simple para hoy es norma culta en gran parte de América.": "In a quotation the variety is respected. Moreover, the preterite for today is the educated standard in much of Latin America.",
+  "Sin pasado de referencia y con sorpresa, el valor es mirativo, no de anterioridad.": "With no reference past and with surprise, the value is mirative, not of prior occurrence.",
+  "Con «ayer», tiempo cerrado, la norma culta general es el simple, también en España.": "With «ayer», a closed time, the general educated standard is the preterite, in Spain too.",
+  "«Siempre he vivido aquí» o «Nunca he estado en Roma» son frecuentes en toda América.": "«Siempre he vivido aquí» (I've always lived here) or «Nunca he estado en Roma» (I've never been to Rome) are common all over Latin America.",
+  "Adaptar es elegir lo más natural para el público, no corregir un error.": "Adapting means choosing what is most natural for the audience, not correcting a mistake."
+ }
+}

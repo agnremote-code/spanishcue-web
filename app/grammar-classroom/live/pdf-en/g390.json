@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "recomendar",
+   "en": "to recommend"
+  },
+  {
+   "es": "aconsejar",
+   "en": "to advise"
+  },
+  {
+   "es": "sugerir",
+   "en": "to suggest"
+  },
+  {
+   "es": "pedir",
+   "en": "to ask (for)"
+  },
+  {
+   "es": "mandar",
+   "en": "to tell, to order"
+  },
+  {
+   "es": "el consejo",
+   "en": "piece of advice"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "el piso",
+   "en": "flat"
+  },
+  {
+   "es": "el departamento",
+   "en": "apartment (Latin America)"
+  },
+  {
+   "es": "el apartamento",
+   "en": "apartment"
+  },
+  {
+   "es": "la tarjeta",
+   "en": "card"
+  },
+  {
+   "es": "el metro",
+   "en": "underground, subway"
+  },
+  {
+   "es": "guardar silencio",
+   "en": "to keep quiet"
+  },
+  {
+   "es": "el imperativo",
+   "en": "imperative"
+  },
+  {
+   "es": "contar",
+   "en": "to report, to tell"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "vivir cerca de",
+   "en": "to live near"
+  }
+ ],
+ "en": {
+  "Recomendaciones: sugerir que, aconsejar que": "Recommendations: sugerir que, aconsejar que",
+  "Dar consejos y hacer peticiones con «te recomiendo que…», «te pido que…» y contar lo que otra persona dice que hagas.": "Giving advice and making requests with “te recomiendo que…”, “te pido que…” and reporting what another person says you should do.",
+  "Una instrucción directa, como en la clase 058.": "A direct instruction, as in class 058.",
+  "CONSEJO · que + subjuntivo": "ADVICE · que + subjunctive",
+  "Un consejo personal: tú recomiendas, Rafael busca.": "A personal piece of advice: you recommend, Rafael looks.",
+  "Cuenta un hecho. No es un consejo.": "It reports a fact. It isn’t advice.",
+  "Departamento, piso, apartamento": "Departamento, piso, apartamento",
+  "El primer verbo dice **qué haces tú**: recomiendas, aconsejas, sugieres, pides o mandas. El segundo verbo es **lo que tiene que hacer la otra persona**: todavía no es un hecho, por eso va en **subjuntivo**. Es la misma lógica de «quiero que vengas» (clase 089).": "The first verb says **what you do**: you recommend, advise, suggest, ask or order. The second verb is **what the other person has to do**: it isn’t a fact yet, so it goes in the **subjunctive**. It’s the same logic as “quiero que vengas” (class 089).",
+  "En inglés decimos «I advise you **to bring**»; en español, con dos personas, lo normal es **que + subjuntivo**: te aconsejo que **traigas**.": "In English we say “I advise you **to bring**”; in Spanish, with two people, the normal thing is **que + subjunctive**: te aconsejo que **traigas**.",
+  "Cambios en el presente: recomendar y sugerir e → ie; pedir e → i; decir → digo. En el subjuntivo: sugiera, pida, diga.": "Present-tense changes: recomendar and sugerir e → ie; pedir e → i; decir → digo. In the subjunctive: sugiera, pida, diga.",
+  "Con «a + persona», el pronombre se repite, y es lo más natural: «**Le** recomiendo **a Rafael** que viva cerca del metro».": "With “a + person”, the pronoun is repeated, and that’s the most natural: “**Le** recomiendo **a Rafael** que viva cerca del metro”.",
+  "La forma más frecuente con todos los verbos.": "The most frequent form with all the verbs.",
+  "El mismo significado: el pronombre ya dice quién hace la acción.": "The same meaning: the pronoun already says who does the action.",
+  "Con **recomendar**, **aconsejar** y **sugerir** el infinitivo es posible aunque hay dos personas, porque la persona que recibe el consejo es la que lo hace. **Ojo**: con **querer** no (Quiero **que vengas**, nunca «quiero tú venir»), y con **decir** como orden tampoco (Te digo **que vengas**).": "With **recomendar**, **aconsejar** and **sugerir** the infinitive is possible even with two people, because the person who receives the advice is the one who does it. **Careful**: not with **querer** (Quiero **que vengas**, never “quiero tú venir”), nor with **decir** as an order (Te digo **que vengas**).",
+  "Con **pedir**, el infinitivo aparece sobre todo en textos formales («Les pedimos guardar silencio»). En la conversación, lo normal es **que + subjuntivo**: te pido que me llames.": "With **pedir**, the infinitive appears mainly in formal texts (“Les pedimos guardar silencio”). In conversation, the normal thing is **que + subjunctive**: te pido que me llames.",
+  "Carolina dijo: «El metro es rápido». Es un hecho.": "Carolina said: “El metro es rápido”. It’s a fact.",
+  "Carolina dijo: «Compra una tarjeta». Es una instrucción.": "Carolina said: “Compra una tarjeta”. It’s an instruction.",
+  "Si la frase original es un **imperativo** (trae, no cambies), al contarla usamos **subjuntivo**. Si es una **información**, indicativo.": "If the original sentence is an **imperative** (trae, no cambies), when we report it we use the **subjunctive**. If it’s **information**, the indicative.",
+  "Consejos para Santiago": "Advice for Santiago",
+  "Sin «de»: infinitivo directo o que + subjuntivo. (No “de”.)": "No “de”: direct infinitive or que + subjunctive.",
+  "Es una información, no un consejo: indicativo. (Information → indicative.)": "It’s information, not advice: indicative.",
+  "Quieres una acción, no una respuesta: pedir. (Request → pedir.)": "You want an action, not an answer: pedir.",
+  "Sugerir cambia e → ie: sugiero. (Stem change.)": "Sugerir changes e → ie: sugiero."
+ }
+}

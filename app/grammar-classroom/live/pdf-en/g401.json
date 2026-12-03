@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "aunque",
+   "en": "although, even though"
+  },
+  {
+   "es": "a pesar de",
+   "en": "despite"
+  },
+  {
+   "es": "a pesar de que",
+   "en": "even though"
+  },
+  {
+   "es": "aun así",
+   "en": "even so"
+  },
+  {
+   "es": "sin embargo",
+   "en": "however"
+  },
+  {
+   "es": "pero",
+   "en": "but"
+  },
+  {
+   "es": "el inconveniente",
+   "en": "drawback"
+  },
+  {
+   "es": "el obstáculo",
+   "en": "obstacle"
+  },
+  {
+   "es": "la reserva",
+   "en": "reservation"
+  },
+  {
+   "es": "mantener",
+   "en": "to keep, to stick to"
+  },
+  {
+   "es": "la decisión",
+   "en": "decision"
+  },
+  {
+   "es": "alquilar",
+   "en": "to rent"
+  },
+  {
+   "es": "caro",
+   "en": "expensive"
+  },
+  {
+   "es": "pequeño",
+   "en": "small"
+  },
+  {
+   "es": "quedarse con algo",
+   "en": "to take something, to keep it"
+  },
+  {
+   "es": "ir a pie",
+   "en": "to walk"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "aún",
+   "en": "still"
+  }
+ ],
+ "en": {
+  "Concesivas iniciales: aunque + indicativo": "Initial concessive clauses: aunque + indicative",
+  "Reconocer un inconveniente real y mantener tu decisión: «Aunque es caro, me gusta», «a pesar del precio», «aun así».": "Acknowledging a real drawback and sticking to your decision: “Aunque es caro, me gusta”, “a pesar del precio”, “aun así”.",
+  "Un dato real que Irene acepta: el apartamento es caro. Lo normal sería no alquilarlo.": "A real fact that Irene accepts: the flat is expensive. The normal thing would be not to rent it.",
+  "La decisión no cambia: el obstáculo no tiene fuerza suficiente.": "The decision doesn’t change: the obstacle isn’t strong enough.",
+  "Con **aunque + indicativo** presentas un hecho que conoces y que aceptas como verdadero (presente, pasado o futuro), pero que no impide la idea principal. Ya conoces todos estos tiempos: el indicativo después de «aunque» sigue el tiempo real del hecho.": "With **aunque + indicative** you present a fact that you know and accept as true (present, past or future), but that doesn’t prevent the main idea. You already know all these tenses: the indicative after “aunque” follows the real tense of the fact.",
+  "Si «aunque» va **delante**, pon coma al final de esa parte. Si va **detrás**, normalmente también hay coma antes de «aunque», y la frase suena a un comentario que añades al final: «Me gusta, aunque es un poco caro».": "If “aunque” goes **first**, put a comma at the end of that part. If it goes **after**, there’s normally also a comma before “aunque”, and the sentence sounds like a comment you add at the end: “Me gusta, aunque es un poco caro”.",
+  "Delante, el obstáculo prepara la sorpresa. Detrás, suena más a una reserva o un «pequeño pero». Las dos posiciones son correctas.": "In front, the obstacle prepares the surprise. After, it sounds more like a reservation or a “small but”. Both positions are correct.",
+  "AUNQUE · con el obstáculo": "AUNQUE · with the obstacle",
+  "Una sola frase. «Aunque» presenta el obstáculo.": "A single sentence. “Aunque” presents the obstacle.",
+  "PERO · con el resultado": "PERO · with the result",
+  "Una sola frase, coma antes de «pero». Es el más frecuente, en todos los registros.": "A single sentence, comma before “pero”. It’s the most frequent, in all registers.",
+  "Después de punto o punto y coma, y con coma detrás. Más formal; muy frecuente por escrito.": "After a full stop or semicolon, and with a comma after. More formal; very common in writing.",
+  "AUN ASÍ · incluso así": "AUN ASÍ · even so",
+  "Insiste: conoces el problema y no cambias de idea. Oral y escrito. Sin tilde.": "It insists: you know the problem and you don’t change your mind. Spoken and written. No accent.",
+  "**A pesar de** tiene el mismo valor que «aunque», pero cambia la forma de lo que va detrás. Con un nombre: «a pesar **del** precio» (de + el = del). Con un infinitivo, cuando el sujeto es el mismo en las dos partes. Con «**que**» + indicativo, como «aunque»; suena un poco más formal.": "**A pesar de** has the same value as “aunque”, but changes the form of what comes after. With a noun: “a pesar **del** precio” (de + el = del). With an infinitive, when the subject is the same in both parts. With “**que**” + indicative, like “aunque”; it sounds a bit more formal.",
+  "«Aunque» nunca va con un nombre solo: no «*aunque el precio», sino «a pesar del precio». Y «a pesar de que» siempre lleva un verbo conjugado: no «*a pesar de que ser».": "“Aunque” never goes with a noun on its own: not “*aunque el precio”, but “a pesar del precio”. And “a pesar de que” always has a conjugated verb: not “*a pesar de que ser”.",
+  "Me lo quedo": "I’ll take it",
+  "PERO · SIN EMBARGO · AUN ASÍ": "PERO · SIN EMBARGO · AUN ASÍ",
+  "Con infinitivo, sin «que». «A pesar de que» va con verbo conjugado: «a pesar de que es pequeño».": "With an infinitive, without “que”. “A pesar de que” goes with a conjugated verb: “a pesar de que es pequeño”.",
+  "«Sin embargo» une dos frases: punto o punto y coma delante, coma detrás. Para una coma sola, usa «pero».": "“Sin embargo” joins two sentences: a full stop or semicolon before, a comma after. For a single comma, use “pero”.",
+  "Aquí no hay obstáculo: estar cerca es una razón para ir a pie. Para una causa, usa «como» (delante) o «porque» (detrás).": "There’s no obstacle here: being close is a reason to walk. For a cause, use “como” (in front) or “porque” (after).",
+  "«Aun así» significa «incluso así» (even so) y se escribe sin tilde. «Aún» con tilde es «todavía».": "“Aun así” means “even so” and is written without an accent. “Aún” with an accent means “still”."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "el problema",
+   "en": "problem"
+  },
+  {
+   "es": "la mano",
+   "en": "hand"
+  },
+  {
+   "es": "el agua",
+   "en": "water"
+  },
+  {
+   "es": "el día",
+   "en": "day"
+  },
+  {
+   "es": "el mapa",
+   "en": "map"
+  },
+  {
+   "es": "la ciudad",
+   "en": "city"
+  },
+  {
+   "es": "la canción",
+   "en": "song"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "la caja",
+   "en": "box"
+  },
+  {
+   "es": "el almacén",
+   "en": "warehouse"
+  },
+  {
+   "es": "la ficha",
+   "en": "card, record card"
+  },
+  {
+   "es": "el encargado / la encargada",
+   "en": "supervisor, person in charge"
+  },
+  {
+   "es": "frío / fría",
+   "en": "cold"
+  },
+  {
+   "es": "la terminación",
+   "en": "ending"
+  }
+ ],
+ "en": {}
+}

@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "ya",
+   "en": "already"
+  },
+  {
+   "es": "todavía no",
+   "en": "not yet"
+  },
+  {
+   "es": "todavía",
+   "en": "still"
+  },
+  {
+   "es": "ya no",
+   "en": "no longer"
+  },
+  {
+   "es": "aún",
+   "en": "still"
+  },
+  {
+   "es": "antes",
+   "en": "before, in the past"
+  },
+  {
+   "es": "ayer",
+   "en": "yesterday"
+  },
+  {
+   "es": "anteayer",
+   "en": "the day before yesterday"
+  },
+  {
+   "es": "anoche",
+   "en": "last night"
+  },
+  {
+   "es": "listo / lista",
+   "en": "ready"
+  },
+  {
+   "es": "esperar",
+   "en": "to expect, to wait for"
+  },
+  {
+   "es": "seguir igual",
+   "en": "to stay the same"
+  },
+  {
+   "es": "la época",
+   "en": "period"
+  },
+  {
+   "es": "la fiesta",
+   "en": "party"
+  },
+  {
+   "es": "el primero / la primera",
+   "en": "the first one"
+  },
+  {
+   "es": "llegar",
+   "en": "to arrive"
+  }
+ ],
+ "en": {
+  "Marcadores temporales: ayer, antes, ya, todavía": "Time markers: ayer, antes, ya, todavía",
+  "Decir qué ya pasó y qué todavía no, qué sigue igual y qué ya no, y situar los hechos en ayer o en otra época con antes.": "Saying what has already happened and what hasn’t yet, what stays the same and what no longer does, and placing events yesterday or in another period with antes.",
+  "YA · sí, pasó": "Ya · yes, it happened",
+  "Una acción esperada ya pasó: la comida está lista.": "An expected action has already happened: the food is ready.",
+  "TODAVÍA NO · no pasó": "Todavía no · it hasn’t happened",
+  "La acción no pasó, pero Valeria la espera: sus amigos van a llegar.": "The action hasn’t happened, but Valeria is expecting it: her friends are going to come.",
+  "Con **ya** dices que una acción esperada ya pasó. Con **todavía no** dices que no pasó, pero esperas que pase. Para hoy puedes usar el indefinido (ya terminé: frecuente en México y gran parte de América) o el perfecto (ya he terminado: frecuente en España), como en la clase 051.": "With ya you say that an expected action has already happened. With todavía no you say it hasn’t happened, but you expect it to. For today you can use the preterite (ya terminé: common in Mexico and much of Latin America) or the present perfect (ya he terminado: common in Spain), as in class 051.",
+  "**Ya** y **todavía no** van normalmente delante del verbo. También es posible **no** + verbo + **todavía** al final: «No llegó nadie todavía».": "Ya and todavía no normally go before the verb. You can also say no + verb + todavía at the end: “No llegó nadie todavía”.",
+  "La respuesta negativa a «¿Ya…?» es **todavía no** (not yet). «Ya no» significa otra cosa: lo ves en el paso siguiente.": "The negative answer to “¿Ya…?” is todavía no (not yet). “Ya no” means something else: you’ll see it in the next step.",
+  "Con **todavía** dices que una situación de antes **continúa** ahora. Con **ya no** dices que una situación de antes **terminó**: antes sí, ahora no. Normalmente van con el presente.": "With todavía you say that a situation from before continues now. With ya no you say that a situation from before has ended: before yes, now no. They normally go with the present.",
+  "**Aún** (con tilde) significa lo mismo que todavía: «aún trabaja en el hotel», «aún no llegó».": "Aún (with an accent) means the same as todavía: “aún trabaja en el hotel”, “aún no llegó”.",
+  "Mira la cruz: **ya** ↔ **todavía no** y **todavía** ↔ **ya no**. Al decir «no», las dos palabras cambian de lugar.": "Look at the cross: ya ↔ todavía no and todavía ↔ ya no. When you say “no”, the two words swap places.",
+  "AYER · un día terminado": "Ayer · a finished day",
+  "Un día concreto que ya terminó: indefinido (llamó, fui, llegó), en todas las variedades.": "A specific day that is over: preterite (llamó, fui, llegó), in every variety.",
+  "ANTES · otra época": "Antes · another period",
+  "Una época pasada, diferente de ahora: imperfecto (vivía, trabajaba), como con «solía» (clase 052).": "A past period, different from now: imperfect (vivía, trabajaba), as with “solía” (class 052).",
+  "**Anteayer** también se dice **antes de ayer**. En la conversación, en México y en otros países de América, también se oye **antier**.": "Anteayer is also said antes de ayer. In conversation, in Mexico and other Latin American countries, you also hear antier.",
+  "¡Eres el primero!": "You’re the first one!",
+  "YA · TODAVÍA NO · ¿pasó?": "Ya · todavía no · has it happened?",
+  "TODAVÍA · YA NO · ¿sigue?": "Todavía · ya no · does it continue?",
+  "ANTES … AHORA · otra época": "Antes … ahora · another period",
+  "Not yet es **todavía no**. «Ya no» es no longer: algo que antes pasaba y ahora no.": "Not yet is todavía no. “Ya no” is no longer: something that used to happen and doesn’t now.",
+  "La situación de antes terminó: **ya no**. «Todavía» dice que continúa (still).": "The old situation has ended: ya no. “Todavía” says it continues (still).",
+  "Con **ayer**, la norma de todas las variedades es el indefinido (clase 051).": "With ayer, the standard in every variety is the preterite (class 051).",
+  "«Antes» habla de otra época: el verbo va en pasado, normalmente en imperfecto (vivía).": "“Antes” talks about another period: the verb is in the past, normally the imperfect (vivía)."
+ }
+}

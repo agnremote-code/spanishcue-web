@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "este / esta",
+   "en": "this"
+  },
+  {
+   "es": "ese / esa",
+   "en": "that"
+  },
+  {
+   "es": "aquel / aquella",
+   "en": "that (over there)"
+  },
+  {
+   "es": "esto",
+   "en": "this (thing)"
+  },
+  {
+   "es": "eso",
+   "en": "that (thing)"
+  },
+  {
+   "es": "aquello",
+   "en": "that (over there, thing)"
+  },
+  {
+   "es": "aquí",
+   "en": "here"
+  },
+  {
+   "es": "ahí",
+   "en": "there"
+  },
+  {
+   "es": "allí",
+   "en": "over there"
+  },
+  {
+   "es": "cerca",
+   "en": "near"
+  },
+  {
+   "es": "lejos",
+   "en": "far"
+  },
+  {
+   "es": "¿Qué es esto?",
+   "en": "What is this?"
+  },
+  {
+   "es": "el mercado",
+   "en": "market"
+  },
+  {
+   "es": "la fruta",
+   "en": "fruit"
+  }
+ ],
+ "en": {}
+}
