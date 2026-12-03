@@ -1,0 +1,127 @@
+{
+ "vocab": [
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "ordenado / ordenada",
+   "en": "tidy, in order"
+  },
+  {
+   "es": "cerrado / cerrada",
+   "en": "closed"
+  },
+  {
+   "es": "abierto / abierta",
+   "en": "open"
+  },
+  {
+   "es": "roto / rota",
+   "en": "broken"
+  },
+  {
+   "es": "impreso / impresa",
+   "en": "printed"
+  },
+  {
+   "es": "preparado / preparada",
+   "en": "ready, prepared"
+  },
+  {
+   "es": "reservado / reservada",
+   "en": "reserved, booked"
+  },
+  {
+   "es": "la gente",
+   "en": "people"
+  },
+  {
+   "es": "el equipo",
+   "en": "team"
+  },
+  {
+   "es": "el grupo",
+   "en": "group"
+  },
+  {
+   "es": "la sala",
+   "en": "room"
+  },
+  {
+   "es": "ruidoso / ruidosa",
+   "en": "noisy"
+  },
+  {
+   "es": "tranquilo / tranquila",
+   "en": "quiet"
+  },
+  {
+   "es": "mejor / peor",
+   "en": "better / worse"
+  },
+  {
+   "es": "igual de",
+   "en": "just as"
+  }
+ ],
+ "en": {
+  "Descripciones precisas": "Precise descriptions",
+  "Describir el estado de las cosas con participios, hablar de grupos con la concordancia correcta y comparar dos opciones para elegir.": "Describing the state of things with participles, talking about groups with the right agreement and comparing two options to choose.",
+  "Tres informaciones para elegir": "Three pieces of information to choose",
+  "Las mesas están [[ordenadas|blue]].": "The tables are tidy.",
+  "Un participio describe cómo están las mesas.": "A participle describes what state the tables are in.",
+  "[[La gente del equipo prefiere|teal]] la primera sala.": "The people in the team prefer the first room.",
+  "«La gente» es singular: prefiere.": "“La gente” is singular: prefiere.",
+  "La primera sala es [[más tranquila que|orange]] la segunda.": "The first room is quieter than the second.",
+  "Compara una cualidad de las dos salas.": "It compares a quality of the two rooms.",
+  "El **participio** (ordenado, cerrado, conocido) viene de un verbo, pero aquí funciona como un **adjetivo**: describe una característica o el resultado de una acción. Por eso **concuerda** con el nombre en género y número.": "The participle (ordenado, cerrado, conocido) comes from a verb, but here it works as an adjective: it describes a feature or the result of an action. That is why it agrees with the noun in gender and number.",
+  "Con **estar**, el participio describe el **resultado** de una acción: alguien ordenó las sillas → las sillas están ordenadas.": "With estar, the participle describes the result of an action: someone tidied the chairs → the chairs are tidy.",
+  "Cómo se forma": "How it is formed",
+  "Después cambia como un adjetivo en **-o**: ordenad**o**, ordenad**a**, ordenad**os**, ordenad**as**.": "Then it changes like an adjective ending in -o: ordenado, ordenada, ordenados, ordenadas.",
+  "Participios irregulares frecuentes": "Common irregular participles",
+  "Los irregulares también concuerdan: abiert**a**, rot**as**, impres**os**.": "Irregular participles agree too: abierta, rotas, impresos.",
+  "Algunos nombres hablan de **muchas personas**, pero son **singulares**. El verbo y el adjetivo van en singular. El género también es el del nombre: «la gente» es femenino, «el equipo» es masculino.": "Some nouns talk about many people but are singular. The verb and the adjective are singular. The gender is the noun’s: “la gente” is feminine, “el equipo” is masculine.",
+  "Atención: «gente» y «personas»": "Careful: “gente” and “personas”",
+  "Un nombre singular y femenino.": "A singular, feminine noun.",
+  "«Personas» es plural: el verbo también.": "“Personas” is plural: so is the verb.",
+  "En inglés es diferente": "In English it’s different",
+  "Para decir que una cosa tiene **más** o **menos** de una cualidad que otra. El adjetivo concuerda con la **primera** cosa.": "To say that one thing has more or less of a quality than another. The adjective agrees with the first thing.",
+  "Para decir que dos cosas son **iguales** en una cualidad. También se dice **igual de** + adjetivo.": "To say that two things are equal in a quality. You can also say igual de + adjective.",
+  "Formas especiales": "Special forms",
+  "No decimos «más bueno» para la calidad: **mejor**. En plural: mejores, peores.": "For quality we don’t say “más bueno”: we say mejor. In the plural: mejores, peores.",
+  "Que y como": "Que and como",
+  "**Más** y **menos** van con **que**. **Tan** va con **como**. Nunca «tan… que» para comparar.": "Más and menos go with que. Tan goes with como. Never “tan… que” to compare.",
+  "Dos salas en la biblioteca": "Two rooms in the library",
+  "Paula, la coordinadora, visita dos salas con Nicolás. El equipo necesita un lugar para trabajar por las tardes.": "Paula, the coordinator, visits two rooms with Nicolás. The team needs a place to work in the afternoons.",
+  "Mira la sala del primer piso: está [[iluminada|blue]] y las mesas están [[ordenadas|blue]].": "Look at the room on the first floor: it’s well lit and the tables are tidy.",
+  "Sí, pero la del segundo piso es [[más grande que|orange]] esta.": "Yes, but the one on the second floor is bigger than this one.",
+  "Es verdad, pero está [[menos organizada|orange]]. Hay sillas [[rotas|blue]] al fondo.": "True, but it’s less organised. There are broken chairs at the back.",
+  "¿Y el ruido? La calle es muy ruidosa.": "And the noise? The street is very noisy.",
+  "Aquí las ventanas [[cerradas|blue]] reducen el ruido. Es [[tan tranquila como|orange]] la biblioteca.": "Here the closed windows cut the noise. It’s as quiet as the library.",
+  "¿Qué piensa el equipo?": "What does the team think?",
+  "[[La gente del equipo prefiere|teal]] esta sala. Dicen que es [[mejor que|orange]] la otra para concentrarse.": "The people in the team prefer this room. They say it’s better than the other one for concentrating.",
+  "Perfecto. ¿Y los documentos [[impresos|blue]]?": "Perfect. And the printed documents?",
+  "Están cerca de la entrada. Todo está [[preparado|blue]] para mañana.": "They’re near the entrance. Everything is ready for tomorrow.",
+  "Entonces, el primer piso. [[El grupo está|teal]] de acuerdo.": "So, the first floor. The group agrees.",
+  "¿Dónde celebramos?": "Where shall we celebrate?",
+  "Sara y su hermano Óscar eligen un restaurante para el cumpleaños de su madre.": "Sara and her brother Óscar choose a restaurant for their mother’s birthday.",
+  "Mira, este restaurante está muy [[recomendado|blue]] en internet.": "Look, this restaurant is highly recommended online.",
+  "Sí, pero es [[más caro que|orange]] el restaurante de la plaza.": "Yes, but it’s more expensive than the restaurant on the square.",
+  "El de la plaza es [[menos conocido|orange]], pero la comida es [[igual de buena|orange]].": "The one on the square is less well known, but the food is just as good.",
+  "¿Tiene mesas [[reservadas|blue]] para grupos?": "Does it have tables reserved for groups?",
+  "Sí. [[Nuestra familia es|teal]] grande: somos doce.": "Yes. Our family is big: there are twelve of us.",
+  "Y [[la gente de la plaza es|teal]] muy amable. Mamá conoce al dueño.": "And the people on the square are very friendly. Mum knows the owner.",
+  "Entonces, el de la plaza. Es [[tan bonito como|orange]] el otro y más barato.": "So, the one on the square. It’s as nice as the other one and cheaper.",
+  "Perfecto. Llamo ahora: el salón del fondo está [[decorado|blue]] con flores.": "Perfect. I’ll call now: the room at the back is decorated with flowers.",
+  "Revisa la concordancia": "Check the agreement",
+  "El participio concuerda con su nombre. Con **gente, equipo, familia, grupo**: singular. Con **más / menos**: que. Con **tan**: como.": "The participle agrees with its noun. With gente, equipo, familia, grupo: singular. With más / menos: que. With tan: como.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "«Gente» es singular.": "“Gente” is singular.",
+  "El participio concuerda con «ventanas»: femenino plural.": "The participle agrees with “ventanas”: feminine plural.",
+  "«Abrir» tiene participio irregular: abierto.": "“Abrir” has an irregular participle: abierto.",
+  "«Tan» va con «como».": "“Tan” goes with “como”.",
+  "«Mejor» ya es comparativo: sin «más».": "“Mejor” is already comparative: no “más”.",
+  "«El equipo» es singular y masculino.": "“El equipo” is singular and masculine."
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {
+   "es": "el imperativo",
+   "en": "imperative"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "tú",
+   "en": "you (informal)"
+  },
+  {
+   "es": "usted",
+   "en": "you (formal)"
+  },
+  {
+   "es": "ustedes",
+   "en": "you (plural)"
+  },
+  {
+   "es": "ven / venga",
+   "en": "come (tú / usted)"
+  },
+  {
+   "es": "haz / haga",
+   "en": "do, make (tú / usted)"
+  },
+  {
+   "es": "pasa / pase",
+   "en": "come in (tú / usted)"
+  },
+  {
+   "es": "cierra / cierre",
+   "en": "close (tú / usted)"
+  },
+  {
+   "es": "prueba / pruebe",
+   "en": "try (tú / usted)"
+  },
+  {
+   "es": "pide / pida",
+   "en": "ask for (tú / usted)"
+  },
+  {
+   "es": "cortar",
+   "en": "to cut"
+  },
+  {
+   "es": "sacar",
+   "en": "to take out"
+  },
+  {
+   "es": "la confianza",
+   "en": "familiarity"
+  },
+  {
+   "es": "el respeto",
+   "en": "respect"
+  },
+  {
+   "es": "¡Manos a la obra!",
+   "en": "Let’s get to work!"
+  }
+ ],
+ "en": {
+  "Imperativo afirmativo: tú, vos, usted": "Affirmative imperative: tú, vos, usted",
+  "Dar instrucciones y pedir cosas con tú y con usted («ven», «venga»), y entender el imperativo de vos («vení»).": "Giving instructions and asking for things with tú and with usted (“ven”, “venga”), and understanding the vos imperative (“vení”).",
+  "Con un compañero, un amigo, la familia. Es la forma que tú usas.": "With a classmate, a friend, family. It’s the form you use.",
+  "La misma confianza que tú, en Argentina y otras zonas. Acento al final.": "The same familiarity as tú, in Argentina and other areas. Stress at the end.",
+  "Con respeto o distancia: una persona mayor, un cliente.": "With respect or distance: an older person, a customer.",
+  "Para dar una instrucción con **tú**, toma el presente de tú y quita la **-s**. Si el verbo cambia la vocal en presente (cierras, pruebas, pides), el imperativo también: **cierra**, **prueba**, **pide**.": "To give an instruction with tú, take the tú present and drop the -s. If the verb changes its vowel in the present (cierras, pruebas, pides), so does the imperative: cierra, prueba, pide.",
+  "Con **vos** es la misma idea: el presente de vos sin la **-s**. El acento va al final y lleva tilde. No hay cambio de vocal, como en el presente de vos (clase 021): cerrás → **cerrá**, probás → **probá**.": "With vos it’s the same idea: the vos present without the -s. The stress falls at the end and has a written accent. There’s no vowel change, as in the vos present (class 021): cerrás → cerrá, probás → probá.",
+  "Tú no necesitas producir vos: es para **entender** a personas de esas zonas. Si vives allí, ¡úsalo!": "You don’t need to produce vos: it’s for understanding people from those areas. If you live there, use it!",
+  "«Corta» se parece a «él corta»: es normal. El contexto (Pablo, por favor…) dice que es una instrucción.": "“Corta” looks like “él corta”: that’s normal. The context (Pablo, please…) shows it’s an instruction.",
+  "* Con vos, para «ir» casi siempre se usa **andá** (de andar). **Sé** (ser) lleva tilde: «se» sin tilde es otra palabra.": "* With vos, for “ir” people almost always use andá (from andar). Sé (ser) has an accent: “se” without it is another word.",
+  "Para **usted**, empieza en la forma de **yo** del presente. Quita la -o y pon la vocal «contraria»: los verbos en -ar toman **-e** y los verbos en -er / -ir toman **-a**. Así, las irregularidades de yo pasan a usted: hago → **haga**, vengo → **venga**.": "For usted, start from the yo form of the present. Drop the -o and add the “opposite” vowel: -ar verbs take -e and -er / -ir verbs take -a. That way the irregularities of yo carry over to usted: hago → haga, vengo → venga.",
+  "Cambios de letra para mantener el sonido: sacar → sa**que**, llegar → lle**gue**, empezar → empie**ce**.": "Spelling changes to keep the sound: sacar → saque, llegar → llegue, empezar → empiece.",
+  "Ustedes = usted + **-n**. Vosotros = infinitivo con **-d** en lugar de -r. En la conversación de España se oye mucho el infinitivo («¡Venir aquí!»), pero la norma es **venid**: escribe siempre la forma con -d. Tu forma por defecto es **tú**; estas columnas son para reconocer.": "Ustedes = usted + -n. Vosotros = infinitive with -d instead of -r. In everyday speech in Spain you often hear the infinitive (“¡Venir aquí!”), but the standard is venid: always write the -d form. Your default form is tú; these columns are for recognising.",
+  "¡Manos a la obra!": "Let’s get to work!",
+  "Con usted, -ar toma -e: paso → pase. «Pasa» es la forma de tú. (Usted: pase.)": "With usted, -ar takes -e: paso → pase. “Pasa” is the tú form.",
+  "«Haces» es presente: describe. La instrucción con tú es irregular: haz. (Make: haz.)": "“Haces” is the present: it describes. The tú instruction is irregular: haz."
+ }
+}

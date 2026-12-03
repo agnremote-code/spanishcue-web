@@ -1,0 +1,82 @@
+{
+ "vocab": [
+  {
+   "es": "mío / mía",
+   "en": "mine"
+  },
+  {
+   "es": "tuyo / tuya",
+   "en": "yours"
+  },
+  {
+   "es": "suyo / suya",
+   "en": "his, hers, theirs, yours (formal)"
+  },
+  {
+   "es": "nuestro / nuestra",
+   "en": "ours"
+  },
+  {
+   "es": "¿de quién es?",
+   "en": "whose is it?"
+  },
+  {
+   "es": "¿de quién son?",
+   "en": "whose are they?"
+  },
+  {
+   "es": "el mío / la mía",
+   "en": "mine (the one)"
+  },
+  {
+   "es": "un amigo mío",
+   "en": "a friend of mine"
+  },
+  {
+   "es": "la mochila",
+   "en": "backpack"
+  },
+  {
+   "es": "el cargador",
+   "en": "charger"
+  },
+  {
+   "es": "la toalla",
+   "en": "towel"
+  },
+  {
+   "es": "la cabaña",
+   "en": "cabin"
+  },
+  {
+   "es": "las gafas de sol",
+   "en": "sunglasses"
+  },
+  {
+   "es": "la chaqueta",
+   "en": "jacket"
+  },
+  {
+   "es": "el gorro",
+   "en": "hat"
+  },
+  {
+   "es": "olvidar",
+   "en": "to forget"
+  }
+ ],
+ "en": {
+  "Posesivos tónicos: mío, tuyo, suyo": "Stressed possessives: mío, tuyo, suyo",
+  "Decir de quién es cada cosa sin repetir la palabra: es mío, la tuya, un amigo nuestro.": "Saying whose each thing is without repeating the word: es mío, la tuya, un amigo nuestro.",
+  "Mi + nombre: la forma que ya conoces.": "Mi + noun: the form you already know.",
+  "Después de ser, sin nombre detrás: mío.": "After ser, with no noun after it: mío.",
+  "El tuyo = tu cargador. No repites la palabra.": "El tuyo = your charger. You don’t repeat the word.",
+  "Estos posesivos **concuerdan con la cosa**, no con la persona: una chica dice «el libro es **mío**» y un chico dice «la mochila es **mía**». Para preguntar usas **¿De quién es…?** o **¿De quién son…?**": "These possessives agree with the thing, not the person: a girl says “el libro es mío” and a boy says “la mochila es mía”. To ask, you use ¿De quién es…? or ¿De quién son…?",
+  "**Nuestro, nuestra, nuestros, nuestras** tienen la misma forma antes y después del nombre: nuestra cabaña · la cabaña es nuestra.": "Nuestro, nuestra, nuestros, nuestras have the same form before and after the noun: nuestra cabaña · la cabaña es nuestra.",
+  "Mío, mía, míos y mías llevan tilde siempre. Tuyo y suyo, nunca.": "Mío, mía, míos and mías always have an accent. Tuyo and suyo, never.",
+  "Cuando ya sabemos de qué cosa hablamos, usas **artículo + posesivo** y no repites el nombre: «Mi mochila es azul y **la tuya** es verde» (la tuya = tu mochila). El artículo y el posesivo concuerdan con la cosa.": "When we already know what thing we’re talking about, you use article + possessive and don’t repeat the noun: “Mi mochila es azul y la tuya es verde” (la tuya = your backpack). The article and the possessive agree with the thing.",
+  "Con **un, una, unos, unas** (y con dos, tres, algunos…) el posesivo va **después** del nombre: «**un amigo mío**» = uno de mis amigos. No se dice «un mi amigo».": "With un, una, unos, unas (and with dos, tres, algunos…) the possessive goes after the noun: “un amigo mío” = one of my friends. You don’t say “un mi amigo”.",
+  "Domingo, cinco de la tarde": "Sunday, five in the afternoon",
+  "Sin nombre: la tuya. (Yours = la tuya.)": "No noun: la tuya. Yours = la tuya."
+ }
+}

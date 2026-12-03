@@ -1,0 +1,122 @@
+{
+ "vocab": [
+  {
+   "es": "el orden",
+   "en": "order"
+  },
+  {
+   "es": "la oración",
+   "en": "sentence"
+  },
+  {
+   "es": "el tiempo",
+   "en": "time (when)"
+  },
+  {
+   "es": "el lugar",
+   "en": "place (where)"
+  },
+  {
+   "es": "el modo",
+   "en": "manner (how)"
+  },
+  {
+   "es": "el marco",
+   "en": "frame, setting"
+  },
+  {
+   "es": "la opción",
+   "en": "option"
+  },
+  {
+   "es": "tranquilamente",
+   "en": "calmly"
+  },
+  {
+   "es": "sin prisa",
+   "en": "without hurrying"
+  },
+  {
+   "es": "a gusto",
+   "en": "comfortably"
+  },
+  {
+   "es": "reunirse",
+   "en": "to meet"
+  },
+  {
+   "es": "encontrarse",
+   "en": "to meet up"
+  },
+  {
+   "es": "reservar",
+   "en": "to book"
+  },
+  {
+   "es": "la terraza",
+   "en": "terrace"
+  },
+  {
+   "es": "el salón",
+   "en": "dining room, hall"
+  },
+  {
+   "es": "antes de / después de",
+   "en": "before / after"
+  }
+ ],
+ "en": {
+  "Orden de la oración": "Sentence order",
+  "Decir cuándo, dónde y cómo pasa algo, empezar por la información más importante y ofrecer dos opciones con «o».": "Saying when, where and how something happens, starting with the most important information, and offering two options with “o”.",
+  "TIEMPO · LUGAR · MODO": "Time · place · manner",
+  "Alrededor del verbo podemos poner información de **tiempo** (cuándo pasa algo), de **lugar** (dónde pasa) y de **modo** (cómo pasa). Son piezas extra: la oración funciona sin ellas, pero con ellas el mensaje es más claro.": "Around the verb we can add information about time (when something happens), place (where it happens) and manner (how it happens). They are extra pieces: the sentence works without them, but with them the message is clearer.",
+  "Palabras útiles": "Useful words",
+  "Muchas palabras de modo terminan en **-mente**: tranquila → tranquila**mente**, lenta → lenta**mente**.": "Many manner words end in -mente: tranquila → tranquilamente, lenta → lentamente.",
+  "Cuando no queremos destacar nada especial, empezamos por la **acción** (el verbo) y después añadimos las piezas extra. Un orden muy frecuente es: **modo, lugar, tiempo**. No es una regla fija, pero suena natural.": "When we don’t want to highlight anything special, we start with the action (the verb) and then add the extra pieces. A very common order is manner, place, time. It isn’t a fixed rule, but it sounds natural.",
+  "El verbo y la cosa van juntos: «Leo **un libro** en el tren», no «Leo en el tren un libro todos los días un libro».": "The verb and its object stay together: “Leo un libro en el tren”, not “Leo en el tren un libro todos los días un libro”.",
+  "No separes el sujeto y el verbo": "Don’t separate the subject and the verb",
+  "El **tiempo** y el **lugar** forman el **marco** de la acción, y el marco puede ir **al principio** o **al final**. El hecho no cambia: cambia lo primero que escucha la otra persona. Lo que va primero se nota más.": "Time and place form the frame of the action, and the frame can go at the beginning or at the end. The fact doesn’t change: what changes is what the other person hears first. What comes first stands out more.",
+  "El mismo plan, dos mensajes": "The same plan, two messages",
+  "ANA EMPIEZA POR EL DÍA": "Ana starts with the day",
+  "Lo primero es el día. Útil si el grupo pregunta «¿cuándo?».": "The day comes first. Useful if the group asks “when?”.",
+  "LEO EMPIEZA POR LA ACTIVIDAD": "Leo starts with the activity",
+  "Lo primero es la actividad. El día llega al final.": "The activity comes first. The day comes at the end.",
+  "La coma": "The comma",
+  "Para **ofrecer dos opciones** en una sola pregunta, unimos las opciones con **o**. La otra persona responde eligiendo una, no con «sí» o «no».": "To offer two options in one question, we join them with o. The other person answers by choosing one, not with “yes” or “no”.",
+  "Respuesta natural: «¿Té o café?» → «**Café**, por favor». «¿Antes o después de comer?» → «**Después**».": "Natural answer: “¿Té o café?” → “Café, por favor”. “¿Antes o después de comer?” → “Después”.",
+  "Escucha la entonación": "Listen to the intonation",
+  "No pongas todo al principio": "Don’t put everything at the beginning",
+  "Chat del grupo «Examen de junio»": "Group chat “June exam”",
+  "Ana, Leo y Marta organizan una tarde de estudio para el examen.": "Ana, Leo and Marta organise a study afternoon for the exam.",
+  "Hola, chicos. ¿Cuándo estudiamos juntos esta semana?": "Hi, guys. When shall we study together this week?",
+  "Yo también. ¿Estudiamos [[en tu casa o en la biblioteca|violet]]?": "Me too. Shall we study at your place or in the library?",
+  "En mi casa hay mucho ruido. Mejor en la biblioteca.": "There’s a lot of noise at my place. The library is better.",
+  "La biblioteca está cerca de la estación, ¿no?": "The library is near the station, isn’t it?",
+  "Sí. Allí podemos hablar [[tranquilamente|orange]] en una sala reservada.": "Yes. There we can talk calmly in a booked room.",
+  "Perfecto. Entonces: estudiamos juntos en la biblioteca [[el martes por la tarde|blue]].": "Perfect. So: we study together in the library on Tuesday afternoon.",
+  "¿Nos reunimos [[antes o después de comer|violet]]?": "Shall we meet before or after lunch?",
+  "Después. Así llegamos [[sin prisa|orange]].": "After. That way we get there without rushing.",
+  "De acuerdo. ¿Dónde nos encontramos?": "OK. Where shall we meet?",
+  "[[En la estación, junto a la salida|teal]]. Desde allí caminamos juntos.": "At the station, by the exit. We’ll walk together from there.",
+  "Restaurante La Esquina": "La Esquina restaurant",
+  "Leo llama a un restaurante para celebrar el final del examen con el grupo.": "Leo calls a restaurant to celebrate the end of the exam with the group.",
+  "Restaurante La Esquina, buenas tardes.": "La Esquina restaurant, good afternoon.",
+  "Buenas tardes. Quiero reservar una mesa para tres personas.": "Good afternoon. I’d like to book a table for three.",
+  "Muy bien. ¿Para [[el viernes o el sábado|violet]]?": "Very good. For Friday or Saturday?",
+  "[[El viernes|blue]], por favor. A las nueve.": "Friday, please. At nine.",
+  "¿Prefieren [[en la terraza o en el salón|violet]]?": "Would you prefer the terrace or the dining room?",
+  "En la terraza. Allí se cena muy [[a gusto|orange]].": "The terrace. It’s really pleasant to have dinner there.",
+  "Perfecto. [[En la terraza|teal]] tenemos una mesa libre a las nueve.": "Perfect. We have a free table on the terrace at nine.",
+  "Muchas gracias. Hasta el viernes.": "Thank you very much. See you on Friday.",
+  "MARCO AL PRINCIPIO O AL FINAL": "Frame at the beginning or at the end",
+  "Una pregunta para ordenar": "A question to put things in order",
+  "¿Qué quiere saber la otra persona? Pon **eso** primero. Si nadie pregunta nada especial, usa el orden normal: **verbo + modo + lugar + tiempo**.": "What does the other person want to know? Put that first. If nobody asks anything special, use the normal order: verb + manner + place + time.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "El lugar no va entre el sujeto y el verbo. Primero el verbo; después, el lugar.": "The place doesn’t go between the subject and the verb. First the verb, then the place.",
+  "Para elegir una de dos cosas, usa «o». «Y» suma las dos.": "To choose one of two things, use “o”. “Y” adds both.",
+  "«Antes» y «después» necesitan «de» antes de otra palabra: antes de comer, después de las tres.": "“Antes” and “después” need “de” before another word: antes de comer, después de las tres.",
+  "Demasiadas piezas al principio. Pon una o dos al principio y el resto después del verbo.": "Too many pieces at the beginning. Put one or two at the beginning and the rest after the verb.",
+  "Al mover el marco, el hecho no cambia: nosotros estudiamos, no la biblioteca.": "When you move the frame, the fact doesn’t change: we study, not the library.",
+  "Una pregunta con «o» se responde eligiendo una opción.": "A question with “o” is answered by choosing one option."
+ }
+}

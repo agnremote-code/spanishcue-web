@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "alto / alta",
+   "en": "tall"
+  },
+  {
+   "es": "bajo / baja",
+   "en": "short"
+  },
+  {
+   "es": "delgado / delgada",
+   "en": "slim, thin"
+  },
+  {
+   "es": "moreno / morena",
+   "en": "dark-haired"
+  },
+  {
+   "es": "rubio / rubia",
+   "en": "blond"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "nervioso / nerviosa",
+   "en": "nervous"
+  },
+  {
+   "es": "llevar",
+   "en": "to wear, to have (glasses, beard)"
+  },
+  {
+   "es": "las gafas",
+   "en": "glasses"
+  },
+  {
+   "es": "la barba",
+   "en": "beard"
+  },
+  {
+   "es": "el bigote",
+   "en": "moustache"
+  },
+  {
+   "es": "el pelo corto / largo",
+   "en": "short / long hair"
+  },
+  {
+   "es": "la chaqueta",
+   "en": "jacket"
+  },
+  {
+   "es": "el sombrero",
+   "en": "hat"
+  },
+  {
+   "es": "ponerse",
+   "en": "to put on"
+  },
+  {
+   "es": "reconocer",
+   "en": "to recognise"
+  }
+ ],
+ "en": {
+  "Ser, estar y llevar para descripciones cambiantes": "Ser, estar and llevar for changing descriptions",
+  "Describir a una persona como es, como está hoy y qué lleva: es alto, está cansado, lleva gafas y el pelo corto.": "Describing a person as they are, as they are today and what they’re wearing: es alto, está cansado, lleva gafas y el pelo corto.",
+  "SER · cómo es": "Ser · what they are like",
+  "Sus características: así es Raúl.": "His features: this is what Raúl is like.",
+  "ESTAR · cómo está hoy": "Estar · how they are today",
+  "Un estado de ahora: mañana, quizás no.": "A state right now: tomorrow, maybe not.",
+  "LLEVAR · qué lleva": "Llevar · what they wear",
+  "Cosas que se pone o se quita: gafas, ropa, barba, peinado.": "Things you put on or take off: glasses, clothes, a beard, a hairstyle.",
+  "Con **ser** describes cómo es una persona: el cuerpo, la edad, el carácter. Es la descripción «normal», la que sirve para presentarla o reconocerla. Ya lo conoces de la clase 011.": "With ser you describe what a person is like: body, age, personality. It’s the “normal” description, the one that helps to introduce or recognise them. You know it from class 011.",
+  "Con **estar** hablas de un estado de ahora (cansado, nervioso) o de un **cambio que ves**: comparas con antes o con lo normal. «Raúl **está** más delgado» = antes no estaba tan delgado.": "With estar you talk about a state right now (tired, nervous) or a change you can see: you compare with before or with what’s normal. “Raúl está más delgado” = he wasn’t so slim before.",
+  "Algunos adjetivos van con los dos verbos y el sentido cambia un poco: «Hugo **es** delgado» (así es su cuerpo) / «Hugo **está** delgado» (ahora, comparado con antes).": "Some adjectives go with both verbs and the meaning changes a little: “Hugo es delgado” (that’s his build) / “Hugo está delgado” (now, compared with before).",
+  "Para describir a alguien que la otra persona **no conoce**, usa ser: «Es alto». Con estar, comparas con antes: «¡Qué alto está!» lo dice alguien que conoce al niño desde pequeño.": "To describe someone the other person doesn’t know, use ser: “Es alto”. With estar you compare with before: “¡Qué alto está!” is said by someone who has known the child since he was little.",
+  "**Llevar** es un verbo regular en -ar (llevo, llevas, lleva…). Para describir, dice qué tiene alguien **encima**: ropa, gafas, un sombrero, y también cómo lleva el pelo o la barba. Son cosas que puedes cambiar.": "Llevar is a regular -ar verb (llevo, llevas, lleva…). In descriptions it says what someone has on: clothes, glasses, a hat, and also how they wear their hair or beard. These are things you can change.",
+  "Fíjate en el artículo. **Gafas, barba, bigote**: muchas veces sin artículo (lleva gafas). **El pelo**: con el, como las partes del cuerpo (clase 035). **Ropa concreta**: un, una + adjetivo (lleva una chaqueta verde).": "Look at the article. Gafas, barba, bigote: often no article (lleva gafas). El pelo: with el, like parts of the body (class 035). Specific clothes: un, una + adjective (lleva una chaqueta verde).",
+  "PONERSE · la acción (clase 035)": "Ponerse · the action (class 035)",
+  "Un momento: la chaqueta pasa a estar encima.": "A moment: the jacket goes on.",
+  "LLEVAR · el resultado": "Llevar · the result",
+  "La chaqueta ya está encima: describes.": "The jacket is already on: you describe.",
+  "Gafas, lentes, anteojos": "Gafas, lentes, anteojos (glasses)",
+  "Para reconocer a Raúl": "To recognise Raúl",
+  "ESTAR · CÓMO ESTÁ AHORA": "Estar · how they are now",
+  "Cansado es un estado: estar. «Es cansado» se dice de una actividad que cansa: «Este trabajo es cansado» (tiring).": "Cansado is a state: estar. “Es cansado” is said of an activity that tires you: “Este trabajo es cansado” (tiring)."
+ }
+}

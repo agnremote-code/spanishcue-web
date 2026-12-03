@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {
+   "es": "donde",
+   "en": "where"
+  },
+  {
+   "es": "en el que / en la que",
+   "en": "in which"
+  },
+  {
+   "es": "cuando",
+   "en": "when"
+  },
+  {
+   "es": "lo que",
+   "en": "what, the thing that"
+  },
+  {
+   "es": "el día que",
+   "en": "the day (that)"
+  },
+  {
+   "es": "conocerse",
+   "en": "to meet (each other)"
+  },
+  {
+   "es": "el lugar",
+   "en": "place"
+  },
+  {
+   "es": "el momento",
+   "en": "moment"
+  },
+  {
+   "es": "el café",
+   "en": "café"
+  },
+  {
+   "es": "la calle",
+   "en": "street"
+  },
+  {
+   "es": "la plaza",
+   "en": "square"
+  },
+  {
+   "es": "la estación",
+   "en": "season"
+  },
+  {
+   "es": "el álbum de fotos",
+   "en": "photo album"
+  },
+  {
+   "es": "sencillo / sencilla",
+   "en": "simple"
+  },
+  {
+   "es": "importante",
+   "en": "important"
+  },
+  {
+   "es": "recordar",
+   "en": "to remember"
+  }
+ ],
+ "en": {
+  "Relativas con donde, cuando y lo que": "Relative clauses with donde, cuando and lo que",
+  "Hablar de los lugares, los momentos y las cosas importantes de tu vida: el café donde…, en 2016, cuando…, lo que más me gusta…": "Talking about the places, moments and important things in your life: el café donde…, en 2016, cuando…, lo que más me gusta…",
+  "Nos conocimos **en** el café: donde = en el que.": "We met in the café: donde = en el que.",
+  "Añade información a un momento que ya dices: en 2016.": "It adds information to a moment you already mention: in 2016.",
+  "IDEA · lo que": "Idea · lo que",
+  "No hay un nombre antes: lo que = la cosa que.": "There’s no noun before it: lo que = the thing that.",
+  "**Donde** une un lugar con lo que pasa en ese lugar. Significa lo mismo que **en + el / la / los / las + que**. El artículo concuerda con el lugar: el café → en **el** que; la calle → en **la** que. Fíjate: «donde» no lleva tilde aquí, porque no es una pregunta.": "Donde joins a place with what happens in that place. It means the same as en + el / la / los / las + que. The article agrees with the place: el café → en el que; la calle → en la que. Note: “donde” has no accent here, because it isn’t a question.",
+  "Las dos formas son correctas y significan lo mismo. «Donde» es más corta y muy frecuente en la conversación.": "Both forms are correct and mean the same. “Donde” is shorter and very common in conversation.",
+  "**Cuando** añade información a un momento que ya dices: un año, un mes, una estación, los domingos. Normalmente va entre comas. Con palabras como **día, año, mes, momento**, lo más natural es **que** o **en que**: «el día que nos conocimos». Ya conoces «cuando» al principio de la frase (clase 054): «Cuando llegué, llovía».": "Cuando adds information to a moment you already mention: a year, a month, a season, Sundays. It normally goes between commas. With words like día, año, mes, momento, the most natural choice is que or en que: “el día que nos conocimos”. You already know “cuando” at the start of a sentence (class 054): “Cuando llegué, llovía”.",
+  "**Lo que** no tiene un nombre antes. Significa «la cosa que» o «las cosas que» (en inglés, muchas veces **what**). Es neutro: siempre **lo**. Con «lo que» al principio, el verbo «ser» va normalmente en singular: «Lo que quiero **es** un álbum sencillo».": "Lo que has no noun before it. It means “the thing that” or “the things that” (in English, often what). It’s neuter: always lo. With “lo que” at the beginning, the verb “ser” is normally singular: “Lo que quiero es un álbum sencillo”.",
+  "PREGUNTA · qué (con tilde)": "Question · qué (with an accent)",
+  "Una pregunta directa: «qué» con tilde.": "A direct question: “qué” with an accent.",
+  "NO ES PREGUNTA · lo que": "Not a question · lo que",
+  "No preguntas: dices la cosa. Lo que, sin tilde.": "You aren’t asking: you say the thing. Lo que, without an accent.",
+  "El café abrió: «el café» hace la acción. Sin «en»: que.": "The café opened: “el café” does the action. Without “en”: que.",
+  "Nos conocimos **en** el café: donde o en el que.": "We met in the café: donde or en el que.",
+  "Nuestros lugares": "Our places",
+  "TIEMPO · CUANDO / EL DÍA QUE": "Time · cuando / el día que",
+  "El artículo concuerda con el lugar: la plaza → en **la** que.": "The article agrees with the place: la plaza → en la que.",
+  "Después de «el día», lo natural es que o en que. (Sounds more natural.)": "After “el día”, the natural choice is que or en que."
+ }
+}
