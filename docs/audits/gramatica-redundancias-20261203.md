@@ -170,4 +170,3 @@
 
 ## Clase 534
 - build (practicar): «La empresa municipal no renovará cuarenta contratos temporales.» — misma frase en otro ejercicio
-
