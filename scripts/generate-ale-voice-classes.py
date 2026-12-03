@@ -29,6 +29,7 @@ ORDER = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2']
 NIV_MANIFEST = ROOT / 'app/clase-de-nivelacion/audio-manifest.json'
 GL_MANIFEST = ROOT / 'app/grammar-classroom/live/audio/manifest.json'
 GC_MANIFEST = ROOT / 'app/grammar-classroom/audio-manifest.json'
+E3_MANIFEST = ROOT / 'app/escucha-3d/audio-manifest.json'
 AE_STATE = ROOT / 'scripts/autoestudio-audio-state.json'
 
 
@@ -60,8 +61,33 @@ def api(path, body=None, accept='application/json'):
         time.sleep(2 * attempt)
 
 
+PLAN_LIMIT = int(os.environ.get('VOICE_PLAN_LIMIT', '0'))  # credits in the plan cycle, as the ElevenLabs dashboard shows (131000)
+
+
+def history_budget():
+    """Characters still affordable from the real cycle counter in the history (History: Read), or None.
+    Each history item carries the counter before and after it; credits per character are measured, not assumed."""
+    if not PLAN_LIMIT:
+        return None
+    try:
+        items = json.loads(api('/history?page_size=200'))['history']
+    except RuntimeError as error:
+        print(f'History not readable: {error}', flush=True)
+        return None
+    if not items:
+        return None
+    used = items[0]['character_count_change_to']
+    spent = sum(i['character_count_change_to'] - i['character_count_change_from'] for i in items)
+    chars = sum(len(i.get('text') or '') for i in items)
+    ratio = max(0.3, spent / chars) if chars else 1.0
+    left = int((PLAN_LIMIT - used) * BUDGET_SHARE / ratio)
+    print(f'Cycle counter {used}/{PLAN_LIMIT} credits; {ratio:.3f} credits per character -> {left} characters affordable.', flush=True)
+    return max(0, left)
+
+
 def remaining_budget():
     """From the account when the key may read it (user_read), else MONTH_CAP minus what this month already recorded."""
+    real = history_budget()
     try:
         sub = json.loads(api('/user/subscription'))
         print(f"Plan: {sub['character_count']}/{sub['character_limit']} characters used.", flush=True)
@@ -74,7 +100,8 @@ def remaining_budget():
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
     used = (trainer.get('characters', 0) if trainer.get('month') == month else 0) + (ledger.get('characters', 0) if ledger.get('month') == month else 0)
     print(f'The key cannot read the plan; month cap {MONTH_CAP} minus {used} already recorded.', flush=True)
-    return max(0, MONTH_CAP - used)
+    capped = max(0, MONTH_CAP - used)
+    return capped if real is None else min(capped, real)
 
 
 def find_voice():
@@ -128,6 +155,28 @@ def synthesize_timed(voice, text, level):
     return audio, words
 
 
+def synthesize_lines(voice, lines, level):
+    """One recording per line (a 3D dialogue); joined later with the pauses the listenings use."""
+    return [synthesize(voice, line['text'], level) for line in lines]
+
+
+def assemble_3d(mp3s, lines, level, dest):
+    """Same assembly as scripts/generate-escucha-3d-audio.py: 24 kHz mono, pauses by turn, loudnorm, 40k MP3."""
+    sr = 24000
+    pause_same = b'\0\0' * int(sr * (0.35 if level in ('a0', 'a1') else 0.22))
+    pause_turn = b'\0\0' * int(sr * (0.7 if level in ('a0', 'a1') else 0.45))
+    pcm, last = bytearray(b'\0\0' * int(sr * 0.3)), None
+    for mp3, line in zip(mp3s, lines):
+        if last is not None:
+            pcm += pause_turn if line['s'] != last else pause_same
+        pcm += subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-f', 's16le', '-ar', str(sr), '-ac', '1', 'pipe:1'], input=mp3, capture_output=True, check=True).stdout
+        last = line['s']
+    pcm += b'\0\0' * int(sr * 0.4)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', 'pipe:0', '-af', 'loudnorm=I=-17:TP=-1.5:LRA=11',
+                    '-ar', str(sr), '-codec:a', 'libmp3lame', '-b:a', '40k', str(dest)], input=bytes(pcm), check=True)
+    return round(len(pcm) / 2 / sr, 2)
+
+
 def encode(mp3, bitrate):
     """24 kHz mono MP3, the format every class family already uses."""
     return subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-ar', '24000', '-ac', '1', '-codec:a', 'libmp3lame', '-b:a', bitrate, '-f', 'mp3', 'pipe:1'],
@@ -161,6 +210,7 @@ def main():
     gl = json.loads(GL_MANIFEST.read_text())
     gc = json.loads(GC_MANIFEST.read_text())
     gc_by_id = {c['id']: c for c in gc['clips']}
+    e3 = json.loads(E3_MANIFEST.read_text())
     ae_state = json.loads(AE_STATE.read_text())
     niv_by_id = {c['id']: c for c in niv['clips']}
     gl_by_id = {c['id']: c for c in gl['clips']}
@@ -201,6 +251,16 @@ def main():
             # voice keeps the edge-tts key so that generator still treats the file as current.
             entry.update(sha256=hashlib.sha256(path.read_bytes()).hexdigest(), durationSeconds=float(probe['format']['duration']), codec='mp3', sampleRate=24000, channels=1, peakPCM=peak, rmsPCM=round(rms, 2), recordedWith="Ale's own cloned voice (ElevenLabs)")
         jobs.append((clip['level'], 0, f"grammar-classroom/{clip['id']}", clip['text'], write))
+    for clip in clips['escucha3d']:
+        entry = e3['clips'].get(clip['key'])
+        if not entry:
+            continue  # the edge-tts generator has not built it yet: nothing to replace
+        path = ROOT / 'public' / entry['src'].lstrip('/')
+        def write(mp3s, entry=entry, path=path, clip=clip):
+            # hash stays: the edge-tts generator keeps the file while the lines do not change.
+            entry.update(seconds=assemble_3d(mp3s, clip['lines'], clip['level'], path), voice="Ale (ElevenLabs)")
+        text = '\n'.join(line['text'] for line in clip['lines'])
+        jobs.append((clip['level'], 0 if clip['free'] else 1, f"escucha-3d/{clip['key']}", text, write))
     for clip in clips['autoestudio']:
         path = ROOT / 'public/audio/autoestudio' / f"{clip['key']}.mp3"
         if ae_state.get(clip['key']) != ae['digest'](clip) or not path.exists():
@@ -212,8 +272,10 @@ def main():
 
     # Ale, 2026-12-02: grammar classes first (A0 to C2), then nivelación, then Autoestudio lowest level first.
     # Ale, 2026-12-03: the main listening of every grammar class first (they were left out before).
-    family = lambda job: -1 if job[2].startswith('grammar-classroom/') else 0 if job[2].startswith('grammar-live/') else 1 if job[2].startswith('nivelacion/') else 2
-    jobs.sort(key=lambda job: (family(job), ORDER.index(job[0]) if family(job) != 1 else 0, job[1]))
+    # 2026-12-03: then the FREE 3D listenings shown on Material ELE (all their levels), then Navidad/Nochevieja level by level.
+    family = lambda job: (-1 if job[2].startswith('grammar-classroom/') else 0 if job[2].startswith('grammar-live/') else 1 if job[2].startswith('nivelacion/')
+                          else (1.5 if job[1] == 0 else 1.6) if job[2].startswith('escucha-3d/') else 2)
+    jobs.sort(key=lambda job: (family(job), ORDER.index(job[0]) if family(job) not in (1, 1.5) else 0, job[1], job[2]))
     todo = []
     for job in jobs:
         level, _, ident, text, _ = job
@@ -236,6 +298,7 @@ def main():
         NIV_MANIFEST.write_text(json.dumps(niv, ensure_ascii=False, indent=2) + '\n')
         GL_MANIFEST.write_text(json.dumps(gl, ensure_ascii=False, indent=2) + '\n')
         GC_MANIFEST.write_text(json.dumps(gc, ensure_ascii=False, indent=2) + '\n')
+        E3_MANIFEST.write_text(json.dumps(e3, ensure_ascii=False, indent=1) + '\n')
         AE_STATE.write_text(json.dumps(ae_state, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
         LEDGER.parent.mkdir(parents=True, exist_ok=True)
         LEDGER.write_text(json.dumps({'voice': voice, 'note': "Clips recorded with Ale's cloned voice (ElevenLabs); value = sha256 of the spoken text. characters = spent so far this month.", 'month': time.strftime('%Y-%m'), 'characters': ledger.get('characters', 0), 'clips': dict(sorted(ledger['clips'].items()))}, ensure_ascii=False, indent=0) + '\n')
@@ -244,7 +307,10 @@ def main():
     try:
         for level, _, ident, text, write in todo:
             try:
-                audio = (synthesize_timed if ident.startswith('grammar-classroom/') else synthesize)(voice, text, level)
+                if ident.startswith('escucha-3d/'):
+                    audio = synthesize_lines(voice, next(c for c in clips['escucha3d'] if f"escucha-3d/{c['key']}" == ident)['lines'], level)
+                else:
+                    audio = (synthesize_timed if ident.startswith('grammar-classroom/') else synthesize)(voice, text, level)
             except RuntimeError as error:
                 if 'quota' in str(error).lower():
                     print('Quota reached: stopping.', flush=True)
