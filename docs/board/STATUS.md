@@ -119,6 +119,12 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Related suites (`jugar-student-pass`, `newsletter`, `autoestudio-pass-boundary`, `security-hardening`, `billing-entitlement`): 47/47.
     - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: the same 3 errors as main. `validate:artifact` was not run.
     - `tests/wave3-preservation.test.mjs` (not in `npm test`) fails on main in this checkout too, so it is unrelated.
+  - **Release of #669 (VERIFIED):**
+    - Pipeline check first: no `automation/merge-lock`, no run in progress, main unchanged. Marked ready at 02:24Z after the checks and Alejandro's APPROVE.
+    - Merged at 02:46:43Z as **`06510cec`**; its tree is identical to PR head `da27a9ac`. CI + Auto Merge [47019398328](https://github.com/agnremote-code/spanishcue-web/actions/runs/47019398328) succeeded.
+    - Staging [47022455200](https://github.com/agnremote-code/spanishcue-web/actions/runs/47022455200) and production [47023055595](https://github.com/agnremote-code/spanishcue-web/actions/runs/47023055595) both succeeded. "Production smoke" passed (02:55:19–02:55:30Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped.
+    - main = production = `06510cec`.
+    - **The buyer path itself was not smoked in production.** That needs a real single-class buyer's session, and the sandbox proxy still refuses spanishcue.com (HTTP 000). The owner, or a session holding a buyer account, should play `/audio/grammar-classroom/110.mp3` (or another sold class with audio) once.
   - **Next action:**
     1. Billing owner: M1 (now also the US$88 annual), N2, L1. Close or decide #360/#283 (rule 6). Paddle delivery-log check (28 days silent, through the single-class launch).
     2. When #556 merges: review note b/d (shared sold-audio helper, plus a comment on the Worker branch) and L4.
