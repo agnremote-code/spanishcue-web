@@ -5,7 +5,7 @@ import type { Block, ChoiceItem, LiveLesson } from '../types';
  * the page on screen, as a small PDF in the style of his «Verbos de cambio» quick reference. Theory and
  * vocabulary are bilingual (Spanish + English in italics) at every level; exercises come next and the
  * answer key closes the sheet on a page of its own. This module only turns the class data into a plain
- * outline; ./build.ts draws it. English comes from the class itself (`en` fields and the A0–A1
+ * outline; ./build.ts draws it. English comes from the class itself (`en` fields and the beginner
  * dictionary) and from the sheet's own file (live/pdf-en/g<id>.json: vocabulary + the missing lines).
  */
 
