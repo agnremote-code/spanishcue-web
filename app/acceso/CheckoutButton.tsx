@@ -12,7 +12,7 @@ import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, found
 
 type FounderStatus = {
   dayPass?: { cardAvailable?: boolean; priceUsd?: number };
-  founderClose?: { closesAt?: string; open?: boolean; thenPriceUsd?: number };
+  founderClose?: { closesAt?: string; open?: boolean };
   annualPass?: { cardAvailable?: boolean; priceUsd?: number; thenPriceUsd?: number; eligible?: boolean | null };
   limit: number;
   remaining: number;
@@ -343,7 +343,6 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
         ? locale === "es" ? founder.founderClose?.open ? founderCountdownCopy(founder.remaining).counter : `${founder.remaining} de ${founder.limit} lugares disponibles` : `${founder.remaining} of ${founder.limit} places available`
         : locale === "es" ? "Oferta fundadora completa" : "Founder offer fully claimed"}
     </strong>
-    {founder.available && locale === "es" && founder.founderClose?.open && <small className="checkout-founder-rise">{founderCountdownCopy(founder.remaining).rise}</small>}
 
     {waiverBox()}
 

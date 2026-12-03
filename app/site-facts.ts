@@ -49,8 +49,6 @@ export const FREE_PLAN_3D_WORLDS: number = 1;
  * este límite: /api/billing/founder-status → remaining) y fecha de cierre. */
 export const FOUNDER_LIMIT: number = 1000;
 export const FOUNDER_PRICE_CLOSES_AT = "2026-12-15";
-/** Precio mensual desde el cierre del fundador (compromiso de Ale, 2026-12-01). */
-export const PRICE_AFTER_FOUNDER_CENTS: number = 2490;
 /** Fin del precio fundador: medianoche del 15/12 en Buenos Aires (el negocio opera desde CABA). */
 export const FOUNDER_PRICE_CLOSES_AT_MS = Date.parse(`${FOUNDER_PRICE_CLOSES_AT}T00:00:00-03:00`);
 /** «15/12». */
@@ -58,13 +56,10 @@ export function founderClosesLabel() {
   const [, month, day] = FOUNDER_PRICE_CLOSES_AT.split("-");
   return `${day}/${month}`;
 }
-/** Owner copy (2026-12-01, literal): the founder counter and the price rise under it. */
+/** Owner copy (2026-12-01, literal): the founder counter. The «sube a $24,90» line of the same plan
+ * was superseded the same day (the monthly returns to REGULAR_MONTHLY_CENTS after the test). */
 export function founderCountdownCopy(remaining: number) {
-  const date = founderClosesLabel();
-  return {
-    counter: `Quedan ${remaining} plazas a precio fundador. Se cierran el ${date}.`,
-    rise: `El ${date} el precio sube a ${dollars(PRICE_AFTER_FOUNDER_CENTS, "es")} al mes. El que entre antes, se lo queda.`,
-  };
+  return { counter: `Quedan ${remaining} plazas a precio fundador. Se cierran el ${founderClosesLabel()}.` };
 }
 
 export const FEATURED_PLAN = "annual" as const;

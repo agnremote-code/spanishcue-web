@@ -112,11 +112,12 @@ test('pass pages carry the owner copy literally (amounts from app/site-facts.ts)
   for (const text of ['Pase de un día · quedan', 'Quedarme el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'de tu pase', 'Sigue con el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Te quedan 4 horas de pase.', 'Seguir por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Dejarlo', '@media print']) assert.ok(banner.includes(text), text);
 });
 
-test('founder close (owner copy 2026-12-01): real counter, 15/12 and the US$24,90 rise, Centro last on /pricing', async () => {
+test('founder close (owner copy 2026-12-01): real counter and 15/12, no US$24,90 promise, Centro last on /pricing', async () => {
   const facts = await load('export * from "./app/site-facts";');
   const copy = facts.founderCountdownCopy(998);
   assert.equal(copy.counter, 'Quedan 998 plazas a precio fundador. Se cierran el 15/12.');
-  assert.equal(copy.rise, 'El 15/12 el precio sube a $24,90 al mes. El que entre antes, se lo queda.');
+  assert.equal(copy.rise, undefined);
+  assert.ok(!(await readFile('app/acceso/CheckoutButton.tsx', 'utf8')).includes('24,90'));
   assert.equal(facts.FOUNDER_PRICE_CLOSES_AT_MS, Date.parse('2026-12-15T03:00:00Z'));
   const status = await readFile('app/api/billing/founder-status/route.ts', 'utf8');
   assert.match(status, /founderClose: \{ closesAt: FOUNDER_PRICE_CLOSES_AT, open: Date\.now\(\) < FOUNDER_PRICE_CLOSES_AT_MS/);
