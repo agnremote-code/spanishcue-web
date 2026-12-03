@@ -123,7 +123,7 @@ export default {
     ask: "Bruno se tumba y agarra la barra con las manos sudadas. Lorenzo te hace un gesto: es cosa tuya. ¿Qué le dices?",
     options: [
       { say: "Si te ayudo yo y subes ochenta kilos limpios, cuenta. Si subes ciento veinte sin nadie y te aplasta, eso también lo verá tu ex.", reply: "(Traga saliva) Visto así… Ochenta. Pero ponte detrás, y que se vea que lo hago yo.", end: "Bruno levanta ochenta kilos con alguien vigilando la barra, y los cuarenta y tres amigos aplauden en el chat.", mood: "smile" },
-      { say: "¿Sabes qué sería lo más original? Que retransmitieras el directo más aburrido y seguro del mundo. Eso no lo ha hecho nadie.", reply: "¿Aburrido a propósito? (Se ríe) Gente, cambio de planes: hoy, técnica perfecta. A ver quién aguanta.", end: "Bruno retransmite el directo más aburrido y más seguro de su vida, y es el que más comentarios recibe.", mood: "laugh" },
+      { say: "Te digo lo que sería más original: que retransmitieras el directo más aburrido y seguro del mundo. Eso no lo ha hecho nadie.", reply: "¿Aburrido a propósito? (Se ríe) Gente, cambio de planes: hoy, técnica perfecta. A ver quién aguanta.", end: "Bruno retransmite el directo más aburrido y más seguro de su vida, y es el que más comentarios recibe.", mood: "laugh" },
       { say: "Me pregunto si lo que quieres es demostrar que terminas lo que empiezas. Si te comprometieras a ayudar a alguien cada lunes, eso sí sería terminar algo.", reply: "(Suelta la barra) ¿Ayudar a quién? ¿Al señor de los zapatos de vestir? …Bueno, me cae bien.", end: "Bruno apaga el directo y se compromete a ayudar a Ramiro todos los lunes.", mood: "surprised" },
     ],
     drill: [

@@ -93,7 +93,7 @@
       ],
       "open": [
         {
-          "q": "¿Qué persona de tu vida da consejos que nadie le ha pedido, y cómo reaccionas tú cuando lo hace?",
+          "q": "¿Qué persona de tu vida da consejos que nadie le ha pedido?",
           "model": "Mi tío opina de todo; yo sonrío, digo que sí y luego hago lo que quiero."
         },
         {
@@ -359,7 +359,7 @@
           "model": "Miro la pantalla del portátil hacia abajo y me duele el cuello."
         },
         {
-          "q": "¿A qué hora del día tienes de verdad un rato libre para cuidarte, y qué haces con él?",
+          "q": "¿A qué hora del día tienes de verdad un rato libre para cuidarte?",
           "model": "A las nueve de la noche; normalmente camino media hora por el parque."
         }
       ],
@@ -851,7 +851,7 @@
       ],
       "open": [
         {
-          "q": "¿Qué consejo de tu madre, tu padre o tu abuela no seguiste, y qué pasó después?",
+          "q": "¿Qué consejo de tu madre, tu padre o tu abuela no seguiste?",
           "model": "Mi abuela me dijo que no me cortara el pelo en verano; tenía razón."
         },
         {
@@ -978,7 +978,7 @@
       ],
       "open": [
         {
-          "q": "¿Qué lesión o enfermedad te obligó alguna vez a parar, y cómo llevaste la espera?",
+          "q": "¿Qué lesión o enfermedad te obligó alguna vez a parar?",
           "model": "Me torcí el tobillo y estuve tres semanas en casa viendo series."
         },
         {

@@ -20,7 +20,7 @@ export default {
       { see: "Inés intenta subir la escalera con todas las carpetas.", say: "Dámelas a mí y no subas con tanto peso." },
     ],
     talk: [
-      "¿Quién te dio tu primera oportunidad de trabajo, y cómo te la dio?",
+      "¿Quién te dio tu primera oportunidad de trabajo?",
       "¿Qué hiciste la última vez que no pudiste dormir antes de un día decisivo?",
       "¿Con qué frecuencia te regalas una hora entera sin obligaciones?",
       "¿Qué persona de tu familia contesta llamadas de trabajo incluso de vacaciones?",
@@ -50,7 +50,7 @@ export default {
     ],
     talk: [
       "¿Qué trabajo físico hicieron tus abuelos o tus bisabuelos durante toda su vida?",
-      "¿Qué te dolió durante semanas sin ir al médico, y por qué no fuiste?",
+      "¿Qué te dolió durante semanas sin ir al médico?",
       "¿Qué hacías a los veinte años con facilidad que ahora te parece una locura?",
       "¿Cada cuánto te reúnes con el grupo de amigos más antiguo que tienes?",
       "¿Qué consejo de salud ignoraste durante años y luego te dio la razón?",
@@ -77,9 +77,9 @@ export default {
       { see: "Camila aguanta la respiración durante toda la serie.", say: "No aguantes el aire: suéltalo al subir." },
     ],
     talk: [
-      "¿Cuál fue la noche más larga de tu vida, y qué no te dejó cerrar los ojos?",
+      "¿Qué turno de noche recuerdas como el peor de tu vida?",
       "¿Qué consejo repites a los demás que nunca te aplicas a ti?",
-      "¿Cuándo empezó tu último dolor de espalda, y qué crees que lo provocó?",
+      "¿Cuándo empezó tu último dolor de espalda?",
       "¿Cuántas horas pasas de pie en un día normal, y dónde?",
       "¿A quién le debes un gracias por cuidarte cuando estuviste mal de salud?",
     ],
@@ -306,7 +306,7 @@ export default {
       "¿Qué prenda o qué amuleto de la suerte te pusiste para un día importante?",
       "¿En qué ocasión cantaste delante de otras personas, y cómo salió?",
       "¿Con qué frecuencia escuchas la música que les gusta a tus padres?",
-      "¿Cuál fue la clase más divertida de tu vida, y quién la dio?",
+      "¿Cuál fue la clase más divertida de tu vida?",
     ],
     words: ["el altavoz", "el monitor", "sacudir", "el bolero", "el pedaleo"],
   },
@@ -330,7 +330,7 @@ export default {
       { see: "Amara termina de correr y se sienta sin estirar.", say: "No te sientes todavía; camina y estira los gemelos." },
     ],
     talk: [
-      "¿Cuál fue el reto más largo que terminaste, y quién te esperaba al final?",
+      "¿Cuál fue el reto más largo que terminaste?",
       "¿Qué necesidad básica se te olvida cuando trabajas demasiado?",
       "¿Cada cuánto tiempo te das un día de descanso de verdad?",
       "¿Qué dolor te despertó alguna vez en mitad de la noche?",

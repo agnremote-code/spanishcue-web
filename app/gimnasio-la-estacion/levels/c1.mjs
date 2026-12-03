@@ -470,7 +470,7 @@ export default {
       { see: "Gloria se pesa antes y después de cada sesión.", say: "Deje la báscula en paz; fíjese en cómo le sienta la ropa y en cuánto aguanta caminando." },
     ],
     talk: [
-      "¿Qué número te ha hecho sentir peor de lo que merecías?",
+      "¿Qué cifra sobre tu cuerpo te ha quitado el sueño alguna vez?",
       "¿En qué momento te ha dado vergüenza empezar algo por tu edad?",
       "¿Qué te gustaría decirle a la persona que fuiste en tu momento de más vergüenza?",
       "¿Qué diagnóstico médico de alguien cercano te obligó a replantearte tus hábitos?",

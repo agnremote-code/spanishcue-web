@@ -78,7 +78,7 @@ export default {
     ],
     talk: [
       "¿A qué hora te acuestas los días más largos de tu semana?",
-      "¿Qué persona de tu vida trabaja de noche, y cómo es su horario?",
+      "¿Qué persona de tu vida trabaja de noche?",
       "¿Qué parte del cuerpo te pide un masaje los viernes por la noche?",
       "¿Qué haces primero al llegar a casa muy tarde: comer, ducharte o dormir?",
       "¿Qué enfermera, médico o cuidador de tu vida merece un gracias grande?",
@@ -330,7 +330,7 @@ export default {
     ],
     talk: [
       "¿Qué meta grande quieres alcanzar antes de terminar 2027?",
-      "¿Qué haces cuando tienes un calambre por la noche?",
+      "¿Qué remedio de tu abuela usas cuando te duele algo?",
       "¿Cuántos vasos de agua bebes en un día de trabajo?",
       "¿Qué persona quieres ver al final de tu reto más importante?",
       "¿Qué cosa te gusta planificar con números y listas?",
@@ -498,7 +498,7 @@ export default {
     ],
     talk: [
       "¿Qué momento de tu primer día en un sitio desconocido recuerdas con una sonrisa?",
-      "¿Qué persona de tu vida merece un aplauso esta noche, y por qué?",
+      "¿Qué persona de tu vida merece un aplauso esta noche?",
       "¿Qué contrato o qué puesto de trabajo celebras con champán en 2030?",
       "¿Qué te dicen las personas que te quieren cuando terminas algo difícil?",
       "¿Qué canción pones para celebrar un buen día?",

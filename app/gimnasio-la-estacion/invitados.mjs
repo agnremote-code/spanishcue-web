@@ -11,7 +11,7 @@ export const INVITADOS = {
     basic: { es: 'Hola. Aquí tienes una toalla y la llave de tu taquilla: número cuarenta. Hoy hay mucha gente. Ya no quedan toallas azules.', en: 'Hello. Here is a towel and the key to your locker: number forty. There are a lot of people today. There are no blue towels left.' },
     basicAsk: { es: '¿Qué número de la suerte eliges cuando puedes elegir?', en: 'What lucky number do you choose when you can choose?' },
     mid: 'Desde las siete he dado ciento doce llaves y he contestado nueve llamadas de Marcelo. La última era para recordarme que la ducha del fondo gotea, como si yo no lo supiera desde octubre. Lo quiero mucho, pero si vuelve a llamar antes de las doce, le cuelgo. Inés le ha puesto un límite de dos llamadas al día y él ya lleva cinco.',
-    midAsk: '¿Qué persona de tu entorno te llama más de lo necesario y cómo reaccionas?',
+    midAsk: '¿Qué persona de tu entorno te llama más de lo necesario?',
     high: 'La gente cree que mi trabajo consiste en dar toallas, pero en realidad soy la primera cara que ve alguien que ha tardado años en atreverse a cruzar esa puerta. Hoy he visto a una señora dar tres vueltas a la manzana antes de entrar. Yo no puedo entrenar a nadie, pero sí puedo sonreír de una manera que diga «aquí no te va a juzgar nadie». A veces ese gesto pesa más que cualquier rutina.',
     highAsk: '¿Qué pequeño gesto de un desconocido te dio valor en un momento en que dudabas?',
   },
@@ -53,7 +53,7 @@ export const INVITADOS = {
     mid: 'Nuestra madre murió en marzo y en Navidad nos dimos cuenta de que solo nos veíamos en el hospital o en el tanatorio. Así que decidimos apuntarnos juntas: los lunes, miércoles y viernes, a las ocho y media. La idea no es adelgazar, es vernos. Aunque mi hermana Rocío ya ha preguntado dos veces dónde está la cafetería.',
     midAsk: '¿Qué actividad compartes con alguien solo para tener una excusa para verlo?',
     high: 'Cuando eres la hermana mayor, te acostumbras a organizar la vida de las demás y te olvidas de la tuya. Mi madre era el centro que nos mantenía unidas, y cuando se fue cada una volvió a su órbita. Este gimnasio es nuestro intento de construir un centro nuevo, más pequeño y más sudoroso. No sé si aguantaremos hasta marzo, pero por lo menos lo estamos intentando a la vez.',
-    highAsk: '¿Quién mantiene unida a tu familia y qué pasaría si dejara de hacerlo?',
+    highAsk: '¿Quién mantiene unida a tu familia?',
   },
   '5': {
     name: 'Lorenzo',
@@ -63,7 +63,7 @@ export const INVITADOS = {
     mid: 'En mis tiempos entrenábamos en un sótano sin ventanas, con pesas oxidadas y una radio. Nadie grababa nada. Ahora veo a chicos que pasan más tiempo mirando el móvil que levantando hierro. Pero no quiero ser el viejo cascarrabias: esta mañana un chaval me pidió consejo y le enseñé a respirar en el press de banca. Se fue contento y yo también.',
     midAsk: '¿Qué costumbre de tu juventud echas de menos cuando ves cómo se hacen las cosas ahora?',
     high: 'Durante años mi cuerpo fue mi carta de presentación, y eso tiene un precio que nadie te cuenta. Me pasé la juventud contando gramos de pollo, pesándome dos veces al día y despreciando a cualquiera que no entrenara como yo. Hoy, con las rodillas destrozadas, entiendo que confundí disciplina con obsesión. Si pudiera hablar con el Lorenzo de 1999, le diría que el trofeo cabe en una estantería, pero la vida no.',
-    highAsk: '¿Qué te diría hoy la persona que eras hace diez años y qué le responderías?',
+    highAsk: '¿Qué te diría hoy la persona que eras hace diez años?',
   },
   '6': {
     name: 'Begoña',
@@ -153,7 +153,7 @@ export const INVITADOS = {
     mid: 'Hoy se rompió el altavoz de Kevin y por un momento pensé que la clase se cancelaba. Pero acabamos pedaleando y cantando boleros todos juntos, con el móvil de Doña Rosa. Llevaba la camiseta de un concierto de 2009 y ahora tiene una mancha de sudor con forma de mapa. Ya no la lavo: es la camiseta del día que cantamos en ciclo.',
     midAsk: '¿Qué objeto guardas porque te recuerda un día especial?',
     high: 'Coleccionar camisetas parece una tontería, pero cada una es un pequeño archivo de mi vida: conciertos, viajes, carreras, gente que ya no está. Cuando me pongo una para pedalear, de algún modo traigo ese recuerdo a la sala. Creo que todos necesitamos rituales que unan el presente con lo que fuimos, aunque desde fuera parezcan manías. Los objetos guardan la memoria que el cerebro no sabe dónde poner.',
-    highAsk: '¿Qué manía o colección tuya entienden poco los demás y qué significa para ti?',
+    highAsk: '¿Qué manía o colección tuya entienden poco los demás?',
   },
   '15': {
     name: 'Doña Pura',
