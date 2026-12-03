@@ -19,7 +19,7 @@ export type RewriteBlock =
   | { type: "ul" | "ol"; items: string[] }
   | { type: "table"; caption: string; head: string[]; rows: string[][] };
 
-export type RewriteSection = { id: string; title: string; intro?: string; blocks: RewriteBlock[] };
+export type RewriteSection = { id: string; title: string; intro?: string; /** ~40-word direct answer: the heading is shown as a question with this answer right below (featured snippets, PAA). */ answer?: string; blocks: RewriteBlock[] };
 
 export type PageRewrite = {
   lote: string;
@@ -126,6 +126,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "que-entiende-a1",
         title: "Qué entiende un alumno de A1 cuando escucha",
+        answer: "Un alumno de A1 entiende diálogos muy lentos y claros sobre situaciones concretas: quién habla, dónde están y qué necesitan, más una hora, un precio o un lugar si sabe que van a aparecer. Todavía no sigue dos ideas unidas por «pero» ni entiende bromas.",
         blocks: [
           { type: "p", text: "El MCER describe la escucha de A1 como seguir un discurso muy lento y bien articulado, con pausas largas para captar el sentido. El PCIC lo baja a situaciones concretas: dar y pedir información personal, preguntar por un lugar, comprar, entender una hora o un precio. Con un diálogo de unos 40 segundos, un alumno de A1 puede:" },
           { type: "ul", items: [
@@ -180,6 +181,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "que-entiende-a2",
         title: "Qué entiende un alumno de A2 cuando escucha",
+        answer: "Un alumno de A2 sigue un relato corto si los hechos van en orden: reconstruye la secuencia, distingue lo que pasaba de lo que pasó, entiende cantidades y tiempos y capta si quien habla está contento o preocupado. Le cuestan la ironía y las frases largas.",
         blocks: [
           { type: "p", text: "El MCER sitúa la escucha de A2 en frases y expresiones de uso frecuente sobre temas cercanos (compras, familia, trabajo, el lugar donde vive) y en la idea principal de mensajes breves y claros. El PCIC añade en este nivel los relatos en pasado y las experiencias personales. Con un audio de 40 a 50 segundos, un alumno de A2 puede:" },
           { type: "ul", items: [
@@ -234,6 +236,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "que-entiende-b1",
         title: "Qué entiende un alumno de B1 cuando escucha",
+        answer: "Un alumno de B1 entiende las ideas principales de un discurso claro sobre temas conocidos o de actualidad. Identifica la postura de cada hablante y su argumento, separa hechos de opiniones y sigue contrastes como «sin embargo». Lo difícil es seguir dos posturas a la vez.",
         blocks: [
           { type: "p", text: "Para el MCER, un alumno de B1 comprende las ideas principales de un discurso claro en lengua estándar sobre temas conocidos (trabajo, estudios, ocio) y de muchos programas de radio o televisión sobre temas actuales, si se habla con claridad. Con una entrevista de 40 a 55 segundos, un alumno de B1 puede:" },
           { type: "ul", items: [
@@ -287,6 +290,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "que-pide-b2",
         title: "Qué pide un juego de conversación en B2",
+        answer: "Un juego de conversación de B2 pide defender un punto de vista, comparar ventajas e inconvenientes y discutir sin esfuerzo para nadie. Funciona si tiene un objetivo que se gana hablando, información que el otro no tiene y una regla que obliga a matizar.",
         blocks: [
           { type: "p", text: "El MCER pide en B2 que el alumno defienda un punto de vista, explique las ventajas y los inconvenientes de varias opciones y participe en una discusión con hablantes nativos sin esfuerzo para nadie. Un buen juego de B2 tiene tres ingredientes: un objetivo que se gana hablando, información que el otro no tiene y una regla que obliga a matizar, porque «sí» o «no» no bastan." },
         ],
@@ -345,6 +349,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "situacion-y-forma",
         title: "Qué forma usaría un nativo en cada situación",
+        answer: "Para un plan ya decidido, un nativo dice «voy a» o el presente; para un horario, el presente; para una suposición, el futuro simple («estará dormido»). En América «ir a + infinitivo» domina al hablar, pero el futuro simple sigue en la escritura y las promesas formales.",
         intro: "La gramática dice qué es correcto; esta tabla dice qué suena más natural en la conversación. Las columnas de España y América marcan la tendencia, no una regla: las otras formas no son errores.",
         blocks: [
           { type: "table", caption: "Situación y forma más natural del futuro en España y en América", head: ["Situación", "Ejemplo", "España", "América"], rows: [
@@ -385,6 +390,7 @@ const rewrites: Record<string, PageRewrite> = {
       {
         id: "para-que-sirve",
         title: "Para qué sirve el imperativo en una conversación",
+        answer: "En una conversación, el imperativo sirve sobre todo para dar instrucciones, aconsejar, invitar y suavizar con fórmulas como «perdona», «oye» o «mira». Si el alumno lo aprende solo como la forma de dar órdenes, lo evita por miedo a sonar brusco.",
         blocks: [
           { type: "p", text: "En una conversación real, el imperativo sirve sobre todo para dar instrucciones (gira a la derecha), aconsejar (prueba el mole), invitar (pasa, siéntate) y para fórmulas que suavizan (perdona, oye, mira). Si el alumno lo aprende solo como «la forma de dar órdenes», lo evita por miedo a sonar brusco. Si lo aprende con estos usos, lo usa con naturalidad desde A2." },
         ],

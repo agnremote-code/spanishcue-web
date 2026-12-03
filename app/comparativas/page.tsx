@@ -3,7 +3,7 @@ import { Breadcrumbs, GrowthFooter, JsonLd, Section } from "../growth/components
 import { breadcrumbSchema, collectionPageSchema } from "../growth/schema";
 import { EleBuyBand, EleTopbar, ElePageDates, eleMetadata } from "../material-ele/components";
 import { Respuesta } from "../material-ele/ListoParaClase";
-import { COMPARATIVAS_CHECKED, COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPath, comparativas, dimensions, others, spanishcue } from "./data";
+import { COMPARATIVAS_CHECKED, COMPARATIVAS_DATE, COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativaPath, comparativas, dimensions, others, spanishcue } from "./data";
 import styles from "../growth/growth.module.css";
 import ele from "../material-ele/material-ele.module.css";
 
@@ -21,7 +21,7 @@ export default function ComparativasPage() {
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={collectionPageSchema({ pathname: COMPARATIVAS_PATH, name: title, description, inLanguage: "es", items: comparativas.map((page) => ({ name: page.h1, href: comparativaPath(page) })) })} />
+          <JsonLd data={collectionPageSchema({ pathname: COMPARATIVAS_PATH, name: title, description, inLanguage: "es", items: [...comparativas.map((page) => ({ name: page.h1, href: comparativaPath(page) })), { name: "Pack de gramática o suscripción", href: PACK_VS_SUB_PATH }] })} />
           <JsonLd data={breadcrumbSchema(crumbs)} />
           <EleTopbar />
           <Breadcrumbs items={crumbs} />
@@ -52,6 +52,9 @@ export default function ComparativasPage() {
               <li><Link className={styles.textLink} href="/alternativa-a-profedeele">Alternativa a ProfeDeELE</Link></li>
               <li><Link className={styles.textLink} href="/mejor-material-para-profesores-de-ele">El mejor material para profesores de ELE, según cómo das clase</Link></li>
             </ul>
+          </Section>
+          <Section title="Planes de SpanishCue">
+            <ul><li><Link className={styles.textLink} href={PACK_VS_SUB_PATH}>Pack de gramática o suscripción: ¿qué conviene a un profesor de español?</Link></li></ul>
           </Section>
           <EleBuyBand />
         </div>
