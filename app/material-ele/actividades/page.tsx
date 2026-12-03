@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema } from "../../growth/schema";
 import { EleBuyBand, EleTopbar, eleMetadata } from "../components";
-import { ACTIVIDADES_PATH, actividadPages, bancoDescription, bancoTitle, ejercicioPages, preguntasPages } from "../actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, cortasPages, actividadPages, bancoDescription, bancoTitle, ejercicioPages, preguntasPages } from "../actividades";
 import { MATERIAL_ELE_PATH, elePages } from "../data";
 import styles from "../../growth/growth.module.css";
 
@@ -32,6 +32,7 @@ export default function BancoPage() {
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="#actividades">Ver las actividades</Link>
               <Link className={styles.secondaryButton} href="#preguntas">Preguntas de conversación</Link>
+              <Link className={styles.secondaryButton} href={CORTAS_PATH}>{cortasPages.length} actividades de 10 minutos</Link>
             </div>
           </section>
           <Section id="preguntas" title="Preguntas de conversación por nivel">

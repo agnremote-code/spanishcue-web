@@ -18,6 +18,10 @@ import { RewriteSections } from "../../rewrite-components";
 import styles from "../../../growth/growth.module.css";
 import PrintButton from "../../PrintButton";
 import print from "../../print.module.css";
+import gd from "../../guia.module.css";
+import type { GuiaBlock } from "../../guias";
+
+const blockWords = (blocks: GuiaBlock[]) => blocks.reduce((sum, block) => sum + (block.type === "p" ? block.text : block.items.join(" ")).split(/\s+/).length, 0);
 
 type Props = { params: Promise<{ articulo: string }> };
 
@@ -42,9 +46,17 @@ export default async function GuiaPage({ params }: Props) {
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
   const extract = guiaExtractable(page, respuesta);
+  const words = page.sections.reduce((sum, section) => sum + blockWords(section.blocks) + (section.subsections ?? []).reduce((n, sub) => n + blockWords(sub.blocks), 0), 0);
+  const minutes = Math.max(3, Math.round(words / 220));
+  const toc = [
+    ...(respuesta ? [{ id: "en-pocas-palabras", title: "En pocas palabras" }] : []),
+    ...page.sections.map((section) => ({ id: section.id, title: section.title })),
+    { id: "clases", title: "Clases de la guía" },
+    { id: "faq", title: "Preguntas frecuentes" },
+  ];
   return (
     <>
-      <main className={styles.page} lang="es">
+      <main className={`${styles.page} ${gd.guide}`} lang="es">
         <div className={styles.shell}>
           <JsonLd data={webPageSchema({ pathname: page.path, name: page.title, description: page.description, about: page.keywords, inLanguage: "es", image: pageImage(page.lessonIds), dates })} />
           <JsonLd data={articleSchema({ pathname: page.path, headline: page.h1, description: page.description, dates, inLanguage: "es", image: pageImage(page.lessonIds), about: page.keywords })} />
@@ -55,33 +67,57 @@ export default async function GuiaPage({ params }: Props) {
             <strong>Guía de SpanishCue · {page.h1}</strong><br />
             Más actividades y clases interactivas: spanishcue.com{page.path}
           </p>
-          <section className={styles.hero}>
-            <p className={styles.eyebrow}>{page.kicker}</p>
+          <section className={gd.hero}>
+            <div className={gd.heroInner}>
+            <p className={gd.kicker}>{page.kicker}</p>
             <h1 className={styles.title}>{page.h1}</h1>
             <Respuesta text={extract.answer} />
-            <p className={styles.lead}>{page.intro}</p>
-            <div className={`${styles.heroActions} ${print.noPrint}`}>
+            <ul className={gd.meta} aria-label="Sobre esta guía">
+              <li>{minutes} min de lectura</li>
+              <li>{page.sections.length} secciones</li>
+              <li>{lessons.length} clases citadas</li>
+              {page.faq.length ? <li>{page.faq.length} preguntas frecuentes</li> : null}
+            </ul>
+            <p className={gd.lead}>{page.intro}</p>
+            <div className={`${gd.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href={MATERIAL_ELE_PATH}>Ver Material ELE</Link>
               <PrintButton />
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
             <ElePageDates dates={dates} />
+            </div>
           </section>
+
+          <div className={gd.layout}>
+          <aside className={`${gd.toc} ${print.noPrint}`} aria-label="Índice de la guía">
+            <nav className={gd.tocCard}>
+              <p className={gd.tocTitle}>En esta guía</p>
+              <ol>{toc.map((item) => <li key={item.id}><a href={`#${item.id}`}>{item.title}</a></li>)}</ol>
+            </nav>
+            {freeLesson ? (
+              <div className={gd.tocCta}>
+                <strong>Pruébalo en tu próxima clase</strong>
+                <p>{freeLesson.title}: gratis, sin tarjeta.</p>
+                <Link href={freeLesson.href}>Abrir la clase gratis →</Link>
+              </div>
+            ) : null}
+          </aside>
+          <div className={gd.content}>
           {respuesta ? (
-            <article className={styles.section} id="en-pocas-palabras" aria-labelledby="en-pocas-palabras-title">
+            <article className={`${gd.card} ${gd.summary}`} id="en-pocas-palabras" aria-labelledby="en-pocas-palabras-title">
               <h2 id="en-pocas-palabras-title">En pocas palabras</h2>
-              <div className={styles.panel}>
+              <div className={`${styles.panel} ${gd.prose}`}>
                 <p>{respuesta.answer}</p>
                 <ol>{respuesta.steps.map((step) => <li key={step}>{step}</li>)}</ol>
               </div>
             </article>
           ) : null}
-          {preview ? <div className={print.noPrint}><ElePreviewVideo lesson={preview} pathname={page.path} /></div> : null}
+          {preview ? <div className={`${gd.plain} ${print.noPrint}`}><ElePreviewVideo lesson={preview} pathname={page.path} /></div> : null}
 
           {page.sections.map((section) => (
-            <article className={styles.section} id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
+            <article className={`${gd.card} ${gd.numbered}`} id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
               <h2 id={`${section.id}-title`}>{section.title}</h2>
-              <div className={styles.prose}>
+              <div className={gd.prose}>
                 <GuiaBlocks blocks={section.blocks} />
                 {section.subsections?.map((sub) => (
                   <section key={sub.title}>
@@ -97,7 +133,7 @@ export default async function GuiaPage({ params }: Props) {
 
           <div className={print.noPrint}>
             <EleNewsletterInline source={page.path} />
-            <article className={styles.section} id="clases" aria-labelledby="clases-title">
+            <article className={gd.card} id="clases" aria-labelledby="clases-title">
               <h2 id="clases-title">Clases que se citan en esta guía</h2>
               <p className={styles.sectionIntro}>Las clases GRATIS se abren ya. Las PRO están incluidas en la suscripción de {PRICE_LABEL}.</p>
               <EleLessonGrid lessons={lessons} />
@@ -106,7 +142,7 @@ export default async function GuiaPage({ params }: Props) {
           </div>
 
           {fichasByGuia.get(page.slug)?.length ? (
-            <article className={styles.section} id="fichas" aria-labelledby="fichas-title">
+            <article className={gd.card} id="fichas" aria-labelledby="fichas-title">
               <h2 id="fichas-title">Tres fichas para llevar esta guía a clase</h2>
               <ul>{fichasByGuia.get(page.slug)!.map((ficha) => <li key={ficha.href}><Link className={styles.textLink} href={ficha.href}>{ficha.anchor}</Link></li>)}</ul>
             </article>
@@ -114,17 +150,19 @@ export default async function GuiaPage({ params }: Props) {
 
           <ListoParaClase lines={extract.listo} path={page.path} />
 
-          <article className={styles.section} id="faq" aria-labelledby="faq-title">
+          <article className={gd.card} id="faq" aria-labelledby="faq-title">
             <h2 id="faq-title">Preguntas frecuentes</h2>
             <Faq items={page.faq} />
           </article>
 
           <div className={print.noPrint}>
-            <article className={styles.section} aria-label="Sigue con">
+            <article className={gd.card} aria-label="Sigue con">
               <h2>Sigue con</h2>
               <EleTopicCards slugs={page.related} />
             </article>
             <EleBuyBand />
+          </div>
+          </div>
           </div>
           <p className={print.printOnly}>Guía gratuita de SpanishCue. Clases interactivas de A1 a C2 para compartir en pantalla: spanishcue.com/material-ele</p>
         </div>

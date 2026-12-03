@@ -1,7 +1,7 @@
 import { isPrunedPath } from "../seo-prune";
 import { pageRewrites } from "./seo-rewrites";
 import { MATERIAL_ELE_PATH, eleLevels, eleTopics } from "./data";
-import { ACTIVIDADES_PATH, actividadPages, ejercicioPages, preguntasPages } from "./actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, actividadPages, cortasDescription, cortasPublished, cortasTitle, ejercicioPages, preguntasPages } from "./actividades";
 import { temaGroups, temaLevelPages, temaPages } from "./temas";
 import { lessons } from "../lesson-catalog";
 import { guiaPages } from "./guias";
@@ -37,6 +37,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
   { id: "portadas", title: "Portadas", entries: [
     row(MATERIAL_ELE_PATH, "Material ELE: clases listas para profesores de español | SpanishCue", "La portada de Material ELE: niveles, guías, temas y banco de actividades.", "Portadas", published.hub, lessons.map((lesson) => lesson.id), false),
     row(ACTIVIDADES_PATH, "Banco de actividades ELE: fichas, ejercicios y preguntas | SpanishCue", "Todas las fichas, ejercicios con soluciones y preguntas de conversación, cada una en su página.", "Portadas", published.banco, [], false),
+    row(CORTAS_PATH, cortasTitle, cortasDescription, "Portadas", cortasPublished, [], false),
   ] },
   { id: "niveles", title: "Material ELE por nivel", entries: eleLevels.map((page) => row(page.path, page.title, page.description, "Por nivel", published.levels, page.lessonIds)) },
   { id: "guias-largas", title: "Guías completas para profesores", entries: guiaPages.map((page) => row(page.path, page.title, page.description, "Guías completas", page.published, page.lessonIds)) },
