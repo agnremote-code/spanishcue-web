@@ -1,10 +1,11 @@
 import { PAU_PATH } from "./pau-2027/data";
-import { COMPARATIVAS_PATH, comparativas } from "./comparativas/data";
+import { COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativas } from "./comparativas/data";
 import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
-import { ACTIVIDADES_PATH } from "./material-ele/actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH } from "./material-ele/actividades";
+import { LEVEL_PACK_CENTS, PACKS_PATH } from "./lesson-packs";
 import { FICHAS_PATH, fichaPages } from "./material-ele/fichas";
 import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
@@ -58,7 +59,7 @@ export function llmsTxt(): string {
     `- Precio: ${catalogSummary.free} clases completas son gratis y se abren sin pagar. La suscripción PRO cuesta ${LLMS_PRICE} (también hay plan anual), sin permanencia.`,
     `- Mundos 3D: ${worlds3d} mundos 3D de conversación, del nivel inicial a C2, cada uno con modo Conversación y modo Comprensión auditiva en el mismo mundo. Se abren en el navegador y se comparten en pantalla; no hace falta realidad virtual.`,
     `- Gratis sin tarjeta: cuenta gratuita con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, además de las clases marcadas GRATIS y todo el Material ELE abierto.`,
-    `- Planes: anual ${annual} (plan destacado), mensual ${LLMS_PRICE}, pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Pago con tarjeta o PayPal.`,
+    `- Planes: anual ${annual} (plan destacado), mensual ${LLMS_PRICE}, pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Pago con tarjeta o PayPal. Packs de gramática por nivel (A1–C2): ${usd(LEVEL_PACK_CENTS, "es")} cada uno, pago único con tarjeta y acceso permanente.`,
     "- Quién lo hace: Ale, profesor de español como lengua extranjera con más de diez años dando clases.",
     "- Idiomas de la interfaz: español e inglés.",
     "- SpanishCue es un proyecto independiente; no tiene relación con ProfeDeELE ni con otros sitios de material ELE.",
@@ -71,6 +72,7 @@ export function llmsTxt(): string {
     link("El mejor material para profesores de ELE", "/mejor-material-para-profesores-de-ele", "qué material conviene según cómo das clase: online, presencial, DELE, conversación o gratis"),
     link("Material ELE", MATERIAL_ELE_PATH, "portada del material gratuito para profesores: niveles, guías, temas y actividades"),
     link("Precios", PRICING_PATH, "plan mensual y anual"),
+    link("Packs de gramática por nivel", PACKS_PATH, `todas las clases PRO de gramática de un nivel, con PDF, por ${usd(LEVEL_PACK_CENTS, "es")} y pago único`),
     link("Para academias", "/academias", "licencias para academias y equipos de profesores"),
     link("Spanish teacher resources", "/spanish-teacher-resources", "English guide to interactive lessons, printable worksheets and speaking practice"),
     link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
@@ -80,6 +82,7 @@ export function llmsTxt(): string {
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
     link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
     link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
+    link("Pack de gramática o suscripción", PACK_VS_SUB_PATH, `pack de gramática de un nivel (${usd(LEVEL_PACK_CENTS)}, pago único) frente a PRO mensual o anual: qué incluye cada uno y cuándo conviene`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
     link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),
@@ -102,6 +105,8 @@ export function llmsTxt(): string {
     link("Fichas ELE completas y 100 % gratis", FICHAS_GRATIS_PATH, `${fichasGratis.length} fichas enteras de A1 a C2, con soluciones, sin registro ni pagos`),
     link("Fichas ELE de gramática con soluciones", FICHAS_PATH, `${fichaPages.length} fichas de A1 a C2`),
     link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
+    link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "actividades cortas de A1 a B2 para calentar, cerrar o rellenar una clase"),
+    link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos, errores frecuentes y tabla por niveles"),
     link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas abiertas en una lista"),
     link("Feed Atom de Material ELE", FEED_PATH),
     "",
@@ -119,7 +124,7 @@ export function llmsTxt(): string {
     "",
     "## Uso",
     "",
-    "El contenido abierto se puede leer, citar y usar como contexto en respuestas de IA, con enlace a la página. Solo se excluye el entrenamiento de modelos (ver /robots.txt).",
+    "El contenido abierto se puede leer, citar y usar como contexto en respuestas de IA, con enlace a la página. Los rastreadores de los modelos de IA (GPTBot, ClaudeBot, Google-Extended y otros) están permitidos; las clases PRO no son públicas.",
     "",
   ];
   return lines.join("\n");

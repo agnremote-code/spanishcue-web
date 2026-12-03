@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { freeFichaAnchor, sampleFichaAnchor } from "../../material-ele/anchors";
 import { notFound } from "next/navigation";
 import { localLessonPath } from "../../access-policy";
 import { Breadcrumbs, GrowthFooter, JsonLd, Section } from "../../growth/components";
@@ -85,7 +86,7 @@ export default async function VistaPreviaPage({ params }: Props) {
           </section>
           <Section title="Material gratis de esta clase">
             <ul>
-              {free ? <li><Link href={free.freePath}>Ficha completa y gratis: {free.name}</Link></li> : ficha ? <li><Link href={ficha.path}>Ficha de muestra con soluciones: {ficha.name}</Link></li> : null}
+              {free ? <li><Link href={free.freePath}>{freeFichaAnchor(lesson.id, free.name, free.level)}</Link></li> : ficha ? <li><Link href={ficha.path}>{sampleFichaAnchor(lesson.id, ficha.name, ficha.level)}</Link></li> : null}
               <li><Link href={recursoPathForLesson(lesson)}>Ficha del recurso: qué incluye y cómo usarla</Link></li>
             </ul>
           </Section>
