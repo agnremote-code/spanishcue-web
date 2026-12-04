@@ -51,6 +51,7 @@ export const legacyResourceSlugToLessonId: ReadonlyMap<string, number> = new Map
   ["spanish-grammar-lesson-a2-futuro-simple-de-indicativo", 144],
   ["spanish-grammar-lesson-a2-imperativo-afirmativo-y-negativo", 145],
   ["spanish-grammar-lesson-a2-la-sala-de-las-posiciones", 113],
+  ["spanish-grammar-lesson-a2-numeros-dinero-y-monedas-del-mundo-hispano", 549],
   ["spanish-grammar-lesson-a2-preterito-imperfecto-de-indicativo", 143],
   ["spanish-grammar-lesson-a2-preterito-perfecto-compuesto-de-indicativo", 141],
   ["spanish-grammar-lesson-a2-preterito-perfecto-simple-de-indicativo", 142],
