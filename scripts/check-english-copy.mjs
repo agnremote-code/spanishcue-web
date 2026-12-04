@@ -274,6 +274,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(legalReviewedPath))reviewed.push(...JSON.parse(readFileSync(legalReviewedPath,'utf8')).changes);
   const sourceOfTruthReviewedPath=resolve(root,'docs/audits/fuente-unica-precios-english-20261201.json');
   if(existsSync(sourceOfTruthReviewedPath))reviewed.push(...JSON.parse(readFileSync(sourceOfTruthReviewedPath,'utf8')).changes);
+  const pricingThreePlansReviewedPath=resolve(root,'docs/audits/pricing-3-planes-english-20261204.json');
+  if(existsSync(pricingThreePlansReviewedPath))reviewed.push(...JSON.parse(readFileSync(pricingThreePlansReviewedPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };
