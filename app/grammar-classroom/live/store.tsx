@@ -1,11 +1,13 @@
 'use client';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { LiveStage } from './types';
+import { ITEM_MOVES, STEP_MOVES } from './step-moves';
 
 /** One checked answer. `first` keeps the first attempt so real mistakes can be reviewed at the end. */
 export type Result = { ok: boolean; first: boolean; prompt: string; right: string; stage: number; step: number };
 export type Position = { stage: number; step: number };
-type Saved = { values: Record<string, unknown>; results: Record<string, Result>; pos?: Position };
+/** `layout` 2 = saved after the yes/no quizzes left the classes, 3 = after repeated items left (step-moves.ts); older saves are moved once. */
+type Saved = { values: Record<string, unknown>; results: Record<string, Result>; pos?: Position; layout?: number };
 export type SyncState = 'local' | 'loading' | 'saving' | 'saved' | 'error';
 
 type Store = {
@@ -24,26 +26,100 @@ type Store = {
   reset: () => Promise<void>;
 };
 
-const empty: Saved = { values: {}, results: {} };
+const LAYOUT = 3;
+const empty: Saved = { values: {}, results: {}, layout: LAYOUT };
+
+/** Moves answers saved before 2026-12-03 to the block and item positions they have now. */
+export function migrateSaved(lessonId: number, stageIds: string[], data: Partial<Saved>): Saved {
+  let saved: Saved = { values: data.values ?? {}, results: data.results ?? {}, pos: data.pos };
+  const layout = typeof data.layout === 'number' ? data.layout : 1;
+  if (layout < 2) saved = moveSteps(lessonId, stageIds, saved);
+  if (layout < 3) saved = moveItems(lessonId, saved);
+  return { ...saved, layout: LAYOUT };
+}
+
+function moveSteps(lessonId: number, stageIds: string[], saved: Saved): Saved {
+  const moves = STEP_MOVES[lessonId];
+  if (!moves) return saved;
+  const moveStep = (stage: string, step: number) => {
+    const move = moves[stage]?.[step];
+    return move ? move[0] : step;
+  };
+  const moveKey = (key: string) => {
+    const [stage, step, block, ...rest] = key.split(':');
+    const old = Number(step), oldBlock = Number(block);
+    const move = moves[stage]?.[old];
+    if (!move || !Number.isInteger(old) || !Number.isInteger(oldBlock)) return key;
+    const to = move[0];
+    const toBlock = move[1] ? move[1][oldBlock] : oldBlock;
+    if (to === null || toBlock === null || toBlock === undefined) return null;
+    return [stage, String(to), String(toBlock), ...rest].join(':');
+  };
+  const values: Record<string, unknown> = {};
+  for (const [key, value] of Object.entries(saved.values)) { const next = moveKey(key); if (next) values[next] = value; }
+  const results: Record<string, Result> = {};
+  for (const [key, result] of Object.entries(saved.results)) {
+    const next = moveKey(key);
+    if (!next) continue;
+    const stage = stageIds[result.stage];
+    const step = stage === undefined ? result.step : moveStep(stage, result.step);
+    results[next] = { ...result, step: step ?? Math.max(0, result.step - 1) };
+  }
+  let pos = saved.pos;
+  if (pos && stageIds[pos.stage] !== undefined) {
+    const step = moveStep(stageIds[pos.stage], pos.step);
+    pos = { stage: pos.stage, step: step ?? Math.max(0, (moveStep(stageIds[pos.stage], pos.step - 1) ?? pos.step - 1)) };
+  }
+  return { values, results, pos };
+}
+
+/** Item answers live in records keyed by item (`block:picked` = { item: answer }) and in results `block:item`. */
+function moveItems(lessonId: number, saved: Saved): Saved {
+  const moves = ITEM_MOVES[lessonId];
+  if (!moves) return saved;
+  const blockOf = (key: string) => key.split(':').slice(0, 3).join(':');
+  const values: Record<string, unknown> = {};
+  for (const [key, value] of Object.entries(saved.values)) {
+    const map = moves[blockOf(key)];
+    if (!map || key.split(':').length !== 4 || !value || typeof value !== 'object' || Array.isArray(value)) { values[key] = value; continue; }
+    const next: Record<string, unknown> = {};
+    for (const [item, answer] of Object.entries(value as Record<string, unknown>)) {
+      const to = map[Number(item)];
+      if (to !== null && to !== undefined) next[to] = answer;
+    }
+    values[key] = next;
+  }
+  const results: Record<string, Result> = {};
+  for (const [key, result] of Object.entries(saved.results)) {
+    const parts = key.split(':');
+    const map = moves[blockOf(key)];
+    if (!map || parts.length !== 4) { results[key] = result; continue; }
+    const to = map[Number(parts[3])];
+    if (to === null || to === undefined) continue;
+    results[[...parts.slice(0, 3), String(to)].join(':')] = result;
+  }
+  return { ...saved, values, results };
+}
+
 const LessonStore = createContext<Store | null>(null);
 const storageKey = (id: number) => `spanishcue:gramatica:${id}:v1`;
 
-function read(id: number): Saved {
+function read(id: number, stageIds: string[]): Saved {
   try {
     const raw = window.localStorage.getItem(storageKey(id));
     const parsed = raw ? JSON.parse(raw) as Partial<Saved> : null;
-    return parsed && typeof parsed === 'object' ? { values: parsed.values ?? {}, results: parsed.results ?? {}, pos: parsed.pos } : empty;
+    return parsed && typeof parsed === 'object' ? migrateSaved(id, stageIds, parsed) : empty;
   } catch { return empty; }
 }
 
 const remoteUrl = (lessonId: number, studentId: string) => `/api/live-class?lessonId=${lessonId}&studentId=${encodeURIComponent(studentId)}`;
 
-async function readRemote(lessonId: number, studentId: string): Promise<Saved | null> {
+async function readRemote(lessonId: number, studentId: string, stageIds: string[]): Promise<Saved | null> {
   const response = await fetch(remoteUrl(lessonId, studentId), { cache: 'no-store', credentials: 'same-origin' });
   if (!response.ok) throw new Error(String(response.status));
   const body = await response.json() as { session?: { saved?: Partial<Saved> } | null };
   const saved = body.session?.saved;
-  return saved ? { values: saved.values ?? {}, results: saved.results ?? {}, pos: saved.pos } : null;
+  return saved ? migrateSaved(lessonId, stageIds, saved) : null;
 }
 
 async function writeRemote(lessonId: number, studentId: string, saved: Saved) {
@@ -52,7 +128,8 @@ async function writeRemote(lessonId: number, studentId: string, saved: Saved) {
 }
 
 /** Answers, results and position for one lesson: in this browser, or in the teacher's account for one student. */
-export function LessonStoreProvider({ lessonId, studentId, children }: { lessonId: number; studentId?: string | null; children: ReactNode }) {
+export function LessonStoreProvider({ lessonId, stageIds, studentId, children }: { lessonId: number; stageIds: string[]; studentId?: string | null; children: ReactNode }) {
+  const stageKey = stageIds.join('|');
   const [saved, setSaved] = useState<Saved>(empty);
   const [loaded, setLoaded] = useState(false);
   const [resume, setResume] = useState<Position>();
@@ -69,7 +146,7 @@ export function LessonStoreProvider({ lessonId, studentId, children }: { lessonI
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setLoaded(false);
     if (!studentId) {
-      const data = read(lessonId);
+      const data = read(lessonId, stageKey.split('|'));
       setSaved(data);
       setResume(data.pos && (data.pos.stage > 0 || data.pos.step > 0) ? data.pos : undefined);
       setSync('local');
@@ -79,7 +156,7 @@ export function LessonStoreProvider({ lessonId, studentId, children }: { lessonI
     setSync('loading');
     setSaved(empty);
     setResume(undefined);
-    readRemote(lessonId, studentId).then(data => {
+    readRemote(lessonId, studentId, stageKey.split('|')).then(data => {
       if (scope.current !== key) return;
       const next = data ?? empty;
       setSaved(next);
@@ -91,7 +168,7 @@ export function LessonStoreProvider({ lessonId, studentId, children }: { lessonI
       setSync('error');
       setLoaded(true);
     });
-  }, [lessonId, studentId]);
+  }, [lessonId, studentId, stageKey]);
 
   useEffect(() => {
     if (!loaded || !dirty.current) return;
@@ -126,7 +203,7 @@ export function LessonStoreProvider({ lessonId, studentId, children }: { lessonI
     setResume(undefined);
   }, [change]);
   const clear = useCallback((prefix?: string) => change(prev => {
-    if (!prefix) return { values: {}, results: {}, pos: prev.pos };
+    if (!prefix) return { values: {}, results: {}, pos: prev.pos, layout: LAYOUT };
     const keep = <T,>(record: Record<string, T>) => Object.fromEntries(Object.entries(record).filter(([key]) => !key.startsWith(prefix)));
     return { ...prev, values: keep(prev.values), results: keep(prev.results) };
   }), [change]);

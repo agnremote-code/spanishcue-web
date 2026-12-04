@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la cautela metodológica",
+   "en": "methodological caution"
+  },
+  {
+   "es": "el resumen",
+   "en": "abstract"
+  },
+  {
+   "es": "la discusión",
+   "en": "discussion section"
+  },
+  {
+   "es": "las limitaciones",
+   "en": "limitations"
+  },
+  {
+   "es": "la atenuación",
+   "en": "hedging"
+  },
+  {
+   "es": "el verbo de cita",
+   "en": "reporting verb"
+  },
+  {
+   "es": "la muestra",
+   "en": "sample"
+  },
+  {
+   "es": "representativo",
+   "en": "representative"
+  },
+  {
+   "es": "la asociación",
+   "en": "association, correlation"
+  },
+  {
+   "es": "la causalidad",
+   "en": "causation"
+  },
+  {
+   "es": "el calco",
+   "en": "calque"
+  },
+  {
+   "es": "el plural de modestia",
+   "en": "plural of modesty"
+  },
+  {
+   "es": "el sujeto inanimado",
+   "en": "inanimate subject"
+  },
+  {
+   "es": "la nominalización",
+   "en": "nominalisation"
+  },
+  {
+   "es": "el evaluador",
+   "en": "reviewer"
+  },
+  {
+   "es": "el estudio transversal",
+   "en": "cross-sectional study"
+  },
+  {
+   "es": "deberse a",
+   "en": "to be due to"
+  },
+  {
+   "es": "la cobertura vegetal",
+   "en": "vegetation cover"
+  }
+ ],
+ "en": {
+  "Discursos académicos: cautela metodológica": "Academic discourse: methodological caution",
+  "Redactar resúmenes, discusiones y limitaciones con la cautela justa: presencia del autor, atenuación, verbos de cita y léxico cuidado.": "Write abstracts, discussions and limitations with just the right caution: author presence, hedging, reporting verbs and careful vocabulary.",
+  "Causa donde solo hay asociación, generalización sin muestra representativa y dos calcos.": "Causation where there is only association, generalisation without a representative sample and two calques.",
+  "Asociación, una causa alternativa posible y el límite de la generalización.": "Association, a possible alternative cause and the limit of generalisation.",
+  "Con **se** el foco está en el procedimiento: **se analizaron** (pasiva refleja: concuerda con «las encuestas») o **se encuestó a** 240 vecinos (impersonal: con «a» + personas, el verbo va en singular). El **plural de modestia** («**consideramos** que…») presenta el trabajo como compartido aunque firme una sola persona. El **sujeto inanimado** («**este artículo analiza**…») deja hablar al texto. La **primera persona del singular** se acepta cada vez más, sobre todo en humanidades y en parte de las ciencias sociales, pero las prácticas **varían según la disciplina y la revista**. Lo que no varía: **la coherencia**.": "With **se** the focus is on the procedure: **se analizaron** (reflexive passive: agrees with «las encuestas» = the surveys were analysed) or **se encuestó a** 240 vecinos (impersonal: with «a» + people, the verb is singular = 240 residents were surveyed). The **plural of modesty** («**consideramos** que…» = we consider that…) presents the work as shared even if only one person signs. The **inanimate subject** («**este artículo analiza**…» = this article analyses…) lets the text speak. The **first person singular** is increasingly accepted, especially in the humanities and parts of the social sciences, but practices **vary by discipline and journal**. What does not vary: **consistency**.",
+  "No se mezclan sin motivo: «Apliqué un cuestionario… Consideramos que…» desconcierta al lector. Antes de escribir, conviene mirar las normas de la revista y artículos recientes de la misma disciplina.": "They are not mixed for no reason: «Apliqué un cuestionario… Consideramos que…» confuses the reader. Before writing, check the journal's guidelines and recent articles in the same discipline.",
+  "La cautela **ajusta la afirmación a los datos**. El sujeto de la afirmación pasa a ser el dato («**los resultados sugieren que** existe…», con **indicativo**: se informa de una inferencia), y el verbo se modaliza: **parecer** + infinitivo, **poder** en condicional («**podría deberse a**»), **cabe / cabría pensar que**. Las expresiones **limitadoras** fijan el alcance: **en la medida en que** («solo es generalizable **en la medida en que** la muestra **sea** representativa»), **al menos en esta muestra**, **con las debidas precauciones**. La frase ancla, «Los resultados **parecen sugerir** una correlación», es una **doble cautela**: algunos manuales la consideran redundante, pero es legítima si se quiere marcar una prudencia mayor. Una tercera capa ya sobra.": "Caution **fits the claim to the data**. The subject of the claim becomes the data («**los resultados sugieren que** existe…» = the results suggest that there is…, with the **indicative**: an inference is reported), and the verb is modalised: **parecer** + infinitive, **poder** in the conditional («**podría deberse a**» = could be due to), **cabe / cabría pensar que** (one might think that). **Limiting** expressions set the scope: **en la medida en que** («solo es generalizable **en la medida en que** la muestra **sea** representativa» = it is only generalisable insofar as the sample is representative), **al menos en esta muestra** (at least in this sample), **con las debidas precauciones** (with due caution). The anchor sentence, «Los resultados **parecen sugerir** una correlación» (The results seem to suggest a correlation), is a **double hedge**: some manuals consider it redundant, but it is legitimate if you want to mark greater caution. A third layer is too much.",
+  "SUGERIR = INDICAR (inferencia)": "SUGERIR = INDICATE (inference)",
+  "Sujeto: un dato. Se informa de lo que parece ser cierto → indicativo.": "Subject: a piece of data. What seems to be true is reported → indicative.",
+  "SUGERIR = PROPONER (influencia)": "SUGERIR = PROPOSE (influence)",
+  "Sujeto: una persona que recomienda. Se pide algo → subjuntivo.": "Subject: a person who recommends. Something is requested → subjunctive.",
+  "«Plantear la posibilidad de que» va con subjuntivo porque presenta algo no afirmado. Con «niega que», el subjuntivo es lo habitual. Elegir «demuestra» en lugar de «sostiene» no es un cambio de estilo: compromete a quien escribe.": "«Plantear la posibilidad de que» takes the subjunctive because it presents something not asserted. With «niega que», the subjunctive is the usual choice. Choosing «demuestra» (proves) instead of «sostiene» (argues) is not a change of style: it commits the writer.",
+  "TIEMPO Y FÓRMULA DE LA CITA": "TENSE AND FORMULA OF THE CITATION",
+  "El **presente** presenta la postura de un autor como parte viva del debate («López (2019) **sostiene**…»); el **pretérito** cuenta lo que hizo o encontró un estudio concreto («Saavedra (2020) **encontró** que…»); el **perfecto** resume una línea de investigación hasta hoy («**Como han mostrado** diversos estudios…»). Las prácticas varían según la disciplina y el manual de estilo: lo importante es ser coherente. Además, **según X** atribuye sin comprometerte, mientras que **como** + verbo presenta el contenido como aceptado: quien escribe lo hace suyo.": "The **present** presents an author's position as a living part of the debate («López (2019) **sostiene**…» = López (2019) argues…); the **preterite** tells what a specific study did or found («Saavedra (2020) **encontró** que…» = Saavedra (2020) found that…); the **present perfect** sums up a line of research up to today («**Como han mostrado** diversos estudios…» = As various studies have shown…). Practices vary by discipline and style manual: what matters is consistency. In addition, **según X** (according to X) attributes without committing you, while **como** + verb presents the content as accepted: the writer adopts it.",
+  "La sección de limitaciones dice **hasta dónde llegan** los resultados. Se **nombra** cada límite («**Cabe señalar que** la muestra se obtuvo por conveniencia»), se dice su **consecuencia** («**por consiguiente**, los resultados no pueden generalizarse») y se cierra con lo que sigue siendo válido («**No obstante**, …») y una propuesta en condicional («**Futuras investigaciones podrían**…»). **En este sentido** retoma la idea anterior para precisarla; **asimismo** y **cabe añadir que** suman un punto. La **nominalización** bien usada condensa sin vaciar: «**El aumento de la cobertura vegetal** se asocia con una menor percepción de estrés» es denso y preciso; «se procedió a la realización del análisis» solo alarga.": "The limitations section says **how far** the results go. Each limit is **named** («**Cabe señalar que** la muestra se obtuvo por conveniencia» = It should be noted that the sample was a convenience sample), its **consequence** is stated («**por consiguiente**, los resultados no pueden generalizarse» = consequently, the results cannot be generalised) and it closes with what remains valid («**No obstante**, …» = Nevertheless, …) and a proposal in the conditional («**Futuras investigaciones podrían**…» = Future research could…). **En este sentido** picks up the previous idea to make it more precise; **asimismo** (likewise) and **cabe añadir que** (it should be added that) add a point. Well-used **nominalisation** condenses without emptying: «**El aumento de la cobertura vegetal** se asocia con una menor percepción de estrés» (The increase in vegetation cover is associated with lower perceived stress) is dense and precise; «se procedió a la realización del análisis» only makes it longer.",
+  "Son usos muy frecuentes, también entre especialistas; no hacen incomprensible un texto, pero un evaluador atento los nota. La opción cuidada suele ser además más precisa.": "These are very common uses, also among specialists; they do not make a text incomprehensible, but an attentive reviewer notices them. The careful option is usually also more precise.",
+  "Las observaciones del evaluador": "The reviewer's comments",
+  "Jueves por la tarde, en la sala del núcleo de investigación. Carolina, Paula e Ignacio revisan el artículo con las observaciones del evaluador impresas sobre la mesa.": "Thursday afternoon, in the research group's room. Carolina, Paula and Ignacio go over the article with the reviewer's comments printed on the table.",
+  "Un estudio transversal no demuestra causas: hay que ajustar el verbo y la relación.": "A cross-sectional study does not prove causes: the verb and the relationship must be adjusted.",
+  "Con un dato como sujeto, «sugerir» = indicar: indicativo.": "With data as the subject, «sugerir» = indicate: indicative.",
+  "«Poner en duda que» presenta el contenido como no aceptado: subjuntivo.": "«Poner en duda que» presents the content as not accepted: subjunctive.",
+  "Acumular cautelas no da rigor: da inseguridad. Una o dos bastan.": "Piling up hedges does not give rigour: it gives insecurity. One or two are enough.",
+  "«Deberse a» = tener por causa. «Deber a» es «tener una deuda con».": "«Deberse a» = to be caused by. «Deber a» means «to owe to».",
+  "Mezcla de primera persona singular y plural de modestia sin motivo.": "A mix of first person singular and plural of modesty for no reason."
+ }
+}

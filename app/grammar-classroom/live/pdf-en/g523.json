@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {
+   "es": "la ironía",
+   "en": "irony"
+  },
+  {
+   "es": "la lítote",
+   "en": "litotes"
+  },
+  {
+   "es": "la negación pragmática",
+   "en": "pragmatic negation"
+  },
+  {
+   "es": "el no expletivo",
+   "en": "expletive no"
+  },
+  {
+   "es": "la polaridad negativa",
+   "en": "negative polarity"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "la entonación",
+   "en": "intonation"
+  },
+  {
+   "es": "el elogio tibio",
+   "en": "faint praise"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "la exageración",
+   "en": "exaggeration"
+  },
+  {
+   "es": "al pie de la letra",
+   "en": "literally"
+  },
+  {
+   "es": "impuntual",
+   "en": "unpunctual"
+  },
+  {
+   "es": "torpe",
+   "en": "clumsy, slow"
+  },
+  {
+   "es": "en absoluto",
+   "en": "not at all"
+  },
+  {
+   "es": "el malentendido",
+   "en": "misunderstanding"
+  },
+  {
+   "es": "el ensayo general",
+   "en": "dress rehearsal"
+  },
+  {
+   "es": "el patio de butacas",
+   "en": "stalls (theatre seating)"
+  },
+  {
+   "es": "¡lo que faltaba!",
+   "en": "that's all we needed!"
+  }
+ ],
+ "en": {
+  "Ironía, litotes y negación pragmática": "Irony, litotes and pragmatic negation",
+  "Interpretar y usar lítotes, ironía y negaciones con matiz, y decidir cuándo la ironía funciona y cuándo conviene evitarla.": "Interpret and use litotes, irony and nuanced negations, and decide when irony works and when it is better avoided.",
+  "Se dice lo que se piensa, sin matiz.": "It says what it thinks, without nuance.",
+  "Niega lo contrario y exagera («genio»): se entiende «es muy impuntual», con humor.": "It denies the opposite and exaggerates («genio»): it is understood as «he is very unpunctual», with humour.",
+  "Dice lo contrario de lo que piensa; el contexto lo delata.": "It says the opposite of what it thinks; the context gives it away.",
+  "LÍTOTE · NEGAR LO CONTRARIO": "LITOTES · DENYING THE OPPOSITE",
+  "La lítote dice **menos** para que se entienda **más**. Con **nada** o **ningún** refuerza un elogio; con **precisamente**, **lo que se dice** o **que digamos** se vuelve **irónica** y critica sin decirlo de frente; con **muy** atenúa una crítica. Lo que decide la lectura es el contexto y, en la voz, la entonación.": "Litotes says **less** so that **more** is understood. With **nada** or **ningún** it reinforces praise; with **precisamente**, **lo que se dice** or **que digamos** it becomes **ironic** and criticises without saying it directly; with **muy** it softens a criticism. What decides the reading is context and, in speech, intonation.",
+  "Ojo con el matiz: **No es tonto** (= es listo; a veces, ‘sabe lo que le conviene’) no equivale a **No es muy listo** (= es más bien torpe). Y **No está mal**, a secas, puede ser un elogio tibio; **No está nada mal** suele ser uno claro.": "Watch the nuance: **No es tonto** (= he's clever; sometimes ‘he knows what's good for him’) is not the same as **No es muy listo** (= he's rather slow). And **No está mal** on its own can be faint praise; **No está nada mal** (not bad at all) is usually clear praise.",
+  "La lítote atenuadora (**no es muy…**, **no es del todo…**) cabe en un correo profesional. La irónica (**precisamente**, **lo que se dice**, **que digamos**) es más arriesgada fuera de la conversación.": "Softening litotes (**no es muy…**, **no es del todo…** = not very…, not entirely…) fits in a professional email. Ironic litotes (**precisamente**, **lo que se dice**, **que digamos**) is riskier outside conversation.",
+  "NO EXPLETIVO · POLARIDAD NEGATIVA": "EXPLETIVE NO · NEGATIVE POLARITY",
+  "Para saber si un «no» es **expletivo**, quítalo: si el sentido no cambia, lo es. «Hasta que **no** llegue» = «hasta que llegue». En cambio, «Temo que **no** lleguen» y «Temo que lleguen» expresan miedos opuestos: ahí el «no» niega de verdad.": "To know if a «no» is **expletive**, remove it: if the meaning does not change, it is. «Hasta que **no** llegue» = «hasta que llegue» (until he arrives). On the other hand, «Temo que **no** lleguen» (I'm afraid they won't arrive) and «Temo que lleguen» (I'm afraid they will arrive) express opposite fears: there the «no» really negates.",
+  "**Para nada** es coloquial y muy frecuente como respuesta negativa («—¿Estás cansada? —Para nada»). Algunos hablantes la usan también para reforzar una afirmación; el uso varía, así que, si puede haber malentendido, «No, para nada» o «En absoluto» no dejan dudas. Con «hasta que» y una principal **afirmativa**, usa la forma sin «no»: «Ensayamos hasta que salga bien».": "**Para nada** is colloquial and very common as a negative answer («—¿Estás cansada? —Para nada» = Are you tired? Not at all). Some speakers also use it to reinforce an affirmation; usage varies, so if there could be a misunderstanding, «No, para nada» or «En absoluto» leave no doubt. With «hasta que» and an **affirmative** main clause, use the form without «no»: «Ensayamos hasta que salga bien» (We rehearse until it goes well).",
+  "Es el mismo mecanismo que ya conoces con **nadie, nada, nunca**: detrás del verbo, «no» delante («No dijo ni una palabra»; nunca «*Dijo ni una palabra»); delante del verbo, sin «no» («Ni una palabra dijo»).": "It is the same mechanism you already know with **nadie, nada, nunca**: after the verb, «no» in front («No dijo ni una palabra» = He didn't say a word; never «*Dijo ni una palabra»); before the verb, without «no» («Ni una palabra dijo»).",
+  "ALCANCE · NO TODOS · NO SIEMPRE · NO… PORQUE": "SCOPE · NO TODOS · NO SIEMPRE · NO… PORQUE",
+  "La negación tiene **alcance**: afecta a lo que viene detrás o a lo que la entonación destaca. En la voz, la entonación resuelve muchas ambigüedades; en el papel no. Por eso, por escrito, **No todos** es más claro que **Todos no**.": "Negation has **scope**: it affects what comes after or what intonation highlights. In speech, intonation resolves many ambiguities; on paper it does not. That is why, in writing, **No todos** (not all) is clearer than **Todos no**.",
+  "Lo primero se rechaza y lo segundo lo sustituye. Con verbo conjugado: «sino que».": "The first is rejected and the second replaces it. With a conjugated verb: «sino que».",
+  "Las dos ideas son verdad; «pero» añade algo que contrasta.": "Both ideas are true; «pero» adds something that contrasts.",
+  "¡QUÉ BIEN! · MUY BONITO · ENCIMA · ¡LO QUE FALTABA!": "¡QUÉ BIEN! · MUY BONITO · ENCIMA · ¡LO QUE FALTABA!",
+  "La ironía funciona porque el oyente nota un **choque** entre lo que se dice y lo que sabe. Las pistas son tres: el **contexto** (los hechos contradicen las palabras), la **exageración** («un genio de la puntualidad») y la **entonación** (alargada, demasiado entusiasta o muy plana). Sin esas pistas, la ironía se entiende al pie de la letra.": "Irony works because the listener notices a **clash** between what is said and what they know. There are three clues: **context** (the facts contradict the words), **exaggeration** («un genio de la puntualidad» = a genius of punctuality) and **intonation** (drawn out, too enthusiastic or very flat). Without these clues, irony is understood literally.",
+  "**Encima** también tiene su uso literal de lugar («Déjalo encima de la mesa»). Y **¡Qué bien!** es sincero cuando la noticia es buena: «—¡Hemos vendido todas las entradas! —¡Qué bien!». La forma no decide: decide el contexto.": "**Encima** also has its literal use of place («Déjalo encima de la mesa» = Leave it on the table). And **¡Qué bien!** is sincere when the news is good: «—¡Hemos vendido todas las entradas! —¡Qué bien!» (We've sold all the tickets! Great!). The form does not decide: the context does.",
+  "«Una boda tranquila»": "«A quiet wedding»",
+  "Teatro de la compañía Bambalina, diez de la noche. Acaba el ensayo general. Marisa Quintero da notas a Joaquín Lara y a Nerea Salcedo en el patio de butacas. Al rato llega Lidia Ferrer con el móvil en la mano.": "The Bambalina company theatre, ten at night. The dress rehearsal is ending. Marisa Quintero gives notes to Joaquín Lara and Nerea Salcedo in the stalls. A while later Lidia Ferrer arrives with her phone in her hand.",
+  "Cuando lo segundo sustituye a lo primero, se usa «sino». «Pero» añade un contraste y exige que las dos ideas sean verdad.": "When the second idea replaces the first, «sino» is used. «Pero» adds a contrast and requires both ideas to be true.",
+  "Ante un verbo conjugado, «sino que».": "Before a conjugated verb, «sino que».",
+  "«Ni + sustantivo» detrás del verbo necesita «no». Delante del verbo, niega por sí solo.": "«Ni + noun» after the verb needs «no». Before the verb, it negates on its own.",
+  "«Todos no» es ambiguo: puede entenderse «ninguno». Por escrito, la negación parcial es «No todos».": "«Todos no» is ambiguous: it can be understood as «none». In writing, partial negation is «No todos».",
+  "Con la principal afirmativa, el «no» expletivo se desaconseja: puede entenderse como negación real. Con la principal negativa sí es habitual: «No me voy hasta que (no) termine».": "With an affirmative main clause, the expletive «no» is advised against: it can be understood as a real negation. With a negative main clause it is usual: «No me voy hasta que (no) termine» (I'm not leaving until I finish).",
+  "«Absolutamente» refuerza una afirmación. Para un «no» rotundo y cortés, «En absoluto».": "«Absolutamente» reinforces an affirmation. For a firm, polite «no», «En absoluto».",
+  "Error de registro: la ironía en un correo profesional puede leerse como desprecio. La lítote atenuadora critica sin ofender.": "Register error: irony in a professional email can be read as contempt. Softening litotes criticises without offending."
+ }
+}

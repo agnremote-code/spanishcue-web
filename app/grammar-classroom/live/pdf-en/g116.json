@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {
+   "es": "el grupo nominal",
+   "en": "noun phrase"
+  },
+  {
+   "es": "el núcleo",
+   "en": "head noun"
+  },
+  {
+   "es": "la elipsis",
+   "en": "ellipsis"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "el modificador",
+   "en": "modifier"
+  },
+  {
+   "es": "la relativa especificativa",
+   "en": "defining relative clause"
+  },
+  {
+   "es": "la relativa explicativa",
+   "en": "non-defining relative clause"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "delimitar",
+   "en": "to delimit"
+  },
+  {
+   "es": "la autoría",
+   "en": "authorship"
+  },
+  {
+   "es": "el retrato",
+   "en": "portrait"
+  },
+  {
+   "es": "el préstamo",
+   "en": "loanword"
+  },
+  {
+   "es": "el compuesto",
+   "en": "compound"
+  },
+  {
+   "es": "el boletín",
+   "en": "newsletter"
+  },
+  {
+   "es": "la editora",
+   "en": "editor"
+  },
+  {
+   "es": "la cartela",
+   "en": "label (in an exhibition)"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "el currículo",
+   "en": "CV, résumé"
+  }
+ ],
+ "en": {
+  "Grupos nominales complejos": "Complex noun phrases",
+  "Escribir con precisión: decidir cuándo omitir un nombre, controlar el alcance de una relativa y aclarar qué relación expresa «de».": "Writing precisely: deciding when to leave out a noun, controlling the scope of a relative clause and making clear what relationship “de” expresses.",
+  "La elipsis nominal es económica y elegante, pero depende del **contexto discursivo**. Funciona cuando el lector puede recuperar **un único** núcleo. Si hay **dos candidatos** con el mismo género y número, la economía produce confusión: conviene **repetir** o **especificar** el nombre.": "Noun ellipsis is economical and elegant, but it depends on the **discourse context**. It works when the reader can recover **a single** head noun. If there are **two candidates** with the same gender and number, economy causes confusion: it’s best to **repeat** or **specify** the noun.",
+  "La pregunta clave no es «¿es corto?», sino «¿hay un solo nombre posible detrás del artículo?».": "The key question isn’t “is it short?”, but “is there only one possible noun behind the article?”.",
+  "La misma elipsis, dos contextos": "The same ellipsis, two contexts",
+  "Solo «imágenes» encaja con «las»: la elipsis es clara.": "Only “imágenes” fits with “las”: the ellipsis is clear.",
+  "«Los de las visitas» podría ser informes o resúmenes: hay que repetir el nombre.": "“Los de las visitas” could be reports or summaries: you have to repeat the noun.",
+  "El modificador **delimita** el referente: de todo el grupo, solo hablamos de los que cumplen la condición. Si lo quitamos, cambia a quién se refiere la frase.": "The modifier **delimits** the referent: of the whole group, we only talk about those who meet the condition. If we remove it, who the sentence refers to changes.",
+  "El modificador **añade un comentario** que se atribuye a **todo** el grupo ya identificado. Al hablar, hacemos una pausa; al escribir, ponemos comas. Si lo quitamos, el referente no cambia.": "The modifier **adds a comment** attributed to the **whole** group already identified. When speaking, we pause; when writing, we use commas. If we remove it, the referent doesn’t change.",
+  "Con un nombre propio o un referente único (mi madre, la presidenta) casi siempre hace falta la versión explicativa.": "With a proper name or a unique referent (mi madre, la presidenta) the non-defining version is almost always needed.",
+  "«De» puede expresar **autor**, **tema**, **posesión**, **origen** o **persona representada**. Muchas veces el contexto basta. Cuando no basta, elegimos una formulación más explícita: un participio con agente («realizado por»), una relativa o otra preposición.": "“De” can express **author**, **topic**, **possession**, **origin** or **person depicted**. Often the context is enough. When it isn’t, we choose a more explicit wording: a participle with an agent (“realizado por”), a relative clause or another preposition.",
+  "Cómo hacer explícita la relación": "How to make the relationship explicit",
+  "Combinar dos relaciones también es posible: «el retrato **de Marta realizado por Laura**» (Marta aparece; Laura es la autora).": "Combining two relationships is also possible: “el retrato **de Marta realizado por Laura**” (Marta appears in it; Laura is the author).",
+  "Mismo nombre, otro género, otro significado": "Same noun, different gender, different meaning",
+  "No son errores de concordancia: son dos palabras. Elige el artículo por el significado, no por la terminación.": "These aren’t agreement mistakes: they’re two words. Choose the article by the meaning, not by the ending.",
+  "PLURAL DE COMPUESTOS Y PRÉSTAMOS": "PLURAL OF COMPOUNDS AND LOANWORDS",
+  "Los compuestos de verbo + nombre terminados en **-s** átona no cambian en plural: el número lo marca el artículo. En **club**, la RAE y la ASALE admiten **clubes** y **clubs**. Para el documento académico o laboral, la forma recomendada es **currículo**, con plural **currículos**.": "Verb + noun compounds ending in unstressed **-s** don’t change in the plural: the article marks the number. For **club**, the RAE and ASALE accept **clubes** and **clubs**. For the academic or work document, the recommended form is **currículo**, plural **currículos**.",
+  "También son invariables **el / los cumpleaños**, **el / los sacacorchos**. Cuando dudes, el Diccionario panhispánico de dudas indica la forma recomendada.": "**El / los cumpleaños** and **el / los sacacorchos** are also invariable. When in doubt, the Diccionario panhispánico de dudas gives the recommended form.",
+  "Antes de publicar el boletín": "Before publishing the newsletter",
+  "Sofía, editora del boletín de la asociación, revisa la nota de Nuria, la autora.": "Sofía, editor of the association’s newsletter, checks the piece by Nuria, the author.",
+  "La sala tres": "Room three",
+  "Dos visitantes, Pablo y Elisa, leen las cartelas de una exposición.": "Two visitors, Pablo and Elisa, read the labels in an exhibition.",
+  "¿Dónde está el problema?": "Where is the problem?",
+  "Dos candidatos posibles: hay que repetir el nombre.": "Two possible candidates: you have to repeat the noun.",
+  "Las comas incluyen a todos los alumnos. Para seleccionar, sin comas.": "The commas include all the students. To select, no commas.",
+  "Solo hay una madre: el dato comenta y va entre comas.": "There’s only one mother: the detail is a comment and goes between commas.",
+  "En una restrictiva sin preposición se usa «que», no «quienes».": "In a defining clause without a preposition “que” is used, not “quienes”.",
+  "«De Laura» puede leerse como la persona retratada. Hay que marcar la autoría.": "“De Laura” can be read as the person portrayed. Authorship has to be marked.",
+  "En la elipsis, el artículo se mantiene: es la señal que permite recuperar el nombre.": "In ellipsis, the article stays: it’s the signal that lets you recover the noun."
+ }
+}

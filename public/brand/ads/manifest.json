@@ -69,10 +69,17 @@
     },
     "monthly": {
       "name": "Founder monthly plan",
-      "amount": 12.9,
+      "amount": 19.9,
       "taxIncluded": true,
       "renews": "monthly",
-      "terms": "Card or PayPal subscription: US$12.90 now and monthly until cancelled. Founder offer for the first 1,000 eligible subscriptions. Preserve founder price while the same subscription remains active. Provider amounts must match checkout."
+      "terms": "Card or PayPal subscription: US$19.90 now and monthly until cancelled. Founder offer for the first 1,000 eligible subscriptions. Preserve founder price while the same subscription remains active. Provider amounts must match checkout."
+    },
+    "quarterly": {
+      "name": "3-month plan",
+      "amount": 39.9,
+      "taxIncluded": true,
+      "renews": "every 3 months",
+      "terms": "Card subscription: US$39.90 now and every 3 months until cancelled. Provider amounts must match checkout."
     },
     "dayPass": {
       "amount": 1,
@@ -92,7 +99,7 @@
       "worlds3d": 1,
       "cardRequired": false
     },
-    "lessons": 363,
+    "lessons": 368,
     "source": "https://spanishcue.com/pricing"
   },
   "copy": [

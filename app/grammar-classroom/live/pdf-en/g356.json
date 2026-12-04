@@ -1,0 +1,84 @@
+{
+ "vocab": [
+  {
+   "es": "ir a + infinitivo",
+   "en": "to be going to"
+  },
+  {
+   "es": "el futuro simple",
+   "en": "simple future"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "la promesa",
+   "en": "promise"
+  },
+  {
+   "es": "decidir",
+   "en": "to decide"
+  },
+  {
+   "es": "prometer",
+   "en": "to promise"
+  },
+  {
+   "es": "ofrecer ayuda",
+   "en": "to offer help"
+  },
+  {
+   "es": "imaginar",
+   "en": "to imagine"
+  },
+  {
+   "es": "el pronóstico",
+   "en": "forecast"
+  },
+  {
+   "es": "el cartel",
+   "en": "sign, poster"
+  },
+  {
+   "es": "plantar",
+   "en": "to plant"
+  },
+  {
+   "es": "el huerto",
+   "en": "vegetable garden"
+  },
+  {
+   "es": "la lista",
+   "en": "list"
+  },
+  {
+   "es": "mañana",
+   "en": "tomorrow"
+  },
+  {
+   "es": "te llamaré",
+   "en": "I’ll call you"
+  },
+  {
+   "es": "seré / estaré / iré",
+   "en": "I’ll be / I’ll be / I’ll go"
+  }
+ ],
+ "en": {
+  "Ir a + infinitivo frente al futuro simple": "Ir a + infinitive vs the simple future",
+  "Contar planes ya decididos con «voy a», y prometer o imaginar el futuro con «te llamaré» o «comeremos».": "Telling plans already decided with “voy a”, and promising or imagining the future with “te llamaré” or “comeremos”.",
+  "Un plan que Elena ya decidió antes de hablar: está en su lista.": "A plan Elena decided before speaking: it’s on her list.",
+  "Una promesa que Elena hace en ese momento, a Rosa.": "A promise Elena makes at that moment, to Rosa.",
+  "IR A + INFINITIVO · YA LO CONOCES": "Ir a + infinitive · you already know it",
+  "Lo estudiaste en la clase 039: **ir** en presente + **a** + **infinitivo**. Las tres piezas siempre.": "You studied it in class 039: ir in the present + a + infinitive. Always the three pieces.",
+  "No quitas nada: tomas el **infinitivo completo** y añades la terminación. Las terminaciones son **iguales** para -ar, -er e -ir.": "You don’t take anything away: you take the whole infinitive and add the ending. The endings are the same for -ar, -er and -ir.",
+  "Ser, estar e ir son **regulares** en futuro: seré, estaré, iré.": "Ser, estar and ir are regular in the future: seré, estaré, iré.",
+  "Todas las formas llevan tilde menos **nosotros**: llamaremos. Cuidado: **llamé** (yo, pasado) y **llamaré** (yo, futuro) son muy parecidas.": "All forms have an accent except nosotros: llamaremos. Careful: llamé (I, past) and llamaré (I, future) look very similar.",
+  "Con **ir a**, el futuro está unido al presente: ya está decidido o ya lo ves venir. Con el **futuro simple**, prometes, imaginas o anuncias algo, sin esa unión con el ahora.": "With ir a, the future is linked to the present: it’s already decided or you can see it coming. With the simple future you promise, imagine or announce something, without that link to now.",
+  "Ir a + infinitivo es la forma más frecuente al hablar de planes, en España y en América.": "Ir a + infinitive is the most common form for plans, in Spain and in Latin America.",
+  "El futuro simple es muy frecuente en carteles, noticias, pronósticos y textos formales.": "The simple future is very common on signs, in the news, in forecasts and in formal texts.",
+  "Para prometer u ofrecer ayuda, el futuro simple es muy natural.": "To promise or offer help, the simple future is very natural.",
+  "Mañana plantamos": "Tomorrow we plant"
+ }
+}

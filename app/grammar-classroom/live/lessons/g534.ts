@@ -267,7 +267,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena · Put in order', items: [
             { tiles: ['El pleno', 'suprime', 'el tranvía nocturno', 'desde el 1 de marzo.'], accept: ['El pleno suprime el tranvía nocturno desde el 1 de marzo.'], en: 'Council scraps the night tram from 1 March: active, real agent, exact verb.' },
             { tiles: ['¿Quién', 'decidió', 'suprimir', 'el servicio', 'nocturno?'], accept: ['¿Quién decidió suprimir el servicio nocturno?'], en: 'Who decided to scrap the night service? The critical reader’s first question.' },
-            { tiles: ['La empresa municipal', 'no renovará', 'cuarenta', 'contratos temporales.'], accept: ['La empresa municipal no renovará cuarenta contratos temporales.'], en: 'The municipal company will not renew forty temporary contracts: neither “restructuring” nor “mass layoffs”.' },
           ] },
         ] },
         { title: 'Reescribe con neutralidad · Rewrite neutrally', mascot: '/autoestudio/mascot/writing.webp', blocks: [

@@ -1,0 +1,2356 @@
+{
+  "game": "nochevieja",
+  "level": "C2",
+  "items": [
+    {
+      "id": "reloj",
+      "title": "El corazón de bronce",
+      "place": "La puerta de la Torre del Reloj",
+      "context": "Un artesano veterano y una locutora conversan en la base de una torre del siglo XIX al empezar la noche.",
+      "speakers": [
+        {
+          "name": "Nuria",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Ezequiel",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "A mi lado, Ezequiel Barrios, que lleva desde 1979 subiendo ciento doce escalones para que Monteclaro sepa en qué hora vive. Don Ezequiel, a las nueve menos trece la ciudad se ha quedado huérfana de tiempo."
+        },
+        {
+          "s": 1,
+          "text": "Huérfana no, señorita: en pausa. Se ha partido un pasador de bronce, una pieza que cabe en la uña del pulgar. Es la ley de las máquinas viejas y de los hombres viejos: nunca nos derriba lo grande, siempre lo diminuto."
+        },
+        {
+          "s": 0,
+          "text": "En las redes ya hay quien pide sustituirlo por un reloj digital, más fiable."
+        },
+        {
+          "s": 1,
+          "text": "Más fiable y más mudo. Un reloj digital no se para nunca, pero tampoco le importa a nadie. Este, en cambio, se detiene una vez cada década y media ciudad levanta la cabeza. Eso no es un defecto, es una forma de recordarnos que el tiempo lo sostiene alguien."
+        },
+        {
+          "s": 0,
+          "text": "Dicen que esta es su última noche como guardián de la torre."
+        },
+        {
+          "s": 1,
+          "text": "Así es. Y el pasador, con un sentido de la oportunidad que ya quisieran muchos políticos, ha decidido jubilarse una hora antes que yo. Mi aprendiz, Sara, viene cruzando la ciudad en bicicleta con el repuesto. Si llega a tiempo, a las nueve y media la Rosario volverá a hablar."
+        },
+        {
+          "s": 0,
+          "text": "¿Y si no llega?"
+        },
+        {
+          "s": 1,
+          "text": "Llegará. Tiene mejor pulso que yo a su edad y bastante menos paciencia, que en este oficio es casi una virtud: el que espera demasiado acaba confundiendo la calma con la costumbre."
+        },
+        {
+          "s": 0,
+          "text": "¿Algún mensaje para los miles que comerán aquí las uvas?"
+        },
+        {
+          "s": 1,
+          "text": "Que por una noche miren arriba y no a la pantalla. Lo que suena en esta torre no lo emite ningún satélite. Lo ha subido alguien a pie."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué matiz introduce Ezequiel al corregir «huérfana» por «en pausa»?",
+          "infer": true,
+          "options": [
+            "Que la situación es pasajera",
+            "Que la ciudad no necesita el reloj para nada",
+            "Que la radio exagera siempre todo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué ironía contiene la comparación con los políticos?",
+          "infer": true,
+          "options": [
+            "Que los políticos rompieron el reloj",
+            "Que el pasador ha sabido elegir mejor su momento que muchos",
+            "Que Ezequiel quiere ser político"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué considera la impaciencia de Sara casi una virtud?",
+          "options": [
+            "Porque trabaja más rápido que nadie en la ciudad",
+            "Evita confundir calma con rutina",
+            "Porque él es muy lento"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué contrapone Ezequiel en su mensaje final?",
+          "infer": true,
+          "options": [
+            "El día frente a la noche",
+            "Los jóvenes frente a los mayores de la plaza",
+            "El esfuerzo humano frente a la tecnología"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué objeto cotidiano te recuerda, cuando falla, que alguien invisible lo mantiene funcionando?",
+          "model": "El metro, porque cuando se para pienso en los técnicos que trabajan de noche para que funcione."
+        },
+        {
+          "q": "¿En qué medida crees que la paciencia puede degenerar en simple costumbre o conformismo?",
+          "model": "Cuando dejas de cuestionar lo que no funciona y llamas paciencia a no querer cambiar."
+        },
+        {
+          "q": "¿Qué tradición sonora de tu ciudad perdería su sentido si la sustituyera una versión automática?",
+          "model": "Las campanas de mi pueblo, que todavía toca un vecino a mano los domingos."
+        }
+      ],
+      "gaps": "Un reloj digital no se para [nunca], pero tampoco le [importa] a nadie. Este, en cambio, se detiene una vez cada [década] y media ciudad levanta la [cabeza].",
+      "glossary": [
+        {
+          "word": "huérfana",
+          "meaning": "que se ha quedado sin algo esencial"
+        },
+        {
+          "word": "derriba",
+          "meaning": "hace caer"
+        },
+        {
+          "word": "sentido de la oportunidad",
+          "meaning": "capacidad de elegir el momento adecuado"
+        },
+        {
+          "word": "pulso",
+          "meaning": "firmeza de la mano"
+        }
+      ]
+    },
+    {
+      "id": "uvas",
+      "title": "El frutero filósofo",
+      "place": "La frutería de Félix",
+      "context": "En un comercio que no ha cerrado ni una noche desde 2008, un tendero atiende a una vecina al borde del colapso.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Félix",
+          "country": "Bolivia",
+          "voice": "es-BO-MarceloNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Félix, no me juzgues. Llevo tres semanas con hojas de cálculo, presupuestos y turnos para limpiar la azotea, y se me han olvidado las uvas. Las uvas. En Nochevieja."
+        },
+        {
+          "s": 1,
+          "text": "No te juzgo, Maite. Te diagnostico. Es el síndrome del anfitrión: de tanto mirar los detalles, lo evidente se vuelve transparente. Mi padre decía que quien organiza una fiesta asiste a ella como el capitán de un barco a una tormenta."
+        },
+        {
+          "s": 0,
+          "text": "Muy reconfortante. Necesito seiscientas, Félix, y las necesito ya."
+        },
+        {
+          "s": 1,
+          "text": "Tengo cuatrocientas y pico. Las otras doscientas las trae mi primo Rogelio del mercado del sur. Le he despertado con una frase que no repetiré delante de clientes."
+        },
+        {
+          "s": 0,
+          "text": "Te debo la vida."
+        },
+        {
+          "s": 1,
+          "text": "Me debes un sitio en la azotea. Llevo dieciocho años viendo las campanadas en una pantalla detrás de este mostrador, rodeado de mandarinas. Este año quiero verlas desde arriba, con la gente a la que vendo fruta todo el año."
+        },
+        {
+          "s": 0,
+          "text": "Hecho. ¿Algo más?"
+        },
+        {
+          "s": 1,
+          "text": "Sí. Pélalas y quítales las pepitas. Tienes a una señora de ochenta y ocho años y a una niña de nueve. Las tradiciones son preciosas hasta que alguien acaba en la ambulancia de la plaza."
+        },
+        {
+          "s": 0,
+          "text": "Eres un frutero con alma de enfermero."
+        },
+        {
+          "s": 1,
+          "text": "Soy un frutero con veinticuatro horas de experiencia diaria. Que es casi lo mismo que ser filósofo: vendes algo que se pudre en tres días y aun así confías en que alguien lo quiera."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué matiz aporta Félix al decir «no te juzgo, te diagnostico»?",
+          "infer": true,
+          "options": [
+            "Presenta el olvido como algo comprensible",
+            "Insinúa que Maite está enferma",
+            "Quiere cobrarle más por las uvas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué sugiere la imagen del capitán en la tormenta?",
+          "infer": true,
+          "options": [
+            "Que el anfitrión está demasiado ocupado para disfrutar",
+            "Que la fiesta será un completo desastre por culpa de Maite",
+            "Que va a llover a medianoche y habrá que suspender la fiesta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué quiere Félix un sitio en la azotea?",
+          "options": [
+            "Para compartir las campanadas con sus clientes",
+            "Para vigilar que nadie se coma las uvas antes de tiempo",
+            "Porque tiene frío detrás del mostrador de la frutería"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué visión del oficio se desprende de la última frase de Félix?",
+          "infer": true,
+          "options": [
+            "Un profundo desprecio por su trabajo",
+            "Orgullo económico",
+            "Una mezcla de resignación y optimismo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Has sufrido alguna vez el síndrome del anfitrión y qué detalle evidente se te escapó por mirar todo lo demás?",
+          "model": "Sí, en mi boda organicé hasta las flores y se me olvidó reservar el coche para llegar."
+        },
+        {
+          "q": "¿Qué oficio humilde de tu barrio crees que encierra una pequeña filosofía de vida?",
+          "model": "El del zapatero, que repara lo que otros tirarían y cree que todo merece una segunda oportunidad."
+        },
+        {
+          "q": "¿Qué sentido tiene para ti celebrar el fin de año con las personas a las que ves cada día por trabajo?",
+          "model": "Mucho, porque son las que realmente sostienen mi rutina aunque no sean mi familia."
+        }
+      ],
+      "gaps": "Llevo dieciocho años viendo las campanadas en una [pantalla] detrás de este [mostrador], rodeado de [mandarinas]. Este año quiero verlas desde [arriba]",
+      "glossary": [
+        {
+          "word": "hojas de cálculo",
+          "meaning": "documentos digitales con tablas y números"
+        },
+        {
+          "word": "anfitrión",
+          "meaning": "persona que recibe invitados"
+        },
+        {
+          "word": "reconfortante",
+          "meaning": "que da consuelo"
+        },
+        {
+          "word": "se pudre",
+          "meaning": "se estropea por el tiempo"
+        }
+      ]
+    },
+    {
+      "id": "barrer",
+      "title": "Las últimas escobadas",
+      "place": "El portal del edificio Aurora",
+      "context": "Un portero salvadoreño a punto de jubilarse recorre un portal de 1928 mientras habla para sí.",
+      "speakers": [
+        {
+          "name": "Lisandro",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Dicen que la desgracia es como el polvo: se aloja en los rincones y espera a que nadie mire. Mi madre, en San Salvador, barría el último día del año de dentro hacia fuera para que lo malo saliera a la calle y le diera vergüenza volver. Nunca le pregunté si funcionaba. Uno no le pide pruebas a su madre."
+        },
+        {
+          "s": 0,
+          "text": "Llegué a este portal en marzo de 1995 con una maleta, un abrigo prestado y la dirección escrita en el reverso de un billete de autobús. El presidente de entonces me entregó las llaves con una advertencia: «Aquí la gente tarda tres años en darte los buenos días». Doña Caridad tardó tres días, y además me invitó a café."
+        },
+        {
+          "s": 0,
+          "text": "En treinta y un años he sido cartero, cerrajero, confesor y, alguna vez, árbitro de discusiones sobre la temperatura del agua. He visto mudanzas de ida y de vuelta. He visto a niños que hoy me saludan con corbata y a viejos que ya solo me saludan desde las fotos de la entrada."
+        },
+        {
+          "s": 0,
+          "text": "Mañana me jubilo. Al muchacho que me sustituye le he dejado una libreta con lo práctico: qué puerta chirría, qué vecino no puede cargar peso. Lo esencial no lo he escrito porque no se escribe. Que a Don Gregorio no se le pregunta cómo está, sino si ha visto el partido. Que hay silencios que piden compañía y otros que piden distancia, y que el oficio consiste en no confundirlos."
+        },
+        {
+          "s": 0,
+          "text": "Última escobada. De dentro hacia fuera. Que se lleve 2026 lo que tenga que llevarse. Lo demás, que se quede en el portal."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué revela la frase «uno no le pide pruebas a su madre»?",
+          "infer": true,
+          "options": [
+            "Que su madre mentía a menudo",
+            "Que Lisandro no creía en nada",
+            "Que la fe en ella valía más que la lógica"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué contraste ilustra la anécdota de Doña Caridad?",
+          "options": [
+            "El café frente al té",
+            "La advertencia frente a la realidad",
+            "Lo antiguo frente a lo moderno en el edificio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿A qué alude la imagen de los viejos que «solo saludan desde las fotos»?",
+          "infer": true,
+          "options": [
+            "A los vecinos que han muerto",
+            "A los que se mudaron a otra ciudad",
+            "A los que ya no salen nunca de casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿En qué consiste el oficio según Lisandro?",
+          "infer": true,
+          "options": [
+            "En distinguir qué silencios piden compañía",
+            "En barrer bien el portal",
+            "En recoger todos los paquetes de los vecinos sin equivocarse"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte esencial de un oficio que conoces bien no podría transmitirse nunca por escrito?",
+          "model": "En la enseñanza, saber cuándo un alumno necesita un empujón y cuándo necesita que lo dejen en paz."
+        },
+        {
+          "q": "¿Qué silencio de alguien cercano has aprendido a interpretar sin necesidad de preguntar?",
+          "model": "Cuando mi padre se pone a ordenar el garaje, sé que está preocupado por algo."
+        },
+        {
+          "q": "¿Qué querrías que te dijeran tus vecinos o compañeros el día de tu despedida tras treinta años?",
+          "model": "Que siempre estuve cuando hacía falta, aunque no hiciera ruido."
+        }
+      ],
+      "gaps": "Que hay silencios que piden [compañía] y otros que piden [distancia], y que el [oficio] consiste en no [confundirlos].",
+      "glossary": [
+        {
+          "word": "se aloja",
+          "meaning": "se instala, se queda"
+        },
+        {
+          "word": "reverso",
+          "meaning": "parte de atrás"
+        },
+        {
+          "word": "confesor",
+          "meaning": "persona a quien se cuentan secretos"
+        },
+        {
+          "word": "árbitro",
+          "meaning": "persona que decide en una disputa"
+        }
+      ]
+    },
+    {
+      "id": "maleta",
+      "title": "Equipaje de ida",
+      "place": "La calle de la Luna",
+      "context": "Una venezolana arrastra un bulto ruidoso por la acera mientras un vecino argentino intenta seguirle el paso.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Yesenia",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Yesenia, perdona que te lo diga, pero esa maleta parece un tren de mercancías descarrilando."
+        },
+        {
+          "s": 1,
+          "text": "Ramiro, es la banda sonora de mi regreso. Era de mi abuela: la trajo de Cúcuta a Maracaibo en 1970 y tiene la rueda izquierda rota desde que yo iba al colegio. En casa nadie la arregló nunca."
+        },
+        {
+          "s": 0,
+          "text": "¿Por dejadez?"
+        },
+        {
+          "s": 1,
+          "text": "Por devoción, que es la dejadez de las personas sentimentales. En mi familia se dice que si das la vuelta a la manzana con una maleta la última noche del año, viajarás en el siguiente. Cuando emigré, mi madre empezó a darla ella cada treinta y uno. Decía que era para enseñarle a la maleta el camino de vuelta."
+        },
+        {
+          "s": 0,
+          "text": "¿Cuánto hace que no la ves?"
+        },
+        {
+          "s": 1,
+          "text": "Seis años, dos meses y unos cuantos días que prefiero no contar. Al principio fueron los papeles; luego, los precios; al final, algo peor: el miedo a abrir la puerta y encontrar a una señora mayor donde dejé a mi madre."
+        },
+        {
+          "s": 0,
+          "text": "Eso no se arregla con vueltas a la manzana."
+        },
+        {
+          "s": 1,
+          "text": "No, se arregla yendo. Este año he ahorrado hasta el último céntimo y he renunciado a todo lo que no fuera imprescindible. Las vueltas son solo para que el universo entienda que esta vez no es una amenaza."
+        },
+        {
+          "s": 0,
+          "text": "¿Y si el universo no se da por enterado?"
+        },
+        {
+          "s": 1,
+          "text": "Daré otra mañana. Y pasado. Tarde o temprano cederá alguna de las tres: la rueda, el universo o yo. Y te aseguro que no seré yo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué sugiere la comparación de la maleta con un tren descarrilando?",
+          "infer": true,
+          "options": [
+            "Que va a romperse por completo esta misma noche",
+            "Que hace un ruido escandaloso",
+            "Que pesa demasiado"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo redefine Yesenia la «dejadez» de su familia?",
+          "options": [
+            "Como devoción sentimental",
+            "Como pereza heredada de generación en generación",
+            "Como falta de dinero"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué temor expresa Yesenia de forma indirecta?",
+          "infer": true,
+          "options": [
+            "Ver el envejecimiento de su madre",
+            "Perder la maleta",
+            "Que su madre no la reconozca por la voz"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué actitud se desprende de su última frase?",
+          "infer": true,
+          "options": [
+            "Una obstinación inquebrantable",
+            "Una resignación tranquila",
+            "Cierto miedo a no conseguir nunca el billete de avión"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué gesto sentimental de tu familia podría parecer simple dejadez a ojos de un extraño?",
+          "model": "Mi abuela guarda el abrigo de mi abuelo en el perchero de la entrada desde hace diez años."
+        },
+        {
+          "q": "¿Qué temor inconfesable puede frenar un reencuentro largamente deseado con alguien de tu familia?",
+          "model": "El miedo a descubrir que ya no tenemos nada que contarnos."
+        },
+        {
+          "q": "¿Qué te parece la idea de hacer pequeños rituales para que el universo entienda que vas en serio?",
+          "model": "Me parece una forma simpática de motivarse, siempre que no sustituya a la acción."
+        }
+      ],
+      "gaps": "Al principio fueron los [papeles]; luego, los [precios]; al final, algo [peor]: el miedo a abrir la [puerta]",
+      "glossary": [
+        {
+          "word": "descarrilando",
+          "meaning": "saliéndose de las vías"
+        },
+        {
+          "word": "dejadez",
+          "meaning": "falta de cuidado"
+        },
+        {
+          "word": "devoción",
+          "meaning": "amor y respeto profundos"
+        },
+        {
+          "word": "no se da por enterado",
+          "meaning": "no hace caso"
+        }
+      ]
+    },
+    {
+      "id": "enfermera",
+      "title": "Audio para Asunción",
+      "place": "La ambulancia de la plaza",
+      "context": "Una sanitaria paraguaya aprovecha un minuto de calma en una ambulancia aparcada para grabar un mensaje.",
+      "speakers": [
+        {
+          "name": "Rocío",
+          "country": "Paraguay",
+          "voice": "es-PY-TaniaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mamá, te mando un audio porque si te llamo nos echamos a llorar y aquí necesitan que vea bien. Estoy bien, te lo prometo. Llevo hora y media de guardia y la plaza ya parece una novela coral."
+        },
+        {
+          "s": 0,
+          "text": "Un chico se ha torcido el tobillo intentando bailar sobre el borde de la fuente, que es la forma más rápida de pasar de héroe a paciente. Una señora casi se atraganta con una pepita y se ha enfadado conmigo por salvarle la vida delante de su suegra. Y un niño de cinco años se ha perdido: lo hemos encontrado comiéndose un churro con un policía, tan tranquilo, mientras su padre lloraba a gritos en la otra punta."
+        },
+        {
+          "s": 0,
+          "text": "Me preguntabas si me dolía pasar mi primera Nochevieja lejos de Asunción. Te mentiría si dijera que no. Pero esta tarde ha llegado tu chipá, todavía tierno, y lo he repartido entre mis compañeros. Ahora media ambulancia te llama «la señora del chipá» y quiere conocerte en marzo."
+        },
+        {
+          "s": 0,
+          "text": "Aquí se comen doce uvas, una por campanada. Yo me las comeré de pie, con guantes y probablemente fuera de ritmo. Pero si a las doce y cinco nadie me necesita, lo tomaré como la mejor profecía para el año que viene."
+        },
+        {
+          "s": 0,
+          "text": "Un beso a papá. Dile que este año no he olvidado ponerme algo nuevo: el uniforme. Te quiero."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tono predomina en la descripción de los incidentes de la plaza?",
+          "infer": true,
+          "options": [
+            "Alarmista y muy preocupado",
+            "Profundamente triste y amargo",
+            "Humorístico y afectuoso"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué paradoja contiene la anécdota de la señora atragantada?",
+          "infer": true,
+          "options": [
+            "Se atraganta sin comer",
+            "Se enfada con quien le ha salvado la vida",
+            "La suegra era enfermera"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué efecto ha tenido el chipá?",
+          "options": [
+            "Ha provocado una discusión entre los compañeros de la ambulancia",
+            "Se ha estropeado por el viaje y nadie ha podido probarlo",
+            "Ha creado un lazo entre su madre y sus compañeros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué sentido tiene la broma final sobre el uniforme?",
+          "infer": true,
+          "options": [
+            "Se ha comprado ropa nueva para la fiesta de la azotea",
+            "Cumple la tradición con ironía",
+            "Odia su uniforme"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué incidente cómico de una gran celebración pública recuerdas o te han contado?",
+          "model": "En una boda, el novio se cayó a la piscina al intentar hacer una foto romántica."
+        },
+        {
+          "q": "¿Qué tradición de fin de año has cumplido de forma creativa porque las circunstancias no te dejaban hacerlo como siempre?",
+          "model": "Me tomé las uvas en un tren nocturno, una por cada estación que pasábamos."
+        },
+        {
+          "q": "¿Qué te parecería tomar como profecía para el año nuevo que nadie te necesite en un momento concreto?",
+          "model": "Me parecería una profecía generosa, porque significaría que todos los demás están bien."
+        }
+      ],
+      "gaps": "Pero esta tarde ha llegado tu [chipá], todavía [tierno], y lo he repartido entre mis [compañeros]. Ahora media [ambulancia]",
+      "glossary": [
+        {
+          "word": "guardia",
+          "meaning": "turno de trabajo en un servicio de urgencias"
+        },
+        {
+          "word": "novela coral",
+          "meaning": "historia con muchos protagonistas"
+        },
+        {
+          "word": "tierno",
+          "meaning": "blando, reciente"
+        },
+        {
+          "word": "profecía",
+          "meaning": "anuncio de lo que va a pasar"
+        }
+      ]
+    },
+    {
+      "id": "anioviejo",
+      "title": "Retrato en papel maché",
+      "place": "La esquina de la calle del Olmo",
+      "context": "Frente a un muñeco de dos metros, un viudo de ochenta y un años examina con recelo su propio parecido.",
+      "speakers": [
+        {
+          "name": "Gregorio",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Hernán",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hernán, llevo un cuarto de hora contemplando a ese individuo y cada vez me cae peor. Tiene mi nariz, mis gafas de lectura y la chaqueta de pana que doné en octubre."
+        },
+        {
+          "s": 1,
+          "text": "Don Gregorio, por la memoria de mi madre que no fue premeditado. Lo voy armando con lo que deja la gente en la bolsa del portal y la cara sale como sale. Las manos tienen voluntad propia."
+        },
+        {
+          "s": 0,
+          "text": "Una voluntad con mucha puntería."
+        },
+        {
+          "s": 1,
+          "text": "En Guayaquil, que el año viejo se parezca a alguien no es una burla, es casi un homenaje. Significa que esa persona ha cargado con el año más que nadie. Y usted, si me permite la franqueza, ha cargado con un año entero sobre los hombros."
+        },
+        {
+          "s": 0,
+          "text": "Se refiere a Elvira."
+        },
+        {
+          "s": 1,
+          "text": "Me refiero a Elvira. En este edificio nadie se atreve a nombrarla delante de usted, como si el silencio la protegiera. Yo creo que la esconde. El muñeco arde a las doce y cinco. Si quiere, escriba lo que le pese y lo meto en el bolsillo de la chaqueta. Que se queme con el año."
+        },
+        {
+          "s": 0,
+          "text": "Lo que me pesa no cabe en un bolsillo, Hernán. Ni en una maleta."
+        },
+        {
+          "s": 1,
+          "text": "Entonces escriba una sola palabra. El duelo no se quema de una vez; se quema por capítulos."
+        },
+        {
+          "s": 0,
+          "text": "Écheme un bolígrafo. Pero que conste que las gafas me las quedo: tienen mejor graduación que las mías y, por lo visto, mejor vista para retratar a la gente."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué figura retórica usa Gregorio al hablar de «una voluntad con mucha puntería»?",
+          "infer": true,
+          "options": [
+            "La ironía",
+            "La hipérbole",
+            "Una metáfora religiosa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué crítica implícita hace Hernán al silencio de los vecinos?",
+          "infer": true,
+          "options": [
+            "Que es una falta de educación imperdonable",
+            "Que en vez de proteger a Elvira la oculta",
+            "Que molesta a los niños"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sugiere la frase «el duelo se quema por capítulos»?",
+          "options": [
+            "Que hay que escribir un libro",
+            "Que el dolor se supera poco a poco",
+            "Que el fuego dura mucho"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué indica el juego de palabras final sobre las gafas?",
+          "infer": true,
+          "options": [
+            "Que sigue furioso con Hernán y con todos los vecinos del edificio",
+            "Que quiere denunciar a Hernán por haber hecho el muñeco",
+            "Que Gregorio empieza a reconciliarse con la situación"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Crees que el silencio alrededor de una pérdida protege a quien la sufre o lo deja más solo?",
+          "model": "Creo que lo deja más solo, porque parece que nadie se acuerda de la persona que se fue."
+        },
+        {
+          "q": "¿Qué palabra escribirías tú para que ardiera por capítulos con el año que termina?",
+          "model": "Escribiría «prisa», porque este año no he sabido detenerme."
+        },
+        {
+          "q": "¿Qué ritual colectivo conoces que ayude a una comunidad a acompañar el duelo de uno de sus miembros?",
+          "model": "En mi pueblo los vecinos llevan comida a la familia durante nueve días."
+        }
+      ],
+      "gaps": "En este edificio nadie se atreve a [nombrarla] delante de usted, como si el [silencio] la [protegiera]. Yo creo que la [esconde].",
+      "glossary": [
+        {
+          "word": "individuo",
+          "meaning": "persona, dicho con distancia"
+        },
+        {
+          "word": "premeditado",
+          "meaning": "pensado antes de hacerlo"
+        },
+        {
+          "word": "franqueza",
+          "meaning": "sinceridad"
+        },
+        {
+          "word": "duelo",
+          "meaning": "dolor por la muerte de alguien"
+        }
+      ]
+    },
+    {
+      "id": "lentejas",
+      "title": "Fe con legumbres",
+      "place": "La barra de la azotea",
+      "context": "Junto a una barra llena de bolsitas de tela, una cocinera limeña discute con un vecino incrédulo.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Marcela",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Marcela, ¿lentejas crudas en el bolsillo? Esperaba más de una mujer tan racional como tú."
+        },
+        {
+          "s": 1,
+          "text": "Ramiro, la racionalidad está sobrevalorada en Nochevieja. Mi abuela repartía lentejas en Lima cada treinta y uno, y en su casa nunca faltó un plato en la mesa. Ahora bien, también trabajaba dieciséis horas diarias. Yo, por si las moscas, mantengo ambas tradiciones: las lentejas y el trabajo."
+        },
+        {
+          "s": 0,
+          "text": "Muy pragmática. Yo llevo desde 2009 con los mismos propósitos y no me han servido ni las lentejas ni el horóscopo."
+        },
+        {
+          "s": 1,
+          "text": "Porque los propósitos no germinan en el bolsillo, querido. Necesitan algo menos poético: método. Mi abuela no creía en milagros; creía en madrugar."
+        },
+        {
+          "s": 0,
+          "text": "Me estás llamando vago con un guante de seda."
+        },
+        {
+          "s": 1,
+          "text": "Te estoy llamando optimista crónico. Diecisiete años creyendo que este será el bueno tiene un mérito casi heroico. Lo que falla no es tu fe, es tu ingeniería."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué prescribe la doctora?"
+        },
+        {
+          "s": 1,
+          "text": "Lentejas en el bolsillo izquierdo y la libreta en el derecho. El dos de enero, nunca el uno, que ese día nadie es responsable de nada, abres la libreta y tachas dos de los tres propósitos. Te quedas con uno, el más humilde."
+        },
+        {
+          "s": 0,
+          "text": "Tachar el inglés me parece una rendición."
+        },
+        {
+          "s": 1,
+          "text": "Pues tacha el gimnasio. A tu edad, decir «good morning» sin que suene a amenaza ya sería un milagro digno de las lentejas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué contraste establece Marcela entre su abuela y los milagros?",
+          "infer": true,
+          "options": [
+            "Que su abuela hacía milagros con las lentejas",
+            "Que su abuela confiaba en el esfuerzo",
+            "Que su abuela no creía en nada"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué postura adopta Marcela ante la superstición?",
+          "options": [
+            "Una fe ciega en las lentejas",
+            "Un rechazo frontal y burlón",
+            "Una ambigüedad práctica"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué quiere decir «me estás llamando vago con un guante de seda»?",
+          "infer": true,
+          "options": [
+            "Que lo critica con mucha delicadeza",
+            "Que le regala unos guantes",
+            "Que lo insulta con violencia y sin ninguna educación"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué recomienda empezar el dos de enero?",
+          "infer": true,
+          "options": [
+            "Porque el dos de enero es lunes",
+            "Porque el uno nadie es responsable de nada",
+            "Porque las lentejas tardan un día en hacer efecto"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hasta qué punto mantienes rituales de la suerte aun sabiendo que no tienen base racional?",
+          "model": "Los mantengo por cariño a quien me los enseñó, no porque crea que funcionan."
+        },
+        {
+          "q": "¿Qué parte de tus propósitos falla más a menudo, la fe o la ingeniería, como dice Marcela?",
+          "model": "La ingeniería, porque me propongo cosas sin pensar en cuándo ni cómo hacerlas."
+        },
+        {
+          "q": "¿Qué propósito humilde conservarías si tuvieras que tachar todos los demás de tu lista para 2027?",
+          "model": "Llamar a mis padres cada domingo sin excusas."
+        }
+      ],
+      "gaps": "Diecisiete años creyendo que este será el [bueno] tiene un [mérito] casi [heroico]. Lo que falla no es tu [fe]",
+      "glossary": [
+        {
+          "word": "sobrevalorada",
+          "meaning": "considerada más importante de lo que es"
+        },
+        {
+          "word": "por si las moscas",
+          "meaning": "por si acaso"
+        },
+        {
+          "word": "germinan",
+          "meaning": "empiezan a crecer, como una semilla"
+        },
+        {
+          "word": "prescribe",
+          "meaning": "receta, recomienda un médico"
+        }
+      ]
+    },
+    {
+      "id": "dj",
+      "title": "Un DJ sin portátil",
+      "place": "La cabina del DJ",
+      "context": "En una cabina rodeada de cables, un pinchadiscos al borde del ataque de nervios habla con una invitada serena.",
+      "speakers": [
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Valeria",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Valeria, se ha apagado el portátil y con él doscientas catorce canciones ordenadas por tempo, década y estado de ánimo. Tres meses de trabajo. Era una obra de ingeniería emocional."
+        },
+        {
+          "s": 1,
+          "text": "Respira, Tito. Te están oyendo hasta en la plaza."
+        },
+        {
+          "s": 0,
+          "text": "Que me oigan. Lo tenía todo previsto: boleros para la cena, cumbia para desbloquear a los tímidos, salsa a las once para los valientes y reguetón justo después de las uvas, cuando el pudor ya ha caído con la última campanada."
+        },
+        {
+          "s": 1,
+          "text": "Ese es exactamente el problema. Lo tenías todo previsto. Una fiesta de vecinos no es una boda de catálogo. Aquí hay una señora de ochenta y ocho años que bailó son en 1972, un niño que solo quiere la música de su videojuego y un relojero que lleva cuarenta y siete años sin bailar."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué propones? ¿Que ponga la radio y me rinda?"
+        },
+        {
+          "s": 1,
+          "text": "Que cada uno te mande su canción por el móvil. No saldrá una lista perfecta, saldrá una lista habitada. La gente no recuerda la música impecable; recuerda el momento en que sonó su canción y alguien la bailó con ella."
+        },
+        {
+          "s": 0,
+          "text": "Me estás pidiendo que abdique."
+        },
+        {
+          "s": 1,
+          "text": "Te estoy pidiendo que delegues. Esta noche el DJ sigues siendo tú, pero la fiesta es de todos. Y, entre nosotros, tu lista de tres meses era tuya, no nuestra."
+        },
+        {
+          "s": 0,
+          "text": "Eso ha dolido más que perder el portátil."
+        },
+        {
+          "s": 1,
+          "text": "Lo sé. Por eso te lo digo con una sonrisa. Venga, el primero que te ha escrito es Don Ezequiel. Ha pedido un pasodoble."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué revela la expresión «ingeniería emocional» sobre Tito?",
+          "infer": true,
+          "options": [
+            "Su obsesión por controlarlo todo",
+            "Que estudió ingeniería en la universidad",
+            "Que es muy frío y distante con la gente"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué contrapone Valeria con «lista perfecta» y «lista habitada»?",
+          "options": [
+            "La música antigua frente a la actual",
+            "La perfección técnica frente a la participación",
+            "El silencio frente al ruido"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué matiz aporta Valeria al cambiar «abdique» por «delegues»?",
+          "infer": true,
+          "options": [
+            "Que debe irse de la fiesta",
+            "Que no pierde su papel sino que lo comparte",
+            "Que debe dejar la música para siempre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sugiere la petición final de Ezequiel?",
+          "infer": true,
+          "options": [
+            "Que la nueva lista ya está funcionando",
+            "Que Ezequiel no sabe bailar",
+            "Que el pasodoble es la canción preferida de toda la azotea"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué diferencia hay para ti entre una celebración perfecta y una celebración habitada por la gente?",
+          "model": "La perfecta se admira y la habitada se recuerda, porque cada uno pone algo suyo."
+        },
+        {
+          "q": "¿En qué situación has tenido que delegar algo que habías preparado con mimo y qué aprendiste?",
+          "model": "Delegué la organización de un viaje de grupo y vi que otros tenían mejores ideas que yo."
+        },
+        {
+          "q": "¿Qué canción mandarías al DJ de una azotea para que sonara justo antes de las campanadas y por qué?",
+          "model": "Una canción de Mercedes Sosa, porque habla de gracias a la vida y resume cómo quiero cerrar el año."
+        }
+      ],
+      "gaps": "No saldrá una lista [perfecta], saldrá una lista [habitada]. La gente no recuerda la música [impecable]; recuerda el [momento]",
+      "glossary": [
+        {
+          "word": "tempo",
+          "meaning": "velocidad de una pieza musical"
+        },
+        {
+          "word": "pudor",
+          "meaning": "vergüenza, timidez"
+        },
+        {
+          "word": "abdique",
+          "meaning": "renuncie a un poder o un cargo"
+        },
+        {
+          "word": "delegues",
+          "meaning": "des a otros parte de tu tarea"
+        }
+      ]
+    },
+    {
+      "id": "amarillo",
+      "title": "Plebiscito de ropa interior",
+      "place": "La mesa de los regalos",
+      "context": "Dos amigas montan una mesa con cajas de colores mientras los invitados se acercan con una mezcla de risa y pudor.",
+      "speakers": [
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Maite, he puesto la caja amarilla a la izquierda y la roja a la derecha, con un cartel: «Suerte o amor». Que cada vecino elija qué le hace más falta para 2027."
+        },
+        {
+          "s": 1,
+          "text": "Lupe, eso no es una tradición, es un sondeo de opinión con elástico. Mañana sabremos quién está arruinado y quién está solo."
+        },
+        {
+          "s": 0,
+          "text": "O quién está harto de ambas cosas. Mi madre, en Tegucigalpa, sostenía que el amarillo atrae la suerte y que la suerte, una vez instalada, arrastra todo lo demás. De ahí que haya traído sesenta."
+        },
+        {
+          "s": 1,
+          "text": "En mi familia la doctrina era la contraria. Mi madre afirmaba que sin amor no hay fortuna que valga. Lo decía con autoridad: se casó tres veces."
+        },
+        {
+          "s": 0,
+          "text": "Con esa estadística, alguna vez tenía que acertar el rojo."
+        },
+        {
+          "s": 1,
+          "text": "No te burles. Lo que me inquieta es Ramiro. Ha cogido uno de cada color, y conociendo su historial de decisiones, no sé si es estrategia o pánico."
+        },
+        {
+          "s": 0,
+          "text": "Quizá sea el único sincero de la azotea. Quiere suerte y quiere amor, como todo el mundo, pero no le da vergüenza reconocerlo delante de la mesa."
+        },
+        {
+          "s": 1,
+          "text": "Visto así, la caja que de verdad importa sería una tercera, sin color: la de quienes se atreven a pedir en voz alta lo que les falta."
+        },
+        {
+          "s": 0,
+          "text": "Esa caja no la vende nadie, Maite. Esa hay que fabricarla cada uno."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ironía encierra la expresión «sondeo de opinión con elástico»?",
+          "infer": true,
+          "options": [
+            "Critica la calidad de la ropa",
+            "Se burla de Lupe por su trabajo",
+            "Equipara la tradición a una encuesta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué argumento sostenía la madre de Lupe?",
+          "options": [
+            "Que el amor es lo primero",
+            "Que el rojo trae dinero",
+            "Que la suerte arrastra todo lo demás"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué duda expresa Maite sobre la elección de Ramiro?",
+          "infer": true,
+          "options": [
+            "Si sabe distinguir los colores",
+            "Si responde a una estrategia o al pánico",
+            "Si pagará los calzones"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sentido tiene la última frase de Lupe?",
+          "infer": true,
+          "options": [
+            "Que la tienda de la esquina está cerrada esta noche",
+            "Que hay que comprar otra caja para la mesa de los regalos",
+            "Que atreverse a pedir es un esfuerzo personal"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué revelaría de ti la caja que eligieras esta noche y te importaría que tus vecinos lo supieran?",
+          "model": "Revelaría que necesito suerte en el trabajo, y no me importaría porque todos lo saben."
+        },
+        {
+          "q": "¿Por qué crees que nos cuesta tanto pedir en voz alta lo que realmente nos falta?",
+          "model": "Porque reconocer una carencia nos hace sentir frágiles delante de los demás."
+        },
+        {
+          "q": "¿Qué tradición de tu familia contradice frontalmente la de la familia de tu pareja o de un amigo cercano?",
+          "model": "En mi familia se abren los regalos en Nochebuena y en la de mi pareja el seis de enero."
+        }
+      ],
+      "gaps": "Mi madre, en [Tegucigalpa], sostenía que el amarillo atrae la [suerte] y que la suerte, una vez [instalada], arrastra todo lo [demás].",
+      "glossary": [
+        {
+          "word": "sondeo de opinión",
+          "meaning": "encuesta"
+        },
+        {
+          "word": "doctrina",
+          "meaning": "conjunto de ideas que se defienden"
+        },
+        {
+          "word": "historial",
+          "meaning": "registro de lo que alguien ha hecho"
+        },
+        {
+          "word": "fabricarla",
+          "meaning": "hacerla, construirla"
+        }
+      ]
+    },
+    {
+      "id": "abuela",
+      "title": "Granos tostados de 1950",
+      "place": "El rincón de las macetas",
+      "context": "Bajo una guirnalda de bombillas, una periodista entrevista a la vecina más longeva de un edificio de siete plantas.",
+      "speakers": [
+        {
+          "name": "Nuria",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Caridad, usted ha visto más fines de año que nadie en este edificio. ¿Cuál es el primero que le viene a la memoria?"
+        },
+        {
+          "s": 1,
+          "text": "El de 1950, en Santiago de Cuba. Tenía doce años y mi padre me concedió el privilegio de quedarme despierta hasta medianoche. No había uvas, mija: mi madre tostaba granos de maíz en un caldero y comíamos doce, uno por campanada de la catedral. Los vecinos vaciaban cubos de agua por las ventanas y una orquesta de barrio tocaba en la esquina hasta que el sol la mandaba a dormir."
+        },
+        {
+          "s": 0,
+          "text": "Lo cuenta como si fuera un paraíso perdido."
+        },
+        {
+          "s": 1,
+          "text": "No se confunda. Había más pobreza, más enfermedades y menos luz. La nostalgia es una mentirosa con muy buena memoria para lo bonito. Lo único que sí echo de menos es la paciencia. Nadie se iba antes de tiempo. Irse antes del amanecer era casi una falta de respeto a los músicos."
+        },
+        {
+          "s": 0,
+          "text": "¿Y hoy?"
+        },
+        {
+          "s": 1,
+          "text": "Hoy los jóvenes se despiden a la una, unos porque madrugan y otros porque se aburren si nada brilla en su mano. No los culpo. El mundo les ha enseñado que la vida está en otra parte."
+        },
+        {
+          "s": 0,
+          "text": "¿Qué le diría a aquella niña de doce años?"
+        },
+        {
+          "s": 1,
+          "text": "Que mire mucho a su padre mientras baila. Que no tenga prisa por crecer. Solo lo vería bailar tres Nocheviejas más."
+        },
+        {
+          "s": 0,
+          "text": "¿Y a los jóvenes de esta azotea?"
+        },
+        {
+          "s": 1,
+          "text": "Que miren los fuegos en vez de grabarlos. Las fotos se extravían en cualquier teléfono. Lo que se mira de verdad se queda en los ojos setenta y seis años. Lo digo con conocimiento de causa."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué opinión expresa Caridad sobre la nostalgia?",
+          "options": [
+            "Que es la mejor forma de recordar",
+            "Que solo afecta a los mayores",
+            "Que embellece el pasado de forma engañosa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué actitud muestra hacia los jóvenes?",
+          "infer": true,
+          "options": [
+            "Desprecio abierto",
+            "Comprensión sin reproche",
+            "Una envidia muy evidente por su libertad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué se deduce de «solo lo vería bailar tres Nocheviejas más»?",
+          "infer": true,
+          "options": [
+            "Que su padre dejó de bailar por vergüenza",
+            "Que se mudaron de ciudad",
+            "Que su padre murió pocos años después"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué quiere decir «con conocimiento de causa»?",
+          "infer": true,
+          "options": [
+            "Que habla desde su propia experiencia",
+            "Que ha estudiado el tema en la universidad",
+            "Que trabajó muchos años como oftalmóloga"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué recuerdo tuyo idealizado sospechas que la nostalgia ha embellecido con los años?",
+          "model": "Los veranos en el pueblo, que recuerdo perfectos aunque sé que me aburría muchísimo."
+        },
+        {
+          "q": "¿Qué consejo darías a la persona que eras de niño sobre alguien a quien ya no puedes ver?",
+          "model": "Le diría que preguntara más a su abuelo por su juventud."
+        },
+        {
+          "q": "¿Crees que grabar los momentos importantes nos impide vivirlos plenamente o nos ayuda a conservarlos?",
+          "model": "Depende: una foto rápida ayuda, pero grabar todo el espectáculo nos lo roba."
+        }
+      ],
+      "gaps": "Había más [pobreza], más [enfermedades] y menos [luz]. La nostalgia es una [mentirosa] con muy buena memoria para lo bonito.",
+      "glossary": [
+        {
+          "word": "privilegio",
+          "meaning": "permiso o ventaja especial"
+        },
+        {
+          "word": "caldero",
+          "meaning": "recipiente de metal para cocinar"
+        },
+        {
+          "word": "se extravían",
+          "meaning": "se pierden"
+        },
+        {
+          "word": "con conocimiento de causa",
+          "meaning": "sabiendo bien de qué se habla"
+        }
+      ]
+    },
+    {
+      "id": "vecino",
+      "title": "Croquetas como argumento",
+      "place": "La puerta de la azotea",
+      "context": "En el rellano del séptimo piso, una presidenta de comunidad negocia con un viudo a través de una puerta entreabierta.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Gregorio",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Gregorio, me adelanto a su respuesta para ahorrarle el esfuerzo: no está usted para fiestas. Pero le traigo croquetas, y las croquetas no son una fiesta, son un argumento."
+        },
+        {
+          "s": 1,
+          "text": "Maite, es usted incorregible. Elvira la habría adoptado sin dudarlo."
+        },
+        {
+          "s": 0,
+          "text": "Me lo decía cada año: «Gregorio jura que no sube y acaba siendo el último en bajar». Este año no le pido tanto. Me conformo con que sea el penúltimo."
+        },
+        {
+          "s": 1,
+          "text": "No es la fiesta lo que me asusta. Es esa mirada que pone la gente cuando sabe que uno está de luto, mitad compasión, mitad alivio de no estar en tu lugar. Y yo no sé qué hacer con las manos."
+        },
+        {
+          "s": 0,
+          "text": "Por eso le hemos reservado la silla de Elvira, junto a las macetas. Desde allí se ve la torre y nadie le queda de frente. Podrá estar sin estar, que a veces es la única forma de estar."
+        },
+        {
+          "s": 1,
+          "text": "¿Las macetas siguen vivas? Juraría que este verano se habrían rendido."
+        },
+        {
+          "s": 0,
+          "text": "Caridad las ha regado cada mañana, también en agosto. Dice que se lo prometió a Elvira en el hospital y que una promesa hecha a una mujer que se despide no se incumple ni con cuarenta grados."
+        },
+        {
+          "s": 1,
+          "text": "No tenía la menor idea. Ochenta y ocho años y subiendo siete pisos para regar unos geranios."
+        },
+        {
+          "s": 0,
+          "text": "No unos geranios cualquiera: los de Elvira. Suba diez minutos y dígaselo a ella, a Caridad."
+        },
+        {
+          "s": 1,
+          "text": "Diez minutos. Ni uno más. Y las croquetas me las llevo, que ya son mías por derecho."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué estrategia retórica usa Maite al comienzo?",
+          "options": [
+            "Anticipar la negativa para desactivarla",
+            "Amenazarle con una multa de la comunidad de vecinos",
+            "Halagarle sin parar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué describe Gregorio con «mitad compasión, mitad alivio»?",
+          "infer": true,
+          "options": [
+            "Su propio estado de ánimo",
+            "La ambivalencia de quien mira al que sufre",
+            "La actitud de Elvira en el hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué paradoja encierra «estar sin estar»?",
+          "infer": true,
+          "options": [
+            "Acompañar sin exponerse",
+            "Irse sin que nadie lo note",
+            "Dormir en la fiesta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué provoca realmente el cambio de opinión de Gregorio?",
+          "infer": true,
+          "options": [
+            "Las croquetas de Maite",
+            "La insistencia de Maite durante toda la conversación en el rellano",
+            "La lealtad silenciosa de Caridad"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo describirías la mirada que reciben las personas en duelo y qué preferirías tú en su lugar?",
+          "model": "Preferiría que me trataran con normalidad y me preguntaran por la persona, no por mi pena."
+        },
+        {
+          "q": "¿Qué promesa silenciosa has visto cumplir a alguien durante mucho tiempo sin que nadie se lo pidiera?",
+          "model": "Mi vecina lleva veinte años encendiendo una vela en la ventana por su hermano."
+        },
+        {
+          "q": "¿Qué tiene la comida para convertirse en argumento cuando las palabras no bastan?",
+          "model": "Que demuestra cuidado sin exigir nada a cambio, ni siquiera una conversación."
+        }
+      ],
+      "gaps": "Desde allí se ve la [torre] y nadie le queda de [frente]. Podrá estar sin [estar], que a veces es la única forma de [estar].",
+      "glossary": [
+        {
+          "word": "incorregible",
+          "meaning": "que no cambia"
+        },
+        {
+          "word": "luto",
+          "meaning": "periodo de tristeza tras una muerte"
+        },
+        {
+          "word": "se habrían rendido",
+          "meaning": "probablemente se habrían muerto"
+        },
+        {
+          "word": "se incumple",
+          "meaning": "no se cumple"
+        }
+      ]
+    },
+    {
+      "id": "deseos",
+      "title": "La cuerda de los deseos",
+      "place": "El muro de los deseos",
+      "context": "Una niña de nueve años sorprende a un joven leyendo uno de los papeles que cuelgan de una cuerda de tender.",
+      "speakers": [
+        {
+          "name": "Luna",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Matías! Los deseos ajenos no se leen. Mi abuelo dice que un deseo leído se desinfla como un globo pinchado."
+        },
+        {
+          "s": 1,
+          "text": "Disculpe usted, señorita. No ha sido curiosidad, ha sido legítima defensa: su papel lleva mi nombre en mayúsculas y subrayado dos veces."
+        },
+        {
+          "s": 0,
+          "text": "Pues ahora te toca ayudarme a cumplirlo, porque lo has estropeado. Esa es la ley."
+        },
+        {
+          "s": 1,
+          "text": "«Que Matías y Valeria hagan las paces antes de que se queme el año viejo». ¿Por qué te importa tanto, Luna?"
+        },
+        {
+          "s": 0,
+          "text": "Porque el año pasado tú me subiste a los hombros para ver los fuegos y Valeria me enseñó a dibujar estrellas de cinco puntas sin levantar el lápiz. Ahora se cruzan en la escalera y miran los buzones como si fueran interesantísimos."
+        },
+        {
+          "s": 1,
+          "text": "Los adultos somos expertos en complicar lo sencillo. Nos hacemos daño sin darnos cuenta y luego el orgullo nos prohíbe arreglarlo."
+        },
+        {
+          "s": 0,
+          "text": "¿Qué es exactamente el orgullo?"
+        },
+        {
+          "s": 1,
+          "text": "Es saber que te toca pedir perdón y preferir esperar sentado a que lo pida el otro, aunque se te enfríe la vida mientras tanto."
+        },
+        {
+          "s": 0,
+          "text": "Qué tontería más grande. Mi abuelo dice que si pides perdón antes de las doce y cinco, el enfado arde con el muñeco y no hay que cargarlo hasta 2027. Quedan cuarenta minutos."
+        },
+        {
+          "s": 1,
+          "text": "Tu abuelo debería dar conferencias. De acuerdo, iré. Pero si sale mal, presentaré una queja formal contra tu papel."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tono usa Matías al hablar de «legítima defensa»?",
+          "infer": true,
+          "options": [
+            "Humorístico y solemne a la vez",
+            "Agresivo y muy maleducado con la niña",
+            "Muy triste y casi a punto de llorar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué revela la imagen de los vecinos que miran los buzones?",
+          "infer": true,
+          "options": [
+            "Que evitan mirarse por incomodidad",
+            "Que esperan cartas importantes de la familia",
+            "Que tienen mala vista"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo define Matías el orgullo?",
+          "options": [
+            "Esperar a que el otro pida perdón",
+            "Estar satisfecho de uno mismo",
+            "Tener mucho dinero"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué sugiere su amenaza final de «queja formal»?",
+          "infer": true,
+          "options": [
+            "Que piensa denunciar a Luna",
+            "Que oculta sus nervios con humor",
+            "Que no va a hablar con Valeria esta noche ni nunca"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué te parece la definición del orgullo como esperar sentado a que el otro pida perdón aunque se te enfríe la vida?",
+          "model": "Me parece muy exacta, porque el orgullo te hace perder tiempo que no vuelve."
+        },
+        {
+          "q": "¿Qué conflicto de adultos has visto que un niño resolviera mejor con su franqueza?",
+          "model": "Mi sobrina obligó a mis padres a darse la mano después de una discusión absurda."
+        },
+        {
+          "q": "¿Qué deseo escribirías si supieras con certeza que alguien lo va a leer antes de medianoche?",
+          "model": "Escribiría algo que me diera vergüenza decir en persona, para que llegara de todos modos."
+        }
+      ],
+      "gaps": "Nos hacemos [daño] sin darnos [cuenta] y luego el [orgullo] nos prohíbe [arreglarlo].",
+      "glossary": [
+        {
+          "word": "se desinfla",
+          "meaning": "pierde el aire"
+        },
+        {
+          "word": "legítima defensa",
+          "meaning": "acción justificada para protegerse"
+        },
+        {
+          "word": "buzones",
+          "meaning": "cajas donde se recibe el correo"
+        },
+        {
+          "word": "conferencias",
+          "meaning": "charlas públicas de un experto"
+        }
+      ]
+    },
+    {
+      "id": "propositos",
+      "title": "Novela de suspense en tres propósitos",
+      "place": "El depósito de agua",
+      "context": "Encaramado en el depósito de agua, un vecino lee en voz alta un cuaderno ajado a una mujer que no para de reír.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Yesenia",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Yesenia, te presento mi obra cumbre: diecisiete años escribiendo los mismos tres propósitos. Gimnasio, inglés y dejar el azúcar. Si la publicara, sería una novela de suspense: el lector nunca sabe si el protagonista lo logrará."
+        },
+        {
+          "s": 1,
+          "text": "Te ahorro el final: no lo logra."
+        },
+        {
+          "s": 0,
+          "text": "En 2015 rocé la gloria. Fui al gimnasio tres semanas seguidas, hasta que un señor de setenta años levantó el doble que yo y mi autoestima pidió la baja médica."
+        },
+        {
+          "s": 1,
+          "text": "Ramiro, el problema no eres tú, son tus propósitos. Son tan desmesurados que los escribes ya sabiendo que no los cumplirás. Funcionan como un boleto de lotería: el placer está en imaginar el premio, no en cobrarlo."
+        },
+        {
+          "s": 0,
+          "text": "Qué crueldad tan bien argumentada para una Nochevieja."
+        },
+        {
+          "s": 1,
+          "text": "Te propongo un experimento. En vez de tres propósitos, elige un hábito tan ridículamente pequeño que no puedas fallar ni el peor martes de febrero."
+        },
+        {
+          "s": 0,
+          "text": "¿Por ejemplo?"
+        },
+        {
+          "s": 1,
+          "text": "Subir andando un solo piso. Aprender una palabra en inglés al día. Si llegas a marzo, añades otra cosa. Si no, no pasa nada: el hábito era tan pequeño que fallar no duele."
+        },
+        {
+          "s": 0,
+          "text": "Me parece tan poco ambicioso que casi me ofende."
+        },
+        {
+          "s": 1,
+          "text": "Precisamente por eso funciona. Los propósitos grandes te hacen sentir bien el uno de enero; los pequeños, el treinta y uno de diciembre siguiente. Y entonces quizá tu novela tenga, por fin, un final inesperado."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué recurso humorístico usa Ramiro al hablar de su autoestima?",
+          "infer": true,
+          "options": [
+            "La comparación con un animal",
+            "La personificación",
+            "Un refrán popular de Argentina"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué crítica hace Yesenia de los propósitos de Ramiro?",
+          "options": [
+            "Que son poco originales y muy parecidos a los de todos",
+            "Que son tan grandes que ya nacen fracasados",
+            "Que cuestan demasiado dinero y él no puede pagarlos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué un hábito diminuto evita la frustración?",
+          "infer": true,
+          "options": [
+            "Porque fallar en algo tan pequeño no duele",
+            "Porque se olvida pronto",
+            "Porque nadie lo ve desde fuera"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué implica la referencia final al «final inesperado»?",
+          "infer": true,
+          "options": [
+            "Que dejará de escribir",
+            "Que su novela se publicará en una editorial importante",
+            "Que por fin podría cumplir algo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué propósito tuyo funciona como un boleto de lotería en el que disfrutas más imaginando que cumpliendo?",
+          "model": "Escribir una novela; me encanta pensar en ella pero nunca paso del primer capítulo."
+        },
+        {
+          "q": "¿Qué hábito ridículamente pequeño te comprometerías a mantener incluso el peor martes de febrero?",
+          "model": "Hacer diez flexiones antes de ducharme, sin excusas."
+        },
+        {
+          "q": "¿Por qué crees que los grandes propósitos nos hacen sentir bien precisamente el día que los escribimos?",
+          "model": "Porque nos permiten vernos ya como la persona que queremos ser, sin esfuerzo todavía."
+        }
+      ],
+      "gaps": "Son tan [desmesurados] que los escribes ya sabiendo que no los [cumplirás]. Funcionan como un boleto de [lotería]: el placer está en imaginar el [premio]",
+      "glossary": [
+        {
+          "word": "obra cumbre",
+          "meaning": "la mejor obra de alguien"
+        },
+        {
+          "word": "rocé la gloria",
+          "meaning": "estuve muy cerca del éxito"
+        },
+        {
+          "word": "desmesurados",
+          "meaning": "excesivos, demasiado grandes"
+        },
+        {
+          "word": "precisamente",
+          "meaning": "justamente"
+        }
+      ]
+    },
+    {
+      "id": "perro",
+      "title": "Refugio entre detergentes",
+      "place": "El cuarto de la lavadora",
+      "context": "En un cuarto estrecho con olor a jabón, una mujer y un artesano ecuatoriano susurran frente a un electrodoméstico.",
+      "speakers": [
+        {
+          "name": "Hernán",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        },
+        {
+          "name": "Marta",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Hernán, Canelo lleva veinte minutos detrás de la lavadora temblando como una hoja. Han empezado los petardos en la plaza y no hay forma humana de sacarlo."
+        },
+        {
+          "s": 0,
+          "text": "Ni la intentes, Marta. En Guayaquil tuvimos un perro igual. El día que lo arrastramos para calmarlo, el miedo se le quedó pegado a la mano que tiraba. Nunca volvió a fiarse del todo de mi padre."
+        },
+        {
+          "s": 1,
+          "text": "Me siento fatal. Lo traje para que no pasara la noche solo y resulta que lo he puesto a cuarenta metros de la artillería."
+        },
+        {
+          "s": 0,
+          "text": "La culpa es un lujo que ahora no te puedes permitir. Lo útil es convertir este cuarto en una madriguera. Cierra la ventana, baja la luz, deja tu chaqueta cerca para que huela a ti. Y que nadie entre a hacerle carantoñas, que la compasión ruidosa asusta tanto como un petardo."
+        },
+        {
+          "s": 1,
+          "text": "Tito me ha prestado un altavoz."
+        },
+        {
+          "s": 0,
+          "text": "Perfecto. Algo suave y constante, que haga de colchón entre él y las explosiones. Y a medianoche quédate aquí. No hace falta que lo toques ni que le hables. Basta con que te note serena. Los perros leen el miedo como nosotros leemos los titulares."
+        },
+        {
+          "s": 1,
+          "text": "¿Y mis uvas? ¿Y los fuegos?"
+        },
+        {
+          "s": 0,
+          "text": "Las uvas te las traigo yo. Los fuegos, este año, los verás reflejados en los ojos de un perro que por fin se ha dormido. Créeme: hay espectáculos peores."
+        },
+        {
+          "s": 1,
+          "text": "Eso es lo más bonito que me han dicho en todo 2026."
+        },
+        {
+          "s": 0,
+          "text": "Pues apúntalo, que quedan pocas horas para superarlo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué consecuencia duradera tuvo arrastrar al perro de Guayaquil?",
+          "options": [
+            "Se escapó de casa y no volvieron a verlo nunca",
+            "Perdió la confianza en el padre de Hernán",
+            "Dejó de comer durante varias semanas seguidas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué metáfora usa Marta para referirse a los fuegos?",
+          "infer": true,
+          "options": [
+            "Una tormenta de verano",
+            "La artillería",
+            "Un concierto de rock"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué advierte Hernán sobre la «compasión ruidosa»?",
+          "infer": true,
+          "options": [
+            "Que es la mejor forma de ayudar a cualquier animal asustado",
+            "Que puede asustar tanto como el ruido",
+            "Que molesta a los vecinos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué propone Hernán como alternativa a ver los fuegos?",
+          "infer": true,
+          "options": [
+            "Verlos reflejados en un perro dormido",
+            "Verlos por la ventana",
+            "Grabarlos para Marta con su móvil"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué gesto bienintencionado pero ruidoso puede empeorar el miedo de alguien, sea persona o animal?",
+          "model": "Rodear a alguien asustado con mucha gente que le pregunta si está bien."
+        },
+        {
+          "q": "¿Qué espectáculo poco convencional has preferido alguna vez a uno grandioso por estar con alguien que te necesitaba?",
+          "model": "Renuncié a un concierto para quedarme con mi hermano enfermo viendo dibujos animados."
+        },
+        {
+          "q": "¿Cómo debería regularse en las ciudades el uso de petardos para conciliar tradición y bienestar animal?",
+          "model": "Con zonas y horarios limitados y apostando por fuegos de bajo ruido."
+        }
+      ],
+      "gaps": "Lo útil es convertir este cuarto en una [madriguera]. Cierra la [ventana], baja la [luz], deja tu [chaqueta] cerca",
+      "glossary": [
+        {
+          "word": "artillería",
+          "meaning": "armas que disparan proyectiles"
+        },
+        {
+          "word": "madriguera",
+          "meaning": "refugio de un animal"
+        },
+        {
+          "word": "carantoñas",
+          "meaning": "caricias exageradas"
+        },
+        {
+          "word": "colchón",
+          "meaning": "algo que suaviza un golpe"
+        }
+      ]
+    },
+    {
+      "id": "ex",
+      "title": "Disculpas con la plaza de fondo",
+      "place": "La baranda de la plaza",
+      "context": "Junto a una baranda iluminada, dos jóvenes que compartieron cuatro años se miran por primera vez desde el verano.",
+      "speakers": [
+        {
+          "name": "Matías",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Valeria",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Valeria, no vengo a proponerte nada. Solo quiero decirte algo antes de que el año se lleve la ocasión y me la cobre con intereses."
+        },
+        {
+          "s": 1,
+          "text": "Matías, son las once y veinte. Tienes cuarenta minutos y yo, unos cinco de paciencia."
+        },
+        {
+          "s": 0,
+          "text": "Me sobran. Durante cuatro años puse el trabajo por delante de todo. Contestaba correos en tu cumpleaños, llegaba tarde a las cenas y llamaba «descansar» a quedarme dormido en el sofá con el portátil encima. No lo vi hasta que te fuiste. Lo siento de verdad."
+        },
+        {
+          "s": 1,
+          "text": "Me habría encantado oír eso en junio, no en diciembre con media ciudad gritando de fondo. Pero te lo agradezco. Y ya que estamos sincerándonos, yo tengo mi parte: nunca te dije lo que me dolía. Lo iba guardando como quien mete cosas en un armario hasta que la puerta revienta."
+        },
+        {
+          "s": 0,
+          "text": "Luna dice que parecemos dos desconocidos que comparten escalera."
+        },
+        {
+          "s": 1,
+          "text": "Esa niña es un peligro público. Acierta con una frecuencia insoportable."
+        },
+        {
+          "s": 0,
+          "text": "No te pido volver. Solo que, si nos cruzamos, nos saludemos como dos personas que se quisieron y no como dos que se esquivan."
+        },
+        {
+          "s": 1,
+          "text": "Me parece razonable. Ojalá en 2027 encuentres a alguien que no tenga que competir con tu bandeja de entrada."
+        },
+        {
+          "s": 0,
+          "text": "Y ojalá tú encuentres a alguien a quien le digas las cosas cuando todavía tienen arreglo, no cuando ya solo tienen historia."
+        },
+        {
+          "s": 1,
+          "text": "Esa frase te ha salido demasiado bien. ¿La traías preparada?"
+        },
+        {
+          "s": 0,
+          "text": "Desde junio."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué matiz añade Matías con «me la cobre con intereses»?",
+          "infer": true,
+          "options": [
+            "Que callar más tiempo empeoraría las cosas",
+            "Que le debe dinero a Valeria",
+            "Que trabaja en un banco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué imagen usa Valeria para explicar su error?",
+          "options": [
+            "Un armario que revienta",
+            "Una olla a presión en la cocina",
+            "Una ventana cerrada con llave"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tono tiene el comentario sobre Luna como «peligro público»?",
+          "infer": true,
+          "options": [
+            "Enfadado de verdad con la niña y su familia",
+            "Indiferente",
+            "Cariñoso e irónico"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué revela la respuesta final «Desde junio»?",
+          "infer": true,
+          "options": [
+            "Que no ha pensado en ella ni un solo momento",
+            "Que la frase era de una canción famosa de los ochenta",
+            "Que llevaba meses preparando esa disculpa"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué distingue una disculpa que llega tarde pero sincera de una que llega tarde por conveniencia?",
+          "model": "La sincera no pide nada a cambio; la interesada espera recuperar algo."
+        },
+        {
+          "q": "¿Qué te ha enseñado guardar malestares en un armario hasta que la puerta reventó?",
+          "model": "Que es mejor decir una cosa pequeña cada semana que una enorme cada año."
+        },
+        {
+          "q": "¿Qué significa para ti decir las cosas cuando todavía tienen arreglo y no cuando solo tienen historia?",
+          "model": "Significa hablar a tiempo, antes de que el problema se convierta en un recuerdo amargo."
+        }
+      ],
+      "gaps": "Contestaba correos en tu [cumpleaños], llegaba tarde a las [cenas] y llamaba «descansar» a quedarme dormido en el [sofá] con el [portátil] encima.",
+      "glossary": [
+        {
+          "word": "con intereses",
+          "meaning": "con un coste añadido"
+        },
+        {
+          "word": "sincerándonos",
+          "meaning": "diciendo la verdad sobre nosotros"
+        },
+        {
+          "word": "revienta",
+          "meaning": "se rompe por la presión"
+        },
+        {
+          "word": "bandeja de entrada",
+          "meaning": "lugar donde llegan los correos electrónicos"
+        }
+      ]
+    },
+    {
+      "id": "husos",
+      "title": "Un padre entre dos calendarios",
+      "place": "La mesa larga",
+      "context": "En el extremo de la mesa larga, un mexicano sostiene dos teléfonos: uno muestra un mar soleado y el otro, una cocina con luz de tarde.",
+      "speakers": [
+        {
+          "name": "Diego",
+          "country": "Estados Unidos",
+          "voice": "es-US-AlonsoNeural"
+        },
+        {
+          "name": "Andrés",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Diego, ¿me oyes bien? Aquí es casi medianoche, estoy en la azotea con los vecinos y tu abuela está en la otra línea, en Ciudad de México."
+        },
+        {
+          "s": 0,
+          "text": "Te oigo perfectamente, papá. Por aquí ya hace nueve horas que estrenamos 2027 y te informo de que el futuro se parece sospechosamente al pasado, solo que con más protector solar."
+        },
+        {
+          "s": 1,
+          "text": "Tu abuela sigue pelando papas para la cena. Allí la tarde apenas ha empezado. Dice que le parece una falta de respeto que su nieto ya viva en el año que viene sin pedirle permiso."
+        },
+        {
+          "s": 0,
+          "text": "Dile que el año nuevo no viene con garantía, pero que de momento no ha dado problemas. Anoche vimos los fuegos sobre el puerto con cuarenta mil desconocidos y treinta grados a medianoche. Precioso, pero eché de menos el frío y las caras de la familia."
+        },
+        {
+          "s": 1,
+          "text": "Me haces sentir extraño, hijo. Como si estuviera sentado en la frontera entre dos años. Tú en el futuro, tu abuela en el pasado y yo en esta azotea, sin saber muy bien a qué hora pertenezco."
+        },
+        {
+          "s": 0,
+          "text": "Perteneces a la hora en que estás con la gente a la que quieres, papá. Todo lo demás es geografía."
+        },
+        {
+          "s": 1,
+          "text": "¿Desde cuándo te has vuelto tan sentencioso?"
+        },
+        {
+          "s": 0,
+          "text": "Desde que vivo nueve horas por delante de ti. En el futuro uno adquiere cierta perspectiva. Y una advertencia: en 2027 me debes una visita. Ya lo he comprobado, y la cumples."
+        },
+        {
+          "s": 1,
+          "text": "Me alegra saber que en el futuro soy un hombre de palabra."
+        },
+        {
+          "s": 0,
+          "text": "Bueno, eso no lo he comprobado del todo. Pero te doy el beneficio de la duda."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué humor emplea Diego al hablar del futuro?",
+          "infer": true,
+          "options": [
+            "Un sarcasmo agresivo y amargo",
+            "Ninguno en absoluto porque habla en serio",
+            "Una ironía tranquila"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué broma hace la abuela sobre su nieto?",
+          "options": [
+            "Que no la llama nunca ni siquiera en su cumpleaños",
+            "Que se ha olvidado del español después de tantos años",
+            "Que vive en el año siguiente sin pedirle permiso"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué metáfora resume el sentimiento de Andrés?",
+          "infer": true,
+          "options": [
+            "Ser un reloj parado",
+            "Estar en la frontera entre dos años",
+            "Estar perdido en el mar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué deja entrever la última frase de Diego?",
+          "infer": true,
+          "options": [
+            "Que la promesa de visita sigue en el aire",
+            "Que su padre nunca cumple nada",
+            "Que ya ha comprado los billetes para ir a visitarlo"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hora de tu día te hace sentir más cerca de alguien que vive en otro huso horario?",
+          "model": "Las siete de la mañana, porque es cuando mi hermano en Chile se acuesta y nos escribimos."
+        },
+        {
+          "q": "¿Qué significaría para ti pertenecer a una hora en lugar de a un lugar?",
+          "model": "Significaría que mi casa está donde está mi gente en ese momento, no en un mapa."
+        },
+        {
+          "q": "¿Cómo ha cambiado la tecnología la manera de despedir el año con familiares repartidos por el mundo?",
+          "model": "Ahora podemos brindar juntos por videollamada, aunque cada uno esté en una hora distinta."
+        }
+      ],
+      "gaps": "Como si estuviera sentado en la [frontera] entre dos años. Tú en el [futuro], tu abuela en el [pasado] y yo en esta [azotea]",
+      "glossary": [
+        {
+          "word": "sospechosamente",
+          "meaning": "de forma que hace pensar mal"
+        },
+        {
+          "word": "protector solar",
+          "meaning": "crema contra el sol"
+        },
+        {
+          "word": "sentencioso",
+          "meaning": "que habla con frases profundas"
+        },
+        {
+          "word": "beneficio de la duda",
+          "meaning": "confianza a pesar de no tener pruebas"
+        }
+      ]
+    },
+    {
+      "id": "cubo",
+      "title": "Veinte litros sobre tres mil cabezas",
+      "place": "La esquina del norte",
+      "context": "En el ángulo norte de la azotea, una bombera intercepta a una señora de setenta años que empuja un recipiente hacia el borde.",
+      "speakers": [
+        {
+          "name": "Abril",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Ramona",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señora, quieta ahí, por favor. Ese cubo no da ni un paso más."
+        },
+        {
+          "s": 1,
+          "text": "Mija, es tradición. En Santo Domingo, a medianoche, se tira agua por la ventana para que se vaya lo malo del año. Llevo setenta años haciéndolo y nunca le ha pasado nada a nadie."
+        },
+        {
+          "s": 0,
+          "text": "Y le honra. Pero asómese conmigo un segundo. ¿Qué ve ahí abajo?"
+        },
+        {
+          "s": 1,
+          "text": "Gente. Muchísima gente."
+        },
+        {
+          "s": 0,
+          "text": "Unas tres mil personas. Veinte litros desde siete pisos no expulsan lo malo del año: lo convocan. Policía, un herido con suerte y su tradición en la portada del periódico de mañana, que es el peor sitio donde puede acabar una tradición."
+        },
+        {
+          "s": 1,
+          "text": "En mi barrio, a esa hora, la calle era un desierto. Jamás se me pasó por la cabeza."
+        },
+        {
+          "s": 0,
+          "text": "Las tradiciones emigran igual que las personas, y como ellas, a veces tienen que cambiar de equipaje en la aduana. ¿Y si echamos el agua en las macetas del rincón? Lo malo se va igual, pero a la tierra, y allí se convierte en flores."
+        },
+        {
+          "s": 1,
+          "text": "¿Eso se lo acaba de inventar para convencerme?"
+        },
+        {
+          "s": 0,
+          "text": "Me lo decía mi abuela mientras regaba el patio. Es posible que se lo inventara ella. Pero todas las tradiciones empezaron así: alguien dijo algo bonito en el momento justo y otro decidió repetirlo."
+        },
+        {
+          "s": 1,
+          "text": "Su abuela y usted tienen labia. Está bien, pero me ayuda a cargarlo. Y a las doce en punto, que la tradición no tolera retrasos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué juego de palabras hace Abril con «expulsan» y «convocan»?",
+          "infer": true,
+          "options": [
+            "Que el gesto atraería problemas en vez de alejarlos",
+            "Que el agua limpia la plaza",
+            "Que la policía ya está avisada"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué la portada del periódico es el «peor sitio» para una tradición?",
+          "options": [
+            "Porque ya casi nadie lee periódicos de papel",
+            "Porque la convertiría en noticia negativa",
+            "Porque en la portada no publican fotos de tradiciones"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué analogía establece Abril entre tradiciones y personas?",
+          "infer": true,
+          "options": [
+            "Que ambas emigran y se adaptan",
+            "Que ambas envejecen",
+            "Que ambas necesitan pasaporte para viajar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué visión del origen de las tradiciones propone Abril?",
+          "infer": true,
+          "options": [
+            "Que son leyes antiguas",
+            "Que las inventan los gobiernos de cada país para controlar a la gente",
+            "Que nacen de repetir algo bonito dicho a tiempo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tradición de tu cultura tendría que «cambiar de equipaje en la aduana» para sobrevivir en otro país?",
+          "model": "Las comidas de cuatro horas de mi familia, que en un país con horarios estrictos serían imposibles."
+        },
+        {
+          "q": "¿Conoces alguna tradición familiar que nació de una frase bonita dicha en el momento justo?",
+          "model": "Mi madre brindó una vez por los ausentes y desde entonces es el primer brindis de cada Navidad."
+        },
+        {
+          "q": "¿Dónde situarías el límite entre preservar una costumbre heredada y adaptarla a un entorno nuevo?",
+          "model": "En el punto en que la costumbre deja de expresar lo mismo y solo se repite por inercia."
+        }
+      ],
+      "gaps": "Las tradiciones [emigran] igual que las [personas], y como ellas, a veces tienen que cambiar de [equipaje] en la [aduana].",
+      "glossary": [
+        {
+          "word": "le honra",
+          "meaning": "dice algo bueno de usted"
+        },
+        {
+          "word": "convocan",
+          "meaning": "llaman, reúnen"
+        },
+        {
+          "word": "aduana",
+          "meaning": "control de fronteras"
+        },
+        {
+          "word": "labia",
+          "meaning": "facilidad para convencer hablando"
+        }
+      ]
+    },
+    {
+      "id": "campanadas",
+      "title": "Doce meses en doce bocados",
+      "place": "El escenario de la azotea",
+      "context": "Desde el escenario, el guardián de la torre toma el micrófono por primera vez en su vida para dirigirse a cincuenta vecinos.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Ezequiel",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Ezequiel, ¿nos explica cómo se hace? Tenemos vecinos de ocho países y cada uno trae su propia teoría."
+        },
+        {
+          "s": 1,
+          "text": "Con mucho gusto, aunque aquí la teoría la dicta la campana. Primero sonarán los cuartos: cuatro campanadas dobles. Quien se coma una uva ahí ya empieza el año con retraso. Luego, un breve silencio, ese que dura una eternidad, y la Rosario dará las doce, una cada tres segundos."
+        },
+        {
+          "s": 0,
+          "text": "Y si alguien se atraganta, Rocío está al pie del escenario con los guantes puestos."
+        },
+        {
+          "s": 1,
+          "text": "Les confiaré algo que me enseñó mi predecesor en 1979, el día que empecé en la torre. Decía que cada uva es un mes del año que entra. Con la primera se piensa en enero; con la segunda, en febrero. No se trata de terminar a tiempo, sino de dedicarle a cada mes un pensamiento."
+        },
+        {
+          "s": 0,
+          "text": "¿Y quien no llegue a la última?"
+        },
+        {
+          "s": 1,
+          "text": "Ese tendrá diciembre pendiente y todo un año para ganárselo. Les confieso otra cosa: esta noche, por primera vez en cuarenta y siete años, me como las uvas aquí arriba, con ustedes, y no dentro de la torre vigilando que la Rosario no se desafine."
+        },
+        {
+          "s": 0,
+          "text": "Pues un aplauso para Don Ezequiel."
+        },
+        {
+          "s": 1,
+          "text": "Guárdenlo para la campana. Ella ha trabajado mucho más que yo y nunca ha pedido vacaciones. Y cuando caiga la última campanada, miren a la torre. Esta noche, el cielo ha ensayado algo que no les voy a desvelar."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué matiz encierra «ese que dura una eternidad»?",
+          "infer": true,
+          "options": [
+            "Que el silencio dura mucho tiempo real",
+            "La tensión subjetiva del último instante",
+            "Que el reloj vuelve a fallar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué idea le transmitió su predecesor?",
+          "options": [
+            "Comer todas las uvas lo más rápido posible",
+            "Dedicar a cada mes un pensamiento",
+            "Pedir doce deseos distintos uno por uva"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué implica tener «diciembre pendiente»?",
+          "infer": true,
+          "options": [
+            "Que habrá que merecérselo durante el año",
+            "Que diciembre será un mes desastroso",
+            "Que no habrá Navidad en 2027"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué revela su negativa a recibir el aplauso?",
+          "infer": true,
+          "options": [
+            "Timidez extrema ante el público de la azotea",
+            "Un enfado contenido",
+            "Humildad y cariño por la campana"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "Si cada uva representara un mes de 2027, ¿a qué mes dedicarías el pensamiento más largo y por qué?",
+          "model": "A junio, porque termino la carrera y quiero celebrarlo con mi familia."
+        },
+        {
+          "q": "¿Qué objeto o qué máquina ha trabajado más que tú en algún logro tuyo y merecería tu aplauso?",
+          "model": "Mi vieja impresora, que imprimió la tesis entera sin atascarse ni una vez."
+        },
+        {
+          "q": "¿Cómo vivirías el primer fin de año fuera del lugar donde has trabajado durante casi medio siglo?",
+          "model": "Con una mezcla de vértigo y libertad, como quien sale de una casa que conoce de memoria."
+        }
+      ],
+      "gaps": "Con la primera se piensa en [enero]; con la segunda, en [febrero]. No se trata de terminar a [tiempo], sino de dedicarle a cada mes un [pensamiento].",
+      "glossary": [
+        {
+          "word": "dicta",
+          "meaning": "decide, impone"
+        },
+        {
+          "word": "predecesor",
+          "meaning": "persona que tenía el cargo antes"
+        },
+        {
+          "word": "se desafine",
+          "meaning": "pierda el tono correcto"
+        },
+        {
+          "word": "desvelar",
+          "meaning": "revelar, contar un secreto"
+        }
+      ]
+    }
+  ]
+}

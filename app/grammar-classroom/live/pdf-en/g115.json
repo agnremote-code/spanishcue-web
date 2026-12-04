@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "soler",
+   "en": "to usually do"
+  },
+  {
+   "es": "seguir + gerundio",
+   "en": "to keep on doing"
+  },
+  {
+   "es": "seguir sin + infinitivo",
+   "en": "to still not do"
+  },
+  {
+   "es": "volver a + infinitivo",
+   "en": "to do again"
+  },
+  {
+   "es": "dejar de + infinitivo",
+   "en": "to stop doing"
+  },
+  {
+   "es": "continuar",
+   "en": "to continue"
+  },
+  {
+   "es": "retomar",
+   "en": "to resume"
+  },
+  {
+   "es": "la costumbre",
+   "en": "habit"
+  },
+  {
+   "es": "el hábito",
+   "en": "habit"
+  },
+  {
+   "es": "la etapa",
+   "en": "stage, period"
+  },
+  {
+   "es": "todavía",
+   "en": "still"
+  },
+  {
+   "es": "ya no",
+   "en": "no longer"
+  },
+  {
+   "es": "otra vez",
+   "en": "again"
+  },
+  {
+   "es": "de nuevo",
+   "en": "again"
+  },
+  {
+   "es": "la pausa",
+   "en": "break"
+  },
+  {
+   "es": "el gerundio",
+   "en": "gerund"
+  },
+  {
+   "es": "abandonar",
+   "en": "to give up"
+  },
+  {
+   "es": "los antiguos alumnos",
+   "en": "alumni"
+  }
+ ],
+ "en": {
+  "Seguir, volver y dejar de hacer algo": "Keep on, do again and stop doing something",
+  "Hablar de hábitos, de lo que continúa, de lo que retomas y de lo que abandonas con soler, seguir, volver a y dejar de.": "Talking about habits, about what continues, what you resume and what you give up, with soler, seguir, volver a and dejar de.",
+  "Presenta una **costumbre**. Con el presente (**suelo**) hablamos de un hábito actual. Con el imperfecto (**solía**) hablamos de un hábito de una etapa pasada.": "It presents a **habit**. With the present (**suelo**) we talk about a current habit. With the imperfect (**solía**) we talk about a habit from a past period.",
+  "«Suelo cocinar» = normalmente cocino. Es lo mismo que decir «normalmente», «casi siempre» o «por lo general».": "“Suelo cocinar” = I normally cook. It’s the same as saying “normally”, “almost always” or “generally”.",
+  "El verbo soler": "The verb soler",
+  "Cambia **o → ue** en el presente (como «volver»), excepto en «solemos». «Soler» casi solo se usa en presente e imperfecto: no decimos «soleré».": "It changes **o → ue** in the present (like “volver”), except in “solemos”. “Soler” is used almost only in the present and the imperfect: we don’t say “soleré”.",
+  "La acción **empezó antes** y **continúa** ahora: no se interrumpió. Después de «seguir» va **gerundio**, nunca infinitivo. También se usa «continuar» + gerundio con el mismo sentido.": "The action **started earlier** and **continues** now: it wasn’t interrupted. After “seguir” comes a **gerund**, never an infinitive. “Continuar” + gerund is also used with the same meaning.",
+  "Para decir que algo **todavía no** pasa: **seguir sin + infinitivo**. «[[Sigo sin entender|teal]] el subjuntivo» = todavía no lo entiendo.": "To say that something **still doesn’t** happen: **seguir sin + infinitive**. “Sigo sin entender el subjuntivo” = I still don’t understand it.",
+  "El gerundio y el verbo seguir": "The gerund and the verb seguir",
+  "Presente de **seguir**: sigo, sigues, sigue, seguimos, siguen (e → i). Primero aprende los regulares; los irregulares cambian la vocal (o → u, e → i) o usan **-yendo**.": "Present of **seguir**: sigo, sigues, sigue, seguimos, siguen (e → i). Learn the regular forms first; the irregular ones change the vowel (o → u, e → i) or use **-yendo**.",
+  "**Retomas** algo que habías dejado, o **repites** una acción. La preposición **a** es obligatoria. Equivale a «otra vez» o «de nuevo».": "You **resume** something you had stopped, or you **repeat** an action. The preposition **a** is required. It’s the same as “otra vez” or “de nuevo” (again).",
+  "«Vuelvo a ir al gimnasio» = antes iba, lo dejé y ahora voy otra vez.": "“Vuelvo a ir al gimnasio” = I used to go, I stopped and now I go again.",
+  "¿Continúa o se retoma?": "Does it continue or is it resumed?",
+  "Nunca dejé de leerlas. La actividad continúa sin pausa.": "I never stopped reading them. The activity continues without a break.",
+  "Hubo una pausa. Ahora las leo otra vez.": "There was a break. Now I read them again.",
+  "Una actividad **se interrumpe** o **termina**: antes la hacías y ahora ya no. La preposición **de** es obligatoria.": "An activity **is interrupted** or **ends**: you used to do it and now you don’t. The preposition **de** is required.",
+  "«Dejar de» + infinitivo es como «ya no»: «Dejé de comer carne» = ya no como carne.": "“Dejar de” + infinitive is like “ya no” (no longer): “Dejé de comer carne” = I don’t eat meat any more.",
+  "Cada verbo con su conexión": "Each verb with its link word",
+  "Una historia completa": "A complete story",
+  "Primera clase después de la pausa": "First class after the break",
+  "Raúl vuelve a su clase de español después de unos meses. Habla con Inés, su profesora.": "Raúl goes back to his Spanish class after a few months. He talks to Inés, his teacher.",
+  "Diez años después": "Ten years later",
+  "Carmen y Javier estudiaron juntos en la universidad. Se encuentran en la cena de antiguos alumnos.": "Carmen and Javier studied together at university. They meet at the alumni dinner.",
+  "Las conexiones": "The link words",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "«Seguir» va con gerundio, no con infinitivo.": "“Seguir” goes with a gerund, not with an infinitive.",
+  "«Volver» necesita «a» antes del infinitivo.": "“Volver” needs “a” before the infinitive.",
+  "«Dejar» necesita «de» antes del infinitivo.": "“Dejar” needs “de” before the infinitive.",
+  "«Soler» cambia o → ue: suelo. «Solo» es otra palabra.": "“Soler” changes o → ue: suelo. “Solo” is a different word.",
+  "«Soler» no lleva preposición.": "“Soler” takes no preposition.",
+  "«Seguir» no lleva preposición y va con gerundio.": "“Seguir” takes no preposition and goes with a gerund."
+ }
+}

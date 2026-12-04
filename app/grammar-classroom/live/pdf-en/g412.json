@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el relativo",
+   "en": "relative pronoun"
+  },
+  {
+   "es": "quien",
+   "en": "who"
+  },
+  {
+   "es": "quienes",
+   "en": "who (plural)"
+  },
+  {
+   "es": "el que",
+   "en": "the one that"
+  },
+  {
+   "es": "la que",
+   "en": "the one that"
+  },
+  {
+   "es": "el cual",
+   "en": "which, who (formal)"
+  },
+  {
+   "es": "la preposición",
+   "en": "preposition"
+  },
+  {
+   "es": "especificativa",
+   "en": "defining"
+  },
+  {
+   "es": "explicativa",
+   "en": "non-defining"
+  },
+  {
+   "es": "la coma",
+   "en": "comma"
+  },
+  {
+   "es": "la pausa",
+   "en": "pause"
+  },
+  {
+   "es": "la excursión",
+   "en": "hike, trip"
+  },
+  {
+   "es": "la guía",
+   "en": "guide"
+  },
+  {
+   "es": "las botas",
+   "en": "boots"
+  },
+  {
+   "es": "la ampolla",
+   "en": "blister"
+  },
+  {
+   "es": "la mochila",
+   "en": "backpack"
+  },
+  {
+   "es": "la linterna",
+   "en": "torch"
+  },
+  {
+   "es": "el molino",
+   "en": "mill"
+  }
+ ],
+ "en": {
+  "Relativos quien, el que, el cual introductorio": "Relative pronouns quien, el que, introduction to el cual",
+  "Hablar de las personas y las cosas de un grupo con quien, el que y la que, y distinguir «solo algunos» de «todos» con las comas.": "Talking about the people and things in a group with quien, el que and la que, and telling “only some” from “all” with commas.",
+  "CON NOMBRE · la persona + que": "WITH A NOUN · la persona + que",
+  "Ya conoces esta estructura (clase 066): el nombre y después «que».": "You already know this structure (class 066): the noun and then “que”.",
+  "«Quien» = «la persona que». No hay nombre antes: quien ya lo contiene.": "“Quien” = “la persona que”. There’s no noun before: quien already contains it.",
+  "**Quien** (plural **quienes**) se refiere solo a **personas**. Tiene tres usos frecuentes: (1) **sin nombre antes**, con el sentido de «la persona que»; (2) **después de una preposición** (con, a, de, para…); (3) **entre comas**, para añadir un dato sobre alguien ya identificado (ya lo viste en la clase 218).": "**Quien** (plural **quienes**) refers only to **people**. It has three common uses: (1) **with no noun before**, meaning “the person who”; (2) **after a preposition** (con, a, de, para…); (3) **between commas**, to add a detail about someone already identified (you saw it in class 218).",
+  "Sin preposición y sin comas, después de un nombre, **no** se usa quien: «la guía **que** organizó la visita», nunca «la guía quien organizó».": "Without a preposition and without commas, after a noun, quien is **not** used: “la guía **que** organizó la visita”, never “la guía quien organizó”.",
+  "El artículo **concuerda** con la persona o la cosa: el que, la que, los que, las que. Sirve para **personas y cosas**. (1) **Después de una preposición**: la preposición va **delante** del relativo, nunca al final como en inglés. (2) **Sin nombre**, cuando ya sabemos de qué hablamos o hablamos de personas en general.": "The article **agrees** with the person or thing: el que, la que, los que, las que. It’s used for **people and things**. (1) **After a preposition**: the preposition goes **before** the relative, never at the end as in English. (2) **Without a noun**, when we already know what we’re talking about or we’re talking about people in general.",
+  "Con personas, después de preposición tienes dos opciones correctas: «la amiga **con la que** viajé» = «la amiga **con quien** viajé». Con cosas, solo el que / la que: «la mochila **en la que**…», nunca «en quien».": "With people, after a preposition you have two correct options: “la amiga **con la que** viajé” = “la amiga **con quien** viajé”. With things, only el que / la que: “la mochila **en la que**…”, never “en quien”.",
+  "Regla práctica para B1: después de preposición, pon el artículo (con la que, al que, de los que). Así siempre aciertas.": "Practical rule for B1: after a preposition, use the article (con la que, al que, de los que). That way you’ll always get it right.",
+  "Solo **algunos** llevaban botas nuevas, y solo esos terminaron con ampollas. La relativa **selecciona**.": "Only **some** were wearing new boots, and only those ended up with blisters. The relative clause **selects**.",
+  "**Todos** llevaban botas nuevas y todos terminaron con ampollas. La relativa **añade** un dato.": "**All** were wearing new boots and all ended up with blisters. The relative clause **adds** a detail.",
+  "Al hablar, la explicativa va entre dos pequeñas **pausas**, como un paréntesis. Con nombres propios y cosas únicas (Valdelagua, mis padres) la relativa suele ser explicativa: ya sabemos de quién hablamos.": "When speaking, the non-defining clause goes between two small **pauses**, like a bracket. With proper names and unique things (Valdelagua, mis padres) the relative clause is usually non-defining: we already know who we’re talking about.",
+  "EL CUAL · LA CUAL · LOS CUALES · LAS CUALES": "EL CUAL · LA CUAL · LOS CUALES · LAS CUALES",
+  "**El cual** significa lo mismo que el que, pero es **más formal**: aparece sobre todo en textos escritos (cartas oficiales, folletos, noticias). Va **después de una preposición** o **entre comas**. Hoy solo tienes que **reconocerlo**; al hablar, lo normal es «el que».": "**El cual** means the same as el que, but it’s **more formal**: it appears mainly in written texts (official letters, leaflets, news). It goes **after a preposition** or **between commas**. Today you only need to **recognize** it; when speaking, the normal thing is “el que”.",
+  "El cual **nunca** va sin nombre antes («*El cual llegue primero…» → **El que** llegue primero…) ni en una especificativa sin preposición («*el molino el cual visitamos» → el molino **que** visitamos).": "El cual **never** goes without a noun before it (“*El cual llegue primero…” → **El que** llegue primero…) nor in a defining clause without a preposition (“*el molino el cual visitamos” → el molino **que** visitamos).",
+  "Antes de la excursión": "Before the hike",
+  "EL QUE, LA QUE, LOS QUE, LAS QUE": "EL QUE, LA QUE, LOS QUE, LAS QUE",
+  "EXPLICATIVA · con comas": "NON-DEFINING · with commas",
+  "Con personas, después de preposición: artículo + que, o quien.": "With people, after a preposition: article + que, or quien.",
+  "«Quien» tiene plural: los guías → quienes.": "“Quien” has a plural: los guías → quienes.",
+  "Una linterna es una cosa: «quien» es solo para personas.": "A torch is a thing: “quien” is only for people.",
+  "No es una pregunta: el relativo «quien» va sin tilde.": "It isn’t a question: the relative “quien” has no accent."
+ }
+}

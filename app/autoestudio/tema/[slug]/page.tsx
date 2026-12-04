@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { fullAccessFromHeaders } from "../../../access-policy";
 import LiveClassroom from "../../../grammar-classroom/live/LiveClassroom";
 import { loadLiveLesson } from "../../../grammar-classroom/live/registry";
+import { withoutPdf } from "../../../grammar-classroom/live/without-pdf";
 import type { LiveLesson } from "../../../grammar-classroom/live/types";
 import { shareSessionFromHeaders } from "../../session-display";
 import { homeworkTopicBySlug, topicPath } from "../../topics";
@@ -44,7 +45,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </main>
     );
   }
-  const lesson = await loadLiveLesson(topic.lessonId);
+  const lesson = withoutPdf(await loadLiveLesson(topic.lessonId));
   if (!lesson) notFound();
   const returnTo = `/autoestudio/${session?.level ?? topic.level}`;
   return <LiveClassroom lesson={forHomework(lesson, returnTo)} homework={{ returnTo, alias: session?.alias }} />;

@@ -124,7 +124,7 @@ test('G-H6: free-class claims on topic and level pages are true',()=>{
  }
  for(const p of m.temaPages){
   assert.equal(p.freeCount,p.lessonIds.filter((id)=>m.isFreeLesson(id)).length,p.path);
-  if(p.freeCount===0)for(const level of p.levels)assert.ok(freeAt(level)>=1,`${p.path} sends ${level} teachers to a free class of their level that does not exist`);
+  if(p.freeCount===0)assert.doesNotMatch(JSON.stringify(p),/(?:la|una) clase gratis de este nivel/,`${p.path} sends teachers to a free class of their level`);
  }
 });
 
@@ -190,12 +190,12 @@ test('level-page intros close with a sentence that fits the group',()=>{
 
 // H6 follow-up (BOARD-DECISION-007 §3.2, guias note): a guide that says some levels have three free grammar
 // classes names every level that has them.
-test('the guide sentence on three free classes per level names every level that has them',()=>{
+test('no guide promises free grammar classes at every level once the free plan is three classes',()=>{
  const freeGrammarAt=(level)=>m.lessonsForTest.filter((l)=>l.category==='Gramática'&&m.isFreeLesson(l.id)&&levelsOf(l).length===1&&levelsOf(l)[0]===level).length;
  const texts=[];
  const walk=(node)=>{if(Array.isArray(node))node.forEach(walk);else if(node&&typeof node==='object'){if(typeof node.text==='string'&&/tres clases gratis por nivel/.test(node.text))texts.push(node.text);Object.values(node).forEach(walk);}};
  walk(m.guiaPages);
- assert.ok(texts.length>=1,'the sentence exists');
+ assert.doesNotMatch(JSON.stringify(m.guiaPages),/clases? (de gramática )?gratis (en cada|por) nivel|tres de gramática (por|en cada) nivel/,'no guide promises free classes at every level');
  for(const t of texts)for(const level of ['A1','A2','B1','B2','C1','C2']){const named=t.includes(`[${level}](/material-ele/${level.toLowerCase()})`);if(named)assert.ok(freeGrammarAt(level)>=3,`guide names ${level}, which has only ${freeGrammarAt(level)} free grammar classes`);if(freeGrammarAt(level)>=3)assert.match(t,new RegExp(`\\[${level}\\]\\(/material-ele/${level.toLowerCase()}\\)`),`guide omits ${level}`);}
 });
 

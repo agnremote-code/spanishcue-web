@@ -94,10 +94,6 @@ export const lesson: LiveLesson = {
             ['Hoy [[tengo|teal]] mucho trabajo. (Today I have a lot of work.)', 'El sábado [[tuve|blue]] un día libre. (On Saturday I had a day off.)'],
             ['Hoy Marta [[está|teal]] bien. (Today Marta is fine.)', 'El sábado [[estuvo|blue]] en cama. (On Saturday she was in bed.)'],
           ], note: 'Palabras de pasado terminado: **ayer, anoche, el viernes, el fin de semana pasado, la semana pasada**. Palabras de presente: **hoy, ahora, normalmente**.' },
-          { kind: 'decide', title: '¿Presente o indefinido?', steps: [
-            { q: '¿La acción terminó en un tiempo pasado? (ayer, el sábado, el fin de semana pasado)', yes: 'Usa el **indefinido**: «El sábado tuve fiebre».', no: 'next' },
-            { q: '¿Hablas de ahora, de hoy o de lo normal?', yes: 'Usa el **presente**: «Hoy tengo tiempo».', no: 'Para planes, usa ir a + infinitivo: «Mañana voy a ir».' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Sin tilde · No accent', text: 'En los verbos regulares, la fuerza va al final: lleg**ué**, comí, salió. En estos irregulares va en la raíz: **tu**ve, **hi**zo, **pu**do. Por eso no llevan tilde. Fui y fue tampoco: tienen una sola sílaba.', en: 'In regular verbs the stress falls on the ending: llegué, comí, salió. In these irregular verbs it falls on the stem: tuve, hizo, pudo. That is why they have no written accent. Fui and fue don’t either: they have only one syllable.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Hoy ___ en casa. Trabajo desde aquí.', options: ['estoy', 'estuvo', 'estuve'], answer: 0, why: '«Hoy» y «trabajo desde aquí»: presente, estoy.', en: 'Today I am at home. I work from here.' },

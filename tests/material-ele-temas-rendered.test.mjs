@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {JSDOM} from 'jsdom';
 const origin=process.env.CHESPANISH_TEST_ORIGIN || 'http://127.0.0.1:8787';
-const paths=['/material-ele/formatos','/material-ele/formatos/mundos-3d','/material-ele/formatos/mundos-3d/b1','/material-ele/gramatica','/material-ele/vocabulario','/material-ele/funciones','/material-ele/cultura','/material-ele/gramatica/preterito-indefinido','/material-ele/gramatica/contraste-de-pasados','/material-ele/gramatica/presente-de-subjuntivo','/material-ele/vocabulario/comida-y-restaurante','/material-ele/funciones/dar-consejos-y-recomendaciones','/material-ele/cultura/argentina','/material-ele/gramatica/preterito-indefinido/a2','/material-ele/gramatica/presente-de-subjuntivo/b1','/material-ele/vocabulario/comida-y-restaurante/a2','/material-ele/funciones/narrar/b1'];
-const noindexLevels=new Set(['/material-ele/gramatica/preterito-indefinido/a2','/material-ele/formatos/mundos-3d/b1','/material-ele/funciones/narrar/b1','/material-ele/gramatica/presente-de-subjuntivo/b1','/material-ele/vocabulario/comida-y-restaurante/a2']);
+const paths=['/material-ele/formatos','/material-ele/formatos/mundos-3d','/material-ele/formatos/mundos-3d/b1','/material-ele/gramatica','/material-ele/vocabulario','/material-ele/funciones','/material-ele/cultura','/material-ele/gramatica/preterito-indefinido','/material-ele/gramatica/contraste-de-pasados','/material-ele/gramatica/presente-de-subjuntivo','/material-ele/vocabulario/comida-y-restaurante','/material-ele/funciones/dar-consejos-y-recomendaciones','/material-ele/cultura/argentina','/material-ele/gramatica/preterito-indefinido/a2','/material-ele/gramatica/presente-de-subjuntivo/b1','/material-ele/gramatica/presente-de-subjuntivo/b2','/material-ele/vocabulario/comida-y-restaurante/a2','/material-ele/funciones/narrar/b1'];
+const noindexLevels=new Set(['/material-ele/gramatica/preterito-indefinido/a2','/material-ele/formatos/mundos-3d/b1','/material-ele/funciones/narrar/b1','/material-ele/gramatica/presente-de-subjuntivo/b2','/material-ele/vocabulario/comida-y-restaurante/a2']);
 for(const path of paths)test(`topic index serves Spanish HTML with the right robots rule for anonymous visitors: ${path}`,async()=>{
  const response=await fetch(origin+path);assert.equal(response.status,200);
  assert.equal(response.headers.get('cache-control'),'public, max-age=0, must-revalidate');assert.ok(!response.headers.has('set-cookie'));
@@ -18,7 +18,9 @@ for(const path of paths)test(`topic index serves Spanish HTML with the right rob
  for(const type of ['BreadcrumbList','FAQPage'])assert.ok(schemas.some(s=>s['@type']===type),type);
  assert.ok(schemas.some(s=>['WebPage','CollectionPage'].includes(s['@type'])&&s.inLanguage==='es'));
  assert.ok(d.querySelector('a[href="/pricing"]'),'buy link');
- assert.match(d.querySelector('main').textContent,/US\$12,90 al mes/);
+ // Rewrites with a printable (seo-rewrites `artifact`): the ficha is the first hero button and a free LearningResource.
+ if(path==='/material-ele/gramatica/presente-de-subjuntivo/b1'){assert.ok(schemas.some(s=>s['@type']==='LearningResource'&&s.isAccessibleForFree===true&&s.educationalLevel==='B1'),'LearningResource');assert.ok(d.querySelector('a[href="/material-ele/ficha/deseos-querer-que-esperar-que-ojala"]'),'ficha link');}
+ assert.match(d.querySelector('main').textContent,/US\$19,90 al mes/);
  assert.ok(d.querySelector('a[href="/material-ele"]'),'links the hub');
  if(path.split('/').length>=4)assert.ok(d.querySelectorAll('main a[href^="/"]').length>=12,'topic page links its classes and related topics');
  if(path.split('/').length>=4)assert.match(d.querySelector('main').textContent,/Compartir en tu aula virtual/);

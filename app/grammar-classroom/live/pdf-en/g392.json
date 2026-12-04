@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la emoción",
+   "en": "emotion"
+  },
+  {
+   "es": "la reacción",
+   "en": "reaction"
+  },
+  {
+   "es": "reaccionar",
+   "en": "to react"
+  },
+  {
+   "es": "me alegra que",
+   "en": "I’m glad that"
+  },
+  {
+   "es": "me molesta que",
+   "en": "it bothers me that"
+  },
+  {
+   "es": "me preocupa que",
+   "en": "I’m worried that"
+  },
+  {
+   "es": "me sorprende que",
+   "en": "I’m surprised that"
+  },
+  {
+   "es": "estar harto de que",
+   "en": "to be fed up that"
+  },
+  {
+   "es": "tener miedo de que",
+   "en": "to be afraid that"
+  },
+  {
+   "es": "alegrarse de que",
+   "en": "to be glad that"
+  },
+  {
+   "es": "sentir que",
+   "en": "to be sorry that"
+  },
+  {
+   "es": "lamentar que",
+   "en": "to regret that"
+  },
+  {
+   "es": "¡qué pena que…!",
+   "en": "what a pity that…!"
+  },
+  {
+   "es": "¡qué bien que…!",
+   "en": "how great that…!"
+  },
+  {
+   "es": "la noticia",
+   "en": "news"
+  },
+  {
+   "es": "los vecinos",
+   "en": "neighbours"
+  },
+  {
+   "es": "el ruido",
+   "en": "noise"
+  },
+  {
+   "es": "el dueño",
+   "en": "owner"
+  }
+ ],
+ "en": {
+  "Emociones y reacciones con que + subjuntivo": "Emotions and reactions with que + subjunctive",
+  "Reaccionar ante lo que hacen otros y ante las noticias con «me alegra que…», «estoy harta de que…» y «¡qué pena que…!».": "Reacting to what others do and to news with “me alegra que…”, “estoy harta de que…” and “¡qué pena que…!”.",
+  "Es un dato. Sara cuenta cómo está Iván.": "It’s a piece of information. Sara says how Iván is.",
+  "REACCIÓN · que + subjuntivo": "REACTION · que + subjunctive",
+  "Sara reacciona: el hecho le produce alegría. Después de «me alegra que», subjuntivo.": "Sara reacts: the fact makes her happy. After “me alegra que”, subjunctive.",
+  "EMOCIÓN + QUE + SUBJUNTIVO": "EMOTION + QUE + SUBJUNCTIVE",
+  "Estos verbos funcionan como **gustar** (clase 062): la persona que siente va con **me, te, le, nos, les**, y lo que causa la emoción es la frase con «que». Esa frase va en **presente de subjuntivo**. Y el verbo de emoción va en **singular**, aunque después haya un plural: «Me molest**a** que los vecinos hag**an** ruido».": "These verbs work like **gustar** (class 062): the person who feels goes with **me, te, le, nos, les**, and what causes the emotion is the clause with “que”. That clause goes in the **present subjunctive**. And the emotion verb goes in the **singular**, even if a plural comes after: “Me molest**a** que los vecinos hag**an** ruido”.",
+  "El verbo de emoción no cambia: alegra, molesta, preocupa (singular). Cambia el pronombre. En España, con vosotros: «os alegra que…».": "The emotion verb doesn’t change: alegra, molesta, preocupa (singular). The pronoun changes. In Spain, with vosotros: “os alegra que…”.",
+  "ESTAR + ADJETIVO + DE QUE · SENTIR QUE": "ESTAR + ADJECTIVE + DE QUE · SENTIR QUE",
+  "También puedes decir **cómo estás tú**: «estoy harta **de** que…». Con estar + adjetivo, con **alegrarse** y con **tener miedo** va **de que**. **Sentir que** y **lamentar que** sirven para decir que algo te da pena (I’m sorry that): «Siento que no puedas venir».": "You can also say **how you are**: “estoy harta **de** que…”. With estar + adjective, with **alegrarse** and with **tener miedo** you use **de que**. **Sentir que** and **lamentar que** are used to say that something makes you sorry: “Siento que no puedas venir”.",
+  "¡QUÉ + PALABRA + QUE + SUBJUNTIVO!": "¡QUÉ + WORD + QUE + SUBJUNCTIVE!",
+  "En la conversación, la reacción más rápida es una exclamación con **qué** + una palabra + **que** + subjuntivo. Es muy frecuente al responder a una noticia.": "In conversation, the quickest reaction is an exclamation with **qué** + a word + **que** + subjunctive. It’s very common when responding to news.",
+  "En la conversación oirás a veces el indicativo, sobre todo con hechos pasados (¡qué bien que viniste!). Aquí practicas la forma general: **subjuntivo**.": "In conversation you will sometimes hear the indicative, especially with past facts (¡qué bien que viniste!). Here you practise the general form: **subjunctive**.",
+  "OTRA PERSONA · que + subjuntivo": "ANOTHER PERSON · que + subjunctive",
+  "Yo siento la emoción; el dueño hace (o no hace) la acción.": "I feel the emotion; the owner does (or doesn’t do) the action.",
+  "Yo siento la emoción y yo lavo: infinitivo, sin «que». (Lo trabajas en la clase 095.)": "I feel the emotion and I wash: infinitive, without “que”. (You work on it in class 095.)",
+  "Con «porque» das la causa como información: indicativo.": "With “porque” you give the cause as information: indicative.",
+  "Un mes juntos": "A month together",
+  "ESTAR + ADJETIVO + DE QUE · SIENTO QUE": "ESTAR + ADJECTIVE + DE QUE · SIENTO QUE",
+  "¡QUÉ + PALABRA + QUE!": "¡QUÉ + WORD + QUE!",
+  "INFORMACIÓN · PORQUE + INDICATIVO": "INFORMATION · PORQUE + INDICATIVE",
+  "Una emoción ante lo que hace otra persona: subjuntivo, estés. (Emotion + que: subjunctive.)": "An emotion about what another person does: subjunctive, estés.",
+  "Yo siento y yo estoy: misma persona, infinitivo sin «que». (Same person: infinitive.)": "I feel and I am: the same person, infinitive without “que”.",
+  "Aquí «siento» = lo lamento (I’m sorry): subjuntivo. Solo con «siento» = noto, va indicativo.": "Here “siento” = I regret it (I’m sorry): subjunctive. Only when “siento” = I notice does it take the indicative."
+ }
+}

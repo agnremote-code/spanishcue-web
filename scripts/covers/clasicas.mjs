@@ -70,4 +70,7 @@ export const CLASSICS = [
   c('el-billete-ganador', [], 'El billete ganador', 'Conversación', 'el-billete-ganador'),
   c('un-dia-sin-pantallas', [], 'Un día sin pantallas', 'Conversación', 'un-dia-sin-pantallas'),
   c('el-tribunal-de-las-cosas-pequenas', [], 'El tribunal de las cosas pequeñas', 'Conversación', 'el-tribunal-de-las-cosas-pequenas'),
+  // 2026-12-03: weekly new classics (ids 290–291).
+  c('mi-mascota-manda', [], 'Mi mascota manda', 'Conversación', 'mi-mascota-manda'),
+  c('dormir-es-un-lujo', [], 'Dormir es un lujo', 'Conversación', 'dormir-es-un-lujo'),
 ];

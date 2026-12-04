@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "la puntuación",
+   "en": "punctuation"
+  },
+  {
+   "es": "el inciso",
+   "en": "parenthetical phrase"
+  },
+  {
+   "es": "la aposición explicativa",
+   "en": "non-restrictive apposition"
+  },
+  {
+   "es": "la aposición especificativa",
+   "en": "restrictive apposition"
+  },
+  {
+   "es": "el vocativo",
+   "en": "vocative"
+  },
+  {
+   "es": "el conector",
+   "en": "connector"
+  },
+  {
+   "es": "la coma",
+   "en": "comma"
+  },
+  {
+   "es": "el punto y coma",
+   "en": "semicolon"
+  },
+  {
+   "es": "la raya",
+   "en": "dash"
+  },
+  {
+   "es": "el guion",
+   "en": "hyphen"
+  },
+  {
+   "es": "el paréntesis",
+   "en": "bracket"
+  },
+  {
+   "es": "los dos puntos",
+   "en": "colon"
+  },
+  {
+   "es": "la conjunción",
+   "en": "conjunction"
+  },
+  {
+   "es": "la sigla",
+   "en": "acronym"
+  },
+  {
+   "es": "la coma de Oxford",
+   "en": "Oxford comma"
+  },
+  {
+   "es": "el saludo",
+   "en": "greeting"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "la serie",
+   "en": "series, list"
+  }
+ ],
+ "en": {
+  "Puntuación de incisos, aclaraciones y conectores": "Punctuating parentheticals, clarifications and connectors",
+  "Puntuar con seguridad aposiciones, vocativos, conectores e incisos con rayas o paréntesis en un texto formal, sin comas que sobren.": "Confidently punctuating appositions, vocatives, connectors and parentheticals with dashes or brackets in a formal text, without unnecessary commas.",
+  "El conector queda pegado a la oración: el lector no ve dónde empieza ni dónde termina.": "The connector is stuck to the sentence: the reader can’t see where it starts or ends.",
+  "Las dos comas aíslan el conector: es la puntuación normal de un texto cuidado.": "The two commas isolate the connector: it’s the normal punctuation of careful writing.",
+  "Las rayas separan más que las comas y destacan el comentario del autor.": "Dashes separate more than commas and highlight the author’s comment.",
+  "Un **inciso** es información añadida que interrumpe la oración: se escribe **entre dos comas**, o con una sola si abre o cierra la oración. La segunda coma no se olvida: es el error más frecuente. La **aposición explicativa** («Valdeolmos, la capital de la comarca») va entre comas; la **especificativa**, que dice de qué persona o cosa hablas («el poeta Antonio Machado»), no. El **vocativo** —el nombre de la persona a la que te diriges— se aísla siempre con comas, aunque sea muy breve. En cartas y correos, el saludo termina con **dos puntos**.": "A **parenthetical** is added information that interrupts the sentence: it’s written **between two commas**, or with just one if it opens or closes the sentence. The second comma mustn’t be forgotten: it’s the most frequent mistake. A **non-restrictive apposition** (“Valdeolmos, la capital de la comarca”) goes between commas; a **restrictive** one, which says which person or thing you mean (“el poeta Antonio Machado”), doesn’t. The **vocative** —the name of the person you’re addressing— is always set off with commas, however short. In letters and emails, the greeting ends with a **colon**.",
+  "Las comas pueden cambiar el sentido: «Mi hermana**,** Paula**,** vive en Lima» indica que tienes **una sola** hermana; «Mi hermana Paula vive en Lima», que tienes **más de una** y hablas de Paula.": "Commas can change the meaning: “Mi hermana**,** Paula**,** vive en Lima” means you have **only one** sister; “Mi hermana Paula vive en Lima”, that you have **more than one** and you’re talking about Paula.",
+  "Los **conectores** (sin embargo, no obstante, por tanto, además, es decir, o sea, esto es, por ejemplo) van **siempre aislados por comas**: coma detrás si abren la oración; entre comas si van en medio. Si unen **dos oraciones completas**, delante va **punto y coma** o punto, no coma. **Pero** es una conjunción: lleva coma **delante**, pero no detrás, salvo que justo después empiece un inciso. **Etc.** lleva coma delante, y su punto sirve también de punto final.": "**Connectors** (sin embargo, no obstante, por tanto, además, es decir, o sea, esto es, por ejemplo) are **always set off by commas**: a comma after if they open the sentence; between commas if they go in the middle. If they join **two complete sentences**, a **semicolon** or full stop goes before, not a comma. **Pero** is a conjunction: it takes a comma **before**, but not after, unless a parenthetical starts right after it. **Etc.** takes a comma before, and its full stop also serves as the final full stop.",
+  "En «Pero, como sabes, no funcionó», la coma que sigue a «pero» es la que **abre el inciso** «como sabes», no la de «pero». El punto y coma con más detalle llega en la clase 231.": "In “Pero, como sabes, no funcionó”, the comma after “pero” is the one that **opens the parenthetical** “como sabes”, not the one for “pero”. The semicolon in more detail comes in class 231.",
+  "Comas, rayas y paréntesis encierran incisos; cambia el **grado de separación**. Las **comas** lo integran; las **rayas** lo separan más y lo destacan, y son muy útiles si el inciso ya lleva comas; los **paréntesis** aíslan información marginal: fechas, siglas, cifras. La **raya** (—) es más larga que el **guion** (-). La raya y el paréntesis de apertura van **pegados a la palabra siguiente**; los de cierre, **pegados a la anterior**; por fuera, un espacio. La raya de cierre **no se omite** aunque el inciso termine la oración.": "Commas, dashes and brackets enclose parentheticals; what changes is the **degree of separation**. **Commas** integrate it; **dashes** separate it more and highlight it, and are very useful if the parenthetical already has commas; **brackets** isolate marginal information: dates, acronyms, figures. The **dash** (—) is longer than the **hyphen** (-). The opening dash and bracket go **attached to the next word**; the closing ones, **attached to the previous word**; outside, a space. The closing dash **isn’t omitted** even if the parenthetical ends the sentence.",
+  "El sujeto y el verbo **no se separan con una coma**, aunque el sujeto sea largo: la pausa que haces al leer no se escribe. Solo si entre ellos hay un inciso aparecen **dos** comas. En una serie simple **no hay coma antes de «y»** (la coma de Oxford es un hábito del inglés). Y los signos **¿ ¡** se abren justo donde empieza la pregunta o la exclamación, aunque sea en mitad de la oración.": "The subject and the verb **aren’t separated by a comma**, even if the subject is long: the pause you make when reading isn’t written. Only if there’s a parenthetical between them do **two** commas appear. In a simple series **there’s no comma before “y”** (the Oxford comma is an English habit). And the marks **¿ ¡** open exactly where the question or exclamation starts, even if it’s in the middle of the sentence.",
+  "Una tarde de comas": "An afternoon of commas",
+  "Coma entre sujeto y verbo. Un sujeto largo no la justifica.": "A comma between subject and verb. A long subject doesn’t justify it.",
+  "El conector en medio va entre dos comas: falta la primera.": "A connector in the middle goes between two commas: the first is missing.",
+  "El vocativo se aísla con comas, también detrás de «gracias», «hola» o «buenos días».": "The vocative is set off with commas, also after “gracias”, “hola” or “buenos días”.",
+  "Un inciso se abre y se cierra: falta la segunda coma.": "A parenthetical opens and closes: the second comma is missing.",
+  "Entre dos oraciones completas, delante de «sin embargo» va punto y coma o punto.": "Between two complete sentences, a semicolon or full stop goes before “sin embargo”.",
+  "Con «pero», la coma va delante, no detrás.": "With “pero”, the comma goes before, not after.",
+  "En una serie simple no hay coma ante «y»: es un calco del inglés.": "In a simple series there’s no comma before “y”: it’s a calque from English.",
+  "La raya va pegada al inciso por dentro; por fuera, un espacio.": "The dash is attached to the parenthetical on the inside; on the outside, a space.",
+  "El saludo de una carta o un correo va con dos puntos; lo que sigue empieza con mayúscula, normalmente en otra línea.": "The greeting in a letter or email takes a colon; what follows starts with a capital letter, normally on a new line."
+ }
+}

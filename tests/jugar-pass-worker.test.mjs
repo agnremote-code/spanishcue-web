@@ -5,6 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHmac } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import { deniesPaidLesson } from './helpers/paywall.mjs';
 
 const origin = process.env.CHESPANISH_TEST_ORIGIN;
 const secret = process.env.AUTOESTUDIO_TEST_SHARE_SECRET;
@@ -36,9 +37,10 @@ async function chunks() {
 
 test('without a pass a PRO world, its chunks and its audio stay closed', { skip: !enabled }, async () => {
   const { student } = await chunks();
+  // Denied: the public block and the wall (citabilidad phase 3), or the redirect to /acceso.
   const page = await get(WORLD);
-  assert.notEqual(page.status, 200);
-  assert.match(page.headers.get('location') ?? '', /\/acceso\?returnTo=/);
+  assert.ok(deniesPaidLesson(page), `${WORLD}: ${page.status}`);
+  if (page.status !== 200) assert.match(page.headers.get('location') ?? '', /\/acceso\?returnTo=/);
   assert.notEqual((await get(student)).status, 200);
   assert.notEqual((await get(WORLD_AUDIO)).status, 200);
 });
@@ -62,7 +64,9 @@ test('the pass never reaches teacher pages, other classes, other chunks or other
   const { teacherOnly } = await chunks();
   for (const path of ['/la-ciudad-de-los-motores', '/autoestudio/b1/semana-3', '/cuenta?tab=alumnos', teacherOnly, OTHER_AUDIO]) {
     const response = await get(path, headers);
-    assert.notEqual(response.status, 200, path);
+    // A PRO class may answer with its public block (never the class); everything else stays closed.
+    if (path === '/la-ciudad-de-los-motores') assert.ok(deniesPaidLesson(response), path);
+    else assert.notEqual(response.status, 200, path);
   }
   assert.equal((await get('/api/autoestudio/passes', headers)).status, 401);
 });
@@ -82,7 +86,7 @@ test('a pass from a teacher without PRO opens no world and sends the student bac
 
 test('forged pass headers are erased', { skip: !enabled }, async () => {
   const forged = { 'x-spanishcue-student-pass': '1', 'x-spanishcue-student-alias': 'Forged', 'x-chespanish-access-level': 'full' };
-  assert.notEqual((await get(WORLD, forged)).status, 200);
+  assert.ok(deniesPaidLesson(await get(WORLD, forged)), 'forged headers open nothing');
   const hub = await get('/jugar', forged);
   const html = await hub.text();
   assert.doesNotMatch(html, /Forged/);

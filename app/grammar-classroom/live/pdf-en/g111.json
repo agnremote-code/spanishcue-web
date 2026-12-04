@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "la frase",
+   "en": "sentence"
+  },
+  {
+   "es": "la pregunta",
+   "en": "question"
+  },
+  {
+   "es": "la respuesta",
+   "en": "answer"
+  },
+  {
+   "es": "el horario",
+   "en": "timetable, schedule"
+  },
+  {
+   "es": "abrir",
+   "en": "to open"
+  },
+  {
+   "es": "cerrar",
+   "en": "to close"
+  },
+  {
+   "es": "empezar",
+   "en": "to start"
+  },
+  {
+   "es": "terminar",
+   "en": "to finish"
+  },
+  {
+   "es": "¿a qué hora?",
+   "en": "at what time?"
+  },
+  {
+   "es": "¿quién?",
+   "en": "who?"
+  },
+  {
+   "es": "¿dónde?",
+   "en": "where?"
+  },
+  {
+   "es": "sí",
+   "en": "yes"
+  },
+  {
+   "es": "no",
+   "en": "no, not"
+  },
+  {
+   "es": "también",
+   "en": "also, too"
+  }
+ ],
+ "en": {}
+}

@@ -115,10 +115,6 @@ export const lesson: LiveLesson = {
             ['Diego [[puede|teal]] pagar.', 'Diego y yo [[podemos|blue]] pagar.', 'Diego can / Diego and I can pay.'],
             ['Ellos [[piden|violet]] pescado.', 'Nosotras [[pedimos|blue]] pescado.', 'They order / we order fish.'],
           ], note: 'El infinitivo no cambia nunca: quiero **pedir**, puedo **pedir**, queremos **pedir**.' },
-          { kind: 'decide', title: 'Antes de conjugar, piensa · Before you conjugate', steps: [
-            { q: '¿El sujeto es nosotros / nosotras o vosotros / vosotras? (we / you all in Spain)', yes: 'La raíz **no cambia**: queremos, podemos, pedimos.', no: 'next' },
-            { q: '¿Es yo, tú, él, ella, usted, ellos, ellas o ustedes?', yes: 'La raíz **cambia**: quiero, puedes, pide, quieren…', no: 'Mira otra vez quién hace la acción: siempre es una de estas personas.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Clara y yo ___ ver las ballenas.', options: ['quieremos', 'quieren', 'queremos'], answer: 2, why: 'Clara y yo = nosotros: fuera de la bota, queremos.', en: 'Clara and I want to see the whales.' },
             { prompt: 'Diego ___ pagar el tour.', options: ['puede', 'pode', 'podemos'], answer: 0, why: 'Él: dentro de la bota, puede.', en: 'Diego can pay for the tour.' },

@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {
+   "es": "el gerundio",
+   "en": "gerund"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "el valor interpretativo",
+   "en": "interpretive value"
+  },
+  {
+   "es": "el modo",
+   "en": "manner"
+  },
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "el marco",
+   "en": "frame"
+  },
+  {
+   "es": "interno",
+   "en": "internal"
+  },
+  {
+   "es": "periférico",
+   "en": "peripheral"
+  },
+  {
+   "es": "simultáneo",
+   "en": "simultaneous"
+  },
+  {
+   "es": "el gerundio de posterioridad",
+   "en": "gerund of posteriority"
+  },
+  {
+   "es": "el gerundio especificativo",
+   "en": "defining gerund"
+  },
+  {
+   "es": "la construcción absoluta",
+   "en": "absolute construction"
+  },
+  {
+   "es": "el portazo",
+   "en": "door slam"
+  },
+  {
+   "es": "la portada",
+   "en": "front cover"
+  },
+  {
+   "es": "derribar",
+   "en": "to knock down"
+  },
+  {
+   "es": "la postura",
+   "en": "posture"
+  }
+ ],
+ "en": {
+  "Valores interpretativos del gerundio y participio": "Interpretive values of the gerund and the participle",
+  "Interpretar gerundios y participios según el contexto (modo, causa, condición, concesión) y evitar los usos que la norma desaconseja.": "Interpreting gerunds and participles according to context (manner, cause, condition, concession) and avoiding the uses the standard advises against.",
+  "MODO · ¿CÓMO?": "MANNER · HOW?",
+  "Dice cómo entraron. Va detrás del verbo, sin coma.": "It says how they came in. It goes after the verb, without a comma.",
+  "TIEMPO · ¿CUÁNDO?": "TIME · WHEN?",
+  "Dos acciones a la vez: = mientras paseaba.": "Two actions at once: = while I was walking.",
+  "CAUSA · ¿POR QUÉ?": "CAUSE · WHY?",
+  "Explica el hecho: = como era sábado.": "It explains the event: = since it was Saturday.",
+  "GERUNDIO INTERNO Y GERUNDIO PERIFÉRICO": "INTERNAL GERUND AND PERIPHERAL GERUND",
+  "Dentro del predicado, sin pausa, el gerundio contesta casi siempre a **¿cómo?** o **¿de qué manera lo consiguió?** Delante de la oración y separado por coma, crea un **marco**: cuándo, por qué, con qué condición o a pesar de qué. El gerundio no tiene tiempo ni persona: su sujeto suele ser el de la oración principal y su valor depende del contexto.": "Inside the predicate, without a pause, the gerund almost always answers **how?** or **in what way did they achieve it?** In front of the clause and separated by a comma, it creates a **frame**: when, why, on what condition or in spite of what. The gerund has no tense or person: its subject is usually that of the main clause and its meaning depends on context.",
+  "Los pronombres van pegados al gerundio y este lleva tilde: **subiéndose**, **sabiéndolo**, **diciéndoselo**.": "Pronouns attach to the gerund and it takes an accent: **subiéndose**, **sabiéndolo**, **diciéndoselo**.",
+  "El gerundio simple indica algo **simultáneo** o inmediatamente anterior («Tomando el bolso, salió»). Para algo claramente anterior se usa el compuesto: **habiendo** + participio.": "The simple gerund indicates something **simultaneous** or immediately earlier (“Tomando el bolso, salió”). For something clearly earlier the compound is used: **habiendo** + participle.",
+  "Es el mismo gerundio y son tres relaciones distintas: la decide la **oración principal**. Con un hecho real, causa; con un resultado futuro o hipotético, condición; con **aun** o **incluso** delante, concesión: algo que podría impedir el resultado y no lo impide.": "It’s the same gerund and three different relationships: the **main clause** decides. With a real event, cause; with a future or hypothetical result, condition; with **aun** or **incluso** in front, concession: something that could prevent the result and doesn’t.",
+  "**Aun** sin tilde significa «incluso»: «Aun sabiéndolo, calló». **Aún** con tilde significa «todavía»: «Aún está escribiendo». En negativo se usa **ni aun** o **ni siquiera** + gerundio: «Ni siquiera insistiendo consiguió la cita».": "**Aun** without an accent means “even”: “Aun sabiéndolo, calló”. **Aún** with an accent means “still”: “Aún está escribiendo”. In the negative, **ni aun** or **ni siquiera** + gerund is used: “Ni siquiera insistiendo consiguió la cita”.",
+  "Paseaba yo: el gerundio comparte el sujeto de la oración principal.": "I was walking: the gerund shares the subject of the main clause.",
+  "Lo normal es entender que paseaba Luis: con «ver», «oír», «encontrar», el gerundio se refiere al objeto.": "The normal reading is that Luis was walking: with “ver”, “oír”, “encontrar”, the gerund refers to the object.",
+  "SUJETO PROPIO Y GERUNDIO COMPUESTO": "OWN SUBJECT AND COMPOUND GERUND",
+  "Si el gerundio tiene **otro sujeto**, este va **detrás**: «Estando yo presente…», «Faltando diez minutos…». Si no lo tiene, el lector entiende que su sujeto es el de la oración principal; si no lo es, la frase falla. El gerundio **compuesto** (habiendo + participio) presenta una acción ya terminada antes de la principal; suele añadir un matiz de causa.": "If the gerund has **another subject**, it goes **after**: “Estando yo presente…”, “Faltando diez minutos…”. If it doesn’t, the reader understands its subject to be that of the main clause; if it isn’t, the sentence fails. The **compound** gerund (habiendo + participle) presents an action already finished before the main one; it often adds a nuance of cause.",
+  "El pronombre va pegado a «habiendo»: **habiéndolo** consultado, no «lo habiendo consultado».": "The pronoun attaches to “habiendo”: **habiéndolo** consultado, not “lo habiendo consultado”.",
+  "Según la norma, el gerundio expresa simultaneidad o anterioridad, no un hecho **claramente posterior**: para eso, **y** + verbo conjugado u otra oración. Tampoco debe funcionar como un adjetivo que clasifica al sustantivo: para eso, una **relativa** con «que». Es el llamado gerundio especificativo, frecuente en anuncios y textos administrativos.": "According to the standard, the gerund expresses simultaneity or anteriority, not a **clearly later** event: for that, **y** + conjugated verb or another clause. Nor should it work as an adjective classifying the noun: for that, a **relative clause** with “que”. This is the so-called defining gerund, common in adverts and administrative texts.",
+  "Cuando la segunda acción es inmediata o es efecto directo de la primera («Salió dando un portazo»; «La tormenta derribó un árbol, cortando la carretera») muchos gramáticos lo admiten. En un texto cuidado, si hay duda, **y** + verbo conjugado siempre es correcto.": "When the second action is immediate or a direct effect of the first (“Salió dando un portazo”; “La tormenta derribó un árbol, cortando la carretera”) many grammarians accept it. In careful writing, if in doubt, **y** + conjugated verb is always correct.",
+  "El participio **concuerda en género y número con el sujeto** de la oración principal y presenta un estado. Según el contexto, ese estado se lee como **causa** (cansada = como estaba cansada), **condición** (bien editada = si hubiera estado bien editada) o, con **aun** o **aunque**, **concesión**.": "The participle **agrees in gender and number with the subject** of the main clause and presents a state. Depending on context, that state is read as **cause** (cansada = since she was tired), **condition** (bien editada = if it had been well edited) or, with **aun** or **aunque**, **concession**.",
+  "En «**Terminada la reunión**, nos marchamos» el participio tiene su propio sustantivo (la reunión): es una construcción absoluta, que estudias en la clase 177. Con la postura se usa el participio, no el gerundio: **sentado**, **apoyado**, **tumbado**.": "In “**Terminada la reunión**, nos marchamos” the participle has its own noun (la reunión): it’s an absolute construction, which you study in class 177. For posture the participle is used, not the gerund: **sentado**, **apoyado**, **tumbado**.",
+  "Primera portada": "First front cover",
+  "Gerundio de posterioridad: seis meses después no es simultáneo. Se usa «y» + verbo conjugado.": "Gerund of posteriority: six months later isn’t simultaneous. Use “y” + conjugated verb.",
+  "Gerundio especificativo, calco del inglés: el gerundio no clasifica sustantivos. Se usa una relativa.": "Defining gerund, a calque from English: the gerund doesn’t classify nouns. Use a relative clause.",
+  "El sujeto propio del gerundio va detrás de él.": "The gerund’s own subject goes after it.",
+  "El gerundio se lee con el sujeto principal: así, el nuevo sería el director. Con sujetos distintos, verbo conjugado.": "The gerund is read with the main subject: that way, the newcomer would be the director. With different subjects, a conjugated verb.",
+  "En la concesión, «aun» (= incluso) no lleva tilde. «Aún» significa «todavía».": "In concession, “aun” (= even) has no accent. “Aún” means “still”.",
+  "El participio predicativo concuerda con el sujeto: Lucía, femenino singular.": "The predicative participle agrees with the subject: Lucía, feminine singular."
+ }
+}

@@ -64,6 +64,8 @@ const publicRoots = new Set([
   "app/newsletter/EmailGiftPopup.tsx",
   // «Descargar ficha en PDF» on the public /material-ele pages.
   "app/material-ele/PrintButton.tsx",
+  // «Copiar el bloque» of «Listo para clase» on public resource and topic pages (citability phase 2).
+  "app/material-ele/CopyBlock.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
   // «¿Indicativo o subjuntivo?» chooser (public mini-apps).
@@ -140,6 +142,8 @@ const publicRoots = new Set([
   // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
   "app/acceso/LessonPurchase.tsx",
   "app/clase-suelta/gracias/ThankYou.tsx",
+  // «Pack de gramática por nivel» buy button on the public /packs pages.
+  "app/packs/PackBuy.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",

@@ -11,4 +11,7 @@ export const CLASES = [
   { id: 253, slug: 'el-billete-ganador', title: 'El billete ganador' },
   { id: 254, slug: 'un-dia-sin-pantallas', title: 'Un día sin pantallas' },
   { id: 255, slug: 'el-tribunal-de-las-cosas-pequenas', title: 'El tribunal de las cosas pequeñas' },
+  // Weekly new classics (from 2026-12-03), on the escenas engine.
+  { id: 290, slug: 'mi-mascota-manda', title: 'Mi mascota manda' },
+  { id: 291, slug: 'dormir-es-un-lujo', title: 'Dormir es un lujo' },
 ];

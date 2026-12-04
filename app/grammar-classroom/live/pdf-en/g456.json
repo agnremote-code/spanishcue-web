@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "la objeción",
+   "en": "objection"
+  },
+  {
+   "es": "sin embargo",
+   "en": "however"
+  },
+  {
+   "es": "no obstante",
+   "en": "nevertheless"
+  },
+  {
+   "es": "aun así",
+   "en": "even so"
+  },
+  {
+   "es": "con todo",
+   "en": "all the same"
+  },
+  {
+   "es": "así y todo",
+   "en": "even so"
+  },
+  {
+   "es": "de todas formas",
+   "en": "anyway"
+  },
+  {
+   "es": "ahora bien",
+   "en": "now, however"
+  },
+  {
+   "es": "eso sí",
+   "en": "mind you"
+  },
+  {
+   "es": "y eso que",
+   "en": "even though"
+  },
+  {
+   "es": "pese a",
+   "en": "despite"
+  },
+  {
+   "es": "si bien",
+   "en": "although"
+  },
+  {
+   "es": "aun cuando",
+   "en": "even if"
+  },
+  {
+   "es": "tener razón en que",
+   "en": "to be right that"
+  },
+  {
+   "es": "el debate",
+   "en": "debate"
+  },
+  {
+   "es": "la propuesta",
+   "en": "proposal"
+  },
+  {
+   "es": "la reserva",
+   "en": "reservation"
+  }
+ ],
+ "en": {
+  "Conectores de concesión y objeción": "Connectors of concession and objection",
+  "Conceder y objetar en un debate o en un texto formal con sin embargo, no obstante, aun así, ahora bien, eso sí y y eso que.": "Conceding and objecting in a debate or a formal text with sin embargo, no obstante, aun así, ahora bien, eso sí and y eso que.",
+  "Dos oraciones completas. El conector va después del punto y anuncia un contraste.": "Two complete sentences. The connector goes after the full stop and announces a contrast.",
+  "Hugo acepta la propuesta y pone una condición que considera importante.": "Hugo accepts the proposal and sets a condition he considers important.",
+  "Una sola oración: la concesión depende de la idea principal, como en la clase 138.": "A single sentence: the concession depends on the main idea, as in class 138.",
+  "No subordinan: unen dos oraciones completas, cada una con su verbo, y pueden abrir la segunda o ir en medio, entre comas. **Sin embargo** y **no obstante** marcan **contraste**. **Aun así**, **con todo** y **así y todo** insisten: conozco el obstáculo y el resultado **se mantiene**. **De todas formas** (de todos modos, de todas maneras) **quita importancia** a lo anterior: sea como sea, lo que sigue vale.": "They don’t subordinate: they join two complete sentences, each with its own verb, and they can open the second or go in the middle, between commas. **Sin embargo** and **no obstante** mark **contrast**. **Aun así**, **con todo** and **así y todo** insist: I know the obstacle and the result **stands**. **De todas formas** (de todos modos, de todas maneras) **plays down** what came before: either way, what follows holds.",
+  "Puntuación: delante, **punto** o **punto y coma**; detrás, **coma**. En medio de la oración, entre comas: «La propuesta, sin embargo, llega tarde». **Aun así** se escribe sin tilde: aun = incluso.": "Punctuation: before, a **full stop** or **semicolon**; after, a **comma**. In the middle of the sentence, between commas: “La propuesta, sin embargo, llega tarde”. **Aun así** is written without an accent: aun = even.",
+  "**Ahora bien** acepta lo dicho y anuncia algo importante que lo limita: una objeción o una condición; es frecuente al argumentar, oralmente o por escrito. **Eso sí** añade un matiz que equilibra o limita lo anterior, a menudo una condición; es muy frecuente al hablar. **Aunque**, detrás de la idea principal, puede equivaler a **pero**: añade una reserva, va con indicativo y no se puede poner delante.": "**Ahora bien** accepts what was said and announces something important that limits it: an objection or a condition; it’s common when arguing, orally or in writing. **Eso sí** adds a nuance that balances or limits what came before, often a condition; it’s very common in speech. **Aunque**, after the main idea, can be equivalent to **pero**: it adds a reservation, takes the indicative and can’t go in front.",
+  "El obstáculo no impide el resultado. Puede ir delante o detrás de la idea principal.": "The obstacle doesn’t prevent the result. It can go before or after the main idea.",
+  "Añade una reserva al final y se puede cambiar por «pero». Va con indicativo y siempre detrás.": "It adds a reservation at the end and can be replaced by “pero”. It takes the indicative and always goes after.",
+  "CONCESIVAS: REPASO Y DOS FORMAS NUEVAS": "CONCESSIVES: REVIEW AND TWO NEW FORMS",
+  "Ya conoces **si bien** y **aun cuando** (clase 138). **Pese a** funciona como «a pesar de» y es propio de textos formales y periodísticos: «pese a la lluvia», «pese a que llovía». **Y eso que** es coloquial: va **detrás** de la idea principal, con **indicativo**, y añade un dato que debería haber cambiado el resultado, a menudo con sorpresa o queja.": "You already know **si bien** and **aun cuando** (class 138). **Pese a** works like “a pesar de” and belongs to formal and journalistic texts: “pese a la lluvia”, “pese a que llovía”. **Y eso que** is colloquial: it goes **after** the main idea, with the **indicative**, and adds a fact that should have changed the result, often with surprise or complaint.",
+  "Fíjate en el modo: **tener razón en que** + indicativo («Tienes razón en que **hay** mucho ruido»); **puede que** + subjuntivo («Puede que **tengas** razón»); **no digo que** + subjuntivo («No digo que la idea **sea** mala»).": "Watch the mood: **tener razón en que** + indicative (“Tienes razón en que **hay** mucho ruido”); **puede que** + subjunctive (“Puede que **tengas** razón”); **no digo que** + subjunctive (“No digo que la idea **sea** mala”).",
+  "¿Cerramos la calle del Mercado?": "Shall we close Mercado Street?",
+  "«Sin embargo» no introduce oraciones subordinadas ni lleva «que». Para una sola oración, usa «aunque» o «pese a que».": "“Sin embargo” doesn’t introduce subordinate clauses or take “que”. For a single sentence, use “aunque” or “pese a que”.",
+  "«Y eso que» va con indicativo: un hecho real.": "“Y eso que” takes the indicative: a real fact.",
+  "Expresión fija sin artículo: de todas formas, de todos modos, de todas maneras.": "Fixed expression with no article: de todas formas, de todos modos, de todas maneras.",
+  "«Pese» va siempre con «a»: pese a la lluvia, pese a que llueve.": "“Pese” always goes with “a”: pese a la lluvia, pese a que llueve.",
+  "Se tiene razón **en** algo: tener razón en que. Sin «en» se oye en la conversación, pero en registro cuidado se mantiene.": "You’re right **about** something: tener razón en que. Without “en” it’s heard in conversation, but in careful usage it’s kept.",
+  "Delante de «sin embargo», punto o punto y coma; detrás, coma.": "Before “sin embargo”, a full stop or semicolon; after, a comma."
+ }
+}

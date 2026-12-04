@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "la finalidad",
+   "en": "purpose"
+  },
+  {
+   "es": "para que",
+   "en": "so that"
+  },
+  {
+   "es": "con el fin de que",
+   "en": "in order that"
+  },
+  {
+   "es": "con el objeto de",
+   "en": "with the aim of"
+  },
+  {
+   "es": "con vistas a",
+   "en": "with a view to"
+  },
+  {
+   "es": "sin que",
+   "en": "without"
+  },
+  {
+   "es": "no vaya a ser que",
+   "en": "in case"
+  },
+  {
+   "es": "no sea que",
+   "en": "lest, in case"
+  },
+  {
+   "es": "evitar",
+   "en": "to avoid"
+  },
+  {
+   "es": "preventivo",
+   "en": "preventive"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim"
+  },
+  {
+   "es": "la sorpresa",
+   "en": "surprise"
+  },
+  {
+   "es": "darse cuenta",
+   "en": "to notice"
+  },
+  {
+   "es": "hacer ruido",
+   "en": "to make noise"
+  },
+  {
+   "es": "perderse",
+   "en": "to get lost"
+  },
+  {
+   "es": "el mapa",
+   "en": "map"
+  },
+  {
+   "es": "darse prisa",
+   "en": "to hurry"
+  },
+  {
+   "es": "hablar bajo",
+   "en": "to speak quietly"
+  }
+ ],
+ "en": {
+  "Finales con subjuntivo: con el fin de que, sin que": "Purpose clauses with the subjunctive: con el fin de que, sin que",
+  "Explicar para qué se hizo algo y qué se quería evitar, con para que, con el fin de que, sin que y no vaya a ser que.": "Explaining what something was done for and what was meant to be avoided, with para que, con el fin de que, sin que and no vaya a ser que.",
+  "El plan es para el viernes: verbo principal en presente con valor de futuro → presente de subjuntivo.": "The plan is for Friday: main verb in the present with future meaning → present subjunctive.",
+  "Todo pasó y terminó: verbo principal en pasado → imperfecto de subjuntivo.": "It all happened and ended: main verb in the past → imperfect subjunctive.",
+  "Es la **correlación temporal** de la clase 130 aplicada a la finalidad. Si cuentas algo ya cerrado, usa **-ra / -se**: «Le dimos un mapa **para que no se perdiera**». Si el objetivo todavía está pendiente cuando hablas, tras un pasado también es posible el presente: «Te dejé las llaves **para que entres** mañana».": "It’s the **sequence of tenses** from class 130 applied to purpose. If you report something already closed, use **-ra / -se**: “Le dimos un mapa **para que no se perdiera**”. If the aim is still pending when you speak, after a past the present is also possible: “Te dejé las llaves **para que entres** mañana”.",
+  "**Con el objeto de** (o **con objeto de**) es todavía más formal que «con el fin de». **Con vistas a** no es exactamente «para»: indica que algo se hace pensando en un objetivo o un momento **futuro**, y va normalmente con **sustantivo o infinitivo**.": "**Con el objeto de** (or **con objeto de**) is even more formal than “con el fin de”. **Con vistas a** isn’t exactly “para”: it indicates that something is done with a **future** aim or moment in mind, and usually goes with a **noun or infinitive**.",
+  "El infinitivo no cambia con el tiempo: «para preparar» sirve en presente y en pasado. Solo cambia la forma tras «que».": "The infinitive doesn’t change with tense: “para preparar” works in the present and the past. Only the form after “que” changes.",
+  "SIN + INFINITIVO · SIN QUE + SUBJUNTIVO": "SIN + INFINITIVE · SIN QUE + SUBJUNCTIVE",
+  "**Sin que** no expresa exactamente una finalidad: dice qué **no** ocurre. Pero sigue la misma regla que «para»: si el sujeto es el mismo, infinitivo («Raúl entró **sin hacer** ruido»); si es otro, **sin que + subjuntivo** («Entramos **sin que** Amparo nos **viera**»). Como «sin» ya es negativo, lo natural después es **nadie, nada, ningún**: «sin que **nadie** se diera cuenta».": "**Sin que** doesn’t exactly express a purpose: it says what **doesn’t** happen. But it follows the same rule as “para”: if the subject is the same, infinitive (“Raúl entró **sin hacer** ruido”); if it’s different, **sin que + subjunctive** (“Entramos **sin que** Amparo nos **viera**”). Since “sin” is already negative, what naturally follows is **nadie, nada, ningún**: “sin que **nadie** se diera cuenta”.",
+  "NO VAYA A SER QUE · NO SEA QUE": "NO VAYA A SER QUE · NO SEA QUE",
+  "Es una **finalidad preventiva**: dices lo que quieres **evitar**. «Habla bajo, **no vaya a ser que** Amparo te **oiga**» = para que Amparo no te oiga. Es una expresión fija: siempre **vaya** (o **fuera** en pasado), nunca «va». Es más coloquial que «para que no».": "It’s a **preventive purpose**: you say what you want to **avoid**. “Habla bajo, **no vaya a ser que** Amparo te **oiga**” = so that Amparo doesn’t hear you. It’s a fixed expression: always **vaya** (or **fuera** in the past), never “va”. It’s more colloquial than “para que no”.",
+  "Así las pusimos, con ese objetivo: = para que todos vieran.": "That’s how we put them, with that aim: = so that everyone would see.",
+  "Un resultado real: = así que (clase 116).": "A real result: = así que (class 116).",
+  "IMPERATIVO + QUE + SUBJUNTIVO": "IMPERATIVE + QUE + SUBJUNCTIVE",
+  "En la lengua hablada, después de un imperativo, **que + subjuntivo** expresa finalidad: «Ven, **que te vea**» (para que te vea). Con **indicativo**, «que» explica la causa: «Date prisa, **que cierran** a las ocho» (porque cierran). Ojo: «Ven, que te **cuento**», con indicativo, también es muy frecuente: anuncia lo que vas a hacer.": "In spoken language, after an imperative, **que + subjunctive** expresses purpose: “Ven, **que te vea**” (so that I can see you). With the **indicative**, “que” explains the cause: “Date prisa, **que cierran** a las ocho” (because they close). Careful: “Ven, que te **cuento**”, with the indicative, is also very common: it announces what you’re going to do.",
+  "Preparando la sorpresa": "Preparing the surprise",
+  "LO QUE NO PASA O SE EVITA": "WHAT DOESN’T HAPPEN OR IS AVOIDED",
+  "Marco pasado y situación cerrada: imperfecto de subjuntivo. El presente solo es posible si el objetivo sigue abierto ahora.": "Past frame and closed situation: imperfect subjunctive. The present is only possible if the aim is still open now.",
+  "Raúl entra y Raúl no hace ruido: mismo sujeto, sin + infinitivo.": "Raúl comes in and Raúl makes no noise: same subject, sin + infinitive.",
+  "Después de «sin que», siempre subjuntivo, también cuando cuentas un hecho real.": "After “sin que”, always subjunctive, also when you report a real fact.",
+  "Después de una orden, el resultado es todavía un objetivo: de modo que + subjuntivo.": "After an order, the result is still an aim: de modo que + subjunctive.",
+  "El mismo sujeto (yo) en las dos partes: para + infinitivo.": "The same subject (yo) in both parts: para + infinitive."
+ }
+}

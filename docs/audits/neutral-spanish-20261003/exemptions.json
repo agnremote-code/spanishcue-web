@@ -16398,6 +16398,72 @@
       "text": "Ya eliges cualquier pronombre con las cuatro preguntas: «Se la doy», «Venís conmigo», «Es la mía», «Me voy». La clase 072 retoma la ruta del curso: «Doble negación: nadie, nada, nunca».",
       "category": "regional-pedagogy",
       "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "La unidad presenta tú, vos, ustedes y vosotros. Decide desde el primer día qué formas necesitan tus alumnos para producir y cuáles solo para entender; la tabla de arriba incluye vos para que nadie se sorprenda si viaja al Río de la Plata o a Centroamérica.",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "hablás",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "comés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "vivís",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "preferís",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "(a ti, a vos)",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "ponés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "traés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
     }
   ]
 }

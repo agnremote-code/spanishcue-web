@@ -1,0 +1,3654 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-02): «Nochebuena en la Calle de la Estrella» (ID 288), a new A0–C2 3D conversation and listening class on Christmas Eve 2026 on a magical street half in snow and half in summer, whose A0 level is fully bilingual (conversation, the neighbours, choices, the garland of the street and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "Christmas Eve in 3D on a magical street, half snowy and half summer, where every house celebrates like a different country, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Doña Pura and Don Julián talk in the square. It is six in the evening."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Julián, look at my list. There are eighteen things."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Eighteen? That is a lot, Pura!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Yes. And at midnight, the Star."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Calm down. Today there is help."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "A person with the SpanishCue mascot. Look, over there."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many things are on the list?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What happens at midnight?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Julián say?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who does the help come with?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you write your tasks on paper or on your phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you do on the twenty-fourth of December at six?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who helps you cook in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "list"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "midnight"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "help"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Don Julián has a lottery ticket. Doña Pura is with him at home."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Pura! My ticket has a prize."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "The Gordo?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "No. A small prize. A hundred euros."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And what do you buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Turrón. Turrón for the whole street."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "The shop closes at seven. Run!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How much money does Julián win?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Julián want to buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What time does the shop close?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What prize does the ticket have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you buy lottery tickets?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What sweet do you eat in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you buy with a hundred euros?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "lottery ticket"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "small lottery prize"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "nougat"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Lupita is outside, in the snow, with the children. Jorge does not open."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Jorge, open the door! We are the pilgrims."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "There is no shelter. There is no room."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Please! The children are cold. There is snow."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "OK, OK. Come in, come in."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And now, the piñata!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is Jorge?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do the children have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Jorge say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What comes next?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What hat, scarf or gloves do you wear in winter?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you open the door to the neighbours?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What dish is always on the Christmas Eve table in your country?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "pilgrims"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "shelter, inn"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "piñata"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Doña Rosalba is in the kitchen with an old recipe."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "This is my grandmother Ana Julia’s recipe."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "They are buñuelos. They have cheese."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "But there is a coffee stain. How much cheese? I do not know."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Today is the last day of the novena. I need buñuelos."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Whose recipe is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do the buñuelos have in them?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What is on the recipe?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which day of the novena is today?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What sweet dish of your grandmother's do you remember?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "For how many people do you prepare the December dinner?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you eat fried sweets at Christmas?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "recipe"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "stain"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "fritters"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Andrés is cooking. His mother is on a video call."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Andrés, can you see me? Can you hear me?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Yes, Mom. I have the dough and the leaves."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "First the leaf, then the dough, then the stew."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And now?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Now you tie it. Very good, my love!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is Andrés’s mother?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What goes first?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Andrés do at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does his mother call Andrés?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who do you make video calls with on Sundays?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What food reminds you of home?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What dish do you prepare in a group with your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "dough"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "stew"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "you tie"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Dayana has parcels at the entrance of the street. Doña Marta walks by."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I have thirty parcels. And the labels are wet."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Because of the snow?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Yes. I cannot read the names."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "That parcel is small and comes from Guatemala. It is for me!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many parcels does Dayana have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Why are the labels wet?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What can Dayana not read?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where does Marta’s parcel come from?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Are you waiting for a parcel at Christmas?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Does your city have snow, rain or sun on Christmas Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What parcel are you waiting for this month?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "parcels"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "labels"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "wet"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Wilfredo has an instrument. Doña Pura listens in the street."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "This is a cuatro. It is from Puerto Rico."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And what is it for?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "For the parranda. We go to a house, we sing at the door and we go in."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And which house?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Don Anselmo’s house."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is the cuatro from?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where do they sing?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do they do after singing?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which house does Wilfredo want?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who plays the guitar or the piano in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you sing at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What songs play in your house in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "cuatro, small guitar"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "carol party"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "door"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Don Anselmo is at home with Lola."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Lola, today is Christmas Eve. So what?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I drink mate. You sleep. As always."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "There is Teresa’s box. With her ornaments."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "No. I am not opening it today."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who is Lola?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Anselmo drink?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What is in the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "When does he open the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What animal lives in your house and how old is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you drink on Christmas Eve night?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What decorations are in your home in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "mate (herbal drink)"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "ornaments"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "box"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Nuria and Facundo talk about Christmas. Their son Leo is six."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Tonight Santa Claus comes. At midnight."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Tonight? No. The presents arrive on January sixth. With the Kings."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Not in Argentina."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "In Spain, yes."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Well… two days of presents?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "When does Santa Claus come, according to Facundo?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who brings the presents for Nuria?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is Facundo from?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Facundo suggest at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who brings presents in your country?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What present do you ask for in your letter?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you open presents at night or during the day?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "presents"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "the Three Kings"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "January"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Doña Marta is in front of her nativity scene."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "This is my nativity scene. There is moss and coloured sawdust."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Here are Mary and Joseph. But the Baby is not here."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "The Baby is in a parcel. It comes from Guatemala."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "At midnight, the youngest one places the Baby."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What is in the nativity scene?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who is not in the nativity scene?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is the Baby?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who places the Baby?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Is there a nativity scene in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who is the youngest in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What colours are the decorations in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "nativity scene"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "moss"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "sawdust"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Catalina opens the oven. Lorenzo is next to her."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Oh no! My pan de pascua is black."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "A bit black, yes. But it smells good."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And the cola de mono? Is it cold?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Yes, it is in the fridge. And it has no monkey."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Of course not, Lorenzo!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What is the bread like?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Lorenzo say about the bread?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is the cola de mono?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does cola de mono not have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you make bread or cakes in your oven in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What food do you sometimes burn?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What drink do you have in summer with a lot of ice?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Chilean Christmas drink"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "fridge"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "it smells"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Doña Camila is making a drink on the summer side of the street."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "In Peru, at Christmas, we drink hot chocolate with panetón."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "It is hot here. Twenty-eight degrees."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And the children are not coming. Children! There is chocolate!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do they drink in Peru at Christmas?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do they have the chocolate with?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many degrees is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who is not coming?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you drink hot chocolate in summer?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many degrees is it in your city in December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you drink with cake?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "hot"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "panettone"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "degrees"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Santi talks to his mother, María."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Mom, there are presents in your wardrobe."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Presents? In my wardrobe?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Yes. A ball and a book. With my name."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Oh, Santi…"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Baby Jesus is not real, right?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where are the presents?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What presents are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do the presents have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How old is Santi?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where does your family put the Christmas presents?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What childhood toy do you still keep?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where do you hide the presents before Christmas?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "wardrobe"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "ball"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "exists"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Elena is at home. Her brother Facundo arrives."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Hi, Elena."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Hi. Mom is at the pool."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And you? How are you?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Fine. Busy. The barbecue does not wait."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I will help you with the fire."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Where is the mother?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How is Elena?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does not wait?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Facundo help with?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which relative lives far away and you do not see much?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Is there a pool in your neighbourhood?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you eat meat, fish or vegetables at a barbecue?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "barbecue"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "swimming pool"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "fire"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Karla directs the choir. Wilfredo sings in the choir."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "The choir has twelve voices. And three songs."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which is the first?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "«Los peces en el río»."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I know other lyrics. From my grandmother."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Everybody knows other lyrics!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many voices does the choir have?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "How many songs are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which is the first song?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Whose are Wilfredo’s other lyrics?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you sing in a choir?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What Christmas carol do you sing in your language?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What song does your grandmother sing?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "choir"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "lyrics"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "voices"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Don Emilio works on Christmas Eve."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Good evening. I sweep the street."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "On the left, snow. On the right, sand."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I have worked here for twenty years."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Today too. But at eleven, to the table."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Don Emilio do?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What is on the right?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Since when has he worked here?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does he do at eleven?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you work on the twenty-fourth or twenty-fifth of December?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who cleans your street?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What time is Christmas Eve dinner at your house?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "I sweep"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "sand"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "left"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Lorenzo has a box of fireworks. Catalina is not happy."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Look, Catalina. Fireworks for midnight."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "A lot? Don Anselmo’s dog is scared."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Oh. And Leo too."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "In Chile, fireworks are at New Year."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "OK. Half today, half at New Year."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "When are the fireworks for?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who is scared?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "When are fireworks in Chile?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Lorenzo decide?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Do you see fireworks on Christmas Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Which animal in your neighbourhood is scared of firecrackers?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who do you celebrate the first day of January with?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "fireworks"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "fear"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "half"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Doña Pura, Don Julián and Don Anselmo are under the Star."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "It is midnight now. Look! The Star!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "It lights up! After two years!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "And the screen says: «Thank you for this 2026»."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Merry Christmas, Anselmo!"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Merry Christmas, Pura. And a happy New Year."
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What time is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What happens to the Star?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does the screen say?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What does Anselmo say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you wish for 2027?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "Who do you hug first on Christmas Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "What do you do at midnight on Christmas Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "it lights up"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "screen"
+    },
+    {
+      "path": "app/escucha-3d/content/navidad/a0.json",
+      "text": "prosperous"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Runs the kiosk at the entrance of the street"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I sell newspapers and roasted chestnuts. Today I close at seven. Then I have dinner at the long table with everyone."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What do you eat in the street when it is cold?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Nurse; just finished her twelve-hour shift"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am a nurse. I have worked at the hospital since six in the morning. I am tired, but tonight I want to have dinner with my neighbours."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Who in your family works on holidays?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Neighbour at house 10; celebrates as in Ecuador"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am from Quito. In my house there is a Baby Jesus procession and pristiños with honey. My granddaughter plays the guitar."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What sweet do you like in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Hairdresser; has done half the street's hair today"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am a hairdresser. Today I have done twenty people's hair. Everyone wants to look nice for the dinner."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What clothes do you wear for a special dinner?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Neighbour at house 12; celebrates as in Cuba"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am from Santiago de Cuba. At home we eat roast pork, rice with black beans and cassava. We play very loud music."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What music do you listen to at parties?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Neighbour at house 14; celebrates as in Bolivia"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am from La Paz. On Christmas Eve we have picana, a hot soup. My mother cooks it all afternoon."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What soup do you like when it is cold?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Neighbour at house 16; celebrates as in Honduras"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am from Tegucigalpa. I make nacatamales for my whole family. This year I am making a hundred."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "How many tamales do you eat at a big party?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "The oldest neighbour; already sitting at the long table"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am ninety-one. I have lived here since 1951, the year of the Star. I always sit down first."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Which older neighbour do you know well on your street?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Spanish student; has lived on the street since September"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am from Lyon. I study Spanish. It is my first Christmas Eve here and everything surprises me."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What Christmas word in Spanish do you learn today?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Cousin of Kevin, Doña Marta's grandson; visiting"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am fifteen. I live in Guatemala. I am here on holiday with my aunt. I like football."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What sport do you play on holiday?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Carries chairs from every house to the long table"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I carry chairs to the long table. We need eighty chairs. I have carried fifty-four already."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "How many chairs are there in your home?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "The priest of the church on the plaza"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am the priest of the church. At midnight we celebrate Midnight Mass. Everyone can come."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What old building do you like in your city?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Soprano in the street choir; she is fourteen"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I sing in the choir. I am the youngest. Today I sing part of the carol alone and I am nervous."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What song do you sing when you are happy?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Electrician; checks the Star every December"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am an electrician. I check the Star every year. It has four hundred light bulbs. They all work."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What appliance at home do you fix yourself?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Technician of the big screen on the plaza"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am setting up the big screen. At midnight there will be messages from SpanishCue teachers and students."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What message do you want to write for next year?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Waitress; serves the dinner at the long table"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I am a waitress. Tonight I serve the dinner at the long table. There is food from sixteen countries."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "What dish from another country do you try tonight?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Son from house 9; back from abroad as a surprise"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "I live in Australia. Today I have come home as a surprise. My mother does not know yet."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/invitados.mjs",
+      "text": "Who do you visit by surprise in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A star with no light"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is six in the evening. It is the twenty-fourth of December. You are in the square with the SpanishCue mascot. Up above there is a very big star."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Hello! I am Pura. This is my street. I have a list: eighteen things."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "At midnight, the Star has light… if nobody is alone."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Doña Pura has the list. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I do half of the list."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Half? Very good! Here, nine things for you."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura cuts the list in two. Now there are two lists."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "One thing for each house. Everybody helps."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody? It is a nice idea. Let's go house by house."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura writes a house number next to each thing."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Why does the Star have no light?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Last year, a neighbour has dinner alone. And the Star… nothing."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura looks at house 7. It has its door closed."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where are you on the twenty-fourth of December normally?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you have a list for December shopping?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is there in the square of your neighbourhood in winter?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who do you have dinner with at the end-of-year holidays?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What light do you like more: sunlight or candlelight?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the star"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the list"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "midnight"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the square"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "alone"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Sixteen boxes"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 2. It is Pura and Julián's house. On the table there are many boxes."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Look at my lottery number: zero, two, four, one, two. Today I win one hundred euros."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "One hundred euros? How nice, Julián!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The shop closes at seven. What do I buy?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Julián has one hundred euros. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Nougat for the sixteen houses."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes! Soft nougat and hard nougat. I am going now."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Julián comes back with sixteen boxes of nougat. He is very happy."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "An envelope for a person who works today."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "That's true. Emilio cleans the street tonight."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura writes 'For Emilio' on an envelope. Julián puts in the money."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Why that number?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Twenty-four, twelve: today. And the zero is Pura. Without her, I am a zero."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura laughs. Julián gives her a kiss."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What number is special for you?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What sweet do you eat in December at home?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which shop in your neighbourhood is open on the afternoon of the twenty-fourth?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which neighbour in your building works on Christmas Eve?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Is there a big lottery in December in your country?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "nougat"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the box"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the shop"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the lottery"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The door does not open"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 4. There are ten children with candles. It is cold and there is snow."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is the Mexican posada. The children sing at the door."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Inside, my husband Jorge sings: 'No, there is no room'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am not opening! It is fun!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The children are cold. What do you do?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody sing! The whole street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lots of voices! OK, OK… I am opening!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Jorge opens the door. Everybody goes in. There is hot punch."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "First, the piñata for the children."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes! The piñata has seven points. A stick for you!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The children break the piñata. Sweets fall on the snow."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lupita, what is a posada?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Mary and Joseph look for a house. Nobody opens. We sing that."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lupita explains the posada. The children listen in silence."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What song from your childhood do you sing in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you like piñatas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is the weather like in your city on the twenty-fourth of December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you have punch, mulled wine or chocolate on winter nights?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you open the door to the neighbours at night?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the candle"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the snow"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the piñata"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to sing"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the door"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A coffee stain"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is seven o'clock. You are at house 1. It smells of oil and cheese."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am Rosalba, from Colombia. Today is the last day of the novena."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am making buñuelos. It is my grandmother's recipe. But look: a coffee stain. How much cheese?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The recipe has a stain. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Call your sister. She knows."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Gloria! Yes… two cups of cheese. Thank you, Gloria!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Rosalba talks to Gloria on the phone. They both laugh."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Three different buñuelos. The street chooses."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What an idea! One, two and three. Which is grandma's?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The neighbours try the buñuelos. Number two wins."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "First we pray. Then, the buñuelos."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes. That's the novena: first pray, then eat."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody prays in front of the nativity. The buñuelos wait."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What dessert of your grandmother's do you eat in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which relative do you call on the phone on Christmas Eve?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you eat buñuelos, churros or fried sweets in winter?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who helps you in the kitchen at the holidays?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is in your fridge for tonight's dinner?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the stain"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the cheese"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the grandmother"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to pray"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Sixty hallacas"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 3. The kitchen is small. There are many green leaves."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am Andrés, from Venezuela. I am making sixty hallacas. It is a lot of work."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Hello, son. Can you see me? The leaves, very clean!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is my mum. She is in Maracaibo, on the phone."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Andrés is very tired. What do you suggest?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Your mum says how. We do it."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Oh, yes! Leaf, dough, meat… and string!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Sixty hallacas with mum on the screen. She is happy."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Six neighbours, in a line. One, two, three…"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A chain! You put the dough. Pura puts the string."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Six people work in a line. It is very fast."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Andrés, what is Maracaibo like?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is hot. There is a big lake. And my mum… is there."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Andrés talks about his city. His eyes shine."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What food does your family make in a group?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which relative lives in another country and calls you at Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you cook while watching a recipe on video?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you like working in a line or without company?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is your city like in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the leaf"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the dough"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the string"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the kitchen"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "tired"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Thirty parcels"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at the entrance of the street. It is snowing. A woman has a cart with parcels."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Hello. I am Dayana. I have thirty parcels."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "But look! The water from the snow wipes out the names. I do not know whose each parcel is."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The names cannot be seen. What do you do?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "We listen to the parcels. House by house."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "This one sounds like glasses… for house 9! This one sounds like books…"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Dayana and you take the parcels. They are all right."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Doña Marta has a stove. They dry there."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Good idea! With heat, the names come back."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The parcels are next to the stove. The names can be seen again."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "And that small parcel?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is from Guatemala. It is for Doña Marta. It is the baby Jesus!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Doña Marta opens the parcel and cries with joy."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you get parcels in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is in your mailbox today?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you send presents to another country?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What device gives heat in your house?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you prefer a Christmas with snow or a Christmas with a beach?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the parcel"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the name"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the stove"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "small"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to snow"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Quiet music"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is eight o'clock. You are at house 5, on the summer side. It is hot. Wilfredo has a small guitar."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is a cuatro, from Puerto Rico. Today there is a parranda: music at a neighbour's door."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I want to sing at house 7. But Don Anselmo never opens."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Wilfredo wants to sing. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "At house 7, but very quietly."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes. Quietly, quietly. A soft song."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The door of house 7 opens a little. There is a light."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "First, at Pura's house."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Ha! Doña Pura, open! It is the parranda!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Pura opens and dances at the door in her dressing gown."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Wilfredo, what do we sing?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "An aguinaldo. It is a Christmas song. Repeat with me."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Wilfredo sings and you repeat. It is easy and nice."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What instrument plays at the holidays in your country?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What Christmas song plays in the shops of your city?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you sing at home?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you sing with your neighbours at Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who arrives at your house without warning in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the song"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "quietly"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the heat"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to open"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The blue box"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 7. It is small and dark. There is an old dog. Her name is Lola."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Come in, come in. I am Anselmo. A mate?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "My wife, Teresa… is not here any more. She died two years ago."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "That box has her blue Christmas balls. It is closed."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Don Anselmo is sad. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "There is a chair for you at the long table."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "For me? Well… just a little while."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Anselmo takes his coat. Lola wags her tail."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Shall we open the box? You and I."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes… look. They are from Montevideo. They are very pretty."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The blue balls shine. Anselmo takes one in his hand."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes, a mate, please."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Teresa… she always sang. A lot. And badly."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You drink mate in silence. Then Anselmo talks about Teresa."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which animal in your family is very old?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What decoration do you put on your tree first?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which old neighbour on your street lives without family?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What colour is your Christmas tree?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What balls or coloured lights does your tree have?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "blue"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the dog"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the chair"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "sad"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Two letters"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 8. Nuria is from Spain. Facundo is from Argentina. Their son Leo is six."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "In Spain, presents arrive on the sixth of January, with the Three Kings."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "In Argentina, they arrive today, at midnight, with Father Christmas."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "And Leo? What day?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Nuria and Facundo do not know. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo writes two letters."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Two? One for Father Christmas and one for the Kings. Perfect!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo writes two letters with coloured pencils."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo, who brings the presents?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "My grandma! Both grandmas."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Nuria and Facundo look at each other and laugh."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "On this street there are many ways. How many?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Father Christmas, the Kings, baby Jesus… five or six!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo counts on his fingers. He needs both hands."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What day do presents arrive in your family?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do children in your country write to Father Christmas or to the Kings?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "How old is the youngest child in your family?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What present do you ask for this year?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where are your parents from?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the present"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the Three Kings"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "January"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A colourful carpet"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is nine o'clock. You are at house 6. On the floor there is a colourful carpet. It is not fabric: it is sawdust."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am Marta, from Guatemala. This is my nativity: Mary, Joseph, the donkey… and here, the baby."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The youngest child puts the baby in at midnight. My grandson Kevin lives in Los Angeles."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Kevin is not here. What do you suggest?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Kevin watches on video."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes! Kevin, can you see me? Look at the carpet!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Kevin smiles on the screen. Marta cries a little."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo, from house 8, is six."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo! He is the youngest on the street. Perfect!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Leo has the baby in his hands. He waits for midnight."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "How do you make the carpet?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Coloured sawdust and a sieve. Look: red, yellow, green."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You make a red flower on the carpet. It is pretty."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What figures do you put on the table in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "How many children are there in your family at Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What colours does your house have in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you make Christmas decorations with paper?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who looks after the children at Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the carpet"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the sawdust"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the grandson"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the sieve"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the floor"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The black bread"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 9. It smells burnt. Catalina opens the window."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Oh, no! My pan de pascua. It is from Chile. It is black."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "There is bread from Chile, sweet bread from Argentina and panettone from Peru. And my bread… look."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The bread is burnt. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The three breads together on one tray."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Together? Chile, Argentina and Peru… How lovely!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "On the table there is a tray with three breads. Nobody looks at the black bread."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Inside it is fine. A new dessert."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A pudding? With milk and eggs. Yes!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Catalina makes a pudding. It smells very good."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is in that bottle?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Cola de mono: milk, coffee and cinnamon. It is from Chile. Very cold."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Catalina pours cola de mono into two small glasses."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What sweet bread is on your table in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you bake cakes in your oven?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you put cinnamon in coffee or in chocolate?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What do you do with burnt food?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What alcohol-free drink do you have at festive dinners?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the bread"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "burnt"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the tray"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the window"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "cinnamon"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Chocolate at twenty-eight degrees"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 11. It is very hot: twenty-eight degrees. There is a table with forty cups."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am Camila, from Peru. I am making a chocolatada: hot chocolate and panettone for the children."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "But the children are not coming. They are in the pool."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Camila is sad. What do you do?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Kids! Chocolate and panettone!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Chocolate? Yes! In the heat too!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The children get out of the pool. They drink chocolate with wet hair."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "On the other side there is snow. It is cold there."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "That's true! We take the pot. You with the cups."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The chocolate crosses the street. The children on the cold side clap."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Some cups for the people who work."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes. For Dayana, for Emilio, for the hospital."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Camila and you take hot cups to the people who work."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What do the children in your family eat on Christmas Eve?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you wear a coat or a T-shirt on Christmas Eve?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Is there a summer Christmas in any country of your family?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who works at Christmas in your family?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who do you make a hot cup for in winter?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "chocolate"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the cup"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "hot"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the pool"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the pot"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi's secret"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is ten o'clock. You are at house 13. María is from Costa Rica. Her son Santi is nine."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "In Costa Rica, baby Jesus brings the presents."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Mum… I know a secret. The presents are in your wardrobe."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Oh! You know?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi knows the secret. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi, Leo is little. Will you help?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes! I put Leo's presents out. It is a secret."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi puts a finger to his lips. Leo sees nothing."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "María, do you talk about the truth?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes, Santi. It is true. And I love you very much."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi and his mum hug on the stairs."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi, what is magic for you?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "This street. Snow and summer together. That is magic!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Santi looks at the street. He smiles again."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where do you hide the presents at home?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where are the presents in your house before the holiday?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What Christmas secret do you keep for a child?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is magic for you?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which child in your family still believes in Father Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the secret"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the wardrobe"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the truth"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "magic"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Two siblings"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at house 15. There is a pool and a grill. Elena is making the barbecue. Facundo is her brother."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Facundo and I do not talk. Since March."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "My mum was in hospital. I was in Lisbon. Elena is angry."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Mum is eighty-two. Today she is here, with us."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The two siblings do not talk. What do you suggest?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The fire. The two of you together."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "OK… Facundo, the paper. Me, the charcoal."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The siblings make the fire. They do not talk much, but they work together."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Facundo, what do you say to Elena?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Elena… sorry. And thank you for looking after mum."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Elena cries. Then she hugs her brother."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Doña Chela, where do your children sit?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Here. One on the right, the other on the left."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Mamá Chela is in the middle. She holds both her children's hands."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Which brother, sister or cousin do you have dinner with on Christmas Eve?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who cooks the meat at your family's celebrations?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Is there a barbecue or asado at your Christmas?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where do you eat in summer?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What do you say when you want to apologise?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the brother"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the grill"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the fire"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "angry"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "forgiveness"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Twelve voices"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "You are at the choir. There are twelve people from many countries. Karla has papers with songs."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I am Karla, from Honduras. There is a problem: 'Los peces en el río'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Each country sings it differently. It is a disaster!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The choir does not sing the same. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody at once, each one as they know it!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "At once? One, two, three… ha, ha!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Three songs at once. It is a little ugly, but everybody laughs."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "One song for everyone: 'Mi burrito sabanero'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is easy! 'Tuqui, tuqui, tuqui, tuqui'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The twelve sing the same song. Leo too."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Each person sings a song from childhood."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lovely! I sing one of my mum's."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Karla sings a song from Honduras. Everyone listens in silence."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you sing carols in Spanish, in English or in another language?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you sing in a choir?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What song does your mother sing?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "How many countries are there in your Spanish class?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you like singing in front of people?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the choir"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the people"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the country"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "at the same time"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "A chair for Emilio"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is eleven o'clock. You are at the long table, on the middle line. A man is cleaning the street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Good evening. I am Emilio. I clean this street. Twenty years."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "In my country, the aguinaldo is extra money in December."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Today I work until half past twelve."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Emilio is standing. What do you do?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "An aguinaldo for you, in a hat."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "For me? All the neighbours… Thank you very much!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The neighbours put money in a red hat. Emilio does not know what to say."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Sit down, please. There is a chair."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Here? At the table? Well… half an hour."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Emilio eats with the neighbours. He laughs a lot."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is an aguinaldo in other countries?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Money, a song or a present. Three things!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Emilio counts on his fingers: one, two, three."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you get extra money in December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who cleans your street?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Who sweeps or cleans your neighbourhood in winter?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What do you give your neighbours?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you finish work early on the twenty-fourth of December?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the Christmas bonus"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "money"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to clean"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the hat"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Fireworks with no noise"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is half past eleven. You are at the far end of the summer side. Lorenzo has a lot of boxes."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "They are fireworks. There are lots. Bang, bang!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lorenzo, Lola is an old dog. She is scared of noise."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "And in Chile, the big fireworks are on the thirty-first."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "There are lots of fireworks. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Here, at the far end, far from Lola."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Yes. Far from the dogs and the babies."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The fireworks are at the far end. Lola is calm with Anselmo."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Fireworks with no noise, only light."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "I have some! Sparklers and golden fountains."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "There is golden light and no noise. Everyone looks up."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Half for the thirty-first."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Like in Chile! One box for today and one box for New Year."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Lorenzo keeps a box in the garage."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Do you see fireworks at Christmas or at New Year?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Is your dog or cat scared of noise?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where do you see fireworks in your city?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What is in your garage or storeroom?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What celebration has fireworks in your country?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "fireworks"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "noise"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "fear"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "far"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "light"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "The Star!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "It is twelve at night. Everybody is under the Star. There is a big screen: 'Thanks for this 2026'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Eighteen things. All of them! Thanks to the whole street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Look at the screen: wishes from SpanishCue teachers and students."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Cava in the snow, cider in the summer. A toast!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody has a glass. What do you say?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "To the street! To everyone!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "To everyone! Merry Christmas!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody raises their glass. The Star lights up. What a light!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "To Teresa! And to Lola."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Thank you… To Teresa. She is here, in this blue ball."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Anselmo raises his glass. The Star lights up over his head."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "2027 is coming! Happy New Year!"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Not yet! On the thirty-first, here again."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Everybody laughs. The Star shines. On the screen: '2027 is coming!'."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What do you drink in a toast?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What wish do you have for 2027?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "Where are you at midnight on the thirty-first?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What word do you say in your language when you raise your glass?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "What date of 2026 do you celebrate with a dinner?"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the toast"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the glass"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the wish"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "the screen"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a0.mjs",
+      "text": "to light up"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the task"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to light up"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the president"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the line"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to snow"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the lottery"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the prize"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "nougat"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the corner"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the candle"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the piñata"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to ask for shelter"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the point"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "inside"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the stain"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "fried dough ball"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to pray"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the amount"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the banana leaf"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the dough"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the string"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the chain"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "olives"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the parcel"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the label"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to wet"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to guess"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the stove"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the musical visit"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "quietly"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "noise"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the island"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the box"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the bauble"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the female dog"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the wife"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "a little while"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the Three Kings"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the balcony"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the shoes"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the date"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the nativity scene"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "sawdust"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the sieve"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the grandson"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the carpet"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "burnt"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the tray"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the pudding"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "walnuts"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the fridge"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the pot"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the cup"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the swimsuit"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "frozen"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to cross"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the wardrobe"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the secret"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to believe"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the helper"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the stairs"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the barbecue"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the grill"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "charcoal"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "sorry"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the hospital"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the choir"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the version"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "at the same time"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the little donkey"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "childhood"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the broom"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to sweep"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the salary"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the hat"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the Christmas bonus"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "fireworks"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the sparkler"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the firecracker"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the far end"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "to keep"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the toast"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the glass"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the wish"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "the screen"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/levels/a1.mjs",
+      "text": "cider"
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Pura gave half her list to someone she trusts and breathed for the first time in December."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Every house on the street took one task from Doña Pura’s list."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Pura told why the Star did not light up last year, and it was not her fault."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Julián bought turrón for all sixteen houses with the hundred euros from the lottery."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Julián kept the hundred euros from the lottery in an envelope for someone who works tonight."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Julián explained why he has played the same number since 1975, and Doña Pura smiled."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The whole street sang the posada in the snow, and Jorge finally opened the door."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The children broke the seven-pointed piñata before singing, to warm up."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Lupita explained what asking for shelter means, and the children sang knowing what they asked for."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Gloria, Doña Rosalba’s sister, remembered grandma Ana Julia’s recipe over the phone."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The street tasted three different buñuelos and chose grandma’s without knowing it."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Rosalba prayed the novena first, and the buñuelos waited without complaining."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Andrés tied sixty hallacas with his mother watching from the screen."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Six neighbours learned to make hallacas on Andrés’s assembly line."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Andrés told what Christmas Eve is like in Maracaibo, and the kitchen smelled like home."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Dayana delivered thirty parcels door to door, guessing by the sound."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The labels dried next to Doña Marta’s stove and could be read again."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "In the strangest parcel was Doña Marta’s Baby Jesus, sent from Guatemala."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The parranda reached Don Anselmo’s door singing softly, and the door opened a little."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The parranda raided Doña Pura’s house first, and she was waiting with turrón."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Wilfredo taught a Puerto Rican aguinaldo song to the whole street in ten minutes."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Anselmo accepted a chair at the long table, «just for a little while»."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Anselmo opened Teresa’s box of ornaments for the first time in two years."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Someone drank mate with Don Anselmo in silence, and he talked about Teresa."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Leo wrote two letters: one to Santa Claus and one to the Three Kings."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Leo decided that his grandmother brings the presents, and nobody could argue."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Nuria and Facundo found out that there are five ways to get presents on the street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Kevin, Doña Marta’s grandson, will place the Baby Jesus at midnight by video call."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Leo, the youngest on the street, will place the Baby Jesus in Doña Marta’s nativity scene."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Marta taught how to draw a carpet of coloured sawdust in front of the nativity scene."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Pan de pascua, pan dulce and panetón shared the same tray, without fights."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The burnt pan de pascua became the most famous pudding on the street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Catalina explained what goes into cola de mono, and nobody believed there is no monkey in it."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The children on the summer side drank hot chocolate at twenty-eight degrees, sweating and happy."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Camila’s hot chocolate crossed the line and reached the snowy side."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Camila took cups of hot chocolate to those who work tonight."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Santi no longer believes, but now he helps Leo keep believing."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "María told Santi the truth, and Santi said he had known since August."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Santi said he believes in the Calle de la Estrella, and nobody contradicted him."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Elena and Facundo lit the barbecue fire together, without talking and without fighting."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Elena and Facundo told each other what they did not say in March, and both cried."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Doña Chela sat her two children beside her, and nobody dared to argue."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The choir sang «Los peces en el río» in three versions at once, and it sounded beautiful."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The whole street learned «Mi burrito sabanero», even Don Julián."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Every voice in the choir taught the carol of their childhood."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "The street collected Don Emilio’s Christmas bonus in a Santa hat."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Emilio put down the broom and sat at the long table with the street."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Don Emilio explained the three things «aguinaldo» means, and Wilfredo sang him one."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Lorenzo’s fireworks will go off at the far end of summer, away from Lola and the little children."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Lorenzo swapped the firecrackers for silent fireworks: only light."
+    },
+    {
+      "path": "app/navidad-calle-de-la-estrella/story.mjs",
+      "text": "Lorenzo saved half the fireworks for New Year, as people do in Chile."
+    }
+  ]
+}

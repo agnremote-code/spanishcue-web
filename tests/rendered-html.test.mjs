@@ -60,9 +60,9 @@ test('public images and the vinext optimizer return inline image MIME types',asy
 
 test('lesson cards expose real links and explain view results versus the complete catalog',async()=>{
  const response=await fetch(root);assert.equal(response.status,200);const html=await response.text();
- assert.match(html,/class="card-hitarea" href="\/recursos\//);assert.doesNotMatch(html,/class="card-hitarea" href="\/acceso\?returnTo=/);assert.match(html,/class="card-hitarea" href="\/la-fabrica-de-los-nombres"/);
+ assert.match(html,/class="card-hitarea" href="\/recursos\//);assert.doesNotMatch(html,/class="card-hitarea" href="\/acceso\?returnTo=/);assert.match(html,/class="card-hitarea" href="\/gramatica\/clase-inicial"/);
  // The home opens on the Gramática route, so the count is the grammar catalog.
- assert.match(html,/250(?:<!-- -->|\s)+resultados/);assert.match(html,/363(?:<!-- -->|\s)+clases totales/);
+ assert.match(html,/250(?:<!-- -->|\s)+resultados/);assert.match(html,/368(?:<!-- -->|\s)+clases totales/);
  assert.match(html,/No está afiliado ni respaldado por el Instituto Cervantes/);
 });
 
@@ -140,7 +140,7 @@ test('the conversation hub is an indexable English CollectionPage linking every 
  assert.doesNotMatch(html,/hreflang=/i);assert.doesNotMatch(html,/<meta name="robots" content="noindex/i);
  assert.match(html,/"@type":"CollectionPage"/);assert.match(html,/"@type":"BreadcrumbList"/);
  for(const level of ['a1','a2','b1','b2','c1','c2'])assert.match(html,new RegExp(`href="/spanish-conversation-activities/${level}"`),level);
- assert.match(html,/href="\/spanish-conversation-questions"/);assert.match(html,/href="\/mexico"/);assert.match(html,/href="\/guides\/spanish-conversation-activities-by-level"/);
+ assert.match(html,/href="\/spanish-conversation-questions"/);assert.match(html,/href="\/demo\/noche-abierta"/);assert.match(html,/href="\/guides\/spanish-conversation-activities-by-level"/);
  // Check the page's authored copy, not the serialized report catalog containing
  // explicitly regional lessons; word boundaries also exclude words like adjetivos.
  const dom=new JSDOM(html);
@@ -153,7 +153,7 @@ test('level pages render their activities, questions and real lessons with a cle
  const response=await fetch(root+'/spanish-conversation-activities/b1');assert.equal(response.status,200);const html=await response.text();
  assert.match(html,/<h1[^>]*>B1 Spanish Conversation Activities/);assert.match(html,/Rank and defend/);assert.match(html,/Story with a twist/);
  assert.match(html,/rel="canonical" href="https:\/\/spanishcue\.com\/spanish-conversation-activities\/b1"/i);
- assert.match(html,/href="\/mexico"/);assert.match(html,/href="\/resources\/spanish-conversation-activity-/);
+ assert.match(html,/href="\/demo\/noche-abierta"/);assert.match(html,/href="\/resources\/spanish-conversation-activity-/);
  assert.match(html,/href="\/spanish-conversation-activities\/a2"/);assert.match(html,/href="\/spanish-conversation-activities\/b2"/);
  assert.match(html,/"educationalLevel":"B1"/);assert.match(html,/MÉXICO/);
  assert.equal((await fetch(root+'/spanish-conversation-activities/zz')).status,404);

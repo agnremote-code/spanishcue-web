@@ -110,11 +110,6 @@ export const lesson: LiveLesson = {
               { es: '[[Tienes razón en que|teal]] el hotel es caro, pero es el único con salas para trescientas personas.', en: '“Tener razón en que” + indicative concedes one specific point.' },
               { es: '[[Seguramente me expliqué mal|teal]]: el cóctel sí puede ser en la terraza.', en: 'Taking the blame for a misunderstanding spares the other person, even when the misunderstanding was theirs.' },
             ] },
-          { kind: 'decide', title: 'Antes de enviar · Before you send it', steps: [
-            { q: '¿Tu mensaje rechaza, critica, discrepa, pide algo grande o se queja?', yes: 'Hay riesgo para la imagen: sigue.', no: 'Sé claro y breve; no hace falta más.' },
-            { q: '¿Hay distancia o diferencia de poder, o la imposición es grande?', yes: 'Combina dos o tres recursos: atenuación + razón + salida o alternativa.', no: 'Con un recurso suele bastar (una pregunta, un «gracias», un «¿te parece?»).' },
-            { q: '¿El malentendido puede hacer quedar mal al otro?', yes: 'Asume tú una parte: «seguramente me expliqué mal», «quizá no lo dejé claro».', no: 'Ve al contenido.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Rodrigo le pide a Valeria llevar otro congreso. ¿Qué respuesta sigue los tres pasos del rechazo?', options: ['Gracias por confiar en mí; ahora mismo no podría darle la atención que merece. ¿Te parece si lo lleva Julián y yo lo apoyo?', 'Bueno, si no hay más remedio…', 'No puedo, estoy saturada.'], answer: 0, why: 'Agradece, da una razón que protege el proyecto y ofrece una alternativa. «No puedo, estoy saturada» rechaza en seco; «Bueno, si no hay más remedio…» ni siquiera rechaza.', en: 'Thanks, reason, alternative.' },
             { prompt: '«Puede que ___ razón, aunque el aforo es el que es».', options: ['tengas', 'tendrás', 'tienes'], answer: 0, why: '«Puede que» expresa posibilidad y pide subjuntivo: «puede que tengas razón».', en: 'You may be right, although capacity is what it is.' },

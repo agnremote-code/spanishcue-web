@@ -128,11 +128,6 @@ export const lesson: LiveLesson = {
             ['Lucía [[es de Monterrey|violet]].', 'Lucía [[está en Monterrey|blue]].', 'from / in Monterrey'],
             ['Ana [[es ingeniera|violet]].', 'Ana [[está en la oficina|blue]].', 'her job / where she is now'],
           ], note: 'Atención: **ser de** = origen; **estar en** = lugar. Una letra de diferencia, otra idea.' },
-          { kind: 'decide', title: 'Antes de decir «is / are», piensa · Before you say “is / are”', steps: [
-            { q: '¿Dices dónde está una persona o una cosa? (Where is it?)', yes: 'Usa **estar**: «Está en casa», «Están aquí».', no: 'next' },
-            { q: '¿Dices cómo se siente alguien ahora, hoy? (How does someone feel now?)', yes: 'Usa **estar**: «Está nerviosa hoy».', no: 'next' },
-            { q: '¿Dices quién es, su profesión, de dónde es o cómo es normalmente? (Who, job, origin, what they are like)', yes: 'Usa **ser**: «Es ingeniera», «Es tranquila».', no: 'Hoy solo necesitas ser y estar. Pregunta a tu profesor.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Daniel normalmente ___ muy tranquilo.', options: ['estás', 'es', 'está'], answer: 1, why: 'Normalmente = su carácter: es tranquilo.', en: 'Daniel is usually a very calm person.' },
             { prompt: 'Hoy mamá no ___ tranquila.', options: ['está', 'son', 'es'], answer: 0, why: 'Hoy = un estado de ahora: está tranquila.', en: 'Today Mum is not calm.' },

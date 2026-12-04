@@ -101,11 +101,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'OTRO SENTIDO · ser', sentence: 'Rubén [[es aburrido|orange]].', idea: 'Una crítica: Rubén no es una persona divertida.', en: 'Rubén is boring. (he bores other people)' },
             { tone: 'blue', label: 'OTRO SENTIDO · estar', sentence: 'Rubén [[está aburrido|blue]].', idea: 'Rubén siente aburrimiento ahora.', en: 'Rubén is bored. (how he feels now)' },
           ] },
-          { kind: 'decide', title: '¿Ser o estar con este adjetivo?', steps: [
-            { q: '¿El adjetivo tiene dos significados (listo, rico, aburrido, malo, bueno, verde, despierto, atento, orgulloso, seguro, interesado)?', yes: 'Piensa qué quieres decir: la **cualidad** (es listo = clever) o el **estado** (está listo = ready). El verbo cambia el mensaje.', no: 'next' },
-            { q: '¿Hablas del carácter o de algo que define a la persona o la cosa?', yes: '**Ser**: «Rubén **es tranquilo**», «Irene **es seria**».', no: 'next' },
-            { q: '¿Hablas de cómo está ahora, de un cambio o de algo que notas hoy?', yes: '**Estar**: «Hoy Rubén **está nervioso**», «Irene **está muy seria**».', no: 'Revisa el contexto: ¿cualidad o estado?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿En qué par cambia el significado del adjetivo?', options: ['es despierto / está despierto', 'es tranquilo / está tranquilo', 'es nervioso / está nervioso'], answer: 0, why: '«Es despierto» = listo, rápido; «está despierto» = no duerme. Tranquilo y nervioso mantienen su sentido.', en: 'In which pair does the meaning of the adjective change?' },
             { prompt: 'Irene normalmente es muy alegre, pero hoy ___ muy seria. ¿Le pasa algo?', options: ['es', 'era', 'está'], answer: 2, why: '«Hoy» y «¿le pasa algo?»: un estado que notas, distinto de su carácter. Está seria.', en: 'Irene is usually very cheerful, but today she is very serious. Is something wrong?' },

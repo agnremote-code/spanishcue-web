@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el perfecto de subjuntivo",
+   "en": "present perfect subjunctive"
+  },
+  {
+   "es": "haya + participio",
+   "en": "has/have done"
+  },
+  {
+   "es": "reaccionar",
+   "en": "to react"
+  },
+  {
+   "es": "la reacción",
+   "en": "reaction"
+  },
+  {
+   "es": "dudar",
+   "en": "to doubt"
+  },
+  {
+   "es": "la duda",
+   "en": "doubt"
+  },
+  {
+   "es": "no creo que",
+   "en": "I don’t think that"
+  },
+  {
+   "es": "me alegra que",
+   "en": "I’m glad that"
+  },
+  {
+   "es": "me sorprende que",
+   "en": "I’m surprised that"
+  },
+  {
+   "es": "es una pena que",
+   "en": "it’s a pity that"
+  },
+  {
+   "es": "puede que",
+   "en": "maybe"
+  },
+  {
+   "es": "es posible que",
+   "en": "it’s possible that"
+  },
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  },
+  {
+   "es": "el hecho",
+   "en": "fact"
+  },
+  {
+   "es": "el resultado",
+   "en": "result"
+  },
+  {
+   "es": "la videollamada",
+   "en": "video call"
+  },
+  {
+   "es": "el equipo",
+   "en": "team"
+  }
+ ],
+ "en": {
+  "Perfecto de subjuntivo": "Present perfect subjunctive",
+  "Reaccionar ahora a algo que ya ha pasado, dudar de un resultado y considerar lo que puede haber ocurrido.": "Reacting now to something that has already happened, doubting a result and considering what may have happened.",
+  "La acción es presente o futura: la persona va a venir.": "The action is present or future: the person is going to come.",
+  "La acción **ya ocurrió**: la persona está aquí y yo reacciono ahora.": "The action **has already happened**: the person is here and I react now.",
+  "Es como el perfecto compuesto": "It’s like the present perfect",
+  "Se forma con **haber en presente de subjuntivo** y el **participio** del verbo principal. El participio no cambia nunca.": "It’s formed with **haber in the present subjunctive** and the **past participle** of the main verb. The participle never changes.",
+  "Participios irregulares de siempre: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, descubierto.": "The usual irregular participles: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, descubierto.",
+  "El participio no cambia": "The participle doesn’t change",
+  "Valoras **ahora** algo que **ya ha ocurrido**: te alegra, te sorprende, te molesta o te parece una pena.": "You assess **now** something that **has already happened**: it makes you happy, it surprises you, it bothers you or you think it’s a pity.",
+  "No afirmas que la acción **haya terminado**: la pones en duda. Por eso no se usa el indicativo.": "You don’t state that the action **has finished**: you question it. That’s why the indicative isn’t used.",
+  "Lo presentas como verdad: indicativo.": "You present it as true: indicative.",
+  "Lo pones en duda: subjuntivo.": "You question it: subjunctive.",
+  "Propones una **explicación posible** de algo que **puede haber ocurrido**, sin presentarla como un hecho demostrado.": "You suggest a **possible explanation** of something that **may have happened**, without presenting it as a proven fact.",
+  "Hecho o hipótesis": "Fact or hypothesis",
+  "Más adelante": "Later on",
+  "Una videollamada del equipo": "A team video call",
+  "Esperando en el restaurante": "Waiting at the restaurant",
+  "La forma": "The form",
+  "Después de una reacción («me alegra que»), subjuntivo.": "After a reaction (“me alegra que”), subjunctive.",
+  "«No creo que» expresa duda: subjuntivo.": "“No creo que” expresses doubt: subjunctive.",
+  "«Creo que» afirma: indicativo.": "“Creo que” states something: indicative.",
+  "El participio no cambia.": "The participle doesn’t change.",
+  "El participio de «escribir» es «escrito».": "The participle of “escribir” is “escrito”.",
+  "Si la acción ya ocurrió, perfecto de subjuntivo.": "If the action has already happened, present perfect subjunctive."
+ }
+}

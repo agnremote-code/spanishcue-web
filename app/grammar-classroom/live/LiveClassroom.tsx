@@ -8,6 +8,9 @@ import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useS
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
 import type { LiveLesson, VisualKey } from './types';
+import { FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
+import { trackMarketingEvent } from '../../marketing/analytics';
+import PdfButton from './PdfButton';
 import './live.css';
 
 /** Poses the mascot uses to react to a checked answer. */
@@ -19,20 +22,33 @@ const levelColors: Record<string, string> = { A0: '#2e9ed9', A1: '#30bda2', A2: 
 /** A Homework topic: the same class, always in self-study, with the way back to the student's Homework. */
 export type HomeworkFrame = { returnTo: string; alias?: string };
 
-export default function LiveClassroom({ lesson, scenes, course, homework }: { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; homework?: HomeworkFrame }) {
+export default function LiveClassroom({ lesson: served, scenes, course, homework, freeWall, pdf }: { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; homework?: HomeworkFrame; freeWall?: FreeWall; pdf?: boolean }) {
+  // A free class arrives cut at 60 % (free-wall.ts); a PRO teacher gets the rest from the server.
+  const [full, setFull] = useState<LiveLesson | null>(null);
+  useEffect(() => {
+    if (!freeWall) return;
+    let live = true;
+    fetch(`/api/grammar/clase-completa?id=${freeWall.lessonId}`, { credentials: 'same-origin' })
+      .then(response => response.ok ? response.json() as Promise<LiveLesson> : null)
+      .then(body => { if (live && body && Array.isArray(body.stages) && body.id === freeWall.lessonId) setFull(body); })
+      .catch(() => undefined);
+    return () => { live = false; };
+  }, [freeWall]);
+  const lesson = full ?? served;
+  const wall = full ? undefined : freeWall;
   // The mode and the chosen student are this browser's preferences, outside any student's saved class.
   const [preferred, setMode] = usePreference<Mode>('mode', 'teacher');
   const mode: Mode = homework ? 'self' : preferred;
   const [student, setStudent] = usePreference<string>(`student:${lesson.id}`, '');
   const studentId = mode === 'teacher' && student ? student : null;
-  return <LessonStoreProvider lessonId={lesson.id} studentId={studentId}>
-    <Classroom lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} />
+  return <LessonStoreProvider lessonId={lesson.id} stageIds={lesson.stages.map(s => s.id)} studentId={studentId}>
+    <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} pdf={pdf} />
   </LessonStoreProvider>;
 }
 
-type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame };
+type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame; wall?: FreeWall; pdf?: boolean };
 
-function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework }: ClassroomProps) {
+function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework, wall, pdf }: ClassroomProps) {
   const store = useStore();
   const [at, setAt] = useState<Position>({ stage: 0, step: 0 });
   // At A0 the English help opens by default: the learner starts from zero.
@@ -161,7 +177,9 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           <button type="button" data-step={j} aria-current={j === at.step ? 'true' : undefined} onClick={() => go(i, j)}>{st.title}{en(st.title)}</button>
         </li>)}</ol>}
       </li>;
-    })}</ol>
+    })}{wall?.lockedStages.map(s => <li key={s.id} className="gl-locked-stage" data-locked-stage={s.id}>
+        <button type="button" onClick={() => go(stages.length - 1, stages[stages.length - 1].steps.length - 1)}><i aria-hidden="true">🔒</i><span>{s.label}</span><small>PRO</small></button>
+      </li>)}</ol>
     <figure className="gl-side-mascot" aria-hidden="true"><img src="/autoestudio/mascot/writing.webp" alt="" width="600" height="1350" /></figure>
   </nav>;
 
@@ -175,6 +193,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           {!homework && <div className="gl-mode" role="radiogroup" aria-label="Cómo usas la clase">
             {([['teacher', 'Con profesor'], ['self', 'Por mi cuenta']] as const).map(([value, label]) => <button type="button" role="radio" key={value} data-mode-option={value} aria-checked={mode === value} onClick={() => setMode(value)}>{label}{en(label)}</button>)}
           </div>}
+          {pdf && !homework && <PdfButton lessonId={lesson.id} />}
           {hasEnglish && <button type="button" data-tool="english" aria-pressed={english} onClick={() => setEnglish(!english)} title="Mostrar u ocultar la ayuda en inglés">EN</button>}
           <button type="button" data-tool="large" aria-pressed={large} onClick={() => setLarge(!large)} title="Texto más grande">A+</button>
         </div>
@@ -227,11 +246,18 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
                 {st.blocks.map((block, bi) => <LiveBlock key={bi} block={block} where={{ id: blockId(s, i, bi), stage: si, step: i }} />)}
               </div>)}
             </section>)}
+            {wall && isLast && <aside className="gl-free-wall" role="region" aria-label="Clase completa en PRO" data-free-wall={lesson.id}>
+              <p>{FREE_WALL_TEXT}</p>
+              <div>
+                <Link className="gl-primary" href="/pase" onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall', cta_type: 'day_pass', destination: '/pase' })}>{FREE_WALL_PASS_LABEL}</Link>
+                <Link className="gl-ghost" href="/pricing" onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall', cta_type: 'view', destination: '/pricing' })}>{FREE_WALL_PLANS_LABEL}</Link>
+              </div>
+            </aside>}
           </div>
 
           <footer className="gl-stage-foot">
             <button type="button" className="gl-ghost" data-prev disabled={isFirst} onClick={back} aria-label="Anterior">←<span className="gl-long"> Anterior</span></button>
-            {isLast ? (homework ? <Link className="gl-primary" href={homework.returnTo} data-homework-return>Volver a Homework</Link> : course?.next ? <Link className="gl-primary" href={course.next.href} data-course-continue>Siguiente: {courseNumber(course.next.sequence)} →</Link> : <Link className="gl-primary" href="/">Volver a la biblioteca</Link>) : <button type="button" className="gl-primary" data-next onClick={forward}><span className="gl-long">{nextLabel}</span><span className="gl-short">Siguiente</span> →</button>}
+            {isLast && wall ? <Link className="gl-primary" href="/pase" data-free-wall-next onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall_next', cta_type: 'day_pass', destination: '/pase' })}>{FREE_WALL_PASS_LABEL}</Link> : isLast ? (homework ? <Link className="gl-primary" href={homework.returnTo} data-homework-return>Volver a Homework</Link> : course?.next ? <Link className="gl-primary" href={course.next.href} data-course-continue>Siguiente: {courseNumber(course.next.sequence)} →</Link> : <Link className="gl-primary" href="/">Volver a la biblioteca</Link>) : <button type="button" className="gl-primary" data-next onClick={forward}><span className="gl-long">{nextLabel}</span><span className="gl-short">Siguiente</span> →</button>}
           </footer>
         </main>
 
