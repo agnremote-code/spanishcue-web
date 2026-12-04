@@ -32,7 +32,7 @@ export default {
         t('¿Qué clase prefieres: yoga, zumba, spinning o boxeo?', 'Which class do you prefer: yoga, zumba, spinning or boxing?'),
         t('¿Dónde te pones en la clase: adelante o atrás?', 'Where do you stand in the class: at the front or at the back?'),
         t('¿Qué canción pones en una clase de baile?', 'What song do you put on in a dance class?'),
-        t('¿Cuántas personas hay en tu clase favorita?', 'How many people are there in your favourite class?'),
+        t('¿Con quién vas a tu clase favorita del gimnasio?', 'Who do you go to your favourite gym class with?'),
         t('¿Qué clase nueva quieres probar con un amigo?', 'Which new class do you want to try with a friend?'),
       ],
       starters: [t('Prefiero…', 'I prefer…'), t('Me pongo…', 'I stand…'), t('Quiero probar…', 'I want to try…')],

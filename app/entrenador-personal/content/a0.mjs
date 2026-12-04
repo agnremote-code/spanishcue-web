@@ -32,17 +32,17 @@ export default {
       questions: [
         t('¿Te mueves más antes del trabajo o después del trabajo?', 'Do you move more before work or after work?'),
         t('¿Cuántos días a la semana te mueves mucho?', 'How many days a week do you move a lot?'),
-        t('¿Qué día de la semana descansas del deporte?', 'Which day of the week do you rest from sport?'),
+        t('¿Qué día prefieres para no hacer nada de ejercicio?', 'Which day do you prefer for doing no exercise at all?'),
         t('¿Cuántos pasos caminas en un día normal?', 'How many steps do you walk on a normal day?'),
         t('¿A qué hora vas al gimnasio un lunes?', 'What time do you go to the gym on a Monday?'),
       ],
-      starters: [t('Me muevo más…', 'I move more…'), t('Descanso el…', 'I rest on…'), t('Camino unos … pasos', 'I walk about … steps')],
+      starters: [t('Me muevo más…', 'I move more…'), t('No hago ejercicio el…', 'I do no exercise on…'), t('Camino unos … pasos', 'I walk about … steps')],
     },
     {
       icon: '💪', title: t('Mi cuerpo', 'My body'),
       questions: [
         t('¿Te duelen las piernas o los brazos al día siguiente?', 'Do your legs or your arms hurt the next day?'),
-        t('¿Tocas el suelo con las manos sin doblar las rodillas?', 'Can you touch the floor without bending your knees?'),
+        t('¿Prefieres estirarte por la mañana o antes de dormir?', 'Do you prefer stretching in the morning or before bed?'),
         t('¿Cuántas sentadillas haces sin parar?', 'How many squats can you do without stopping?'),
         t('¿Qué tienes más fuerte: los brazos o las piernas?', 'What is stronger: your arms or your legs?'),
         t('¿Cuántos segundos aguantas en un pie?', 'How many seconds can you stand on one foot?'),
@@ -52,13 +52,13 @@ export default {
     {
       icon: '🍌', title: t('Comer y beber', 'Eating and drinking'),
       questions: [
-        t('¿Qué comes antes de hacer deporte?', 'What do you eat before doing sport?'),
-        t('¿Cuántas botellas de agua bebes al día?', 'How many bottles of water do you drink a day?'),
+        t('¿Comes algo dulce antes de un partido?', 'Do you eat something sweet before a match?'),
+        t('¿Prefieres agua fría, agua con limón o zumo después de correr?', 'Do you prefer cold water, water with lemon or juice after running?'),
         t('¿Qué fruta comes después de entrenar?', 'What fruit do you eat after training?'),
         t('¿Tomas un café antes de ir al gimnasio?', 'Do you have a coffee before going to the gym?'),
         t('¿Qué comida pides cuando tienes mucha hambre después del deporte?', 'What food do you order when you are very hungry after sport?'),
       ],
-      starters: [t('Antes como…', 'Before I eat…'), t('Bebo … botellas', 'I drink … bottles'), t('Después pido…', 'Afterwards I order…')],
+      starters: [t('Antes de un partido como…', 'Before a match I eat…'), t('Después de correr bebo…', 'After running I drink…'), t('Después pido…', 'Afterwards I order…')],
     },
     {
       icon: '🧢', title: t('Mi entrenador ideal', 'My ideal trainer'),

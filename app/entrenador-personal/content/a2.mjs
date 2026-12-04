@@ -21,10 +21,10 @@ export default {
         '¿Qué cosa nueva empezaste el año pasado y cómo te fue?',
         '¿Qué primer día de trabajo, de curso o de deporte fue muy difícil?',
         '¿Qué costumbre de tus veinte años ya no forma parte de tu vida?',
-        '¿Quién te ayudó a no rendirte en un momento complicado?',
+        '¿Qué frase de alguien te dio fuerza para seguir adelante?',
         '¿Qué aprendiste la última vez que hiciste algo por primera vez?',
       ],
-      starters: ['El año pasado empecé…', 'El primer día fue…', 'Me ayudó…'],
+      starters: ['El año pasado empecé…', 'El primer día fue…', 'Una vez alguien me dijo…'],
     },
     {
       icon: '🩹', title: 'Caídas y sustos',

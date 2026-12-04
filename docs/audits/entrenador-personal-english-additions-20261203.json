@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner approval (Ale), chose «Sí, aprobado» on the decision card «¿Aprobás el inglés A0/A1 de Entrenador personal (110 frases)?» on 2026-12-03 11:30Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhACdUV3T5WosEyoV2CPpN1WD) in the thread «Rehacer clásica Entrenador personal»: English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the rebuilt classic class Entrenador personal (216).",
+  "authorization": "Owner approval (Ale), chose «Sí, aprobado» on the decision card «¿Aprobás el inglés A0/A1 de Entrenador personal (110 frases)?» on 2026-12-03 11:30Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhACdUV3T5WosEyoV2CPpN1WD) in the thread «Rehacer clásica Entrenador personal»: English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the rebuilt classic class Entrenador personal (216). Updated 2026-12-04 under Ale's standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): eight A0/A1 lines rewritten to avoid repeats with newer classes.",
   "additions": [
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -92,7 +92,7 @@
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "Which day of the week do you rest from sport?"
+      "text": "Which day do you prefer for doing no exercise at all?"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -108,7 +108,7 @@
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "I rest on…"
+      "text": "I do no exercise on…"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -124,7 +124,7 @@
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "Can you touch the floor without bending your knees?"
+      "text": "Do you prefer stretching in the morning or before bed?"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -156,11 +156,11 @@
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "What do you eat before doing sport?"
+      "text": "Do you eat something sweet before a match?"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "How many bottles of water do you drink a day?"
+      "text": "Do you prefer cold water, water with lemon or juice after running?"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -176,11 +176,11 @@
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "Before I eat…"
+      "text": "Before a match I eat…"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
-      "text": "I drink … bottles"
+      "text": "After running I drink…"
     },
     {
       "path": "app/entrenador-personal/content/a0.mjs",
@@ -316,7 +316,7 @@
     },
     {
       "path": "app/entrenador-personal/content/a1.mjs",
-      "text": "How many people are there in your favourite class?"
+      "text": "Who do you go to your favourite gym class with?"
     },
     {
       "path": "app/entrenador-personal/content/a1.mjs",
