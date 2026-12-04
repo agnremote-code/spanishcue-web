@@ -26,11 +26,11 @@ main.es{color:var(--es-ink)}
 .es-en{display:block;margin-top:.3em;font-size:.6em;font-weight:500;font-style:italic;opacity:.78;font-family:var(--cx-body);letter-spacing:0;text-transform:none}
 
 /* Buttons */
-.es-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:999px;border:2px solid var(--es-surface-line);background:var(--es-surface);color:var(--es-surface-ink);font:700 16px/1.1 var(--cx-body);transition:transform .18s,box-shadow .18s,filter .18s}
-.es-btn:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
-.es-btn.is-primary{background:var(--es-primary);border-color:var(--es-primary);color:var(--es-primary-ink)}
-.es-btn.is-ghost{background:transparent;color:inherit;border-color:currentColor}
-.es-btn.is-ghost[aria-pressed="true"]{background:color-mix(in srgb,currentColor 14%,transparent)}
+.es .es-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:999px;border:2px solid var(--es-surface-line);background:var(--es-surface);color:var(--es-surface-ink);font:700 16px/1.1 var(--cx-body);transition:transform .18s,box-shadow .18s,filter .18s}
+.es .es-btn:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+.es .es-btn.is-primary{background:var(--es-primary);border-color:var(--es-primary);color:var(--es-primary-ink)}
+.es .es-btn.is-ghost{background:transparent;color:inherit;border-color:currentColor}
+.es .es-btn.is-ghost[aria-pressed="true"]{background:color-mix(in srgb,currentColor 14%,transparent)}
 
 /* Hero over the illustration */
 .es-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;max-width:var(--cx-max);margin:0 auto;padding:clamp(32px,6vw,84px) var(--cx-pad) clamp(28px,4vw,56px)}
@@ -60,7 +60,7 @@ main.es{color:var(--es-ink)}
 .es-stage-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
 .es-stage-nav .es-btn:first-child{margin-right:auto}
 .es-stage-nav .es-btn:last-child{margin-left:auto}
-.es-full{width:50px;padding:0;font-size:20px}
+.es .es-btn.es-full{width:50px;padding:0;font-size:20px}
 .es-ideas{padding:20px 22px;border-radius:24px;background:var(--es-surface);color:var(--es-surface-ink)}
 .es-ideas ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;margin:0 0 16px;padding:0;list-style:none}
 .es-ideas li{padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--cx-accent) 10%,#fff);font-weight:600;font-size:16px;line-height:1.4}
@@ -69,7 +69,7 @@ main.es{color:var(--es-ink)}
 @keyframes es-shake{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
 
 /* Play area: one game per class, one question on screen at a time */
-.es-play{font-size:18px;min-height:58px;padding:14px 28px;text-shadow:none}
+.es .es-btn.es-play{font-size:18px;min-height:58px;padding:14px 28px;text-shadow:none}
 .es-play-area{max-width:var(--cx-max);margin:0 auto;padding:clamp(12px,2vw,24px) var(--cx-pad) 40px;scroll-margin-top:72px}
 .es-game{color:var(--es-ink)}
 .es .es-question{font-size:clamp(30px,4vw,60px);line-height:1.08;max-width:18em}
@@ -85,7 +85,7 @@ main.es{color:var(--es-ink)}
 .es-pointer{position:absolute;top:-6px;left:50%;z-index:2;width:0;height:0;margin-left:-18px;border-left:18px solid transparent;border-right:18px solid transparent;border-top:34px solid var(--es-primary);filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
 .es-seg{stroke:var(--es-wheel-line,#fff);stroke-width:3}
 .es-hub{fill:var(--es-primary);stroke:#fff;stroke-width:5}
-.es-spin{min-width:200px;font-size:18px}
+.es .es-btn.es-spin{min-width:200px;font-size:18px}
 .es-ruleta-hint{display:grid;place-items:center;gap:14px;min-height:clamp(320px,46vh,520px);border-radius:32px;border:3px dashed color-mix(in srgb,var(--es-ink) 45%,transparent);text-align:center;padding:24px}
 .es-ruleta-hint b{font-family:var(--es-display);font-size:clamp(34px,4.4vw,64px);line-height:1;text-shadow:var(--es-shadow)}
 .es-ruleta-hint span{font-size:clamp(28px,3vw,40px);letter-spacing:.2em}
@@ -112,7 +112,7 @@ main.es{color:var(--es-ink)}
 .es-cara-3{transform:rotateY(-90deg) translateZ(var(--es-half))}.es-cara-4{transform:rotateX(90deg) translateZ(var(--es-half))}.es-cara-5{transform:rotateX(-90deg) translateZ(var(--es-half))}
 .es-cubo{--es-half:calc(clamp(150px,16vw,200px) / 2)}
 .es-dado-shadow{width:70%;height:18px;margin-top:-18px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent)}
-.es-tirar{min-width:200px;font-size:18px}
+.es .es-btn.es-tirar{min-width:200px;font-size:18px}
 .es-dado-hint{display:grid;place-items:center;gap:14px;min-height:clamp(320px,46vh,520px);border-radius:32px;border:3px dashed color-mix(in srgb,var(--es-ink) 45%,transparent);background:color-mix(in srgb,var(--es-surface) 62%,transparent);backdrop-filter:blur(8px);text-align:center;padding:24px}
 .es-dado-hint b{font-family:var(--es-display);font-size:clamp(34px,4.4vw,64px);line-height:1;text-shadow:var(--es-shadow)}
 .es-dado-hint span{font-size:clamp(28px,3vw,40px);letter-spacing:.2em}
@@ -120,7 +120,7 @@ main.es{color:var(--es-ink)}
 
 /* Full bank for the teacher, folded away */
 .es-bank-wrap{color:var(--es-ink);max-width:var(--cx-max);margin:0 auto;padding:0 var(--cx-pad) 72px;display:flex;flex-direction:column;align-items:center;gap:16px}
-.es-bank-toggle{font-size:15px;min-height:44px}
+.es .es-btn.es-bank-toggle{font-size:15px;min-height:44px}
 .es-bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;width:100%}
 .es-bank-cat{padding:18px 20px;border-radius:22px;background:var(--es-surface);color:var(--es-surface-ink)}
 .es-bank-cat h3{font-size:18px;margin:0 0 10px}
@@ -237,3 +237,37 @@ main.es{color:var(--es-ink)}
 .es[data-escena="noche"] .es-screen .es-btn:not(.is-primary){background:transparent;color:var(--es-screen-ink);border-color:rgba(253,248,234,.5)}
 .es[data-escena="noche"] .es-btn.is-ghost{color:#fdf8ea}
 .es[data-escena="noche"] .es-frame{box-shadow:0 0 70px -10px rgba(255,243,196,.45),0 40px 90px -40px rgba(0,0,0,.8)}
+
+/* Circuito (2026-12-03): six gym stations with five reps each and a rep meter */
+.es-circuito,.es-circuito-open{display:grid;gap:clamp(14px,2vw,22px)}
+.es-circuito-meter{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:12px 16px 12px 22px;border-radius:999px;background:var(--es-surface);color:var(--es-surface-ink);font:700 17px/1.1 var(--es-label);box-shadow:0 18px 40px -26px rgba(0,0,0,.6)}
+.es-circuito-meter b{font-size:1.25em}
+.es-circuito-bar{flex:1 1 160px;height:14px;border-radius:999px;background:var(--es-surface-line);overflow:hidden}
+.es-circuito-bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--es-c1),var(--es-c2));transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.es-circuito-meter .es-btn{min-height:42px;padding:8px 16px;color:var(--es-surface-ink)}
+.es-estaciones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+.es .es-estacion{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:clamp(190px,22vw,250px);padding:44px 18px 22px;border-radius:24px;border:0;border-bottom:10px solid rgba(0,0,0,.22);color:#fff;text-align:center;box-shadow:0 24px 44px -24px rgba(0,0,0,.6);animation:es-deal .55s cubic-bezier(.2,.8,.2,1.1) both;transition:transform .2s,box-shadow .2s}
+.es-estacion:hover{transform:translateY(-6px);box-shadow:0 34px 54px -24px rgba(0,0,0,.7)}
+.es-estacion:active{transform:translateY(2px);border-bottom-width:4px}
+.es-estacion b{font-family:var(--es-display);font-weight:700;font-size:clamp(19px,1.9vw,26px);line-height:1.12;text-wrap:balance;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.es-reps{display:flex;gap:7px}
+.es-reps i{width:16px;height:16px;border-radius:50%;border:3px solid #fff;background:transparent;transition:background .25s}
+.es-reps i.is-on{background:#fff}
+.es-estacion.is-done::after{content:"✔";position:absolute;top:12px;right:16px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#10264a;font-size:19px;font-weight:800}
+@media (max-width:860px){.es-estaciones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.es-circuito-meter{border-radius:22px}.es .es-estacion{min-height:170px;padding-top:40px}.es-estacion b{font-size:17px}}
+
+/* Gimnasio: a bright modern gym, coral energy on mint and navy */
+.es[data-escena="gimnasio"]{
+  --es-ink:#10264a;--es-ink-2:#24406b;--es-shadow:none;--es-scrim:rgba(255,255,255,.6);
+  --es-frame:linear-gradient(135deg,#ff5a3c,#ffb400 50%,#1fb5a6);--es-frame-pad:12px;
+  --es-screen:#ffffff;--es-screen-ink:#10264a;--es-screen-2:#33557f;
+  --es-primary:#ff5a3c;--es-primary-ink:#fff;--es-ring:#ff5a3c;
+  --es-display:"Lilita One","Bricolage Grotesque",sans-serif;--es-label:"Space Grotesk",var(--cx-body);
+  --es-chip:#10264a;--es-chip-ink:#fff;
+  --es-c1:#ff5a3c;--es-c2:#ffb400;--es-c3:#1fa596;--es-c4:#2b8fe0;--es-c5:#7b61ff;--es-c6:#10264a
+}
+.es[data-escena="gimnasio"]{background:#7fe0d2}
+.es[data-escena="gimnasio"] .es-hero h1{font-weight:400;letter-spacing:.01em}
+.es[data-escena="gimnasio"] .es-cover{transform:rotate(1.5deg);border-radius:22px}
+.es[data-escena="gimnasio"] .es-starters-line li{border-color:#ffd2c7}

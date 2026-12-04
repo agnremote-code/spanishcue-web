@@ -16,6 +16,7 @@ import { CONTENT as unDiaSinPantallas } from '../un-dia-sin-pantallas/content/in
 import { CONTENT as elTribunalDeLasCosasPequenas } from '../el-tribunal-de-las-cosas-pequenas/content/index.mjs';
 import { CONTENT as miMascotaManda } from '../mi-mascota-manda/content/index.mjs';
 import { CONTENT as dormirEsUnLujo } from '../dormir-es-un-lujo/content/index.mjs';
+import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
 
 const CONTENT: Record<string, ClassicContent> = {
   'speed-dating-de-personajes': speedDatingDePersonajes,
@@ -30,6 +31,7 @@ const CONTENT: Record<string, ClassicContent> = {
   'el-tribunal-de-las-cosas-pequenas': elTribunalDeLasCosasPequenas,
   'mi-mascota-manda': miMascotaManda,
   'dormir-es-un-lujo': dormirEsUnLujo,
+  'entrenador-personal': entrenadorPersonal,
 };
 
 export async function loadClassicContent(slug: string): Promise<ClassicContent | undefined> {

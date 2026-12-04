@@ -47,12 +47,12 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: '¿QUÉ? ¿A QUIÉN?', sentence: '¿La lámpara? [[La|orange]] traigo yo. [[Le|orange]] doy la llave a Nico.', idea: 'Objeto directo (lo, la) e indirecto (le, les).', en: 'The lamp? I’ll bring it. I give Nico the key.' },
             { tone: 'violet', label: '¿A SÍ MISMO?', sentence: 'Sofía [[se|violet]] ducha y [[se|violet]] va.', idea: 'Reflexivos y verbos con «se»: me, te, se, nos, os.', en: 'Sofía has a shower and leaves.' },
           ] },
-          { kind: 'decide', title: 'El camino para elegir · The path to choose', steps: [
-            { q: '¿Es la persona que hace la acción?', yes: 'Pronombre sujeto (yo, tú, vos, él…), pero casi siempre lo omites: «Cargo las cajas».', no: 'Sigue con la pregunta siguiente.' },
-            { q: '¿Va después de una preposición (a, para, con, de, sin…)?', yes: 'Pronombre tónico: mí, ti, vos, él, ella, nosotros… Con «con»: conmigo, contigo.', no: 'Sigue con la pregunta siguiente.' },
-            { q: '¿La acción vuelve a la misma persona que la hace?', yes: 'Reflexivo: me, te, se, nos, os. «Me lavo», «Se ducha».', no: 'Sigue con la pregunta siguiente.' },
-            { q: '¿Responde a «¿qué?» o «¿a quién?» sin preposición en el pronombre?', yes: '«¿Qué?» → objeto directo: lo, la, los, las. «¿A quién? / ¿para quién?» → objeto indirecto: le, les.', no: 'Quizás es un posesivo (el mío), un demostrativo (este) o un relativo (que).' },
-          ] },
+          { kind: 'table', title: 'El camino para elegir · The path to choose', head: ['Pregunta, en este orden', 'Si la respuesta es sí'], rows: [
+            ['1. ¿Es la persona que hace la acción?', 'Pronombre sujeto (yo, tú, vos, él…), pero casi siempre lo omites: «Cargo las cajas».'],
+            ['2. ¿Va después de una preposición (a, para, con, de, sin…)?', 'Pronombre tónico: mí, ti, vos, él, ella, nosotros… Con «con»: conmigo, contigo.'],
+            ['3. ¿La acción vuelve a la misma persona que la hace?', 'Reflexivo: me, te, se, nos, os. «Me lavo», «Se ducha».'],
+            ['4. ¿Responde a «¿qué?» o «¿a quién?» sin preposición en el pronombre?', '«¿Qué?» → objeto directo: lo, la, los, las. «¿A quién? / ¿para quién?» → objeto indirecto: le, les.'],
+          ], note: 'Si la respuesta es no, pasa a la pregunta siguiente. Si ninguna encaja, quizás es un posesivo (el mío), un demostrativo (este) o un relativo (que).' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Sofía **se** levanta temprano». ¿Qué pregunta responde «se»?', options: ['¿A sí mismo? (reflexivo)', '¿Qué? (objeto directo)', '¿Quién lo hace? (sujeto)'], answer: 0, why: 'Sofía se levanta a sí misma: es reflexivo.', en: '“Sofía gets up early.” Which question does “se” answer?' },
             { prompt: '«¿Las llaves? **Las** tengo yo». ¿Qué es «las»?', options: ['Objeto indirecto.', 'Objeto directo.', 'Sujeto.'], answer: 1, why: '¿Qué tengo? Las llaves → las: objeto directo, femenino plural.', en: '“The keys? I’ve got them.” What is “las”?' },

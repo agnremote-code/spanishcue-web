@@ -41,6 +41,7 @@ await shot('pregunta', 1440, 900, async (p) => {
   if (formato === 'ruleta') { await p.locator('.es-spin').click(); await p.waitForTimeout(4600); }
   else if (formato === 'cartas') { await p.locator('.es-carta').nth(2).click(); }
   else if (formato === 'dado') { await p.locator('.es-tirar').click(); await p.waitForTimeout(2800); }
+  else if (formato === 'circuito') { await p.locator('.es-estacion').nth(5).click(); await p.getByRole('button', { name: /Repetición hecha/ }).click(); await p.getByRole('button', { name: /Repetición hecha/ }).click(); }
   else { await p.getByRole('button', { name: /A hablar/ }).last().click(); await p.waitForTimeout(2200); }
 });
 await shot('movil', 390, 844, toGame);
