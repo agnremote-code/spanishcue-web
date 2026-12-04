@@ -12,4 +12,4 @@ Lote: empezar, comenzar, priorizar, cotizar, sentir, participar, aterrizar, salt
 
 **Línea base (GSC, 28 días al 1/12):** esos 20 verbos suman ≈1.130 impresiones, puesto medio 8,8–15,7 y 0 clics.
 
-**Medición.** 14 días después del deploy (≈15/12): CTR y clics del lote contra los verbos de control con impresiones parecidas. Si el lote gana, extender a todos los verbos; si no, volver al título viejo.
+**Medición (Ale, 2026-12-02).** Estas páginas estaban en noindex desde el 26/11 (lotes N2/N3 de app/seo-prune.ts); el lote en prueba volvió al índice el 2/12 (`TITLE_TEST_INDEXED_PATHS`), el resto de la familia sigue en noindex. Ventana: hasta el **30/12** (4 semanas). Juicio por **CTR por consulta** (no por clics absolutos), contra los 28 días previos. Prioridad: las 15 expresiones de subjuntivo sobre los 20 verbos. La fórmula de título que gane se aplica a los títulos de /material-ele.

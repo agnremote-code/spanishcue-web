@@ -12,6 +12,7 @@ import type { LiveLesson } from '../types';
  * (ir/irse, dormir/dormirse, acordar/acordarse de, quedar/quedarse, llevar/llevarse).
  * Scene: Sofía, from Bogotá, moves into a flat in Buenos Aires with Nico, who speaks with vos.
  * Instructions use tú; vos appears in every pronoun table (owner rule 2026-12-01) and in Nico's lines.
+ * Listening (Nico's voice message) is recorded with Ale's cloned voice (docs/voz-ale).
  */
 export const lesson: LiveLesson = {
   id: 550,

@@ -37,10 +37,11 @@ test('the engine produces the expected forms',()=>{
  assert.ok(answers.filter(a=>a===0).length>40&&answers.filter(a=>a===1).length>40,'right button is not always in the same place');
 });
 
-test('the hub is in the sitemap, the expression pages are noindex (lote N3), all edge-cached',()=>{
+test('the hub is in the sitemap, the expression pages are noindex (lote N3) except the 15 title-test pages, all edge-cached',()=>{
  const urls=new Set(m.sitemap().map(x=>x.url));
  assert.ok(urls.has('https://spanishcue.com/indicativo-o-subjuntivo'));
- for(const e of m.expresiones)assert.ok(!urls.has('https://spanishcue.com/indicativo-o-subjuntivo/'+e.slug),e.slug);
+ // Owner 2026-12-02: the 15 title-test expressions are back in the index until the 30/12 verdict.
+ for(const e of m.expresiones)assert.equal(urls.has('https://spanishcue.com/indicativo-o-subjuntivo/'+e.slug),m.MODO_TITLE_TEST.has(e.slug),e.slug);
  assert.ok(m.isEdgeCacheablePath('/indicativo-o-subjuntivo')&&m.isEdgeCacheablePath('/indicativo-o-subjuntivo/ojala'));
  assert.equal(m.mixedItems().length,12);
 });
