@@ -1,0 +1,542 @@
+{
+ "version": 1,
+ "authorization": "Owner approval of 2026-12-02 in the project thread «Crear clase A2 de mix de pronombres»: asked on a decision card «¿Aprobás los textos de ayuda en inglés de la clase de pronombres?» (cmsg_01Gr5R4j3t2Yet65UcmhcVhAE8TFYYa4R5aa36j5XyMvve), the owner chose «Apruebo el inglés». The class itself was requested in cmsg_01Gr5R4j3t2Yet65UcmhcVhA5aHWKfeTrWdDh2w8tY3rhg. This manifest approves only the exact English support literals of the extension class G250 (app/grammar-classroom/live/lessons/g550.ts) and of the one link its preceding extension G241 (g541.ts) gains towards it; it cannot exempt any edit or deletion of existing English copy.",
+ "additions": [
+  {
+   "path": "app/grammar-classroom/live/lessons/g541.ts",
+   "text": "Before moving on, a review class with all the pronouns together: subject, direct and indirect object, reflexive, “se lo”, “conmigo”, “el mío” and “que”, with the reason behind each mix-up."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía is from Bogotá and today she is moving into a flat in Buenos Aires. She shares it with Nico, an Argentine guy who speaks with vos. Between boxes, keys and presents, they both use pronouns all the time. Today you put together all the pronouns you already know and learn to choose the right one without hesitating."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "It is not your fault: it is the system. 1) The same word does different jobs: “me” is direct object, indirect object and reflexive. 2) “Se” has three jobs: reflexive, “se” instead of “le”, and verbs that change meaning. 3) In Spanish the pronoun goes before the verb, in English after it. 4) English needs a subject; Spanish usually drops it. 5) “Lo/la” follow the gender of the thing; “le” does not. The solution: ask yourself four questions."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I carry the boxes and you open the door."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The lamp? I’ll bring it. I give Nico the key."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía has a shower and leaves."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Sofía gets up early.” Which question does “se” answer?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“The keys? I’ve got them.” What is “las”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "With vos the verb changes, but the pronouns are almost the same as with tú: te, tuyo. The difference is after a preposition: “para vos”, “con vos”, “a vos te gusta”."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico uses vos: “This present is for you.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "In which person are the direct object, indirect object and reflexive the same?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "When do I say “yo”, “vos” or “ella”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I arrived yesterday and today I start work."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I put out the plates and you put out the glasses."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“And the fridge?” “It works very well.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The most natural: “Where are you from?” “I’m from Bogotá.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“The flat? It’s very bright.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "How do I replace the thing or person that receives the action?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Where’s the sofa?” “I left it in the living room.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“And the boxes of books?” “Nico took them up.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Do you know my sister?” “Yes, I met her at your birthday.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "How do I say to whom or for whom something is?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I lend my drill to the neighbour."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía sends photos to her parents."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico explained to me how the water heater works."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The new table? Sofía bought it yesterday."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico tells Sofía the wifi password."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía loves the neighbourhood."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "In what order do “me” and “lo” go? Why “se lo”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Can you lend me your drill?” “Yes, I’ll bring it to you now.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía has the new keys: Nico gave them to her yesterday."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The photos? The landlady sent them to us."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Did you give Nico the present?” “Yes, I gave it to him.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Can you pass me the salt?” “Yes, I’ll pass it to you.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The books? I lent them to my cousins."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Does it go before or after the verb?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I’m going to explain it to you."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico is putting it together."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The box? Give it to me, please. Don’t give it to me yet."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Which one is correct?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico to Sofía: “The photo? Send it to me.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Negative: “Don’t give it to me yet.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "When do I say “me lavo” and when “lavo”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico gets up at seven, but I get up at nine."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía paints her nails. / Sofía paints the wall."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "You go to bed late and wake me up with the music."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "We shower in the morning."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía bathes Nico’s dog."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The natural way in Spanish:"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Which pronoun goes after “a”, “para”, “con”, “de”, “sin”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "This room is for you and the other one is for me."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Are you coming to the supermarket with me?” “Yes, I’ll go with you.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Without you all, the move is impossible."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Do you want to have dinner with me tonight?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The parcel is for me."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico likes cooking."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "How do I say “mine” or “that one” without repeating the noun?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Is this box yours?” “No, it’s Nico’s. Mine is that one.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Your room is bigger than mine."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“What’s this?” “It’s a mate. Don’t you know that?”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "My room is small; yours is huge."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Whose keys are these? They’re hers."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What is that on the floor?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What is the difference between “que” and “qué”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "This is the box (that) you brought from Bogotá."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico is the guy I share the flat with."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Where is the bakery where you bought the croissants?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "It’s the square where I met Nico."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Which is your room, the big one or the small one?”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I’m looking for the book you lent me."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Why is “me voy” not the same as “voy”?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Tomorrow I’m going to Rosario. — Bye, I’m off! See you tomorrow."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Last night I slept badly and today I fell asleep on the bus."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "We agreed to clean on Saturdays. Do you remember that?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "It’s eleven and Sofía is tired: “Right, I’m off to bed.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Do you remember the doorman’s name?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I was so tired that I fell asleep watching a film."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Did you send your parents the photos?” “Yes, I sent them yesterday.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico: “Are you coming to the market with me?”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Welcome! Are these boxes yours?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Yes, they’re mine. Well, not the big one: it’s my cousin’s. I have to give it back to her on Monday."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sure. I’ll help you. Where shall we put them?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "In my room, please. Which one is it, the one that faces the street?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "That one. Mine is the small one, next to the bathroom. Here, these are your keys. I had them copied for you yesterday."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Thanks! Oh, I brought something for you: coffee from Colombia."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "How nice! I love coffee. Shall we try it now?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Yes, but first I want to have a shower. I’m exhausted."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "No worries. I’m popping out to the supermarket for a bit. Do you want to come with me later?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Not today, thanks. I’ll probably fall asleep in five minutes."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "OK. If you need anything, tell me. And I’ll write the wifi password on the fridge for you."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Whose is the big box?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "In “Se la tengo que devolver”, “se” is…"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What does Sofía give Nico?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Yo me voy al súper” means that Nico…"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The charger? Nico has it."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico asks her about the heating."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "On Sundays we get up late."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "This cake is for you."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The red one is mine and the blue one is his."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Are you coming to the cinema with me?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The book? I’ll give it back to Nico tomorrow."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The photos? I’m going to send them to you tonight."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Nico is putting it together right now."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The salt? Pass it to me, please."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "It’s a surprise: don’t tell Sofía!"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The keys? I left them on the table."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I’ll give it to him tomorrow."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I want to have a shower now."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "That room is mine."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Are you coming to the supermarket with me?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "You get up early."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What is the main idea?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Where is Nico?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What does Sofía have to do with the parcel?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Whose are the keys on the table?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What does Nico always forget?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "What does Nico suggest for the evening?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "the verb already says who; with “con”: conmigo"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "person first, then the thing; before the verb or attached"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "the pronoun matches the subject of the verb"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "the possessive agrees with the thing; the accent asks"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "When in doubt, ask the four questions in order: who does it? after a preposition? back to the same person? what or to whom? Then place the pronoun: before the conjugated verb or attached to the infinitive, the gerund and the affirmative imperative."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The parcel? I already gave it to Raúl."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "My parents love Buenos Aires."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Is this jacket yours?"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I want to have a shower before going out."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "I don’t know where I left my phone."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Will you wait for me? I’m going with you."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Yesterday I was so tired that I fell asleep on the sofa."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "The photo? Send it to me, please."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Two ideas to go further. First: in much of Spain you hear “le” for a man as a direct object (“le veo”); in Latin America “lo veo”. It is accepted for male people, but the general form is “lo”. Second: “consigo” means “with himself / herself”. In B1 you will see more uses of “se” and of verbs that change meaning."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "In Madrid you hear “Le veo mañana”. In Latin America people say…"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía always carries her phone with her."
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "You can now choose any pronoun with the four questions. Class 072 returns to the main route of the course: “Doble negación: nadie, nada, nunca”."
+  }
+ ]
+}
