@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): «aprobar todo sin mi autorización» / «TODO SIN AUTORIZACIÓN» on 2026-12-03 17:24–17:25Z (messages cmsg_01Gr5R4j3t2Yet65UcmhcVhAFRhdxpXyYrStvaEpzx7cE5, cmsg_01Gr5R4j3t2Yet65UcmhcVhAT22twuvsnnq7P8qdAF1Kqm), covering the pending card «¿Aprobás las 27 frases nuevas en inglés de la clase de monedas renovada?» (cmsg_01Gr5R4j3t2Yet65UcmhcVhAWbdmrwsXGDtSF1N1VJu2JP) in the thread «Sumar pagos modernos a la clase de monedas»: English help for the currencies-only rework of lesson 549 (G249) and the matching link text in lesson 370. Also the printable-sheet English (pdf-en/g549.json) for the same new theory.",
+  "additions": [
+    {
+      "path": "app/grammar-classroom/live/lessons/g370.ts",
+      "text": "Before moving on, an extension class on currencies: each country’s currency, how to exchange money, ask how much something costs and pay in pesos, euros, soles or dollars."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Lucía is Mexican and this year she travels through five cities: Madrid, Mexico City, Lima, Santiago and Buenos Aires. The currency changes in each place: she pays for a coffee with euros in Madrid, Mexican pesos in Mexico, soles in Lima, Chilean pesos in Santiago and Argentine pesos in Buenos Aires. Today you learn the name of each country’s currency, how to exchange money, how to ask prices and how to pay in any Spanish-speaking country."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Lima I pay with soles."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Which words do I need to talk about currency?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "The currency of Peru is the sol."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I only have big notes; I have no coins."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "The chewing gum costs fifty cents."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "How do I exchange money in another country?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I want to change two hundred dollars into soles."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "“What is the euro at?” “It’s at twenty Mexican pesos.”"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I’m going to take money out of the cashpoint. Does it charge a fee?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "“No tengo monedas” means…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "At the exchange office you want to know the value of the dollar."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "The plural of “sol” is…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "“S/ 8” is read…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Costa Rica you pay with two thousand colones."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "At the exchange office: “I want to change a hundred dollars into euros.”"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I want to change dollars into Mexican pesos."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Chile, “$ 12.000” is twelve thousand…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "She paid five thousand colones."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "What is the dollar at?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I want to change dollars into soles."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "cambiar a / por; ¿a cuánto está…? asks the exchange rate"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Three steps in any country: know the currency (el sol, el peso, el euro), exchange it (¿A cuánto está el dólar?) and pay (in cash, by card, by phone or by QR). In Argentina, also count in “lucas”: una luca = a thousand pesos."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "At the exchange office: “What is the dollar at today?”"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Mexico you see “$ 300”. That is three hundred…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "You now know each country’s currency, exchange money and pay in any country: “¿A cuánto está el dólar?”, “En Perú pago con soles”, “¿Puedo pagar con QR?”. Class 071 returns to the main route of the course: “Alguno, ninguno, mucho, poco, demasiado”."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "exchange rate"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "exchange office"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "cashpoint (ATM)"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "Currencies of the Spanish-speaking world"
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "Each country’s currency, exchanging money, asking prices and paying in cash, by card, by QR or by bank transfer, with a special stop in Argentina."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "Each country has its currency."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "“Moneda” has two meanings: a country’s official money (“La moneda de Perú es el sol”) and coins (“No tengo monedas, solo billetes”). Other countries’ currencies are “divisas” or “moneda extranjera” (foreign currency). Each currency is split into small units: “céntimos” in Spain, “centavos” in Latin America."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "Currency names are lowercase and make their plural like any noun: un sol → dos soles, un colón → dos colones, un dólar → dos dólares, un bolívar → dos bolívares, un quetzal → dos quetzales."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "To change one currency for another you go to an exchange office (“casa de cambio”) or a bank: “Quiero cambiar cien dólares a pesos”. The value of one currency in another is the exchange rate (“el tipo de cambio”; in Argentina also “la cotización”), which is why people ask “¿A cuánto está el dólar?”. You can also take money out of a cashpoint (“sacar dinero del cajero automático”) with your card. What they charge you for the service is the fee (“la comisión”)."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "In Mexico, Colombia and other countries people also say “retirar dinero”. Careful: “el cambio” is also the money you get back when you pay (in Latin America, “el vuelto”)."
+    },
+    {
+      "path": "app/grammar-classroom/live/pdf-en/g549.json",
+      "text": "In Spain the euro symbol goes after the amount: 2 €. In Latin America the symbol goes before it: $ 200, S/ 8. And in Latin America “$” almost always means pesos, not dollars."
+    }
+  ]
+}
