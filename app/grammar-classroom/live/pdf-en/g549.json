@@ -49,16 +49,16 @@
    "en": "banknote"
   },
   {
-   "es": "cien / ciento",
-   "en": "a hundred"
+   "es": "el tipo de cambio",
+   "en": "exchange rate"
   },
   {
-   "es": "mil",
-   "en": "a thousand"
+   "es": "la casa de cambio",
+   "en": "exchange office"
   },
   {
-   "es": "un millón de",
-   "en": "a million"
+   "es": "el cajero automático",
+   "en": "cashpoint (ATM)"
   },
   {
    "es": "en cuotas / a plazos",
@@ -66,16 +66,8 @@
   }
  ],
  "en": {
-  "Números, dinero y monedas del mundo hispano": "Numbers, money and currencies of the Spanish-speaking world",
-  "Decir precios, pagar y pedir descuento en pesos, euros, soles y dólares, con una parada especial en Argentina.": "Saying prices, paying and asking for a discount in pesos, euros, soles and dollars, with a special stop in Argentina.",
-  "Números grandes: cientos, miles, millones.": "Big numbers: hundreds, thousands, millions.",
   "Preguntar y decir cuánto cuesta algo.": "Asking and saying how much something costs.",
   "Decir cómo pagas: en efectivo, con tarjeta.": "Saying how you pay: cash, by card.",
-  "**Cien** va solo o justo delante del nombre: cien pesos. Si sigue otro número, es **ciento**: ciento veinte pesos. De 200 a 900 el número **concuerda con el nombre**: doscient**os** euros, doscient**as** libras. Tres formas son irregulares: **quinientos** (500), **setecientos** (700) y **novecientos** (900).": "Cien goes alone or right before the noun: cien pesos. If another number follows, it’s ciento: ciento veinte pesos. From 200 to 900 the number agrees with the noun: doscientos euros, doscientas libras. Three forms are irregular: quinientos (500), setecientos (700) and novecientos (900).",
-  "La **y** solo va entre decenas y unidades: cuarenta **y** cinco, ciento cuarenta **y** cinco. No se dice «ciento y cinco»: se dice **ciento cinco**.": "Y only goes between tens and units: cuarenta y cinco, ciento cuarenta y cinco. You don’t say “ciento y cinco”: you say ciento cinco.",
-  "**Mil** no cambia y no lleva «un»: mil pesos, tres mil pesos, veinte mil pesos. **Millón** sí tiene plural y necesita **de** delante del nombre: un millón **de** pesos, dos millones **de** pesos. Si después del millón hay más números, no hay «de»: un millón quinientos mil pesos.": "Mil doesn’t change and takes no “un”: mil pesos, tres mil pesos, veinte mil pesos. Millón does have a plural and needs de before the noun: un millón de pesos, dos millones de pesos. If more numbers follow the million, there’s no “de”: un millón quinientos mil pesos.",
-  "**Uno** pierde la -o delante de un nombre masculino: veinti**ún** euros, treinta y **un** pesos. Con nombre femenino es **una**: veinti**una** libras.": "Uno drops the -o before a masculine noun: veintiún euros, treinta y un pesos. With a feminine noun it’s una: veintiuna libras.",
-  "En España y en casi toda Sudamérica se escribe 1.500,50 (punto para los miles, coma para los decimales). En México y Centroamérica se escribe 1,500.50.": "In Spain and almost all of South America people write 1.500,50 (a point for thousands, a comma for decimals). In Mexico and Central America they write 1,500.50.",
   "El verbo **costar** concuerda con la cosa: «¿Cuánto **cuesta** la mochila?», «¿Cuánto **cuestan** los zapatos?». Para el total de toda la compra preguntas **¿Cuánto es?** y te responden **Son…** También oyes **¿Cuánto vale?** y **¿Qué precio tiene?**": "The verb costar agrees with the thing: “¿Cuánto cuesta la mochila?”, “¿Cuánto cuestan los zapatos?”. For the total of the whole purchase you ask ¿Cuánto es? and the answer is Son… You also hear ¿Cuánto vale? and ¿Qué precio tiene?",
   "Los decimales se dicen con **con**: 2,50 € = dos euros **con** cincuenta. En la calle también oyes la forma corta: «dos cincuenta».": "Decimals are said with con: 2,50 € = dos euros con cincuenta. In the street you also hear the short form: “dos cincuenta”.",
   "Caro y barato concuerdan con la cosa: la mochila es cara, los zapatos son baratos.": "Caro and barato agree with the thing: la mochila es cara, los zapatos son baratos.",
@@ -90,6 +82,14 @@
   "En México y en otros países el símbolo **$** quiere decir pesos, no dólares. Para los dólares se escribe US$ o «dólares».": "In Mexico and other countries the symbol $ means pesos, not dollars. For dollars people write US$ or “dólares”.",
   "**Peso** es el nombre de la moneda en siete países hispanos, pero cada peso tiene un valor distinto: por eso se dice «pesos mexicanos», «pesos chilenos», «pesos argentinos».": "Peso is the name of the currency in seven Spanish-speaking countries, but each peso has a different value: that’s why people say “pesos mexicanos”, “pesos chilenos”, “pesos argentinos”.",
   "Estas palabras son coloquiales: se usan con amigos y en la calle. En un banco o en un texto formal se dice «dinero», «mil pesos», «un millón de pesos».": "These words are colloquial: they’re used with friends and in the street. In a bank or a formal text people say “dinero”, “mil pesos”, “un millón de pesos”.",
-  "Domingo en San Telmo": "Sunday in San Telmo"
+  "Domingo en San Telmo": "Sunday in San Telmo",
+  "Las monedas del mundo hispano": "Currencies of the Spanish-speaking world",
+  "La moneda de cada país, cambiar dinero, preguntar precios y pagar en efectivo, con tarjeta, con QR o por transferencia, con una parada especial en Argentina.": "Each country’s currency, exchanging money, asking prices and paying in cash, by card, by QR or by bank transfer, with a special stop in Argentina.",
+  "Cada país tiene su moneda.": "Each country has its currency.",
+  "**Moneda** tiene dos sentidos: el dinero oficial de un país («La moneda de Perú es **el sol**») y las piezas de metal («No tengo monedas, solo billetes»). Las monedas de otros países son **divisas** o **moneda extranjera**. Cada moneda se divide en partes pequeñas: **céntimos** en España, **centavos** en América.": "“Moneda” has two meanings: a country’s official money (“La moneda de Perú es el sol”) and coins (“No tengo monedas, solo billetes”). Other countries’ currencies are “divisas” or “moneda extranjera” (foreign currency). Each currency is split into small units: “céntimos” in Spain, “centavos” in Latin America.",
+  "El nombre de la moneda va con **minúscula** y hace el plural como cualquier nombre: un sol → dos **soles**, un colón → dos **colones**, un dólar → dos **dólares**, un bolívar → dos **bolívares**, un quetzal → dos **quetzales**.": "Currency names are lowercase and make their plural like any noun: un sol → dos soles, un colón → dos colones, un dólar → dos dólares, un bolívar → dos bolívares, un quetzal → dos quetzales.",
+  "Para cambiar una moneda por otra vas a una **casa de cambio** o a un banco: «Quiero **cambiar** cien dólares **a** pesos». El valor de una moneda en otra es **el tipo de cambio** (en Argentina también **la cotización**), y por eso se pregunta **¿A cuánto está el dólar?** También puedes **sacar dinero** del **cajero automático** con tu tarjeta. Lo que te cobran por el servicio es **la comisión**.": "To change one currency for another you go to an exchange office (“casa de cambio”) or a bank: “Quiero cambiar cien dólares a pesos”. The value of one currency in another is the exchange rate (“el tipo de cambio”; in Argentina also “la cotización”), which is why people ask “¿A cuánto está el dólar?”. You can also take money out of a cashpoint (“sacar dinero del cajero automático”) with your card. What they charge you for the service is the fee (“la comisión”).",
+  "En México, Colombia y otros países también se dice **retirar dinero**. Atención: **el cambio** también es el dinero que te devuelven cuando pagas (en América, **el vuelto**).": "In Mexico, Colombia and other countries people also say “retirar dinero”. Careful: “el cambio” is also the money you get back when you pay (in Latin America, “el vuelto”).",
+  "En España el símbolo del euro va **detrás**: 2 €. En América el símbolo va **delante**: $ 200, S/ 8. Y en América **$** casi siempre quiere decir pesos, no dólares.": "In Spain the euro symbol goes after the amount: 2 €. In Latin America the symbol goes before it: $ 200, S/ 8. And in Latin America “$” almost always means pesos, not dollars."
  }
 }
