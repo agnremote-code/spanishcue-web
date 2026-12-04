@@ -9,7 +9,7 @@ import { checkClase } from '../scripts/check-clasicas.mjs';
 const catalog = readFileSync('app/lesson-catalog.ts', 'utf8');
 
 test('the ten classic classes are listed once each, with their own route, cover and A0–C2 levels', () => {
-  assert.deepEqual(CLASES.map((c) => c.id), [246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 290, 291]);
+  assert.deepEqual(CLASES.map((c) => c.id), [246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 290, 291, 216]);
   for (const c of CLASES) {
     const line = catalog.split('\n').filter((l) => l.startsWith(`  {id:${c.id},`));
     assert.equal(line.length, 1, `${c.id} catalog entry`);

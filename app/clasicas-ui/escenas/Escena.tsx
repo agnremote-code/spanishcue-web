@@ -2,7 +2,7 @@
 // classes. Each theme is a flat, modern illustration drawn in SVG (no photos,
 // no screenshots) that sits behind the hero and the topic stage. Colours come
 // from the theme tokens in escenas.css, so one drawing works in every size.
-export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine', 'parque', 'noche'] as const;
+export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine', 'parque', 'noche', 'gimnasio'] as const;
 export type EscenaId = (typeof ESCENAS)[number];
 
 function Arcade() {
@@ -155,7 +155,63 @@ function Noche() {
   </svg>;
 }
 
-const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine, parque: Parque, noche: Noche };
+
+// Gimnasio (2026-12-03, Entrenador personal): a bright, modern gym. Mint wall
+// with a big window of sunlight, a rack of coloured dumbbells, kettlebells, a
+// barbell with plates, a punching bag, a rolled mat, a wall stopwatch and party
+// bunting. Fresh colours, never yellowed.
+function Gimnasio() {
+  const plate = (x: number, h: number, c: string, k: number) => <rect key={k} x={x} y={-h / 2} width="22" height={h} rx="6" fill={c} />;
+  const bell = (x: number, y: number, c: string, s: number, k: number) => <g key={k} transform={`translate(${x} ${y}) scale(${s})`}><rect x="-26" y="-6" width="52" height="12" rx="6" fill="#33415c" /><rect x="-44" y="-22" width="20" height="44" rx="7" fill={c} /><rect x="24" y="-22" width="20" height="44" rx="7" fill={c} /></g>;
+  return <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="es-gy-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1fb5a6" /><stop offset=".55" stopColor="#7fe0d2" /><stop offset="1" stopColor="#d4f7f1" /></linearGradient>
+      <linearGradient id="es-gy-win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#bfeaff" /><stop offset="1" stopColor="#ffffff" /></linearGradient>
+      <linearGradient id="es-gy-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#24406b" /><stop offset="1" stopColor="#10264a" /></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#es-gy-wall)" />
+    <g transform="translate(980 70)">
+      <rect width="520" height="360" rx="22" fill="#10264a" />
+      <rect x="14" y="14" width="492" height="332" rx="14" fill="url(#es-gy-win)" />
+      <path d="M14 250 L90 210 L150 236 L230 170 L300 220 L370 190 L440 230 L506 200 V346 H14Z" fill="#9fd4f0" />
+      <rect x="252" y="14" width="16" height="332" fill="#10264a" /><rect x="14" y="172" width="492" height="12" fill="#10264a" />
+      <path d="M60 14 L170 14 L40 346 L-70 346Z" fill="#fff" opacity=".35" transform="translate(120 0)" />
+    </g>
+    <path d="M1000 430 L1500 430 L1600 900 L760 900Z" fill="#fff" opacity=".12" />
+    <path d="M0 18 Q400 70 800 24 T1600 22" fill="none" stroke="#10264a" strokeWidth="4" />
+    {Array.from({ length: 16 }, (_, i) => { const x = 20 + i * 100; const y = 24 + Math.sin(i / 2.4) * 18; return <path key={i} d={`M${x} ${y} L${x + 60} ${y + 2} L${x + 30} ${y + 52}Z`} fill={['#ff5a3c', '#ffb400', '#1fa596', '#2b8fe0', '#7b61ff'][i % 5]} />; })}
+    <g transform="translate(860 200)">
+      <circle r="78" fill="#fff" stroke="#10264a" strokeWidth="12" /><rect x="-14" y="-104" width="28" height="22" rx="5" fill="#10264a" />
+      <path d="M0 0 L0 -52 M0 0 L38 22" stroke="#ff5a3c" strokeWidth="9" strokeLinecap="round" />
+      <path d="M0 -78 A78 78 0 0 1 74 -24 L0 0Z" fill="#ff5a3c" opacity=".25" />
+    </g>
+    <rect y="610" width="1600" height="290" fill="url(#es-gy-floor)" />
+    <g stroke="#3d6aa8" strokeWidth="4" opacity=".55">{[0, 1, 2, 3, 4].map((i) => <line key={i} x1={-200 + i * 420} y1="900" x2={260 + i * 280} y2="610" />)}<line x1="0" y1="700" x2="1600" y2="700" /></g>
+    <rect y="596" width="1600" height="18" fill="#0b1c38" />
+    <g transform="translate(120 360)">
+      <rect x="0" y="0" width="16" height="250" fill="#33415c" /><rect x="364" y="0" width="16" height="250" fill="#33415c" />
+      <rect x="0" y="70" width="380" height="14" rx="6" fill="#33415c" /><rect x="0" y="170" width="380" height="14" rx="6" fill="#33415c" />
+      {[['#ff5a3c', 1], ['#ffb400', 0.95], ['#2bb3ff', 0.9], ['#7b61ff', 0.85]].map(([c, s], i) => bell(70 + i * 80, 52, c as string, s as number, i))}
+      {[['#10264a', 1.1], ['#ff5a3c', 1], ['#1fb5a6', 0.95], ['#ffb400', 0.9]].map(([c, s], i) => bell(70 + i * 80, 150, c as string, s as number, i + 4))}
+    </g>
+    <g transform="translate(700 560)">
+      <rect x="-210" y="-7" width="420" height="14" rx="7" fill="#c9d3e6" />
+      <g transform="translate(-170 0)">{[plate(0, 120, '#ff5a3c', 0), plate(26, 100, '#10264a', 1)]}</g>
+      <g transform="translate(122 0)">{[plate(0, 100, '#10264a', 2), plate(26, 120, '#ff5a3c', 3)]}</g>
+    </g>
+    {[[560, 664, '#ff5a3c', 1], [640, 676, '#ffb400', 0.8], [1450, 690, '#7b61ff', 1.1]].map(([x, y, c, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-22 -40 a22 18 0 0 1 44 0" fill="none" stroke={c as string} strokeWidth="11" /><circle cy="0" r="40" fill={c as string} /><rect x="-16" y="-14" width="32" height="6" rx="3" fill="#fff" opacity=".45" /></g>)}
+    <g transform="translate(1340 120)">
+      <line x1="0" y1="0" x2="0" y2="140" stroke="#33415c" strokeWidth="6" />
+      <rect x="-56" y="140" width="112" height="300" rx="50" fill="#ff5a3c" /><rect x="-56" y="210" width="112" height="22" fill="#10264a" opacity=".35" /><rect x="-56" y="360" width="112" height="22" fill="#10264a" opacity=".35" />
+    </g>
+    <g transform="translate(980 700)"><rect x="0" y="0" width="300" height="46" rx="23" fill="#7b61ff" /><circle cx="300" cy="23" r="34" fill="#9b86ff" /><circle cx="300" cy="23" r="16" fill="#7b61ff" /></g>
+    <g transform="translate(1180 640)"><rect x="-18" y="-30" width="36" height="74" rx="12" fill="#2bb3ff" /><rect x="-10" y="-46" width="20" height="18" rx="4" fill="#10264a" /></g>
+    <path d="M300 840 C360 760 470 760 520 840" fill="none" stroke="#ffb400" strokeWidth="7" strokeLinecap="round" />
+    <g fill="#ffb400"><rect x="284" y="836" width="26" height="40" rx="8" /><rect x="510" y="836" width="26" height="40" rx="8" /></g>
+  </svg>;
+}
+
+const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine, parque: Parque, noche: Noche, gimnasio: Gimnasio };
 
 export function Escena({ id, className = 'es-art' }: { id: EscenaId; className?: string }) {
   const Draw = DRAW[id];

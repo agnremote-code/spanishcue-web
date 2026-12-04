@@ -59,8 +59,9 @@ const pages: (TiempoBase & Kind)[] = [
   {
     slug: "imperfecto", tense: "imperfecto", label: "Pretérito imperfecto", guide: "indefinido-e-imperfecto",
     h1: "Verbos irregulares en pretérito imperfecto",
-    title: "Verbos irregulares en imperfecto: solo ser, ir y ver | SpanishCue",
-    description: "En pretérito imperfecto solo hay tres verbos irregulares: ser (era), ir (iba) y ver (veía). Todas sus formas, por qué los demás son regulares y un ejercicio.",
+    // SEO run 2026-12-04: «pretérito imperfecto irregulares» ranks 4–7 with 0 clicks; the title now names the query and the answer.
+    title: "Pretérito imperfecto irregular: solo ser, ir y ver | SpanishCue",
+    description: "¿Qué verbos son irregulares en pretérito imperfecto? Solo tres: ser (era), ir (iba) y ver (veía). Tabla con todas sus formas y un ejercicio para practicar.",
     intro: [
       "El imperfecto es el tiempo más regular del español: todos los verbos siguen -aba o -ía excepto tres. Es una buena noticia para el alumno y conviene decírselo pronto.",
       "Los verbos que son irregulares en presente (tener, poder, querer) son regulares en imperfecto: tenía, podía, quería.",

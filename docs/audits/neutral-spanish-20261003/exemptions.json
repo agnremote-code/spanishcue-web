@@ -15782,6 +15782,624 @@
       "category": "regional-pedagogy"
     },
     {
+      "path": "app/grammar-classroom/catalog.ts",
+      "text": "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/audio/clips.json",
+      "text": "Hola, Sofi, soy Nico. Me fui temprano a lo de mis viejos y vuelvo a la tarde. Tres cosas. Primero: hoy llega un paquete para mí. ¿Lo podés recibir vos? Dejámelo en mi cuarto, por favor. Segundo: las llaves que están en la mesa no son mías, son de Raúl, el portero. Dáselas cuando lo veas. Tercero: la planta del balcón. Siempre me olvido de regarla. ¿Me hacés el favor? Ah, y a la noche te invito unas empanadas. A mí me encantan las de carne; ¿a vos cuáles te gustan? Bueno, me voy, que se hace tarde. ¡Chau!",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "QUIÉN · yo, vos, a mí, conmigo (subject and after prepositions)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sofía es de Bogotá y hoy se muda a un departamento en Buenos Aires. Comparte el piso con Nico, un chico argentino que habla de **vos**. Entre cajas, llaves y regalos, los dos usan pronombres todo el tiempo: «¿Esta caja es **tuya**?», «**Te la** llevo yo», «**Me** voy a dormir», «Vení **conmigo**». Hoy juntas **todos los pronombres** que ya conoces y aprendes a elegir el correcto sin dudar.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[Yo|teal]] cargo las cajas y [[vos|teal]] abrís la puerta.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sujeto: yo, tú, vos, usted, él, ella… Casi siempre se omite.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Pronombre sujeto (yo, tú, vos, él…), pero casi siempre lo omites: «Cargo las cajas».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Pronombre tónico: mí, ti, vos, él, ella, nosotros… Con «con»: conmigo, contigo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[vos|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[vos|teal]] · [[con vos|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mira las columnas del medio: en **yo, tú, vos, nosotros y vosotros** la forma es la misma para directo, indirecto y reflexivo (me, te, nos, os). Solo la **tercera persona** cambia: lo/la, le, se. Por eso los errores casi siempre están en la tercera persona. **Vos** usa los mismos pronombres que tú (te, el tuyo); solo cambia después de preposición: «a vos», «con vos».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos y sus pronombres · Vos and its pronouns",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con **vos** cambia el verbo, pero los pronombres son casi los de «tú»: «**Vos te** levantás temprano», «**Te** llamo mañana», «¿Este libro es **tuyo**?». La diferencia está después de preposición: «Esto es para **vos**», «Voy **con vos**», «**A vos te** gusta el mate». Nunca «a ti» con vos ni «contigo» en una frase con vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico habla de vos: «Este regalo es para ___».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos, después de preposición: para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Cuándo digo «yo», «vos» o «ella»?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "contraste → Yo cocino y vos lavás.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El verbo ya dice quién es la persona: **vivo** = yo, **vivís** = vos. Por eso el pronombre sujeto se **omite** casi siempre. Lo usas para **contrastar** dos personas, para **aclarar** cuando la forma del verbo sirve para dos personas (él / ella / usted) o para dar énfasis. Para cosas y animales no hay pronombre sujeto: «¿La mesa? **Es** nueva» (no «Ella es nueva», ni «Eso es nueva»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[Yo|teal]] pongo los platos y [[vos|teal]] ponés los vasos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "—¿Conocés a mi hermana? —Sí, [[la|orange]] conocí en tu cumpleaños.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**Lo** también reemplaza una idea completa: «¿Sabés que mañana hay paro de colectivos? —Sí, **lo** sé».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con un verbo conjugado, el pronombre va **antes** y separado: «**Te lo** explico». Con **infinitivo** (explicar), **gerundio** (explicando) e **imperativo afirmativo** (explica, explicá) va **después** y **pegado** formando una sola palabra: «explicártelo», «explicándotelo», «explícamelo». Con dos verbos («voy a explicar», «estoy explicando», «quiero explicar») puedes elegir: **antes del primero** o **pegado al segundo**. Nunca en el medio.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo con pronombres: tú, vos y usted · Imperative with pronouns",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "negativo (tú · vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[decime|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[contámelo|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[sentate|violet]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[andate|violet]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El imperativo de **vos** lleva el acento en la última sílaba (contá, pasá, decí); con un pronombre pegado ese acento se mantiene: contá → **contámelo**, decí → **decime**. En negativo, vos usa la forma de tú: «No me lo cuentes».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico, a Sofía (vos): «¿La foto? ___».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mandámela",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Me la mandá",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mándamela vos no",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo afirmativo: pronombres pegados. Vos: mandá → mandámela.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos [[te|violet]] acostás tarde y [[me|orange]] despertás con la música.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El pronombre reflexivo siempre es de la **misma persona** que el verbo: yo → me, vos → te. «Yo se levanto» o «Nosotros se levantamos» son errores muy frecuentes.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Para mí, con vos, conmigo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "para · de · sin · a… + mí, ti, vos, él, ella, usted, nosotros…",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "con + yo → conmigo · con + tú → contigo · con + vos → con vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición solo cambian **yo → mí** y **tú → ti**; el resto es igual que el sujeto: para **él**, sin **nosotros**, de **ustedes**, para **vos**. Con «con» hay formas especiales: **conmigo** y **contigo** (con vos, en cambio, es regular). **Mí** lleva tilde (pronombre); **mi** sin tilde es posesivo: «**mi** casa». «Ti» nunca lleva tilde.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís [[conmigo|teal]] al supermercado? —Sí, voy [[con vos|teal]].",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**A mí me…, a ti te…, a vos te…**: con gustar y verbos parecidos es normal decir el pronombre tónico para contrastar: «**A mí me** encanta el barrio; **a vos te** gusta más Palermo». Pero el pronombre átono (me, te, le) **no puede faltar**: «A mí gusta» es un error.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Querés cenar ___ esta noche? (con + yo)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Qué es [[esto|blue]]? —Es un mate. ¿No conocés [[eso|blue]]?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos el posesivo es el de tú: «¿Es **tuyo**, Nico?». **El suyo** puede ser de él, de ella, de usted o de ellos: si no está claro, se dice «**el de él**», «**el de ella**».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mi cuarto es chico; ___ es enorme. (de vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sin nombre detrás: el tuyo (con vos también).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Los **relativos** unen dos frases y evitan repetir un nombre: «Tengo una vecina. La vecina es muy simpática» → «Tengo una vecina **que** es muy simpática». **Que** sirve para personas y cosas; **quien** solo para personas, sobre todo después de preposición (la amiga **con quien** vivo); **donde** para lugares (el barrio **donde** vivo). Los **interrogativos** preguntan y llevan tilde: **¿Qué** traés?, **¿Quién** llamó?, **¿Dónde** pongo esto?, **¿Cuál** es tu cuarto?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Algunos verbos cambian de significado con el pronombre. No son reflexivos de verdad (nadie se hace nada a sí mismo): el pronombre cambia **la idea** del verbo. «**Voy** al centro» dice adónde. «**Me voy**» dice que sales del lugar donde estás. «**Duermo** ocho horas» es el estado; «**Me dormí** en el sillón» es el momento de empezar. Esta es solo una introducción: en B1 verás muchos más.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Anoche [[dormí|teal]] mal y hoy [[me dormí|violet]] en el colectivo.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Duermo poco. · Me dormí en el sofá.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Acordamos el precio. · Me acuerdo de vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El pronombre sigue a la persona del verbo: me voy, te vas, vos te vas, se va, nos vamos, os vais, se van. Y se coloca como los demás: «Me voy a ir» = «Voy a irme».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "me dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El momento de empezar a dormir: me dormí (yo).",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico (vos): «¿Venís ___ a la feria?»",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Un departamento en Palermo, Buenos Aires. Sofía acaba de llegar con sus cajas. Nico, su compañero de piso, habla de vos. (A flat in Palermo, Buenos Aires. Sofía has just arrived with her boxes. Nico, her flatmate, uses vos.)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Dale. Yo [[te|orange]] ayudo. ¿[[Dónde|blue]] [[las|orange]] ponemos?",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Ese mismo. El [[mío|blue]] es el chico, al lado del baño. Tomá, estas son tus llaves. [[Te las|orange]] hice copiar ayer.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¡Gracias! Ah, traje algo para [[vos|teal]]: un café de Colombia.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Tranqui. Yo [[me voy|violet]] al súper un rato. ¿Querés venir [[conmigo|teal]] después?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Bueno. Si necesitás algo, [[decime|orange]]. Y la clave del wifi [[te la|orange]] escribo en la heladera.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Posesivo como pronombre: las cajas **de vos** → tuyas (femenino plural, como «cajas»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Objeto directo: ayudo **a vos** → te. Con vos el pronombre es el de tú.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + las (las llaves): primero la persona, después la cosa.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición, con vos: para **vos** (no «para ti»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo de vos (decí) + me, pegado: **decime**. Con tú: dime.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + la (la clave): **te la** escribo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "«Traje algo para vos: un café de Colombia».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**Yo** cocino y vos lavás.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta torta es para ___. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos, tras preposición: para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís ___ al cine?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿La sal? ___, por favor. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo afirmativo de vos: pasá + me + la = pasámela.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para mi y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para mí y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para yo y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para me y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + las (las tazas).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + lo (a Raúl): te lo presento.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís conmigo al súper?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos te levantás temprano",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Explicale **las reglas** **a Sofía**. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Escribe el imperativo de vos con dos pronombres.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Explicáselas",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "«¿Lo podés recibir vos? Dejámelo en mi cuarto».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Hola, Sofi, soy Nico. [[Me fui|violet]] temprano a lo de mis viejos y vuelvo a la tarde. Tres cosas. Primero: hoy llega un paquete para [[mí|teal]]. ¿[[Lo|orange]] podés recibir [[vos|teal]]? [[Dejámelo|orange]] en mi cuarto, por favor. Segundo: las llaves [[que|blue]] están en la mesa no son [[mías|blue]], son de Raúl, el portero. [[Dáselas|orange]] cuando [[lo|orange]] veas. Tercero: la planta del balcón. Siempre [[me olvido|violet]] de [[regarla|orange]]. ¿[[Me|orange]] hacés el favor? Ah, y a la noche [[te|orange]] invito unas empanadas. [[A mí me|teal]] encantan las de carne; ¿a [[vos|teal]] cuáles [[te|orange]] gustan? Bueno, [[me|violet]] voy, que se hace tarde. ¡Chau!",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Una vez [[me dormí|violet]] en…",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Me voy de casa a las ocho. Una vez me dormí en el tren y me desperté en la última estación. Me acuerdo mucho de mi primera casa: tenía un jardín enorme.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "para vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición: para **mí**, para **ti** (o para **vos**).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "yo · tú · vos · él… → casi siempre se omite · tras preposición: mí, ti, vos, conmigo, contigo",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís conmigo? Esto es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Cuando dudes, hazte las cuatro preguntas en orden: **¿quién lo hace?** (sujeto, casi siempre invisible), **¿va después de preposición?** (mí, ti, vos, conmigo), **¿vuelve a la misma persona?** (me, te, se), **¿qué o a quién?** (lo, la / le). Después coloca el pronombre: **antes** del verbo conjugado o **pegado** al infinitivo, al gerundio y al imperativo afirmativo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Esta campera es ___? (de vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "la dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Ya eliges cualquier pronombre con las cuatro preguntas: «Se la doy», «Venís conmigo», «Es la mía», «Me voy». La clase 072 retoma la ruta del curso: «Doble negación: nadie, nada, nunca».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
       "path": "app/manuales/data.ts",
       "text": "vos",
       "category": "regional-pedagogy",
