@@ -9,7 +9,7 @@ const c = (slug, ids, title, kicker, art, focus = 'center') => ({ slug, ids, tit
 
 export const CLASSICS = [
   c('la-ciudad-no-duerme', [221], 'La ciudad no duerme', 'Modo Play', 'la-ciudad-no-duerme'),
-  c('entrenador-personal', [216], 'Entrenador personal', 'Modo Play', 'entrenador-personal'),
+  c('entrenador-personal', [216], 'Entrenador personal', 'Conversación', 'entrenador-personal'),
   c('vida-despues-de-los-30', [215], 'La vida después de los 30', 'Exploración visual', 'vida-despues-de-los-30'),
   c('de-eso-si-hablo', [205], 'De eso sí hablo', 'Tableros', 'de-eso-si-hablo'),
   c('no-es-tan-simple', [206], 'No es tan simple', 'Tableros', 'no-es-tan-simple'),

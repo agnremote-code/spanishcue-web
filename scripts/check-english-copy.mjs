@@ -105,6 +105,7 @@ export function filterReviewedChanges(findings, reviewed) {
  */
 export const APPROVAL_MANIFESTS = [
   'docs/audits/monedas-solo-monedas-english-additions-20261202.json',
+  'docs/audits/entrenador-personal-english-additions-20261203.json',
   'docs/audits/grammar-pdf-english-additions-20261203.json',
   'docs/audits/precios-trimestral-20261203-english-additions.json',
   'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',
@@ -164,6 +165,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/grammar-course-english-additions-20261020.json',
   'docs/audits/grammar-course-extensions-english-additions-20261111.json',
   'docs/audits/grammar-course-monedas-english-additions-20261116.json',
+  'docs/audits/grammar-course-pronombres-english-additions-20261202.json',
   'docs/audits/article-immersive-english-additions-20261009.json',
   'docs/audits/instagram-funnel-english-additions-20261009.json',
   'docs/audits/article-studio-english-additions-20261009.json',
