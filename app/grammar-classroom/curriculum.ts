@@ -285,10 +285,11 @@ const rows: Row[] = [
   ["G248",548,"C2","tiempos","Verbos defectivos: soler, atañer, concernir, abolir","/gramatica/verbos-defectivos-soler-ataner-concernir-abolir",[],"live"],
   ["G249",549,"A2","cantidad","Las monedas del mundo hispano","/gramatica/numeros-dinero-y-monedas-del-mundo-hispano",[],"live"],
   ["G250",550,"A2","pronombres","Todos los pronombres juntos: el gran mix","/gramatica/mix-de-pronombres-todos-los-pronombres-juntos",["G060","G063","G064","G065","G241"],"live"],
+  ["G251",551,"A1","cantidad","Los números cardinales: del 0 a los millones","/gramatica/numeros-cardinales-del-cero-a-los-millones",[],"live"],
 ];
 
 /** Extension unit → the unit it is studied after. */
-const extensionAfter: Record<string, string> = { G237: 'G121', G238: 'G110', G239: 'G135', G240: 'G069', G241: 'G071', G242: 'G053', G243: 'G123', G244: 'G149', G245: 'G176', G246: 'G178', G247: 'G188', G248: 'G214', G249: 'G070', G250: 'G071' };
+const extensionAfter: Record<string, string> = { G237: 'G121', G238: 'G110', G239: 'G135', G240: 'G069', G241: 'G071', G242: 'G053', G243: 'G123', G244: 'G149', G245: 'G176', G246: 'G178', G247: 'G188', G248: 'G214', G249: 'G070', G250: 'G071', G251: 'G034' };
 
 const numbered: CourseUnit[] = rows.map(([code, catalogId, level, category, title, canonicalSlug, extra, status], index) => {
   const after = extensionAfter[code];
