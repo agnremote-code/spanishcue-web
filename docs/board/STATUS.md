@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-04 (Friday 3D + assessment routine): IN PROGRESS** (branch `claude/friday-assessment-20261204`, base main `6fd26004`). Run-start marker pushed (W49 item 0). Thu 12-03 left its records (#669). Plan: HR Crisis A1 HR1/HR5 gated repair, then the W49 assessment. Subscription usage: **UNKNOWN**.
 - **2026-12-03 (Thursday reliability routine): PR #669** (branch `claude/thursday-review-20261203`, base main `258f995e`). Run-start marker pushed at 02:05Z (W49 item 0). Wed 12-02 left its records (#645). Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `35fcefe4` (the last Thursday merge), 49 backend files. Alejandro did the independent code review of the fix: **APPROVE**, 0 blockers. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.
   - **Fixed in #669: N1, MEDIUM, VERIFIED. A single-class buyer («Clase suelta · US$4,90», live since 12-01) got 403 on that class's audio.**
