@@ -221,10 +221,19 @@ test('A1 never requires the past tense: a correct present-tense answer earns «b
     'm6-mensaje': 'Hola a todos. Hay un problema con la nómina, pero la empresa no cierra. Mañana vamos a hablar con todos. Muchas gracias por su trabajo.',
   };
   for (const [id, text] of Object.entries(present)) assert.equal(evaluate(text, a1(id)).verdict, 'bien', `${id}: present answer`);
+  // m5 needs a time word: the prompt asks the learner to start with «Esta semana…» (G4 blocker 1).
+  const m5 = variant(TASKS.find(t => t.id === 'm5-informe'), 'A1');
+  assert.match(m5.prompt, /Esta semana/);
+  assert.equal(evaluate('Todo va bien. Lucía es la asistente nueva. La nómina de Jimena está bien: 1.300 euros.', m5.write).verdict, 'casi');
+  assert.equal(evaluate('Esta semana todo va bien. Lucía es la asistente nueva. La nómina de Jimena está bien: 1.300 euros.', m5.write).verdict, 'bien');
+  // The Portuguese help (one per task, every level) no longer tells an A1 learner to use the past.
+  assert.match(AYUDA['m5-informe'].situacao, /no A1, no presente/);
   const past = evaluate('El sistema pagó la nómina dos veces y Bruno publicó un mensaje. Son tres problemas.', a1('m6-crisis'));
   assert.equal(past.verdict, 'bien');
   assert.ok(past.bonus.some(b => b.key === 'pasado'), 'the past still earns a bonus');
   // HR5: «querer que» takes the subjunctive; the A1 option avoids the clause.
   const listening = readFileSync('app/escucha-3d/content/hr/a1.json', 'utf8');
   assert.doesNotMatch(listening, /Que Carmen va con él/);
+  const final = JSON.parse(listening).items.flatMap(item => item.choice ?? []).find(c => c.q === '¿Qué quiere Álvaro al final?');
+  assert.equal(final.options[final.answer], 'Salir con Carmen');
 });

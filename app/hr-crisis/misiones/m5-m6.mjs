@@ -7,7 +7,7 @@ export const M5_M6 = [
     levels: {
       A1: {
         line: 'Buenos días, {nombre}. ¿Cómo va todo en Recursos Humanos esta semana?',
-        prompt: 'Explica a Olga cómo está todo esta semana: tres cosas y un número.',
+        prompt: 'Explica a Olga cómo está todo. Empieza con «Esta semana…» y di tres cosas y un número.',
         hints: ['Esta semana tenemos una asistente nueva: Lucía.', 'Iván ya no toca la trompeta en la oficina.', 'La nómina de Jimena ya está bien: son 1.300 euros.'],
         write: { need: ['fecha', 'numero'], extra: ['pasado'], min: 12, model: 'Esta semana tenemos una asistente nueva: Lucía. Iván ya no toca la trompeta en la oficina. Y la nómina de Jimena ya está bien: son 1.300 euros.' },
         good: 'Muy bien. Una semana intensa, ¿eh?', part: '¿Y qué más? Dime tres cosas de esta semana y un número.',
