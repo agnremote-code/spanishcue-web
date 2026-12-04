@@ -16466,6 +16466,12 @@
       "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
     },
     {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El género y el número los pone **la cosa**, no el dueño: Nico tiene dos llaves → son **suyas** (no «suyos»). Con **vos** se usa la misma forma que con tú: «Nico, ¿esta campera es **tuya**?».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250), tabla de posesivos tónicos pedida por el propietario el 2026-12-04: vos aparece en todas las tablas de pronombres (regla del 2026-12-01)."
+    },
+    {
       "path": "app/grammar-classroom/live/lessons/g551.ts",
       "text": "vos",
       "category": "regional-pedagogy",
