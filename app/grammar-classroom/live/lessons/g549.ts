@@ -50,6 +50,7 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Monedas, billetes y cambio · Currency, notes and exchange', mascot: '/brand/mascot/studying.webp', coach: '¿A cuánto está el dólar?', blocks: [
+          { kind: 'link', title: 'Antes: Clase 251 · Los números cardinales: del 0 a los millones', text: 'Esta clase usa precios con números grandes. Si tu alumno todavía duda con cien, ciento, mil o un millón de, repasa antes la clase de los números cardinales.', href: '/gramatica/numeros-cardinales-del-cero-a-los-millones', label: 'Ir a la clase 251' },
           { kind: 'concept', tone: 'blue', label: 'LA MONEDA', question: '¿Qué palabras necesito para hablar de la moneda?', en: 'Which words do I need to talk about currency?', formula: ['la moneda = el dinero oficial de un país (el euro, el sol)', 'los billetes (de papel) · las monedas (de metal)', 'el euro tiene céntimos · el peso tiene centavos'],
             meaning: '**Moneda** tiene dos sentidos: el dinero oficial de un país («La moneda de Perú es **el sol**») y las piezas de metal («No tengo monedas, solo billetes»). Las monedas de otros países son **divisas** o **moneda extranjera**. Cada moneda se divide en partes pequeñas: **céntimos** en España, **centavos** en América.',
             examples: [
