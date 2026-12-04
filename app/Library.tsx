@@ -64,6 +64,8 @@ import {
   availableLevels,
   familyLessonsForCategory,
   groupLessonsByLevel,
+  sortLessons,
+  defaultLibrarySort,
 } from "./library-filters.mjs";
 
 type Category =
@@ -800,6 +802,9 @@ export default function Library({
   const [category, setCategory] = useState<"Todas" | Category>("Gramática");
   const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic">("all");
   const [grammarTopic, setGrammarTopic] = useState("all");
+  // Sort chosen by the teacher; null = the section's default (Gramática by level, Conversación newest first).
+  const [sortChoice, setSortChoice] = useState<"recent" | "oldest" | "level" | null>(null);
+  useEffect(() => setSortChoice(null), [category, conversationMode]);
   const [query, setQuery] = useState("");
   const [catalogSearchActive, setCatalogSearchActive] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -921,16 +926,17 @@ export default function Library({
     }
     return categoryLabel(lesson.category).toUpperCase();
   };
+  const sortOrder = sortChoice ?? defaultLibrarySort(category);
   const filtered = useMemo(
     () => {
       const source = view === "Biblioteca" ? familyLessonSource : lessons;
       const items=filterLessons(source, { level, category: view === "Biblioteca" ? filterCategory : category, query: catalogQuery }) as Lesson[];
       if (view !== "Biblioteca") return items;
-      if (category === "Todas") return items.filter((lesson) => !lesson.countryCollection);
-      if (conversationMode === "countries3d") return [...items].sort((a, b) => (a.countrySequence ?? Number.MAX_SAFE_INTEGER) - (b.countrySequence ?? Number.MAX_SAFE_INTEGER));
-      return items;
+      if (category === "Todas") return sortLessons(items.filter((lesson) => !lesson.countryCollection), sortOrder) as Lesson[];
+      if (conversationMode === "countries3d" && sortChoice === null) return [...items].sort((a, b) => (a.countrySequence ?? Number.MAX_SAFE_INTEGER) - (b.countrySequence ?? Number.MAX_SAFE_INTEGER));
+      return sortLessons(items, sortOrder) as Lesson[];
     },
-    [level, category, conversationMode, filterCategory, catalogQuery, familyLessonSource, lessons, view],
+    [level, category, conversationMode, filterCategory, catalogQuery, familyLessonSource, lessons, view, sortOrder, sortChoice],
   );
   const visibleLessons =
     view === "Favoritas"
@@ -1914,6 +1920,27 @@ export default function Library({
             <small>
               {lessons.length} {locale === "es" ? "clases totales" : "total lessons"}
             </small>
+            <div className="catalog-sort" role="group" aria-label={locale === "es" ? "Ordenar clases" : "Sort lessons"}>
+              <em>{locale === "es" ? "Ordenar:" : "Sort:"}</em>
+              {([
+                ["recent", locale === "es" ? "Más recientes" : "Newest"],
+                ["oldest", locale === "es" ? "Más antiguas" : "Oldest"],
+                ["level", locale === "es" ? "Por nivel" : "By level"],
+              ] as const).map(([value, label]) => (
+                <button
+                  key={value}
+                  type="button"
+                  data-sort={value}
+                  aria-pressed={sortOrder === value}
+                  onClick={() => {
+                    trackMarketingEvent("filter_used", { filter: "sort", value });
+                    setSortChoice(value);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
           </div>
         )}
         {view === "Plan" && plannedLessons.length > 0 && (
@@ -1942,7 +1969,7 @@ export default function Library({
             </div>
           </section>
         )}
-        {view === "Biblioteca" && category !== "Conversación" && level === "Todos" && !catalogSearchActive ? (
+        {view === "Biblioteca" && category !== "Conversación" && level === "Todos" && !catalogSearchActive && sortOrder === "level" ? (
           <section className="level-catalog-sections" aria-label={locale === "es" ? "Clases por nivel" : "Lessons by level"}>
             {pairedLessonGroups.map((group) => (
               <section className="level-catalog-section" key={group.key} aria-labelledby={`level-${group.key}-title`}>
