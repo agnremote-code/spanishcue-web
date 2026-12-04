@@ -9,6 +9,8 @@
 //  · ruleta  — spin the wheel, it lands on a category and serves one question;
 //  · cartas  — face-down cards, flip one and talk about what it says;
 //  · dado    — roll a six-faced die, each face is a category (2026-12-03);
+//  · circuito — a gym circuit (2026-12-03): six stations, five reps each;
+//              every question answered is one rep, the board fills up;
 //  · timer   — «3 minutos»: one topic per screen and three minutes to talk
 //              (only for a couple of classes: Ale finds it slow as a default).
 // Only one question is ever on screen, big. The full bank stays one tap away
@@ -20,7 +22,7 @@ import { Escena, type EscenaId } from './Escena';
 import '../clasicas.css';
 import './escenas.css';
 
-export type Formato = 'ruleta' | 'cartas' | 'dado' | 'timer';
+export type Formato = 'ruleta' | 'cartas' | 'dado' | 'circuito' | 'timer';
 export type EscenaMeta = ClassicMeta & { escena: EscenaId; formato: Formato };
 const SECONDS = 180;
 const es = (v: Bi) => (typeof v === 'string' ? v : v.es);
@@ -36,7 +38,8 @@ function Text({ value, as: Tag = 'span', className }: { value: Bi; as?: 'span' |
 function readLevel(storageKey: string): LevelId | null {
   const ok = (v: string | null | undefined): v is LevelId => Boolean(v && (LEVEL_IDS as readonly string[]).includes(v));
   try {
-    const fromUrl = new URLSearchParams(window.location.search).get('nivel')?.toUpperCase();
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = (params.get('nivel') ?? params.get('level'))?.toUpperCase();
     if (ok(fromUrl)) return fromUrl;
     const saved = window.localStorage.getItem(storageKey);
     if (ok(saved)) return saved;
@@ -198,6 +201,50 @@ function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typ
   </div>;
 }
 
+
+const REPS = 5;
+
+/** Circuito: a gym circuit board. Each station is a category; each question talked about is one rep. */
+function Circuito({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typeof useDeck>; level: LevelId }) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [reps, setReps] = useState<number[]>(() => cats.map(() => 0));
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- a new level starts a fresh circuit
+  useEffect(() => { setOpen(null); setReps(cats.map(() => 0)); }, [level, cats]);
+  const total = reps.reduce((a, b) => a + b, 0);
+  const max = cats.length * REPS;
+  const rep = (i: number) => { setReps((r) => r.map((v, j) => (j === i ? Math.min(REPS, v + 1) : v))); deck.next(i); };
+  const surprise = () => {
+    const left = cats.map((_, i) => i).filter((i) => reps[i] < REPS && i !== open);
+    const pool = left.length ? left : cats.map((_, i) => i);
+    setOpen(pool[Math.floor(Math.random() * pool.length)]);
+  };
+  const meter = <div className="es-circuito-meter" role="status">
+    <span>💪 Repeticiones <b>{total}</b> / {max}</span>
+    <span className="es-circuito-bar" aria-hidden="true"><i style={{ width: `${(total / max) * 100}%` }} /></span>
+    <button type="button" className="es-btn is-ghost" onClick={surprise}>🔀 Estación sorpresa</button>
+  </div>;
+  if (open !== null) {
+    const done = reps[open] >= REPS;
+    return <div className="es-game es-circuito-open">
+      {meter}
+      <QuestionCard cat={cats[open]} n={reps[open] + (done ? 0 : 1)} total={REPS} question={deck.question(open)} starters={cats[open].starters}
+        onNext={() => (done ? surprise() : rep(open))} nextLabel={done ? '✔ Estación completa · otra' : '✔ Repetición hecha'}
+        onBack={() => setOpen(null)} backLabel="Volver al circuito" />
+    </div>;
+  }
+  return <div className="es-game es-circuito">
+    {meter}
+    <div className="es-estaciones">
+      {cats.map((c, i) => <button key={i} type="button" className={`es-estacion es-seg-${i % 6}${reps[i] >= REPS ? ' is-done' : ''}`} onClick={() => setOpen(i)} style={{ animationDelay: `${i * 70}ms` }}>
+        <span className="es-carta-n">Estación {i + 1}</span>
+        <span className="es-carta-icon" aria-hidden="true">{c.icon}</span>
+        <b>{es(c.title)}</b>
+        <span className="es-reps" aria-label={`${reps[i]} de ${REPS} repeticiones`}>{Array.from({ length: REPS }, (_, k) => <i key={k} className={k < reps[i] ? 'is-on' : ''} />)}</span>
+      </button>)}
+    </div>
+  </div>;
+}
+
 function Timer({ cats, level }: { cats: Categoria[]; level: LevelId }) {
   const [active, setActive] = useState(0);
   const [ideas, setIdeas] = useState(false);
@@ -251,6 +298,7 @@ const FORMATO: Record<Formato, { label: string; cta: string }> = {
   ruleta: { label: '🎡 Ruleta', cta: 'Girar la ruleta' },
   cartas: { label: '🃏 Cartas', cta: 'Dar vuelta una carta' },
   dado: { label: '🎲 Dado', cta: 'Tirar el dado' },
+  circuito: { label: '🏋️ Circuito', cta: 'Empezar el circuito' },
   timer: { label: '⏱ 3 minutos', cta: '¡A hablar 3 minutos!' },
 };
 
@@ -293,6 +341,7 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
       {meta.formato === 'ruleta' && <Ruleta key={level} cats={cats} deck={deck} />}
       {meta.formato === 'cartas' && <Cartas cats={cats} deck={deck} level={level} />}
       {meta.formato === 'dado' && <Dado key={level} cats={cats} deck={deck} />}
+      {meta.formato === 'circuito' && <Circuito cats={cats} deck={deck} level={level} />}
       {meta.formato === 'timer' && <Timer cats={cats} level={level} />}
     </section>
 

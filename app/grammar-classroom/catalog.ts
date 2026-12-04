@@ -264,7 +264,7 @@ const additions = [
   [546, 'C1', 'tiempos', 'el-infinitivo-como-nombre-y-como-orden', 'El infinitivo como nombre y como orden', 'Usar el infinitivo fuera de las perífrasis: el caminar, no fumar, ¡a dormir!, ¿yo, quejarme?, ¡haberlo dicho!', 10246, [478]],
   [547, 'C1', 'concordancia', 'adjetivos-de-relacion-y-adjetivos-adverbiales', 'Adjetivos de relación y adjetivos que funcionan como adverbios', 'Escribir con precisión: crisis económica grave (no «grave y económica») y hablar claro, jugar limpio, pisar fuerte.', 10247, [488]],
   [548, 'C2', 'tiempos', 'verbos-defectivos-soler-ataner-concernir-abolir', 'Verbos defectivos: soler, atañer, concernir, abolir', 'Reconocer los verbos de conjugación incompleta y saber qué decir cuando la forma que buscas no existe o no conviene.', 10248, [514]],
-  [549, 'A2', 'cantidad', 'numeros-dinero-y-monedas-del-mundo-hispano', 'Números, dinero y monedas del mundo hispano', 'Decir precios, pagar y pedir descuento en pesos, euros, soles y dólares, con una parada especial en Argentina.', 10249, [370]],
+  [549, 'A2', 'cantidad', 'numeros-dinero-y-monedas-del-mundo-hispano', 'Las monedas del mundo hispano', 'La moneda de cada país, cambiar dinero, preguntar precios y pagar en efectivo, con tarjeta, con QR o por transferencia, con una parada especial en Argentina.', 10249, [370]],
   [550, 'A2', 'pronombres', 'mix-de-pronombres-todos-los-pronombres-juntos', 'Todos los pronombres juntos: el gran mix', 'Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.', 10250, [541]],
 ] as const;
 /** When each addition reached the library (the «Nuevo» badge). */
