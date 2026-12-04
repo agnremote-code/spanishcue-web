@@ -223,10 +223,28 @@ export const lesson: LiveLesson = {
               { es: '¿Qué es [[esto|blue]]? —Es un mate. ¿No conocés [[eso|blue]]?', en: '“What’s this?” “It’s a mate. Don’t you know that?”' },
             ],
             note: 'Con vos el posesivo es el de tú: «¿Es **tuyo**, Nico?». **El suyo** puede ser de él, de ella, de usted o de ellos: si no está claro, se dice «**el de él**», «**el de ella**».' },
+          { kind: 'table', title: 'Posesivos tónicos: todas las formas', head: ['Dueño', 'Una cosa (m. · f.)', 'Varias cosas (m. · f.)', 'Con artículo'], rows: [
+            ['yo', '[[mío|blue]] · [[mía|blue]]', '[[míos|blue]] · [[mías|blue]]', 'el mío · la mía · los míos · las mías'],
+            ['tú', '[[tuyo|blue]] · [[tuya|blue]]', '[[tuyos|blue]] · [[tuyas|blue]]', 'el tuyo · la tuya · los tuyos · las tuyas'],
+            ['vos', '[[tuyo|blue]] · [[tuya|blue]]', '[[tuyos|blue]] · [[tuyas|blue]]', 'el tuyo · la tuya · los tuyos · las tuyas'],
+            ['usted · él · ella', '[[suyo|blue]] · [[suya|blue]]', '[[suyos|blue]] · [[suyas|blue]]', 'el suyo · la suya · los suyos · las suyas'],
+            ['nosotros · nosotras', '[[nuestro|blue]] · [[nuestra|blue]]', '[[nuestros|blue]] · [[nuestras|blue]]', 'el nuestro · la nuestra · los nuestros · las nuestras'],
+            ['vosotros · vosotras', '[[vuestro|blue]] · [[vuestra|blue]]', '[[vuestros|blue]] · [[vuestras|blue]]', 'el vuestro · la vuestra · los vuestros · las vuestras'],
+            ['ustedes · ellos · ellas', '[[suyo|blue]] · [[suya|blue]]', '[[suyos|blue]] · [[suyas|blue]]', 'el suyo · la suya · los suyos · las suyas'],
+          ], note: 'El género y el número los pone **la cosa**, no el dueño: Nico tiene dos llaves → son **suyas** (no «suyos»). Con **vos** se usa la misma forma que con tú: «Nico, ¿esta campera es **tuya**?».' },
+          { kind: 'table', title: 'Mi o mío: tres lugares distintos', head: ['Dónde va', 'Forma', 'Ejemplo'], rows: [
+            ['delante del nombre', 'forma corta: mi, tu, su, nuestro…', '[[mi|blue]] cuarto · [[tus|blue]] llaves · [[nuestra|blue]] casa'],
+            ['después de «ser»', 'forma larga, sin artículo', 'Este cuarto es [[mío|blue]]. · ¿Las llaves son [[tuyas|blue]]?'],
+            ['sin nombre (reemplaza la cosa)', 'artículo + forma larga', 'Tu cuarto es grande; [[el mío|blue]] es chico.'],
+            ['detrás del nombre', 'forma larga', 'Es un amigo [[mío|blue]]. (= uno de mis amigos) · ¡Dios [[mío|blue]]!'],
+          ], note: 'Nunca juntes artículo y forma corta: «el mi cuarto» ✗. Y nunca uses la forma corta sola: «es mi» ✗ → **es mío**.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Mi cuarto es chico; ___ es enorme. (de vos)', options: ['el tuyo', 'tu', 'el tu'], answer: 0, why: 'Sin nombre detrás: el tuyo (con vos también).', en: 'My room is small; yours is huge.' },
             { prompt: '¿De quién son estas llaves? —Son ___. (de Sofía)', options: ['suyos', 'suyas', 'sus'], answer: 1, why: 'Concuerda con «llaves» (femenino plural): suyas.', en: 'Whose keys are these? They’re hers.' },
             { prompt: '¿Qué es ___ que está en el piso?', options: ['eso', 'ese', 'esa'], answer: 0, why: 'Algo que no sabes qué es: neutro, eso.', en: 'What is that on the floor?' },
+            { prompt: 'Los platos de Sofía y Nico: «Estos platos son ___».', options: ['nuestros', 'nuestras', 'nuestro'], answer: 0, why: 'Concuerda con «platos» (masculino plural): nuestros.', en: 'Sofía and Nico’s plates: “These plates are ours.”' },
+            { prompt: 'Raúl es uno de mis amigos: «Raúl es un amigo ___».', options: ['mío', 'mi', 'el mío'], answer: 0, why: 'Detrás del nombre va la forma larga: un amigo mío.', en: 'Raúl is one of my friends: “Raúl is a friend of mine.”' },
+            { prompt: '¿Esta mochila es tuya? —No, no es ___.', options: ['mía', 'mi', 'la mi'], answer: 0, why: 'Después de «ser», forma larga: no es mía.', en: '“Is this backpack yours?” “No, it isn’t mine.”' },
           ] },
         ] },
         { title: 'Que, quien, donde · ¿Qué?, ¿quién?, ¿dónde?', mascot: '/brand/mascot/studying.webp', coach: 'Sin tilde une; con tilde pregunta.', blocks: [
