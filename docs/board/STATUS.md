@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-02 by the Wednesday 3D routine (scheduled cloud run; board convened as three subagents; see "Current work")._
+_Last updated: 2026-12-04 by the Friday 3D + assessment routine (scheduled cloud run; two fresh subagents as Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,81 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-04 (Friday 3D + assessment routine): PR #701** (branch `claude/friday-assessment-20261204`, base main `6fd26004`). Run-start marker pushed at 02:10Z (`3f26235a`, W49 item 0). Thu 12-03 left its records (#670). Subscription usage: **UNKNOWN**.
+  - **Board:** two fresh subagents, both as Alejandro. One did the G4 review of the repair; the other wrote the W49 assessment from the facilitator's facts sheet. Sofia and Martin were not convened: Martin authored the strings on 12-02 and may not review them, and no build work was needed. The facilitator relayed one delta request to the G4 reviewer. There were no messages between executives, so there is no transcript.
+  - **Unit: gated repair, HR Crisis A1 (HR1 + HR5)**, W49 item 8. LQG file: [hr-crisis-repair-a1-past-20261204.md](../audits/hr-crisis-repair-a1-past-20261204.md).
+    - This session's permission check allowed the edit to `app/hr-crisis/` that was refused on 12-02.
+    - HR1 (`e7a093b3`): Martin's strings applied verbatim. The A1 m5-informe, m6-crisis and m6-mensaje no longer `need` the past tense; `pasado` is now a bonus. On main, correct present-tense A1 answers got `otra`/`casi`; on the branch they get `bien` (`evaluate()` re-run by the facilitator and by G4).
+    - HR5: the A1 listening option «Que Carmen va con él» became «Salir con Carmen». The audio digest is unchanged (G4 recomputed every hr/a1 digest, all equal to the manifest).
+    - **G4:** a fresh agent as Alejandro returned **APPROVE WITH CHANGES** with two blockers:
+      - (1) the m5 A1 prompt never asked for the required time word, so answers without «esta semana» got `casi`;
+      - (2) the Portuguese help for m5 (one per task, every level) told A1 learners «Conte usando o passado».
+    - Both blockers were applied verbatim in `6607e625`, with tests. **DELTA APPROVE**, 0 blockers.
+    - Deferred G4 notes (they affect every level, so they need their own repair):
+      - the `dinero` check misses «paga/cobran»;
+      - `numero` matches the article «una»;
+      - «pago» earns a false `pasado` bonus;
+      - the «Lucía» hint assumes the m1 hire;
+      - the m6 PT help still frames the task as past narration.
+      - HR4 is left alone (it is in `lines`, so changing it means an audio rebuild).
+    - Regression test (`tests/hr-crisis.test.mjs`, last test): fails on main's `m5-m6.mjs` and on main's `a1.json`, passes on the branch (16/16).
+  - **Checks (local, Linux):**
+    - Full `npm test` at `e7a093b3`: exit 0, **2,307 pass, 0 fail** across 47 test runs (`git fetch --unshallow`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
+    - Full `npm test` at `2d2aea69` (after the G4 fixes): exit 0, **2,307 pass, 0 fail** across 47 test runs. A first attempt failed only at the neutral-Spanish guard, which scanned `public/llms-full.txt` (82 findings). That file is a gitignored build output left by the previous run's build, so a fresh CI checkout never has it. It was removed and the run repeated. Harness note: `test:language` scans gitignored generated files when they are present.
+    - `test:language` exit 0 at both code heads. `check-escucha-3d.mjs hr A1` OK. eslint on the changed files clean. `git diff --check` clean.
+    - CI on every pushed head: no failed check suite.
+  - **W49 assessment:** [assessments/2026-W49.md](assessments/2026-W49.md), facts in [evidence/2026-12-04-w49-facts.md](evidence/2026-12-04-w49-facts.md).
+    - Search Console (data through 12-01), 28 days 11-04..12-01: **390 clicks / 25,130 impressions / position 16.62**. /material-ele has 72 % of page clicks; non-board /conjugacion has 69 % of impressions and 2 % of clicks. Indexed count UNKNOWN (R1).
+    - Sixth week with no new board world. **Ungated featured multi-level worlds: 11 → 16** (non-board 286, 287, 288, 289, 292).
+  - **W48 carry-over closed:** #598 (Madrid infectada repair, `f3d8c25d`) had no recorded release. This run read it: staging 45931325889 and production 45931728881 succeeded, and "Production smoke" (job 140285655452) passed with the rollback skipped. Its PUBLISHED.md entry goes in this run's records PR.
+  - **Release:** recorded in the follow-up records PR after the merge.
+  - **Next action:** the W50 plan in [assessments/2026-W49.md §6](assessments/2026-W49.md). First, every release gets its records in the same run. Monday: the ranked owner list, then the BOARD-DECISION-008 Part B checker commit.
+- **2026-12-03 (Thursday reliability routine): PR #669** (branch `claude/thursday-review-20261203`, base main `258f995e`). Run-start marker pushed at 02:05Z (W49 item 0). Wed 12-02 left its records (#645). Subscription usage: **UNKNOWN**.
+  - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `35fcefe4` (the last Thursday merge), 49 backend files. Alejandro did the independent code review of the fix: **APPROVE**, 0 blockers. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.
+  - **Fixed in #669: N1, MEDIUM, VERIFIED. A single-class buyer («Clase suelta · US$4,90», live since 12-01) got 403 on that class's audio.**
+    - Cause: the build wrapper (`scripts/protect-client-assets.mjs:698-705`) answers every encrypted `/audio/*` file through `mayReadPrivateMedia` before the Worker runs. That gate knew PRO/owner, the gift cookie and the student pass, but not a purchase. So the Worker's `ownedLesson` audio branch (`worker/index.ts:420-422,447`) never ran for encrypted files.
+    - Affected classes: 15 of the 30 on sale have audio (46, 110, 115, 119, 140-142, 144-150, 219; Alejandro's count).
+    - Fix: `worker/private-asset-auth.ts` now opens only the sold class's own audio, and only to the verified, active account that owns it (`ownsLesson`, the Worker's rule). Firebase is verified once per request. `hasFullLibraryAccess` is unchanged.
+    - Side effect (review note c): a purchase made by email before sign-up is now bound to the account the first time the buyer plays its audio too, not only when they open the page.
+    - Regression test: the last test in `tests/lesson-sale.test.mjs`. It fails against main's gate and passes with the fix. It also checks that other classes, other media, chunks, strangers, disabled accounts and anonymous visitors stay closed.
+  - **Found, not fixed:**
+    - **N2, LOW, HYPOTHESIS (Sofia):** `app/api/billing/lesson/status/route.ts` is an anonymous GET. For any well-formed unknown `txn_` id it calls Paddle's API every time, and GETs are not rate-limited. It also returns `emailHint` (2 characters + domain) to anyone who holds the `txn` id. Billing area (rule 6: #360/#283 open), so it is for the billing owner.
+    - **Review note b:** the `ownedLesson` audio check in `worker/index.ts:420` is now effectively dead for encrypted audio. It needs a comment, or a shared helper next to `lessonAudioPath` (note d). `worker/index.ts` is held by non-board #556 (rule 5), so this is deferred.
+    - **M1, still open and wider (Sofia, `db/paddle-billing.ts:238-242`):** the earliest-payment query now uses `amount_cents >= 1000`. It still counts the 1791-cent 10% trial, and now also the 8800-cent first-year charge of the US$88 annual offer. Either one becomes the earliest payment, so the Founder slot is never claimed. Billing area, blocked by rule 6.
+    - **L1:** mitigated, because `DISCOUNT_10_OFFERED=false` (`app/promo-config.ts:79`).
+    - **L2, L3, L4:** open and unchanged. L4 is blocked by #556 on `worker/index.ts`. L3 (`app/newsletter/account-backfill.ts`): the only way an account stalls is an email that fails `validEmail`, so its real impact is low; it was not fixed today.
+  - **Checked clean (Sofia):**
+    - **PRO-class public preview (#661):** served only in the denied branch for a clean GET with no query and no RSC; always `private, no-store`; only metadata plus two examples; no private chunk or premium media. `?level=` and client navigation still redirect. Markdown twins go back through every gate. `ai-search-verify` needs Cloudflare's verified-bot flag or a published IP range, never the User-Agent alone, and it only skips the rate limiter.
+    - **Single-class sale:** verified from Paddle only, at 490 cents, idempotent, scoped to that lesson. The header is stripped and set by the server.
+    - **Day pass, funnel events** (rate-limited, 1 KB, prepared statements), **/admin/embudo** (owner-gated twice), `clase-completa`, `verb-trainer/access`, and all new SQL is bound.
+  - **CI and deploy health (VERIFIED, runs API, 498 runs since 11-26 03:00Z):**
+    - main = production = `258f995e`. Production run [47015236301](https://github.com/agnremote-code/spanishcue-web/actions/runs/47015236301) succeeded. The scheduled smoke [46792949343](https://github.com/agnremote-code/spanishcue-web/actions/runs/46792949343) (12-02 02:09Z) passed.
+    - Deploy Production: 70 success, 19 failure. Deploy Staging: 80 success, 26 failure, 3 cancelled.
+    - The failures fall into three kinds, and in each case production stayed safe and a later SHA deployed:
+      - (a) the known overlap refusals ("Enforce a single production deployer" / "Promote verified staging SHA");
+      - (b) 7 production refusals "Require SHA to be on main and CI-verified" ("SHA has failed or cancelled checks"), on SHAs whose own staging run had failed;
+      - (c) **5 staging rollbacks after a failed smoke.** Three were main merges where a feature changed public behaviour without updating `scripts/production-smoke.mjs`. #642 (price source, US$12.90 test month) failed the price assertion, and so did the next merge #643, which carried it. #661 (the PRO preview answers 200) failed the redirect check. The follow-up smoke PRs #644 and #664 fixed them. The other two (`5739e161`, `f47586cf`) are not on main.
+      - **Pattern:** feature PRs that change smoke-visible behaviour keep forgetting the smoke. Staging caught every one, but each cost a release cycle.
+    - CI + Auto Merge: 104 success, 78 failure, 25 cancelled, 15 skipped, 3 action_required. **No failure on main.** The failures are spread over 52 feature branches.
+    - Escucha 3D audio: 2 failures; Trainer voice: 2; Preview Branch: 1. All on feature branches.
+    - No `automation/merge-lock` at 02:20Z.
+    - **Paddle `lastEventAt` is still `1793797447` = 2026-11-04 13:04Z** (smoke 46792949343): 28 days with no stored live Paddle webhook, now including the single-class sale launch. `destination: unavailable`, `paddle_api_403` unchanged. Owner item (i) stands.
+  - **Checks (local, Linux):**
+    - Full `npm test` at `88f88366` (the fix; later commits are docs only): exit 0, **2,267 pass, 0 fail** across 46 test runs. Full history was fetched and `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000` was set.
+    - The new test fails against main's `private-asset-auth.ts` and passes with the fix.
+    - Related suites (`jugar-student-pass`, `newsletter`, `autoestudio-pass-boundary`, `security-hardening`, `billing-entitlement`): 47/47.
+    - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit`: the same 3 errors as main. `validate:artifact` was not run.
+    - `tests/wave3-preservation.test.mjs` (not in `npm test`) fails on main in this checkout too, so it is unrelated.
+  - **Release of #669 (VERIFIED):**
+    - Pipeline check first: no `automation/merge-lock`, no run in progress, main unchanged. Marked ready at 02:24Z after the checks and Alejandro's APPROVE.
+    - Merged at 02:46:43Z as **`06510cec`**; its tree is identical to PR head `da27a9ac`. CI + Auto Merge [47019398328](https://github.com/agnremote-code/spanishcue-web/actions/runs/47019398328) succeeded.
+    - Staging [47022455200](https://github.com/agnremote-code/spanishcue-web/actions/runs/47022455200) and production [47023055595](https://github.com/agnremote-code/spanishcue-web/actions/runs/47023055595) both succeeded. "Production smoke" passed (02:55:19–02:55:30Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped.
+    - main = production = `06510cec`.
+    - **The buyer path itself was not smoked in production.** That needs a real single-class buyer's session, and the sandbox proxy still refuses spanishcue.com (HTTP 000). The owner, or a session holding a buyer account, should play `/audio/grammar-classroom/110.mp3` (or another sold class with audio) once.
+  - **Next action:**
+    1. Billing owner: M1 (now also the US$88 annual), N2, L1. Close or decide #360/#283 (rule 6). Paddle delivery-log check (28 days silent, through the single-class launch).
+    2. When #556 merges: review note b/d (shared sold-audio helper, plus a comment on the Worker branch) and L4.
+    3. Next Thursday: L3; the BOARD-DECISION-005 review date (first Thursday after 12-10, so 12-17).
 - **2026-12-02 (Wednesday 3D routine): NO unit shipped.** Records PR #645 (branch `claude/wednesday-3d-20261202`, base main `5dd1396c`) and board draft #510 (Taller refresh). Run-start marker pushed at 02:10Z (`36b8c4e0`, W49 item 0). Tue 12-01 left its marker (#616). Mon 11-30 ran no slot. Subscription usage: **UNKNOWN**.
   - **Why no unit (VERIFIED):** the backlog 3D items are blocked. Ascensor #282 is held on R4. Taller #510 needs R5, then the STT workflow and a VALID run, and B4 (cover) and B5 (unheard clips) are also open. R5 is still open: Codex #209 (last updated 2026-10-16) and #282 still hold `.github/workflows/**` (open-PR file lists checked at 02:11Z). No open PR touches `scripts/generate-escucha-3d-audio.py`. The fallback gated repair, HR Crisis A1 HR1 (below), was authored but **not applied**: the session's permission check refused the write to `app/hr-crisis/misiones/m5-m6.mjs`, and the board did not work around it (W48 precedent). So nothing passed the gate, and nothing ships.
   - **Board:** convened. Alejandro, Sofia and Martin each ran as a subagent, with follow-ups by SendMessage through the facilitator. Record: [transcripts/2026-12-02-wednesday-3d.md](transcripts/2026-12-02-wednesday-3d.md).

@@ -91,11 +91,6 @@ export const lesson: LiveLesson = {
               { es: 'En esa oficina [[te atienden|blue]] muy bien.', en: 'They look after you very well in that office.' },
             ],
             note: 'En español esta forma es mucho más frecuente que la pasiva: «Me robaron la bicicleta» suena más natural que «Mi bicicleta fue robada».' },
-          { kind: 'decide', title: '¿Qué forma elijo? · Which form do I choose?', steps: [
-            { q: '¿Alguien (no sabes quién, o no importa) hizo algo, y tú quedas fuera?', yes: '**3.ª plural** sin sujeto: Dicen que…, Me llamaron del banco.', no: 'next' },
-            { q: '¿Es un texto formal o quieres sonar neutral?', yes: '**Se** + 3.ª singular: Se vive bien. (Con verbo pronominal: **uno**.)', no: 'next' },
-            { q: '¿Generalizas desde tu propia experiencia?', yes: '**Uno / una**: Uno se acostumbra.', no: 'En la conversación, para meter al oyente en la escena: **tú genérico**: Llegas y no conoces a nadie.' },
-          ] },
           { kind: 'mistakes', title: '¿Dónde está el error? · Where is the mistake?', items: [
             { wrong: 'Al final se se acostumbra al frío.', right: 'Al final uno se acostumbra al frío.', why: 'Dos «se» juntos son imposibles: uno + verbo pronominal.' },
             { wrong: 'Ellos dicen que va a subir el alquiler. (= la gente)', right: 'Dicen que va a subir el alquiler.', why: 'Sin sujeto. «Ellos» señala a personas concretas.' },

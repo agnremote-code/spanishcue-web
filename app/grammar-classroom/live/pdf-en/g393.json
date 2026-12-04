@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "creer",
+   "en": "to believe, to think"
+  },
+  {
+   "es": "pensar",
+   "en": "to think"
+  },
+  {
+   "es": "opinar",
+   "en": "to think, to have an opinion"
+  },
+  {
+   "es": "me parece que",
+   "en": "it seems to me that"
+  },
+  {
+   "es": "estar seguro de que",
+   "en": "to be sure that"
+  },
+  {
+   "es": "no creo que",
+   "en": "I don’t think that"
+  },
+  {
+   "es": "no es que… es que",
+   "en": "it’s not that… it’s that"
+  },
+  {
+   "es": "estar de acuerdo",
+   "en": "to agree"
+  },
+  {
+   "es": "debatir",
+   "en": "to debate"
+  },
+  {
+   "es": "el respeto",
+   "en": "respect"
+  },
+  {
+   "es": "la propuesta",
+   "en": "proposal"
+  },
+  {
+   "es": "la interpretación",
+   "en": "interpretation"
+  },
+  {
+   "es": "rechazar",
+   "en": "to reject"
+  },
+  {
+   "es": "el tráfico",
+   "en": "traffic"
+  },
+  {
+   "es": "la calle",
+   "en": "street"
+  },
+  {
+   "es": "el mercado",
+   "en": "market"
+  },
+  {
+   "es": "peatonal",
+   "en": "pedestrian"
+  },
+  {
+   "es": "la opinión",
+   "en": "opinion"
+  }
+ ],
+ "en": {
+  "Opinión afirmativa frente a opinión negada": "Asserted opinion versus denied opinion",
+  "Opinar con «creo que» + indicativo, negar con «no creo que» + subjuntivo, corregir con «no es que» y debatir con respeto.": "Giving an opinion with “creo que” + indicative, denying with “no creo que” + subjunctive, correcting with “no es que” and debating respectfully.",
+  "Paula presenta su opinión como verdadera para ella. Después de «creo que», indicativo: es.": "Paula presents her opinion as true for her. After “creo que”, indicative: es.",
+  "Ramiro no afirma que sea buena idea. Con «no creo que», subjuntivo: sea.": "Ramiro doesn’t state that it’s a good idea. With “no creo que”, subjunctive: sea.",
+  "Con estos verbos **afirmas** algo: es tu opinión, pero la presentas como verdadera. Por eso el verbo que va después de «que» está en **indicativo**, en el tiempo que necesites: presente, pasado o futuro. Ojo: «me parece que» es una opinión (indicativo); «me parece **bien** que» es una valoración (subjuntivo, clase 091).": "With these verbs you **assert** something: it’s your opinion, but you present it as true. That’s why the verb after “que” is in the **indicative**, in whatever tense you need: present, past or future. Careful: “me parece que” is an opinion (indicative); “me parece **bien** que” is an assessment (subjunctive, class 091).",
+  "**Estoy seguro de que**: con «estar seguro» va «de» (estoy seguro de algo). Con «creer», «pensar» y «opinar», no: creo que, pienso que.": "**Estoy seguro de que**: “estar seguro” takes “de” (estoy seguro de algo). “Creer”, “pensar” and “opinar” don’t: creo que, pienso que.",
+  "Con «no creo que» lo normal es el subjuntivo. A veces oirás el indicativo en la lengua hablada, con matices que no necesitas ahora: tú usa el subjuntivo.": "With “no creo que” the normal thing is the subjunctive. Sometimes you’ll hear the indicative in spoken language, with nuances you don’t need now: you use the subjunctive.",
+  "creo que NO + indicativo": "creo que NO + indicative",
+  "Afirmas una opinión negativa. El «no» va con el segundo verbo: indicativo.": "You assert a negative opinion. The “no” goes with the second verb: indicative.",
+  "NO creo que + subjuntivo": "NO creo que + subjunctive",
+  "Niegas el verbo de opinión: subjuntivo. Es la forma más frecuente y más suave.": "You deny the opinion verb: subjunctive. It’s the most frequent and the softest form.",
+  "«Haya» es la forma de «hay»: no me parece que haya mucho tráfico.": "“Haya” is the form of “hay”: no me parece que haya mucho tráfico.",
+  "En una pregunta normal, después de «¿crees que…?» va el **indicativo**. Con «**¿no crees que…?**» no niegas nada: pides al otro que esté de acuerdo contigo, y también va el **indicativo** (es una excepción a la regla del «no»). Para **corregir** una interpretación usa «**no es que** + subjuntivo»: rechazas esa idea; después das la razón verdadera con «**es que** + indicativo».": "In a normal question, after “¿crees que…?” comes the **indicative**. With “**¿no crees que…?**” you aren’t denying anything: you’re asking the other person to agree with you, and it also takes the **indicative** (an exception to the “no” rule). To **correct** an interpretation use “**no es que** + subjunctive”: you reject that idea; then you give the real reason with “**es que** + indicative”.",
+  "«¿Crees que venga?»": "“¿Crees que venga?”",
+  "«Estoy de acuerdo **en / con** que»: con un hecho, indicativo («en que hay mucho tráfico»); con una propuesta, una acción que alguien quiere hacer, subjuntivo («con que cierren la calle los domingos»). En negativo, subjuntivo: «No estoy de acuerdo con que cierren…».": "“Estoy de acuerdo **en / con** que”: with a fact, indicative (“en que hay mucho tráfico”); with a proposal, an action someone wants to take, subjunctive (“con que cierren la calle los domingos”). In the negative, subjunctive: “No estoy de acuerdo con que cierren…”.",
+  "La calle del Mercado": "Mercado Street",
+  "Con «no creo que», subjuntivo: sean. (Denied opinion: subjunctive.)": "With “no creo que”, subjunctive: sean.",
+  "«Creo que» afirma: indicativo, es. (Asserted opinion: indicative.)": "“Creo que” asserts: indicative, es.",
+  "«Me parece que» es una opinión afirmada: indicativo. Solo «me parece bien / mal que» lleva subjuntivo.": "“Me parece que” is an asserted opinion: indicative. Only “me parece bien / mal que” takes the subjunctive.",
+  "Se dice «estar seguro de algo»: de que. En la lengua hablada se oye «seguro que», pero con «estoy» la norma pide «de».": "You say “estar seguro de algo”: de que. In spoken language you hear “seguro que”, but with “estoy” the standard requires “de”.",
+  "«No es que» + subjuntivo: guste. La razón real, con «es que» + indicativo: es.": "“No es que” + subjunctive: guste. The real reason, with “es que” + indicative: es."
+ }
+}

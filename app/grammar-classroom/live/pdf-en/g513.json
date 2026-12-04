@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "la ambigüedad",
+   "en": "ambiguity"
+  },
+  {
+   "es": "intencional",
+   "en": "intentional"
+  },
+  {
+   "es": "accidental",
+   "en": "accidental"
+  },
+  {
+   "es": "el doble sentido",
+   "en": "double meaning"
+  },
+  {
+   "es": "la lectura",
+   "en": "reading, interpretation"
+  },
+  {
+   "es": "la cláusula",
+   "en": "clause"
+  },
+  {
+   "es": "el contrato",
+   "en": "contract"
+  },
+  {
+   "es": "el eslogan",
+   "en": "slogan"
+  },
+  {
+   "es": "el chiste",
+   "en": "joke"
+  },
+  {
+   "es": "el comunicado",
+   "en": "statement, press release"
+  },
+  {
+   "es": "la vaguedad",
+   "en": "vagueness"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "el juego de palabras",
+   "en": "pun"
+  },
+  {
+   "es": "la publicidad engañosa",
+   "en": "misleading advertising"
+  },
+  {
+   "es": "el respaldo",
+   "en": "backrest, backing"
+  },
+  {
+   "es": "el redactor publicitario",
+   "en": "copywriter"
+  },
+  {
+   "es": "inducir a error",
+   "en": "to mislead"
+  },
+  {
+   "es": "enumerar",
+   "en": "to list"
+  }
+ ],
+ "en": {
+  "Ambigüedad intencional y ambigüedad accidental": "Intentional and accidental ambiguity",
+  "Detectar y reparar la ambigüedad que nadie quería, y crear o explicar el doble sentido que sí se busca.": "Detect and repair ambiguity nobody wanted, and create or explain the double meaning that is intended.",
+  "¿«Solo» limita la forma (por escrito) o el plazo (treinta días)? Nadie quería dos lecturas: es un **defecto**.": "Does «solo» limit the form (in writing) or the deadline (thirty days)? Nobody wanted two readings: it is a **defect**.",
+  "El respaldo de la silla y el apoyo de la cooperativa: el lector tiene que **ver las dos**.": "The backrest of the chair and the backing of the cooperative: the reader has to **see both**.",
+  "No hay dos lecturas, sino un contorno borroso: dice **poco a propósito** y compromete poco.": "There are not two readings, but a blurred outline: it says **little on purpose** and commits to little.",
+  "En C1 trabajaste la elipsis y el «nombre + de». En C2 la pregunta es **quién paga la segunda lectura**. En un informe, unas instrucciones o un contrato, la ambigüedad accidental es un **defecto**: el lector puede entender lo que no se quiso decir. Y en muchos códigos civiles rige un principio clásico: la cláusula oscura **no favorece a quien la redactó**.": "At C1 you worked on ellipsis and «noun + de». At C2 the question is **who pays for the second reading**. In a report, instructions or a contract, accidental ambiguity is a **defect**: the reader may understand what was not meant. And many civil codes follow a classic principle: an obscure clause **does not favour whoever drafted it**.",
+  "Con la coma, la relativa es **explicativa** y habla de todos los socios; sin coma, es **especificativa** y selecciona un grupo. En la causal negada, el **subjuntivo** («porque sea») obliga a leer que la invitación sí existió y lo que se niega es el motivo.": "With the comma, the relative clause is **non-restrictive** and talks about all the members; without the comma, it is **restrictive** and selects a group. In a negated causal clause, the **subjunctive** («porque sea») forces the reading that the invitation did exist and what is denied is the reason.",
+  "En «Hablaremos del contrato con el abogado», el complemento puede ir con «hablaremos» (hablar con el abogado) o con «contrato» (el contrato firmado con el abogado). Ninguna palabra cambia de sentido: cambia la estructura.": "In «Hablaremos del contrato con el abogado», the complement can go with «hablaremos» (talk with the lawyer) or with «contrato» (the contract signed with the lawyer). No word changes meaning: the structure changes.",
+  "En la ambigüedad intencional, la segunda lectura **no es un accidente que tolerar**, sino el efecto que se persigue. En el chiste y en el eslogan, el lector tiene que **recuperar las dos**; en el comunicado diplomático, tiene que **notar que se le dice poco**. Si una lectura se pierde, el recurso falla.": "In intentional ambiguity, the second reading **is not an accident to be tolerated**, but the effect being sought. In a joke and a slogan, the reader has to **recover both**; in a diplomatic statement, they have to **notice that they are being told little**. If one reading is lost, the device fails.",
+  "Un doble sentido que **ofende** o **engaña** deja de ser ingenio. En publicidad, además, la publicidad engañosa está regulada en muchos países: una ambigüedad que induce a error sobre el precio o las condiciones no se salva con «era un juego de palabras».": "A double meaning that **offends** or **deceives** stops being wit. In advertising, moreover, misleading advertising is regulated in many countries: an ambiguity that misleads about price or conditions is not saved by «it was a pun».",
+  "«Este» remite al último nombre mencionado, que suele ser el más cercano. Es formal y muy útil en informes y contratos; en la conversación se prefiere repetir el nombre.": "«Este» refers to the last noun mentioned, which is usually the closest. It is formal and very useful in reports and contracts; in conversation people prefer to repeat the noun.",
+  "«En el anuncio, sí; en el contrato, no»": "«In the ad, yes; in the contract, no»",
+  "Lunes, diez de la mañana. Elena Robles (editora jefa), Nuria Paredes (abogada) y Bruno Salas (redactor publicitario) revisan los documentos de la Cooperativa Roble.": "Monday, ten in the morning. Elena Robles (editor-in-chief), Nuria Paredes (lawyer) and Bruno Salas (copywriter) review the Cooperativa Roble documents.",
+  "«Todos… no» admite dos lecturas por escrito: «ninguno» o «no todos». «No todos» deja solo la segunda.": "«Todos… no» allows two readings in writing: «none» or «not all». «No todos» leaves only the second.",
+  "La tilde, que la Ortografía académica recomienda no escribir, solo distinguiría el adverbio del adjetivo; no dice qué limita el adverbio. El alcance se repara reformulando.": "The accent, which the academic Orthography recommends not writing, would only distinguish the adverb from the adjective; it does not say what the adverb limits. The scope is repaired by rephrasing.",
+  "El contexto ya deja una sola lectura. La aclaración sobra y hace sospechar un problema inexistente.": "The context already leaves only one reading. The clarification is unnecessary and makes people suspect a non-existent problem.",
+  "Explicar el doble sentido dentro del eslogan lo mata: el lector tiene que descubrirlo solo.": "Explaining the double meaning inside the slogan kills it: the reader has to discover it alone.",
+  "La vaguedad sirve en un comunicado; en un contrato deja la consecuencia abierta. Hay que enumerar las medidas.": "Vagueness works in a statement; in a contract it leaves the consequence open. The measures must be listed."
+ }
+}

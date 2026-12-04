@@ -1,0 +1,93 @@
+{
+ "vocab": [
+  {
+   "es": "la activa",
+   "en": "active voice"
+  },
+  {
+   "es": "la pasiva con ser",
+   "en": "passive with ser"
+  },
+  {
+   "es": "el se pasivo",
+   "en": "passive se"
+  },
+  {
+   "es": "el se impersonal",
+   "en": "impersonal se"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "ocultar",
+   "en": "to hide"
+  },
+  {
+   "es": "evidente",
+   "en": "obvious"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "la noticia",
+   "en": "news report"
+  },
+  {
+   "es": "la receta",
+   "en": "recipe"
+  },
+  {
+   "es": "el aviso",
+   "en": "notice"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "budget"
+  },
+  {
+   "es": "el concejo",
+   "en": "town council"
+  },
+  {
+   "es": "la municipalidad",
+   "en": "town council (Latin America)"
+  },
+  {
+   "es": "la redacción",
+   "en": "newsroom"
+  },
+  {
+   "es": "el cerro",
+   "en": "hill"
+  }
+ ],
+ "en": {
+  "Se pasivo, se impersonal y activo contrastados": "Passive se, impersonal se and active compared",
+  "Elegir entre activa, ser + participio, se pasivo y se impersonal según el texto: noticia, receta, aviso, informe o conversación.": "Choosing between active, ser + participle, passive se and impersonal se according to the text: news report, recipe, notice, report or conversation.",
+  "¿POR QUÉ OCULTAR AL AGENTE?": "WHY HIDE THE AGENT?",
+  "Ocultamos al agente cuando **no se sabe** («Se pintó un mural en la escalera»: nadie sabe quién), cuando **es evidente** («Se aprobó el presupuesto»: lo aprueba el concejo, todo el mundo lo sabe), cuando **no le interesa al lector** (en una receta no importa quién cocina) o cuando hablamos de **la gente en general** («En el cerro se vive tranquilo»). Si el agente es noticia, se nombra: con la **activa** o, en un texto formal, con **ser + participio + por**.": "We hide the agent when **it isn’t known** (“Se pintó un mural en la escalera”: nobody knows who), when **it’s obvious** (“Se aprobó el presupuesto”: the council approves it, everyone knows), when **it doesn’t interest the reader** (in a recipe it doesn’t matter who cooks) or when we talk about **people in general** (“En el cerro se vive tranquilo”). If the agent is news, it’s named: with the **active** or, in a formal text, with **ser + participle + por**.",
+  "Ocultar al agente a propósito, para no señalar a nadie («Se cometieron errores»), es otro uso: lo verás en la clase 150.": "Hiding the agent on purpose, so as not to point at anyone (“Se cometieron errores”), is another use: you’ll see it in class 150.",
+  "El sustantivo es el **sujeto**: por eso el verbo concuerda con él, vaya antes o después. Funciona igual con personas indeterminadas sin «a»: «**Se necesitan** guías con inglés», «**Se contratarán** diez operarios».": "The noun is the **subject**: that’s why the verb agrees with it, whether it comes before or after. It works the same with unspecified people without “a”: “**Se necesitan** guías con inglés”, “**Se contratarán** diez operarios”.",
+  "No hay sujeto, así que el verbo **nunca** va en plural: «En el cerro **se vive** tranquilo», «Cuando **se es** joven…», «En la terraza **se está** bien», «**Se entrevistó a** cien vecinos», «**Se recomienda** llegar temprano», «**Se espera que** el ascensor funcione todo el año».": "There’s no subject, so the verb **never** goes in the plural: “En el cerro **se vive** tranquilo”, “Cuando **se es** joven…”, “En la terraza **se está** bien”, “**Se entrevistó a** cien vecinos”, “**Se recomienda** llegar temprano”, “**Se espera que** el ascensor funcione todo el año”.",
+  "Es la forma de las **noticias**, los **informes** y los textos de **historia**. El participio concuerda con el sujeto: «Las escaleras **fueron restauradas** por la municipalidad». En la conversación casi no se usa, y en presente, para hábitos, suena forzada: «Aquí **se venden** diarios», no «Aquí son vendidos diarios».": "It’s the form of **news reports**, **reports** and **history** texts. The participle agrees with the subject: “Las escaleras **fueron restauradas** por la municipalidad”. In conversation it’s hardly used, and in the present, for habits, it sounds forced: “Aquí **se venden** diarios”, not “Aquí son vendidos diarios”.",
+  "La reunión de las nueve": "The nine o’clock meeting",
+  "Lunes, nueve de la mañana, en la redacción de El Mirador. Valentina y Rosa revisan los textos de Ignacio antes de publicar.": "Monday, nine in the morning, in the El Mirador newsroom. Valentina and Rosa check Ignacio’s texts before publishing.",
+  "Departamentos es el sujeto: la norma pide concordancia, aunque el singular se vea en muchos carteles.": "Departamentos is the subject: the standard requires agreement, even though the singular appears on many signs.",
+  "Con se no se suele nombrar al agente con «por». Si quieres nombrarlo, usa ser + participio o la activa.": "With se the agent isn’t usually named with “por”. If you want to name it, use ser + participle or the active.",
+  "Con ser, el participio concuerda con el sujeto: las obras → terminadas.": "With ser, the participle agrees with the subject: las obras → terminadas.",
+  "Vivir no tiene objeto: se impersonal, singular. El adjetivo va en masculino singular.": "Vivir has no object: impersonal se, singular. The adjective goes in the masculine singular.",
+  "Para un hábito en presente, ser + participio suena forzado: lo natural es el se pasivo. (Completo = Chilean hot dog.)": "For a habit in the present, ser + participle sounds forced: passive se is natural. (Completo = Chilean hot dog.)"
+ }
+}

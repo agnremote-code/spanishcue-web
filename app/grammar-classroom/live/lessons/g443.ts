@@ -119,11 +119,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Cuyo, de quién o del cual? · Cuyo, de quién or del cual?', mascot: '/autoestudio/mascot/noting.webp', coach: '«Cuyo» no pregunta. «Cuyo» never asks.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase · Think about your sentence', steps: [
-            { q: '¿Preguntas por el dueño, directa o indirectamente? (Are you asking who owns something?)', yes: 'Usa «de quién»: «¿De quién es este cartel?», «No sé de quién es». Nunca «cuyo».', no: 'Pasa a la pregunta siguiente.' },
-            { q: '¿Unes un nombre con algo suyo (su, sus)? (Are you linking a noun to something of its own?)', yes: 'Pasa a la pregunta siguiente.', no: 'Usa otro relativo: que, quien, el que, donde…' },
-            { q: '¿Es un texto escrito o formal? (Is it a written or formal text?)', yes: '«Cuyo / cuya…» concordando con lo poseído, o «del cual / de la cual» en un registro muy formal.', no: 'Dos frases con «su», «del que / de la que», «con» o «que tiene»; «cuyo» también es correcto, pero suena formal.' },
-          ] },
           { kind: 'compare', title: 'Del que y del cual · Del que and del cual', columns: [
             { tone: 'teal', label: 'NEUTRO', sentence: 'La biblioteca guarda un manuscrito [[del que|teal]] solo se conservan dos copias.', idea: 'Sirve al hablar y al escribir.', en: 'Neutral: fine in speech and in writing.' },
             { tone: 'violet', label: 'FORMAL ESCRITO', sentence: 'La biblioteca guarda un manuscrito [[del cual|violet]] solo se conservan dos copias.', idea: 'Variante formal (clase 112): notas de prensa, informes, textos académicos.', en: 'A formal written variant you met in class 112: press releases, reports, academic texts. In conversation it sounds stiff.' },

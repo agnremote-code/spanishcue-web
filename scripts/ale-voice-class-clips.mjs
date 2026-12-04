@@ -1,5 +1,5 @@
 // Lists the class clips that Ale's cloned voice can replace, lowest level first, for
-// scripts/generate-ale-voice-classes.py. Prints JSON: { nivelacion, grammarLive, autoestudio }.
+// scripts/generate-ale-voice-classes.py. Prints JSON: { nivelacion, grammarLive, grammarClassroom, escucha3d, autoestudio }.
 // Every voice, women and country accents included (Ale, 2026-12-02: «todo mi voz en TODOS lados»).
 import { readFileSync, readdirSync } from "node:fs";
 import { build } from "esbuild";
@@ -24,6 +24,26 @@ const grammarLive = JSON.parse(readFileSync(new URL("../app/grammar-classroom/li
   .filter((clip) => levels[clip.id])
   .map((clip) => ({ id: clip.id, text: clip.text, level: levels[clip.id] }));
 
+// Main listening of each grammar class (/audio/grammar-classroom and the two free ones), with word timings.
+const contexts = { ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/legacy-contexts.json", import.meta.url), "utf8")), ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/new-lessons.json", import.meta.url), "utf8")) };
+const grammarClassroom = Object.entries(contexts).map(([id, lesson]) => ({ id: Number(id), text: lesson.listening.transcript, level: levels[id] ?? "b1" }));
+
+// 3D listenings (app/escucha-3d): the FREE worlds shown on Material ELE first, then the season worlds.
+// Every speaker in Ale's voice; lines are recorded one by one and joined with the usual pauses.
+const GAMES_3D = (process.env.VOICE_3D_GAMES ?? "usa,mexico,navidad,nochevieja").split(",").filter(Boolean);
+const escucha3d = [];
+for (const game of GAMES_3D) {
+  const dir = new URL(`../app/escucha-3d/content/${game}/`, import.meta.url);
+  let files = [];
+  try { files = readdirSync(dir).filter((f) => /^[abc][012]\.json$/.test(f)); } catch { continue; }
+  for (const file of files.sort()) {
+    const data = JSON.parse(readFileSync(new URL(file, dir), "utf8"));
+    for (const item of data.items ?? []) {
+      escucha3d.push({ key: `${data.game}/${data.level.toLowerCase()}-${item.id}`, game: data.game, level: data.level.toLowerCase(), free: ["usa", "mexico"].includes(data.game), lines: item.lines.map((line) => ({ s: line.s, text: line.text })) });
+    }
+  }
+}
+
 const course = await load(`export { modulesByLevel } from './app/autoestudio/curriculum/course'; export { moduleClips } from './app/autoestudio/curriculum/audio-clips';`);
 const seen = new Set();
 const autoestudio = [];
@@ -38,4 +58,4 @@ for (const [level, modules] of Object.entries(course.modulesByLevel)) {
     }
   }
 }
-process.stdout.write(JSON.stringify({ nivelacion, grammarLive, autoestudio }));
+process.stdout.write(JSON.stringify({ nivelacion, grammarLive, grammarClassroom, escucha3d, autoestudio }));

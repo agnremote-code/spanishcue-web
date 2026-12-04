@@ -96,13 +96,13 @@ test("the student landing only links free experiences and sells nothing", () => 
   const student = read("app/aprender-espanol/page.tsx");
   assert.ok(mod.STUDENT_DEMO_PATH.startsWith("/demo/noche-abierta?"), "primary CTA is the public demo");
   assert.match(read("app/demo/noche-abierta/page.tsx"), /params\.from==='aprender-espanol'\?'\/aprender-espanol'/);
-  assert.equal(mod.isFreeLesson(105), true);
-  assert.equal(mod.isFreeLesson(40), true);
+  assert.match(student, /isFreeLesson\(item\.lessonId\)/, "lesson entries are shown only while the access ledger keeps them free");
   assert.equal(mod.isFreeAutoestudioModule("/autoestudio/a1/semana-1"), true);
   assert.doesNotMatch(student, /CheckoutButton|\/pricing|\/acceso|US\$|\$\d/, "no student checkout or price");
   assert.doesNotMatch(student, /testimonial|reseña|review/i);
   const teacher = read("app/para-profesores/page.tsx");
-  for (const id of [40, 36, 105, 28]) assert.equal(mod.isFreeLesson(id), true, `teacher sample ${id} is free`);
+  assert.equal(mod.isFreeLesson(28), true, "Latinoamérica al Oído stays a free teacher sample");
+  assert.match(teacher, /filter\(\(lesson\) => isFreeLesson\(lesson\.id\)\)/, "teacher samples follow the access ledger");
   assert.match(teacher, /href="\/pricing"/, "teachers keep the existing purchase path");
 });
 

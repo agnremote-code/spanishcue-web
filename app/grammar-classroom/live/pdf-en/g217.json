@@ -1,0 +1,106 @@
+{
+ "vocab": [
+  {
+   "es": "ni… ni",
+   "en": "neither… nor"
+  },
+  {
+   "es": "sin embargo",
+   "en": "however"
+  },
+  {
+   "es": "aunque",
+   "en": "although, though"
+  },
+  {
+   "es": "pero",
+   "en": "but"
+  },
+  {
+   "es": "sino",
+   "en": "but (rather)"
+  },
+  {
+   "es": "sino que",
+   "en": "but instead"
+  },
+  {
+   "es": "no solo… sino también",
+   "en": "not only… but also"
+  },
+  {
+   "es": "matizar",
+   "en": "to qualify"
+  },
+  {
+   "es": "el matiz",
+   "en": "nuance"
+  },
+  {
+   "es": "descartar",
+   "en": "to rule out"
+  },
+  {
+   "es": "reconocer",
+   "en": "to acknowledge"
+  },
+  {
+   "es": "la ventaja",
+   "en": "advantage"
+  },
+  {
+   "es": "el contrapeso",
+   "en": "counterweight"
+  },
+  {
+   "es": "la desventaja",
+   "en": "disadvantage"
+  },
+  {
+   "es": "la negación",
+   "en": "negation"
+  },
+  {
+   "es": "corregir",
+   "en": "to correct"
+  },
+  {
+   "es": "el punto y coma",
+   "en": "semicolon"
+  },
+  {
+   "es": "la reunión de equipo",
+   "en": "team meeting"
+  }
+ ],
+ "en": {
+  "Ni… ni, sin embargo y aunque": "Ni… ni, sin embargo and aunque",
+  "Matizar una opinión: descartar dos problemas, reconocer una ventaja y presentar un contrapeso.": "Qualifying an opinion: ruling out two problems, acknowledging an advantage and offering a counterweight.",
+  "«Ni… ni» niega **dos elementos** del mismo tipo (dos personas, dos días, dos problemas). Si el grupo va **antes del verbo**, no se añade «no». Si va **después del verbo**, ponemos «no» delante del verbo. Las dos negaciones no se anulan: se refuerzan.": "“Ni… ni” negates **two elements** of the same type (two people, two days, two problems). If the group goes **before the verb**, no “no” is added. If it goes **after the verb**, we put “no” before the verb. The two negatives don’t cancel each other out: they reinforce each other.",
+  "Con dos sujetos singulares delante, el verbo suele ir en plural: «Ni el precio ni la distancia **son**…».": "With two singular subjects in front, the verb usually goes in the plural: “Ni el precio ni la distancia **son**…”.",
+  "Sin «no»: «ni» ya niega.": "Without “no”: “ni” already negates.",
+  "Con «no» delante del verbo.": "With “no” before the verb.",
+  "«Sin embargo» conecta **dos afirmaciones completas** y anuncia que la segunda va en **otra dirección**: limita, corrige o equilibra la primera. Es más formal y más marcado que «pero». Se escribe con punto o punto y coma antes y **coma después**.": "“Sin embargo” connects **two complete statements** and announces that the second goes in **another direction**: it limits, corrects or balances the first. It’s more formal and more marked than “pero”. It’s written with a full stop or semicolon before and a **comma after**.",
+  "También en medio": "Also in the middle",
+  "Une dos partes de una misma frase. Muy frecuente en la conversación.": "It joins two parts of the same sentence. Very common in conversation.",
+  "Separa dos afirmaciones y da más peso al contrapeso.": "It separates two statements and gives more weight to the counterweight.",
+  "En este uso, «aunque» funciona como **«pero» suave**: añade un matiz breve a una valoración, dentro de la misma frase. Muchas veces lleva solo un adjetivo o una frase corta, y va **después** de la idea principal, con coma.": "In this use, “aunque” works as a **soft “pero”**: it adds a brief nuance to an opinion, within the same sentence. It often carries only an adjective or a short phrase, and goes **after** the main idea, with a comma.",
+  "«Aunque» tiene otros usos («Aunque llueva, salgo»); en esta clase solo trabajamos el matiz breve.": "“Aunque” has other uses (“Aunque llueva, salgo”: even if it rains, I’ll go out); in this class we only work on the brief nuance.",
+  "El orden cambia el peso": "The order changes the weight",
+  "PERO · SINO · SINO QUE": "PERO · SINO · SINO QUE",
+  "**Pero** opone dos ideas que son verdad a la vez: «No es grande, pero es tranquila». **Sino** aparece después de una negación y **corrige**: lo que niegas es falso y lo sustituyes por otra cosa del mismo tipo: «No es el lunes, sino el martes». Si la corrección lleva un **verbo conjugado**, se usa **sino que**: «No la cancelamos, sino que la cambiamos de día». Con **no solo… sino también** sumas una segunda idea, más fuerte.": "**Pero** contrasts two ideas that are true at the same time: “No es grande, pero es tranquila”. **Sino** comes after a negation and **corrects**: what you deny is false and you replace it with something else of the same type: “No es el lunes, sino el martes”. If the correction has a **conjugated verb**, use **sino que**: “No la cancelamos, sino que la cambiamos de día”. With **no solo… sino también** you add a second, stronger idea.",
+  "«Sino» necesita una negación antes («no», «nunca»…). Si la primera parte es afirmativa, no hay «sino»: «Es pequeña, pero cómoda».": "“Sino” needs a negation before it (“no”, “nunca”…). If the first part is affirmative, there’s no “sino”: “Es pequeña, pero cómoda”.",
+  "Aceptas lo negado y añades una ventaja.": "You accept what is denied and add an advantage.",
+  "SINO · corrección": "SINO · correction",
+  "La primera idea es falsa: la sustituyes.": "The first idea is false: you replace it.",
+  "«Sino» o «si no»": "“Sino” or “si no”",
+  "Reunión de equipo": "Team meeting",
+  "Tres claves": "Three keys",
+  "Con «ni… ni» delante del verbo, sobra «no».": "With “ni… ni” before the verb, “no” is not needed.",
+  "Si el grupo va detrás del verbo, necesitas «no» delante del verbo.": "If the group goes after the verb, you need “no” before the verb.",
+  "«Sin embargo» necesita puntuación: punto o punto y coma antes y coma después.": "“Sin embargo” needs punctuation: a full stop or semicolon before and a comma after.",
+  "Para un matiz de un solo adjetivo, «aunque». «Sin embargo» necesita una idea completa.": "For a one-adjective nuance, “aunque”. “Sin embargo” needs a complete idea.",
+  "Los dos elementos negados llevan «ni».": "Both negated elements take “ni”.",
+  "No hay contraste: las dos ideas van en la misma dirección.": "There’s no contrast: both ideas go in the same direction."
+ }
+}

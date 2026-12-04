@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "la mesa",
+   "en": "table"
+  },
+  {
+   "es": "la lámpara",
+   "en": "lamp"
+  },
+  {
+   "es": "la carpeta",
+   "en": "folder"
+  },
+  {
+   "es": "la silla",
+   "en": "chair"
+  },
+  {
+   "es": "el estante",
+   "en": "shelf"
+  },
+  {
+   "es": "el documento",
+   "en": "document"
+  },
+  {
+   "es": "la luz",
+   "en": "light"
+  },
+  {
+   "es": "blanco / blanca",
+   "en": "white"
+  },
+  {
+   "es": "de madera",
+   "en": "wooden"
+  },
+  {
+   "es": "de metal",
+   "en": "metal"
+  },
+  {
+   "es": "para",
+   "en": "for"
+  },
+  {
+   "es": "con",
+   "en": "with"
+  },
+  {
+   "es": "sin",
+   "en": "without"
+  },
+  {
+   "es": "del / de la",
+   "en": "of the"
+  }
+ ],
+ "en": {
+  "Del": "Of the (de + el)"
+ }
+}

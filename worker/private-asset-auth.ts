@@ -9,6 +9,8 @@ import { GIFT_AUDIO_PATH } from "../app/newsletter/gift";
 import { hasGift } from "../app/newsletter/server";
 import { isStudentAudioPath, studentWorldPass } from "../app/jugar/student-pass";
 import { isHomeworkTopicAudio } from "../app/autoestudio/topics";
+import { lessonPurchasable } from "../app/lesson-packs";
+import { ownsLesson } from "../db/lesson-purchases";
 
 type PrivateAssetEnv = {
   DB: D1Database;
@@ -21,19 +23,40 @@ export async function hasFullLibraryAccess(
   request: Request,
   env: PrivateAssetEnv,
 ): Promise<boolean> {
-  if (!firebaseTokenFromHeaders(request.headers)) return false;
+  return (await privateMediaAccess(request, env, null)) === "full";
+}
+
+/** A sold class's own audio file (lessonAudioPath in app/lesson-sale.ts). */
+function soldLessonAudioId(path: string): number | null {
+  const id = Number(path.match(/^\/audio\/grammar-classroom\/(\d{1,5})\.mp3$/)?.[1] ?? NaN);
+  return lessonPurchasable(id) ? id : null;
+}
+
+/**
+ * One Firebase verification per request: "full" for the owner or PRO, "owned" when the verified account
+ * bought the class named by ownedLessonId («Clase suelta», the same rule as the Worker's ownedLesson).
+ */
+async function privateMediaAccess(
+  request: Request,
+  env: PrivateAssetEnv,
+  ownedLessonId: number | null,
+): Promise<"full" | "owned" | "none"> {
+  if (!firebaseTokenFromHeaders(request.headers)) return "none";
   const user = await getFirebaseUserFromHeaders(request.headers);
-  if (!user) return false;
-  if (isOwnerUser(user, ownerIdentityFromEnvironment(env))) return true;
+  if (!user) return "none";
+  if (isOwnerUser(user, ownerIdentityFromEnvironment(env))) return "full";
   try {
     const account = await resolveFirebaseAccount(env.DB, user);
-    return account?.status === "active" && account.accessLevel === "full";
+    if (account?.status !== "active") return "none";
+    if (account.accessLevel === "full") return "full";
+    if (ownedLessonId !== null && await ownsLesson(env.DB, { userId: account.userId, email: user.email }, ownedLessonId)) return "owned";
+    return "none";
   } catch {
-    return false;
+    return "none";
   }
 }
 
-/** Private media gate: PRO/owner, the newsletter gift cookie for the gift class audio only, or a student pass for a Homework topic recording only. */
+/** Private media gate: PRO/owner, the newsletter gift cookie for the gift class audio only, a student pass for a Homework topic recording only, or the buyer of a sold class for that class's audio only. */
 export async function mayReadPrivateMedia(
   request: Request,
   env: PrivateAssetEnv,
@@ -42,7 +65,7 @@ export async function mayReadPrivateMedia(
   if (path === GIFT_AUDIO_PATH && await hasGift(request.headers.get("cookie"), env.AUTOESTUDIO_SHARE_SECRET).catch(() => false)) return true;
   // A Homework topic's own recording also opens for a student with a valid pass from a teacher with full access.
   if (isHomeworkTopicAudio(path) && await studentWorldPass(request.headers.get("cookie"), env).catch(() => null)) return true;
-  return hasFullLibraryAccess(request, env);
+  return (await privateMediaAccess(request, env, soldLessonAudioId(path))) !== "none";
 }
 
 /**

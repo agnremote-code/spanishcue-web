@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito perfecto",
+   "en": "present perfect"
+  },
+  {
+   "es": "el pretérito indefinido",
+   "en": "preterite"
+  },
+  {
+   "es": "la variedad",
+   "en": "variety (of Spanish)"
+  },
+  {
+   "es": "la norma",
+   "en": "standard usage"
+  },
+  {
+   "es": "hoy",
+   "en": "today"
+  },
+  {
+   "es": "esta mañana",
+   "en": "this morning"
+  },
+  {
+   "es": "esta semana",
+   "en": "this week"
+  },
+  {
+   "es": "este año",
+   "en": "this year"
+  },
+  {
+   "es": "ayer",
+   "en": "yesterday"
+  },
+  {
+   "es": "anoche",
+   "en": "last night"
+  },
+  {
+   "es": "el lunes pasado",
+   "en": "last Monday"
+  },
+  {
+   "es": "el año pasado",
+   "en": "last year"
+  },
+  {
+   "es": "he hablado / hablé",
+   "en": "I have spoken / I spoke"
+  },
+  {
+   "es": "he tenido / tuve",
+   "en": "I have had / I had"
+  },
+  {
+   "es": "contar el día",
+   "en": "to tell about your day"
+  },
+  {
+   "es": "correcto / correcta",
+   "en": "correct"
+  }
+ ],
+ "en": {
+  "Perfecto e indefinido: variación regional": "Present perfect and preterite: regional variation",
+  "Contar qué hiciste hoy con «he hablado» o «hablé», reconocer las dos variedades y usar el indefinido con ayer.": "Telling what you did today with “he hablado” or “hablé”, recognising the two varieties and using the preterite with ayer.",
+  "PABLO · Madrid": "Pablo · Madrid",
+  "Perfecto: haber + participio. Muy frecuente en España para hoy.": "Present perfect: haber + participle. Very common in Spain for today.",
+  "LUCÍA · Puebla": "Lucía · Puebla",
+  "Indefinido. Muy frecuente en México para hoy.": "Preterite. Very common in Mexico for today.",
+  "Una acción terminada **dentro de un tiempo que incluye ahora**: hoy, esta mañana, esta semana, este año. En la mayor parte de España es la forma más común para contar el día.": "A finished action within a period that includes now: today, this morning, this week, this year. In most of Spain it’s the most common form for telling about your day.",
+  "Una acción terminada y cerrada. En México y en gran parte de América se usa **también para hoy**. Y es la forma normal para **ayer**, anoche, el lunes pasado.": "A finished, closed action. In Mexico and much of Latin America it’s also used for today. And it’s the normal form for ayer, anoche, el lunes pasado.",
+  "El mismo hecho, dos formas: «he tenido» y «tuve» cuentan la misma mañana.": "The same event, two forms: “he tenido” and “tuve” tell about the same morning.",
+  "Las dos columnas son correctas. La diferencia es de **variedad** y de frecuencia, no de gramática.": "Both columns are correct. The difference is one of variety and frequency, not of grammar.",
+  "Con **ayer** y con un tiempo terminado, la norma general es el indefinido: «Ayer comí». «Ayer he comido» no se usa en la norma.": "With ayer and with a finished time, the general standard is the preterite: “Ayer comí”. “Ayer he comido” isn’t standard.",
+  "Dos normas cultas del español. Las dos son correctas.": "Two educated standards of Spanish. Both are correct.",
+  "«He comí» mezcla las dos formas: no existe. «Ayer he comido» no se usa en la norma: con «ayer», lo normal es «comí».": "“He comí” mixes the two forms: it doesn’t exist. “Ayer he comido” isn’t standard: with “ayer”, the normal form is “comí”.",
+  "Dos maneras de contar el día": "Two ways of telling about your day",
+  "PERFECTO · para hoy": "Present perfect · for today",
+  "INDEFINIDO · para hoy": "Preterite · for today",
+  "El indefinido de yo lleva tilde: hablé. Sin tilde es otra forma verbal.": "The yo preterite has an accent: hablé. Without it, it’s another verb form.",
+  "«El año pasado» ya terminó: indefinido, la norma general. Con «este año», en la mayor parte de España: he estado.": "“El año pasado” is over: preterite, the general standard. With “este año”, in most of Spain: he estado."
+ }
+}

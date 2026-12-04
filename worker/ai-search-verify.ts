@@ -15,8 +15,8 @@
  *    cached at the edge; if a list cannot be read the agent is simply limited
  *    as before (fail closed, never blocked: the limit is 120 pages/minute).
  *
- * Training crawlers (GPTBot, ClaudeBot…) are refused earlier by
- * refusedAgent() and never reach this check.
+ * Model crawlers (GPTBot, ClaudeBot…, AI_MODEL_CRAWLERS) are allowed since
+ * 2026-12-03 but are not search agents: they stay under the page limiter.
  */
 
 /** Published IP lists per User-Agent token (checked 2026-12-02). */

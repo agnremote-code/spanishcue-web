@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "porque",
+   "en": "because"
+  },
+  {
+   "es": "como",
+   "en": "as, since"
+  },
+  {
+   "es": "ya que",
+   "en": "since"
+  },
+  {
+   "es": "puesto que",
+   "en": "since (formal)"
+  },
+  {
+   "es": "dado que",
+   "en": "given that"
+  },
+  {
+   "es": "es que",
+   "en": "it’s just that"
+  },
+  {
+   "es": "debido a",
+   "en": "due to"
+  },
+  {
+   "es": "a causa de",
+   "en": "because of"
+  },
+  {
+   "es": "gracias a",
+   "en": "thanks to"
+  },
+  {
+   "es": "por culpa de",
+   "en": "because of (blame)"
+  },
+  {
+   "es": "la excusa",
+   "en": "excuse"
+  },
+  {
+   "es": "el ensayo",
+   "en": "rehearsal"
+  },
+  {
+   "es": "el estreno",
+   "en": "premiere, opening night"
+  },
+  {
+   "es": "la avería",
+   "en": "breakdown"
+  },
+  {
+   "es": "el aviso",
+   "en": "notice"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "culpar",
+   "en": "to blame"
+  }
+ ],
+ "en": {
+  "Causales: ya que, puesto que, como": "Causal clauses: ya que, puesto que, como",
+  "Explicar causas con el conector adecuado al registro: es que, porque, como, ya que, puesto que, debido a, gracias a o por culpa de.": "Explaining causes with the connector that suits the register: es que, porque, como, ya que, puesto que, debido a, gracias a or por culpa de.",
+  "COLOQUIAL · Hugo": "COLLOQUIAL · Hugo",
+  "Una excusa rápida al hablar.": "A quick excuse when speaking.",
+  "NEUTRO · Nuria": "NEUTRAL · Nuria",
+  "Sirve en casi todas las situaciones.": "It works in almost every situation.",
+  "FORMAL · el aviso": "FORMAL · the notice",
+  "Un texto oficial: la causa es un nombre.": "An official text: the cause is a noun.",
+  "PORQUE Y COMO · UN PASO MÁS": "PORQUE AND COMO · ONE STEP FURTHER",
+  "**Porque** responde a la pregunta «¿por qué?» y puede ir solo en la respuesta: «—¿Por qué no hay ensayo? —Porque no hay luz». En una frase normal va **después** de la consecuencia. **Como** presenta la causa **antes** de la consecuencia y nunca va detrás. No sirve para responder a «¿por qué?».": "**Porque** answers the question “¿por qué?” and can stand alone in the answer: “—¿Por qué no hay ensayo? —Porque no hay luz”. In a normal sentence it goes **after** the consequence. **Como** presents the cause **before** the consequence and never goes after it. It can’t be used to answer “¿por qué?”.",
+  "YA QUE · PUESTO QUE · DADO QUE": "YA QUE · PUESTO QUE · DADO QUE",
+  "Estos tres conectores presentan una causa **conocida** o fácil de aceptar, y son **más formales** que porque. Pueden ir **al principio** o **después** de la frase principal (después, normalmente con coma). **Ya que** es frecuente también al hablar; **puesto que** y **dado que** son sobre todo de textos escritos o situaciones formales.": "These three connectors present a cause that is **known** or easy to accept, and they are **more formal** than porque. They can go **at the start** or **after** the main clause (after, usually with a comma). **Ya que** is also common in speech; **puesto que** and **dado que** belong mainly to written texts or formal situations.",
+  "Cuando la causa es una cosa (un nombre), no necesitas una frase: **por** el tráfico, **a causa de** la lluvia, **debido a** una avería. **Por** es neutro y frecuente; **a causa de** y **debido a** son más formales. Con el mismo sujeto, **por + infinitivo**: «Perdón **por llegar** tarde».": "When the cause is a thing (a noun), you don’t need a clause: **por** el tráfico, **a causa de** la lluvia, **debido a** una avería. **Por** is neutral and common; **a causa de** and **debido a** are more formal. With the same subject, **por + infinitive**: “Perdón **por llegar** tarde”.",
+  "Agradeces la causa: el resultado es positivo.": "You’re thankful for the cause: the result is positive.",
+  "Culpas a la causa: el resultado es negativo.": "You blame the cause: the result is negative.",
+  "DEBIDO A · sin opinión": "DEBIDO A · no opinion",
+  "Informas: no agradeces ni culpas.": "You inform: you neither thank nor blame.",
+  "«Because of» no es «porque de»": "“Because of” isn’t “porque de”",
+  "Oral = when you speak; escrito = in writing. Un mensaje a un amigo es escrito, pero informal: allí «es que» es natural.": "Oral = when you speak; escrito = in writing. A message to a friend is written, but informal: there “es que” is natural.",
+  "Sin luz a tres días del estreno": "No electricity three days before opening night",
+  "NEUTRO · PORQUE / COMO": "NEUTRAL · PORQUE / COMO",
+  "El resultado es malo: «gracias a» suena a agradecimiento. Usa «por culpa de» (culpa) o «a causa de» (neutro).": "The result is bad: “gracias a” sounds like thanks. Use “por culpa de” (blame) or “a causa de” (neutral).",
+  "Después de «por» va un nombre o un infinitivo, no un verbo conjugado. (Por + infinitive.)": "After “por” comes a noun or an infinitive, not a conjugated verb."
+ }
+}

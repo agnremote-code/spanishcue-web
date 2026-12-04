@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "la nominalización",
+   "en": "nominalization"
+  },
+  {
+   "es": "el sustantivo evaluativo",
+   "en": "evaluative noun"
+  },
+  {
+   "es": "la densidad informativa",
+   "en": "information density"
+  },
+  {
+   "es": "el grupo nominal",
+   "en": "noun phrase"
+  },
+  {
+   "es": "el verbo de enlace",
+   "en": "linking verb"
+  },
+  {
+   "es": "provocar",
+   "en": "to cause"
+  },
+  {
+   "es": "dar lugar a",
+   "en": "to give rise to"
+  },
+  {
+   "es": "traducirse en",
+   "en": "to result in"
+  },
+  {
+   "es": "deberse a",
+   "en": "to be due to"
+  },
+  {
+   "es": "el despilfarro",
+   "en": "waste"
+  },
+  {
+   "es": "la chapuza",
+   "en": "botched job"
+  },
+  {
+   "es": "el acierto",
+   "en": "good decision"
+  },
+  {
+   "es": "el sobrecoste",
+   "en": "cost overrun"
+  },
+  {
+   "es": "el retraso",
+   "en": "delay"
+  },
+  {
+   "es": "la tribuna",
+   "en": "opinion column"
+  },
+  {
+   "es": "el editorial",
+   "en": "editorial"
+  },
+  {
+   "es": "el verbo vacío",
+   "en": "light verb"
+  },
+  {
+   "es": "el titular",
+   "en": "headline"
+  }
+ ],
+ "en": {
+  "Nominalizaciones evaluativas y densidad informativa": "Evaluative nominalizations and information density",
+  "Condensar oraciones en grupos nominales, valorar con sustantivos que opinan y decidir cuándo el artículo sobra o hace falta.": "Condensing clauses into noun phrases, assessing with nouns that carry an opinion and deciding when the article is unnecessary or needed.",
+  "Cuatro verbos conjugados y tres conectores (como, y además, y por eso): natural al hablar, pesado en un informe.": "Four conjugated verbs and three connectors (como, y además, y por eso): natural in speech, heavy in a report.",
+  "Un solo verbo principal (provocaron): las causas y los efectos son sustantivos.": "A single main verb (provocaron): causes and effects are nouns.",
+  "Nominalizar no es solo cambiar el verbo por un sustantivo: **toda la oración se reorganiza**. Lo que era sujeto u objeto pasa a complemento con **de**; el adverbio se vuelve **adjetivo**; la negación se expresa con **falta de** o **ausencia de**; y la relación entre los hechos ya no la lleva un conector, sino un **verbo** que une dos grupos nominales. El resultado es más denso y más impersonal: perfecto para informes, resúmenes y titulares.": "Nominalizing isn’t just swapping the verb for a noun: **the whole clause is reorganized**. What was the subject or object becomes a complement with **de**; the adverb becomes an **adjective**; negation is expressed with **falta de** or **ausencia de**; and the relationship between the events is no longer carried by a connector, but by a **verb** linking two noun phrases. The result is denser and more impersonal: perfect for reports, summaries and headlines.",
+  "Si hay sujeto y objeto, normalmente solo uno va con «de»: «la compra de autobuses **por parte del** ayuntamiento». El agente puede perderse; en la última etapa de Entender verás cuándo eso es un problema.": "If there’s a subject and an object, normally only one goes with “de”: “la compra de autobuses **por parte del** ayuntamiento”. The agent can get lost; in the last stage of Entender you’ll see when that’s a problem.",
+  "Estos verbos «de enlace» son clave en la escritura formal: provocar, causar, explicar, permitir, impedir, dar lugar a, traducirse en, deberse a, obedecer a.": "These “linking” verbs are key in formal writing: provocar, causar, explicar, permitir, impedir, dar lugar a, traducirse en, deberse a, obedecer a.",
+  "Muchos sustantivos significan la acción y también su resultado o el lugar: «la construcción» (el proceso y el edificio), «la salida» (salir y la puerta).": "Many nouns mean the action and also its result or the place: “la construcción” (the process and the building), “la salida” (leaving and the door).",
+  "Un sustantivo evaluativo **nombra y juzga a la vez**: «el despilfarro» es un gasto que tú consideras inútil; «una chapuza», un trabajo mal hecho; «un acierto», una decisión que salió bien; «la torpeza de» + infinitivo, un error por falta de habilidad o de tacto. La opinión queda dentro del nombre y el lector la recibe como un dato. Por eso son el recurso típico de la columna de opinión y el editorial; en un informe neutro se evitan o se atribuyen: «lo que la oposición **calificó de** despilfarro».": "An evaluative noun **names and judges at the same time**: “el despilfarro” is spending you consider useless; “una chapuza”, a badly done job; “un acierto”, a decision that turned out well; “la torpeza de” + infinitive, a mistake through lack of skill or tact. The opinion stays inside the noun and the reader takes it in as a fact. That’s why they’re the typical device of opinion columns and editorials; in a neutral report they’re avoided or attributed: “lo que la oposición **calificó de** despilfarro”.",
+  "«Chapuza» es muy frecuente en España y de registro coloquial; en un texto formal se diría «una ejecución deficiente».": "“Chapuza” is very common in Spain and colloquial; in a formal text you’d say “una ejecución deficiente”.",
+  "Datos medibles: retraso, sobrecoste. El lector saca sus conclusiones.": "Measurable data: delay, cost overrun. The reader draws their own conclusions.",
+  "El autor firma y valora: el juicio va dentro del sustantivo.": "The author signs and assesses: the judgement goes inside the noun.",
+  "En español, para generalizar se usa **artículo**, también con sustantivos abstractos: «**La** puntualidad importa», no «*Puntualidad importa». **El** + singular presenta la clase como un todo; **los** + plural habla de sus miembros; **un** + singular describe lo típico o lo exigible a cualquier miembro (definiciones, normas), pero no sirve con predicados que solo se aplican a la clase entera: «**El** tranvía se inventó…», no «*Un tranvía se inventó…»; «**Los** mamuts se extinguieron», no «*Un mamut se extinguió» con sentido genérico.": "In Spanish, to generalize you use an **article**, also with abstract nouns: “**La** puntualidad importa”, not “*Puntualidad importa”. **El** + singular presents the class as a whole; **los** + plural talks about its members; **un** + singular describes what is typical or required of any member (definitions, rules), but doesn’t work with predicates that only apply to the whole class: “**El** tranvía se inventó…”, not “*Un tranvía se inventó…”; “**Los** mamuts se extinguieron”, not “*Un mamut se extinguió” in a generic sense.",
+  "Como sujeto, el plural sin artículo solo funciona detrás del verbo («Llegaron quejas») o en titulares y enumeraciones.": "As a subject, the bare plural only works after the verb (“Llegaron quejas”) or in headlines and lists.",
+  "Lunes por la mañana en el Observatorio": "Monday morning at the Observatory",
+  "Elena Montoya y Raúl Ferrer revisan en pantalla el capítulo sobre la línea 7. El informe sale el jueves; la tribuna de Raúl en el periódico local, el martes.": "Elena Montoya and Raúl Ferrer review the chapter on line 7 on screen. The report comes out on Thursday; Raúl’s column in the local paper, on Tuesday.",
+  "Verbo vacío (proceder a, realizar, efectuar, llevar a cabo) + nominalización: muchas palabras y ninguna información. Si el verbo existe, úsalo.": "Light verb (proceder a, realizar, efectuar, llevar a cabo) + nominalization: many words and no information. If the verb exists, use it.",
+  "Cinco «de» seguidos: el lector pierde el hilo. Recupera un verbo, usa un adjetivo (costera) o divide la frase.": "Five “de” in a row: the reader loses the thread. Bring back a verb, use an adjective (costera) or split the sentence.",
+  "Ambigua: ¿los técnicos evaluaron o fueron evaluados? Con «de» no se sabe; una relativa o un verbo lo aclaran.": "Ambiguous: did the technicians assess or were they assessed? With “de” you can’t tell; a relative clause or a verb clarifies it.",
+  "La nominalización borra al responsable. Si sabes quién fue y es relevante, dilo.": "Nominalization erases the person responsible. If you know who it was and it’s relevant, say so.",
+  "Sufijo inventado: llegar → la llegada.": "Invented suffix: llegar → la llegada.",
+  "Fuera de un titular, el sujeto delante del verbo lleva artículo, y la generalización con un abstracto también.": "Outside a headline, a subject before the verb takes an article, and so does a generalization with an abstract noun."
+ }
+}

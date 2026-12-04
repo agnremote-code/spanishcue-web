@@ -121,11 +121,6 @@ export const lesson: LiveLesson = {
             { wrong: 'Habló con el socio de la notaria, el cual había firmado el acta. (Firmó la notaria.)', right: 'Habló con el socio de la notaria, la cual había firmado el acta.', why: 'El relativo concuerda con su antecedente: si firmó la notaria, «la cual». «El cual» señala al socio. (Gender chooses the antecedent.)' },
             { wrong: 'El cumplimiento de las normas que aprobaron los dos ayuntamientos no fueron revisados.', right: 'El cumplimiento de las normas que aprobaron los dos ayuntamientos no fue revisado.', why: 'El núcleo del sujeto es «cumplimiento» (singular). En oraciones largas, el verbo tiende a concordar con el nombre más cercano: es un error. (Agree with the head noun.)' },
           ] },
-          { kind: 'decide', title: '¿Cortar o mantener? · Split or keep?', steps: [
-            { q: '¿Encuentra el lector el sujeto y el verbo principal en la primera lectura?', yes: 'next', no: 'Pospón el sujeto largo, convierte alguna relativa en participio o en «de + nombre», o divide.' },
-            { q: '¿Cada pronombre, posesivo o verbo sin sujeto tiene un solo candidato?', yes: 'next', no: 'Repite el nombre, usa «esta», «la primera», «el cual» o cambia el orden.' },
-            { q: '¿Las ideas están unidas por una relación lógica (causa, condición, concesión, consecuencia)?', yes: 'Mantén la oración larga: la subordinación expresa esa relación mejor que dos frases sueltas.', no: 'Divide: son afirmaciones independientes. Une las nuevas oraciones con un encapsulador («Esta decisión…»).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«La jueza estimó el recurso porque la arrendadora no probó los daños, aunque esta había aportado un presupuesto de reparación». ¿Conviene dividirla?', options: ['Sí: «aunque» siempre debe empezar una oración nueva.', 'No: el verbo principal está al principio, «esta» tiene un solo candidato y la causa y la concesión dependen de la decisión.', 'Sí: ninguna oración debe tener más de dos verbos.'], answer: 1, why: 'La longitud no es el problema. Aquí la subordinación expresa la lógica del fallo y cada referente está claro.', en: 'Length is not the issue: the clauses express the logic of the ruling and every referent is clear.' },
           ] },

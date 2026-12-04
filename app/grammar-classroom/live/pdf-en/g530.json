@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el conector",
+   "en": "connector"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "pedante",
+   "en": "pedantic"
+  },
+  {
+   "es": "arcaizante",
+   "en": "archaising"
+  },
+  {
+   "es": "átono",
+   "en": "unstressed"
+  },
+  {
+   "es": "empero",
+   "en": "however (literary)"
+  },
+  {
+   "es": "mas",
+   "en": "but (literary)"
+  },
+  {
+   "es": "no bien",
+   "en": "as soon as"
+  },
+  {
+   "es": "a la sazón",
+   "en": "at that time"
+  },
+  {
+   "es": "así las cosas",
+   "en": "that being the case"
+  },
+  {
+   "es": "habida cuenta de",
+   "en": "bearing in mind"
+  },
+  {
+   "es": "toda vez que",
+   "en": "since, given that"
+  },
+  {
+   "es": "máxime",
+   "en": "all the more so"
+  },
+  {
+   "es": "amén de",
+   "en": "besides"
+  },
+  {
+   "es": "a mayor abundamiento",
+   "en": "furthermore (legal)"
+  },
+  {
+   "es": "so pena de",
+   "en": "on pain of"
+  },
+  {
+   "es": "por ende",
+   "en": "therefore"
+  },
+  {
+   "es": "sea como fuere",
+   "en": "be that as it may"
+  }
+ ],
+ "en": {
+  "Conectores raros y valores específicos": "Rare connectors and specific values",
+  "Usar con valor exacto conectores cultos y poco frecuentes, y decidir cuándo elevan el registro y cuándo suenan pedantes.": "Use formal, infrequent connectors with their exact value, and decide when they raise the register and when they sound pedantic.",
+  "Vale para cualquier situación, oral o escrita.": "It works in any situation, spoken or written.",
+  "Informe, prensa, ensayo: formal, pero de uso corriente.": "Report, press, essay: formal, but in everyday use.",
+  "Mismo valor adversativo, pero con un aire antiguo: crónica, memoria, literatura.": "The same adversative value, but with an old-fashioned air: chronicle, memoir, literature.",
+  "**Empero** equivale a «sin embargo»: es literario y arcaizante, y puede abrir la segunda oración o ir entre comas dentro de ella. **Mas**, sin tilde, es una conjunción átona que equivale a «pero»: va siempre al principio del segundo miembro y no se desplaza. Con tilde, **más** es el adverbio de cantidad. **Antes bien** y **ahora bien** (clases 190 y 156) siguen siendo las opciones formales actuales; **con todo y con eso** es un «aun así» enfático y coloquial.": "**Empero** is equivalent to «sin embargo» (however): it is literary and archaising, and it can open the second clause or go between commas inside it. **Mas**, without an accent, is an unstressed conjunction equivalent to «pero» (but): it always goes at the start of the second part and does not move. With an accent, **más** is the adverb of quantity. **Antes bien** and **ahora bien** (classes 190 and 156) are still the current formal options; **con todo y con eso** is an emphatic, colloquial «aun así» (even so).",
+  "Prueba rápida: si puedes poner «pero», el adversativo es **mas**; si puedes poner «más» (= more), lleva tilde.": "Quick test: if you can put «pero», the adversative is **mas**; if you can put «más» (= more), it takes an accent.",
+  "**No bien** equivale a «en cuanto, apenas»: indicativo para hechos pasados o habituales, subjuntivo para el futuro. **A la sazón** significa «entonces, en aquel momento»: suele ir entre comas tras un nombre e indica el cargo que alguien tenía cuando ocurrieron los hechos; **no** significa «por lo tanto». **Así las cosas** («en esta situación, estando así las cosas») resume un estado de cosas y presenta lo que se decide o se sigue de él; es frecuente en la prensa.": "**No bien** is equivalent to «en cuanto, apenas» (as soon as): indicative for past or habitual events, subjunctive for the future. **A la sazón** means «then, at that time»: it usually goes between commas after a noun and indicates the post someone held when the events happened; it does **not** mean «therefore». **Así las cosas** («in this situation, things being so») sums up a state of affairs and presents what is decided or follows from it; it is common in the press.",
+  "**Habida cuenta de (que)** = «dado que, teniendo en cuenta que»; la preposición **de** es obligatoria. **Toda vez que** es causal en el uso actual (= puesto que, dado que), con indicativo; no significa «cada vez que». **Máxime (cuando / si)** = «sobre todo, con mayor motivo»; nunca significa «como máximo». **Amén de** = «además de»: literario, a veces con un punto irónico. **A mayor abundamiento** es propio del lenguaje jurídico: añade un argumento más a otro que ya bastaba.": "**Habida cuenta de (que)** = «dado que, teniendo en cuenta que» (given that, bearing in mind that); the preposition **de** is compulsory. **Toda vez que** is causal in current use (= puesto que, dado que: since), with the indicative; it does not mean «cada vez que» (every time). **Máxime (cuando / si)** = «sobre todo, con mayor motivo» (especially, all the more so); it never means «como máximo» (at most). **Amén de** = «además de» (besides): literary, sometimes with an ironic touch. **A mayor abundamiento** is typical of legal language: it adds one more argument to another that was already enough.",
+  "**Amén**, solo, es la fórmula de las oraciones («así sea»); «decir amén a todo» es aceptarlo todo sin discutir. **Amén de** es otra cosa: «además de».": "**Amén** on its own is the formula at the end of prayers («so be it»); «decir amén a todo» is to accept everything without argument. **Amén de** is something else: «además de» (besides).",
+  "**So pena de** + infinitivo o nombre = «bajo la amenaza de»: «so» es la antigua preposición «bajo» (también en «so pretexto de»); es propio de textos legales y administrativos. **A fuer de** + adjetivo o nombre es muy literario: «a fuer de sincero» = «para ser sincero». **Siquiera (sea)** + subjuntivo es un concesivo literario: «aunque solo sea». **Por ende** = «por tanto»; en la conversación suena rígido. **En suma** (clase 189) recapitula. **Dicho lo cual** cierra un punto y pasa al siguiente; **sea como fuere** deja a un lado una cuestión abierta y vuelve a lo principal.": "**So pena de** + infinitive or noun = «bajo la amenaza de» (on pain of): «so» is the old preposition «bajo» (under), also in «so pretexto de» (under the pretext of); it is typical of legal and administrative texts. **A fuer de** + adjective or noun is very literary: «a fuer de sincero» = «para ser sincero» (to be honest). **Siquiera (sea)** + subjunctive is a literary concessive: «aunque solo sea» (if only). **Por ende** = «por tanto» (therefore); in conversation it sounds stiff. **En suma** (class 189) sums up. **Dicho lo cual** (that said) closes one point and moves to the next; **sea como fuere** (be that as it may) sets aside an open question and returns to the main point.",
+  "La frecuencia es aproximada y varía según el género y la zona. La regla práctica: un conector raro debe **aportar** un valor o un tono que el texto necesita, nunca solo «sonar culto».": "Frequency is approximate and varies by genre and region. The practical rule: a rare connector must **contribute** a value or tone the text needs, never just «sound educated».",
+  "Me está quitando mis joyas": "He is taking away my jewels",
+  "La locución lleva siempre «de»: «habida cuenta de que».": "The phrase always takes «de»: «habida cuenta de que».",
+  "«Máxime» significa «sobre todo, con mayor razón», no «como máximo».": "«Máxime» means «especially, all the more so», not «at most».",
+  "«A la sazón» significa «entonces, en aquel momento», no «por lo tanto».": "«A la sazón» means «then, at that time», not «therefore».",
+  "«Toda vez que» es causal (= dado que). Para la repetición: «cada vez que».": "«Toda vez que» is causal (= given that). For repetition: «cada vez que».",
+  "El adversativo «mas» (= pero) es átono y no lleva tilde. «Más» es el adverbio de cantidad.": "Adversative «mas» (= but) is unstressed and takes no accent. «Más» is the adverb of quantity.",
+  "«Eventualmente» es «posiblemente, si llega el caso». «Eventually» se traduce por «finalmente, al final».": "«Eventualmente» means «possibly, if the case arises». «Eventually» is translated as «finalmente, al final».",
+  "Si quieres decir «actually», es «en realidad» o «de hecho». «Actualmente» significa «hoy, en la actualidad».": "If you mean «actually», it is «en realidad» or «de hecho». «Actualmente» means «currently, nowadays»."
+ }
+}

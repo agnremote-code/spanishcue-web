@@ -32,6 +32,8 @@ const SSR_FALSE_LOADER = /(dynamic\(\s*\(\)\s*=>\s*)import\(\s*(['"])[^'"]+\2\s*
 // event handlers of that client component.
 const EFFECT_ONLY_IMPORTS: Record<string, RegExp> = {
   "app/noche-abierta/NocheGame.tsx": /import\(\s*'\.\/World3D'\s*\)/g,
+  // The grammar topic PDF (pdfmake) is drawn only after a click.
+  "app/grammar-classroom/live/PdfButton.tsx": /import\(\s*'\.\/pdf\/download'\s*\)/g,
 };
 
 const NOCHE_STREET = "app/noche-abierta/street.mjs";

@@ -100,12 +100,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'PONERSE · el cambio', sentence: 'A las ocho, Javier [[se puso nervioso|orange]].', idea: 'En un momento, algo cambia: de tranquilo a nervioso.', en: 'At eight, Javier got nervous. (a quick change)' },
             { tone: 'blue', label: 'QUEDARSE · el resultado', sentence: 'Al final, Javier [[se quedó tranquilo|blue]].', idea: 'Después de algo (la fiesta salió bien), así queda Javier.', en: 'In the end, Javier was reassured. (the state he was left in)' },
           ] },
-          { kind: 'decide', title: '¿Estar, ponerse o quedarse?', steps: [
-            { q: '¿La persona no se va y sigue en un lugar? (en casa, en la fiesta, hasta las tres)', yes: 'Usa **quedarse** = to stay: «Me quedé en casa».', no: 'next' },
-            { q: '¿Solo describes cómo está alguien, sin cambio?', yes: 'Usa **estar**: «Javier estaba tranquilo».', no: 'next' },
-            { q: '¿Es una reacción rápida? (una emoción, el color de la cara, la salud)', yes: 'Usa **ponerse**: «Se puso nervioso», «Se puso roja».', no: 'next' },
-            { q: '¿Es el estado en que queda la persona después? (callado, dormido, sorprendido, sin palabras)', yes: 'Usa **quedarse**: «Se quedó callada».', no: 'Piensa otra vez: ¿estado, reacción o resultado?' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Compañeros frecuentes · Frequent partners', text: 'Algunas palabras van casi siempre con un verbo. Con **ponerse**: nervioso, rojo, contento, serio, enfermo. Con **quedarse**: callado, dormido, sorprendido, solo, sin palabras. Algunas van con los dos: «se puso triste» (la reacción) y «se quedó triste» (así estuvo después, un tiempo). 🌎 En muchos países de América también se dice **enfermarse**: «me enfermé» = me puse enfermo.', en: 'Some words almost always go with one verb. With ponerse: nervous, red, happy, serious, ill. With quedarse: quiet, asleep, surprised, alone, speechless. Some go with both: “se puso triste” (the reaction) and “se quedó triste” (how she felt afterwards, for a while). In many Latin American countries people also say enfermarse: “me enfermé” = I got ill.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Hoy es lunes y Marcos ya ___ bien: no tiene fiebre.', options: ['está', 'se pone', 'se queda'], answer: 0, why: 'Describes cómo está Marcos ahora, sin cambio: estar.', en: 'Today is Monday and Marcos is already well: he has no fever.' },

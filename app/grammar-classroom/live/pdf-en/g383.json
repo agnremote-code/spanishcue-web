@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "no sé si",
+   "en": "I don’t know if"
+  },
+  {
+   "es": "no sé dónde",
+   "en": "I don’t know where"
+  },
+  {
+   "es": "¿sabes…?",
+   "en": "do you know…?"
+  },
+  {
+   "es": "dime",
+   "en": "tell me"
+  },
+  {
+   "es": "¿me puede decir…?",
+   "en": "can you tell me…? (formal)"
+  },
+  {
+   "es": "no recuerdo",
+   "en": "I don’t remember"
+  },
+  {
+   "es": "la pregunta indirecta",
+   "en": "indirect question"
+  },
+  {
+   "es": "el ascensor",
+   "en": "lift, elevator"
+  },
+  {
+   "es": "el técnico / la técnica",
+   "en": "technician"
+  },
+  {
+   "es": "la portería",
+   "en": "concierge’s desk"
+  },
+  {
+   "es": "el buzón",
+   "en": "letter box"
+  },
+  {
+   "es": "el billete / el boleto",
+   "en": "ticket"
+  },
+  {
+   "es": "abrir",
+   "en": "to open"
+  },
+  {
+   "es": "venir",
+   "en": "to come"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness"
+  },
+  {
+   "es": "amable",
+   "en": "kind, polite"
+  }
+ ],
+ "en": {
+  "Preguntas indirectas iniciales: no sé dónde": "First indirect questions: no sé dónde",
+  "Pedir información con cortesía y decir lo que no sabes: «¿Me puede decir dónde está…?», «No sé si viene», «Dime qué quieres».": "Asking for information politely and saying what you don’t know: “¿Me puede decir dónde está…?”, “No sé si viene”, “Dime qué quieres”.",
+  "La pregunta sola, con ¿ ?.": "The question on its own, with ¿ ?.",
+  "La misma pregunta, más amable.": "The same question, more polite.",
+  "No es una pregunta: no lleva ¿ ?.": "It isn’t a question: no ¿ ?.",
+  "Primero va una frase de entrada: «no sé», «no recuerdo», «¿sabes…?», «dime», «¿me puedes decir…?». Después, la pregunta **como es**: la palabra interrogativa con tilde y el **verbo en indicativo**, casi siempre justo después.": "First comes an opening phrase: “no sé”, “no recuerdo”, “¿sabes…?”, “dime”, “¿me puedes decir…?”. Then the question as it is: the question word with its accent and the verb in the indicative, almost always straight after.",
+  "Cuidado con el inglés: en «where Elena **lives**» el verbo va al final. En español, lo natural es el verbo justo después: «dónde **vive** Elena».": "Careful with English: in “where Elena lives” the verb goes at the end. In Spanish it’s natural to put the verb straight after: “dónde vive Elena”.",
+  "**Puntuación:** los signos ¿ ? van solo si **toda la frase** pregunta: «¿Sabes dónde está?». «No sé dónde está» y «Dime qué quieres» terminan en punto.": "Punctuation: the marks ¿ ? only go if the whole sentence asks: “¿Sabes dónde está?”. “No sé dónde está” and “Dime qué quieres” end with a full stop.",
+  "Algunas preguntas no tienen palabra interrogativa: la respuesta es **sí o no** («¿Hay ascensor?» —Sí). Dentro de otra frase, estas preguntas se unen con **si**, sin tilde (if / whether).": "Some questions have no question word: the answer is yes or no (“¿Hay ascensor?” —Sí). Inside another sentence, these questions are joined with si, without an accent (if / whether).",
+  "No añadas «que»: «No sé si viene», no «no sé que si viene».": "Don’t add “que”: “No sé si viene”, not “no sé que si viene”.",
+  "Una pregunta de sí o no dentro de la frase.": "A yes / no question inside the sentence.",
+  "SI · condición (if), clase 078": "Si · condition (if), class 078",
+  "Una condición: si pasa A, pasa B.": "A condition: if A happens, B happens.",
+  "La respuesta. Con tilde.": "The answer. With an accent.",
+  "QUÉ · CUÁL · A QUÉ HORA…": "Qué · cuál · a qué hora…",
+  "Todo lo que aprendiste en la clase 023 sigue igual: **qué** + nombre, **cuál** + ser o para elegir, **cuánto / cuánta / cuántos / cuántas** con concordancia, y la preposición **delante**: a qué hora, con quién, de dónde.": "Everything you learnt in class 023 stays the same: qué + noun, cuál + ser or to choose, cuánto / cuánta / cuántos / cuántas with agreement, and the preposition in front: a qué hora, con quién, de dónde.",
+  "Con preposición, la preposición va delante, como en la pregunta: «¿**Con quién** vive?» → «No sé **con quién** vive» (no «no sé quién vive con»).": "With a preposition, the preposition goes in front, as in the question: “¿Con quién vive?” → “No sé con quién vive” (not “no sé quién vive con”).",
+  "Primer día en Los Almendros": "First day at Los Almendros",
+  "SI · SÍ O NO": "Si · yes or no",
+  "Billete, boleto, pasaje": "Billete, boleto, pasaje (ticket)",
+  "Es una pregunta (¿dónde está?) dentro de otra frase: «dónde» conserva la tilde.": "It’s a question (¿dónde está?) inside another sentence: “dónde” keeps its accent.",
+  "«¿Viene el técnico?» se responde con sí o no: no tiene palabra interrogativa. Se une con «si».": "“¿Viene el técnico?” is answered with yes or no: it has no question word. It’s joined with “si”.",
+  "Después de «no sé» va directamente «si» o la palabra interrogativa. No añadas «que».": "After “no sé” comes “si” or the question word straight away. Don’t add “que”.",
+  "Sin tilde, «dime que quieres» significa «tell me that you want (it)». Para preguntar «what»: qué, con tilde.": "Without an accent, “dime que quieres” means “tell me that you want (it)”. To ask “what”: qué, with an accent.",
+  "«No sé…» no pregunta: es una afirmación. Los signos ¿ ? van solo si toda la frase pregunta: «¿Sabes cuándo abre?».": "“No sé…” doesn’t ask: it’s a statement. The marks ¿ ? only go if the whole sentence asks: “¿Sabes cuándo abre?”."
+ }
+}

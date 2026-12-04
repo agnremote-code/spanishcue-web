@@ -38,12 +38,15 @@ const WORLDS = [
   ['lluvia-de-estrellas', 'public/lluvia-de-estrellas/portada.webp'],
   ['estudio-de-tatuajes', 'public/estudio-de-tatuajes/portada.webp'],
   ['la-vendimia', 'public/la-vendimia/portada.webp'],
+  ['nochevieja-cuenta-atras-2027', 'public/nochevieja-cuenta-atras-2027/portada.webp'],
+  ['gimnasio-la-estacion', 'public/gimnasio-la-estacion/portada.webp'],
   ['noche-abierta', 'public/noche-abierta/portada.webp', ''], // 16:9 kept (tests/noche-abierta)
   ['hospital-san-casi-vivo', 'public/hospital-san-casi-vivo/portada.webp'],
   ['madrid-infectada', 'public/madrid-infectada/portada.webp'],
   ['marketing-de-casinos', 'public/marketing-de-casinos/portada.webp'],
   ['reino', 'public/reino/portada.webp'],
   ['la-feria-de-villaluz', 'public/la-feria-de-villaluz/portada.webp'],
+  ['navidad-calle-de-la-estrella', 'public/navidad-calle-de-la-estrella/portada.webp'],
 ];
 if (name === 'mas-alla' || name === 'mundos') {
   for (const [art, path, fit = 'cover16x10'] of WORLDS) {

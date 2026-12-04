@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "a",
+   "en": "to"
+  },
+  {
+   "es": "de",
+   "en": "from, of"
+  },
+  {
+   "es": "en",
+   "en": "in, at, on"
+  },
+  {
+   "es": "con",
+   "en": "with"
+  },
+  {
+   "es": "sin",
+   "en": "without"
+  },
+  {
+   "es": "la sucursal",
+   "en": "branch (office)"
+  },
+  {
+   "es": "la empresa de mensajería",
+   "en": "courier company"
+  },
+  {
+   "es": "el reparto",
+   "en": "delivery round"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "el cliente / la clienta",
+   "en": "customer"
+  },
+  {
+   "es": "la dirección",
+   "en": "address"
+  },
+  {
+   "es": "la furgoneta",
+   "en": "van"
+  },
+  {
+   "es": "llegar",
+   "en": "to arrive"
+  },
+  {
+   "es": "venir de",
+   "en": "to come from"
+  }
+ ],
+ "en": {}
+}

@@ -85,9 +85,9 @@ export const AYUDA = {
     falsos: [['ligar', 'paquerar (para «ligar para alguém» diga «llamar»)']],
   },
   'm5-informe': {
-    situacao: 'Olga, diretora financeira, quer saber o que aconteceu nesta semana. Conte usando o passado e números.',
+    situacao: 'Olga, diretora financeira, quer saber como está tudo nesta semana. Conte três coisas com números: no A1, no presente («Esta semana tenemos…», «Ya está bien»); a partir do A2, no passado.',
     vocab: [['la semana pasada / esta semana', 'a semana passada / esta semana', 'cuándo pasó'], ['hubo', 'houve', 'pasado de «hay»'], ['resolver', 'resolver', 'encontrar la solución'], ['el informe', 'o relatório', 'documento con datos']],
-    gramatica: 'Pretérito indefinido (= pretérito perfeito do português): «hablé», «hice», «hubo», «pagamos». Pretérito perfeito composto espanhol, comum na Espanha para «esta semana»: «he hablado», «hemos resuelto».',
+    gramatica: 'A1: presente e «hay»: «Esta semana tenemos una asistente nueva», «La nómina ya está bien». A partir do A2: pretérito indefinido (= pretérito perfeito do português): «hablé», «hice», «hubo», «pagamos». Pretérito perfeito composto espanhol, comum na Espanha para «esta semana»: «he hablado», «hemos resuelto».',
     falsos: [['acabar de', 'acabar de (igual): «acabo de hablar» = «acabei de falar»']],
   },
   'm5-propuesta': {

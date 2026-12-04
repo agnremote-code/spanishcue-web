@@ -107,11 +107,6 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'A UNA PERSONA · imperativo (058)', sentence: 'Hugo, [[corta|violet]] la cebolla, por favor.', idea: 'Una instrucción directa a Hugo.', en: 'Hugo, chop the onion, please.' },
             { tone: 'blue', label: 'PARA TODOS · se', sentence: '[[Se corta|blue]] la cebolla en trozos pequeños.', idea: 'La receta, el cartel, el manual: para cualquier persona.', en: 'The onion is chopped into small pieces.' },
           ] },
-          { kind: 'decide', title: 'Vas a dar una instrucción · You are going to give an instruction', steps: [
-            { q: '¿Hablas directamente con una persona (Hugo, una clienta)?', yes: 'Usa el **imperativo**: «Corta la cebolla», «Pase, por favor».', no: 'next' },
-            { q: '¿Es una receta, una norma o un cartel para todos?', yes: 'Usa **se** + verbo. Sigue a la última pregunta.', no: 'Habla de la persona: «Elena corta la cebolla».' },
-            { q: '¿Hay varias cosas (los tomates, bicicletas)?', yes: 'Verbo en **plural**: «Se cortan los tomates».', no: 'Verbo en **singular**: «Se corta la cebolla», «No se puede fumar».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Elena escribe la receta en la pizarra de la cocina: «___ el queso».', options: ['Elena ralla', 'Hugo, ralla', 'Se ralla'], answer: 2, why: 'Una receta en la pizarra es para todos: se ralla el queso.', en: 'Elena writes the recipe on the kitchen board: “Grate the cheese.”' },
             { prompt: 'Elena habla con Hugo, que está a su lado: «Hugo, ___ la puerta, por favor».', options: ['se abren', 'se abre', 'abre'], answer: 2, why: 'Habla directamente con Hugo: imperativo de tú, abre.', en: 'Elena talks to Hugo, who is next to her: “Hugo, open the door, please.”' },

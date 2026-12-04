@@ -113,11 +113,6 @@ export const lesson: LiveLesson = {
               { es: 'El bibliobús, [[una biblioteca móvil con 3000 volúmenes|blue]], recorre la comarca cada quince días. […] En invierno, [[el bibliobús|blue]] no puede subir a la sierra.', en: 'The synonym is introduced once as an apposition; later, the key term is simply repeated.' },
               { es: 'Rocío Andrade y Lidia Robles diseñaron juntas el club. [[La idea de Lidia|blue]] era reunir a madres e hijos.', en: '“Su idea” would be ambiguous between two women; “de + name” settles it.' },
             ] },
-          { kind: 'decide', title: '¿Pronombre o nombre? · Pronoun or noun?', steps: [
-            { q: '¿Ha cambiado el tema o el apartado desde la última mención?', yes: 'Vuelve al nombre pleno, con un recordatorio si la ausencia ha sido larga.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Hay otro referente del mismo género y número entre medias o en la misma frase?', yes: 'Usa nombre o función, «el primero / este último» si la pareja está fresca, o «de + nombre» en lugar de «su».', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿El referente es el tema de la frase anterior?', yes: 'Basta el sujeto tácito o un pronombre.', no: 'Usa demostrativo + nombre («este programa», «esa objeción»).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Diez páginas después de presentar el bibliobús, el informe dice: «La furgoneta no subió a la sierra en enero». ¿Qué riesgo hay?', options: ['Ninguno: es un sinónimo exacto.', 'Que «furgoneta» sea demasiado formal.', 'Que el lector piense que se habla de otro vehículo.'], answer: 2, why: 'Un nombre nuevo, lejos de la última mención, sugiere un referente nuevo. Lo seguro es repetir «el bibliobús».', en: 'What is the risk here?' },
             { prompt: '«Rocío habló con Lidia sobre su horario.» ¿Cómo se deshace la ambigüedad?', options: ['Rocío habló con Lidia sobre su mismo horario.', 'Rocío habló con Lidia sobre el horario de esta última.', 'Rocío habló con Lidia sobre el horario suyo.'], answer: 1, why: '«Esta última» señala a Lidia, la última mencionada; «suyo» y «su mismo» siguen siendo ambiguos.', en: 'How do you remove the ambiguity?' },

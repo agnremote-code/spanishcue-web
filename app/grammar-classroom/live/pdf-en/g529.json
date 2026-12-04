@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "la paráfrasis",
+   "en": "paraphrase"
+  },
+  {
+   "es": "el compromiso epistémico",
+   "en": "epistemic commitment"
+  },
+  {
+   "es": "la certeza",
+   "en": "certainty"
+  },
+  {
+   "es": "la atribución",
+   "en": "attribution"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "el indicio",
+   "en": "sign, clue"
+  },
+  {
+   "es": "la prueba",
+   "en": "proof"
+  },
+  {
+   "es": "el escalón",
+   "en": "step, level"
+  },
+  {
+   "es": "el verbo de atribución",
+   "en": "reporting verb"
+  },
+  {
+   "es": "el cuantificador",
+   "en": "quantifier"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "el deíctico",
+   "en": "deictic word"
+  },
+  {
+   "es": "nominalizar",
+   "en": "to nominalise"
+  },
+  {
+   "es": "dar pie a",
+   "en": "to give grounds for"
+  },
+  {
+   "es": "la infidelidad",
+   "en": "unfaithfulness (to the source)"
+  },
+  {
+   "es": "el borrador",
+   "en": "draft"
+  },
+  {
+   "es": "la relación causal",
+   "en": "causal relationship"
+  },
+  {
+   "es": "el poseedor",
+   "en": "possessor"
+  }
+ ],
+ "en": {
+  "Paráfrasis avanzada preservando compromiso epistémico": "Advanced paraphrase preserving epistemic commitment",
+  "Parafrasear y resumir textos ajenos con exactamente la misma certeza, atribución y alcance que el original.": "Paraphrase and summarise other people's texts with exactly the same certainty, attribution and scope as the original.",
+  "Convierte un indicio en una prueba y una asociación en una causa.": "It turns a sign into proof and an association into a cause.",
+  "Otra estructura, la misma cautela y la misma fuente.": "A different structure, the same caution and the same source.",
+  "Lo rebaja: un resultado se presenta como simple idea.": "It downgrades it: a result is presented as a mere idea.",
+  "CAMBIAR LA ESTRUCTURA, NO EL ESCALÓN": "CHANGE THE STRUCTURE, NOT THE LEVEL",
+  "«Quizá» y «tal vez» antes del verbo admiten subjuntivo e indicativo (el subjuntivo suele marcar más duda); detrás del verbo, indicativo: «Lloverá, quizá». «Seguramente» no equivale a «seguro»: en la mayoría de sus usos significa «probablemente».": "«Quizá» and «tal vez» (perhaps) before the verb allow the subjunctive and the indicative (the subjunctive usually marks more doubt); after the verb, indicative: «Lloverá, quizá» (It will rain, perhaps). «Seguramente» is not the same as «seguro» (certain): in most of its uses it means «probably».",
+  "LA FUERZA DEL VERBO QUE ATRIBUYE": "THE FORCE OF THE REPORTING VERB",
+  "Al citar un estudio, **el verbo de atribución ya afirma algo** sobre la solidez del resultado. Subirlo («sugiere» → «demuestra») engaña al lector; bajarlo («establece» → «plantea») traiciona al autor. La atribución también cuenta: «**según** el estudio» mantiene tu distancia; «**como demuestra** el estudio» significa que tú, quien escribe, lo das por bueno. Y los verbos de actitud interpretan al autor: «**reconoce**» (una limitación que admite), «**advierte**» (un aviso), «**sostiene**» (una postura argumentada). Úsalos solo si el original da pie a esa lectura.": "When citing a study, **the reporting verb already asserts something** about how solid the result is. Raising it («sugiere» → «demuestra», suggests → proves) misleads the reader; lowering it («establece» → «plantea», establishes → raises) betrays the author. Attribution counts too: «**según** el estudio» (according to the study) keeps your distance; «**como demuestra** el estudio» (as the study proves) means that you, the writer, accept it. And attitude verbs interpret the author: «**reconoce**» (acknowledges: a limitation they admit), «**advierte**» (warns), «**sostiene**» (argues: a reasoned position). Use them only if the original gives grounds for that reading.",
+  "«Afirma», «señala», «explica» e «indica» (en el sentido de «dice») son neutros: atribuyen sin valorar. Úsalos cuando no sepas qué fuerza tiene la afirmación.": "«Afirma», «señala», «explica» and «indica» (in the sense of «says») are neutral: they attribute without evaluating. Use them when you don't know how strong the claim is.",
+  "CUANTIFICADORES, CONDICIONES, CONCESIONES Y NEGACIÓN": "QUANTIFIERS, CONDITIONS, CONCESSIONS AND NEGATION",
+  "El compromiso no está solo en los modalizadores. Los **cuantificadores** fijan hasta dónde llega la afirmación: «algunos», «la mayoría» y «casi todos» son tres afirmaciones distintas. Las **condiciones** hacen depender una afirmación de otra: «si se confirmara…, cabría…» no es «hay que». Las **concesiones** llevan la limitación que el autor quiso dejar clara: si quitas «aunque la muestra es pequeña», la afirmación crece. Y la **negación** tiene alcance: «no todos» no es «ninguno», y «no se observaron diferencias» (el estudio no las encontró) no es «no hay diferencias» (no existen).": "Commitment is not only in the modal expressions. **Quantifiers** set how far the claim goes: «algunos» (some), «la mayoría» (most) and «casi todos» (almost all) are three different claims. **Conditions** make one claim depend on another: «si se confirmara…, cabría…» (if it were confirmed…, it might…) is not «hay que» (we must). **Concessions** carry the limitation the author wanted to make clear: if you remove «aunque la muestra es pequeña» (although the sample is small), the claim grows. And **negation** has scope: «no todos» (not all) is not «ninguno» (none), and «no se observaron diferencias» (the study did not find any) is not «no hay diferencias» (they do not exist).",
+  "Un estudio que «no permite establecer una relación causal» no dice que no haya relación: dice que su diseño no basta para saber si una cosa provoca la otra.": "A study that «does not allow a causal relationship to be established» does not say there is no relationship: it says its design is not enough to know whether one thing causes the other.",
+  "DE LA PRIMERA A LA TERCERA PERSONA · DEL VERBO AL SUSTANTIVO": "FROM FIRST TO THIRD PERSON · FROM VERB TO NOUN",
+  "Al contar en pasado lo que dijo otro cambian los **tiempos** («creemos» → «creían»; «hemos medido» → «habían medido»; «haya» → «hubiera»), las **personas** («nuestros datos» → «los datos del equipo») y los **deícticos** («el año que viene» → «al año siguiente»). Si lo dicho sigue vigente, también vale el presente: «Ochoa dice que creen…». Lo que **nunca** cambia es el grado de certeza: «creemos» no pasa a «saben», ni «podría» a «será». Al **nominalizar**, la cautela tiene que viajar con el sustantivo, casi siempre como adjetivo: «es posible que estén relacionados» → «la **posible** relación». Sin «posible», has subido el compromiso; con «**supuesta**», añades una desconfianza que el autor no expresó.": "When reporting in the past what someone else said, the **tenses** change («creemos» → «creían»; «hemos medido» → «habían medido»; «haya» → «hubiera»), as do the **persons** («nuestros datos» → «los datos del equipo» = the team's data) and the **deictic words** («el año que viene» → «al año siguiente» = next year → the following year). If what was said is still valid, the present also works: «Ochoa dice que creen…». What **never** changes is the degree of certainty: «creemos» (we believe) does not become «saben» (they know), nor «podría» (could) «será» (will be). When **nominalising**, the caution has to travel with the noun, almost always as an adjective: «es posible que estén relacionados» → «la **posible** relación» (the possible relationship). Without «posible», you have raised the commitment; with «**supuesta**» (supposed), you add a distrust the author did not express.",
+  "El pronombre «sus» puede ser ambiguo en tercera persona («sus datos»: ¿de Ochoa o de los vecinos?). Si hay duda, nombra al poseedor: «los datos del equipo».": "The pronoun «sus» can be ambiguous in the third person («sus datos»: Ochoa's or the residents'?). If in doubt, name the possessor: «los datos del equipo».",
+  "Elena revisa el resumen de Marcos": "Elena reviews Marcos's summary",
+  "Redacción de «Ciudad Abierta», jueves por la mañana. Elena tiene en la mesa el resumen del estudio y, al lado, el borrador de Marcos.": "The «Ciudad Abierta» newsroom, Thursday morning. Elena has the study's abstract on her desk and, next to it, Marcos's draft.",
+  "Doble subida: «demuestran» convierte el indicio en prueba y «como» hace que quien escribe lo dé por cierto.": "A double upgrade: «demuestran» turns the sign into proof and «como» makes the writer take it as true.",
+  "Rebaja: el resultado firme parece una hipótesis. También es infidelidad.": "Downgrade: the solid result looks like a hypothesis. That is also unfaithful.",
+  "Con «todos» delante de un verbo negado la frase es ambigua: puede entenderse como «ninguno».": "With «todos» before a negated verb the sentence is ambiguous: it can be understood as «none».",
+  "Se ha perdido la condición: una posibilidad futura se presenta como recomendación actual.": "The condition has been lost: a future possibility is presented as a current recommendation.",
+  "Al nominalizar se ha caído el adjetivo que llevaba la cautela.": "When nominalising, the adjective that carried the caution has been dropped.",
+  "«Es posible que» exige subjuntivo. Cambiar de estructura obliga a revisar el modo.": "«Es posible que» requires the subjunctive. Changing the structure means checking the mood.",
+  "Al pasar a estilo indirecto se cambian los tiempos, no la certeza: «creer» no es «saber».": "When switching to indirect speech the tenses change, not the certainty: «creer» is not «saber»."
+ }
+}

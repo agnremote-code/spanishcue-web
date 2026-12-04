@@ -118,17 +118,11 @@ export const lesson: LiveLesson = {
             ['ir', '**voy**', 'vas', 'vas', 'va'],
           ], note: 'Hoy solo necesitas reconocerlos y usar la forma de **yo** en tu rutina: «**Salgo** de casa a las ocho».' },
           { kind: 'tip', icon: '👀', title: 'Para más adelante', text: 'Otros verbos cambian la vocal de la raíz: c**ie**rro, emp**ie**zo, p**ue**do. Los vas a ver en el audio de hoy, pero los estudiamos en otra clase.', en: 'Stem-changing verbs come later.' },
+          { kind: 'tip', icon: '✋', title: 'Sin pronombre', text: 'En español el pronombre no es obligatorio: la terminación ya dice la persona. «**Trabajo** en una tienda» = «Yo trabajo en una tienda».', en: 'The ending shows the person, so “yo” is optional.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Todos los días yo ___ de casa a las siete.', options: ['salgo', 'salo', 'sale'], answer: 0, why: 'Salir es especial con yo: salgo.' },
             { prompt: 'Los domingos ___ la comida para toda la semana.', options: ['haco', 'hago', 'hace'], answer: 1, why: 'Hacer es especial con yo: hago.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero la persona, después la idea.', blocks: [
-          { kind: 'decide', title: 'Para cada frase en presente, responde', steps: [
-            { q: '¿Sabes quién hace la acción (yo, tú, ella, nosotros…)?', yes: 'next', no: 'Busca el sujeto. La terminación depende de la persona: habl**o**, habl**as**, habl**a**…' },
-            { q: '¿La acción pasa muchas veces?', yes: 'Es una **rutina**: «Los sábados [[visito|blue]] a mi familia».', no: 'Si pasa en este momento, es **ahora**: «Ahora [[escribo|teal]] un mensaje». Si es verdad siempre, es un **hecho general**: «El agua [[hierve|violet]] a cien grados».' },
-          ] },
-          { kind: 'tip', icon: '✋', title: 'Sin pronombre', text: 'En español el pronombre no es obligatorio: la terminación ya dice la persona. «**Trabajo** en una tienda» = «Yo trabajo en una tienda».', en: 'The ending shows the person, so “yo” is optional.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Mira la terminación.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },
@@ -204,9 +198,7 @@ export const lesson: LiveLesson = {
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
             { context: 'Es la rutina de Ana.', prompt: 'Todos los días Ana ___ a las siete.', options: ['sale', 'salió', 'saldrá'], answer: 0, why: '«Todos los días» indica una rutina: presente. Ella: sale.' },
-            { context: 'Tú y tu familia, cada mañana.', prompt: 'Nosotros ___ café por la mañana.', options: ['tomamos', 'toman', 'tomemos'], answer: 0, why: 'Nosotros: tom + amos.' },
             { context: 'Hablas de tu trabajo.', prompt: 'Yo ___ en una oficina todos los días.', options: ['trabajo', 'trabaja', 'trabajamos'], answer: 0, why: 'Yo: trabaj + o.' },
-            { context: 'Preguntas a un amigo.', prompt: '¿Tú ___ cerca del centro?', options: ['viven', 'vives', 'vivimos'], answer: 1, why: 'Tú: viv + es.' },
             { context: 'Tus padres y el idioma.', prompt: 'Mis padres ___ portugués en casa.', options: ['hablan', 'hablo', 'habla'], answer: 0, why: 'Mis padres = ellos: habl + an.' },
             { context: 'Tu hermano, en este momento.', prompt: 'Ahora mi hermano ___ en la cocina.', options: ['comes', 'come', 'comen'], answer: 1, why: 'Mi hermano = él: com + e.' },
           ] },
@@ -332,7 +324,6 @@ export const lesson: LiveLesson = {
             { prompt: 'Mi hermano ___ en un hospital.', options: ['trabaja', 'trabajo', 'trabajan'], answer: 0, why: 'Mi hermano = él: trabaja.' },
             { prompt: 'Nosotros ___ en un apartamento pequeño.', options: ['viven', 'vivimos', 'vivemos'], answer: 1, why: 'Vivir, nosotros: vivimos.' },
             { prompt: 'Los domingos yo ___ la comida.', options: ['hago', 'haco', 'hace'], answer: 0, why: 'Hacer es especial con yo: hago.' },
-            { prompt: '«Ahora escribo un mensaje.» ¿Qué expresa?', options: ['Un hábito.', 'Una acción de este momento.', 'Un hecho general.'], answer: 1, why: '«Ahora» marca el momento actual.' },
           ] },
         ] },
         { title: 'Tus errores y repaso', blocks: [

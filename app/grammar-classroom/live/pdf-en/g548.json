@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "el verbo defectivo",
+   "en": "defective verb"
+  },
+  {
+   "es": "soler",
+   "en": "to usually do"
+  },
+  {
+   "es": "atañer",
+   "en": "to concern"
+  },
+  {
+   "es": "concernir",
+   "en": "to concern"
+  },
+  {
+   "es": "incumbir",
+   "en": "to be the responsibility of"
+  },
+  {
+   "es": "competer",
+   "en": "to fall within the remit of"
+  },
+  {
+   "es": "abolir",
+   "en": "to abolish"
+  },
+  {
+   "es": "derogar",
+   "en": "to repeal"
+  },
+  {
+   "es": "suprimir",
+   "en": "to abolish, to remove"
+  },
+  {
+   "es": "acontecer",
+   "en": "to happen"
+  },
+  {
+   "es": "acaecer",
+   "en": "to occur"
+  },
+  {
+   "es": "unipersonal",
+   "en": "impersonal (weather) verb"
+  },
+  {
+   "es": "el hábito",
+   "en": "habit"
+  },
+  {
+   "es": "la desinencia",
+   "en": "verb ending"
+  },
+  {
+   "es": "balbucear",
+   "en": "to stammer"
+  },
+  {
+   "es": "la competencia",
+   "en": "remit, jurisdiction"
+  },
+  {
+   "es": "agredir",
+   "en": "to attack"
+  },
+  {
+   "es": "las pruebas",
+   "en": "proofs"
+  }
+ ],
+ "en": {
+  "Verbos defectivos: soler, atañer, concernir, abolir": "Defective verbs: soler, atañer, concernir, abolir",
+  "Reconocer los verbos de conjugación incompleta y saber qué decir cuando la forma que buscas no existe o no conviene.": "Recognise verbs with incomplete conjugation and know what to say when the form you are looking for does not exist or is not appropriate.",
+  "Soler expresa hábito: no tiene futuro ni formas perfectivas.": "Soler expresses habit: it has no future or perfective forms.",
+  "El sujeto es siempre una cosa o un asunto: solo tercera persona.": "The subject is always a thing or a matter: third person only.",
+  "Llover no tiene sujeto… salvo en sentido figurado, y entonces concuerda.": "Llover has no subject… except in a figurative sense, and then it agrees.",
+  "**Soler + infinitivo** expresa una acción **habitual**. Un hábito se presenta como algo **abierto, sin límites**, y por eso el verbo solo aparece en tiempos **imperfectivos**: presente e imperfecto, sobre todo. No se usa en futuro ni condicional (no se predice un hábito con *soler*), ni en indefinido (que cerraría la acción), ni en imperativo. Para esos huecos hay alternativas: **acostumbrar (a)**, **tener (por) costumbre**, o un adverbio como **normalmente, habitualmente, por lo general** con el tiempo que haga falta.": "**Soler + infinitive** expresses a **habitual** action (to usually do). A habit is presented as something **open, without limits**, and so the verb only appears in **imperfective** tenses: present and imperfect, above all. It is not used in the future or conditional (you don't predict a habit with *soler*), nor in the preterite (which would close the action), nor in the imperative. There are alternatives for those gaps: **acostumbrar (a)** (to be in the habit of), **tener (por) costumbre** (to have the custom of), or an adverb like **normalmente, habitualmente, por lo general** (normally, usually, generally) with whatever tense is needed.",
+  "Con sujeto de cosa, *soler* indica **frecuencia**, no costumbre voluntaria: «Aquí suele llover en abril».": "With a thing as subject, *soler* indicates **frequency**, not voluntary habit: «Aquí suele llover en abril» (It usually rains here in April).",
+  "Estos verbos dicen que **un asunto afecta o corresponde a alguien**. El sujeto es el asunto, así que solo se usan en **tercera persona** (y en formas no personales: *atañer, concerniente, incumbiendo*). **Atañer** y **concernir**: afectar, tener relación. **Incumbir**: ser responsabilidad u obligación de alguien. **Competer**: pertenecer a la competencia o atribución de alguien (no confundir con *competir*). Son propios del registro **formal**, sobre todo jurídico y administrativo.": "These verbs say that **a matter affects or concerns someone**. The subject is the matter, so they are only used in the **third person** (and in non-personal forms: *atañer, concerniente, incumbiendo*). **Atañer** and **concernir**: to affect, to be related to. **Incumbir**: to be someone's responsibility or duty. **Competer**: to fall within someone's remit or powers (not to be confused with *competir*, to compete). They belong to **formal** register, especially legal and administrative.",
+  "Ortografía: **atañe, atañó, atañera** (sin i tras la ñ); **concierne, concernió**, subjuntivo **concierna**.": "Spelling: **atañe, atañó, atañera** (no i after the ñ); **concierne, concernió**, subjunctive **concierna**.",
+  "Los verbos de **suceso** tienen por sujeto un hecho, de modo que tampoco se conjugan en primera ni segunda persona con ese sentido. **Ocurrir** y **suceder** son generales; **acontecer** y **acaecer** pertenecen al registro narrativo, histórico o jurídico. (*Suceder* sí tiene todas las personas cuando significa «ocupar el lugar de alguien»: «Sucedí a mi padre en la empresa».)": "Verbs of **happening** have an event as subject, so they are not conjugated in the first or second person with that meaning either. **Ocurrir** and **suceder** are general; **acontecer** and **acaecer** belong to narrative, historical or legal register. (*Suceder* does have all persons when it means «to take someone's place»: «Sucedí a mi padre en la empresa» = I succeeded my father in the company.)",
+  "En sentido propio, **llover, nevar, granizar, tronar, amanecer, anochecer** son **unipersonales**: no tienen sujeto y van en tercera persona del singular. Pero en usos **figurados** admiten sujeto y **concuerdan** con él: «Le **llovieron** las ofertas», «Me **llueven** los correos». **Amanecer** y **anochecer** se conjugan en todas las personas cuando significan «estar en cierto lugar o estado al empezar el día o la noche»: «**Amanecimos** en la frontera».": "In their literal sense, **llover, nevar, granizar, tronar, amanecer, anochecer** (to rain, snow, hail, thunder, dawn, get dark) are **impersonal**: they have no subject and go in the third person singular. But in **figurative** uses they allow a subject and **agree** with it: «Le **llovieron** las ofertas» (Offers poured in for him), «Me **llueven** los correos» (Emails are raining down on me). **Amanecer** and **anochecer** are conjugated in all persons when they mean «to be in a certain place or state at daybreak or nightfall»: «**Amanecimos** en la frontera» (We woke up at the border).",
+  "**Abolir** fue durante siglos el ejemplo clásico de verbo defectivo **por razones de forma**: solo se usaban las formas con **-i-** en la desinencia. Las academias admiten hoy la **conjugación completa** (*abolo, aboles, abola*), pero esas formas siguen sonando extrañas a muchos hablantes, y en textos cuidados se suelen **evitar** con sinónimos: *derogar* (una ley), *suprimir*, *anular*. Algo parecido ocurrió con **agredir** y **transgredir**, que ya se conjugan sin reparos (*agredo, transgrede*). **Balbucir** carece de las formas con -zc- (no «balbuzco»): se suple con **balbucear**.": "For centuries **abolir** was the classic example of a verb defective **for reasons of form**: only the forms with **-i-** in the ending were used. The academies now accept the **full conjugation** (*abolo, aboles, abola*), but those forms still sound strange to many speakers, and in careful texts they are usually **avoided** with synonyms: *derogar* (a law: to repeal), *suprimir* (to abolish), *anular* (to cancel). Something similar happened with **agredir** and **transgredir** (to attack, to transgress), which are now conjugated without hesitation (*agredo, transgrede*). **Balbucir** lacks the forms with -zc- (not «balbuzco»): **balbucear** (to stammer) fills the gap.",
+  "Informe anual, tercera lectura": "Annual report, third reading",
+  "Una mesa larga, pruebas impresas, lápices rojos. Matilde lleva treinta años corrigiendo; Iván, tres meses.": "A long table, printed proofs, red pencils. Matilde has been proofreading for thirty years; Iván, for three months.",
+  "Soler no tiene futuro.": "Soler has no future.",
+  "Soler no se usa en indefinido.": "Soler is not used in the preterite.",
+  "Concuerda con el sujeto plural.": "It agrees with the plural subject.",
+  "Competer, no competir.": "Competer, not competir.",
+  "Uso figurado con sujeto: concuerda.": "Figurative use with a subject: it agrees."
+ }
+}

@@ -31,6 +31,7 @@ import { authorizePurchaseClaim } from "../purchase-claim-cookie";
 import { latestDayPass } from "../../db/day-pass";
 import LessonPurchase from "./LessonPurchase";
 import { lessonGallery, lessonSaleCopy, lessonOnSale } from "../lesson-sale";
+import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../lesson-packs";
 import { ownsLesson } from "../../db/lesson-purchases";
 
 export const dynamic = "force-dynamic";
@@ -80,6 +81,8 @@ export default async function Access({
   const ownsSaleLesson = Boolean(saleLesson && accountId &&
     await ownsLesson(env.DB, { userId: accountId, email: accountEmail }, saleLesson.id).catch(() => false));
   const saleCopy = lessonSaleCopy();
+  // «El pack de su nivel» (Ale, 2026-12-03): a PRO grammar class also opens with its level pack (Spanish only until Ale approves its English).
+  const packLevel = requestedLesson ? packLevelFromId(packIdForLesson(requestedLesson.id)) : null;
   const claimCookies = requestHeaders.get("cookie") || "";
   let resumableProvider: "paypal" | "paddle" | null = null;
   for (const provider of ["paypal", "paddle"] as const) {
@@ -144,6 +147,7 @@ export default async function Access({
           <LessonPurchase lessonId={saleLesson.id} openHref={returnTo} owned={ownsSaleLesson}
             gallery={lessonGallery(saleLesson.id, saleLesson.title)}
             dayPassHref={saleCopy.dayPassHref} dayPassLine={saleCopy.dayPassLine} annualLine={saleCopy.annualLine} />
+          {packLevel && locale === "es" ? <p className="checkout-action"><Link className="checkout-free-link" href={packPath(packLevel)} data-pack-offer={packLevel}>{`O el pack de su nivel: todas las clases de gramática ${packLevel} por ${packPriceLabel()} →`}</Link></p> : null}
           </> : <>
           <div className="founder-badge">
             <span aria-hidden="true">◆</span> {sandbox ? "PAYPAL SANDBOX · TEST" : checkoutLive ? t("paywall.founderOffer") : locale === "es" ? "PRO · checkout no configurado" : "PRO · checkout not configured"}
@@ -164,6 +168,7 @@ export default async function Access({
               : `Planned Founder Price: ${priceLabel}/month. Public checkout is not active yet.`}</p>
 
           {checkoutLive ? <CheckoutButton signedIn={signedIn} returnTo={returnTo} discount10={params.oferta === "descuento10"} /> : <FounderAccessForm defaultEmail={accountEmail} priceLabel={`${priceLabel}/${locale === "es" ? "mes" : "month"}`} returnTo={returnTo} />}
+          {packLevel && locale === "es" ? <p className="checkout-action"><Link className="checkout-free-link" href={packPath(packLevel)} data-pack-offer={packLevel}>{`¿Solo esta clase de gramática? El pack de su nivel trae todas las clases ${packLevel} por ${packPriceLabel()}, en un solo pago →`}</Link></p> : null}
           {resumableProvider && <p className="checkout-action"><Link className="checkout-free-link" href={`/pro/claim?provider=${resumableProvider}`}>
             {locale === "es" ? "Continuar con mi pago confirmado" : "Continue with my confirmed payment"}
           </Link></p>}

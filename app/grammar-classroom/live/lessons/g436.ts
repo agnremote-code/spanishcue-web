@@ -97,11 +97,6 @@ export const lesson: LiveLesson = {
               { es: '¿Por qué esa cara? ¡[[Ni que hubieras visto|orange]] un fantasma!', en: 'Why that face? Anyone would think you’d seen a ghost!' },
             ] },
           { kind: 'tip', icon: '🔎', title: 'Para reconocer · To recognise', text: '**Igual que si** y **lo mismo que si** funcionan como «como si»: «Nos trató **igual que si** fuéramos desconocidos». **Como si nada** es una expresión fija: «Llegó tarde y se sentó **como si nada**». **Hacer como si** significa fingir: «Hice **como si** no lo hubiera visto».', en: '“Igual que si” and “lo mismo que si” work like “como si” (just as if). “Como si nada” is a set phrase: as if nothing had happened. “Hacer como si” means to pretend: “I pretended I hadn’t seen him”.' },
-          { kind: 'decide', title: '¿Como, como si o ni que?', steps: [
-            { q: '¿Hablas de una manera real y conocida (como lo ensayamos, como te dije)?', yes: '**Como + indicativo**: «Hazlo como te dije».', no: 'next' },
-            { q: '¿Es una exclamación suelta para protestar por una exageración?', yes: '**¡Ni que + subjuntivo!** (coloquial): «¡Ni que fueras mi jefe!».', no: 'next' },
-            { q: '¿Lo imaginado habría ocurrido antes que la acción principal?', yes: '**Como si + pluscuamperfecto**: «como si hubiera visto un fantasma».', no: '**Como si + imperfecto**: «como si fuera el jefe».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía, coloca las sillas ___ las colocó Rosa en el último ensayo.', options: ['como si', 'ni que', 'como'], answer: 2, why: 'Rosa ya las colocó: es una manera real y conocida → como + indicativo.', en: 'Lucía, set the chairs the way Rosa set them at the last rehearsal.' },
             { prompt: 'Marcos se queja porque su camerino es pequeño. Lucía: «¡Ni que ___ una estrella de cine!».', options: ['fueras', 'eres', 'seas'], answer: 0, why: '«¡Ni que…!» pide imperfecto (o pluscuamperfecto) de subjuntivo: fueras.', en: 'It’s not as if you were a film star!' },
@@ -244,7 +239,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Un audio para el elenco · A voice note for the cast', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno anota cada «como si» y dice si lo imaginado es simultáneo o anterior. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra para los detalles. Anota cada «como si» y piensa: ¿simultáneo o anterior? Irene habla a todo el grupo con «ustedes», como en toda América. (Listen once for the gist and once for the details.)' } },
-          { kind: 'listen', title: 'Las notas de Irene', channel: 'AUDIO DE WHATSAPP · DE IRENE PARA EL ELENCO', src: '/audio/grammar-free/436.mp3',
+          { kind: 'listen', title: 'Las notas de Irene', channel: 'AUDIO DE WHATSAPP · DE IRENE PARA EL ELENCO', src: '/audio/grammar-live/436.mp3',
             before: 'Es miércoles por la noche. Irene manda un audio al grupo del elenco después del ensayo. ¿Qué crees que dice: qué salió bien, qué tienen que cambiar, a qué hora empiezan mañana…? (Irene sends the cast a voice note after rehearsal. What do you think she says?)',
             gist: { prompt: '¿Para qué manda Irene el audio? · Why does Irene send the voice note?', options: ['Para cancelar el estreno.', 'Para dar sus notas sobre el ensayo y recordar el horario de mañana.', 'Para presentar a una actriz nueva.'], answer: 1, why: '«Les mando las notas del ensayo de hoy» y «Mañana empezamos a las seis en punto».', en: 'She gives her notes on the rehearsal and reminds them of tomorrow’s schedule.' },
             details: [

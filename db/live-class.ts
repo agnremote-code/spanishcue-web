@@ -2,7 +2,7 @@
  *  internal users.id and `student_id` one of their students; the saved class store travels as JSON. */
 export const LIVE_CLASS_SAVED_LIMIT = 64 * 1024;
 
-export type LiveClassSaved = { values: Record<string, unknown>; results: Record<string, unknown>; pos?: { stage: number; step: number } };
+export type LiveClassSaved = { values: Record<string, unknown>; results: Record<string, unknown>; pos?: { stage: number; step: number }; layout?: number };
 export type LiveClassSummary = { studentId: string; pos: { stage: number; step: number } | null; updatedAt: number };
 
 const nowSeconds = () => Math.floor(Date.now() / 1000);
@@ -10,7 +10,7 @@ const nowSeconds = () => Math.floor(Date.now() / 1000);
 /** Accepts only the shape the class store writes; anything else is dropped so a bad save never breaks a class. */
 export function parseLiveClassSaved(raw: unknown): LiveClassSaved | null {
   if (!raw || typeof raw !== 'object') return null;
-  const { values, results, pos } = raw as Record<string, unknown>;
+  const { values, results, pos, layout } = raw as Record<string, unknown>;
   if (!values || typeof values !== 'object' || Array.isArray(values)) return null;
   if (!results || typeof results !== 'object' || Array.isArray(results)) return null;
   const saved: LiveClassSaved = { values: values as Record<string, unknown>, results: results as Record<string, unknown> };
@@ -18,6 +18,7 @@ export function parseLiveClassSaved(raw: unknown): LiveClassSaved | null {
     const { stage, step } = pos as Record<string, unknown>;
     if (Number.isInteger(stage) && Number.isInteger(step) && Number(stage) >= 0 && Number(step) >= 0) saved.pos = { stage: Number(stage), step: Number(step) };
   }
+  if (Number.isInteger(layout) && Number(layout) > 0 && Number(layout) < 100) saved.layout = Number(layout);
   return JSON.stringify(saved).length > LIVE_CLASS_SAVED_LIMIT ? null : saved;
 }
 

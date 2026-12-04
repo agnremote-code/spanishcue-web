@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { fichaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, GrowthFooter, Section } from "../../../growth/components";
 import { EleTopbar, eleMetadata } from "../../components";
 import { MATERIAL_ELE_PATH } from "../../data";
@@ -68,6 +70,8 @@ export default async function FichaParaProfesPage({ params }: Props) {
   const content = page ? await fichaContent(page.id, false) : undefined;
   if (!page || !content) notFound();
   const siblings = fichasGratis.filter((other) => other.level === page.level && other.slug !== page.slug);
+  // Same sheet as /fichas-gratis (its canonical): the source line points there.
+  const extract = fichaExtractable({ name: page.name, level: page.level, path: page.freePath, free: true }, content);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -78,6 +82,7 @@ export default async function FichaParaProfesPage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}><FreeBadge /> Ficha ELE {page.level}</p>
             <h1 className={styles.title}>{page.freeH1}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{content.subtitle}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <PrintButton label="Descargar ficha completa en PDF" />
@@ -85,6 +90,7 @@ export default async function FichaParaProfesPage({ params }: Props) {
             </div>
           </section>
           <FichaSheet content={content} />
+          <ListoParaClase lines={extract.listo} path={page.freePath} />
           <SoftCta />
           <div className={print.noPrint}>
             <Section title={`Más fichas ${page.level} completas y gratis`}>

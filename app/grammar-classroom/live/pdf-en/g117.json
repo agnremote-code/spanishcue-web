@@ -1,0 +1,106 @@
+{
+ "vocab": [
+  {
+   "es": "depender de",
+   "en": "to depend on"
+  },
+  {
+   "es": "darse cuenta de",
+   "en": "to realize"
+  },
+  {
+   "es": "acordarse de",
+   "en": "to remember"
+  },
+  {
+   "es": "recordar",
+   "en": "to remember"
+  },
+  {
+   "es": "insistir en",
+   "en": "to insist on"
+  },
+  {
+   "es": "confiar en",
+   "en": "to trust"
+  },
+  {
+   "es": "reparar en",
+   "en": "to notice"
+  },
+  {
+   "es": "el complemento",
+   "en": "complement"
+  },
+  {
+   "es": "la oración",
+   "en": "clause"
+  },
+  {
+   "es": "el queísmo",
+   "en": "dropping a required «de»"
+  },
+  {
+   "es": "el dequeísmo",
+   "en": "adding an unneeded «de»"
+  },
+  {
+   "es": "asumir",
+   "en": "to take on"
+  },
+  {
+   "es": "asignar",
+   "en": "to assign"
+  },
+  {
+   "es": "la tarea",
+   "en": "task"
+  },
+  {
+   "es": "el catálogo",
+   "en": "catalogue"
+  },
+  {
+   "es": "la coordinadora",
+   "en": "coordinator"
+  },
+  {
+   "es": "la confianza",
+   "en": "trust"
+  },
+  {
+   "es": "constatar",
+   "en": "to state, to note"
+  }
+ ],
+ "en": {
+  "Verbos con preposición": "Verbs with prepositions",
+  "Usar depender de, darse cuenta de, insistir en y confiar en con un nombre, un infinitivo o una oración, sin perder la preposición.": "Using depender de, darse cuenta de, insistir en and confiar en with a noun, an infinitive or a clause, without losing the preposition.",
+  "DEPENDER DE · DARSE CUENTA DE · ACORDARSE DE": "DEPENDER DE · DARSE CUENTA DE · ACORDARSE DE",
+  "Estos verbos llevan **de** delante de su complemento, sea un nombre, un infinitivo o una oración con «que». **Depender de** presenta lo que condiciona un resultado; **darse cuenta de** y **acordarse de**, lo que descubrimos o recordamos.": "These verbs take **de** before their complement, whether it’s a noun, an infinitive or a clause with “que”. **Depender de** presents what conditions a result; **darse cuenta de** and **acordarse de**, what we discover or remember.",
+  "«Acordarse de» lleva preposición; **recordar**, no: «Me acuerdo **de** la reunión» = «Recuerdo la reunión».": "“Acordarse de” takes a preposition; **recordar** doesn’t: “Me acuerdo **de** la reunión” = “Recuerdo la reunión”.",
+  "El mismo verbo con tres tipos de complemento": "The same verb with three types of complement",
+  "**de + el = del**: «depende del clima», «me di cuenta del error».": "**de + el = del**: “depende del clima”, “me di cuenta del error”.",
+  "INSISTIR EN · CONFIAR EN · REPARAR EN": "INSISTIR EN · CONFIAR EN · REPARAR EN",
+  "Estos verbos llevan **en**: señalan aquello que recibe nuestra **insistencia**, nuestra **confianza** o nuestra **atención**. **Reparar en** es más culto: significa «darse cuenta de un detalle, notarlo».": "These verbs take **en**: they point to what receives our **insistence**, our **trust** or our **attention**. **Reparar en** is more literary: it means “to notice a detail”.",
+  "El **infinitivo** compacta una acción del **mismo sujeto** del verbo principal. Con **que + oración** construimos una situación completa, normalmente con **otro sujeto**. La preposición se mantiene en los dos casos.": "The **infinitive** condenses an action by the **same subject** as the main verb. With **que + clause** we build a complete situation, usually with **another subject**. The preposition stays in both cases.",
+  "Misma propuesta, otra persona responsable": "Same proposal, a different person responsible",
+  "Yo insisto y yo lo preparo. Asumo la tarea.": "I insist and I prepare it. I take on the task.",
+  "Yo insisto, pero lo prepara el equipo. Asigno la tarea.": "I insist, but the team prepares it. I assign the task.",
+  "¿Indicativo o subjuntivo después de «que»?": "Indicative or subjunctive after “que”?",
+  "El modo depende del verbo y de la intención: pedir algo a otra persona va en subjuntivo; constatar un hecho, en indicativo.": "The mood depends on the verb and the intention: asking another person for something takes the subjunctive; stating a fact, the indicative.",
+  "Si un verbo lleva preposición con un nombre, **la conserva** delante de «que»: «me di cuenta **del** error» → «me di cuenta **de que**…». Si el verbo **no** lleva preposición, no la añadas: «pienso **que**…», «creo **que**…», «digo **que**…».": "If a verb takes a preposition with a noun, **it keeps it** before “que”: “me di cuenta **del** error” → “me di cuenta **de que**…”. If the verb **doesn’t** take a preposition, don’t add one: “pienso **que**…”, “creo **que**…”, “digo **que**…”.",
+  "Quitar la preposición necesaria se llama **queísmo** («me di cuenta que»). Añadir una que no corresponde se llama **dequeísmo** («pienso de que»). Los dos se notan en un texto cuidado.": "Dropping a required preposition is called **queísmo** (“me di cuenta que”). Adding one that doesn’t belong is called **dequeísmo** (“pienso de que”). Both stand out in careful writing.",
+  "Una revisión más": "One more review",
+  "Julia y Andrés hablan con Pilar, la coordinadora, sobre el catálogo de primavera.": "Julia and Andrés talk to Pilar, the coordinator, about the spring catalogue.",
+  "¿Aceptar o no?": "Accept or not?",
+  "Inés le cuenta a su hermano Diego que le ofrecieron un trabajo en otra ciudad.": "Inés tells her brother Diego that she was offered a job in another city.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "«Me di cuenta de eso»: la preposición se mantiene delante de «que».": "“Me di cuenta de eso”: the preposition stays before “que”.",
+  "«Pienso eso», sin «de»: no añadas la preposición.": "“Pienso eso”, without “de”: don’t add the preposition.",
+  "«Depender» se construye con «de».": "“Depender” is built with “de”.",
+  "«Insistir» se construye con «en».": "“Insistir” is built with “en”.",
+  "Si actúa el mismo sujeto, usa el infinitivo.": "If the same subject acts, use the infinitive.",
+  "La preposición va delante de la palabra interrogativa.": "The preposition goes before the question word."
+ }
+}

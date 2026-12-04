@@ -1,0 +1,104 @@
+{
+ "vocab": [
+  {
+   "es": "la duda",
+   "en": "doubt"
+  },
+  {
+   "es": "dudar",
+   "en": "to doubt"
+  },
+  {
+   "es": "la posibilidad",
+   "en": "possibility"
+  },
+  {
+   "es": "la certeza",
+   "en": "certainty"
+  },
+  {
+   "es": "seguro que",
+   "en": "surely"
+  },
+  {
+   "es": "a lo mejor",
+   "en": "maybe"
+  },
+  {
+   "es": "quizás",
+   "en": "perhaps"
+  },
+  {
+   "es": "tal vez",
+   "en": "perhaps"
+  },
+  {
+   "es": "probablemente",
+   "en": "probably"
+  },
+  {
+   "es": "posiblemente",
+   "en": "possibly"
+  },
+  {
+   "es": "es posible que",
+   "en": "it’s possible that"
+  },
+  {
+   "es": "es probable que",
+   "en": "it’s likely that"
+  },
+  {
+   "es": "puede que",
+   "en": "maybe, it may be that"
+  },
+  {
+   "es": "dudo que",
+   "en": "I doubt that"
+  },
+  {
+   "es": "graduar",
+   "en": "to grade"
+  },
+  {
+   "es": "el adverbio",
+   "en": "adverb"
+  },
+  {
+   "es": "llover",
+   "en": "to rain"
+  },
+  {
+   "es": "el pronóstico",
+   "en": "forecast"
+  }
+ ],
+ "en": {
+  "Duda, posibilidad y certeza en enunciados": "Doubt, possibility and certainty in statements",
+  "Graduar la certeza, de «seguro que llueve» a «dudo que llueva», con a lo mejor, quizás y es posible que.": "Grading certainty, from “seguro que llueve” to “dudo que llueva”, with a lo mejor, quizás and es posible que.",
+  "CERTEZA + indicativo": "CERTAINTY + indicative",
+  "Irene lo presenta como un hecho: está segura. Por eso, indicativo: hace.": "Irene presents it as a fact: she’s sure. That’s why it’s indicative: hace.",
+  "POSIBILIDAD + subjuntivo": "POSSIBILITY + subjunctive",
+  "Irene no afirma nada: solo ve una posibilidad. Después de «es posible que», subjuntivo: llueva.": "Irene doesn’t state anything: she just sees a possibility. After “es posible que”, subjunctive: llueva.",
+  "CERTEZA + QUE + INDICATIVO": "CERTAINTY + QUE + INDICATIVE",
+  "Ojo a la preposición: **estar seguro de algo** → «estoy seguro **de que**…». En la conversación de muchas zonas se oye «estoy seguro que», pero en un texto cuidado escribe «de que».": "Watch the preposition: **estar seguro de algo** → “estoy seguro **de que**…”. In the conversation of many regions you hear “estoy seguro que”, but in careful writing use “de que”.",
+  "A LO MEJOR + INDICATIVO": "A LO MEJOR + INDICATIVE",
+  "**A lo mejor** significa «quizás» (maybe), pero tiene una regla fija: siempre va con **indicativo**. Es muy frecuente en la conversación, en España y en América.": "**A lo mejor** means “quizás” (maybe), but it has a fixed rule: it always goes with the **indicative**. It’s very common in conversation, in Spain and in Latin America.",
+  "Los porcentajes son orientativos: lo importante es la dirección, de la certeza a la duda. «Probable» está un poco más arriba que «posible».": "The percentages are a guide: what matters is the direction, from certainty to doubt. “Probable” is a little higher than “posible”.",
+  "POSIBILIDAD Y DUDA + QUE + SUBJUNTIVO": "POSSIBILITY AND DOUBT + QUE + SUBJUNCTIVE",
+  "Aquí no afirmas: presentas algo como **posible**, **probable** o **dudoso**. El verbo después de «que» va en **presente de subjuntivo** (las formas de la clase 088). Es la misma lógica que «no creo que venga» (clase 093): sin certeza, subjuntivo.": "Here you aren’t stating: you present something as **possible**, **likely** or **doubtful**. The verb after “que” goes in the **present subjunctive** (the forms from class 088). It’s the same logic as “no creo que venga” (class 093): without certainty, subjunctive.",
+  "**Puede que** y **puede ser que** significan lo mismo que «es posible que». Son muy frecuentes en la conversación.": "**Puede que** and **puede ser que** mean the same as “es posible que”. They are very common in conversation.",
+  "Con «no» delante, la certeza se convierte en duda, y el verbo pasa a subjuntivo, como en «no creo que».": "With “no” in front, certainty turns into doubt, and the verb switches to the subjunctive, as in “no creo que”.",
+  "QUIZÁS · TAL VEZ · PROBABLEMENTE · POSIBLEMENTE": "QUIZÁS · TAL VEZ · PROBABLEMENTE · POSIBLEMENTE",
+  "Con estos adverbios, **las dos opciones son correctas** cuando van delante del verbo: «Quizás llueve» y «Quizás llueva». Muchas veces el subjuntivo hace sonar la duda un poco **mayor**, y el indicativo la acerca a lo que crees probable. No es una regla fija: muchos hablantes usan los dos casi igual. Pero si el adverbio va **después** del verbo, solo indicativo: «Llueve, quizás, por la tarde». **Quizás** y **quizá** son las dos correctas.": "With these adverbs, **both options are correct** when they go before the verb: “Quizás llueve” and “Quizás llueva”. Often the subjunctive makes the doubt sound a bit **greater**, and the indicative brings it closer to what you think is likely. It isn’t a fixed rule: many speakers use both almost the same. But if the adverb goes **after** the verb, only the indicative: “Llueve, quizás, por la tarde”. **Quizás** and **quizá** are both correct.",
+  "¿Y si llueve?": "And if it rains?",
+  "A LO MEJOR · INDICATIVO": "A LO MEJOR · INDICATIVE",
+  "QUIZÁS · TAL VEZ · PROBABLEMENTE": "QUIZÁS · TAL VEZ · PROBABLEMENTE",
+  "POSIBILIDAD Y DUDA · SUBJUNTIVO": "POSSIBILITY AND DOUBT · SUBJUNCTIVE",
+  "«Es posible que» no afirma: subjuntivo, llegue (llegar → llegue). (Possibility: subjunctive.)": "“Es posible que” doesn’t assert: subjunctive, llegue (llegar → llegue).",
+  "«Seguro que» presenta algo como cierto: indicativo, tiene. (Certainty: indicative.)": "“Seguro que” presents something as certain: indicative, tiene.",
+  "«Dudo que» expresa duda: subjuntivo, funcione.": "“Dudo que” expresses doubt: subjunctive, funcione.",
+  "Con el adverbio detrás del verbo, solo indicativo. El subjuntivo solo es posible con «quizás» delante.": "With the adverb after the verb, only the indicative. The subjunctive is only possible with “quizás” in front.",
+  "«Estar seguro **de** algo»: en un texto cuidado, «de que».": "“Estar seguro **de** algo”: in careful writing, “de que”."
+ }
+}

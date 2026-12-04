@@ -116,10 +116,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'Gustar · today', sentence: 'Me [[gusta|blue]] el café.', idea: 'El café «me gusta»: el verbo va con la cosa (gusta).', en: 'I like coffee.' },
             { tone: 'orange', label: 'Gustar · plural', sentence: 'Me [[gustan|orange]] los libros.', idea: 'Los libros: plural. Nunca «me gusto».', en: 'I like books.' },
           ] },
-          { kind: 'decide', title: 'Antes de decir gusta o gustan · Before you choose', steps: [
-            { q: '¿Después viene un infinitivo (cenar, viajar, bailar)? (an action)', yes: 'Usa **gusta / encanta**: «Me gusta cenar tarde».', no: 'next' },
-            { q: '¿Viene un nombre en plural o dos cosas (los postres, la pasta y la pizza)? (plural)', yes: 'Usa **gustan / encantan**: «Me gustan los postres».', no: 'Una cosa en singular: **gusta / encanta**: «Me encanta el mar».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Diego: «¡Me ___ la pizza!» (I love it)', options: ['encantan', 'encanto', 'encanta'], answer: 2, why: 'La pizza: una cosa, encanta.', en: 'Diego: “I love pizza!”' },
             { prompt: 'Diego: «No me gusta ___ el ruido».', options: ['muy', 'mucho no', 'nada'], answer: 2, why: 'No me gusta nada = I don’t like it at all.', en: 'Diego: “I don’t like noise at all.”' },
@@ -285,7 +281,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Valeria llama a Carmen · Valeria calls Carmen', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general (¿para qué llama Valeria?). Segunda escucha: tu alumno levanta la mano cada vez que oye gusta, gustan, encanta o encantan. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para los detalles. Cuenta cuántas veces oyes gusta, gustan, encanta o encantan. (Listen once for the gist, once for the details.)' } },
-          { kind: 'listen', title: 'Un mensaje de voz de Valeria', channel: 'MENSAJE DE VOZ · DE LA RECEPCIÓN DEL HOTEL, VIERNES 18:10', src: '/audio/grammar-free/332.mp3',
+          { kind: 'listen', title: 'Un mensaje de voz de Valeria', channel: 'MENSAJE DE VOZ · DE LA RECEPCIÓN DEL HOTEL, VIERNES 18:10', src: '/audio/grammar-live/332.mp3',
             before: 'Carmen y Diego están en la playa. Valeria deja un mensaje de voz para Carmen. ¿Qué crees que dice? (Valeria leaves Carmen a voice message. What do you think she says?)',
             gist: { prompt: '¿Para qué llama Valeria?', options: ['Para dar la reserva en Casa Rosa.', 'Para cancelar la cena.', 'Para recomendar La Huerta.'], answer: 0, why: '«Hay mesa en Casa Rosa a las ocho y media».', en: 'Why does Valeria call?' },
             details: [

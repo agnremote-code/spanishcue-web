@@ -109,10 +109,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'DIFERENTES · different', sentence: 'El museo (5 €) es [[más barato que|blue]] el acuario (12 €).', idea: 'No cuestan lo mismo: más … que.', en: 'The museum is cheaper than the aquarium.' },
             { tone: 'teal', label: 'IGUALES · the same', sentence: 'El museo (5 €) es [[tan barato como|teal]] el castillo (5 €).', idea: 'Cuestan lo mismo: tan … como.', en: 'The museum is as cheap as the castle.' },
           ] },
-          { kind: 'decide', title: 'Antes de comparar, piensa · Before you compare', steps: [
-            { q: '¿A y B son iguales en esa característica? (Are they the same?)', yes: 'Usa **tan + adjetivo + como**: tan barato como.', no: 'next' },
-            { q: '¿A tiene más? (Does A have more?)', yes: 'Usa **más + adjetivo + que**: más caro que.', no: 'A tiene menos: **menos + adjetivo + que**, o **no es tan … como**.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El castillo (5 €) es ___ el museo (5 €).', options: ['más barato que', 'tan barato que', 'tan barato como'], answer: 2, why: 'El mismo precio: tan + barato + como.', en: 'The castle is as cheap as the museum.' },
             { prompt: 'El acuario (12 €) es ___ el museo (5 €).', options: ['más caro que', 'tan caro como', 'menos caro que'], answer: 0, why: '12 € es más que 5 €: más caro que.', en: 'The aquarium is more expensive than the museum.' },
@@ -180,13 +176,9 @@ export const lesson: LiveLesson = {
             { id: 'tan', label: 'TAN … COMO · the same', tone: 'teal' },
           ], items: [
             { text: 'La 12 es … cara … la 31.', answer: 'mas', why: '90 € y 75 €: la 12 es más cara que la 31.' },
-            { text: 'La 20 es … cara … la 12.', answer: 'menos', why: '60 € y 90 €: la 20 es menos cara que la 12.' },
             { text: 'La 31 es … grande … la 20.', answer: 'tan', why: '20 m² y 20 m²: tan grande como.' },
             { text: 'La 12 es … ruidosa … la 20.', answer: 'tan', why: 'Las dos dan a la calle: tan ruidosa como.' },
             { text: 'La 31 es … tranquila … la 20.', answer: 'mas', why: 'Patio y calle: la 31 es más tranquila que la 20.' },
-            { text: 'La 31 es … grande … la 12.', answer: 'menos', why: '20 m² y 30 m²: menos grande que (o: no es tan grande como).' },
-            { text: 'La 20 es … tranquila … la 31.', answer: 'menos', why: 'La 20 da a la calle: menos tranquila que la 31.' },
-            { text: 'La 12 es … grande … la 20.', answer: 'mas', why: '30 m² y 20 m²: más grande que.' },
           ] },
           { kind: 'teacher', text: 'Al final, tu alumno dice dos frases con «no es tan … como» a partir de la tabla: «La 20 no es tan tranquila como la 31», «La 31 no es tan cara como la 12».' },
         ] },
@@ -328,9 +320,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Desafío final · Final challenge', mascot: '/brand/mascot/standing-crossed.webp', blocks: [
           { kind: 'choice', title: 'Cinco frases, sin ayuda · Five sentences, no help', items: [
-            { prompt: 'La 12 es más ruidosa ___ la 31.', options: ['como', 'de', 'que'], answer: 2, why: 'Más + adjetivo + que.', en: 'Room 12 is noisier than room 31.' },
             { prompt: 'La 40 es tan tranquila ___ la 31.', options: ['como', 'que', 'de'], answer: 0, why: 'Tan + adjetivo + como.', en: 'Room 40 is as quiet as room 31.' },
-            { prompt: 'La 40 (85 €) es ___ cara que la 12 (90 €).', options: ['menos', 'más', 'tan'], answer: 0, why: '85 € es menos que 90 €: menos cara que.', en: 'Room 40 is less expensive than room 12.' },
             { prompt: 'La 31 y la 20 tienen veinte metros. La 31 es ___ la 20.', options: ['más grande que', 'tan grande que', 'tan grande como'], answer: 2, why: 'Iguales: tan grande como.', en: 'Room 31 is as big as room 20.' },
             { prompt: 'La cama de la 40 es más ___ que la cama de la 20.', options: ['cómoda', 'cómodo', 'cómodas'], answer: 0, why: 'La cama → cómod**a**: concuerda con la primera cosa.', en: 'The bed in room 40 is more comfortable than the bed in room 20.' },
           ] },

@@ -142,12 +142,7 @@ export const lesson: LiveLesson = {
             { prompt: '¿Qué frase **no** es correcta?', options: ['El mes pasado fui a un curso.', 'El mes pasado he ido a un curso.', 'Este mes he ido a un curso.'], answer: 1, why: '«El mes pasado» es un período cerrado: no combina con el perfecto compuesto.', en: 'Which sentence is NOT correct?' },
           ] },
         ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/kneeling.webp', coach: 'Tres preguntas y ya sabes qué tiempo usar.', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase de tu historia y responde · Think of a sentence from your story', steps: [
-            { q: '¿Describes cómo era algo, una costumbre o una acción que estaba en curso?', yes: 'Usa el **imperfecto**: «Las calles [[eran|teal]] tranquilas» · «Cada día [[caminábamos|teal]]».', no: 'next' },
-            { q: '¿El hecho está en un período cerrado (ayer, el mes pasado, en 2020)?', yes: 'Usa el **indefinido**: «El mes pasado [[fui|blue]] a un curso».', no: 'next' },
-            { q: '¿Haces un balance hasta hoy (esta semana, desde entonces, todavía no)?', yes: 'Usa el **perfecto compuesto**: «Desde entonces [[he practicado|orange]] más». En gran parte de América también se usa el indefinido.', no: 'Si cuentas un hecho completo en una secuencia, usa el **indefinido**: «[[Entramos|blue]] en una estación».' },
-          ] },
+        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/kneeling.webp', blocks: [
           { kind: 'table', title: 'Marcadores que ayudan · Helpful time markers', head: ['imperfecto', 'indefinido', 'perfecto compuesto'], rows: [
             ['siempre, normalmente, cada día', 'ayer, anoche, el mes pasado', 'hoy, esta semana, este año'],
             ['antes, de niño, en esa época', 'en 2020, un día, de repente', 'ya, todavía no, nunca'],

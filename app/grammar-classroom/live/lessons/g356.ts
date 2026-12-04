@@ -88,11 +88,6 @@ export const lesson: LiveLesson = {
             ['Señal de ahora: ¡Mira el cielo! [[Va a llover|blue]]. (Look at the sky! It’s going to rain.)', 'Pronóstico del tiempo: Mañana [[lloverá|orange]] en el norte. (Tomorrow it will rain in the north.)'],
             ['Plan concreto: En mayo [[vamos a abrir|blue]] un segundo huerto. (We’re going to open a second garden in May.)', 'Futuro lejano o un sueño: [[Algún día|teal]] el barrio [[será|orange]] más verde. (One day the neighbourhood will be greener.)'],
           ], note: 'Con **ir a**, el futuro está unido al presente: ya está decidido o ya lo ves venir. Con el **futuro simple**, prometes, imaginas o anuncias algo, sin esa unión con el ahora.' },
-          { kind: 'decide', title: '¿Ir a + infinitivo o futuro simple?', steps: [
-            { q: '¿Es un plan ya decidido antes de hablar? (está en tu agenda, ya tienes las cosas)', yes: 'Lo más natural es **ir a + infinitivo**: «Mañana vamos a plantar tomates».', no: 'next' },
-            { q: '¿Ves ahora una señal de lo que viene? (nubes negras, un vaso al borde de la mesa)', yes: 'Usa **ir a + infinitivo**: «¡Mira esas nubes! Va a llover».', no: 'next' },
-            { q: '¿Prometes u ofreces algo ahora, imaginas un futuro lejano o lees un pronóstico o un anuncio?', yes: 'El **futuro simple** es muy frecuente: «Te llamaré luego», «Algún día venderemos verduras», «Mañana lloverá en el norte».', no: 'Muchas veces las dos formas son posibles. En la conversación, ir a + infinitivo es la opción más frecuente.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { context: 'Elena ve un vaso al borde de la mesa. (Elena sees a glass at the edge of the table.)', prompt: '¡Cuidado, Pablo! El vaso ___.', options: ['se va a caer', 'se cae todos los días', 'se cayó'], answer: 0, why: 'Elena ve la señal ahora: el vaso está al borde. Ir a + infinitivo: se va a caer.', en: 'Careful, Pablo! The glass is going to fall.' },
             { context: 'La radio da el pronóstico del tiempo. (The radio gives the weather forecast.)', prompt: '«El domingo las temperaturas ___ en todo el país.»', options: ['subían', 'subirán', 'subieron'], answer: 1, why: 'Un pronóstico en la radio: futuro simple, subirán. Las otras formas son pasado.', en: 'On Sunday temperatures will rise all over the country.' },

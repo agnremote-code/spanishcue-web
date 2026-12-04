@@ -109,10 +109,6 @@ export const lesson: LiveLesson = {
             ['Sin preposición', 'solo **que**: los socios [[que tienen coche|neutral]]', '**que**, **quien(es)** o **el cual**: Óscar, [[que / quien vive cerca|violet]], …'],
             ['Con preposición', '**con el que** / **con quien** / (formal) **con el cual**', 'igual: Alicia, **con quien** viajé, …'],
           ], note: 'Al hablar, la explicativa va entre dos pequeñas **pausas**, como un paréntesis. Con nombres propios y cosas únicas (Valdelagua, mis padres) la relativa suele ser explicativa: ya sabemos de quién hablamos.' },
-          { kind: 'decide', title: '¿Con comas o sin comas?', steps: [
-            { q: '¿La relativa sirve para saber de cuáles hablas, entre varios? (solo algunos)', yes: 'Sin comas, y sin preposición solo **que**: «Los socios que tienen coche llevan la comida».', no: 'next' },
-            { q: '¿Ya sabes de quién o de qué hablas y solo añades información? (todos, uno solo, un nombre propio)', yes: 'Entre comas: **que**, **quien** (personas) o, en textos formales, **el cual**: «Nerea, quien es la guía, …».', no: 'Lee la frase sin la relativa: si cambia de quién hablas, va sin comas.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Mis compañeros, que hablan inglés, ayudaron a los turistas». ¿Cuántos compañeros hablan inglés?', options: ['Todos.', 'Solo algunos.', 'Ninguno.'], answer: 0, why: 'Entre comas: un dato extra sobre todos los compañeros.', en: '“My colleagues, who speak English, helped the tourists.” How many speak English?' },
             { prompt: 'El club tiene treinta socios y solo seis tienen coche. ¿Qué frase es correcta?', options: ['Los socios que tienen coche llevan la comida.', 'Los socios, que tienen coche, llevan la comida.', 'Los socios quienes tienen coche llevan la comida.'], answer: 0, why: 'Hablas solo de algunos: especificativa, sin comas, con «que».', en: 'The club has thirty members and only six have a car. Which sentence is right?' },

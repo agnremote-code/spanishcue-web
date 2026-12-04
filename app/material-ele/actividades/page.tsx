@@ -3,14 +3,14 @@ import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema } from "../../growth/schema";
 import { EleBuyBand, EleTopbar, eleMetadata } from "../components";
-import { ACTIVIDADES_PATH, actividadPages, bancoDescription, bancoTitle, ejercicioPages, preguntasPages } from "../actividades";
+import { ACTIVIDADES_PATH, CORTAS_PATH, cortasPages, actividadPages, bancoDescription, bancoTitle, ejercicioPages, preguntasPages } from "../actividades";
 import { MATERIAL_ELE_PATH, elePages } from "../data";
 import styles from "../../growth/growth.module.css";
 
 export const metadata = eleMetadata(ACTIVIDADES_PATH, bancoTitle, bancoDescription);
 
 const faq = [
-  { question: "¿Las actividades son gratis?", answer: "Sí. Cada ficha se abre, se imprime o se guarda en PDF sin registro. Las clases interactivas que acompañan cada tema tienen tres clases gratis por nivel y el resto es PRO." },
+  { question: "¿Las actividades son gratis?", answer: "Sí. Cada ficha se abre, se imprime o se guarda en PDF sin registro. Las clases interactivas que acompañan cada tema tienen vista previa; la Clase inicial y la de indefinido e imperfecto son gratis y el resto es PRO." },
   { question: "¿Cómo están organizadas?", answer: "Por guía: cada tema de Material ELE (ser y estar, indefinido e imperfecto, subjuntivo, por y para…) trae varias actividades, un ejercicio con soluciones y, en conversación, una lista de preguntas por nivel. Aquí está todo junto para encontrarlo por nombre." },
   { question: "¿Sirven para clases online?", answer: "Están escritas para clases particulares online y grupos pequeños de adultos: cada actividad dice cómo hacerla en pantalla compartida o en pizarra colaborativa." },
 ];
@@ -32,6 +32,7 @@ export default function BancoPage() {
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="#actividades">Ver las actividades</Link>
               <Link className={styles.secondaryButton} href="#preguntas">Preguntas de conversación</Link>
+              <Link className={styles.secondaryButton} href={CORTAS_PATH}>{cortasPages.length} actividades de 10 minutos</Link>
             </div>
           </section>
           <Section id="preguntas" title="Preguntas de conversación por nivel">

@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la ambigüedad",
+   "en": "ambiguity"
+  },
+  {
+   "es": "ambiguo",
+   "en": "ambiguous"
+  },
+  {
+   "es": "la lectura",
+   "en": "reading, interpretation"
+  },
+  {
+   "es": "plausible",
+   "en": "plausible"
+  },
+  {
+   "es": "reformular",
+   "en": "to rephrase"
+  },
+  {
+   "es": "el núcleo omitido",
+   "en": "omitted head noun"
+  },
+  {
+   "es": "la elipsis",
+   "en": "ellipsis"
+  },
+  {
+   "es": "el antecedente",
+   "en": "antecedent"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "el paciente",
+   "en": "patient (grammar)"
+  },
+  {
+   "es": "el participante",
+   "en": "participant"
+  },
+  {
+   "es": "por parte de",
+   "en": "on the part of"
+  },
+  {
+   "es": "el sujeto implícito",
+   "en": "implicit subject"
+  },
+  {
+   "es": "la crítica",
+   "en": "criticism"
+  },
+  {
+   "es": "la directora",
+   "en": "director"
+  },
+  {
+   "es": "la traducción",
+   "en": "translation"
+  },
+  {
+   "es": "la fotógrafa",
+   "en": "photographer"
+  },
+  {
+   "es": "el temor",
+   "en": "fear"
+  }
+ ],
+ "en": {
+  "Ambigüedad gramatical": "Grammatical ambiguity",
+  "Detectar cuándo una frase admite dos lecturas plausibles y reformularla: núcleos omitidos, papeles con «de» y sujetos implícitos.": "Spotting when a sentence allows two plausible readings and rephrasing it: omitted head nouns, roles with “de” and implicit subjects.",
+  "En C1, la pregunta no es si se puede omitir un sustantivo, sino **cuántos candidatos** deja el contexto. El género y el número filtran; la proximidad orienta; pero si **dos núcleos compatibles** siguen disponibles, la elipsis deja de ser elegante y empieza a ser ambigua.": "At C1, the question isn’t whether a noun can be omitted, but **how many candidates** the context leaves. Gender and number filter; proximity guides; but if **two compatible head nouns** are still available, ellipsis stops being elegant and becomes ambiguous.",
+  "El antecedente no tiene que estar en la frase anterior: puede estar en el párrafo anterior. Por eso una elipsis clara al escribir puede ser ambigua al leer.": "The antecedent doesn’t have to be in the previous sentence: it can be in the previous paragraph. That’s why an ellipsis that is clear when writing can be ambiguous when reading.",
+  "NOMBRE DE EVENTO + DE": "EVENT NOUN + DE",
+  "Los nombres que proceden de un verbo (**crítica**, **elección**, **descripción**, **traducción**) conservan sus participantes, pero «de» no siempre dice qué papel tienen. En «la crítica **de la directora**», ella puede **emitir** la crítica (agente) o **recibirla** (paciente).": "Nouns derived from a verb (**crítica**, **elección**, **descripción**, **traducción**) keep their participants, but “de” doesn’t always say what role they play. In “la crítica **de la directora**”, she may **make** the criticism (agent) or **receive** it (patient).",
+  "Cuando aparecen los dos participantes, el reparto se aclara: **de** + agente, **a** + paciente: «la crítica **de** la prensa **a** la directora».": "When both participants appear, the roles become clear: **de** + agent, **a** + patient: “la crítica **de** la prensa **a** la directora”.",
+  "**Por parte de** también marca al agente en registros formales: «las críticas **por parte de** la prensa».": "**Por parte de** also marks the agent in formal registers: “las críticas **por parte de** la prensa”.",
+  "Con el infinitivo, el sujeto de la acción **no se nombra**: se recupera del discurso, normalmente es quien siente el deseo o el temor. Es compacto y fluido, pero solo funciona si el lector sabe **quién** es ese sujeto.": "With the infinitive, the subject of the action **isn’t named**: it’s recovered from the discourse, and is usually whoever feels the wish or fear. It’s compact and fluent, but only works if the reader knows **who** that subject is.",
+  "NOMBRE + QUE + SUBJUNTIVO": "NOUN + QUE + SUBJUNCTIVE",
+  "Con **que + oración**, el sujeto aparece **explícito** y suele ser **distinto** de quien desea o teme. El subjuntivo presenta la acción como deseada, temida o posible, no como un hecho.": "With **que + clause**, the subject appears **explicitly** and is usually **different** from whoever wishes or fears. The subjunctive presents the action as wished for, feared or possible, not as a fact.",
+  "Con el mismo sujeto, la oración suena anómala: «Tengo miedo de que **yo** me equivoque» → «Tengo miedo **de equivocarme**».": "With the same subject, the clause sounds odd: “Tengo miedo de que **yo** me equivoque” → “Tengo miedo **de equivocarme**”.",
+  "El sujeto se recupera del texto. Si la fotógrafa no se ha mencionado, el lector puede pensar en la autora.": "The subject is recovered from the text. If the photographer hasn’t been mentioned, the reader may think of the author.",
+  "El sujeto aparece, pero el deseo ya no es de ella: es de otra persona que quiere que vuelva.": "The subject appears, but the wish is no longer hers: it belongs to another person who wants her to come back.",
+  "Dos núcleos masculinos singulares compiten: hay que repetir el nombre.": "Two masculine singular head nouns compete: you have to repeat the noun.",
+  "«A» marca a la directora como quien recibe la crítica.": "“A” marks the director as the one receiving the criticism.",
+  "Con el mismo sujeto, se usa el infinitivo.": "With the same subject, the infinitive is used.",
+  "Después de «temor a que» va subjuntivo.": "After “temor a que” comes the subjunctive.",
+  "Sin antecedente, el lector no sabe quién desea volver: hay que nombrarla.": "Without an antecedent, the reader doesn’t know who wants to come back: you have to name her.",
+  "Sin contexto, lo normal es entender que eligieron al presidente.": "Without context, the normal reading is that they elected the president."
+ }
+}

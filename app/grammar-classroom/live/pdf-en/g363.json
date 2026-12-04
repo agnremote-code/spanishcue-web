@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {
+   "es": "el objeto indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "me / te / le / nos / les",
+   "en": "(to) me / you / him, her / us / them"
+  },
+  {
+   "es": "dar",
+   "en": "to give"
+  },
+  {
+   "es": "mandar",
+   "en": "to send"
+  },
+  {
+   "es": "decir",
+   "en": "to say, to tell"
+  },
+  {
+   "es": "preguntar",
+   "en": "to ask"
+  },
+  {
+   "es": "contestar",
+   "en": "to answer"
+  },
+  {
+   "es": "prestar",
+   "en": "to lend"
+  },
+  {
+   "es": "dejar",
+   "en": "to leave, to lend"
+  },
+  {
+   "es": "explicar",
+   "en": "to explain"
+  },
+  {
+   "es": "escribir",
+   "en": "to write"
+  },
+  {
+   "es": "el mensaje",
+   "en": "message"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "el regalo",
+   "en": "present"
+  },
+  {
+   "es": "la invitación",
+   "en": "invitation"
+  },
+  {
+   "es": "¿a quién?",
+   "en": "to whom?"
+  }
+ ],
+ "en": {
+  "Objeto indirecto: le, les, me, te, nos": "Indirect object: le, les, me, te, nos",
+  "Decir a quién das, mandas, dices o preguntas algo con me, te, le, nos, les, y usar bien «le… a Lucía».": "Saying who you give, send, tell or ask something to with me, te, le, nos, les, and using “le… a Lucía” correctly.",
+  "Correcto: «a Lucía» dice quién recibe.": "Correct: “a Lucía” says who receives it.",
+  "Ya sabemos quién es: «le» = a Lucía.": "We already know who it is: “le” = to Lucía.",
+  "Lo más frecuente al hablar: el pronombre y la persona.": "The most common way in speech: the pronoun and the person.",
+  "El **objeto indirecto** es la persona que **recibe** algo: un objeto, un mensaje, una respuesta, una explicación. Responde a «¿a quién?». El pronombre va **delante del verbo conjugado**: «le dije», «nos prestó», «te escribo».": "The indirect object is the person who receives something: an object, a message, an answer, an explanation. It answers “to whom?”. The pronoun goes before the conjugated verb: “le dije”, “nos prestó”, “te escribo”.",
+  "**Le** es igual para hombre y mujer, y también para **usted**: «Señor Herrera, ¿le dejo la llave?».": "Le is the same for a man and a woman, and also for usted: “Señor Herrera, ¿le dejo la llave?”.",
+  "Ya los usas con **gustar** y **encantar** (clases 032 y 062): «me gusta», «le duele», «les falta tiempo». Allí eran bloques fijos; hoy ves el sistema completo. **Me, te, nos, os** son iguales en objeto directo e indirecto; solo cambia la tercera persona: **lo / la** frente a **le**. En América, para «you» plural se usa **les** (ustedes); en España, **os** (vosotros) o **les** (ustedes, formal).": "You already use them with gustar and encantar (classes 032 and 062): “me gusta”, “le duele”, “les falta tiempo”. There they were fixed blocks; today you see the full system. Me, te, nos, os are the same as direct and indirect objects; only the third person changes: lo / la vs le. In Latin America, for plural “you”, les is used (ustedes); in Spain, os (vosotros) or les (ustedes, formal).",
+  "EL PRONOMBRE Y LA PERSONA": "The pronoun and the person",
+  "En español es muy normal decir el pronombre **y** la persona en la misma frase: «Le mandé el mensaje a Lucía». No es una repetición inútil: «le» dice que alguien recibe, y «a Lucía» dice quién es. Con la persona **después** del verbo, el pronombre es opcional, pero muy frecuente. Con la persona **delante** del verbo, o con **a mí, a ti, a él, a ella, a usted, a ellos**, el pronombre es **necesario**.": "In Spanish it’s very normal to say the pronoun and the person in the same sentence: “Le mandé el mensaje a Lucía”. It isn’t a useless repetition: “le” says someone receives, and “a Lucía” says who it is. With the person after the verb, the pronoun is optional but very common. With the person before the verb, or with a mí, a ti, a él, a ella, a usted, a ellos, the pronoun is necessary.",
+  "Con **le** a veces no está claro quién es (¿él, ella, usted?). Por eso «a Óscar», «a ella» o «a usted» ayudan mucho.": "With le it’s sometimes unclear who it is (him, her, you?). That’s why “a Óscar”, “a ella” or “a usted” help a lot.",
+  "LO · LA · la persona del verbo": "Lo · la · the person of the verb",
+  "Invito, veo, llamo, espero **a alguien**: lo / la.": "I invite, see, call, wait for someone: lo / la.",
+  "LE · la persona que recibe": "Le · the person who receives",
+  "Digo, mando, pregunto **algo a alguien**: le.": "I say, send, ask something to someone: le.",
+  "Truco: si en la frase hay **una cosa** que pasa a la persona (un mensaje, la hora, un regalo), la persona es casi siempre **le / les**. Con preguntar, contestar y escribir también: «le pregunté», «le contesté», «le escribí».": "Trick: if there is a thing in the sentence that goes to the person (a message, the time, a present), the person is almost always le / les. With preguntar, contestar and escribir too: “le pregunté”, “le contesté”, “le escribí”.",
+  "La fiesta de Lucía": "Lucía’s party",
+  "ME · TE · NOS · OS": "Me · te · nos · os",
+  "LO · LA, PARA COMPARAR": "Lo · la, to compare",
+  "Reciben varias personas: les. En la conversación se oye a veces «le» con plural, pero la forma recomendada es «les». (Several people: les.)": "Several people receive: les. In conversation you sometimes hear “le” with a plural, but the recommended form is “les”."
+ }
+}

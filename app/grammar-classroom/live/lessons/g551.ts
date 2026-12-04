@@ -539,9 +539,9 @@ export const lesson: LiveLesson = {
         { title: 'Desafío final: todas las escalas · Final test: every scale', mascot: '/brand/mascot/standing-crossed.webp', blocks: [
           { kind: 'choice', title: 'Once preguntas, sin ayuda · Eleven questions, no help', items: [
             { prompt: 'Mi hijo tiene 8 años: «Tiene ___ años».', options: ['seis', 'ocho', 'nueve'], answer: 1, why: '8 = ocho.', en: 'My son is 8.' },
-            { prompt: 'El 16 se escribe…', options: ['diez y seis', 'dieciséis', 'dieziseis'], answer: 1, why: 'Una palabra, con tilde: dieciséis.', en: 'How do you write 16?' },
-            { prompt: 'El 23 se escribe…', options: ['veinte y tres', 'veintitrés', 'veintitres'], answer: 1, why: 'Una palabra, con tilde: veintitrés.', en: 'How do you write 23?' },
-            { prompt: 'El 45 se escribe…', options: ['cuarentaicinco', 'cuarenta y cinco', 'cuarenta cinco'], answer: 1, why: 'Tres palabras: cuarenta y cinco.', en: 'How do you write 45?' },
+            { prompt: 'El 17 se escribe…', options: ['diez y siete', 'diecisiete', 'dieciciete'], answer: 1, why: 'Una palabra: diecisiete.', en: 'How do you write 17?' },
+            { prompt: 'El 26 se escribe…', options: ['veinte y seis', 'veintiséis', 'veintiseis'], answer: 1, why: 'Una palabra, con tilde: veintiséis.', en: 'How do you write 26?' },
+            { prompt: 'El 57 se escribe…', options: ['cincuentaisiete', 'cincuenta y siete', 'cincuenta siete'], answer: 1, why: 'Tres palabras: cincuenta y siete.', en: 'How do you write 57?' },
             { prompt: 'Agosto tiene ___ días. (31)', options: ['treinta y uno', 'treinta y un', 'treinta y una'], answer: 1, why: 'Días es masculino: treinta y un.', en: 'August has 31 days.' },
             { prompt: '120 € → «___ euros».', options: ['cien veinte', 'ciento veinte', 'ciento y veinte'], answer: 1, why: 'Ciento + número, sin «y».', en: '€120 → “… euros”.' },
             { prompt: 'Hay 700 sillas en el teatro: «Hay ___ sillas».', options: ['setecientos', 'setecientas', 'sietecientas'], answer: 1, why: 'Irregular y en femenino: setecientas.', en: 'There are 700 chairs in the theatre.' },

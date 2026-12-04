@@ -112,11 +112,7 @@ export const lesson: LiveLesson = {
             { prompt: 'Aceptaría la oferta si ___ teletrabajar dos días.', options: ['pudiera', 'podría', 'puedo'], answer: 0, why: 'Después de «si», imperfecto de subjuntivo, aunque la condición vaya al final.', en: 'The condition comes at the end here, but it is still a condition after «si».' },
           ] },
         ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Una pregunta decide la forma.', blocks: [
-          { kind: 'decide', title: 'Piensa en una condición y responde', steps: [
-            { q: '¿Ves la condición como posible, cercana o en preparación?', yes: 'Usa **si + presente**: «[[Si conseguimos voluntarios|blue]], organizaremos una tarde de prueba».', no: 'next' },
-            { q: '¿Hablas del presente o del futuro (no de algo que ya pasó)?', yes: 'Usa **si + imperfecto de subjuntivo → condicional**: «[[Si tuviéramos más recursos, abriríamos|violet]] los domingos».', no: 'Es un pasado imposible: «Si hubiera sabido, habría venido». Lo verás en otra lección.' },
-          ] },
+        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'compare', title: 'El mismo tema, dos actitudes', columns: [
             { tone: 'blue', label: 'LO VEO POSIBLE', sentence: '[[Si gano|blue]] el concurso, [[viajaré|blue]] a Japón.', idea: 'Participo y tengo opciones reales. Hago planes.', en: 'I see it as possible: I’m taking part and have a real chance, so I make plans.' },
             { tone: 'violet', label: 'LO VEO LEJANO', sentence: '[[Si ganara|violet]] la lotería, [[viajaría|violet]] por todo el mundo.', idea: 'Es poco probable. Imagino y disfruto la idea.', en: 'I see it as remote: it is unlikely, so I just imagine it and enjoy the idea.' },

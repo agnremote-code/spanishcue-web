@@ -1,0 +1,93 @@
+{
+ "vocab": [
+  {
+   "es": "el futuro de subjuntivo",
+   "en": "future subjunctive"
+  },
+  {
+   "es": "eventual",
+   "en": "possible, contingent"
+  },
+  {
+   "es": "hipotético",
+   "en": "hypothetical"
+  },
+  {
+   "es": "el reglamento",
+   "en": "regulation"
+  },
+  {
+   "es": "la ley",
+   "en": "law"
+  },
+  {
+   "es": "el refrán",
+   "en": "proverb"
+  },
+  {
+   "es": "el texto jurídico",
+   "en": "legal text"
+  },
+  {
+   "es": "la fórmula fija",
+   "en": "fixed formula"
+  },
+  {
+   "es": "solemne",
+   "en": "solemn"
+  },
+  {
+   "es": "irónico",
+   "en": "ironic"
+  },
+  {
+   "es": "llano",
+   "en": "stressed on the penultimate syllable"
+  },
+  {
+   "es": "agudo",
+   "en": "stressed on the last syllable"
+  },
+  {
+   "es": "modernizar",
+   "en": "to modernize"
+  },
+  {
+   "es": "fuere",
+   "en": "(literary) be, go"
+  },
+  {
+   "es": "sea cual fuere",
+   "en": "whatever it may be"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "la función",
+   "en": "function"
+  },
+  {
+   "es": "el motivo",
+   "en": "reason"
+  }
+ ],
+ "en": {
+  "Futuro de subjuntivo": "Future subjunctive",
+  "Reconocer las formas en -re en reglamentos, leyes, refranes y textos históricos, distinguirlas del futuro de indicativo y reformularlas en español actual.": "Recognizing -re forms in regulations, laws, proverbs and historical texts, telling them apart from the future indicative and rephrasing them in modern Spanish.",
+  "Se parte de «ellos» en pretérito indefinido, igual que el imperfecto de subjuntivo («hablara»). Por eso **los irregulares del indefinido se mantienen**: tuvieron → tuviere; hicieron → hiciere; dijeron → dijere.": "You start from “ellos” in the preterite, just like the imperfect subjunctive (“hablara”). That’s why **irregular preterites keep their irregularity**: tuvieron → tuviere; hicieron → hiciere; dijeron → dijere.",
+  "Irregulares frecuentes en los textos: **fuere** (ser / ir), **tuviere**, **hiciere**, **pudiere**, **dijere**, **viniere**, **hubiere**. Compuesto: «hubiere + participio».": "Frequent irregular forms in texts: **fuere** (ser / ir), **tuviere**, **hiciere**, **pudiere**, **dijere**, **viniere**, **hubiere**. Compound: “hubiere + participle”.",
+  "Llana, sin tilde. Situación eventual, en un texto antiguo o formal.": "Stressed on the penultimate syllable, no accent. A possible situation, in an old or formal text.",
+  "Aguda, con tilde. Afirma o predice un hecho.": "Stressed on the last syllable, with an accent. It asserts or predicts a fact.",
+  "Termina en -ra. Condición hipotética o subjuntivo en pasado.": "Ends in -ra. Hypothetical condition or subjunctive in the past.",
+  "El futuro de subjuntivo presenta una situación **eventual o hipotética** vista hacia el futuro: una persona cualquiera que pueda encontrarse en ese caso, un hecho que puede ocurrir. Hoy se expresa casi siempre con el **presente de subjuntivo**, y tras «si», con el presente de indicativo.": "The future subjunctive presents a **possible or hypothetical** situation seen towards the future: anyone who might find themselves in that case, an event that may happen. Today it’s almost always expressed with the **present subjunctive**, and after “si”, with the present indicative.",
+  "La reformulación no se decide cambiando letras de manera automática: depende de la **función** del verbo en la oración.": "The rephrasing isn’t decided by changing letters automatically: it depends on the **function** of the verb in the sentence.",
+  "Sobrevive en **fórmulas fijas**, **refranes**, algunos **textos jurídicos** y documentos históricos. A veces se usa hoy con intención **solemne o irónica**.": "It survives in **fixed formulas**, **proverbs**, some **legal texts** and historical documents. Sometimes it’s used today with **solemn or ironic** intent.",
+  "Son formas distintas, con acento y modo distintos.": "They’re different forms, with different stress and mood.",
+  "La modernización correcta es el presente de subjuntivo.": "The correct modernization is the present subjunctive.",
+  "La fuente no habla de un hecho pasado, sino de una situación eventual.": "The source doesn’t talk about a past event, but about a possible situation.",
+  "«Fuere» no es un pasado: la fórmula admite cualquier motivo.": "“Fuere” isn’t a past: the formula allows any reason.",
+  "No produzcas formas en -re en textos actuales; además, aquí hace falta una instrucción.": "Don’t produce -re forms in modern texts; besides, an instruction is needed here."
+ }
+}

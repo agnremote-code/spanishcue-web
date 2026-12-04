@@ -111,10 +111,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Pregunta qué quieres decir.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde · Think about your sentence', steps: [
-            { q: '¿Hablas de lo que quieres conseguir, de quién recibe algo o de un plazo?', yes: 'Usa **para**: «Llamo [[para confirmar|orange]]», «Es [[para Ana|violet]]», «[[Para el jueves|violet]]».', no: 'next' },
-            { q: '¿Explicas la causa, el lugar por donde pasas o lo que das a cambio?', yes: 'Usa **por**: «[[Por las obras|blue]]», «[[Por la imprenta|teal]]», «[[Por cuarenta euros|teal]]».', no: 'Quizá no necesitas ninguna de las dos: «Vamos **al** centro», «Lo entrego **el** jueves».' },
-          ] },
           { kind: 'compare', title: 'Mismas palabras, otra intención · Same words, another intention', columns: [
             { tone: 'blue', label: 'MOTIVACIÓN', sentence: 'Trabajo mucho [[por mi familia|blue]].', idea: 'Mi familia es la razón, lo que me mueve.', en: 'My family is my reason, what drives me.' },
             { tone: 'violet', label: 'DESTINATARIO', sentence: 'Este regalo es [[para mi familia|violet]].', idea: 'Mi familia recibe el regalo.', en: 'My family receives the present.' },
