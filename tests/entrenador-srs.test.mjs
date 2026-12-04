@@ -61,16 +61,65 @@ test('filters: intersection between categories, union inside one; frequency firs
   assert.ok(both.every((verb) => !verb.endsWith('ir')));
 });
 
-test('FREE keeps presente + indefinido and 100 verbs; PRO opens the rest', () => {
-  const free = m.sanitizeSettings({ tenses: ['presente', 'subjPresente', 'gerundio'], frequency: 0, list: Array(20).fill('').map((_, i) => m.VERBS_BY_FREQUENCY[i]) }, false);
+test('FREE keeps presente + indefinido with every verb; PRO opens the other tenses', () => {
+  const free = m.sanitizeSettings({ rev: 2, tenses: ['presente', 'subjPresente', 'gerundio'], frequency: 0, list: Array(20).fill('').map((_, i) => m.VERBS_BY_FREQUENCY[i]) }, false);
   assert.deepEqual(free.settings.tenses, ['presente']);
   assert.deepEqual(free.removed, ['subjPresente', 'gerundio']);
-  assert.equal(free.settings.frequency, 100);
-  assert.equal(free.settings.list.length, 10);
+  assert.equal(free.settings.frequency, 0, 'every verb is free');
+  assert.equal(free.settings.list.length, 20, 'free lists have no cap');
+  assert.ok(m.eligibleVerbs(free.settings).length > 1200);
+  assert.equal(m.DEFAULT_TRAINER_SETTINGS.frequency, 0);
   const pro = m.sanitizeSettings({ tenses: ['presente', 'subjPresente', 'gerundio'], frequency: 0 }, true);
   assert.deepEqual(pro.settings.tenses, ['presente', 'subjPresente', 'gerundio']);
-  assert.equal(pro.settings.frequency, 0);
   for (const tense of m.PRACTICE_TENSES) assert.equal(tense.pro, !['presente', 'indefinido'].includes(tense.key), tense.key);
+  // Saves from before the change (capped at 30 verbs) open every verb once; later choices stick.
+  assert.equal(m.sanitizeSettings({ frequency: 30 }, false).settings.frequency, 0);
+  assert.equal(m.sanitizeSettings({ frequency: 30, rev: 2 }, false).settings.frequency, 30);
+});
+
+test('verbs take turns: 40 new cards cover many verbs, not 4', () => {
+  const settings = m.sanitizeSettings({ rev: 2, tenses: ['presente', 'indefinido'], frequency: 0 }, false).settings;
+  const pool = m.poolFor(settings);
+  let state = m.emptyState();
+  let last;
+  const verbs = new Set();
+  let t = T0;
+  for (let i = 0; i < 40; i++) {
+    const pick = m.selectNext(state, pool, { now: t, lastKey: last });
+    verbs.add(pick.card.verb);
+    state = m.record(state, pick.card, 'easy', 'flashcard', 50, {}, t).state;
+    last = m.keyOf(pick.card);
+    t += 15000;
+  }
+  assert.ok(verbs.size >= 20, `only ${verbs.size} verbs in 40 cards`);
+  assert.ok([...verbs].every((verb) => m.frequencyRank(verb) <= 60), 'most used verbs first');
+});
+
+test('known forms do not come back soon; failed ones do', () => {
+  const settings = m.sanitizeSettings({ rev: 2, tenses: ['presente'], frequency: 0 }, false).settings;
+  const pool = m.poolFor(settings);
+  let state = m.emptyState();
+  let last;
+  const known = new Set();
+  let failed;
+  const shown = [];
+  let t = T0;
+  for (let i = 0; i < 60; i++) {
+    const pick = m.selectNext(state, pool, { now: t, lastKey: last });
+    const key = m.keyOf(pick.card);
+    shown.push(key);
+    const rating = i === 2 ? 'hard' : 'easy';
+    if (i === 2) failed = key;
+    state = m.record(state, pick.card, known.has(key) ? 'easy' : rating, 'flashcard', 50, {}, t).state;
+    if (rating === 'easy' && key !== failed) known.add(key);
+    last = key;
+    t += 20000;
+  }
+  for (const key of known) assert.equal(shown.filter((item) => item === key).length, 1, `${key} repeated within 20 minutes`);
+  assert.ok(shown.filter((item) => item === failed).length >= 2, 'the failed form came back');
+  const rec = m.unpack(state.records[shown[0]]);
+  assert.equal(rec.step, m.FIRST_SIGHT_STEP);
+  assert.ok(rec.due - m.minutesNow(T0) >= 3 * 1440 * 0.6, 'a form known at first sight waits days');
 });
 
 test('learning record per form: EASY climbs, HARD goes back; other forms untouched', () => {
@@ -78,16 +127,16 @@ test('learning record per form: EASY climbs, HARD goes back; other forms untouch
   const card = c('tener', 'presente', 'yo');
   state = m.record(state, card, 'easy', 'flashcard', 20, {}, T0).state;
   let rec = m.unpack(state.records['tener|presente|yo']);
-  assert.equal(rec.step, 1, 'known at first sight skips 5 minutes');
+  assert.equal(rec.step, m.FIRST_SIGHT_STEP, 'known at first sight waits 3 days');
   assert.equal(rec.easy, 1);
   state = m.record(state, card, 'easy', 'flashcard', 20, {}, T0 + 3600e3).state;
   state = m.record(state, card, 'easy', 'flashcard', 20, {}, T0 + 2 * 86400e3).state;
   rec = m.unpack(state.records['tener|presente|yo']);
-  assert.equal(rec.step, 3);
+  assert.equal(rec.step, m.FIRST_SIGHT_STEP + 2);
   assert.equal(rec.consecutive, 3);
   state = m.record(state, card, 'hard', 'flashcard', 20, {}, T0 + 6 * 86400e3).state;
   rec = m.unpack(state.records['tener|presente|yo']);
-  assert.equal(rec.step, 1);
+  assert.equal(rec.step, m.FIRST_SIGHT_STEP);
   assert.equal(rec.consecutive, 0);
   assert.equal(rec.lastHard, true);
   assert.equal(m.statusOf(rec), 'difficult');
