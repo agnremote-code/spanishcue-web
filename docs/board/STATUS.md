@@ -110,7 +110,13 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Search Console (data through 12-01), 28 days 11-04..12-01: **390 clicks / 25,130 impressions / position 16.62**. /material-ele has 72 % of page clicks; non-board /conjugacion has 69 % of impressions and 2 % of clicks. Indexed count UNKNOWN (R1).
     - Sixth week with no new board world. **Ungated featured multi-level worlds: 11 → 16** (non-board 286, 287, 288, 289, 292).
   - **W48 carry-over closed:** #598 (Madrid infectada repair, `f3d8c25d`) had no recorded release. This run read it: staging 45931325889 and production 45931728881 succeeded, and "Production smoke" (job 140285655452) passed with the rollback skipped. Its PUBLISHED.md entry goes in this run's records PR.
-  - **Release:** recorded in the follow-up records PR after the merge.
+  - **Release of #701 (VERIFIED):**
+    - Pipeline check first: no `automation/merge-lock`, no deploy run in progress, main unchanged at `6fd26004`. Marked ready at 02:38Z, after the checks and the G4 DELTA APPROVE.
+    - Merged at 03:00:17Z as **`5f0291d6`**. Its tree is identical to PR head `fb056536`. CI + Auto Merge [47253159982](https://github.com/agnremote-code/spanishcue-web/actions/runs/47253159982) succeeded.
+    - Staging [47255878334](https://github.com/agnremote-code/spanishcue-web/actions/runs/47255878334): its staging smoke passed (03:04:54–03:05:22Z), and it promoted the SHA to production.
+    - Production [47256527536](https://github.com/agnremote-code/spanishcue-web/actions/runs/47256527536) succeeded. "Production smoke" passed (job 144785084999, 03:10:03–03:10:15Z, `"passed": true` twice, origin https://spanishcue.com), and the rollback was skipped.
+    - main = production = `5f0291d6`.
+    - **`/hr-crisis` was not smoked on its own.** It is a PRO route, and the sandbox proxy still refuses spanishcue.com (HTTP 403). Records: this records PR (`claude/friday-records-20261204`).
   - **Next action:** the W50 plan in [assessments/2026-W49.md §6](assessments/2026-W49.md). First, every release gets its records in the same run. Monday: the ranked owner list, then the BOARD-DECISION-008 Part B checker commit.
 - **2026-12-03 (Thursday reliability routine): PR #669** (branch `claude/thursday-review-20261203`, base main `258f995e`). Run-start marker pushed at 02:05Z (W49 item 0). Wed 12-02 left its records (#645). Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `35fcefe4` (the last Thursday merge), 49 backend files. Alejandro did the independent code review of the fix: **APPROVE**, 0 blockers. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.

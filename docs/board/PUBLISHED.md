@@ -72,6 +72,24 @@ Entry format:
 
 ## Published
 
+## 2026-12-04 — «HR Crisis» A1: no past tense required; listening option fixed (repair)
+- URL(s): https://spanishcue.com/hr-crisis (PRO; anonymous users → /acceso). Changes A1 missions 5–6 and the A1 listening for mission 6.
+- Level(s) / objectives: A1 only. HR1: m5-informe, m6-crisis and m6-mensaje no longer require the indefinido (an A2 objective); the past now earns a bonus. The m5 prompt asks for «Esta semana…». The m5 Portuguese help is level-neutral. HR5: the listening option «Que Carmen va con él» is now «Salir con Carmen». No audio changed.
+- PR / merged SHA / production deploy run: PR #701 → `5f0291d671c1cc808eb60736aead2cf89b80066a` (03:00:17Z). CI + Auto Merge 47253159982, Deploy Staging 47255878334 (staging smoke passed, promoted), Deploy Production 47256527536 (success).
+- Production smoke evidence: "Production smoke" passed (job 144785084999, 03:10:03–03:10:15Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com.
+- Concept file / LQG review file: `docs/audits/hr-crisis-repair-a1-past-20261204.md`. Strings: `docs/board/content/hr-crisis-a1-repair-20261202.md`.
+- Built by / reviewed by: Martin (strings, 12-02), facilitator (applied). G4: a fresh agent as Alejandro, APPROVE WITH CHANGES (2 blockers, applied), then DELTA APPROVE.
+- Known limitations: deferred evaluator notes (they affect every level): `dinero` misses «paga/cobran»; `numero` matches «una»; «pago» earns a false `pasado` bonus. Also open: the «Lucía» hint assumes the m1 hire; the m6 Portuguese help still says past; HR4 is inside `lines` and needs an audio rebuild.
+
+## 2026-11-27 — «Madrid infectada»: finale boat freed; a lost WebGL context falls back to 2D (repair; recorded late on 2026-12-04)
+- URL(s): https://spanishcue.com/madrid-infectada (PRO; anonymous users → /acceso).
+- Level(s) / objectives: unchanged. No lesson content changed.
+- PR / merged SHA / production deploy run: PR #598 → `f3d8c25d` (2026-11-27 02:50Z). Deploy Staging 45931325889 and Deploy Production 45931728881, both successful.
+- Production smoke evidence: "Production smoke" succeeded (job 140285655452), and the rollback was skipped. The facilitator read both on 2026-12-04, because the release had never been recorded (W49 assessment §4).
+- Concept file / LQG review file: `docs/audits/madrid-infectada-repair-boat-context-20261127.md`.
+- Built by / reviewed by: facilitator / Alejandro (a fresh agent; APPROVE, NB1 applied).
+- Known limitations: no real-device context-loss check; a harness flake on the 1280 px Metro-trip texture guard (it reproduces on main too).
+
 ## 2026-11-20 — «La boda» A1: back to the present tense (repair)
 - URL(s): https://spanishcue.com/la-boda, level A1 (PRO; anonymous users → /acceso). Also https://spanishcue.com/el-mundo-en-blanco, level A1, one talk question.
 - Level(s) / objectives: A1 only. Its objectives are unchanged: present tense, «ir a» + infinitive, «tener que», «hay», gustar. 18 strings on 15 lines no longer use past tenses above A1 (invitó, eras, estuvo, Montaste) or the present for past meaning. That includes «¿Cómo es?» about Facundo's dead father, which became condolence and an invitation to talk. In El mundo en blanco A1, the calque «hace un error» became «se equivoca en algo importante». Levels A0–C2 stay in the catalog.
