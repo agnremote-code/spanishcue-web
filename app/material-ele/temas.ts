@@ -387,7 +387,6 @@ export const retiredTemaLevelPaths: ReadonlyMap<string, string> = new Map([
   ["/material-ele/gramatica/haber-estar-y-tener/a2", "/material-ele/gramatica/haber-estar-y-tener"],
   ["/material-ele/gramatica/haber-estar-y-tener/b1", "/material-ele/gramatica/haber-estar-y-tener"],
   ["/material-ele/gramatica/imperativo/b1", "/material-ele/gramatica/imperativo"],
-  ["/material-ele/gramatica/interrogativos/a2", "/material-ele/gramatica/interrogativos"],
   ["/material-ele/gramatica/negacion/a2", "/material-ele/gramatica/negacion"],
   ["/material-ele/gramatica/oraciones-consecutivas/b2", "/material-ele/gramatica/oraciones-consecutivas"],
   ["/material-ele/gramatica/oraciones-finales/b2", "/material-ele/gramatica/oraciones-finales"],
