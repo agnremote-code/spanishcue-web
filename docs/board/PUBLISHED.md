@@ -84,7 +84,7 @@ Entry format:
 ## 2026-11-27 — «Madrid infectada»: finale boat freed; a lost WebGL context falls back to 2D (repair; recorded late on 2026-12-04)
 - URL(s): https://spanishcue.com/madrid-infectada (PRO; anonymous users → /acceso).
 - Level(s) / objectives: unchanged. No lesson content changed.
-- PR / merged SHA / production deploy run: PR #598 → `f3d8c25dc57fadc497aeba513b0c36cd9973ace2` (2026-11-27 02:50Z). CI + Auto Merge 45929140123, Deploy Staging 45931325889 and Deploy Production 45931728881, both successful.
+- PR / merged SHA / production deploy run: PR #598 → `f3d8c25dc57fadc497aeba513b0c36cd9973ace2` (2026-11-27 02:50Z). CI + Auto Merge 45929140123, Deploy Staging 45931325889 and Deploy Production 45931728881, all successful.
 - Production smoke evidence: the workflow's "Production smoke" step succeeded (job 140285655452), and the rollback was skipped. The facilitator read both on 2026-12-04, because the release had never been recorded (W49 assessment §4).
 - Concept file / LQG review file: `docs/audits/madrid-infectada-repair-boat-context-20261127.md`.
 - Built by / reviewed by: facilitator / Alejandro (a fresh agent; APPROVE, NB1 applied).
