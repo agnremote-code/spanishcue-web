@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "contable",
+   "en": "countable"
+  },
+  {
+   "es": "no contable",
+   "en": "uncountable"
+  },
+  {
+   "es": "la cantidad",
+   "en": "quantity"
+  },
+  {
+   "es": "la medida",
+   "en": "measure"
+  },
+  {
+   "es": "el envase",
+   "en": "container"
+  },
+  {
+   "es": "un poco de",
+   "en": "a little"
+  },
+  {
+   "es": "bastante",
+   "en": "enough, quite a lot"
+  },
+  {
+   "es": "demasiado",
+   "en": "too much"
+  },
+  {
+   "es": "un kilo de",
+   "en": "a kilo of"
+  },
+  {
+   "es": "una botella de",
+   "en": "a bottle of"
+  },
+  {
+   "es": "un vaso de",
+   "en": "a glass of"
+  },
+  {
+   "es": "la porción",
+   "en": "portion"
+  },
+  {
+   "es": "el arroz",
+   "en": "rice"
+  },
+  {
+   "es": "los huevos",
+   "en": "eggs"
+  },
+  {
+   "es": "la sal",
+   "en": "salt"
+  },
+  {
+   "es": "la leche",
+   "en": "milk"
+  },
+  {
+   "es": "el equipaje",
+   "en": "luggage"
+  },
+  {
+   "es": "el carrito",
+   "en": "trolley"
+  }
+ ],
+ "en": {
+  "Sustantivos contables y no contables": "Countable and uncountable nouns",
+  "Hablar de cantidades sin errores: mucho arroz, muchos huevos, un poco de sal, un vaso de agua.": "Talking about quantities without mistakes: mucho arroz, muchos huevos, un poco de sal, un vaso de agua.",
+  "Unidades separadas: uno, dos, tres. Tiene plural.": "Separate units: one, two, three. It has a plural.",
+  "Una materia o una idea: se mide, no se cuenta. Normalmente va en singular.": "A substance or an idea: it’s measured, not counted. It’s normally singular.",
+  "En español no hay dos palabras distintas como «much» y «many»: **mucho, poco, bastante, demasiado, tanto, cuánto** sirven para los dos tipos. Lo que cambia es el **número**: singular con los no contables, plural con los contables. Y concuerdan en género.": "In Spanish there aren’t two different words like “much” and “many”: **mucho, poco, bastante, demasiado, tanto, cuánto** work for both types. What changes is the **number**: singular with uncountable nouns, plural with countable ones. And they agree in gender.",
+  "**Bastante** solo cambia en número: bastante pan, bastantes platos.": "**Bastante** only changes in number: bastante pan, bastantes platos.",
+  "«Un poco de» no cambia: un poco de agua, un poco de arroz. No se usa con plurales contables.": "“Un poco de” doesn’t change: un poco de agua, un poco de arroz. It isn’t used with countable plurals.",
+  "Para dar una cantidad exacta de algo no contable usas una **medida** o un **envase** + **de**, sin artículo: «un kilo **de** arroz» (no «un kilo del arroz»). La medida sí es contable: dos kilos, tres botellas.": "To give an exact quantity of something uncountable you use a **measure** or a **container** + **de**, with no article: “un kilo **de** arroz” (not “un kilo del arroz”). The measure is countable: dos kilos, tres botellas.",
+  "Cuando hablas de una cantidad **no precisada**, los no contables (y los contables en plural) van **sin artículo** después del verbo: «Compra pan», «¿Hay leche?», «No quedan huevos». Con artículo hablas de algo **concreto**: «Compra **el** pan» = el pan de siempre, el que ya sabemos.": "When you talk about an **unspecified** quantity, uncountable nouns (and countable plurals) go **without an article** after the verb: “Compra pan”, “¿Hay leche?”, “No quedan huevos”. With an article you talk about something **specific**: “Compra **el** pan” = the usual bread, the one we already know.",
+  "Como sujeto antes del verbo sí llevan artículo: «**El** café me quita el sueño».": "As a subject before the verb they do take an article: “**El** café me quita el sueño”.",
+  "Muchos nombres no contables se usan como **contables** cuando significan **una porción** (un café, dos aguas, una cerveza) o **un tipo** (los quesos de la zona, un vino excelente). Y al revés: un contable se vuelve materia cuando es comida: «compré **dos pollos**» (animales enteros), pero «comí **mucho pollo**».": "Many uncountable nouns are used as **countable** when they mean **a portion** (un café, dos aguas, una cerveza) or **a type** (los quesos de la zona, un vino excelente). And the other way round: a countable noun becomes a substance when it’s food: “compré **dos pollos**” (whole animals), but “comí **mucho pollo**”.",
+  "«La ropa» y «el equipaje» también son no contables: mucha ropa, poco equipaje. Para una unidad: una prenda, una maleta.": "“La ropa” and “el equipaje” are also uncountable: mucha ropa, poco equipaje. For one unit: una prenda, una maleta.",
+  "Sábado, seis de la tarde": "Saturday, six in the evening",
+  "Sara y Julián recorren el supermercado con el carrito. La cena es a las nueve.": "Sara and Julián go round the supermarket with the trolley. Dinner is at nine."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "despertarse",
+   "en": "to wake up"
+  },
+  {
+   "es": "levantarse",
+   "en": "to get up"
+  },
+  {
+   "es": "ducharse",
+   "en": "to have a shower"
+  },
+  {
+   "es": "vestirse",
+   "en": "to get dressed"
+  },
+  {
+   "es": "acostarse",
+   "en": "to go to bed"
+  },
+  {
+   "es": "dormirse",
+   "en": "to fall asleep"
+  },
+  {
+   "es": "ponerse nervioso / nerviosa",
+   "en": "to get nervous"
+  },
+  {
+   "es": "tranquilizarse",
+   "en": "to calm down"
+  },
+  {
+   "es": "enojarse / enfadarse",
+   "en": "to get angry"
+  },
+  {
+   "es": "preocuparse",
+   "en": "to worry"
+  },
+  {
+   "es": "alegrarse",
+   "en": "to be glad"
+  },
+  {
+   "es": "reírse",
+   "en": "to laugh"
+  },
+  {
+   "es": "ayudarse",
+   "en": "to help each other"
+  },
+  {
+   "es": "un día loco",
+   "en": "a crazy day"
+  },
+  {
+   "es": "tarde",
+   "en": "late"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  }
+ ],
+ "en": {
+  "Pronombres reflexivos: rutinas y cambios de estado": "Reflexive pronouns: routines and changes of state",
+  "Contar una mañana difícil y cómo te sentiste: me desperté tarde, me puse nerviosa, me tranquilicé y voy a acostarme temprano.": "Telling about a difficult morning and how you felt: me desperté tarde, me puse nerviosa, me tranquilicé y voy a acostarme temprano.",
+  "Una acción de la rutina, ya terminada. El pronombre va antes del verbo.": "A routine action, already finished. The pronoun goes before the verb.",
+  "Antes estaba tranquila; en ese momento, algo cambió dentro de ella.": "Before she was calm; at that moment, something changed inside her.",
+  "Con un infinitivo, el pronombre puede ir pegado al final.": "With an infinitive, the pronoun can be attached to the end.",
+  "En el indefinido, el imperfecto y el perfecto, el pronombre va **separado y antes** del verbo conjugado. En el perfecto, nada va entre **he** y el participio: me he levantado.": "In the preterite, the imperfect and the present perfect, the pronoun is separate and goes before the conjugated verb. In the present perfect, nothing goes between he and the participle: me he levantado.",
+  "🌎 Para hoy, en México y en gran parte de América es más frecuente «hoy me desperté»; en España, «hoy me he despertado» (clase 051).": "For today, in Mexico and much of Latin America “hoy me desperté” is more common; in Spain, “hoy me he despertado” (class 051).",
+  "Con **ir a, querer, poder, tener que + infinitivo** y con **estar + gerundio** hay dos sitios: antes del verbo conjugado o pegado al final. Las dos frases dicen lo mismo. **Nunca en medio.** Con la orden afirmativa, el pronombre va siempre pegado (levántate); con la negativa, antes (no te levantes).": "With ir a, querer, poder, tener que + infinitive and with estar + gerund there are two places: before the conjugated verb or attached to the end. Both sentences mean the same. Never in the middle. With an affirmative command, the pronoun is always attached (levántate); with a negative one, it goes before (no te levantes).",
+  "Con el pronombre pegado, a veces hace falta tilde para guardar el acento: vist**ie**ndo → vist**ié**ndome, lev**a**nta → lev**á**ntate. Con el infinitivo, no: acostarme, ponerme.": "With an attached pronoun, an accent is sometimes needed to keep the stress: vistiendo → vistiéndome, levanta → levántate. With the infinitive, no: acostarme, ponerme.",
+  "El diccionario dice «acostar**se**», pero en la frase el pronombre es el de la persona: vamos a acostar**nos**, no «vamos a acostarse».": "The dictionary says “acostarse”, but in a sentence the pronoun is the person’s: vamos a acostarnos, not “vamos a acostarse”.",
+  "Algunos verbos con se no hablan de la rutina: dicen que una persona **empieza a sentir algo** o **cambia de estado**. Con el indefinido cuentas el momento del cambio. **Ponerse + adjetivo** (nervioso, contento) es muy frecuente; en la clase 061 lo ves con más detalle.": "Some verbs with se aren’t about routine: they say that a person starts to feel something or changes state. With the preterite you tell the moment of change. Ponerse + adjective (nervioso, contento) is very common; in class 061 you see it in more detail.",
+  "🌎 «Enojarse» es la forma más frecuente en México y en gran parte de América; en España se dice sobre todo «enfadarse». Las dos son correctas.": "“Enojarse” is the most common form in Mexico and much of Latin America; in Spain people mainly say “enfadarse”. Both are correct.",
+  "Describe cómo estaba: la escena (imperfecto, clase 050). Sin se.": "It describes how she was: the scene (imperfect, class 050). No se.",
+  "CAMBIO · verbo con se": "Change · verb with se",
+  "Cuenta el momento del cambio: un hecho de la historia.": "It tells the moment of change: an event in the story.",
+  "Con otra persona, el verbo va sin se y con **a**: despertó **a** Nuria. Dormirse es el momento de empezar a dormir; dormir es el tiempo que duermes.": "With another person, the verb has no se and takes a: despertó a Nuria. Dormirse is the moment you fall asleep; dormir is the time you sleep.",
+  "«Te despiertas» o «te despierto»": "“Te despiertas” or “te despierto”",
+  "Con un sujeto plural, **nos, os, se** también pueden significar «each other»: cada persona hace la acción a la otra. «Nuria y Valeria **se ayudan**» = Nuria ayuda a Valeria y Valeria ayuda a Nuria. El verbo va siempre en plural.": "With a plural subject, nos, os, se can also mean “each other”: each person does the action to the other. “Nuria y Valeria se ayudan” = Nuria helps Valeria and Valeria helps Nuria. The verb is always plural.",
+  "REFLEXIVO · cada una a sí misma": "Reflexive · each one to herself",
+  "Cada una mira su propia imagen: dos acciones separadas.": "Each one looks at her own reflection: two separate actions.",
+  "RECÍPROCO · una a la otra": "Reciprocal · each other",
+  "Nuria mira a Valeria y Valeria mira a Nuria.": "Nuria looks at Valeria and Valeria looks at Nuria.",
+  "Un día loco": "A crazy day",
+  "Se rio, me reí": "Se rio, me reí",
+  "Estar + adjetivo describe un estado y no lleva me. Para el cambio: me puse nerviosa. (Estar takes no me.)": "Estar + adjective describes a state and takes no me. For the change: me puse nerviosa."
+ }
+}

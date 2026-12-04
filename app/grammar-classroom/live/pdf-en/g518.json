@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "la perífrasis",
+   "en": "verb periphrasis"
+  },
+  {
+   "es": "la ironía",
+   "en": "irony"
+  },
+  {
+   "es": "el distanciamiento",
+   "en": "distancing"
+  },
+  {
+   "es": "valorativo",
+   "en": "evaluative"
+  },
+  {
+   "es": "el desenlace",
+   "en": "outcome"
+  },
+  {
+   "es": "el fastidio",
+   "en": "annoyance"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "la desaprobación",
+   "en": "disapproval"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "el futuro concesivo",
+   "en": "concessive future"
+  },
+  {
+   "es": "la columna",
+   "en": "column (newspaper)"
+  },
+  {
+   "es": "el borrador",
+   "en": "draft"
+  },
+  {
+   "es": "la incidencia",
+   "en": "incident, issue"
+  },
+  {
+   "es": "descalificar",
+   "en": "to discredit"
+  },
+  {
+   "es": "los verbos de lengua",
+   "en": "verbs of saying"
+  },
+  {
+   "es": "el laberinto",
+   "en": "maze"
+  },
+  {
+   "es": "la redacción",
+   "en": "newsroom"
+  }
+ ],
+ "en": {
+  "Perífrasis discursivas de ironía y distanciamiento": "Discourse periphrases of irony and distancing",
+  "Interpretar y usar perífrasis y fórmulas que evalúan, ironizan o toman distancia, y pasar de un registro neutro a uno valorativo.": "Interpret and use periphrases and formulas that evaluate, ironise or take distance, and switch from a neutral register to an evaluative one.",
+  "Verbos neutros y hechos comprobables: el texto no opina.": "Neutral verbs and verifiable facts: the text gives no opinion.",
+  "Los mismos hechos, con crítica (anda diciendo), ironía (será…, pero) y desenlace (acabó pidiendo).": "The same facts, with criticism (anda diciendo = goes around saying), irony (será…, pero = it may well be…, but) and outcome (acabó pidiendo = ended up asking).",
+  "IR Y · LLEGAR A · ACABAR + GERUNDIO": "IR Y · LLEGAR A · ACABAR + GERUND",
+  "Estas construcciones no cuentan solo **qué** pasó: dicen cómo lo vive quien habla. **Ir y** marca la **sorpresa** o la decisión brusca; **llegar a**, que se alcanzó un **extremo**; **acabar + gerundio**, que ese fue el **resultado final**, a menudo no deseado.": "These constructions do not only tell **what** happened: they say how the speaker experiences it. **Ir y** marks **surprise** or a sudden decision; **llegar a**, that an **extreme** was reached; **acabar + gerund**, that this was the **final result**, often unwanted.",
+  "En «ir y» el verbo **ir** no indica movimiento: «Fue y se lo dijo» = de repente, se lo dijo. Compara con «**Fue a** decírselo» (se desplazó para decírselo). En negativo, **llegar a** indica que algo no llegó a producirse: «No llegó a abrir el correo» = no lo abrió, aunque se esperaba que lo hiciera.": "In «ir y» the verb **ir** does not indicate movement: «Fue y se lo dijo» = all of a sudden, he told him. Compare with «**Fue a** decírselo» (he went somewhere to tell him). In the negative, **llegar a** indicates that something did not end up happening: «No llegó a abrir el correo» = he didn't open the email, although he was expected to.",
+  "NO HACER MÁS QUE · NO DEJAR DE · ANDAR + GERUNDIO · TENER DICHO": "NO HACER MÁS QUE · NO DEJAR DE · ANDAR + GERUND · TENER DICHO",
+  "Con estas formas, quien habla no informa solo de la repetición: muestra **fastidio, reproche o desaprobación**. Por eso encajan en una columna o en una conversación, y casi nunca en una nota oficial.": "With these forms, the speaker does not only report repetition: they show **annoyance, reproach or disapproval**. That is why they fit in a column or a conversation, and almost never in an official notice.",
+  "**Andar + gerundio** varía: en México y otras zonas de América, «ando buscando trabajo» es muy frecuente y neutro. El matiz crítico aparece sobre todo con verbos de lengua (decir, contar) y con «por ahí». **Tengo dicho** es invariable cuando sigue una oración: «Te tengo dicho que…».": "**Andar + gerund** varies: in Mexico and other parts of Latin America, «ando buscando trabajo» (I'm looking for work) is very common and neutral. The critical nuance appears mainly with verbs of saying (decir, contar) and with «por ahí». **Tengo dicho** is invariable when a clause follows: «Te tengo dicho que…» (I've told you before that…).",
+  "VENIR A · DAR POR · HACER COMO QUE · RESULTA QUE": "VENIR A · DAR POR · HACER COMO QUE · RESULTA QUE",
+  "Con estas fórmulas, quien habla **reformula** o **atribuye** la valoración a otro y se queda fuera: «el ayuntamiento **da por** resuelta la incidencia» no dice que esté resuelta, sino que **el ayuntamiento** lo considera así. **Resulta que** y **a decir verdad** no son perífrasis, pero cumplen la misma función en el discurso.": "With these formulas, the speaker **rephrases** or **attributes** the evaluation to someone else and stays out of it: «el ayuntamiento **da por** resuelta la incidencia» (the council considers the issue resolved) does not say it is resolved, but that **the council** considers it so. **Resulta que** (it turns out that) and **a decir verdad** (to tell the truth) are not periphrases, but they have the same function in discourse.",
+  "**Hace como que no lo sabe** (indicativo) = **actúa como si no lo supiera** (subjuntivo). Y «Ahora **resulta que** la culpa es nuestra» expresa sorpresa indignada.": "**Hace como que no lo sabe** (indicative) = **actúa como si no lo supiera** (subjunctive): he acts as if he didn't know. And «Ahora **resulta que** la culpa es nuestra» (So now it turns out it's our fault) expresses indignant surprise.",
+  "IBA A · SERÁ…, PERO · NO VAYA A SER QUE": "IBA A · SERÁ…, PERO · NO VAYA A SER QUE",
+  "La ironía no está en la forma, sino en el **choque** entre lo que se dice y lo que el contexto muestra. Estas formas ayudan a construirla: **iba a ser** facilísimo (y no lo fue); **será** muy moderna, **pero** no funciona; no preguntes, **no vaya a ser que** te contesten.": "Irony is not in the form, but in the **clash** between what is said and what the context shows. These forms help build it: **iba a ser** facilísimo (it was going to be really easy, and it wasn't); **será** muy moderna, **pero** no funciona (it may well be very modern, but it doesn't work); no preguntes, **no vaya a ser que** te contesten (don't ask, in case they answer you).",
+  "Recuerda: el futuro concesivo va en **indicativo** (será), y tras «no vaya a ser que» va el **subjuntivo** (llueva, respondan).": "Remember: the concessive future goes in the **indicative** (será), and after «no vaya a ser que» comes the **subjunctive** (llueva, respondan).",
+  "«Un laberinto con logotipo»": "«A maze with a logo»",
+  "Redacción de «El Mirador», lunes a las diez. Gonzalo Riera tiene impreso el borrador de la columna de Leonor Ibarra. Paula Sotelo, la traductora, toma notas para la edición en inglés.": "The «El Mirador» newsroom, Monday at ten. Gonzalo Riera has Leonor Ibarra's draft column printed out. Paula Sotelo, the translator, takes notes for the English edition.",
+  "IRONÍA CON TIEMPO Y MODO": "IRONY WITH TENSE AND MOOD",
+  "«Hacer como que» va con indicativo. El subjuntivo corresponde a «como si», en imperfecto.": "«Hacer como que» takes the indicative. The subjunctive belongs to «como si», in the imperfect.",
+  "La concesión irónica usa el futuro de indicativo. «Sea» no tiene aquí ese valor.": "The ironic concession uses the future indicative. «Sea» does not have that value here.",
+  "«Ir a» conserva el movimiento o el futuro. La sorpresa se expresa con «ir y» + el mismo tiempo.": "«Ir a» keeps the movement or future meaning. Surprise is expressed with «ir y» + the same tense.",
+  "Con una oración como complemento, el participio queda invariable: «tengo dicho».": "With a clause as complement, the participle stays invariable: «tengo dicho».",
+  "En «dar por + participio», el participio concuerda con el complemento: la incidencia → resuelta.": "In «dar por + participle», the participle agrees with the complement: la incidencia → resuelta.",
+  "Error de registro: «anda diciendo» descalifica. En un texto institucional o informativo se usa un verbo neutro.": "Register error: «anda diciendo» discredits. In an institutional or news text a neutral verb is used."
+ }
+}

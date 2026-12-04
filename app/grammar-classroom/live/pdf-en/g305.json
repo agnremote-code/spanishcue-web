@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "el lápiz / los lápices",
+   "en": "pencil / pencils"
+  },
+  {
+   "es": "el reloj / los relojes",
+   "en": "clock, watch / clocks, watches"
+  },
+  {
+   "es": "la carpeta",
+   "en": "folder"
+  },
+  {
+   "es": "la lámpara",
+   "en": "lamp"
+  },
+  {
+   "es": "el mapa",
+   "en": "map"
+  },
+  {
+   "es": "el material",
+   "en": "supplies, materials"
+  },
+  {
+   "es": "el pedido",
+   "en": "order"
+  },
+  {
+   "es": "la lista",
+   "en": "list"
+  },
+  {
+   "es": "rojo / roja",
+   "en": "red"
+  },
+  {
+   "es": "azul",
+   "en": "blue"
+  },
+  {
+   "es": "blanco / blanca",
+   "en": "white"
+  },
+  {
+   "es": "negro / negra",
+   "en": "black"
+  },
+  {
+   "es": "grande",
+   "en": "big"
+  },
+  {
+   "es": "pequeño / pequeña",
+   "en": "small"
+  }
+ ],
+ "en": {
+  "Singular → plural": "Singular → plural",
+  "Colores de hoy: rojo (red), azul (blue), blanco (white), negro (black), verde (green), gris (grey). Tamaño: grande (big), pequeño (small). Nuevo (new), viejo (old).": "Today’s colours, size and age words, with their English in brackets."
+ }
+}

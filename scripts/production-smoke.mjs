@@ -70,7 +70,7 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
   assert.match(await (await check("/", 200)).text(), /SPANISHCUE/i);
   assert.match(await (await check("/ingresar", 200)).text(), /SPANISHCUE/i);
   assert.match(await (await check("/does-not-exist-automated-smoke", 404)).text(), /404|no está disponible/i);
-  assert.match(await (await check("/la-fabrica-de-los-nombres", 200)).text(), /Fábrica|Fábrica de los Nombres|fabrica-de-los-nombres/i);
+  assert.match(await (await check("/gramatica/clase-inicial", 200)).text(), /Clase inicial/i);
   await protectedRedirect("/cuenta", "/ingresar");
   await protectedLesson("/tablero-de-eso-si-hablo", "/acceso");
   for (const level of ["A1", "B2", "C1"]) {
@@ -142,7 +142,7 @@ export async function runSmoke(origin, fetcher = fetch, { retryDelayMs = 1500 } 
       if ((await check(path, [200, 404])).status === 404) awaitingRelease.add(path);
     }
   }
-  for (const path of ["/lp/google-teachers", "/demo/noche-abierta", "/la-fabrica-de-los-nombres", "/el-hotel-de-lo-imposible", "/", ...audienceLandings, "/autoestudio/a1/semana-1"]) {
+  for (const path of ["/lp/google-teachers", "/demo/noche-abierta", "/gramatica/clase-inicial", "/latinoamerica-al-oido", "/", ...audienceLandings, "/autoestudio/a1/semana-1"]) {
     if (awaitingRelease.has(path)) continue;
     const html = await (await check(path, 200)).text();
     // A server-side crash still answers 200 with the error boundary.

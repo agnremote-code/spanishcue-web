@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "hola",
+   "en": "hello, hi"
+  },
+  {
+   "es": "adiós",
+   "en": "goodbye"
+  },
+  {
+   "es": "buenos días",
+   "en": "good morning"
+  },
+  {
+   "es": "buenas noches",
+   "en": "good evening, good night"
+  },
+  {
+   "es": "me llamo",
+   "en": "my name is"
+  },
+  {
+   "es": "soy",
+   "en": "I am (identity)"
+  },
+  {
+   "es": "estoy",
+   "en": "I am (state, place)"
+  },
+  {
+   "es": "el abuelo / la abuela",
+   "en": "grandfather / grandmother"
+  },
+  {
+   "es": "la familia",
+   "en": "family"
+  },
+  {
+   "es": "bien",
+   "en": "well, fine"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "contento / contenta",
+   "en": "happy"
+  },
+  {
+   "es": "la letra",
+   "en": "letter (of the alphabet)"
+  },
+  {
+   "es": "el abecedario",
+   "en": "alphabet"
+  }
+ ],
+ "en": {}
+}

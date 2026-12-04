@@ -92,10 +92,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero la persona, después la forma.', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase de tu rutina', steps: [
-            { q: '¿Quieres contrastar dos personas o aclarar quién es?', yes: 'Usa el pronombre sujeto: «[[Yo|blue]] me levanto temprano; [[tú|blue]], tarde».', no: 'No hace falta: «Me levanto temprano».' },
-            { q: '¿El verbo es reflexivo (levantarse, ducharse, llamarse…)?', yes: 'Pon **me, te, se, nos** antes del verbo: «[[nos sentamos|teal]]».', no: 'Solo el verbo: «Trabajo», «Desayunamos».' },
-          ] },
           { kind: 'compare', title: '«Se» para una persona y para varias', columns: [
             { tone: 'teal', label: 'UNA PERSONA', sentence: 'Diego [[se acuesta|teal]] a las doce.', idea: 'Se + verbo en singular.', en: 'Diego goes to bed at twelve.' },
             { tone: 'teal', label: 'VARIAS PERSONAS', sentence: 'Lucía y Diego [[se acuestan|teal]] a las once.', idea: 'Se + verbo en plural.', en: 'Lucía and Diego go to bed at eleven.' },
@@ -193,7 +189,6 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según la persona', blocks: [
           { kind: 'choice', items: [
-            { context: 'Tu rutina.', prompt: 'Yo ___ levanto a las siete.', options: ['se', 'me', 'te'], answer: 1, why: 'Con yo: me.' },
             { context: 'Le preguntas a tu amiga.', prompt: '¿A qué hora ___ acuestas?', options: ['te', 'se', 'nos'], answer: 0, why: 'Con tú: te.' },
             { context: 'Lucía y Diego.', prompt: 'Lucía y su hermano ___ a las once.', options: ['se acuestan', 'se acuesta', 'nos acostamos'], answer: 0, why: 'Dos personas, sin incluir al que habla: se acuestan.' },
             { context: 'Tu familia y tú.', prompt: 'Los domingos ___ levantamos tarde.', options: ['se', 'nos', 'me'], answer: 1, why: 'Con nosotros: nos.' },
@@ -232,7 +227,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Me', 'levanto', 'a', 'las', 'siete'], accept: ['Me levanto a las siete', 'A las siete me levanto'], en: 'I get up at seven.' },
-            { tiles: ['¿Cómo', 'te', 'llamas?'], accept: ['¿Cómo te llamas?'], en: 'What’s your name?' },
             { tiles: ['Yo', 'trabajo', 'en', 'casa', 'y', 'ella', 'en', 'la', 'oficina'], accept: ['Yo trabajo en casa y ella en la oficina'], en: 'I work at home and she works at the office.' },
             { tiles: ['Nos', 'acostamos', 'a', 'las', 'once'], accept: ['Nos acostamos a las once', 'A las once nos acostamos'], en: 'We go to bed at eleven.' },
           ] },

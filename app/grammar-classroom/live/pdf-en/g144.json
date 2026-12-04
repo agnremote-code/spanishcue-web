@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "el futuro simple",
+   "en": "simple future"
+  },
+  {
+   "es": "la predicción",
+   "en": "prediction"
+  },
+  {
+   "es": "la promesa",
+   "en": "promise"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "el próximo mes",
+   "en": "next month"
+  },
+  {
+   "es": "el año que viene",
+   "en": "next year"
+  },
+  {
+   "es": "mañana",
+   "en": "tomorrow"
+  },
+  {
+   "es": "cambiar de edificio",
+   "en": "to move to another building"
+  },
+  {
+   "es": "la mudanza",
+   "en": "move (house or office)"
+  },
+  {
+   "es": "la planta",
+   "en": "floor (of a building)"
+  },
+  {
+   "es": "tardar",
+   "en": "to take (time)"
+  },
+  {
+   "es": "encargarse de",
+   "en": "to take care of"
+  },
+  {
+   "es": "compartir",
+   "en": "to share"
+  },
+  {
+   "es": "prometer",
+   "en": "to promise"
+  },
+  {
+   "es": "habrá",
+   "en": "there will be"
+  },
+  {
+   "es": "tendré / haré / diré",
+   "en": "I will have / do / say"
+  }
+ ],
+ "en": {
+  "Futuro simple": "Simple future",
+  "Hacer predicciones, prometer cosas y anunciar las consecuencias que esperas.": "Making predictions, promising things and announcing the consequences you expect.",
+  "Dice **lo que creemos que pasará**: el tiempo, cambios, resultados. Es una opinión sobre el futuro.": "It says what we think will happen: the weather, changes, results. It is an opinion about the future.",
+  "Futuro regular": "Regular future",
+  "No quitas nada: **infinitivo completo + terminación**. Las terminaciones son iguales para -ar, -er e -ir. Vosotros se usa en España; en América Latina, ustedes.": "You don’t take anything away: whole infinitive + ending. The endings are the same for -ar, -er and -ir. Vosotros is used in Spain; in Latin America, ustedes.",
+  "Tilde": "Accent",
+  "Irregulares frecuentes": "Common irregular verbs",
+  "«Habrá» es el futuro de **hay**: «Habrá una sala para llamadas». Siempre en singular.": "“Habrá” is the future of hay: “Habrá una sala para llamadas”. Always singular.",
+  "Con el futuro **te comprometes**: prometes hacer algo o no hacerlo.": "With the future you commit yourself: you promise to do something or not to do it.",
+  "Presenta un **resultado esperado**: si pasa una cosa, pasará otra.": "It presents an expected result: if one thing happens, another will happen.",
+  "Después de «si», presente": "After “si”, the present",
+  "Para reconocer: suposiciones de ahora": "To recognise: guesses about now",
+  "El futuro también sirve para **suponer** algo del presente: —¿Dónde está Marta? —No sé, **estará** en la entrada (= probablemente está). Hoy solo lo reconocemos.": "The future is also used to guess something about the present: —Where is Marta? —I don’t know, she’ll be at the entrance (= she’s probably there). Today we only recognise it.",
+  "Reunión de equipo": "Team meeting",
+  "Lunes. La directora, Julia y Pedro hablan del cambio de oficina del próximo mes.": "Monday. The manager, Julia and Pedro talk about next month’s office move.",
+  "Como saben, el próximo mes [[cambiaremos|blue]] de edificio.": "As you know, next month we’ll move to another building.",
+  "¿Y cómo será el nuevo lugar?": "And what will the new place be like?",
+  "[[Tendrá|blue]] más luz y todos [[trabajaremos|blue]] en la misma planta.": "It will have more light and we’ll all work on the same floor.",
+  "Pero yo vivo lejos. Creo que [[tardaré|blue]] más en llegar.": "But I live far away. I think it’ll take me longer to get there.",
+  "Es verdad, algunas personas [[viajarán|blue]] más tiempo. Pero si estamos juntos, [[compartiremos|orange]] mejor la información.": "That’s true, some people will travel for longer. But if we’re together, we’ll share information better.",
+  "Yo me encargo de la mudanza. [[Enviaré|teal]] la dirección el viernes.": "I’ll take care of the move. I’ll send the address on Friday.",
+  "¿[[Habrá|blue]] una sala para llamadas? Hablo mucho con clientes.": "Will there be a room for calls? I talk to clients a lot.",
+  "Sí, y con esa sala las reuniones [[serán|orange]] más cortas.": "Yes, and with that room meetings will be shorter.",
+  "Y no se preocupen: [[los ayudaré|teal]] con las cajas el lunes.": "And don’t worry: I’ll help you with the boxes on Monday.",
+  "Gracias, Julia. Te [[diré|teal]] si necesito algo.": "Thanks, Julia. I’ll tell you if I need anything.",
+  "Perfecto. Tendremos una semana para organizar las mesas. Después [[veremos|blue]] si el cambio mejora el trabajo.": "Perfect. We’ll have a week to organise the desks. Then we’ll see if the move improves our work.",
+  "Formas": "Forms",
+  "Infinitivo + **-é, -ás, -á, -emos, -án**. Raíces irregulares: tendr-, saldr-, pondr-, vendr-, podr-, sabr-, har-, dir-, habr-. Después de **si**, presente.": "Infinitive + -é, -ás, -á, -emos, -án. Irregular stems: tendr-, saldr-, pondr-, vendr-, podr-, sabr-, har-, dir-, habr-. After si, the present.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Tener es irregular: tendr-.": "Tener is irregular: tendr-.",
+  "Hacer es irregular: har-.": "Hacer is irregular: har-.",
+  "Después de «si», presente.": "After “si”, the present.",
+  "Habrá (= hay) siempre en singular.": "Habrá (= hay) is always singular.",
+  "La forma de nosotros no lleva tilde.": "The nosotros form has no accent.",
+  "El futuro va con palabras de futuro: mañana, el lunes, el próximo mes.": "The future goes with future words: mañana, el lunes, el próximo mes."
+ }
+}

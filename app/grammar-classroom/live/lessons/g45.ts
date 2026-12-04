@@ -98,10 +98,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Exacto, aproximado o todo?', blocks: [
-          { kind: 'decide', title: 'Piensa en una cosa de tu lista de compras', steps: [
-            { q: '¿Sabes el número exacto?', yes: 'Usa **un número** o **un envase**: «[[cuatro manzanas|blue]]», «[[una botella de agua|blue]]».', no: 'next' },
-            { q: '¿Hablas del grupo completo?', yes: 'Usa **todo + artículo**: «[[todas las servilletas|orange]]».', no: 'Usa **poco, mucho** o **bastante** y mira el sustantivo: «[[pocos platos|teal]]», «[[mucha fruta|teal]]».' },
-          ] },
           { kind: 'compare', title: 'Tres formas de hablar de los platos', columns: [
             { tone: 'blue', label: 'EXACTO', sentence: 'Tengo [[cuatro platos|blue]].', idea: 'Sé el número.', en: 'four plates' },
             { tone: 'teal', label: 'APROXIMADO', sentence: 'Tengo [[pocos platos|teal]].', idea: 'No es suficiente.', en: 'few plates' },
@@ -205,10 +201,8 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'La caja está llena de tomates.', prompt: 'Hay ___ tomates en la caja.', options: ['muchos', 'mucho', 'mucha'], answer: 0, why: '«Tomates»: masculino plural.' },
             { context: 'Solo hay un poco de leche.', prompt: 'Hay ___ leche en casa.', options: ['poca', 'pocos', 'poco'], answer: 0, why: '«Leche» es femenino singular: poca.' },
             { context: 'Para seis personas hay seis sillas.', prompt: 'Tenemos ___ sillas.', options: ['bastante', 'bastantes', 'mucho'], answer: 1, why: '«Sillas» es plural: bastantes.' },
-            { context: 'Trabajas de lunes a domingo.', prompt: 'Trabajo ___ los días.', options: ['todos', 'todas', 'todo'], answer: 0, why: '«Días» es masculino plural: todos los días.' },
             { context: 'Compras pan.', prompt: 'Quiero ___ bolsa de pan.', options: ['un', 'una', 'uno'], answer: 1, why: '«Bolsa» es femenino: una.' },
             { context: 'Tu amigo duerme cuatro horas.', prompt: 'Mi amigo duerme ___.', options: ['poco', 'pocas', 'pocos'], answer: 0, why: 'Después de un verbo: poco, sin cambios.' },
           ] },

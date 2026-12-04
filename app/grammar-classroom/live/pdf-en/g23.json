@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "el resultado",
+   "en": "result"
+  },
+  {
+   "es": "contrario a la realidad",
+   "en": "contrary to fact"
+  },
+  {
+   "es": "hubiera + participio",
+   "en": "had done"
+  },
+  {
+   "es": "habría + participio",
+   "en": "would have done"
+  },
+  {
+   "es": "el condicional compuesto",
+   "en": "conditional perfect"
+  },
+  {
+   "es": "el condicional mixto",
+   "en": "mixed conditional"
+  },
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  },
+  {
+   "es": "razonable",
+   "en": "reasonable"
+  },
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "el arrepentimiento",
+   "en": "regret"
+  },
+  {
+   "es": "la decisión",
+   "en": "decision"
+  },
+  {
+   "es": "la exposición",
+   "en": "exhibition"
+  },
+  {
+   "es": "la fotografía",
+   "en": "photography"
+  },
+  {
+   "es": "los compañeros de colegio",
+   "en": "schoolmates"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "invariable",
+   "en": "invariable"
+  },
+  {
+   "es": "salir antes",
+   "en": "to leave earlier"
+  }
+ ],
+ "en": {
+  "Condicionales del pasado": "Past conditionals",
+  "Imaginar otros resultados para decisiones pasadas y separar lo que habría pasado entonces de lo que sería distinto hoy.": "Imagining other outcomes for past decisions and separating what would have happened then from what would be different today.",
+  "«Hubiera» y «hubiese» son equivalentes; «hubiera» es más frecuente en América. El participio no cambia y mantiene sus irregulares: hecho, dicho, visto, puesto, vuelto, escrito.": "“Hubiera” and “hubiese” are equivalent; “hubiera” is more common in Latin America. The participle doesn’t change and keeps its irregular forms: hecho, dicho, visto, puesto, vuelto, escrito.",
+  "Imagina una condición **contraria a lo que pasó**. Todos saben que no ocurrió: no probamos el programa, no salimos antes, no estudiamos más.": "It imagines a condition **contrary to what happened**. Everyone knows it didn’t happen: we didn’t test the programme, we didn’t leave earlier, we didn’t study more.",
+  "La condición y el resultado son **pasados y cerrados**. Imaginamos un final diferente para un hecho que ya terminó.": "The condition and the result are **past and closed**. We imagine a different ending for an event that is already over.",
+  "El orden puede cambiar: el resultado puede ir primero. Si la condición va primero, suele llevar coma.": "The order can change: the result can come first. If the condition comes first, it usually takes a comma.",
+  "La condición es pasada, pero el resultado imaginado es **actual**: una situación que hoy sería diferente. Es el **condicional mixto**.": "The condition is past, but the imagined result is **current**: a situation that would be different today. It’s the **mixed conditional**.",
+  "La presentación ya pasó: imaginamos otro final.": "The presentation is over: we imagine another ending.",
+  "El efecto sería actual: mi estado de hoy.": "The effect would be current: my state today.",
+  "Julia y Martín revisan cómo salió la última exposición de fotografía del grupo.": "Julia and Martín review how the group’s last photography exhibition went.",
+  "Carmen y su amigo Óscar, compañeros de colegio, se encuentran veinte años después.": "Carmen and her friend Óscar, schoolmates, meet twenty years later.",
+  "Después de «si» nunca va el condicional.": "After “si” the conditional never goes.",
+  "Con «hoy», el resultado es una situación actual: condicional simple.": "With “hoy”, the result is a current situation: simple conditional.",
+  "Con «ayer», el resultado es pasado: condicional compuesto.": "With “ayer”, the result is past: conditional perfect.",
+  "La condición es pasada: «hubiera + participio».": "The condition is past: “hubiera + participle”.",
+  "El participio con «haber» es invariable.": "The participle with “haber” is invariable.",
+  "La hipótesis debe ser razonable: una condición no borra todas las causas.": "The hypothesis must be reasonable: one condition doesn’t erase all the causes."
+ }
+}

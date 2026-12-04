@@ -97,7 +97,8 @@ test("robots.txt blocks machine endpoints and abusive crawlers only, never a pag
   assert.equal(everyone.crawlDelay, undefined);
   const blocked = rules.find((rule) => Array.isArray(rule.userAgent));
   assert.equal(blocked.disallow, "/");
-  for (const bot of ["AhrefsBot", "SemrushBot", "GPTBot", "Bytespider"]) assert.ok(blocked.userAgent.includes(bot), bot);
+  for (const bot of ["AhrefsBot", "SemrushBot", "Bytespider"]) assert.ok(blocked.userAgent.includes(bot), bot);
+  for (const bot of ["GPTBot", "ClaudeBot", "Google-Extended"]) assert.ok(!blocked.userAgent.includes(bot), bot);
   // Google's AI-only tokens are fine (they never affect Search); no search crawler may ever be listed.
   const googleAiOnly = new Set(["Google-Extended", "Google-CloudVertexBot", "Google-NotebookLM"]);
   for (const bot of blocked.userAgent) if (!googleAiOnly.has(bot)) assert.doesNotMatch(bot, /google|bing|^applebot$|duckduck|yandex/i, bot);
@@ -177,7 +178,6 @@ test("every level page points at real catalog lessons of the right level and exi
     for (const slug of level.guideSlugs) assert.ok(guideSlugs.has(slug), `${level.code}: guide ${slug}`);
     assert.ok(level.guideSlugs.includes("spanish-conversation-activities-by-level"));
   }
-  assert.ok(mod.conversationLevels.some((level) => level.lessonIds.some((id) => mod.isFreeLesson(id))), "at least one level offers a free lesson");
 });
 
 test("the question bank is large, graded, unique and tagged with known topics", () => {

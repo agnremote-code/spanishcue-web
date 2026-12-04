@@ -1,5 +1,5 @@
 // Mi mascota manda · B2: pets as family. «Perrhijos», animal-welfare laws,
-// exotic animals, grief and technology. Hypotheses, nuance and argument.
+// exotic animals, beauty standards, grief and care through technology. Hypotheses, nuance and argument.
 export default {
   intro: 'Hay más hogares con mascota que con niños en muchas ciudades, y las leyes ya hablan de los animales como seres que sienten. Hoy te posicionas: ¿son familia, compañía o una moda?',
   categorias: [
@@ -37,15 +37,15 @@ export default {
       starters: ['Me parece arriesgado porque…', 'Pondría el límite en…', 'Si no hubiera problemas, tendría…'],
     },
     {
-      icon: '🧬', title: 'Razas a la carta',
+      icon: '🧬', title: 'La estética ante todo',
       questions: [
         '¿Qué opinas de las razas creadas solo por estética aunque tengan problemas de salud?',
-        '¿Por qué crees que algunas razas se ponen de moda y luego desaparecen de los parques?',
+        '¿Qué tienen en común la moda de ciertas razas y la presión por tener un cuerpo perfecto?',
+        '¿Hasta qué punto los filtros y las redes han cambiado lo que consideramos bonito, en personas y en animales?',
         '¿Qué te parece clonar a una mascota muerta, como hacen algunos famosos?',
-        '¿Cómo influye una película o una serie en las razas que la gente compra?',
-        '¿Qué dice de una persona la raza de perro que elige, o no dice nada?',
+        '¿Qué sacrificarías tú, y qué nunca, por verte mejor?',
       ],
-      starters: ['Me parece cruel que…', 'Se pone de moda cuando…', 'No creo que diga nada, aunque…'],
+      starters: ['Me parece preocupante que…', 'En el fondo, ambas cosas…', 'Nunca sacrificaría…'],
     },
     {
       icon: '🕯️', title: 'Cuando una mascota se va',
@@ -59,15 +59,15 @@ export default {
       starters: ['La gente no entiende que…', 'Me parecería razonable…', 'Le diría algo como…'],
     },
     {
-      icon: '📡', title: 'Mascotas conectadas',
+      icon: '📡', title: 'Cuidar con tecnología',
       questions: [
         '¿Qué opinas de las cámaras para vigilar y hablar con tu mascota desde el trabajo?',
+        '¿Dónde está la frontera entre cuidar con tecnología y controlar, con animales, hijos o personas mayores?',
         '¿Usarías un collar que traduce los ladridos o los maullidos si existiera de verdad?',
-        '¿Qué aparato para animales te parece útil y cuál te parece un capricho tecnológico?',
-        '¿Qué te parecen las aplicaciones para encontrar paseadores o cuidadores de animales?',
-        '¿Qué perdería un perro si todo su día estuviera controlado por aplicaciones?',
+        '¿Qué aparato que prometía facilitarte la vida acabó complicándotela?',
+        '¿Qué perderíamos si todo el cuidado de los seres queridos pasara por una aplicación?',
       ],
-      starters: ['Me parece útil para…', 'Lo usaría por curiosidad, pero…', 'Perdería la libertad de…'],
+      starters: ['Me parece útil, siempre que…', 'La frontera está en…', 'Perderíamos…'],
     },
   ],
 };

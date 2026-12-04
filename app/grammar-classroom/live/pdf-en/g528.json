@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "la reformulación",
+   "en": "rephrasing"
+  },
+  {
+   "es": "el registro técnico",
+   "en": "technical register"
+  },
+  {
+   "es": "el registro cotidiano",
+   "en": "everyday register"
+  },
+  {
+   "es": "el tecnicismo",
+   "en": "technical term"
+  },
+  {
+   "es": "la nominalización",
+   "en": "nominalisation"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "el prospecto",
+   "en": "package leaflet"
+  },
+  {
+   "es": "la cefalea",
+   "en": "headache (medical)"
+  },
+  {
+   "es": "el edema",
+   "en": "oedema"
+  },
+  {
+   "es": "la hinchazón",
+   "en": "swelling"
+  },
+  {
+   "es": "la mediación",
+   "en": "mediation"
+  },
+  {
+   "es": "el destinatario",
+   "en": "recipient, audience"
+  },
+  {
+   "es": "el verbo vacío",
+   "en": "empty verb"
+  },
+  {
+   "es": "la probabilidad",
+   "en": "probability"
+  },
+  {
+   "es": "la aproximación",
+   "en": "approximation"
+  },
+  {
+   "es": "el cardiólogo",
+   "en": "cardiologist"
+  },
+  {
+   "es": "el personal de mantenimiento",
+   "en": "maintenance staff"
+  },
+  {
+   "es": "la hipertensión",
+   "en": "high blood pressure"
+  }
+ ],
+ "en": {
+  "Reformulación entre registro técnico y cotidiano": "Rephrasing between technical and everyday register",
+  "Pasar un texto especializado a lenguaje cotidiano, y un relato informal a un informe técnico, sin perder ni inventar información.": "Turn a specialised text into everyday language, and an informal account into a technical report, without losing or inventing information.",
+  "Exacto, pero denso: el sustantivo «interrupción» esconde quién hace qué.": "Accurate, but dense: the noun «interrupción» hides who does what.",
+  "Verbo conjugado, sujeto claro y el mismo grado de certeza: «puede».": "Conjugated verb, clear subject and the same degree of certainty: «puede».",
+  "Clara, pero falsa: desaparecen «de golpe» y «puede».": "Clear, but false: «de golpe» (suddenly) and «puede» (may) disappear.",
+  "SUSTITUIR O EXPLICAR EL TECNICISMO": "REPLACE OR EXPLAIN THE TECHNICAL TERM",
+  "Hay dos caminos. **Sustituir** el término cuando al lector solo le importa el significado («cefalea» → «dolor de cabeza»). **Mantenerlo y explicarlo** cuando el lector lo volverá a encontrar (en la farmacia, en una factura, en un contrato): entonces va seguido de **es decir**, **o sea** (oral), **en otras palabras**, **dicho de otro modo** o **lo que viene a significar** (con «venir a», que indica aproximación: anuncia una explicación más libre, centrada en lo práctico). Muchas veces explicar es mejor que sustituir: el lector aprende la palabra que verá después.": "There are two paths. **Replace** the term when the reader only cares about the meaning («cefalea» → «dolor de cabeza» = headache). **Keep it and explain it** when the reader will come across it again (at the pharmacy, on a bill, in a contract): then it is followed by **es decir** (that is), **o sea** (spoken), **en otras palabras** (in other words), **dicho de otro modo** (put another way) or **lo que viene a significar** (with «venir a», which indicates approximation: it announces a freer, practical explanation). Explaining is often better than replacing: the reader learns the word they will see later.",
+  "La sustitución no siempre es exacta: «edema» es una acumulación de líquido; «hinchazón» es lo que el paciente ve. Si la diferencia importa, explica en lugar de sustituir.": "Replacement is not always exact: «edema» is a build-up of fluid; «hinchazón» (swelling) is what the patient sees. If the difference matters, explain instead of replacing.",
+  "El texto técnico **empaqueta acciones en sustantivos** («la evacuación», «la interrupción») y a menudo **oculta al agente** con pasivas o con «se». Para hacerlo cotidiano, vuelve al **verbo conjugado**: eso te obliga a elegir sujeto y tiempo. Si el agente **se conoce y es importante**, nómbralo. Si **no se sabe** o no importa, usa la **tercera persona del plural sin sujeto** («evacuaron el edificio») o el «se» impersonal. **Nunca inventes un agente** que el original no da. Y simplifica la subordinación, pero sin perder las condiciones (**si**, **salvo que**, **aunque**).": "Technical text **packs actions into nouns** («la evacuación», «la interrupción») and often **hides the agent** with passives or «se». To make it everyday, go back to the **conjugated verb**: that forces you to choose a subject and a tense. If the agent **is known and important**, name it. If it **is not known** or does not matter, use the **third person plural without a subject** («evacuaron el edificio» = they evacuated the building) or impersonal «se». **Never invent an agent** the original does not give. And simplify subordination, but without losing the conditions (**si**, **salvo que**, **aunque** = if, unless, although).",
+  "«Frecuente» en un prospecto es un término técnico: significa «hasta 1 de cada 10 personas», no «muy a menudo». Y «no se ha demostrado que funcione» no equivale a «se ha demostrado que no funciona».": "«Frecuente» in a package leaflet is a technical term: it means «up to 1 in 10 people», not «very often». And «no se ha demostrado que funcione» (it has not been shown to work) is not the same as «se ha demostrado que no funciona» (it has been shown not to work).",
+  "DEL ORAL AL INFORME TÉCNICO": "FROM SPEECH TO TECHNICAL REPORT",
+  "Subir de registro invierte las operaciones: la palabra común pasa al **término preciso**; el relato en primera persona pasa a una construcción **impersonal** o a un **agente nombrado por su función** («el personal de mantenimiento»); una hora aproximada **sigue siendo aproximada** («hacia las 10:10»); y «parece que» pasa a «**según la valoración inicial**» o «**podría**». La nominalización es normal en un informe («se produjo un corte»), pero encadenar verbos vacíos («se procedió a la realización de…») es relleno. El Volumen complementario del MCER (Consejo de Europa, 2018/2020), que aquí solo citamos como referencia, describe este trabajo como **mediación**: adaptar el lenguaje y procesar un texto para otro destinatario.": "Raising the register reverses the operations: the common word becomes the **precise term**; the first-person account becomes an **impersonal** construction or an **agent named by their role** («el personal de mantenimiento» = the maintenance staff); an approximate time **stays approximate** («hacia las 10:10» = around 10:10); and «parece que» becomes «**según la valoración inicial**» (according to the initial assessment) or «**podría**» (could). Nominalisation is normal in a report («se produjo un corte» = a cut occurred), but chaining empty verbs («se procedió a la realización de…») is padding. The CEFR Companion Volume (Council of Europe, 2018/2020), which we cite here only as a reference, describes this work as **mediation**: adapting language and processing a text for another audience.",
+  "Gonzalo revisa la versión de Clara": "Gonzalo reviews Clara's version",
+  "Hospital Comarcal de Valdeoro, martes a primera hora. Gonzalo Arce, cardiólogo, ha leído la versión para pacientes que Clara ha escrito del prospecto.": "Valdeoro District Hospital, Tuesday first thing. Gonzalo Arce, a cardiologist, has read the patient version of the package leaflet that Clara wrote.",
+  "LO QUE NO SE TOCA": "WHAT MUST NOT BE TOUCHED",
+  "Se ha perdido la probabilidad: una posibilidad se ha convertido en un efecto seguro.": "The probability has been lost: a possibility has become a certain effect.",
+  "Al pasar a activa se ha cambiado el agente: ahora decide el paciente.": "When switching to the active voice the agent has changed: now the patient decides.",
+  "La simplificación dice lo contrario del original: hay que leer la negación con atención.": "The simplification says the opposite of the original: the negation must be read carefully.",
+  "Se ha perdido el dato que da valor a la frase: el plazo mínimo.": "The detail that gives the sentence its value has been lost: the minimum time.",
+  "Precisión inventada: el original era una aproximación.": "Invented precision: the original was an approximation.",
+  "El reformulador presenta una equivalencia falsa: «hipertensión» no tiene nada que ver con los nervios.": "The rephraser presents a false equivalence: «hipertensión» (high blood pressure) has nothing to do with nerves."
+ }
+}

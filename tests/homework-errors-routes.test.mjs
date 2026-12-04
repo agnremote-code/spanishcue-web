@@ -30,12 +30,11 @@ test('premium demo renders the real opening stages, locks the rest and never shi
  }
 });
 
-test('demo route refuses unknown classes and sends free classes to their real page',{skip:!enabled},async()=>{
+test('demo route refuses unknown classes and shows a PRO class as a demo (no classroom lesson is free since 2026-12-03)',{skip:!enabled},async()=>{
  assert.equal((await fetch(`${origin}/autoestudio/clase/999`,{redirect:'manual'})).status,404);
  assert.equal((await fetch(`${origin}/autoestudio/clase/abc`,{redirect:'manual'})).status,404);
- const free=await fetch(`${origin}/autoestudio/clase/40`,{redirect:'manual'});
- assert.ok(free.status===307||free.status===308||free.status===303,`free class redirects, got ${free.status}`);
- assert.match(free.headers.get('location')??'',/\/la-fabrica-de-los-nombres$/);
+ const demo=await fetch(`${origin}/autoestudio/clase/40`,{redirect:'manual'});
+ assert.doesNotMatch(demo.headers.get('location')??'',/\/la-fabrica-de-los-nombres$/,'a PRO class is not opened from the demo route');
 });
 
 test('error log accepts a real pass, rejects anonymous or forged writes, and keeps the teacher endpoint private',{skip:!enabled},async()=>{

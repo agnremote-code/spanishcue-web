@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "el pronombre",
+   "en": "pronoun"
+  },
+  {
+   "es": "el clítico",
+   "en": "clitic pronoun"
+  },
+  {
+   "es": "el orden",
+   "en": "order"
+  },
+  {
+   "es": "la persona",
+   "en": "person"
+  },
+  {
+   "es": "la cosa",
+   "en": "thing"
+  },
+  {
+   "es": "juntos",
+   "en": "together"
+  },
+  {
+   "es": "pegado",
+   "en": "attached"
+  },
+  {
+   "es": "la tilde",
+   "en": "written accent"
+  },
+  {
+   "es": "la sílaba",
+   "en": "syllable"
+  },
+  {
+   "es": "olvidarse",
+   "en": "to forget"
+  },
+  {
+   "es": "caerse",
+   "en": "to fall"
+  },
+  {
+   "es": "romperse",
+   "en": "to break"
+  },
+  {
+   "es": "perderse",
+   "en": "to get lost"
+  },
+  {
+   "es": "ponerse",
+   "en": "to put on"
+  },
+  {
+   "es": "el discurso",
+   "en": "speech"
+  },
+  {
+   "es": "la canción",
+   "en": "song"
+  },
+  {
+   "es": "las llaves",
+   "en": "keys"
+  },
+  {
+   "es": "el vestido",
+   "en": "dress"
+  }
+ ],
+ "en": {
+  "Orden de pronombres y clíticos más complejo": "Pronoun order and more complex clitics",
+  "Combinar dos pronombres en su orden y en su sitio con cualquier forma verbal: te lo diría, no se lo digas, voy a dárselo.": "Combining two pronouns in the right order and place with any verb form: te lo diría, no se lo digas, voy a dárselo.",
+  "La cosa (el nombre de la canción) aparece completa: suena largo si ya sabemos de qué hablamos.": "The thing (the name of the song) appears in full: it sounds long if we already know what we’re talking about.",
+  "**te** = a ti (la persona) · **lo** = el nombre de la canción (la cosa). Los dos van antes del verbo conjugado «diría».": "**te** = to you (the person) · **lo** = the name of the song (the thing). Both go before the conjugated verb “diría”.",
+  "EL ORDEN · SE › PERSONA › COSA": "THE ORDER · SE › PERSON › THING",
+  "El orden de dos pronombres es **fijo**: si hay **se**, va primero; después la persona (te, os, me, nos); al final la cosa (**lo, la, los, las**). **Le** y **les** no pueden ir delante de lo, la, los, las: cambian a **se**. Y lo, la, los, las concuerdan con **la cosa**, no con la persona: «el discurso → **se lo** enseñé a Clara».": "The order of two pronouns is **fixed**: if there’s **se**, it goes first; then the person (te, os, me, nos); finally the thing (**lo, la, los, las**). **Le** and **les** can’t go before lo, la, los, las: they change to **se**. And lo, la, los, las agree with **the thing**, not with the person: “el discurso → **se lo** enseñé a Clara”.",
+  "Nunca «le lo», «les la» ni «lo me». Con «se», nada va delante: se me, se te, se lo.": "Never “le lo”, “les la” or “lo me”. With “se”, nothing goes in front: se me, se te, se lo.",
+  "Los dos pronombres van siempre **juntos** y **una sola vez**: nunca «voy a se lo dar» ni «se lo voy a dárselo».": "The two pronouns always go **together** and **only once**: never “voy a se lo dar” or “se lo voy a dárselo”.",
+  "Con un solo pronombre, a veces no hay tilde: **dame, dile, darle, decirlo**. Con dos, la sílaba fuerte queda la tercera o la cuarta desde el final: siempre tilde.": "With a single pronoun, sometimes there’s no accent: **dame, dile, darle, decirlo**. With two, the stressed syllable ends up third or fourth from the end: always an accent.",
+  "SE + ME / TE / LE": "SE + ME / TE / LE",
+  "Con verbos como **olvidarse, caerse, romperse o perderse**, el español dice muchas veces «**se** + la persona a la que le pasa algo»: «**Se me** olvidaron las llaves». Hoy solo importa el **orden**: **se** siempre delante. En la clase 150 (B2) estudias qué significa exactamente. Lo mismo pasa con los verbos reflexivos y una cosa: Clara se pone el vestido → «Clara **se lo** pone». Y en la orden afirmativa: ponte la chaqueta → **póntela**.": "With verbs like **olvidarse, caerse, romperse or perderse**, Spanish often says “**se** + the person something happens to”: “**Se me** olvidaron las llaves”. Today only the **order** matters: **se** always first. In class 150 (B2) you study exactly what it means. The same happens with reflexive verbs and a thing: Clara se pone el vestido → “Clara **se lo** pone”. And in the affirmative order: ponte la chaqueta → **póntela**.",
+  "Dámelos a mí": "Give them to me",
+  "Le / les + lo, la, los, las → se. «Le lo» no existe.": "Le / les + lo, la, los, las → se. “Le lo” doesn’t exist.",
+  "«Se» va siempre primero.": "“Se” always goes first.",
+  "Con haber + participio, los pronombres van antes de «haber», nunca en medio ni detrás del participio.": "With haber + participle, the pronouns go before “haber”, never in the middle or after the participle.",
+  "La orden negativa usa el subjuntivo y los pronombres van antes del verbo.": "The negative order uses the subjunctive and the pronouns go before the verb.",
+  "Una posición o la otra, pero los pronombres van una sola vez.": "One position or the other, but the pronouns go only once.",
+  "Lo, la, los, las concuerdan con la cosa (el discurso), no con la persona.": "Lo, la, los, las agree with the thing (el discurso), not with the person.",
+  "Con dos pronombres pegados, siempre tilde.": "With two attached pronouns, always an accent."
+ }
+}

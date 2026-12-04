@@ -223,6 +223,21 @@ export const CASTS = {
     r('Una abuela que cuenta Nocheviejas antiguas', 'Recuerda una Nochevieja sin luz y con mucha risa.', ['historia', 'familia']),
     r('Un niño dormido en un banco', 'Se ha quedado dormido con el gorro puesto antes de las doce.', ['infancia', 'noche']),
   ],
+  // Gimnasio La Estación: the members and staff without a scene of their own.
+  gimnasio: [
+    r('Una chica que corre en la cinta', 'Se quita un auricular: «Llevo cinco kilómetros y es lunes».', ['deporte', 'salud']),
+    r('Un señor que hace pesas despacio', 'Cuenta en voz baja: «Ocho, nueve… diez».', ['deporte', 'persona']),
+    r('Una mujer con una toalla al cuello', 'Bebe agua y te sonríe: «Primer día del año, ¿verdad?».', ['salud', 'tiempo']),
+    r('Un chico que se mira en el espejo', 'Prueba una postura y te pregunta si lo hace bien.', ['deporte', 'persona']),
+    r('Una abuela que estira en la colchoneta', 'Estira despacio: «A mi edad, lo importante es moverse».', ['salud', 'familia']),
+    r('Un hombre con ropa de trabajo', 'Entrena en la pausa de la comida y mira el reloj.', ['trabajo', 'tiempo']),
+    r('Una socia nueva con la mochila', 'Busca su taquilla y no sabe dónde está el vestuario.', ['persona', 'deporte']),
+    r('Un chico que espera la bici estática', 'Espera su turno con el móvil en la mano.', ['tecnologia', 'deporte']),
+    r('Una señora que habla de trenes', 'Recuerda que de aquí salía su tren a la playa.', ['historia', 'transporte']),
+    r('Un monitor con un silbato', 'Ordena las pesas que los socios dejan en el suelo.', ['trabajo', 'deporte']),
+    r('Una pareja que entrena junta', 'Se animan el uno al otro en cada serie.', ['amor', 'deporte']),
+    r('Un hombre con un batido verde', 'Te da a probar su batido: «Sabe raro, pero es sano».', ['comida', 'salud']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),

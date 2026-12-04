@@ -22,7 +22,7 @@ test('llms.txt follows the convention and only links open pages that exist in th
  assert.doesNotMatch(text,/testimoni|mejor plataforma|n\.º 1|número uno/i,'facts only, no self-praise');
  assert.equal(m.isSearchPrivatePath(m.LLMS_PATH),false);
  // Both labels come from the single source (app/site-facts.ts).
- assert.equal(m.LLMS_PRICE,'US$12,90 al mes','llms.txt price matches the site price');
+ assert.equal(m.LLMS_PRICE,'US$19,90 al mes','llms.txt price matches the site price');
  assert.ok(readFileSync('app/material-ele/components.tsx','utf8').includes('PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`'),'material ELE price from the single source');
 });
 
@@ -42,7 +42,8 @@ test('every long guide opens with a short quotable answer and steps',()=>{
 
 test('AI search agents stay allowed and Bing ownership stays verifiable',()=>{
  for(const agent of ['Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot','Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot','Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)','Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)'])assert.equal(m.isBlockedCrawlerAgent(agent),false,agent);
- assert.equal(m.isBlockedCrawlerAgent('Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)'),true,'training crawler stays blocked');
+ assert.equal(m.isBlockedCrawlerAgent('Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)'),false,'model crawlers allowed since 2026-12-03');
+ assert.equal(m.isBlockedCrawlerAgent('Mozilla/5.0 (compatible; Bytespider)'),true,'Bytespider stays blocked');
  const code=readFileSync('public/BingSiteAuth.xml','utf8').match(/<user>([0-9A-F]{32})<\/user>/)?.[1];
  assert.ok(code);
  assert.ok(readFileSync('app/layout.tsx','utf8').includes(`"msvalidate.01": "${code}"`));

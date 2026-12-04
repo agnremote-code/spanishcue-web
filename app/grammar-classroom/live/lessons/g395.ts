@@ -108,12 +108,7 @@ export const lesson: LiveLesson = {
             { prompt: '«El médico me aconsejó descansar». ¿Quién descansa?', options: ['Los dos.', 'Yo, el paciente.', 'El médico.'], answer: 1, why: '«Me» dice a quién aconseja el médico: esa persona descansa.', en: 'Who rests?' },
           ] },
         ] },
-        { title: 'La rutina de decisión · The decision routine', mascot: '/brand/mascot/speaking.webp', coach: 'Tres preguntas, siempre en este orden.', blocks: [
-          { kind: 'decide', title: 'Antes de escribir el segundo verbo · Before the second verb', steps: [
-            { q: '¿Hay una persona concreta que hace la segunda acción? (Is a specific person doing it?)', yes: 'next', no: 'Infinitivo: «Es importante llegar puntual», «Es mejor mandar un mensaje».' },
-            { q: '¿Es la misma persona que quiere, siente o valora? (The same person who wants or feels?)', yes: 'Infinitivo: «Quiero ir», «Me alegra verte», «Espero aprobar».', no: 'next' },
-            { q: '¿El primer verbo es permitir, prohibir, dejar, aconsejar o recomendar, con te / le / nos? (A verb of influence?)', yes: 'Las dos formas: «Te permito salir» o «Te permito que salgas».', no: 'Que + subjuntivo: «Quiero que vayas», «Me alegra que vengas».' },
-          ] },
+        { title: 'La rutina de decisión · The decision routine', mascot: '/brand/mascot/speaking.webp', blocks: [
           { kind: 'compare', title: 'Un avance: para / para que · A preview', columns: [
             { tone: 'violet', label: 'PARA + infinitivo', sentence: 'Rodrigo lleva las fotos [[para hacer|violet]] un video.', idea: 'Rodrigo lleva las fotos y Rodrigo hace el video.', en: 'Rodrigo brings the photos to make a video.' },
             { tone: 'blue', label: 'PARA QUE + subjuntivo', sentence: 'Rodrigo lleva las fotos [[para que|blue]] todos las [[vean|orange]].', idea: 'Rodrigo las lleva, pero las ven los invitados.', en: 'Rodrigo brings the photos so that everyone can see them.' },
@@ -259,7 +254,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['mamá', 'Espero', 'nada.', 'sospeche', 'que', 'no'], accept: ['Espero que mamá no sospeche nada.'], en: 'I hope Mum doesn’t suspect anything.' },
             { tiles: ['deja', 'su', 'La', 'usar', 'nos', 'jardín.', 'tía'], accept: ['La tía nos deja usar su jardín.'], en: 'Our aunt lets us use her garden.' },
             { tiles: ['vengas', 'Me', 'desde', 'que', 'alegra', 'Monterrey.'], accept: ['Me alegra que vengas desde Monterrey.'], en: 'I’m glad you’re coming from Monterrey.' },
           ] },

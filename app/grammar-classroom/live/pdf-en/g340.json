@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "querer + infinitivo",
+   "en": "to want to"
+  },
+  {
+   "es": "poder + infinitivo",
+   "en": "to be able to, can"
+  },
+  {
+   "es": "tener que + infinitivo",
+   "en": "to have to"
+  },
+  {
+   "es": "el viaje",
+   "en": "trip"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "budget"
+  },
+  {
+   "es": "el vuelo",
+   "en": "flight"
+  },
+  {
+   "es": "el hotel",
+   "en": "hotel"
+  },
+  {
+   "es": "reservar",
+   "en": "to book"
+  },
+  {
+   "es": "pagar",
+   "en": "to pay"
+  },
+  {
+   "es": "el límite",
+   "en": "limit"
+  },
+  {
+   "es": "la agencia de viajes",
+   "en": "travel agency"
+  },
+  {
+   "es": "organizar",
+   "en": "to organise"
+  },
+  {
+   "es": "el billete",
+   "en": "ticket"
+  },
+  {
+   "es": "la playa",
+   "en": "beach"
+  }
+ ],
+ "en": {}
+}

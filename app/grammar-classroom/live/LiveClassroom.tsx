@@ -10,6 +10,7 @@ import type { CoursePosition } from '../curriculum';
 import type { LiveLesson, VisualKey } from './types';
 import { FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
 import { trackMarketingEvent } from '../../marketing/analytics';
+import PdfButton from './PdfButton';
 import './live.css';
 
 /** Poses the mascot uses to react to a checked answer. */
@@ -21,7 +22,7 @@ const levelColors: Record<string, string> = { A0: '#2e9ed9', A1: '#30bda2', A2: 
 /** A Homework topic: the same class, always in self-study, with the way back to the student's Homework. */
 export type HomeworkFrame = { returnTo: string; alias?: string };
 
-export default function LiveClassroom({ lesson: served, scenes, course, homework, freeWall }: { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; homework?: HomeworkFrame; freeWall?: FreeWall }) {
+export default function LiveClassroom({ lesson: served, scenes, course, homework, freeWall, pdf }: { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; homework?: HomeworkFrame; freeWall?: FreeWall; pdf?: boolean }) {
   // A free class arrives cut at 60 % (free-wall.ts); a PRO teacher gets the rest from the server.
   const [full, setFull] = useState<LiveLesson | null>(null);
   useEffect(() => {
@@ -40,14 +41,14 @@ export default function LiveClassroom({ lesson: served, scenes, course, homework
   const mode: Mode = homework ? 'self' : preferred;
   const [student, setStudent] = usePreference<string>(`student:${lesson.id}`, '');
   const studentId = mode === 'teacher' && student ? student : null;
-  return <LessonStoreProvider lessonId={lesson.id} studentId={studentId}>
-    <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} />
+  return <LessonStoreProvider lessonId={lesson.id} stageIds={lesson.stages.map(s => s.id)} studentId={studentId}>
+    <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} pdf={pdf} />
   </LessonStoreProvider>;
 }
 
-type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame; wall?: FreeWall };
+type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame; wall?: FreeWall; pdf?: boolean };
 
-function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework, wall }: ClassroomProps) {
+function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework, wall, pdf }: ClassroomProps) {
   const store = useStore();
   const [at, setAt] = useState<Position>({ stage: 0, step: 0 });
   // At A0 the English help opens by default: the learner starts from zero.
@@ -192,6 +193,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           {!homework && <div className="gl-mode" role="radiogroup" aria-label="Cómo usas la clase">
             {([['teacher', 'Con profesor'], ['self', 'Por mi cuenta']] as const).map(([value, label]) => <button type="button" role="radio" key={value} data-mode-option={value} aria-checked={mode === value} onClick={() => setMode(value)}>{label}{en(label)}</button>)}
           </div>}
+          {pdf && !homework && <PdfButton lessonId={lesson.id} />}
           {hasEnglish && <button type="button" data-tool="english" aria-pressed={english} onClick={() => setEnglish(!english)} title="Mostrar u ocultar la ayuda en inglés">EN</button>}
           <button type="button" data-tool="large" aria-pressed={large} onClick={() => setLarge(!large)} title="Texto más grande">A+</button>
         </div>

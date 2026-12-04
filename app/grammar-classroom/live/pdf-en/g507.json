@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "la perspectiva",
+   "en": "perspective"
+  },
+  {
+   "es": "el modo",
+   "en": "mood"
+  },
+  {
+   "es": "el indicativo",
+   "en": "indicative"
+  },
+  {
+   "es": "el subjuntivo",
+   "en": "subjunctive"
+  },
+  {
+   "es": "el tema",
+   "en": "topic (given information)"
+  },
+  {
+   "es": "la información nueva",
+   "en": "new information"
+  },
+  {
+   "es": "el hecho de que",
+   "en": "the fact that"
+  },
+  {
+   "es": "dar por sabido",
+   "en": "to take for granted"
+  },
+  {
+   "es": "valorar",
+   "en": "to evaluate"
+  },
+  {
+   "es": "los indicios",
+   "en": "signs, clues"
+  },
+  {
+   "es": "el compromiso",
+   "en": "commitment"
+  },
+  {
+   "es": "descartar",
+   "en": "to rule out"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  },
+  {
+   "es": "marcado",
+   "en": "marked (unusual)"
+  },
+  {
+   "es": "igual",
+   "en": "maybe (colloquial)"
+  },
+  {
+   "es": "me consta",
+   "en": "I know for a fact"
+  },
+  {
+   "es": "el cansancio",
+   "en": "tiredness"
+  },
+  {
+   "es": "el aviso",
+   "en": "warning"
+  }
+ ],
+ "en": {
+  "Selección fina de indicativo y subjuntivo según perspectiva": "Fine choice between indicative and subjunctive by perspective",
+  "Elegir el modo cuando los dos son posibles para decidir qué afirmas, qué das por sabido, qué valoras y qué solo imaginas.": "Choose the mood when both are possible to decide what you assert, what you take for granted, what you evaluate and what you only imagine.",
+  "Margaret registra la información («me consta, me he dado cuenta») y actúa en consecuencia.": "Margaret registers the information («me consta, me he dado cuenta» = I know, I've realised) and acts accordingly.",
+  "El cansancio ya se sabe; Margaret no lo informa, lo justifica.": "The tiredness is already known; Margaret does not report it, she justifies it.",
+  "EL HECHO DE QUE · QUE INICIAL": "EL HECHO DE QUE · INITIAL QUE",
+  "Una oración con **que** en posición de sujeto, al principio, presenta su contenido como **tema**: algo conocido de lo que vas a decir algo. Por eso va en **subjuntivo** aunque sea un hecho indiscutible. Con **el hecho de que** el subjuntivo también es lo más frecuente, pero el indicativo es posible, sobre todo cuando la oración va detrás y aporta la información nueva. Compara: «**Es verdad que** Owen ha vuelto» (afirmas: indicativo) / «**Que** Owen **haya vuelto** no significa nada» (lo das por sabido y lo comentas).": "A clause with **que** in subject position, at the beginning, presents its content as the **topic**: something known that you are going to comment on. That is why it goes in the **subjunctive** even if it is an indisputable fact. With **el hecho de que** the subjunctive is also the most frequent, but the indicative is possible, especially when the clause comes after and provides the new information. Compare: «**Es verdad que** Owen ha vuelto» (It's true that Owen has come back: you assert it, indicative) / «**Que** Owen **haya vuelto** no significa nada» (That Owen has come back means nothing: you take it as known and comment on it).",
+  "Delante del verbo principal, el subjuntivo es la opción general con «que». Con «el hecho de que», el indicativo no es un error: subraya que el hablante sostiene ese dato.": "Before the main verb, the subjunctive is the general option with «que». With «el hecho de que», the indicative is not a mistake: it stresses that the speaker stands by that fact.",
+  "Con «parece que», el indicativo transmite una impresión basada en indicios; negado («no parece que») o con un adjetivo valorativo («parece lógico / mentira que»), subjuntivo. Lo mismo con «me parece que» + indicativo (opinión) frente a «no me parece que» + subjuntivo.": "With «parece que», the indicative conveys an impression based on signs; negated («no parece que») or with an evaluative adjective («parece lógico / mentira que» = it seems logical / incredible that), subjunctive. The same with «me parece que» + indicative (opinion) versus «no me parece que» + subjunctive.",
+  "Con «**no digo que**», el subjuntivo deja el contenido sin afirmar: «No digo que la traducción **sea** mala». El indicativo aparece cuando corriges una formulación que te atribuyen: «No digo que **es** mala, digo que es demasiado literal». «**No es que** + subjuntivo» descarta una explicación y la sustituye por otra. Con «**no creo que**», el subjuntivo es la opción general; en la lengua oral se oye a veces el indicativo, pero es poco frecuente y marcado: reconócelo, no lo imites en un texto cuidado.": "With «**no digo que**», the subjunctive leaves the content unasserted: «No digo que la traducción **sea** mala» (I'm not saying the translation is bad). The indicative appears when you correct a wording attributed to you: «No digo que **es** mala, digo que es demasiado literal» (I'm not saying it IS bad, I'm saying it's too literal). «**No es que** + subjunctive» rules out one explanation and replaces it with another. With «**no creo que**», the subjunctive is the general option; in speech you sometimes hear the indicative, but it is rare and marked: recognise it, don't imitate it in a careful text.",
+  "«Igual» con este valor es coloquial y frecuente sobre todo en España. Con «quizá», «tal vez» o «probablemente» delante, elegir el modo no corrige: gradúa tu compromiso.": "«Igual» with this meaning (= maybe) is colloquial and frequent, especially in Spain. With «quizá», «tal vez» or «probablemente» in front, choosing the mood does not correct anything: it grades your commitment.",
+  "LO QUE / COMO + INDICATIVO": "LO QUE / COMO + INDICATIVE",
+  "Lo que quieres: eso que sé que quieres. Como me dijiste: de esa manera concreta. «Como» inicial + indicativo: causa.": "Lo que quieres: the thing I know you want. Como me dijiste: in that specific way you told me. Initial «como» + indicative: cause.",
+  "LO QUE / COMO + SUBJUNTIVO": "LO QUE / COMO + SUBJUNCTIVE",
+  "Lo que quieras: lo que sea, me da igual. Como te parezca: de cualquier manera. «Como» + subjuntivo: condición, a menudo un aviso.": "Lo que quieras: whatever, I don't mind. Como te parezca: any way you like. «Como» + subjunctive: condition, often a warning.",
+  "¿Dato o empatía?": "Fact or empathy?",
+  "Una oración con «que» al principio como sujeto presenta el hecho como tema: subjuntivo, aunque sea verdad. (Initial que-clause subject: subjunctive.)": "A clause with initial «que» as subject presents the fact as the topic: subjunctive, even if it is true. (Initial que-clause subject: subjunctive.)",
+  "«Como» condicional + subjuntivo sirve para avisos sobre el presente o el futuro; para un pasado irreal usa «si» + pluscuamperfecto de subjuntivo. (Counterfactual past: si + pluperfect subjunctive.)": "Conditional «como» + subjunctive is used for warnings about the present or future; for an unreal past use «si» + pluperfect subjunctive. (Counterfactual past: si + pluperfect subjunctive.)"
+ }
+}

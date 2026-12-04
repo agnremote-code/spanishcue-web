@@ -1,0 +1,84 @@
+{
+ "vocab": [
+  {
+   "es": "el superlativo",
+   "en": "superlative"
+  },
+  {
+   "es": "el más / la más",
+   "en": "the most"
+  },
+  {
+   "es": "el menos / la menos",
+   "en": "the least"
+  },
+  {
+   "es": "el mejor / la mejor",
+   "en": "the best"
+  },
+  {
+   "es": "el peor / la peor",
+   "en": "the worst"
+  },
+  {
+   "es": "el mayor / el menor",
+   "en": "the oldest / the youngest"
+  },
+  {
+   "es": "alto / alta",
+   "en": "tall, high"
+  },
+  {
+   "es": "estrecho / estrecha",
+   "en": "narrow"
+  },
+  {
+   "es": "famoso / famosa",
+   "en": "famous"
+  },
+  {
+   "es": "la torre",
+   "en": "tower"
+  },
+  {
+   "es": "la vista",
+   "en": "view"
+  },
+  {
+   "es": "el barrio",
+   "en": "neighbourhood"
+  },
+  {
+   "es": "la costa",
+   "en": "coast"
+  },
+  {
+   "es": "riquísimo / riquísima",
+   "en": "delicious"
+  },
+  {
+   "es": "bonitísimo / bonitísima",
+   "en": "really beautiful"
+  },
+  {
+   "es": "¡qué alto!",
+   "en": "how tall!"
+  }
+ ],
+ "en": {
+  "Superlativos relativos y absolutos frecuentes": "Common relative and absolute superlatives",
+  "Enseñar tu ciudad y reaccionar: el edificio más alto, el mejor café del barrio, una vista bonitísima, ¡qué alto!": "Showing someone your city and reacting: el edificio más alto, el mejor café del barrio, una vista bonitísima, ¡qué alto!",
+  "Dos cosas: una tiene más. (Clases 037 y 068.)": "Two things: one has more. (Classes 037 and 068.)",
+  "Un grupo (los edificios de la ciudad): la torre es el número uno.": "A group (the buildings in the city): the tower is number one.",
+  "Sin grupo, sin comparar: muy, muy alta.": "No group, no comparison: very, very tall.",
+  "Usas **el, la, los, las** (siempre el artículo definido), después el nombre, después **más** o **menos** + adjetivo, y el grupo va con **de**: de la ciudad, del barrio, de la costa. El artículo y el adjetivo concuerdan con el nombre.": "You use el, la, los, las (always the definite article), then the noun, then más or menos + adjective, and the group goes with de: de la ciudad, del barrio, de la costa. The article and the adjective agree with the noun.",
+  "Si ya sabes de qué hablas, no repites el nombre: «Hay tres calles y esta es **la más estrecha**». Y si el grupo está claro, puedes no decirlo: «Es el restaurante más famoso».": "If you already know what you’re talking about, you don’t repeat the noun: “Hay tres calles y esta es la más estrecha”. And if the group is clear, you can leave it out: “Es el restaurante más famoso”.",
+  "En inglés dices «in the city». En español, el grupo va con **de**: «de la ciudad», «del barrio». Nunca con «que».": "In English you say “in the city”. In Spanish the group goes with de: “de la ciudad”, “del barrio”. Never with “que”.",
+  "Ya conoces **mejor, peor, mayor, menor** para comparar dos cosas (clase 068). Con el artículo, son superlativos: el número uno del grupo. **Mejor** y **peor** van normalmente **delante** del nombre: el mejor café, la peor hora. No cambian con el género, solo con el número: el mejor, la mejor, los mejores, las mejores.": "You already know mejor, peor, mayor, menor for comparing two things (class 068). With the article, they are superlatives: number one in the group. Mejor and peor normally go before the noun: el mejor café, la peor hora. They don’t change for gender, only for number: el mejor, la mejor, los mejores, las mejores.",
+  "Para la edad de las personas: **el mayor** (the oldest), **el menor** (the youngest). Para el tamaño de las cosas, en la conversación lo normal es «el más grande», «el más pequeño»; «el mayor puerto del país» es más formal.": "For people’s age: el mayor (the oldest), el menor (the youngest). For the size of things, in conversation it’s normal to say “el más grande”, “el más pequeño”; “el mayor puerto del país” is more formal.",
+  "Con el superlativo absoluto no comparas con nada: dices que algo tiene una cualidad en un grado muy alto. **-ísimo** es como «muy», pero más fuerte y más expresivo. Concuerda como un adjetivo y es muy frecuente en la conversación.": "With the absolute superlative you don’t compare with anything: you say something has a quality to a very high degree. -ísimo is like “muy”, but stronger and more expressive. It agrees like an adjective and is very common in conversation.",
+  "Con la comida que pruebas ahora, normalmente usas **estar**: «El café **está** riquísimo». Para hablar de algo en general, **ser**: «El café de aquí **es** buenísimo».": "With food you are tasting now, you normally use estar: “El café está riquísimo”. To talk about something in general, ser: “El café de aquí es buenísimo”.",
+  "Para una reacción fuerte y espontánea, usas **¡Qué…!**. **Qué** lleva tilde, y los signos van al principio (¡) y al final (!). El adjetivo concuerda con la cosa de la que hablas. En «¡Qué vista **más** bonita!», «más» no compara: significa lo mismo que «tan».": "For a strong, spontaneous reaction, use ¡Qué…!. Qué has an accent, and the marks go at the beginning (¡) and the end (!). The adjective agrees with the thing you’re talking about. In “¡Qué vista más bonita!”, “más” doesn’t compare: it means the same as “tan”.",
+  "La mejor vista de Puerto Alba": "The best view in Puerto Alba"
+ }
+}

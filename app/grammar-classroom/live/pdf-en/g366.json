@@ -1,0 +1,91 @@
+{
+ "vocab": [
+  {
+   "es": "que",
+   "en": "who, that, which"
+  },
+  {
+   "es": "el antecedente",
+   "en": "antecedent"
+  },
+  {
+   "es": "el dato",
+   "en": "piece of information"
+  },
+  {
+   "es": "la vecina / el vecino",
+   "en": "neighbour"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "recoger",
+   "en": "to pick up, to collect"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "conocer",
+   "en": "to meet, to know"
+  },
+  {
+   "es": "buscar",
+   "en": "to look for"
+  },
+  {
+   "es": "el portero / la portera",
+   "en": "doorman, concierge"
+  },
+  {
+   "es": "el edificio",
+   "en": "building"
+  },
+  {
+   "es": "el piso",
+   "en": "flat, floor"
+  },
+  {
+   "es": "el buzón",
+   "en": "letter box"
+  },
+  {
+   "es": "la caja",
+   "en": "box"
+  },
+  {
+   "es": "comprar",
+   "en": "to buy"
+  },
+  {
+   "es": "dejar",
+   "en": "to leave"
+  }
+ ],
+ "en": {
+  "Relativas especificativas con que": "Defining relative clauses with que",
+  "Decir de qué persona o cosa hablas en una sola frase: busco a la mujer que vive aquí, el paquete que compré.": "Saying which person or thing you mean in one sentence: busco a la mujer que vive aquí, el paquete que compré.",
+  "Repites «la mujer». Es correcto, pero suena lento y poco natural.": "You repeat “la mujer”. It’s correct, but it sounds slow and unnatural.",
+  "«Que» ocupa el lugar de «la mujer» y une las dos ideas. El dato dice qué mujer.": "“Que” takes the place of “la mujer” and joins the two ideas. The information says which woman.",
+  "ANTECEDENTE + QUE + DATO": "Antecedent + que + information",
+  "La palabra antes de **que** es el **antecedente**: la persona o cosa de la que hablas. Después de **que** viene un dato necesario para saber **cuál** es. No hay comas: sin el dato, no sabes de qué persona o cosa hablamos.": "The word before que is the antecedent: the person or thing you are talking about. After que comes a piece of information you need to know which one it is. There are no commas: without that information, you don’t know which person or thing we mean.",
+  "En inglés cambias: who (personas), that / which (cosas). En español, **que** para todo.": "In English you switch: who (people), that / which (things). In Spanish, que for everything.",
+  "**Que** no cambia nunca: igual con persona o cosa, masculino o femenino, singular o plural. El verbo sí cambia: concuerda con el antecedente. La vecina que **vive** · los vecinos que **viven**.": "Que never changes: the same with a person or a thing, masculine or feminine, singular or plural. The verb does change: it agrees with the antecedent. La vecina que vive · los vecinos que viven.",
+  "La vecina recogió el paquete: el antecedente hace la acción.": "The neighbour collected the parcel: the antecedent does the action.",
+  "QUE + OTRA PERSONA + VERBO": "Que + another person + verb",
+  "Yo compré el paquete: otra persona hace la acción. «Que» ya es el paquete.": "I bought the parcel: another person does the action. “Que” is already the parcel.",
+  "En el segundo tipo, la otra persona puede ir antes o después del verbo: «la llave que Amparo me dio» = «la llave que me dio Amparo». Y con personas no pones «a» después de que: «el vecino que conocí».": "In the second type, the other person can go before or after the verb: “la llave que Amparo me dio” = “la llave que me dio Amparo”. And with people you don’t put “a” after que: “el vecino que conocí”.",
+  "Une un nombre y su dato. No pregunta nada.": "It joins a noun and its information. It doesn’t ask anything.",
+  "QUÉ · con tilde (clase 023)": "Qué · with an accent (class 023)",
+  "Pregunta. Lleva tilde y signos ¿?": "It asks. It has an accent and the marks ¿?",
+  "En inglés puedes decir «the box I bought». En español, «que» siempre aparece.": "In English you can say “the box I bought”. In Spanish, “que” always appears.",
+  "Busco a la mujer que vive aquí": "I’m looking for the woman who lives here",
+  "En inglés puedes omitirlo (the box I bought), en español no: «que» siempre aparece.": "In English you can leave it out (the box I bought); in Spanish you can’t: “que” always appears.",
+  "Nombre + dato sin comas: «que», también para personas.": "Noun + information without commas: “que”, for people too.",
+  "No es una pregunta: «que» sin tilde.": "It isn’t a question: “que” without an accent.",
+  "Rocío busca a una persona concreta: delante va «a». Pero después de «que» no: «la mujer que conocí».": "Rocío is looking for a specific person: “a” goes before. But not after “que”: “la mujer que conocí”."
+ }
+}

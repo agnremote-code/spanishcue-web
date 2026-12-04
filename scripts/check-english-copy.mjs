@@ -105,6 +105,9 @@ export function filterReviewedChanges(findings, reviewed) {
  */
 export const APPROVAL_MANIFESTS = [
   'docs/audits/entrenador-personal-english-additions-20261203.json',
+  'docs/audits/grammar-pdf-english-additions-20261203.json',
+  'docs/audits/precios-trimestral-20261203-english-additions.json',
+  'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',
   'docs/audits/clasicas-semana-20261203-english-additions.json',
   'docs/audits/monedas-pagos-modernos-english-additions-20261202.json',
   'docs/audits/guias-ingles-fase7-english-additions-20261201.json',
@@ -210,6 +213,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/la-vendimia-english-additions-20261130.json',
   'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
+  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

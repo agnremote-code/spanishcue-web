@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el pronombre átono",
+   "en": "unstressed pronoun"
+  },
+  {
+   "es": "el leísmo",
+   "en": "use of «le» as direct object"
+  },
+  {
+   "es": "el laísmo",
+   "en": "use of «la» as indirect object"
+  },
+  {
+   "es": "el loísmo",
+   "en": "use of «lo» as indirect object"
+  },
+  {
+   "es": "el sistema etimológico",
+   "en": "etymological system"
+  },
+  {
+   "es": "el objeto directo",
+   "en": "direct object"
+  },
+  {
+   "es": "el objeto indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "el le de cortesía",
+   "en": "polite «le»"
+  },
+  {
+   "es": "admitido",
+   "en": "accepted"
+  },
+  {
+   "es": "rechazado",
+   "en": "rejected"
+  },
+  {
+   "es": "estigmatizado",
+   "en": "stigmatized"
+  },
+  {
+   "es": "la variedad",
+   "en": "variety"
+  },
+  {
+   "es": "el personaje",
+   "en": "character"
+  },
+  {
+   "es": "el narrador",
+   "en": "narrator"
+  },
+  {
+   "es": "el corrector",
+   "en": "copy editor"
+  },
+  {
+   "es": "avisar",
+   "en": "to warn"
+  },
+  {
+   "es": "molestar",
+   "en": "to bother"
+  },
+  {
+   "es": "asustar",
+   "en": "to frighten"
+  }
+ ],
+ "en": {
+  "Pronombres átonos: leísmo, laísmo, loísmo y variedades": "Unstressed pronouns: leísmo, laísmo, loísmo and varieties",
+  "Reconocer el sistema etimológico, el leísmo admitido y los usos rechazados, y elegir el pronombre según la norma y la variedad.": "Recognizing the etymological system, accepted leísmo and rejected uses, and choosing the pronoun according to the standard and the variety.",
+  "«Lo» = objeto directo masculino. Es la forma general en todo el mundo hispánico.": "“Lo” = masculine direct object. It’s the general form throughout the Spanish-speaking world.",
+  "«Le» como directo de persona masculina en singular: frecuente en el centro y el norte de España. La RAE lo admite.": "“Le” as a direct object for a singular masculine person: common in central and northern Spain. The RAE accepts it.",
+  "«Decir» pide un indirecto: a la editora le dije. «La» por «le» es laísmo y la norma lo rechaza.": "“Decir” requires an indirect object: a la editora le dije. “La” for “le” is laísmo and the standard rejects it.",
+  "LO / LA DIRECTO · LE INDIRECTO": "LO / LA DIRECT · LE INDIRECT",
+  "Los pronombres conservan la distinción de casos del latín: **lo, la, los, las** para el objeto **directo** (marcan género) y **le, les** para el **indirecto** (sin género). El neutro **lo** retoma una idea entera. Es el sistema general en el mundo hispánico. Lo que decide es la **función**, no que el referente sea persona o cosa.": "The pronouns keep the Latin case distinction: **lo, la, los, las** for the **direct** object (they mark gender) and **le, les** for the **indirect** (no gender). Neuter **lo** picks up a whole idea. It’s the general system in the Spanish-speaking world. What decides is the **function**, not whether the referent is a person or a thing.",
+  "El indirecto no distingue género: «le» vale igual para Juan que para Ana. Justo ahí nacen el laísmo y el loísmo, que intentan marcar el género donde el sistema no lo marca.": "The indirect object doesn’t mark gender: “le” works for Juan just as for Ana. That’s exactly where laísmo and loísmo come from: they try to mark gender where the system doesn’t.",
+  "**Leísmo** es usar «le(s)» como objeto **directo**. La norma solo admite un tipo: el de **persona, masculino y singular**, muy frecuente en el centro y el norte de España, también en la lengua culta y en la literatura. El plural no se recomienda; con mujeres o con cosas no se acepta. El **le de cortesía** con usted, para hombres y mujeres, está muy extendido, incluso donde no hay leísmo, y se admite.": "**Leísmo** is using “le(s)” as a **direct** object. The standard only accepts one type: for a **person, masculine and singular**, very common in central and northern Spain, also in educated language and literature. The plural isn’t recommended; with women or with things it isn’t accepted. The **polite le** with usted, for men and women, is widespread, even where there’s no leísmo, and is accepted.",
+  "Con un indirecto, «le» no es leísmo: «Le regalé un libro a Ana» es sistema etimológico.": "With an indirect object, “le” isn’t leísmo: “Le regalé un libro a Ana” is the etymological system.",
+  "**Laísmo**: «la(s)» como indirecto femenino. **Loísmo**: «lo(s)» como indirecto masculino. La norma culta **no acepta ninguno**. El laísmo es propio del habla de zonas del **centro de Castilla, Madrid incluida**, y está **socialmente estigmatizado**; el loísmo es **mucho menos frecuente** y se percibe como rural o popular.": "**Laísmo**: “la(s)” as a feminine indirect object. **Loísmo**: “lo(s)” as a masculine indirect object. The educated standard **accepts neither**. Laísmo is typical of speech in parts of **central Castile, including Madrid**, and is **socially stigmatized**; loísmo is **much less frequent** and is perceived as rural or popular.",
+  "EN BOCA DE UN PERSONAJE": "IN A CHARACTER’S MOUTH",
+  "Es la voz de la abuela, de un pueblo de Castilla. El corrector lo respeta: caracteriza al personaje.": "It’s the voice of the grandmother, from a village in Castile. The copy editor respects it: it characterizes her.",
+  "EN LA VOZ DEL NARRADOR": "IN THE NARRATOR’S VOICE",
+  "El narrador sigue la norma culta: aquí el laísmo se corrige.": "The narrator follows the educated standard: here the laísmo is corrected.",
+  "Algunos verbos admiten los dos casos **sin que haya leísmo**. **Llamar** por teléfono pide directo; «llamar» en el sentido de **poner un nombre** admite los dos. **Avisar a alguien de algo** pide lo / la; **avisar algo a alguien**, le. Con **molestar, asustar, preocupar**, una cosa que causa un estado va normalmente con **le**; una persona que actúa **a propósito** pide **lo / la**.": "Some verbs allow both cases **without it being leísmo**. **Llamar** on the phone requires a direct object; “llamar” in the sense of **giving a name** allows both. **Avisar a alguien de algo** requires lo / la; **avisar algo a alguien**, le. With **molestar, asustar, preocupar**, a thing that causes a state usually goes with **le**; a person acting **on purpose** requires **lo / la**.",
+  "Los pronombres de la abuela": "Grandmother’s pronouns",
+  "NO ACEPTADO O NO RECOMENDADO": "NOT ACCEPTED OR NOT RECOMMENDED",
+  "Laísmo: con «doler», la persona es indirecto.": "Laísmo: with “doler”, the person is an indirect object.",
+  "Laísmo: lo dicho es el directo; Rosario es indirecto.": "Laísmo: what is said is the direct object; Rosario is the indirect object.",
+  "Loísmo: el golpe es el directo; el coche lo recibe (indirecto, aunque sea una cosa).": "Loísmo: the blow is the direct object; the car receives it (indirect, even though it’s a thing).",
+  "Leísmo femenino: no aceptado. El directo femenino es «la».": "Feminine leísmo: not accepted. The feminine direct object is “la”.",
+  "Leísmo de cosa: no aceptado.": "Leísmo for a thing: not accepted.",
+  "Leísmo plural: no se recomienda.": "Plural leísmo: not recommended."
+ }
+}

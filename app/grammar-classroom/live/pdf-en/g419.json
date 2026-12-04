@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "el se pasivo",
+   "en": "passive se"
+  },
+  {
+   "es": "el se impersonal",
+   "en": "impersonal se"
+  },
+  {
+   "es": "se vende",
+   "en": "for sale"
+  },
+  {
+   "es": "se busca",
+   "en": "wanted"
+  },
+  {
+   "es": "se alquila",
+   "en": "for rent"
+  },
+  {
+   "es": "se prohíbe",
+   "en": "it is forbidden"
+  },
+  {
+   "es": "se ruega",
+   "en": "please"
+  },
+  {
+   "es": "se dice que",
+   "en": "it is said that"
+  },
+  {
+   "es": "la gente",
+   "en": "people"
+  },
+  {
+   "es": "uno",
+   "en": "one, you"
+  },
+  {
+   "es": "el sujeto gramatical",
+   "en": "grammatical subject"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "el tablón de anuncios",
+   "en": "noticeboard"
+  },
+  {
+   "es": "la asociación de vecinos",
+   "en": "residents’ association"
+  },
+  {
+   "es": "el alquiler",
+   "en": "rent"
+  },
+  {
+   "es": "mudarse",
+   "en": "to move house"
+  },
+  {
+   "es": "repartir",
+   "en": "to hand out"
+  },
+  {
+   "es": "aparcar",
+   "en": "to park"
+  }
+ ],
+ "en": {
+  "Se pasivo y se impersonal introductorio": "Introduction to passive se and impersonal se",
+  "Hablar de lo que se hace en un lugar sin decir quién: «se venden pisos», «aquí se vive bien», «se busca a los dueños», «dicen que…».": "Talking about what is done in a place without saying who: “se venden pisos”, “aquí se vive bien”, “se busca a los dueños”, “dicen que…”.",
+  "En la clase 076 ya usaste «se corta la cebolla / se cortan los tomates». Hoy le ponemos nombre: es el **se pasivo**. La cosa es el sujeto gramatical, por eso el verbo **concuerda** con ella, vaya antes o después. Sirve con todos los tiempos: «se vendió», «se venderán». Con personas cualquiera, sin «a», funciona igual: «**Se buscan** camareros» (cualquier camarero).": "In class 076 you already used “se corta la cebolla / se cortan los tomates”. Today we give it a name: it’s the **passive se**. The thing is the grammatical subject, so the verb **agrees** with it, whether it comes before or after. It works with all tenses: “se vendió”, “se venderán”. With any people at all, without “a”, it works the same: “**Se buscan** camareros” (any waiters).",
+  "Truco: pregunta «¿qué se vende?». Si la respuesta es plural (flores, fruta y pescado), el verbo va en plural.": "Trick: ask “¿qué se vende?”. If the answer is plural (flores, fruta y pescado), the verb goes in the plural.",
+  "A veces no hay ninguna cosa: solo la acción y cómo es. Entonces el verbo va **siempre en singular**: «Aquí **se cena** tarde», «En verano **se duerme** mal». También va en singular cuando el verbo lleva **a + personas concretas**: «**Se atiende a** los vecinos los martes» (los vecinos no son el sujeto, porque llevan «a»).": "Sometimes there’s no thing at all: just the action and what it’s like. Then the verb is **always singular**: “Aquí **se cena** tarde”, “En verano **se duerme** mal”. It’s also singular when the verb takes **a + specific people**: “**Se atiende a** los vecinos los martes” (los vecinos aren’t the subject, because they take “a”).",
+  "**Con infinitivo o con «que…»**, el verbo también va en singular: «**Se prohíbe** aparcar», «**Se ruega** no hacer ruido», «**Se dice que** el alquiler va a subir».": "**With an infinitive or with “que…”**, the verb is also singular: “**Se prohíbe** aparcar”, “**Se ruega** no hacer ruido”, “**Se dice que** el alquiler va a subir”.",
+  "Personas que no conocemos o no nombramos; el hablante no está incluido. Muy oral. Más formal: «se dice que».": "People we don’t know or don’t name; the speaker isn’t included. Very oral. More formal: “se dice que”.",
+  "Cualquier persona, también yo. Es obligatorio cuando el verbo ya lleva se: nunca «se se acostumbra».": "Any person, me included. It’s compulsory when the verb already has se: never “se se acostumbra”.",
+  "TÚ · genérico": "TÚ · generic",
+  "«Tú» no es la persona que escucha: es cualquiera. Típico de la conversación informal.": "“Tú” isn’t the person listening: it’s anyone. Typical of informal conversation.",
+  "Hay una persona concreta (Lena) y el verbo es mudarse. Se cambia con la persona: me mudé, te mudaste.": "There’s a specific person (Lena) and the verb is mudarse. Se changes with the person: me mudé, te mudaste.",
+  "Le + la → se la. Aquí se significa «a ellos».": "Le + la → se la. Here se means “to them”.",
+  "No hay persona: no importa quién la reparte.": "There’s no person: it doesn’t matter who hands it out.",
+  "El tablón y la guía": "The noticeboard and the guide",
+  "Jueves por la tarde en el local de la asociación de vecinos de San Roque. Carmen y Rubén ordenan el tablón de anuncios. Después entra Lena, la vecina nueva.": "Thursday afternoon at the San Roque residents’ association premises. Carmen and Rubén tidy the noticeboard. Then Lena, the new neighbour, comes in.",
+  "Una casa: singular. El anuncio no lleva artículo, pero la cosa sigue siendo singular.": "A house: singular. The ad has no article, but the thing is still singular.",
+  "No hay ninguna cosa que concuerde: impersonal, siempre singular.": "There’s no thing to agree with: impersonal, always singular.",
+  "Con un infinitivo, el verbo va en singular. (Infinitive → singular.)": "With an infinitive, the verb goes in the singular.",
+  "Levantarse ya lleva se: para hablar de cualquier persona, «uno se levanta» o «la gente se levanta».": "Levantarse already has se: to talk about anyone, “uno se levanta” or “la gente se levanta”."
+ }
+}

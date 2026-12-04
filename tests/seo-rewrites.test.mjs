@@ -5,7 +5,7 @@ const r=await build({stdin:{contents:'export * from "./app/material-ele/seo-rewr
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 const sitemapPaths=new Set(m.sitemap().map(e=>new URL(e.url).pathname));
 const pageFor=(path)=>m.elePages.find(p=>p.path===path)??m.temaLevelPageByPath.get(path)??m.temaPageByPath.get(path)??m.guiaPages.find(p=>p.path===path)??m.ejercicioPages.find(p=>p.path===path)??(path==='/material-ele/fichas'||path==='/material-ele'?{}:undefined);
-const texts=(rw)=>rw.sections.flatMap(s=>[s.title,s.intro??'',...s.blocks.flatMap(b=>b.type==='p'?[b.text]:b.type==='table'?[b.caption,...b.head,...b.rows.flat()]:b.items)]).concat((rw.faq??[]).flatMap(f=>[f.question,f.answer]));
+const texts=(rw)=>rw.sections.flatMap(s=>[s.title,s.intro??'',s.answer??'',...s.blocks.flatMap(b=>b.type==='p'?[b.text]:b.type==='table'?[b.caption,...b.head,...b.rows.flat()]:b.items)]).concat((rw.faq??[]).flatMap(f=>[f.question,f.answer]));
 
 test('every rewritten URL is a live, indexable page listed in the sitemap',()=>{
  assert.ok(m.pageRewrites.size>0);
@@ -65,4 +65,10 @@ test('mini-app hub rewrites target live, indexable hubs and link only to live UR
    assert.doesNotMatch(text,/\b(vosotros|vosotras|tenés|querés|podés|sabés|hacés)\b/i,`${path}: ${text}`);
   }
  }
+});
+
+test('section answers under question headings run 30 to 55 words (featured snippets)',()=>{
+ let n=0;
+ for(const [path,rw] of m.pageRewrites)for(const s of rw.sections)if(s.answer){n++;const w=s.answer.split(/\s+/).length;assert.ok(w>=30&&w<=55,`${path} #${s.id}: ${w} words`);}
+ assert.ok(n>=6);
 });

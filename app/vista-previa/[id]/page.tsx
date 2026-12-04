@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { freeFichaAnchor, sampleFichaAnchor } from "../../material-ele/anchors";
 import { notFound } from "next/navigation";
 import { localLessonPath } from "../../access-policy";
 import { Breadcrumbs, GrowthFooter, JsonLd, Section } from "../../growth/components";
@@ -9,6 +10,7 @@ import { fichasForLessons } from "../../material-ele/fichas";
 import { fichaGratisById } from "../../material-ele/fichas-gratis";
 import { Respuesta } from "../../material-ele/ListoParaClase";
 import { recursoPathForLesson } from "../../resource-seo";
+import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../../lesson-packs";
 import { monthlyLabel, passLabel, previewAnswer, previewCourseSchema, previewDescription, previewExamples, previewLesson, previewLessons, previewLevel } from "../data";
 import styles from "../../growth/growth.module.css";
 
@@ -34,6 +36,8 @@ export default async function VistaPreviaPage({ params }: Props) {
   const examples = previewExamples(lesson, sample);
   const level = previewLevel(lesson);
   const returnTo = `/acceso?returnTo=${encodeURIComponent(path)}`;
+  // «El pack de su nivel» (Ale, 2026-12-03): a PRO grammar class also opens with its level pack.
+  const packLevel = packLevelFromId(packIdForLesson(lesson.id));
   const crumbs = [{ name: "SpanishCue", href: "/" }, { name: "Clases", href: "/recursos" }, { name: lesson.title, href: path }];
   return (
     <>
@@ -75,13 +79,14 @@ export default async function VistaPreviaPage({ params }: Props) {
             <p className={styles.sectionIntro}>La clase completa, con toda la teoría, la práctica con corrección, el audio y la conversación, se abre con una cuenta PRO ({monthlyLabel}) o con el pase de 24 horas ({passLabel}).</p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
+              {packLevel ? <Link className={styles.secondaryButton} href={packPath(packLevel)} data-pack-offer={packLevel}>{`Pack de gramática ${packLevel}: todas las clases del nivel (${packPriceLabel()})`}</Link> : null}
               <Link className={styles.secondaryButton} href="/pricing">Ver planes</Link>
               <Link className={styles.secondaryButton} href={returnTo}>Ya tengo cuenta</Link>
             </div>
           </section>
           <Section title="Material gratis de esta clase">
             <ul>
-              {free ? <li><Link href={free.freePath}>Ficha completa y gratis: {free.name}</Link></li> : ficha ? <li><Link href={ficha.path}>Ficha de muestra con soluciones: {ficha.name}</Link></li> : null}
+              {free ? <li><Link href={free.freePath}>{freeFichaAnchor(lesson.id, free.name, free.level)}</Link></li> : ficha ? <li><Link href={ficha.path}>{sampleFichaAnchor(lesson.id, ficha.name, ficha.level)}</Link></li> : null}
               <li><Link href={recursoPathForLesson(lesson)}>Ficha del recurso: qué incluye y cómo usarla</Link></li>
             </ul>
           </Section>

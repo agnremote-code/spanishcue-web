@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {
+   "es": "el infinitivo",
+   "en": "infinitive"
+  },
+  {
+   "es": "el gerundio",
+   "en": "gerund (-ing form)"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "acabar de + infinitivo",
+   "en": "to have just done"
+  },
+  {
+   "es": "seguir + gerundio",
+   "en": "to keep doing"
+  },
+  {
+   "es": "llevar + tiempo + gerundio",
+   "en": "to have been doing for"
+  },
+  {
+   "es": "empezar a",
+   "en": "to start to"
+  },
+  {
+   "es": "volver a",
+   "en": "to do again"
+  },
+  {
+   "es": "al + infinitivo",
+   "en": "when, on (doing)"
+  },
+  {
+   "es": "la librería",
+   "en": "bookshop"
+  },
+  {
+   "es": "pintar",
+   "en": "to paint"
+  },
+  {
+   "es": "abrir",
+   "en": "to open"
+  },
+  {
+   "es": "cerrado / cerrada",
+   "en": "closed"
+  },
+  {
+   "es": "roto / rota",
+   "en": "broken"
+  },
+  {
+   "es": "usado / usada",
+   "en": "second-hand, used"
+  }
+ ],
+ "en": {
+  "Construcciones con infinitivo, gerundio y participio": "Structures with infinitive, gerund and participle",
+  "Decir qué acabas de hacer, qué sigue en marcha y cómo está algo ahora con infinitivo, gerundio y participio.": "Saying what you have just done, what is still going on and what state something is in now with the infinitive, gerund and participle.",
+  "El nombre de la acción: va después de otro verbo o de una preposición.": "The name of the action: it goes after another verb or a preposition.",
+  "La acción en marcha: todavía no ha terminado.": "The action in progress: it hasn’t finished yet.",
+  "El resultado: cómo está algo ahora. Funciona como un adjetivo.": "The result: what state something is in now. It works like an adjective.",
+  "El infinitivo es el **nombre de la acción**. Va después de un verbo conjugado (prefiero salir), después de una preposición (antes de abrir) y puede ser el sujeto de la frase (Leer en papel es un placer). **Al + infinitivo** significa «en el momento en que»: Al entrar, ves el café nuevo.": "The infinitive is the name of the action. It goes after a conjugated verb (prefiero salir), after a preposition (antes de abrir) and can be the subject of the sentence (Leer en papel es un placer). Al + infinitive means “at the moment when”: Al entrar, ves el café nuevo.",
+  "Atención: en inglés dices «before opening» o «reading is…», con -ing. En español, después de una preposición y como sujeto va el **infinitivo**: antes de abrir, leer es…": "Careful: in English you say “before opening” or “reading is…”, with -ing. In Spanish, after a preposition and as a subject you use the infinitive: antes de abrir, leer es…",
+  "Cuidado con la preposición: empezar **a**, volver **a**, acabar **de**. Y después, siempre infinitivo. Con querer, poder, preferir y necesitar no hay preposición: prefiero abrir.": "Watch the preposition: empezar a, volver a, acabar de. And after it, always the infinitive. With querer, poder, preferir and necesitar there’s no preposition: prefiero abrir.",
+  "El gerundio presenta la acción **en marcha**. Con **seguir** dices que la acción continúa: no ha terminado. Con **llevar** + tiempo dices cuánto tiempo dura ya. Después de otro verbo, el gerundio dice **cómo** se hace algo: llegó corriendo, aprendió trabajando.": "The gerund presents the action in progress. With seguir you say the action continues: it hasn’t finished. With llevar + time you say how long it has been going on. After another verb, the gerund says how something is done: llegó corriendo, aprendió trabajando.",
+  "**Seguir** es irregular: sigo, sigues, sigue, seguimos, siguen. Gerundios especiales: leyendo, durmiendo, diciendo, pidiendo, siguiendo.": "Seguir is irregular: sigo, sigues, sigue, seguimos, siguen. Special gerunds: leyendo, durmiendo, diciendo, pidiendo, siguiendo.",
+  "No ha parado: la acción continúa.": "He hasn’t stopped: the action continues.",
+  "Terminó, y ahora la pinta otra vez.": "He finished, and now he’s painting it again.",
+  "HABER + PARTICIPIO · la acción hecha": "Haber + participle · the action done",
+  "Una acción ya hecha (clases 045 y 046). El participio no cambia: siempre -o.": "An action already done (classes 045 and 046). The participle doesn’t change: always -o.",
+  "ESTAR + PARTICIPIO · el resultado": "Estar + participle · the result",
+  "El estado ahora, como un adjetivo. Concuerda: cerrado, cerrada, cerrados, cerradas.": "The state now, like an adjective. It agrees: cerrado, cerrada, cerrados, cerradas.",
+  "La acción pasa ahora mismo.": "The action is happening right now.",
+  "Participios irregulares de la clase 046: abierto, dicho, escrito, hecho, puesto, roto, visto, vuelto. Con estar también concuerdan: «la cena está hecha», «las ventanas están rotas». Sin estar, junto al nombre: «una caja abierta», «libros usados».": "Irregular participles from class 046: abierto, dicho, escrito, hecho, puesto, roto, visto, vuelto. With estar they agree too: “la cena está hecha”, “las ventanas están rotas”. Without estar, next to the noun: “una caja abierta”, “libros usados”.",
+  "Mañana abrimos": "We open tomorrow",
+  "Después de una preposición, infinitivo. En inglés «before leaving», en español «antes de salir».": "After a preposition, the infinitive. In English “before leaving”, in Spanish “antes de salir”.",
+  "Seguir va con gerundio y sin preposición: sigue pintando.": "Seguir goes with the gerund and no preposition: sigue pintando.",
+  "Solo se conjuga «acabar»; el segundo verbo va en infinitivo.": "Only “acabar” is conjugated; the second verb is in the infinitive.",
+  "Con estar, el participio concuerda: la librería (femenino) → cerrada.": "With estar, the participle agrees: la librería (feminine) → cerrada.",
+  "Con haber, el participio no cambia nunca: hemos abierto.": "With haber, the participle never changes: hemos abierto."
+ }
+}

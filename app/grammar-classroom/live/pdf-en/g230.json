@@ -1,0 +1,120 @@
+{
+ "vocab": [
+  {
+   "es": "desde",
+   "en": "since"
+  },
+  {
+   "es": "desde hace",
+   "en": "for (until now)"
+  },
+  {
+   "es": "hace … que",
+   "en": "it’s been … since"
+  },
+  {
+   "es": "hace",
+   "en": "ago"
+  },
+  {
+   "es": "¿desde cuándo?",
+   "en": "since when?"
+  },
+  {
+   "es": "¿cuánto tiempo?",
+   "en": "how long?"
+  },
+  {
+   "es": "mudarse",
+   "en": "to move (house)"
+  },
+  {
+   "es": "el vecino / la vecina",
+   "en": "neighbour"
+  },
+  {
+   "es": "el piso",
+   "en": "floor (of a building)"
+  },
+  {
+   "es": "el barrio",
+   "en": "neighbourhood"
+  },
+  {
+   "es": "la escalera",
+   "en": "stairs"
+  },
+  {
+   "es": "doler",
+   "en": "to hurt"
+  },
+  {
+   "es": "la espalda",
+   "en": "back"
+  },
+  {
+   "es": "el medicamento",
+   "en": "medicine"
+  },
+  {
+   "es": "cargar",
+   "en": "to carry"
+  },
+  {
+   "es": "todavía",
+   "en": "still"
+  }
+ ],
+ "en": {
+  "Desde, desde hace y hace": "Desde, desde hace and hace",
+  "Decir cuándo empezó algo, cuánto tiempo dura y cuánto tiempo pasó desde un hecho.": "Saying when something started, how long it has lasted and how long ago something happened.",
+  "Dice **cuándo empezó** algo que **todavía continúa**. Después de «desde» va un momento: una fecha, un año, un mes, un día o una hora.": "It says when something that still continues started. After “desde” comes a point in time: a date, a year, a month, a day or a time.",
+  "Con un verbo: «Hablo inglés [[desde que era niño|blue]]».": "With a verb: “Hablo inglés desde que era niño”.",
+  "Mira el verbo": "Look at the verb",
+  "DESDE HACE · HACE… QUE": "Desde hace · hace… que",
+  "Dice **cuánto tiempo dura** una situación desde que empezó **hasta hoy**. La situación continúa. Las dos fórmulas significan lo mismo.": "It says how long a situation has lasted from its start until today. The situation continues. Both formulas mean the same.",
+  "El truco": "The trick",
+  "Después de **desde** va un **momento** (marzo, 2024, el lunes). Después de **desde hace** va una **cantidad** (tres días, dos años, mucho tiempo). Si puedes contarlo, es una cantidad.": "After desde comes a point in time (marzo, 2024, el lunes). After desde hace comes an amount (tres días, dos años, mucho tiempo). If you can count it, it’s an amount.",
+  "Cuenta **cuánto tiempo pasó** desde un hecho que ocurrió y **terminó**. Contamos hacia atrás, desde hoy.": "It tells how much time has passed since something that happened and ended. We count back from today.",
+  "Atención: «hace» aparece en dos construcciones": "Careful: “hace” appears in two structures",
+  "HACE … QUE + PRESENTE": "Hace … que + present",
+  "Una situación que sigue: dos años de vida acá, hasta hoy.": "A situation that continues: two years living here, until today.",
+  "Un hecho terminado: la mudanza pasó hace dos años.": "A finished event: the move happened two years ago.",
+  "El verbo decide": "The verb decides",
+  "Con «hace», mira el verbo: en **presente**, la situación sigue; en **pasado**, el hecho terminó.": "With “hace”, look at the verb: in the present, the situation continues; in the past, the event is over.",
+  "Vas a escuchar también": "You will also hear",
+  "En muchos países de América Latina se dice «Vivo acá [[hace dos años|teal]]», sin «desde»: significa lo mismo que «desde hace dos años». Y «**Llevo** dos años acá» también expresa la duración. Para empezar, usa «desde hace»: es la forma más clara.": "In many Latin American countries people say “Vivo acá hace dos años”, without “desde”: it means the same as “desde hace dos años”. “Llevo dos años acá” also expresses duration. To start with, use “desde hace”: it’s the clearest form.",
+  "¿Y «durante»?": "And “durante”?",
+  "En la escalera del edificio": "On the stairs of the building",
+  "Elena se encuentra con el vecino nuevo del tercer piso.": "Elena meets the new neighbour from the third floor.",
+  "¡Hola! ¿Eres el vecino nuevo del tercero?": "Hi! Are you the new neighbour on the third floor?",
+  "Sí, soy Andrés. Me mudé [[hace dos semanas|orange]].": "Yes, I’m Andrés. I moved in two weeks ago.",
+  "¡Bienvenido! ¿Eres de esta ciudad?": "Welcome! Are you from this city?",
+  "No, soy de Valparaíso, pero vivo en esta ciudad [[desde 2023|blue]]. Antes vivía en el centro.": "No, I’m from Valparaíso, but I’ve lived in this city since 2023. Before, I lived in the centre.",
+  "Yo vivo en el barrio [[desde marzo|blue]] y me encanta.": "I’ve lived in the neighbourhood since March and I love it.",
+  "¿Trabajas cerca?": "Do you work nearby?",
+  "Sí, en la biblioteca. Trabajo allí [[desde hace seis meses|teal]].": "Yes, in the library. I’ve been working there for six months.",
+  "Yo trabajo en casa. [[Hace un año que|teal]] no voy a una oficina.": "I work from home. I haven’t been to an office for a year.",
+  "¿Y ya conoces a alguien en el barrio?": "And do you know anyone in the neighbourhood yet?",
+  "Todavía no. Fui al café de la esquina [[hace tres días|orange]], pero no hablé con nadie.": "Not yet. I went to the café on the corner three days ago, but I didn’t talk to anyone.",
+  "El sábado hay un paseo del barrio. Pablo, el vecino del segundo, va [[desde hace tres semanas|teal]]. ¡Ven con nosotros!": "On Saturday there’s a neighbourhood walk. Pablo, the neighbour on the second floor, has been going for three weeks. Come with us!",
+  "Me duele la espalda": "My back hurts",
+  "Hoy es miércoles. Martín va al médico.": "Today is Wednesday. Martín goes to the doctor.",
+  "Buenos días, Martín. ¿Qué le pasa?": "Good morning, Martín. What’s the matter?",
+  "Me duele mucho la espalda.": "My back hurts a lot.",
+  "¿[[Desde cuándo|blue]] le duele?": "Since when has it hurt?",
+  "[[Desde el sábado|blue]]. [[Hace cuatro días que|teal]] casi no duermo.": "Since Saturday. I’ve hardly slept for four days.",
+  "¿Hizo algún esfuerzo especial?": "Did you make any special effort?",
+  "Sí, me mudé [[hace una semana|orange]] y cargué muchas cajas.": "Yes, I moved house a week ago and carried a lot of boxes.",
+  "¿Toma algún medicamento?": "Are you taking any medicine?",
+  "Tomo ibuprofeno [[desde hace dos días|teal]], pero no me ayuda mucho.": "I’ve been taking ibuprofen for two days, but it isn’t helping much.",
+  "Dos preguntas para elegir": "Two questions to choose",
+  "¿La situación **sigue**? Si no, usa **hace + pasado**. Si sigue: ¿dices un **momento**? Usa **desde**. ¿Una **cantidad**? Usa **desde hace** o **hace… que**.": "Does the situation continue? If not, use hace + past. If it does: are you saying a point in time? Use desde. An amount? Use desde hace or hace… que.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Es una traducción de «for». Para algo que sigue, usa «desde hace» o «hace… que».": "It’s a translation of “for”. For something that continues, use “desde hace” or “hace… que”.",
+  "«Dos años» es una cantidad: necesita «desde hace».": "“Dos años” is an amount: it needs “desde hace”.",
+  "«Enero» es un momento: solo «desde».": "“Enero” is a point in time: just “desde”.",
+  "Llegar es un hecho terminado: verbo en pasado + hace.": "Arriving is a finished event: past verb + hace.",
+  "Si la situación sigue, el verbo va en presente.": "If the situation continues, the verb is in the present."
+ }
+}

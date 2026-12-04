@@ -108,17 +108,11 @@ export const lesson: LiveLesson = {
             ['abrir', '**abierto**', 'Han [[abierto|orange]] una cafetería nueva.'],
             ['romper', '**roto**', 'Se ha [[roto|orange]] la impresora.'],
           ], note: 'Primero aprende los regulares (-ado, -ido). Estos ocho irregulares son muy frecuentes: apréndelos de memoria.' },
+          { kind: 'tip', icon: '🧭', title: 'Palabras que ayudan', text: 'Con el perfecto: **hoy**, **esta mañana**, **esta semana**, **este año**, **alguna vez**, **nunca**, **ya**, **todavía no**, **dos veces**.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'El participio de **hacer** es…', options: ['hecho', 'hacido', 'hago'], answer: 0, why: 'Hacer → hecho (irregular).' },
             { prompt: '¿Has ___ el último mensaje de Leo?', options: ['vido', 'visto', 'veído'], answer: 1, why: 'Ver → visto (irregular).' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Mira la palabra de tiempo.', blocks: [
-          { kind: 'decide', title: 'Quieres contar algo pasado. Responde', steps: [
-            { q: '¿Dices una fecha cerrada (ayer, el lunes pasado, en 2019)?', yes: 'No uses el perfecto: con ayer o en 2019 va el **indefinido** («Ayer **hablé** con Ana»). Lo vemos en otra clase.', no: 'next' },
-            { q: '¿Hablas de hoy, esta semana o este año, de una experiencia de tu vida, o de un resultado que se ve ahora?', yes: 'Usa el **perfecto**: «[[Hoy he hablado|blue]] con Ana» · «[[Nunca he probado|teal]] el sushi» · «[[He perdido|orange]] las llaves».', no: 'Si es una rutina o algo de ahora, usa el **presente**: «Hablo con Ana todos los días».' },
-          ] },
-          { kind: 'tip', icon: '🧭', title: 'Palabras que ayudan', text: 'Con el perfecto: **hoy**, **esta mañana**, **esta semana**, **este año**, **alguna vez**, **nunca**, **ya**, **todavía no**, **dos veces**.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Haber, participio y nada en medio.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },
@@ -192,9 +186,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'Eres profesor y haces el balance de tu semana.', prompt: 'Esta semana ___ tres clases nuevas.', options: ['he dado', 'daba', 'han dado'], answer: 0, why: 'Yo + esta semana: he dado.' },
             { context: 'Nunca has comido comida japonesa.', prompt: 'Nunca ___ sushi.', options: ['he probado', 'probaba', 'ha probado'], answer: 0, why: '«Nunca» + experiencia, con yo: he probado.' },
-            { context: 'Tu familia y tú, hoy por la mañana.', prompt: 'Hoy nosotros ___ tarde.', options: ['han llegado', 'hemos llegado', 'llegábamos'], answer: 1, why: 'Nosotros → hemos llegado.' },
             { context: 'Le preguntas a tu amiga por una película.', prompt: '¿___ la última película de Almodóvar?', options: ['Has visto', 'Has vido', 'He visto'], answer: 0, why: 'Tú → has + visto (irregular).' },
             { context: 'Tus compañeros acaban de entregar el trabajo.', prompt: 'Mis compañeros ya ___ el trabajo.', options: ['ha entregado', 'han entregado', 'hemos entregado'], answer: 1, why: 'Ellos → han entregado.' },
             { context: 'Todavía falta una parte del proyecto.', prompt: 'Todavía no ___ la introducción.', options: ['he escrito', 'he escribido', 'escribo ya'], answer: 0, why: 'Escribir → escrito (irregular).' },
@@ -232,7 +224,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['he', 'Nunca', 'en Japón', 'estado'], accept: ['Nunca he estado en Japón'], en: 'I have never been to Japan.' },
-            { tiles: ['hemos', 'Esta semana', 'mucho', 'trabajado'], accept: ['Esta semana hemos trabajado mucho', 'Hemos trabajado mucho esta semana'], en: 'We have worked a lot this week.' },
             { tiles: ['no', 'Todavía', 'escrito', 'he', 'la introducción'], accept: ['Todavía no he escrito la introducción', 'No he escrito la introducción todavía'], en: 'I haven’t written the introduction yet.' },
           ] },
           { kind: 'rewrite', title: 'Escribe la frase de otra forma', items: [

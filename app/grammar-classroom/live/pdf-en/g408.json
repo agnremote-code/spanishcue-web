@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "acabar de",
+   "en": "to have just"
+  },
+  {
+   "es": "terminar de",
+   "en": "to finish"
+  },
+  {
+   "es": "dejar de",
+   "en": "to stop"
+  },
+  {
+   "es": "parar de",
+   "en": "to stop"
+  },
+  {
+   "es": "no dejar de",
+   "en": "to keep on"
+  },
+  {
+   "es": "llegar a",
+   "en": "to get to, to manage to"
+  },
+  {
+   "es": "acabar + gerundio",
+   "en": "to end up doing"
+  },
+  {
+   "es": "acabar por",
+   "en": "to end up"
+  },
+  {
+   "es": "el final",
+   "en": "end"
+  },
+  {
+   "es": "la tarea",
+   "en": "task"
+  },
+  {
+   "es": "abandonar",
+   "en": "to give up"
+  },
+  {
+   "es": "completar",
+   "en": "to complete"
+  },
+  {
+   "es": "levantarse",
+   "en": "to get up"
+  },
+  {
+   "es": "sentarse",
+   "en": "to sit down"
+  },
+  {
+   "es": "sonar",
+   "en": "to ring"
+  },
+  {
+   "es": "enviar",
+   "en": "to send"
+  },
+  {
+   "es": "quedarse",
+   "en": "to stay"
+  },
+  {
+   "es": "narrar",
+   "en": "to narrate"
+  }
+ ],
+ "en": {
+  "Perífrasis terminativas: acabar de, dejar de": "Terminative periphrases: acabar de, dejar de",
+  "Hablar del final de una acción: lo que acabas de hacer, lo que terminas, lo que dejas de hacer y cómo acaba una historia.": "Talking about the end of an action: what you have just done, what you finish, what you stop doing and how a story ends.",
+  "Llegó hace muy poco: hace un minuto.": "He arrived very recently: a minute ago.",
+  "Una tarea ya empezada llega a su final.": "A task already started reaches its end.",
+  "Antes se levantaba a las cinco; desde el lunes, ya no.": "She used to get up at five; since Monday, no longer.",
+  "En **presente**, «acabo de» + infinitivo presenta algo que pasó **hace muy poco** (I have just…). En **imperfecto**, «acababa de» lo sitúa justo antes de otro momento del pasado: es muy útil para narrar (I had just…). Solo se conjuga «acabar»; el segundo verbo va siempre en infinitivo.": "In the **present**, “acabo de” + infinitive presents something that happened **very recently** (I have just…). In the **imperfect**, “acababa de” places it just before another moment in the past: it’s very useful for narrating (I had just…). Only “acabar” is conjugated; the second verb is always an infinitive.",
+  "Con «acababa de», la otra acción del pasado suele ir en indefinido: «**Acababa de** sentarme cuando sonó el teléfono».": "With “acababa de”, the other past action usually goes in the preterite: “**Acababa de** sentarme cuando sonó el teléfono”.",
+  "Con el sentido de «hace muy poco», usa el **presente** o el **imperfecto**. En indefinido, en perfecto o en futuro, «acabar de» significa casi siempre **terminar**: «Acabé de cenar a las diez» = terminé de cenar.": "With the meaning “very recently”, use the **present** or the **imperfect**. In the preterite, the present perfect or the future, “acabar de” almost always means **to finish**: “Acabé de cenar a las diez” = I finished dinner at ten.",
+  "DEJAR DE · PARAR DE · NO DEJAR DE": "DEJAR DE · PARAR DE · NO DEJAR DE",
+  "**Terminar de** dice que una tarea llega a su **final**: la completas. No es lo mismo que **dejar de**: si dejas de leer un libro, lo abandonas; si terminas de leerlo, llegas a la última página. Y no es lo mismo que **acabo de**: «acabo de leer» dice **cuándo** (hace muy poco); «termino de leer» dice que **completas** la tarea.": "**Terminar de** says that a task reaches its **end**: you complete it. It isn’t the same as **dejar de**: if you stop reading a book, you give it up; if you finish reading it, you reach the last page. And it isn’t the same as **acabo de**: “acabo de leer” says **when** (very recently); “termino de leer” says that you **complete** the task.",
+  "Lo leí hace un minuto.": "I read it a minute ago.",
+  "Completo la tarea y después hago otra cosa.": "I complete the task and then do something else.",
+  "La abandoné: no la terminé.": "I gave it up: I didn’t finish it.",
+  "LLEGAR A · ACABAR + GERUNDIO · ACABAR POR": "LLEGAR A · ACABAR + GERUND · ACABAR POR",
+  "No confundas: **acabar de** + infinitivo (hace muy poco / terminar) y **acabar** + gerundio (el resultado final). «Acabo de trabajar» ≠ «Acabé trabajando aquí».": "Don’t confuse **acabar de** + infinitive (very recently / finish) with **acabar** + gerund (the final result). “Acabo de trabajar” ≠ “Acabé trabajando aquí”.",
+  "Veinticinco años": "Twenty-five years",
+  "LLEGAR A · ACABAR + GERUNDIO": "LLEGAR A · ACABAR + GERUND",
+  "Para «I just arrived», presente: acabo de llegar. «Acabé de» en indefinido significa terminar.": "For “I just arrived”, present: acabo de llegar. “Acabé de” in the preterite means to finish.",
+  "Sin «de», dejar + infinitivo significa permitir (to let). Para «to stop», dejar **de**.": "Without “de”, dejar + infinitive means to let. For “to stop”, dejar **de**.",
+  "Si lo envías, la tarea está completa: terminar de. Dejar de = abandonar sin terminar.": "If you send it, the task is complete: terminar de. Dejar de = give up without finishing.",
+  "Parar **de** + infinitivo, como dejar de.": "Parar **de** + infinitive, like dejar de.",
+  "Para «I ended up staying», acabar + gerundio (o acabé por quedarme). Acabar de + infinitivo es otra perífrasis.": "For “I ended up staying”, acabar + gerund (or acabé por quedarme). Acabar de + infinitive is another periphrasis."
+ }
+}

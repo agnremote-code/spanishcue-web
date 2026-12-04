@@ -8,14 +8,10 @@ const get=path=>fetch(origin+path,{redirect:'manual'});
 // the app never sends it, so a write that met it is sent once more.
 const devRestart=async response=>response.status===503&&(await response.clone().text()).startsWith('Your worker restarted mid-request');
 const write=async(url,init)=>{const response=await fetch(url,init);return await devRestart(response)?fetch(url,init):response;};
-test('existing free grammar routes serve the live class and their reference banks remain reachable',async()=>{
+test('the former free A1 grammar routes are PRO since the three-class free plan (owner 2026-12-03); their sample audio stays public',async()=>{
   for(const [id,path] of [[40,'/la-fabrica-de-los-nombres'],[41,'/el-atelier-de-la-concordancia']]){
-    const response=await get(path);assert.equal(response.status,200);const html=await response.text();
-    assert.match(html,new RegExp(`data-live-class="${id}"`));
-    assert.match(html,/60 min/);assert.match(html,/Material de consulta y ampliación/);
-    assert.doesNotMatch(html,/La cita que cambió dos veces|La biblioteca municipal prepara una reforma/);
-    const legacy=await get(path+'?reference=1');assert.equal(legacy.status,200);
-    assert.match(await legacy.text(),/Volver a la clase guiada/);
+    const response=await get(path);assert.ok([200,302,307,403].includes(response.status),`${path}: ${response.status}`);
+    if(response.status===200)assert.doesNotMatch(await response.text(),new RegExp(`data-live-class="${id}"`),`${path} does not serve the class to visitors`);
     const audio=await get(`/audio/grammar-free/${id}.mp3`);assert.equal(audio.status,200);
     assert.match(audio.headers.get('content-type')||'',/audio/);assert.ok((await audio.arrayBuffer()).byteLength>1000);
   }

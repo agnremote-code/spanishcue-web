@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {
+   "es": "el discurso jurídico",
+   "en": "legal discourse"
+  },
+  {
+   "es": "la cláusula",
+   "en": "clause"
+  },
+  {
+   "es": "el lenguaje claro",
+   "en": "plain language"
+  },
+  {
+   "es": "el efecto jurídico",
+   "en": "legal effect"
+  },
+  {
+   "es": "el plazo",
+   "en": "deadline, time limit"
+  },
+  {
+   "es": "los días hábiles",
+   "en": "working days"
+  },
+  {
+   "es": "desistir",
+   "en": "to withdraw (an application)"
+  },
+  {
+   "es": "renunciar",
+   "en": "to waive, to give up"
+  },
+  {
+   "es": "la solicitud",
+   "en": "application"
+  },
+  {
+   "es": "acreditar",
+   "en": "to prove, to provide evidence"
+  },
+  {
+   "es": "la excepción",
+   "en": "exception"
+  },
+  {
+   "es": "la enumeración",
+   "en": "list"
+  },
+  {
+   "es": "el gerundio de posterioridad",
+   "en": "gerund of subsequent action"
+  },
+  {
+   "es": "el futuro de subjuntivo",
+   "en": "future subjunctive"
+  },
+  {
+   "es": "la notificación",
+   "en": "notification"
+  },
+  {
+   "es": "la norma",
+   "en": "regulation"
+  },
+  {
+   "es": "el Poder Judicial",
+   "en": "judiciary"
+  },
+  {
+   "es": "paralelo",
+   "en": "parallel"
+  }
+ ],
+ "en": {
+  "Discursos jurídicos y administrativos: sintaxis densa": "Legal and administrative discourse: dense syntax",
+  "Leer una cláusula densa localizando verbo, sujeto y condiciones, y reescribirla en lenguaje claro sin alterar su efecto jurídico.": "Read a dense clause by locating the verb, subject and conditions, and rewrite it in plain language without changing its legal effect.",
+  "Sujeto largo, verbo tardío, pasiva, futuro de subjuntivo, gerundio de posterioridad y «la misma».": "Long subject, late verb, passive, future subjunctive, gerund of subsequent action and «la misma».",
+  "La condición va primero, el verbo principal llega pronto y se habla al vecino de usted. El plazo, los documentos y la consecuencia no cambian.": "The condition comes first, the main verb arrives early and the resident is addressed as usted. The deadline, the documents and the consequence do not change.",
+  "La norma quiere decirlo **todo en una unidad**: quién, qué, cuándo, con qué excepciones y según qué artículo. De ahí las oraciones largas. El **Libro de estilo de la Justicia** (RAE y Consejo General del Poder Judicial, 2017) y los movimientos de **lenguaje claro** no piden menos precisión, sino menos obstáculos: oraciones más cortas, verbos en vez de sustantivos, voz activa cuando importa quién actúa y formas verbales actuales.": "The regulation wants to say **everything in one unit**: who, what, when, with what exceptions and under which article. Hence the long sentences. The **Libro de estilo de la Justicia** (RAE and General Council of the Judiciary, 2017) and the **plain language** movements do not ask for less precision, but for fewer obstacles: shorter sentences, verbs instead of nouns, active voice when it matters who acts, and current verb forms.",
+  "**Dicho / dicha** es legítimo en registro jurídico y administrativo; el problema es acumularlo. **El mismo / la misma** como simple sustituto de un pronombre o un posesivo lo desaconseja el Diccionario panhispánico de dudas: «el archivo de la misma» → «su archivo».": "**Dicho / dicha** (the said) is legitimate in legal and administrative register; the problem is overusing it. The Diccionario panhispánico de dudas advises against **el mismo / la misma** as a mere substitute for a pronoun or possessive: «el archivo de la misma» → «su archivo» (its filing).",
+  "Con «salvo que» y «a menos que», la excepción va en **subjuntivo** (salvo que acredite…); con «excepto si», en **indicativo** (excepto si acredita…).": "With «salvo que» and «a menos que» (unless), the exception goes in the **subjunctive** (salvo que acredite… = unless you prove…); with «excepto si» (except if), in the **indicative** (excepto si acredita…).",
+  "REESCRIBIR SIN CAMBIAR EL SENTIDO": "REWRITING WITHOUT CHANGING THE MEANING",
+  "Escribir claro **no es escribir vago**. En derecho administrativo, **desistir** de una solicitud y **renunciar** a un derecho son figuras distintas: quien desiste retira su petición; quien renuncia abandona el derecho. «Diez días hábiles» no son «diez días». Y «podrá» no es «deberá».": "Writing clearly **is not writing vaguely**. In administrative law, **withdrawing** an application (desistir) and **waiving** a right (renunciar) are different concepts: whoever withdraws takes back their request; whoever waives gives up the right. «Diez días hábiles» (ten working days) are not «diez días» (ten days). And «podrá» (may) is not «deberá» (must).",
+  "¿Desistir o renunciar?": "Withdraw or waive?",
+  "Los elementos de una enumeración deben ser paralelos: todos continúan «las personas que…» con un verbo en subjuntivo. (Keep list items parallel.)": "The items in a list must be parallel: all of them continue «las personas que…» with a verb in the subjunctive. (Keep list items parallel.)"
+ }
+}

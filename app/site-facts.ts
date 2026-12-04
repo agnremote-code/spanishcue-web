@@ -14,16 +14,18 @@
  */
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
- * (rutas de clase reales: 371). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 366;
+ * (rutas de clase reales: 372). Es la cifra elegida por Ale el 2026-12-01. */
+export const SITE_CLASS_COUNT: number = 367;
 
-/** Mensual de lanzamiento (test de un mes, desde el 2026-12-01). */
-export const MONTHLY_CENTS: number = 1290;
-/** Fin del test del mensual: desde ese día el mensual nuevo vuelve a REGULAR_MONTHLY_CENTS. */
-export const MONTHLY_TEST_ENDS_AT = "2027-01-01";
-/** Mensual habitual (vigente del 2026-11-04 al 2026-12-01). Las suscripciones creadas a este
- * precio lo conservan; también es el precio al que vuelve el mensual al terminar el test. */
+/** Mensual habitual (desde el 2026-11-04; Ale, 2026-12-03: «el precio base es 19,90»). El test de
+ * US$12,90 (2026-12-01 a 2026-12-03) terminó: quienes se suscribieron a ese precio lo conservan. */
 export const REGULAR_MONTHLY_CENTS: number = 1990;
+/** Mensual que se vende hoy. */
+export const MONTHLY_CENTS: number = REGULAR_MONTHLY_CENTS;
+/** Plan de 3 meses (Ale, 2026-12-03: para el profe que no quiere anual ni compromiso mensual; precio
+ * elegido por Claude entre el mensual y el anual). Solo con tarjeta (Paddle), sin cambios en el catálogo. */
+export const QUARTERLY_CENTS: number = 3990;
+export const QUARTERLY_MONTHS = 3;
 
 /** Anual: el plan destacado. */
 export const ANNUAL_CENTS: number = 8900;
@@ -35,6 +37,10 @@ export const PREVIOUS_ANNUAL_CENTS: number = 15000;
 /** Pase de un día: un pago, 24 horas, sin renovación. */
 export const DAY_PASS_CENTS: number = 100;
 export const DAY_PASS_HOURS: number = 24;
+
+/** «Pack de gramática por nivel» (Ale 2026-12-03, «hacé packs, precios elegilo vos»): every PRO grammar
+ * class of one CEFR level, one payment, permanent. Sits between the single class (US$4,90) and the year. */
+export const LEVEL_PACK_CENTS: number = 2490;
 
 /** Plan Centro: anual, hasta 5 docentes, licencia para 300 alumnos. */
 export const CENTRO_ANNUAL_CENTS: number = 24900;
@@ -56,10 +62,27 @@ export function founderClosesLabel() {
   const [, month, day] = FOUNDER_PRICE_CLOSES_AT.split("-");
   return `${day}/${month}`;
 }
-/** Owner copy (2026-12-01, literal): the founder counter. The «sube a $24,90» line of the same plan
- * was superseded the same day (the monthly returns to REGULAR_MONTHLY_CENTS after the test). */
+/** Anual después del cierre del precio fundador (Ale, 2026-12-03, tarjeta «El anual sube a US$99 el 15/12»):
+ * desde FOUNDER_PRICE_CLOSES_AT_MS el anual NUEVO cuesta esto; quien se suscribió a ANNUAL_CENTS lo conserva. */
+export const POST_FOUNDER_ANNUAL_CENTS: number = 9900;
+/** El anual que se cobra en un momento dado (reloj del servidor en el checkout): el cierre es automático. */
+/** True until the founder price closes (server clock). */
+export function founderPriceOpen(nowMs: number = Date.now()) {
+  return nowMs < FOUNDER_PRICE_CLOSES_AT_MS;
+}
+export function annualCentsAt(nowMs: number = Date.now()) {
+  return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : ANNUAL_CENTS;
+}
+/** Owner copy (2026-12-01): the founder counter, completed 2026-12-03 with what really changes on the close. */
 export function founderCountdownCopy(remaining: number) {
-  return { counter: `Quedan ${remaining} plazas a precio fundador. Se cierran el ${founderClosesLabel()}.` };
+  return { counter: `Quedan ${remaining} plazas a precio fundador: ${usd(ANNUAL_CENTS)}/año para siempre. El ${founderClosesLabel()} el anual pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
+}
+/** Annual labels at a given annual price (the checkout and /pricing use the price the server charges now). */
+export function annualLabels(cents: number, locale: Locale = "es") {
+  const saving = Math.round((1 - cents / (12 * MONTHLY_CENTS)) * 100);
+  return locale === "es"
+    ? { annual: `${usd(cents, "es")}/año`, perClass: `${usd(Math.round(cents / SITE_CLASS_COUNT), "es")} por clase`, save: `Ahorras ${saving} %`, saveUpper: `AHORRAS ${saving} %` }
+    : { annual: `${usd(cents, "en")}/year`, perClass: `${usd(Math.round(cents / SITE_CLASS_COUNT), "en")} per lesson`, save: `Save ${saving}%`, saveUpper: `SAVE ${saving}%` };
 }
 
 export const FEATURED_PLAN = "annual" as const;
@@ -68,6 +91,10 @@ export const FEATURED_PLAN = "annual" as const;
 export const ANNUAL_SAVING_PERCENT = Math.round((1 - ANNUAL_CENTS / (12 * MONTHLY_CENTS)) * 100);
 /** El anual por mes, en centavos (redondeado). */
 export const ANNUAL_PER_MONTH_CENTS = Math.round(ANNUAL_CENTS / 12);
+/** El ancla del anual (Ale, 2026-12-03): el año dividido por las clases que abre, en centavos. */
+export const ANNUAL_PER_CLASS_CENTS = Math.round(ANNUAL_CENTS / SITE_CLASS_COUNT);
+/** Ahorro del plan de 3 meses frente a 3 meses del mensual, en %. */
+export const QUARTERLY_SAVING_PERCENT = Math.round((1 - QUARTERLY_CENTS / (QUARTERLY_MONTHS * MONTHLY_CENTS)) * 100);
 
 export type Locale = "es" | "en";
 
@@ -101,6 +128,9 @@ export const PRICE_LABELS = {
     saveUpper: `AHORRAS ${ANNUAL_SAVING_PERCENT} %`,
     free: `${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin tarjeta`,
     classes: `${SITE_CLASS_COUNT} clases`,
+    quarterly: `${usd(QUARTERLY_CENTS, "es")}/3 meses`,
+    quarterlyLong: `${usd(QUARTERLY_CENTS, "es")} cada 3 meses`,
+    perClass: `${usd(ANNUAL_PER_CLASS_CENTS, "es")} por clase`,
   },
   en: {
     monthly: `${usd(MONTHLY_CENTS, "en")}/month`,
@@ -113,6 +143,9 @@ export const PRICE_LABELS = {
     saveUpper: `SAVE ${ANNUAL_SAVING_PERCENT}%`,
     free: `${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world, no card`,
     classes: `${SITE_CLASS_COUNT} lessons`,
+    quarterly: `${usd(QUARTERLY_CENTS, "en")}/3 months`,
+    quarterlyLong: `${usd(QUARTERLY_CENTS, "en")} every 3 months`,
+    perClass: `${usd(ANNUAL_PER_CLASS_CENTS, "en")} per lesson`,
   },
 } as const;
 

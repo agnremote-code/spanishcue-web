@@ -1,5 +1,6 @@
 import { fullAccessFromHeaders, isFreeLesson } from "../../../access-policy";
 import { loadLiveLesson } from "../../../grammar-classroom/live/registry";
+import { withoutPdf } from "../../../grammar-classroom/live/without-pdf";
 
 /**
  * The whole of a FREE grammar class for a PRO teacher (owner plan 2026-12-01, phase 3). The free page
@@ -11,7 +12,7 @@ export async function GET(request: Request) {
   const noStore = { "cache-control": "private, no-store" };
   if (!Number.isInteger(id) || !isFreeLesson(id)) return Response.json({ error: "not_found" }, { status: 404, headers: noStore });
   if (!fullAccessFromHeaders(request.headers)) return Response.json({ error: "pro_required" }, { status: 403, headers: noStore });
-  const lesson = await loadLiveLesson(id);
+  const lesson = withoutPdf(await loadLiveLesson(id));
   if (!lesson) return Response.json({ error: "not_found" }, { status: 404, headers: noStore });
   return Response.json(lesson, { headers: noStore });
 }

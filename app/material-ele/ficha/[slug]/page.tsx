@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { classAnchor } from "../../anchors";
 import { notFound } from "next/navigation";
 import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { fichaExtractable } from "../../listo-para-clase";
@@ -112,7 +113,7 @@ export default async function FichaPage({ params }: Props) {
           {page.sample ? (
             <div className={print.noPrint}>
               <Section id="clase-completa" title="El resto está en la clase completa" intro="Esta ficha es una muestra. La clase interactiva trae toda la práctica, el audio, la conversación guiada y la escritura con corrección, lista para compartir en pantalla.">
-                <Link className={styles.primaryButton} href={lessonHref}>Ver la clase completa</Link>
+                <Link className={styles.primaryButton} href={lessonHref}>{classAnchor(page.id, page.name, page.level)}</Link>
               </Section>
             </div>
           ) : null}

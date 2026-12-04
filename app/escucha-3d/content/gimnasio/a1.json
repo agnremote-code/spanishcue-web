@@ -1,0 +1,1910 @@
+{
+  "game": "gimnasio",
+  "level": "A1",
+  "items": [
+    {
+      "id": "recepcion",
+      "title": "Cola en la puerta",
+      "place": "La recepción del gran reloj",
+      "context": "Inés contesta el móvil detrás del mostrador.",
+      "speakers": [
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Inés, soy Marcelo. ¿Cómo va todo?"
+        },
+        {
+          "s": 0,
+          "text": "Son las siete y hay cuarenta personas en la puerta. Todos con propósitos de Año Nuevo."
+        },
+        {
+          "s": 1,
+          "text": "Pon música alegre, abre las dos puertas y ten paciencia. Y llámame cada hora, por favor."
+        },
+        {
+          "s": 0,
+          "text": "¿Cada hora? No, Marcelo. Dos llamadas al día: una a las doce y otra a las seis."
+        },
+        {
+          "s": 1,
+          "text": "Vale, vale. Pero me aburro mucho en el sofá."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas personas esperan en la puerta?",
+          "options": [
+            "Catorce",
+            "Cuarenta",
+            "Ciento ochenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pide Marcelo a Inés?",
+          "options": [
+            "Que cierre la puerta",
+            "Que compre más toallas",
+            "Que lo llame cada hora"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas llamadas al día acepta Inés?",
+          "options": [
+            "Cinco",
+            "Dos al día",
+            "Ninguna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo está Marcelo en casa?",
+          "options": [
+            "Contento y tranquilo",
+            "Muy aburrido",
+            "Dormido"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué canción pones para empezar bien una mañana difícil?",
+          "model": "Pongo una canción de salsa muy alegre."
+        },
+        {
+          "q": "¿Qué aplicación del móvil abres antes de levantarte de la cama?",
+          "model": "Abro el correo del trabajo."
+        },
+        {
+          "q": "¿Qué consejo de salud de una persona mayor sigues todavía?",
+          "model": "Mi abuelo dice: come despacio. Y lo hago."
+        }
+      ],
+      "gaps": "Pon música [alegre], abre las dos [puertas] y ten [paciencia]. Y llámame cada [hora], por favor.",
+      "glossary": [
+        {
+          "word": "paciencia",
+          "meaning": "capacidad de esperar sin enfadarse"
+        },
+        {
+          "word": "propósitos",
+          "meaning": "cosas que quieres hacer en el año nuevo"
+        },
+        {
+          "word": "me aburro",
+          "meaning": "no tengo nada interesante que hacer"
+        }
+      ]
+    },
+    {
+      "id": "madrugadores",
+      "title": "El capitán de las siete y media",
+      "place": "El andén uno",
+      "context": "Paloma entrevista a Don Aníbal para la radio en el andén uno.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Aníbal",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días, Don Aníbal. ¿Cuántos años tiene?"
+        },
+        {
+          "s": 1,
+          "text": "Setenta y ocho. Y doce Madrugadores detrás de mí, hija."
+        },
+        {
+          "s": 0,
+          "text": "¿Desde cuándo entrenan aquí?"
+        },
+        {
+          "s": 1,
+          "text": "Desde 2016. Yo trabajé en el puerto, cargando barcos. Por eso tengo estos brazos."
+        },
+        {
+          "s": 0,
+          "text": "¿Qué le gusta del gimnasio?"
+        },
+        {
+          "s": 1,
+          "text": "Me gustan las pesas y la música cubana. No me gusta calentar: es muy aburrido."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene Don Aníbal?",
+          "options": [
+            "Setenta y ocho",
+            "Ochenta y siete",
+            "Sesenta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde trabajó Aníbal?",
+          "options": [
+            "En un banco del centro",
+            "En la estación de tren",
+            "En el puerto"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Desde cuándo entrenan Los Madrugadores?",
+          "options": [
+            "Desde 2020",
+            "Desde el año pasado",
+            "Desde 2016"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué no le gusta a Aníbal?",
+          "options": [
+            "Bailar",
+            "Las pesas",
+            "Calentar"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué trabajo físico de algún familiar mayor admiras?",
+          "model": "Mi abuelo trabajaba en una mina."
+        },
+        {
+          "q": "¿Qué música te gusta escuchar mientras limpias la casa?",
+          "model": "Me gusta escuchar rock de los ochenta."
+        },
+        {
+          "q": "¿Qué parte de tu rutina de la mañana te aburre más?",
+          "model": "Me aburre planchar la camisa."
+        }
+      ],
+      "gaps": "Yo trabajé en el [puerto], cargando [barcos]. Por eso tengo estos [brazos]. ¿Qué le gusta del [gimnasio]?",
+      "glossary": [
+        {
+          "word": "puerto",
+          "meaning": "lugar del mar donde llegan los barcos"
+        },
+        {
+          "word": "cargando",
+          "meaning": "poniendo cosas pesadas en un lugar"
+        },
+        {
+          "word": "calentar",
+          "meaning": "hacer ejercicio suave antes de entrenar"
+        }
+      ]
+    },
+    {
+      "id": "sentadilla",
+      "title": "Un audio para Mari",
+      "place": "Las jaulas de sentadilla",
+      "context": "Camila deja su bolsa en el suelo y graba un mensaje para su hermana.",
+      "speakers": [
+        {
+          "name": "Camila",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Mari. Ya terminé el turno. Fue una noche horrible: cuatro urgencias y cero minutos para comer."
+        },
+        {
+          "s": 0,
+          "text": "Ahora estoy en el gimnasio. Sí, ya sé, primero dormir. Pero si me acuesto ahora, me despierto a las cuatro de la tarde."
+        },
+        {
+          "s": 0,
+          "text": "Me duele la espalda, abajo. Hago sentadillas y luego desayuno. Llámame a las dos. Un beso."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas urgencias tuvo Camila?",
+          "options": [
+            "Cuatro",
+            "Dos",
+            "Catorce"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos minutos tuvo para comer?",
+          "options": [
+            "Cero",
+            "Quince",
+            "Treinta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hace después de las sentadillas?",
+          "options": [
+            "Va al hospital",
+            "Desayuna",
+            "Duerme una hora"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿A qué hora quiere la llamada?",
+          "options": [
+            "A las cuatro",
+            "A las doce",
+            "A las dos"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando llegas a casa después de un día horrible?",
+          "model": "Me ducho y pongo una serie."
+        },
+        {
+          "q": "¿A quién mandas un audio cuando terminas de trabajar?",
+          "model": "Le mando un audio a mi novio."
+        },
+        {
+          "q": "¿Qué comida rápida preparas al volver tarde a casa?",
+          "model": "Preparo una tortilla francesa."
+        }
+      ],
+      "gaps": "Me duele la [espalda], abajo. Hago [sentadillas] y luego [desayuno]. Llámame a las [dos].",
+      "glossary": [
+        {
+          "word": "turno",
+          "meaning": "horas de trabajo de una persona"
+        },
+        {
+          "word": "urgencias",
+          "meaning": "casos médicos muy rápidos y graves"
+        },
+        {
+          "word": "me acuesto",
+          "meaning": "me pongo en la cama para dormir"
+        }
+      ]
+    },
+    {
+      "id": "cinta",
+      "title": "Un aviso por megafonía",
+      "place": "Las cintas del tablero",
+      "context": "Nerea mira las cintas desde recepción y toma el micrófono.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Atención, por favor. Un mensaje para el señor de la cinta número siete."
+        },
+        {
+          "s": 0,
+          "text": "Señor, va a dieciséis kilómetros por hora y está muy rojo. Baje la velocidad, por favor."
+        },
+        {
+          "s": 0,
+          "text": "Y otra cosa: su videollamada se oye en todo el gimnasio. Sus compañeros también oyen nuestra música."
+        },
+        {
+          "s": 0,
+          "text": "Tiene una silla libre en la cafetería. Gracias y buen lunes a todos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿En qué cinta está el señor?",
+          "options": [
+            "En la número uno",
+            "En la número siete",
+            "En la número diecisiete"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿A qué velocidad corre?",
+          "options": [
+            "A seis",
+            "A ocho",
+            "A dieciséis"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué oyen los compañeros de la videollamada?",
+          "options": [
+            "Un perro que ladra",
+            "La música del gimnasio",
+            "La radio del coche"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde hay una silla libre?",
+          "options": [
+            "En recepción",
+            "En la sala de yoga",
+            "En la cafetería"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ruido de tu casa se oye en las videollamadas?",
+          "model": "Se oye a mi perro."
+        },
+        {
+          "q": "¿A qué velocidad vas en bici por la ciudad?",
+          "model": "Voy a unos quince kilómetros por hora."
+        },
+        {
+          "q": "¿Qué mensaje pondrías tú por megafonía en tu trabajo?",
+          "model": "Pondría: hay pasteles en la cocina."
+        }
+      ],
+      "gaps": "Y otra cosa: su [videollamada] se oye en todo el [gimnasio]. Sus [compañeros] también oyen nuestra [música].",
+      "glossary": [
+        {
+          "word": "velocidad",
+          "meaning": "lo rápido que va algo"
+        },
+        {
+          "word": "videollamada",
+          "meaning": "llamada con cámara"
+        },
+        {
+          "word": "libre",
+          "meaning": "que nadie usa"
+        }
+      ]
+    },
+    {
+      "id": "banco",
+      "title": "Primero ochenta",
+      "place": "La zona de pesas",
+      "context": "Inés ve a Bruno en el banco de press y se acerca.",
+      "speakers": [
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Bruno, ¿cuántos kilos hay en esa barra?"
+        },
+        {
+          "s": 1,
+          "text": "Ciento veinte. Es mi récord de hoy."
+        },
+        {
+          "s": 0,
+          "text": "¿Y quién te ayuda?"
+        },
+        {
+          "s": 1,
+          "text": "Nadie. Mi móvil graba el vídeo."
+        },
+        {
+          "s": 0,
+          "text": "El móvil no te ayuda si la barra cae. Quita cuarenta kilos. Empieza con ochenta."
+        },
+        {
+          "s": 1,
+          "text": "¿Ochenta? Mis amigos van a reírse de mí."
+        },
+        {
+          "s": 0,
+          "text": "Mejor eso que el hospital."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos kilos hay en la barra al principio?",
+          "options": [
+            "Ochenta",
+            "Ciento veinte",
+            "Noventa y cinco"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién ayuda a Bruno?",
+          "options": [
+            "Su hermano",
+            "Nadie",
+            "Inés"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos kilos tiene que quitar?",
+          "options": [
+            "Veinte",
+            "Sesenta",
+            "Cuarenta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le preocupa a Bruno?",
+          "options": [
+            "Que le duela el brazo",
+            "Que sus amigos se rían",
+            "Que llegue tarde"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué foto subes a internet para que la vean tus amigos?",
+          "model": "Subo fotos de mis viajes."
+        },
+        {
+          "q": "¿Qué broma de tus amigos te hace reír todavía?",
+          "model": "Una broma sobre mis gafas de sol."
+        },
+        {
+          "q": "¿Qué número es tu récord en algo: pasos, páginas o kilómetros?",
+          "model": "Mi récord son treinta mil pasos en un día."
+        }
+      ],
+      "gaps": "El móvil no te [ayuda] si la [barra] cae. [Quita] cuarenta kilos. Empieza con [ochenta].",
+      "glossary": [
+        {
+          "word": "barra",
+          "meaning": "pieza de metal larga para poner pesas"
+        },
+        {
+          "word": "récord",
+          "meaning": "el mejor resultado"
+        },
+        {
+          "word": "reírse de",
+          "meaning": "hacer bromas sobre alguien"
+        }
+      ]
+    },
+    {
+      "id": "ramiro",
+      "title": "La libreta de 2009",
+      "place": "La puerta de los socios nuevos",
+      "context": "Ramiro abre una libreta vieja en la puerta y lee en voz alta.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Dos mil nueve. Uno: ir al gimnasio. Dos: aprender inglés. Tres: dejar el azúcar."
+        },
+        {
+          "s": 0,
+          "text": "Dos mil diez: lo mismo. Dos mil once: lo mismo. Así hasta hoy. Dieciocho años con la misma lista."
+        },
+        {
+          "s": 0,
+          "text": "Pero hoy es cuatro de enero y estoy aquí, en la puerta. Tengo cuarenta y cinco años y mucho miedo."
+        },
+        {
+          "s": 0,
+          "text": "Bueno. Respira, Ramiro. Entra."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuál es el propósito número dos?",
+          "options": [
+            "Aprender inglés",
+            "Dejar el azúcar",
+            "Ir al gimnasio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos años tiene la lista?",
+          "options": [
+            "Dieciocho",
+            "Nueve",
+            "Cuarenta y cinco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué siente Ramiro en la puerta?",
+          "options": [
+            "Mucho miedo",
+            "Mucha hambre",
+            "Mucho sueño"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué se dice Ramiro al final?",
+          "options": [
+            "Que vuelva a casa",
+            "Que llame a su madre",
+            "Que respire y entre"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué propósito escribes cada año y no cumples?",
+          "model": "Escribo: leer más libros."
+        },
+        {
+          "q": "¿En qué cuaderno o aplicación apuntas tus listas?",
+          "model": "Apunto mis listas en el móvil."
+        },
+        {
+          "q": "¿Qué frase te repites por dentro antes de un examen o una entrevista?",
+          "model": "Me digo: tranquilidad, todo va bien."
+        }
+      ],
+      "gaps": "Pero hoy es cuatro de [enero] y estoy aquí, en la [puerta]. Tengo cuarenta y cinco [años] y mucho [miedo].",
+      "glossary": [
+        {
+          "word": "lista",
+          "meaning": "cosas escritas una debajo de otra"
+        },
+        {
+          "word": "dejar el azúcar",
+          "meaning": "no comer más azúcar"
+        },
+        {
+          "word": "lo mismo",
+          "meaning": "igual, sin cambios"
+        }
+      ]
+    },
+    {
+      "id": "embarazo",
+      "title": "La niña se mueve",
+      "place": "La sala de suelo",
+      "context": "Marcelo llama a Lucía desde su casa, con la pierna en alto.",
+      "speakers": [
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Lucía",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lucía, ¿cómo estás? ¿Y la niña?"
+        },
+        {
+          "s": 1,
+          "text": "Bien. Se mueve mucho, sobre todo por la noche. Pero mi madre dice: descansa, no vayas al gimnasio."
+        },
+        {
+          "s": 0,
+          "text": "¿Y tu médica?"
+        },
+        {
+          "s": 1,
+          "text": "Mi médica dice: ejercicio moderado. Caminar, nadar, pesas ligeras."
+        },
+        {
+          "s": 0,
+          "text": "Pues haz eso. Abdominales fuertes, no. Y bebe mucha agua."
+        },
+        {
+          "s": 1,
+          "text": "Vale. ¿Y tu pierna, Marcelo?"
+        },
+        {
+          "s": 0,
+          "text": "Rota. Seis semanas en el sofá."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo se mueve más la niña?",
+          "options": [
+            "Por la mañana",
+            "Por la noche",
+            "A mediodía"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice la madre de Lucía?",
+          "options": [
+            "Que nade más",
+            "Que vaya al gimnasio",
+            "Que descanse"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué dice la médica?",
+          "options": [
+            "Nada de ejercicio",
+            "Ejercicio moderado",
+            "Correr mucho"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas semanas va a estar Marcelo en el sofá?",
+          "options": [
+            "Seis",
+            "Dos",
+            "Diez"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué consejo de tu madre o de tu padre no sigues nunca?",
+          "model": "Mi madre dice: ponte un abrigo. Yo no me lo pongo."
+        },
+        {
+          "q": "¿Qué haces tú cuando una amiga está embarazada?",
+          "model": "Le llevo fruta y le pregunto cómo está."
+        },
+        {
+          "q": "¿Qué actividad tranquila haces en las vacaciones de verano?",
+          "model": "Nado en el mar por la tarde."
+        }
+      ],
+      "gaps": "Mi médica dice: ejercicio [moderado]. [Caminar], nadar, pesas [ligeras]. Pues haz [eso].",
+      "glossary": [
+        {
+          "word": "se mueve",
+          "meaning": "cambia de lugar"
+        },
+        {
+          "word": "moderado",
+          "meaning": "ni mucho ni poco"
+        },
+        {
+          "word": "abdominales",
+          "meaning": "ejercicios para la barriga"
+        }
+      ]
+    },
+    {
+      "id": "rodilla",
+      "title": "La nota del doctor",
+      "place": "El rincón de fisioterapia",
+      "context": "El doctor Lagos graba una nota de voz en el rincón de fisioterapia.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Nota para el equipo de fisioterapia. Paciente de veintidós años, centrocampista del Club Deportivo Monteclaro."
+        },
+        {
+          "s": 0,
+          "text": "Operado del ligamento de la rodilla derecha hace cuatro meses. La rodilla está bien, pero no perfecta."
+        },
+        {
+          "s": 0,
+          "text": "Hoy: bici sin peso, veinte minutos, y ejercicios en el suelo. Saltos, no. Correr, tampoco."
+        },
+        {
+          "s": 0,
+          "text": "Él quiere jugar el catorce de febrero. Repetimos la prueba el día uno."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene el paciente?",
+          "options": [
+            "Trece",
+            "Veintidós",
+            "Treinta y dos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué rodilla operaron?",
+          "options": [
+            "La derecha",
+            "La izquierda",
+            "Las dos rodillas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué no puede hacer hoy?",
+          "options": [
+            "Montar en bici",
+            "Saltar",
+            "Ejercicios en el suelo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo repiten la prueba?",
+          "options": [
+            "El uno de febrero",
+            "El catorce de febrero",
+            "Pasado mañana"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de tu cuerpo te operaron o te curaron alguna vez?",
+          "model": "Me operaron de la nariz hace años."
+        },
+        {
+          "q": "¿Qué partido de fútbol o de baloncesto recuerdas de tu infancia?",
+          "model": "Recuerdo una final con mi padre en el estadio."
+        },
+        {
+          "q": "¿Qué ejercicio haces en el suelo de tu casa?",
+          "model": "Hago abdominales en la alfombra."
+        }
+      ],
+      "gaps": "Hoy: bici sin [peso], veinte minutos, y ejercicios en el [suelo]. [Saltos], no. Correr, [tampoco].",
+      "glossary": [
+        {
+          "word": "paciente",
+          "meaning": "persona que ve al médico"
+        },
+        {
+          "word": "operado",
+          "meaning": "con una operación del médico"
+        },
+        {
+          "word": "prueba",
+          "meaning": "examen para ver si algo funciona"
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "title": "Di «a»",
+      "place": "El estudio de yoga",
+      "context": "Valentina va a la consulta del altillo con una bufanda.",
+      "speakers": [
+        {
+          "name": "Valentina",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        },
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doctor... no tengo voz."
+        },
+        {
+          "s": 1,
+          "text": "Ya lo oigo. Abre la boca. Di «a»."
+        },
+        {
+          "s": 0,
+          "text": "Aaa..."
+        },
+        {
+          "s": 1,
+          "text": "Tienes la garganta muy roja. Hoy no hables. Bebe agua caliente con miel y limón."
+        },
+        {
+          "s": 0,
+          "text": "Pero tengo clase a las once. Veinticinco alumnos."
+        },
+        {
+          "s": 1,
+          "text": "Pues haz las posturas y busca otra voz. La voz de otra persona."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué no tiene Valentina?",
+          "options": [
+            "Fiebre",
+            "Hambre",
+            "Voz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo tiene la garganta?",
+          "options": [
+            "Bien",
+            "Un poco blanca",
+            "Muy roja"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué debe beber?",
+          "options": [
+            "Agua caliente con miel",
+            "Café con leche",
+            "Zumo de naranja frío"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos alumnos tiene en la clase?",
+          "options": [
+            "Veinticinco",
+            "Quince",
+            "Treinta y cinco"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué remedio de casa usas cuando te resfrías?",
+          "model": "Tomo sopa de pollo."
+        },
+        {
+          "q": "¿En qué situación te quedaste sin voz de tanto gritar o cantar?",
+          "model": "En un concierto, de tanto cantar."
+        },
+        {
+          "q": "¿Qué haces cuando no puedes hablar en voz alta?",
+          "model": "Escribo mensajes en el móvil."
+        }
+      ],
+      "gaps": "Tienes la garganta muy [roja]. Hoy no [hables]. Bebe agua [caliente] con miel y [limón].",
+      "glossary": [
+        {
+          "word": "voz",
+          "meaning": "sonido de la persona cuando habla"
+        },
+        {
+          "word": "miel",
+          "meaning": "comida dulce de las abejas"
+        },
+        {
+          "word": "posturas",
+          "meaning": "posiciones del cuerpo en yoga"
+        }
+      ]
+    },
+    {
+      "id": "boxeo",
+      "title": "Un audio para Mercedes",
+      "place": "El ring de la antigua consigna",
+      "context": "Doña Pilar se sienta un momento y graba un audio para una amiga.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mercedes, mi amor, ¿sabes dónde estoy? En un gimnasio. Sí, yo, con sesenta y seis años."
+        },
+        {
+          "s": 0,
+          "text": "Fui maestra treinta y ocho años y nunca hice deporte. Pero Ramón se fue en diciembre con la profesora de bachata."
+        },
+        {
+          "s": 0,
+          "text": "Así que hoy le pego al saco. Me duelen las muñecas, pero me siento mejor."
+        },
+        {
+          "s": 0,
+          "text": "El sábado vamos a bailar, tú y yo. Sin Ramón."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años fue maestra Pilar?",
+          "options": [
+            "Sesenta y seis",
+            "Dieciocho",
+            "Treinta y ocho"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Con quién se fue Ramón?",
+          "options": [
+            "Con la profesora de bachata",
+            "Con una vecina",
+            "Con su secretaria"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le duele a Pilar?",
+          "options": [
+            "La espalda",
+            "Los pies",
+            "Las muñecas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué van a hacer el sábado?",
+          "options": [
+            "Ir al cine juntas",
+            "Cocinar",
+            "Bailar"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona te escucha sin juzgarte cuando tienes un problema?",
+          "model": "Mi amiga Lola me escucha siempre."
+        },
+        {
+          "q": "¿Qué actividad nueva empezaste después de un momento difícil?",
+          "model": "Empecé a correr después de cambiar de trabajo."
+        },
+        {
+          "q": "¿Qué baile sabes bailar un poco?",
+          "model": "Sé bailar un poco de salsa."
+        }
+      ],
+      "gaps": "Así que hoy le pego al [saco]. Me duelen las [muñecas], pero me siento [mejor]. El [sábado] vamos a bailar",
+      "glossary": [
+        {
+          "word": "maestra",
+          "meaning": "profesora de niños"
+        },
+        {
+          "word": "saco",
+          "meaning": "bolsa grande que se golpea en boxeo"
+        },
+        {
+          "word": "le pego",
+          "meaning": "le doy golpes"
+        }
+      ]
+    },
+    {
+      "id": "ciclo",
+      "title": "Ayuda urgente en la cafetería",
+      "place": "La sala de ciclo",
+      "context": "Kevin corre a la cafetería a buscar a Doña Rosa.",
+      "speakers": [
+        {
+          "name": "Kevin",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Rosa",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Rosa, ¡ayuda! Se rompió el altavoz y tengo treinta personas en las bicis."
+        },
+        {
+          "s": 1,
+          "text": "Ay, Kevin. ¿Y qué necesitas?"
+        },
+        {
+          "s": 0,
+          "text": "Su móvil. Tiene un altavoz muy fuerte. ¿Tiene música?"
+        },
+        {
+          "s": 1,
+          "text": "Tengo boleros. Solo boleros. Los escucho cuando limpio la cafetería."
+        },
+        {
+          "s": 0,
+          "text": "¿Boleros para una clase de ciclo? Bueno... pedaleamos despacio y cantamos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué se rompió?",
+          "options": [
+            "Una bici",
+            "La luz de la sala",
+            "El altavoz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le pide Kevin a Rosa?",
+          "options": [
+            "Un batido",
+            "Su móvil",
+            "Sus llaves"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué música tiene Rosa?",
+          "options": [
+            "Reguetón",
+            "Boleros",
+            "Rock de los ochenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo escucha Rosa su música?",
+          "options": [
+            "Cuando duerme",
+            "En el autobús",
+            "Cuando limpia"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué música escuchas cuando limpias la cocina o el baño?",
+          "model": "Escucho música brasileña."
+        },
+        {
+          "q": "¿Qué canción antigua sabes cantar entera?",
+          "model": "Sé cantar entera una canción de mis padres."
+        },
+        {
+          "q": "¿Qué haces cuando algo sale mal en el último minuto?",
+          "model": "Respiro y busco otra solución."
+        }
+      ],
+      "gaps": "Tengo [boleros]. Solo boleros. Los escucho cuando [limpio] la [cafetería]. ¿Boleros para una [clase] de ciclo?",
+      "glossary": [
+        {
+          "word": "se rompió",
+          "meaning": "dejó de funcionar"
+        },
+        {
+          "word": "bolero",
+          "meaning": "canción romántica y lenta"
+        },
+        {
+          "word": "pedaleamos",
+          "meaning": "movemos los pedales de la bici"
+        }
+      ]
+    },
+    {
+      "id": "maraton",
+      "title": "Un calambre en la pista",
+      "place": "La pista de los andenes",
+      "context": "El doctor Lagos baja corriendo a la pista y ve a Amara en el suelo.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Amara",
+          "country": "Guinea Ecuatorial",
+          "voice": "es-GQ-TeresaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Ay! Doctor, mi gemelo. El izquierdo."
+        },
+        {
+          "s": 0,
+          "text": "Es un calambre. Siéntate. Estira la pierna y tira del pie hacia ti. Así."
+        },
+        {
+          "s": 1,
+          "text": "Uf. Ya está mejor."
+        },
+        {
+          "s": 0,
+          "text": "¿Cuánta agua bebiste hoy? ¿Y qué desayunaste?"
+        },
+        {
+          "s": 1,
+          "text": "Un vaso de agua. Y no desayuné nada."
+        },
+        {
+          "s": 0,
+          "text": "¿Quince kilómetros sin desayuno? Mañana: desayuno, dos botellas de agua y diez kilómetros."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué gemelo le duele?",
+          "options": [
+            "El derecho",
+            "Los dos",
+            "El izquierdo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene que hacer con el pie?",
+          "options": [
+            "Ponerlo en hielo",
+            "Tirar hacia ella",
+            "Moverlo en círculos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuánta agua bebió Amara?",
+          "options": [
+            "Dos litros",
+            "Nada en todo el día",
+            "Un vaso"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos kilómetros puede correr mañana?",
+          "options": [
+            "Quince",
+            "Diez",
+            "Veinte"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué desayunas antes de un día con mucha actividad?",
+          "model": "Desayuno huevos y pan integral."
+        },
+        {
+          "q": "¿Qué haces cuando te da un calambre por la noche?",
+          "model": "Me levanto y camino por la habitación."
+        },
+        {
+          "q": "¿Cuántos vasos de agua bebes antes de la comida?",
+          "model": "Bebo dos vasos."
+        }
+      ],
+      "gaps": "Es un [calambre]. Siéntate. [Estira] la pierna y tira del [pie] hacia ti. Así. Uf. Ya está [mejor].",
+      "glossary": [
+        {
+          "word": "gemelo",
+          "meaning": "músculo de detrás de la pierna"
+        },
+        {
+          "word": "calambre",
+          "meaning": "dolor fuerte y rápido en un músculo"
+        },
+        {
+          "word": "estira",
+          "meaning": "pon largo"
+        }
+      ]
+    },
+    {
+      "id": "rocodromo",
+      "title": "La Rosalía",
+      "place": "La locomotora Rosalía",
+      "context": "Gerardo y Sofi miran la locomotora antes de ponerse el arnés.",
+      "speakers": [
+        {
+          "name": "Gerardo",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        },
+        {
+          "name": "Sofi",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mira, Sofi. Esta locomotora se llama Rosalía. Es de mil novecientos veinticinco."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué está aquí, dentro del gimnasio?"
+        },
+        {
+          "s": 0,
+          "text": "Porque en mil novecientos noventa y ocho cerraron la estación y la locomotora se quedó en la vía cuatro."
+        },
+        {
+          "s": 1,
+          "text": "¿Y cuánto mide?"
+        },
+        {
+          "s": 0,
+          "text": "Seis metros hasta la chimenea. Arriba hay una campana. Si la tocas, te compro un helado."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué año es la locomotora?",
+          "options": [
+            "De 1925",
+            "De 1998",
+            "De 2015"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿En qué vía se quedó?",
+          "options": [
+            "En la uno",
+            "En la cuatro",
+            "En la catorce"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hay arriba?",
+          "options": [
+            "Una campana",
+            "Una bandera",
+            "Un reloj pequeño"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le promete Gerardo a Sofi?",
+          "options": [
+            "Una bici roja",
+            "Un perro",
+            "Un helado"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué te prometían tus padres cuando hacías algo difícil?",
+          "model": "Me prometían ir al parque de atracciones."
+        },
+        {
+          "q": "¿Qué edificio viejo de tu ciudad tiene ahora otro uso?",
+          "model": "Una fábrica vieja es ahora un museo."
+        },
+        {
+          "q": "¿Qué postre te compraban en tu infancia cuando te portabas bien?",
+          "model": "Me compraban un helado de fresa."
+        }
+      ],
+      "gaps": "Seis metros hasta la [chimenea]. Arriba hay una [campana]. Si la [tocas], te compro un [helado].",
+      "glossary": [
+        {
+          "word": "vía",
+          "meaning": "camino de hierro del tren"
+        },
+        {
+          "word": "chimenea",
+          "meaning": "tubo por donde sale el humo"
+        },
+        {
+          "word": "campana",
+          "meaning": "objeto de metal que suena"
+        }
+      ]
+    },
+    {
+      "id": "batidos",
+      "title": "La cantina de los trenes",
+      "place": "La cafetería de los batidos",
+      "context": "Paloma entrevista a Doña Rosa en la cafetería.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Rosa",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Rosa, usted está aquí desde antes del gimnasio, ¿verdad?"
+        },
+        {
+          "s": 1,
+          "text": "Desde 1994. Antes vendía café y empanadas a los viajeros. Pasaban trenes cada media hora."
+        },
+        {
+          "s": 0,
+          "text": "¿Y ahora qué vende?"
+        },
+        {
+          "s": 1,
+          "text": "Batidos de fruta: plátano, fresa, mango. Proteínas en polvo, no. Fruta de verdad."
+        },
+        {
+          "s": 0,
+          "text": "Dicen que sabe el nombre de todos los socios."
+        },
+        {
+          "s": 1,
+          "text": "De todos. Son mil doscientos. Y desde hoy, ciento ochenta más."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Desde cuándo está Rosa en la cafetería?",
+          "options": [
+            "Desde 1994",
+            "Desde 2015",
+            "Desde 1912"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué vendía antes a los viajeros?",
+          "options": [
+            "Periódicos",
+            "Café y empanadas",
+            "Billetes de tren"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no vende ahora?",
+          "options": [
+            "Batidos de mango",
+            "Proteínas en polvo",
+            "Fruta fresca"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos socios hay sin contar los de hoy?",
+          "options": [
+            "Mil doscientos",
+            "Ciento ochenta",
+            "Doscientos"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona de tu barrio sabe el nombre de todo el mundo?",
+          "model": "La señora de la panadería."
+        },
+        {
+          "q": "¿Qué fruta pones en un batido o en un zumo?",
+          "model": "Pongo plátano y fresas."
+        },
+        {
+          "q": "¿Qué tienda o bar de tu ciudad existe desde hace muchos años?",
+          "model": "Un bar de mi calle existe desde 1970."
+        }
+      ],
+      "gaps": "Batidos de [fruta]: plátano, [fresa], mango. Proteínas en [polvo], no. Fruta de [verdad].",
+      "glossary": [
+        {
+          "word": "empanadas",
+          "meaning": "comida de masa con carne o verdura dentro"
+        },
+        {
+          "word": "viajeros",
+          "meaning": "personas que viajan"
+        },
+        {
+          "word": "en polvo",
+          "meaning": "como arena muy fina"
+        }
+      ]
+    },
+    {
+      "id": "influencer",
+      "title": "Una máquina, por favor",
+      "place": "El espejo grande",
+      "context": "Inés se acerca al espejo grande con cara seria.",
+      "speakers": [
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Daniela",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Daniela, estás usando tres máquinas. Hay seis personas esperando."
+        },
+        {
+          "s": 1,
+          "text": "Es para mi vídeo, Inés. Mis seguidores quieren ver la rutina completa."
+        },
+        {
+          "s": 0,
+          "text": "Usa una máquina, termina tu serie y deja la máquina libre. Y limpia el asiento."
+        },
+        {
+          "s": 1,
+          "text": "¿Y mi vídeo?"
+        },
+        {
+          "s": 0,
+          "text": "Ven a las tres de la tarde mañana. A esa hora el gimnasio está vacío."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas personas esperan?",
+          "options": [
+            "Seis",
+            "Tres",
+            "Dieciséis"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué quieren ver los seguidores?",
+          "options": [
+            "La rutina completa",
+            "El gimnasio vacío",
+            "Una receta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tiene que limpiar Daniela?",
+          "options": [
+            "El espejo",
+            "El suelo de la sala",
+            "El asiento"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo puede grabar mejor?",
+          "options": [
+            "Hoy a las ocho",
+            "Mañana a las tres",
+            "El domingo"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando alguien ocupa demasiado espacio en un lugar público?",
+          "model": "Le pido por favor un poco de espacio."
+        },
+        {
+          "q": "¿A qué hora está vacío tu supermercado?",
+          "model": "Está vacío a las tres de la tarde."
+        },
+        {
+          "q": "¿Qué vídeo tuyo tiene más «me gusta»?",
+          "model": "Un vídeo de mi gato en la nieve."
+        }
+      ],
+      "gaps": "Usa una [máquina], termina tu [serie] y deja la máquina [libre]. Y limpia el [asiento].",
+      "glossary": [
+        {
+          "word": "seguidores",
+          "meaning": "personas que miran tus vídeos en internet"
+        },
+        {
+          "word": "rutina",
+          "meaning": "ejercicios en un orden"
+        },
+        {
+          "word": "serie",
+          "meaning": "grupo de repeticiones"
+        }
+      ]
+    },
+    {
+      "id": "poleas",
+      "title": "La radio en las poleas",
+      "place": "La máquina de poleas",
+      "context": "Paloma entrevista a Marcos en la zona de poleas.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Marcos",
+          "country": "Nicaragua",
+          "voice": "es-NI-FedericoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Marcos, ¿para qué entrenas?"
+        },
+        {
+          "s": 1,
+          "text": "Para una carrera de handbike en mayo. Es una bici que se mueve con los brazos."
+        },
+        {
+          "s": 0,
+          "text": "¿Desde cuándo usas silla de ruedas?"
+        },
+        {
+          "s": 1,
+          "text": "Desde 2019. Tuve un accidente de moto. Soy ingeniero y sigo trabajando, sigo viajando, sigo entrenando."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué necesitas hoy?"
+        },
+        {
+          "s": 1,
+          "text": "Una máquina que funcione y un ascensor que suba al altillo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo es la carrera?",
+          "options": [
+            "En marzo",
+            "En febrero",
+            "En mayo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Con qué se mueve la handbike?",
+          "options": [
+            "Con los brazos",
+            "Con los pies",
+            "Con un motor"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tuvo Marcos en 2019?",
+          "options": [
+            "Un accidente de moto",
+            "Una boda en Granada",
+            "Un trabajo en otro país"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es su profesión?",
+          "options": [
+            "Ingeniero",
+            "Médico",
+            "Profesor de música"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué carrera o competición te gustaría ver en directo?",
+          "model": "Me gustaría ver un maratón en Nueva York."
+        },
+        {
+          "q": "¿Qué tarea de casa te cansa mucho los brazos?",
+          "model": "Limpiar las ventanas me cansa los brazos."
+        },
+        {
+          "q": "¿Qué lugar de tu ciudad no tiene ascensor ni rampa?",
+          "model": "La biblioteca vieja no tiene ascensor."
+        }
+      ],
+      "gaps": "Soy [ingeniero] y sigo [trabajando], sigo [viajando], sigo [entrenando].",
+      "glossary": [
+        {
+          "word": "carrera",
+          "meaning": "competición para ver quién llega primero"
+        },
+        {
+          "word": "silla de ruedas",
+          "meaning": "silla para moverse sin caminar"
+        },
+        {
+          "word": "accidente",
+          "meaning": "algo malo que pasa sin querer"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Té en la cafetería",
+      "place": "Los vestuarios de la sala de espera",
+      "context": "Doña Rosa ve a Gloria triste delante del vestuario.",
+      "speakers": [
+        {
+          "name": "Rosa",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        },
+        {
+          "name": "Gloria",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Gloria, mi amor, ¿qué te pasa? Ven, siéntate. Toma un té."
+        },
+        {
+          "s": 1,
+          "text": "Gracias, Rosa. Mi médico dice que tengo riesgo de diabetes."
+        },
+        {
+          "s": 0,
+          "text": "¿Y por eso lloras?"
+        },
+        {
+          "s": 1,
+          "text": "Lloro por la báscula. Me da vergüenza subir. Soy cocinera, pruebo todo el día."
+        },
+        {
+          "s": 0,
+          "text": "Mira, yo también tengo azúcar alta desde 2020. Camino cuarenta minutos todos los días. Mañana vamos juntas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le ofrece Rosa?",
+          "options": [
+            "Un batido",
+            "Un té",
+            "Un pañuelo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué riesgo tiene Gloria?",
+          "options": [
+            "Una lesión",
+            "Diabetes",
+            "Un problema en la rodilla"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué prueba todo el día?",
+          "options": [
+            "Es cocinera",
+            "Es camarera",
+            "Tiene un restaurante en casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos minutos camina Rosa al día?",
+          "options": [
+            "Cuarenta",
+            "Catorce",
+            "Sesenta"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Con qué persona de tu vida caminas y hablas a la vez?",
+          "model": "Camino con mi vecina los domingos."
+        },
+        {
+          "q": "¿Qué te ofrecen en casa de tu familia cuando llegas triste?",
+          "model": "Mi madre me ofrece café y galletas."
+        },
+        {
+          "q": "¿Qué te da vergüenza pedir en una tienda o en un restaurante?",
+          "model": "Me da vergüenza pedir un descuento."
+        }
+      ],
+      "gaps": "Lloro por la [báscula]. Me da [vergüenza] subir. Soy [cocinera], pruebo todo el [día].",
+      "glossary": [
+        {
+          "word": "riesgo",
+          "meaning": "posibilidad de algo malo"
+        },
+        {
+          "word": "báscula",
+          "meaning": "aparato para pesarse"
+        },
+        {
+          "word": "pruebo",
+          "meaning": "como un poco para saber cómo está"
+        }
+      ]
+    },
+    {
+      "id": "clasefinal",
+      "title": "Todos a la nave",
+      "place": "La gran nave, bajo el reloj",
+      "context": "Nerea habla por megafonía desde recepción.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas noches a todos. Son las ocho y media."
+        },
+        {
+          "s": 0,
+          "text": "Por favor, dejen las máquinas y vengan a la gran nave, debajo del reloj. Empieza la clase de todos."
+        },
+        {
+          "s": 0,
+          "text": "Es una clase de treinta minutos, para todos los niveles. Traigan agua y una toalla."
+        },
+        {
+          "s": 0,
+          "text": "Después, Inés lee el tablero de salidas. Hoy tenemos ciento ochenta metas nuevas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde es la clase?",
+          "options": [
+            "En la cafetería",
+            "Debajo del reloj",
+            "En la sala de ciclo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuánto dura la clase?",
+          "options": [
+            "Una hora",
+            "Quince minutos",
+            "Treinta minutos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tienen que traer?",
+          "options": [
+            "Unos guantes",
+            "Una esterilla",
+            "Agua y una toalla"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hace Inés después?",
+          "options": [
+            "Lee el tablero",
+            "Cierra la puerta",
+            "Llama a Marcelo"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué meta quieres ver escrita en un tablero con tu nombre?",
+          "model": "Correr diez kilómetros en junio."
+        },
+        {
+          "q": "¿Cuántos minutos dura tu ejercicio favorito?",
+          "model": "Dura unos cuarenta y cinco minutos."
+        },
+        {
+          "q": "¿Qué clase en grupo te gustaría probar este año?",
+          "model": "Me gustaría probar una clase de baile."
+        }
+      ],
+      "gaps": "Es una clase de [treinta] minutos, para todos los [niveles]. Traigan [agua] y una [toalla].",
+      "glossary": [
+        {
+          "word": "nave",
+          "meaning": "sala muy grande con techo alto"
+        },
+        {
+          "word": "niveles",
+          "meaning": "grados: fácil, medio, difícil"
+        },
+        {
+          "word": "metas",
+          "meaning": "objetivos, cosas que quieres conseguir"
+        }
+      ]
+    }
+  ]
+}

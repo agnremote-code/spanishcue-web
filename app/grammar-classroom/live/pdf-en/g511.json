@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el comentario parentético",
+   "en": "parenthetical comment"
+  },
+  {
+   "es": "el anacoluto",
+   "en": "anacoluthon (broken syntax)"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "la raya",
+   "en": "dash"
+  },
+  {
+   "es": "el paréntesis",
+   "en": "parentheses"
+  },
+  {
+   "es": "la coma",
+   "en": "comma"
+  },
+  {
+   "es": "la digresión",
+   "en": "digression"
+  },
+  {
+   "es": "la dislocación",
+   "en": "dislocation"
+  },
+  {
+   "es": "el tema suelto",
+   "en": "hanging topic"
+  },
+  {
+   "es": "la ruptura",
+   "en": "break"
+  },
+  {
+   "es": "el constituyente",
+   "en": "constituent"
+  },
+  {
+   "es": "la reserva",
+   "en": "reservation, caveat"
+  },
+  {
+   "es": "intercalar",
+   "en": "to insert"
+  },
+  {
+   "es": "que yo sepa",
+   "en": "as far as I know"
+  },
+  {
+   "es": "que yo recuerde",
+   "en": "as far as I remember"
+  },
+  {
+   "es": "como es sabido",
+   "en": "as is well known"
+  },
+  {
+   "es": "la cita literal",
+   "en": "direct quotation"
+  },
+  {
+   "es": "el vecindario",
+   "en": "neighbourhood"
+  }
+ ],
+ "en": {
+  "Construcciones parentéticas y anacolutos controlados": "Parenthetical constructions and controlled anacoluthon",
+  "Colocar comentarios parentéticos con el alcance justo y decidir cuándo un anacoluto se conserva y cuándo se reescribe.": "Place parenthetical comments with the right scope and decide when an anacoluthon is kept and when it is rewritten.",
+  "El tema «nosotras» queda suelto: solo el pronombre «nos» lo enlaza con la oración. En una cita literal es su voz y se conserva.": "The topic «nosotras» is left hanging: only the pronoun «nos» links it to the sentence. In a direct quotation it is her voice and it is kept.",
+  "Con la preposición, el tema ya tiene función (complemento indirecto) y el pronombre la repite: es gramatical.": "With the preposition, the topic already has a function (indirect object) and the pronoun repeats it: it is grammatical.",
+  "Orden neutro, sujeto explícito: queda claro quién no lo permitió y a quién.": "Neutral order, explicit subject: it is clear who did not allow it and to whom.",
+  "Los **comentarios parentéticos** se intercalan en la oración, pero quedan **fuera de su estructura**: no son sujeto ni complemento de nada y no alteran el verbo. Por eso la oración funciona igual sin ellos: «La fábrica cerró, según creo, en 1987» → «La fábrica cerró en 1987». Muchos son **fórmulas fijas**: **que yo sepa** y **que yo recuerde** van siempre en subjuntivo; **según creo** no lleva «que»; **como es sabido** presenta el dato como conocido por todos, así que solo vale cuando de verdad lo es.": "**Parenthetical comments** are inserted in the sentence, but they stay **outside its structure**: they are not the subject or complement of anything and do not change the verb. That is why the sentence works the same without them: «La fábrica cerró, según creo, en 1987» → «La fábrica cerró en 1987» (The factory closed, I believe, in 1987). Many are **fixed formulas**: **que yo sepa** (as far as I know) and **que yo recuerde** (as far as I remember) always take the subjunctive; **según creo** (I believe) takes no «que»; **como es sabido** (as is well known) presents the fact as known to everyone, so it only works when it really is.",
+  "En la clase 191 usaste «por así decirlo» y «digamos» para atenuar. Aquí el foco está en su **lugar** en la oración, en su **alcance** y en la **puntuación** que eliges para separarlos.": "In class 191 you used «por así decirlo» and «digamos» (so to speak) to soften. Here the focus is on their **place** in the sentence, their **scope** and the **punctuation** you choose to set them off.",
+  "ALCANCE Y GRADO DE SEPARACIÓN": "SCOPE AND DEGREE OF SEPARATION",
+  "**Al principio**, el comentario abarca todo el enunciado. **En el interior**, tiende a recaer sobre el constituyente que lo sigue: por eso la reserva va justo delante del dato dudoso, y «si se me permite la expresión», justo delante de la palabra atrevida. **Al final**, funciona como reserva añadida. La puntuación refleja el **grado de separación**: las **comas** lo integran; las **rayas** lo apartan más y lo destacan; los **paréntesis** lo llevan al margen, casi a otro plano (fuentes, apuntes laterales). La norma de cada signo ya la viste en la clase 197.": "**At the beginning**, the comment covers the whole statement. **In the middle**, it tends to fall on the constituent that follows it: that is why the caveat goes right before the doubtful fact, and «si se me permite la expresión» (if I may put it that way), right before the daring word. **At the end**, it works as an added caveat. Punctuation reflects the **degree of separation**: **commas** integrate it; **dashes** set it further apart and highlight it; **parentheses** push it to the margin, almost onto another plane (sources, side notes). You already saw the rules for each sign in class 197.",
+  "El comentario fluye con la oración: es la opción más neutra.": "The comment flows with the sentence: it is the most neutral option.",
+  "El lector nota la pausa y la digresión: el autor quiere que se vea.": "The reader notices the pause and the digression: the author wants it to be seen.",
+  "El apunte queda al margen, casi en voz baja, fuera del hilo principal.": "The note stays in the margin, almost in a whisper, outside the main thread.",
+  "El **anacoluto** es una oración que **rompe el plan sintáctico** con el que empezó. Es normal en el habla, donde planificamos sobre la marcha, y expresivo en el diálogo literario. Hay grados. La **dislocación bien formada** (clase 185) conserva la preposición y retoma el tema con un pronombre: es gramatical en cualquier registro. El **tema suelto** no lleva preposición y solo lo enlaza un pronombre o la persona del verbo («**Yo**, lo que más recuerdo es el olor»): frecuentísimo al hablar, es un anacoluto leve. La **ruptura plena** deja el elemento inicial **sin función**, deja un **sujeto sin verbo** o **cruza dos construcciones**.": "An **anacoluthon** is a sentence that **breaks the syntactic plan** it started with. It is normal in speech, where we plan as we go, and expressive in literary dialogue. There are degrees. **Well-formed dislocation** (class 185) keeps the preposition and picks up the topic with a pronoun: it is grammatical in any register. The **hanging topic** has no preposition and is linked only by a pronoun or the person of the verb («**Yo**, lo que más recuerdo es el olor» = Me, what I remember most is the smell): extremely common in speech, it is a mild anacoluthon. A **full break** leaves the initial element **with no function**, leaves a **subject without a verb** or **crosses two constructions**.",
+  "Muchas gramáticas llaman al tema suelto **tema vinculante** o **tópico colgante**. Que lo enlace un pronombre lo hace comprensible, no formal.": "Many grammars call the hanging topic a **linking topic** or **hanging topic (tópico colgante)**. Being linked by a pronoun makes it understandable, not formal.",
+  "Al pasar a estilo indirecto cambian también la persona y el registro: «media calle» es expresión de Rosario; en el informe, «buena parte del vecindario».": "When switching to indirect speech, the person and register also change: «media calle» (half the street) is Rosario's expression; in the report, «buena parte del vecindario» (a good part of the neighbourhood).",
+  "El estilo suena a grabación": "The style sounds like a recording",
+  "El comentario parentético no subordina: «según creo» va sin «que» y entre comas.": "The parenthetical comment does not subordinate: «según creo» goes without «que» and between commas.",
+  "Fórmula fija en subjuntivo, como «que yo recuerde».": "A fixed formula in the subjunctive, like «que yo recuerde».",
+  "Cruce de dos construcciones: «Como es sabido, …» y «Es sabido que…». Se elige una.": "A cross between two constructions: «Como es sabido, …» and «Es sabido que…». Choose one.",
+  "Tema suelto en un texto propio formal: se repara con orden neutro.": "A hanging topic in your own formal text: fix it with neutral order.",
+  "El sujeto se quedaba sin verbo: se le da uno y la oración se completa.": "The subject was left without a verb: give it one and complete the sentence.",
+  "Dentro de las comillas no se «limpia» la sintaxis: una cita literal reproduce lo que se dijo.": "Inside quotation marks the syntax is not «cleaned up»: a direct quotation reproduces what was said."
+ }
+}

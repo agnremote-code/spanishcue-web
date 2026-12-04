@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "lo / la",
+   "en": "it, him / her"
+  },
+  {
+   "es": "los / las",
+   "en": "them"
+  },
+  {
+   "es": "le / les",
+   "en": "(to) him, her, them"
+  },
+  {
+   "es": "dar",
+   "en": "to give"
+  },
+  {
+   "es": "enviar",
+   "en": "to send"
+  },
+  {
+   "es": "comprar",
+   "en": "to buy"
+  },
+  {
+   "es": "regalar",
+   "en": "to give (as a present)"
+  },
+  {
+   "es": "el regalo",
+   "en": "present, gift"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "la carta",
+   "en": "letter"
+  },
+  {
+   "es": "el correo",
+   "en": "email, post"
+  },
+  {
+   "es": "ver",
+   "en": "to see"
+  },
+  {
+   "es": "llamar",
+   "en": "to call"
+  },
+  {
+   "es": "ayudar",
+   "en": "to help"
+  }
+ ],
+ "en": {}
+}

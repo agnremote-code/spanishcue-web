@@ -107,20 +107,13 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'HAY + UNA', sentence: '[[Hay|orange]] **una** mesa junto a la puerta.', idea: 'Presento la mesa: es nueva en la conversación.', en: 'There is a table…' },
             { tone: 'teal', label: 'LA + ESTÁ', sentence: '**La** mesa [[está|teal]] junto a la puerta.', idea: 'Ya sabemos qué mesa es: digo dónde está.', en: 'The table is…' },
           ] },
+          { kind: 'tip', icon: '👀', title: 'Dos frases juntas', text: 'Primero presentamos con **hay**, después damos detalles con **ser** y **estar**: «[[Hay|orange]] una cafetería nueva. [[Es|blue]] pequeña y [[está|teal]] frente al edificio».' },
+          { kind: 'tip', icon: '⚖', title: '¿Es o está + adjetivo?', text: '**Ser** describe cómo es algo normalmente: «La oficina **es** pequeña». **Estar** describe cómo está en este momento: «Hoy la oficina **está** ordenada».', en: 'es = what it is like · está = how it is now' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'En mi barrio ___ tres parques.', options: ['hay', 'están', 'son'], answer: 0, why: 'Presentas los parques con un número: hay.' },
             { prompt: '¿Dónde ___ el baño, por favor?', options: ['hay', 'está', 'es'], answer: 1, why: '«El baño» es concreto: preguntas dónde está.' },
             { prompt: 'En la oficina ___ una silla para las visitas.', options: ['está', 'hay', 'es'], answer: 1, why: '«Una silla»: algo nuevo, con «una». Hay.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas y ya sabes cuál usar.', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase y responde', steps: [
-            { q: '¿Presentas algo nuevo con «un», «una», un número o sin artículo?', yes: 'Usa **hay**: «[[Hay|orange]] una cafetería cerca».', no: 'next' },
-            { q: '¿Dices dónde está algo, o cómo está ahora (abierto, cansado, ordenado)?', yes: 'Usa **estar**: «La cafetería [[está|teal]] cerca» · «[[Está|teal]] cerrada».', no: 'next' },
-            { q: '¿Dices qué es, quién es, de dónde es o cómo es?', yes: 'Usa **ser**: «[[Es|blue]] una cafetería pequeña» · «[[Es|blue]] muy bonita».', no: 'Lee otra vez la frase: casi siempre es una de estas tres preguntas.' },
-          ] },
-          { kind: 'tip', icon: '👀', title: 'Dos frases juntas', text: 'Primero presentamos con **hay**, después damos detalles con **ser** y **estar**: «[[Hay|orange]] una cafetería nueva. [[Es|blue]] pequeña y [[está|teal]] frente al edificio».' },
-          { kind: 'tip', icon: '⚖', title: '¿Es o está + adjetivo?', text: '**Ser** describe cómo es algo normalmente: «La oficina **es** pequeña». **Estar** describe cómo está en este momento: «Hoy la oficina **está** ordenada».', en: 'es = what it is like · está = how it is now' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno encuentra el error antes de que muestres la corrección. Pregunta: «¿Qué pregunta responde la frase?».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

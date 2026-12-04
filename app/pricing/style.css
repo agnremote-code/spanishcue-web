@@ -13,3 +13,8 @@
 /* Three plans: Centro on the right, larger (owner, 2026-12-01). */
 .pricing-grid:has(>.pricing-centro){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.16fr);align-items:center;width:min(1180px,calc(100% - 40px))}.pricing-grid>article.pricing-centro{padding:clamp(32px,4.6vw,56px);border-color:#ffffff40;background:linear-gradient(160deg,#10284f,#081b3c)}.pricing-centro .pricing-amount b{font-size:clamp(54px,6.6vw,78px)}.pricing-grid article>a.pricing-centro-cta{background:transparent;color:#bdeaff!important}
 @media(max-width:980px){.pricing-grid:has(>.pricing-centro){grid-template-columns:1fr}}
+
+/* «El pack de su nivel»: one quiet line under the plan cards. */
+.pricing-packs{max-width:1080px;margin:18px auto 0;padding:0 16px;text-align:center;font-size:15px}
+.pricing-packs a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pricing-other-plans{margin:6px 0 0;font-size:14px;opacity:.85}

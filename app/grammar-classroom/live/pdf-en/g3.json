@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "la rutina",
+   "en": "routine"
+  },
+  {
+   "es": "el desayuno",
+   "en": "breakfast"
+  },
+  {
+   "es": "el colectivo",
+   "en": "city bus (Argentina)"
+  },
+  {
+   "es": "el subte",
+   "en": "underground, metro (Buenos Aires)"
+  },
+  {
+   "es": "el laburo",
+   "en": "work, job (Argentina, informal)"
+  },
+  {
+   "es": "trabajar",
+   "en": "to work"
+  },
+  {
+   "es": "vivir",
+   "en": "to live"
+  },
+  {
+   "es": "tener",
+   "en": "to have"
+  },
+  {
+   "es": "querer",
+   "en": "to want"
+  },
+  {
+   "es": "poder",
+   "en": "to be able to, can"
+  },
+  {
+   "es": "decir",
+   "en": "to say"
+  },
+  {
+   "es": "salir",
+   "en": "to go out, to leave"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  },
+  {
+   "es": "tarde",
+   "en": "late"
+  }
+ ],
+ "en": {}
+}

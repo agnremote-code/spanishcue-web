@@ -2,7 +2,7 @@ import { ListoParaClase, Respuesta } from "./ListoParaClase";
 import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
-import { faqPageSchema, webPageSchema } from "../growth/schema";
+import { faqPageSchema, learningResourceSchema, webPageSchema } from "../growth/schema";
 import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredGrammarLesson } from "./components";
 import { pageDates } from "./indice";
 import { ACTIVIDADES_PATH, MATERIAL_ELE_PATH } from "./actividades";
@@ -15,10 +15,12 @@ import print from "./print.module.css";
 import type { ReactNode } from "react";
 
 /** Shared frame of every activity-bank page: metadata, breadcrumbs, print line, hero, parent guide and classes. */
-export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about, extract }: {
+export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about, extract, resource }: {
   path: string; title: string; description: string; h1: string; level: string; kicker: string; parent: ElePage; faq: { question: string; answer: string }[]; children: ReactNode; about: string[];
   /** Phase 2 (citability): literal answer under the H1 and the «Listo para clase» block. */
   extract?: Extractable;
+  /** LearningResource markup (schema audit 2026-12-03): what kind of free resource the page is. */
+  resource?: { type: string; interactivity: "active" | "expositive" | "mixed"; teaches: string[] };
 }) {
   const lessons = eleLessonCards(parent.lessonIds);
   const featured = featuredGrammarLesson(parent.lessonIds);
@@ -28,6 +30,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
           <JsonLd data={webPageSchema({ pathname: path, name: title, description, about, inLanguage: "es", dates: pageDates(path), ...(/^[ABC][12]$/.test(level) ? { educationalLevel: level } : {}) })} />
+          {resource ? <JsonLd data={learningResourceSchema({ pathname: path, name: title, description, learningResourceType: resource.type, interactivityType: resource.interactivity, teaches: resource.teaches, ...(/^[ABC][12]$/.test(level) ? { educationalLevel: level } : {}) })} /> : null}
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Banco de actividades", href: ACTIVIDADES_PATH }, { name: h1, href: path }]} />

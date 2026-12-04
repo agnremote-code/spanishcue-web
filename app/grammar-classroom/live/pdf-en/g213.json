@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "antes de",
+   "en": "before"
+  },
+  {
+   "es": "después de",
+   "en": "after"
+  },
+  {
+   "es": "cuando",
+   "en": "when, whenever"
+  },
+  {
+   "es": "primero",
+   "en": "first"
+  },
+  {
+   "es": "luego",
+   "en": "then"
+  },
+  {
+   "es": "la rutina",
+   "en": "routine"
+  },
+  {
+   "es": "habitualmente",
+   "en": "usually"
+  },
+  {
+   "es": "la lista de tareas",
+   "en": "to-do list"
+  },
+  {
+   "es": "urgente",
+   "en": "urgent"
+  },
+  {
+   "es": "el correo",
+   "en": "email"
+  },
+  {
+   "es": "revisar",
+   "en": "to check"
+  },
+  {
+   "es": "responder",
+   "en": "to reply"
+  },
+  {
+   "es": "la pausa",
+   "en": "break"
+  },
+  {
+   "es": "el cliente / la clienta",
+   "en": "client"
+  },
+  {
+   "es": "a tiempo",
+   "en": "on time"
+  },
+  {
+   "es": "el día siguiente",
+   "en": "the next day"
+  }
+ ],
+ "en": {
+  "Antes de, después de y cuando": "Antes de, después de and cuando",
+  "Ordenar las acciones de tu rutina y decir qué haces habitualmente en cada situación.": "Putting the actions of your routine in order and saying what you usually do in each situation.",
+  "La acción que va con «antes de» pasa **en segundo lugar**. La otra acción pasa primero. Después de «de» va el **infinitivo**.": "The action that goes with “antes de” happens second. The other action happens first. After “de” comes the infinitive.",
+  "Orden real: «[[Antes de salir|blue]], desayuno» = primero **desayuno**, después **salgo**.": "Real order: “Antes de salir, desayuno” = first I have breakfast, then I go out.",
+  "Infinitivo, no gerundio": "Infinitive, not gerund",
+  "La acción con «después de» pasa **primero** y termina. Luego viene la otra acción. Después de «de» también va el **infinitivo**.": "The action with “después de” happens first and ends. Then comes the other action. After “de” there is also an infinitive.",
+  "Las mismas dos acciones": "The same two actions",
+  "Primero corro, después me ducho.": "First I run, then I have a shower.",
+  "Mismo orden: primero corro, después me ducho.": "Same order: first I run, then I have a shower.",
+  "También con un nombre": "Also with a noun",
+  "Puedes usar un nombre en lugar del verbo: «antes de **la clase**», «después de **la comida**». Con un verbo, siempre infinitivo: «después de **comer**».": "You can use a noun instead of the verb: “antes de la clase”, “después de la comida”. With a verb, always the infinitive: “después de comer”.",
+  "«Cuando» une **dos hechos habituales**: cada vez que pasa una cosa, pasa la otra. En esta clase, los dos verbos van en **presente**.": "“Cuando” joins two habitual facts: every time one thing happens, the other happens. In this class both verbs are in the present.",
+  "Después de «cuando» va un verbo **conjugado** (llego, tengo), no un infinitivo.": "After “cuando” comes a conjugated verb (llego, tengo), not an infinitive.",
+  "La coma": "The comma",
+  "Si la frase empieza con **antes de**, **después de** o **cuando**, pon una coma después de esa parte: «Cuando llego a casa**,** ceno».": "If the sentence starts with antes de, después de or cuando, put a comma after that part: “Cuando llego a casa, ceno”.",
+  "Tres formas de ordenar": "Three ways to put things in order",
+  "Con «antes de» y «después de», normalmente la persona de las dos acciones es la misma: «Antes de salir, (yo) desayuno».": "With “antes de” and “después de”, the person doing the two actions is normally the same: “Antes de salir, (yo) desayuno”.",
+  "Un café entre colegas": "A coffee between colleagues",
+  "Silvia toma un café con Raúl, un amigo que también trabaja en casa y nunca termina a tiempo.": "Silvia has a coffee with Raúl, a friend who also works from home and never finishes on time.",
+  "Silvia, ¿cómo organizas tu día? Yo nunca termino a tiempo.": "Silvia, how do you organise your day? I never finish on time.",
+  "Tengo un orden fijo. [[Antes de abrir|blue]] el correo, reviso mi lista de tareas.": "I have a fixed order. Before opening my email, I check my to-do list.",
+  "¿Y no lees los mensajes primero?": "And you don’t read the messages first?",
+  "No. [[Después de preparar|teal]] un café, empiezo con el documento más urgente.": "No. After making a coffee, I start with the most urgent document.",
+  "¿Y [[cuando recibes|orange]] una pregunta de un cliente?": "And when you get a question from a client?",
+  "La guardo en una carpeta y respondo más tarde. Así no cambio de actividad cada cinco minutos.": "I keep it in a folder and answer later. That way I don’t switch activity every five minutes.",
+  "¿A qué hora respondes, entonces?": "So what time do you answer?",
+  "[[Después de comer|teal]]. Respondo todos los mensajes juntos.": "After lunch. I answer all the messages together.",
+  "Yo miro el teléfono todo el tiempo…": "I look at my phone all the time…",
+  "Yo también, a veces. [[Cuando tengo|orange]] muchas tareas, hago una pausa corta y vuelvo a mirar la lista.": "Me too, sometimes. When I have a lot of tasks, I take a short break and look at the list again.",
+  "¿Y al final del día?": "And at the end of the day?",
+  "[[Antes de terminar|blue]], preparo la lista del día siguiente.": "Before finishing, I prepare the list for the next day.",
+  "Mira el verbo": "Look at the verb",
+  "Con **antes de** y **después de**: infinitivo (salir, comer). Con **cuando**: verbo conjugado (llego, tengo). Y pregúntate siempre: ¿qué pasa primero?": "With antes de and después de: infinitive (salir, comer). With cuando: conjugated verb (llego, tengo). And always ask yourself: what happens first?",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «antes de» va el infinitivo.": "After “antes de” comes the infinitive.",
+  "Delante de un verbo falta «de»: «después de + infinitivo».": "Before a verb, “de” is missing: “después de + infinitive”.",
+  "No es como en inglés (-ing): en español va el infinitivo.": "It’s not like English (-ing): in Spanish you use the infinitive.",
+  "Después de «cuando» va un verbo conjugado.": "After “cuando” comes a conjugated verb.",
+  "Para una costumbre, «cuando» va con presente.": "For a habit, “cuando” goes with the present.",
+  "Si sales primero, la acción de salir va con «después de».": "If you go out first, the action of going out goes with “después de”."
+ }
+}

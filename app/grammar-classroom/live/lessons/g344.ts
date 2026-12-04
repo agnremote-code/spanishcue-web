@@ -79,11 +79,6 @@ export const lesson: LiveLesson = {
             ['En la cocina [[hay|blue]] dos sillas. (There are two chairs in the kitchen.)', 'Las sillas [[están|teal]] en la cocina. (The chairs are in the kitchen.)'],
             ['¿[[Hay|blue]] un baño aquí? (Is there a bathroom here?)', '¿Dónde [[está|teal]] el baño? (Where is the bathroom?)'],
           ], note: 'Fíjate en la palabra antes del nombre: **un, una, dos** → hay. **El, la, mi, tu, este** → está / están.' },
-          { kind: 'decide', title: '¿Ser, hay o estar?', steps: [
-            { q: '¿Dices qué es una cosa, cómo es o de quién es? (blanco, grande, de Carmen)', yes: 'Usa **ser**: «La cocina es pequeña».', no: 'next' },
-            { q: '¿Presentas una cosa nueva o dices cuántas hay? (un, una, dos, muchos)', yes: 'Usa **hay**: «Hay una lámpara».', no: 'next' },
-            { q: '¿Dices dónde está una cosa concreta? (el, la, mi, tu, este + nombre)', yes: 'Usa **estar**: «La lámpara está en el salón».', no: 'Para el estado de una cosa ahora (abierta, limpia, rota), también **estar**: «La puerta está abierta».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'En el baño ___ dos toallas. ___ en el armario.', options: ['hay · Están', 'están · Hay', 'hay · Hay'], answer: 0, why: 'Primero presentas las toallas (hay dos); después ya son concretas: están en el armario.', en: 'There are two towels in the bathroom. They are in the cupboard.' },
             { prompt: 'La cocina ___ pequeña, pero ___ muy bonita.', options: ['está · es', 'es · es', 'hay · es'], answer: 1, why: 'Pequeña y bonita describen la cocina: ser, las dos veces.', en: 'The kitchen is small, but it is very nice.' },

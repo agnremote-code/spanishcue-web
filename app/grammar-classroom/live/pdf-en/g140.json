@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "hablar",
+   "en": "to speak"
+  },
+  {
+   "es": "comer",
+   "en": "to eat"
+  },
+  {
+   "es": "vivir",
+   "en": "to live"
+  },
+  {
+   "es": "trabajar",
+   "en": "to work"
+  },
+  {
+   "es": "estudiar",
+   "en": "to study"
+  },
+  {
+   "es": "leer",
+   "en": "to read"
+  },
+  {
+   "es": "escribir",
+   "en": "to write"
+  },
+  {
+   "es": "beber",
+   "en": "to drink"
+  },
+  {
+   "es": "normalmente",
+   "en": "normally, usually"
+  },
+  {
+   "es": "ahora",
+   "en": "now"
+  },
+  {
+   "es": "todos los días",
+   "en": "every day"
+  },
+  {
+   "es": "por la mañana",
+   "en": "in the morning"
+  },
+  {
+   "es": "por la tarde",
+   "en": "in the afternoon"
+  },
+  {
+   "es": "por la noche",
+   "en": "at night"
+  }
+ ],
+ "en": {}
+}

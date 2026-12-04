@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-03 by the Thursday reliability routine (scheduled cloud run; Sofia and Alejandro as subagents; see "Current work")._
+_Last updated: 2026-12-04 by the Friday 3D + assessment routine (scheduled cloud run; two fresh subagents as Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,35 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-04 (Friday 3D + assessment routine): PR #701** (branch `claude/friday-assessment-20261204`, base main `6fd26004`). Run-start marker pushed at 02:10Z (`3f26235a`, W49 item 0). Thu 12-03 left its records (#670). Subscription usage: **UNKNOWN**.
+  - **Board:** two fresh subagents, both as Alejandro. One did the G4 review of the repair; the other wrote the W49 assessment from the facilitator's facts sheet. Sofia and Martin were not convened: Martin authored the strings on 12-02 and may not review them, and no build work was needed. The facilitator relayed one delta request to the G4 reviewer. There were no messages between executives, so there is no transcript.
+  - **Unit: gated repair, HR Crisis A1 (HR1 + HR5)**, W49 item 8. LQG file: [hr-crisis-repair-a1-past-20261204.md](../audits/hr-crisis-repair-a1-past-20261204.md).
+    - This session's permission check allowed the edit to `app/hr-crisis/` that was refused on 12-02.
+    - HR1 (`e7a093b3`): Martin's strings applied verbatim. The A1 m5-informe, m6-crisis and m6-mensaje no longer `need` the past tense; `pasado` is now a bonus. On main, correct present-tense A1 answers got `otra`/`casi`; on the branch they get `bien` (`evaluate()` re-run by the facilitator and by G4).
+    - HR5: the A1 listening option «Que Carmen va con él» became «Salir con Carmen». The audio digest is unchanged (G4 recomputed every hr/a1 digest, all equal to the manifest).
+    - **G4:** a fresh agent as Alejandro returned **APPROVE WITH CHANGES** with two blockers:
+      - (1) the m5 A1 prompt never asked for the required time word, so answers without «esta semana» got `casi`;
+      - (2) the Portuguese help for m5 (one per task, every level) told A1 learners «Conte usando o passado».
+    - Both blockers were applied verbatim in `6607e625`, with tests. **DELTA APPROVE**, 0 blockers.
+    - Deferred G4 notes (they affect every level, so they need their own repair):
+      - the `dinero` check misses «paga/cobran»;
+      - `numero` matches the article «una»;
+      - «pago» earns a false `pasado` bonus;
+      - the «Lucía» hint assumes the m1 hire;
+      - the m6 PT help still frames the task as past narration.
+      - HR4 is left alone (it is in `lines`, so changing it means an audio rebuild).
+    - Regression test (`tests/hr-crisis.test.mjs`, last test): fails on main's `m5-m6.mjs` and on main's `a1.json`, passes on the branch (16/16).
+  - **Checks (local, Linux):**
+    - Full `npm test` at `e7a093b3`: exit 0, **2,307 pass, 0 fail** across 47 test runs (`git fetch --unshallow`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
+    - Full `npm test` at `2d2aea69` (after the G4 fixes): exit 0, **2,307 pass, 0 fail** across 47 test runs. A first attempt failed only at the neutral-Spanish guard, which scanned `public/llms-full.txt` (82 findings). That file is a gitignored build output left by the previous run's build, so a fresh CI checkout never has it. It was removed and the run repeated. Harness note: `test:language` scans gitignored generated files when they are present.
+    - `test:language` exit 0 at both code heads. `check-escucha-3d.mjs hr A1` OK. eslint on the changed files clean. `git diff --check` clean.
+    - CI on every pushed head: no failed check suite.
+  - **W49 assessment:** [assessments/2026-W49.md](assessments/2026-W49.md), facts in [evidence/2026-12-04-w49-facts.md](evidence/2026-12-04-w49-facts.md).
+    - Search Console (data through 12-01), 28 days 11-04..12-01: **390 clicks / 25,130 impressions / position 16.62**. /material-ele has 72 % of page clicks; non-board /conjugacion has 69 % of impressions and 2 % of clicks. Indexed count UNKNOWN (R1).
+    - Sixth week with no new board world. **Ungated featured multi-level worlds: 11 → 16** (non-board 286, 287, 288, 289, 292).
+  - **W48 carry-over closed:** #598 (Madrid infectada repair, `f3d8c25d`) had no recorded release. This run read it: staging 45931325889 and production 45931728881 succeeded, and "Production smoke" (job 140285655452) passed with the rollback skipped. Its PUBLISHED.md entry goes in this run's records PR.
+  - **Release:** recorded in the follow-up records PR after the merge.
+  - **Next action:** the W50 plan in [assessments/2026-W49.md §6](assessments/2026-W49.md). First, every release gets its records in the same run. Monday: the ranked owner list, then the BOARD-DECISION-008 Part B checker commit.
 - **2026-12-03 (Thursday reliability routine): PR #669** (branch `claude/thursday-review-20261203`, base main `258f995e`). Run-start marker pushed at 02:05Z (W49 item 0). Wed 12-02 left its records (#645). Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `35fcefe4` (the last Thursday merge), 49 backend files. Alejandro did the independent code review of the fix: **APPROVE**, 0 blockers. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.
   - **Fixed in #669: N1, MEDIUM, VERIFIED. A single-class buyer («Clase suelta · US$4,90», live since 12-01) got 403 on that class's audio.**

@@ -11,6 +11,9 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import type { Hero } from '../noche-abierta/hero3d';
 
 export const MASCOTA_URL = '/mundo-real/mascota/mascota.glb';
+/** Outfits of the same mascot: the personal trainer of Gimnasio La Estación (tracksuit, joggers, whistle on a red lanyard). */
+export type MascotVariant = 'clasica' | 'entrenador';
+export const MASCOTA_URLS: Record<MascotVariant, string> = { clasica: MASCOTA_URL, entrenador: '/mundo-real/mascota/entrenador.glb' };
 
 type PartName = keyof Hero['parts'];
 // GLTFLoader drops the colon of «mixamorig:Hips» from node names, so bones are looked up without it.
@@ -34,10 +37,11 @@ const HIP_JOINT = 0.93, THIGH_DROP = 0.04;
 const HIDDEN_LAYER = 31;
 const DOWN = new THREE.Vector3(0, -1, 0);
 
-let loading: Promise<THREE.Object3D> | null = null;
-function loadMascot() {
-  loading ??= new GLTFLoader().loadAsync(MASCOTA_URL).then(g => g.scene);
-  return loading;
+const loading = new Map<MascotVariant, Promise<THREE.Object3D>>();
+function loadMascot(variant: MascotVariant = 'clasica') {
+  let job = loading.get(variant);
+  if (!job) { job = new GLTFLoader().loadAsync(MASCOTA_URLS[variant]).then(g => g.scene); loading.set(variant, job); }
+  return job;
 }
 
 function fixMaterials(root: THREE.Object3D, shadows: boolean) {
@@ -50,7 +54,8 @@ function fixMaterials(root: THREE.Object3D, shadows: boolean) {
     else if (/short01|long01|pelo|mullet/.test(name)) { m.transparent = false; m.alphaTest = 0.4; m.side = THREE.DoubleSide; m.depthWrite = true; }
     else if (/casualsuit|ropa|shoes|zapatillas/.test(name)) { m.transparent = false; m.depthWrite = true; m.alphaTest = 0; m.side = THREE.DoubleSide; }
     else { m.transparent = false; m.depthWrite = true; m.alphaTest = 0; }
-    if (/cadena|cruz|plata/.test(name)) { m.metalness = 0.35; m.roughness = 0.3; m.color.set('#e4e6ea'); } else m.metalness = 0;
+    if (/cordon/.test(name)) { m.metalness = 0; m.roughness = 0.7; }
+    else if (/cadena|cruz|plata/.test(name)) { m.metalness = 0.35; m.roughness = 0.3; m.color.set('#e4e6ea'); } else m.metalness = 0;
     if (/body|cuerpo|skin/.test(name)) m.roughness = 0.55;
     const small = /teeth|tongue|dientes|lengua|eyebrow|eyelash|cejas|pestanas|cadena|cruz/.test(name);
     mesh.castShadow = shadows && !small;
@@ -59,8 +64,8 @@ function fixMaterials(root: THREE.Object3D, shadows: boolean) {
 }
 
 /** Puts the mascot's real body on the hero as soon as the model arrives. Until then the drawn hero stays. */
-export async function attachMascot(hero: Hero, shadows = true) {
-  const scene = await loadMascot();
+export async function attachMascot(hero: Hero, shadows = true, variant: MascotVariant = 'clasica') {
+  const scene = await loadMascot(variant);
   const model = scene.clone(true);
   // SkinnedMesh clones keep pointing at the original bones: rebind them to the copies.
   const bonesByName = new Map<string, THREE.Bone>();
@@ -73,6 +78,7 @@ export async function attachMascot(hero: Hero, shadows = true) {
   });
   fixMaterials(model, shadows);
   model.updateMatrixWorld(true);
+  if (variant === 'entrenador') dressTrainer(model, bonesByName);
 
   // Bind orientation of every bone relative to the model root, and where the hip joints are.
   const inverseRoot = model.getWorldQuaternion(new THREE.Quaternion()).invert();
@@ -159,10 +165,40 @@ export async function attachMascot(hero: Hero, shadows = true) {
   return model;
 }
 
+/** The trainer outfit: the cross becomes a silver whistle hanging from the red lanyard, and the wallet chain goes. */
+function dressTrainer(model: THREE.Object3D, bonesByName: Map<string, THREE.Bone>) {
+  let cross: THREE.Object3D | null = null;
+  const hide: THREE.Object3D[] = [];
+  model.traverse(o => {
+    if (!(o as THREE.Mesh).isMesh) return;
+    if (o.name === 'mascota_cruz') cross = o;
+    if (/cruz|cadena_jean/.test(o.name)) hide.push(o);
+  });
+  const chest = bonesByName.get(`${M}Spine2`);
+  if (cross && chest) {
+    const box = new THREE.Box3().setFromObject(cross);
+    const centre = box.getCenter(new THREE.Vector3());
+    const size = Math.max(0.02, box.getSize(new THREE.Vector3()).y);
+    const metal = new THREE.MeshStandardMaterial({ color: '#d9dde3', metalness: 0.8, roughness: 0.28 });
+    const whistle = new THREE.Group();
+    whistle.name = 'silbato';
+    const barrel = new THREE.Mesh(new THREE.CylinderGeometry(size * 0.28, size * 0.28, size * 0.62, 14), metal);
+    barrel.rotation.z = Math.PI / 2;
+    const mouth = new THREE.Mesh(new THREE.BoxGeometry(size * 0.5, size * 0.2, size * 0.26), metal);
+    mouth.position.set(size * 0.5, size * 0.12, 0);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(size * 0.1, size * 0.03, 6, 12), metal);
+    ring.position.set(-size * 0.2, size * 0.32, 0);
+    whistle.add(barrel, mouth, ring);
+    whistle.position.copy(chest.worldToLocal(centre.clone()));
+    chest.add(whistle);
+  }
+  for (const o of hide) o.visible = false;
+}
+
 /** Every 3D class: the mascot's real body takes over the drawn hero as soon as it arrives; ?mascota=0 keeps the drawn one. */
-export function putMascot(hero: Hero, shadows = true) {
+export function putMascot(hero: Hero, shadows = true, variant: MascotVariant = 'clasica') {
   if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('mascota') === '0') return;
-  void attachMascot(hero, shadows).catch(error => console.warn('mascota', error));
+  void attachMascot(hero, shadows, variant).catch(error => console.warn('mascota', error));
 }
 
 /** Shows (or hides again) drawn hero parts while the mascot is on, e.g. when the hero falls apart in pieces. */

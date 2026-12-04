@@ -126,11 +126,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Tú, vos o usted? · Which one?', mascot: '/brand/mascot/seated.webp', coach: '¿Con quién hablas? Who are you talking to?', blocks: [
-          { kind: 'decide', title: 'Vas a dar una instrucción. Responde · You are going to give an instruction', steps: [
-            { q: '¿Hablas con alguien con respeto o distancia? (una persona mayor que no conoces bien, un cliente, un médico)', yes: 'Usa **usted**: «Venga», «Haga», «Corte».', no: 'next' },
-            { q: '¿Vives en una zona de vos, o la otra persona y tú usan vos?', yes: 'Puedes usar **vos**: «Vení», «Hacé», «Cortá».', no: 'next' },
-            { q: '¿Hablas con un amigo, un compañero, la familia?', yes: 'Usa **tú**: «Ven», «Haz», «Corta».', no: 'Si dudas, empieza con usted: la otra persona te dice si prefiere tú.' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Variedades · Varieties', text: 'El **voseo** es normal en Argentina, Uruguay y Paraguay, y en muchas zonas de Centroamérica. En algunas zonas, por ejemplo en partes de Colombia y en Costa Rica, mucha gente usa **usted** también con amigos y familia. Las tres formas son correctas.', en: 'Voseo is normal in Argentina, Uruguay and Paraguay, and in many parts of Central America. In some areas, for example parts of Colombia and Costa Rica, many people use usted with friends and family too. All three forms are correct.' },
           { kind: 'table', title: 'Otras variedades: vos, ustedes, vosotros · Other varieties', head: ['Infinitivo', 'VOS (Río de la Plata, Centroamérica…)', 'USTEDES (América: todos · España: respeto)', 'VOSOTROS (España, con confianza)'], rows: [
             ['hablar', 'hablá', 'hablen', 'hablad'],
@@ -296,7 +291,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Un mensaje para don Ernesto · A message for don Ernesto', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno anota los pasos de la receta en orden, con el verbo que oye (lave, corte…). Después, las preguntas.', self: 'Escucha una vez para la idea general. En la segunda escucha, anota los pasos de la receta en orden. (Listen once for the gist, then note the steps in order.)' } },
-          { kind: 'listen', title: 'La receta de Rosa', channel: 'MENSAJE DE VOZ · DE ROSA PARA DON ERNESTO', src: '/audio/grammar-free/358.mp3',
+          { kind: 'listen', title: 'La receta de Rosa', channel: 'MENSAJE DE VOZ · DE ROSA PARA DON ERNESTO', src: '/audio/grammar-live/358.mp3',
             before: 'Don Ernesto quiere hacer la sopa en casa con su nieta. Rosa le manda un mensaje de voz. ¿Qué formas vas a oír: de tú o de usted? ¿Qué pasos crees que da? (Will you hear tú or usted forms? Which steps do you expect?)',
             gist: { prompt: '¿Cuál es la idea general? · What is the main idea?', options: ['Rosa explica la receta de la sopa y le recuerda algo para el sábado.', 'Rosa cancela el taller del sábado.', 'Rosa pide a don Ernesto una receta de pan.'], answer: 0, why: 'Da los pasos de la sopa y dice: «el sábado venga un poco antes».', en: 'What is the main idea?' },
             details: [
