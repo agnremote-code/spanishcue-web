@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing rule «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES» (project message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04 03:00Z), covering the 27 EN-toggle phrases listed on decision card cmsg_01Gr5R4j3t2Yet65UcmhcVhAVJo28YW7BGNKJg2TFfSBGJ (thread «Arreglar traducciones del botón EN»).",
+  "additions": [
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "Now I'm studying in the library."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "Open the book at page ten."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "I hope the class is interesting."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "On Mondays I work from home."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "Arrive early."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g107.json",
+      "text": "I hope it goes well for you."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g110.json",
+      "text": "a Spanish book"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g110.json",
+      "text": "a Spanish book"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g305.json",
+      "text": "At the end, you swap roles: your student is Lucía and asks you the questions; you answer with a mistake or two for your student to correct."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g311.json",
+      "text": "New people"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g314.json",
+      "text": "Write the sentence in Spanish."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g314.json",
+      "text": "Write the question in Spanish."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g314.json",
+      "text": "Listen once for the general idea and again for the details. Count how many times you hear «tiene» or «tienen»."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g318.json",
+      "text": "Imagine a colleague is asking you. Read the question, answer aloud about your real week and, if you like, write your answer."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g318.json",
+      "text": "Write your message and tap «Revisar mi texto». Check voy a / estoy en and the yo form carefully."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g319.json",
+      "text": "Carla arrives with the bags."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g319.json",
+      "text": "Tomorrow it's the destination: voy a + el = voy al. «A el» and «de el» aren't used: al, del."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g319.json",
+      "text": "Saturday afternoon"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g319.json",
+      "text": "I COME FROM / I GO TO"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g323.json",
+      "text": "Accent or no accent?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g323.json",
+      "text": "___ is in room three?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g323.json",
+      "text": "How much, how many"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g327.json",
+      "text": "From and whose"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g327.json",
+      "text": "I / go / Madrid / my sister"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g327.json",
+      "text": "my sister / live / Madrid"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g332.json",
+      "text": "Diego likes pizza."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g337.json",
+      "text": "The courtyard is quieter than the street."
+    }
+  ]
+}
