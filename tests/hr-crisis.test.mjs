@@ -206,3 +206,25 @@ test('neutral Spanish everywhere in the lesson', () => {
   }
   assert.ok(words(variant(TASKS[0], 'A1').line) < words(variant(TASKS[0], 'C1').line));
 });
+
+test('A1 never requires the past tense: a correct present-tense answer earns «bien» (HR1/HR5 repair, 2026-12-04)', () => {
+  // The indefinido is an A2 objective; A1 is the default profile. The past may
+  // still earn a bonus, but it is never in `need` for an A1 variant.
+  for (const task of TASKS) {
+    const write = variant(task, 'A1').write;
+    if (write) assert.ok(!write.need.includes('pasado'), `${task.id} A1 must not need the past tense`);
+  }
+  const a1 = id => variant(TASKS.find(t => t.id === id), 'A1').write;
+  const present = {
+    'm5-informe': 'Esta semana todo va bien. Tenemos dos candidatos nuevos y la oficina está tranquila.',
+    'm6-crisis': 'Hay dos problemas grandes: la nómina está mal, todos tienen el dinero dos veces, y hay un cliente enfadado.',
+    'm6-mensaje': 'Hola a todos. Hay un problema con la nómina, pero la empresa no cierra. Mañana vamos a hablar con todos. Muchas gracias por su trabajo.',
+  };
+  for (const [id, text] of Object.entries(present)) assert.equal(evaluate(text, a1(id)).verdict, 'bien', `${id}: present answer`);
+  const past = evaluate('El sistema pagó la nómina dos veces y Bruno publicó un mensaje. Son tres problemas.', a1('m6-crisis'));
+  assert.equal(past.verdict, 'bien');
+  assert.ok(past.bonus.some(b => b.key === 'pasado'), 'the past still earns a bonus');
+  // HR5: «querer que» takes the subjunctive; the A1 option avoids the clause.
+  const listening = readFileSync('app/escucha-3d/content/hr/a1.json', 'utf8');
+  assert.doesNotMatch(listening, /Que Carmen va con él/);
+});
