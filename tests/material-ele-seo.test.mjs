@@ -33,16 +33,15 @@ test('every page has unique bounded metadata, a unique H1 and real classroom con
  assert.equal(m.elePageBySlug.get('preguntas-de-conversacion').questions.flatMap(s=>s.items).length,60);
 });
 
-test('linked lessons exist and every level offers a free classroom of that level',()=>{
+test('linked lessons exist (the free plan is three classes, owner 2026-12-03)',()=>{
  for(const p of m.elePages){
   for(const id of p.lessonIds)assert.ok(m.lessons.some(l=>l.id===id),`${p.slug} links missing lesson ${id}`);
-  if(p.kind==='level')assert.ok(p.lessonIds.some(id=>m.isFreeLesson(id)&&m.lessons.find(l=>l.id===id)?.level===p.code),`${p.slug} free lesson`);
  }
 });
 
 test('copy keeps the published price and never invents customers or rankings',()=>{
  const text=JSON.stringify(m.elePages)+m.hubDescription+JSON.stringify(m.hubFaq);
- assert.doesNotMatch(text,/US\$\s?(?!12,90|89 al año)\d/);
+ assert.doesNotMatch(text,/US\$\s?(?!19,90|89 al año)\d/);
  assert.doesNotMatch(text,/profede+le|miles de profesores|n\.º 1|número uno|\d+\s?(?:profesores|clientes) (?:ya|confían)/i);
 });
 

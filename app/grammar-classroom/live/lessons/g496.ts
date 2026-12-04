@@ -72,10 +72,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Retórica o real? · Rhetorical or genuine?', mascot: '/brand/mascot/speaking.webp', coach: '¿Esperas respuesta o la das tú? Do you expect an answer, or give it?', blocks: [
-          { kind: 'decide', title: 'Antes de responder, decide · Decide before you answer', steps: [
-            { q: '¿El hablante espera de verdad que el otro conteste?', yes: 'Pregunta real. Las coletillas ¿no? y ¿verdad? piden confirmación: «La final es el viernes, ¿no?».', no: 'Es retórica: sigue con la siguiente pregunta.' },
-            { q: '¿La pregunta retórica es afirmativa (sin «no»)?', yes: 'Afirma lo negativo: «¿Quién se cree eso?» = nadie; «¿Acaso…?» = no.', no: 'Afirma lo positivo: «¿Quién no…?» = todos; «¿Cómo no…?» = claro que sí.' },
-          ] },
           { kind: 'compare', title: 'Coletilla real / pregunta retórica · Tag or rhetorical question', columns: [
             { tone: 'teal', label: 'PREGUNTA REAL CON COLETILLA', sentence: 'El turno de réplica dura tres minutos, [[¿no?|teal]] · Lo vas a hacer genial, [[¿verdad?|teal]]', idea: 'El hablante cree saber la respuesta, pero la pide: la voz sube al final y el otro contesta.', en: 'The speaker thinks they know the answer but still asks for confirmation; the voice rises and the other person replies.' },
             { tone: 'blue', label: 'PREGUNTA RETÓRICA', sentence: '[[¿Para qué|blue]] sirve un parque al que no se puede llegar a pie? · Me equivoqué en un dato. [[¿Y qué?|blue]]', idea: 'Nadie contesta: la respuesta está implícita («para nada»; «no importa»). La voz suele bajar.', en: 'Nobody replies: the answer is implied (“for nothing”, “it doesn’t matter”), and the voice usually falls.' },

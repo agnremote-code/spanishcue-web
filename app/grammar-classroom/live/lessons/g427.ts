@@ -126,11 +126,6 @@ export const lesson: LiveLesson = {
               { es: '[[Si no decidimos|violet]] antes de fin de mes, perdemos el dinero.', en: 'If we don’t decide before the end of the month, we lose the money.' },
               { es: 'Yo [[elegiría|violet]] el taller, pero [[podríamos|violet]] hacer cuentacuentos con voluntarios.', en: 'I’d choose the workshop, but we could do storytelling sessions with volunteers.' },
             ] },
-          { kind: 'decide', title: '¿Indicativo, subjuntivo o infinitivo? · Which form?', steps: [
-            { q: '¿Afirmas tu opinión o un hecho (creo que, me parece que, está claro que, es verdad que, aunque)?', yes: 'Indicativo: «Creo que **es** útil». «Aunque **es** caro, …».', no: 'next' },
-            { q: '¿Niegas una opinión, valoras algo de otra persona o propones que alguien haga algo (no creo que, es importante que, propongo que)?', yes: 'Subjuntivo: «No creo que **sea** urgente». «Propongo que **votemos**».', no: 'next' },
-            { q: '¿Valoras en general, sin una persona concreta?', yes: 'Infinitivo: «Es importante **escuchar** a todos».', no: 'Si es una condición real con «si», usa presente de indicativo: «Si **elegimos** el taller, …».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Si ___ el taller, Diego dará las primeras clases.', options: ['elegiremos', 'elijamos', 'elegimos'], answer: 2, why: 'Condición real: «si» + presente de indicativo. Nunca si + futuro ni si + presente de subjuntivo.', en: 'If we choose the workshop, Diego will teach the first classes.' },
             { prompt: 'Sugiero que cada uno ___ su propuesta por escrito.', options: ['enviar', 'envíe', 'envía'], answer: 1, why: 'Propones que otras personas hagan algo: «sugiero que» + subjuntivo.', en: 'I suggest that everyone send their proposal in writing.' },

@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "y",
+   "en": "and"
+  },
+  {
+   "es": "o",
+   "en": "or"
+  },
+  {
+   "es": "pero",
+   "en": "but"
+  },
+  {
+   "es": "ni … ni",
+   "en": "neither … nor"
+  },
+  {
+   "es": "también",
+   "en": "also, too"
+  },
+  {
+   "es": "tampoco",
+   "en": "not … either"
+  },
+  {
+   "es": "la opción",
+   "en": "option"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "el café",
+   "en": "coffee"
+  },
+  {
+   "es": "el té",
+   "en": "tea"
+  },
+  {
+   "es": "caro / cara",
+   "en": "expensive"
+  },
+  {
+   "es": "barato / barata",
+   "en": "cheap"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "libre",
+   "en": "free (not busy)"
+  }
+ ],
+ "en": {}
+}

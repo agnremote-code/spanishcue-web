@@ -114,11 +114,6 @@ export const lesson: LiveLesson = {
               { es: '[[Algo sabrá Fernando|orange]]: vino a revisarla dos veces.', en: 'Fernando must know something: he came to check it twice (indefinite focus + future of probability).' },
               { es: '[[Tres años llevamos|orange]] pidiendo una tubería nueva.', en: 'We’ve been asking for a new pipe for three whole years (the amount is stressed).' },
             ] },
-          { kind: 'decide', title: '¿Hace falta el pronombre? · Do you need the pronoun?', steps: [
-            { q: '¿El objeto va delante del verbo?', yes: 'Sigue con la pregunta 2.', no: 'Directo: sin pronombre (Firmé el presupuesto). Indirecto: «le / les» recomendable (Le di la llave a Daniel).' },
-            { q: '¿Es información ya conocida, el tema, a menudo seguida de una pausa?', yes: 'Pronombre obligatorio: Esa tubería la cambiaron en 2010.', no: 'Sigue con la pregunta 3.' },
-            { q: '¿Lo destacas con énfasis (eso, algo, nada, una cantidad, una corrección)?', yes: 'Foco: sin pronombre y con el sujeto detrás (ESO te dije yo).', no: 'Revisa la frase: un objeto definido delante casi siempre es tema y necesita pronombre.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { context: 'Ana había avisado de que la tubería estaba vieja. Ahora se ha roto.', prompt: '«¿Lo ves, Marta? ___»', options: ['ESO le dije yo a Daniel.', 'Eso dije a Daniel yo.', 'Yo eso lo dije le a Daniel.'], answer: 0, why: 'Foco de insistencia: «eso» con énfasis, sin «lo», y el sujeto «yo» detrás del verbo.', en: '“See, Marta? That’s exactly what I told Daniel.”' },
             { prompt: '¿En qué frase es «eso» un tema y no un foco?', options: ['Eso mismo pensaba yo.', 'Eso ya te lo expliqué ayer.', 'ESO te dije.'], answer: 1, why: 'Con «lo», «eso» es algo conocido de lo que se habla (tema). Las otras dos lo destacan.', en: 'In which sentence is “eso” a topic, not a focus?' },

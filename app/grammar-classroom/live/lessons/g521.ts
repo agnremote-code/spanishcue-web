@@ -118,11 +118,6 @@ export const lesson: LiveLesson = {
               { es: 'La junta tardó cuatro meses en dar las cuentas, [[por no hablar de|orange]] las actas, que siguen sin firmar.', en: '“Not to mention”: adds a point while pretending to skip it.' },
               { es: 'Una gestión [[impecable, sin duda|orange]]: solo hemos esperado cuatro meses para leer nuestras cuentas.', en: 'Exaggerated praise followed by the fact that cancels it: irony.' },
             ] },
-          { kind: 'decide', title: '¿Preterición, insinuación o ironía? · Which device is it?', steps: [
-            { q: '¿Anuncia que no va a hablar de algo, pero lo nombra?', yes: '**Preterición**: el tema ya está dicho.', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Niega una acusación o se limita a datos, pero orienta la conclusión del oyente?', yes: '**Insinuación**: busca la implicatura.', no: 'Sigue.' },
-            { q: '¿Exagera el elogio o la certeza frente a hechos que lo contradicen?', yes: '**Ironía por exceso**: entiende lo contrario.', no: 'Probablemente es una **afirmación literal**.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«No entraré en si el contrato se firmó un domingo». ¿Qué recurso es?', options: ['Una preterición: dice el dato al anunciar que no lo tratará.', 'Una afirmación neutra.', 'Una insinuación con «no digo que».'], answer: 0, why: 'Anuncia que omite el asunto y, al hacerlo, lo nombra: preterición.', en: 'She mentions the Sunday signing by saying she won’t go into it.' },
           ] },

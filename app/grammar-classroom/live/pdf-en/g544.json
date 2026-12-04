@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "hablar en general",
+   "en": "to speak generally"
+  },
+  {
+   "es": "uno",
+   "en": "one, you"
+  },
+  {
+   "es": "el tú genérico",
+   "en": "generic «you»"
+  },
+  {
+   "es": "se + tercera persona",
+   "en": "impersonal se"
+  },
+  {
+   "es": "dicen que",
+   "en": "they say that"
+  },
+  {
+   "es": "la gente",
+   "en": "people"
+  },
+  {
+   "es": "generalizar",
+   "en": "to generalize"
+  },
+  {
+   "es": "la experiencia propia",
+   "en": "personal experience"
+  },
+  {
+   "es": "acostumbrarse",
+   "en": "to get used to"
+  },
+  {
+   "es": "sentirse",
+   "en": "to feel"
+  },
+  {
+   "es": "empezar de cero",
+   "en": "to start from scratch"
+  },
+  {
+   "es": "buscar piso",
+   "en": "to look for a flat"
+  },
+  {
+   "es": "el cartero",
+   "en": "postman"
+  },
+  {
+   "es": "robar",
+   "en": "to steal"
+  },
+  {
+   "es": "el pódcast",
+   "en": "podcast"
+  },
+  {
+   "es": "el estudio de grabación",
+   "en": "recording studio"
+  },
+  {
+   "es": "la ingeniera",
+   "en": "engineer"
+  },
+  {
+   "es": "coloquial",
+   "en": "colloquial"
+  }
+ ],
+ "en": {
+  "Hablar en general: uno, tú genérico y «dicen que»": "Speaking in general: uno, generic tú and “dicen que”",
+  "Contar experiencias y hablar de lo que hace la gente sin nombrar a nadie: uno se acostumbra, llegas y no conoces a nadie, dicen que…": "Telling experiences and talking about what people do without naming anyone: uno se acostumbra, llegas y no conoces a nadie, dicen que…",
+  "Neutral: una afirmación general, sin implicar a nadie.": "Neutral: a general statement, without involving anyone.",
+  "Experiencia propia presentada como general.": "Personal experience presented as general.",
+  "Coloquial: mete al oyente en la situación.": "Colloquial: it puts the listener in the situation.",
+  "3.ª PLURAL": "3RD PERSON PLURAL",
+  "Otros, la gente: quien habla queda fuera.": "Others, people: the speaker is left out.",
+  "SE + 3.ª SINGULAR": "SE + 3RD PERSON SINGULAR",
+  "Es la forma más **neutral**: una generalización sin punto de vista personal. Funciona en la conversación y en textos formales. Ya la conoces de la clase sobre el *se* impersonal.": "It’s the most **neutral** form: a generalization with no personal point of view. It works in conversation and in formal texts. You already know it from the class on impersonal *se*.",
+  "**Uno** generaliza a partir de la **experiencia de quien habla**: «me pasa a mí y le pasa a cualquiera». Es imprescindible con verbos que ya llevan *se* (acostumbrarse, sentirse, levantarse), porque no puede haber dos *se*. Una mujer puede decir **una** cuando habla sobre todo de su propia experiencia.": "**Uno** generalizes from **the speaker’s experience**: “it happens to me and it happens to anyone”. It’s essential with verbs that already have *se* (acostumbrarse, sentirse, levantarse), because there can’t be two *se*. A woman can say **una** when speaking mainly about her own experience.",
+  "El verbo va siempre en **singular**: uno se acostumbra, no «uno se acostumbran».": "The verb is always **singular**: uno se acostumbra, not “uno se acostumbran”.",
+  "En la conversación es muy frecuente usar la **segunda persona** para hablar en general. Acerca la experiencia al oyente: lo pone dentro de la escena. Suele aparecer en secuencias («Llegas, buscas piso, no entiendes nada…»). Es **coloquial**: en un informe, un artículo o un correo formal se prefiere *se*.": "In conversation it’s very common to use the **second person** to speak in general. It brings the experience close to the listener: it puts them in the scene. It often appears in sequences (“Llegas, buscas piso, no entiendes nada…”). It’s **colloquial**: in a report, an article or a formal email *se* is preferred.",
+  "Si hablas de usted a alguien, el genérico puede ir en usted («Llega usted y no conoce a nadie»), pero es menos frecuente: se suele preferir *uno* o *se*.": "If you address someone as usted, the generic can be in usted (“Llega usted y no conoce a nadie”), but it’s less frequent: *uno* or *se* is usually preferred.",
+  "3.ª PERSONA DEL PLURAL": "3RD PERSON PLURAL",
+  "Usas la tercera persona del plural **sin sujeto** cuando **no sabes** quién hizo algo, o **no importa**. Quien habla y quien escucha quedan **fuera**. Puede ser una sola persona: «**Llaman** a la puerta» (quizá es solo el cartero). No añadas «ellos»: con «ellos» hablas de personas concretas ya mencionadas.": "You use the third person plural **with no subject** when you **don’t know** who did something, or **it doesn’t matter**. The speaker and the listener are **left out**. It can be a single person: “**Llaman** a la puerta” (maybe it’s just the postman). Don’t add “ellos”: with “ellos” you’re talking about specific people already mentioned.",
+  "En español esta forma es mucho más frecuente que la pasiva: «Me robaron la bicicleta» suena más natural que «Mi bicicleta fue robada».": "In Spanish this form is much more frequent than the passive: “Me robaron la bicicleta” sounds more natural than “Mi bicicleta fue robada”.",
+  "Empezar de cero": "Starting from scratch",
+  "Estudio de grabación. Andrés presenta el pódcast; Lucía es ingeniera y ha vivido en tres países en diez años.": "Recording studio. Andrés hosts the podcast; Lucía is an engineer and has lived in three countries in ten years.",
+  "Dos «se» juntos son imposibles: uno + verbo pronominal.": "Two “se” together are impossible: uno + pronominal verb.",
+  "Sin sujeto. «Ellos» señala a personas concretas.": "No subject. “Ellos” points to specific people.",
+  "«Uno» lleva el verbo en singular.": "“Uno” takes the verb in the singular.",
+  "«Se dice que» en singular, o «dicen que» sin se.": "“Se dice que” in the singular, or “dicen que” without se.",
+  "En un texto formal se evita el tú genérico.": "In a formal text generic tú is avoided."
+ }
+}

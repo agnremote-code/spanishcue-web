@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "un / una",
+   "en": "a, an"
+  },
+  {
+   "es": "el / la",
+   "en": "the"
+  },
+  {
+   "es": "unos / unas",
+   "en": "some"
+  },
+  {
+   "es": "los / las",
+   "en": "the (plural)"
+  },
+  {
+   "es": "la mochila",
+   "en": "backpack"
+  },
+  {
+   "es": "el paraguas",
+   "en": "umbrella"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "el teléfono",
+   "en": "phone"
+  },
+  {
+   "es": "la agenda",
+   "en": "diary, planner"
+  },
+  {
+   "es": "el bolso",
+   "en": "bag"
+  },
+  {
+   "es": "la cartera",
+   "en": "wallet, purse"
+  },
+  {
+   "es": "el abrigo",
+   "en": "coat"
+  },
+  {
+   "es": "la oficina",
+   "en": "office"
+  },
+  {
+   "es": "la mesa",
+   "en": "table"
+  }
+ ],
+ "en": {}
+}

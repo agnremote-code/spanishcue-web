@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {
+   "es": "se + verbo",
+   "en": "you (in general), people"
+  },
+  {
+   "es": "la receta",
+   "en": "recipe"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "el cartel",
+   "en": "sign"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "cortar",
+   "en": "to cut"
+  },
+  {
+   "es": "añadir",
+   "en": "to add"
+  },
+  {
+   "es": "mezclar",
+   "en": "to mix"
+  },
+  {
+   "es": "freír",
+   "en": "to fry"
+  },
+  {
+   "es": "la cebolla",
+   "en": "onion"
+  },
+  {
+   "es": "los tomates",
+   "en": "tomatoes"
+  },
+  {
+   "es": "se puede",
+   "en": "you can, it’s allowed"
+  },
+  {
+   "es": "no se puede",
+   "en": "you can’t, it’s not allowed"
+  },
+  {
+   "es": "fumar",
+   "en": "to smoke"
+  },
+  {
+   "es": "alquilar",
+   "en": "to rent"
+  },
+  {
+   "es": "se alquila",
+   "en": "for rent"
+  }
+ ],
+ "en": {
+  "Se impersonal introductorio: instrucciones": "Introductory impersonal se: instructions",
+  "Explicar recetas, normas y carteles sin decir quién: «se corta la cebolla», «se cortan los tomates», «aquí no se puede fumar».": "Explaining recipes, rules and signs without saying who: “se corta la cebolla”, “se cortan los tomates”, “aquí no se puede fumar”.",
+  "Ningún cartel dice quién habla, quién alquila o quién sirve. No es importante: es información para todos.": "No sign says who is speaking, who is renting or who is serving. It doesn’t matter: it’s information for everyone.",
+  "Usamos **se** + verbo cuando no hablamos de una persona concreta: es una instrucción, una costumbre o una norma para todos. No importa **quién** lo hace; importa **qué** se hace. El verbo va siempre en **tercera persona**, como «él» o «ellos».": "We use se + verb when we aren’t talking about a specific person: it’s an instruction, a custom or a rule for everyone. It doesn’t matter who does it; what matters is what is done. The verb is always in the third person, like “él” or “ellos”.",
+  "En inglés hay muchas traducciones: «you…», «people…», «is done», «-ing». En español, una sola forma: **se** + verbo.": "In English there are many translations: “you…”, “people…”, “is done”, “-ing”. In Spanish, just one form: se + verb.",
+  "El verbo **concuerda con la cosa** (el nombre): una cosa → singular (**se corta** la cebolla); varias cosas → plural (**se cortan** los tomates). La cosa puede ir después o antes del verbo: «Se cambian las toallas» = «Las toallas se cambian».": "The verb agrees with the thing (the noun): one thing → singular (se corta la cebolla); several things → plural (se cortan los tomates). The thing can go after or before the verb: “Se cambian las toallas” = “Las toallas se cambian”.",
+  "Truco: pregunta «¿qué se corta?». La cebolla (una) → se corta. Los tomates (varios) → se cortan.": "Trick: ask “what is cut?”. The onion (one) → se corta. The tomatoes (several) → se cortan.",
+  "(NO) SE PUEDE + INFINITIVO": "(No) se puede + infinitive",
+  "Para normas y permisos usamos **se puede** y **no se puede** + **infinitivo**. Con un infinitivo solo, el verbo va en **singular**. También va en singular cuando no hay ninguna cosa: «Aquí **se cena** a las ocho», «En este barrio **se vive** muy bien».": "For rules and permissions we use se puede and no se puede + infinitive. With an infinitive alone, the verb is singular. It is also singular when there is no thing: “Aquí se cena a las ocho”, “En este barrio se vive muy bien”.",
+  "UNA PERSONA · Elena": "One person · Elena",
+  "Describe lo que hace una persona concreta.": "It describes what a specific person does.",
+  "Una instrucción directa a Hugo.": "A direct instruction to Hugo.",
+  "PARA TODOS · se": "For everyone · se",
+  "La receta, el cartel, el manual: para cualquier persona.": "The recipe, the sign, the manual: for anyone.",
+  "Carteles nuevos": "New signs",
+  "«En las habitaciones» es el lugar, no la cosa. Detrás hay un infinitivo solo: se puede. (Infinitive alone → singular.)": "“En las habitaciones” is the place, not the thing. After it comes an infinitive alone: se puede."
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "la atenuación",
+   "en": "hedging, softening"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "en cierto modo",
+   "en": "in a way"
+  },
+  {
+   "es": "hasta cierto punto",
+   "en": "to some extent"
+  },
+  {
+   "es": "en cierta medida",
+   "en": "to a certain extent"
+  },
+  {
+   "es": "en parte",
+   "en": "partly"
+  },
+  {
+   "es": "un poco",
+   "en": "a bit"
+  },
+  {
+   "es": "algo",
+   "en": "somewhat"
+  },
+  {
+   "es": "no muy",
+   "en": "not very"
+  },
+  {
+   "es": "la impresión",
+   "en": "impression"
+  },
+  {
+   "es": "me da la impresión de que",
+   "en": "I get the impression that"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "la pregunta de confirmación",
+   "en": "tag question"
+  },
+  {
+   "es": "la imagen",
+   "en": "face (social)"
+  },
+  {
+   "es": "a la defensiva",
+   "en": "on the defensive"
+  },
+  {
+   "es": "resentirse",
+   "en": "to suffer"
+  },
+  {
+   "es": "la portada",
+   "en": "cover"
+  },
+  {
+   "es": "la dosis",
+   "en": "dose"
+  }
+ ],
+ "en": {
+  "Atenuación: en cierto modo, hasta cierto punto": "Hedging: en cierto modo, hasta cierto punto",
+  "Dar una opinión crítica sin herir: acotar, rebajar y distanciarte lo justo para que el mensaje llegue y la relación no se resienta.": "Giving a critical opinion without hurting: limiting, toning down and distancing yourself just enough for the message to get through without the relationship suffering.",
+  "Clara, pero Óscar puede sentirse atacado y ponerse a la defensiva.": "Clear, but Óscar may feel attacked and get defensive.",
+  "Dice lo mismo: la portada y los textos deben cambiar. Pero deja espacio para responder.": "It says the same: the cover and the texts need to change. But it leaves room to reply.",
+  "Atenuar es **rebajar la fuerza** de lo que dices, **no cambiar el mensaje**. Sirve para proteger la imagen del otro (y la tuya) cuando opinas, criticas o discrepas.": "Hedging is **toning down the force** of what you say, **not changing the message**. It protects the other person’s face (and yours) when you give an opinion, criticize or disagree.",
+  "Van al principio con coma, entre comas o al final: «La idea es buena, **hasta cierto punto**». **Sin artículo**: «hasta cierto punto», «en cierta medida», nunca *«hasta un cierto punto». «En parte» puede ir sin comas delante del verbo: «**En parte** tienes razón».": "They go at the start with a comma, between commas or at the end: “La idea es buena, **hasta cierto punto**”. **No article**: “hasta cierto punto”, “en cierta medida”, never *“hasta un cierto punto”. “En parte” can go without commas before the verb: “**En parte** tienes razón”.",
+  "Reduces el tamaño del problema o lo dices **negando lo contrario**. «Un poco» y «algo» acompañan sobre todo a cualidades **negativas o excesivas**; con adjetivos positivos suenan raros o irónicos («un poco bonito»): para un elogio moderado se usa «bastante bonito».": "You reduce the size of the problem or say it by **denying the opposite**. “Un poco” and “algo” mainly go with **negative or excessive** qualities; with positive adjectives they sound odd or ironic (“un poco bonito”): for moderate praise use “bastante bonito”.",
+  "Es caro, dicho con suavidad.": "It’s expensive, said gently.",
+  "No es caro: el precio es razonable.": "It isn’t expensive: the price is reasonable.",
+  "Es caro, dicho con ironía suave.": "It’s expensive, said with mild irony.",
+  "La crítica se presenta como **una impresión** (que cualquiera podría tener) o como **una opinión modesta**, no como un juicio sobre el otro. En la clase 173 «parece que» servía para indicar la fuente; aquí sirve sobre todo para **suavizar**.": "The criticism is presented as **an impression** (that anyone might have) or as **a modest opinion**, not as a judgement of the other person. In class 173 “parece que” indicated the source; here it serves mainly to **soften**.",
+  "PREGUNTAS DE CONFIRMACIÓN Y CONCESIÓN": "TAG QUESTIONS AND CONCESSION",
+  "La pregunta final convierte la crítica en una **propuesta** que el otro puede aceptar. La concesión reconoce lo que el otro tiene de razón **antes** de discrepar.": "The final question turns the criticism into a **proposal** the other person can accept. The concession acknowledges what the other person is right about **before** disagreeing.",
+  "Clara, pero puede sonar a reproche.": "Clear, but it may sound like a reproach.",
+  "Dos o tres atenuadores: el mensaje llega entero.": "Two or three hedges: the message gets through in full.",
+  "Tantos atenuadores que no se entiende qué piensas.": "So many hedges that nobody can tell what you think.",
+  "Sé sincera": "Be honest",
+  "«Poco caro» significa ‘barato, razonable’. Para quejarte con suavidad necesitas el artículo: «**un** poco caro».": "“Poco caro” means ‘cheap, reasonable’. To complain gently you need the article: “**un** poco caro”.",
+  "«No es que» niega la interpretación y pide **subjuntivo**.": "“No es que” denies the interpretation and requires the **subjunctive**.",
+  "Expresión fija sin artículo: «hasta cierto punto», «en cierta medida», «en cierto modo».": "Fixed expression with no article: “hasta cierto punto”, “en cierta medida”, “en cierto modo”.",
+  "«Igual» con valor de ‘a lo mejor’ va con **indicativo**, como «a lo mejor».": "“Igual” meaning ‘maybe’ takes the **indicative**, like “a lo mejor”.",
+  "«Un poco» acompaña a cualidades negativas o excesivas; con «simpático» suena extraño o irónico. Para un elogio moderado, «bastante».": "“Un poco” goes with negative or excessive qualities; with “simpático” it sounds odd or ironic. For moderate praise, “bastante”.",
+  "No es un error de forma, sino de **dosis**: con tantos atenuadores el mensaje se pierde y el hablante parece inseguro.": "It isn’t a mistake of form, but of **dose**: with so many hedges the message gets lost and the speaker seems insecure."
+ }
+}

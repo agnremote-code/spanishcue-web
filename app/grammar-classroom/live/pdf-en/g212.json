@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "creo que",
+   "en": "I think (that)"
+  },
+  {
+   "es": "porque",
+   "en": "because"
+  },
+  {
+   "es": "para",
+   "en": "(in order) to, for"
+  },
+  {
+   "es": "¿por qué?",
+   "en": "why?"
+  },
+  {
+   "es": "¿para qué?",
+   "en": "what for?"
+  },
+  {
+   "es": "la opinión",
+   "en": "opinion"
+  },
+  {
+   "es": "la razón",
+   "en": "reason"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim, goal"
+  },
+  {
+   "es": "aprender",
+   "en": "to learn"
+  },
+  {
+   "es": "practicar",
+   "en": "to practise"
+  },
+  {
+   "es": "mejorar",
+   "en": "to improve"
+  },
+  {
+   "es": "el trabajo",
+   "en": "work, job"
+  },
+  {
+   "es": "viajar",
+   "en": "to travel"
+  },
+  {
+   "es": "útil",
+   "en": "useful"
+  }
+ ],
+ "en": {}
+}

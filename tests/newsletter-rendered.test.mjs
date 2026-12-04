@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { deniesPaidLesson } from './helpers/paywall.mjs';
 
 // Runs against the built Worker started by scripts/test-worker.mjs, as an anonymous visitor.
 const origin = process.env.CHESPANISH_TEST_ORIGIN;
@@ -32,8 +33,9 @@ test('anonymous visitors unlock exactly one PRO grammar class with their email',
 
   // The gift opens nothing else.
   const still = await get(other, cookie);
-  assert.ok([302, 303, 307].includes(still.status));
-  assert.match(still.headers.get('location'), /\/acceso\?returnTo=/);
+  // Without access a PRO class shows its public block and the wall (citabilidad phase 3), or redirects to /acceso.
+  assert.ok(deniesPaidLesson(still), `other class: ${still.status}`);
+  if (still.status === 302) assert.match(still.headers.get('location'), /\/acceso\?returnTo=/);
   assert.equal((await get('/audio/grammar-classroom/144.mp3', cookie)).status, 403);
   assert.equal((await get(lesson, cookie.replace(/.$/, c => (c === 'a' ? 'b' : 'a')))).status >= 300, true);
 });

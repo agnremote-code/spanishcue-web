@@ -343,7 +343,7 @@ function buildLevelPage(tema: TemaPage, level: string): TemaLevelPage | null {
   const title = [longTitle, `${tema.name} ${level}: clases y actividades ELE | SpanishCue`, `${tema.name} ${level}: clases ELE | SpanishCue`].find((candidate) => candidate.length <= 78) ?? `${tema.name} ${level} | SpanishCue`;
   let description = `${tema.name} para alumnos de ${level}: ${ids.length} clases interactivas con teoría visual, práctica corregida y conversación, ${copy.descTail}.`;
   if (description.length > 165) description = `${tema.name} en ${level}: ${ids.length} clases interactivas con ${copy.shortTail} para la clase de ELE.`;
-  if (description.length < 110) description = `${description} Tres clases gratis por nivel para probar sin registro.`;
+  if (description.length < 110) description = `${description} Prueba gratis dos clases de gramática.`;
   const seo = levelSeo[`${tema.group}/${tema.slug}`];
   const seoTitle = seo?.title(level);
   const seoDescription = seo?.description(level, ids.length);
@@ -360,7 +360,7 @@ function buildLevelPage(tema: TemaPage, level: string): TemaLevelPage | null {
     speaking: uniq(singleLevel.flatMap((lesson) => lesson.speaking).filter(Boolean)).slice(0, 8),
     faq: [
       { question: `¿Qué parte de ${lower} corresponde a ${level}?`, answer: `La que enseñan estas ${ids.length} clases, alineadas con el MCER y el PCIC para ${level}: ${items.map((lesson) => lesson.title.replace(/: .*$/, "")).join("; ")}.` },
-      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} sin registro.` : "Para ver cómo funciona una clase completa, abre una clase gratis de este nivel en Material ELE por nivel."}` },
+      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} sin registro.` : "Para ver cómo funciona una clase, abre gratis la Clase inicial o la de indefinido e imperfecto."}` },
       { question: `¿Hay ${lower} en otros niveles?`, answer: `Sí: la página de ${lower} reúne todas las clases del tema, de ${tema.levels[0]} a ${tema.levels[tema.levels.length - 1]}, y enlaza cada nivel.` },
     ],
   };

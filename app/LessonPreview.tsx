@@ -16,13 +16,9 @@ type PreviewLesson = {
 const imagePositions: Record<number, string> = {
   16: "center 58%",
   18: "center 54%",
-  19: "center 42%",
   23: "center 40%",
   28: "center 44%",
-  29: "center 52%",
-  30: "center 48%",
   31: "center 40%",
-  36: "center 52%",
   37: "center 44%",
   105: "center 52%",
   130: "center 51%",
@@ -33,6 +29,10 @@ const imagePositions: Record<number, string> = {
   135: "center 49%",
   223: "60% 16%",
 };
+
+// Posters with the title painted at the top (country covers, 3:2): keep the top edge
+// in frame so the title is never cut by the 16:9 card.
+const titledCover = /\/catalog-thumbnails\/(banderas\/|countries-collection)|\/conversation-classics\/(coast-to-coast|mundo-fantastico|buenos-aires-calle|argento-roleplays)\./;
 
 // Muted clips may start without a click in every browser; set it on the element itself.
 // The clip stays transparent until its first frame plays, so the cover never blinks.
@@ -85,7 +85,7 @@ export default function LessonPreview({
   }, [video]);
 
   const style = {
-    "--preview-position": imagePositions[lesson.id] || "center",
+    "--preview-position": imagePositions[lesson.id] || (titledCover.test(lesson.image) ? "center top" : "center"),
   } as CSSProperties;
 
   return (

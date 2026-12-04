@@ -93,10 +93,6 @@ export const lesson: LiveLesson = {
             ['¿[[Por qué|violet]]?', '[[porque|teal]]', 'un verbo conjugado', '[[Porque|teal]] viajo mucho.'],
             ['¿Para qué?', '[[para|orange]]', 'un infinitivo', '[[Para|orange]] hablar con amigos.'],
           ] },
-          { kind: 'decide', title: 'Piensa en tu frase y responde', steps: [
-            { q: '¿Das tu opinión?', yes: 'Usa **creo que + frase**: «[[Creo que|blue]] la clase es útil».', no: 'next' },
-            { q: '¿Explicas la causa (lo que pasa antes o lo que ya es así)?', yes: 'Usa **porque + verbo conjugado**: «Estudio [[porque|teal]] viajo».', no: 'Usa **para + infinitivo** para el objetivo: «Estudio [[para viajar|orange]]».' },
-          ] },
           { kind: 'compare', title: 'Misma acción, dos ideas', columns: [
             { tone: 'teal', label: 'RAZÓN', sentence: 'Estudio español [[porque|teal]] tengo amigos en México.', idea: 'La causa: ya tengo amigos allí.', en: 'because' },
             { tone: 'orange', label: 'OBJETIVO', sentence: 'Estudio español [[para hablar|orange]] con mis amigos.', idea: 'Lo que quiero conseguir.', en: 'in order to' },

@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "además",
+   "en": "besides, moreover"
+  },
+  {
+   "es": "también",
+   "en": "also"
+  },
+  {
+   "es": "encima",
+   "en": "on top of that"
+  },
+  {
+   "es": "es más",
+   "en": "what’s more"
+  },
+  {
+   "es": "además de",
+   "en": "as well as"
+  },
+  {
+   "es": "incluso",
+   "en": "even"
+  },
+  {
+   "es": "ni siquiera",
+   "en": "not even"
+  },
+  {
+   "es": "en cambio",
+   "en": "on the other hand"
+  },
+  {
+   "es": "mientras que",
+   "en": "whereas"
+  },
+  {
+   "es": "por el contrario",
+   "en": "on the contrary"
+  },
+  {
+   "es": "sino",
+   "en": "but (rather)"
+  },
+  {
+   "es": "no solo… sino también",
+   "en": "not only… but also"
+  },
+  {
+   "es": "el argumento",
+   "en": "argument"
+  },
+  {
+   "es": "la postura",
+   "en": "position"
+  },
+  {
+   "es": "inesperado",
+   "en": "unexpected"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "los bancos",
+   "en": "benches"
+  },
+  {
+   "es": "la calle peatonal",
+   "en": "pedestrian street"
+  }
+ ],
+ "en": {
+  "Conectores argumentativos: además, incluso, en cambio": "Argumentative connectors: además, incluso, en cambio",
+  "Defender una opinión en una reunión: sumar argumentos, destacar lo inesperado, comparar dos posturas y corregir una idea falsa.": "Defending an opinion in a meeting: adding arguments, highlighting the unexpected, comparing two positions and correcting a false idea.",
+  "Añades otro argumento en la misma dirección.": "You add another argument in the same direction.",
+  "Destacas el caso que menos esperas.": "You highlight the case you least expect.",
+  "Pones dos personas o cosas una al lado de la otra y marcas la diferencia.": "You put two people or things side by side and mark the difference.",
+  "**Además** suma un argumento nuevo, a menudo más importante; va al principio de la segunda idea, con coma. **También** suma un elemento del mismo tipo y suele ir junto al verbo. **Encima** es coloquial: suma algo más, casi siempre negativo (una queja). **Es más** suma un argumento todavía más fuerte que el anterior.": "**Además** adds a new argument, often a more important one; it goes at the start of the second idea, with a comma. **También** adds an element of the same type and usually goes next to the verb. **Encima** is colloquial: it adds something more, almost always negative (a complaint). **Es más** adds an argument even stronger than the previous one.",
+  "Con un nombre o un infinitivo, usa **además de**: «**Además de** barata, la prueba es corta», «**Además de** cerrar la calle, van a poner bancos».": "With a noun or an infinitive, use **además de**: “**Además de** barata, la prueba es corta”, “**Además de** cerrar la calle, van a poner bancos”.",
+  "Lo esperable es que Nuria no lo lea… y lo leyó.": "The expected thing is that Nuria doesn’t read it… and she read it.",
+  "Lo esperable es que Silvia lo lea… y no lo leyó.": "The expected thing is that Silvia reads it… and she didn’t read it.",
+  "Con **en cambio** y **mientras que** pones dos cosas una al lado de la otra y señalas la diferencia; las dos partes son verdad. **En cambio** une dos frases (va entre comas o detrás de punto y coma); **mientras que** une dos partes dentro de la misma frase, con coma delante. **Por el contrario** es más formal y dice que la segunda idea es justo lo opuesto de la primera.": "With **en cambio** and **mientras que** you put two things side by side and point out the difference; both parts are true. **En cambio** joins two sentences (it goes between commas or after a semicolon); **mientras que** joins two parts within the same sentence, with a comma in front. **Por el contrario** is more formal and says that the second idea is exactly the opposite of the first.",
+  "Comparas dos calles. No hay sorpresa: son distintas.": "You compare two streets. There’s no surprise: they’re different.",
+  "Una sola cosa: lo esperable sería no querer vivir allí.": "A single thing: the expected thing would be not wanting to live there.",
+  "«Mientras que» y «mientras»": "“Mientras que” and “mientras”",
+  "Con **sino** corriges: la primera parte va con «no» y la segunda ocupa su lugar. Si después viene un verbo conjugado, usa **sino que**. Con **pero** no sustituyes nada: las dos partes son verdad y la segunda pone un límite o un contrapeso (clase 114).": "With **sino** you correct: the first part goes with “no” and the second takes its place. If a conjugated verb follows, use **sino que**. With **pero** you don’t replace anything: both parts are true and the second sets a limit or a counterweight (class 114).",
+  "**Sino** (una palabra) corrige. **Si no** (dos palabras) es una condición: «**Si no** llueve, vamos andando». Delante de sino, sino que y pero, normalmente hay coma.": "**Sino** (one word) corrects. **Si no** (two words) is a condition: “**Si no** llueve, vamos andando”. Before sino, sino que and pero, there’s normally a comma.",
+  "¿Una calle sin coches?": "A street without cars?",
+  "AMPLIACIÓN · NO SOLO… SINO TAMBIÉN": "EXTENSION · NO SOLO… SINO TAMBIÉN",
+  "Aquí «sino» no corrige: **suma**. La primera idea es verdad y la segunda, también; la segunda pesa más. Con verbo conjugado: **sino que también**. Y en textos formales, **por el contrario** presenta lo opuesto a una idea negada.": "Here “sino” doesn’t correct: it **adds**. The first idea is true and so is the second; the second carries more weight. With a conjugated verb: **sino que también**. And in formal texts, **por el contrario** presents the opposite of a denied idea.",
+  "No hay negación y las dos cosas son verdad: «pero». «Sino» necesita un «no» antes.": "There’s no negation and both things are true: “pero”. “Sino” needs a “no” before it.",
+  "En frase negativa, «not even» es «ni siquiera», sin «no» delante del verbo.": "In a negative sentence, “not even” is “ni siquiera”, without “no” before the verb.",
+  "No comparas dos cosas: actúas contra lo esperado. Eso es «sin embargo» (clase 114).": "You aren’t comparing two things: you act against what’s expected. That’s “sin embargo” (class 114)."
+ }
+}

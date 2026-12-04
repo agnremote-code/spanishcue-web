@@ -1,3 +1,4 @@
+import { deniesPaidLesson } from './helpers/paywall.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile,readdir,access } from 'node:fs/promises';
@@ -28,7 +29,7 @@ test('Instagram demo is anonymous, complete for six levels, and cannot retrieve 
  }
  const demo=await get('/demo/noche-abierta');assert.equal(demo.status,200);
  assert.doesNotMatch(await demo.text(),/El bolso de Lidia|El choque de la avenida/);
- const paid=await get('/noche-abierta',forgedOwner);assert.equal(paid.status,302);await paid.arrayBuffer();
+ const paid=await get('/noche-abierta',forgedOwner);assert.ok(deniesPaidLesson(paid));assert.doesNotMatch(await paid.text(),/El bolso de Lidia|El choque de la avenida/);
 });
 test('Instagram experiment is opt-in and preserves campaign attribution on both variants',async()=>{
  for(const variant of ['a','b']){
@@ -46,13 +47,12 @@ test('Instagram experiment is opt-in and preserves campaign attribution on both 
  const previous=await get('/lp/spanish-teacher-resources');assert.equal(previous.status,200);await previous.arrayBuffer();
 });
 
-test('each category has its fixed, matching free lessons (two; Gramática nineteen: the Clase inicial and three classes per level)',()=>{
- for(const [category,ids] of Object.entries(p.samplesByCategory)){assert.equal(new Set(ids).size,category==='Gramática'?19:2);for(const id of ids)assert.equal(p.lessons.find(l=>l.id===id)?.category,category)}
+test('the free plan is three classes (owner 2026-12-03): Clase inicial, Indefinido e imperfecto and Latinoamérica al Oído',()=>{
+ assert.deepEqual(p.samplesByCategory,{'Gramática':[239,350],'Escucha':[28]});
+ for(const [category,ids] of Object.entries(p.samplesByCategory))for(const id of ids)assert.equal(p.lessons.find(l=>l.id===id)?.category,category);
  assert.deepEqual(new Set(p.freeLessonIds),new Set(Object.values(p.samplesByCategory).flat()));
- assert.equal(p.freeLessonIds.length,Object.keys(p.samplesByCategory).length*2+17);
- for(const id of [239,350,389,439,468,515,332,374,358,390,402,436,461,480,481,507,523])assert.equal(p.isFreeLesson(id),true);
- const perLevel={};for(const id of p.samplesByCategory['Gramática'].filter(id=>id!==239)){const level=p.lessons.find(l=>l.id===id)?.level;perLevel[level]=(perLevel[level]||0)+1}
- assert.deepEqual(perLevel,{A1:3,A2:3,B1:3,B2:3,C1:3,C2:3},'three free grammar classes per level');
+ assert.equal(p.freeLessonIds.length,3);
+ for(const id of [40,41,332,358,374,389,390,402,436,439,461,468,480,481,507,515,523,210,36,105,201,202,16,204])assert.equal(p.isFreeLesson(id),false,`${id} is PRO`);
  assert.deepEqual([40,350,389,439,468,515].map(id=>p.lessons.find(l=>l.id===id)?.level),['A1','A2','B1','B2','C1','C2']);
  assert.equal(new Set(p.lessons.map(l=>l.id)).size,p.lessons.length);
 });
@@ -69,23 +69,17 @@ test('the adult body exploration belongs to B1 conversation and keeps full-libra
 test('home product samples are unique, routable and free by central access metadata',()=>{
  const catalog=p.lessons.map(lesson=>({...lesson,free:p.isFreeLesson(lesson.id),href:p.localLessonPath(lesson)||''}));
  const samples=p.selectFreeProductSamples(catalog);
- assert.equal(samples.length,6);
+ assert.deepEqual(samples.map(({key})=>key),['grammar','listening']);
  assert.equal(new Set(samples.map(({lesson})=>lesson.id)).size,samples.length);
  for(const {lesson} of samples){
   assert.equal(p.isFreeLesson(lesson.id),true,lesson.title);
   assert.ok(lesson.href.startsWith('/'),lesson.title);
  }
- assert.deepEqual(samples.map(({lesson})=>lesson.title),[
-  'Sustantivos: nombrar personas, lugares y cosas',
-  'MÉXICO',
-  'El hotel de lo imposible',
-  'ARGENTO',
-  'Cinco vocales, cinco sonidos',
-  'ESTADOS UNIDOS',
- ]);
+ assert.deepEqual(samples.map(({lesson})=>lesson.id).sort((a,b)=>a-b),[28,samples[0].lesson.id].sort((a,b)=>a-b));
+ assert.ok([239,350].includes(samples[0].lesson.id));
  assert.equal(p.isFreeLesson(29),false);
- assert.equal(p.isFreeLesson(36),true);
- assert.equal(p.isFreeLesson(210),true);
+ assert.equal(p.isFreeLesson(36),false);
+ assert.equal(p.isFreeLesson(210),false);
  assert.equal(p.isFreeLesson(104),false);
  for(const premiumId of [119,136,135,108,139]){
   assert.equal(samples.some(({lesson})=>lesson.id===premiumId),false);
@@ -182,7 +176,7 @@ test('offer remains configurable and invalid values are rejected',()=>{
 });
 
 test('all free routes open and all paid routes deny anonymous access without cacheable redirects',async()=>{
- for(const l of p.lessons.filter(l=>route(l))){const path=route(l);const anon=await get(path);await anon.arrayBuffer();const retiredUSA=path==='/estados-unidos-basico';assert.equal(anon.status,retiredUSA?308:p.isFreeLesson(l.id)?200:302,`anonymous ${path}`);if(!p.isFreeLesson(l.id)&&!retiredUSA)assert.match(anon.headers.get('cache-control')||'',/private, no-store/,path)}
+ for(const l of p.lessons.filter(l=>route(l))){const path=route(l);const anon=await get(path);await anon.arrayBuffer();const retiredUSA=path==='/estados-unidos-basico';if(retiredUSA||p.isFreeLesson(l.id))assert.equal(anon.status,retiredUSA?308:200,`anonymous ${path}`);else assert.ok(deniesPaidLesson(anon),`anonymous ${path}: ${anon.status}`);if(!p.isFreeLesson(l.id)&&!retiredUSA)assert.match(anon.headers.get('cache-control')||'',/private, no-store/,path)}
 });
 
 test('the retired USA A1 landing redirects visitors to the A2-B1 flagship before the paid lesson gate',async()=>{
@@ -198,10 +192,11 @@ test('standalone board routes deny anonymous access without exposing their conte
  for(const path of ['/tablero-de-eso-si-hablo','/tablero-no-es-tan-simple']){
   const response=await get(path);
   const body=await response.text();
-  assert.equal(response.status,302,path);
-  assert.equal(new URL(response.headers.get('location')).pathname,'/acceso',path);
+  assert.ok(deniesPaidLesson(response),path);
   assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);
-  assert.doesNotMatch(body,/DE ESO SÍ HABLO|NO ES TAN SIMPLE/i,path);
+  // The public block may name the class (its title is public); the board's cards never leave it.
+  if(response.status===302)assert.doesNotMatch(body,/DE ESO SÍ HABLO|NO ES TAN SIMPLE/i,path);
+  else assert.ok(body.includes('data-muro')&&!/¿Qué detalle te hizo notar|¿Cómo se lo contarías a alguien/.test(body),path);
  }
 });
 
@@ -250,8 +245,7 @@ test('Spanish Mouth Lab is local, complete and protected by the premium gate',as
  assert.ok(lesson.speaking.length>=4);
  assert.ok(lesson.homework.length>0);
  const response=await get('/clase/38');
- assert.equal(response.status,302);
- assert.equal(new URL(response.headers.get('location')).pathname,'/acceso');
+ assert.ok(deniesPaidLesson(response));
  await response.arrayBuffer();
 });
 
@@ -260,7 +254,7 @@ test('the D1 export is owner-only and forged owner headers get nothing',async()=
 });
 
 test('forged browser identity headers cannot unlock paid routes or admin',async()=>{
- for(const path of ['/past-b1','/admin']){const response=await get(path,forgedOwner);assert.equal(response.status,302,path);assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);await response.arrayBuffer()}
+ for(const path of ['/past-b1','/admin']){const response=await get(path,forgedOwner);if(path==='/admin')assert.equal(response.status,302,path);else assert.ok(deniesPaidLesson(response),path);assert.match(response.headers.get('cache-control')||'',/private, no-store/,path);await response.arrayBuffer()}
  const api=await get('/api/settings',forgedOwner);assert.equal(api.status,403);assert.match(api.headers.get('cache-control')||'',/private, no-store/);await api.arrayBuffer();
 });
 

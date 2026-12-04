@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "la persona",
+   "en": "person"
+  },
+  {
+   "es": "el lugar",
+   "en": "place"
+  },
+  {
+   "es": "la cosa",
+   "en": "thing"
+  },
+  {
+   "es": "el libro",
+   "en": "book"
+  },
+  {
+   "es": "la mesa",
+   "en": "table"
+  },
+  {
+   "es": "la casa",
+   "en": "house, home"
+  },
+  {
+   "es": "el coche",
+   "en": "car"
+  },
+  {
+   "es": "la ciudad",
+   "en": "city"
+  },
+  {
+   "es": "el problema",
+   "en": "problem"
+  },
+  {
+   "es": "la mano",
+   "en": "hand"
+  },
+  {
+   "es": "el día",
+   "en": "day"
+  },
+  {
+   "es": "la foto",
+   "en": "photo"
+  },
+  {
+   "es": "masculino",
+   "en": "masculine"
+  },
+  {
+   "es": "femenino",
+   "en": "feminine"
+  }
+ ],
+ "en": {}
+}

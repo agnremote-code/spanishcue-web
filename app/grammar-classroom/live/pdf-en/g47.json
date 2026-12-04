@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "aquí",
+   "en": "here"
+  },
+  {
+   "es": "ahí",
+   "en": "there"
+  },
+  {
+   "es": "allí",
+   "en": "over there"
+  },
+  {
+   "es": "hoy",
+   "en": "today"
+  },
+  {
+   "es": "mañana",
+   "en": "tomorrow"
+  },
+  {
+   "es": "después",
+   "en": "afterwards, later"
+  },
+  {
+   "es": "antes",
+   "en": "before"
+  },
+  {
+   "es": "ahora",
+   "en": "now"
+  },
+  {
+   "es": "siempre",
+   "en": "always"
+  },
+  {
+   "es": "muy",
+   "en": "very"
+  },
+  {
+   "es": "mucho",
+   "en": "a lot"
+  },
+  {
+   "es": "bien",
+   "en": "well"
+  },
+  {
+   "es": "mal",
+   "en": "badly"
+  },
+  {
+   "es": "rápido",
+   "en": "quickly"
+  }
+ ],
+ "en": {}
+}

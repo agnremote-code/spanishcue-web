@@ -112,11 +112,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SUAVE · una vecina joven', sentence: 'Paula, ¿[[podrías|blue]] recibir mi paquete mañana?', idea: 'Una persona nueva y un favor normal.', en: 'Paula, could you take in my parcel tomorrow?' },
             { tone: 'teal', label: 'MUY SUAVE · un vecino mayor, un favor grande', sentence: 'Don Ramiro, ¿[[le importaría|teal]] dejar su coche en la calle hoy?', idea: 'Usted y un favor que molesta: máxima suavidad.', en: 'Don Ramiro, would you mind leaving your car in the street today?' },
           ] },
-          { kind: 'decide', title: 'Vas a pedir algo · You are going to ask for something', steps: [
-            { q: '¿Es alguien muy cercano y un favor pequeño (la sal, la cinta)?', yes: 'Puedes ser directo: «Pásame la sal», «¿Me pasas la sal?», «¿Puedes…?».', no: 'next' },
-            { q: '¿Hablas de usted (una persona mayor, un desconocido, un cliente)?', yes: 'Usa **¿podría…?** o **¿le importaría…?**', no: 'Usa **¿podrías…?** o **¿te importaría…?**' },
-            { q: '¿El favor es grande o molesta (mover el coche, esperar)?', yes: 'Empieza con «**Quería** pedirte / pedirle un favor» y usa **¿te / le importaría…?**', no: '**¿Podrías / podría…?** es suficiente.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Un vecino que Daniela no conoce tiene que esperar media hora para usar el elevador (lift). ¿Qué le dice Daniela?', options: ['Quería pedirle un favor: ¿le importaría esperar media hora?', 'Espere media hora.', '¿Puedes esperar media hora?'], answer: 0, why: 'Desconocido (usted) y un favor que molesta: quería pedirle + ¿le importaría…?', en: 'A neighbour Daniela doesn’t know has to wait half an hour to use the lift. What does she say to him?' },
             { prompt: 'En la cena, Daniela quiere la sal. Beto está a su lado. ¿Qué es natural?', options: ['¿Me pasas la sal?', '¿Le importaría pasarme la sal?', 'Venía a pedir la sal.'], answer: 0, why: 'Familia y un favor mínimo: «¿Me pasas la sal?» es natural. «Le importaría» con su hermano suena raro o irónico.', en: 'At dinner Daniela wants the salt. Beto is next to her. What is natural?' },

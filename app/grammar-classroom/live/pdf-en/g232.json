@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "la voz pasiva",
+   "en": "passive voice"
+  },
+  {
+   "es": "la pasiva refleja",
+   "en": "passive se"
+  },
+  {
+   "es": "la impersonal",
+   "en": "impersonal construction"
+  },
+  {
+   "es": "la frase activa",
+   "en": "active sentence"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "el sujeto gramatical",
+   "en": "grammatical subject"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "el aviso",
+   "en": "notice"
+  },
+  {
+   "es": "el cartel",
+   "en": "sign, poster"
+  },
+  {
+   "es": "el anuncio",
+   "en": "announcement"
+  },
+  {
+   "es": "la reforma",
+   "en": "refurbishment"
+  },
+  {
+   "es": "las instalaciones",
+   "en": "facilities"
+  },
+  {
+   "es": "la empresa externa",
+   "en": "outside company"
+  },
+  {
+   "es": "el personal temporal",
+   "en": "temporary staff"
+  },
+  {
+   "es": "Recursos Humanos",
+   "en": "Human Resources"
+  },
+  {
+   "es": "la biblioteca municipal",
+   "en": "public library"
+  },
+  {
+   "es": "el horario",
+   "en": "timetable"
+  }
+ ],
+ "en": {
+  "Pasiva e impersonal": "Passive and impersonal",
+  "Elegir entre una frase activa, una pasiva con «ser» y una construcción con «se» para escribir avisos claros y útiles.": "Choosing between an active sentence, a passive with “ser” and a construction with “se” to write clear, useful notices.",
+  "Un hecho, tres frases": "One fact, three sentences",
+  "Empieza por quien actúa: la empresa.": "It starts with who acts: the company.",
+  "Empieza por la sala y menciona al agente al final. Suena formal.": "It starts with the room and mentions the agent at the end. It sounds formal.",
+  "Lo importante es el cierre. No dice quién lo hace.": "What matters is the closure. It doesn’t say who does it.",
+  "Ninguna es «la mejor» siempre": "None is always “the best”",
+  "La pasiva con **ser** pone en primer plano **lo que recibe la acción**. El participio **concuerda** con ese sujeto (género y número). El agente aparece con **por** si es útil. Es frecuente en textos formales: informes, noticias, documentos oficiales.": "The passive with **ser** puts **what receives the action** in the foreground. The participle **agrees** with that subject (gender and number). The agent appears with **por** if it’s useful. It’s common in formal texts: reports, news, official documents.",
+  "Compara con la activa: «[[Una empresa externa revisará|blue]] las instalaciones». La activa es más directa y es la opción normal en la conversación.": "Compare with the active: “Una empresa externa revisará las instalaciones”. The active is more direct and is the normal option in conversation.",
+  "La concordancia del participio": "Agreement of the participle",
+  "**Ser** cambia de tiempo (fue, es, será, ha sido) y concuerda en número; el **participio** concuerda en género y número.": "**Ser** changes tense (fue, es, será, ha sido) and agrees in number; the **participle** agrees in gender and number.",
+  "Destaca una acción **sobre algo** y omite al agente. La cosa es el **sujeto**: si es singular, el verbo va en singular; si es plural, en plural. Es la forma más frecuente en avisos, carteles y anuncios.": "It highlights an action **on something** and leaves out the agent. The thing is the **subject**: if it’s singular, the verb goes in the singular; if it’s plural, in the plural. It’s the most frequent form in notices, signs and announcements.",
+  "En la lengua cuidada, «se publicarán los horarios» y no «se publicará los horarios». Es una forma que se oye, pero no se recomienda en la escritura formal.": "In careful language, “se publicarán los horarios” and not “se publicará los horarios”. It’s a form you hear, but it isn’t recommended in formal writing.",
+  "**No hay sujeto gramatical**. Sirve para normas y actividades generales («se trabaja en silencio») y para acciones sobre **personas concretas**, que llevan **a**. Como no hay sujeto, el verbo va **siempre en singular**.": "**There’s no grammatical subject**. It’s used for rules and general activities (“se trabaja en silencio”) and for actions on **specific people**, who take **a**. As there’s no subject, the verb is **always singular**.",
+  "Con «a» o sin «a»": "With “a” or without “a”",
+  "Profesionales en general, sin «a»: es el sujeto y el verbo concuerda en plural.": "Professionals in general, without “a”: it’s the subject and the verb agrees in the plural.",
+  "Personas concretas, con «a»: no son sujeto. Verbo en singular.": "Specific people, with “a”: they aren’t the subject. Singular verb.",
+  "Resumen: ¿singular o plural?": "Summary: singular or plural?",
+  "Sin agente, pero con información": "No agent, but with information",
+  "No conviertas todo en pasiva": "Don’t turn everything into the passive",
+  "La reunión del equipo": "The team meeting",
+  "En la biblioteca municipal, la coordinadora, Irene, revisa con Nicolás y Paula el aviso sobre la reforma.": "At the public library, the coordinator, Irene, goes over the notice about the refurbishment with Nicolás and Paula.",
+  "Buscar personal para la reforma": "Looking for staff for the refurbishment",
+  "Irene llama a Recursos Humanos para pedir personal temporal durante la reforma.": "Irene calls Human Resources to ask for temporary staff during the refurbishment.",
+  "Dos preguntas": "Two questions",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "«Dos salas» es el sujeto: el verbo va en plural.": "“Dos salas” is the subject: the verb goes in the plural.",
+  "Con «a» + personas, la frase es impersonal: singular.": "With “a” + people, the sentence is impersonal: singular.",
+  "El participio concuerda con «las ventanas».": "The participle agrees with “las ventanas”.",
+  "En la lengua cuidada, el verbo concuerda con «los horarios».": "In careful language, the verb agrees with “los horarios”.",
+  "La pasiva con «se» no suele llevar agente con «por». Si quieres nombrarlo, usa «ser» o la activa.": "The passive with “se” doesn’t usually take an agent with “por”. If you want to name it, use “ser” or the active.",
+  "Con «a» + personas concretas, el verbo va en singular.": "With “a” + specific people, the verb goes in the singular."
+ }
+}

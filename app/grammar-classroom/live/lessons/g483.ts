@@ -109,11 +109,6 @@ export const lesson: LiveLesson = {
               { es: 'Los dos cirujanos [[se felicitaron|blue]] al terminar.', en: 'Reciprocal: they congratulated each other.' },
               { es: 'Los pacientes [[fueron trasladados|teal]] en ambulancia.', en: 'Ser passive: the clearest choice in a news report.' },
             ] },
-          { kind: 'decide', title: '¿Cómo lo digo sin ambigüedad? · How do I say it unambiguously?', steps: [
-            { q: '¿Los que reciben la acción son personas concretas?', yes: 'next', no: 'Se pasivo sin problema: «Se instalaron cuarenta camas».' },
-            { q: '¿Lo hacen ellos mismos (a sí mismos o entre ellos)?', yes: 'Reflexivo o recíproco: «Los residentes **se presentaron** al director».', no: 'next' },
-            { q: '¿Quieres un registro formal o necesitas nombrar al agente?', yes: '**Ser + participio** (+ por si informa): «Los pacientes **fueron trasladados** por Protección Civil».', no: '**Se + singular + a**: «**Se trasladó a** los pacientes».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Quieres decir que el hospital evaluó a los aspirantes. ¿Qué frase no es ambigua?', options: ['Se evaluó a los aspirantes durante dos días.', 'Se evaluaron los aspirantes durante dos días.', 'Los aspirantes se evaluaron durante dos días.'], answer: 0, why: 'Con «a» + personas no hay lectura reflexiva: alguien los evaluó. Con «se evaluaron», plural, puede entenderse que se evaluaron ellos mismos.', en: 'Impersonal se + a removes the reflexive reading; the plural versions could mean they assessed themselves.' },
             { prompt: '«Dos ciclistas se mataron en la carretera federal». ¿Por qué es un mal titular?', options: ['Porque «matarse» no existe.', 'Porque falta el verbo «ser».', 'Porque no sabemos si fue un accidente, un suicidio o una pelea.'], answer: 2, why: '«Se mataron» admite varias lecturas; en prensa se prefiere «murieron» (accidente) o una pasiva que diga qué pasó.', en: 'Se mataron is ambiguous; news writing prefers murieron or a passive that states what happened.' },

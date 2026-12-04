@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "la coherencia",
+   "en": "coherence"
+  },
+  {
+   "es": "la cohesión",
+   "en": "cohesion"
+  },
+  {
+   "es": "el matiz",
+   "en": "nuance"
+  },
+  {
+   "es": "la tesis",
+   "en": "thesis"
+  },
+  {
+   "es": "el párrafo",
+   "en": "paragraph"
+  },
+  {
+   "es": "el encapsulador",
+   "en": "summarising noun (encapsulator)"
+  },
+  {
+   "es": "el conector",
+   "en": "connector"
+  },
+  {
+   "es": "la objeción",
+   "en": "objection"
+  },
+  {
+   "es": "la postura",
+   "en": "position, stance"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften, to hedge"
+  },
+  {
+   "es": "la tribuna",
+   "en": "opinion column"
+  },
+  {
+   "es": "el borrador",
+   "en": "draft"
+  },
+  {
+   "es": "reformular",
+   "en": "to rephrase"
+  },
+  {
+   "es": "la conclusión",
+   "en": "conclusion"
+  },
+  {
+   "es": "el sintagma",
+   "en": "phrase"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "la plantilla",
+   "en": "staff, workforce"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  }
+ ],
+ "en": {
+  "Revisión argumentativa C1: coherencia, cohesión y matiz": "C1 argumentative revision: coherence, cohesion and nuance",
+  "Revisar un texto argumentativo completo: tesis clara, párrafos con plan, referencias sin repeticiones y afirmaciones bien medidas.": "Revise a complete argumentative text: a clear thesis, paragraphs with a plan, references without repetition and well-measured claims.",
+  "Afirma lo que no puede probar, repite el mismo sintagma, encadena conectores sin relación clara y cae en el registro coloquial.": "It claims what it cannot prove, repeats the same phrase, chains connectors with no clear relationship and slips into colloquial register.",
+  "Mide la afirmación, retoma el tema con un encapsulador y reconoce la objeción antes de mantener la postura.": "It measures the claim, picks up the topic with a summarising noun and acknowledges the objection before holding the position.",
+  "COHERENCIA · EL PLAN DEL TEXTO": "COHERENCE · THE PLAN OF THE TEXT",
+  "La **coherencia** es el plan del texto. La **tesis** aparece pronto y en una sola frase clara. Cada **párrafo** desarrolla una idea, que su primera frase anuncia. Los argumentos siguen un orden que el lector puede ver. La objeción más fuerte se reconoce y se responde. La **conclusión** reformula la tesis con otras palabras y propone algo: no repite la introducción.": "**Coherence** is the plan of the text. The **thesis** appears early, in a single clear sentence. Each **paragraph** develops one idea, announced by its first sentence. The arguments follow an order the reader can see. The strongest objection is acknowledged and answered. The **conclusion** restates the thesis in other words and proposes something: it does not repeat the introduction.",
+  "Es un formato frecuente en las tareas de escritura de nivel C1, por ejemplo en el DELE C1. Aquí lo usamos como referencia de trabajo, no como modelo oficial de examen.": "It is a common format in C1 writing tasks, for example in the DELE C1. Here we use it as a working reference, not as an official exam model.",
+  "COHESIÓN · REFERIRSE SIN REPETIR": "COHESION · REFERRING WITHOUT REPEATING",
+  "Un **encapsulador** resume en un nombre todo lo dicho antes (una frase o un párrafo entero) y lo convierte en el tema de la frase siguiente. El nombre que eliges también **interpreta**: «esta medida», «este riesgo» o «esta oportunidad» no son neutros. **Dicho / dicha** sin artículo es formal y escrito; **ello** es formal y se refiere a una idea completa, nunca a una persona.": "A **summarising noun** sums up everything said before (a sentence or a whole paragraph) in one noun and turns it into the topic of the next sentence. The noun you choose also **interprets**: «esta medida» (this measure), «este riesgo» (this risk) or «esta oportunidad» (this opportunity) are not neutral. **Dicho / dicha** without an article is formal and written; **ello** is formal and refers to a whole idea, never to a person.",
+  "Evita **el mismo / la misma** como pronombre («la implantación de la misma»): la RAE lo desaconseja porque es pesado e innecesario. Basta con un posesivo, un pronombre o nada: «**su** implantación».": "Avoid **el mismo / la misma** as a pronoun («la implantación de la misma»): the RAE advises against it because it is heavy and unnecessary. A possessive, a pronoun or nothing is enough: «**su** implantación» (its implementation).",
+  "CONECTORES · ELEGIR POR EL MATIZ": "CONNECTORS · CHOOSING BY NUANCE",
+  "Un conector dice **qué relación** hay entre dos ideas. Si eliges uno que no corresponde («por tanto» donde no hay consecuencia), el lector pierde el hilo; si repites siempre el mismo («Además… Además…»), todos los argumentos parecen iguales. Usa pocos, variados y **exactos**: a veces el orden de los párrafos y un buen encapsulador ya hacen ese trabajo. **Aun así** y **con todo** no contraponen dos hechos: reconocen lo dicho y **mantienen** tu conclusión.": "A connector says **what relationship** there is between two ideas. If you choose one that does not fit («por tanto» where there is no consequence), the reader loses the thread; if you always repeat the same one («Además… Además…»), all the arguments seem the same. Use few, varied and **exact** ones: sometimes the order of paragraphs and a good summarising noun already do that job. **Aun así** and **con todo** (even so, all the same) do not contrast two facts: they acknowledge what was said and **maintain** your conclusion.",
+  "**Aun así** se escribe sin tilde en «aun» (= incluso). Una coma sola no une dos oraciones completas: «La obra fue cara, sin embargo se terminó» es un error frecuente.": "**Aun así** is written without an accent on «aun» (= even). A comma alone does not join two complete clauses: «La obra fue cara, sin embargo se terminó» is a common mistake.",
+  "MATIZ · NI EXAGERAR NI ESCONDERSE": "NUANCE · NEITHER EXAGGERATE NOR HIDE",
+  "Un texto C1 convence porque **mide** lo que afirma. Un hecho comprobado va en indicativo y sin rodeos («es evidente que **tiene** costes»); lo probable o discutible se atenúa o se atribuye a su fuente; lo que niegas o pones en duda pide subjuntivo («no está demostrado que **suba**»). Atenuar todo es tan malo como no atenuar nada. Y el **registro** es uno solo: en una tribuna sobran «o sea», «un montón» o el «tú» genérico («si trabajas cuatro días…»); usa «quien trabaja…», «se» o «la plantilla».": "A C1 text convinces because it **measures** what it claims. A verified fact goes in the indicative, without hedging («es evidente que **tiene** costes» = it is clear that it has costs); what is probable or debatable is softened or attributed to its source; what you deny or question requires the subjunctive («no está demostrado que **suba**» = it has not been shown that it rises). Hedging everything is as bad as hedging nothing. And there is only one **register**: in an opinion column «o sea», «un montón» or generic «tú» («si trabajas cuatro días…») are out of place; use «quien trabaja…» (whoever works…), «se» or «la plantilla» (the staff).",
+  "Raúl y Beatriz revisan la tribuna": "Raúl and Beatriz revise the opinion column",
+  "Videollamada, martes por la tarde. Beatriz tiene abierto el borrador de Raúl, lleno de comentarios en el margen.": "Video call, Tuesday afternoon. Beatriz has Raúl's draft open, full of comments in the margin.",
+  "«El mismo» como pronombre es pesado y la norma lo desaconseja: un posesivo basta.": "«El mismo» as a pronoun is heavy and the norm advises against it: a possessive is enough.",
+  "«Dicho» con este valor no lleva artículo.": "«Dicho» with this meaning takes no article.",
+  "El mismo conector repetido no ordena nada. Agrupa y deja el conector para el argumento que de verdad se suma.": "The same connector repeated does not order anything. Group the ideas and keep the connector for the argument that really adds something.",
+  "«Es evidente que» afirma: indicativo. El subjuntivo aparece al negar: «no es evidente que tenga…».": "«Es evidente que» asserts: indicative. The subjunctive appears when negating: «no es evidente que tenga…».",
+  "Dos oraciones completas: punto y coma (o punto) delante del conector y coma detrás.": "Two complete clauses: semicolon (or full stop) before the connector and a comma after it.",
+  "La conclusión no copia la tesis ni la exagera: la reformula y propone.": "The conclusion neither copies the thesis nor exaggerates it: it rephrases it and proposes something."
+ }
+}

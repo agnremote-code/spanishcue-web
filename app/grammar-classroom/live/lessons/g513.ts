@@ -98,11 +98,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Contexto, entonación y reparación · Context, intonation and repair', mascot: '/autoestudio/mascot/noting.webp', coach: 'Repara lo justo, ni más ni menos. Fix what needs fixing, no more.', blocks: [
-          { kind: 'decide', title: '¿Reparo esta frase? · Do I fix this sentence?', steps: [
-            { q: '¿Hay una segunda lectura plausible para el lector real, no solo para un lingüista?', yes: 'Sigue con la siguiente pregunta.', no: '**Déjala**: si el contexto ya selecciona una lectura, reparar solo hace el texto más pesado.' },
-            { q: '¿La has puesto a propósito y el género la admite (anuncio, chiste, discurso, poema)?', yes: '**Consérvala** y comprueba que se perciben las dos lecturas.', no: 'Es **accidental**: sigue.' },
-            { q: '¿Puedes eliminarla con un cambio pequeño?', yes: 'Usa la herramienta mínima: **orden, puntuación, referente explícito, cuantificador, modo o una palabra más precisa**.', no: 'Divide la frase en dos o enumera las condiciones una por una.' },
-          ] },
           { kind: 'table', title: 'Herramientas de reparación · Repair tools', head: ['Herramienta', 'Antes', 'Después'], rows: [
             ['Orden', 'Vendo mesa para niño de madera.', 'Vendo mesa [[de madera para niño|teal]].'],
             ['Puntuación', 'Los socios, que no han pagado, no votarán.', 'Los socios [[que no han pagado|teal]] no votarán.'],

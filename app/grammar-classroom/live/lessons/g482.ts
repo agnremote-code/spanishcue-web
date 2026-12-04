@@ -140,15 +140,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo identificar cada «se» · How to identify each se', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Prueba antes de traducir. Test before you translate.', blocks: [
-          { kind: 'decide', title: '¿Qué «se» es?', steps: [
-            { q: '¿Va justo antes de lo, la, los, las y sería «le / les» sin ese pronombre?', yes: 'Es la **variante de le** (clase 64): «**Se lo** expliqué a Gabriel» = le expliqué el error. No es reflexivo.', no: 'next' },
-            { q: '¿Admite «a sí mismo / a sí misma»?', yes: '**Reflexivo**: «Se culpa (a sí mismo)».', no: 'next' },
-            { q: '¿El sujeto es plural y admite «el uno al otro / mutuamente»?', yes: '**Recíproco**: «Se escriben (el uno al otro)».', no: 'next' },
-            { q: '¿Hay alguien que actúa a propósito, aunque no se diga quién (se venden, se busca, se vive bien)?', yes: '**Pasivo o impersonal** (clase 149).', no: 'next' },
-            { q: '¿El sujeto cambia sin agente y admite «solo / sola», pero no «por + alguien»?', yes: '**Medio**: «La puerta se abrió sola». Con me / te / le delante, es el se accidental (clase 150).', no: 'next' },
-            { q: '¿El verbo sin «se» significa otra cosa o no existe (ir / irse, quejarse)?', yes: '**Pronominal**: aprende el verbo con su preposición (acordarse de, negarse a).', no: 'next' },
-            { q: '¿Se puede quitar sin cambiar el hecho y el objeto es delimitado (todos, la, tres)?', yes: '**Aspectual**: «Se comió todos los buñuelos».', no: 'Mira el otro pronombre: si quien habla solo se implica (no te me pongas), es **ético**; si alguien resulta afectado (se me enfermó), **de interés**.' },
-          ] },
           { kind: 'tip', icon: '🔑', title: 'Fronteras borrosas · Blurred borders', text: 'Algunos verbos están en dos casillas: **enojarse** es medio (algo te enoja) y también pronominal; **irse** añade a «ir» la idea de abandonar un lugar. La gramática describe un continuo. Lo importante no es la etiqueta, sino saber **qué aporta** el pronombre y si puedes quitarlo.', en: 'Some verbs sit in two boxes: enojarse is both middle and pronominal, and irse adds the idea of leaving a place to ir. Grammars describe a continuum. What matters is knowing what the pronoun adds and whether it can be removed.' },
           { kind: 'mistakes', title: 'Errores frecuentes · Common mistakes', items: [
             { wrong: 'Se comió arepas y se fue.', right: 'Comió arepas y se fue. · Se comió dos arepas y se fue.', why: 'El dativo aspectual exige un objeto delimitado; «arepas» sin determinante no lo es.' },
@@ -161,7 +152,7 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Doña Rosario: «Se lo dije a Sara mil veces». ¿Qué es «se»?', options: ['Aspectual.', 'Reflexivo: Rosario se lo dijo a sí misma.', 'Variante de «le»: le dije eso a Sara.'], answer: 2, why: 'Delante de «lo», «le» se convierte en «se»: le dije (eso) → se lo dije.', en: 'Rosario: «I told Sara a thousand times». What is se?' },
           ] },
-          { kind: 'teacher', text: 'Cierre de Entender: tu alumno inventa una frase para cada casilla del árbol y tú la pruebas en voz alta con «a sí mismo», «el uno al otro», «sola» o «a mí».' },
+          { kind: 'teacher', text: 'Cierre de Entender: tu alumno inventa una frase para cada tipo de «se» y tú la pruebas en voz alta con «a sí mismo», «el uno al otro», «sola» o «a mí».' },
         ] },
       ],
     },

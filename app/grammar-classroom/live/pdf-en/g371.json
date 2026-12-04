@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "alguno / alguna",
+   "en": "some, any"
+  },
+  {
+   "es": "algún",
+   "en": "some, any (before a masculine noun)"
+  },
+  {
+   "es": "ninguno / ninguna",
+   "en": "none, not any"
+  },
+  {
+   "es": "ningún",
+   "en": "no, not any (before a masculine noun)"
+  },
+  {
+   "es": "mucho / mucha",
+   "en": "a lot of"
+  },
+  {
+   "es": "poco / poca",
+   "en": "little, not much"
+  },
+  {
+   "es": "demasiado / demasiada",
+   "en": "too much, too many"
+  },
+  {
+   "es": "muy",
+   "en": "very"
+  },
+  {
+   "es": "cada",
+   "en": "each, every"
+  },
+  {
+   "es": "otro / otra",
+   "en": "another, other"
+  },
+  {
+   "es": "todo el / toda la",
+   "en": "all the, the whole"
+  },
+  {
+   "es": "la cena",
+   "en": "dinner"
+  },
+  {
+   "es": "la mesa",
+   "en": "table"
+  },
+  {
+   "es": "la reserva",
+   "en": "booking"
+  },
+  {
+   "es": "el plato",
+   "en": "dish"
+  },
+  {
+   "es": "la gente",
+   "en": "people"
+  }
+ ],
+ "en": {
+  "Alguno, ninguno, mucho, poco, demasiado": "Alguno, ninguno, mucho, poco, demasiado",
+  "Organizar una cena de grupo: decir si hay alguna mesa o ninguna, y si hay mucho, poco o demasiado de algo.": "Organising a group dinner: saying whether there is a table or none, and whether there is a lot, little or too much of something.",
+  "ALGUNA · ¿existe?": "Alguna · does it exist?",
+  "Preguntas si existe una, sin decir cuál.": "You ask whether one exists, without saying which.",
+  "Cero mesas: ni una.": "Zero tables: not one.",
+  "Una cantidad grande. Concuerda con «mesas».": "A large amount. It agrees with “mesas”.",
+  "**Alguno** habla de una cosa o una persona sin decir cuál, o de una cantidad pequeña sin número exacto (some, any). **Ninguno** es cero (not any, no). Delante de un sustantivo masculino singular pierden la -o y llevan tilde: **algún** día, **ningún** problema.": "Alguno talks about a thing or a person without saying which, or about a small amount with no exact number (some, any). Ninguno is zero (not any, no). Before a masculine singular noun they lose the -o and take an accent: algún día, ningún problema.",
+  "**Ninguno** va casi siempre en singular: «No tengo **ninguna** pregunta», no «ningunas preguntas». Sin sustantivo, la -o vuelve: «¿Hay algún sitio? —No, no queda **ninguno**».": "Ninguno is almost always singular: “No tengo ninguna pregunta”, not “ningunas preguntas”. Without a noun, the -o comes back: “¿Hay algún sitio? —No, no queda ninguno”.",
+  "Delante de un sustantivo, estas palabras **concuerdan** con él, como un adjetivo. **Poco** = menos de lo normal o de lo necesario. **Demasiado** = más de lo necesario: es un problema (too much, too many).": "Before a noun these words agree with it, like an adjective. Poco = less than normal or than needed. Demasiado = more than needed: it’s a problem (too much, too many).",
+  "CON VERBO · NO CAMBIA": "With a verb · no change",
+  "Después de un verbo, **mucho**, **poco** y **demasiado** no cambian nunca: no miran al sujeto.": "After a verb, mucho, poco and demasiado never change: they don’t look at the subject.",
+  "«Gente» es femenino singular: **mucha** gente, **poca** gente. No «muchos gente».": "“Gente” is feminine singular: mucha gente, poca gente. Not “muchos gente”.",
+  "MUY + adjetivo o adverbio": "Muy + adjective or adverb",
+  "Muy va delante de un adjetivo (bonito, caro) o de un adverbio (cerca, tarde). Nunca va solo.": "Muy goes before an adjective (bonito, caro) or an adverb (cerca, tarde). It never stands alone.",
+  "verbo + MUCHO": "Verb + mucho",
+  "Mucho va con un verbo y no cambia.": "Mucho goes with a verb and doesn’t change.",
+  "MUCHO + sustantivo": "Mucho + noun",
+  "Mucho va con un sustantivo y concuerda.": "Mucho goes with a noun and agrees with it.",
+  "CADA · OTRO · TODO": "Cada · otro · todo",
+  "**Cada** mira las cosas una por una y no cambia nunca: cada persona, cada plato. **Otro** significa «uno más» o «uno diferente» y nunca lleva «un» delante. **Todo** habla del grupo completo y necesita el artículo (clase 034).": "Cada looks at things one by one and never changes: cada persona, cada plato. Otro means “one more” or “a different one” and never has “un” before it. Todo talks about the whole group and needs the article (class 034).",
+  "«Cada uno» y «cada una» funcionan solos: «Pagamos treinta y cinco euros **cada uno**».": "“Cada uno” and “cada una” work on their own: “Pagamos treinta y cinco euros cada uno”.",
+  "Una mesa para dieciséis": "A table for sixteen"
+ }
+}

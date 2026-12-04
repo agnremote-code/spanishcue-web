@@ -104,11 +104,6 @@ export const lesson: LiveLesson = {
             { tone: 'neutral', label: 'CUÁL + es / son', sentence: '¿[[Cuál|blue]] es el precio? · ¿[[Cuáles|blue]] son las salas nuevas?', idea: 'Con «es / son» y un dato concreto: cuál.', en: 'What is the price? · Which are the new rooms?' },
             { tone: 'teal', label: 'CUÁL · una opción', sentence: 'Hay dos visitas. ¿[[Cuál|blue]] prefiere?', idea: 'Elegir entre opciones que ya conoces.', en: 'There are two tours. Which one do you prefer?' },
           ] },
-          { kind: 'decide', title: '¿Qué o cuál? Responde · Answer', steps: [
-            { q: 'Justo después, ¿hay un nombre? (¿___ sala?, ¿___ día?)', yes: 'Usa **qué**: ¿qué sala?, ¿qué día?', no: 'next' },
-            { q: '¿Sigue «es / son» y pides un dato concreto? (la dirección, el precio, el nombre)', yes: 'Usa **cuál / cuáles**: ¿cuál es la dirección?', no: 'next' },
-            { q: '¿Eliges entre opciones que ya conoces? (la visita corta o la completa)', yes: 'Usa **cuál**: ¿cuál prefiere?', no: 'Usa **qué** para una cosa o una información en general: ¿qué quiere?, ¿qué hay?' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'Una tendencia, no una ley · A tendency, not a law', text: 'Es la regla general y la más útil para empezar. En algunas zonas de América también se oye «¿cuál sala?» en la conversación. Y cuidado: «¿**Qué** es…?» pide una definición: «¿Qué es un museo?».', en: 'This is the general rule and the most useful one to start with. In some parts of Latin America you also hear “¿cuál sala?” in conversation. And careful: “¿Qué es…?” asks for a definition: “What is a museum?”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿___ es el teléfono del museo?', options: ['Cuál', 'Quién', 'Qué'], answer: 0, why: 'Un dato concreto con «es»: cuál.', en: 'What is the museum’s phone number?' },
@@ -360,7 +355,6 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Cinco preguntas, sin ayuda · Five questions, no help', items: [
             { prompt: '¿___ cuesta el mapa del museo?', options: ['Cuánto', 'Cuanto', 'Cuántos'], answer: 0, why: 'Precio + costar: cuánto, con tilde.' },
             { prompt: '¿___ personas hay en la visita de hoy?', options: ['Cuántos', 'Cuánta', 'Cuántas'], answer: 2, why: 'Personas: femenino plural → cuántas.' },
-            { prompt: '¿___ es el correo del museo?', options: ['Qué', 'Quién', 'Cuál'], answer: 2, why: 'Un dato concreto con «es»: cuál.' },
             { prompt: '¿___ son las dos personas de la recepción?', options: ['Quiénes', 'Cuál', 'Quién'], answer: 0, why: 'Varias personas: quiénes.' },
             { prompt: 'Paola dice ___ la tienda cierra a las siete.', options: ['cuándo', 'que', 'qué'], answer: 1, why: 'No hay pregunta: «dice que», sin tilde.' },
           ] },

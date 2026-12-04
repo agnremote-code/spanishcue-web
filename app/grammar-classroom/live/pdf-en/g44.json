@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "mi / mis",
+   "en": "my"
+  },
+  {
+   "es": "tu / tus",
+   "en": "your"
+  },
+  {
+   "es": "su / sus",
+   "en": "his, her, their, your (formal)"
+  },
+  {
+   "es": "nuestro / nuestra",
+   "en": "our"
+  },
+  {
+   "es": "el dueño / la dueña",
+   "en": "owner"
+  },
+  {
+   "es": "la maleta",
+   "en": "suitcase"
+  },
+  {
+   "es": "las gafas",
+   "en": "glasses"
+  },
+  {
+   "es": "el móvil",
+   "en": "mobile phone"
+  },
+  {
+   "es": "la chaqueta",
+   "en": "jacket"
+  },
+  {
+   "es": "las llaves",
+   "en": "keys"
+  },
+  {
+   "es": "el cargador",
+   "en": "charger"
+  },
+  {
+   "es": "el pasaporte",
+   "en": "passport"
+  },
+  {
+   "es": "de quién",
+   "en": "whose"
+  },
+  {
+   "es": "la familia",
+   "en": "family"
+  }
+ ],
+ "en": {}
+}

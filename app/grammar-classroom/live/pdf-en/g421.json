@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "la voz pasiva",
+   "en": "passive voice"
+  },
+  {
+   "es": "ser + participio",
+   "en": "to be + past participle (action)"
+  },
+  {
+   "es": "estar + participio",
+   "en": "to be + past participle (state)"
+  },
+  {
+   "es": "construir",
+   "en": "to build"
+  },
+  {
+   "es": "restaurar",
+   "en": "to restore"
+  },
+  {
+   "es": "inaugurar",
+   "en": "to open (officially)"
+  },
+  {
+   "es": "la inauguración",
+   "en": "opening"
+  },
+  {
+   "es": "el ingeniero",
+   "en": "engineer"
+  },
+  {
+   "es": "la placa",
+   "en": "plaque"
+  },
+  {
+   "es": "la estación",
+   "en": "station"
+  },
+  {
+   "es": "retirar",
+   "en": "to remove"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "la noticia",
+   "en": "news report"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "la frase activa",
+   "en": "active sentence"
+  },
+  {
+   "es": "el hecho",
+   "en": "fact, event"
+  },
+  {
+   "es": "durar",
+   "en": "to last"
+  },
+  {
+   "es": "la historia",
+   "en": "history"
+  }
+ ],
+ "en": {
+  "Diferencia entre ser + participio y estar + participio": "The difference between ser + participle and estar + participle",
+  "Distinguir lo que pasó («fue construida en 1890») del estado actual («está restaurada») y describir cómo están las cosas.": "Telling what happened (“fue construida en 1890”) apart from the current state (“está restaurada”) and describing how things are.",
+  "SER + participio · la acción": "SER + participle · the action",
+  "Cuenta qué pasó: alguien hizo una acción en un momento del pasado.": "It tells what happened: someone did an action at a moment in the past.",
+  "ESTAR + participio · el estado": "ESTAR + participle · the state",
+  "Describe cómo está ahora: el resultado de esa acción.": "It describes how it is now: the result of that action.",
+  "SER + PARTICIPIO · LA ACCIÓN": "SER + PARTICIPLE · THE ACTION",
+  "Es la **voz pasiva**: lo importante es la cosa que recibe la acción, no quien la hace. Puedes añadir **cuándo** («en 1890») y **quién** con **por** («por el ingeniero Ramón Gil»). El participio concuerda con el sujeto: construid**a**, retirad**os**. Es típica de las noticias, los libros de historia, las placas y los textos formales.": "It’s the **passive voice**: what matters is the thing that receives the action, not who does it. You can add **when** (“en 1890”) and **who** with **por** (“por el ingeniero Ramón Gil”). The participle agrees with the subject: construid**a**, retirad**os**. It’s typical of news, history books, plaques and formal texts.",
+  "Hoy la necesitas **entender** y reconocer, sobre todo en textos escritos. La usarás con más libertad en la clase 148 (B2).": "Today you need to **understand** and recognize it, especially in written texts. You’ll use it more freely in class 148 (B2).",
+  "ESTAR + PARTICIPIO · EL ESTADO": "ESTAR + PARTICIPLE · THE STATE",
+  "Ya lo conoces (clase 120): describe el **estado** que queda después de una acción. Alguien restauró la estación; el resultado es que **está restaurada**. El participio también concuerda: abiert**as**, cerrad**o**.": "You already know it (class 120): it describes the **state** left after an action. Someone restored the station; the result is that it **is restored**. The participle agrees too: abiert**as**, cerrad**o**.",
+  "Con **estar** también puedes usar el indefinido para un estado con límites: «**estuvo cerrada** cuarenta años» (de 1985 a 2025). Es un estado, no una acción.": "With **estar** you can also use the preterite for a state with limits: “**estuvo cerrada** cuarenta años” (from 1985 to 2025). It’s a state, not an action.",
+  "Un hecho de un momento concreto: la inauguración.": "An event at a specific moment: the opening.",
+  "ESTADO · está + participio": "STATE · está + participle",
+  "El resultado ahora: puedes visitarlo.": "The result now: you can visit it.",
+  "Un estado que duró un tiempo y terminó.": "A state that lasted for a time and ended.",
+  "«Está inaugurado en 1995» no funciona": "“Está inaugurado en 1995” doesn’t work",
+  "Texto escrito o formal: placas, noticias, libros de historia.": "Written or formal text: plaques, news, history books.",
+  "CONVERSACIÓN · se / activa": "CONVERSATION · se / active",
+  "Hablando, es más frecuente «se» (clase 119) o la frase activa.": "When speaking, “se” (class 119) or the active sentence is more common.",
+  "En cualquier registro: cómo está.": "In any register: how it is.",
+  "Una estación con historia": "A station with history",
+  "SER + PARTICIPIO · ACCIÓN": "SER + PARTICIPLE · ACTION",
+  "ESTAR + PARTICIPIO · ESTADO": "ESTAR + PARTICIPLE · STATE",
+  "«Se» + verbo no lleva agente con «por». Hablando: activa; en un texto: ser + participio. (No “por” agent with “se”.)": "“Se” + verb takes no agent with “por”. Speaking: active; in a text: ser + participle."
+ }
+}

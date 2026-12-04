@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "el referente abstracto",
+   "en": "abstract referent"
+  },
+  {
+   "es": "el antecedente oracional",
+   "en": "clause antecedent"
+  },
+  {
+   "es": "lo que",
+   "en": "which, what"
+  },
+  {
+   "es": "lo cual",
+   "en": "which (formal)"
+  },
+  {
+   "es": "por lo que",
+   "en": "so, which is why"
+  },
+  {
+   "es": "todo lo que",
+   "en": "everything that"
+  },
+  {
+   "es": "lo que sea",
+   "en": "whatever"
+  },
+  {
+   "es": "aquello que",
+   "en": "that which"
+  },
+  {
+   "es": "eso de que",
+   "en": "this idea that"
+  },
+  {
+   "es": "el neutro",
+   "en": "neuter"
+  },
+  {
+   "es": "la caldera",
+   "en": "boiler"
+  },
+  {
+   "es": "la tormenta",
+   "en": "storm"
+  },
+  {
+   "es": "los senderistas",
+   "en": "hikers"
+  },
+  {
+   "es": "la sierra",
+   "en": "mountains"
+  },
+  {
+   "es": "las migas",
+   "en": "fried breadcrumbs"
+  },
+  {
+   "es": "la reseña",
+   "en": "review"
+  },
+  {
+   "es": "cobrar aparte",
+   "en": "to charge extra"
+  },
+  {
+   "es": "quejarse",
+   "en": "to complain"
+  }
+ ],
+ "en": {
+  "Referentes abstractos: lo cual, lo que, aquello que": "Abstract referents: lo cual, lo que, aquello que",
+  "Comentar hechos enteros, encadenar consecuencias y hablar de ideas con lo que, lo cual, por lo que, aquello de y lo difícil que es.": "Commenting on whole events, chaining consequences and talking about ideas with lo que, lo cual, por lo que, aquello de and lo difícil que es.",
+  "SIN ANTECEDENTE · la cosa que": "NO ANTECEDENT · the thing that",
+  "No hay nada antes: «lo que» = la cosa que (clase 113).": "There’s nothing before it: “lo que” = the thing that (class 113).",
+  "RETOMA UNA FRASE · y eso": "PICKS UP A CLAUSE · and that",
+  "Después de la coma, «lo que» = el hecho de que se rompiera la caldera.": "After the comma, “lo que” = the fact that the boiler broke.",
+  "ANTECEDENTE ORACIONAL · , LO QUE / , LO CUAL": "CLAUSE ANTECEDENT · , LO QUE / , LO CUAL",
+  "Cuando quieres comentar **todo un hecho** (no una persona ni una cosa), usas el neutro: **lo que** o **lo cual**, siempre después de una **coma** al escribir o de una pausa al hablar. Las dos formas significan lo mismo; **lo cual** es más formal y muy frecuente por escrito, y **lo que** es la opción más habitual en la conversación. Cuando hace de sujeto, el verbo va en tercera persona del singular, como con «eso».": "When you want to comment on **a whole event** (not a person or a thing), you use the neuter: **lo que** or **lo cual**, always after a **comma** in writing or a pause in speech. Both forms mean the same; **lo cual** is more formal and very common in writing, and **lo que** is the usual option in conversation. When it’s the subject, the verb goes in the third person singular, as with “eso”.",
+  "Con un **nombre** antes, el relativo concuerda con él (clase 112): «la caldera, **que / la cual** tiene veinte años». Con **un hecho entero**, siempre neutro: «…, **lo que / lo cual** nos dejó sin agua».": "With a **noun** before it, the relative agrees with it (class 112): “la caldera, **que / la cual** tiene veinte años”. With **a whole event**, always neuter: “…, **lo que / lo cual** nos dejó sin agua”.",
+  "Preposición + lo que / lo cual": "Preposition + lo que / lo cual",
+  "Las dos formas son correctas en todas las filas; con «lo cual» el texto suena más formal.": "Both forms are correct in all the rows; with “lo cual” the text sounds more formal.",
+  "SIN ANTECEDENTE · PREPOSICIÓN + LO QUE": "NO ANTECEDENT · PREPOSITION + LO QUE",
+  "Si no retomas ninguna frase anterior, solo vale **lo que**, y la preposición del verbo va delante: «No estoy de acuerdo **con lo que** dijo». Ojo: sin coma, «**por lo que**» puede significar otra cosa: «**Por lo que** dice Marta, el problema fue el agua» = según lo que dice Marta.": "If you aren’t picking up an earlier clause, only **lo que** works, and the verb’s preposition goes in front: “No estoy de acuerdo **con lo que** dijo”. Careful: without a comma, “**por lo que**” can mean something else: “**Por lo que** dice Marta, el problema fue el agua” = according to what Marta says.",
+  "LO QUE + INDICATIVO O SUBJUNTIVO": "LO QUE + INDICATIVE OR SUBJUNCTIVE",
+  "Con **indicativo**, «lo que» señala algo concreto: «Pidió **lo que** quería» (sabemos qué era). Con **subjuntivo**, deja la elección abierta: «Pide **lo que** quieras» (cualquier cosa). Es la misma lógica de las relativas de la clase 100. **Todo lo que** = everything that; **lo que sea** = whatever, anything.": "With the **indicative**, “lo que” points to something specific: “Pidió **lo que** quería” (we know what it was). With the **subjunctive**, it leaves the choice open: “Pide **lo que** quieras” (anything). It’s the same logic as the relative clauses in class 100. **Todo lo que** = everything that; **lo que sea** = whatever, anything.",
+  "ÉNFASIS · LO + ADJETIVO / ADVERBIO + QUE": "EMPHASIS · LO + ADJECTIVE / ADVERB + QUE",
+  "Esta estructura destaca la intensidad: «No sabes **lo cansados que** estaban» = qué cansados estaban. Fíjate en la diferencia con «lo bueno» (clase 113): allí el adjetivo es neutro y no cambia; aquí **concuerda** con el nombre: lo cansad**os** que estaban los senderistas, lo bonit**a** que está la sierra. Con adverbio, no hay concordancia: lo bien que, lo mucho que. En la clase 192 lo amplías con otros intensificadores.": "This structure highlights intensity: “No sabes **lo cansados que** estaban” = how tired they were. Notice the difference from “lo bueno” (class 113): there the adjective is neuter and doesn’t change; here it **agrees** with the noun: lo cansad**os** que estaban los senderistas, lo bonit**a** que está la sierra. With an adverb, there’s no agreement: lo bien que, lo mucho que. In class 192 you extend it with other intensifiers.",
+  "LO + ADJETIVO (clase 113)": "LO + ADJECTIVE (class 113)",
+  "Una parte del tema; el adjetivo no cambia.": "One part of the topic; the adjective doesn’t change.",
+  "LO + ADJETIVO + QUE (hoy)": "LO + ADJECTIVE + QUE (today)",
+  "Intensidad; el adjetivo concuerda con «las migas».": "Intensity; the adjective agrees with “las migas”.",
+  "AQUELLO · ESO DE QUE": "AQUELLO · ESO DE QUE",
+  "**Aquello** es el neutro de la distancia: sirve para recordar algo lejano («¿Te acuerdas de **aquello de** abrir un restaurante?») y, en textos formales, sustituye a «lo que»: «Pueden solicitar **aquello que** necesiten». **Eso de que** presenta una idea que alguien dice o que se repite; a menudo el hablante no la cree del todo: «No me creo **eso de que** una mala reseña hunde un negocio». Es como «lo de» (clase 113), pero con una frase completa detrás.": "**Aquello** is the neuter of distance: it’s used to recall something remote (“¿Te acuerdas de **aquello de** abrir un restaurante?”) and, in formal texts, it replaces “lo que”: “Pueden solicitar **aquello que** necesiten”. **Eso de que** presents an idea that someone says or that gets repeated; often the speaker doesn’t fully believe it: “No me creo **eso de que** una mala reseña hunde un negocio”. It’s like “lo de” (class 113), but with a complete clause after it.",
+  "Si valoras la idea con un verbo de emoción, la frase puede ir en subjuntivo, como tras «me molesta que»: «No me gusta **eso de que** nos **cobren** la limpieza aparte».": "If you assess the idea with a verb of emotion, the clause can go in the subjunctive, as after “me molesta que”: “No me gusta **eso de que** nos **cobren** la limpieza aparte”.",
+  "Después de la tormenta": "After the storm",
+  "«Lo cual» necesita una frase antes; sin antecedente («the thing that») solo vale **lo que**.": "“Lo cual” needs a clause before it; with no antecedent (“the thing that”) only **lo que** works.",
+  "«Que» solo necesita un nombre justo antes. Aquí retomas un hecho (que no se quejaran): neutro, **lo que** o **lo cual**.": "“Que” only needs a noun just before it. Here you’re picking up an event (that they didn’t complain): neuter, **lo que** or **lo cual**.",
+  "«Lo cual» y «lo que» con antecedente oracional van siempre tras coma (o pausa al hablar).": "“Lo cual” and “lo que” with a clause antecedent always go after a comma (or a pause in speech).",
+  "En «lo + adjetivo + que», el adjetivo concuerda con el nombre: los senderistas → cansados.": "In “lo + adjective + que”, the adjective agrees with the noun: los senderistas → cansados.",
+  "«Whatever you like» es **lo que** + subjuntivo; «lo cual» nunca va sin antecedente.": "“Whatever you like” is **lo que** + subjunctive; “lo cual” never goes without an antecedent.",
+  "Para una idea sin nombre, el demostrativo neutro: **aquello**.": "For an idea with no noun, the neuter demonstrative: **aquello**."
+ }
+}

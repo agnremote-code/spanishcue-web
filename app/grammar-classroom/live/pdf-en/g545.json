@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "resultar",
+   "en": "to turn out (to be)"
+  },
+  {
+   "es": "quedar",
+   "en": "to end up, to be left"
+  },
+  {
+   "es": "seguir",
+   "en": "to remain, to still be"
+  },
+  {
+   "es": "continuar",
+   "en": "to continue"
+  },
+  {
+   "es": "permanecer",
+   "en": "to remain"
+  },
+  {
+   "es": "mantenerse",
+   "en": "to stay, to hold"
+  },
+  {
+   "es": "mostrarse",
+   "en": "to appear, to show oneself"
+  },
+  {
+   "es": "verse",
+   "en": "to look"
+  },
+  {
+   "es": "hacerse el sorprendido",
+   "en": "to pretend to be surprised"
+  },
+  {
+   "es": "quedarse helado",
+   "en": "to be stunned"
+  },
+  {
+   "es": "acabar agotado",
+   "en": "to end up exhausted"
+  },
+  {
+   "es": "andar preocupado",
+   "en": "to be worried lately"
+  },
+  {
+   "es": "el desenlace",
+   "en": "outcome"
+  },
+  {
+   "es": "la constatación",
+   "en": "confirmation, observation"
+  },
+  {
+   "es": "el estreno",
+   "en": "premiere, opening night"
+  },
+  {
+   "es": "la crítica",
+   "en": "review"
+  },
+  {
+   "es": "el decorado",
+   "en": "set, scenery"
+  },
+  {
+   "es": "el atributo",
+   "en": "predicate complement"
+  }
+ ],
+ "en": {
+  "Resultar, quedar, seguir: verbos casi copulativos": "Resultar, quedar, seguir: semi-copulative verbs",
+  "Matizar lo que «ser» y «estar» dejan plano: resultó decepcionante, permaneció callado, se mostró encantada, anda preocupado.": "Add nuance to what «ser» and «estar» leave flat: resultó decepcionante (it turned out disappointing), permaneció callado (he remained silent), se mostró encantada (she appeared delighted), anda preocupado (he's been worried lately).",
+  "Describe un estado, sin más.": "It describes a state, nothing more.",
+  "El estado se mantuvo todo el tiempo, sin cambios.": "The state lasted the whole time, without change.",
+  "Así fue al final, tras verlo: a veces contra lo esperado.": "That is how it was in the end, after seeing it: sometimes against expectations.",
+  "**Resultar** presenta la cualidad como **desenlace** o constatación, y es frecuente en registro cuidado: «La reunión resultó inútil», «Resultaron heridas dos personas». **Salir** es su equivalente coloquial y habla del resultado de un proceso o producto: «La foto salió movida». **Quedar** describe el **estado final** en que algo se deja o permanece tras un proceso: «El decorado quedó precioso», «Quedó claro que…».": "**Resultar** presents the quality as an **outcome** or observation, and it is frequent in careful register: «La reunión resultó inútil» (The meeting turned out to be useless), «Resultaron heridas dos personas» (Two people were injured). **Salir** is its colloquial equivalent and talks about the result of a process or product: «La foto salió movida» (The photo came out blurry). **Quedar** describes the **final state** in which something is left or remains after a process: «El decorado quedó precioso» (The set ended up looking beautiful), «Quedó claro que…» (It became clear that…).",
+  "**Resultar** admite también «resultar ser + nombre»: «El desconocido resultó ser su hermano». Con adjetivo, lo normal es omitir *ser*: «resultó difícil».": "**Resultar** also allows «resultar ser + noun»: «El desconocido resultó ser su hermano» (The stranger turned out to be his brother). With an adjective, *ser* is normally left out: «resultó difícil» (it turned out difficult).",
+  "**Seguir** y **continuar** indican que un estado **anterior persiste**: «El teatro sigue cerrado». Se construyen directamente con el adjetivo o participio, sin *estar* ni *siendo* cuando hablamos de estados: «sigue cerrado» (no «sigue siendo cerrado»). **Permanecer** es más formal y subraya la **inmovilidad**. **Mantenerse** añade la idea de **esfuerzo**: «Se mantuvo firme».": "**Seguir** and **continuar** indicate that a **previous state persists**: «El teatro sigue cerrado» (The theatre is still closed). They combine directly with the adjective or participle, without *estar* or *siendo* when we talk about states: «sigue cerrado» (not «sigue siendo cerrado»). **Permanecer** is more formal and stresses **stillness**. **Mantenerse** adds the idea of **effort**: «Se mantuvo firme» (He held firm).",
+  "Sí se dice «sigue siendo» con cualidades propias de *ser*: «Sigue siendo el mejor teatro de la ciudad».": "You do say «sigue siendo» with qualities typical of *ser*: «Sigue siendo el mejor teatro de la ciudad» (It is still the best theatre in the city).",
+  "**Mostrarse** describe la **actitud que alguien deja ver**, sin afirmar lo que siente por dentro; es habitual en prensa: «El ministro se mostró optimista». **Verse** habla del **aspecto**: «Te ves cansado». **Hacerse el/la + adjetivo** es **fingir**: «Se hizo el sorprendido» = fingió sorpresa.": "**Mostrarse** describes the **attitude someone shows**, without claiming what they feel inside; it is common in the press: «El ministro se mostró optimista» (The minister appeared optimistic). **Verse** talks about **appearance**: «Te ves cansado» (You look tired). **Hacerse el/la + adjective** means **to pretend**: «Se hizo el sorprendido» = he pretended to be surprised.",
+  "**Quedarse** expresa el **estado resultante**, a menudo una reacción repentina: «Se quedó helada», «Nos quedamos sin palabras». **Acabar** y **terminar** miran al **final de un proceso**: «Acabamos agotados». **Andar** e **ir** describen cómo está alguien **últimamente o de forma habitual**: «Anda preocupado», «Va siempre despeinado».": "**Quedarse** expresses the **resulting state**, often a sudden reaction: «Se quedó helada» (She was stunned), «Nos quedamos sin palabras» (We were left speechless). **Acabar** and **terminar** look at the **end of a process**: «Acabamos agotados» (We ended up exhausted). **Andar** and **ir** describe how someone is **lately or habitually**: «Anda preocupado» (He's been worried lately), «Va siempre despeinado» (His hair is always a mess).",
+  "En el bar del teatro": "At the theatre bar",
+  "Once de la mañana. Irene y Samuel repasan el estreno mientras esperan la crítica de Olga.": "Eleven in the morning. Irene and Samuel go over the premiere while they wait for Olga's review.",
+  "El atributo concuerda con el sujeto.": "The predicate complement agrees with the subject.",
+  "Estado: seguir + participio, sin «siendo».": "State: seguir + participle, without «siendo».",
+  "Adjetivo referido al sujeto, no adverbio.": "An adjective referring to the subject, not an adverb.",
+  "«Resultar ser» pide un nombre o adjetivo; con *bien* no lleva *ser*.": "«Resultar ser» takes a noun or adjective; with *bien* there is no *ser*.",
+  "Fingir: hacerse **el / la** + adjetivo.": "Pretending: hacerse **el / la** + adjective."
+ }
+}

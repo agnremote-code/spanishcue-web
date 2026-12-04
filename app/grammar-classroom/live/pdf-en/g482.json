@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el se reflexivo",
+   "en": "reflexive se"
+  },
+  {
+   "es": "el se recíproco",
+   "en": "reciprocal se"
+  },
+  {
+   "es": "el se medio",
+   "en": "middle se"
+  },
+  {
+   "es": "el verbo pronominal",
+   "en": "pronominal verb"
+  },
+  {
+   "es": "el se aspectual",
+   "en": "aspectual se"
+  },
+  {
+   "es": "el dativo ético",
+   "en": "ethical dative"
+  },
+  {
+   "es": "el dativo de interés",
+   "en": "dative of interest"
+  },
+  {
+   "es": "a sí mismo",
+   "en": "oneself"
+  },
+  {
+   "es": "el uno al otro",
+   "en": "each other"
+  },
+  {
+   "es": "mutuamente",
+   "en": "mutually"
+  },
+  {
+   "es": "sin agente",
+   "en": "without an agent"
+  },
+  {
+   "es": "derretirse",
+   "en": "to melt"
+  },
+  {
+   "es": "hundirse",
+   "en": "to sink"
+  },
+  {
+   "es": "quejarse",
+   "en": "to complain"
+  },
+  {
+   "es": "arrepentirse",
+   "en": "to regret"
+  },
+  {
+   "es": "jactarse",
+   "en": "to boast"
+  },
+  {
+   "es": "quedar en",
+   "en": "to agree to"
+  },
+  {
+   "es": "los buñuelos",
+   "en": "fritters"
+  }
+ ],
+ "en": {
+  "Se medio, se reflexivo, se dativo ético": "Middle se, reflexive se, ethical dative se",
+  "Identificar qué aporta cada «se» (reflexivo, recíproco, medio, pronominal, aspectual, ético) y usarlo con precisión.": "Identifying what each “se” contributes (reflexive, reciprocal, middle, pronominal, aspectual, ethical) and using it precisely.",
+  "Ya conoces otros tres valores: el **se pasivo** y el **impersonal** (se venden casas, se vive bien; clase 149) y el **se accidental** (se me rompió el vaso; clase 150). Hoy completas el mapa.": "You already know three other values: **passive se** and **impersonal se** (se venden casas, se vive bien; class 149) and **accidental se** (se me rompió el vaso; class 150). Today you complete the map.",
+  "LA ACCIÓN VUELVE AL SUJETO O VA DE UNO A OTRO": "THE ACTION RETURNS TO THE SUBJECT OR GOES FROM ONE TO ANOTHER",
+  "En el **reflexivo**, el sujeto hace la acción sobre sí mismo: el pronombre es complemento directo (**se afeita**) o indirecto (**se lava las manos**: las manos son suyas, sin «sus»). En el **recíproco**, el sujeto es plural y cada uno actúa sobre el otro (**se escriben, se abrazan, nos ayudamos**). Como los dos se parecen, a veces hay ambigüedad: «**Se miran**» puede ser en el espejo o el uno al otro. Para aclararlo, se añade **a sí mismos** o **el uno al otro / mutuamente / entre sí**.": "In the **reflexive**, the subject does the action to themselves: the pronoun is a direct object (**se afeita**) or an indirect one (**se lava las manos**: the hands are his, no “sus”). In the **reciprocal**, the subject is plural and each acts on the other (**se escriben, se abrazan, nos ayudamos**). As the two look alike, there’s sometimes ambiguity: “**Se miran**” can be in the mirror or at each other. To clarify, add **a sí mismos** or **el uno al otro / mutuamente / entre sí**.",
+  "Con el **se medio**, lo que era objeto pasa a ser sujeto y el cambio se presenta **sin agente**: **la puerta se abrió, el hielo se derrite, la ropa se secó, el barco se hundió**. Funciona igual con las emociones: algo **enoja, preocupa, aburre** a alguien → esa persona **se enoja, se preocupa, se aburre**. Pruebas: admite **solo / sola** o una causa natural (con el viento, con el calor), pero **no** admite un agente con **por** ni **a propósito**. Si añades un dativo, obtienes el se accidental: se rompió el vaso → **se me** rompió el vaso.": "With **middle se**, what was the object becomes the subject and the change is presented **without an agent**: **la puerta se abrió, el hielo se derrite, la ropa se secó, el barco se hundió**. It works the same with emotions: something **enoja, preocupa, aburre** someone → that person **se enoja, se preocupa, se aburre**. Tests: it allows **solo / sola** or a natural cause (with the wind, with the heat), but it **doesn’t** allow an agent with **por** or **a propósito**. If you add a dative, you get accidental se: se rompió el vaso → **se me** rompió el vaso.",
+  "Agente expreso y relevante.": "An explicit, relevant agent.",
+  "SE PASIVO (clase 149)": "PASSIVE SE (class 149)",
+  "Alguien las abrió a propósito, pero no se dice quién.": "Someone opened them on purpose, but it doesn’t say who.",
+  "Nadie actúa: el cambio ocurre en la puerta.": "Nobody acts: the change happens in the door.",
+  "Fíjate en las preposiciones: acordarse **de**, parecerse **a**, negarse **a**, quedarse **con**. Y en «quedar»: **quedamos en** vernos a las nueve (acordamos), no «nos quedamos en vernos».": "Notice the prepositions: acordarse **de**, parecerse **a**, negarse **a**, quedarse **con**. And with “quedar”: **quedamos en** vernos a las nueve (we agreed), not “nos quedamos en vernos”.",
+  "Algunos verbos **solo** existen con «se»: **quejarse, arrepentirse, atreverse, jactarse**. Aquí el pronombre no tiene función propia: forma parte del verbo. Por eso no admite «a sí mismo» ni se puede quitar.": "Some verbs **only** exist with “se”: **quejarse, arrepentirse, atreverse, jactarse**. Here the pronoun has no function of its own: it’s part of the verb. That’s why it doesn’t allow “a sí mismo” and can’t be removed.",
+  "Con verbos de consumo o de conocimiento, un pronombre que coincide con el sujeto presenta la acción **completa**, a menudo con un matiz de disfrute o exceso: **se comió la bandeja entera, me leí el libro en una noche, se sabe todos los diálogos**. Si lo quitas, el hecho es el mismo, pero pierde ese matiz. Exige un complemento **delimitado** (artículo, número, todo, una botella de…): con un nombre sin determinante no funciona: **comió buñuelos, bebió agua**, no «se comió buñuelos».": "With verbs of consumption or knowledge, a pronoun matching the subject presents the action as **complete**, often with a nuance of enjoyment or excess: **se comió la bandeja entera, me leí el libro en una noche, se sabe todos los diálogos**. If you remove it, the event is the same, but it loses that nuance. It requires a **delimited** complement (article, number, todo, una botella de…): with a bare noun it doesn’t work: **comió buñuelos, bebió agua**, not “se comió buñuelos”.",
+  "«Te» = tú, el que come: totalidad.": "“Te” = you, the one eating: totality.",
+  "«Me» = la madre, que no come: se implica afectivamente. No admite «a mí».": "“Me” = the mother, who isn’t eating: she’s emotionally involved. It doesn’t allow “a mí”.",
+  "«Me» = la persona afectada. Admite «a mí»: a mí se me enfermó.": "“Me” = the person affected. It allows “a mí”: a mí se me enfermó.",
+  "El **dativo ético** es un «me» (a veces «te») que no participa en la acción: quien habla se muestra **implicado**: cariño, preocupación, impaciencia. Es coloquial, se puede quitar sin cambiar el hecho y **no admite** «a mí» (✗ no te me pongas nervioso a mí). Si va con otro pronombre, el orden es **te me**, **se me**. El **dativo de interés** es parecido, pero señala a alguien realmente afectado (se me enfermó el niño, me rayaron el carro) y sí admite «a mí».": "The **ethical dative** is a “me” (sometimes “te”) that doesn’t take part in the action: the speaker shows they’re **involved**: affection, concern, impatience. It’s colloquial, can be removed without changing the event and **doesn’t allow** “a mí” (✗ no te me pongas nervioso a mí). With another pronoun, the order is **te me**, **se me**. The **dative of interest** is similar, but points to someone really affected (se me enfermó el niño, me rayaron el carro) and does allow “a mí”.",
+  "Todos los «se» no son «himself»": "Not every “se” is “himself”",
+  "El dativo aspectual exige un objeto delimitado; «arepas» sin determinante no lo es.": "The aspectual dative requires a delimited object; “arepas” without a determiner isn’t one.",
+  "El se medio no admite un agente con «por». Si hay agente, usa la activa.": "Middle se doesn’t allow an agent with “por”. If there’s an agent, use the active.",
+  "Acordarse lleva «de» (o usa recordar: no recuerdo el nombre).": "Acordarse takes “de” (or use recordar: no recuerdo el nombre).",
+  "Parecerse rige «a».": "Parecerse takes “a”.",
+  "Sin destino y con el sentido de «marcharse», el verbo es irse.": "With no destination and meaning “to leave”, the verb is irse.",
+  "El orden es te + me: la segunda persona va antes que la primera.": "The order is te + me: the second person goes before the first."
+ }
+}

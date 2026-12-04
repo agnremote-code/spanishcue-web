@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "por",
+   "en": "because of, through, for"
+  },
+  {
+   "es": "para",
+   "en": "for, in order to, by"
+  },
+  {
+   "es": "el motivo",
+   "en": "reason"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim"
+  },
+  {
+   "es": "la finalidad",
+   "en": "purpose"
+  },
+  {
+   "es": "el destinatario",
+   "en": "recipient"
+  },
+  {
+   "es": "el plazo",
+   "en": "deadline"
+  },
+  {
+   "es": "la fecha límite",
+   "en": "deadline"
+  },
+  {
+   "es": "el recorrido",
+   "en": "route"
+  },
+  {
+   "es": "el intercambio",
+   "en": "exchange"
+  },
+  {
+   "es": "a cambio",
+   "en": "in exchange"
+  },
+  {
+   "es": "el precio",
+   "en": "price"
+  },
+  {
+   "es": "gracias por",
+   "en": "thanks for"
+  },
+  {
+   "es": "las obras",
+   "en": "roadworks"
+  },
+  {
+   "es": "atravesar",
+   "en": "to cross"
+  },
+  {
+   "es": "el regalo",
+   "en": "present"
+  },
+  {
+   "es": "la avería",
+   "en": "breakdown"
+  },
+  {
+   "es": "la chaqueta",
+   "en": "jacket"
+  }
+ ],
+ "en": {
+  "Por y para": "Por and para",
+  "Explicar el motivo, el objetivo, el destinatario, el plazo, el recorrido y el precio de una acción con «por» y «para».": "Explaining the reason, aim, recipient, deadline, route and price of an action with “por” and “para”.",
+  "Las obras existen antes. Son el motivo del cambio.": "The roadworks exist beforehand. They are the reason for the change.",
+  "Llegar antes es lo que queremos conseguir. Mira hacia el futuro.": "Arriving earlier is what we want to achieve. It looks to the future.",
+  "Una imagen para recordar": "An image to remember",
+  "Explica **qué motiva** la acción: la razón, lo que pasó antes.": "It explains **what motivates** the action: the reason, what happened before.",
+  "«Gracias por…» siempre lleva «por»: la ayuda es la causa del agradecimiento.": "“Gracias por…” always takes “por”: the help is the cause of the thanks.",
+  "Dice **qué quieres conseguir** con la acción: la finalidad.": "It says **what you want to achieve** with the action: the purpose.",
+  "Si el sujeto es el mismo, usa **para + infinitivo**. Si es otra persona, **para que + subjuntivo**.": "If the subject is the same, use **para + infinitive**. If it’s another person, **para que + subjunctive**.",
+  "PARA · DESTINATARIO Y PLAZO": "PARA · RECIPIENT AND DEADLINE",
+  "Indica **quién recibe** algo o **cuándo tiene que estar listo**: el plazo, la fecha límite.": "It indicates **who receives** something or **when it has to be ready**: the deadline.",
+  "Dice cuándo pasa la acción.": "It says when the action happens.",
+  "El jueves es el límite: antes o ese día, no después.": "Thursday is the limit: before or on that day, not after.",
+  "POR · RECORRIDO E INTERCAMBIO": "POR · ROUTE AND EXCHANGE",
+  "**Por** indica el lugar **por donde pasas** (no el destino) y también lo que **das a cambio**: un precio o un producto.": "**Por** indicates the place **you pass through** (not the destination) and also what **you give in exchange**: a price or a product.",
+  "Atravesamos el centro: es parte del recorrido.": "We cross the centre: it’s part of the route.",
+  "El centro es el final del viaje.": "The centre is the end of the journey.",
+  "No es una lista cerrada: por y para tienen más usos. Si dudas, pregúntate qué quieres decir.": "It isn’t a closed list: por and para have more uses. If in doubt, ask yourself what you want to say.",
+  "Mi familia es la razón, lo que me mueve.": "My family is the reason, what drives me.",
+  "Mi familia recibe el regalo.": "My family receives the present.",
+  "Si las dos tienen sentido": "If both make sense",
+  "Una llamada antes del taller": "A call before the workshop",
+  "Un regalo de última hora": "A last-minute present",
+  "POR · CAMINO E INTERCAMBIO": "POR · WAY AND EXCHANGE",
+  "Atrás o adelante": "Back or forward",
+  "Ana recibe la caja: destinataria, «para».": "Ana receives the box: recipient, “para”.",
+  "Viajar es el objetivo: para + infinitivo.": "Travelling is the aim: para + infinitive.",
+  "«Gracias» siempre va con «por»: la ayuda es la causa.": "“Gracias” always goes with “por”: the help is the cause.",
+  "El viernes es el plazo: «para».": "Friday is the deadline: “para”.",
+  "Es un intercambio: dinero a cambio de la chaqueta.": "It’s an exchange: money in exchange for the jacket.",
+  "La avería es la causa, no el objetivo.": "The breakdown is the cause, not the aim."
+ }
+}

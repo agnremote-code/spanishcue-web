@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la intensificación",
+   "en": "intensification"
+  },
+  {
+   "es": "el énfasis",
+   "en": "emphasis"
+  },
+  {
+   "es": "ni siquiera",
+   "en": "not even"
+  },
+  {
+   "es": "incluso",
+   "en": "even"
+  },
+  {
+   "es": "hasta",
+   "en": "even"
+  },
+  {
+   "es": "la escala",
+   "en": "scale"
+  },
+  {
+   "es": "lo + adjetivo + que",
+   "en": "how (+ adjective)"
+  },
+  {
+   "es": "vaya si",
+   "en": "you bet"
+  },
+  {
+   "es": "sí que",
+   "en": "really"
+  },
+  {
+   "es": "de lo más",
+   "en": "extremely"
+  },
+  {
+   "es": "sumamente",
+   "en": "extremely"
+  },
+  {
+   "es": "la exclamativa",
+   "en": "exclamation"
+  },
+  {
+   "es": "rotundo",
+   "en": "emphatic"
+  },
+  {
+   "es": "ponderar",
+   "en": "to emphasize the degree"
+  },
+  {
+   "es": "el grado",
+   "en": "degree"
+  },
+  {
+   "es": "la reseña",
+   "en": "review"
+  },
+  {
+   "es": "el episodio",
+   "en": "episode"
+  },
+  {
+   "es": "la marea",
+   "en": "tide"
+  }
+ ],
+ "en": {
+  "Intensificación y énfasis: ni siquiera, incluso, vaya si": "Intensification and emphasis: ni siquiera, incluso, vaya si",
+  "Subir el tono con precisión: ni siquiera, incluso, lo bien que…, vaya si, de lo más, y elegir el registro de cada recurso.": "Raising the tone precisely: ni siquiera, incluso, lo bien que…, vaya si, de lo más, and choosing the register of each device.",
+  "Todo es verdad, pero nada destaca: no sabemos qué sorprende ni cuánto.": "It’s all true, but nothing stands out: we don’t know what surprises or how much.",
+  "El grado se presenta como sorpresa, la escala marca lo inesperado y la respuesta afirma con fuerza.": "The degree is presented as a surprise, the scale marks the unexpected and the answer asserts strongly.",
+  "Estas partículas ordenan los hechos en una **escala** implícita. **Incluso**, **hasta** y **aun** (sin tilde) suben al extremo: «si hasta él lloró, lloró todo el mundo». **Ni siquiera** baja al mínimo: «no hizo ni lo más básico». Van **justo delante** de lo que destacan, así que su posición cambia el sentido. Detrás de «hasta» o «incluso» va un sujeto, no una preposición: **hasta yo**, **incluso tú** (no *hasta mí).": "These particles arrange events on an implicit **scale**. **Incluso**, **hasta** and **aun** (no accent) go up to the extreme: “if even he cried, everyone cried”. **Ni siquiera** goes down to the minimum: “he didn’t do even the most basic thing”. They go **right before** what they highlight, so their position changes the meaning. After “hasta” or “incluso” comes a subject, not a preposition: **hasta yo**, **incluso tú** (not *hasta mí).",
+  "Ya viste incluso y hasta como adverbios de foco en la clase 184; hoy los ves como escala, junto a su pareja negativa, ni siquiera.": "You saw incluso and hasta as focusing adverbs in class 184; today you see them as a scale, along with their negative partner, ni siquiera.",
+  "Para «not even» no se usa *incluso no: «Ni siquiera llamó», no «*Incluso no llamó».": "For “not even” *incluso no isn’t used: “Ni siquiera llamó”, not “*Incluso no llamó”.",
+  "LO + ADJETIVO / ADVERBIO + QUE": "LO + ADJECTIVE / ADVERB + QUE",
+  "Esta estructura no habla de «la cosa buena», sino del **grado**: «No sabes **lo cansada que estoy**» = no sabes cuánto. Aunque **lo** es neutro, el adjetivo **concuerda** con su sustantivo: Irene dice «lo cansad**a**», y de unas escenas, «lo larg**as** que son». El verbo va en **indicativo**: es un hecho. Con verbos, **lo que** + verbo pondera la cantidad: «¡**Lo que se ríe** con ella!» = cuánto se ríe. «**Lo que hay que oír**» es una fórmula de indignación ante algo que alguien dice.": "This structure isn’t about “the good thing”, but about **degree**: “No sabes **lo cansada que estoy**” = you don’t know how tired I am. Although **lo** is neuter, the adjective **agrees** with its noun: Irene says “lo cansad**a**”, and of some scenes, “lo larg**as** que son”. The verb goes in the **indicative**: it’s a fact. With verbs, **lo que** + verb emphasizes quantity: “¡**Lo que se ríe** con ella!” = how much he laughs. “**Lo que hay que oír**” is a formula of indignation at something someone says.",
+  "LO + ADJETIVO (clase 113)": "LO + ADJECTIVE (class 113)",
+  "«Lo bueno» = la parte buena. El adjetivo no concuerda con nada: es un aspecto.": "“Lo bueno” = the good part. The adjective doesn’t agree with anything: it’s an aspect.",
+  "LO + ADJETIVO + QUE": "LO + ADJECTIVE + QUE",
+  "«Lo buena que» = cuán buena. Concuerda con «la película» y pondera el grado.": "“Lo buena que” = how good. It agrees with “la película” and emphasizes the degree.",
+  "SÍ QUE · VAYA SI · EXCLAMATIVAS": "SÍ QUE · VAYA SI · EXCLAMATIONS",
+  "**Sí que** delante del verbo refuerza: «Eso **sí que** es cine» (de verdad). **Vaya si** + indicativo responde con un sí rotundo y suele repetir el verbo de la pregunta: «—¿Te emocionó? —¡**Vaya si** me emocionó!»; es coloquial. En las exclamativas, **¡Qué + nombre + tan / más + adjetivo!** («¡Qué final tan raro!», «¡Qué final más raro!»); **¡Cuánto…!** pondera cantidad o intensidad; **¡Si (es que)…!** y **¡Pero si…!** protestan o presentan algo como evidente.": "**Sí que** before the verb reinforces: “Eso **sí que** es cine” (truly). **Vaya si** + indicative answers with an emphatic yes and usually repeats the verb of the question: “—¿Te emocionó? —¡**Vaya si** me emocionó!”; it’s colloquial. In exclamations, **¡Qué + noun + tan / más + adjective!** (“¡Qué final tan raro!”, “¡Qué final más raro!”); **¡Cuánto…!** emphasizes quantity or intensity; **¡Si (es que)…!** and **¡Pero si…!** protest or present something as obvious.",
+  "Muchos intensificadores coloquiales no encajan en una reseña escrita para un periódico; allí funcionan mejor sumamente, especialmente, de lo más o una consecutiva.": "Many colloquial intensifiers don’t fit in a written review for a newspaper; there sumamente, especialmente, de lo más or a consecutive clause work better.",
+  "Episodio 48: «La última marea»": "Episode 48: “The last tide”",
+  "Jueves por la tarde en Madrid, mañana en Ciudad de México. Irene y Mateo graban por videollamada; Nuria controla el sonido.": "Thursday afternoon in Madrid, morning in Mexico City. Irene and Mateo record over a video call; Nuria handles the sound.",
+  "Calco de «he didn’t even greet me». La escala negativa en español es «ni siquiera».": "A calque of “he didn’t even greet me”. The negative scale in Spanish is “ni siquiera”.",
+  "Delante del verbo, «ni siquiera» ya niega: no se añade «no».": "Before the verb, “ni siquiera” already negates: “no” isn’t added.",
+  "Aunque «lo» es neutro, el adjetivo concuerda con la persona o cosa de la que se habla.": "Although “lo” is neuter, the adjective agrees with the person or thing being talked about.",
+  "Lo + adverbio + que presenta un hecho: indicativo.": "Lo + adverb + que presents a fact: indicative.",
+  "Calco de «what a…». En la exclamativa no hay artículo.": "A calque of “what a…”. In the exclamation there’s no article.",
+  "-ísimo ya es grado máximo: no se combina con «muy».": "-ísimo is already the maximum degree: it doesn’t combine with “muy”."
+ }
+}

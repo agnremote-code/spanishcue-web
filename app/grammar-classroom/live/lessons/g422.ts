@@ -80,11 +80,6 @@ export const lesson: LiveLesson = {
             ['Infinitivo o gerundio solos', 'pegados detrás', 'para [[dárselo|orange]] · [[dándoselo|orange]]'],
             ['Perífrasis: ir a, tener que, poder, estar + gerundio…', 'antes del primer verbo o pegados al final', '[[Se lo voy a dar|blue]] = [[voy a dárselo|orange]].'],
           ], note: 'Los dos pronombres van siempre **juntos** y **una sola vez**: nunca «voy a se lo dar» ni «se lo voy a dárselo».' },
-          { kind: 'decide', title: '¿Antes o pegados? · Before or attached?', steps: [
-            { q: '¿Es una orden afirmativa (dile, dame, pon)?', yes: 'Pegados detrás, con tilde: **díselo, dámelo, pónselo**.', no: 'next' },
-            { q: '¿Hay un verbo conjugado + infinitivo o gerundio (voy a dar, estoy explicando)?', yes: 'Dos posiciones: antes del primer verbo (**se lo voy a dar**) o pegados al final (**voy a dárselo**).', no: 'next' },
-            { q: '¿Hay un verbo conjugado solo, con haber o con «no» (di, he dado, diría, no digas)?', yes: 'Antes: **se lo di, se lo he dado, te lo diría, no se lo digas**.', no: 'Infinitivo o gerundio solos: pegados (**para dárselo, dándoselo**).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Los anillos ya ___ a Daniel.', options: ['he se los dado', 'se los he dado', 'los he dádoselos'], answer: 1, why: 'Con haber + participio, los pronombres van antes de «haber».', en: 'I have already given the rings to Daniel.' },
             { prompt: '¿Qué frase NO es correcta?', options: ['Tengo que decírselo.', 'Tengo que se lo decir.', 'Se lo tengo que decir.'], answer: 1, why: 'Con perífrasis: antes del primer verbo o pegados al final, nunca en medio.', en: 'Which sentence is NOT correct?' },

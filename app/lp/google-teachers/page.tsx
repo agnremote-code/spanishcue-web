@@ -15,7 +15,7 @@ export async function generateMetadata():Promise<Metadata>{
  const es=localeFromHeaders(await headers())==='es';
  return {
   title:es?'Clases de español interactivas para profes online. Listas para dar. | SPANISHCUE':'Interactive Spanish Lessons for Online Teachers. Ready to Teach. | SPANISHCUE',
-  description:es?'Deja de preparar clases de español desde cero. Mundos de conversación 3D, gramática interactiva, escucha y tareas para profes de español online, A1–C2. Prueba gratis una clase de gramática por nivel.':'Stop preparing Spanish lessons from scratch. 3D conversation worlds, interactive grammar, listening and homework for online Spanish teachers, A1–C2. Try PRO for US$2.',
+  description:es?'Deja de preparar clases de español desde cero. Mundos de conversación 3D, gramática interactiva, escucha y tareas para profes de español online, A1–C2. Prueba gratis dos clases de gramática.':'Stop preparing Spanish lessons from scratch. 3D conversation worlds, interactive grammar, listening and homework for online Spanish teachers, A1–C2. Try PRO for US$2.',
   robots:{index:false,follow:true},
   alternates:{canonical:'https://spanishcue.com/lp/google-teachers'},
  };
@@ -24,8 +24,8 @@ export async function generateMetadata():Promise<Metadata>{
 const TOUR_LEVEL='A2';
 /** PRO grammar classes previewed on the landing: one rule and one exercise each, cut on the server. */
 const PREVIEW_IDS=[48,230];
-/** One FREE grammar class per level, A1 → C2 (access-policy samplesByCategory): the campaign offer. */
-const FREE_GRAMMAR_IDS=[40,350,389,439,468,515];
+/** The FREE grammar classes (access-policy samplesByCategory): the campaign offer. */
+const FREE_GRAMMAR_IDS=[239,350];
 
 export default async function Page(){
  const h=await headers();const es=localeFromHeaders(h)==='es';

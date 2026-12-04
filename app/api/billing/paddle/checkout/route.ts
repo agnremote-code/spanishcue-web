@@ -2,7 +2,7 @@ import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, fullAccessFromHeaders, safeRelativeReturnPath } from "../../../../access-policy";
 import { billingConfig, billingReadiness } from "../../../../billing-config";
 import { legalOperator } from "../../../../legal/operator";
-import { paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
+import { PADDLE_TRIAL_OFFERED, paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
 import { createPaddleCheckoutTransaction, getPaddleTransaction, paddleOffer, sanitizePaddleAttribution, type PaddleAttribution } from "../../../../paddle-server";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../../db/billing";
 import { DISCOUNT_10_OFFERED, promoWeekActive } from "../../../../promo-config";
@@ -52,13 +52,16 @@ export async function POST(request: Request) {
     if (raw.length > 3000) throw new Error("invalid_request");
     const requested = JSON.parse(raw) as { returnTo?: unknown; offer?: unknown; priceId?: unknown; attribution?: unknown };
     attribution = sanitizePaddleAttribution(requested.attribution);
-    if (requested.priceId !== undefined || (requested.offer !== undefined && requested.offer !== "monthly" && requested.offer !== "trial" && requested.offer !== "annual" && requested.offer !== "promo" && requested.offer !== "discount10" && requested.offer !== "daypass" && requested.offer !== "annual88")
-      || (requested.offer === "annual" && !paddleAnnualReady(paddle))) throw new Error("invalid_offer");
-    offer = requested.offer === "trial" ? "trial" : requested.offer === "annual" ? "annual" : requested.offer === "promo" ? "promo" : requested.offer === "discount10" ? "discount10" : requested.offer === "daypass" ? "daypass" : requested.offer === "annual88" ? "annual88" : "monthly";
+    if (requested.priceId !== undefined || (requested.offer !== undefined && requested.offer !== "monthly" && requested.offer !== "trial" && requested.offer !== "annual" && requested.offer !== "promo" && requested.offer !== "discount10" && requested.offer !== "daypass" && requested.offer !== "annual88" && requested.offer !== "quarterly")
+      || ((requested.offer === "annual" || requested.offer === "quarterly") && !paddleAnnualReady(paddle))) throw new Error("invalid_offer");
+    offer = requested.offer === "trial" ? "trial" : requested.offer === "annual" ? "annual" : requested.offer === "promo" ? "promo" : requested.offer === "discount10" ? "discount10" : requested.offer === "daypass" ? "daypass" : requested.offer === "annual88" ? "annual88" : requested.offer === "quarterly" ? "quarterly" : "monthly";
     // The 10% offer is retired while the launch monthly (cheaper) is on sale: it checks out at that price.
     if (offer === "discount10" && !DISCOUNT_10_OFFERED) offer = "monthly";
     returnTo = safeRelativeReturnPath(typeof requested.returnTo === "string" && requested.returnTo.length <= 300 ? requested.returnTo : null);
   } catch { return Response.json({ error: "Solicitud no válida." }, { status: 400 }); }
+
+  // Legacy 1-day trial (then US$15.50/month): closed, never sold again (app/paddle-config.ts).
+  if (offer === "trial" && !PADDLE_TRIAL_OFFERED) return Response.json({ error: "Esta oferta ya no está disponible.", code: "offer_closed" }, { status: 410 });
 
   if (offer === "promo") {
     // The promo week needs an account: it is only for teachers who never paid before.
@@ -117,7 +120,7 @@ export async function POST(request: Request) {
       offerCode: billing.founderOffer.code,
       attribution,
       // The promo week and the 10% offer do not stack with «Invitá a un colega».
-      referralCode: offer === "promo" || offer === "discount10" || offer === "daypass" || offer === "annual88" ? null : referralCode,
+      referralCode: offer === "promo" || offer === "discount10" || offer === "daypass" || offer === "annual88" || offer === "quarterly" ? null : referralCode,
       fromPass,
     });
     return Response.json(

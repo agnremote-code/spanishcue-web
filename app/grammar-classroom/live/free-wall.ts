@@ -1,0 +1,62 @@
+import type { Block, LiveLesson } from './types';
+
+/**
+ * The wall halfway through a FREE class (owner plan, 2026-12-01, phase 3): a free class opens up to
+ * 60 % of its content, the theory and two exercises, and stops there. The cut happens on the server,
+ * before the lesson reaches the browser: the rest of the class is not in the page. A PRO teacher
+ * gets the whole class from /api/grammar/clase-completa, which checks access on the server.
+ */
+export const FREE_WALL_SHARE = 0.6;
+export const FREE_WALL_EXERCISES = 2;
+
+/** Literal owner copy. */
+export const FREE_WALL_TEXT = 'Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.';
+export const FREE_WALL_PASS_LABEL = 'Pase de un día · $1';
+export const FREE_WALL_PLANS_LABEL = 'Ver planes';
+
+export type FreeWall = { lessonId: number; keptSteps: number; totalSteps: number; lockedStages: { id: string; label: string; icon: string }[] };
+
+const EXERCISES = new Set<Block['kind']>(['choice', 'classify', 'fix', 'chat-fill', 'build', 'machine', 'rewrite']);
+
+/** Every Spanish string a block tree holds, to keep only the English help the kept part uses. */
+function strings(value: unknown, out: Set<string>) {
+  if (typeof value === 'string') out.add(value);
+  else if (Array.isArray(value)) for (const item of value) strings(item, out);
+  else if (value && typeof value === 'object') for (const item of Object.values(value)) strings(item, out);
+  return out;
+}
+
+export function freeWallCut(lesson: LiveLesson): { lesson: LiveLesson; wall: FreeWall } {
+  const steps = lesson.stages.flatMap(stage => stage.steps);
+  const total = steps.length;
+  const limit = Math.max(1, Math.floor(total * FREE_WALL_SHARE));
+  // The theory is every stage before «Practicar» (their quick checks included); the two exercises
+  // are the first two of the practice that follows.
+  const practice = lesson.stages.findIndex(stage => stage.id === 'practicar');
+  const theory = practice > 0 ? lesson.stages.slice(0, practice).reduce((n, stage) => n + stage.steps.length, 0) : 0;
+  let exercises = 0;
+  let kept = limit;
+  for (let i = theory; i < total; i++) {
+    exercises += steps[i].blocks.filter(block => EXERCISES.has(block.kind)).length;
+    if (exercises >= FREE_WALL_EXERCISES) { kept = Math.min(limit, i + 1); break; }
+  }
+  let seen = 0;
+  const stages: LiveLesson['stages'] = [];
+  const lockedStages: FreeWall['lockedStages'] = [];
+  for (const stage of lesson.stages) {
+    const room = kept - seen;
+    seen += stage.steps.length;
+    if (room <= 0) { lockedStages.push({ id: stage.id, label: stage.label, icon: stage.icon }); continue; }
+    stages.push(room >= stage.steps.length ? stage : { ...stage, steps: stage.steps.slice(0, room) });
+  }
+  const cut: LiveLesson = { ...lesson, stages };
+  if (lesson.english) {
+    const used = strings([cut.title, cut.subtitle, cut.legend, cut.stages], new Set<string>());
+    cut.english = Object.fromEntries(Object.entries(lesson.english).filter(([spanish]) => used.has(spanish)));
+  }
+  if (lesson.optionNotes) {
+    const used = strings(cut.stages, new Set<string>());
+    cut.optionNotes = Object.fromEntries(Object.entries(lesson.optionNotes).filter(([option]) => used.has(option)));
+  }
+  return { lesson: cut, wall: { lessonId: lesson.id, keptSteps: kept, totalSteps: total, lockedStages } };
+}
