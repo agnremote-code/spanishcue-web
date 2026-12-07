@@ -1,0 +1,2255 @@
+{
+ "game": "refugio",
+ "level": "A0",
+ "items": [
+  {
+   "id": "llegada",
+   "title": "Demasiada gente, pocas camas",
+   "place": "La entrada del refugio",
+   "context": "Tina habla con el conductor del autobús en la puerta del refugio.",
+   "contextEn": "Tina talks with the bus driver at the door of the refuge.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Buenas tardes. Somos muchos. El camino está cerrado.",
+     "en": "Good afternoon. There are many of us. The road is closed."
+    },
+    {
+     "s": 0,
+     "text": "¿Cuántas personas hay?",
+     "en": "How many people are there?"
+    },
+    {
+     "s": 1,
+     "text": "Treinta y cinco.",
+     "en": "Thirty-five."
+    },
+    {
+     "s": 0,
+     "text": "Uf. Aquí hay veinticuatro camas.",
+     "en": "Phew. There are twenty-four beds here."
+    },
+    {
+     "s": 1,
+     "text": "¿Y las otras once personas?",
+     "en": "And the other eleven people?"
+    },
+    {
+     "s": 0,
+     "text": "En el comedor, con colchonetas. Pasen, pasen.",
+     "en": "In the dining room, on mats. Come in, come in."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué está cerrado?",
+     "qEn": "What is closed?",
+     "options": [
+      "El camino",
+      "La cocina",
+      "La puerta grande"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas personas llegan?",
+     "qEn": "How many people arrive?",
+     "options": [
+      "Treinta y cinco",
+      "Doce personas",
+      "Veinte personas más"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde duermen once personas?",
+     "qEn": "Where do eleven people sleep?",
+     "options": [
+      "En el autobús",
+      "En la terraza fría",
+      "En el comedor en el suelo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué dice Tina al final?",
+     "qEn": "What does Tina say at the end?",
+     "options": [
+      "Adiós",
+      "Pasen",
+      "No hay sitio"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuántas camas hay en tu casa?",
+     "qEn": "How many beds are there in your home?",
+     "model": "Hay cuatro camas."
+    },
+    {
+     "q": "¿Dónde duerme una visita en tu casa?",
+     "qEn": "Where does a visitor sleep in your home?",
+     "model": "Duerme en el sofá."
+    },
+    {
+     "q": "¿Qué dices cuando alguien llega a tu puerta con frío?",
+     "qEn": "What do you say when someone arrives at your door cold?",
+     "model": "Digo: «Pasa, pasa»."
+    }
+   ],
+   "gaps": "Aquí hay [veinticuatro] camas. ¿Y las otras [once] personas? En el [comedor], con [colchonetas].",
+   "glossary": [
+    {
+     "word": "camas",
+     "meaning": "muebles para dormir",
+     "en": "beds"
+    },
+    {
+     "word": "colchonetas",
+     "meaning": "camas finas en el suelo",
+     "en": "mats"
+    },
+    {
+     "word": "cerrado",
+     "meaning": "no se puede pasar",
+     "en": "closed"
+    }
+   ]
+  },
+  {
+   "id": "perro",
+   "title": "Un perro muy valiente",
+   "place": "La terraza",
+   "context": "Santi mira por la ventana. Habla con Tina.",
+   "contextEn": "Santi looks out of the window. He talks with Tina.",
+   "speakers": [
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mi perro está fuera. Se llama Pisco.",
+     "en": "My dog is outside. His name is Pisco."
+    },
+    {
+     "s": 1,
+     "text": "¿Es grande?",
+     "en": "Is he big?"
+    },
+    {
+     "s": 0,
+     "text": "No, es pequeño y marrón. Y tiene frío.",
+     "en": "No, he is small and brown. And he is cold."
+    },
+    {
+     "s": 1,
+     "text": "Es un perro de montaña. Le gusta la nieve.",
+     "en": "He is a mountain dog. He likes snow."
+    },
+    {
+     "s": 0,
+     "text": "¿De verdad? ¡Mira! Está en la nieve y está contento.",
+     "en": "Really? Look! He is in the snow and he is happy."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo se llama el perro?",
+     "qEn": "What is the dog called?",
+     "options": [
+      "Lucas",
+      "Pancho",
+      "Pisco"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo es Pisco?",
+     "qEn": "What is Pisco like?",
+     "options": [
+      "Grande y blanco",
+      "Negro y muy viejo",
+      "Pequeño y marrón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le gusta al perro?",
+     "qEn": "What does the dog like?",
+     "options": [
+      "La nieve de la montaña",
+      "El sofá de casa",
+      "El agua del río"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo está Pisco al final?",
+     "qEn": "How is Pisco at the end?",
+     "options": [
+      "Triste en la puerta",
+      "Dentro del autobús rojo",
+      "Contento en la nieve"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué animal ves desde tu ventana?",
+     "qEn": "What animal do you see from your window?",
+     "model": "Veo pájaros y un gato."
+    },
+    {
+     "q": "¿Qué haces tú cuando tienes mucho frío?",
+     "qEn": "What do you do when you are very cold?",
+     "model": "Bebo té y me pongo un jersey."
+    },
+    {
+     "q": "¿De qué color es tu abrigo de invierno?",
+     "qEn": "What colour is your winter coat?",
+     "model": "Es azul."
+    }
+   ],
+   "gaps": "No, es [pequeño] y [marrón]. Y tiene [frío]. Es un [perro] de montaña.",
+   "glossary": [
+    {
+     "word": "fuera",
+     "meaning": "no dentro de la casa",
+     "en": "outside"
+    },
+    {
+     "word": "nieve",
+     "meaning": "agua blanca y fría que cae del cielo",
+     "en": "snow"
+    },
+    {
+     "word": "contento",
+     "meaning": "feliz",
+     "en": "happy"
+    }
+   ]
+  },
+  {
+   "id": "tobillo",
+   "title": "Una bota que no entra",
+   "place": "El cuarto de las botas",
+   "context": "En el cuarto de las botas, Joaquín no puede ponerse una bota.",
+   "contextEn": "In the boot room, Joaquín cannot put on a boot.",
+   "speakers": [
+    {
+     "name": "Joaquín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Joaquín, ¿qué pasa con tu pie?",
+     "en": "Joaquín, what is wrong with your foot?"
+    },
+    {
+     "s": 0,
+     "text": "Nada. Todo bien. Es la bota.",
+     "en": "Nothing. All good. It is the boot."
+    },
+    {
+     "s": 1,
+     "text": "La bota no. Es el tobillo. Está muy grande.",
+     "en": "Not the boot. It is the ankle. It is very big."
+    },
+    {
+     "s": 0,
+     "text": "Bueno… Me duele un poco. Mucho.",
+     "en": "Well… It hurts a little. A lot."
+    },
+    {
+     "s": 1,
+     "text": "Hielo, ahora. Aquí hay mucho.",
+     "en": "Ice, now. There is a lot here."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué dice Joaquín primero?",
+     "qEn": "What does Joaquín say first?",
+     "options": [
+      "Me duele",
+      "Un médico",
+      "Nada"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué parte del cuerpo está mal?",
+     "qEn": "Which part of the body is wrong?",
+     "options": [
+      "El tobillo",
+      "La mano",
+      "La cabeza fría"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuánto le duele al final?",
+     "qEn": "How much does it hurt in the end?",
+     "options": [
+      "Mucho",
+      "Nada",
+      "Un poco"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué necesita Joaquín?",
+     "qEn": "What does Joaquín need?",
+     "options": [
+      "Una bota",
+      "Hielo",
+      "Una cama"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué parte del cuerpo te duele cuando hace frío?",
+     "qEn": "Which part of your body hurts when it is cold?",
+     "model": "Me duelen las manos."
+    },
+    {
+     "q": "¿Qué zapatos usas en invierno?",
+     "qEn": "What shoes do you wear in winter?",
+     "model": "Uso botas negras."
+    },
+    {
+     "q": "¿Qué haces cuando te duele un pie?",
+     "qEn": "What do you do when your foot hurts?",
+     "model": "Me siento y pongo hielo."
+    }
+   ],
+   "gaps": "Es el [tobillo]. Está muy [grande]. Bueno… Me [duele] un poco. [Mucho].",
+   "glossary": [
+    {
+     "word": "tobillo",
+     "meaning": "parte entre el pie y la pierna",
+     "en": "ankle"
+    },
+    {
+     "word": "me duele",
+     "meaning": "siento dolor",
+     "en": "it hurts"
+    },
+    {
+     "word": "hielo",
+     "meaning": "agua dura y muy fría",
+     "en": "ice"
+    }
+   ]
+  },
+  {
+   "id": "lunamiel",
+   "title": "Las cadenas olvidadas",
+   "place": "El comedor, la mesa de la ventana",
+   "context": "Vera y Bruno están en una mesa del comedor. Hablan alto.",
+   "contextEn": "Vera and Bruno are at a table in the dining room. They speak loudly.",
+   "speakers": [
+    {
+     "name": "Vera",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Bruno",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¿Dónde están las cadenas del coche, Bruno?",
+     "en": "Where are the car chains, Bruno?"
+    },
+    {
+     "s": 1,
+     "text": "En casa. Perdón.",
+     "en": "At home. Sorry."
+    },
+    {
+     "s": 0,
+     "text": "Es nuestra luna de miel. ¡Y hace mucho frío!",
+     "en": "It is our honeymoon. And it is very cold!"
+    },
+    {
+     "s": 1,
+     "text": "A mí tampoco me gusta el frío.",
+     "en": "I do not like the cold either."
+    },
+    {
+     "s": 0,
+     "text": "¿No? ¿Y por qué estamos en la nieve?",
+     "en": "No? So why are we in the snow?"
+    },
+    {
+     "s": 1,
+     "text": "Por ti. Tú quieres nieve.",
+     "en": "For you. You want snow."
+    },
+    {
+     "s": 0,
+     "text": "¿Yo? ¡Yo quiero la playa!",
+     "en": "Me? I want the beach!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde están las cadenas?",
+     "qEn": "Where are the chains?",
+     "options": [
+      "En casa",
+      "En el coche",
+      "En el refugio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué celebran Vera y Bruno?",
+     "qEn": "What are Vera and Bruno celebrating?",
+     "options": [
+      "Un cumpleaños",
+      "El fin de año en familia",
+      "Su luna de miel"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué no le gusta a Bruno?",
+     "qEn": "What does Bruno not like?",
+     "options": [
+      "La playa",
+      "El frío",
+      "El coche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere Vera de verdad?",
+     "qEn": "What does Vera really want?",
+     "options": [
+      "Más nieve",
+      "Un coche nuevo y rojo",
+      "Ir a la playa"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Adónde vas tú de vacaciones: a la nieve o a la playa?",
+     "qEn": "Where do you go on holiday: to the snow or to the beach?",
+     "model": "Voy a la playa."
+    },
+    {
+     "q": "¿Qué cosa olvidas siempre antes de un viaje?",
+     "qEn": "What do you always forget before a trip?",
+     "model": "Olvido el cargador."
+    },
+    {
+     "q": "¿Qué estación del año te gusta más?",
+     "qEn": "Which season do you like best?",
+     "model": "Me gusta el verano."
+    }
+   ],
+   "gaps": "Es nuestra [luna] de [miel]. ¡Y hace mucho [frío]! A mí tampoco me gusta el [frío].",
+   "glossary": [
+    {
+     "word": "cadenas",
+     "meaning": "metal para las ruedas en la nieve",
+     "en": "chains"
+    },
+    {
+     "word": "luna de miel",
+     "meaning": "viaje después de la boda",
+     "en": "honeymoon"
+    },
+    {
+     "word": "playa",
+     "meaning": "arena y mar",
+     "en": "beach"
+    }
+   ]
+  },
+  {
+   "id": "nieve",
+   "title": "Primera vez en el frío",
+   "place": "La leñera",
+   "context": "Lucía está fuera, junto a la leñera. Wilson trae leña.",
+   "contextEn": "Lucía is outside, next to the woodshed. Wilson brings firewood.",
+   "speakers": [
+    {
+     "name": "Lucía",
+     "country": "Puerto Rico",
+     "voice": "es-PR-KarinaNeural"
+    },
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¡Wilson! ¡Es nieve! ¡Nieve de verdad!",
+     "en": "Wilson! It is snow! Real snow!"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Mucha nieve. Pero, ¿y tus pies?",
+     "en": "Yes. A lot of snow. But what about your feet?"
+    },
+    {
+     "s": 0,
+     "text": "Llevo chancletas. En Puerto Rico no hay nieve.",
+     "en": "I am wearing flip-flops. There is no snow in Puerto Rico."
+    },
+    {
+     "s": 1,
+     "text": "Toma, unas botas. Son de Tina.",
+     "en": "Here, some boots. They are Tina’s."
+    },
+    {
+     "s": 0,
+     "text": "Gracias. Ahora, ¡un muñeco de nieve!",
+     "en": "Thank you. Now, a snowman!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué lleva Lucía en los pies?",
+     "qEn": "What is Lucía wearing on her feet?",
+     "options": [
+      "Botas de esquí",
+      "Zapatos negros",
+      "Chancletas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De dónde es Lucía?",
+     "qEn": "Where is Lucía from?",
+     "options": [
+      "De Puerto Rico",
+      "De Chile",
+      "De Guatemala y Perú"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De quién son las botas?",
+     "qEn": "Whose boots are they?",
+     "options": [
+      "Son de Tina",
+      "Son de Wilson",
+      "Son de Lucía"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere hacer Lucía?",
+     "qEn": "What does Lucía want to make?",
+     "options": [
+      "Un café caliente",
+      "Una cena para todos",
+      "Un muñeco de nieve"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué ropa de invierno tienes en tu armario?",
+     "qEn": "What winter clothes do you have in your wardrobe?",
+     "model": "Tengo un abrigo y dos bufandas."
+    },
+    {
+     "q": "¿Qué hay en tu país en invierno?",
+     "qEn": "What is there in your country in winter?",
+     "model": "Hay lluvia y viento."
+    },
+    {
+     "q": "¿Qué cosa ves por primera vez este año?",
+     "qEn": "What do you see for the first time this year?",
+     "model": "Veo una montaña muy alta."
+    }
+   ],
+   "gaps": "Llevo [chancletas]. En Puerto Rico no hay [nieve]. Toma, unas [botas]. Son de [Tina].",
+   "glossary": [
+    {
+     "word": "chancletas",
+     "meaning": "zapatos abiertos para la playa",
+     "en": "flip-flops"
+    },
+    {
+     "word": "botas",
+     "meaning": "zapatos altos para el frío",
+     "en": "boots"
+    },
+    {
+     "word": "muñeco de nieve",
+     "meaning": "figura de nieve",
+     "en": "snowman"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "Una botella vacía",
+   "place": "La cocina",
+   "context": "Wilson está en la cocina con una olla enorme. Tina entra.",
+   "contextEn": "Wilson is in the kitchen with a huge pot. Tina comes in.",
+   "speakers": [
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Tina, no hay gas. La botella está vacía.",
+     "en": "Tina, there is no gas. The bottle is empty."
+    },
+    {
+     "s": 1,
+     "text": "¿Y la cena? Son treinta y cinco personas.",
+     "en": "And dinner? There are thirty-five people."
+    },
+    {
+     "s": 0,
+     "text": "Tengo arroz y lentejas. Para doce.",
+     "en": "I have rice and lentils. For twelve."
+    },
+    {
+     "s": 1,
+     "text": "Hay una estufa de leña. Y hay papas.",
+     "en": "There is a wood stove. And there are potatoes."
+    },
+    {
+     "s": 0,
+     "text": "Bueno. Un guiso grande, entonces.",
+     "en": "OK. A big stew, then."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué no hay en la cocina?",
+     "qEn": "What is there not in the kitchen?",
+     "options": [
+      "Sal",
+      "Gas",
+      "Agua"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Para cuántas personas hay comida?",
+     "qEn": "For how many people is there food?",
+     "options": [
+      "Para dos",
+      "Para doce",
+      "Para cuarenta"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tiene Wilson?",
+     "qEn": "What does Wilson have?",
+     "options": [
+      "Arroz y lentejas",
+      "Pollo y pan",
+      "Pescado frito"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué cocina Wilson al final?",
+     "qEn": "What does Wilson cook in the end?",
+     "options": [
+      "Una tarta",
+      "Una sopa fría de cebolla",
+      "Un guiso grande"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cocinas para muchas personas?",
+     "qEn": "What do you cook for a lot of people?",
+     "model": "Cocino arroz con pollo."
+    },
+    {
+     "q": "¿Qué comida caliente te gusta en invierno?",
+     "qEn": "What hot food do you like in winter?",
+     "model": "Me gusta la sopa."
+    },
+    {
+     "q": "¿Quién cocina los domingos en tu casa?",
+     "qEn": "Who cooks on Sundays in your home?",
+     "model": "Cocina mi padre."
+    }
+   ],
+   "gaps": "Tengo [arroz] y [lentejas]. Para [doce]. Hay una [estufa] de leña.",
+   "glossary": [
+    {
+     "word": "vacía",
+     "meaning": "sin nada dentro",
+     "en": "empty"
+    },
+    {
+     "word": "estufa de leña",
+     "meaning": "cocina con fuego de madera",
+     "en": "wood stove"
+    },
+    {
+     "word": "guiso",
+     "meaning": "comida caliente con verduras",
+     "en": "stew"
+    }
+   ]
+  },
+  {
+   "id": "olla",
+   "title": "La olla de la abuela",
+   "place": "Las literas pequeñas",
+   "context": "Doña Rosa está sentada en una litera. Tiene una olla en las manos.",
+   "contextEn": "Doña Rosa is sitting on a bunk. She has a pot in her hands.",
+   "speakers": [
+    {
+     "name": "Rosa",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Señora, ¿qué hay en la olla? Huele muy bien.",
+     "en": "Madam, what is in the pot? It smells very good."
+    },
+    {
+     "s": 0,
+     "text": "Sopa de maní. Y aquí, cuarenta salteñas.",
+     "en": "Peanut soup. And here, forty salteñas."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuarenta? ¿Para quién?",
+     "en": "Forty? For whom?"
+    },
+    {
+     "s": 0,
+     "text": "Para mi hijo Rubén. Mañana es su cumpleaños.",
+     "en": "For my son Rubén. Tomorrow is his birthday."
+    },
+    {
+     "s": 1,
+     "text": "Ah… ¿Y la sopa?",
+     "en": "Ah… And the soup?"
+    },
+    {
+     "s": 0,
+     "text": "La sopa es para todos. Trae un plato.",
+     "en": "The soup is for everyone. Bring a plate."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en la olla?",
+     "qEn": "What is in the pot?",
+     "options": [
+      "Arroz con leche",
+      "Sopa de maní",
+      "Café negro y caliente"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas salteñas hay?",
+     "qEn": "How many salteñas are there?",
+     "options": [
+      "Cuatro",
+      "Cuarenta",
+      "Catorce"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Para quién son las salteñas?",
+     "qEn": "Who are the salteñas for?",
+     "options": [
+      "Para su hijo Rubén",
+      "Para Tina",
+      "Para el conductor"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dice Doña Rosa de la sopa?",
+     "qEn": "What does Doña Rosa say about the soup?",
+     "options": [
+      "No es para ti",
+      "Es para todos",
+      "Está muy fría"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué comida lleva tu familia en los viajes?",
+     "qEn": "What food does your family take on trips?",
+     "model": "Lleva bocadillos y fruta."
+    },
+    {
+     "q": "¿Qué plato típico de tu país te gusta?",
+     "qEn": "What typical dish from your country do you like?",
+     "model": "Me gustan las arepas."
+    },
+    {
+     "q": "¿Qué comida compartes con tus amigos?",
+     "qEn": "What food do you share with your friends?",
+     "model": "Comparto pizza."
+    }
+   ],
+   "gaps": "Para mi [hijo] Rubén. Mañana es su [cumpleaños]. Ah… ¿Y la [sopa]? La sopa es para [todos].",
+   "glossary": [
+    {
+     "word": "olla",
+     "meaning": "recipiente grande para cocinar",
+     "en": "pot"
+    },
+    {
+     "word": "maní",
+     "meaning": "cacahuete",
+     "en": "peanut"
+    },
+    {
+     "word": "salteñas",
+     "meaning": "empanadas de Bolivia",
+     "en": "salteñas (Bolivian pastries)"
+    }
+   ]
+  },
+  {
+   "id": "senal",
+   "title": "Arriba de una roca",
+   "place": "El mirador",
+   "context": "Gonzalo está fuera, sobre una roca alta. Tiene el teléfono en la mano.",
+   "contextEn": "Gonzalo is outside, on a high rock. He has his phone in his hand.",
+   "speakers": [
+    {
+     "name": "Gonzalo",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¡Una raya! ¡Tengo una raya de cobertura!",
+     "en": "One bar! I have one bar of signal!"
+    },
+    {
+     "s": 1,
+     "text": "Gonzalo, baja. Hace mucho frío.",
+     "en": "Gonzalo, come down. It is very cold."
+    },
+    {
+     "s": 0,
+     "text": "Un minuto. Es para mis seguidores.",
+     "en": "One minute. It is for my followers."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuántos seguidores tienes?",
+     "en": "How many followers do you have?"
+    },
+    {
+     "s": 0,
+     "text": "Cuarenta y uno. Y uno es mi mamá.",
+     "en": "Forty-one. And one is my mum."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está Gonzalo?",
+     "qEn": "Where is Gonzalo?",
+     "options": [
+      "En la cocina",
+      "En la cama de arriba",
+      "En el mirador"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene Gonzalo en el teléfono?",
+     "qEn": "What does Gonzalo have on his phone?",
+     "options": [
+      "Una raya de cobertura",
+      "Música de la radio",
+      "Una foto de su casa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Para quién es el vídeo?",
+     "qEn": "Who is the video for?",
+     "options": [
+      "Para Tina",
+      "Para la policía",
+      "Para sus seguidores"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién es un seguidor?",
+     "qEn": "Who is one follower?",
+     "options": [
+      "Su mamá",
+      "Wilson",
+      "El conductor"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces sin internet?",
+     "qEn": "What do you do without internet?",
+     "model": "Leo un libro."
+    },
+    {
+     "q": "¿A quién llamas cuando hay un problema?",
+     "qEn": "Who do you call when there is a problem?",
+     "model": "Llamo a mi hermana."
+    },
+    {
+     "q": "¿Qué haces cuando tu teléfono no tiene señal?",
+     "qEn": "What do you do when your phone has no signal?",
+     "model": "Espero y miro por la ventana."
+    }
+   ],
+   "gaps": "Un minuto. Es para mis [seguidores]. ¿Cuántos seguidores [tienes]? Cuarenta y [uno]. Y uno es mi [mamá].",
+   "glossary": [
+    {
+     "word": "cobertura",
+     "meaning": "señal del teléfono",
+     "en": "signal"
+    },
+    {
+     "word": "seguidores",
+     "meaning": "personas que miran tus vídeos",
+     "en": "followers"
+    },
+    {
+     "word": "baja",
+     "meaning": "ven abajo",
+     "en": "come down"
+    }
+   ]
+  },
+  {
+   "id": "cumbres",
+   "title": "El gran montañista",
+   "place": "El comedor, junto a la estufa",
+   "context": "Junto a la estufa, Rodolfo cuenta historias. Maite escucha.",
+   "contextEn": "Next to the stove, Rodolfo tells stories. Maite listens.",
+   "speakers": [
+    {
+     "name": "Rodolfo",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Yo estuve en la cumbre del Aconcagua once veces.",
+     "en": "I was at the top of Aconcagua eleven times."
+    },
+    {
+     "s": 1,
+     "text": "¿Once? ¡Qué fuerte!",
+     "en": "Eleven? Wow!"
+    },
+    {
+     "s": 0,
+     "text": "Sí. Y arriba hace mucho frío. Cincuenta grados bajo cero.",
+     "en": "Yes. And at the top it is very cold. Fifty degrees below zero."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué ves desde arriba?",
+     "en": "And what do you see from the top?"
+    },
+    {
+     "s": 0,
+     "text": "Eh… nubes. Muchas nubes.",
+     "en": "Er… clouds. Lots of clouds."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué montaña subió Rodolfo?",
+     "qEn": "Which mountain did Rodolfo climb?",
+     "options": [
+      "El Everest",
+      "El Aconcagua",
+      "El Teide"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas veces dice que subió?",
+     "qEn": "How many times does he say he climbed?",
+     "options": [
+      "Una",
+      "Once",
+      "Tres veces"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo es el frío arriba?",
+     "qEn": "How cold is it at the top?",
+     "options": [
+      "Cincuenta grados bajo cero",
+      "Mucho calor y sol",
+      "Diez grados bajo cero"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué ve Rodolfo desde arriba?",
+     "qEn": "What does Rodolfo see from the top?",
+     "options": [
+      "El mar de Chile",
+      "Su casa",
+      "Muchas nubes"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué montaña de tu país conoces?",
+     "qEn": "Which mountain in your country do you know?",
+     "model": "Conozco una montaña cerca de mi ciudad."
+    },
+    {
+     "q": "¿Qué historia exagera alguien de tu familia?",
+     "qEn": "What story does someone in your family exaggerate?",
+     "model": "Mi abuelo exagera sus viajes."
+    },
+    {
+     "q": "¿Qué ves desde la ventana de tu cuarto?",
+     "qEn": "What do you see from your bedroom window?",
+     "model": "Veo una calle."
+    }
+   ],
+   "gaps": "Sí. Y [arriba] hace mucho [frío]. Cincuenta [grados] bajo [cero].",
+   "glossary": [
+    {
+     "word": "cumbre",
+     "meaning": "la parte más alta de una montaña",
+     "en": "summit"
+    },
+    {
+     "word": "bajo cero",
+     "meaning": "menos de cero grados",
+     "en": "below zero"
+    },
+    {
+     "word": "nubes",
+     "meaning": "cosas blancas en el cielo",
+     "en": "clouds"
+    }
+   ]
+  },
+  {
+   "id": "ronquidos",
+   "title": "El campeón de los ronquidos",
+   "place": "Las literas grandes",
+   "context": "En las literas grandes, Joaquín habla con Don Evaristo.",
+   "contextEn": "In the big bunk room, Joaquín talks with Don Evaristo.",
+   "speakers": [
+    {
+     "name": "Evaristo",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Joaquín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Evaristo, usted ronca mucho.",
+     "en": "Don Evaristo, you snore a lot."
+    },
+    {
+     "s": 0,
+     "text": "Sí. Soy campeón. Mira mi trofeo.",
+     "en": "Yes. I am a champion. Look at my trophy."
+    },
+    {
+     "s": 1,
+     "text": "¿Un trofeo de ronquidos?",
+     "en": "A snoring trophy?"
+    },
+    {
+     "s": 0,
+     "text": "Sí. De mi pueblo, en Paraguay. Del año 2019.",
+     "en": "Yes. From my town, in Paraguay. From 2019."
+    },
+    {
+     "s": 1,
+     "text": "Felicidades… pero aquí hay dieciséis camas.",
+     "en": "Congratulations… but there are sixteen beds here."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace mucho Don Evaristo?",
+     "qEn": "What does Don Evaristo do a lot?",
+     "options": [
+      "Canta",
+      "Come mucho",
+      "Ronca"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene Don Evaristo?",
+     "qEn": "What does Don Evaristo have?",
+     "options": [
+      "Un perro",
+      "Un trofeo",
+      "Una guitarra vieja"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿De qué año es el trofeo?",
+     "qEn": "What year is the trophy from?",
+     "options": [
+      "Del año 2019",
+      "Del año 1990",
+      "De este año"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas camas hay en el cuarto?",
+     "qEn": "How many beds are there in the room?",
+     "options": [
+      "Dieciséis",
+      "Catorce",
+      "Veinte"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué ruido de la noche no te gusta?",
+     "qEn": "What night noise do you not like?",
+     "model": "No me gusta el ruido de los coches."
+    },
+    {
+     "q": "¿Qué premio tienes en tu casa?",
+     "qEn": "What prize do you have at home?",
+     "model": "Tengo una medalla de fútbol."
+    },
+    {
+     "q": "¿Con quién compartes habitación en un viaje?",
+     "qEn": "Who do you share a room with on a trip?",
+     "model": "Comparto habitación con mi hermano."
+    }
+   ],
+   "gaps": "Sí. De mi [pueblo], en [Paraguay]. Del año 2019. [Felicidades]… pero aquí hay dieciséis [camas].",
+   "glossary": [
+    {
+     "word": "ronca",
+     "meaning": "hace ruido al dormir",
+     "en": "snores"
+    },
+    {
+     "word": "trofeo",
+     "meaning": "premio para el campeón",
+     "en": "trophy"
+    },
+    {
+     "word": "pueblo",
+     "meaning": "ciudad pequeña",
+     "en": "town"
+    }
+   ]
+  },
+  {
+   "id": "dedos",
+   "title": "Manos de hielo",
+   "place": "El cuarto de secado",
+   "context": "En el cuarto de secado, Fátima mira las manos de Kevin.",
+   "contextEn": "In the drying room, Fátima looks at Kevin’s hands.",
+   "speakers": [
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Kevin, tus dedos están blancos.",
+     "en": "Kevin, your fingers are white."
+    },
+    {
+     "s": 1,
+     "text": "No pasa nada. Soy médico.",
+     "en": "It is nothing. I am a doctor."
+    },
+    {
+     "s": 0,
+     "text": "¿Médico? ¿De personas?",
+     "en": "A doctor? Of people?"
+    },
+    {
+     "s": 1,
+     "text": "Bueno… de perros y gatos. Soy veterinario.",
+     "en": "Well… of dogs and cats. I am a vet."
+    },
+    {
+     "s": 0,
+     "text": "Entonces yo soy la enfermera. Agua tibia, despacio.",
+     "en": "Then I am the nurse. Lukewarm water, slowly."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De qué color están los dedos?",
+     "qEn": "What colour are the fingers?",
+     "options": [
+      "Rojos",
+      "Blancos",
+      "Azules"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice Kevin primero?",
+     "qEn": "What does Kevin say first?",
+     "options": [
+      "Soy médico",
+      "Me duele",
+      "Tengo hambre"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué es Kevin de verdad?",
+     "qEn": "What is Kevin really?",
+     "options": [
+      "Enfermero",
+      "Veterinario",
+      "Profesor de esquí"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué usa Fátima?",
+     "qEn": "What does Fátima use?",
+     "options": [
+      "Nieve blanca",
+      "Hielo y sal",
+      "Agua tibia"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces con las manos frías?",
+     "qEn": "What do you do with cold hands?",
+     "model": "Me pongo guantes."
+    },
+    {
+     "q": "¿Quién cuida a los enfermos en tu familia?",
+     "qEn": "Who looks after sick people in your family?",
+     "model": "Mi madre cuida a los enfermos."
+    },
+    {
+     "q": "¿Qué animal te gusta cuidar?",
+     "qEn": "What animal do you like looking after?",
+     "model": "Me gusta cuidar gatos."
+    }
+   ],
+   "gaps": "Bueno… de [perros] y [gatos]. Soy [veterinario]. Entonces yo soy la [enfermera].",
+   "glossary": [
+    {
+     "word": "dedos",
+     "meaning": "partes de la mano",
+     "en": "fingers"
+    },
+    {
+     "word": "veterinario",
+     "meaning": "médico de animales",
+     "en": "vet"
+    },
+    {
+     "word": "tibia",
+     "meaning": "ni fría ni caliente",
+     "en": "lukewarm"
+    }
+   ]
+  },
+  {
+   "id": "cenizas",
+   "title": "Aníbal en un termo",
+   "place": "La capilla de la despensa",
+   "context": "En la capilla, Doña Sofía tiene un termo en la mano. Tina está con ella.",
+   "contextEn": "In the chapel, Doña Sofía has a flask in her hand. Tina is with her.",
+   "speakers": [
+    {
+     "name": "Sofía",
+     "country": "Venezuela",
+     "voice": "es-VE-PaolaNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Doña Sofía, ¿un café?",
+     "en": "Doña Sofía, a coffee?"
+    },
+    {
+     "s": 0,
+     "text": "No, gracias. Aquí no hay café. Aquí está Aníbal.",
+     "en": "No, thank you. There is no coffee here. Aníbal is here."
+    },
+    {
+     "s": 1,
+     "text": "¿Aníbal?",
+     "en": "Aníbal?"
+    },
+    {
+     "s": 0,
+     "text": "Mi marido. Sus cenizas. Para el paso.",
+     "en": "My husband. His ashes. For the pass."
+    },
+    {
+     "s": 1,
+     "text": "¿Le gusta la montaña?",
+     "en": "Does he like the mountains?"
+    },
+    {
+     "s": 0,
+     "text": "No. Odia el frío. Es una apuesta.",
+     "en": "No. He hates the cold. It is a bet."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en el termo?",
+     "qEn": "What is in the flask?",
+     "options": [
+      "Café caliente",
+      "Cenizas",
+      "Té con leche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Quién es Aníbal?",
+     "qEn": "Who is Aníbal?",
+     "options": [
+      "Su marido",
+      "Su hermano",
+      "Su perro negro"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué odia Aníbal?",
+     "qEn": "What does Aníbal hate?",
+     "options": [
+      "El café",
+      "El frío",
+      "La playa"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué está Aníbal aquí?",
+     "qEn": "Why is Aníbal here?",
+     "options": [
+      "Por trabajo",
+      "Por una apuesta",
+      "Por sus vacaciones"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto de una persona querida tienes?",
+     "qEn": "What object of a loved one do you have?",
+     "model": "Tengo el reloj de mi abuelo."
+    },
+    {
+     "q": "¿Qué apuesta haces con tus amigos?",
+     "qEn": "What bet do you make with your friends?",
+     "model": "Apostamos un café."
+    },
+    {
+     "q": "¿Qué lugar es especial para ti?",
+     "qEn": "What place is special for you?",
+     "model": "El parque de mi barrio."
+    }
+   ],
+   "gaps": "Mi [marido]. Sus [cenizas]. Para el [paso]. ¿Le gusta la [montaña]?",
+   "glossary": [
+    {
+     "word": "marido",
+     "meaning": "el hombre de un matrimonio",
+     "en": "husband"
+    },
+    {
+     "word": "cenizas",
+     "meaning": "lo que queda después del fuego",
+     "en": "ashes"
+    },
+    {
+     "word": "apuesta",
+     "meaning": "juego: si pierdes, pagas",
+     "en": "bet"
+    }
+   ]
+  },
+  {
+   "id": "cumple",
+   "title": "Lejos de casa",
+   "place": "El comedor, la mesa larga",
+   "context": "En el comedor, Maite está con Don Óscar junto a la radio.",
+   "contextEn": "In the dining room, Maite is with Don Óscar at the radio.",
+   "speakers": [
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Es medianoche. ¿Por qué estás triste?",
+     "en": "It is midnight. Why are you sad?"
+    },
+    {
+     "s": 0,
+     "text": "Hoy es mi cumpleaños. Tengo dieciocho años.",
+     "en": "Today is my birthday. I am eighteen."
+    },
+    {
+     "s": 1,
+     "text": "¡Felicidades! ¿Y tu fiesta?",
+     "en": "Happy birthday! And your party?"
+    },
+    {
+     "s": 0,
+     "text": "Mi fiesta es en Santiago. Pero estoy aquí.",
+     "en": "My party is in Santiago. But I am here."
+    },
+    {
+     "s": 1,
+     "text": "Aquí hay treinta y cuatro personas. Una fiesta grande.",
+     "en": "There are thirty-four people here. A big party."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hora es?",
+     "qEn": "What time is it?",
+     "options": [
+      "Medianoche",
+      "La una",
+      "Las siete y media"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántos años cumple Maite?",
+     "qEn": "How old is Maite turning?",
+     "options": [
+      "Dieciocho",
+      "Diecisiete",
+      "Diecinueve"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde es la fiesta de Maite?",
+     "qEn": "Where is Maite’s party?",
+     "options": [
+      "En el refugio",
+      "En Santiago",
+      "En Mendoza"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice Don Óscar al final?",
+     "qEn": "What does Don Óscar say at the end?",
+     "options": [
+      "Vete a la cama",
+      "No hay pastel",
+      "Hay una fiesta grande"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué canción cantas en los cumpleaños?",
+     "qEn": "What song do you sing at birthdays?",
+     "model": "Canto «Las mañanitas»."
+    },
+    {
+     "q": "¿Qué regalo pequeño te hace feliz?",
+     "qEn": "What small present makes you happy?",
+     "model": "Una flor me hace feliz."
+    },
+    {
+     "q": "¿Con quién estás a medianoche en tu cumpleaños?",
+     "qEn": "Who are you with at midnight on your birthday?",
+     "model": "Estoy con mi familia."
+    }
+   ],
+   "gaps": "Mi [fiesta] es en [Santiago]. Pero estoy [aquí]. Aquí hay treinta y cuatro [personas].",
+   "glossary": [
+    {
+     "word": "medianoche",
+     "meaning": "las doce de la noche",
+     "en": "midnight"
+    },
+    {
+     "word": "cumpleaños",
+     "meaning": "el día que naces",
+     "en": "birthday"
+    },
+    {
+     "word": "fiesta",
+     "meaning": "celebración con música",
+     "en": "party"
+    }
+   ]
+  },
+  {
+   "id": "conductor",
+   "title": "El conductor",
+   "place": "La carretera, junto al autobús",
+   "context": "Ramón está fuera, en la carretera. Hay mucha nieve.",
+   "contextEn": "Ramón is outside, on the road. There is a lot of snow.",
+   "speakers": [
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Ramón, hace mucho frío aquí fuera.",
+     "en": "Ramón, it is very cold out here."
+    },
+    {
+     "s": 0,
+     "text": "Mira el alud, Tina. Está a cincuenta metros del autobús.",
+     "en": "Look at the avalanche, Tina. It is fifty metres from the bus."
+    },
+    {
+     "s": 1,
+     "text": "Sí. Y tú frenaste a tiempo.",
+     "en": "Yes. And you braked in time."
+    },
+    {
+     "s": 0,
+     "text": "Hay veintiocho pasajeros. Y un niño.",
+     "en": "There are twenty-eight passengers. And a child."
+    },
+    {
+     "s": 1,
+     "text": "Y todos están bien. Gracias a ti.",
+     "en": "And everyone is fine. Thanks to you."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está Ramón?",
+     "qEn": "Where is Ramón?",
+     "options": [
+      "En la cocina caliente",
+      "En la cama",
+      "Junto al autobús"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿A cuántos metros está el alud?",
+     "qEn": "How many metres away is the avalanche?",
+     "options": [
+      "A cincuenta",
+      "A cinco",
+      "A quinientos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántos pasajeros hay?",
+     "qEn": "How many passengers are there?",
+     "options": [
+      "Treinta y cinco",
+      "Veintiocho",
+      "Treinta y ocho"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo están los pasajeros?",
+     "qEn": "How are the passengers?",
+     "options": [
+      "Todos bien",
+      "Muy enfermos",
+      "Muy enfadados"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo viajas cuando vas a otra ciudad?",
+     "qEn": "How do you travel when you go to another city?",
+     "model": "Viajo en autobús."
+    },
+    {
+     "q": "¿Quién maneja muy bien en tu familia?",
+     "qEn": "Who drives very well in your family?",
+     "model": "Mi tío maneja muy bien."
+    },
+    {
+     "q": "¿A quién das las gracias esta semana?",
+     "qEn": "Who do you thank this week?",
+     "model": "Doy las gracias a mi vecina."
+    }
+   ],
+   "gaps": "Hay veintiocho [pasajeros]. Y un [niño]. Y todos están [bien]. Gracias a [ti].",
+   "glossary": [
+    {
+     "word": "alud",
+     "meaning": "mucha nieve que cae de la montaña",
+     "en": "avalanche"
+    },
+    {
+     "word": "frenaste",
+     "meaning": "paraste el coche",
+     "en": "you braked"
+    },
+    {
+     "word": "pasajeros",
+     "meaning": "personas que viajan",
+     "en": "passengers"
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "title": "Una lista importante",
+   "place": "El rincón de la radio",
+   "context": "En el rincón de la radio, Don Óscar escribe una lista. Fátima mira.",
+   "contextEn": "In the radio corner, Don Óscar writes a list. Fátima watches.",
+   "speakers": [
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "La máquina lleva veinte personas en el primer viaje.",
+     "en": "The machine takes twenty people on the first trip."
+    },
+    {
+     "s": 1,
+     "text": "Primero los niños y los mayores.",
+     "en": "First the children and the older people."
+    },
+    {
+     "s": 0,
+     "text": "Sí. Y los enfermos.",
+     "en": "Yes. And the sick."
+    },
+    {
+     "s": 1,
+     "text": "Usted toma pastillas para el corazón, ¿no?",
+     "en": "You take heart pills, don’t you?"
+    },
+    {
+     "s": 0,
+     "text": "Sí, pero yo voy en el segundo viaje.",
+     "en": "Yes, but I go on the second trip."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas personas lleva la máquina primero?",
+     "qEn": "How many people does the machine take first?",
+     "options": [
+      "Veinte",
+      "Treinta",
+      "Cuarenta"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Quiénes van primero?",
+     "qEn": "Who goes first?",
+     "options": [
+      "Los jóvenes",
+      "Los niños y los mayores",
+      "El conductor y Tina"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué toma Don Óscar?",
+     "qEn": "What does Don Óscar take?",
+     "options": [
+      "Café con leche",
+      "Una sopa caliente",
+      "Pastillas para el corazón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿En qué viaje va Don Óscar?",
+     "qEn": "Which trip does Don Óscar go on?",
+     "options": [
+      "En el primero",
+      "En el segundo",
+      "En ninguno"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué escribes en una lista?",
+     "qEn": "What do you write on a list?",
+     "model": "Escribo la compra."
+    },
+    {
+     "q": "¿Quién va primero en tu familia?",
+     "qEn": "Who goes first in your family?",
+     "model": "Mi abuela va primero."
+    },
+    {
+     "q": "¿Qué medicina tienes en casa?",
+     "qEn": "What medicine do you have at home?",
+     "model": "Tengo aspirinas."
+    }
+   ],
+   "gaps": "Primero los [niños] y los [mayores]. Sí. Y los [enfermos]. Usted toma [pastillas] para el corazón",
+   "glossary": [
+    {
+     "word": "viaje",
+     "meaning": "ir de un lugar a otro",
+     "en": "trip"
+    },
+    {
+     "word": "enfermos",
+     "meaning": "personas que no están bien",
+     "en": "sick people"
+    },
+    {
+     "word": "pastillas",
+     "meaning": "medicinas pequeñas",
+     "en": "pills"
+    }
+   ]
+  },
+  {
+   "id": "bajar",
+   "title": "Emilio tiene prisa",
+   "place": "El comienzo del sendero",
+   "context": "Emilio está en el comienzo del sendero con una linterna. Ramón habla con él.",
+   "contextEn": "Emilio is at the start of the trail with a torch. Ramón talks with him.",
+   "speakers": [
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    },
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me voy a pie. Tengo una reunión a las nueve.",
+     "en": "I am leaving on foot. I have a meeting at nine."
+    },
+    {
+     "s": 1,
+     "text": "¿A pie? Son catorce kilómetros.",
+     "en": "On foot? It is fourteen kilometres."
+    },
+    {
+     "s": 0,
+     "text": "Tengo una linterna.",
+     "en": "I have a torch."
+    },
+    {
+     "s": 1,
+     "text": "Es de noche. Hay mucha nieve. Y hay otro alud.",
+     "en": "It is night. There is a lot of snow. And there is another avalanche."
+    },
+    {
+     "s": 0,
+     "text": "Bueno… un café y lo pienso.",
+     "en": "OK… a coffee and I think about it."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo quiere ir Emilio?",
+     "qEn": "How does Emilio want to go?",
+     "options": [
+      "A pie",
+      "En autobús",
+      "En la máquina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿A qué hora es la reunión?",
+     "qEn": "What time is the meeting?",
+     "options": [
+      "A las tres",
+      "A las nueve",
+      "A medianoche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos kilómetros son?",
+     "qEn": "How many kilometres is it?",
+     "options": [
+      "Veinticuatro",
+      "Cuarenta",
+      "Catorce"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hace Emilio al final?",
+     "qEn": "What does Emilio do at the end?",
+     "options": [
+      "Baja corriendo",
+      "Duerme en el sofá",
+      "Toma un café"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A qué hora tienes tu primera clase o reunión?",
+     "qEn": "What time is your first class or meeting?",
+     "model": "A las ocho y media."
+    },
+    {
+     "q": "¿Cuántos kilómetros caminas en un día?",
+     "qEn": "How many kilometres do you walk in a day?",
+     "model": "Camino dos kilómetros."
+    },
+    {
+     "q": "¿Qué llevas en la mochila para un día de frío?",
+     "qEn": "What do you carry in your backpack for a cold day?",
+     "model": "Llevo guantes y un té."
+    }
+   ],
+   "gaps": "Es de [noche]. Hay mucha [nieve]. Y hay otro [alud]. Bueno… un [café] y lo pienso.",
+   "glossary": [
+    {
+     "word": "a pie",
+     "meaning": "caminando",
+     "en": "on foot"
+    },
+    {
+     "word": "reunión",
+     "meaning": "encuentro de trabajo",
+     "en": "meeting"
+    },
+    {
+     "word": "linterna",
+     "meaning": "luz pequeña para la mano",
+     "en": "torch"
+    }
+   ]
+  },
+  {
+   "id": "pronostico",
+   "title": "Mirar el cielo",
+   "place": "La estación meteorológica",
+   "context": "En la estación meteorológica, Margarita mira el cielo con Tina.",
+   "contextEn": "At the weather station, Margarita looks at the sky with Tina.",
+   "speakers": [
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Margarita, ¿qué dices? ¿Más nieve?",
+     "en": "Margarita, what do you say? More snow?"
+    },
+    {
+     "s": 0,
+     "text": "Mira el cielo. Hay estrellas. Y el viento cambia.",
+     "en": "Look at the sky. There are stars. And the wind changes."
+    },
+    {
+     "s": 1,
+     "text": "¿Y eso es bueno?",
+     "en": "And is that good?"
+    },
+    {
+     "s": 0,
+     "text": "Sí. La nieve para. La máquina puede subir.",
+     "en": "Yes. The snow stops. The machine can come up."
+    },
+    {
+     "s": 1,
+     "text": "Eres la presentadora del tiempo, ¿no?",
+     "en": "You are the weather presenter, aren’t you?"
+    },
+    {
+     "s": 0,
+     "text": "Sí. Pero en la tele leo un papel.",
+     "en": "Yes. But on TV I read a paper."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en el cielo?",
+     "qEn": "What is there in the sky?",
+     "options": [
+      "Un avión rojo",
+      "Nubes negras",
+      "Estrellas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué cambia?",
+     "qEn": "What changes?",
+     "options": [
+      "El viento",
+      "La luna",
+      "La hora del día"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué puede hacer la máquina?",
+     "qEn": "What can the machine do?",
+     "options": [
+      "Volar al cielo",
+      "Subir al refugio",
+      "Ir al mar"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hace Margarita en la tele?",
+     "qEn": "What does Margarita do on TV?",
+     "options": [
+      "Canta mucho",
+      "Cocina pan",
+      "Lee un papel"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué tiempo hace hoy donde estás?",
+     "qEn": "What is the weather like today where you are?",
+     "model": "Hace sol y frío."
+    },
+    {
+     "q": "¿Qué programa de la tele ves?",
+     "qEn": "What TV programme do you watch?",
+     "model": "Veo las noticias."
+    },
+    {
+     "q": "¿Qué miras en el cielo de noche?",
+     "qEn": "What do you look at in the sky at night?",
+     "model": "Miro la luna."
+    }
+   ],
+   "gaps": "Sí. La [nieve] para. La [máquina] puede [subir]. Eres la presentadora del [tiempo], ¿no?",
+   "glossary": [
+    {
+     "word": "estrellas",
+     "meaning": "luces del cielo de noche",
+     "en": "stars"
+    },
+    {
+     "word": "viento",
+     "meaning": "aire que se mueve",
+     "en": "wind"
+    },
+    {
+     "word": "presentadora",
+     "meaning": "mujer que habla en la tele",
+     "en": "presenter"
+    }
+   ]
+  },
+  {
+   "id": "amanecer",
+   "title": "Es de día",
+   "place": "La pista de la máquina",
+   "context": "Es de día. Tina y Wilson están fuera, en la pista.",
+   "contextEn": "It is daytime. Tina and Wilson are outside, on the track.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¡Tina! ¡La máquina! ¡Ya llega!",
+     "en": "Tina! The machine! It is coming!"
+    },
+    {
+     "s": 0,
+     "text": "Son las siete. Es puntual.",
+     "en": "It is seven. It is on time."
+    },
+    {
+     "s": 1,
+     "text": "¿Y el libro del refugio?",
+     "en": "And the refuge book?"
+    },
+    {
+     "s": 0,
+     "text": "Aquí está. Hoy tiene una página muy larga.",
+     "en": "Here it is. Today it has a very long page."
+    },
+    {
+     "s": 1,
+     "text": "Y es tu último invierno.",
+     "en": "And it is your last winter."
+    },
+    {
+     "s": 0,
+     "text": "Sí. Pero esta noche es la mejor.",
+     "en": "Yes. But tonight is the best."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué llega?",
+     "qEn": "What arrives?",
+     "options": [
+      "Un helicóptero",
+      "El autobús",
+      "La máquina"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hora es?",
+     "qEn": "What time is it?",
+     "options": [
+      "Las nueve",
+      "Las siete",
+      "Medianoche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo es la página del libro?",
+     "qEn": "What is the page of the book like?",
+     "options": [
+      "Vacía",
+      "Muy larga",
+      "Corta"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice Tina de esta noche?",
+     "qEn": "What does Tina say about tonight?",
+     "options": [
+      "Es fea",
+      "Es aburrida",
+      "Es la mejor"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces a las siete de la mañana?",
+     "qEn": "What do you do at seven in the morning?",
+     "model": "Desayuno café con pan."
+    },
+    {
+     "q": "¿Qué escribes en un libro de visitas?",
+     "qEn": "What do you write in a visitors’ book?",
+     "model": "Escribo mi nombre y «gracias»."
+    },
+    {
+     "q": "¿Cuál es la mejor noche de tu año?",
+     "qEn": "What is the best night of your year?",
+     "model": "La noche de fin de año."
+    }
+   ],
+   "gaps": "Aquí está. Hoy tiene una [página] muy [larga]. Y es tu [último] [invierno].",
+   "glossary": [
+    {
+     "word": "puntual",
+     "meaning": "llega a la hora",
+     "en": "on time"
+    },
+    {
+     "word": "página",
+     "meaning": "una hoja del libro",
+     "en": "page"
+    },
+    {
+     "word": "invierno",
+     "meaning": "la estación del frío",
+     "en": "winter"
+    }
+   ]
+  }
+ ]
+}

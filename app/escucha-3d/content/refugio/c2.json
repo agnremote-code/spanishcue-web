@@ -1,0 +1,2440 @@
+{
+ "game": "refugio",
+ "level": "C2",
+ "items": [
+  {
+   "id": "llegada",
+   "title": "Casa de nadie, casa de todos",
+   "place": "La entrada del refugio",
+   "context": "En la entrada, un joven entra grabando con el teléfono en alto y la guardiana lo recibe con una sonrisa torcida.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Gonzalo",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¡Hola, familia! Aquí estamos, rescatados en un refugio perdido de los Andes. Esto es una aventura de verdad."
+    },
+    {
+     "s": 0,
+     "text": "«Rescatados» es mucho decir. Has subido trescientos metros por una carretera con calefacción en el asiento. Bájalo un momento, que quiero verte la cara."
+    },
+    {
+     "s": 1,
+     "text": "Perdone. Es la costumbre. ¿Usted es la dueña?"
+    },
+    {
+     "s": 0,
+     "text": "Aquí no hay dueños. El refugio es de nadie y, por eso mismo, de todos. Lo pagan los socios del club desde 1958, lo cuido yo desde hace treinta años y lo usa quien lo necesite. Esta noche, treinta y cinco desconocidos."
+    },
+    {
+     "s": 1,
+     "text": "¿Y hay normas? Para saber qué puedo grabar."
+    },
+    {
+     "s": 0,
+     "text": "Tres, y no están escritas. La primera: aquí arriba el que llega cansado tiene prioridad sobre el que llega con prisa. La segunda: nadie se va a la cama sin saber el nombre de la persona que duerme en la litera de al lado. Y la tercera, que te interesa especialmente: lo que alguien llora en esta casa no sale de esta casa."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si alguien quiere salir en un vídeo?"
+    },
+    {
+     "s": 0,
+     "text": "Entonces que te lo diga mirándote a los ojos, no a la pantalla. Créeme, la montaña ya ha visto pasar a muchos conquistadores con cámara. Casi todos acabaron pelando papas en la cocina."
+    },
+    {
+     "s": 1,
+     "text": "Me lo apunto. ¿Dónde está la cocina?"
+    },
+    {
+     "s": 0,
+     "text": "Ves, empiezas a entender."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Desde cuándo pagan los socios el refugio?",
+     "options": [
+      "Desde hace treinta años",
+      "Desde 1958",
+      "Desde el último invierno"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice la primera norma?",
+     "options": [
+      "El primero elige cama",
+      "Los socios mandan",
+      "El cansado va antes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué implica la palabra «conquistadores» en boca de Tina?",
+     "infer": true,
+     "options": [
+      "Que la montaña mata",
+      "Que admira a los famosos",
+      "Que la montaña baja los humos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué indica la pregunta final de Gonzalo?",
+     "infer": true,
+     "options": [
+      "Que tiene hambre",
+      "Que ha captado la idea",
+      "Que quiere irse ya"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué norma no escrita regiría en un espacio compartido que tú cuidaras?",
+     "model": "Que quien ensucia limpia antes de pedir nada."
+    },
+    {
+     "q": "¿Qué diferencia percibes entre vivir una experiencia y narrarla mientras ocurre?",
+     "model": "Al narrarla eliges un público y dejas de estar del todo presente."
+    },
+    {
+     "q": "¿Qué lugar consideras de nadie y de todos a la vez, y cómo se sostiene?",
+     "model": "Una plaza de barrio, que vive del cuidado anónimo de los vecinos."
+    }
+   ],
+   "gaps": "Lo pagan los [socios] del [club] desde 1958, lo [cuido] yo desde hace treinta [años]",
+   "glossary": [
+    {
+     "word": "prioridad",
+     "meaning": "derecho a ir primero"
+    },
+    {
+     "word": "socios",
+     "meaning": "miembros de una asociación"
+    },
+    {
+     "word": "conquistadores",
+     "meaning": "quienes llegan a dominar un territorio"
+    },
+    {
+     "word": "me lo apunto",
+     "meaning": "tomo nota mental"
+    }
+   ]
+  },
+  {
+   "id": "perro",
+   "title": "Hielo entre las almohadillas",
+   "place": "La terraza",
+   "context": "En la terraza, el veterinario examina las patas del perro mientras el niño sostiene la linterna sin decir nada.",
+   "speakers": [
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    },
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mira, aquí, entre las almohadillas. Se le forman bolitas de hielo y por eso cojea. No es grave: se las quitamos con agua tibia y le untamos un poco de mantequilla."
+    },
+    {
+     "s": 1,
+     "text": "¿Mantequilla? ¿Como a una tostada?"
+    },
+    {
+     "s": 0,
+     "text": "Más o menos. Hace de barrera. En el rancho lo hacemos con los perros pastores cuando hiela. ¿Cuánto tiempo hace que lo tienes?"
+    },
+    {
+     "s": 1,
+     "text": "Desde que tenía seis años. Lo eligió mi papá en un albergue. Dice que fue el único que no le ladró."
+    },
+    {
+     "s": 0,
+     "text": "Buen criterio. Los perros que no ladran a los desconocidos suelen ser los que más se apegan a su gente."
+    },
+    {
+     "s": 1,
+     "text": "Ahora mi papá vive en Mendoza y Pisco y yo en Lima. Bueno, a partir de este viaje, Pisco irá conmigo de una casa a otra. Como una maleta, pero que respira."
+    },
+    {
+     "s": 0,
+     "text": "Yo tuve una perra cuando mis padres se separaron. Se llamaba Canela. Durante tres años fue lo único que tenía en las dos casas. La gente cree que los niños necesitan explicaciones; a veces lo que necesitan es algo que no cambie de sitio."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué pasó con Canela?"
+    },
+    {
+     "s": 0,
+     "text": "Vivió quince años. Me acompañó a la universidad. Por ella acabé siendo veterinario, aunque esta noche me haya hecho pasar por médico."
+    },
+    {
+     "s": 1,
+     "text": "Pues a Pisco no le importa nada lo que digas que eres. Solo que le quites el hielo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Para qué usan mantequilla?",
+     "options": [
+      "Para darle de comer",
+      "Para curar una herida",
+      "Como barrera"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde eligió el padre al perro?",
+     "options": [
+      "En un albergue",
+      "En una tienda de Lima",
+      "En la calle"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué expresa Santi al comparar a Pisco con una maleta que respira?",
+     "infer": true,
+     "options": [
+      "Que el animal pesa mucho",
+      "Sus ganas de viajar",
+      "Su vida entre dos hogares"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué vínculo implícito establece Kevin entre su historia y la de Santi?",
+     "infer": true,
+     "options": [
+      "Los dos son de Perú",
+      "Un refugio común ante la ruptura",
+      "Odian la mantequilla"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto o ser vivo funcionó para ti como punto fijo en una etapa de cambios?",
+     "model": "Un cuaderno donde escribía cada noche, en cualquier casa."
+    },
+    {
+     "q": "¿Crees que a veces los niños necesitan menos explicaciones y más constancia?",
+     "model": "Sí, la rutina les dice más que cualquier discurso."
+    },
+    {
+     "q": "¿Qué vocación tuya nació de un vínculo afectivo y no de una decisión racional?",
+     "model": "La enseñanza, por una profesora que me salvó un curso."
+    }
+   ],
+   "gaps": "a veces lo que [necesitan] es [algo] que no [cambie] de [sitio].",
+   "glossary": [
+    {
+     "word": "almohadillas",
+     "meaning": "partes blandas bajo las patas de un animal"
+    },
+    {
+     "word": "untamos",
+     "meaning": "extendemos una sustancia grasa"
+    },
+    {
+     "word": "albergue",
+     "meaning": "lugar que acoge animales abandonados"
+    },
+    {
+     "word": "se apegan",
+     "meaning": "se unen afectivamente"
+    }
+   ]
+  },
+  {
+   "id": "tobillo",
+   "title": "Un vendaje con opiniones",
+   "place": "El cuarto de las botas",
+   "context": "En el cuarto de las botas, la recién casada uruguaya, fisioterapeuta, refuerza el vendaje del instructor.",
+   "speakers": [
+    {
+     "name": "Vera",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Joaquín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Kevin te ha hecho un vendaje de caballo. Literalmente: está tan apretado que te va a cortar la circulación. Déjame rehacerlo."
+    },
+    {
+     "s": 1,
+     "text": "¿Tú también eres médica?"
+    },
+    {
+     "s": 0,
+     "text": "Fisioterapeuta. Trabajo con deportistas de élite en Montevideo. Y te diré lo que les digo a ellos: el cuerpo lleva una contabilidad muy precisa. Cada vez que lo ignoras, apunta la deuda. Y siempre cobra con intereses."
+    },
+    {
+     "s": 1,
+     "text": "Hoy me ha cobrado de golpe."
+    },
+    {
+     "s": 0,
+     "text": "Hoy te ha mandado un aviso. Los futbolistas que atiendo tienen veinticinco años y rodillas de sesenta, porque nunca nadie les enseñó a parar. Tú tienes la suerte de lesionarte el día antes de empezar, no a mitad de temporada."
+    },
+    {
+     "s": 1,
+     "text": "Curiosa manera de ver la suerte."
+    },
+    {
+     "s": 0,
+     "text": "Es la única que tengo esta noche. Mi marido olvidó las cadenas, mi luna de miel se ha convertido en una colchoneta junto a una estufa, y aquí estoy, vendando tobillos ajenos. Si no lo llamo suerte, me pongo a llorar."
+    },
+    {
+     "s": 1,
+     "text": "Pues para estar en una luna de miel fallida, vendas con mucho cariño."
+    },
+    {
+     "s": 0,
+     "text": "Es deformación profesional. Y no la llames fallida todavía: el viaje acaba mañana. Las mejores historias de pareja casi nunca salen como estaban planeadas."
+    },
+    {
+     "s": 1,
+     "text": "Eso díselo a Bruno, que está fuera ayudando a Ramón con la nieve como si buscara redimirse."
+    },
+    {
+     "s": 0,
+     "text": "Ya lo sé. Y precisamente por eso no está todo perdido."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Con quién trabaja Vera?",
+     "options": [
+      "Con niños pequeños del barrio",
+      "Con caballos de carreras famosos",
+      "Con deportistas de élite"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué problema tenía el vendaje de Kevin?",
+     "options": [
+      "Apretaba demasiado",
+      "Era de tela vieja y rota",
+      "Estaba suelto del todo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué recurso usa Vera para sobrellevar su noche?",
+     "infer": true,
+     "options": [
+      "Llamar suerte a los reveses",
+      "Quejarse sin parar",
+      "Ignorar a Bruno toda la noche"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué deja entender la última frase de Vera?",
+     "infer": true,
+     "options": [
+      "Que quiere divorciarse",
+      "Que está agotada",
+      "Que valora a Bruno"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué deuda le has ido acumulando a tu cuerpo y cómo te la ha cobrado?",
+     "model": "Años de malas posturas que acabaron en una contractura crónica."
+    },
+    {
+     "q": "¿Hasta qué punto llamar «suerte» a un contratiempo es sabiduría o autoengaño?",
+     "model": "Es sabiduría si te ayuda a actuar; autoengaño si te paraliza."
+    },
+    {
+     "q": "¿Qué historia tuya salió mejor precisamente porque no se cumplió el plan?",
+     "model": "Un viaje en el que perdimos el tren y descubrimos un pueblo precioso."
+    }
+   ],
+   "gaps": "Cada vez que lo [ignoras], [apunta] la [deuda]. Y siempre [cobra] con intereses.",
+   "glossary": [
+    {
+     "word": "contabilidad",
+     "meaning": "registro de lo que se debe y se tiene"
+    },
+    {
+     "word": "intereses",
+     "meaning": "dinero extra que se paga por una deuda"
+    },
+    {
+     "word": "deformación profesional",
+     "meaning": "hábito que deja el trabajo"
+    },
+    {
+     "word": "redimirse",
+     "meaning": "compensar una falta"
+    }
+   ]
+  },
+  {
+   "id": "lunamiel",
+   "title": "Una novia y una escéptica",
+   "place": "El comedor, la mesa de la ventana",
+   "context": "En la mesa de la ventana, la recién casada conversa con la chica que pronto cumplirá dieciocho años.",
+   "speakers": [
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Vera",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Perdona que te lo pregunte así, pero ¿no te dio miedo casarte? Mis padres están divorciados, mis tíos también. En mi familia el matrimonio es una especie de deporte de riesgo."
+    },
+    {
+     "s": 1,
+     "text": "Miedo, no. Vértigo, sí. Que no es lo mismo. El miedo te paraliza; el vértigo te avisa de que estás a cierta altura."
+    },
+    {
+     "s": 0,
+     "text": "¿Y cómo sabes que no vas a acabar como mis padres?"
+    },
+    {
+     "s": 1,
+     "text": "No lo sé. Nadie lo sabe. Lo único que tengo claro es que no me casé con el Bruno ideal, sino con este, el que olvida las cadenas y luego pasa dos horas quitando nieve para que yo no tenga que pedirle perdón primero."
+    },
+    {
+     "s": 0,
+     "text": "Eso suena a resignación."
+    },
+    {
+     "s": 1,
+     "text": "Suena a conocimiento. La resignación es aguantar lo que no quieres. Lo mío es elegir sabiendo lo que hay. Hoy hemos discutido como nunca, y ¿sabes qué? Ha sido la conversación más sincera desde que nos conocemos."
+    },
+    {
+     "s": 0,
+     "text": "Mis padres nunca discutían. Un día, simplemente, dejaron de hablarse."
+    },
+    {
+     "s": 1,
+     "text": "Pues ahí lo tienes. A veces el silencio es más peligroso que el portazo. Si algún día te casas, desconfía de la calma perfecta."
+    },
+    {
+     "s": 0,
+     "text": "Si algún día me caso, te invito para que me lo recuerdes."
+    },
+    {
+     "s": 1,
+     "text": "Trato hecho. Aunque, conociéndote un poco, igual me invitas a una expedición antes que a una boda."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo describe Maite el matrimonio en su familia?",
+     "options": [
+      "Un deporte de riesgo",
+      "Un negocio familiar serio",
+      "Una fiesta larga y cara"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué diferencia hace Vera entre miedo y vértigo?",
+     "options": [
+      "El vértigo solo avisa",
+      "El miedo es más útil siempre",
+      "No ve ninguna diferencia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué distingue, según Vera, su postura de la resignación?",
+     "infer": true,
+     "options": [
+      "Aguanta sin quejarse",
+      "Espera que él cambie",
+      "Elige sabiendo lo que hay"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué intuye Vera sobre el futuro de Maite?",
+     "infer": true,
+     "options": [
+      "Que se casará muy pronto",
+      "Que preferirá la aventura",
+      "Que nunca saldrá de casa"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué diferencia trazas tú entre resignarse y aceptar con lucidez?",
+     "model": "Resignarse es callar; aceptar es seguir eligiendo cada día."
+    },
+    {
+     "q": "¿Has visto alguna relación que se rompiera más por silencio que por conflicto?",
+     "model": "La de unos amigos que dejaron de contarse cosas pequeñas."
+    },
+    {
+     "q": "¿Qué te provoca vértigo sin llegar a paralizarte?",
+     "model": "Hablar en público ante gente que admiro."
+    }
+   ],
+   "gaps": "El [miedo] te [paraliza]; el [vértigo] te [avisa] de que estás a cierta altura.",
+   "glossary": [
+    {
+     "word": "ideal",
+     "meaning": "perfecto, como se imagina"
+    },
+    {
+     "word": "vértigo",
+     "meaning": "sensación de inestabilidad ante la altura"
+    },
+    {
+     "word": "resignación",
+     "meaning": "aceptación pasiva de algo malo"
+    },
+    {
+     "word": "portazo",
+     "meaning": "golpe fuerte al cerrar una puerta"
+    }
+   ]
+  },
+  {
+   "id": "nieve",
+   "title": "Una montaña sin leyenda",
+   "place": "La leñera",
+   "context": "Junto a la leñera, el señor mexicano, que ya ha confesado sus mentiras, le cuenta a la chica de Puerto Rico una historia distinta.",
+   "speakers": [
+    {
+     "name": "Rodolfo",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "Puerto Rico",
+     "voice": "es-PR-KarinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Don Rodolfo, ya sé que lo del oso era mentira. Pero cuénteme algo de la montaña que sea verdad. Algo pequeño."
+    },
+    {
+     "s": 0,
+     "text": "Algo pequeño… Mira esa nieve que estás pisando. Hace un mes era nube sobre el Pacífico. Antes, quizás, agua de un río chileno. Dentro de tres meses bajará derretida hasta las viñas de Mendoza, y en dos años alguien en Puerto Rico se tomará una copa de vino hecha, en parte, con este mismo copo."
+    },
+    {
+     "s": 1,
+     "text": "¿Eso es verdad?"
+    },
+    {
+     "s": 0,
+     "text": "Tan verdad como que mi padre lo explicaba así. Era hidrólogo antes que montañista. Decía que la gente sube a las cumbres buscando leyendas, cuando la verdadera historia de una montaña es el agua que regala."
+    },
+    {
+     "s": 1,
+     "text": "Es más bonito que lo del oso."
+    },
+    {
+     "s": 0,
+     "text": "Y no necesita adornos. Ahí está la lección que he tardado sesenta años en entender: lo verdadero, bien contado, supera a cualquier invención. El problema es que contar bien la verdad exige más trabajo que inventar."
+    },
+    {
+     "s": 1,
+     "text": "En mi isla tenemos un dicho: «el que inventa, se cansa». Porque tiene que acordarse de todo lo que inventó."
+    },
+    {
+     "s": 0,
+     "text": "Ese refrán me habría ahorrado medio siglo de agotamiento. ¿Me lo regalas?"
+    },
+    {
+     "s": 1,
+     "text": "Se lo cambio por la historia del copo. Se la voy a contar a mi abuela tal cual, sin osos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué era el padre de Rodolfo antes que montañista?",
+     "options": [
+      "Guía de turistas",
+      "Profesor de historia",
+      "Hidrólogo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Adónde bajará la nieve derretida?",
+     "options": [
+      "A las viñas",
+      "Al mar Caribe",
+      "A un lago helado"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué ha aprendido Rodolfo sobre contar historias?",
+     "infer": true,
+     "options": [
+      "Que mentir divierte",
+      "Que la verdad bien narrada vale más",
+      "Que nadie escucha"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué implica el refrán de Lucía aplicado a Rodolfo?",
+     "infer": true,
+     "options": [
+      "Que es muy perezoso",
+      "Que inventa muy poco",
+      "Que mentir lo ha agotado"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué verdad cotidiana te parece más asombrosa que muchas leyendas?",
+     "model": "Que la luz que vemos de algunas estrellas salió antes de que existiéramos."
+    },
+    {
+     "q": "¿Por qué crees que contar bien la verdad exige más trabajo que inventar?",
+     "model": "Porque obliga a investigar y a renunciar al efecto fácil."
+    },
+    {
+     "q": "¿Qué refrán de tu tierra resume una lección que te costó aprender?",
+     "model": "«Del dicho al hecho hay mucho trecho», sobre mis promesas de enero."
+    }
+   ],
+   "gaps": "lo [verdadero], bien [contado], [supera] a cualquier [invención].",
+   "glossary": [
+    {
+     "word": "leyenda",
+     "meaning": "relato tradicional con elementos fantásticos"
+    },
+    {
+     "word": "hidrólogo",
+     "meaning": "experto en el agua de la Tierra"
+    },
+    {
+     "word": "adornos",
+     "meaning": "elementos añadidos para embellecer"
+    },
+    {
+     "word": "agotamiento",
+     "meaning": "cansancio extremo"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "Un chef sin estrellas",
+   "place": "La cocina",
+   "context": "Mientras el guiso se hace sobre la estufa, la presentadora panameña descubre el pasado profesional del cocinero ecuatoriano.",
+   "speakers": [
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    },
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Wilson, este guiso tiene algo que no entiendo. Con papas, cebolla y cuatro especias, sabe a restaurante caro."
+    },
+    {
+     "s": 1,
+     "text": "Es que lo fue. Durante once años fui jefe de cocina en el hotel más lujoso de Quito. Aparecí en revistas, me dieron premios, cociné para dos presidentes."
+    },
+    {
+     "s": 0,
+     "text": "¿Y cómo se pasa de ahí a un refugio sin gas?"
+    },
+    {
+     "s": 1,
+     "text": "Un día, en plena cena de gala, me di cuenta de que llevaba tres años sin ver a nadie comer lo que yo cocinaba. Los platos salían por una puerta y volvían vacíos por otra. Yo solo veía los platos."
+    },
+    {
+     "s": 0,
+     "text": "Y aquí ve las caras."
+    },
+    {
+     "s": 1,
+     "text": "Aquí la cocina tiene una ventana al comedor. Veo al que llega temblando y a los diez minutos se ríe con una cuchara en la mano. Ningún premio me dio eso."
+    },
+    {
+     "s": 0,
+     "text": "Yo tengo algo parecido con la tele. Sé que me ven miles de personas, pero nunca veo a ninguna. Hablo a una lente negra."
+    },
+    {
+     "s": 1,
+     "text": "Pues esta noche ha hablado usted con treinta y cinco caras. Y todas le han hecho preguntas sobre el viento."
+    },
+    {
+     "s": 0,
+     "text": "Es verdad. Nunca me habían preguntado tanto sobre algo que de verdad sé."
+    },
+    {
+     "s": 1,
+     "text": "Ahí lo tiene. A veces hay que perder el escenario para encontrar al público."
+    },
+    {
+     "s": 0,
+     "text": "Esa frase la voy a robar para mi despedida, si algún día dejo la tele."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde trabajó Wilson once años?",
+     "options": [
+      "En un barco de lujo por el Caribe",
+      "En la tele de su país natal",
+      "En un hotel de Quito"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para quién cocinó en el hotel?",
+     "options": [
+      "Para un futbolista",
+      "Para la reina de España",
+      "Para dos presidentes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué echaba de menos Wilson en su antiguo trabajo?",
+     "infer": true,
+     "options": [
+      "Ver comer a la gente",
+      "Un sueldo más alto",
+      "Tener más premios"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué sugiere la última intervención de Margarita?",
+     "infer": true,
+     "options": [
+      "Que odia a Wilson",
+      "Que quiere ser chef",
+      "Que piensa dejar la tele"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué trabajo dejarías aunque te diera prestigio si perdieras el contacto humano?",
+     "model": "Uno de despacho donde nunca viera a quien recibe mi trabajo."
+    },
+    {
+     "q": "¿En qué profesiones el prestigio aleja de las personas a las que se sirve?",
+     "model": "En la alta cirugía o en la gran política, a veces."
+    },
+    {
+     "q": "¿Qué significa para ti perder el escenario para encontrar al público?",
+     "model": "Renunciar a la visibilidad para ganar cercanía y sentido."
+    }
+   ],
+   "gaps": "Los [platos] salían por una [puerta] y [volvían] [vacíos] por otra.",
+   "glossary": [
+    {
+     "word": "especias",
+     "meaning": "sustancias vegetales que dan sabor"
+    },
+    {
+     "word": "cena de gala",
+     "meaning": "cena elegante y formal"
+    },
+    {
+     "word": "lente",
+     "meaning": "cristal de una cámara"
+    },
+    {
+     "word": "escenario",
+     "meaning": "lugar donde se actúa ante el público"
+    }
+   ]
+  },
+  {
+   "id": "olla",
+   "title": "Jallalla",
+   "place": "Las literas pequeñas",
+   "context": "En las literas pequeñas, la señora boliviana le enseña una palabra de su lengua al veterinario de Texas, que apenas habla con su propia abuela.",
+   "speakers": [
+    {
+     "name": "Rosa",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Doña Rosa, ¿qué dijo antes, cuando todos aplaudieron la sopa? Una palabra que no he entendido."
+    },
+    {
+     "s": 0,
+     "text": "Jallalla. Es aimara. Se dice en las fiestas, en los brindis, cuando algo sale bien a pesar de todo. Es como desear que la vida siga y florezca."
+    },
+    {
+     "s": 1,
+     "text": "Qué bonito. Mi abuela es de Chihuahua y habla rarámuri, pero yo no sé ni una palabra. En casa le daba vergüenza hablarlo delante de los gringos."
+    },
+    {
+     "s": 0,
+     "text": "A mi madre le pegaban en la escuela por hablar aimara. Por eso no se lo enseñó a sus hijos. A mí me lo enseñó mi abuela, a escondidas, en la cocina."
+    },
+    {
+     "s": 1,
+     "text": "¿Y sus hijos lo hablan?"
+    },
+    {
+     "s": 0,
+     "text": "Rubén entiende, pero contesta en castellano. Es lo que pasa: las lenguas no se pierden de golpe, se van apagando en la cocina, de abuela a nieto, como un fuego que nadie alimenta."
+    },
+    {
+     "s": 1,
+     "text": "Mi abuela tiene noventa años. Hace meses que no la llamo."
+    },
+    {
+     "s": 0,
+     "text": "Pues cuando bajes, llámala y pídele que te enseñe una palabra. Solo una. Las abuelas no esperan que aprendas todo; esperan que preguntes."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si me pregunta por qué ahora?"
+    },
+    {
+     "s": 0,
+     "text": "Le dices que una vieja boliviana te lo mandó desde un refugio aislado por la nieve. Las abuelas nos entendemos sin necesidad de traductor."
+    },
+    {
+     "s": 1,
+     "text": "Jallalla, entonces."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De dónde es la abuela de Kevin?",
+     "options": [
+      "De Chihuahua",
+      "De la ciudad de La Paz",
+      "De un rancho de Texas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde aprendió Rosa el aimara?",
+     "options": [
+      "En una cocina",
+      "En la escuela del pueblo",
+      "En la universidad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué metáfora usa Rosa sobre la pérdida de las lenguas?",
+     "infer": true,
+     "options": [
+      "Un río que se seca",
+      "Una puerta cerrada",
+      "Un fuego descuidado"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué decide Kevin implícitamente al final?",
+     "infer": true,
+     "options": [
+      "Estudiar aimara en serio",
+      "Quedarse en Bolivia",
+      "Volver a llamar a casa"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué palabra de una lengua familiar o regional te gustaría que no se perdiera?",
+     "model": "Una expresión gallega que usaba mi abuelo para la lluvia fina."
+    },
+    {
+     "q": "¿Por qué crees que algunas familias dejan de transmitir su lengua?",
+     "model": "Por vergüenza, discriminación o la presión de integrarse."
+    },
+    {
+     "q": "¿Qué pregunta le harías a una persona mayor de tu familia antes de que sea tarde?",
+     "model": "Cómo vivía de niña y qué echaba de menos de entonces."
+    }
+   ],
+   "gaps": "las [lenguas] no se [pierden] de [golpe], se van [apagando] en la cocina",
+   "glossary": [
+    {
+     "word": "aimara",
+     "meaning": "lengua indígena de Bolivia, Perú y Chile"
+    },
+    {
+     "word": "florezca",
+     "meaning": "dé flores, prospere"
+    },
+    {
+     "word": "a escondidas",
+     "meaning": "en secreto"
+    },
+    {
+     "word": "traductor",
+     "meaning": "persona que pasa un texto a otra lengua"
+    }
+   ]
+  },
+  {
+   "id": "senal",
+   "title": "Testigos",
+   "place": "El mirador",
+   "context": "En el rincón de la radio, el influencer pregunta al radioaficionado salvadoreño qué diferencia hay entre informar y exhibir.",
+   "speakers": [
+    {
+     "name": "Gonzalo",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    },
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Don Óscar, usted transmite mensajes desde los catorce años. ¿Nunca tuvo la tentación de contar lo que oía? Las historias de la gente, digo."
+    },
+    {
+     "s": 1,
+     "text": "Constantemente. En el terremoto del ochenta y seis yo pasaba mensajes de madres que buscaban a sus hijos entre los escombros. Algunas historias acababan bien, otras no. Un periodista me ofreció dinero por las grabaciones."
+    },
+    {
+     "s": 0,
+     "text": "¿Y?"
+    },
+    {
+     "s": 1,
+     "text": "Le dije que no. Aquellas voces me las habían confiado para que llegaran a alguien concreto, no para que las oyera todo el país. Un testigo no es un dueño. Hay una diferencia enorme entre dar fe de algo y apropiarse de ello."
+    },
+    {
+     "s": 0,
+     "text": "Yo esta noche grabé el alud y lo primero que pensé fue en las visitas. No en la gente de los coches."
+    },
+    {
+     "s": 1,
+     "text": "Eres joven y te pagan por eso. No te juzgo. Pero luego grabaste el mensaje con los nombres, para tranquilizar a las familias. Ahí fuiste testigo de verdad."
+    },
+    {
+     "s": 0,
+     "text": "Ese vídeo es el más feo que he hecho y el único del que me siento orgulloso."
+    },
+    {
+     "s": 1,
+     "text": "Suele pasar. Lo útil rara vez es bonito. Y lo bonito, si no sirve para nada, se olvida enseguida."
+    },
+    {
+     "s": 0,
+     "text": "¿Cree que puedo ganarme la vida siendo testigo y no exhibidor?"
+    },
+    {
+     "s": 1,
+     "text": "Eso no lo sé. Pero te garantizo que dormirás mejor. Bueno, si Don Evaristo te deja."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué le ofreció un periodista a Óscar?",
+     "options": [
+      "Un puesto en la radio",
+      "Dinero",
+      "Un premio nacional"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué pensó Gonzalo primero al grabar el alud?",
+     "options": [
+      "En su madre en Bogotá",
+      "En las visitas",
+      "En los heridos del alud"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué distinción ética plantea Óscar?",
+     "infer": true,
+     "options": [
+      "Grabar de día o de noche",
+      "Atestiguar frente a apropiarse",
+      "Usar radio o teléfono"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tono tiene la alusión final a Don Evaristo?",
+     "infer": true,
+     "options": [
+      "Humorístico",
+      "Amargo y crítico",
+      "Preocupado"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Dónde sitúas la frontera entre informar sobre el sufrimiento ajeno y explotarlo?",
+     "model": "En si la persona afectada gana algo con que se cuente."
+    },
+    {
+     "q": "¿Qué confidencia guardaste aunque contarla te habría dado algún beneficio?",
+     "model": "El secreto de un compañero que habría arruinado su carrera."
+    },
+    {
+     "q": "¿Estás de acuerdo con que lo útil rara vez es bonito?",
+     "model": "No del todo; el buen diseño demuestra que pueden coincidir."
+    }
+   ],
+   "gaps": "Un [testigo] no es un [dueño]. Hay una [diferencia] [enorme] entre dar fe de algo",
+   "glossary": [
+    {
+     "word": "grabaciones",
+     "meaning": "sonidos o imágenes guardados"
+    },
+    {
+     "word": "escombros",
+     "meaning": "restos de edificios destruidos"
+    },
+    {
+     "word": "dar fe",
+     "meaning": "asegurar que algo es verdad porque se ha visto"
+    },
+    {
+     "word": "apropiarse",
+     "meaning": "hacer algo propio sin derecho"
+    }
+   ]
+  },
+  {
+   "id": "cumbres",
+   "title": "Dos viejos y una medalla",
+   "place": "El comedor, junto a la estufa",
+   "context": "Junto a la estufa, el señor de las cumbres inventadas y el campeón de ronquidos comparan sus respectivas leyendas.",
+   "speakers": [
+    {
+     "name": "Evaristo",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Rodolfo",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Así que usted es el del oso. Me lo ha contado el niño. Dice que se lo desmontó en dos preguntas."
+    },
+    {
+     "s": 1,
+     "text": "En una y media. Ese chico será fiscal. Y usted es el del concurso de ronquidos, ¿no? Eso sí que me suena a invento."
+    },
+    {
+     "s": 0,
+     "text": "Ah, no, señor. Lo mío está documentado. Tengo la medalla, el diploma de la parroquia y una foto en el periódico del pueblo. Mi mujer la tiene enmarcada en el baño, para que la vea cada mañana y se acuerde de por qué no puede descansar."
+    },
+    {
+     "s": 1,
+     "text": "Qué envidia. Usted tiene una verdad absurda y yo una mentira sensata. Los dos acabamos con el mismo público riéndose."
+    },
+    {
+     "s": 0,
+     "text": "La diferencia es que a mí se ríen conmigo y a usted, hasta esta noche, se reían de usted."
+    },
+    {
+     "s": 1,
+     "text": "Duro, pero justo. ¿Sabe qué es lo peor? Que las mentiras, de tanto contarlas, acaban pareciéndote recuerdos. Hubo noches en que soñé con aquel oso."
+    },
+    {
+     "s": 0,
+     "text": "A mi edad, señor, la memoria inventa sola. No necesita que la ayudemos. Mejor dedicarse a coleccionar verdades raras, que esas no hay que defenderlas."
+    },
+    {
+     "s": 1,
+     "text": "¿Y dónde encuentro yo una verdad rara a estas alturas?"
+    },
+    {
+     "s": 0,
+     "text": "Aquí mismo. Mañana cuente que pasó la noche en un refugio aislado escuchando a un campeón de ronquidos dar consejos de vida. Nadie se lo va a creer, y será verdad."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde tiene enmarcada la foto la mujer de Evaristo?",
+     "options": [
+      "En el salón",
+      "En el baño",
+      "En la iglesia"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿En cuántas preguntas desmontó Santi la historia?",
+     "options": [
+      "En dos solas",
+      "En diez preguntas",
+      "En una y media"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué contraste establece Rodolfo entre ambos?",
+     "infer": true,
+     "options": [
+      "Verdad absurda y mentira creíble",
+      "Un viejo rico y uno pobre",
+      "Dos amigos de infancia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué ironía encierra la propuesta final de Evaristo?",
+     "infer": true,
+     "options": [
+      "Un insulto disimulado",
+      "Una verdad increíble",
+      "Un consejo médico"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué verdad de tu vida es tan rara que la gente cree que la inventas?",
+     "model": "Que coincidí tres veces con el mismo desconocido en tres países distintos."
+    },
+    {
+     "q": "¿Crees que una mentira repetida puede acabar confundiéndose con un recuerdo?",
+     "model": "Sí, la memoria se reconstruye cada vez que contamos algo."
+    },
+    {
+     "q": "¿Qué diferencia hay entre que se rían contigo y que se rían de ti?",
+     "model": "En el primer caso compartes el humor; en el segundo eres su objeto."
+    }
+   ],
+   "gaps": "Usted tiene una [verdad] [absurda] y yo una [mentira] [sensata].",
+   "glossary": [
+    {
+     "word": "desmontó",
+     "meaning": "deshizo un argumento mostrando sus fallos"
+    },
+    {
+     "word": "fiscal",
+     "meaning": "abogado que acusa en un juicio"
+    },
+    {
+     "word": "enmarcada",
+     "meaning": "puesta en un marco"
+    },
+    {
+     "word": "coleccionar",
+     "meaning": "reunir objetos de un mismo tipo"
+    }
+   ]
+  },
+  {
+   "id": "ronquidos",
+   "title": "Pastillas y humor negro",
+   "place": "Las literas grandes",
+   "context": "En el rincón de la radio, la enfermera controla el pulso del campeón paraguayo, que no pierde ocasión de hacer chistes.",
+   "speakers": [
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    },
+    {
+     "name": "Evaristo",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Don Evaristo, ochenta y ocho pulsaciones. Algo alto. ¿Ha tomado la pastilla de las diez?"
+    },
+    {
+     "s": 1,
+     "text": "Me la he tomado, mija. Con un traguito de mate, que el doctor dice que no, pero el doctor no está aquí."
+    },
+    {
+     "s": 0,
+     "text": "Ni el doctor ni el mate deberían estar en la misma frase esta noche. ¿Cuántas le quedan?"
+    },
+    {
+     "s": 1,
+     "text": "Dos. Una para las ocho y otra de reserva, por si el destino se pone creativo."
+    },
+    {
+     "s": 0,
+     "text": "Le habla una enfermera con veinte años de oficio: no me haga gracia con el corazón."
+    },
+    {
+     "s": 1,
+     "text": "Usted perdone. Es que con ochenta y un años, o uno se ríe de la muerte o se pasa el día mirándola de reojo. Yo he preferido reírme. Mi mujer dice que es mi forma de rezar."
+    },
+    {
+     "s": 0,
+     "text": "En mi tierra, en Bioko, los viejos dicen que la muerte no visita las casas donde se ríe fuerte, porque le da vergüenza interrumpir."
+    },
+    {
+     "s": 1,
+     "text": "Entonces este refugio está protegido. Hoy se ha reído más gente aquí que en mi pueblo en un año."
+    },
+    {
+     "s": 0,
+     "text": "Igualmente, mañana va usted en el primer viaje. Y sin mate."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si me porto bien, me deja un traguito en la máquina?"
+    },
+    {
+     "s": 0,
+     "text": "Si se porta bien, le dejo despedirse de Tina con una canción. Que es más de lo que le ofrecería cualquier médico."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas pulsaciones tiene Don Evaristo?",
+     "options": [
+      "Sesenta",
+      "Ochenta y ocho",
+      "Ciento veinte o más"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué bebida tomó con la pastilla?",
+     "options": [
+      "Mate",
+      "Agua",
+      "Té de coca"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué función cumple el humor para Evaristo?",
+     "infer": true,
+     "options": [
+      "Le sirve para ligar",
+      "Convivir con la muerte",
+      "Olvidar su pueblo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué revela la respuesta final de Fátima?",
+     "infer": true,
+     "options": [
+      "Indiferencia total",
+      "Firmeza con ternura",
+      "Que desconfía de él"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué papel tiene el humor negro en tu familia o tu cultura?",
+     "model": "Lo usamos en los velorios para aliviar la tensión."
+    },
+    {
+     "q": "¿Qué dicho de tu tierra habla de la muerte con ingenio?",
+     "model": "«Hierba mala nunca muere», que se dice con cariño a los viejos tercos."
+    },
+    {
+     "q": "¿Cómo reaccionas cuando alguien bromea sobre su propia salud delicada?",
+     "model": "Le sigo la broma, pero sin perder de vista lo importante."
+    }
+   ],
+   "gaps": "o uno se [ríe] de la [muerte] o se pasa el [día] [mirándola] de reojo.",
+   "glossary": [
+    {
+     "word": "pulsaciones",
+     "meaning": "latidos del corazón por minuto"
+    },
+    {
+     "word": "traguito",
+     "meaning": "pequeña cantidad de bebida"
+    },
+    {
+     "word": "de reojo",
+     "meaning": "mirando de lado, con disimulo"
+    },
+    {
+     "word": "interrumpir",
+     "meaning": "cortar algo que está pasando"
+    }
+   ]
+  },
+  {
+   "id": "dedos",
+   "title": "Español de casa, español de tele",
+   "place": "El cuarto de secado",
+   "context": "En el cuarto de secado, el veterinario de Texas le confiesa a la presentadora panameña una inseguridad lingüística.",
+   "speakers": [
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    },
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Usted habla un español tan limpio… En la tele todos hablan así. Yo cuando abro la boca en México me dicen pocho, y en Texas me dicen que tengo acento."
+    },
+    {
+     "s": 1,
+     "text": "«Limpio» no existe, Kevin. Lo que tú oyes en la tele es un español neutro que nos obligan a usar para que nos entiendan de Tijuana a Buenos Aires. En casa, con mi madre, hablo como en Colón, y te aseguro que no lo entenderías."
+    },
+    {
+     "s": 0,
+     "text": "O sea que usted también tiene dos idiomas."
+    },
+    {
+     "s": 1,
+     "text": "Dos registros, por lo menos. Lo que me preocupa es que la gente como tú piense que su español es de segunda. Tu español es el de tu familia, el que te enseñó tu abuela. Tiene historia."
+    },
+    {
+     "s": 0,
+     "text": "Tiene palabras raras. Digo «troca» por camioneta, «parquear»…"
+    },
+    {
+     "s": 1,
+     "text": "«Parquear» se dice en media América Latina. Y «troca» tiene más poesía que «camioneta». Las lenguas viven de esas mezclas; las que no se mezclan, se mueren en los diccionarios."
+    },
+    {
+     "s": 0,
+     "text": "Nadie me había dicho eso nunca. Siempre me corregían."
+    },
+    {
+     "s": 1,
+     "text": "Pues aquí arriba nadie te ha corregido en toda la noche. Te han entendido una boliviana, un paraguayo, una chilena y una servidora. Eso es hablar bien."
+    },
+    {
+     "s": 0,
+     "text": "Visto así, mi español ha superado un examen internacional."
+    },
+    {
+     "s": 1,
+     "text": "Con nota. Aunque lo de decir que eras médico no te lo apruebo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo llaman a Kevin en México?",
+     "options": [
+      "Pocho",
+      "Gringo",
+      "Primo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde habla Margarita sin español neutro?",
+     "options": [
+      "En la tele de Panamá",
+      "Con sus jefes",
+      "Con su madre"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué defiende Margarita sobre las mezclas lingüísticas?",
+     "infer": true,
+     "options": [
+      "Que deben evitarse",
+      "Que son de jóvenes",
+      "Que mantienen viva una lengua"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué matiz añade la última frase de Margarita?",
+     "infer": true,
+     "options": [
+      "Un elogio serio",
+      "Un reproche en broma",
+      "Un insulto"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué palabra de tu variedad del español te han corregido y defiendes?",
+     "model": "«Ahorita», que en mi tierra puede significar dentro de mucho."
+    },
+    {
+     "q": "¿Qué registro usas en tu casa que nunca usarías en público?",
+     "model": "Uno lleno de diminutivos y apodos familiares."
+    },
+    {
+     "q": "¿Crees que existe un español «limpio» o neutro de verdad?",
+     "model": "Existe como convención útil, no como variedad superior."
+    }
+   ],
+   "gaps": "las que no se [mezclan], se [mueren] en los [diccionarios]. Nadie me había [dicho] eso nunca.",
+   "glossary": [
+    {
+     "word": "pocho",
+     "meaning": "término para un mexicano de EE. UU. que ha perdido parte del idioma"
+    },
+    {
+     "word": "registros",
+     "meaning": "formas de hablar según la situación"
+    },
+    {
+     "word": "troca",
+     "meaning": "camioneta, en el español de la frontera"
+    },
+    {
+     "word": "una servidora",
+     "meaning": "yo, de forma modesta"
+    }
+   ]
+  },
+  {
+   "id": "cenizas",
+   "title": "Lo que se llevó el agua",
+   "place": "La capilla de la despensa",
+   "context": "En la pequeña capilla, la chica de Puerto Rico encuentra a la viuda venezolana y le habla de su abuelo.",
+   "speakers": [
+    {
+     "name": "Lucía",
+     "country": "Puerto Rico",
+     "voice": "es-PR-KarinaNeural"
+    },
+    {
+     "name": "Sofía",
+     "country": "Venezuela",
+     "voice": "es-VE-PaolaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Doña Sofía, ¿puedo sentarme? Es que mi abuelo también… bueno, no tenemos cenizas. El huracán se llevó la casa con todo dentro. A él lo enterramos en San Juan, pero de sus cosas no quedó nada."
+    },
+    {
+     "s": 1,
+     "text": "Siéntate, mi niña. ¿Nada de nada?"
+    },
+    {
+     "s": 0,
+     "text": "Una caja de dominó. La encontraron en el barro, a dos calles. Él jugaba todas las tardes con los vecinos en la acera. Ahora la tengo yo y no he vuelto a abrirla."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué?"
+    },
+    {
+     "s": 0,
+     "text": "Porque me da miedo que falte alguna ficha. Mientras está cerrada, está completa."
+    },
+    {
+     "s": 1,
+     "text": "Te entiendo mejor de lo que crees. Yo he tardado nueve meses en abrir este termo. Pensaba que mientras no lo abriera, Aníbal seguía en algún sitio, esperando el año que viene."
+    },
+    {
+     "s": 0,
+     "text": "¿Y qué ha cambiado?"
+    },
+    {
+     "s": 1,
+     "text": "Que he entendido que la caja cerrada no lo protege a él, me protege a mí de despedirme. Y eso tiene un precio: te quedas detenida en la puerta."
+    },
+    {
+     "s": 0,
+     "text": "Entonces, ¿debería abrir el dominó?"
+    },
+    {
+     "s": 1,
+     "text": "No esta noche, ni porque te lo diga una vieja en una capilla. Pero un día, cuando estés con alguien que lo conoció, ábrelo y juega una partida. Si falta una ficha, la sustituyes con una piedra de aquí. Así tu abuelo tendrá una ficha de montaña."
+    },
+    {
+     "s": 0,
+     "text": "Él nunca vio la nieve."
+    },
+    {
+     "s": 1,
+     "text": "Pues ya va siendo hora."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué se conservó del abuelo de Lucía?",
+     "options": [
+      "Un dominó",
+      "Una foto de familia",
+      "Su reloj de oro"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuánto tardó Sofía en abrir el termo?",
+     "options": [
+      "Nueve meses",
+      "Un año",
+      "Tres días nada más"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere decir Lucía con «mientras está cerrada, está completa»?",
+     "infer": true,
+     "options": [
+      "Que evita confirmar la pérdida",
+      "Que le gusta el orden",
+      "Que la caja está rota"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué sentido simbólico tiene la piedra de montaña?",
+     "infer": true,
+     "options": [
+      "Ganar la partida",
+      "Decorar la caja vieja",
+      "Unir pasado y presente"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto heredado te cuesta abrir, usar o tocar, y por qué?",
+     "model": "Una carta de mi abuela que todavía no he leído entera."
+    },
+    {
+     "q": "¿Estás de acuerdo con que no despedirse también tiene un precio?",
+     "model": "Sí, te deja viviendo a medias en el pasado."
+    },
+    {
+     "q": "¿Qué ritual inventarías para honrar a alguien que perdió todo en una catástrofe?",
+     "model": "Plantar un árbol en el lugar donde estaba su casa."
+    }
+   ],
+   "gaps": "la caja [cerrada] no lo [protege] a él, me protege a mí de [despedirme]. Y eso tiene un [precio]",
+   "glossary": [
+    {
+     "word": "barro",
+     "meaning": "tierra mezclada con agua"
+    },
+    {
+     "word": "acera",
+     "meaning": "parte de la calle para caminar"
+    },
+    {
+     "word": "ficha",
+     "meaning": "pieza de un juego"
+    },
+    {
+     "word": "detenida",
+     "meaning": "parada, sin avanzar"
+    }
+   ]
+  },
+  {
+   "id": "cumple",
+   "title": "Dieciocho en 1964",
+   "place": "El comedor, la mesa larga",
+   "context": "Pasada la medianoche, la cumpleañera hondureña se sienta junto a la señora de La Paz, que recuerda su propia mayoría de edad.",
+   "speakers": [
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Rosa",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Doña Rosa, ¿cómo fue su cumpleaños de dieciocho?"
+    },
+    {
+     "s": 1,
+     "text": "Uy, mija, eso fue en 1964. Lo celebré pelando papas, como esta noche. Al día siguiente me casaba."
+    },
+    {
+     "s": 0,
+     "text": "¿A los dieciocho? ¿Usted quería?"
+    },
+    {
+     "s": 1,
+     "text": "Nadie me lo preguntó, que viene a ser lo mismo. Era un buen hombre, eso sí. Tuve suerte dentro de lo que no escogí yo. Pero esa noche, pelando papas, pensé que me habría gustado ser maestra."
+    },
+    {
+     "s": 0,
+     "text": "Yo esta noche he decidido que quiero estudiar Geología, y me parece una revolución. Al lado de lo suyo, es un capricho."
+    },
+    {
+     "s": 1,
+     "text": "No digas eso. Lo tuyo es lo mismo que yo quería, solo que tú puedes. Que puedas no lo hace menos importante. Lo hace más."
+    },
+    {
+     "s": 0,
+     "text": "¿Más?"
+    },
+    {
+     "s": 1,
+     "text": "Claro. Cada vez que una chica elige su camino, cobra una deuda que tenían pendiente sus abuelas. Tú no estudias solo por ti. Estudias por mí, por tu bisabuela y por todas las que pelaron papas en vez de abrir un libro."
+    },
+    {
+     "s": 0,
+     "text": "Eso es mucha responsabilidad para una noche de cumpleaños."
+    },
+    {
+     "s": 1,
+     "text": "Bah, la responsabilidad pesa menos de lo que parece si la llevas bailando. Además, maestra acabé siendo, a mi manera: ocho hijos, veintitrés nietos y una cocina donde se aprendía todo."
+    },
+    {
+     "s": 0,
+     "text": "Entonces usted también cobró su deuda."
+    },
+    {
+     "s": 1,
+     "text": "Con intereses, mija. Con intereses."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hizo Rosa el día después de cumplir dieciocho?",
+     "options": [
+      "Se fue a estudiar",
+      "Se casó",
+      "Viajó a Mendoza"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le habría gustado ser a Rosa?",
+     "options": [
+      "Maestra",
+      "Cocinera famosa",
+      "Enfermera"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué idea transmite Rosa sobre la elección de Maite?",
+     "infer": true,
+     "options": [
+      "Que es un capricho",
+      "Que salda una deuda antigua",
+      "Que es un error grave"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿En qué sentido dice Rosa que fue maestra?",
+     "infer": true,
+     "options": [
+      "Dando clases a escondidas",
+      "En una escuela rural",
+      "Educando en su cocina"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué decisión tuya habría sido imposible para alguien de una generación anterior?",
+     "model": "Vivir sola en otro país sin casarme."
+    },
+    {
+     "q": "¿Crees que nuestras elecciones pueden saldar deudas de generaciones pasadas?",
+     "model": "En parte, aunque cada vida merece valerse por sí misma."
+    },
+    {
+     "q": "¿Qué persona de tu familia fue maestra sin serlo oficialmente?",
+     "model": "Mi tío, que me enseñó a leer con las noticias del periódico."
+    }
+   ],
+   "gaps": "Que [puedas] no lo [hace] [menos] [importante].",
+   "glossary": [
+    {
+     "word": "revolución",
+     "meaning": "cambio profundo"
+    },
+    {
+     "word": "capricho",
+     "meaning": "deseo poco importante o pasajero"
+    },
+    {
+     "word": "pendiente",
+     "meaning": "que todavía no se ha resuelto"
+    },
+    {
+     "word": "con intereses",
+     "meaning": "con un beneficio extra"
+    }
+   ]
+  },
+  {
+   "id": "conductor",
+   "title": "Una frase por radio",
+   "place": "La carretera, junto al autobús",
+   "context": "Poco después de la medianoche, el radioaficionado consigue que el conductor hable un momento con su familia en San José.",
+   "speakers": [
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ramón, tengo a un colega de Costa Rica que ha conectado con tu casa por teléfono. Tienes diez segundos, quizá quince. Habla claro y no te pongas a explicar el alud, que eso ya lo saben por las noticias."
+    },
+    {
+     "s": 1,
+     "text": "¿Diez segundos? ¿Y qué se dice en diez segundos después de treinta años?"
+    },
+    {
+     "s": 0,
+     "text": "Lo esencial. Lo que dirías si fuera la última frase. Adelante."
+    },
+    {
+     "s": 1,
+     "text": "Rosario, soy yo. Estoy bien. Todos bien. El autobús, también. Frené a tiempo. Mañana te cuento. Te… bueno, ya sabes. Cambio."
+    },
+    {
+     "s": 0,
+     "text": "Dice tu mujer que «ya sabes» no vale, que después de treinta años bien podrías decirlo entero."
+    },
+    {
+     "s": 1,
+     "text": "¿Por radio? ¿Delante de todo el refugio?"
+    },
+    {
+     "s": 0,
+     "text": "Me temo que media Sudamérica nos escucha, Ramón. Y el tiempo corre."
+    },
+    {
+     "s": 1,
+     "text": "Te quiero, Rosario. Te quiero. Ya está. Cambio y corto."
+    },
+    {
+     "s": 0,
+     "text": "Responde que ella también, y que te va a hacer pagar esa vergüenza con una manzanilla al llegar. Y se corta."
+    },
+    {
+     "s": 1,
+     "text": "Treinta años sin decírselo así, en voz alta, y tengo que hacerlo con un alud delante y cuarenta radioaficionados escuchando."
+    },
+    {
+     "s": 0,
+     "text": "Créeme, he transmitido miles de mensajes. Los más importantes casi siempre caben en diez segundos. Lo difícil no es el tiempo, sino atreverse."
+    },
+    {
+     "s": 1,
+     "text": "Pues esta noche he frenado un autobús y he dicho «te quiero» por radio. No sé qué me ha costado más."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo tiene Ramón para hablar?",
+     "options": [
+      "Un minuto entero",
+      "Media hora",
+      "Unos segundos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo se llama la mujer de Ramón?",
+     "options": [
+      "Rosa María",
+      "Rosario",
+      "Rocío Elena"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué revela la reacción de Rosario a «ya sabes»?",
+     "infer": true,
+     "options": [
+      "Que está enfadada de verdad",
+      "Que no lo ha oído",
+      "Que quiere oírlo entero"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué compara Ramón al final?",
+     "infer": true,
+     "options": [
+      "Dos valentías",
+      "Dos autobuses",
+      "Dos radios distintas"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué dirías a alguien querido si solo tuvieras diez segundos?",
+     "model": "Que estoy bien y que pienso en esa persona."
+    },
+    {
+     "q": "¿Por qué nos cuesta tanto decir «te quiero» en voz alta?",
+     "model": "Por pudor, o porque damos por hecho que el otro ya lo sabe."
+    },
+    {
+     "q": "¿Qué te ha costado más: un acto físico valiente o una confesión emocional?",
+     "model": "Una confesión, sin duda; el cuerpo obedece antes que la voz."
+    }
+   ],
+   "gaps": "Lo [difícil] no es el [tiempo], [sino] [atreverse].",
+   "glossary": [
+    {
+     "word": "lo esencial",
+     "meaning": "lo más importante"
+    },
+    {
+     "word": "cambio y corto",
+     "meaning": "fórmula para terminar una comunicación por radio"
+    },
+    {
+     "word": "me temo",
+     "meaning": "lamento decir"
+    },
+    {
+     "word": "atreverse",
+     "meaning": "tener el valor de hacer algo"
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "title": "Treinta y cinco voces",
+   "place": "El rincón de la radio",
+   "context": "De madrugada, la presentadora panameña ofrece su voz profesional para leer por radio la lista completa de personas.",
+   "speakers": [
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    },
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Don Óscar, sé que la lista ya la tiene el rescate. Pero hay familias escuchando por radio en todo el valle. ¿Y si leemos los nombres uno a uno, despacio?"
+    },
+    {
+     "s": 1,
+     "text": "Lo había pensado. Pero mi voz a estas horas ya parece un motor viejo. La suya, en cambio, está entrenada."
+    },
+    {
+     "s": 0,
+     "text": "Llevo quince años leyendo temperaturas. Nunca he leído nada que importara de verdad a alguien en concreto."
+    },
+    {
+     "s": 1,
+     "text": "Pues ahora va a leer treinta y cinco nombres, y en cada casa del valle donde alguien espera, uno de esos nombres será el único que oigan. Para ellos, usted no estará leyendo una lista. Estará diciendo «vive»."
+    },
+    {
+     "s": 0,
+     "text": "Me tiemblan las manos, y eso que he presentado el tiempo durante dos huracanes."
+    },
+    {
+     "s": 1,
+     "text": "Una sugerencia del oficio: diga el nombre, haga una pausa y añada algo que lo haga persona. No «Rosa Mamani», sino «Rosa Mamani, que esta noche ha alimentado a medio refugio»."
+    },
+    {
+     "s": 0,
+     "text": "¿Eso no es saltarse el protocolo?"
+    },
+    {
+     "s": 1,
+     "text": "El protocolo lo hicieron hombres que nunca esperaron un nombre por radio. Adelante, el micrófono es suyo."
+    },
+    {
+     "s": 0,
+     "text": "Buenas noches, valle. Les habla Margarita Ríos desde el Refugio Cumbre Blanca. Vamos a leer, uno a uno, a las treinta y cinco personas que están con nosotros. Todas están bien. Empezamos por Santiago, nueve años, y su perro Pisco, que ha encontrado una chancla perdida."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo lleva Margarita leyendo temperaturas?",
+     "options": [
+      "Treinta años",
+      "Quince años",
+      "Dos inviernos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le pasa a Margarita antes de leer?",
+     "options": [
+      "Pierde la voz de golpe",
+      "Se le olvida la lista",
+      "Le tiemblan las manos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué sentido profundo atribuye Óscar a la lectura de cada nombre?",
+     "infer": true,
+     "options": [
+      "Un simple trámite",
+      "Confirmar que alguien vive",
+      "Un ejercicio de voz"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué crítica implícita contiene el comentario sobre el protocolo?",
+     "infer": true,
+     "options": [
+      "Que es demasiado corto",
+      "Que le falta empatía",
+      "Que es moderno"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué noticia esperaste alguna vez escuchar con el corazón en un puño?",
+     "model": "La llamada del hospital tras la operación de mi padre."
+    },
+    {
+     "q": "¿Cuándo está justificado saltarse un protocolo por razones humanas?",
+     "model": "Cuando seguirlo al pie de la letra hace daño sin necesidad."
+    },
+    {
+     "q": "¿Qué añadirías a tu nombre si alguien lo leyera por radio esta noche?",
+     "model": "Que he aprendido a encender una estufa de leña."
+    }
+   ],
+   "gaps": "Para ellos, usted no estará [leyendo] una [lista]. Estará [diciendo] «[vive]».",
+   "glossary": [
+    {
+     "word": "entrenada",
+     "meaning": "preparada con práctica"
+    },
+    {
+     "word": "protocolo",
+     "meaning": "conjunto de normas formales"
+    },
+    {
+     "word": "pausa",
+     "meaning": "breve interrupción"
+    },
+    {
+     "word": "alimentado",
+     "meaning": "dado de comer"
+    }
+   ]
+  },
+  {
+   "id": "bajar",
+   "title": "El negocio que se hundió",
+   "place": "El comienzo del sendero",
+   "context": "De madrugada, de vuelta del comienzo del sendero, el empresario encuentra al campeón paraguayo despierto en su sillón junto a la radio.",
+   "speakers": [
+    {
+     "name": "Evaristo",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Le he visto salir con la mochila y volver sin ella puesta. Algo ha cambiado por el camino."
+    },
+    {
+     "s": 1,
+     "text": "Que he visto la nada. Ni sendero, ni luz, ni nada. Y me ha dado más miedo perder la empresa que perderme yo. Eso es lo que me ha hecho volver: darme cuenta de esa proporción absurda."
+    },
+    {
+     "s": 0,
+     "text": "Le cuento algo. Yo tuve una fábrica de muebles en Asunción. Treinta familias vivían de ella. En el noventa y cinco quebró: una crisis, un socio que se fue con el dinero, lo de siempre. Pensé que me moría."
+    },
+    {
+     "s": 1,
+     "text": "¿Y?"
+    },
+    {
+     "s": 0,
+     "text": "No me morí. Pusimos la casa en venta, nos mudamos al pueblo de mi mujer y montamos una carpintería pequeña. Dos personas: mi hijo y yo. Gané menos dinero y más tardes. Los mejores años de mi vida vinieron después del fracaso, no antes."
+    },
+    {
+     "s": 1,
+     "text": "Eso se dice fácil a los ochenta."
+    },
+    {
+     "s": 0,
+     "text": "A los ochenta se dice fácil. A los cincuenta se vive difícil. Pero se vive. Usted cree que la empresa es usted. Y no: usted es el que se ha dado la vuelta en el primer poste."
+    },
+    {
+     "s": 1,
+     "text": "Mi mujer dice lo mismo, con menos poesía."
+    },
+    {
+     "s": 0,
+     "text": "Las mujeres lo dicen antes; nosotros lo entendemos después de un alud. Ahora siéntese, que Don Óscar tiene línea con Mendoza dentro de un rato y usted tendrá que hablar con su cliente como un hombre que ha visto la nada y ha decidido volver."
+    },
+    {
+     "s": 1,
+     "text": "Visto así, el cliente me da menos miedo que el sendero."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué tuvo Evaristo en Asunción?",
+     "options": [
+      "Un restaurante grande",
+      "Una fábrica",
+      "Una radio local"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Con quién trabajaba en la carpintería?",
+     "options": [
+      "Con su hijo",
+      "Con treinta obreros",
+      "Con nadie"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué «proporción absurda» descubre Emilio?",
+     "infer": true,
+     "options": [
+      "Ganar poco y trabajar mucho",
+      "Valorar más la empresa que su vida",
+      "Temer la oscuridad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué distingue Evaristo con «se dice fácil» y «se vive difícil»?",
+     "infer": true,
+     "options": [
+      "Teoría y experiencia",
+      "Juventud y dinero",
+      "Dos idiomas"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué fracaso terminó abriéndote una etapa mejor de tu vida?",
+     "model": "Suspender una oposición me llevó a un trabajo que me apasiona."
+    },
+    {
+     "q": "¿Hasta qué punto te identificas con tu trabajo?",
+     "model": "Bastante, aunque intento que no me defina por completo."
+    },
+    {
+     "q": "¿Qué consejo de alguien mayor solo entendiste después de vivir algo duro?",
+     "model": "Que la salud no se valora hasta que falla."
+    }
+   ],
+   "gaps": "Gané [menos] [dinero] y más [tardes]. Los mejores [años] de mi vida",
+   "glossary": [
+    {
+     "word": "quebró",
+     "meaning": "dejó de funcionar por falta de dinero"
+    },
+    {
+     "word": "carpintería",
+     "meaning": "taller donde se trabaja la madera"
+    },
+    {
+     "word": "proporción",
+     "meaning": "relación de tamaño entre dos cosas"
+    },
+    {
+     "word": "fracaso",
+     "meaning": "resultado negativo"
+    }
+   ]
+  },
+  {
+   "id": "pronostico",
+   "title": "Las palabras del parte",
+   "place": "La estación meteorológica",
+   "context": "Antes del alba, en la estación meteorológica, la presentadora y el radioaficionado redactan el parte que transmitirán a Vialidad.",
+   "speakers": [
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Vialidad quiere saber si confirmamos la salida de la máquina a las seis y media. ¿Qué les digo exactamente?"
+    },
+    {
+     "s": 1,
+     "text": "Cuidado con la palabra «exactamente». En meteorología las palabras pesan más que los números. Si digo «seguro», la máquina sale y el conductor no mira el cielo. Si digo «posible», no sale nadie."
+    },
+    {
+     "s": 0,
+     "text": "¿Entonces? Yo pensaba que su trabajo era decir lo que va a pasar, sin rodeos."
+    },
+    {
+     "s": 1,
+     "text": "«Probable». Viento del norte desde las cinco y doce, presión en ascenso, nevada en retirada. Mejoría muy probable en la próxima hora. Recomendamos salida con vigilancia de la cresta."
+    },
+    {
+     "s": 0,
+     "text": "Suena a abogado. O a médico que no quiere comprometerse."
+    },
+    {
+     "s": 1,
+     "text": "Suena a honestidad. En la tele me obligaban a sonar segura porque la duda no vende. Aquí, si me equivoco con seguridad, un conductor arriesga la vida por mi sonrisa."
+    },
+    {
+     "s": 0,
+     "text": "Tina dice que la cumbre todavía tiene un sombrerito de nubes."
+    },
+    {
+     "s": 1,
+     "text": "Pues lo añadimos. «Observación local: nube de capuchón en cumbre del Cóndor, persistencia de viento en altura.» La experiencia de Tina vale tanto como mi barómetro."
+    },
+    {
+     "s": 0,
+     "text": "Transmito. Vialidad responde: «Recibido. Saldremos con prudencia. Gracias por no prometer lo que el cielo no firma»."
+    },
+    {
+     "s": 1,
+     "text": "Qué frase. En quince años de tele, nadie me había dado las gracias por dudar."
+    },
+    {
+     "s": 0,
+     "text": "Es que aquí la duda bien dicha también salva vidas."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué palabra elige Margarita para el parte?",
+     "options": [
+      "Una intermedia",
+      "Seguro sin dudas",
+      "Imposible"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué observación local añaden?",
+     "options": [
+      "Un cóndor volando muy bajo",
+      "Nieve nueva en la cresta",
+      "Una nube de capuchón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué evita Margarita sonar segura en este parte?",
+     "infer": true,
+     "options": [
+      "Quiere parecer profesional",
+      "Una falsa certeza sería peligrosa",
+      "No entiende los datos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué significa «lo que el cielo no firma»?",
+     "infer": true,
+     "options": [
+      "Un contrato roto",
+      "Lo que nadie garantiza",
+      "Un error de Tina"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿En qué situaciones es más honesto decir «probable» que «seguro»?",
+     "model": "En un diagnóstico médico antes de tener todas las pruebas."
+    },
+    {
+     "q": "¿Por qué crees que la duda «no vende» en los medios?",
+     "model": "Porque el público busca certezas que calmen su ansiedad."
+    },
+    {
+     "q": "¿Qué saber local combinarías con datos técnicos en tu profesión?",
+     "model": "La intuición de los clientes veteranos con las estadísticas de venta."
+    }
+   ],
+   "gaps": "Si [digo] «seguro», la [máquina] [sale] y el [conductor] no mira el cielo.",
+   "glossary": [
+    {
+     "word": "vigilancia",
+     "meaning": "observación atenta"
+    },
+    {
+     "word": "cresta",
+     "meaning": "parte alta y estrecha de una montaña"
+    },
+    {
+     "word": "capuchón",
+     "meaning": "nube que cubre una cumbre como un gorro"
+    },
+    {
+     "word": "barómetro",
+     "meaning": "aparato que mide la presión del aire"
+    }
+   ]
+  },
+  {
+   "id": "amanecer",
+   "title": "Las llaves y el libro",
+   "place": "La pista de la máquina",
+   "context": "A las siete, con la máquina ya en la terraza, la guardiana se despide de la chica del cumpleaños, que ha pasado la noche haciendo preguntas.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Tina, ¿puedo decirte ya cuál fue mi deseo? Ya no es medianoche, así que no cuenta."
+    },
+    {
+     "s": 0,
+     "text": "Las reglas de los deseos no son tan flexibles. Pero me lo imagino."
+    },
+    {
+     "s": 1,
+     "text": "Quiero volver. No de visita. Quiero trabajar aquí algún verano, mientras estudio. Medir el viento con Margarita, aprender a leer la cumbre como tú."
+    },
+    {
+     "s": 0,
+     "text": "Te lo voy a decir con la franqueza de quien se va: este oficio es más solitario de lo que parece desde una noche como esta. Hay inviernos enteros en que la única voz que oyes es la de la radio."
+    },
+    {
+     "s": 1,
+     "text": "Lo sé. Pero también hay noches como esta."
+    },
+    {
+     "s": 0,
+     "text": "Una cada diez años, con suerte. ¿Sabes qué? La guardiana que viene en primavera necesitará ayuda el primer verano. Le dejaré una nota en el libro: «Si aparece una geóloga hondureña haciendo preguntas, contrátala»."
+    },
+    {
+     "s": 1,
+     "text": "¿Lo dices en serio?"
+    },
+    {
+     "s": 0,
+     "text": "Nunca he hablado más en serio a estas horas. Y te dejo algo más: la llave de la caseta meteorológica. Tiene una copia, la otra la guardo yo. No es un regalo, es un compromiso."
+    },
+    {
+     "s": 1,
+     "text": "Me tiemblan las manos."
+    },
+    {
+     "s": 0,
+     "text": "Eso es el frío. Lo otro, lo que sientes por dentro, se llama vocación. Y no se cura bajando."
+    },
+    {
+     "s": 1,
+     "text": "Entonces no pienso bajar del todo nunca."
+    },
+    {
+     "s": 0,
+     "text": "Así empecé yo, con un mes de sustitución. Mira dónde he acabado."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué quiere hacer Maite algún verano?",
+     "options": [
+      "Trabajar en el refugio",
+      "Viajar por todos los Andes",
+      "Escribir un libro de viajes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le deja Tina a Maite?",
+     "options": [
+      "El libro del refugio",
+      "Su radio vieja",
+      "Una llave"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué insiste Tina en la soledad del oficio?",
+     "infer": true,
+     "options": [
+      "Para que no lo idealice",
+      "Para que desista del todo",
+      "Porque está amargada"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué paralelismo sugiere la última frase de Tina?",
+     "infer": true,
+     "options": [
+      "Una historia que se repite",
+      "Que Tina se arrepiente de todo",
+      "Que el refugio cierra"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué compromiso aceptarías aunque supieras que implica soledad?",
+     "model": "Cuidar un faro o una estación remota durante una temporada."
+    },
+    {
+     "q": "¿Qué diferencia hay entre recibir un regalo y recibir un compromiso?",
+     "model": "El regalo se disfruta; el compromiso te transforma."
+    },
+    {
+     "q": "¿Qué vocación te atrapó en un solo día y ya no te soltó?",
+     "model": "La fotografía, después de un amanecer en el desierto."
+    }
+   ],
+   "gaps": "Tiene una [copia], la otra la [guardo] yo. No es un [regalo], es un [compromiso].",
+   "glossary": [
+    {
+     "word": "flexibles",
+     "meaning": "que se adaptan con facilidad"
+    },
+    {
+     "word": "franqueza",
+     "meaning": "sinceridad"
+    },
+    {
+     "word": "caseta",
+     "meaning": "construcción pequeña"
+    },
+    {
+     "word": "sustitución",
+     "meaning": "acción de ocupar el puesto de otro"
+    }
+   ]
+  }
+ ]
+}
