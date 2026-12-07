@@ -179,7 +179,7 @@ export const LIBRO = {
   cocina: [
     n('Sin gas, Wilson cocinó un guiso para treinta y cinco en la estufa de leña.', 'Without gas, Wilson cooked a stew for thirty-five on the wood stove.'),
     n('Diez pasajeros pelaron papas con Wilson, y la cocina se llenó de canciones.', 'Ten passengers peeled potatoes with Wilson, and the kitchen filled with songs.'),
-    n('Wilson preparó el plato de su restaurante de Quito por primera vez en seis años.', 'Wilson made the dish from his Quito restaurant for the first time in six years.'),
+    n('Wilson preparó el plato estrella de su hotel de Quito por primera vez en veintidós inviernos.', 'Wilson cooked the signature dish of his Quito hotel for the first time in twenty-two winters.'),
   ],
   olla: [
     n('Doña Rosa compartió la sopa de maní, y guardó las salteñas para Rubén.', 'Doña Rosa shared the peanut soup, and kept the salteñas for Rubén.'),
@@ -197,7 +197,7 @@ export const LIBRO = {
     n('Rodolfo enseñó a todos a hacer el café del campamento base del Aconcagua.', 'Rodolfo taught everyone to make the base camp coffee of Aconcagua.'),
   ],
   ronquidos: [
-    n('Don Evaristo durmió solo en el cuarto de las botas, con su trofeo.', 'Don Evaristo slept alone in the boot room, with his trophy.'),
+    n('Don Evaristo durmió solo en el cuarto de las botas, con su medalla.', 'Don Evaristo slept alone in the boot room, with his medal.'),
     n('Dieciséis personas durmieron con tapones de cera, y Don Evaristo ganó otra vez.', 'Sixteen people slept with wax earplugs, and Don Evaristo won again.'),
     n('Don Evaristo pasó la noche en vela en la cocina, jugando a las cartas con Wilson.', 'Don Evaristo spent the night awake in the kitchen, playing cards with Wilson.'),
   ],
@@ -223,7 +223,7 @@ export const LIBRO = {
   ],
   lista: [
     n('Don Óscar hizo la lista del primer viaje: niños, mayores y enfermos primero.', 'Don Óscar made the list for the first trip: children, older people and the sick first.'),
-    n('Don Óscar subió a la lista del primer viaje, por sus pastillas del corazón.', 'Don Óscar went on the list for the first trip, because of his heart pills.'),
+    n('Don Óscar puso a Don Evaristo el primero de la lista, por sus pastillas del corazón.', 'Don Óscar put Don Evaristo first on the list, because of his heart pills.'),
     n('La lista del primer viaje se hizo por sorteo, y Don Óscar leyó los nombres por la radio.', 'The list for the first trip was made by lottery, and Don Óscar read the names on the radio.'),
   ],
   bajar: [
@@ -232,7 +232,7 @@ export const LIBRO = {
     n('Emilio se quedó a ver el amanecer, la primera vez desde que era niño.', 'Emilio stayed to watch the dawn, the first time since he was a child.'),
   ],
   pronostico: [
-    n('Margarita acertó: a las cinco y media dejó de nevar, y el viento cambió.', 'Margarita was right: at half past five it stopped snowing, and the wind changed.'),
+    n('Margarita acertó: el viento giró al norte, y antes de las seis dejó de nevar.', 'Margarita was right: the wind turned north, and before six it stopped snowing.'),
     n('Margarita dio el pronóstico más sincero de su vida: «No lo sé, pero mira el cielo».', 'Margarita gave the most honest forecast of her life: «I don’t know, but look at the sky».'),
     n('Margarita enseñó a los niños a leer las nubes y el viento sin teléfono.', 'Margarita taught the children to read the clouds and the wind without a phone.'),
   ],

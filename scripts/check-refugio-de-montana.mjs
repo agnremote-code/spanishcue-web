@@ -7,9 +7,12 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { CAST, LEVEL_IDS, MOODS, SCENE_WORDS, STORY, STORY_IDS, sceneTime } from '../app/refugio-de-montana/story.mjs';
 import { scanSource } from './neutral-spanish.mjs';
+import { questionProblems } from '../app/conversacion-general/quality.mjs';
 
 const words = (text) => (String(text).match(/[\p{L}\p{N}]+/gu) ?? []).length;
 // Questions that stay in the refuge and its night: at most two of five per scene.
+// The brief: no question about pets or about sleep (classes 290 and 291 own those topics).
+export const PETS_SLEEP = /(?<!\p{L})(?:perr[oa]s?|gat[oa]s?|mascotas?|animal(?:es)? de compañía|dorm\p{L}*|duerm\p{L}*|sueño|siestas?|ronc\p{L}*|insomnio|almohadas?|colch\p{L}*)(?!\p{L})/iu;
 export const TRAVEL = /refugio|alud|avalancha|pisanieves|cumbre blanca|paso del cóndor|libro del refugio|guardiana|literas?\b/i;
 
 
@@ -282,6 +285,8 @@ export function checkLevel(level, content) {
       if (!bi(q)) { bad(at, 'talk question missing'); continue; }
       if (!/\?\s*$/.test(es(q))) bad(at, `talk «${es(q)}» must be a question`);
       const key = es(q).toLocaleLowerCase('es');
+      if (PETS_SLEEP.test(es(q))) bad(at, `talk «${es(q)}» asks about pets or sleep; those topics belong to other classes`);
+      for (const p of questionProblems(es(q), level)) bad(at, `talk «${es(q)}»: ${p}`);
       if (questions.has(key)) bad(at, `talk question repeats ${questions.get(key)}: «${es(q)}»`); else questions.set(key, at);
     }
     if (new Set(talk.map((q) => es(q).toLocaleLowerCase('es'))).size !== talk.length) bad(at, 'talk questions repeat');
@@ -372,6 +377,7 @@ async function main() {
     problems.push(...givenAway(level, file));
     for (const item of file.items) problems.push(...clockProblems(`${level} listening ${item.id}`, item.id, item));
   }
+  for (const [key, p] of Object.entries(INVITADOS)) for (const k of ['basicAsk', 'midAsk', 'highAsk']) if (PETS_SLEEP.test(typeof p[k] === 'string' ? p[k] : p[k]?.es ?? '')) problems.push(`invitados ${key} ${k}: asks about pets or sleep`);
   for (const [key, p] of Object.entries(INVITADOS)) for (const k of ['basicAsk', 'midAsk', 'highAsk']) asked.push([typeof p[k] === 'string' ? p[k] : p[k]?.es ?? '', `invitados ${key} ${k}`]);
   problems.push(...crossClassDuplicates(asked));
   for (const [where, text, kind] of inviteTexts(INVITADOS)) for (const g of genderProblems(text, kind)) problems.push(`${where}: ${g} «${String(text).slice(0, 80)}»`);
