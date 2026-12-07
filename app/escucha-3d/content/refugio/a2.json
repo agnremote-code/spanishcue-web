@@ -1176,7 +1176,7 @@
     },
     {
      "s": 1,
-     "text": "Unos cuarenta minutos. Quería grabar la nieve con la luna."
+     "text": "Casi dos horas. Quería grabar las estrellas con la luna."
     },
     {
      "s": 0,
@@ -1207,17 +1207,17 @@
     {
      "q": "¿Cuánto tiempo estuvo fuera Kevin?",
      "options": [
-      "Dos horas enteras",
-      "Unos cuarenta minutos",
-      "Cinco minutos"
+      "Cuarenta minutos",
+      "Casi dos horas",
+      "Media tarde entera"
      ],
      "answer": 1
     },
     {
      "q": "¿Qué grababa Kevin?",
      "options": [
-      "Un vídeo para su hermana",
-      "La nieve con la luna",
+      "El alud de la curva",
+      "Las estrellas con la luna",
       "A Santi y su perro"
      ],
      "answer": 1
@@ -1299,7 +1299,7 @@
     },
     {
      "s": 0,
-     "text": "En marzo. En el año ochenta y cinco me prometió subir a la montaña conmigo. Hicimos una apuesta."
+     "text": "En marzo. En el año ochenta y siete me prometió subir a la montaña conmigo. Hicimos una apuesta."
     },
     {
      "s": 1,
@@ -1331,7 +1331,7 @@
     {
      "q": "¿Cuándo murió Aníbal?",
      "options": [
-      "En el año ochenta y cinco",
+      "En el año ochenta y siete",
       "Hace diez años",
       "En marzo"
      ],
@@ -1755,7 +1755,7 @@
     },
     {
      "s": 1,
-     "text": "¿Caminando? Son doce kilómetros hasta la curva y luego el alud."
+     "text": "¿Caminando? Son catorce kilómetros, y a los tres está el alud."
     },
     {
      "s": 0,
@@ -1763,7 +1763,7 @@
     },
     {
      "s": 1,
-     "text": "Hace catorce bajo cero y no se ve el sendero. El año pasado un chico se perdió aquí tres días."
+     "text": "Hace catorce bajo cero y no se ve el sendero. Hace unos años un chico se perdió aquí dos días."
     },
     {
      "s": 0,
@@ -1789,10 +1789,10 @@
      "answer": 0
     },
     {
-     "q": "¿Cuántos kilómetros hay hasta la curva?",
+     "q": "¿Cuántos kilómetros hay hasta abajo?",
      "options": [
-      "Catorce",
       "Doce",
+      "Catorce",
       "Nueve"
      ],
      "answer": 1
@@ -1800,7 +1800,7 @@
     {
      "q": "¿Qué le pasó a un chico el año pasado?",
      "options": [
-      "Se perdió tres días en la nieve",
+      "Se perdió dos días en la nieve",
       "Se rompió una pierna",
       "Llegó a Mendoza"
      ],
@@ -1878,7 +1878,7 @@
     },
     {
      "s": 0,
-     "text": "Muy bueno. Significa que la nieve para dentro de una hora. Y el cielo se abre."
+     "text": "Muy bueno. Significa que la nieve para dentro de media hora. Y el cielo se abre."
     },
     {
      "s": 1,
@@ -1906,7 +1906,7 @@
     {
      "q": "¿Cuándo para la nieve según Margarita?",
      "options": [
-      "Dentro de una hora",
+      "Dentro de media hora",
       "Esta tarde",
       "A mediodía"
      ],
@@ -1945,7 +1945,7 @@
      "model": "Huevos revueltos con pan y café."
     }
    ],
-   "gaps": "Significa que la [nieve] para dentro de una [hora]. Y el [cielo] se [abre].",
+   "gaps": "Significa que la [nieve] para dentro de [media] [hora]. Y el [cielo] se abre.",
    "glossary": [
     {
      "word": "aparato",

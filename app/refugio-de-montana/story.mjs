@@ -78,7 +78,7 @@ export const NIGHT = {
   avalanche: '18:10',
   dawn: '07:00',
   people: 35,
-  bus: 29, // 28 passengers and Ramón
+  bus: 29, // 28 passengers and Ramón, from Santiago to Mendoza
   cars: 5,
   beds: 24,
   below: 3, // km from the refuge down to the avalanche
@@ -87,25 +87,25 @@ export const NIGHT = {
     alud: 'a las seis y diez de la tarde un alud tapa la carretera en la Curva del Diablo, tres kilómetros más abajo; es la única carretera',
     gente: 'treinta y cinco personas pasan la noche en el refugio: las veintinueve del autobús internacional (veintiocho pasajeros y el conductor) y seis de cinco coches; hay veinticuatro camas, así que once duermen en colchonetas en el comedor',
     maquina: 'la máquina pisanieves de Vialidad sube a las siete de la mañana, al amanecer; en el primer viaje lleva a veinte personas y en el segundo, a las ocho y media, a las otras quince',
-    frio: 'a medianoche hay catorce grados bajo cero fuera; nieva desde las siete de la tarde hasta las cinco y media de la mañana',
-    tina: '61 años; guardiana del refugio desde 1996, treinta inviernos; este es su último invierno: se jubila en septiembre',
-    santi: '9 años; viaja en el autobús con su padre, Hugo; su perro Pisco, un perro mestizo de montaña, salta del autobús y se queda fuera, en la nieve',
-    joaquin: '27 años; instructor de esquí, su primera temporada en el centro de esquí Las Lajas; se torció el tobillo al empujar un coche',
-    lunamiel: 'Vera (29) y Bruno (31) se casaron el sábado pasado, hace una semana; luna de miel en la nieve; Bruno olvidó las cadenas del coche; a los dos les molesta el frío',
-    lucia: '34 años; de San Juan, Puerto Rico; ve la nieve por primera vez; lleva chancletas',
-    wilson: '48 años; cocinero del refugio desde hace seis inviernos; antes fue cocinero en un restaurante famoso de Quito; a las ocho y cuarto se acaba el gas y cocina en la estufa de leña; tenía comida para doce personas',
-    rosa: '80 años; de La Paz; lleva una olla de sopa de maní y cuarenta salteñas para el cumpleaños cincuenta de su hijo Rubén, mañana en Santiago; no lo ve desde hace seis años',
-    gonzalo: '26 años; influencer de viajes con cuarenta y un seguidores (uno es su madre); sube al mirador a buscar cobertura',
-    rodolfo: '58 años; dice que subió el Aconcagua once veces; la verdad: fue cocinero del campamento base del Aconcagua durante veinte años y nunca llegó a la cumbre',
-    evaristo: '72 años; ganó el concurso de ronquidos de su pueblo, Villarrica, en Paraguay, en 2019; lleva el trofeo en la mochila',
-    kevin: '35 años; de Texas; estuvo dos horas en la terraza grabando las estrellas sin guantes; dice que es médico, pero es veterinario',
-    fatima: '40 años; enfermera de Malabo; trabaja en un hospital de Mendoza',
-    sofia: '66 años; venezolana que vive en Mendoza; lleva las cenizas de su marido, Aníbal, para echarlas en el paso; Aníbal odiaba el frío: perdió una apuesta con ella en 1987',
-    maite: 'cumple dieciocho años a medianoche; viaja con su madre; es de Tegucigalpa y vive en Santiago',
-    ramon: '55 años; conductor del autobús desde hace veinticinco años; costarricense que vive en Chile; frenó a cincuenta metros del alud',
-    oscar: '69 años; radioaficionado jubilado de San Salvador; habla por radio con la base de rescate; tiene pastillas para el corazón solo hasta mañana',
-    emilio: '50 años; empresario de Santo Domingo; tiene una reunión a las nueve de la mañana en Santiago; quiere bajar a pie catorce kilómetros a las tres de la mañana',
-    margarita: '44 años; presenta el tiempo en la televisión de Panamá; de vacaciones; cree que la nieve para a las cinco y media y que el viento cambia',
+    frio: 'a medianoche hay catorce grados bajo cero fuera; nieva desde las siete de la tarde hasta las seis de la mañana; hacia las cinco y doce el viento gira al norte y el cielo se despeja antes del amanecer',
+    tina: '61 años; de Valparaíso; guardiana del refugio desde 1996 (llegó para sustituir un mes a un guardián herido), treinta inviernos; este es su último invierno: se jubila en septiembre y en primavera llega una guardiana de Bariloche',
+    santi: '9 años; de Lima; viaja en el autobús con su padre, Hugo, que se ha mudado a Mendoza (sus padres se separan); su perro Pisco, un perro mestizo de montaña, salta del autobús y se queda fuera, en la nieve',
+    joaquin: '27 años; de Madrid; instructor de esquí, su primer contrato en el centro de esquí Las Lajas, que empezaba mañana; se torció el tobillo al empujar un coche',
+    lunamiel: 'Vera (29, fisioterapeuta de Montevideo) y Bruno (31, de una familia de esquiadores de Bariloche) se casaron el sábado pasado, hace una semana; luna de miel en la nieve; Bruno olvidó las cadenas del coche en el garaje; Vera quería ir a la playa',
+    lucia: '34 años; de San Juan, Puerto Rico; ve la nieve por primera vez; lleva chanclas',
+    wilson: '58 años; cocinero del refugio desde hace veintidós inviernos; antes fue jefe de cocina de un hotel de lujo en Quito durante once años; se jubila dentro de dos años; a las ocho y cuarto se acaba el gas y cocina en la estufa de leña; tenía la cena preparada para doce personas',
+    rosa: '80 años; de La Paz; ocho hijos; lleva cuarenta salteñas y su olla para el cumpleaños cincuenta de su hijo Rubén, el domingo en Mendoza; no lo ve desde su boda, hace doce años',
+    gonzalo: '26 años; de Colombia; influencer de viajes con cuarenta y un seguidores de verdad (uno es su madre), aunque dice que tiene cien mil; sube al mirador a buscar cobertura',
+    rodolfo: '58 años; dice que subió el Aconcagua once veces; la verdad: lo intentó tres veces (2009, 2014 y 2018) y siempre volvió en el primer campamento por el mal de altura; su padre, hidrólogo y montañista, sí subía cumbres',
+    evaristo: '81 años; de Villarrica, Paraguay; ganó el concurso de ronquidos de la parroquia en 1998 (lo inscribió su mujer, Ña Clarita, casada con él desde hace cuarenta y dos años); lleva la medalla en la mochila; toma pastillas para el corazón y solo le quedan hasta mañana',
+    kevin: '35 años; de Texas; estuvo casi dos horas en la terraza grabando las estrellas sin guantes; dice que es médico, pero es veterinario de caballos en un rancho',
+    fatima: '40 años; enfermera de Malabo (isla de Bioko); trabajó diez años en Malabo y ahora trabaja en un hospital de Buenos Aires; está de vacaciones obligatorias',
+    sofia: '66 años; venezolana; lleva las cenizas de su marido, Aníbal, muerto en marzo, para echarlas en el paso; Aníbal odiaba el frío: en 1987 perdió una apuesta con ella y nunca subió',
+    maite: 'cumple dieciocho años a medianoche; es de Tegucigalpa; viaja sola a Mendoza, donde su madre le ha preparado una fiesta con cien invitados',
+    ramon: '55 años; conductor del autobús desde hace veinticinco años; costarricense que vive en Chile; frenó a cincuenta metros del alud; casado con Rosario desde hace treinta años',
+    oscar: '69 años; radioaficionado jubilado de San Salvador; habla por radio con la base de rescate desde el rincón de la radio',
+    emilio: '50 años; empresario de Santo Domingo; tiene la firma de un contrato a las nueve de la mañana en Mendoza; a las tres de la mañana quiere bajar a pie catorce kilómetros (a los tres está el alud)',
+    margarita: '44 años; presenta el tiempo en la televisión de Panamá desde hace quince años; de vacaciones; anuncia que hacia las cinco el viento gira al norte y la nieve para',
   },
 };
 
@@ -137,12 +137,12 @@ export function nightPhase(done) {
   if (list.includes(FINAL_ID)) return 2;
   return Math.max(0, Math.min(1, (lateness(list) - START) / (LAST - START)));
 }
-// It snows from seven in the evening until half past five in the morning.
+// It snows from seven in the evening until six in the morning.
 export function snowing(done) {
   const list = Array.isArray(done) ? done : [];
   if (list.includes(FINAL_ID)) return false;
   const m = lateness(list);
-  return m >= 19 * 60 && m < minutesOf('05:30');
+  return m >= 19 * 60 && m < minutesOf('06:00');
 }
 
 // The book of the refuge. Every answer of every circle before dawn writes one

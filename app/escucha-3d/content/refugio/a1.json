@@ -666,7 +666,7 @@
   },
   {
    "id": "olla",
-   "title": "Seis años sin verlo",
+   "title": "Doce años sin verlo",
    "place": "Las literas pequeñas",
    "context": "En las literas pequeñas, Doña Rosa habla con Vera. Tiene algo debajo de la cama.",
    "speakers": [
@@ -692,11 +692,11 @@
     },
     {
      "s": 1,
-     "text": "¿Vive en Santiago?"
+     "text": "¿Vive en Mendoza?"
     },
     {
      "s": 0,
-     "text": "Sí. Hace seis años que no lo veo. Él trabaja mucho y yo soy vieja para viajar."
+     "text": "Sí. Hace doce años que no lo veo. Él trabaja mucho y yo soy vieja para viajar."
     },
     {
      "s": 1,
@@ -1358,7 +1358,7 @@
     },
     {
      "s": 1,
-     "text": "Mi madre quería una fiesta grande en Santiago, con música y cien invitados."
+     "text": "Mi madre quería una fiesta grande en Mendoza, con música y cien invitados."
     },
     {
      "s": 0,
@@ -1576,15 +1576,15 @@
     },
     {
      "s": 1,
-     "text": "¿Y usted? ¿Tiene sus pastillas?"
+     "text": "¿Y Don Evaristo? ¿Tiene sus pastillas?"
     },
     {
      "s": 0,
-     "text": "Tengo pastillas hasta mañana. No pasa nada, voy en el segundo."
+     "text": "Tiene pastillas hasta mañana. Dice que no pasa nada, que va en el segundo."
     },
     {
      "s": 1,
-     "text": "De eso nada. Usted va en el primero."
+     "text": "De eso nada. Él va en el primero."
     }
    ],
    "choice": [
@@ -1607,7 +1607,7 @@
      "answer": 2
     },
     {
-     "q": "¿Hasta cuándo tiene pastillas?",
+     "q": "¿Hasta cuándo tiene pastillas Don Evaristo?",
      "options": [
       "Para todo el mes",
       "Hasta mañana por la mañana",
@@ -1639,7 +1639,7 @@
      "model": "Los organiza mi madre."
     }
    ],
-   "gaps": "Tengo [pastillas] hasta [mañana]. No pasa nada, voy en el [segundo]. De eso [nada].",
+   "gaps": "Tiene [pastillas] hasta [mañana]. Dice que no pasa nada, que va en el [segundo]. De eso [nada].",
    "glossary": [
     {
      "word": "cambio",
@@ -1679,7 +1679,7 @@
     },
     {
      "s": 0,
-     "text": "Abajo. A las nueve firmo un contrato importante en Santiago."
+     "text": "Abajo. A las nueve firmo un contrato importante en Mendoza."
     },
     {
      "s": 1,

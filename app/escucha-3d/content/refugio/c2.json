@@ -1759,7 +1759,7 @@
    "id": "conductor",
    "title": "Una frase por radio",
    "place": "La carretera, junto al autobús",
-   "context": "Poco después de la medianoche, el radioaficionado consigue que el conductor hable un momento con su familia en San José.",
+   "context": "Poco después de la medianoche, el radioaficionado consigue que el conductor hable un momento con su familia en Santiago.",
    "speakers": [
     {
      "name": "Óscar",
@@ -1775,7 +1775,7 @@
    "lines": [
     {
      "s": 0,
-     "text": "Ramón, tengo a un colega de Costa Rica que ha conectado con tu casa por teléfono. Tienes diez segundos, quizá quince. Habla claro y no te pongas a explicar el alud, que eso ya lo saben por las noticias."
+     "text": "Ramón, tengo a un colega de Santiago que ha conectado con tu casa por teléfono. Tienes diez segundos, quizá quince. Habla claro y no te pongas a explicar el alud, que eso ya lo saben por las noticias."
     },
     {
      "s": 1,
@@ -1948,7 +1948,7 @@
     },
     {
      "s": 0,
-     "text": "Buenas noches, valle. Les habla Margarita Ríos desde el Refugio Cumbre Blanca. Vamos a leer, uno a uno, a las treinta y cinco personas que están con nosotros. Todas están bien. Empezamos por Santiago, nueve años, y su perro Pisco, que ha encontrado una chancla perdida."
+     "text": "Buenas noches, valle. Les habla Margarita Solís desde el Refugio Cumbre Blanca. Vamos a leer, uno a uno, a las treinta y cinco personas que están con nosotros. Todas están bien. Empezamos por Santiago, nueve años, y su perro Pisco, que ha encontrado una chancla perdida."
     }
    ],
    "choice": [

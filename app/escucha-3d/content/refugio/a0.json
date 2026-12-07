@@ -1539,8 +1539,8 @@
     },
     {
      "s": 0,
-     "text": "Mi fiesta es en Santiago. Pero estoy aquí.",
-     "en": "My party is in Santiago. But I am here."
+     "text": "Mi fiesta es en Mendoza. Pero estoy aquí.",
+     "en": "My party is in Mendoza. But I am here."
     },
     {
      "s": 1,
@@ -1607,7 +1607,7 @@
      "model": "Estoy con mi familia."
     }
    ],
-   "gaps": "Mi [fiesta] es en [Santiago]. Pero estoy [aquí]. Aquí hay treinta y cuatro [personas].",
+   "gaps": "Mi [fiesta] es en [Mendoza]. Pero estoy [aquí]. Aquí hay treinta y cuatro [personas].",
    "glossary": [
     {
      "word": "medianoche",
@@ -1785,13 +1785,13 @@
     },
     {
      "s": 1,
-     "text": "Usted toma pastillas para el corazón, ¿no?",
-     "en": "You take heart pills, don’t you?"
+     "text": "Don Evaristo toma pastillas para el corazón.",
+     "en": "Don Evaristo takes heart pills."
     },
     {
      "s": 0,
-     "text": "Sí, pero yo voy en el segundo viaje.",
-     "en": "Yes, but I go on the second trip."
+     "text": "Sí. Él va en el primer viaje.",
+     "en": "Yes. He goes on the first trip."
     }
    ],
    "choice": [
@@ -1816,8 +1816,8 @@
      "answer": 1
     },
     {
-     "q": "¿Qué toma Don Óscar?",
-     "qEn": "What does Don Óscar take?",
+     "q": "¿Qué toma Don Evaristo?",
+     "qEn": "What does Don Evaristo take?",
      "options": [
       "Café con leche",
       "Una sopa caliente",
@@ -1826,11 +1826,11 @@
      "answer": 2
     },
     {
-     "q": "¿En qué viaje va Don Óscar?",
-     "qEn": "Which trip does Don Óscar go on?",
+     "q": "¿En qué viaje va Don Evaristo?",
+     "qEn": "Which trip does Don Evaristo go on?",
      "options": [
-      "En el primero",
       "En el segundo",
+      "En el primero",
       "En ninguno"
      ],
      "answer": 1
@@ -1853,7 +1853,7 @@
      "model": "Tengo aspirinas."
     }
    ],
-   "gaps": "Primero los [niños] y los [mayores]. Sí. Y los [enfermos]. Usted toma [pastillas] para el corazón",
+   "gaps": "Primero los [niños] y los [mayores]. Sí. Y los [enfermos]. Don Evaristo toma [pastillas] para el corazón",
    "glossary": [
     {
      "word": "viaje",

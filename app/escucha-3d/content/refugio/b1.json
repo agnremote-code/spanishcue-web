@@ -272,7 +272,7 @@
     },
     {
      "s": 0,
-     "text": "Buenas noches, señor Ibáñez. Soy Joaquín Molina, el instructor nuevo de Madrid. Estoy en el refugio de arriba, por el alud."
+     "text": "Buenas noches, señor Ibáñez. Soy Joaquín Ferrer, el instructor nuevo de Madrid. Estoy en el refugio de arriba, por el alud."
     },
     {
      "s": 0,
@@ -1362,7 +1362,7 @@
   },
   {
    "id": "cenizas",
-   "title": "Una apuesta de 1985",
+   "title": "Una promesa de juventud",
    "place": "La capilla de la despensa",
    "context": "Una señora venezolana habla con la presentadora del tiempo en la pequeña capilla.",
    "speakers": [
@@ -1392,7 +1392,7 @@
     },
     {
      "s": 0,
-     "text": "En 1985, en un viaje a Chile, vimos esta cordillera desde el avión. Yo le dije: «algún día subimos». Él dijo: «si subes tú, te pago una cena en el mejor restaurante de Caracas»."
+     "text": "En 1987, en un viaje a Chile, vimos esta cordillera desde el avión. Yo le dije: «algún día subimos». Él dijo: «si subes tú, te pago una cena en el mejor restaurante de Caracas»."
     },
     {
      "s": 1,
@@ -1422,7 +1422,7 @@
      "answer": 1
     },
     {
-     "q": "¿Desde dónde vieron la cordillera en 1985?",
+     "q": "¿Desde dónde vieron la cordillera en 1987?",
      "options": [
       "Desde un hotel de Santiago",
       "Desde el tren",
@@ -1854,7 +1854,7 @@
   },
   {
    "id": "bajar",
-   "title": "Doce kilómetros de noche",
+   "title": "Catorce kilómetros de noche",
    "place": "El comienzo del sendero",
    "context": "En el comienzo del sendero, la guardiana habla con un hombre que lleva la mochila puesta.",
    "speakers": [
@@ -2011,7 +2011,7 @@
     },
     {
      "s": 0,
-     "text": "Desde las cuatro viene del norte. Es más seco. La presión está subiendo, ¿ve esta aguja? Eso significa cielo despejado en una hora."
+     "text": "Desde las cinco viene del norte. Es más seco. La presión está subiendo, ¿ve esta aguja? Eso significa cielo despejado en una hora."
     },
     {
      "s": 1,
@@ -2044,7 +2044,7 @@
      "q": "¿Desde cuándo viene el viento del norte?",
      "options": [
       "Desde ayer por la tarde",
-      "Desde las cuatro",
+      "Desde las cinco",
       "Desde medianoche"
      ],
      "answer": 1
