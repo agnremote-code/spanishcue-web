@@ -13,7 +13,7 @@ export const lesson: LiveLesson = {
   legend: [
     { tone: 'blue', label: 'Rutina · lo que haces normalmente' },
     { tone: 'teal', label: 'Ahora · lo que pasa en este momento' },
-    { tone: 'violet', label: 'Siempre es así · un hecho general' },
+    { tone: 'violet', label: 'Verdad general · algo que es cierto siempre' },
   ],
   optionNotes: {
     'salió': '«Salió» es pasado. Aquí hablamos de una rutina: presente.',
@@ -91,7 +91,7 @@ export const lesson: LiveLesson = {
               { es: '¿Dónde [[estás|teal]]? —[[Estoy|teal]] en casa.', en: 'Where are you? —I’m at home.' },
               { es: 'Este mes [[trabajo|teal]] por la tarde.', en: 'This month I’m working afternoons.' },
             ] },
-          { kind: 'concept', tone: 'violet', label: 'SIEMPRE ES ASÍ', question: '¿Es verdad siempre?', en: 'general facts', formula: ['verbo en presente para hechos generales'],
+          { kind: 'concept', tone: 'violet', label: 'VERDAD GENERAL', question: '¿Es verdad siempre?', en: 'general facts', formula: ['verbo en presente para hechos generales'],
             meaning: 'El presente dice cosas que **son verdad siempre** o en general.',
             examples: [
               { es: 'El agua [[hierve|violet]] a cien grados.', en: 'Water boils at a hundred degrees.' },
@@ -134,7 +134,7 @@ export const lesson: LiveLesson = {
             { wrong: 'Trabajo no los domingos.', right: 'No trabajo los domingos.', why: '«No» va antes del verbo.' },
             { wrong: 'Yo estoy trabajo aquí todos los días.', right: 'Yo trabajo aquí todos los días.', why: 'Para una rutina basta el verbo en presente: trabajo.' },
           ] },
-          { kind: 'teacher', text: 'Pide tres frases verdaderas: una rutina, una acción de ahora y un hecho general. Pregunta: «¿Muchas veces, ahora o siempre?».' },
+          { kind: 'teacher', text: 'Pide tres frases verdaderas: una rutina, una acción de ahora y una verdad general. Pregunta: «¿Rutina, ahora o verdad general?».' },
         ] },
       ],
     },
@@ -175,11 +175,11 @@ export const lesson: LiveLesson = {
             { prompt: '¿Qué hace Nora al final del diálogo?', options: ['Prepara la bolsa.', 'Cierra la tienda.', 'Estudia inglés.'], answer: 0, why: '«Ahora preparo su bolsa».' },
           ] },
         ] },
-        { title: '¿Rutina, ahora o siempre?', blocks: [
+        { title: '¿Rutina, ahora o verdad general?', blocks: [
           { kind: 'classify', title: 'Clasifica las frases', categories: [
             { id: 'rutina', label: 'Rutina', tone: 'blue' },
             { id: 'ahora', label: 'Ahora', tone: 'teal' },
-            { id: 'general', label: 'Siempre es así', tone: 'violet' },
+            { id: 'general', label: 'Verdad general', tone: 'violet' },
           ], items: [
             { text: 'Estudio español los martes y los jueves.', answer: 'rutina', why: '«Los martes y los jueves»: muchas veces.' },
             { text: 'Ahora preparo su bolsa.', answer: 'ahora', why: '«Ahora»: en este momento.' },
@@ -315,7 +315,7 @@ export const lesson: LiveLesson = {
           { kind: 'recap', items: [
             { tone: 'blue', label: 'RUTINA', formula: 'presente + los lunes / todos los días', example: 'Aprendo español los lunes.', caption: 'Lo que haces normalmente.', en: 'habits' },
             { tone: 'teal', label: 'AHORA', formula: 'ahora + presente', example: 'Ahora escribo un mensaje.', caption: 'Lo que pasa en este momento.', en: 'now' },
-            { tone: 'violet', label: 'SIEMPRE ES ASÍ', formula: 'presente para hechos generales', example: 'El agua hierve a cien grados.', caption: 'Verdad en general.', en: 'facts' },
+            { tone: 'violet', label: 'VERDAD GENERAL', formula: 'presente para hechos generales', example: 'El agua hierve a cien grados.', caption: 'Verdad en general.', en: 'facts' },
           ] },
           { kind: 'tip', icon: '🔑', title: 'Raíz + terminación', text: 'Quita -ar, -er, -ir y agrega la terminación de la persona: habl**o**, com**es**, viv**e**, habl**amos**, com**en**. Algunos verbos son especiales con yo: **hago**, **salgo**, **tengo**.' },
         ] },

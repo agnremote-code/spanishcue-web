@@ -1,4 +1,4 @@
-import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, LEVEL_PACK_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
@@ -127,14 +127,14 @@ export default async function PricingPage() {
     </div>}
 
     {/* Smaller doors, below and quiet: the US$1 pass, the level pack and Plan Centro. Spanish only until their English is approved. */}
-    {es && <section className="pricing-more" aria-label="Otras opciones">
-      {!fullAccess && <Link href="/pase">Pase de 24 horas por US$1 →</Link>}
-      <Link href={PACKS_PATH} data-pack-offer="pricing">{`Pack de gramática por nivel: todas sus clases PRO por ${packPriceLabel()}, un solo pago →`}</Link>
-      <Link className="pricing-centro" href="/contact">{`Plan Centro: ${usd(CENTRO_ANNUAL_CENTS, "es")}/año, hasta ${CENTRO_TEACHERS} docentes y ${CENTRO_STUDENTS} alumnos →`}</Link>
-    </section>}
+    <section className="pricing-more" aria-label={es ? "Otras opciones" : "Other options"}>
+      {es && !fullAccess && <Link href="/pase">Pase de 24 horas por US$1 →</Link>}
+      <Link href={PACKS_PATH} data-pack-offer="pricing">{es ? `Pack de gramática por nivel: todas sus clases PRO por ${packPriceLabel()}, un solo pago →` : `Grammar pack per level: all its PRO lessons for ${usd(LEVEL_PACK_CENTS, "en")}, one payment →`}</Link>
+      <Link className="pricing-centro" href="/contact">{es ? `Plan Centro: ${usd(CENTRO_ANNUAL_CENTS, "es")}/año, hasta ${CENTRO_TEACHERS} docentes y ${CENTRO_STUDENTS} alumnos →` : `School plan: ${usd(CENTRO_ANNUAL_CENTS, "en")}/year, up to ${CENTRO_TEACHERS} teachers and ${CENTRO_STUDENTS} students →`}</Link>
+    </section>
 
 
-    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las tres clases incluidas no piden tarjeta." : "No. The free account and its ten included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Cuando PRO esté disponible, permitirá abrir cualquier clase mientras la suscripción siga activa." : "When PRO becomes available, it will let you open any lesson while the subscription stays active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
+    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las tres clases incluidas no piden tarjeta." : "No. The free account and its three included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Cuando PRO esté disponible, permitirá abrir cualquier clase mientras la suscripción siga activa." : "When PRO becomes available, it will let you open any lesson while the subscription stays active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
   ? cardCheckoutLive
     ? (es ? `Sí. Con tarjeta pagas ${annual.annual} (${annual.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. PayPal muestra su precio antes de confirmar. Tu primer pago tiene garantía de 30 días.` : `Yes. By card you pay ${annual.annual} (${annual.save.toLowerCase()}), ${PRICE_LABELS.en.quarterly} or ${PRICE_LABELS.en.monthly}. PayPal shows its price before confirmation. Your first payment has a 30-day guarantee.`)
     : (es ? `Sí. Puedes suscribirte mediante PayPal por ${priceLabel}/mes; el importe final se muestra antes de confirmar.` : `Yes. You can subscribe via PayPal for ${priceLabel}/month; the final amount is shown before confirmation.`)
