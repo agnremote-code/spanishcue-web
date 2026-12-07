@@ -197,7 +197,7 @@ export default {
       t("¿Qué montaña quieres ver un día?", "Which mountain do you want to see one day?"),
       t("¿Qué bebes cuando hace frío?", "What do you drink when it is cold?"),
       t("¿Quién habla muy alto en tu trabajo?", "Who talks very loudly at your work?"),
-      t("¿Qué cosa difícil haces tú?", "What difficult thing do you do?"),
+      t("¿Qué te cuesta mucho aprender?", "What is very hard for you to learn?"),
       t("¿Qué canción canta tu familia en las fiestas?", "What song does your family sing at parties?"),
     ],
     words: [t("el montañista", "the mountaineer"), t("el campamento", "the camp"), t("la cumbre", "the summit"), t("el café", "the coffee")],
