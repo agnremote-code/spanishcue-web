@@ -919,8 +919,8 @@
     },
     {
      "s": 1,
-     "text": "¿Cuántos seguidores tienes?",
-     "en": "How many followers do you have?"
+     "text": "¿Cuántos seguidores tienes, Gonzalo?",
+     "en": "How many followers do you have, Gonzalo?"
     },
     {
      "s": 0,
@@ -987,7 +987,7 @@
      "model": "Espero y miro por la ventana."
     }
    ],
-   "gaps": "Un minuto. Es para mis [seguidores]. ¿Cuántos seguidores [tienes]? Cuarenta y [uno]. Y uno es mi [mamá].",
+   "gaps": "Un minuto. Es para mis [seguidores]. ¿Cuántos seguidores [tienes], Gonzalo? Cuarenta y [uno]. Y uno es mi [mamá].",
    "glossary": [
     {
      "word": "cobertura",
