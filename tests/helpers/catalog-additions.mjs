@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-07: Refugio de montaña (ID 293, A0–C2), a PRO 3D night in a mountain refuge of the Andes cut off by an avalanche, wired like Gimnasio La Estación.
+    id:293,path:'/refugio-de-montana',files:/^(?:app\/refugio-de-montana\/|app\/escucha-3d\/content\/refugio\/|public\/refugio-de-montana\/|public\/audio\/escucha-3d\/refugio-|tests\/refugio-de-montana\.test\.mjs$|scripts\/check-refugio-de-montana\.mjs$|public\/conversation-previews\/293\.mp4$|docs\/audits\/refugio-de-montana-english-additions-20261207\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:293,')&&line.includes('path:"/refugio-de-montana"')?[i]:[]);
+        assert.equal(at.length,1,'one refugio catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',289,290,291,292,293],',',289,290,291,292],']],
+      'app/conversation-preview-videos.ts':[[',290,291,292,293]);',',290,291,292]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/refugio-de-montana-english-additions-20261207.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/refugio-de-montana.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 377);','assert.equal(lessons.length, 376);'],['289,290,291,292,293,216].includes(lesson.id)','289,290,291,292,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,47);","l.levels?.includes('A0')).length,46);"],['assert.equal(a1Lessons.length, 128);','assert.equal(a1Lessons.length, 127);'],["relative.startsWith('app/refugio-de-montana/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/370(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/369(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-03: Gimnasio La Estación (ID 292, A0–C2), a PRO 3D gym in a 1912 railway station where the student is the personal trainer, wired like Nochevieja.
     id:292,path:'/gimnasio-la-estacion',files:/^(?:app\/gimnasio-la-estacion\/|app\/escucha-3d\/content\/gimnasio\/|public\/gimnasio-la-estacion\/|public\/audio\/escucha-3d\/gimnasio-|public\/mundo-real\/mascota\/entrenador\.glb$|tests\/gimnasio-la-estacion\.test\.mjs$|scripts\/check-gimnasio-la-estacion\.mjs$|scripts\/gimnasio-questions\.mjs$|scripts\/mundo-real\/mascota\/entrenador\.py$|scripts\/covers\/art\/gimnasio-la-estacion\.webp$|public\/conversation-previews\/292\.mp4$|docs\/audits\/gimnasio-la-estacion-english-additions-20261203\.json$|docs\/clases-3d\/brief-gimnasio-20261203\.md$)/,
     edits:{

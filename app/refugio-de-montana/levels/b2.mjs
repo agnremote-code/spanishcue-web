@@ -4,7 +4,7 @@ export default {
     title: "El reparto de la primera hora",
     line: "Son las seis y media. Hace veinte minutos que un alud sepultó la carretera en la Curva del Diablo, tres kilómetros más abajo, y el Paso del Cóndor quedó cerrado en los dos sentidos. Por el camino que sube desde la carretera avanza una fila de linternas: veintinueve personas del autobús internacional Santiago–Mendoza y seis de cinco coches particulares. En la puerta del Refugio Cumbre Blanca, construido por el club andino en 1958, te espera Tina, la guardiana.",
     dialogue: [
-      ["tina", "Bienvenida no te digo, que hoy no es noche de cortesías. Esto es lo que hay: veinticuatro camas para treinta y cinco personas, y once colchonetas en el comedor."],
+      ["tina", "Hoy no hay tiempo para cortesías ni bienvenidas. Esto es lo que hay: veinticuatro camas para treinta y cinco personas, y once colchonetas en el comedor."],
       ["tina", "En treinta inviernos he visto de todo, y te aseguro que las peleas no empiezan por el frío, sino por la sensación de injusticia. Si la primera hora sale bien, la noche sale bien."],
       ["tina", "Quiero oírte antes de decidir. ¿Cómo lo harías tú?"],
     ],

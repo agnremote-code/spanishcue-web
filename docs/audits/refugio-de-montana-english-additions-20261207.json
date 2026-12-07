@@ -1,0 +1,3638 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-07): «Refugio de montaña» (ID 293), a new A0–C2 3D conversation and listening class on one winter night in a mountain refuge of the Andes cut off by an avalanche, whose A0 level is fully bilingual (conversation, people at the refuge, choices, the book of the refuge and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "A winter night in a mountain refuge in the Andes, in 3D: an avalanche cuts the road and thirty-five travellers share twenty-four beds until dawn, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Tina talks with the bus driver at the door of the refuge."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Good afternoon. There are many of us. The road is closed."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many people are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Thirty-five."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Phew. There are twenty-four beds here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And the other eleven people?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the dining room, on mats. Come in, come in."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is closed?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many people arrive?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where do eleven people sleep?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Tina say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many beds are there in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where does a visitor sleep in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you say when someone arrives at your door cold?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "beds"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "mats"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "closed"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Santi looks out of the window. He talks with Tina."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "My dog is outside. His name is Pisco."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Is he big?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "No, he is small and brown. And he is cold."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "He is a mountain dog. He likes snow."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Really? Look! He is in the snow and he is happy."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is the dog called?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is Pisco like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does the dog like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How is Pisco at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What animal do you see from your window?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do when you are very cold?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What colour is your winter coat?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "outside"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "snow"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "happy"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the boot room, Joaquín cannot put on a boot."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Joaquín, what is wrong with your foot?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Nothing. All good. It is the boot."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Not the boot. It is the ankle. It is very big."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Well… It hurts a little. A lot."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Ice, now. There is a lot here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Joaquín say first?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which part of the body is wrong?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How much does it hurt in the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Joaquín need?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which part of your body hurts when it is cold?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What shoes do you wear in winter?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do when your foot hurts?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "ankle"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "it hurts"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "ice"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Vera and Bruno are at a table in the dining room. They speak loudly."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where are the car chains, Bruno?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "At home. Sorry."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is our honeymoon. And it is very cold!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I do not like the cold either."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "No? So why are we in the snow?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "For you. You want snow."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Me? I want the beach!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where are the chains?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What are Vera and Bruno celebrating?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Bruno not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Vera really want?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where do you go on holiday: to the snow or to the beach?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you always forget before a trip?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which season do you like best?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "chains"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "honeymoon"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "beach"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Lucía is outside, next to the woodshed. Wilson brings firewood."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Wilson! It is snow! Real snow!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. A lot of snow. But what about your feet?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I am wearing flip-flops. There is no snow in Puerto Rico."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Here, some boots. They are Tina’s."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Thank you. Now, a snowman!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is Lucía wearing on her feet?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where is Lucía from?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Whose boots are they?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Lucía want to make?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What winter clothes do you have in your wardrobe?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is there in your country in winter?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you see for the first time this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "boots"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "snowman"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Wilson is in the kitchen with a huge pot. Tina comes in."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Tina, there is no gas. The bottle is empty."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And dinner? There are thirty-five people."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I have rice and lentils. For twelve."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "There is a wood stove. And there are potatoes."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "OK. A big stew, then."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is there not in the kitchen?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "For how many people is there food?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Wilson have?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Wilson cook in the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you cook for a lot of people?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What hot food do you like in winter?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who cooks on Sundays in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "empty"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "wood stove"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "stew"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Doña Rosa is sitting on a bunk. She has a pot in her hands."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Madam, what is in the pot? It smells very good."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Peanut soup. And here, forty salteñas."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Forty? For whom?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "For my son Rubén. Tomorrow is his birthday."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Ah… And the soup?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "The soup is for everyone. Bring a plate."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is in the pot?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many salteñas are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who are the salteñas for?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Doña Rosa say about the soup?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What food does your family take on trips?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What typical dish from your country do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What food do you share with your friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "pot"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "peanut"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "salteñas (Bolivian pastries)"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Gonzalo is outside, on a high rock. He has his phone in his hand."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "One bar! I have one bar of signal!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Gonzalo, come down. It is very cold."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "One minute. It is for my followers."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many followers do you have?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Forty-one. And one is my mum."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where is Gonzalo?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Gonzalo have on his phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who is the video for?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who is one follower?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do without internet?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who do you call when there is a problem?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do when your phone has no signal?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "signal"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "followers"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "come down"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Next to the stove, Rodolfo tells stories. Maite listens."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I was at the top of Aconcagua eleven times."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Eleven? Wow!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. And at the top it is very cold. Fifty degrees below zero."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And what do you see from the top?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Er… clouds. Lots of clouds."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which mountain did Rodolfo climb?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many times does he say he climbed?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How cold is it at the top?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Rodolfo see from the top?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which mountain in your country do you know?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What story does someone in your family exaggerate?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you see from your bedroom window?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "summit"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "below zero"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "clouds"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the big bunk room, Joaquín talks with Don Evaristo."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Don Evaristo, you snore a lot."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. I am a champion. Look at my trophy."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "A snoring trophy?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. From my town, in Paraguay. From 2019."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Congratulations… but there are sixteen beds here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Don Evaristo do a lot?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Don Evaristo have?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What year is the trophy from?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many beds are there in the room?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What night noise do you not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What prize do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who do you share a room with on a trip?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "snores"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "trophy"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "town"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the drying room, Fátima looks at Kevin’s hands."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Kevin, your fingers are white."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is nothing. I am a doctor."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "A doctor? Of people?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Well… of dogs and cats. I am a vet."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Then I am the nurse. Lukewarm water, slowly."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What colour are the fingers?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Kevin say first?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is Kevin really?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Fátima use?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do with cold hands?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who looks after sick people in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What animal do you like looking after?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "fingers"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "vet"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "lukewarm"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the chapel, Doña Sofía has a flask in her hand. Tina is with her."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Doña Sofía, a coffee?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "No, thank you. There is no coffee here. Aníbal is here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Aníbal?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "My husband. His ashes. For the pass."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Does he like the mountains?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "No. He hates the cold. It is a bet."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is in the flask?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who is Aníbal?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Aníbal hate?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Why is Aníbal here?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What object of a loved one do you have?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What bet do you make with your friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What place is special for you?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "husband"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "ashes"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "bet"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the dining room, Maite is with Don Óscar at the radio."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is midnight. Why are you sad?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Today is my birthday. I am eighteen."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Happy birthday! And your party?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "My party is in Mendoza. But I am here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "There are thirty-four people here. A big party."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What time is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How old is Maite turning?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where is Maite’s party?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Don Óscar say at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What song do you sing at birthdays?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What small present makes you happy?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who are you with at midnight on your birthday?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "midnight"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "birthday"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "party"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Ramón is outside, on the road. There is a lot of snow."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Ramón, it is very cold out here."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Look at the avalanche, Tina. It is fifty metres from the bus."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. And you braked in time."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "There are twenty-eight passengers. And a child."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And everyone is fine. Thanks to you."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Where is Ramón?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many metres away is the avalanche?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many passengers are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How are the passengers?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How do you travel when you go to another city?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who drives very well in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who do you thank this week?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "avalanche"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "you braked"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "passengers"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "In the radio corner, Don Óscar writes a list. Fátima watches."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "The machine takes twenty people on the first trip."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "First the children and the older people."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. And the sick."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Don Evaristo takes heart pills."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. He goes on the first trip."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many people does the machine take first?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who goes first?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Don Evaristo take?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Which trip does Don Evaristo go on?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you write on a list?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Who goes first in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What medicine do you have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "trip"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "sick people"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "pills"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Emilio is at the start of the trail with a torch. Ramón talks with him."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I am leaving on foot. I have a meeting at nine."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "On foot? It is fourteen kilometres."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "I have a torch."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is night. There is a lot of snow. And there is another avalanche."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "OK… a coffee and I think about it."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How does Emilio want to go?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What time is the meeting?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many kilometres is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Emilio do at the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What time is your first class or meeting?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "How many kilometres do you walk in a day?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you carry in your backpack for a cold day?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "on foot"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "meeting"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "torch"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "At the weather station, Margarita looks at the sky with Tina."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Margarita, what do you say? More snow?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Look at the sky. There are stars. And the wind changes."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And is that good?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. The snow stops. The machine can come up."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "You are the weather presenter, aren’t you?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. But on TV I read a paper."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is there in the sky?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What changes?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What can the machine do?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Margarita do on TV?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is the weather like today where you are?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What TV programme do you watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you look at in the sky at night?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "stars"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "wind"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "presenter"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is daytime. Tina and Wilson are outside, on the track."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Tina! The machine! It is coming!"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "It is seven. It is on time."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And the refuge book?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Here it is. Today it has a very long page."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "And it is your last winter."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "Yes. But tonight is the best."
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What arrives?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is the page of the book like?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What does Tina say about tonight?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you do at seven in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What do you write in a visitors’ book?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "What is the best night of your year?"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "on time"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "page"
+    },
+    {
+      "path": "app/escucha-3d/content/refugio/a0.json",
+      "text": "winter"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Bus passenger, on the terrace with his phone"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am a music teacher in Santiago. I am going to Mendoza for a concert. My violin is on the bus, down below. It is very cold for it."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What instrument would you like to learn to play one day?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Geology student, tidying the boots"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I study geology in Mendoza. I like the stones of this mountain. Now I am putting the boots in order by size. There are seventy boots here."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What do you tidy at home on Sundays?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Retired baker, warming up by the stove"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I was a baker in Mendoza for forty years. I got up at three in the morning. This stove reminds me of my old oven."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What bread do you eat for breakfast?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Hospital clown, at the long table"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I work as a clown in a children’s hospital in Santiago. Today I do not have my red nose, but I have cards to play."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What card game did your family teach you?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Accountant from the bus, at the long table"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am an accountant. I like numbers. Today I count everything: thirty-five people, twenty-four beds, forty salteñas."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What number do you count a lot in your day?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Wilson’s helper in the kitchen"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I help Wilson in the refuge kitchen. I chop onions and wash pots. Today we are cooking for thirty-five people."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What vegetable do you not like at all?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Lorry driver, in the big bunk room"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am a lorry driver. I carry grapes from Mendoza to Santiago. My lorry is on the other side of the avalanche. Tomorrow I will look for it."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What fruit do you buy most at the market?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Librarian, reading in the small bunk room"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am a librarian. I always carry three books in my backpack. Today I am reading poems by Gabriela Mistral with a torch."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What book do you have near you now?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "New father, in the drying room"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "My daughter was born a month ago in Mendoza. Today I am going to see her. I am here, far away, and I look at her photos on my phone."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What photo do you look at a lot on your phone?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Retired telegraph operator, in the armchair by the radio"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am eighty-four. When I was young I sent telegrams. Now I listen to Don Óscar’s radio. I like the sound."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What sound do you like to hear?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Driver of one of the cars, by his car"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "This is my car. It is old, from 1989. It is called Pancho. It has a lot of snow on top. Tomorrow I will clean it."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What name would you give a car?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Bride on her way to her own wedding, by her car"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am getting married on Saturday in Mendoza. My dress is in the car. Today I am a little sad, but on Saturday I will be happy."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What clothes do you wear at important parties?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Woodcutter from Uspallata, carrying firewood from the woodshed"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am a woodcutter. I take firewood to the kitchen. Tonight the stove needs a lot of wood. I have already made twenty trips."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What housework tires you the most?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Amateur astronomer, below the weather station"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I like the stars. I have a small telescope. Tonight it is snowing and I can see nothing, but I am waiting for the morning sky."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What do you see in the sky from your home?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Recently retired, at the viewpoint"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Today is my first day without work. I retired yesterday. I look at the mountain and I am happy. I am in no hurry."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What do you do on a day with no hurry?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Mountain guide, watching the start of the trail"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am a mountain guide. I know this trail very well. With snow it is dangerous. Tonight nobody goes down this way."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What route do you often walk?"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "Exchange student, on the terrace"
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "I am from Ukraine. I study Spanish in Santiago. Today I am seeing the snow of the Andes. It is like the snow at home, but higher."
+    },
+    {
+      "path": "app/refugio-de-montana/invitados.mjs",
+      "text": "What word in Spanish makes you smile when you say it?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Twenty-four beds"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is half past six in the evening. There is a lot of snow. You arrive at the refuge. Tonight you do the night shift."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Hello. I am Tina, the warden. There is an avalanche on the road."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A bus and five cars are coming. That is thirty-five people. There are twenty-four beds."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina looks at you. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A bed for each older person. The young ones, on the floor."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Good. It is fair. Let's go!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina shares out the beds. Nobody complains."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There are eleven mats. A lottery for the young ones?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A lottery! I like it. Papers in a hat."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The young people take papers out of the hat. They laugh a lot."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina, do you live here all winter?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes. Thirty winters. And this is the last one."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina talks about her last winter. Everyone claps."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many beds are there in your home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do when you get home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What clothes do you wear when it is cold?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who opens the door of your home at night?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many people fit in your home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the bed"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the avalanche"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the snow"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the lottery"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A boy on the terrace"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are on the terrace. It is very cold. A boy is looking at the snow. He is not wearing gloves."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My name is Santi. I am nine. My dog Pisco is out there."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Pisco jumps off the bus and runs into the snow. He is alone. It is very cold!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Santi is very sad. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "We open the kitchen door. Pisco is hungry."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The kitchen smells of soup! Pisco is sure to come."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Pisco comes in through the kitchen, white with snow and very happy."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Santi, does Pisco know your whistle?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes! My special whistle. Listen…"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Santi whistles. In two minutes, Pisco is on the terrace."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Mountain dogs love snow. Pisco is fine."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Really? Look… he is jumping and playing!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Pisco plays outside. Santi watches him through the window."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do at nine years old?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do when it is very cold?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What animal do you see from your window?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What snow or water game do you like?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you wear gloves in winter?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the terrace"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the gloves"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the whistle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the window"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A big ankle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the boot room. There are lots of wet boots. A young man is sitting on a bench."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Hello. I am Joaquín, from Madrid. I am a ski instructor."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tomorrow I start a job at Las Lajas. My first contract. I am fine, really."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Well… my ankle is a bit big. And red."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Joaquín does not want help. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Joaquín, there is lots of ice here. Ice for your ankle."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "OK… Yes, it hurts. A lot."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Joaquín tells the truth. He puts ice on his ankle."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are an instructor. How do you put on a bandage?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Easy! Look at my ankle. Like this, and like this."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Joaquín teaches three passengers to put on a bandage."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tomorrow you are not skiing. Will you call your boss?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ugh. Yes. The truth is better."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Joaquín calls his boss. He says: «Today I am not a hero»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What winter sport do you know?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do when something hurts?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What shoes are you wearing today?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What is your job or your school called?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you like snow or sun?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the ankle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the boots"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the ice"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the bandage"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the boss"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The window table"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the dining room. There is a table by the window. A couple is sitting there. They are not talking."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "We are Vera and Bruno. We got married last Saturday. It is our honeymoon."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I want the beach. He wants snow. And now… there are no chains."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The chains are in the garage. At home. Sorry."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Vera is angry. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There are cards in the dining room. A game?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Well… one game. But I win."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Vera and Bruno play cards. They laugh again."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Bruno, do you like snow?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The truth… no. I hate the cold."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "They both hate snow. The next honeymoon is at the beach."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Here is a napkin. Write your rules."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Rule one: Bruno checks the garage."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Vera and Bruno write their rules on a napkin."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "For you, beach or snow on holiday?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who do you play cards with?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you forget when you go on a trip?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Where do you eat on Sundays?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What rule do you write for a happy couple?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the honeymoon"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the chains"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the napkin"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the cards"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Snow for the first time"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the woodshed, outside. There is lots of firewood. A woman is looking at the snow. She is wearing flip-flops."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Hi! I am Lucía, from Puerto Rico. On my island there is no snow. Never."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is my first snow. It is white and cold! But my feet… are blue."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Lucía has cold feet. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There are boots here. With boots, a snowman?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes, yes! My first snowman."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Lucía makes a snowman with borrowed boots."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Touch the snow with your hands. One minute."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Oh, so cold! I love it!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Lucía touches the snow and shouts with joy."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A little snow in a jar, for Puerto Rico?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "For my grandmother! But… it is water tomorrow."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Lucía keeps some snow in a jar. For her grandmother."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "When do you see snow?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you wear on your feet in summer?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What is white in your home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What fruit is there in your country?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do with cold hands?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the firewood"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the flip-flops"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the snowman"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the jar"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is no gas"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is a quarter past eight. You are in the kitchen. There is a big pot. The flame is not working."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Wilson, the cook. There is no gas! It is running out now."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Dinner is for twelve people. But there are thirty-five. And they are hungry!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson looks at the pot. What do you suggest?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is a wood stove in the dining room. There!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Of course! The old stove. A big stew."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson cooks a stew for thirty-five on the stove."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ten passengers peel potatoes. I look for knives."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Good! And we sing. Cooking is singing."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ten people peel potatoes with Wilson. They sing."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson, what is your special dish?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A dish from Quito. From my hotel. Many years ago."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson makes his Quito dish. He is very happy."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What dish do you make for twelve people?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you eat after a cold day?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What special dish is there in your country?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you sing when you cook?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "For how many people do you cook?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the gas"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the pot"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the stove"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the stew"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "to peel potatoes"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Rosa's pot"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the small bunk room. An older lady has a pot in her hands. It smells very good."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Rosa, from La Paz. I am eighty and I have eight children."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My son Rubén lives in Mendoza. On Sunday he turns fifty. I have forty salteñas for him."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "And this peanut soup… is for everyone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Rosa smiles. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The soup for everyone, and the salteñas for Rubén."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "That's it. Rubén is waiting for his salteñas."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Rosa gives soup to everyone. The salteñas, for Rubén."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My mother makes a very tasty soup too."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes? Tell me. One story, one salteña."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Rosa gives a salteña for each story about a mother."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A message for Rubén? With my phone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes. «Rubén, I am late, but I am coming»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Rosa records a message for her son."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many people eat at your table?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What soup do you like?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What does your mother or father cook?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What food do you take to a birthday party?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What soup does your family make in winter?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the peanut soup"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the salteñas (pastries)"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the message"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "No signal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is a quarter past nine at night. You are at the lookout. It is very windy. A young man is holding his phone up."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Gonzalo, from Colombia. I am a travel influencer. I have a hundred thousand followers."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Well… forty-one. One is my mother. And there is no signal here."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Gonzalo is very cold. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Downstairs there is paper and a pen. A diary."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A paper diary? Well… why not?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Gonzalo comes down from the lookout and writes a paper diary."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "An honest video for your forty-one followers."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "No filters. «Hi, Mom. I am cold»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Gonzalo records an honest video, with no filters."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Turn off your phone. Look up."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Oh… the stars. There are so many."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Gonzalo turns off his phone and looks at the stars."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many photos do you take on a trip?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What app do you use a lot?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you write on paper or on your phone?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do without a signal?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who writes to you every day?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the signal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the lookout"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the stars"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Eleven times at the top"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the dining room, by the stove. A man is talking very loudly. Many people are listening."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Rodolfo, from Mexico. I am a mountaineer. Aconcagua, eleven times at the top!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Well… quietly: I try three times. I get to the first camp. The top, never."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Rodolfo looks at you. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The truth is a nice story too."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes? At the camp, I cook for everyone…"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Rodolfo tells the truth. His story as a cook is the best."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Eleven times! And what is it like at the top?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ehh… white. Very white. And cold."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Rodolfo tells about more summits. Everyone smiles and says nothing."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What coffee do you drink at the camp?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ah! Coffee with cinnamon. Very hot. I make it!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Rodolfo makes his camp coffee for everyone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What high mountain is there in your country?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you drink when it is cold?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who talks very loudly at your work?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What difficult thing do you do?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who tells stories in your family?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the mountaineer"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the camp"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the summit"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the coffee"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The parish champion"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is twenty past ten. You are in the big bunk room. There are sixteen beds. There is a very loud noise."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Again! It is impossible! Who is it?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is me, Evaristo, from Paraguay. I have a medal. Snoring champion of my parish."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My wife Clarita has earplugs. Here, there are none."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Sixteen people look at you. What do you suggest?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Evaristo, the boot room is for you."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Alone? All right. With my medal."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Evaristo goes to the boot room, with his medal."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There are candles in the chapel. Wax earplugs for everyone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wax earplugs! Very good. And I am still the champion."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Sixteen people use earplugs. Don Evaristo wins again."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson is in the kitchen. A game of cards?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Cards! All night. I like it."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Evaristo and Wilson play cards in the kitchen."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What noise do you hear at night in your street?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What prize do you have at home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What board games do you have?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do at ten at night?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you win in a contest?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the medal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the champion"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the earplugs"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the noise"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The white fingers"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are in the drying room. There are lots of wet clothes. A man is sitting. His fingers are white."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Kevin, from Texas. I am fine. I am a doctor."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Fátima, a nurse. Kevin is outside almost two hours, without gloves. He films the stars."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Kevin, a doctor of what?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Kevin does not answer. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Kevin, Fátima is a nurse. She knows."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "OK. The truth: I am a vet. For horses."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Fátima treats Kevin's fingers. He is a vet."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Lukewarm water. Not hot. Slowly."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Like that, very good. Slowly."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Kevin puts his hands in lukewarm water. Slowly."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Fátima, shall we look at everyone's hands?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Good idea! Hands and feet. Kevin, you too."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Kevin and Fátima check everyone's hands and feet."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do when your hands are cold?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who is a doctor or nurse in your family?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What photos do you take with your phone?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you drink hot or cold water?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Where do you put wet clothes?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the fingers"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the nurse"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the vet"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "lukewarm water"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A small box"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is half past eleven. You are in the pantry chapel. There are candles. A lady has a small box."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Sofía, from Venezuela. Here are the ashes of Aníbal, my husband."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Aníbal hates the cold. In 1987, he loses a bet with me… and he never goes up the mountain."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Sofía looks at the box. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is wind outside. Aníbal goes up at last."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ha! At last, Aníbal. At last!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Sofía throws the ashes into the wind and laughs."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Aníbal hates the cold. And the beach?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The beach… yes. He loves the sea."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Sofía decides to take Aníbal to the beach."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What is the 1987 bet?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Oh… it is a very funny story. Listen."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Doña Sofía tells about the bet. Everyone laughs in the chapel."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What place do you really like?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "For you, sea or mountains?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you keep from a special person?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who do you make bets with?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you see at the sea?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the ashes"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the bet"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the chapel"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the candles"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Twelve o'clock sharp"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is midnight. You are in the dining room, at the long table. A girl is looking at her phone. She is sad."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Maite, from Honduras. Today I turn eighteen. Now, at twelve."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My mother has a party in Mendoza. A hundred guests. And I am here, in the snow."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Maite is alone. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Attention, everyone! Today is Maite's birthday."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What? No, no… oh, how embarrassing!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Thirty-four people sing «Happy Birthday» to Maite."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is bread and dulce de leche. And a candle."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A refuge cake. It is perfect."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Maite blows out a candle on some bread. She makes a wish."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Eighteen. A piece of advice from each person?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes! On napkins. Forever."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Maite receives thirty-four pieces of advice on napkins."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do on your birthday at night?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What cake do you like?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many guests are at your ideal party?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What song do you sing at birthdays?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What advice do you give an eighteen-year-old friend?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the birthday"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the guests"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the dulce de leche"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the piece of advice"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the candle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The white bus"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "You are on the road, next to the bus. There is snow on the roof. A man is cleaning the glass."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Ramón, the driver. I am from Costa Rica. Twenty-five years on this road."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The avalanche is fifty metres from the bus. Fifty metres! It is my fault."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ramón is very sad. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is not your fault. You brake in time."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Brake in time… yes. Twenty-eight passengers are fine."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ramón stops blaming himself. He saves twenty-eight people."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Let's clean the snow off the bus. With the passengers."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Good! And with music, please."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ramón and the passengers clean the bus and sing."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you have family? The radio works."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My wife, Rosario. Thirty years married."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ramón calls Rosario on the radio. «I am fine»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many hours are you on the bus each week?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you drive a car?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What song do you sing on a long trip?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who do you call when there is a problem?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "How many hours do you travel on a bus?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the driver"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the bus"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "to brake"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the fault"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Twenty names"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is half past one in the morning. You are in the radio corner. A man is writing a list."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Óscar, from El Salvador. I talk to the base by radio."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The machine comes up at seven. On the first trip there are twenty people. Who goes first?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Óscar has a pencil. What do you suggest?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "First the children, the older people and the sick."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "That is normal. Children, older people, the sick."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Óscar writes the list: children, older people and the sick first."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Evaristo has heart pills. Only until tomorrow."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "That is true! Evaristo, number one."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Don Óscar writes Don Evaristo first, because of his pills."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A lottery. Names in a hat."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "A lottery… And I read the names on the radio."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is a lottery. Don Óscar reads the names on the radio."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you write on a list?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who is first in your family in the morning?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What radio programme do you listen to?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do at one in the morning?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What pills do you have at home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the list"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the radio"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the trip"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the pills"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Fourteen kilometres"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is three in the morning. You are at the start of the trail. There are black poles in the snow. A man is carrying a backpack."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Emilio, from Santo Domingo. At nine I have a signing in Mendoza. A very big contract."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am walking down. It is fourteen kilometres. It is easy."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The avalanche is three kilometres away. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "There is a computer by the radio. Write an email."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "An email… at nine. All right."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Emilio does not go down. He writes an email for the meeting."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "When is your last night without work?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Ugh… twenty years ago. Twenty."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Emilio stays. A night without work. He likes it."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "At seven there is the dawn. It is very beautiful here."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The dawn… I have not seen it since I was a boy."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Emilio stays to see the dawn."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you walk a lot on a normal day?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you carry in a mountain backpack?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do at three in the morning?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do on a night without work?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Do you like dawn or night?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the trail"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the poles"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the backpack"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the email"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the dawn"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The north wind"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is half past five in the morning. You are at the weather station. There is a white box. A woman is looking at the sky."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I am Margarita. I present the weather on Panama television."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Look: the wind comes from the north. Soon it is not snowing. But… what if it is not true?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Margarita is nervous. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Look at the clouds. They are going. You are right."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes! North wind. I know it!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Margarita is right: before six it is not snowing."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tell the truth: «I don't know. Look at the sky»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The most honest forecast of my life."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Margarita says: «I don't know, but look at the sky»."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The children are looking at the sky. A class?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Of course! Clouds, wind… without a phone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Margarita teaches the children to read the clouds."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What is the weather like today where you are?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who presents the weather in your country?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you do on windy days?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What TV programme do you watch?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you see in the sky at night?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the wind"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the north"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the clouds"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the forecast"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The red machine"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "It is seven in the morning. It is not snowing. The sky is pink. A red machine comes up the track."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "The machine! At last!"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "My last dawn here. Thirty winters. I have the book of the refuge."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "This page is for tonight. Shall we read it?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina has the book. What do you say?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Yes, Tina. Read the page, please."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Good. Listen, everyone…"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Tina reads tonight's page. Everyone listens."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "First, a round of applause for Tina."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Oh, no! … Thank you. Thank you, everyone."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Thirty-five people clap for Tina. Then she reads."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson, will you read? Tina is very moved."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "I will read. But slowly."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Wilson reads the book aloud. Tina cries a little."
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you see at seven in the morning?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What colour is the sky today?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What old book is there in your home?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "Who do you clap for?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "What do you say to a person on their last day at work?"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the machine"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the track"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the book"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a0.mjs",
+      "text": "the page"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the torch"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the avalanche"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to share out"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the draw, lottery"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the mats"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the knees"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to jump"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to wait"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the whistle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to be afraid"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "wet"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to push"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the ankle"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "swollen"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the bandage"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the honeymoon"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the snow chains"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the garage"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to argue"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the napkin"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the firewood"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the flip-flops"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the toes"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the snowman"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "borrowed"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the pot"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "runs out"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the wood stove"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the stew"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to peel"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the braids"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the lid"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the salteñas (savoury pastries)"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to share"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the lookout"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "phone signal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the ears"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to freeze"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the iron stove"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the moustache"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the summit"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the camp"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to pretend"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the noise"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the blanket"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the snoring"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the medal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the wax earplugs"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the drying room"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the stool"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the vet"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "lukewarm water"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to treat, to heal"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the sacks of flour"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the ashes"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to throw, to scatter"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the bet"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to hate"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "midnight"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the guests"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "caramel spread"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to make a wish"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the advice"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the roof"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the broom"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to drive"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to brake"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the blame, fault"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the corner"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the pencil"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the snowcat"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the trip"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the trail"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the signing"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to walk down"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the dawn"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the thermometers"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the weathervane"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "turns"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "to be right"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the clouds"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the track"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the warden"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "the page"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "aloud"
+    },
+    {
+      "path": "app/refugio-de-montana/levels/a1.mjs",
+      "text": "moved, emotional"
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Tina shared twenty-four beds among thirty-five people, and nobody complained."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "The eleven mats in the dining room went to the youngest, by lottery."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Tina said it is her last winter, and the whole refuge applauded."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Pisco came in through the kitchen door, covered in snow and very happy."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Santi called Pisco with his special whistle, and the dog came back in two minutes."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Pisco slept outside in the snow, happy; Santi watched him all night through the window."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Joaquín admitted his ankle is swollen and let them put ice on it, of which there is plenty here."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Joaquín taught three passengers to bandage an ankle, using his own."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Joaquín called his boss and told him the truth: today he is not a hero."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Vera and Bruno stopped arguing about the chains and played cards."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Vera and Bruno confessed that they both hate snow; the next honeymoon will be at the beach."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "The newlyweds wrote their first rules of marriage on a napkin."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Lucía made her first snowman, with borrowed boots and no flip-flops."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Lucía touched the snow with her hands and shouted with joy in the middle of the night."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Lucía kept a little snow in a jar to take it to Puerto Rico."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Without gas, Wilson cooked a stew for thirty-five on the wood stove."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Ten passengers peeled potatoes with Wilson, and the kitchen filled with songs."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Wilson cooked the signature dish of his Quito hotel for the first time in twenty-two winters."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Rosa shared the peanut soup, and kept the salteñas for Rubén."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Rosa gave a salteña to everyone who told her something about their mother."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Rosa recorded a message for Rubén: «I am late, but I am coming»."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Gonzalo came down from the lookout before he froze and wrote a diary on paper."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Gonzalo recorded an honest video for his forty-one followers, with no filters."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Gonzalo switched off his phone and looked at the stars for the first time in years."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Rodolfo confessed that he never reached the summit, and his story as a cook was the best."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Rodolfo went on telling about summits, and everyone pretended to believe him very kindly."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Rodolfo taught everyone to make the base camp coffee of Aconcagua."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Don Evaristo slept alone in the boot room, with his medal."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Sixteen people slept with wax earplugs, and Don Evaristo won again."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Don Evaristo spent the night awake in the kitchen, playing cards with Wilson."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Kevin let Fátima treat his fingers and confessed that he is a vet."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Kevin put his hands in lukewarm water, slowly, as Fátima told him."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Kevin and Fátima set up a rota to check everyone’s hands and feet."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Sofía threw Aníbal’s ashes into the wind of the pass, and laughed."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Sofía decided to take Aníbal to the beach: he hated the cold."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Doña Sofía told the story of the 1987 bet, and the chapel filled with laughter."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "At midnight, thirty-four strangers sang «Happy Birthday» to Maite."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Maite blew out a candle on bread with dulce de leche, and made a wish quietly."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Maite received thirty-four pieces of advice for her adult life, written on napkins."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Ramón stopped blaming himself: he braked in time and saved twenty-eight people."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Ramón and the passengers cleared the snow off the bus, together and singing."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Ramón called his wife on the radio and told her he is fine."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Don Óscar made the list for the first trip: children, older people and the sick first."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Don Óscar put Don Evaristo first on the list, because of his heart pills."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "The list for the first trip was made by lottery, and Don Óscar read the names on the radio."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Emilio did not walk down: he stayed and wrote an email for the nine o’clock meeting."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Emilio confessed it is his first night in twenty years without working, and he liked it."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Emilio stayed to watch the dawn, the first time since he was a child."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Margarita was right: the wind turned north, and before six it stopped snowing."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Margarita gave the most honest forecast of her life: «I don’t know, but look at the sky»."
+    },
+    {
+      "path": "app/refugio-de-montana/story.mjs",
+      "text": "Margarita taught the children to read the clouds and the wind without a phone."
+    }
+  ]
+}
