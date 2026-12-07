@@ -67,8 +67,9 @@ export const SCENE_WORDS = { A0: [20, 75], A1: [35, 100], A2: [55, 135], B1: [75
 export const MOODS = ['neutral', 'smile', 'love', 'sad', 'scared', 'angry', 'surprised', 'worried', 'pain', 'tipsy', 'sleepy', 'smitten', 'laugh', 'terror', 'furious'];
 
 // One table of facts, so that no level and no listening contradicts another.
-// Read as a story: the bus and five cars stop at the avalanche; everyone walks
-// back up to the refuge; twenty-four beds, thirty-five people, one night.
+// Read as a story: the bus and five cars stop at the avalanche, turn round and
+// come back up to park by the road below the refuge; twenty-four beds,
+// thirty-five people, one night.
 export const NIGHT = {
   refugio: 'Refugio Cumbre Blanca',
   paso: 'el Paso del Cóndor',

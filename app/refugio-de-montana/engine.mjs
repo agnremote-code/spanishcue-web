@@ -51,7 +51,7 @@ export const resetLevel = (state) => ({ ...state, done: { ...state.done, [state.
 
 const speaker = (id) => (id.startsWith('*') ? id.slice(1) : CAST[id]?.name ?? id);
 
-// The lines of this year's page of the book, in the order the circles were played.
+// The lines of tonight's page of the book, in the order the circles were played.
 export const logFor = (state) => bookLines(doneFor(state), picksFor(state));
 
 // Everything the scene card shows, in order. `content` is the level's scenes.
