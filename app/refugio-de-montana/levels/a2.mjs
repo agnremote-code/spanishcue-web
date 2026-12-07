@@ -60,7 +60,7 @@ export default {
     ],
     talk: [
       "¿Qué accidente pequeño tuviste haciendo deporte?",
-      "¿Cómo fue tu primer día en un trabajo o en una escuela?",
+      "¿Qué recuerdas de tu primer día de clase?",
       "¿Qué haces cuando algo te duele y no quieres decirlo?",
       "¿Qué deporte aprendiste de mayor?",
       "¿Qué le dirías a un jefe para pedir un día libre?",
@@ -127,7 +127,7 @@ export default {
     ],
     talk: [
       "¿Qué cocinaste una vez para muchas personas?",
-      "¿Qué hiciste la última vez que se cortó la luz en tu casa?",
+      "¿Cómo pasaste una noche sin luz ni internet?",
       "¿Qué plato aprendiste de alguien mayor?",
       "¿Qué te gusta hacer mientras cocinas?",
       "¿Qué comida te recuerda a un lugar donde viviste?",

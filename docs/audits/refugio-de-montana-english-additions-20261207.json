@@ -320,7 +320,7 @@
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
-      "text": "What is there in your country in winter?"
+      "text": "What do you do on cold days?"
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
@@ -836,7 +836,7 @@
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
-      "text": "What small present makes you happy?"
+      "text": "What small detail makes your day?"
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
@@ -1164,7 +1164,7 @@
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
-      "text": "What is the best night of your year?"
+      "text": "Which night of the year do you look forward to?"
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
@@ -1188,7 +1188,7 @@
     },
     {
       "path": "app/refugio-de-montana/invitados.mjs",
-      "text": "What instrument would you like to learn to play one day?"
+      "text": "What music do you listen to when you travel?"
     },
     {
       "path": "app/refugio-de-montana/invitados.mjs",
@@ -1224,7 +1224,7 @@
     },
     {
       "path": "app/refugio-de-montana/invitados.mjs",
-      "text": "What card game did your family teach you?"
+      "text": "Who do you play cards with?"
     },
     {
       "path": "app/refugio-de-montana/invitados.mjs",
@@ -1440,7 +1440,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "How many beds are there in your home?"
+      "text": "Who do you usually have dinner with at home?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1540,7 +1540,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What animal do you see from your window?"
+      "text": "What is in front of your window?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2192,7 +2192,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What high mountain is there in your country?"
+      "text": "Which mountain do you want to see one day?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2208,7 +2208,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Who tells stories in your family?"
+      "text": "What song does your family sing at parties?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2944,7 +2944,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What is the weather like today where you are?"
+      "text": "What weather do you like best for going out?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",

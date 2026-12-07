@@ -15,7 +15,7 @@ export default {
       { say: t("Tina, ¿usted vive aquí todo el invierno?", "Tina, do you live here all winter?"), reply: t("Sí. Treinta inviernos. Y este es el último.", "Yes. Thirty winters. And this is the last one."), end: t("Tina habla de su último invierno. Todos aplauden.", "Tina talks about her last winter. Everyone claps."), mood: "love" },
     ],
     talk: [
-      t("¿Cuántas camas hay en tu casa?", "How many beds are there in your home?"),
+      t("¿Con quién cenas normalmente en casa?", "Who do you usually have dinner with at home?"),
       t("¿Qué haces cuando llegas a casa?", "What do you do when you get home?"),
       t("¿Qué ropa llevas cuando hace frío?", "What clothes do you wear when it is cold?"),
       t("¿Quién abre la puerta de tu casa por la noche?", "Who opens the door of your home at night?"),
@@ -39,7 +39,7 @@ export default {
     talk: [
       t("¿Qué haces tú a los nueve años?", "What do you do at nine years old?"),
       t("¿Qué haces cuando hace mucho frío?", "What do you do when it is very cold?"),
-      t("¿Qué animal ves desde tu ventana?", "What animal do you see from your window?"),
+      t("¿Qué hay delante de tu ventana?", "What is in front of your window?"),
       t("¿Qué juego de nieve o de agua te gusta?", "What snow or water game do you like?"),
       t("¿Llevas guantes en invierno?", "Do you wear gloves in winter?"),
     ],
@@ -194,11 +194,11 @@ export default {
       { say: t("¿Qué café toma usted en el campamento?", "What coffee do you drink at the camp?"), reply: t("¡Ah! Café con canela. Muy caliente. ¡Yo lo hago!", "Ah! Coffee with cinnamon. Very hot. I make it!"), end: t("Rodolfo hace su café de campamento para todos.", "Rodolfo makes his camp coffee for everyone."), mood: "love" },
     ],
     talk: [
-      t("¿Qué montaña alta hay en tu país?", "What high mountain is there in your country?"),
+      t("¿Qué montaña quieres ver un día?", "Which mountain do you want to see one day?"),
       t("¿Qué bebes cuando hace frío?", "What do you drink when it is cold?"),
       t("¿Quién habla muy alto en tu trabajo?", "Who talks very loudly at your work?"),
       t("¿Qué cosa difícil haces tú?", "What difficult thing do you do?"),
-      t("¿Quién cuenta historias en tu familia?", "Who tells stories in your family?"),
+      t("¿Qué canción canta tu familia en las fiestas?", "What song does your family sing at parties?"),
     ],
     words: [t("el montañista", "the mountaineer"), t("el campamento", "the camp"), t("la cumbre", "the summit"), t("el café", "the coffee")],
   },
@@ -373,7 +373,7 @@ export default {
       { say: t("Los niños miran el cielo. ¿Una clase?", "The children are looking at the sky. A class?"), reply: t("¡Claro! Nubes, viento… sin teléfono.", "Of course! Clouds, wind… without a phone."), end: t("Margarita enseña a los niños a leer las nubes.", "Margarita teaches the children to read the clouds."), mood: "love" },
     ],
     talk: [
-      t("¿Qué tiempo hace hoy donde estás?", "What is the weather like today where you are?"),
+      t("¿Qué tiempo te gusta más para salir?", "What weather do you like best for going out?"),
       t("¿Quién presenta el tiempo en tu país?", "Who presents the weather in your country?"),
       t("¿Qué haces los días de viento?", "What do you do on windy days?"),
       t("¿Qué programa de televisión ves?", "What TV programme do you watch?"),

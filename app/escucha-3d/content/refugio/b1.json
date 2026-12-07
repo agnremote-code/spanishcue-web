@@ -835,7 +835,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué comida de tu infancia te recuerda a alguien de tu familia?",
+     "q": "¿Qué sabor te lleva de vuelta a la cocina de tu infancia?",
      "model": "El arroz con leche de mi abuelo."
     },
     {
@@ -1205,8 +1205,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué ruido de otras personas te molesta más en un viaje?",
-     "model": "La música de otros sin auriculares."
+     "q": "¿Qué hábito de un compañero de habitación te quita el sueño?",
+     "model": "Que escuche música sin auriculares a medianoche."
     },
     {
      "q": "¿Cómo se toman las decisiones en tu grupo de amigos?",

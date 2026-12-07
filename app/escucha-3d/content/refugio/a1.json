@@ -973,8 +973,8 @@
      "model": "Mi abuelo cuenta historias de pescados enormes."
     },
     {
-     "q": "¿Qué animal salvaje te da miedo?",
-     "model": "Me dan miedo los lobos."
+     "q": "¿Qué animal salvaje no quieres ver nunca de cerca?",
+     "model": "No quiero ver nunca un lobo de cerca."
     },
     {
      "q": "¿Qué historia escuchas siempre en las cenas familiares?",

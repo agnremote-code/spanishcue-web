@@ -379,7 +379,7 @@ export default {
       "¿Hasta qué punto la tecnología nos ha hecho perder conocimientos prácticos que tenían nuestros abuelos?",
       "¿Qué opinas de los expertos que dan opiniones rotundas sobre cosas que no se pueden predecir?",
       "Si tuvieras que anunciar una mala noticia a un grupo grande, ¿cómo lo harías?",
-      "¿Qué señal de la naturaleza sabes interpretar mejor que cualquier aplicación?",
+      "¿En qué situaciones confías más en tu instinto que en la tecnología?",
     ],
     words: ["las persianas", "el pluviómetro", "el anemómetro", "se retira", "las certezas", "acertó"],
   },

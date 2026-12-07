@@ -603,8 +603,8 @@
      "model": "Tengo un abrigo y dos bufandas."
     },
     {
-     "q": "¿Qué hay en tu país en invierno?",
-     "qEn": "What is there in your country in winter?",
+     "q": "¿Qué haces tú en los días de frío?",
+     "qEn": "What do you do on cold days?",
      "model": "Hay lluvia y viento."
     },
     {
@@ -1597,8 +1597,8 @@
      "model": "Canto «Las mañanitas»."
     },
     {
-     "q": "¿Qué regalo pequeño te hace feliz?",
-     "qEn": "What small present makes you happy?",
+     "q": "¿Qué detalle pequeño te alegra el día?",
+     "qEn": "What small detail makes your day?",
      "model": "Una flor me hace feliz."
     },
     {
@@ -2227,8 +2227,8 @@
      "model": "Escribo mi nombre y «gracias»."
     },
     {
-     "q": "¿Cuál es la mejor noche de tu año?",
-     "qEn": "What is the best night of your year?",
+     "q": "¿Qué noche del año esperas con ganas?",
+     "qEn": "Which night of the year do you look forward to?",
      "model": "La noche de fin de año."
     }
    ],

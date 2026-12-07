@@ -201,7 +201,7 @@ const PLACES = {
   perro: { spot: { x: 6.2, z: 15.6 }, npc: { x: 7.6, z: 17.1 }, pose: 'point', mood: 'scared', look: LOOKS.santi },
   tobillo: { spot: { x: -4.0, z: 7.8 }, npc: { x: -4.4, z: 5.15, heading: 0, seat: true }, pose: 'sit', mood: 'pain', look: LOOKS.joaquin },
   lunamiel: { spot: { x: -4.0, z: -7.6 }, npc: { x: -7.35, z: -9.6, heading: Math.PI / 2, seat: true }, pose: 'sit', mood: 'angry', look: LOOKS.vera,
-    extras: [{ x: -5.85, z: -10.2, heading: -Math.PI / 2, seat: true, pose: 'sit', mood: 'sad', look: LOOKS.bruno }] },
+    extras: [{ x: -5.97, z: -9.75, y: 0.04, heading: -Math.PI / 2, seat: true, pose: 'sit', mood: 'sad', look: LOOKS.bruno }] },
   nieve: { spot: { x: 24.6, z: -7.0 }, npc: { x: 25.6, z: -9.6 }, pose: 'wave', mood: 'surprised', look: LOOKS.lucia },
   cocina: { spot: { x: 15.0, z: -6.4 }, npc: { x: 16.0, z: -10.3 }, pose: 'cook', mood: 'worried', look: LOOKS.wilson },
   olla: { spot: { x: -13.2, z: 7.0 }, npc: { x: -15.6, z: 7.8 }, pose: 'stand', mood: 'love', look: LOOKS.rosa },
@@ -212,7 +212,7 @@ const PLACES = {
   dedos: { spot: { x: 7.4, z: 7.2 }, npc: { x: 9.6, z: 9.15, seat: true }, pose: 'sit', mood: 'pain', look: LOOKS.kevin,
     extras: [{ x: 8.0, z: 10.4, pose: 'arms', mood: 'worried', look: LOOKS.fatima }] },
   cenizas: { spot: { x: 15.0, z: 7.0 }, npc: { x: 16.2, z: 9.8 }, pose: 'stand', mood: 'sad', look: LOOKS.sofia },
-  cumple: { spot: { x: 2.0, z: -2.0 }, npc: { x: 2.0, z: -0.55, heading: Math.PI, seat: true }, pose: 'sit', mood: 'sad', look: LOOKS.maite },
+  cumple: { spot: { x: 2.0, z: -2.0 }, npc: { x: 2.0, z: -0.68, y: 0.04, heading: Math.PI, seat: true }, pose: 'sit', mood: 'sad', look: LOOKS.maite },
   conductor: { spot: { x: 25.6, z: 41.4 }, npc: { x: 27.4, z: 43.4 }, pose: 'carry', mood: 'worried', look: LOOKS.ramon },
   lista: { spot: { x: 9.0, z: -8.2 }, npc: { x: 10.4, z: -10.2, seat: true }, pose: 'sit', mood: 'worried', look: LOOKS.oscar },
   bajar: { spot: { x: -43.0, z: 5.8 }, npc: { x: -45.4, z: 4.4 }, pose: 'arms', mood: 'angry', look: LOOKS.emilio },
@@ -236,13 +236,13 @@ export const CROWD = [
   { x: -10.0, z: 15.2, heading: 1.2, pose: 'phone', mood: 'neutral' }, // Nicanor, the terrace
   { x: 1.6, z: 8.8, heading: -2.2, pose: 'arms', mood: 'smile' }, // Abril, the boot room
   { x: -3.4, z: -8.6, heading: 0.9, pose: 'stand', mood: 'smile' }, // Lisandro, by the stove
-  { x: 3.8, z: 1.55, heading: Math.PI, pose: 'sit', seat: true, mood: 'laugh' }, // Pilar, the long table
-  { x: -0.6, z: -0.35, heading: 0, pose: 'sit', seat: true, mood: 'neutral' }, // Gaspar, the long table
+  { x: 3.8, z: 1.61, heading: Math.PI, pose: 'sit', seat: true, mood: 'laugh' }, // Pilar, the long table
+  { x: -0.6, z: -0.41, heading: 0, pose: 'sit', seat: true, mood: 'neutral' }, // Gaspar, the long table
   { x: 13.6, z: -1.2, heading: 2.4, pose: 'cook', mood: 'smile' }, // Yolanda, the kitchen
   { x: -10.4, z: -8.4, heading: -0.6, pose: 'arms', mood: 'sleepy' }, // Ulises, the big bunk room
   { x: -10.6, z: 4.6, heading: -1.2, pose: 'read', mood: 'neutral' }, // Carmela, the small bunk room
   { x: 5.4, z: 6.0, heading: 2.0, pose: 'stand', mood: 'worried' }, // Tadeo, the drying room
-  { x: 7.0, z: -10.85, heading: 0, pose: 'sit', seat: true, mood: 'sleepy' }, // Doña Amparo, the armchair by the radio
+  { x: 7.0, z: -10.72, y: 0.12, heading: 0, pose: 'sit', seat: true, mood: 'sleepy' }, // Doña Amparo, the armchair by the radio
   { x: 12.0, z: 43.4, heading: 2.8, pose: 'arms', mood: 'worried' }, // Félix, by his car
   { x: -20.0, z: 43.6, heading: 3.0, pose: 'phone', mood: 'sad' }, // Ximena, by her car
   { x: 24.2, z: -2.4, heading: 2.6, pose: 'carry', mood: 'neutral' }, // Baltasar, the woodshed
@@ -255,12 +255,12 @@ export const CROWD = [
 // More people stranded tonight: they don't stop to talk (their circles are charlas).
 export const FILLERS = [
   // At the long table.
-  { x: 0.8, z: -0.35, heading: 0, pose: 'sit', seat: true, mood: 'smile' },
-  { x: 3.6, z: -0.35, heading: 0, pose: 'sit', seat: true, mood: 'neutral' },
-  { x: 5.0, z: -0.35, heading: 0, pose: 'sit', seat: true, mood: 'laugh' },
-  { x: -0.8, z: 1.55, heading: Math.PI, pose: 'sit', seat: true, mood: 'neutral' },
-  { x: 0.8, z: 1.55, heading: Math.PI, pose: 'sit', seat: true, mood: 'smile' },
-  { x: 2.3, z: 1.55, heading: Math.PI, pose: 'sit', seat: true, mood: 'worried' },
+  { x: 0.8, z: -0.41, heading: 0, pose: 'sit', seat: true, mood: 'smile' },
+  { x: 3.6, z: -0.41, heading: 0, pose: 'sit', seat: true, mood: 'neutral' },
+  { x: 5.0, z: -0.41, heading: 0, pose: 'sit', seat: true, mood: 'laugh' },
+  { x: -0.8, z: 1.61, heading: Math.PI, pose: 'sit', seat: true, mood: 'neutral' },
+  { x: 0.8, z: 1.61, heading: Math.PI, pose: 'sit', seat: true, mood: 'smile' },
+  { x: 2.3, z: 1.61, heading: Math.PI, pose: 'sit', seat: true, mood: 'worried' },
   // Round the stove and in the rooms.
   { x: -3.0, z: -5.6, heading: 1.4, pose: 'arms', mood: 'neutral' },
   { x: 2.8, z: -7.6, heading: -1.6, pose: 'stand', mood: 'sleepy' },

@@ -16,7 +16,7 @@ export default {
     ],
     talk: [
       "Cuando hay poco de algo en tu casa, ¿quién decide cómo se reparte?",
-      "¿Qué criterio te parece justo para repartir algo escaso entre muchas personas?",
+      "¿Quién decide en tu casa cómo se reparten las tareas?",
       "¿Cuál fue el lugar más incómodo donde tuviste que pasar una noche?",
       "¿Qué haces tú para que un grupo de desconocidos confíe en ti?",
       "¿Qué trabajo hiciste alguna vez durante mucho más tiempo del que pensabas?",
@@ -34,7 +34,7 @@ export default {
     ask: "Santi ya tiene una pierna sobre la barandilla. ¿Qué haces?",
     options: [
       { say: "No bajes. Tengo una idea mejor: si abrimos la puerta de la cocina, el olor de la sopa lo va a traer.", reply: "¡Pisco no resiste la comida! En Lima se comió un pollo entero.", end: "Pisco entró por la puerta de la cocina, cubierto de nieve y muy contento.", mood: "laugh" },
-      { say: "Desde aquí te oye mejor que desde abajo. ¿Tienes alguna forma especial de llamarlo?", reply: "¡El silbido! El que me enseñó mi abuelo para él. Así: dos cortos y uno largo.", end: "Santi llamó a Pisco con su silbido especial, y el perro volvió en dos minutos.", mood: "smile" },
+      { say: "Desde aquí te oye mejor que desde abajo. ¿Cómo lo llamas cuando quieres que vuelva?", reply: "¡El silbido! El que me enseñó mi abuelo para él. Así: dos cortos y uno largo.", end: "Santi llamó a Pisco con su silbido especial, y el perro volvió en dos minutos.", mood: "smile" },
       { say: "Mira allí, entre los postes: no está perdido, está jugando. Para él esta nieve es una fiesta.", reply: "Es verdad… está saltando como loco. Pero yo no me muevo de la ventana.", end: "Pisco se quedó fuera, feliz en la nieve; Santi lo miró toda la noche por la ventana.", mood: "surprised" },
     ],
     talk: [
@@ -268,7 +268,7 @@ export default {
     ],
     talk: [
       "¿Qué promesa hiciste que hoy ya no tiene sentido cumplir?",
-      "¿Cómo recuerda tu familia a las personas que ya no están?",
+      "¿Qué tradición tiene tu cultura para recordar a los muertos?",
       "¿Qué apuesta recuerdas que terminó de una forma inesperada?",
       "¿Qué lugar elegirías para que te recordaran, y por qué?",
       "¿Qué opinas de reír en los momentos tristes?",

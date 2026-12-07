@@ -412,7 +412,7 @@ export function buildRefugio(scene: THREE.Scene, opts: { low: boolean; shadows: 
         break;
       }
       case 'chair': add(turned, B(0.46, 0.05, 0.46), darkWood, 0, 0.44); add(turned, B(0.46, 0.5, 0.05), darkWood, 0, 0.72, -0.21); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) add(turned, B(0.04, 0.44, 0.04), darkWood, a * 0.2, 0.22, b * 0.2); break;
-      case 'armchair': { const fabric = std('#6a3a2a', 0.95); add(turned, B(item.w, 0.42, item.d), fabric, 0, 0.21); add(turned, B(item.w, 0.55, 0.18), fabric, 0, 0.7, -item.d / 2 + 0.09); for (const s of [-1, 1]) add(turned, B(0.16, 0.2, item.d), fabric, s * (item.w / 2 - 0.08), 0.52, 0); break; }
+      case 'armchair': { const fabric = std('#6a3a2a', 0.95); add(turned, B(item.w, 0.3, item.d - 0.36), fabric, 0, 0.15, -0.18); add(turned, B(item.w, 0.12, item.d), fabric, 0, 0.36); /* the cushion overhangs the base: the legs of whoever sits hang free */ add(turned, B(item.w, 0.55, 0.18), fabric, 0, 0.7, -item.d / 2 + 0.09); for (const s of [-1, 1]) add(turned, B(0.16, 0.2, item.d), fabric, s * (item.w / 2 - 0.08), 0.52, 0); break; }
       case 'bootrack': {
         add(g, B(w, 0.05, d), darkWood, 0, 0.3); add(g, B(w, 0.05, d), darkWood, 0, 0.88);
         for (const a of [-1, 1]) add(g, B(0.05, 0.9, d), darkWood, a * (w / 2 - 0.03), 0.45, 0);
@@ -568,7 +568,7 @@ export function buildRefugio(scene: THREE.Scene, opts: { low: boolean; shadows: 
   const npcs: Npc[] = [];
   // Realistic bodies sit a little lower than the simple ones: lift them so their shoes stay on the floor
   // and they sit on the bench, not in it (checked vertex by vertex in the browser).
-  const seatLift = (seat?: boolean) => (real && seat ? 0.06 : 0);
+  const seatLift = (seat?: boolean) => (seat ? (real ? 0.06 : 0.04) : 0); // hips rest on the seat, never inside it (per-vertex browser check)
   for (const s of SCENES) {
     const people = [{ ...s.npc, pose: s.pose, mood: s.mood, look: s.look, main: true }, ...(s.extras ?? []).map(e => ({ ...e, main: false }))];
     for (const p of people) {
@@ -701,7 +701,7 @@ export function buildRefugio(scene: THREE.Scene, opts: { low: boolean; shadows: 
     for (const m of movers) {
       const at = walkerAt(m.walker, t + m.offset);
       m.x = at.x; m.z = at.z; m.moving = at.moving; m.heading = at.heading;
-      m.person.root.position.set(at.x, 0.02, at.z); // the stride dips a heel a little: keep both shoes on the ground
+      m.person.root.position.set(at.x, 0.04, at.z); // the stride dips a heel a little: keep both shoes on the ground
       m.person.root.rotation.y = at.heading;
       animatePerson(m.person, dt, at.moving ? m.walker.speed : 0, false);
     }
