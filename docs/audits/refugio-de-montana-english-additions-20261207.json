@@ -376,7 +376,7 @@
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
-      "text": "What do you cook for a lot of people?"
+      "text": "What do you cook when there is a party at your home?"
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
@@ -968,7 +968,7 @@
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
-      "text": "What medicine do you have at home?"
+      "text": "What is in your first-aid kit?"
     },
     {
       "path": "app/escucha-3d/content/refugio/a0.json",
@@ -2288,7 +2288,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What noise do you hear at night in your street?"
+      "text": "What do you hear from your bed at night?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",

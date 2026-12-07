@@ -291,7 +291,7 @@ export default {
     talk: [
       "¿Qué cumpleaños recuerdas con cariño?",
       "¿Qué te gusta comer en una fiesta?",
-      "¿Qué deseo pides cuando apagas las velas?",
+      "¿Con quién quieres celebrar tu próximo cumpleaños?",
       "¿Qué consejo te da tu familia?",
       "¿Cómo hablas con tu familia cuando viajas?",
     ],
@@ -308,7 +308,7 @@ export default {
     options: [
       { say: "Ramón, usted frena a tiempo. Veintiocho personas están bien gracias a usted.", reply: "Veintiocho… Es verdad. Están todos arriba, comiendo sopa.", end: "Ramón deja de culparse: frena a tiempo y salva a veintiocho personas.", mood: "smile" },
       { say: "Voy a buscar a los pasajeros. Vamos a limpiar el autobús con usted.", reply: "¿Ahora? Bueno… pero con música.", end: "Ramón y los pasajeros limpian la nieve del autobús, cantando.", mood: "laugh" },
-      { say: "¿Su familia sabe que está bien? En el refugio hay radio.", reply: "Mi esposa, Rosario… Treinta años casados. Seguro que no duerme.", end: "Ramón llama a su esposa por la radio y le dice que está bien.", mood: "love" },
+      { say: "Su familia está preocupada, seguro. En el refugio hay radio.", reply: "Mi esposa, Rosario… Treinta años casados. Seguro que no duerme.", end: "Ramón llama a su esposa por la radio y le dice que está bien.", mood: "love" },
     ],
     talk: [
       "¿Qué te gusta de los viajes en autobús?",

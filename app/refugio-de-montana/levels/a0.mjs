@@ -217,7 +217,7 @@ export default {
       { say: t("Wilson está en la cocina. ¿Una partida de cartas?", "Wilson is in the kitchen. A game of cards?"), reply: t("¡Cartas! Toda la noche. Me gusta.", "Cards! All night. I like it."), end: t("Don Evaristo y Wilson juegan a las cartas en la cocina.", "Don Evaristo and Wilson play cards in the kitchen."), mood: "smile" },
     ],
     talk: [
-      t("¿Qué ruido escuchas por la noche en tu calle?", "What noise do you hear at night in your street?"),
+      t("¿Qué escuchas desde tu cama por la noche?", "What do you hear from your bed at night?"),
       t("¿Qué premio tienes en casa?", "What prize do you have at home?"),
       t("¿Qué juegos de mesa tienes?", "What board games do you have?"),
       t("¿Qué haces a las diez de la noche?", "What do you do at ten at night?"),

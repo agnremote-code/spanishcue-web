@@ -422,8 +422,8 @@
      "model": "Un pueblo pequeño con río."
     },
     {
-     "q": "¿Qué tema de conversación cansa en tu familia?",
-     "model": "La política cansa mucho."
+     "q": "¿De qué hablas con tu familia en la cena?",
+     "model": "Hablamos del trabajo y de la escuela."
     }
    ],
    "gaps": "Hablo del esquí porque tu [familia] [esquía]. Yo quiero una [hamaca] en la [playa].",
@@ -1413,7 +1413,7 @@
      "model": "Me gusta la tarta de chocolate."
     },
     {
-     "q": "¿Qué deseo pides con las velas?",
+     "q": "¿Qué pides cuando ves una estrella fugaz?",
      "model": "Pido salud para mi familia."
     },
     {

@@ -721,9 +721,9 @@
    ],
    "open": [
     {
-     "q": "¿Qué cocinas para muchas personas?",
-     "qEn": "What do you cook for a lot of people?",
-     "model": "Cocino arroz con pollo."
+     "q": "¿Qué cocinas cuando hay una fiesta en tu casa?",
+     "qEn": "What do you cook when there is a party at your home?",
+     "model": "Cocino arroz con pollo para todos."
     },
     {
      "q": "¿Qué comida caliente te gusta en invierno?",
@@ -1848,9 +1848,9 @@
      "model": "Mi abuela va primero."
     },
     {
-     "q": "¿Qué medicina tienes en casa?",
-     "qEn": "What medicine do you have at home?",
-     "model": "Tengo aspirinas."
+     "q": "¿Qué hay en tu botiquín?",
+     "qEn": "What is in your first-aid kit?",
+     "model": "Hay vendas y aspirinas."
     }
    ],
    "gaps": "Primero los [niños] y los [mayores]. Sí. Y los [enfermos]. Don Evaristo toma [pastillas] para el corazón",
