@@ -38,7 +38,7 @@ export default {
     ],
     talk: [
       "¿Por qué los niños se aferran tanto a ciertos objetos cuando su vida cambia de golpe?",
-      "¿Qué te habría ayudado a entender una decisión de los adultos que de pequeño no comprendías?",
+      "¿Qué te habría ayudado a entender una decisión de los adultos que en tu infancia no comprendías?",
       "¿Cómo distingues entre proteger a alguien y quitarle la posibilidad de equivocarse?",
       "¿Qué promesa de un adulto recuerdas que no se cumplió y cómo te marcó?",
       "Si tuvieras que mudarte mañana a otro país, ¿qué condición pondrías?",
