@@ -18,7 +18,7 @@ export default {
       t("¿Con quién cenas normalmente en casa?", "Who do you usually have dinner with at home?"),
       t("¿Qué haces cuando llegas a casa?", "What do you do when you get home?"),
       t("¿Qué ropa llevas cuando hace frío?", "What clothes do you wear when it is cold?"),
-      t("¿Quién abre la puerta de tu casa por la noche?", "Who opens the door of your home at night?"),
+      t("¿Quién prepara el desayuno en tu casa?", "Who makes breakfast in your home?"),
       t("¿Cuántas personas caben en tu casa?", "How many people fit in your home?"),
     ],
     words: [t("la cama", "the bed"), t("el alud", "the avalanche"), t("la nieve", "the snow"), t("el sorteo", "the lottery")],
@@ -28,7 +28,7 @@ export default {
     line: t("Estás en la terraza. Hace mucho frío. Un niño mira la nieve. No lleva guantes.", "You are on the terrace. It is very cold. A boy is looking at the snow. He is not wearing gloves."),
     dialogue: [
       ["santi", t("Me llamo Santi. Tengo nueve años. Mi perro Pisco está ahí fuera.", "My name is Santi. I am nine. My dog Pisco is out there.")],
-      ["santi", t("Pisco salta del autobús y corre a la nieve. Está solo. ¡Hace mucho frío!", "Pisco jumps off the bus and runs into the snow. He is alone. It is very cold!")],
+      ["santi", t("Pisco saltó del autobús. Ahora está en la nieve, solo. ¡Hace mucho frío!", "Pisco jumped off the bus. Now he is in the snow, alone. It is very cold!")],
     ],
     ask: t("Santi está muy triste. ¿Qué dices?", "Santi is very sad. What do you say?"),
     options: [
@@ -37,11 +37,11 @@ export default {
       { say: t("Los perros de montaña aman la nieve. Pisco está bien.", "Mountain dogs love snow. Pisco is fine."), reply: t("¿De verdad? Mira… ¡salta y juega!", "Really? Look… he is jumping and playing!"), end: t("Pisco juega fuera. Santi lo mira por la ventana.", "Pisco plays outside. Santi watches him through the window."), mood: "surprised" },
     ],
     talk: [
-      t("¿Qué haces tú a los nueve años?", "What do you do at nine years old?"),
+      t("¿Qué haces un día de mucha nieve?", "What do you do on a day with lots of snow?"),
       t("¿Qué haces cuando hace mucho frío?", "What do you do when it is very cold?"),
       t("¿Qué hay delante de tu ventana?", "What is in front of your window?"),
       t("¿Qué juego de nieve o de agua te gusta?", "What snow or water game do you like?"),
-      t("¿Llevas guantes en invierno?", "Do you wear gloves in winter?"),
+      t("¿Qué te pones para salir a la nieve?", "What do you put on to go out in the snow?"),
     ],
     words: [t("la terraza", "the terrace"), t("los guantes", "the gloves"), t("el silbido", "the whistle"), t("la ventana", "the window")],
   },
@@ -57,14 +57,14 @@ export default {
     options: [
       { say: t("Joaquín, aquí hay mucho hielo. Hielo para el tobillo.", "Joaquín, there is lots of ice here. Ice for your ankle."), reply: t("Vale… Sí, me duele. Mucho.", "OK… Yes, it hurts. A lot."), end: t("Joaquín dice la verdad. Pone hielo en el tobillo.", "Joaquín tells the truth. He puts ice on his ankle."), mood: "pain" },
       { say: t("Tú eres instructor. ¿Cómo se pone una venda?", "You are an instructor. How do you put on a bandage?"), reply: t("¡Fácil! Miren mi tobillo. Así, y así.", "Easy! Look at my ankle. Like this, and like this."), end: t("Joaquín enseña a tres pasajeros a poner una venda.", "Joaquín teaches three passengers to put on a bandage."), mood: "smile" },
-      { say: t("Mañana no esquías. ¿Llamas a tu jefe?", "Tomorrow you are not skiing. Will you call your boss?"), reply: t("Uf. Sí. La verdad es mejor.", "Ugh. Yes. The truth is better."), end: t("Joaquín llama a su jefe. Dice: «Hoy no soy un héroe».", "Joaquín calls his boss. He says: «Today I am not a hero»."), mood: "sad" },
+      { say: t("Mañana no esquías. Don Óscar tiene una radio. ¿Llamas a tu jefe?", "Tomorrow you are not skiing. Don Óscar has a radio. Will you call your boss?"), reply: t("Uf. Sí. La verdad es mejor.", "Ugh. Yes. The truth is better."), end: t("Joaquín llama a su jefe por la radio de Don Óscar. Dice: «Hoy no soy un héroe».", "Joaquín calls his boss on Don Óscar's radio. He says: «Today I am not a hero»."), mood: "sad" },
     ],
     talk: [
       t("¿Qué deporte de invierno conoces?", "What winter sport do you know?"),
       t("¿Qué haces cuando te duele algo?", "What do you do when something hurts?"),
       t("¿Qué zapatos llevas hoy?", "What shoes are you wearing today?"),
       t("¿Cómo se llama tu trabajo o tu escuela?", "What is your job or your school called?"),
-      t("¿Te gusta la nieve o el sol?", "Do you like snow or sun?"),
+      t("¿Qué haces después de un día de mucho deporte?", "What do you do after a day of lots of sport?"),
     ],
     words: [t("el tobillo", "the ankle"), t("las botas", "the boots"), t("el hielo", "the ice"), t("la venda", "the bandage"), t("el jefe", "the boss")],
   },
@@ -169,7 +169,7 @@ export default {
     options: [
       { say: t("Abajo hay papel y un bolígrafo. Un diario.", "Downstairs there is paper and a pen. A diary."), reply: t("¿Un diario de papel? Bueno… ¿por qué no?", "A paper diary? Well… why not?"), end: t("Gonzalo baja del mirador y escribe un diario de papel.", "Gonzalo comes down from the lookout and writes a paper diary."), mood: "smile" },
       { say: t("Un vídeo sincero para tus cuarenta y un seguidores.", "An honest video for your forty-one followers."), reply: t("Sin filtros. «Hola, mamá. Tengo frío».", "No filters. «Hi, Mom. I am cold»."), end: t("Gonzalo graba un vídeo sincero, sin filtros.", "Gonzalo records an honest video, with no filters."), mood: "laugh" },
-      { say: t("Apaga el teléfono. Mira arriba.", "Turn off your phone. Look up."), reply: t("Oh… las estrellas. Hay muchas.", "Oh… the stars. There are so many."), end: t("Gonzalo apaga el teléfono y mira las estrellas.", "Gonzalo turns off his phone and looks at the stars."), mood: "surprised" },
+      { say: t("Apaga el teléfono. Mira la nieve.", "Turn off your phone. Look at the snow."), reply: t("Oh… la nieve cae sin ruido. Es bonita.", "Oh… the snow falls without a sound. It is pretty."), end: t("Gonzalo apaga el teléfono y mira caer la nieve.", "Gonzalo turns off his phone and watches the snow fall."), mood: "surprised" },
     ],
     talk: [
       t("¿Cuántas fotos haces en un viaje?", "How many photos do you take on a trip?"),
@@ -178,7 +178,7 @@ export default {
       t("¿Qué haces sin cobertura?", "What do you do without a signal?"),
       t("¿Quién te escribe todos los días?", "Who writes to you every day?"),
     ],
-    words: [t("la cobertura", "the signal"), t("los seguidores", "the followers"), t("el mirador", "the lookout"), t("las estrellas", "the stars")],
+    words: [t("la cobertura", "the signal"), t("los seguidores", "the followers"), t("el mirador", "the lookout"), t("la nieve", "the snow")],
   },
   cumbres: {
     title: t("Once veces arriba", "Eleven times at the top"),
@@ -230,7 +230,7 @@ export default {
     line: t("Estás en el cuarto de secado. Hay mucha ropa mojada. Un hombre está sentado. Tiene los dedos blancos.", "You are in the drying room. There are lots of wet clothes. A man is sitting. His fingers are white."),
     dialogue: [
       ["kevin", t("Soy Kevin, de Texas. Estoy bien. Soy médico.", "I am Kevin, from Texas. I am fine. I am a doctor.")],
-      ["fatima", t("Soy Fátima, enfermera. Kevin está casi dos horas fuera, sin guantes. Graba las estrellas.", "I am Fátima, a nurse. Kevin is outside almost two hours, without gloves. He films the stars.")],
+      ["fatima", t("Soy Fátima, enfermera. Kevin estuvo casi dos horas fuera, sin guantes. Grabó la nevada con la linterna.", "I am Fátima, a nurse. Kevin was outside almost two hours, without gloves. He filmed the snowstorm with his torch.")],
       ["fatima", t("Kevin, ¿médico de qué?", "Kevin, a doctor of what?")],
     ],
     ask: t("Kevin no contesta. ¿Qué dices?", "Kevin does not answer. What do you say?"),
@@ -253,13 +253,13 @@ export default {
     line: t("Son las once y media. Estás en la capilla de la despensa. Hay velas. Una señora tiene una caja pequeña.", "It is half past eleven. You are in the pantry chapel. There are candles. A lady has a small box."),
     dialogue: [
       ["sofia", t("Soy Sofía, de Venezuela. Aquí están las cenizas de Aníbal, mi esposo.", "I am Sofía, from Venezuela. Here are the ashes of Aníbal, my husband.")],
-      ["sofia", t("Aníbal odia el frío. En 1987, pierde una apuesta conmigo… y nunca sube a la montaña.", "Aníbal hates the cold. In 1987, he loses a bet with me… and he never goes up the mountain.")],
+      ["sofia", t("Aníbal odió el frío toda su vida. En 1987, perdió una apuesta conmigo… y nunca subió a la montaña.", "Aníbal hated the cold all his life. In 1987, he lost a bet with me… and he never went up the mountain.")],
     ],
     ask: t("Doña Sofía mira la caja. ¿Qué dices?", "Doña Sofía looks at the box. What do you say?"),
     options: [
       { say: t("Hay viento fuera. Aníbal sube por fin.", "There is wind outside. Aníbal goes up at last."), reply: t("¡Ja! Por fin, Aníbal. ¡Por fin!", "Ha! At last, Aníbal. At last!"), end: t("Doña Sofía echa las cenizas al viento y ríe.", "Doña Sofía throws the ashes into the wind and laughs."), mood: "laugh" },
-      { say: t("Aníbal odia el frío. ¿Y la playa?", "Aníbal hates the cold. And the beach?"), reply: t("La playa… sí. Él ama el mar.", "The beach… yes. He loves the sea."), end: t("Doña Sofía decide llevar a Aníbal a la playa.", "Doña Sofía decides to take Aníbal to the beach."), mood: "love" },
-      { say: t("¿Cómo es la apuesta de 1987?", "What is the 1987 bet?"), reply: t("Ay… es una historia muy divertida. Escucha.", "Oh… it is a very funny story. Listen.")
+      { say: t("Aníbal y el frío… ¿Y la playa?", "Aníbal and the cold… And the beach?"), reply: t("La playa… sí. El mar es su lugar.", "The beach… yes. The sea is his place."), end: t("Doña Sofía decide llevar a Aníbal a la playa.", "Doña Sofía decides to take Aníbal to the beach."), mood: "love" },
+      { say: t("¿Cómo fue la apuesta de 1987?", "What was the 1987 bet?"), reply: t("Ay… es una historia muy divertida. Escucha.", "Oh… it is a very funny story. Listen.")
         , end: t("Doña Sofía cuenta la apuesta. Todos ríen en la capilla.", "Doña Sofía tells about the bet. Everyone laughs in the chapel."), mood: "smile" },
     ],
     talk: [
@@ -302,7 +302,7 @@ export default {
     ],
     ask: t("Ramón está muy triste. ¿Qué dices?", "Ramón is very sad. What do you say?"),
     options: [
-      { say: t("No es su culpa. Usted frena a tiempo.", "It is not your fault. You brake in time."), reply: t("Frenar a tiempo… sí. Veintiocho pasajeros están bien.", "Brake in time… yes. Twenty-eight passengers are fine."), end: t("Ramón no se culpa más. Salva a veintiocho personas.", "Ramón stops blaming himself. He saves twenty-eight people."), mood: "smile" },
+      { say: t("No es su culpa. Usted frenó a tiempo.", "It is not your fault. You braked in time."), reply: t("Frené a tiempo… sí. Veintiocho pasajeros están bien.", "I braked in time… yes. Twenty-eight passengers are fine."), end: t("Ramón no se culpa más. Veintiocho personas están bien gracias a él.", "Ramón stops blaming himself. Twenty-eight people are fine thanks to him."), mood: "smile" },
       { say: t("Vamos a limpiar la nieve del autobús. Con los pasajeros.", "Let's clean the snow off the bus. With the passengers."), reply: t("¡Bien! Y con música, por favor.", "Good! And with music, please."), end: t("Ramón y los pasajeros limpian el autobús y cantan.", "Ramón and the passengers clean the bus and sing."), mood: "laugh" },
       { say: t("¿Tiene familia? La radio funciona.", "Do you have family? The radio works."), reply: t("Mi esposa, Rosario. Treinta años casados.", "My wife, Rosario. Thirty years married."), end: t("Ramón llama a Rosario por la radio. «Estoy bien».", "Ramón calls Rosario on the radio. «I am fine»."), mood: "love" },
     ],

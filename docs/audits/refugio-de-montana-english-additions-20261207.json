@@ -1452,7 +1452,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Who opens the door of your home at night?"
+      "text": "Who makes breakfast in your home?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1488,7 +1488,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Pisco jumps off the bus and runs into the snow. He is alone. It is very cold!"
+      "text": "Pisco jumped off the bus. Now he is in the snow, alone. It is very cold!"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1532,7 +1532,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What do you do at nine years old?"
+      "text": "What do you do on a day with lots of snow?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1548,7 +1548,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Do you wear gloves in winter?"
+      "text": "What do you put on to go out in the snow?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1616,7 +1616,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Tomorrow you are not skiing. Will you call your boss?"
+      "text": "Tomorrow you are not skiing. Don Óscar has a radio. Will you call your boss?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1624,7 +1624,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Joaquín calls his boss. He says: «Today I am not a hero»."
+      "text": "Joaquín calls his boss on Don Óscar's radio. He says: «Today I am not a hero»."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -1644,7 +1644,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Do you like snow or sun?"
+      "text": "What do you do after a day of lots of sport?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2088,15 +2088,15 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Turn off your phone. Look up."
+      "text": "Turn off your phone. Look at the snow."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Oh… the stars. There are so many."
+      "text": "Oh… the snow falls without a sound. It is pretty."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Gonzalo turns off his phone and looks at the stars."
+      "text": "Gonzalo turns off his phone and watches the snow fall."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2129,10 +2129,6 @@
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
       "text": "the lookout"
-    },
-    {
-      "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "the stars"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2336,7 +2332,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "I am Fátima, a nurse. Kevin is outside almost two hours, without gloves. He films the stars."
+      "text": "I am Fátima, a nurse. Kevin was outside almost two hours, without gloves. He filmed the snowstorm with his torch."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2432,7 +2428,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Aníbal hates the cold. In 1987, he loses a bet with me… and he never goes up the mountain."
+      "text": "Aníbal hated the cold all his life. In 1987, he lost a bet with me… and he never went up the mountain."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2452,11 +2448,11 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Aníbal hates the cold. And the beach?"
+      "text": "Aníbal and the cold… And the beach?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "The beach… yes. He loves the sea."
+      "text": "The beach… yes. The sea is his place."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2464,7 +2460,7 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "What is the 1987 bet?"
+      "text": "What was the 1987 bet?"
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -2628,15 +2624,15 @@
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "It is not your fault. You brake in time."
+      "text": "It is not your fault. You braked in time."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Brake in time… yes. Twenty-eight passengers are fine."
+      "text": "I braked in time… yes. Twenty-eight passengers are fine."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
-      "text": "Ramón stops blaming himself. He saves twenty-eight people."
+      "text": "Ramón stops blaming himself. Twenty-eight people are fine thanks to him."
     },
     {
       "path": "app/refugio-de-montana/levels/a0.mjs",
@@ -3464,7 +3460,7 @@
     },
     {
       "path": "app/refugio-de-montana/story.mjs",
-      "text": "Joaquín called his boss and told him the truth: today he is not a hero."
+      "text": "Joaquín called his boss on Don Óscar’s radio and told him the truth: today he is not a hero."
     },
     {
       "path": "app/refugio-de-montana/story.mjs",
@@ -3524,7 +3520,7 @@
     },
     {
       "path": "app/refugio-de-montana/story.mjs",
-      "text": "Gonzalo switched off his phone and looked at the stars for the first time in years."
+      "text": "Gonzalo switched off his phone and watched the snow fall in silence, for once without a camera."
     },
     {
       "path": "app/refugio-de-montana/story.mjs",

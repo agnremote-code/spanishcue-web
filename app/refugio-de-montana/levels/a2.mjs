@@ -168,7 +168,7 @@ export default {
     options: [
       { say: "Baja conmigo. En el refugio te doy un cuaderno: escribe lo que pasó hoy.", reply: "Un diario de papel… como en la época de mi abuelo. Está bien.", end: "Gonzalo bajó del mirador antes de congelarse y escribió un diario en papel.", mood: "smile" },
       { say: "Graba un vídeo sincero para los cuarenta y uno. Sin filtros, sin mentiras.", reply: "«Hola, soy Gonzalo, tengo cuarenta y un seguidores y mucho frío.» ¡Me gusta!", end: "Gonzalo grabó un vídeo sincero para sus cuarenta y un seguidores, sin filtros.", mood: "laugh" },
-      { say: "Apaga el teléfono y levanta la cabeza. Solo un minuto.", reply: "Uf… ¿Siempre hubo tantas estrellas?", end: "Gonzalo apagó el teléfono y miró las estrellas por primera vez en años.", mood: "surprised" },
+      { say: "Apaga el teléfono y mira el valle. Solo un minuto.", reply: "Uf… No se oye nada. Solo cae la nieve.", end: "Gonzalo apagó el teléfono y miró caer la nieve en silencio, por primera vez sin cámara.", mood: "surprised" },
     ],
     talk: [
       "¿Qué hiciste la última vez que no tenías internet?",
@@ -228,7 +228,7 @@ export default {
     title: "Casi dos horas sin guantes",
     line: "En el cuarto de secado hace calor y huele a lana mojada. Kevin, un texano de treinta y cinco años, está sentado en un taburete con las manos abiertas sobre las rodillas. Tiene las puntas de los dedos blancas como la nieve. A su lado, Fátima, enfermera, cruza los brazos.",
     dialogue: [
-      ["kevin", "No es nada. Estuve un rato en la terraza grabando las estrellas para mi canal. Además, soy médico, sé lo que hago."],
+      ["kevin", "No es nada. Estuve un rato en la terraza grabando la nevada con la linterna para mi canal. Además, soy médico, sé lo que hago."],
       ["fatima", "Un rato no: casi dos horas, sin guantes. Lo vi por la ventana."],
       ["fatima", "Y dígame, doctor: ¿qué especialidad tiene usted?"],
     ],

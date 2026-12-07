@@ -88,7 +88,7 @@ export const NIGHT = {
     alud: 'a las seis y diez de la tarde un alud tapa la carretera en la Curva del Diablo, tres kilómetros más abajo; es la única carretera',
     gente: 'treinta y cinco personas pasan la noche en el refugio: las veintinueve del autobús internacional (veintiocho pasajeros y el conductor) y seis de cinco coches; hay veinticuatro camas, así que once duermen en colchonetas en el comedor',
     maquina: 'la máquina pisanieves de Vialidad sube a las siete de la mañana, al amanecer; en el primer viaje lleva a veinte personas y en el segundo, a las ocho y media, a las otras quince',
-    frio: 'a medianoche hay catorce grados bajo cero fuera; nieva desde las siete de la tarde hasta las seis de la mañana; hacia las cinco y doce el viento gira al norte y el cielo se despeja antes del amanecer',
+    frio: 'a medianoche hay catorce grados bajo cero fuera; nieva desde las siete de la tarde hasta las seis de la mañana; hacia las cinco el viento gira al norte y el cielo se despeja antes del amanecer',
     tina: '61 años; de Valparaíso; guardiana del refugio desde 1996 (llegó para sustituir un mes a un guardián herido), treinta inviernos; este es su último invierno: se jubila en septiembre y en primavera llega una guardiana de Bariloche',
     santi: '9 años; de Lima; viaja en el autobús con su padre, Hugo, que se ha mudado a Mendoza (sus padres se separan); su perro Pisco, un perro mestizo de montaña, salta del autobús y se queda fuera, en la nieve',
     joaquin: '27 años; de Madrid; instructor de esquí, su primer contrato en el centro de esquí Las Lajas, que empezaba mañana; se torció el tobillo al empujar un coche',
@@ -99,7 +99,7 @@ export const NIGHT = {
     gonzalo: '26 años; de Colombia; influencer de viajes con cuarenta y un seguidores de verdad (uno es su madre), aunque dice que tiene cien mil; sube al mirador a buscar cobertura',
     rodolfo: '58 años; dice que subió el Aconcagua once veces; la verdad: lo intentó tres veces (2009, 2014 y 2018) y siempre volvió en el primer campamento por el mal de altura; su padre, hidrólogo y montañista, sí subía cumbres',
     evaristo: '81 años; de Villarrica, Paraguay; ganó el concurso de ronquidos de la parroquia en 1998 (lo inscribió su mujer, Ña Clarita, casada con él desde hace cuarenta y dos años); lleva la medalla en la mochila; toma pastillas para el corazón y solo le quedan hasta mañana',
-    kevin: '35 años; de Texas; estuvo casi dos horas en la terraza grabando las estrellas sin guantes; dice que es médico, pero es veterinario de caballos en un rancho',
+    kevin: '35 años; de Texas; estuvo casi dos horas en la terraza grabando la nevada con la linterna, sin guantes; dice que es médico, pero es veterinario de caballos en un rancho',
     fatima: '40 años; enfermera de Malabo (isla de Bioko); trabajó diez años en Malabo y ahora trabaja en un hospital de Buenos Aires; está de vacaciones obligatorias',
     sofia: '66 años; venezolana; lleva las cenizas de su marido, Aníbal, muerto en marzo, para echarlas en el paso; Aníbal odiaba el frío: en 1987 perdió una apuesta con ella y nunca subió',
     maite: 'cumple dieciocho años a medianoche; es de Tegucigalpa; viaja sola a Mendoza, donde su madre le ha preparado una fiesta con cien invitados',
@@ -164,7 +164,7 @@ export const LIBRO = {
   tobillo: [
     n('Joaquín confesó que tiene el tobillo hinchado y se dejó poner hielo, que aquí sobra.', 'Joaquín admitted his ankle is swollen and let them put ice on it, of which there is plenty here.'),
     n('Joaquín enseñó a tres pasajeros a vendar un tobillo, usando el suyo.', 'Joaquín taught three passengers to bandage an ankle, using his own.'),
-    n('Joaquín llamó a su jefe y le contó la verdad: hoy no es un héroe.', 'Joaquín called his boss and told him the truth: today he is not a hero.'),
+    n('Joaquín llamó a su jefe por la radio de Don Óscar y le contó la verdad: hoy no es un héroe.', 'Joaquín called his boss on Don Óscar’s radio and told him the truth: today he is not a hero.'),
   ],
   lunamiel: [
     n('Vera y Bruno dejaron de discutir por las cadenas y jugaron a las cartas.', 'Vera and Bruno stopped arguing about the chains and played cards.'),
@@ -189,7 +189,7 @@ export const LIBRO = {
   senal: [
     n('Gonzalo bajó del mirador antes de congelarse y escribió un diario en papel.', 'Gonzalo came down from the lookout before he froze and wrote a diary on paper.'),
     n('Gonzalo grabó un vídeo sincero para sus cuarenta y un seguidores, sin filtros.', 'Gonzalo recorded an honest video for his forty-one followers, with no filters.'),
-    n('Gonzalo apagó el teléfono y miró las estrellas por primera vez en años.', 'Gonzalo switched off his phone and looked at the stars for the first time in years.'),
+    n('Gonzalo apagó el teléfono y miró caer la nieve en silencio, por primera vez sin cámara.', 'Gonzalo switched off his phone and watched the snow fall in silence, for once without a camera.'),
   ],
   cumbres: [
     n('Rodolfo confesó que nunca llegó a la cumbre, y su historia de cocinero fue la mejor.', 'Rodolfo confessed that he never reached the summit, and his story as a cook was the best.'),

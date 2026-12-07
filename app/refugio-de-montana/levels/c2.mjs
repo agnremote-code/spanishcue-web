@@ -140,7 +140,7 @@ export default {
   },
   olla: {
     title: "Séptima piedra: la anciana y su tesoro de masa",
-    line: "Son las nueve menos cuarto. Habla la montaña. En el dormitorio estrecho, una paceña de ochenta años, Doña Rosa, monta guardia junto a una cazuela envuelta en un mantel bordado. Contiene un potaje de maní aún templado; a su lado, una caja con cuarenta empanadas jugosas, las salteñas de su tierra, arropadas una por una en papel fino. Viajan hacia Mendoza, para los cincuenta años de Rubén, uno de sus ocho retoños, al que no abraza desde que se casó, hace doce años.",
+    line: "Son las nueve menos cuarto. Habla la montaña. He visto cruzar mi paso a arrieros, contrabandistas y ejércitos, pero pocas veces un cargamento tan tierno: en el dormitorio estrecho, una paceña de ochenta años, Doña Rosa, monta guardia junto a una cazuela envuelta en un mantel bordado. Dentro humea todavía un potaje de maní; a su lado, cuarenta salteñas arropadas una por una en papel fino. Las lleva a Mendoza, a los cincuenta años de Rubén, uno de sus ocho retoños, al que no abraza desde que se casó, hace doce años. Mi nieve acaba de cerrarle el camino, y por primera vez en siglos me pesa haberlo hecho.",
     dialogue: [
       ["*La montaña", "He custodiado minerales durante eras. Reconozco a otra guardiana cuando la veo."],
       ["rosa", "Mi Rubén me llama los domingos y me cuenta que todo va bien. Las madres oímos debajo de las palabras, como tú oyes el agua bajo el hielo."],
@@ -173,7 +173,7 @@ export default {
     options: [
       { say: "«Influencer sobrevive a la noche andina gracias a un cuaderno y un bolígrafo». Baja y escríbelo.", reply: "Como un cronista de Indias, ¿no? Me gusta la estética. Bajo.", end: "El trotamundos abandonó mi balcón helado y llenó un cuaderno con la crónica de la velada.", mood: "smile" },
       { say: "«Cuarenta y un fieles reciben el primer vídeo auténtico de su ídolo». Grábalo sin trucos.", reply: "Sin luz bonita, sin canción de moda… Me da miedo y me encanta.", end: "Gonzalo filmó un mensaje desnudo de artificios para su pequeña tribu.", mood: "love" },
-      { say: "«Joven descubre que existía un cielo detrás de su pantalla». Apágala, que se ha abierto un claro.", reply: "Madre mía… ¿Siempre ha habido tantas? Me siento diminuto.", end: "El muchacho desconectó el móvil y se quedó absorto mirando las constelaciones.", mood: "surprised" },
+      { say: "«Joven descubre que la nieve cae aunque nadie la grabe». Apaga la pantalla y mira el valle.", reply: "Madre mía… No se oye absolutamente nada. Me siento diminuto.", end: "El muchacho desconectó el móvil y se quedó absorto viendo caer mi nieve sobre el valle oscuro.", mood: "surprised" },
     ],
     talk: [
       "Si tuvieras que escribir el titular sincero de tu última publicación en redes, ¿cómo lo formularías?",
@@ -232,7 +232,7 @@ export default {
   },
   dedos: {
     title: "Undécima piedra: el falso galeno",
-    line: "Son las once menos diez. Habla la montaña. En el cuarto de secado, donde los abrigos humean como animales cansados, un tejano de treinta y cinco años se restriega las manos con furia. Kevin ha pasado casi dos horas inmortalizando mis estrellas sin guantes, y mi frío le ha mordido los dedos hasta dejarlos pálidos como el yeso. A su lado, Fátima, enfermera nacida en Malabo y destinada ahora en un hospital porteño, lo contempla con una paciencia muy escasa.",
+    line: "Son las once menos diez. Habla la montaña. En el cuarto de secado, donde los abrigos humean como animales cansados, un tejano de treinta y cinco años se restriega las manos con furia. Kevin ha pasado casi dos horas inmortalizando mi nevada a la luz de una linterna, sin guantes, y mi frío le ha mordido los dedos hasta dejarlos pálidos como el yeso. A su lado, Fátima, enfermera nacida en Malabo y destinada ahora en un hospital porteño, lo contempla con una paciencia muy escasa.",
     dialogue: [
       ["*La montaña", "No ataco a nadie. Simplemente soy fría, y quien me ignora lo paga en las falanges."],
       ["kevin", "Calma, que soy doctor. Restregar estimula el riego sanguíneo; en diez minutos estaré como nuevo."],
@@ -279,7 +279,7 @@ export default {
   },
   cumple: {
     title: "Decimotercera piedra: la mayoría de edad en la nieve",
-    line: "Es medianoche. Habla la montaña. Afuera el termómetro marca catorce bajo cero y sigo nevando con parsimonia. En la mesa alargada del salón, una muchacha de Tegucigalpa, Maite, clava la vista en el reloj. Acaba de alcanzar los dieciocho. Viaja por su cuenta hacia Mendoza, donde su madre le ha preparado un festejo con un centenar de convidados y una tarta monumental. En su lugar tiene una taza de infusión, un mendrugo y treinta y cuatro extraños.",
+    line: "Es medianoche. Habla la montaña. Sobre mis hombros el termómetro marca catorce bajo cero y sigue nevando con parsimonia; yo, que he visto pasar veinte millones de inviernos, apenas reparo en uno más. Pero esta noche me asomo al salón, donde una muchacha de Tegucigalpa, Maite, interroga al reloj como si le debiera algo. Acaba de alcanzar los dieciocho. Su madre la aguarda en Mendoza con un centenar de convidados y una tarta monumental; mis laderas, en cambio, solo le ofrecen una infusión, un mendrugo y treinta y cuatro extraños.",
     dialogue: [
       ["*La montaña", "He cumplido veinte millones de años sin que nadie me cante. A esta criatura no pienso permitírselo."],
       ["maite", "Llevaba años imaginando esta noche: la primera de mi vida adulta. Y la estreno aislada en la cordillera, con pan del día anterior."],
@@ -288,8 +288,8 @@ export default {
     ask: "La montaña te sugiere convertir la medianoche en un acontecimiento. ¿Qué propones?",
     options: [
       { say: "Un coro improvisado: treinta y cuatro voces desafinadas valen más que cualquier orquesta.", reply: "¡No, por favor! … Bueno, sí. ¡Que canten fuerte!", end: "Treinta y cuatro gargantas extrañas entonaron el cumpleaños feliz, y mis piedras vibraron.", mood: "surprised" },
-      { say: "Una tarta de emergencia: el mendrugo, una capa de dulce de leche y una vela de la despensa.", reply: "La tarta más fea y más bonita del mundo. Esperen, que pido mi deseo.", end: "Maite sopló una vela clavada en pan con dulce de leche y formuló un deseo secreto.", mood: "love" },
-      { say: "Un archivo de advertencias: que cada persona de esta sala le escriba una para la vida adulta.", reply: "Treinta y cuatro advertencias… Las voy a guardar en una caja como si fueran cartas.", end: "La cumpleañera reunió treinta y cuatro servilletas con advertencias para su madurez.", mood: "smile" },
+      { say: "Una tarta de emergencia: el mendrugo, una capa de dulce de leche y una vela de la despensa.", reply: "La tarta más fea y más bonita del mundo. Esperen, que pido mi deseo.", end: "Maite sopló una vela clavada en pan con dulce de leche, y hasta mis glaciares callaron para no estorbar su deseo secreto.", mood: "love" },
+      { say: "Un archivo de advertencias: que cada persona de esta sala le escriba una para la vida adulta.", reply: "Treinta y cuatro advertencias… Las voy a guardar en una caja como si fueran cartas.", end: "La cumpleañera reunió treinta y cuatro servilletas con advertencias para su madurez; yo le regalo, en silencio, la mía: paciencia.", mood: "smile" },
     ],
     talk: [
       "Si tuvieras que escribir una carta a tu yo de dieciocho años con el tono de un notario, ¿cómo comenzaría?",

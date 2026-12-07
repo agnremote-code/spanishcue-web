@@ -172,7 +172,7 @@ export default {
     options: [
       { say: "No es normal, y por eso bajamos ahora. Abajo te dejo un cuaderno: cuéntalo en papel.", reply: "¿Un diario como los de antes? Mi abuelo escribía uno… Está bien, me rindo.", end: "Gonzalo bajó del mirador antes de congelarse y escribió un diario en papel.", mood: "smile" },
       { say: "Si tienes cuarenta y una personas que te quieren, ¿por qué no les grabas un vídeo sincero?", reply: "«Hola, soy Gonzalo, tengo cuarenta y un seguidores y no siento la nariz.» Me encanta.", end: "Gonzalo grabó un vídeo sincero para sus cuarenta y un seguidores, sin filtros.", mood: "laugh" },
-      { say: "Haz una prueba: apaga el teléfono y mira hacia arriba diez segundos.", reply: "Uf… nunca había visto tantas. ¿Siempre estuvieron ahí?", end: "Gonzalo apagó el teléfono y miró las estrellas por primera vez en años.", mood: "surprised" },
+      { say: "Haz una prueba: apaga el teléfono y mira caer la nieve diez segundos.", reply: "Uf… nunca había escuchado tanto silencio. ¿Aquí siempre nieva así?", end: "Gonzalo apagó el teléfono y miró caer la nieve en silencio, por primera vez sin cámara.", mood: "surprised" },
     ],
     talk: [
       "¿Qué opinas de las personas que fingen en las redes una vida que no tienen?",
@@ -233,7 +233,7 @@ export default {
     title: "El veterinario del rancho",
     line: "Son las once menos diez. En el cuarto de secado, entre cuerdas llenas de calcetines y abrigos que gotean, Kevin, un texano de treinta y cinco años, está sentado en un taburete. Tiene las yemas de los dedos blancas y duras como la cera. Fátima, una enfermera de Malabo que trabaja en un hospital de Buenos Aires, lo mira con los brazos cruzados.",
     dialogue: [
-      ["kevin", "Relájense, todo está bajo control. Estuve un rato grabando las estrellas para mi canal. Soy médico, sé reconocer una congelación."],
+      ["kevin", "Relájense, todo está bajo control. Estuve un rato grabando la nevada con la linterna para mi canal. Soy médico, sé reconocer una congelación."],
       ["fatima", "Un rato, no: casi dos horas sin guantes. Lo vi desde la ventana del comedor."],
       ["fatima", "Y como somos colegas, doctor, dígame: ¿qué especialidad tiene?"],
     ],

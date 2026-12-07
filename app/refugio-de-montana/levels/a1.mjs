@@ -29,7 +29,7 @@ export default {
     line: "Son las siete menos diez. En la terraza hace viento y la nieve llega a las rodillas. Un niño pequeño mira hacia la carretera. Tiene la nariz roja.",
     dialogue: [
       ["santi", "Me llamo Santi, tengo nueve años. Viajo con mi papá a Mendoza. Vamos a vivir allí."],
-      ["santi", "Mi perro Pisco salta del autobús y corre a la nieve. ¡No vuelve! Pisco es de la montaña, pero tengo miedo."],
+      ["santi", "Mi perro Pisco saltó (jumped) del autobús y ahora está en la nieve. ¡No vuelve! Pisco es de la montaña, pero tengo miedo."],
       ["santi", "Mi papá dice que hay que esperar. Yo no quiero esperar."],
     ],
     ask: "Santi quiere salir a buscar a Pisco. ¿Qué haces?",
@@ -52,14 +52,14 @@ export default {
     line: "En el cuarto de las botas hay cuarenta pares de botas mojadas y un olor fuerte. Un chico con una chaqueta roja está sentado en el banco. Tiene una bota en la mano, no en el pie.",
     dialogue: [
       ["joaquin", "Hola, soy Joaquín. Soy instructor de esquí, de Madrid. Mañana empiezo en Las Lajas, mi primer contrato."],
-      ["joaquin", "Empujo un coche en la nieve y… nada, un poco de dolor. Estoy perfecto."],
+      ["joaquin", "Empujé (pushed) un coche en la nieve y… nada, un poco de dolor. Estoy perfecto."],
       ["joaquin", "Bueno, el tobillo está muy grande y no entra en la bota."],
     ],
     ask: "Joaquín sonríe, pero le duele. ¿Qué haces?",
     options: [
       { say: "Joaquín, aquí hay mucho hielo. Tienes que poner hielo en el tobillo.", reply: "Vale, vale… La verdad: me duele mucho.", end: "Joaquín confiesa que tiene el tobillo hinchado. Pone hielo, que aquí sobra.", mood: "pain" },
       { say: "Tú eres instructor. ¿Nos enseñas a poner una venda?", reply: "¡Claro! Miren: alrededor del tobillo, así, en forma de ocho.", end: "Joaquín enseña a tres pasajeros a vendar un tobillo, con su propio tobillo.", mood: "smile" },
-      { say: "Mañana no vas a esquiar. ¿Por qué no llamas a tu jefe?", reply: "Mi primer trabajo… Pero sí, es mejor la verdad.", end: "Joaquín llama a su jefe y le dice: «Hoy no soy un héroe».", mood: "sad" },
+      { say: "Mañana no vas a esquiar. Don Óscar tiene una radio. ¿Por qué no llamas a tu jefe?", reply: "Mi primer trabajo… Pero sí, es mejor la verdad.", end: "Joaquín llama a su jefe por la radio de Don Óscar y le dice: «Hoy no soy un héroe».", mood: "sad" },
     ],
     talk: [
       "¿Qué deporte de nieve quieres probar?",
@@ -173,14 +173,14 @@ export default {
     options: [
       { say: "Abajo hay un cuaderno y un bolígrafo. ¿Por qué no escribes un diario?", reply: "¿Un diario en papel? Como mi abuelo. Bueno, vamos.", end: "Gonzalo baja del mirador antes de congelarse y escribe un diario en papel.", mood: "smile" },
       { say: "Graba un vídeo sincero para tus cuarenta y un seguidores.", reply: "Sin filtros: «Hola, soy Gonzalo, y tengo mucho frío».", end: "Gonzalo graba un vídeo sincero, sin filtros. Su mamá va a ser la primera en verlo.", mood: "laugh" },
-      { say: "Apaga el teléfono un minuto y mira arriba.", reply: "Oh… No sabía que hay tantas estrellas.", end: "Gonzalo apaga el teléfono y mira las estrellas por primera vez en años.", mood: "surprised" },
+      { say: "Apaga el teléfono un minuto y mira la nieve.", reply: "Oh… La nieve cae sin ruido. Es muy bonita.", end: "Gonzalo apaga el teléfono y mira caer la nieve en silencio, sin cámara.", mood: "surprised" },
     ],
     talk: [
       "¿Qué haces cuando tu teléfono no tiene cobertura?",
       "¿Qué vídeo te gusta grabar?",
       "¿Qué escribes en papel todavía?",
       "¿Qué parte del cuerpo tienes fría en invierno?",
-      "¿Dónde ves muchas estrellas?",
+      "¿Dónde te gusta mirar la nieve que cae?",
     ],
     words: [w("el mirador", "the lookout"), w("los seguidores", "the followers"), w("la cobertura", "phone signal"), w("las orejas", "the ears"), w("congelarse", "to freeze")],
   },
@@ -234,7 +234,7 @@ export default {
     line: "En el cuarto de secado hay calor, ropa mojada en todas partes y olor a lana. Un hombre con gorra está sentado en un taburete. Tiene los dedos blancos y no los mueve.",
     dialogue: [
       ["kevin", "Soy Kevin, de Texas. Tranquilos, todo bien. Soy médico."],
-      ["fatima", "Soy Fátima, enfermera, de Malabo. Kevin está casi dos horas en la terraza, sin guantes, grabando las estrellas."],
+      ["fatima", "Soy Fátima, enfermera, de Malabo. Kevin estuvo (was) casi dos horas en la terraza, sin guantes, grabando la nevada con la linterna."],
       ["fatima", "Kevin, sus dedos están muy blancos. ¿Médico de qué, exactamente?"],
     ],
     ask: "Kevin mira al suelo. ¿Qué dices?",
@@ -253,18 +253,18 @@ export default {
     words: [w("el cuarto de secado", "the drying room"), w("el taburete", "the stool"), w("el veterinario", "the vet"), w("agua tibia", "lukewarm water"), w("curar", "to treat, to heal")],
   },
   cenizas: {
-    title: "Aníbal odia el frío",
+    title: "Aníbal y el frío",
     line: "Son las once y media. Detrás de la cocina, entre sacos de harina, hay una capilla pequeña con velas. Una señora vestida de negro tiene una caja de madera en las manos.",
     dialogue: [
-      ["sofia", "Soy Sofía Linares, de Caracas. Aquí están las cenizas de mi esposo, Aníbal. Muere en marzo."],
-      ["sofia", "Quiero echarlas aquí, en el paso. Pero hay un problema: Aníbal odia el frío. En 1987 pierde una apuesta conmigo y nunca sube."],
+      ["sofia", "Soy Sofía Linares, de Caracas. Aquí están las cenizas de mi esposo, Aníbal. Murió (died) en marzo."],
+      ["sofia", "Quiero echarlas aquí, en el paso. Pero hay un problema: Aníbal odió el frío toda su vida. En 1987 perdió (lost) una apuesta conmigo y nunca subió."],
       ["sofia", "¿Me estoy equivocando?"],
     ],
     ask: "Doña Sofía mira la caja. ¿Qué dices?",
     options: [
       { say: "Ahora, por fin, Aníbal sube a la montaña. Fuera hay viento.", reply: "¡Ja! Por fin pagas la apuesta, Aníbal.", end: "Doña Sofía echa las cenizas de Aníbal al viento del paso, y se ríe.", mood: "laugh" },
-      { say: "Si Aníbal odia el frío, ¿por qué no lo lleva a la playa?", reply: "La playa… Tienes razón. Él siempre dice: «Yo, en el Caribe».", end: "Doña Sofía decide llevar a Aníbal a la playa.", mood: "love" },
-      { say: "¿Cómo es la apuesta de 1987?", reply: "Ay, es muy divertida. Siéntate, que te la cuento.", end: "Doña Sofía cuenta la apuesta, y la capilla se llena de risas.", mood: "smile" },
+      { say: "Aníbal y el frío nunca fueron amigos. ¿Por qué no lo lleva a la playa?", reply: "La playa… Tienes razón. Él siempre lo dijo: «Yo, en el Caribe».", end: "Doña Sofía decide llevar a Aníbal a la playa.", mood: "love" },
+      { say: "¿Cómo fue la apuesta de 1987?", reply: "Ay, es muy divertida. Siéntate, que te la cuento.", end: "Doña Sofía cuenta la apuesta, y la capilla se llena de risas.", mood: "smile" },
     ],
     talk: [
       "¿Qué regalo antiguo guardas todavía en tu casa?",
@@ -302,11 +302,11 @@ export default {
     line: "Es la una menos veinte. Abajo, en la carretera, el autobús blanco tiene medio metro de nieve en el techo. Un hombre con gorra limpia el cristal, solo, con una escoba.",
     dialogue: [
       ["ramon", "Soy Ramón Calvo, el conductor. Soy de Costa Rica, pero vivo en Chile. Hace veinticinco años que conduzco por este paso."],
-      ["ramon", "Hoy freno a cincuenta metros del alud. Si freno un segundo tarde… Es mi culpa. No miro bien la montaña."],
+      ["ramon", "Hoy frené (braked) a cincuenta metros del alud. Un segundo más tarde y… Es mi culpa. No miré bien la montaña."],
     ],
     ask: "Ramón no deja de limpiar. ¿Qué dices?",
     options: [
-      { say: "Ramón, usted frena a tiempo. Veintiocho personas están bien gracias a usted.", reply: "Veintiocho… Es verdad. Están todos arriba, comiendo sopa.", end: "Ramón deja de culparse: frena a tiempo y salva a veintiocho personas.", mood: "smile" },
+      { say: "Ramón, usted frenó a tiempo. Veintiocho personas están bien gracias a usted.", reply: "Veintiocho… Es verdad. Están todos arriba, comiendo sopa.", end: "Ramón deja de culparse: frenó a tiempo y salvó a veintiocho personas.", mood: "smile" },
       { say: "Voy a buscar a los pasajeros. Vamos a limpiar el autobús con usted.", reply: "¿Ahora? Bueno… pero con música.", end: "Ramón y los pasajeros limpian la nieve del autobús, cantando.", mood: "laugh" },
       { say: "Su familia está preocupada, seguro. En el refugio hay radio.", reply: "Mi esposa, Rosario… Treinta años casados. Seguro que no duerme.", end: "Ramón llama a su esposa por la radio y le dice que está bien.", mood: "love" },
     ],

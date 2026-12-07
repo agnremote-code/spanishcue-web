@@ -899,7 +899,7 @@
     },
     {
      "q": "¿Qué cosa compartirías en un directo desde la montaña?",
-     "model": "Las estrellas y la sopa de la cena."
+     "model": "La nieve que cae y la sopa de la cena."
     },
     {
      "q": "¿Cuánto tiempo puedes estar sin mirar el teléfono?",
@@ -1176,7 +1176,7 @@
     },
     {
      "s": 1,
-     "text": "Casi dos horas. Quería grabar las estrellas con la luna."
+     "text": "Casi dos horas. Quería grabar la nevada con la linterna."
     },
     {
      "s": 0,
@@ -1217,7 +1217,7 @@
      "q": "¿Qué grababa Kevin?",
      "options": [
       "El alud de la curva",
-      "Las estrellas con la luna",
+      "La nevada con la linterna",
       "A Santi y su perro"
      ],
      "answer": 1

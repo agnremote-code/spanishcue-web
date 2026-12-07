@@ -167,7 +167,7 @@ export default {
     options: [
       { say: "Ningún vídeo vale una hipotermia. Baja conmigo y escribe lo de esta noche en papel; mañana tendrás material de sobra.", reply: "En papel… como los exploradores antiguos. Vale, pero si alguien pregunta, es una estrategia de contenido.", end: "Gonzalo bajó del mirador antes de congelarse y escribió un diario en papel.", mood: "smile" },
       { say: "Cuarenta y una personas que te siguen de verdad valen más que cien mil fantasmas. Grábales algo sin filtros, tal como eres.", reply: "Sin filtros, sin música, con la nariz roja… Esto va a ser lo más honesto que he publicado nunca.", end: "Gonzalo grabó un vídeo sincero para sus cuarenta y un seguidores, sin filtros.", mood: "love" },
-      { say: "Apaga el teléfono un minuto y mira arriba: se ha abierto un claro entre las nubes. Ese cielo no cabe en ninguna pantalla.", reply: "Hace años que no miro hacia arriba sin una cámara delante… Uf. Son demasiadas estrellas.", end: "Gonzalo apagó el teléfono y miró las estrellas por primera vez en años.", mood: "surprised" },
+      { say: "Apaga el teléfono un minuto y mira el valle: la nieve lo cubre todo sin hacer ruido. Eso no cabe en ninguna pantalla.", reply: "Hace años que no miro nada sin una cámara delante… Uf. Qué silencio tan grande.", end: "Gonzalo apagó el teléfono y miró caer la nieve en silencio, por primera vez sin cámara.", mood: "surprised" },
     ],
     talk: [
       "¿Qué opinas de la distancia entre la imagen que proyectamos en las redes y la vida que llevamos?",
@@ -224,7 +224,7 @@ export default {
   },
   dedos: {
     title: "Diez dedos del color de la cera",
-    line: "Son las once menos diez. En el cuarto de secado, entre calcetines colgados y chaquetas que humean junto al radiador, Kevin, un texano de treinta y cinco años, se frota las manos con energía. Ha pasado casi dos horas en la terraza grabando las estrellas sin guantes, y ahora tiene los dedos blancos como la cera. A su lado, Fátima, una enfermera de Malabo que trabaja en un hospital de Buenos Aires, lo observa con los brazos cruzados.",
+    line: "Son las once menos diez. En el cuarto de secado, entre calcetines colgados y chaquetas que humean junto al radiador, Kevin, un texano de treinta y cinco años, se frota las manos con energía. Ha pasado casi dos horas en la terraza grabando la nevada con la linterna, sin guantes, y ahora tiene los dedos blancos como la cera. A su lado, Fátima, una enfermera de Malabo que trabaja en un hospital de Buenos Aires, lo observa con los brazos cruzados.",
     dialogue: [
       ["kevin", "Tranquilidad, soy médico. Sé perfectamente lo que hago: frotar activa la circulación. En un cuarto de hora esto está resuelto."],
       ["fatima", "Diez años de urgencias en Malabo, y nunca he visto a un médico frotarse una congelación. Frotar rompe los tejidos. Pero claro, el doctor es él."],

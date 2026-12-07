@@ -169,7 +169,7 @@ export default {
     options: [
       { say: "Aunque el vídeo sea buenísimo, no vale una nariz. Baja conmigo y escribe lo que viste en un cuaderno.", reply: "Un diario de papel, como mi abuelo en la finca. Vale, me rindo antes de convertirme en estatua.", end: "Gonzalo bajó del mirador antes de congelarse y escribió un diario en papel.", mood: "smile" },
       { say: "Si tienes cuarenta y una personas que te quieren de verdad, ¿no merecen un vídeo sin mentiras?", reply: "«Hola, soy Gonzalo, tengo cuarenta y un seguidores, y uno es mi mamá dos veces.» Es lo mejor que he grabado.", end: "Gonzalo grabó un vídeo sincero para sus cuarenta y un seguidores, sin filtros.", mood: "laugh" },
-      { say: "Haz un experimento: apaga el teléfono y mira hacia arriba diez segundos. Solo diez.", reply: "Diez segundos… veinte… No sabía que hubiera tantas. ¿Siempre han estado ahí?", end: "Gonzalo apagó el teléfono y miró las estrellas por primera vez en años.", mood: "surprised" },
+      { say: "Haz un experimento: apaga el teléfono y mira caer la nieve sobre el valle diez segundos. Solo diez.", reply: "Diez segundos… veinte… No sabía que la nieve hiciera tan poco ruido. ¿Siempre ha sido así de silenciosa?", end: "Gonzalo apagó el teléfono y miró caer la nieve en silencio, por primera vez sin cámara.", mood: "surprised" },
     ],
     talk: [
       "¿Por qué crees que nos cuesta tanto disfrutar de algo sin compartirlo en las redes?",
@@ -229,7 +229,7 @@ export default {
     title: "Una especialidad sospechosa",
     line: "Son las once menos diez. En el cuarto de secado, entre cuerdas llenas de calcetines y abrigos que gotean sobre un suelo de madera, Kevin, un texano de treinta y cinco años, está sentado en un taburete con las manos sobre las rodillas. Las yemas de sus dedos tienen el color y la textura de una vela. A su lado, Fátima, enfermera nacida en Malabo que ahora trabaja en un hospital de Buenos Aires, lo observa con los brazos cruzados.",
     dialogue: [
-      ["kevin", "Relájense. Estuve un rato en la terraza grabando las estrellas para mi canal. Soy médico: reconozco una congelación cuando la veo, y esto no lo es."],
+      ["kevin", "Relájense. Estuve un rato en la terraza grabando la nevada con la linterna para mi canal. Soy médico: reconozco una congelación cuando la veo, y esto no lo es."],
       ["fatima", "Un rato no: casi dos horas, sin guantes. Lo vi desde la ventana del comedor, haciendo vídeos con las manos al aire."],
       ["fatima", "Ya que somos colegas, doctor, dígame una cosa: ¿cuál es exactamente su especialidad?"],
     ],
