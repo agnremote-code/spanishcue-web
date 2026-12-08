@@ -258,6 +258,24 @@ export const LOADERS: Record<string, Record<string, Loader>> = (import.meta as u
     C1: () => import('./content/nochevieja/c1.json'),
     C2: () => import('./content/nochevieja/c2.json'),
   },
+  gimnasio: {
+    A0: () => import('./content/gimnasio/a0.json'),
+    A1: () => import('./content/gimnasio/a1.json'),
+    A2: () => import('./content/gimnasio/a2.json'),
+    B1: () => import('./content/gimnasio/b1.json'),
+    B2: () => import('./content/gimnasio/b2.json'),
+    C1: () => import('./content/gimnasio/c1.json'),
+    C2: () => import('./content/gimnasio/c2.json'),
+  },
+  refugio: {
+    A0: () => import('./content/refugio/a0.json'),
+    A1: () => import('./content/refugio/a1.json'),
+    A2: () => import('./content/refugio/a2.json'),
+    B1: () => import('./content/refugio/b1.json'),
+    B2: () => import('./content/refugio/b2.json'),
+    C1: () => import('./content/refugio/c1.json'),
+    C2: () => import('./content/refugio/c2.json'),
+  },
 };
 
 export async function loadListenings(game: string, level: string): Promise<ListeningFile | null> {

@@ -1,7 +1,7 @@
-import { ANNUAL_CENTS, DAY_PASS_CENTS as DAY_PASS_CENTS_FACT, MONTHLY_CENTS, PREVIOUS_ANNUAL_CENTS, REGULAR_MONTHLY_CENTS } from "./site-facts";
+import { ANNUAL_CENTS, DAY_PASS_CENTS as DAY_PASS_CENTS_FACT, MONTHLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS } from "./site-facts";
 
-/** Every non-catalog monthly price ever offered by card (launch monthly, 2026-12-01). Kept so those
- * subscriptions stay valid after the launch price ends. */
+/** Every non-catalog monthly price ever offered by card (launch monthly, 2026-12-01 to 2026-12-03). Kept so
+ * those subscriptions stay valid: since 2026-12-03 new monthly checkouts use the catalog regular price again. */
 export const LAUNCH_MONTHLY_CENTS: number = 1290;
 export const NONCATALOG_MONTHLY_CENTS = [LAUNCH_MONTHLY_CENTS] as const;
 /** The monthly checkout today: a catalog price when it equals the regular one, else non-catalog. */
@@ -33,19 +33,31 @@ export const PROMO_WEEK_THEN_CENTS = REGULAR_MONTHLY_CENTS;
 export const PROMO_WEEK_ENDS_AT = Date.UTC(2026, 11, 1, 3, 0, 0) / 1000;
 /** The same last day as text, for the site copy. */
 export const PROMO_WEEK_UNTIL = { es: "30 de noviembre", en: "30 November" } as const;
+/**
+ * «Trae a un colega» (Ale, 2026-12-08): a teacher who arrives with a colleague's link pays HALF of the
+ * first month by card (a paid one-month trial on a non-catalog price), then the regular monthly. The
+ * colleague earns 30 % of that first payment in cash (db/referrals.ts). Nothing in the Paddle catalog changes.
+ */
+export const REFERRAL_HALF_CODE = "colega-mitad-20261208";
+export const REFERRAL_HALF_CENTS: number = Math.round(REGULAR_MONTHLY_CENTS / 2);
+export const REFERRAL_HALF_THEN_CENTS = REGULAR_MONTHLY_CENTS;
+/** Share of the referred teacher's first payment paid in cash to the colleague who invited them. */
+export const REFERRAL_COMMISSION_PERCENT = 30;
+/** Days after the first payment before the commission can be paid (the 30-day guarantee window). */
+export const REFERRAL_COMMISSION_HOLD_DAYS = 30;
 /** Charges that open a paid trial period instead of a full billing period. */
-export const TRIAL_CHARGE_CENTS = [200, PROMO_WEEK_CENTS, 1791, 8800] as const;
+export const TRIAL_CHARGE_CENTS = [200, PROMO_WEEK_CENTS, 1791, 8800, REFERRAL_HALF_CENTS] as const;
 
 export function promoWeekActive(nowSeconds = Math.floor(Date.now() / 1000)) {
   return nowSeconds < PROMO_WEEK_ENDS_AT;
 }
 
 /** Paddle first charges a buyer WITHOUT an account may pay and later bind (purchase claims). */
-export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, 1791, DAY_PASS_CENTS_FACT, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS] as const;
+export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, 1791, DAY_PASS_CENTS_FACT, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, REFERRAL_HALF_CENTS] as const;
 
 /** Every full (non-trial) Paddle charge a subscription may carry: legacy prices, the regular and the
  * launch monthly, the previous and the current annual. Never remove an amount: subscribers keep their price. */
-export const PADDLE_FULL_CHARGE_CENTS = [1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS] as const;
+export const PADDLE_FULL_CHARGE_CENTS = [1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS] as const;
 
 /** «Pase de un día · US$1» (owner, 2026-12-01): one payment, 24 hours of PRO, no renewal (app/day-pass.ts). */
 export const DAY_PASS_CODE = "pase-dia-1usd-20261201";

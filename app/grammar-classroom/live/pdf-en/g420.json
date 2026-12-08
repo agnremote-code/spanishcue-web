@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "estar + participio",
+   "en": "to be + past participle (state)"
+  },
+  {
+   "es": "el estado",
+   "en": "state"
+  },
+  {
+   "es": "el resultado",
+   "en": "result"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "quedar",
+   "en": "to end up"
+  },
+  {
+   "es": "quedarse",
+   "en": "to be left"
+  },
+  {
+   "es": "tener + participio",
+   "en": "to have (something) done"
+  },
+  {
+   "es": "llevar + participio",
+   "en": "to have done so far"
+  },
+  {
+   "es": "cerrado",
+   "en": "closed"
+  },
+  {
+   "es": "roto",
+   "en": "broken"
+  },
+  {
+   "es": "hecho",
+   "en": "done, made"
+  },
+  {
+   "es": "atascado",
+   "en": "stuck"
+  },
+  {
+   "es": "la persiana",
+   "en": "blind"
+  },
+  {
+   "es": "el azulejo",
+   "en": "tile"
+  },
+  {
+   "es": "la maleta",
+   "en": "suitcase"
+  },
+  {
+   "es": "la caja",
+   "en": "box"
+  },
+  {
+   "es": "apagado",
+   "en": "switched off"
+  },
+  {
+   "es": "deshecho",
+   "en": "unmade"
+  }
+ ],
+ "en": {
+  "Estar + participio para estados resultantes": "Estar + past participle for resulting states",
+  "Describir cómo queda algo después de una acción: la puerta está cerrada, las maletas están hechas y la persiana quedó atascada.": "Describing how something is left after an action: the door is closed, the suitcases are packed and the blind got stuck.",
+  "Lo que hicieron. El participio no cambia: siempre -o.": "What they did. The participle doesn’t change: always -o.",
+  "La acción está en marcha: todavía no ha terminado.": "The action is under way: it hasn’t finished yet.",
+  "Cómo están ahora, después de la acción. Concuerda con «las paredes».": "How they are now, after the action. It agrees with “las paredes”.",
+  "Con **estar + participio** no cuentas la acción: describes el **estado** que deja. El participio funciona como un **adjetivo**: concuerda en género y número con la cosa o la persona de la que hablas. La frase no dice quién hizo la acción ni cuándo; solo cómo está algo ahora. También sirve para personas: estoy cansado, está preocupada, están sentados.": "With **estar + participle** you don’t tell the action: you describe the **state** it leaves. The participle works like an **adjective**: it agrees in gender and number with the thing or person you’re talking about. The sentence doesn’t say who did the action or when; only how something is now. It also works for people: estoy cansado, está preocupada, están sentados.",
+  "Para un estado en el pasado, usa el **imperfecto**: «Cuando entré hace dos años, el azulejo ya **estaba roto**».": "For a state in the past, use the **imperfect**: “Cuando entré hace dos años, el azulejo ya **estaba roto**”.",
+  "Los verbos compuestos hacen el participio igual: deshacer → deshecho, devolver → devuelto, descubrir → descubierto, resolver → resuelto. Con estar, todos concuerdan: la cama está deshecha, los problemas están resueltos.": "Compound verbs form the participle the same way: deshacer → deshecho, devolver → devuelto, descubrir → descubierto, resolver → resuelto. With estar, they all agree: la cama está deshecha, los problemas están resueltos.",
+  "HABER + PARTICIPIO · ¿qué ha hecho alguien?": "HABER + PARTICIPLE · what has someone done?",
+  "La acción y quién la hace. El participio es invariable: ha cerrado, hemos cerrado, han cerrado.": "The action and who does it. The participle is invariable: ha cerrado, hemos cerrado, han cerrado.",
+  "ESTAR + PARTICIPIO · ¿cómo está algo?": "ESTAR + PARTICIPLE · how is something?",
+  "El estado ahora. El participio concuerda con el sujeto: las ventanas → cerradas.": "The state now. The participle agrees with the subject: las ventanas → cerradas.",
+  "**Quedar** + participio presenta el estado **final**, cómo acabó algo: «La persiana quedó atascada a media altura». **Quedarse** subraya muchas veces que el estado **no estaba previsto** o que **continuó**: «La ventana se quedó abierta toda la noche» (nadie la cerró). En presente, «queda» + participio es frecuente en acuerdos y avisos: «El contrato queda firmado». El participio también concuerda.": "**Quedar** + participle presents the **final** state, how something ended up: “La persiana quedó atascada a media altura”. **Quedarse** often stresses that the state **wasn’t planned** or that it **continued**: “La ventana se quedó abierta toda la noche” (nobody closed it). In the present, “queda” + participle is common in agreements and notices: “El contrato queda firmado”. The participle agrees too.",
+  "TENER · LLEVAR + PARTICIPIO": "TENER · LLEVAR + PARTICIPLE",
+  "**Tener** + participio presenta un resultado que ya tienes conseguido, listo: «Tengo hechas las maletas». El participio concuerda con el **objeto** (las maletas → hechas), no con la persona. **Llevar** + participio cuenta lo hecho **hasta ahora** en una tarea que continúa, normalmente con una cantidad: «Llevo cerradas veinte cajas» (y faltan más). Con haber, en cambio, nada concuerda: he hecho las maletas.": "**Tener** + participle presents a result you’ve already achieved, ready: “Tengo hechas las maletas”. The participle agrees with the **object** (las maletas → hechas), not with the person. **Llevar** + participle tells what has been done **so far** in a task that continues, usually with a quantity: “Llevo cerradas veinte cajas” (and there are more to go). With haber, on the other hand, nothing agrees: he hecho las maletas.",
+  "Tener + participio no es igual que haber + participio: «tengo hechas las maletas» subraya el resultado (they are ready); «he hecho las maletas», la acción.": "Tener + participle isn’t the same as haber + participle: “tengo hechas las maletas” stresses the result (they are ready); “he hecho las maletas”, the action.",
+  "Con la lista en la mano": "List in hand",
+  "Con estar, el participio concuerda: la puerta (femenino) → cerrada.": "With estar, the participle agrees: la puerta (feminine) → cerrada.",
+  "Con haber, el participio no cambia nunca: hemos pintado.": "With haber, the participle never changes: hemos pintado.",
+  "Romper tiene participio irregular: roto, rota.": "Romper has an irregular participle: roto, rota.",
+  "Con tener, el participio concuerda con el objeto: las maletas → hechas.": "With tener, the participle agrees with the object: las maletas → hechas.",
+  "Para el estado, con limpiar se usa el adjetivo: limpia. «Limpiado» va con haber: he limpiado.": "For the state, with limpiar the adjective is used: limpia. “Limpiado” goes with haber: he limpiado.",
+  "El estado es participio: apagadas. «Están apagando» significa que alguien las apaga en este momento.": "The state is a participle: apagadas. “Están apagando” means someone is switching them off right now.",
+  "Para el estado de ahora, estar. Ser + participio es otra estructura (la pasiva): la ves en la clase 121.": "For the current state, estar. Ser + participle is another structure (the passive): you’ll see it in class 121."
+ }
+}

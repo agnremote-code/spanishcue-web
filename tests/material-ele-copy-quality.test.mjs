@@ -124,7 +124,7 @@ test('G-H6: free-class claims on topic and level pages are true',()=>{
  }
  for(const p of m.temaPages){
   assert.equal(p.freeCount,p.lessonIds.filter((id)=>m.isFreeLesson(id)).length,p.path);
-  if(p.freeCount===0)for(const level of p.levels)assert.ok(freeAt(level)>=1,`${p.path} sends ${level} teachers to a free class of their level that does not exist`);
+  if(p.freeCount===0)assert.doesNotMatch(JSON.stringify(p),/(?:la|una) clase gratis de este nivel/,`${p.path} sends teachers to a free class of their level`);
  }
 });
 
@@ -190,12 +190,12 @@ test('level-page intros close with a sentence that fits the group',()=>{
 
 // H6 follow-up (BOARD-DECISION-007 §3.2, guias note): a guide that says some levels have three free grammar
 // classes names every level that has them.
-test('the guide sentence on three free classes per level names every level that has them',()=>{
+test('no guide promises free grammar classes at every level once the free plan is three classes',()=>{
  const freeGrammarAt=(level)=>m.lessonsForTest.filter((l)=>l.category==='Gramática'&&m.isFreeLesson(l.id)&&levelsOf(l).length===1&&levelsOf(l)[0]===level).length;
  const texts=[];
  const walk=(node)=>{if(Array.isArray(node))node.forEach(walk);else if(node&&typeof node==='object'){if(typeof node.text==='string'&&/tres clases gratis por nivel/.test(node.text))texts.push(node.text);Object.values(node).forEach(walk);}};
  walk(m.guiaPages);
- assert.ok(texts.length>=1,'the sentence exists');
+ assert.doesNotMatch(JSON.stringify(m.guiaPages),/clases? (de gramática )?gratis (en cada|por) nivel|tres de gramática (por|en cada) nivel/,'no guide promises free classes at every level');
  for(const t of texts)for(const level of ['A1','A2','B1','B2','C1','C2']){const named=t.includes(`[${level}](/material-ele/${level.toLowerCase()})`);if(named)assert.ok(freeGrammarAt(level)>=3,`guide names ${level}, which has only ${freeGrammarAt(level)} free grammar classes`);if(freeGrammarAt(level)>=3)assert.match(t,new RegExp(`\\[${level}\\]\\(/material-ele/${level.toLowerCase()}\\)`),`guide omits ${level}`);}
 });
 
@@ -266,4 +266,23 @@ test('vocabulary level intros call only scene classes scenes',()=>{
   assert.match(p.intro,others===1?/la otra es una clase de /:/las otras \S+ son clases de /,p.path);
  }
  assert.ok(mixed>0,'no vocabulary page lists a non-scene class');
+});
+
+// BOARD-DECISION-009 (Martin N4/N5, 2026-12-08): a vocabulary topic lists a grammar or phonetics class only when its
+// topic names it in `ids` (it really teaches that topic's words). Regex accidents such as class 429 (influence verbs in
+// the past) under emociones-y-sentimientos, or 459 (advanced aspectual periphrases) under números, stay on their grammar topic.
+test('vocabulary topics list grammar and phonetics classes only from their allowlist',()=>{
+ const byId=new Map(m.lessonsForTest.map((l)=>[l.id,l]));
+ const pages=[...m.temaPages,...m.temaLevelPages].filter((p)=>p.group==='vocabulario');
+ assert.ok(pages.length>50,`only ${pages.length} vocabulary pages`);
+ const bad=[];
+ for(const p of pages)for(const id of p.lessonIds){
+  const category=byId.get(id).category;
+  if((category==='Gramática'||category==='Fonética')&&!(m.vocabularyGrammarIds.get(p.slug)??[]).includes(id))bad.push(`${p.path}: ${id}`);
+ }
+ assert.deepEqual(bad,[]);
+ for(const page of [m.temaPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos'),m.temaLevelPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos/b2')]){assert.ok(page,'emociones pages must exist');assert.ok(!page.lessonIds.includes(429),`429 still on ${page.path}`);}
+ // The allowlisted classes are listed on their topic page.
+ for(const [slug,ids] of m.vocabularyGrammarIds){const topic=m.temaPageByPath.get(`/material-ele/vocabulario/${slug}`);for(const id of ids)assert.ok(topic.lessonIds.includes(id),`${slug} lost allowlisted ${id}`);}
+ assert.ok(m.temaPageByPath.get('/material-ele/vocabulario/numeros-horas-y-fechas').lessonIds.includes(551),'números keeps «Los números cardinales»');
 });

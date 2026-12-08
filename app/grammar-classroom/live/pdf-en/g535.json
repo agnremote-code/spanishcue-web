@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el ensayo argumentativo",
+   "en": "argumentative essay"
+  },
+  {
+   "es": "la tesis matizada",
+   "en": "nuanced thesis"
+  },
+  {
+   "es": "la objeción",
+   "en": "objection"
+  },
+  {
+   "es": "refutar",
+   "en": "to refute"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "la conclusión",
+   "en": "conclusion"
+  },
+  {
+   "es": "sintetizar",
+   "en": "to synthesise"
+  },
+  {
+   "es": "el hombre de paja",
+   "en": "straw man"
+  },
+  {
+   "es": "ad hominem",
+   "en": "ad hominem"
+  },
+  {
+   "es": "la paráfrasis",
+   "en": "paraphrase"
+  },
+  {
+   "es": "la cita",
+   "en": "quotation"
+  },
+  {
+   "es": "la antítesis",
+   "en": "antithesis"
+  },
+  {
+   "es": "la enumeración ternaria",
+   "en": "list of three"
+  },
+  {
+   "es": "la pregunta retórica",
+   "en": "rhetorical question"
+  },
+  {
+   "es": "pomposo",
+   "en": "pompous"
+  },
+  {
+   "es": "el mitin",
+   "en": "political rally"
+  },
+  {
+   "es": "el borrador",
+   "en": "draft"
+  }
+ ],
+ "en": {
+  "Producción y revisión de ensayo argumentativo C2": "Writing and revising a C2 argumentative essay",
+  "Escribir y revisar un ensayo completo: tesis matizada, objeciones refutadas con justicia, fuentes bien integradas y una conclusión que sintetiza.": "Write and revise a complete essay: a nuanced thesis, objections fairly refuted, well-integrated sources and a conclusion that synthesises.",
+  "Es verdad, pero no compromete a nada: no hay postura que defender ni que rebatir.": "It is true, but it commits to nothing: there is no position to defend or refute.",
+  "Toma postura, fija su alcance y su condición, y anuncia la objeción que el ensayo tendrá que responder.": "It takes a position, sets its scope and its condition, and announces the objection the essay will have to answer.",
+  "TESIS MATIZADA · CONCLUSIÓN QUE SINTETIZA": "NUANCED THESIS · CONCLUSION THAT SYNTHESISES",
+  "En C2, la **tesis** no es tibia ni absoluta: nombra una postura, **limita su alcance** y fija su **condición**. La **conclusión** es su eco, pero no la copia ni resume los párrafos uno por uno: dice cómo queda la tesis **después de haber resistido** la objeción más fuerte. Puede cerrar con una propuesta o con una sola pregunta bien colocada.": "At C2, the **thesis** is neither lukewarm nor absolute: it names a position, **limits its scope** and sets its **condition**. The **conclusion** is its echo, but it does not copy it or summarise the paragraphs one by one: it says how the thesis stands **after having withstood** the strongest objection. It can close with a proposal or with a single well-placed question.",
+  "Las tareas integradas de escritura de nivel C2 (por ejemplo, en el DELE C2, escribir a partir de varias fuentes) sirven aquí solo como referencia general. Este esquema es una herramienta de trabajo, no un modelo oficial de examen.": "Integrated C2 writing tasks (for example, in the DELE C2, writing from several sources) serve here only as a general reference. This outline is a working tool, not an official exam model.",
+  "CONCEDER · LIMITAR · REFUTAR · CONCLUIR": "CONCEDE · LIMIT · REFUTE · CONCLUDE",
+  "La justicia **convence**. Presenta la objeción como la formularía su mejor defensor (sin **hombre de paja**), **concede** lo que tiene de cierto, **limita** su alcance, **refútala** con datos o razones y saca la **consecuencia**. Nunca ataques a quien la sostiene (**ad hominem**). «Es cierto que» y «si bien» van con **indicativo** porque aceptas el hecho; «de ahí que» pide normalmente **subjuntivo**; «de modo que» expresa consecuencia con indicativo y finalidad con subjuntivo.": "Fairness **convinces**. Present the objection as its best defender would put it (no **straw man**), **concede** what is true in it, **limit** its scope, **refute** it with data or reasons and draw the **consequence**. Never attack the person who holds it (**ad hominem**). «Es cierto que» (it is true that) and «si bien» (although) take the **indicative** because you accept the fact; «de ahí que» (hence) normally requires the **subjunctive**; «de modo que» expresses consequence with the indicative and purpose with the subjunctive.",
+  "Caricaturiza la objeción y ataca a quien la hace: el lector desconfía del autor.": "It caricatures the objection and attacks the person making it: the reader distrusts the author.",
+  "Reconoce la fuerza de la objeción y la responde en su propio terreno.": "It acknowledges the strength of the objection and answers it on its own ground.",
+  "Parafrasea por defecto y **conserva el compromiso** de la fuente (clase 229): si un informe muestra que dos cifras evolucionan a la vez, no puedes escribir que una causa la otra. **Cita** solo cuando importan las palabras exactas: breve, **integrada** en tu frase y **comentada**; una cita nunca concluye por ti. El verbo que eliges muestra tu postura: «demuestra» la avala, «sostiene» se mantiene neutral, «cuestiona que» y «niega que» piden subjuntivo. El **punto** va después de las comillas de cierre; lo omitido se marca con **[…]**.": "Paraphrase by default and **keep the commitment** of the source (class 229): if a report shows that two figures change together, you cannot write that one causes the other. **Quote** only when the exact words matter: briefly, **integrated** into your sentence and **commented on**; a quotation never concludes for you. The verb you choose shows your position: «demuestra» (proves) endorses it, «sostiene» (argues) stays neutral, «cuestiona que» (questions whether) and «niega que» (denies that) require the subjunctive. The **full stop** goes after the closing quotation marks; omissions are marked with **[…]**.",
+  "RECURSOS CON MEDIDA · REGISTRO ESTABLE": "DEVICES IN MODERATION · STABLE REGISTER",
+  "Los recursos retóricos convencen cuando son **escasos** y están justificados: **una** pregunta retórica en un lugar estratégico, una **antítesis** que enmarca la tesis, una **enumeración ternaria**, **una** metáfora que no se estira. Acumulados, suenan a mitin. Los refranes y las frases hechas restan autoridad. Mantén **un solo registro**: culto pero no pomposo (sin «en base a», sin «a nivel de» con el sentido de «en cuanto a», sin arcaísmos afectados), una sola voz de autor y una modalidad ajustada a las pruebas (clase 221).": "Rhetorical devices convince when they are **few** and justified: **one** rhetorical question in a strategic place, an **antithesis** that frames the thesis, a **list of three**, **one** metaphor that is not stretched. Piled up, they sound like a political rally. Proverbs and set phrases reduce authority. Keep **one register**: educated but not pompous (no «en base a», no «a nivel de» meaning «en cuanto a», no affected archaisms), a single authorial voice and modality matched to the evidence (class 221).",
+  "Lorena y Álvaro revisan el ensayo": "Lorena and Álvaro revise the essay",
+  "Biblioteca del Ateneo de Almenara, jueves por la tarde. Álvaro ha impreso el borrador de Lorena y lo ha llenado de anotaciones a lápiz.": "The Ateneo de Almenara library, Thursday afternoon. Álvaro has printed Lorena's draft and filled it with pencil notes.",
+  "Una tesis tibia no se puede discutir. La tesis C2 toma postura y fija alcance y condición.": "A lukewarm thesis cannot be argued. A C2 thesis takes a position and sets scope and condition.",
+  "Paráfrasis infiel: el informe muestra una coincidencia, no una causa. Atribuir a la fuente lo que no dice es un error grave.": "Unfaithful paraphrase: the report shows a coincidence, not a cause. Attributing to the source what it does not say is a serious mistake.",
+  "«De ahí que» pide normalmente subjuntivo.": "«De ahí que» normally requires the subjunctive.",
+  "Ad hominem: se ataca a las personas, no al argumento. La objeción debe aparecer en su mejor versión.": "Ad hominem: the people are attacked, not the argument. The objection must appear in its best version.",
+  "El punto va tras las comillas de cierre, y una cita no cierra el texto por ti: hay que comentarla.": "The full stop goes after the closing quotation marks, and a quotation does not close the text for you: you have to comment on it.",
+  "La conclusión que copia la tesis no sintetiza. Debe mostrar qué ha cambiado al pasar por la objeción.": "A conclusion that copies the thesis does not synthesise. It must show what has changed after going through the objection."
+ }
+}

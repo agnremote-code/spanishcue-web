@@ -21,3 +21,7 @@ node scripts/shorts/build.mjs --series ser-estar --out build/shorts --clips <dir
 - Hosting for the uploader: MP4s go to the orphan branch `claude/shorts-media` (never merged) and are
   fetched from raw.githubusercontent.com by the YouTube Studio upload step.
 - UTM: `utm_source=youtube&utm_medium=shorts&utm_campaign=shorts-<series>&utm_content=<id>`.
+- Captions: `build.mjs` also writes `<out>/<id>.srt` (the Spanish lines the voices say, timed from its own timeline)
+  and adds a «Transcript (Spanish):» block to each description. For Shorts rendered before this,
+  `node --experimental-strip-types scripts/shorts/captions.mjs --series <s> --dir <dir> [--meta <meta.json>]`
+  rebuilds the .srt files from the audio (ffmpeg silencedetect) and adds the transcript to meta.json.

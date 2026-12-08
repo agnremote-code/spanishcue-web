@@ -21,7 +21,7 @@ export function gtCopy(es:boolean){
   },
   freeGrammar:{
    eyebrow:t('GRATIS · SIN TARJETA','FREE · NO CARD'),
-   h2:t('Prueba una clase de gramática completa en cada nivel.','Try one complete grammar class at every level.'),
+   h2:t('Prueba gratis dos clases de gramática.','Try one complete grammar class at every level.'),
    p:t('Teoría, práctica, escucha, conversación y escritura. Ábrela, comparte pantalla y dala hoy con tu alumno.','Theory, practice, listening, speaking and writing. Open it, share your screen and teach it today.'),
    open:t('Abrir gratis →','Open free →'),
   },

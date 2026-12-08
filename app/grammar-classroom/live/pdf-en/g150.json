@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "el imperfecto de subjuntivo",
+   "en": "imperfect subjunctive"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "el deseo",
+   "en": "wish"
+  },
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  },
+  {
+   "es": "improbable",
+   "en": "unlikely"
+  },
+  {
+   "es": "contrario a la realidad",
+   "en": "contrary to fact"
+  },
+  {
+   "es": "heredar",
+   "en": "to inherit"
+  },
+  {
+   "es": "la raíz",
+   "en": "stem"
+  },
+  {
+   "es": "la terminación",
+   "en": "ending"
+  },
+  {
+   "es": "la variante",
+   "en": "variant"
+  },
+  {
+   "es": "ojalá",
+   "en": "I wish"
+  },
+  {
+   "es": "si tuviera",
+   "en": "if I had"
+  },
+  {
+   "es": "me gustaría que",
+   "en": "I’d like (someone) to"
+  },
+  {
+   "es": "sin que",
+   "en": "without"
+  },
+  {
+   "es": "antes de que",
+   "en": "before"
+  },
+  {
+   "es": "la sobremesa",
+   "en": "after-lunch chat"
+  },
+  {
+   "es": "la juventud",
+   "en": "youth"
+  },
+  {
+   "es": "el resumen",
+   "en": "summary"
+  }
+ ],
+ "en": {
+  "Imperfecto de subjuntivo": "Imperfect subjunctive",
+  "Contar lo que alguien pidió o quería que pasara, plantear hipótesis sobre el presente y expresar deseos difíciles de cumplir.": "Reporting what someone asked for or wanted to happen, setting out hypotheses about the present and expressing wishes that are hard to fulfil.",
+  "Hoy y en la reunión pasada": "Today and at the last meeting",
+  "Petición actual → presente de subjuntivo.": "Current request → present subjunctive.",
+  "Petición en pasado → imperfecto de subjuntivo. La acción pedida se mira desde ese momento.": "Request in the past → imperfect subjunctive. The requested action is seen from that moment.",
+  "Se toma la tercera persona del plural del **indefinido**, se quita **-ron** y se añaden las terminaciones. Si el indefinido es irregular, el imperfecto de subjuntivo **hereda** esa irregularidad.": "Take the third person plural of the **preterite**, remove **-ron** and add the endings. If the preterite is irregular, the imperfect subjunctive **inherits** that irregularity.",
+  "Formas regulares": "Regular forms",
+  "La forma de «nosotros» lleva tilde: **habláramos, comiéramos**. Las formas en **-ra** y en **-se** son variantes del mismo tiempo; en la conversación, sobre todo en América, la forma en -ra es la más frecuente.": "The “nosotros” form takes an accent: **habláramos, comiéramos**. The **-ra** and **-se** forms are variants of the same tense; in conversation, especially in Latin America, the -ra form is the most common.",
+  "Irregulares: la raíz del indefinido": "Irregular verbs: the preterite stem",
+  "Si conoces bien el indefinido, ya conoces el imperfecto de subjuntivo.": "If you know the preterite well, you already know the imperfect subjunctive.",
+  "Cuando el verbo de **deseo, petición, valoración o duda** está en **pasado** (o en condicional), la acción que depende de él va en imperfecto de subjuntivo. Lo mismo ocurre con **para que**, **sin que** o **antes de que** en un relato pasado.": "When the verb of **wishing, requesting, assessing or doubting** is in the **past** (or the conditional), the action depending on it goes in the imperfect subjunctive. The same happens with **para que**, **sin que** or **antes de que** in a past narrative.",
+  "Con el **condicional** («me gustaría», «preferiría») también se usa el imperfecto de subjuntivo, aunque la petición mire al presente o al futuro.": "With the **conditional** (“me gustaría”, “preferiría”) the imperfect subjunctive is also used, even when the request looks to the present or the future.",
+  "Plantea una situación **poco probable o contraria a la realidad actual** y su consecuencia. Ojo: aunque se llame «imperfecto», aquí **no habla del pasado**, sino del presente o del futuro.": "It sets out a situation that is **unlikely or contrary to current reality** and its consequence. Careful: although it’s called “imperfect”, here it **doesn’t talk about the past**, but about the present or the future.",
+  "Probable o alejado de la realidad": "Likely or far from reality",
+  "Es probable: tal vez tenga tiempo.": "It’s likely: maybe I’ll have time.",
+  "Es poco probable o no es así: no tengo tiempo.": "It’s unlikely or it isn’t so: I don’t have time.",
+  "Expresa un deseo **difícil, poco probable o imposible** en el presente. Con presente de subjuntivo, el deseo se ve como **posible**.": "It expresses a wish that is **difficult, unlikely or impossible** in the present. With the present subjunctive, the wish is seen as **possible**.",
+  "Posible o difícil": "Possible or difficult",
+  "Es posible: todavía puede pasar.": "It’s possible: it can still happen.",
+  "Lo veo difícil o improbable.": "I see it as difficult or unlikely.",
+  "Tres frases con «enviaran»": "Three sentences with “enviaran”",
+  "Dos semanas después": "Two weeks later",
+  "Elena, Joaquín y Sara revisan el sistema de resúmenes que el equipo probó durante dos semanas.": "Elena, Joaquín and Sara review the summary system the team tested for two weeks.",
+  "Una charla en la sobremesa": "An after-lunch chat",
+  "Después de una comida familiar, Marina habla con su tío Rafael sobre las decisiones de su juventud.": "After a family meal, Marina talks to her uncle Rafael about the decisions of his youth.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «si» hipotético no va el condicional.": "After hypothetical “si” the conditional doesn’t go.",
+  "Petición en pasado sobre una acción ya pasada: imperfecto de subjuntivo.": "A past request about an action already past: imperfect subjunctive.",
+  "Deseo en pasado + que + otro sujeto: imperfecto de subjuntivo.": "A past wish + que + another subject: imperfect subjunctive.",
+  "Después de «ojalá» no se usa el condicional.": "After “ojalá” the conditional isn’t used.",
+  "La raíz sale del indefinido: pudieron → pudiera.": "The stem comes from the preterite: pudieron → pudiera.",
+  "Con un condicional («me gustaría»), imperfecto de subjuntivo.": "With a conditional (“me gustaría”), imperfect subjunctive."
+ }
+}

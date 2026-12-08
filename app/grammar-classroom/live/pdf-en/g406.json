@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "empezar a",
+   "en": "to start to"
+  },
+  {
+   "es": "comenzar a",
+   "en": "to begin to"
+  },
+  {
+   "es": "ponerse a",
+   "en": "to start (suddenly), to get down to"
+  },
+  {
+   "es": "echarse a",
+   "en": "to burst into"
+  },
+  {
+   "es": "estar a punto de",
+   "en": "to be about to"
+  },
+  {
+   "es": "ir a",
+   "en": "to be going to"
+  },
+  {
+   "es": "el inicio",
+   "en": "beginning"
+  },
+  {
+   "es": "de repente",
+   "en": "suddenly"
+  },
+  {
+   "es": "de golpe",
+   "en": "all at once"
+  },
+  {
+   "es": "repentino",
+   "en": "sudden"
+  },
+  {
+   "es": "brusco",
+   "en": "abrupt"
+  },
+  {
+   "es": "involuntario",
+   "en": "involuntary"
+  },
+  {
+   "es": "reír",
+   "en": "to laugh"
+  },
+  {
+   "es": "llorar",
+   "en": "to cry"
+  },
+  {
+   "es": "temblar",
+   "en": "to tremble"
+  },
+  {
+   "es": "llover",
+   "en": "to rain"
+  },
+  {
+   "es": "la perífrasis",
+   "en": "verbal periphrasis"
+  },
+  {
+   "es": "la carrera",
+   "en": "degree"
+  }
+ ],
+ "en": {
+  "Perífrasis incoativas: empezar a, ponerse a": "Inchoative periphrases: empezar a, ponerse a",
+  "Contar cómo empieza algo: de forma neutra, de repente o justo antes, con empezar a, ponerse a, echarse a y estar a punto de.": "Telling how something begins: neutrally, suddenly or just before, with empezar a, ponerse a, echarse a and estar a punto de.",
+  "Solo dice que la lluvia comenzó. Es la opción neutra.": "It only says that the rain started. It’s the neutral option.",
+  "El inicio llega de golpe: más vivo, con más sorpresa.": "The start comes all at once: livelier, with more surprise.",
+  "Todavía no empezamos: faltaban segundos.": "We haven’t started yet: there were seconds left.",
+  "Marca el **principio** de una acción, sin más información. Funciona con todo tipo de verbos, también con **procesos lentos y estados**: empezar a entender, empezar a hacer frío, empezar a sentirse mejor. **Comenzar a** significa lo mismo; suena algo más formal y es muy frecuente en textos escritos, noticias y avisos.": "It marks the **beginning** of an action, with no more information. It works with all kinds of verbs, also with **slow processes and states**: empezar a entender, empezar a hacer frío, empezar a sentirse mejor. **Comenzar a** means the same; it sounds a bit more formal and is very common in written texts, news and notices.",
+  "Cuidado: en «la obra empieza a las ocho», «a las ocho» es la hora, no una perífrasis. Solo hay perífrasis con a + infinitivo: «empieza **a llover**».": "Careful: in “la obra empieza a las ocho”, “a las ocho” is the time, not a periphrasis. There’s only a periphrasis with a + infinitive: “empieza **a llover**”.",
+  "También marca el principio, con un matiz: el inicio es **repentino** («se puso a llover») o es una **decisión**: alguien deja lo demás y empieza una actividad («me puse a estudiar» = I got down to studying). Va con verbos de **actividad** (trabajar, buscar, cocinar, hablar, llover), no con estados: no se dice «me puse a saber» ni «se puso a tener frío».": "It also marks the beginning, with a nuance: the start is **sudden** (“se puso a llover”) or it’s a **decision**: someone leaves everything else and starts an activity (“me puse a estudiar” = I got down to studying). It goes with **activity** verbs (trabajar, buscar, cocinar, hablar, llover), not with states: you don’t say “me puse a saber” or “se puso a tener frío”.",
+  "Empezar: **empie-** en el presente (empiezo, empiezas, empieza, empiezan; pero empezamos) y **z → c** delante de e: **empecé**. Ponerse es irregular en indefinido: **me puse, se puso**.": "Empezar: **empie-** in the present (empiezo, empiezas, empieza, empiezan; but empezamos) and **z → c** before e: **empecé**. Ponerse is irregular in the preterite: **me puse, se puso**.",
+  "Un inicio **brusco** y casi siempre **involuntario**, sobre todo de emociones y movimientos. Es una combinación casi fija: va con pocos verbos (reír, llorar, correr, temblar; también volar, un pájaro). Con otros verbos usamos ponerse a o empezar a: no «se echó a estudiar», no «se echó a llover». Y es echarse a **reír**, sin otro «se»: no «se echó a reírse».": "An **abrupt** and almost always **involuntary** start, especially of emotions and movements. It’s an almost fixed combination: it goes with few verbs (reír, llorar, correr, temblar; also volar, for a bird). With other verbs we use ponerse a or empezar a: not “se echó a estudiar”, not “se echó a llover”. And it’s echarse a **reír**, without another “se”: not “se echó a reírse”.",
+  "Falta muy poco: segundos o minutos.": "Very little time is left: seconds or minutes.",
+  "IR A · plan o intención": "IR A · plan or intention",
+  "Un plan; puede ser más tarde.": "A plan; it may be later.",
+  "Con un momento lejano y concreto (en diciembre, el año que viene), lo natural es **ir a**: «Voy a terminar la carrera el año que viene». «Estoy a punto de terminar» dice que falta muy poco.": "With a distant, specific moment (in December, next year), the natural thing is **ir a**: “Voy a terminar la carrera el año que viene”. “Estoy a punto de terminar” says that very little time is left.",
+  "Ni te lo imaginas": "You can’t imagine",
+  "Empezar lleva «a», no «de». («Acabar de» es otra perífrasis, con otro sentido.)": "Empezar takes “a”, not “de”. (“Acabar de” is another periphrasis, with another meaning.)",
+  "El «se» ya está en echarse: el infinitivo va solo, reír. (No double “se”.)": "The “se” is already in echarse: the infinitive goes on its own, reír.",
+  "Con un adjetivo es un cambio de estado, sin «a». «Ponerse a» va con infinitivo: me puse a temblar.": "With an adjective it’s a change of state, without “a”. “Ponerse a” goes with an infinitive: me puse a temblar.",
+  "Echarse a va con personas y animales (reír, llorar, correr). Para la lluvia: ponerse a o empezar a.": "Echarse a goes with people and animals (reír, llorar, correr). For rain: ponerse a or empezar a."
+ }
+}

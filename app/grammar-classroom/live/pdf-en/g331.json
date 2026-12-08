@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "levantarse",
+   "en": "to get up"
+  },
+  {
+   "es": "ducharse",
+   "en": "to have a shower"
+  },
+  {
+   "es": "vestirse",
+   "en": "to get dressed"
+  },
+  {
+   "es": "lavarse los dientes",
+   "en": "to brush your teeth"
+  },
+  {
+   "es": "peinarse",
+   "en": "to comb your hair"
+  },
+  {
+   "es": "acostarse",
+   "en": "to go to bed"
+  },
+  {
+   "es": "despertarse",
+   "en": "to wake up"
+  },
+  {
+   "es": "el turno",
+   "en": "shift"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  },
+  {
+   "es": "la sala de descanso",
+   "en": "break room"
+  },
+  {
+   "es": "el despertador",
+   "en": "alarm clock"
+  },
+  {
+   "es": "el uniforme",
+   "en": "uniform"
+  },
+  {
+   "es": "el hospital",
+   "en": "hospital"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  }
+ ],
+ "en": {
+  "«No» va primero, después el pronombre y el verbo. (No + me + verb.)": "“No” comes first, then the pronoun and the verb."
+ }
+}

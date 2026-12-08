@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la oración de relativo",
+   "en": "relative clause"
+  },
+  {
+   "es": "restrictiva (especificativa)",
+   "en": "restrictive (defining)"
+  },
+  {
+   "es": "explicativa",
+   "en": "non-restrictive (non-defining)"
+  },
+  {
+   "es": "el antecedente",
+   "en": "antecedent"
+  },
+  {
+   "es": "el inciso",
+   "en": "aside, parenthetical"
+  },
+  {
+   "es": "la coma",
+   "en": "comma"
+  },
+  {
+   "es": "la puntuación",
+   "en": "punctuation"
+  },
+  {
+   "es": "la ambigüedad",
+   "en": "ambiguity"
+  },
+  {
+   "es": "el relativo",
+   "en": "relative pronoun"
+  },
+  {
+   "es": "cuyo",
+   "en": "whose"
+  },
+  {
+   "es": "lo cual",
+   "en": "which (referring to a whole clause)"
+  },
+  {
+   "es": "el poseedor",
+   "en": "possessor"
+  },
+  {
+   "es": "lo poseído",
+   "en": "the thing possessed"
+  },
+  {
+   "es": "el registro cuidado",
+   "en": "careful (formal) register"
+  },
+  {
+   "es": "suprimir",
+   "en": "to remove"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "la locución",
+   "en": "set phrase"
+  },
+  {
+   "es": "aprobar",
+   "en": "to pass (an exam)"
+  }
+ ],
+ "en": {
+  "Oraciones restrictivas, explicativas y puntuación": "Restrictive and non-restrictive clauses and punctuation",
+  "Puntuar relativas sin ambigüedad y elegir el relativo de un texto cuidado: comas, para la que, lo cual, cuyo y el mejor que haya…": "Punctuate relative clauses without ambiguity and choose the relative pronoun for a careful text: commas, para la que, lo cual, cuyo and el mejor que haya…",
+  "Selecciona: de todos los alumnos, salieron solo los que aprobaron. Los demás se quedaron en clase.": "It selects: of all the students, only those who passed went out. The rest stayed in class.",
+  "Añade un dato: todos los alumnos aprobaron y todos salieron. Es un inciso.": "It adds information: all the students passed and all went out. It is an aside.",
+  "Restringe el antecedente: de todos los X, solo los que cumplen la condición. Si la suprimes, cambias lo que afirmas. Admite subjuntivo cuando el referente no está identificado.": "It restricts the antecedent: of all the X, only those that meet the condition. If you remove it, you change what you are stating. It allows the subjunctive when the referent is not identified.",
+  "Añade información sobre un antecedente ya identificado. Si la suprimes, la referencia no cambia. Con nombres propios y antecedentes únicos (mi madre, la directora, el comedor del centro) lo normal es la explicativa.": "It adds information about an antecedent that is already identified. If you remove it, the reference does not change. With proper names and unique antecedents (mi madre, la directora, el comedor del centro) the non-restrictive clause is the normal choice.",
+  "Prueba rápida: tapa la relativa. Si la frase sigue hablando de las mismas personas o cosas, es explicativa y lleva comas. Las comas van **a los dos lados**: la segunda solo desaparece si la frase termina ahí.": "Quick test: cover the relative clause. If the sentence still talks about the same people or things, it is non-restrictive and takes commas. The commas go **on both sides**: the second one only disappears if the sentence ends there.",
+  "PREPOSICIÓN + ARTÍCULO + RELATIVO": "PREPOSITION + ARTICLE + RELATIVE",
+  "Trabajar **para**, hablar **de**, contar **con**: la preposición va delante del relativo. En el habla espontánea a veces desaparece («la empresa que trabajo»), pero en un texto cuidado es un error. Con preposiciones cortas, «el que» es lo más natural; con preposiciones largas y locuciones, se prefiere «el cual».": "Trabajar **para** (work for), hablar **de** (talk about), contar **con** (count on): the preposition goes before the relative. In spontaneous speech it sometimes disappears («la empresa que trabajo»), but in a careful text it is a mistake. With short prepositions, «el que» is the most natural; with long prepositions and set phrases, «el cual» is preferred.",
+  "LO QUE · neutro y frecuente": "LO QUE · neutral and frequent",
+  "Retoma toda la oración anterior. Va siempre tras coma. Además funciona sin antecedente: «Haz lo que puedas».": "It refers back to the whole previous clause. It always follows a comma. It also works without an antecedent: «Haz lo que puedas» (Do what you can).",
+  "LO CUAL · más formal": "LO CUAL · more formal",
+  "El mismo valor, en un registro más cuidado. Necesita antecedente: nunca «*Haz lo cual puedas». Con locuciones: debido a lo cual, a pesar de lo cual.": "The same value, in a more careful register. It needs an antecedent: never «*Haz lo cual puedas». With set phrases: debido a lo cual (because of which), a pesar de lo cual (despite which).",
+  "«Donde» con antecedente de lugar es normal en los dos tipos de relativa. «Cuando» con antecedente aparece sobre todo en explicativas; en las especificativas se prefiere «(en) que»: «el día en que llegaste». Para el tiempo, en un texto cuidado, evita «donde»: «el año **en que** se fundó», no «el año donde se fundó».": "«Donde» with a place antecedent is normal in both types of relative clause. «Cuando» with an antecedent appears mainly in non-restrictive clauses; in restrictive ones «(en) que» is preferred: «el día en que llegaste» (the day you arrived). For time, in a careful text, avoid «donde»: «el año **en que** se fundó» (the year it was founded), not «el año donde se fundó».",
+  "**Cuyo** une un poseedor con lo que posee y concuerda con lo poseído: «el profesor **cuya** hija…», «la alumna **cuyos** padres…». Es propio de la escritura y de la lengua formal; en la conversación se suele reformular. Puede llevar preposición delante: «**de cuya** obra», «**en cuya** casa».": "**Cuyo** links a possessor with what it possesses and agrees with the thing possessed: «el profesor **cuya** hija…» (the teacher whose daughter…), «la alumna **cuyos** padres…» (the student whose parents…). It belongs to writing and formal language; in conversation people usually rephrase. It can take a preposition in front: «**de cuya** obra» (of whose work), «**en cuya** casa» (in whose house).",
+  "En el habla espontánea se oye «que su» («el alumno que su madre…»): es frecuente, pero no se acepta en un texto cuidado.": "In spontaneous speech you hear «que su» («el alumno que su madre…»): it is frequent, but it is not accepted in a careful text.",
+  "Presenta el dato como un hecho dentro de un conjunto conocido.": "It presents the information as a fact within a known set.",
+  "Subraya la valoración («de todos los que podamos haber recibido»). Muy frecuente y natural, sobre todo con «nunca», «jamás», «en años».": "It underlines the evaluation («de todos los que podamos haber recibido» = of all those we may have received). Very common and natural, especially with «nunca», «jamás», «en años».",
+  "Dos comas y una memoria": "Two commas and a memory",
+  "Si la relativa selecciona a una parte del grupo, no lleva comas. Con comas, afirma algo de todos. (Restrictive = no commas.)": "If the relative clause selects part of the group, it takes no commas. With commas, it states something about everyone. (Restrictive = no commas.)"
+ }
+}

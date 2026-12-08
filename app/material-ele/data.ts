@@ -150,7 +150,7 @@ const levelInputs: PageInput[] = [
     code: "A2",
     label: "Material ELE A2",
     title: "Material ELE A2: actividades de pasado, rutinas e instrucciones | SpanishCue",
-    description: "Material ELE A2 para profesores: actividades de indefinido e imperfecto, instrucciones y planes, ejercicios con soluciones y clases interactivas gratis.",
+    description: "Material ELE A2 para profesores: actividades de indefinido e imperfecto, instrucciones y planes, ejercicios con soluciones y una clase interactiva gratis.",
     h1: "Material ELE A2 para profesores: contar, describir y organizar",
     kicker: "A2 · Plataforma",
     intro: "En A2 la situación sigue siendo conocida, pero cambia el tiempo: lo que pasó ayer, cómo era antes, qué vamos a hacer. Trabaja primero los pasados por separado y combínalos solo cuando cada significado está claro.",
@@ -230,7 +230,7 @@ const levelInputs: PageInput[] = [
     lessonIds: [350, 142, 143, 348, 374, 375, 36, 28, 105],
     faq: [
       { question: "¿Cómo enseño el contraste indefinido e imperfecto en A2?", answer: "Primero cada tiempo por separado, con su propia tarea: el indefinido para contar hechos y el imperfecto para describir. Después un relato corto donde el imperfecto da el contexto y el indefinido avanza la historia." },
-      { question: "¿Hay una clase de A2 gratis?", answer: "Sí: «Indefinido e imperfecto: evento y contexto» es gratis completa, con lectura, audio, conversación y escritura." },
+      { question: "¿Hay una clase de A2 gratis?", answer: "Sí: «Indefinido e imperfecto: evento y contexto» es gratis: la teoría y la práctica inicial se abren sin pagar." },
       { question: "¿Sirve para grupos?", answer: "Sí. Cada actividad indica cómo adaptarla a parejas o a grupos pequeños." },
     ],
     related: ["indefinido-e-imperfecto", "por-y-para", "juegos-para-clase-de-espanol"],
@@ -320,7 +320,7 @@ const levelInputs: PageInput[] = [
     ],
     lessonIds: [389, 18, 148, 231, 390, 395, 537, 223, 210],
     faq: [
-      { question: "¿Cuándo empiezo con el subjuntivo?", answer: "Normalmente al comienzo de B1, con deseos y recomendaciones en situaciones concretas. «Deseos: querer que, esperar que, ojalá» es la clase B1 gratis de SpanishCue." },
+      { question: "¿Cuándo empiezo con el subjuntivo?", answer: "Normalmente al comienzo de B1, con deseos y recomendaciones en situaciones concretas. «Deseos: querer que, esperar que, ojalá» es la clase de B1 de SpanishCue para empezar, con vista previa gratis." },
       { question: "¿Qué hago si el alumno de B1 se bloquea al hablar?", answer: "Propón una decisión que tomar, no un tema. Las clases de conversación 3D, como Noche abierta, dan razones para hablar en cada escena." },
       { question: "¿Cuánto cuesta el acceso completo?", answer: `SpanishCue PRO cuesta ${usd(MONTHLY_CENTS, "es")} al mes e incluye todas las clases de gramática, conversación y comprensión auditiva.` },
     ],
@@ -412,7 +412,7 @@ const levelInputs: PageInput[] = [
     lessonIds: [439, 150, 219, 23, 438, 430, 206, 133],
     faq: [
       { question: "¿Qué actividades funcionan mejor en B2?", answer: "Las que obligan a defender una decisión: negociaciones, debates con restricciones y mensajes que hay que transmitir a otra persona." },
-      { question: "¿Hay una clase de B2 gratis?", answer: "Sí: «Temporales con subjuntivo para futuro incierto» se abre gratis completa." },
+      { question: "¿Puedo probar una clase de B2?", answer: "Sí: cada clase de B2, como «Temporales con subjuntivo para futuro incierto», tiene vista previa sin registro. La clase completa está en PRO." },
       { question: "¿Las clases traen audio?", answer: "Sí. Las clases de gramática incluyen lectura, audio, conversación y escritura, y hay mundos de comprensión auditiva por nivel." },
     ],
     related: ["subjuntivo", "preguntas-de-conversacion", "juegos-para-clase-de-espanol"],
@@ -489,7 +489,7 @@ const levelInputs: PageInput[] = [
     lessonIds: [468, 37, 469, 128, 134, 11],
     faq: [
       { question: "¿Qué material ELE hay para C1?", answer: "Actividades de matiz y registro como las de esta página, y clases interactivas sobre alternancia de modos, subjuntivo en relativas y perspectiva temporal." },
-      { question: "¿Hay una clase de C1 gratis?", answer: "Sí: «Alternancia de indicativo y subjuntivo según postura» se abre gratis completa." },
+      { question: "¿Puedo probar una clase de C1?", answer: "Sí: cada clase de C1, como «Alternancia de indicativo y subjuntivo según postura», tiene vista previa sin registro. La clase completa está en PRO." },
       { question: "¿Sirve para preparar el DELE C1?", answer: "Trabaja contenidos de nivel C1 y tareas de interacción y expresión, pero no es un curso de preparación de examen." },
     ],
     related: ["subjuntivo", "preguntas-de-conversacion", "c2"],
@@ -565,7 +565,7 @@ const levelInputs: PageInput[] = [
     lessonIds: [515, 507, 521, 529, 136, 129],
     faq: [
       { question: "¿Hay material ELE específico para C2?", answer: "Sí. Además de estas actividades, la biblioteca tiene clases de C2 sobre registro, modalización, variación regional y paráfrasis." },
-      { question: "¿Hay una clase de C2 gratis?", answer: "Sí: «Voseo, tuteo y ustedeo: cambios pragmáticos de registro» es gratis completa." },
+      { question: "¿Puedo probar una clase de C2?", answer: "Sí: cada clase de C2, como «Voseo, tuteo y ustedeo: cambios pragmáticos de registro», tiene vista previa sin registro. La clase completa está en PRO." },
     ],
     related: ["c1", "subjuntivo", "preguntas-de-conversacion"],
   },
@@ -771,7 +771,7 @@ const topicInputs: PageInput[] = [
     lessonIds: [350, 142, 143, 18, 348, 147],
     faq: [
       { question: "¿Cuál es la mejor forma de enseñar indefinido e imperfecto?", answer: "Con relatos: el imperfecto da el escenario y el indefinido hace avanzar la historia. Primero cada tiempo por separado y después la combinación." },
-      { question: "¿Hay una clase gratis de indefinido e imperfecto?", answer: "Sí. «Indefinido e imperfecto: evento y contexto» (A2) es gratis completa en SpanishCue." },
+      { question: "¿Hay una clase gratis de indefinido e imperfecto?", answer: "Sí. «Indefinido e imperfecto: evento y contexto» (A2) es gratis en SpanishCue: la teoría y la práctica inicial se abren sin pagar." },
       { question: "¿En qué nivel se enseña?", answer: "Se introduce en A2 y se consolida en B1 junto con el pluscuamperfecto." },
     ],
     related: ["a2", "b1", "juegos-para-clase-de-espanol"],
@@ -781,7 +781,7 @@ const topicInputs: PageInput[] = [
     kind: "topic",
     label: "Subjuntivo",
     title: "Actividades de subjuntivo para la clase de ELE (B1–C1) | SpanishCue",
-    description: "Actividades de subjuntivo para profesores de ELE: deseos, recomendaciones, reacciones e hipótesis, con ejercicio resuelto y clases interactivas gratis.",
+    description: "Actividades de subjuntivo para profesores de ELE: deseos, recomendaciones, reacciones e hipótesis, con ejercicio resuelto y clases interactivas.",
     h1: "Actividades de subjuntivo para la clase de ELE",
     kicker: "Gramática · B1–C1",
     intro: "El subjuntivo deja de dar miedo cuando el alumno lo usa para algo concreto: pedir, recomendar, reaccionar, imaginar. Estas actividades presentan cada función en su propia tarea antes de mezclarlas.",
@@ -874,9 +874,9 @@ const topicInputs: PageInput[] = [
     ],
     lessonIds: [389, 148, 390, 392, 395, 150, 439, 468],
     faq: [
-      { question: "¿Cómo introduzco el subjuntivo en B1?", answer: "Con deseos y recomendaciones en una situación concreta, cambiando el sujeto: «quiero ir» y «quiero que vayas». La clase gratis «Deseos: querer que, esperar que, ojalá» sigue ese orden." },
+      { question: "¿Cómo introduzco el subjuntivo en B1?", answer: "Con deseos y recomendaciones en una situación concreta, cambiando el sujeto: «quiero ir» y «quiero que vayas». La clase «Deseos: querer que, esperar que, ojalá» sigue ese orden." },
       { question: "¿Qué hago si el alumno evita el subjuntivo?", answer: "Diseña tareas que lo necesiten: recomendar a alguien, reaccionar a noticias, negociar condiciones. Si la tarea lo exige, aparece." },
-      { question: "¿Hay clases de subjuntivo gratis?", answer: "Sí, tres: «Deseos» (B1), «Temporales con subjuntivo para futuro incierto» (B2) y «Alternancia de indicativo y subjuntivo según postura» (C1)." },
+      { question: "¿Hay clases de subjuntivo gratis?", answer: "El ejercicio y las actividades de esta página son gratis. Las clases, como «Deseos» (B1), «Temporales con subjuntivo para futuro incierto» (B2) y «Alternancia de indicativo y subjuntivo según postura» (C1), están en PRO y tienen vista previa." },
     ],
     related: ["b1", "b2", "c1"],
   },
@@ -1249,7 +1249,7 @@ const topicInputs: PageInput[] = [
     kind: "topic",
     label: "Gustar y verbos similares",
     title: "Gustar en ELE: actividades y ejercicios con soluciones (A1–A2) | SpanishCue",
-    description: "Actividades y ejercicios del verbo gustar, encantar, interesar y doler para la clase de ELE: tareas comunicativas A1–A2, ejercicio con soluciones y una clase gratis.",
+    description: "Actividades y ejercicios del verbo gustar, encantar, interesar y doler para la clase de ELE: tareas comunicativas A1–A2, ejercicio con soluciones y clases.",
     h1: "Actividades de gustar y verbos similares para la clase de ELE",
     kicker: "Gramática · A1–A2",
     intro: "Gustar es difícil porque funciona al revés que en inglés o en francés: lo que gusta es el sujeto y la persona aparece con me, te, le. Funciona mejor practicarlo con cosas reales de la vida del alumno que con tablas.",
@@ -6729,7 +6729,7 @@ export const hubDescription =
 
 export const hubFaq = [
   { question: "¿Qué es el material ELE?", answer: "Es el material para enseñar español como lengua extranjera: actividades, ejercicios, fichas, audios y clases pensadas para alumnos que no tienen el español como lengua materna." },
-  { question: "¿Este material ELE es gratis?", answer: `Todas las actividades, ejercicios y preguntas de estas páginas son gratis. En la biblioteca hay clases interactivas gratis en cada nivel; el acceso completo cuesta ${usd(MONTHLY_CENTS, "es")} al mes.` },
+  { question: "¿Este material ELE es gratis?", answer: `Todas las actividades, ejercicios y preguntas de estas páginas son gratis. En la biblioteca se abren gratis la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído; el acceso completo cuesta ${usd(MONTHLY_CENTS, "es")} al mes.` },
   { question: "¿En qué se diferencia de una ficha en PDF?", answer: "Las clases de SpanishCue se comparten en pantalla y tienen lectura, audio, conversación y escritura en el mismo lugar, con una guía para el profesor y respuestas ocultas para el alumno." },
   { question: "¿Sirve para clases online por videollamada?", answer: "Sí. Está pensado para clases particulares y grupos pequeños por Zoom, Meet, Preply o italki, y también funciona en el aula con un proyector." },
   { question: "¿Puedo guardar el progreso de cada alumno?", answer: "Sí. Con PRO puedes elegir el alumno antes de empezar una clase y su progreso queda guardado en tu cuenta." },

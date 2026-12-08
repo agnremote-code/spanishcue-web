@@ -42,28 +42,44 @@ async function database(){const sqlite=new DatabaseSync(':memory:');for(const n 
  const stmt=(sql,args=[])=>({bind:(...v)=>stmt(sql,v),run:async()=>({meta:{changes:Number(sqlite.prepare(sql).run(...args).changes)}}),first:async()=>sqlite.prepare(sql).get(...args)??null,all:async()=>({results:sqlite.prepare(sql).all(...args)})});
  for(const id of ['ref','new','other'])sqlite.exec(`INSERT INTO users(id,email,normalized_email,role,status,created_at,updated_at,last_sign_in_at) VALUES ('${id}','${id}@example.test','${id}@example.test','teacher','active',1,1,1)`);
  return {sqlite,db:{prepare:s=>stmt(s)}}}
-test('referral qualifies only after a settled full payment, once, never for self-referral',async()=>{
+test('first payment records the colleague 30 % cash commission once; never for self-referral; legacy free months still apply',async()=>{
  const {sqlite,db}=await database();const config=d.billingConfig({PAYPAL_ENV:'live'}),now=Math.floor(Date.now()/1000);
  const code=await d.referralCodeForUser(db,'ref');assert.match(code,/^[A-HJ-NP-Z2-9]{8}$/);assert.equal(await d.referralCodeForUser(db,'ref'),code);
+ assert.equal(await d.referralCodeOwner(db,code),'ref');assert.equal(await d.referralCodeOwner(db,'ZZZZZZZZ'),null);
  assert.equal(await d.registerReferral(db,code,'ref','sub_self'),null);
  assert.equal(await d.registerReferral(db,'ZZZZZZZZ','new','sub_new'),null);
  assert.equal(await d.registerReferral(db,code,'new','sub_new'),'ref');
  const other=await d.referralCodeForUser(db,'other');await d.registerReferral(db,other,'new','sub_new');
  assert.equal(sqlite.prepare('SELECT referrer_user_id r FROM referrals').all().map(x=>x.r).join(),'ref');
- assert.equal(await d.qualifyReferral(db,'new'),null);assert.equal(sqlite.prepare('SELECT count(*) n FROM referral_rewards').get().n,0);
- await d.upsertPaddleSubscription(db,{userId:'new',subscriptionId:'sub_new',priceId:monthly,offerCode:config.founderOffer.code,status:'ACTIVE'});
- await d.recordPaddleCompletedPayment(db,{userId:'new',subscriptionId:'sub_new',transactionId:'txn_1',amountCents:1990,currency:'USD',occurredAt:now,paidThrough:now+30*86400},config);
+ assert.equal(await d.qualifyReferral(db,'new'),null);assert.equal(sqlite.prepare('SELECT count(*) n FROM referral_commissions').get().n,0);
+ await d.upsertPaddleSubscription(db,{userId:'new',subscriptionId:'sub_new',priceId:'pri_half',offerCode:config.founderOffer.code,status:'TRIALING'});
+ await d.recordPaddleCompletedPayment(db,{userId:'new',subscriptionId:'sub_new',transactionId:'txn_1',amountCents:995,isTrial:true,currency:'USD',occurredAt:now,paidThrough:now+30*86400},config);
  await d.qualifyReferral(db,'new');await d.qualifyReferral(db,'new');
- assert.deepEqual(sqlite.prepare("SELECT user_id u, role, status FROM referral_rewards ORDER BY role").all().map(x=>({...x})),[{u:'new',role:'referred',status:'queued'},{u:'ref',role:'referrer',status:'queued'}]);
- assert.equal(await d.rewardableSubscription(db,'new',monthly),'sub_new');assert.equal(await d.rewardableSubscription(db,'ref',monthly),null);
+ const rows=sqlite.prepare('SELECT referrer_user_id r, referred_user_id n, payment_cents p, commission_cents c, status, payable_at - created_at hold FROM referral_commissions').all().map(x=>({...x}));
+ assert.deepEqual(rows,[{r:'ref',n:'new',p:995,c:299,status:'pending',hold:30*86400}]);
+ assert.equal(d.referralCommissionCents(1990),597);assert.equal(d.referralCommissionCents(8900),2670);
+ assert.equal(sqlite.prepare('SELECT count(*) n FROM referral_rewards').get().n,0,'no new free months');
+ assert.equal(await d.setPayoutEmail(db,'ref','no-email'),false);assert.equal(await d.setPayoutEmail(db,'ref',' Ref@PayPal.test '),true);
+ assert.deepEqual({...await d.referralSummary(db,'ref')},{code,qualified:1,pendingCents:299,paidCents:0,paypalEmail:'ref@paypal.test'});
+ const list=await d.commissionsForOwner(db);assert.equal(list.length,1);assert.equal(list[0].paypalEmail,'ref@paypal.test');assert.equal(list[0].referredEmail,'new@example.test');
+ assert.equal(await d.settleCommission(db,list[0].id,'paid','PP-123'),true);assert.equal(await d.settleCommission(db,list[0].id,'void',''),false);
+ assert.deepEqual({...await d.referralSummary(db,'ref')},{code,qualified:1,pendingCents:0,paidCents:299,paypalEmail:'ref@paypal.test'});
+ // A free month queued under the previous terms is still scheduled and consumed.
+ sqlite.exec("INSERT INTO referral_rewards (referral_id,user_id,role,status,created_at) VALUES (1,'new','referred','queued',1)");
  const reward=await d.nextQueuedReward(db,'new');await d.markRewardApplied(db,reward.id,'sub_new');assert.equal(await d.nextQueuedReward(db,'new'),null);
- await assert.rejects(d.recordPaddleCompletedPayment(db,{userId:'new',subscriptionId:'sub_new',transactionId:'txn_0x',amountCents:0,currency:'USD',occurredAt:now+30*86400,paidThrough:now+61*86400},config),/amount_invalid/);
- await d.recordPaddleCompletedPayment(db,{userId:'new',subscriptionId:'sub_new',transactionId:'txn_0',amountCents:0,referralFree:true,currency:'USD',occurredAt:now+30*86400,paidThrough:now+61*86400},config);
- assert.equal(sqlite.prepare('SELECT expires_at e FROM access_grants WHERE user_id = ?').get('new').e,now+61*86400);
- assert.equal(sqlite.prepare('SELECT count(*) n FROM founder_assignments').get().n,1);
  await d.markRewardUsed(db,'sub_new');assert.equal(sqlite.prepare("SELECT status FROM referral_rewards WHERE role='referred'").get().status,'used');
- assert.deepEqual({...await d.referralSummary(db,'ref')},{code,qualified:1,pending:1,used:0});
  sqlite.close();
+});
+test('the half-price first month is a valid Paddle offer only with its exact terms',()=>{
+ const half={id:'pri_half',product_id:'pro_01m38sbhv4c8756pat80kfhda0',tax_mode:'internal',unit_price:{amount:'1990',currency_code:'USD'},billing_cycle:{interval:'month',frequency:1},trial_period:{interval:'month',frequency:1,requires_payment_method:true,unit_price:{amount:'995',currency_code:'USD'}}};
+ assert.equal(p.paddleOffer({items:[{quantity:1,price:half}]},cfg),'referral50');
+ assert.equal(p.paddleOffer({items:[{quantity:1,price:{...half,trial_period:{...half.trial_period,unit_price:{amount:'500',currency_code:'USD'}}}}]},cfg),null);
+ const built=p.paddleReferralHalfPrice();assert.equal(built.trial_period.unit_price.amount,'995');assert.equal(built.unit_price.amount,'1990');
+});
+test('referral commission tables are prepared by both deploy workflows',async()=>{
+ const sql=await readFile('drizzle/0023_referral_commissions.sql','utf8');assert.match(sql,/CREATE TABLE IF NOT EXISTS referral_commissions/);assert.doesNotMatch(sql,/DROP|ALTER|DELETE|UPDATE /);
+ for(const f of ['deploy-production','deploy-staging']){const y=await readFile(`.github/workflows/${f}.yml`,'utf8');assert.match(y,/--file drizzle\/0023_referral_commissions\.sql --yes/);assert.match(y,/verify-referral-commissions-schema\.mjs/)}
+ const checkout=await readFile('app/api/billing/paddle/checkout/route.ts','utf8');assert.match(checkout,/offer === "monthly" && referralOk\) offer = "referral50"/);assert.match(checkout,/owner !== userId/);
 });
 test('referral tables are prepared by both deploy workflows and processing never fails a payment',async()=>{
  for(const f of ['deploy-production','deploy-staging']){const y=await readFile(`.github/workflows/${f}.yml`,'utf8');assert.match(y,/drizzle\/0019_referrals\.sql/);assert.match(y,/verify-referrals-schema\.mjs/)}

@@ -3316,6 +3316,636 @@
    "seconds": 62.9,
    "src": "/audio/escucha-3d/feria-a2-tombola.mp3"
   },
+  "gimnasio/a0-banco": {
+   "hash": "e38b67a0e2f6a941dc31",
+   "seconds": 24.15,
+   "src": "/audio/escucha-3d/gimnasio-a0-banco.mp3"
+  },
+  "gimnasio/a0-bascula": {
+   "hash": "5fb962cae4e2d65eae7f",
+   "seconds": 24.9,
+   "src": "/audio/escucha-3d/gimnasio-a0-bascula.mp3"
+  },
+  "gimnasio/a0-batidos": {
+   "hash": "7838706c71a4064062fe",
+   "seconds": 31.84,
+   "src": "/audio/escucha-3d/gimnasio-a0-batidos.mp3"
+  },
+  "gimnasio/a0-boxeo": {
+   "hash": "f2d6b23982dcb22cb8d9",
+   "seconds": 29.37,
+   "src": "/audio/escucha-3d/gimnasio-a0-boxeo.mp3"
+  },
+  "gimnasio/a0-ciclo": {
+   "hash": "0cc2f813b897e707030e",
+   "seconds": 25.1,
+   "src": "/audio/escucha-3d/gimnasio-a0-ciclo.mp3"
+  },
+  "gimnasio/a0-cinta": {
+   "hash": "bca3fc8eb68e2079daa4",
+   "seconds": 26.62,
+   "src": "/audio/escucha-3d/gimnasio-a0-cinta.mp3"
+  },
+  "gimnasio/a0-clasefinal": {
+   "hash": "388d06483bdb9a4e7d7f",
+   "seconds": 26.08,
+   "src": "/audio/escucha-3d/gimnasio-a0-clasefinal.mp3"
+  },
+  "gimnasio/a0-embarazo": {
+   "hash": "0c0c9d8f4af1e7197baf",
+   "seconds": 29.08,
+   "src": "/audio/escucha-3d/gimnasio-a0-embarazo.mp3"
+  },
+  "gimnasio/a0-influencer": {
+   "hash": "f86f2d8fd1a88a62fcd3",
+   "seconds": 24.68,
+   "src": "/audio/escucha-3d/gimnasio-a0-influencer.mp3"
+  },
+  "gimnasio/a0-madrugadores": {
+   "hash": "24e57c39d082b2faced2",
+   "seconds": 35.88,
+   "src": "/audio/escucha-3d/gimnasio-a0-madrugadores.mp3"
+  },
+  "gimnasio/a0-maraton": {
+   "hash": "ace922aca8fcfd5d6e12",
+   "seconds": 31.99,
+   "src": "/audio/escucha-3d/gimnasio-a0-maraton.mp3"
+  },
+  "gimnasio/a0-poleas": {
+   "hash": "8bbdf54558fb39a358b9",
+   "seconds": 25.53,
+   "src": "/audio/escucha-3d/gimnasio-a0-poleas.mp3"
+  },
+  "gimnasio/a0-ramiro": {
+   "hash": "43dde3b18122cd3e71d7",
+   "seconds": 28.87,
+   "src": "/audio/escucha-3d/gimnasio-a0-ramiro.mp3"
+  },
+  "gimnasio/a0-recepcion": {
+   "hash": "f7ec00361a3d093d2602",
+   "seconds": 25.47,
+   "src": "/audio/escucha-3d/gimnasio-a0-recepcion.mp3"
+  },
+  "gimnasio/a0-rocodromo": {
+   "hash": "b2d73241f9aa904669bc",
+   "seconds": 28.63,
+   "src": "/audio/escucha-3d/gimnasio-a0-rocodromo.mp3"
+  },
+  "gimnasio/a0-rodilla": {
+   "hash": "5ed2a2fbf8da779f9a7a",
+   "seconds": 33.72,
+   "src": "/audio/escucha-3d/gimnasio-a0-rodilla.mp3"
+  },
+  "gimnasio/a0-sentadilla": {
+   "hash": "71026dbddd85288d77c7",
+   "seconds": 30.29,
+   "src": "/audio/escucha-3d/gimnasio-a0-sentadilla.mp3"
+  },
+  "gimnasio/a0-yoga": {
+   "hash": "46a5d42f3533be2e711c",
+   "seconds": 23.94,
+   "src": "/audio/escucha-3d/gimnasio-a0-yoga.mp3"
+  },
+  "gimnasio/a1-banco": {
+   "hash": "f0383b7823a89283e95f",
+   "seconds": 36.58,
+   "src": "/audio/escucha-3d/gimnasio-a1-banco.mp3"
+  },
+  "gimnasio/a1-bascula": {
+   "hash": "f0c69cfce771380adb52",
+   "seconds": 41.42,
+   "src": "/audio/escucha-3d/gimnasio-a1-bascula.mp3"
+  },
+  "gimnasio/a1-batidos": {
+   "hash": "a4aa9f95e5db63798885",
+   "seconds": 45.6,
+   "src": "/audio/escucha-3d/gimnasio-a1-batidos.mp3"
+  },
+  "gimnasio/a1-boxeo": {
+   "hash": "0c252309630514cfe986",
+   "seconds": 34.17,
+   "src": "/audio/escucha-3d/gimnasio-a1-boxeo.mp3"
+  },
+  "gimnasio/a1-ciclo": {
+   "hash": "9f742e13061bc2d1a928",
+   "seconds": 38.04,
+   "src": "/audio/escucha-3d/gimnasio-a1-ciclo.mp3"
+  },
+  "gimnasio/a1-cinta": {
+   "hash": "475f909023934dd5a588",
+   "seconds": 33.53,
+   "src": "/audio/escucha-3d/gimnasio-a1-cinta.mp3"
+  },
+  "gimnasio/a1-clasefinal": {
+   "hash": "1dff4f93f3f2da667c8f",
+   "seconds": 32.54,
+   "src": "/audio/escucha-3d/gimnasio-a1-clasefinal.mp3"
+  },
+  "gimnasio/a1-embarazo": {
+   "hash": "196234f7584a176e72ff",
+   "seconds": 45.84,
+   "src": "/audio/escucha-3d/gimnasio-a1-embarazo.mp3"
+  },
+  "gimnasio/a1-influencer": {
+   "hash": "2c17d51df83d1b6c8639",
+   "seconds": 34.1,
+   "src": "/audio/escucha-3d/gimnasio-a1-influencer.mp3"
+  },
+  "gimnasio/a1-madrugadores": {
+   "hash": "badf4104fbb2ec26dbc7",
+   "seconds": 38.86,
+   "src": "/audio/escucha-3d/gimnasio-a1-madrugadores.mp3"
+  },
+  "gimnasio/a1-maraton": {
+   "hash": "0322450f17897530957b",
+   "seconds": 42.34,
+   "src": "/audio/escucha-3d/gimnasio-a1-maraton.mp3"
+  },
+  "gimnasio/a1-poleas": {
+   "hash": "ffbfb450f4289318cc50",
+   "seconds": 36.34,
+   "src": "/audio/escucha-3d/gimnasio-a1-poleas.mp3"
+  },
+  "gimnasio/a1-ramiro": {
+   "hash": "c21c23d51b902e0569e1",
+   "seconds": 38.3,
+   "src": "/audio/escucha-3d/gimnasio-a1-ramiro.mp3"
+  },
+  "gimnasio/a1-recepcion": {
+   "hash": "f599e203a928e5a552c5",
+   "seconds": 39.4,
+   "src": "/audio/escucha-3d/gimnasio-a1-recepcion.mp3"
+  },
+  "gimnasio/a1-rocodromo": {
+   "hash": "4bb690da12c8decb8201",
+   "seconds": 35.3,
+   "src": "/audio/escucha-3d/gimnasio-a1-rocodromo.mp3"
+  },
+  "gimnasio/a1-rodilla": {
+   "hash": "c98307eceee2a2b6beb2",
+   "seconds": 38.09,
+   "src": "/audio/escucha-3d/gimnasio-a1-rodilla.mp3"
+  },
+  "gimnasio/a1-sentadilla": {
+   "hash": "230a42bdf1d838638de4",
+   "seconds": 34.5,
+   "src": "/audio/escucha-3d/gimnasio-a1-sentadilla.mp3"
+  },
+  "gimnasio/a1-yoga": {
+   "hash": "dc88aa86760fca0e80f8",
+   "seconds": 35.54,
+   "src": "/audio/escucha-3d/gimnasio-a1-yoga.mp3"
+  },
+  "gimnasio/a2-banco": {
+   "hash": "4592bdda1898ee89aac2",
+   "seconds": 45.07,
+   "src": "/audio/escucha-3d/gimnasio-a2-banco.mp3"
+  },
+  "gimnasio/a2-bascula": {
+   "hash": "eec861962cadf47b4728",
+   "seconds": 45.42,
+   "src": "/audio/escucha-3d/gimnasio-a2-bascula.mp3"
+  },
+  "gimnasio/a2-batidos": {
+   "hash": "9ce7dfa08b40345307ab",
+   "seconds": 50.66,
+   "src": "/audio/escucha-3d/gimnasio-a2-batidos.mp3"
+  },
+  "gimnasio/a2-boxeo": {
+   "hash": "40cbd1772e74b5b11c9a",
+   "seconds": 44.19,
+   "src": "/audio/escucha-3d/gimnasio-a2-boxeo.mp3"
+  },
+  "gimnasio/a2-ciclo": {
+   "hash": "a19279a287152570862f",
+   "seconds": 43.02,
+   "src": "/audio/escucha-3d/gimnasio-a2-ciclo.mp3"
+  },
+  "gimnasio/a2-cinta": {
+   "hash": "9272b3b48f404eb5b7c2",
+   "seconds": 42.0,
+   "src": "/audio/escucha-3d/gimnasio-a2-cinta.mp3"
+  },
+  "gimnasio/a2-clasefinal": {
+   "hash": "e20cf9e37b6450d277b0",
+   "seconds": 47.25,
+   "src": "/audio/escucha-3d/gimnasio-a2-clasefinal.mp3"
+  },
+  "gimnasio/a2-embarazo": {
+   "hash": "a71a08d9e6fc87eb8b38",
+   "seconds": 39.21,
+   "src": "/audio/escucha-3d/gimnasio-a2-embarazo.mp3"
+  },
+  "gimnasio/a2-influencer": {
+   "hash": "e6feaa1cec4e8d1cab2a",
+   "seconds": 43.2,
+   "src": "/audio/escucha-3d/gimnasio-a2-influencer.mp3"
+  },
+  "gimnasio/a2-madrugadores": {
+   "hash": "c9caa2e41cf8b3cc6033",
+   "seconds": 46.22,
+   "src": "/audio/escucha-3d/gimnasio-a2-madrugadores.mp3"
+  },
+  "gimnasio/a2-maraton": {
+   "hash": "a68fa5c9d32508c70839",
+   "seconds": 53.49,
+   "src": "/audio/escucha-3d/gimnasio-a2-maraton.mp3"
+  },
+  "gimnasio/a2-poleas": {
+   "hash": "5141287965b8fcb082d6",
+   "seconds": 46.97,
+   "src": "/audio/escucha-3d/gimnasio-a2-poleas.mp3"
+  },
+  "gimnasio/a2-ramiro": {
+   "hash": "2a352c9a069f2c8035a6",
+   "seconds": 39.65,
+   "src": "/audio/escucha-3d/gimnasio-a2-ramiro.mp3"
+  },
+  "gimnasio/a2-recepcion": {
+   "hash": "d66089bf5298a012ddf7",
+   "seconds": 44.69,
+   "src": "/audio/escucha-3d/gimnasio-a2-recepcion.mp3"
+  },
+  "gimnasio/a2-rocodromo": {
+   "hash": "3a147e0ccb4d679685f9",
+   "seconds": 43.73,
+   "src": "/audio/escucha-3d/gimnasio-a2-rocodromo.mp3"
+  },
+  "gimnasio/a2-rodilla": {
+   "hash": "cae765d964a458c9539e",
+   "seconds": 44.39,
+   "src": "/audio/escucha-3d/gimnasio-a2-rodilla.mp3"
+  },
+  "gimnasio/a2-sentadilla": {
+   "hash": "f07037c6084bad3924e2",
+   "seconds": 45.26,
+   "src": "/audio/escucha-3d/gimnasio-a2-sentadilla.mp3"
+  },
+  "gimnasio/a2-yoga": {
+   "hash": "0b8f0dbda391686769b4",
+   "seconds": 36.5,
+   "src": "/audio/escucha-3d/gimnasio-a2-yoga.mp3"
+  },
+  "gimnasio/b1-banco": {
+   "hash": "565dccc0c4e1b5945212",
+   "seconds": 64.52,
+   "src": "/audio/escucha-3d/gimnasio-b1-banco.mp3"
+  },
+  "gimnasio/b1-bascula": {
+   "hash": "5ceb184d1aa0772fa515",
+   "seconds": 68.96,
+   "src": "/audio/escucha-3d/gimnasio-b1-bascula.mp3"
+  },
+  "gimnasio/b1-batidos": {
+   "hash": "eeaeecdd4403cc72e6f6",
+   "seconds": 67.69,
+   "src": "/audio/escucha-3d/gimnasio-b1-batidos.mp3"
+  },
+  "gimnasio/b1-boxeo": {
+   "hash": "e708406dea748c5e7c44",
+   "seconds": 67.01,
+   "src": "/audio/escucha-3d/gimnasio-b1-boxeo.mp3"
+  },
+  "gimnasio/b1-ciclo": {
+   "hash": "12cb6eaa4d3783a43ea8",
+   "seconds": 70.49,
+   "src": "/audio/escucha-3d/gimnasio-b1-ciclo.mp3"
+  },
+  "gimnasio/b1-cinta": {
+   "hash": "210ef358f1f03678b631",
+   "seconds": 69.03,
+   "src": "/audio/escucha-3d/gimnasio-b1-cinta.mp3"
+  },
+  "gimnasio/b1-clasefinal": {
+   "hash": "b9cd7b2c316a55d48d99",
+   "seconds": 73.77,
+   "src": "/audio/escucha-3d/gimnasio-b1-clasefinal.mp3"
+  },
+  "gimnasio/b1-embarazo": {
+   "hash": "b0611cbf73fc84442039",
+   "seconds": 66.41,
+   "src": "/audio/escucha-3d/gimnasio-b1-embarazo.mp3"
+  },
+  "gimnasio/b1-influencer": {
+   "hash": "804cce43eca47a88b2cb",
+   "seconds": 72.3,
+   "src": "/audio/escucha-3d/gimnasio-b1-influencer.mp3"
+  },
+  "gimnasio/b1-madrugadores": {
+   "hash": "0b7ac18f19bb644a4524",
+   "seconds": 80.37,
+   "src": "/audio/escucha-3d/gimnasio-b1-madrugadores.mp3"
+  },
+  "gimnasio/b1-maraton": {
+   "hash": "680287cf7ca731e35685",
+   "seconds": 66.89,
+   "src": "/audio/escucha-3d/gimnasio-b1-maraton.mp3"
+  },
+  "gimnasio/b1-poleas": {
+   "hash": "fad09f708108ff5b3af9",
+   "seconds": 66.8,
+   "src": "/audio/escucha-3d/gimnasio-b1-poleas.mp3"
+  },
+  "gimnasio/b1-ramiro": {
+   "hash": "0774578d49786a8eb998",
+   "seconds": 69.56,
+   "src": "/audio/escucha-3d/gimnasio-b1-ramiro.mp3"
+  },
+  "gimnasio/b1-recepcion": {
+   "hash": "9a7150997f0da46790e2",
+   "seconds": 70.95,
+   "src": "/audio/escucha-3d/gimnasio-b1-recepcion.mp3"
+  },
+  "gimnasio/b1-rocodromo": {
+   "hash": "28f0efb0db4142191fdf",
+   "seconds": 65.55,
+   "src": "/audio/escucha-3d/gimnasio-b1-rocodromo.mp3"
+  },
+  "gimnasio/b1-rodilla": {
+   "hash": "17bbedf27b7e6c7cf666",
+   "seconds": 68.11,
+   "src": "/audio/escucha-3d/gimnasio-b1-rodilla.mp3"
+  },
+  "gimnasio/b1-sentadilla": {
+   "hash": "279c989b7a4d5c4fd91a",
+   "seconds": 69.92,
+   "src": "/audio/escucha-3d/gimnasio-b1-sentadilla.mp3"
+  },
+  "gimnasio/b1-yoga": {
+   "hash": "b28ffee36cdf61ec99d6",
+   "seconds": 63.68,
+   "src": "/audio/escucha-3d/gimnasio-b1-yoga.mp3"
+  },
+  "gimnasio/b2-banco": {
+   "hash": "65aa73d051c9d194d85b",
+   "seconds": 80.36,
+   "src": "/audio/escucha-3d/gimnasio-b2-banco.mp3"
+  },
+  "gimnasio/b2-bascula": {
+   "hash": "bac1a22742b99c90ff85",
+   "seconds": 88.94,
+   "src": "/audio/escucha-3d/gimnasio-b2-bascula.mp3"
+  },
+  "gimnasio/b2-batidos": {
+   "hash": "a01051d4eae41c87946a",
+   "seconds": 87.8,
+   "src": "/audio/escucha-3d/gimnasio-b2-batidos.mp3"
+  },
+  "gimnasio/b2-boxeo": {
+   "hash": "d461525f454fed63768b",
+   "seconds": 85.43,
+   "src": "/audio/escucha-3d/gimnasio-b2-boxeo.mp3"
+  },
+  "gimnasio/b2-ciclo": {
+   "hash": "5d9ea4e4d09b26ace7ec",
+   "seconds": 91.65,
+   "src": "/audio/escucha-3d/gimnasio-b2-ciclo.mp3"
+  },
+  "gimnasio/b2-cinta": {
+   "hash": "913ed73ae58fe0b0e089",
+   "seconds": 80.85,
+   "src": "/audio/escucha-3d/gimnasio-b2-cinta.mp3"
+  },
+  "gimnasio/b2-clasefinal": {
+   "hash": "8c974781dca90d4ea5a6",
+   "seconds": 93.09,
+   "src": "/audio/escucha-3d/gimnasio-b2-clasefinal.mp3"
+  },
+  "gimnasio/b2-embarazo": {
+   "hash": "74262c9d51b6781d4ec9",
+   "seconds": 90.64,
+   "src": "/audio/escucha-3d/gimnasio-b2-embarazo.mp3"
+  },
+  "gimnasio/b2-influencer": {
+   "hash": "b7b2ee39f69b754c99a2",
+   "seconds": 81.23,
+   "src": "/audio/escucha-3d/gimnasio-b2-influencer.mp3"
+  },
+  "gimnasio/b2-madrugadores": {
+   "hash": "efd3349d2a723a5006c0",
+   "seconds": 86.66,
+   "src": "/audio/escucha-3d/gimnasio-b2-madrugadores.mp3"
+  },
+  "gimnasio/b2-maraton": {
+   "hash": "fb1f4ff8b34f49e53cbd",
+   "seconds": 86.36,
+   "src": "/audio/escucha-3d/gimnasio-b2-maraton.mp3"
+  },
+  "gimnasio/b2-poleas": {
+   "hash": "7d1f23345b70a32abe4c",
+   "seconds": 87.51,
+   "src": "/audio/escucha-3d/gimnasio-b2-poleas.mp3"
+  },
+  "gimnasio/b2-ramiro": {
+   "hash": "53bf0969289280053eac",
+   "seconds": 88.67,
+   "src": "/audio/escucha-3d/gimnasio-b2-ramiro.mp3"
+  },
+  "gimnasio/b2-recepcion": {
+   "hash": "f20aaceebaca602d9414",
+   "seconds": 87.38,
+   "src": "/audio/escucha-3d/gimnasio-b2-recepcion.mp3"
+  },
+  "gimnasio/b2-rocodromo": {
+   "hash": "8ac41444a16f13efa757",
+   "seconds": 82.33,
+   "src": "/audio/escucha-3d/gimnasio-b2-rocodromo.mp3"
+  },
+  "gimnasio/b2-rodilla": {
+   "hash": "7c28d12fd0c32161ac25",
+   "seconds": 81.83,
+   "src": "/audio/escucha-3d/gimnasio-b2-rodilla.mp3"
+  },
+  "gimnasio/b2-sentadilla": {
+   "hash": "a3b98249941f8394d585",
+   "seconds": 76.22,
+   "src": "/audio/escucha-3d/gimnasio-b2-sentadilla.mp3"
+  },
+  "gimnasio/b2-yoga": {
+   "hash": "6ec8758a22ef33373434",
+   "seconds": 81.38,
+   "src": "/audio/escucha-3d/gimnasio-b2-yoga.mp3"
+  },
+  "gimnasio/c1-banco": {
+   "hash": "13d50903e8be81672a74",
+   "seconds": 88.87,
+   "src": "/audio/escucha-3d/gimnasio-c1-banco.mp3"
+  },
+  "gimnasio/c1-bascula": {
+   "hash": "2fc5b921c2b0b83b4f82",
+   "seconds": 86.35,
+   "src": "/audio/escucha-3d/gimnasio-c1-bascula.mp3"
+  },
+  "gimnasio/c1-batidos": {
+   "hash": "d376515c432511c3c52b",
+   "seconds": 94.84,
+   "src": "/audio/escucha-3d/gimnasio-c1-batidos.mp3"
+  },
+  "gimnasio/c1-boxeo": {
+   "hash": "b702711fd54744c24d62",
+   "seconds": 85.61,
+   "src": "/audio/escucha-3d/gimnasio-c1-boxeo.mp3"
+  },
+  "gimnasio/c1-ciclo": {
+   "hash": "ff960e6535d954c28d20",
+   "seconds": 93.17,
+   "src": "/audio/escucha-3d/gimnasio-c1-ciclo.mp3"
+  },
+  "gimnasio/c1-cinta": {
+   "hash": "db5ac73ab51bb87c37cd",
+   "seconds": 93.6,
+   "src": "/audio/escucha-3d/gimnasio-c1-cinta.mp3"
+  },
+  "gimnasio/c1-clasefinal": {
+   "hash": "eb7ee5f01b9a399e032a",
+   "seconds": 94.98,
+   "src": "/audio/escucha-3d/gimnasio-c1-clasefinal.mp3"
+  },
+  "gimnasio/c1-embarazo": {
+   "hash": "ac874fd9ed053c1906fa",
+   "seconds": 91.41,
+   "src": "/audio/escucha-3d/gimnasio-c1-embarazo.mp3"
+  },
+  "gimnasio/c1-influencer": {
+   "hash": "41d827bc09ff9c1fecef",
+   "seconds": 94.08,
+   "src": "/audio/escucha-3d/gimnasio-c1-influencer.mp3"
+  },
+  "gimnasio/c1-madrugadores": {
+   "hash": "b69734aa6f48acae1f1e",
+   "seconds": 90.6,
+   "src": "/audio/escucha-3d/gimnasio-c1-madrugadores.mp3"
+  },
+  "gimnasio/c1-maraton": {
+   "hash": "ea2b3847c40436a751fa",
+   "seconds": 96.63,
+   "src": "/audio/escucha-3d/gimnasio-c1-maraton.mp3"
+  },
+  "gimnasio/c1-poleas": {
+   "hash": "93a923b009223f9a9d24",
+   "seconds": 100.58,
+   "src": "/audio/escucha-3d/gimnasio-c1-poleas.mp3"
+  },
+  "gimnasio/c1-ramiro": {
+   "hash": "21bd2480512be0902a33",
+   "seconds": 94.05,
+   "src": "/audio/escucha-3d/gimnasio-c1-ramiro.mp3"
+  },
+  "gimnasio/c1-recepcion": {
+   "hash": "3b4893ed8fa87fa08a63",
+   "seconds": 94.17,
+   "src": "/audio/escucha-3d/gimnasio-c1-recepcion.mp3"
+  },
+  "gimnasio/c1-rocodromo": {
+   "hash": "b99703b7af8c3983a3fc",
+   "seconds": 92.49,
+   "src": "/audio/escucha-3d/gimnasio-c1-rocodromo.mp3"
+  },
+  "gimnasio/c1-rodilla": {
+   "hash": "db1960d9306c2c0baa34",
+   "seconds": 98.01,
+   "src": "/audio/escucha-3d/gimnasio-c1-rodilla.mp3"
+  },
+  "gimnasio/c1-sentadilla": {
+   "hash": "3cb6fe162721558d5e97",
+   "seconds": 90.96,
+   "src": "/audio/escucha-3d/gimnasio-c1-sentadilla.mp3"
+  },
+  "gimnasio/c1-yoga": {
+   "hash": "3d38dab26b12736761f3",
+   "seconds": 95.06,
+   "src": "/audio/escucha-3d/gimnasio-c1-yoga.mp3"
+  },
+  "gimnasio/c2-banco": {
+   "hash": "b3e0244b1a09d7426e37",
+   "seconds": 100.8,
+   "src": "/audio/escucha-3d/gimnasio-c2-banco.mp3"
+  },
+  "gimnasio/c2-bascula": {
+   "hash": "715c77c7284a73f03c09",
+   "seconds": 108.47,
+   "src": "/audio/escucha-3d/gimnasio-c2-bascula.mp3"
+  },
+  "gimnasio/c2-batidos": {
+   "hash": "051b86bdaa8df3a2b346",
+   "seconds": 113.29,
+   "src": "/audio/escucha-3d/gimnasio-c2-batidos.mp3"
+  },
+  "gimnasio/c2-boxeo": {
+   "hash": "c50f8ee0b1b39c6f39ef",
+   "seconds": 98.52,
+   "src": "/audio/escucha-3d/gimnasio-c2-boxeo.mp3"
+  },
+  "gimnasio/c2-ciclo": {
+   "hash": "effcfb6ef426ea0ad2cc",
+   "seconds": 104.82,
+   "src": "/audio/escucha-3d/gimnasio-c2-ciclo.mp3"
+  },
+  "gimnasio/c2-cinta": {
+   "hash": "a2832b5bdabd77590f2f",
+   "seconds": 106.58,
+   "src": "/audio/escucha-3d/gimnasio-c2-cinta.mp3"
+  },
+  "gimnasio/c2-clasefinal": {
+   "hash": "68db22bc98da1155a272",
+   "seconds": 114.75,
+   "src": "/audio/escucha-3d/gimnasio-c2-clasefinal.mp3"
+  },
+  "gimnasio/c2-embarazo": {
+   "hash": "c084293f7b7fb7fe9160",
+   "seconds": 99.72,
+   "src": "/audio/escucha-3d/gimnasio-c2-embarazo.mp3"
+  },
+  "gimnasio/c2-influencer": {
+   "hash": "729419d79415ae6bcd64",
+   "seconds": 109.53,
+   "src": "/audio/escucha-3d/gimnasio-c2-influencer.mp3"
+  },
+  "gimnasio/c2-madrugadores": {
+   "hash": "95ffd157815b2a0b8319",
+   "seconds": 108.81,
+   "src": "/audio/escucha-3d/gimnasio-c2-madrugadores.mp3"
+  },
+  "gimnasio/c2-maraton": {
+   "hash": "87b01cc6efb7624874b2",
+   "seconds": 107.58,
+   "src": "/audio/escucha-3d/gimnasio-c2-maraton.mp3"
+  },
+  "gimnasio/c2-poleas": {
+   "hash": "92fd582e9476a04500e3",
+   "seconds": 117.06,
+   "src": "/audio/escucha-3d/gimnasio-c2-poleas.mp3"
+  },
+  "gimnasio/c2-ramiro": {
+   "hash": "b1be3a7b8fb4b646539d",
+   "seconds": 109.79,
+   "src": "/audio/escucha-3d/gimnasio-c2-ramiro.mp3"
+  },
+  "gimnasio/c2-recepcion": {
+   "hash": "e84275ad030d624a4a65",
+   "seconds": 104.85,
+   "src": "/audio/escucha-3d/gimnasio-c2-recepcion.mp3"
+  },
+  "gimnasio/c2-rocodromo": {
+   "hash": "6d9613433894768c9df5",
+   "seconds": 102.56,
+   "src": "/audio/escucha-3d/gimnasio-c2-rocodromo.mp3"
+  },
+  "gimnasio/c2-rodilla": {
+   "hash": "2fd922582d76f3b89721",
+   "seconds": 107.36,
+   "src": "/audio/escucha-3d/gimnasio-c2-rodilla.mp3"
+  },
+  "gimnasio/c2-sentadilla": {
+   "hash": "32487966b7ec14d687d7",
+   "seconds": 99.66,
+   "src": "/audio/escucha-3d/gimnasio-c2-sentadilla.mp3"
+  },
+  "gimnasio/c2-yoga": {
+   "hash": "685cc1400965e9de8209",
+   "seconds": 102.24,
+   "src": "/audio/escucha-3d/gimnasio-c2-yoga.mp3"
+  },
   "hospital/a0-ambulancias": {
    "hash": "c447d35cc4682a00a497",
    "seconds": 36.62,
@@ -8094,6 +8724,636 @@
    "hash": "45bf78741827ea5957a6",
    "seconds": 93.07,
    "src": "/audio/escucha-3d/reality-c2-veredicto.mp3"
+  },
+  "refugio/a0-amanecer": {
+   "hash": "a183932b57a0fbb3d078",
+   "seconds": 31.37,
+   "src": "/audio/escucha-3d/refugio-a0-amanecer.mp3"
+  },
+  "refugio/a0-bajar": {
+   "hash": "776e59ef43c0ef7a1bb9",
+   "seconds": 27.33,
+   "src": "/audio/escucha-3d/refugio-a0-bajar.mp3"
+  },
+  "refugio/a0-cenizas": {
+   "hash": "7372601d0e51c55558e3",
+   "seconds": 33.79,
+   "src": "/audio/escucha-3d/refugio-a0-cenizas.mp3"
+  },
+  "refugio/a0-cocina": {
+   "hash": "978fff996e05aa4395fb",
+   "seconds": 30.48,
+   "src": "/audio/escucha-3d/refugio-a0-cocina.mp3"
+  },
+  "refugio/a0-conductor": {
+   "hash": "598c676d7af1e45384a3",
+   "seconds": 29.8,
+   "src": "/audio/escucha-3d/refugio-a0-conductor.mp3"
+  },
+  "refugio/a0-cumbres": {
+   "hash": "aa899026c06146ea55f0",
+   "seconds": 28.12,
+   "src": "/audio/escucha-3d/refugio-a0-cumbres.mp3"
+  },
+  "refugio/a0-cumple": {
+   "hash": "31583317f2d2f268b07d",
+   "seconds": 30.57,
+   "src": "/audio/escucha-3d/refugio-a0-cumple.mp3"
+  },
+  "refugio/a0-dedos": {
+   "hash": "a5c341d49acb62606ccf",
+   "seconds": 29.44,
+   "src": "/audio/escucha-3d/refugio-a0-dedos.mp3"
+  },
+  "refugio/a0-lista": {
+   "hash": "8b3950ba003e94ab67d7",
+   "seconds": 25.44,
+   "src": "/audio/escucha-3d/refugio-a0-lista.mp3"
+  },
+  "refugio/a0-llegada": {
+   "hash": "a02478cefd1fd4a3f964",
+   "seconds": 31.87,
+   "src": "/audio/escucha-3d/refugio-a0-llegada.mp3"
+  },
+  "refugio/a0-lunamiel": {
+   "hash": "5ab39a10c904f3fb2ff3",
+   "seconds": 35.38,
+   "src": "/audio/escucha-3d/refugio-a0-lunamiel.mp3"
+  },
+  "refugio/a0-nieve": {
+   "hash": "0d243aa8c92d2cd1e0c4",
+   "seconds": 33.96,
+   "src": "/audio/escucha-3d/refugio-a0-nieve.mp3"
+  },
+  "refugio/a0-olla": {
+   "hash": "1af5e90963cffe03d3b9",
+   "seconds": 35.35,
+   "src": "/audio/escucha-3d/refugio-a0-olla.mp3"
+  },
+  "refugio/a0-perro": {
+   "hash": "7a4b5c18160b95ae1ed9",
+   "seconds": 29.49,
+   "src": "/audio/escucha-3d/refugio-a0-perro.mp3"
+  },
+  "refugio/a0-pronostico": {
+   "hash": "8065bd7808e5193cc66f",
+   "seconds": 35.47,
+   "src": "/audio/escucha-3d/refugio-a0-pronostico.mp3"
+  },
+  "refugio/a0-ronquidos": {
+   "hash": "c0d269848b372040fb5c",
+   "seconds": 30.12,
+   "src": "/audio/escucha-3d/refugio-a0-ronquidos.mp3"
+  },
+  "refugio/a0-senal": {
+   "hash": "17150fefff34faaf785a",
+   "seconds": 28.2,
+   "src": "/audio/escucha-3d/refugio-a0-senal.mp3"
+  },
+  "refugio/a0-tobillo": {
+   "hash": "dfb5bff8927cfa47e912",
+   "seconds": 31.34,
+   "src": "/audio/escucha-3d/refugio-a0-tobillo.mp3"
+  },
+  "refugio/a1-amanecer": {
+   "hash": "66fac839847851683ee0",
+   "seconds": 36.28,
+   "src": "/audio/escucha-3d/refugio-a1-amanecer.mp3"
+  },
+  "refugio/a1-bajar": {
+   "hash": "e3cfef45d200268159b8",
+   "seconds": 38.72,
+   "src": "/audio/escucha-3d/refugio-a1-bajar.mp3"
+  },
+  "refugio/a1-cenizas": {
+   "hash": "aa3d6514396f7b7c2341",
+   "seconds": 40.99,
+   "src": "/audio/escucha-3d/refugio-a1-cenizas.mp3"
+  },
+  "refugio/a1-cocina": {
+   "hash": "6b960ad5eb48756d0c57",
+   "seconds": 39.19,
+   "src": "/audio/escucha-3d/refugio-a1-cocina.mp3"
+  },
+  "refugio/a1-conductor": {
+   "hash": "0d9f0a24f56e91ab0380",
+   "seconds": 32.64,
+   "src": "/audio/escucha-3d/refugio-a1-conductor.mp3"
+  },
+  "refugio/a1-cumbres": {
+   "hash": "afd4dccc6a98be9dc720",
+   "seconds": 36.79,
+   "src": "/audio/escucha-3d/refugio-a1-cumbres.mp3"
+  },
+  "refugio/a1-cumple": {
+   "hash": "b011d2741e6008d5778f",
+   "seconds": 36.98,
+   "src": "/audio/escucha-3d/refugio-a1-cumple.mp3"
+  },
+  "refugio/a1-dedos": {
+   "hash": "755081198b8ec09866c3",
+   "seconds": 39.82,
+   "src": "/audio/escucha-3d/refugio-a1-dedos.mp3"
+  },
+  "refugio/a1-lista": {
+   "hash": "0f0e0749395187f29db5",
+   "seconds": 40.78,
+   "src": "/audio/escucha-3d/refugio-a1-lista.mp3"
+  },
+  "refugio/a1-llegada": {
+   "hash": "77a76d26bb2daec495ad",
+   "seconds": 38.78,
+   "src": "/audio/escucha-3d/refugio-a1-llegada.mp3"
+  },
+  "refugio/a1-lunamiel": {
+   "hash": "d58b864e1a91f525add7",
+   "seconds": 34.18,
+   "src": "/audio/escucha-3d/refugio-a1-lunamiel.mp3"
+  },
+  "refugio/a1-nieve": {
+   "hash": "2c185d75c15969c97f2a",
+   "seconds": 39.84,
+   "src": "/audio/escucha-3d/refugio-a1-nieve.mp3"
+  },
+  "refugio/a1-olla": {
+   "hash": "156494453a2ff296f628",
+   "seconds": 37.27,
+   "src": "/audio/escucha-3d/refugio-a1-olla.mp3"
+  },
+  "refugio/a1-perro": {
+   "hash": "c1e27154cb63783ce7a0",
+   "seconds": 37.03,
+   "src": "/audio/escucha-3d/refugio-a1-perro.mp3"
+  },
+  "refugio/a1-pronostico": {
+   "hash": "4e61c8da0742870c9f7b",
+   "seconds": 38.5,
+   "src": "/audio/escucha-3d/refugio-a1-pronostico.mp3"
+  },
+  "refugio/a1-ronquidos": {
+   "hash": "a80dca493cbc562790ce",
+   "seconds": 37.99,
+   "src": "/audio/escucha-3d/refugio-a1-ronquidos.mp3"
+  },
+  "refugio/a1-senal": {
+   "hash": "54bc3698275f55631c9f",
+   "seconds": 38.86,
+   "src": "/audio/escucha-3d/refugio-a1-senal.mp3"
+  },
+  "refugio/a1-tobillo": {
+   "hash": "c51105fe462f401e33f9",
+   "seconds": 30.81,
+   "src": "/audio/escucha-3d/refugio-a1-tobillo.mp3"
+  },
+  "refugio/a2-amanecer": {
+   "hash": "d07dc56249c7c11fb2a0",
+   "seconds": 44.18,
+   "src": "/audio/escucha-3d/refugio-a2-amanecer.mp3"
+  },
+  "refugio/a2-bajar": {
+   "hash": "c86b9b76c670bea8f49c",
+   "seconds": 52.29,
+   "src": "/audio/escucha-3d/refugio-a2-bajar.mp3"
+  },
+  "refugio/a2-cenizas": {
+   "hash": "a8fd106e2c25e8ec551b",
+   "seconds": 48.11,
+   "src": "/audio/escucha-3d/refugio-a2-cenizas.mp3"
+  },
+  "refugio/a2-cocina": {
+   "hash": "a86d86857b43c39cc830",
+   "seconds": 47.42,
+   "src": "/audio/escucha-3d/refugio-a2-cocina.mp3"
+  },
+  "refugio/a2-conductor": {
+   "hash": "81ced54116f358a3b9aa",
+   "seconds": 46.33,
+   "src": "/audio/escucha-3d/refugio-a2-conductor.mp3"
+  },
+  "refugio/a2-cumbres": {
+   "hash": "eeba199c5e805bfd6513",
+   "seconds": 45.28,
+   "src": "/audio/escucha-3d/refugio-a2-cumbres.mp3"
+  },
+  "refugio/a2-cumple": {
+   "hash": "999126936e9ae23ed07d",
+   "seconds": 49.36,
+   "src": "/audio/escucha-3d/refugio-a2-cumple.mp3"
+  },
+  "refugio/a2-dedos": {
+   "hash": "7fb6640230bd3dd0d483",
+   "seconds": 45.78,
+   "src": "/audio/escucha-3d/refugio-a2-dedos.mp3"
+  },
+  "refugio/a2-lista": {
+   "hash": "fd6fba67adf6870f73dc",
+   "seconds": 42.26,
+   "src": "/audio/escucha-3d/refugio-a2-lista.mp3"
+  },
+  "refugio/a2-llegada": {
+   "hash": "a2a64885cf3472c3f802",
+   "seconds": 49.82,
+   "src": "/audio/escucha-3d/refugio-a2-llegada.mp3"
+  },
+  "refugio/a2-lunamiel": {
+   "hash": "901b62b20c8f85c525d6",
+   "seconds": 46.62,
+   "src": "/audio/escucha-3d/refugio-a2-lunamiel.mp3"
+  },
+  "refugio/a2-nieve": {
+   "hash": "257f3a6a065b68cc208b",
+   "seconds": 46.74,
+   "src": "/audio/escucha-3d/refugio-a2-nieve.mp3"
+  },
+  "refugio/a2-olla": {
+   "hash": "683ae1d7f554c4bff796",
+   "seconds": 43.31,
+   "src": "/audio/escucha-3d/refugio-a2-olla.mp3"
+  },
+  "refugio/a2-perro": {
+   "hash": "f234fb1ddc6a395d6ec3",
+   "seconds": 49.1,
+   "src": "/audio/escucha-3d/refugio-a2-perro.mp3"
+  },
+  "refugio/a2-pronostico": {
+   "hash": "48b92b8f5b858ece22ad",
+   "seconds": 46.79,
+   "src": "/audio/escucha-3d/refugio-a2-pronostico.mp3"
+  },
+  "refugio/a2-ronquidos": {
+   "hash": "4ad239909858174b9abf",
+   "seconds": 51.21,
+   "src": "/audio/escucha-3d/refugio-a2-ronquidos.mp3"
+  },
+  "refugio/a2-senal": {
+   "hash": "b5b791b7e8e81f7ab33b",
+   "seconds": 47.18,
+   "src": "/audio/escucha-3d/refugio-a2-senal.mp3"
+  },
+  "refugio/a2-tobillo": {
+   "hash": "c374b50eaa7bc482b5e5",
+   "seconds": 46.98,
+   "src": "/audio/escucha-3d/refugio-a2-tobillo.mp3"
+  },
+  "refugio/b1-amanecer": {
+   "hash": "2a8b030e9655a5bb9713",
+   "seconds": 53.99,
+   "src": "/audio/escucha-3d/refugio-b1-amanecer.mp3"
+  },
+  "refugio/b1-bajar": {
+   "hash": "e0516e2977c8791399e0",
+   "seconds": 62.5,
+   "src": "/audio/escucha-3d/refugio-b1-bajar.mp3"
+  },
+  "refugio/b1-cenizas": {
+   "hash": "a703141e982fff26ead2",
+   "seconds": 60.73,
+   "src": "/audio/escucha-3d/refugio-b1-cenizas.mp3"
+  },
+  "refugio/b1-cocina": {
+   "hash": "f53e82d5a35a336410d6",
+   "seconds": 56.58,
+   "src": "/audio/escucha-3d/refugio-b1-cocina.mp3"
+  },
+  "refugio/b1-conductor": {
+   "hash": "41adf4920ce049b82fc9",
+   "seconds": 58.57,
+   "src": "/audio/escucha-3d/refugio-b1-conductor.mp3"
+  },
+  "refugio/b1-cumbres": {
+   "hash": "eb46529b07e4d7504c9a",
+   "seconds": 57.75,
+   "src": "/audio/escucha-3d/refugio-b1-cumbres.mp3"
+  },
+  "refugio/b1-cumple": {
+   "hash": "7209f8309523a8df3c8e",
+   "seconds": 58.45,
+   "src": "/audio/escucha-3d/refugio-b1-cumple.mp3"
+  },
+  "refugio/b1-dedos": {
+   "hash": "baede502badb720e033f",
+   "seconds": 52.79,
+   "src": "/audio/escucha-3d/refugio-b1-dedos.mp3"
+  },
+  "refugio/b1-lista": {
+   "hash": "e06e8833840e2db64a0a",
+   "seconds": 60.25,
+   "src": "/audio/escucha-3d/refugio-b1-lista.mp3"
+  },
+  "refugio/b1-llegada": {
+   "hash": "946ed66d32c4e0ac0241",
+   "seconds": 57.63,
+   "src": "/audio/escucha-3d/refugio-b1-llegada.mp3"
+  },
+  "refugio/b1-lunamiel": {
+   "hash": "d8e776207929f4c1b228",
+   "seconds": 59.55,
+   "src": "/audio/escucha-3d/refugio-b1-lunamiel.mp3"
+  },
+  "refugio/b1-nieve": {
+   "hash": "83b5bc808d9c82f2d6e2",
+   "seconds": 56.7,
+   "src": "/audio/escucha-3d/refugio-b1-nieve.mp3"
+  },
+  "refugio/b1-olla": {
+   "hash": "99783d79649459a474cc",
+   "seconds": 56.96,
+   "src": "/audio/escucha-3d/refugio-b1-olla.mp3"
+  },
+  "refugio/b1-perro": {
+   "hash": "0bcf1ac6fef73988818e",
+   "seconds": 53.19,
+   "src": "/audio/escucha-3d/refugio-b1-perro.mp3"
+  },
+  "refugio/b1-pronostico": {
+   "hash": "840c3e759af149fc47c4",
+   "seconds": 57.11,
+   "src": "/audio/escucha-3d/refugio-b1-pronostico.mp3"
+  },
+  "refugio/b1-ronquidos": {
+   "hash": "70487ffab319c5d4146a",
+   "seconds": 60.93,
+   "src": "/audio/escucha-3d/refugio-b1-ronquidos.mp3"
+  },
+  "refugio/b1-senal": {
+   "hash": "0d229b0e163ea579c435",
+   "seconds": 61.11,
+   "src": "/audio/escucha-3d/refugio-b1-senal.mp3"
+  },
+  "refugio/b1-tobillo": {
+   "hash": "8c0d0efc782407a1b86f",
+   "seconds": 56.68,
+   "src": "/audio/escucha-3d/refugio-b1-tobillo.mp3"
+  },
+  "refugio/b2-amanecer": {
+   "hash": "8b656ebae1dbaf354094",
+   "seconds": 75.78,
+   "src": "/audio/escucha-3d/refugio-b2-amanecer.mp3"
+  },
+  "refugio/b2-bajar": {
+   "hash": "041f2825e108e9c28536",
+   "seconds": 69.32,
+   "src": "/audio/escucha-3d/refugio-b2-bajar.mp3"
+  },
+  "refugio/b2-cenizas": {
+   "hash": "077f97a6cd863ff1db17",
+   "seconds": 69.29,
+   "src": "/audio/escucha-3d/refugio-b2-cenizas.mp3"
+  },
+  "refugio/b2-cocina": {
+   "hash": "08f21141b2f0ce3b7ef4",
+   "seconds": 71.01,
+   "src": "/audio/escucha-3d/refugio-b2-cocina.mp3"
+  },
+  "refugio/b2-conductor": {
+   "hash": "db4e2fe36e23a10d8aa2",
+   "seconds": 72.2,
+   "src": "/audio/escucha-3d/refugio-b2-conductor.mp3"
+  },
+  "refugio/b2-cumbres": {
+   "hash": "47412d7b3de3a239d0ea",
+   "seconds": 68.24,
+   "src": "/audio/escucha-3d/refugio-b2-cumbres.mp3"
+  },
+  "refugio/b2-cumple": {
+   "hash": "83145044abf8696b9068",
+   "seconds": 72.24,
+   "src": "/audio/escucha-3d/refugio-b2-cumple.mp3"
+  },
+  "refugio/b2-dedos": {
+   "hash": "30eb123e60a8f7239483",
+   "seconds": 67.44,
+   "src": "/audio/escucha-3d/refugio-b2-dedos.mp3"
+  },
+  "refugio/b2-lista": {
+   "hash": "9a41ff3d2315f727513f",
+   "seconds": 70.28,
+   "src": "/audio/escucha-3d/refugio-b2-lista.mp3"
+  },
+  "refugio/b2-llegada": {
+   "hash": "0e76e4099403dd42edfc",
+   "seconds": 73.19,
+   "src": "/audio/escucha-3d/refugio-b2-llegada.mp3"
+  },
+  "refugio/b2-lunamiel": {
+   "hash": "bc72982c259a38ed5fae",
+   "seconds": 71.14,
+   "src": "/audio/escucha-3d/refugio-b2-lunamiel.mp3"
+  },
+  "refugio/b2-nieve": {
+   "hash": "ca0dc50855648ff40449",
+   "seconds": 72.99,
+   "src": "/audio/escucha-3d/refugio-b2-nieve.mp3"
+  },
+  "refugio/b2-olla": {
+   "hash": "c54b54221242c04b3ce5",
+   "seconds": 74.19,
+   "src": "/audio/escucha-3d/refugio-b2-olla.mp3"
+  },
+  "refugio/b2-perro": {
+   "hash": "52e17842d3c2df41738a",
+   "seconds": 74.16,
+   "src": "/audio/escucha-3d/refugio-b2-perro.mp3"
+  },
+  "refugio/b2-pronostico": {
+   "hash": "093506ca79c4f125e549",
+   "seconds": 69.56,
+   "src": "/audio/escucha-3d/refugio-b2-pronostico.mp3"
+  },
+  "refugio/b2-ronquidos": {
+   "hash": "dfc5686623cf6e0a74c7",
+   "seconds": 72.97,
+   "src": "/audio/escucha-3d/refugio-b2-ronquidos.mp3"
+  },
+  "refugio/b2-senal": {
+   "hash": "017555d9ab7e48760d48",
+   "seconds": 70.55,
+   "src": "/audio/escucha-3d/refugio-b2-senal.mp3"
+  },
+  "refugio/b2-tobillo": {
+   "hash": "619ea930725abc70ca59",
+   "seconds": 67.88,
+   "src": "/audio/escucha-3d/refugio-b2-tobillo.mp3"
+  },
+  "refugio/c1-amanecer": {
+   "hash": "185656fce03ae56b746d",
+   "seconds": 78.77,
+   "src": "/audio/escucha-3d/refugio-c1-amanecer.mp3"
+  },
+  "refugio/c1-bajar": {
+   "hash": "7df6a639df1f599e6fc3",
+   "seconds": 78.24,
+   "src": "/audio/escucha-3d/refugio-c1-bajar.mp3"
+  },
+  "refugio/c1-cenizas": {
+   "hash": "584266c39fe42ef35cd9",
+   "seconds": 85.2,
+   "src": "/audio/escucha-3d/refugio-c1-cenizas.mp3"
+  },
+  "refugio/c1-cocina": {
+   "hash": "c66117d9129fef3f5ab2",
+   "seconds": 82.87,
+   "src": "/audio/escucha-3d/refugio-c1-cocina.mp3"
+  },
+  "refugio/c1-conductor": {
+   "hash": "ffd44b4de9faf8e77139",
+   "seconds": 81.41,
+   "src": "/audio/escucha-3d/refugio-c1-conductor.mp3"
+  },
+  "refugio/c1-cumbres": {
+   "hash": "bfb56b5b5682dda61a94",
+   "seconds": 75.32,
+   "src": "/audio/escucha-3d/refugio-c1-cumbres.mp3"
+  },
+  "refugio/c1-cumple": {
+   "hash": "b029089c4f9c117d1680",
+   "seconds": 83.88,
+   "src": "/audio/escucha-3d/refugio-c1-cumple.mp3"
+  },
+  "refugio/c1-dedos": {
+   "hash": "172afebc43a6bd406a3f",
+   "seconds": 74.6,
+   "src": "/audio/escucha-3d/refugio-c1-dedos.mp3"
+  },
+  "refugio/c1-lista": {
+   "hash": "b3943875a574957b8895",
+   "seconds": 77.74,
+   "src": "/audio/escucha-3d/refugio-c1-lista.mp3"
+  },
+  "refugio/c1-llegada": {
+   "hash": "cbf7caed155f32b829f9",
+   "seconds": 86.23,
+   "src": "/audio/escucha-3d/refugio-c1-llegada.mp3"
+  },
+  "refugio/c1-lunamiel": {
+   "hash": "632a8ef5879444d574de",
+   "seconds": 77.66,
+   "src": "/audio/escucha-3d/refugio-c1-lunamiel.mp3"
+  },
+  "refugio/c1-nieve": {
+   "hash": "61c1e8ae86a91ae0bb45",
+   "seconds": 77.0,
+   "src": "/audio/escucha-3d/refugio-c1-nieve.mp3"
+  },
+  "refugio/c1-olla": {
+   "hash": "e35d920ba74eeffc3d6a",
+   "seconds": 78.41,
+   "src": "/audio/escucha-3d/refugio-c1-olla.mp3"
+  },
+  "refugio/c1-perro": {
+   "hash": "006b78d84b5e3b93e249",
+   "seconds": 81.65,
+   "src": "/audio/escucha-3d/refugio-c1-perro.mp3"
+  },
+  "refugio/c1-pronostico": {
+   "hash": "5855394e20319709b9ca",
+   "seconds": 78.29,
+   "src": "/audio/escucha-3d/refugio-c1-pronostico.mp3"
+  },
+  "refugio/c1-ronquidos": {
+   "hash": "2e673a3a149718262d85",
+   "seconds": 77.42,
+   "src": "/audio/escucha-3d/refugio-c1-ronquidos.mp3"
+  },
+  "refugio/c1-senal": {
+   "hash": "6a6326dbdb1eedbbd5de",
+   "seconds": 79.87,
+   "src": "/audio/escucha-3d/refugio-c1-senal.mp3"
+  },
+  "refugio/c1-tobillo": {
+   "hash": "7e4ebfe50b3049b5f90d",
+   "seconds": 87.4,
+   "src": "/audio/escucha-3d/refugio-c1-tobillo.mp3"
+  },
+  "refugio/c2-amanecer": {
+   "hash": "376c7b659471b4d87425",
+   "seconds": 94.71,
+   "src": "/audio/escucha-3d/refugio-c2-amanecer.mp3"
+  },
+  "refugio/c2-bajar": {
+   "hash": "602e662c9b9c9d9c5ddb",
+   "seconds": 97.8,
+   "src": "/audio/escucha-3d/refugio-c2-bajar.mp3"
+  },
+  "refugio/c2-cenizas": {
+   "hash": "75e79528c2f0fe00bd51",
+   "seconds": 91.81,
+   "src": "/audio/escucha-3d/refugio-c2-cenizas.mp3"
+  },
+  "refugio/c2-cocina": {
+   "hash": "dbdc19ed3e5d3a2bd99f",
+   "seconds": 87.16,
+   "src": "/audio/escucha-3d/refugio-c2-cocina.mp3"
+  },
+  "refugio/c2-conductor": {
+   "hash": "9c2f8357471b500f3b10",
+   "seconds": 102.95,
+   "src": "/audio/escucha-3d/refugio-c2-conductor.mp3"
+  },
+  "refugio/c2-cumbres": {
+   "hash": "87d927c15ebe1e6f8dd7",
+   "seconds": 92.26,
+   "src": "/audio/escucha-3d/refugio-c2-cumbres.mp3"
+  },
+  "refugio/c2-cumple": {
+   "hash": "dbfbb84bd26399466295",
+   "seconds": 98.0,
+   "src": "/audio/escucha-3d/refugio-c2-cumple.mp3"
+  },
+  "refugio/c2-dedos": {
+   "hash": "9aa1fcccd5ec7837b820",
+   "seconds": 91.77,
+   "src": "/audio/escucha-3d/refugio-c2-dedos.mp3"
+  },
+  "refugio/c2-lista": {
+   "hash": "b18c7aaffd59fd9f0508",
+   "seconds": 93.99,
+   "src": "/audio/escucha-3d/refugio-c2-lista.mp3"
+  },
+  "refugio/c2-llegada": {
+   "hash": "0be948368aed1f3bea59",
+   "seconds": 93.48,
+   "src": "/audio/escucha-3d/refugio-c2-llegada.mp3"
+  },
+  "refugio/c2-lunamiel": {
+   "hash": "5fa026a6e9004de3b15a",
+   "seconds": 89.69,
+   "src": "/audio/escucha-3d/refugio-c2-lunamiel.mp3"
+  },
+  "refugio/c2-nieve": {
+   "hash": "3863adb4e21c79defb93",
+   "seconds": 86.14,
+   "src": "/audio/escucha-3d/refugio-c2-nieve.mp3"
+  },
+  "refugio/c2-olla": {
+   "hash": "5fcc0fa0c9de555730cf",
+   "seconds": 87.74,
+   "src": "/audio/escucha-3d/refugio-c2-olla.mp3"
+  },
+  "refugio/c2-perro": {
+   "hash": "f9f4a44dd501ff4247c1",
+   "seconds": 91.01,
+   "src": "/audio/escucha-3d/refugio-c2-perro.mp3"
+  },
+  "refugio/c2-pronostico": {
+   "hash": "f06482099a969b97f640",
+   "seconds": 98.92,
+   "src": "/audio/escucha-3d/refugio-c2-pronostico.mp3"
+  },
+  "refugio/c2-ronquidos": {
+   "hash": "0ded66056350706761d6",
+   "seconds": 82.86,
+   "src": "/audio/escucha-3d/refugio-c2-ronquidos.mp3"
+  },
+  "refugio/c2-senal": {
+   "hash": "3422cc5c42546ed8f25b",
+   "seconds": 90.45,
+   "src": "/audio/escucha-3d/refugio-c2-senal.mp3"
+  },
+  "refugio/c2-tobillo": {
+   "hash": "5310ba7a1c044f798084",
+   "seconds": 94.07,
+   "src": "/audio/escucha-3d/refugio-c2-tobillo.mp3"
   },
   "reino/a0-aldren": {
    "hash": "8868b055c257929986b7",

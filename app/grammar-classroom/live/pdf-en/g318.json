@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "ser",
+   "en": "to be (identity)"
+  },
+  {
+   "es": "estar",
+   "en": "to be (place, state)"
+  },
+  {
+   "es": "ir",
+   "en": "to go"
+  },
+  {
+   "es": "tener",
+   "en": "to have"
+  },
+  {
+   "es": "la semana",
+   "en": "week"
+  },
+  {
+   "es": "la reunión",
+   "en": "meeting"
+  },
+  {
+   "es": "la agenda",
+   "en": "diary, schedule"
+  },
+  {
+   "es": "el cliente / la clienta",
+   "en": "client"
+  },
+  {
+   "es": "el estudio",
+   "en": "studio"
+  },
+  {
+   "es": "compartido / compartida",
+   "en": "shared"
+  },
+  {
+   "es": "tarde",
+   "en": "late"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  },
+  {
+   "es": "el lunes",
+   "en": "on Monday"
+  },
+  {
+   "es": "el viaje",
+   "en": "trip"
+  }
+ ],
+ "en": {}
+}

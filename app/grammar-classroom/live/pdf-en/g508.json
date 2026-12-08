@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el condicional de rumor",
+   "en": "reportive conditional"
+  },
+  {
+   "es": "la información ajena",
+   "en": "information from others"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  },
+  {
+   "es": "garantizar",
+   "en": "to guarantee"
+  },
+  {
+   "es": "neutralizar",
+   "en": "to neutralise"
+  },
+  {
+   "es": "la fiscalía",
+   "en": "prosecutor's office"
+  },
+  {
+   "es": "presunto",
+   "en": "alleged"
+  },
+  {
+   "es": "la sentencia firme",
+   "en": "final judgment"
+  },
+  {
+   "es": "el detenido",
+   "en": "detainee"
+  },
+  {
+   "es": "desviar fondos",
+   "en": "to divert funds"
+  },
+  {
+   "es": "la emisora",
+   "en": "radio station"
+  },
+  {
+   "es": "el jefe de informativos",
+   "en": "head of news"
+  },
+  {
+   "es": "la defensora de la audiencia",
+   "en": "listeners' ombudsman"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "el rigor",
+   "en": "rigour"
+  },
+  {
+   "es": "la conjetura",
+   "en": "conjecture"
+  },
+  {
+   "es": "el libro de estilo",
+   "en": "style guide"
+  }
+ ],
+ "en": {
+  "Valores discursivos del condicional de rumor": "Discourse values of the reportive conditional",
+  "Reconocer y evaluar el condicional de rumor, distinguirlo de otros condicionales y atribuir la información con responsabilidad.": "Recognise and evaluate the reportive conditional, distinguish it from other conditionals and attribute information responsibly.",
+  "La información viene de otros y no está confirmada, pero no se dice de quién.": "The information comes from others and is not confirmed, but it does not say from whom.",
+  "El dato va en indicativo, pero tiene dueño: quien lo asegura son las fuentes.": "The fact is in the indicative, but it has an owner: the sources are the ones asserting it.",
+  "La emisora tiene el documento y responde del dato.": "The station has the document and vouches for the fact.",
+  "El condicional de rumor es un **marcador de información ajena**: dice que el dato procede de otros y que quien habla **no lo garantiza**. Lo que no dice es **quién** lo afirma ni **cómo** lo sabe.": "The reportive conditional is a **marker of information from others**: it says that the fact comes from other people and that the speaker **does not guarantee it**. What it does not say is **who** claims it or **how** they know.",
+  "El compuesto **neutraliza** las distinciones del pasado: «habría rechazado» puede corresponder a «rechazó», «ha rechazado» o «había rechazado». Para un hecho pasado no confirmado, el simple no sirve: «Según la fiscalía, firmaría el contrato en 2023» se entiende como ‘iba a firmarlo’.": "The compound form **neutralises** past distinctions: «habría rechazado» can correspond to «rechazó», «ha rechazado» or «había rechazado» (rejected, has rejected, had rejected). For an unconfirmed past fact, the simple form does not work: «Según la fiscalía, firmaría el contrato en 2023» is understood as ‘was going to sign it’.",
+  "Dato ajeno, no confirmado.": "Information from others, unconfirmed.",
+  "Cálculo propio: ‘probablemente eran las diez’.": "Own estimate: ‘it was probably ten o'clock’.",
+  "Suaviza una petición o una opinión.": "It softens a request or an opinion.",
+  "Situación irreal.": "Unreal situation.",
+  "Con una fuente explícita, el **indicativo** ya transmite que el dato es de otro: «Según la fiscalía, cobró…». La combinación «según…, + condicional» es muy frecuente en la prensa; los libros de estilo citados prefieren la versión con indicativo.": "With an explicit source, the **indicative** already conveys that the information belongs to someone else: «Según la fiscalía, cobró…» (According to the prosecutor's office, he received…). The combination «según…, + conditional» is very common in the press; the style guides cited prefer the version with the indicative.",
+  "**Presunto** no expresa la duda del periodista: es una **garantía** para quien no ha sido juzgado. Cuando hay **sentencia firme**, ya no procede: «el condenado», «el autor del fraude».": "**Presunto** (alleged) does not express the journalist's doubt: it is a **safeguard** for someone who has not been tried. When there is a **final judgment**, it no longer applies: «el condenado» (the convicted man), «el autor del fraude» (the perpetrator of the fraud).",
+  "Evita acumular marcas: «Presuntamente, el detenido habría supuestamente desviado fondos» dice tres veces lo mismo y no protege más. Una sola marca bien elegida basta.": "Avoid piling up markers: «Presuntamente, el detenido habría supuestamente desviado fondos» says the same thing three times and gives no extra protection. One well-chosen marker is enough.",
+  "«Nadie oye el condicional»": "«Nobody hears the conditional»",
+  "Lunes, diez de la mañana. Olga Barrientos, defensora de la audiencia de Radio Ciudad, recibe a Rodrigo Valcárcel, jefe de informativos, con la queja de Mercedes Ochoa impresa sobre la mesa.": "Monday, ten in the morning. Olga Barrientos, listeners' ombudsman at Radio Ciudad, meets Rodrigo Valcárcel, head of news, with Mercedes Ochoa's complaint printed on the table.",
+  "El dato está confirmado. El condicional crea una duda que no existe.": "The fact is confirmed. The conditional creates a doubt that does not exist.",
+  "El rumor se expresa con condicional o, con la fuente explícita, con indicativo. El subjuntivo no tiene aquí ese valor.": "A rumour is expressed with the conditional or, with an explicit source, with the indicative. The subjunctive does not have that value here.",
+  "Para un pasado no confirmado se usa el compuesto; el simple se lee como ‘iba a firmarlo’.": "For an unconfirmed past the compound form is used; the simple form is read as ‘was going to sign it’.",
+  "Acumular marcas no añade rigor: una atribución clara basta.": "Piling up markers does not add rigour: a clear attribution is enough.",
+  "Con sentencia firme, «presunto» ya no procede.": "With a final judgment, «presunto» no longer applies."
+ }
+}

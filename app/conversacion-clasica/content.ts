@@ -14,6 +14,10 @@ import { CONTENT as resenasDeUnaEstrella } from '../resenas-de-una-estrella/cont
 import { CONTENT as elBilleteGanador } from '../el-billete-ganador/content/index.mjs';
 import { CONTENT as unDiaSinPantallas } from '../un-dia-sin-pantallas/content/index.mjs';
 import { CONTENT as elTribunalDeLasCosasPequenas } from '../el-tribunal-de-las-cosas-pequenas/content/index.mjs';
+import { CONTENT as miMascotaManda } from '../mi-mascota-manda/content/index.mjs';
+import { CONTENT as dormirEsUnLujo } from '../dormir-es-un-lujo/content/index.mjs';
+import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
+import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 
 const CONTENT: Record<string, ClassicContent> = {
   'speed-dating-de-personajes': speedDatingDePersonajes,
@@ -26,6 +30,11 @@ const CONTENT: Record<string, ClassicContent> = {
   'el-billete-ganador': elBilleteGanador,
   'un-dia-sin-pantallas': unDiaSinPantallas,
   'el-tribunal-de-las-cosas-pequenas': elTribunalDeLasCosasPequenas,
+  'mi-mascota-manda': miMascotaManda,
+  'dormir-es-un-lujo': dormirEsUnLujo,
+  'entrenador-personal': entrenadorPersonal,
+  // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
+  'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
 };
 
 export async function loadClassicContent(slug: string): Promise<ClassicContent | undefined> {

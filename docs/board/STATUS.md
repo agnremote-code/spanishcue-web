@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-03 by the Thursday reliability routine (scheduled cloud run; Sofia and Alejandro as subagents; see "Current work")._
+_Last updated: 2026-12-08 by the Tuesday SEO routine (scheduled cloud run; Sofia and Martin as fresh subagents; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,57 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-08 (Tuesday SEO routine): PR #717** (branch `claude/seo-tuesday-2026-12-08`, base main `f4a4c5ab`). Run-start marker pushed at 02:09Z (W50 item 0). Mon 12-07: **no marker** (no Monday board branch or PR found, VERIFIED from the PR list and remote branches). Subscription usage: **UNKNOWN**.
+  - **Fri 12-04 records (W50 item 0):** they sat in draft #706 (reviewed, left draft while the merge lock was busy). This run merged that branch unchanged into #717 (`git merge`, no conflict), so they reach main with this PR; GitHub marks #706 merged once its head is on main (`ci-automerge.yml` uses merge commits).
+  - **W50 item 5: DONE.**
+    - **Search Console (VERIFIED, Windsor, data through 12-05):** [evidence/2026-12-08-search-console.md](evidence/2026-12-08-search-console.md). 28 days 11-08..12-05: **484 clicks / 39,784 impressions / position 18.14**. Rolling 7 days 11-29..12-05: 202 / 27,500 / 19.27 (previous 7 days: 156 / 10,277). ISO W49 is not complete in the data (12-06 missing): 6 days give 181 / 23,942.
+    - Non-board `/conjugacion/`: **78% of 7-day impressions, 5% of clicks** (21,455 impressions, 11 clicks), with its daily impressions falling since 12-01.
+    - Generated level pages (BOARD-DECISION-007 table): **60 pages with impressions, 135 clicks (28% of site), 1,262 impressions, weighted position 9.29** (12-01: 58 / 99 / 953 / 8.87). Their clicks grew; their share fell because site clicks grew faster.
+    - **Notes for the non-board streams, recorded and not acted on (AGENTS.md rule 3):** (a) `/guides/online-spanish-tutor-rates`: 366 impressions on «spanish tutor cost/pricing» at position 8.7–8.8 with **0 clicks** (12-01: 158). HYPOTHESIS: the snippet does not show a price range. (b) `/conjugacion/<verb>` (1,258 near-template pages): whether they meet the BOARD-DECISION-007 hub standard (H2, H3) is unchecked by the board.
+    - Indexed count UNKNOWN (R1).
+  - **[BOARD-DECISION-009](decisions/BOARD-DECISION-009-vocabulary-topic-fit.md) ADOPTED v2 (Martin N4/N5):** vocabulary topics list a grammar or phonetics class only when the topic names it in `ids` (9 topics, Martin's allowlist). Regex accidents (e.g. 429 under emociones, 459 under números) leave; classes that really teach the words (551 números cardinales, 338 la hora, 335 cuerpo y ropa, 392 emociones…) stay. Functions and culture are out of scope on purpose. Votes: Martin APPROVE WITH CHANGES → DELTA APPROVE; Sofia APPROVE WITH CHANGES → DELTA APPROVE; the facilitator's draft in Alejandro's slot is not counted. Record: [transcripts/2026-12-08-tuesday-seo.md](transcripts/2026-12-08-tuesday-seo.md).
+    - **Implemented in #717** (`app/material-ele/temas.ts`, guard in `tests/material-ele-copy-quality.test.mjs`). Generator diff main → branch (VERIFIED, facilitator and Sofia separately): 474 → 473 pages; only vocabulary pages change; no class is added anywhere; lessonIds change on 72 vocabulary pages, the class-count H1 on 54; titles and paths unchanged. **One retirement:** `/material-ele/vocabulario/numeros-horas-y-fechas/b2` → 308 to its topic (0 clicks, 3 impressions in 28 days); it joins the 2027-02-16 re-measure list. `familia` and `ropa-y-descripcion-fisica` each lose their only free class (accepted, §3.2a). The guard fails when only the vocabulary filter is disabled (mutation) and on main's file.
+    - **Sofia: CODE APPROVE** on `413aa652`, 0 blockers; her notes 1–2 applied (test no longer passes vacuously; doc count wording).
+  - **Checks (local, Linux):** full `npm test` at `413aa652`: exit 0, **2,330 pass, 0 fail** across 48 test runs (full history fetched, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`). After the review-note commit (test assertion + docs): material-ele-copy-quality + material-ele-temas + seo-prune 36/36, mutation re-checked. eslint on the changed files clean. `git diff --check` clean. `tsc --noEmit` not run.
+  - **Owed smokes still pending:** the sandbox proxy refuses spanishcue.com (`CONNECT tunnel failed, response 403`; WebFetch `ENOTFOUND`). Owed: `/material-ele/formatos/comprension-auditiva/a1` (11-24 strings), `/material-ele/vocabulario/compras-y-dinero/a1` (12-01 strings), and after this release the 308 of `/material-ele/vocabulario/numeros-horas-y-fechas/b2`.
+  - **Release:** recorded in a follow-up records PR after the merge.
+  - **Next action:** Wed 12-09: W50 items 2/3 as planned (BOARD-DECISION-008 Part B checker if Monday's slot did not run it — Monday left no marker, so item 1 (owner list) and item 2 are both still open). Candidate for a later SEO slot: a real free family-vocabulary class (Martin, separate content decision).
+- **2026-12-04 (Friday 3D + assessment routine): PR #701** (branch `claude/friday-assessment-20261204`, base main `6fd26004`). Run-start marker pushed at 02:10Z (`3f26235a`, W49 item 0). Thu 12-03 left its records (#670). Subscription usage: **UNKNOWN**.
+  - **Board:** two fresh subagents, both as Alejandro. One did the G4 review of the repair; the other wrote the W49 assessment from the facilitator's facts sheet. Sofia and Martin were not convened: Martin authored the strings on 12-02 and may not review them, and no build work was needed. The facilitator relayed one delta request to the G4 reviewer. There were no messages between executives, so there is no transcript.
+  - **Unit: gated repair, HR Crisis A1 (HR1 + HR5)**, W49 item 8. LQG file: [hr-crisis-repair-a1-past-20261204.md](../audits/hr-crisis-repair-a1-past-20261204.md).
+    - This session's permission check allowed the edit to `app/hr-crisis/` that was refused on 12-02.
+    - HR1 (`e7a093b3`): Martin's strings applied verbatim. The A1 m5-informe, m6-crisis and m6-mensaje no longer `need` the past tense; `pasado` is now a bonus. On main, correct present-tense A1 answers got `otra`/`casi`; on the branch they get `bien` (`evaluate()` re-run by the facilitator and by G4).
+    - HR5: the A1 listening option «Que Carmen va con él» became «Salir con Carmen». The audio digest is unchanged (G4 recomputed every hr/a1 digest, all equal to the manifest).
+    - **G4:** a fresh agent as Alejandro returned **APPROVE WITH CHANGES** with two blockers:
+      - (1) the m5 A1 prompt never asked for the required time word, so answers without «esta semana» got `casi`;
+      - (2) the Portuguese help for m5 (one per task, every level) told A1 learners «Conte usando o passado».
+    - Both blockers were applied verbatim in `6607e625`, with tests. **DELTA APPROVE**, 0 blockers.
+    - Deferred G4 notes (they affect every level, so they need their own repair):
+      - the `dinero` check misses «paga/cobran»;
+      - `numero` matches the article «una»;
+      - «pago» earns a false `pasado` bonus;
+      - the «Lucía» hint assumes the m1 hire;
+      - the m6 PT help still frames the task as past narration.
+      - HR4 is left alone (it is in `lines`, so changing it means an audio rebuild).
+    - Regression test (`tests/hr-crisis.test.mjs`, last test): fails on main's `m5-m6.mjs` and on main's `a1.json`, passes on the branch (16/16).
+  - **Checks (local, Linux):**
+    - Full `npm test` at `e7a093b3`: exit 0, **2,307 pass, 0 fail** across 47 test runs (`git fetch --unshallow`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`).
+    - Full `npm test` at `2d2aea69` (after the G4 fixes): exit 0, **2,307 pass, 0 fail** across 47 test runs. A first attempt failed only at the neutral-Spanish guard, which scanned `public/llms-full.txt` (82 findings). That file is a gitignored build output left by the previous run's build, so a fresh CI checkout never has it. It was removed and the run repeated. Harness note: `test:language` scans gitignored generated files when they are present.
+    - `test:language` exit 0 at both code heads. `check-escucha-3d.mjs hr A1` OK. eslint on the changed files clean. `git diff --check` clean.
+    - CI on every pushed head: no failed check suite.
+  - **W49 assessment:** [assessments/2026-W49.md](assessments/2026-W49.md), facts in [evidence/2026-12-04-w49-facts.md](evidence/2026-12-04-w49-facts.md).
+    - Search Console (data through 12-01), 28 days 11-04..12-01: **390 clicks / 25,130 impressions / position 16.62**. /material-ele has 72 % of page clicks; non-board /conjugacion has 69 % of impressions and 2 % of clicks. Indexed count UNKNOWN (R1).
+    - Sixth week with no new board world. **Ungated featured multi-level worlds: 11 → 16** (non-board 286, 287, 288, 289, 292).
+  - **W48 carry-over closed:** #598 (Madrid infectada repair, `f3d8c25d`) had no recorded release. This run read it: staging 45931325889 and production 45931728881 succeeded, and "Production smoke" (job 140285655452) passed with the rollback skipped. Its PUBLISHED.md entry goes in this run's records PR.
+  - **Release of #701 (VERIFIED):**
+    - Pipeline check first: no `automation/merge-lock`, no deploy run in progress, main unchanged at `6fd26004`. Marked ready at 02:38Z, after the checks and the G4 DELTA APPROVE.
+    - Merged at 03:00:17Z as **`5f0291d6`**. Its tree is identical to PR head `fb056536`. CI + Auto Merge [47253159982](https://github.com/agnremote-code/spanishcue-web/actions/runs/47253159982) succeeded.
+    - Staging [47255878334](https://github.com/agnremote-code/spanishcue-web/actions/runs/47255878334): its staging smoke passed (03:04:54–03:05:22Z), and it promoted the SHA to production.
+    - Production [47256527536](https://github.com/agnremote-code/spanishcue-web/actions/runs/47256527536) succeeded. "Production smoke" passed (job 144785084999, 03:10:03–03:10:15Z, `"passed": true` twice, origin https://spanishcue.com), and the rollback was skipped.
+    - main = production = `5f0291d6`.
+    - **`/hr-crisis` was not smoked on its own.** It is a PRO route, and the sandbox proxy still refuses spanishcue.com (HTTP 403). Records: this records PR (`claude/friday-records-20261204`).
+    - **Records PR #706 left as a DRAFT (VERIFIED).** It passed a fresh-agent records review (blocker fixed, then DELTA APPROVE), and its CI is clean. But `automation/merge-lock` was held by non-board merges at every check from 03:15Z to 05:14Z (#657, #677, #702, #705 and more merged in that window). The rule is to wait or stop, never to mark ready while the lock is held. **Next run, first action:** if #706 is still a draft, run the pipeline check (no lock, no CI/deploy run in progress, no merge conflict) and then mark it ready. It is docs only.
+  - **Next action:** the W50 plan in [assessments/2026-W49.md §6](assessments/2026-W49.md). First, every release gets its records in the same run. Monday: the ranked owner list, then the BOARD-DECISION-008 Part B checker commit.
 - **2026-12-03 (Thursday reliability routine): PR #669** (branch `claude/thursday-review-20261203`, base main `258f995e`). Run-start marker pushed at 02:05Z (W49 item 0). Wed 12-02 left its records (#645). Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `35fcefe4` (the last Thursday merge), 49 backend files. Alejandro did the independent code review of the fix: **APPROVE**, 0 blockers. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.
   - **Fixed in #669: N1, MEDIUM, VERIFIED. A single-class buyer («Clase suelta · US$4,90», live since 12-01) got 403 on that class's audio.**

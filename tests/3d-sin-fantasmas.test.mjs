@@ -33,6 +33,8 @@ const tatuajes = await import('../app/estudio-de-tatuajes/layout.mjs');
 const vendimia = await import('../app/la-vendimia/layout.mjs');
 const navidad = await import('../app/navidad-calle-de-la-estrella/layout.mjs');
 const nochevieja = await import('../app/nochevieja-cuenta-atras-2027/layout.mjs');
+const gimnasio = await import('../app/gimnasio-la-estacion/layout.mjs');
+const refugio = await import('../app/refugio-de-montana/layout.mjs');
 const bosque = await import('../app/bosque-de-los-hongos-gigantes/engine.mjs');
 const { pushOut } = await import('../app/escucha-3d/bump.mjs');
 
@@ -384,7 +386,53 @@ function nocheviejaFloors() {
   });
 }
 
-const WORLDS = [...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
+// Gimnasio La Estación: the iron hall of the old station (the track on the
+// platforms, the locomotive wall, the rooms under the gallery) and the iron
+// gallery 5.5 m up (physio, yoga, cycling), joined by the stairs circle.
+// People on the treadmills, the press benches, the physio table and the ring
+// stand on their tops; the bikers and the domino players are seated.
+function gimnasioFloors() {
+  const seated = (p, pose) => Boolean(p.seat || p.lying || /sit|lie|sleep|bike/.test(pose ?? ''));
+  const lying = (p, pose) => Boolean(p.lying || /lie|fallen/.test(pose ?? ''));
+  return gimnasio.FLOORS.map(floor => {
+    const scenes = gimnasio.SCENES.filter(s => s.floor === floor);
+    const scenePeople = scenes.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: seated(p, i === 0 ? s.pose : p.pose), lying: lying(p, i === 0 ? s.pose : p.pose) })));
+    const party = (list, tag) => list.filter(c => c.floor === floor).map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: seated(c, c.pose), lying: lying(c, c.pose) }));
+    return {
+      id: `gimnasio:${floor}`, solids: gimnasio.solidsFor(floor).filter(b => !b.person), bounds: gimnasio.boundsFor(floor), staticWalkers: true,
+      people: [...scenePeople, ...party(gimnasio.CROWD, 'socio'), ...party(gimnasio.FILLERS, 'gente')],
+      walkers: gimnasio.WALKERS.filter(w => w.floor === floor).map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(gimnasio.walkerAt(w, t)); return { id: `walker-${i}`, r: w.carry ? 0.4 : BODY, points: pts }; }),
+      spots: [
+        ...(floor === gimnasio.SPAWN.floor ? [{ id: 'spawn', ...gimnasio.SPAWN }] : []),
+        ...scenes.map(s => ({ id: s.id, ...s.spot })),
+        ...gimnasio.LIFTS.filter(l => l.floor === floor).map(l => ({ id: `escalera-${l.id}`, x: l.x, z: l.z })),
+        ...gimnasio.LIFTS.filter(l => l.to === floor).map(l => ({ id: `llegada-${l.id}`, ...l.arrive })),
+        ...gimnasio.LANDMARKS.filter(l => l.floor === floor).map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z })),
+      ],
+    };
+  });
+}
+
+// Refugio de montaña: Refugio Cumbre Blanca, from the road and the bus to the
+// woodshed, the weather station and the viewpoint: the people of the 18
+// circles (Joaquín, Vera and Bruno, Kevin, Maite and Óscar seated at the
+// front edge of their seats), the 17 guests who talk, the rest of the
+// stranded travellers and the three who walk. Bunks, lockers, tables, the
+// stove, the radio desk, the bus, the cars, the mast and the rocks are solid.
+// The mascot is put at the spawn, every circle and every landmark circle.
+function refugioWorld() {
+  const seated = (p, pose) => Boolean(p.seat || p.lying || /sit|lie|sleep/.test(pose ?? ''));
+  const scenePeople = refugio.SCENES.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: seated(p, i === 0 ? s.pose : p.pose), lying: Boolean(p.lying) })));
+  const party = (list, tag) => list.map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: seated(c, c.pose), lying: /lie|fallen/.test(c.pose) }));
+  return {
+    id: 'refugio', solids: refugio.solidsFor().filter(b => !b.person), bounds: refugio.BOUNDS, staticWalkers: true,
+    people: [...scenePeople, ...party(refugio.CROWD, 'invitado'), ...party(refugio.FILLERS, 'viajero')],
+    walkers: refugio.WALKERS.map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(refugio.walkerAt(w, t)); return { id: `walker-${i}`, r: w.carry ? 0.4 : BODY, points: pts }; }),
+    spots: [{ id: 'spawn', ...refugio.SPAWN }, ...refugio.SCENES.map(s => ({ id: s.id, ...s.spot })), ...refugio.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
+  };
+}
+
+const WORLDS = [refugioWorld(), ...gimnasioFloors(), ...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
 
 // ------------------------------------------------------------------ checks
 test('every world in the list has solids, people or walkers to check', () => {

@@ -67,7 +67,7 @@ const checklist = [
 const faq = [
   { question: "¿Qué es una clase de español lista para dar?", answer: "Una sesión completa, con objetivo, práctica guiada y cierre de conversación, que abres y das sin preparar materiales aparte. Se diferencia de una ficha en que ya trae el orden de la clase y el momento de hablar." },
   { question: "¿Qué plataforma uso para dar clases de español online con material preparado?", answer: `Depende de cómo das clase. Si compartes pantalla en clases particulares, una plataforma de clases interactivas completas como SpanishCue (${catalogSummary.total} clases de A1 a C2) te ahorra la preparación. Si das clase presencial sobre papel, te sirve más una biblioteca de fichas descargables.` },
-  { question: "¿Hay clases de español listas para dar gratis?", answer: `Sí. SpanishCue tiene ${catalogSummary.free} clases completas gratis, incluidas tres de gramática por nivel, y ${fichaPages.length} fichas de gramática para imprimir sin registro. VideoELE también ofrece material abierto.` },
+  { question: "¿Hay clases de español listas para dar gratis?", answer: `Sí. SpanishCue tiene ${catalogSummary.free} clases gratis (la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído) y ${fichaPages.length} fichas de gramática para imprimir sin registro. VideoELE también ofrece material abierto.` },
   { question: "¿Las clases sirven para Preply, italki o Zoom?", answer: "Las clases interactivas se abren en el navegador, así que funcionan con cualquier videollamada que permita compartir pantalla: Zoom, Google Meet, Teams, Preply o italki." },
   { question: "¿Cuánto cuesta SpanishCue?", answer: `${PRICE_LABEL}, con tarjeta o PayPal, sin permanencia. También hay plan anual. Las clases marcadas GRATIS se abren sin pagar.` },
 ];

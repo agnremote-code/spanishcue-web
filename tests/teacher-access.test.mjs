@@ -47,13 +47,12 @@ test('Instagram experiment is opt-in and preserves campaign attribution on both 
  const previous=await get('/lp/spanish-teacher-resources');assert.equal(previous.status,200);await previous.arrayBuffer();
 });
 
-test('each category has its fixed, matching free lessons (two; Gramática nineteen: the Clase inicial and three classes per level)',()=>{
- for(const [category,ids] of Object.entries(p.samplesByCategory)){assert.equal(new Set(ids).size,category==='Gramática'?19:2);for(const id of ids)assert.equal(p.lessons.find(l=>l.id===id)?.category,category)}
+test('the free plan is three classes (owner 2026-12-03): Clase inicial, Indefinido e imperfecto and Latinoamérica al Oído',()=>{
+ assert.deepEqual(p.samplesByCategory,{'Gramática':[239,350],'Escucha':[28]});
+ for(const [category,ids] of Object.entries(p.samplesByCategory))for(const id of ids)assert.equal(p.lessons.find(l=>l.id===id)?.category,category);
  assert.deepEqual(new Set(p.freeLessonIds),new Set(Object.values(p.samplesByCategory).flat()));
- assert.equal(p.freeLessonIds.length,Object.keys(p.samplesByCategory).length*2+17);
- for(const id of [239,350,389,439,468,515,332,374,358,390,402,436,461,480,481,507,523])assert.equal(p.isFreeLesson(id),true);
- const perLevel={};for(const id of p.samplesByCategory['Gramática'].filter(id=>id!==239)){const level=p.lessons.find(l=>l.id===id)?.level;perLevel[level]=(perLevel[level]||0)+1}
- assert.deepEqual(perLevel,{A1:3,A2:3,B1:3,B2:3,C1:3,C2:3},'three free grammar classes per level');
+ assert.equal(p.freeLessonIds.length,3);
+ for(const id of [40,41,332,358,374,389,390,402,436,439,461,468,480,481,507,515,523,210,36,105,201,202,16,204])assert.equal(p.isFreeLesson(id),false,`${id} is PRO`);
  assert.deepEqual([40,350,389,439,468,515].map(id=>p.lessons.find(l=>l.id===id)?.level),['A1','A2','B1','B2','C1','C2']);
  assert.equal(new Set(p.lessons.map(l=>l.id)).size,p.lessons.length);
 });
@@ -70,23 +69,17 @@ test('the adult body exploration belongs to B1 conversation and keeps full-libra
 test('home product samples are unique, routable and free by central access metadata',()=>{
  const catalog=p.lessons.map(lesson=>({...lesson,free:p.isFreeLesson(lesson.id),href:p.localLessonPath(lesson)||''}));
  const samples=p.selectFreeProductSamples(catalog);
- assert.equal(samples.length,6);
+ assert.deepEqual(samples.map(({key})=>key),['grammar','listening']);
  assert.equal(new Set(samples.map(({lesson})=>lesson.id)).size,samples.length);
  for(const {lesson} of samples){
   assert.equal(p.isFreeLesson(lesson.id),true,lesson.title);
   assert.ok(lesson.href.startsWith('/'),lesson.title);
  }
- assert.deepEqual(samples.map(({lesson})=>lesson.title),[
-  'Sustantivos: nombrar personas, lugares y cosas',
-  'MÉXICO',
-  'El hotel de lo imposible',
-  'ARGENTO',
-  'Cinco vocales, cinco sonidos',
-  'ESTADOS UNIDOS',
- ]);
+ assert.deepEqual(samples.map(({lesson})=>lesson.id).sort((a,b)=>a-b),[28,samples[0].lesson.id].sort((a,b)=>a-b));
+ assert.ok([239,350].includes(samples[0].lesson.id));
  assert.equal(p.isFreeLesson(29),false);
- assert.equal(p.isFreeLesson(36),true);
- assert.equal(p.isFreeLesson(210),true);
+ assert.equal(p.isFreeLesson(36),false);
+ assert.equal(p.isFreeLesson(210),false);
  assert.equal(p.isFreeLesson(104),false);
  for(const premiumId of [119,136,135,108,139]){
   assert.equal(samples.some(({lesson})=>lesson.id===premiumId),false);
@@ -95,7 +88,7 @@ test('home product samples are unique, routable and free by central access metad
 
 test('every grammar lesson has one valid global curriculum position and earlier prerequisites',()=>{
  const grammar=p.lessons.filter(l=>l.category==='Gramática').sort((a,b)=>a.curriculumSequence-b.curriculumSequence);
- assert.equal(grammar.length,249);
+ assert.equal(grammar.length,251);
  assert.deepEqual(grammar.map(l=>l.curriculumSequence),Array.from({length:grammar.length},(_,i)=>i+1));
  assert.equal(new Set(grammar.map(l=>l.curriculumOrder)).size,grammar.length);
  const sequenceById=new Map(grammar.map(l=>[l.id,l.curriculumSequence]));

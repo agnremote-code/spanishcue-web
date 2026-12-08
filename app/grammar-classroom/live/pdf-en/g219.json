@@ -1,0 +1,111 @@
+{
+ "vocab": [
+  {
+   "es": "si + imperfecto de subjuntivo",
+   "en": "if + imperfect subjunctive"
+  },
+  {
+   "es": "la condición abierta",
+   "en": "open condition"
+  },
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  },
+  {
+   "es": "imaginado",
+   "en": "imagined"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "negociar",
+   "en": "to negotiate"
+  },
+  {
+   "es": "proponer",
+   "en": "to propose"
+  },
+  {
+   "es": "la prudencia",
+   "en": "caution"
+  },
+  {
+   "es": "la distancia",
+   "en": "distance"
+  },
+  {
+   "es": "el voluntario",
+   "en": "volunteer"
+  },
+  {
+   "es": "ampliar",
+   "en": "to extend"
+  },
+  {
+   "es": "el horario",
+   "en": "opening hours"
+  },
+  {
+   "es": "la biblioteca",
+   "en": "library"
+  },
+  {
+   "es": "el barrio",
+   "en": "neighbourhood"
+  },
+  {
+   "es": "teletrabajar",
+   "en": "to work from home"
+  },
+  {
+   "es": "la agencia de viajes",
+   "en": "travel agency"
+  },
+  {
+   "es": "la jefa",
+   "en": "boss"
+  },
+  {
+   "es": "la regla de oro",
+   "en": "golden rule"
+  }
+ ],
+ "en": {
+  "Si + imperfecto de subjuntivo": "Si + imperfect subjunctive",
+  "Distinguir un plan posible de una situación imaginada y negociar opciones con «si tuviera…, haría…».": "Telling a possible plan from an imagined situation and negotiating options with “si tuviera…, haría…”.",
+  "Mismo «si», distinta distancia": "Same “si”, different distance",
+  "Es posible. Están buscando voluntarios ahora. Si llegan, el plan se hace.": "It’s possible. They’re looking for volunteers now. If they come, the plan goes ahead.",
+  "Es una situación imaginada, distinta de la actual. Elena no promete nada: piensa en las consecuencias.": "It’s an imagined situation, different from the current one. Elena isn’t promising anything: she’s thinking about the consequences.",
+  "La distancia la decide quien habla": "The speaker decides the distance",
+  "Presenta la condición como **posible**: el hablante cree que puede cumplirse y organiza una consecuencia **real**. Después de «si» va el **presente de indicativo**, nunca el futuro.": "It presents the condition as **possible**: the speaker believes it can be met and organizes a **real** consequence. After “si” comes the **present indicative**, never the future.",
+  "La consecuencia puede ir en futuro, en presente (más inmediato) o en imperativo (una instrucción).": "The consequence can go in the future, the present (more immediate) or the imperative (an instruction).",
+  "Nunca futuro después de «si»": "Never future after “si”",
+  "El **imperfecto de subjuntivo** aleja la condición del mundo actual. El **condicional simple** presenta la consecuencia dentro de ese mundo imaginado. Sirve para soñar, para proponer con prudencia y para explorar opciones antes de decidir.": "The **imperfect subjunctive** distances the condition from the current world. The **simple conditional** presents the consequence within that imagined world. It’s used to dream, to propose cautiously and to explore options before deciding.",
+  "Esta lección trata hipótesis sobre el **presente o el futuro**. Para el pasado imposible existe otra estructura: «Si **hubiera sabido**, **habría venido**».": "This lesson deals with hypotheses about the **present or future**. For the impossible past there’s another structure: “Si **hubiera sabido**, **habría venido**”.",
+  "Cómo se forma: desde el pretérito de «ellos»": "How it’s formed: from the “ellos” preterite",
+  "Quita **-ron** al pretérito de «ellos» y añade **-ra**. Por eso los irregulares del pretérito (tuvieron, pudieron, hicieron) son irregulares también aquí. El condicional se forma con el infinitivo + -ía; sus irregulares son otros (tendr-, podr-, har-, habr-).": "Remove **-ron** from the “ellos” preterite and add **-ra**. That’s why irregular preterites (tuvieron, pudieron, hicieron) are irregular here too. The conditional is formed with the infinitive + -ía; its irregular forms are different (tendr-, podr-, har-, habr-).",
+  "Las personas: tener": "The persons: tener",
+  "La forma de «nosotros» lleva tilde: tuviéramos, abriéramos, fuéramos. También existe la forma en **-se** (tuviese, abriese): significa lo mismo y es más frecuente en la escritura.": "The “nosotros” form takes an accent: tuviéramos, abriéramos, fuéramos. There’s also the **-se** form (tuviese, abriese): it means the same and is more common in writing.",
+  "Puedes empezar por la consecuencia. **Los tiempos no cambian**: la condición sigue después de «si». Se pone primero lo que quieres destacar. Cuando «si» va al principio, usa una coma entre las dos partes; cuando va en medio, normalmente no.": "You can start with the consequence. **The tenses don’t change**: the condition still follows “si”. Put first what you want to highlight. When “si” goes at the start, use a comma between the two parts; when it goes in the middle, usually not.",
+  "Para negociar": "For negotiating",
+  "El mismo tema, dos actitudes": "The same topic, two attitudes",
+  "Participo y tengo opciones reales. Hago planes.": "I take part and I have real options. I make plans.",
+  "Es poco probable. Imagino y disfruto la idea.": "It’s unlikely. I imagine and enjoy the idea.",
+  "No mezcles los dos mundos": "Don’t mix the two worlds",
+  "Una biblioteca con otro horario": "A library with different hours",
+  "Elena, Julián y Rosa hablan sobre ampliar el horario de la biblioteca del barrio, que hoy abre solo por la mañana.": "Elena, Julián and Rosa talk about extending the opening hours of the neighbourhood library, which today opens only in the morning.",
+  "Una conversación con la jefa": "A conversation with the boss",
+  "Daniel trabaja en una agencia de viajes. Quiere teletrabajar algunos días y habla con su jefa, Marta.": "Daniel works at a travel agency. He wants to work from home some days and talks to his boss, Marta.",
+  "La regla de oro": "The golden rule",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «si» condicional nunca va el condicional. La condición va en imperfecto de subjuntivo.": "After conditional “si” the conditional never goes. The condition goes in the imperfect subjunctive.",
+  "Las dos partes deben estar en el mismo mundo: hipótesis → condicional.": "Both parts must be in the same world: hypothesis → conditional.",
+  "El presente de subjuntivo no va después de «si». Para una condición abierta, presente de indicativo.": "The present subjunctive doesn’t go after “si”. For an open condition, present indicative.",
+  "El futuro no va después de «si»: la condición abierta va en presente.": "The future doesn’t go after “si”: the open condition goes in the present.",
+  "Mismo error con «nosotros»: tuviéramos (con tilde), no tendríamos.": "Same mistake with “nosotros”: tuviéramos (with an accent), not tendríamos.",
+  "Hacer → hicieron → hiciera. El condicional va solo en la consecuencia.": "Hacer → hicieron → hiciera. The conditional goes only in the consequence."
+ }
+}

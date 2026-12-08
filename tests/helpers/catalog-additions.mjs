@@ -14,6 +14,82 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-08: Habla ya 1 · Presentarte (ID 294, A0–A1), first PRO class of the «Habla ya» survival-Spanish series (app/clasicas-ui/habla-ya), one mission per class.
+    id:294,path:'/habla-ya-presentarte',files:/^(?:app\/habla-ya-presentarte\/|app\/clasicas-ui\/habla-ya\/|public\/conversation-classics\/habla-ya-presentarte\.webp$|scripts\/covers\/art\/habla-ya-presentarte\.webp$|scripts\/qa-habla-ya-browser\.mjs$|public\/conversation-previews\/294\.mp4$|docs\/audits\/habla-ya-presentarte-english-additions-20261208\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:294,')&&line.includes('path:"/habla-ya-presentarte"')?[i]:[]);
+        assert.equal(at.length,1,'one habla-ya-presentarte catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',290,291,292,293,294],',',290,291,292,293],']],
+      'app/conversation-preview-videos.ts':[[',290,291,292,293,294]);',',290,291,292,293]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/habla-ya-presentarte-english-additions-20261208.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 378);','assert.equal(lessons.length, 377);'],['289,290,291,292,293,294,216].includes(lesson.id)','289,290,291,292,293,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,48);","l.levels?.includes('A0')).length,47);"],['assert.equal(a1Lessons.length, 129);','assert.equal(a1Lessons.length, 128);'],["relative.startsWith('app/habla-ya-presentarte/')||relative.startsWith('app/clasicas-ui/habla-ya/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/371(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/370(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-12-07: Refugio de montaña (ID 293, A0–C2), a PRO 3D night in a mountain refuge of the Andes cut off by an avalanche, wired like Gimnasio La Estación.
+    id:293,path:'/refugio-de-montana',files:/^(?:app\/refugio-de-montana\/|app\/escucha-3d\/content\/refugio\/|public\/refugio-de-montana\/|public\/audio\/escucha-3d\/refugio-|tests\/refugio-de-montana\.test\.mjs$|scripts\/check-refugio-de-montana\.mjs$|public\/conversation-previews\/293\.mp4$|docs\/audits\/refugio-de-montana-english-additions-20261207\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:293,')&&line.includes('path:"/refugio-de-montana"')?[i]:[]);
+        assert.equal(at.length,1,'one refugio catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',289,290,291,292,293],',',289,290,291,292],']],
+      'app/conversation-preview-videos.ts':[[',290,291,292,293]);',',290,291,292]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/refugio-de-montana-english-additions-20261207.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/refugio-de-montana.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 377);','assert.equal(lessons.length, 376);'],['289,290,291,292,293,216].includes(lesson.id)','289,290,291,292,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,47);","l.levels?.includes('A0')).length,46);"],['assert.equal(a1Lessons.length, 128);','assert.equal(a1Lessons.length, 127);'],["relative.startsWith('app/refugio-de-montana/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/370(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/369(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-12-03: Gimnasio La Estación (ID 292, A0–C2), a PRO 3D gym in a 1912 railway station where the student is the personal trainer, wired like Nochevieja.
+    id:292,path:'/gimnasio-la-estacion',files:/^(?:app\/gimnasio-la-estacion\/|app\/escucha-3d\/content\/gimnasio\/|public\/gimnasio-la-estacion\/|public\/audio\/escucha-3d\/gimnasio-|public\/mundo-real\/mascota\/entrenador\.glb$|tests\/gimnasio-la-estacion\.test\.mjs$|scripts\/check-gimnasio-la-estacion\.mjs$|scripts\/gimnasio-questions\.mjs$|scripts\/mundo-real\/mascota\/entrenador\.py$|scripts\/covers\/art\/gimnasio-la-estacion\.webp$|public\/conversation-previews\/292\.mp4$|docs\/audits\/gimnasio-la-estacion-english-additions-20261203\.json$|docs\/clases-3d\/brief-gimnasio-20261203\.md$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:292,')&&line.includes('path:"/gimnasio-la-estacion"')?[i]:[]);
+        assert.equal(at.length,1,'one gimnasio catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',288,289,290,291,292],',',288,289,290,291],']],
+      'app/conversation-preview-videos.ts':[[',288,289,290,291,292]);',',288,289,290,291]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/gimnasio-la-estacion.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 374);','assert.equal(lessons.length, 373);'],['261,264,263,286,287,288,289,290,291,292].includes(lesson.id)','261,264,263,286,287,288,289,290,291].includes(lesson.id)'],["l.levels?.includes('A0')).length,45);","l.levels?.includes('A0')).length,44);"],['assert.equal(a1Lessons.length, 125);','assert.equal(a1Lessons.length, 124);'],["relative.startsWith('app/gimnasio-la-estacion/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/367(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-12-03: Dormir es un lujo (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
+    id:291,path:'/dormir-es-un-lujo',files:/^(?:app\/dormir-es-un-lujo\/|public\/conversation-classics\/dormir-es-un-lujo\.webp$|scripts\/covers\/art\/dormir-es-un-lujo\.webp$|public\/conversation-previews\/291\.mp4$|docs\/audits\/clasicas-semana-20261203-english-additions\.json$|docs\/audits\/clasicas-preguntas-profundas-20261203-english-additions\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:291,')&&line.includes('path:"/dormir-es-un-lujo"')?[i]:[]);
+        assert.equal(at.length,1,'one dormir-es-un-lujo catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289,290,291],',',284,286,287,288,289,290],']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',\n  'docs/audits/clasicas-semana-20261203-english-additions.json',",'']],
+      'app/conversation-preview-videos.ts':[[',288,289,290,291]);',',288,289,290]);']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 373);','assert.equal(lessons.length, 372);'],['261,264,263,286,287,288,289,290,291].includes(lesson.id)','261,264,263,286,287,288,289,290].includes(lesson.id)'],["l.levels?.includes('A0')).length,44);","l.levels?.includes('A0')).length,43);"],['assert.equal(a1Lessons.length, 124);','assert.equal(a1Lessons.length, 123);'],["relative.startsWith('app/dormir-es-un-lujo/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/366(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
+    // 2026-12-03: Mi mascota manda (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
+    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$|public\/conversation-previews\/290\.mp4$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:290,')&&line.includes('path:"/mi-mascota-manda"')?[i]:[]);
+        assert.equal(at.length,1,'one mi-mascota-manda catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',284,286,287,288,289,290],',',284,286,287,288,289],']],
+      'app/conversation-preview-videos.ts':[[',288,289,290]);',',288,289]);']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 372);','assert.equal(lessons.length, 371);'],['261,264,263,286,287,288,289,290].includes(lesson.id)','261,264,263,286,287,288,289].includes(lesson.id)'],["l.levels?.includes('A0')).length,43);","l.levels?.includes('A0')).length,42);"],['assert.equal(a1Lessons.length, 123);','assert.equal(a1Lessons.length, 122);'],["relative.startsWith('app/mi-mascota-manda/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/365(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/364(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-02: Nochevieja: la cuenta atrás a 2027 (A0–C2), a PRO 3D New Year's Eve from the clock-tower square to a neighbours' rooftop, wired like La vendimia.
     id:289,path:'/nochevieja-cuenta-atras-2027',files:/^(?:app\/nochevieja-cuenta-atras-2027\/|app\/escucha-3d\/content\/nochevieja\/|public\/nochevieja-cuenta-atras-2027\/|public\/audio\/escucha-3d\/nochevieja-|tests\/nochevieja-cuenta-atras-2027\.test\.mjs$|scripts\/check-nochevieja-cuenta-atras-2027\.mjs$|scripts\/nochevieja-questions\.mjs$|scripts\/covers\/art\/nochevieja-cuenta-atras-2027\.webp$|public\/conversation-previews\/289\.mp4$|docs\/audits\/nochevieja-cuenta-atras-2027-english-additions-20261202\.json$)/,
     edits:{
@@ -514,6 +590,8 @@ const additions = [
 
 // Approved repairs of EXISTING lessons: the lesson stays in every ledger; before
 // comparing, its shared-file edits are undone and its display copy is restored.
+const OLD_216_ROW = "{id:216,level:\"B1\",category:\"Conversación\",conversationMode:\"play\",collection:\"Modo Play\",title:\"Entrenador personal\",subtitle:\"Conviértete en entrenador y dirige una sesión completa con decenas de imperativos afirmativos y negativos\",duration:\"≈ 45 min\",tag:\"MODO PLAY · IMPERATIVO · 8 ESTACIONES · DESAFÍO FINAL\",special:true,path:\"/entrenador-personal\",image:\"/entrenador-personal/hero.webp\",searchAliases:[\"entrenador\",\"gimnasio\",\"imperativo\",\"órdenes\",\"ejercicio\",\"rutina\",\"salud\"],goals:[\"Dar órdenes directas con imperativos afirmativos y negativos\",\"Reaccionar rápidamente ante errores y situaciones de entrenamiento\",\"Dirigir una sesión completa sin recurrir a perífrasis de consejo\"],warmup:\"Soy tu cliente y acabo de llegar al gimnasio. Prepárame para entrenar usando solamente órdenes.\",explanation:\"Una experiencia por estaciones dentro de un gimnasio moderno. El alumno es el entrenador, el profesor es el cliente y cada pantalla provoca nuevas órdenes orales con contadores manuales.\",practice:[],speaking:[\"Prepárame para entrenar desde que entro al gimnasio\",\"Corrige mis errores usando solamente órdenes\",\"Organízame cuatro días de entrenamiento y tres de recuperación\"],homework:\"\"},";
+const NEW_216_ROW = "{id:216,level:\"B1\",levels:[\"A0\",\"A1\",\"A2\",\"B1\",\"B2\",\"C1\",\"C2\"],displayLevel:\"A0–C2\",category:\"Conversación\",conversationMode:\"play\",collection:\"Preguntas por categorías\",title:\"Entrenador personal\",subtitle:\"Un circuito de seis estaciones para hablar de deporte, gimnasio, dietas, excusas y clientes difíciles. En la última estación, el alumno es el entrenador\",duration:\"≈ 45 min\",tag:\"MODO PLAY · IMPERATIVO · 8 ESTACIONES · DESAFÍO FINAL\",special:true,path:\"/entrenador-personal\",image:\"/entrenador-personal/hero.webp\",searchAliases:[\"entrenador\",\"gimnasio\",\"imperativo\",\"órdenes\",\"ejercicio\",\"rutina\",\"salud\",\"deporte\",\"fitness\",\"dieta\"],goals:[\"Hablar de deporte, hábitos y salud desde la propia experiencia, de A0 a C2\",\"Opinar, aconsejar y debatir sobre el gimnasio, las redes y la industria del fitness\",\"Dirigir una sesión como entrenador personal con órdenes, correcciones y ánimo\"],warmup:\"¿Qué hiciste hoy para moverte? Cuéntalo como si fuera tu primer informe para tu entrenador personal.\",explanation:\"Un gimnasio ilustrado con un circuito de seis estaciones por nivel. Cada estación es un tema con cinco preguntas: cada respuesta suma una repetición. A0 y A1 llevan inglés, y la última estación convierte al alumno en entrenador personal.\",practice:[],speaking:[\"Cuenta tu historia con el deporte, del colegio a hoy\",\"Defiende qué sale ganando: el gimnasio o el aire libre\",\"Atiende como entrenador a un cliente que hoy no tiene ganas\"],homework:\"\"},";
 const OLD_137_SUBTITLE = 'Un banco reutilizable de elecciones que se convierten en razones, cambios de regla, comparaciones, rankings y una vida ideal que hay que defender';
 const NEW_137_SUBTITLE = 'Un banco reutilizable de elecciones que se convierten en razones, dilemas con dos condiciones que se suman, comparaciones, rankings y una vida ideal que hay que defender';
 const OLD_137_EXPLANATION = 'Banco de 48 elecciones filtrables, con seis rondas de dificultad creciente: decisión instantánea, justificación, doble cambio, descarte, ranking y conversación libre sobre una vida ideal.';
@@ -551,6 +629,38 @@ const NEW_30_ROW = "{id:30,level:\"A2\",levels:[\"A0\",\"A1\",\"A2\",\"B1\"],dis
 // against the historical ledger, the previous shared preview is restored.
 const OLD_GRAMMAR_IMAGES = {"3": "/grammar-worlds/verb-city.webp", "18": "/past-b1/surf-indefinido.webp", "23": "/catalog-thumbnails/conditional-multiverse.webp", "31": "/catalog-thumbnails/conditionals-path.webp", "37": "/subjuntivo/alicia-hero.webp", "40": "/previews/noun-studio-v91.webp", "41": "/previews/agreement-studio-v91.webp", "42": "/grammar-worlds/article-gallery.webp", "43": "/grammar-worlds/demonstrative-observatory.webp", "44": "/grammar-worlds/possession-house.webp", "45": "/grammar-worlds/quantity-market.webp", "46": "/grammar-worlds/pronoun-central.webp", "47": "/grammar-worlds/adverb-tower.webp", "48": "/grammar-worlds/verb-city.webp", "106": "/objetos-pronombres/estacion-hero.webp", "107": "/grammar-worlds/verb-city.webp", "110": "/catalog-thumbnails/layers-workshop.webp", "111": "/catalog-thumbnails/sentence-assembly.webp", "112": "/catalog-thumbnails/detail-studio.webp", "113": "/catalog-thumbnails/positions-gallery.webp", "114": "/catalog-thumbnails/second-version-lab.webp", "115": "/catalog-thumbnails/change-line.webp", "116": "/catalog-thumbnails/editor-table.webp", "117": "/catalog-thumbnails/connection-panel.webp", "118": "/catalog-thumbnails/two-readings-archive.webp", "119": "/catalog-thumbnails/action-camera.webp", "140": "/grammar-worlds/verb-city.webp", "141": "/past-b1/surf-perfecto.webp", "142": "/past-b1/surf-indefinido.webp", "143": "/past-b1/surf-imperfecto.webp", "144": "/catalog-thumbnails/future-city.webp", "145": "/la-isla-vota/island-command-table-v1.webp", "146": "/catalog-thumbnails/conditionals-path.webp", "147": "/past-b1/surf-perfecto.webp", "148": "/subjuntivo/alicia-hero.webp", "149": "/subjuntivo/alicia-hero.webp", "150": "/subjuntivo/wonderland-garden.webp", "151": "/subjuntivo/alicia-hero.webp", "152": "/catalog-thumbnails/conditional-multiverse.webp", "153": "/catalog-thumbnails/future-city.webp", "154": "/past-b1/surf-indefinido.webp", "155": "/subjuntivo/wonderland-garden.webp", "156": "/subjuntivo/wonderland-garden.webp", "211": "/grammar-worlds/adverb-tower.webp", "212": "/grammar-worlds/pronoun-central.webp", "213": "/grammar-worlds/adverb-tower.webp", "214": "/catalog-thumbnails/conditionals-path.webp", "217": "/catalog-thumbnails/connection-panel.webp", "218": "/catalog-thumbnails/positions-gallery.webp", "219": "/catalog-thumbnails/conditionals-path.webp", "220": "/catalog-thumbnails/connection-panel.webp", "230": "/grammar-classroom/previews/desde-hace-duracion.webp", "231": "/grammar-classroom/previews/por-para-razones-objetivos.webp", "232": "/grammar-classroom/previews/pasiva-impersonal-informar.webp", "233": "/grammar-classroom/previews/estilo-indirecto-transmitir.webp", "234": "/grammar-classroom/previews/relativos-con-preposicion.webp", "235": "/grammar-classroom/previews/consecuencias-tan-tanto.webp", "239": "/grammar-classroom/previews/clase-inicial.webp"};
 const repairs = [
+  {
+    // 2026-12-03 (Ale): «Entrenador personal» (ID 216) had no conversation questions and a
+    // yellowish look. Rebuilt on the escenas engine (app/clasicas-ui/escenas: escena gimnasio,
+    // formato circuito) with question banks at every level A0–C2 like IDs 246–255 and 290–291.
+    // Route, ID, conversationMode and PRO access are unchanged; the old station component stays
+    // in the folder for tests/personal-trainer.test.mjs, which keeps its historical bytes.
+    id: 216,
+    path: '/entrenador-personal',
+    latest: true,
+    files: /^(?:app\/entrenador-personal\/|public\/conversation-classics\/entrenador-personal\.webp$|public\/conversation-previews\/216\.mp4$|scripts\/covers\/clasicas\.mjs$|docs\/audits\/entrenador-personal-english-additions-20261203\.json$)/,
+    restore: {
+      subtitle: ["Un circuito de seis estaciones para hablar de deporte, gimnasio, dietas, excusas y clientes difíciles. En la última estación, el alumno es el entrenador", "Conviértete en entrenador y dirige una sesión completa con decenas de imperativos afirmativos y negativos"],
+      warmup: ["¿Qué hiciste hoy para moverte? Cuéntalo como si fuera tu primer informe para tu entrenador personal.", "Soy tu cliente y acabo de llegar al gimnasio. Prepárame para entrenar usando solamente órdenes."],
+      explanation: ["Un gimnasio ilustrado con un circuito de seis estaciones por nivel. Cada estación es un tema con cinco preguntas: cada respuesta suma una repetición. A0 y A1 llevan inglés, y la última estación convierte al alumno en entrenador personal.", "Una experiencia por estaciones dentro de un gimnasio moderno. El alumno es el entrenador, el profesor es el cliente y cada pantalla provoca nuevas órdenes orales con contadores manuales."],
+      collection: ["Preguntas por categorías", "Modo Play"],
+      displayLevel: ["A0–C2", undefined],
+      goals: [["Hablar de deporte, hábitos y salud desde la propia experiencia, de A0 a C2", "Opinar, aconsejar y debatir sobre el gimnasio, las redes y la industria del fitness", "Dirigir una sesión como entrenador personal con órdenes, correcciones y ánimo"], ["Dar órdenes directas con imperativos afirmativos y negativos", "Reaccionar rápidamente ante errores y situaciones de entrenamiento", "Dirigir una sesión completa sin recurrir a perífrasis de consejo"]],
+      speaking: [["Cuenta tu historia con el deporte, del colegio a hoy", "Defiende qué sale ganando: el gimnasio o el aire libre", "Atiende como entrenador a un cliente que hoy no tiene ganas"], ["Prepárame para entrenar desde que entro al gimnasio", "Corrige mis errores usando solamente órdenes", "Organízame cuatro días de entrenamiento y tres de recuperación"]],
+      searchAliases: [["entrenador", "gimnasio", "imperativo", "órdenes", "ejercicio", "rutina", "salud", "deporte", "fitness", "dieta"], ["entrenador", "gimnasio", "imperativo", "órdenes", "ejercicio", "rutina", "salud"]],
+      levels: [["A0", "A1", "A2", "B1", "B2", "C1", "C2"], undefined],
+    },
+    edits: {
+      'app/lesson-catalog.ts': [[NEW_216_ROW, OLD_216_ROW]],
+      'scripts/check-english-copy.mjs': [["\n  'docs/audits/entrenador-personal-english-additions-20261203.json',", '']],
+      'tests/level-cleanup.test.mjs': [
+        ["261,264,263,286,287,288,289,290,291,292,216].includes(lesson.id)", "261,264,263,286,287,288,289,290,291,292].includes(lesson.id)"],
+        ["l.levels?.includes('A0')).length,46);", "l.levels?.includes('A0')).length,45);"],
+        ["assert.equal(a1Lessons.length, 126);", "assert.equal(a1Lessons.length, 125);"],
+        ["relative.startsWith('app/dormir-es-un-lujo/')||relative.startsWith('app/entrenador-personal/')||", "relative.startsWith('app/dormir-es-un-lujo/')||"],
+      ],
+    },
+  },
   {
     // 2026-09-30, PR #78: «Uno o el otro» dilemma stage rebuilt with two accumulating conditions
     // (behaviour covered by tests/uno-o-el-otro-dilemmas.test.mjs).
@@ -843,7 +953,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -854,7 +964,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

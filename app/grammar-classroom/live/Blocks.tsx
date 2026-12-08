@@ -458,24 +458,6 @@ function Mistakes({ block }: { block: Extract<Block, { kind: 'mistakes' }> }) {
   </Card>;
 }
 
-/** Answer two yes/no questions to find the structure. */
-function Decide({ block }: { block: Extract<Block, { kind: 'decide' }> }) {
-  const [path, setPath] = useState<boolean[]>([]);
-  const result = (() => {
-    for (let i = 0; i < path.length; i++) { const answer = path[i] ? block.steps[i].yes : block.steps[i].no; if (answer !== 'next') return answer; }
-    return null;
-  })();
-  const current = result ? -1 : path.length;
-  return <Card kind="decide" title={block.title}>
-    <ol className="gl-decide">{block.steps.slice(0, result ? path.length : path.length + 1).map((step, i) => <li key={i}>
-      <p>{step.q}</p>
-      <English of={step.q} />
-      <div className="gl-options">{([[true, 'Sí'], [false, 'No']] as const).map(([value, label]) => <button type="button" key={label} data-decide={`${i}-${value}`} aria-pressed={path[i] === value} disabled={i !== current && path[i] !== value} onClick={() => setPath([...path.slice(0, i), value])}>{label}<English of={label} tight /></button>)}</div>
-    </li>)}</ol>
-    {result && <div className="gl-decide-result" role="status"><Rich text={result} /><English of={result} /><button type="button" className="gl-link" onClick={() => setPath([])}>Probar con otra frase</button></div>}
-  </Card>;
-}
-
 export function LiveBlock({ block, where }: { block: Block; where: Where }) {
   const { mode } = useLive();
   switch (block.kind) {
@@ -483,7 +465,7 @@ export function LiveBlock({ block, where }: { block: Block; where: Where }) {
     case 'lead': return <div className="gl-lead"><p><Rich text={block.text} /></p><English of={block.text} text={block.en} /></div>;
     case 'concept': return <section className={`gl-concept gl-tone-${block.tone}`} data-block="concept">
       <div className="gl-concept-copy">
-        <header><span className="gl-badge">{block.label}</span><English of={block.label} text={block.en} /></header>
+        <header><span className="gl-badge">{block.label}</span><English of={block.label} text={block.en} gloss /></header>
         <h3>{block.question}<English of={block.question} tight /></h3>
         <p className="gl-meaning"><Rich text={block.meaning} /></p>
         <English of={block.meaning} />
@@ -496,7 +478,6 @@ export function LiveBlock({ block, where }: { block: Block; where: Where }) {
     case 'compare': return <Card kind="compare" title={block.title}><div className="gl-compare-grid">{block.columns.map((col, k) => <article key={k} className={`gl-tone-${col.tone}`}>
       <span className="gl-badge">{col.label}</span><p><Rich text={col.sentence} /></p><English of={col.sentence} tight /><small>{col.idea}</small><English of={col.idea} text={col.en} />
     </article>)}</div></Card>;
-    case 'decide': return <Decide block={block} />;
     case 'tip': return <aside className="gl-tip"><span aria-hidden="true">{block.icon}</span><div><h4>{block.title}<English of={block.title} tight /></h4><p><Rich text={block.text} /></p><English of={block.text} text={block.en} /></div></aside>;
     case 'table': return <Card kind="ref-table" title={block.title}><div className="gl-table-wrap"><table className="gl-table"><thead><tr>{block.head.map((h, k) => <th key={k} scope="col"><Rich text={h} /><English of={h} tight /></th>)}</tr></thead><tbody>{block.rows.map((row, r) => <tr key={r}>{row.map((cell, c) => c === 0 ? <th key={c} scope="row"><Rich text={cell} /><English of={cell} tight /></th> : <td key={c}><Rich text={cell} /><English of={cell} tight /></td>)}</tr>)}</tbody></table></div>{block.note && <p className="gl-note"><Rich text={block.note} /><English of={block.note} /></p>}</Card>;
     case 'mistakes': return <Mistakes block={block} />;
@@ -512,7 +493,7 @@ export function LiveBlock({ block, where }: { block: Block; where: Where }) {
     case 'listen': return <Listen block={block} where={where} />;
     case 'talk': return <Talk block={block} where={where} />;
     case 'write': return <Write block={block} where={where} />;
-    case 'recap': return <div className="gl-recap">{block.items.map((item, r) => <article key={r} className={`gl-tone-${item.tone}`}><span className="gl-badge">{item.label}</span><English of={item.label} text={item.en} /><code>{item.formula}<English of={item.formula} tight /></code><p>{item.example}</p><English of={item.example} tight /><small>{item.caption}<English of={item.caption} tight /></small></article>)}</div>;
+    case 'recap': return <div className="gl-recap">{block.items.map((item, r) => <article key={r} className={`gl-tone-${item.tone}`}><span className="gl-badge">{item.label}</span><English of={item.label} text={item.en} gloss /><code>{item.formula}<English of={item.formula} tight /></code><p>{item.example}</p><English of={item.example} tight /><small>{item.caption}<English of={item.caption} tight /></small></article>)}</div>;
     case 'review': return <Review />;
     case 'restart': return <Restart />;
     case 'link': return <section className="gl-next" data-block="link"><h3>{block.title}<English of={block.title} tight /></h3><p><Rich text={block.text} /></p><English of={block.text} text={block.en} /><a className="gl-primary" href={block.href} data-next-link>{block.label} →<English of={block.label} tight /></a></section>;

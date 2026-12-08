@@ -110,19 +110,12 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'ATENUADO', sentence: '[[Habrías podido avisar|orange]].', idea: 'Señala la alternativa con cortesía.', en: 'Points to the alternative politely.' },
             { tone: 'neutral', label: 'MÁS SUAVE', sentence: 'Quizá **habría sido mejor** avisar.', idea: 'Despersonaliza la crítica.', en: 'Makes the criticism impersonal.' },
           ] },
+          { kind: 'tip', icon: '🔍', title: 'Como referencia: la conjetura sobre el pasado · For reference: guessing about the past', text: 'También vas a oír «habría» para **suponer** algo anterior a otro momento pasado: «No contestó. **Habría salido** ya» (= probablemente ya había salido). Hoy no la practicamos: basta con reconocerla.', en: 'You will also hear habría used to guess about something before another past moment: “He didn’t answer. He must have left already.” We don’t practise it today; just recognise it.' },
+          { kind: 'tip', icon: '⚖', title: 'No lo confundas con el pluscuamperfecto · Don’t confuse it with the pluperfect', text: '«**Había** enviado el correo» cuenta un hecho real. «**Habría** enviado el correo» imagina, prevé o critica: el hecho no se confirma.', en: '“Había enviado” (had sent) reports a real fact. “Habría enviado” (would have sent) imagines, predicts or criticises: the fact is not confirmed.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué frase critica con más tacto a un compañero?', options: ['Tenías que llamar al cliente.', 'Habrías podido llamar al cliente.', 'Llamarás al cliente.'], answer: 1, why: '«Habrías podido + infinitivo» presenta la alternativa sin acusar.', en: 'Which sentence criticises a colleague more tactfully?' },
             { prompt: 'Para reconocer un error propio: «___ revisar los datos dos veces».', options: ['Habría debido', 'Habré debido', 'Debería revisar'], answer: 0, why: '«Habría debido + infinitivo» reconoce lo que se esperaba en el pasado.', en: 'To admit your own mistake: I should have checked the data twice.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero pregunta: ¿pasó o no pasó?', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase con «habría» y responde', steps: [
-            { q: '¿Hablas de una consecuencia que no se produjo porque una condición no se cumplió?', yes: 'Es un **resultado irreal**: «Si hubiera llovido, [[habríamos cancelado|blue]] la cena».', no: 'next' },
-            { q: '¿Repites lo que alguien esperaba tener terminado antes de una fecha?', yes: 'Es un **futuro desde el pasado**: «Pensé que para junio [[habría terminado|teal]]».', no: 'next' },
-            { q: '¿Señalas lo que alguien podía o debía haber hecho?', yes: 'Es un **reproche atenuado**: «[[Habrías podido preguntar|orange]]».', no: 'Revisa la frase: quizá necesitas otro tiempo, como el pretérito («terminé») o el pluscuamperfecto («había terminado»).' },
-          ] },
-          { kind: 'tip', icon: '🔍', title: 'Como referencia: la conjetura sobre el pasado · For reference: guessing about the past', text: 'También vas a oír «habría» para **suponer** algo anterior a otro momento pasado: «No contestó. **Habría salido** ya» (= probablemente ya había salido). Hoy no la practicamos: basta con reconocerla.', en: 'You will also hear habría used to guess about something before another past moment: “He didn’t answer. He must have left already.” We don’t practise it today; just recognise it.' },
-          { kind: 'tip', icon: '⚖', title: 'No lo confundas con el pluscuamperfecto · Don’t confuse it with the pluperfect', text: '«**Había** enviado el correo» cuenta un hecho real. «**Habría** enviado el correo» imagina, prevé o critica: el hecho no se confirma.', en: '“Había enviado” (had sent) reports a real fact. “Habría enviado” (would have sent) imagines, predicts or criticises: the fact is not confirmed.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Errores típicos incluso en B2.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno dice en voz alta la versión correcta antes de que la muestres y explica la regla con sus palabras.', self: 'Lee cada frase, encuentra el error y di la versión correcta antes de tocar.' } },
@@ -243,7 +236,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Encuentra el error', blocks: [
           { kind: 'fix', items: [
-            { sentence: 'Si habría estudiado más, habría aprobado.', ok: false, options: ['Si hubiera estudiado más, habría aprobado.', 'Si estudiaría más, habría aprobado.', 'Si habría estudiado más, aprobaría.'], answer: 0, why: 'La condición pasada va con «si + hubiera».' },
             { sentence: 'Sin tu ayuda, no lo habría conseguido.', ok: true, why: 'Correcta: condición implícita («sin tu ayuda») y resultado irreal.' },
             { sentence: 'Creí que a las nueve habremos terminado.', ok: false, options: ['Creí que a las nueve habríamos terminado.', 'Creí que a las nueve hemos terminado.', 'Creí que a las nueve terminaremos.'], answer: 0, why: 'Con un verbo de pensamiento en pasado, el futuro compuesto pasa a condicional compuesto.' },
             { sentence: 'Los vecinos habrían protestados si lo hubieran sabido.', ok: false, options: ['Los vecinos habrían protestado si lo hubieran sabido.', 'Los vecinos habrían protestados si lo habrían sabido.', 'Los vecinos habían protestado si lo hubieran sabido.'], answer: 0, why: 'El participio con «haber» no lleva plural.' },
@@ -253,7 +245,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye y transforma', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['habría', 'Si', 'lo', 'hubiera', 'sabido', 'te', 'llamado'], accept: ['Si lo hubiera sabido te habría llamado', 'Te habría llamado si lo hubiera sabido'], en: 'If I had known, I would have called you.' },
             { tiles: ['para', 'Pensé', 'que', 'junio', 'habría', 'terminado'], accept: ['Pensé que para junio habría terminado'], en: 'I thought I would have finished by June.' },
             { tiles: ['podido', 'Habrías', 'avisar', 'antes'], accept: ['Habrías podido avisar antes'], en: 'You could have warned us earlier.' },
             { tiles: ['tu', 'Sin', 'ayuda', 'no', 'habríamos', 'lo', 'conseguido'], accept: ['Sin tu ayuda no lo habríamos conseguido', 'No lo habríamos conseguido sin tu ayuda'], en: 'Without your help, we wouldn’t have managed it.' },

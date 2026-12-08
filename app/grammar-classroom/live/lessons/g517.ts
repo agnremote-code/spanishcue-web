@@ -96,10 +96,6 @@ export const lesson: LiveLesson = {
               { es: '[[Le informamos que|violet]] su beca ha sido aprobada.', en: 'Information as direct object, person as indirect: “le” for anyone. Especially frequent in Latin American correspondence.' },
               { es: 'Al portero [[le llamaron la atención|violet]] por el retraso; a la directora [[la llamaron|blue]] por teléfono.', en: '“Llamar la atención a alguien”: the person is indirect. Phoning someone: the person is direct.' },
             ] },
-          { kind: 'decide', title: '¿Lo / la o le con «informar»? · Lo / la or le with “informar”?', steps: [
-            { q: '¿Lo informado va introducido por «de» (de que…, de la decisión)?', yes: 'La persona es el directo: lo, la, los, las. (Le, con usted o con un hombre, es leísmo admitido.)', no: 'Sigue con la pregunta 2.' },
-            { q: '¿Lo informado es el directo, sin preposición (que…, la decisión)?', yes: 'La persona es el indirecto: le, les, para hombres y mujeres.', no: 'Revisa la frase: quizá falta el «de» que exige la persona como directo (*la informamos que).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'A una estudiante: «___ informamos de que el examen se ha aplazado».', options: ['La', 'Les', 'Las'], answer: 0, why: 'Construcción con «de»: la estudiante es el directo, femenino singular: la. («Le», con usted, sería leísmo de cortesía admitido.)', en: 'To a female student: “We inform you that the exam has been postponed.”' },
             { prompt: '«A la nueva becaria ___ ayudó su tutora con el proyecto». ¿Qué forma es la más general?', options: ['lo', 'les', 'la'], answer: 2, why: 'Ayudar es transitivo en el uso general: la persona es el directo, femenino: la.', en: 'Which form is the most general here?' },

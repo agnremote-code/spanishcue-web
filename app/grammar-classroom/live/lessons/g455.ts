@@ -107,10 +107,6 @@ export const lesson: LiveLesson = {
               { es: '[[Cuanto más practiques|orange]] el formado, más rápido te saldrá.', en: 'The more you practise shaping the loaves, the faster you’ll get.' },
             ],
             note: 'En un marco pasado el subjuntivo pasa al imperfecto (clase 130): «Rosa nos dijo que cuanto antes **empezáramos**, mejor». Para hábitos del pasado, indicativo: «cuanto más **amasaba**, más se cansaba».' },
-          { kind: 'decide', title: '¿Qué modo en el primer miembro?', steps: [
-            { q: '¿Hablas de algo general, habitual o ya ocurrido?', yes: '**Indicativo**: «cuanto más **leo**, más entiendo»; «cuanto más **amasaba**, más se cansaba».', no: 'next' },
-            { q: '¿Hablas de algo futuro o hipotético desde ahora?', yes: '**Presente de subjuntivo**: «cuanto antes **llegues**, mejor».', no: 'Si el marco es pasado (dijo que…, pensaba que…): **imperfecto de subjuntivo**: «dijo que cuanto antes **llegara**, mejor».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Mañana es la inauguración. Rosa: «Cuanto más temprano ___ el horno, menos estrés tendrás».', options: ['enciendes', 'enciendas', 'encenderás'], answer: 1, why: 'Habla de mañana: futuro → presente de subjuntivo. Nunca futuro después de «cuanto».', en: 'The earlier you light the oven, the less stressed you’ll be.' },
             { prompt: 'En general, cuantas más horas ___ la masa en la nevera, más sabor tiene.', options: ['pasa', 'pase', 'pasará'], answer: 0, why: '«En general»: una regla que siempre se cumple → indicativo, pasa.', en: 'As a rule, the more hours the dough spends in the fridge, the more flavour it has.' },

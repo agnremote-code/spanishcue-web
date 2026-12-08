@@ -104,6 +104,13 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/verdad-general-g140-english-additions-20261207.json',
+  'docs/audits/monedas-solo-monedas-english-additions-20261202.json',
+  'docs/audits/entrenador-personal-english-additions-20261203.json',
+  'docs/audits/grammar-pdf-english-additions-20261203.json',
+  'docs/audits/precios-trimestral-20261203-english-additions.json',
+  'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',
+  'docs/audits/clasicas-semana-20261203-english-additions.json',
   'docs/audits/monedas-pagos-modernos-english-additions-20261202.json',
   'docs/audits/guias-ingles-fase7-english-additions-20261201.json',
   'docs/audits/fuente-unica-precios-english-20261201.json',
@@ -159,6 +166,9 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/grammar-course-english-additions-20261020.json',
   'docs/audits/grammar-course-extensions-english-additions-20261111.json',
   'docs/audits/grammar-course-monedas-english-additions-20261116.json',
+  'docs/audits/grammar-course-pronombres-english-additions-20261202.json',
+  'docs/audits/grammar-course-pronombres-posesivos-english-additions-20261204.json',
+  'docs/audits/grammar-course-numeros-cardinales-english-additions-20261204.json',
   'docs/audits/article-immersive-english-additions-20261009.json',
   'docs/audits/instagram-funnel-english-additions-20261009.json',
   'docs/audits/article-studio-english-additions-20261009.json',
@@ -208,6 +218,10 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/la-vendimia-english-additions-20261130.json',
   'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
+  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
+  'docs/audits/refugio-de-montana-english-additions-20261207.json',
+  'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
+  'docs/audits/en-toggle-completo-english-additions-20261204.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
@@ -265,6 +279,12 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(legalReviewedPath))reviewed.push(...JSON.parse(readFileSync(legalReviewedPath,'utf8')).changes);
   const sourceOfTruthReviewedPath=resolve(root,'docs/audits/fuente-unica-precios-english-20261201.json');
   if(existsSync(sourceOfTruthReviewedPath))reviewed.push(...JSON.parse(readFileSync(sourceOfTruthReviewedPath,'utf8')).changes);
+  const pricingThreePlansReviewedPath=resolve(root,'docs/audits/pricing-3-planes-english-20261204.json');
+  if(existsSync(pricingThreePlansReviewedPath))reviewed.push(...JSON.parse(readFileSync(pricingThreePlansReviewedPath,'utf8')).changes);
+  const pricingEnCentroPath=resolve(root,'docs/audits/pricing-en-centro-faq-20261207.json');
+  if(existsSync(pricingEnCentroPath))reviewed.push(...JSON.parse(readFileSync(pricingEnCentroPath,'utf8')).changes);
+  const referralCashPath=resolve(root,'docs/audits/referidos-efectivo-english-20261208.json');
+  if(existsSync(referralCashPath))reviewed.push(...JSON.parse(readFileSync(referralCashPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

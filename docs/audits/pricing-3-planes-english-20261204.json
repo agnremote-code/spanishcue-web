@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "authorization": "Owner standing approval (Ale) for English copy: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH) and «aprobar todo sin mia nutiorizacion» (2026-12-03). Applied to the /pricing redesign Ale asked for on 2026-12-04 (cmsg_01Gr5R4j3t2Yet65UcmhcVhA299agM1tWZb2oe7qEnaqtP: three plans side by side, free / monthly / annual, one «Contratar» button each). The removed English belongs to the old PRO card, the 3-step explainer and the stacked checkout buttons that this redesign replaces on purpose.",
+  "changes": [
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "kind": "english-added",
+      "text": "Coming soon"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "kind": "english-added",
+      "text": "Subscribe"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "kind": "english-added",
+      "text": "or pay with PayPal"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "real lessons"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "paths"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Experience the product through real lessons, not an empty demo."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "No card required"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Try the My students demo"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "LAUNCHING SOON"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "The complete library"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Unlimited access"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Pronunciation and vocabulary"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "New lessons added to the platform"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "NO COMPLEXITY"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "One free account. One PRO plan."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Try"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Open complete lessons from every category."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Decide"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "See whether it fits the way you teach."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Unlock"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Reserve"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Move to PRO only when you want the full library."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Save your place with no payment and get notice before launch."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "The complete library, unlimited"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "3D worlds and classic lessons"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "New lessons every week"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "FREE"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "No card. Get to know the product through real lessons."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Start free"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Free 3D lesson"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "My students demo"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "MONTHLY"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "PRO monthly"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "/ month"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "No commitment. Cancel anytime."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Open my library"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Renews every month. Final price, taxes included."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "BEST VALUE · ${annual.saveUpper}"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "PRO annual"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "${usd(Math.round(annualCents / 12), \"en\")} a month"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Open my library"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "One card payment a year. Renews every year. Final price, taxes included."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "FOUNDING TEACHERS · LAUNCHING SOON"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "By pressing «Subscribe» you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies. Pay first, then link the purchase to your account."
+    }
+  ]
+}

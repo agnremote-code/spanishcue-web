@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "la subordinación múltiple",
+   "en": "multiple subordination"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "el antecedente",
+   "en": "antecedent"
+  },
+  {
+   "es": "el verbo principal",
+   "en": "main verb"
+  },
+  {
+   "es": "la capa",
+   "en": "layer"
+  },
+  {
+   "es": "la relativa",
+   "en": "relative clause"
+  },
+  {
+   "es": "el peldaño",
+   "en": "step (of a staircase)"
+  },
+  {
+   "es": "aligerar",
+   "en": "to lighten"
+  },
+  {
+   "es": "posponer",
+   "en": "to place after"
+  },
+  {
+   "es": "el poseedor",
+   "en": "possessor"
+  },
+  {
+   "es": "el candidato",
+   "en": "candidate"
+  },
+  {
+   "es": "el encapsulador nominal",
+   "en": "summarising noun phrase"
+  },
+  {
+   "es": "la inquilina",
+   "en": "tenant (female)"
+  },
+  {
+   "es": "el recurso",
+   "en": "appeal (legal)"
+  },
+  {
+   "es": "la ambigüedad",
+   "en": "ambiguity"
+  },
+  {
+   "es": "retomar",
+   "en": "to pick up, to refer back to"
+  },
+  {
+   "es": "agotado",
+   "en": "exhausted"
+  },
+  {
+   "es": "el abogado",
+   "en": "lawyer"
+  }
+ ],
+ "en": {
+  "Subordinación múltiple sin pérdida de referentes": "Multiple subordination without losing referents",
+  "Escribir oraciones largas con varias subordinadas sin que el lector pierda el sujeto, el verbo ni a quién se refiere cada pronombre.": "Write long sentences with several subordinate clauses without the reader losing the subject, the verb or who each pronoun refers to.",
+  "Cinco «que» con funciones distintas; el verbo principal llega tarde; «debe», «su» y «lo que» admiten varias lecturas.": "Five «que» with different functions; the main verb arrives late; «debe», «su» and «lo que» allow several readings.",
+  "Sigue habiendo subordinación (que…, al firmar…), pero cada verbo tiene un sujeto visible y cada pronombre, un solo candidato.": "There is still subordination (que…, al firmar…), but each verb has a visible subject and each pronoun only one candidate.",
+  "Una oración compleja se lee bien cuando el lector encuentra pronto el **sujeto** y el **verbo principal** y sabe en cada momento de qué capa viene cada dato. Se lee mal cuando entre el sujeto y su verbo se acumulan relativas, o cuando no está claro si un «que» es relativo o conjunción.": "A complex sentence reads well when the reader finds the **subject** and the **main verb** early and knows at every moment which layer each piece of information comes from. It reads badly when relative clauses pile up between the subject and its verb, or when it is not clear whether a «que» is a relative or a conjunction.",
+  "Las relativas encadenadas forman una escalera: cada una cuelga del último nombre. Tres peldaños ya cansan. Para aligerar: convierte una relativa en participio o en «de + nombre» (el recurso **de la inquilina**), pospón el sujeto largo (Llegó el informe que…) o divide la oración.": "Chained relative clauses form a staircase: each one hangs from the last noun. Three steps are already tiring. To lighten it: turn a relative clause into a participle or «de + noun» (el recurso **de la inquilina** = the tenant's appeal), place the long subject after the verb (Llegó el informe que… = The report arrived that…) or split the sentence.",
+  "¿El informe de Ana, el de Marta o el de otra persona? «Su» no distingue poseedores.": "Ana's report, Marta's or someone else's? «Su» does not distinguish possessors.",
+  "¿Quién estaba agotada? El verbo no lleva sujeto y hay dos candidatas del mismo género.": "Who was exhausted? The verb has no subject and there are two candidates of the same gender.",
+  "QUE TRAS «DE + NOMBRE»": "QUE AFTER «DE + NOUN»",
+  "¿Firmó el abogado o la inquilina? «Que» no tiene género y puede ir con cualquiera de los dos nombres.": "Did the lawyer or the tenant sign? «Que» has no gender and can go with either noun.",
+  "No hay una herramienta mejor que las demás: elige la que deja **un solo candidato** con menos peso. «El mismo / la misma» como pronombre no es una solución: el DPD lo desaconseja.": "No tool is better than the others: choose the one that leaves **only one candidate** with the least weight. «El mismo / la misma» as a pronoun is not a solution: the DPD advises against it.",
+  "«Lo que» y «lo cual» retoman toda la oración anterior y van tras coma, dentro de la misma oración. Un **encapsulador nominal** (este + nombre) retoma la idea y además la **nombra**: así el lector sabe qué se retoma. Si «lo que» llega después de varias subordinadas, puede retomar cualquiera de ellas: entonces conviene el nombre.": "«Lo que» and «lo cual» refer back to the whole previous clause and follow a comma, within the same sentence. A **summarising noun phrase** (este + noun) refers back to the idea and also **names** it: that way the reader knows what is being referred to. If «lo que» comes after several subordinate clauses, it can refer to any of them: then the noun is better.",
+  "¿La abogada de quién?": "Whose lawyer?",
+  "«Su» puede ser de cualquiera de las dos. «De esta» señala a la última mencionada: la inquilina. (Pin «su» down.)": "«Su» could belong to either woman. «De esta» points to the last one mentioned: the tenant. (Pin «su» down.)"
+ }
+}

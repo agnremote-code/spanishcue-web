@@ -17,11 +17,24 @@ for(const path of paths)test(`activity bank serves printable Spanish HTML with t
  for(const type of ['BreadcrumbList','FAQPage'])assert.ok(schemas.some(s=>s['@type']===type),type);
  assert.ok(schemas.some(s=>['WebPage','CollectionPage'].includes(s['@type'])&&s.inLanguage==='es'));
  assert.ok(d.querySelector('a[href="/pricing"]'),'buy link');
- assert.match(d.querySelector('main').textContent,/US\$12,90 al mes/);
+ assert.match(d.querySelector('main').textContent,/US\$19,90 al mes/);
  if(path!=='/material-ele/actividades')assert.match(d.querySelector('main').textContent,/Descargar ficha en PDF/);
  assert.ok(d.querySelector('a[href="/material-ele"]'),'links the hub');
  dom.window.close();
 });
 test('unknown bank slugs are 404s',async()=>{
  for(const path of ['/material-ele/actividad/no-existe','/material-ele/ejercicio/no-existe','/material-ele/preguntas/z9'])assert.equal((await fetch(origin+path)).status,404,path);
+});
+
+test('the 10-minute hub lists every short activity by level, links each one and is indexable',async()=>{
+ const response=await fetch(origin+'/material-ele/actividades-de-10-minutos');assert.equal(response.status,200);
+ assert.equal(response.headers.get('x-robots-tag'),null);
+ const d=new JSDOM(await response.text()).window.document;
+ assert.equal(d.documentElement.lang,'es');assert.equal(d.querySelectorAll('h1').length,1);
+ assert.equal(d.querySelector('link[rel="canonical"]').href,'https://spanishcue.com/material-ele/actividades-de-10-minutos');
+ const schemas=[...d.querySelectorAll('script[type="application/ld+json"]')].map(s=>JSON.parse(s.textContent));
+ const list=schemas.find(s=>s['@type']==='CollectionPage');assert.ok(list&&list.mainEntity.numberOfItems>=100,'ItemList');
+ assert.ok(schemas.some(s=>s['@type']==='FAQPage'));
+ const cards=[...d.querySelectorAll('a[href^="/material-ele/actividad/"]')];assert.equal(cards.length,list.mainEntity.numberOfItems);
+ for(const level of ['a1','a2','b1','b2'])assert.ok(d.getElementById(level),level);
 });

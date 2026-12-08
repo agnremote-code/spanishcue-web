@@ -1153,6 +1153,18 @@
       "voice": "es-MX-DaliaNeural",
       "rate": "+0%",
       "text": "Hola, Marta, soy Lucía. Ya estoy en Buenos Aires. Hoy cambié doscientos dólares en una casa de cambio y ahora tengo muchísimos billetes. Aquí todo se cuenta en miles: un café cuesta tres mil quinientos pesos y el almuerzo me costó quince mil. La gente dice «luca» para decir mil pesos: «son quince lucas». En el mercado de San Telmo vi una mochila de cuero. Costaba noventa mil pesos, pero pregunté: «¿Me hace un descuento si pago en efectivo?». Y la pagué ochenta mil. En el taxi no tenían cambio, así que pagué con tarjeta. Y en una cafetería ni saqué la billetera: pagué con el celular, con un código QR. Aquí mucha gente paga con QR o por transferencia. Mañana viajo a Montevideo y allí hay otra moneda: el peso uruguayo. ¡Un beso!"
+    },
+    {
+      "id": 550,
+      "voice": "es-AR-TomasNeural",
+      "rate": "-4%",
+      "text": "Hola, Sofi, soy Nico. Me fui temprano a lo de mis viejos y vuelvo a la tarde. Tres cosas. Primero: hoy llega un paquete para mí. ¿Lo podés recibir vos? Dejámelo en mi cuarto, por favor. Segundo: las llaves que están en la mesa no son mías, son de Raúl, el portero. Dáselas cuando lo veas. Tercero: la planta del balcón. Siempre me olvido de regarla. ¿Me hacés el favor? Ah, y a la noche te invito unas empanadas. A mí me encantan las de carne; ¿a vos cuáles te gustan? Bueno, me voy, que se hace tarde. ¡Chau!"
+    },
+    {
+      "id": 551,
+      "voice": "es-MX-JorgeNeural",
+      "rate": "-10%",
+      "text": "Hola, Paula, soy Javier. Te llamo por el mercadillo solidario del sábado. Es en el colegio, en la calle Mayor, número dieciséis, y empieza a las diez. Somos veintiún voluntarios y tenemos treinta y una mesas. Ya hay ciento cincuenta libros y quinientas camisetas. Los precios son fáciles: un libro grande cuesta un euro con treinta, una camiseta, tres euros, y una pulsera, cincuenta céntimos. Queremos juntar dos mil euros para la biblioteca. Ah, y la señora Ruiz, la vecina de noventa y nueve años, viene a ayudar. ¡Este año el colegio cumple cien años! Si tienes preguntas, llámame al seis, cuatro, cinco, setenta y ocho, veintiuno, treinta y nueve. ¡Hasta el sábado!"
     }
   ]
 }

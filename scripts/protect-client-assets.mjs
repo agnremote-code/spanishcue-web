@@ -142,6 +142,8 @@ const publicRoots = new Set([
   // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
   "app/acceso/LessonPurchase.tsx",
   "app/clase-suelta/gracias/ThankYou.tsx",
+  // «Pack de gramática por nivel» buy button on the public /packs pages.
+  "app/packs/PackBuy.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",
@@ -546,7 +548,14 @@ for (const [id, body] of Object.entries(autoestudioBodies)) {
   if (deep.length === 80 && workerText.includes(deep)) throw new Error(`Autoestudio module ${id} body is still inside the Worker bundle`);
 }
 for (const [slug, body] of Object.entries(clasicasBodies)) {
-  for (const level of Object.values(JSON.parse(body))) {
+  const parsed = JSON.parse(body);
+  // «Habla ya» classes (app/clasicas-ui/habla-ya) carry one mission, not seven levels of questions.
+  if (Array.isArray(parsed.bloques)) {
+    const probe = parsed.bloques[2].habla[0].es;
+    if (workerText.includes(probe)) throw new Error(`Habla ya ${slug} content is still inside the Worker bundle`);
+    continue;
+  }
+  for (const level of Object.values(parsed)) {
     const question = level.categorias[2].questions[3];
     const probe = typeof question === "string" ? question : question.es;
     if (workerText.includes(probe)) throw new Error(`Classic conversation ${slug} questions are still inside the Worker bundle`);

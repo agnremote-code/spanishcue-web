@@ -155,10 +155,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SOY', sentence: '[[Soy|blue]] Alex. [[Soy|blue]] de Australia.', idea: 'Identidad: no cambia de hoy a mañana.', en: 'I am Alex. I am from Australia.' },
             { tone: 'teal', label: 'ESTOY', sentence: '[[Estoy|teal]] feliz. [[Estoy|teal]] en Sídney.', idea: 'Un estado o un lugar: hoy sí, mañana quizás no.', en: 'I am happy. I am in Sydney.' },
           ] },
-          { kind: 'decide', title: 'Tu frase empieza con «I am…». Responde', steps: [
-            { q: '¿Dices tu nombre, de dónde eres, tu trabajo o de qué eres fan? (name, origin, job, fan of…)', yes: 'Usa **soy**: «Soy Alex», «Soy de Australia».', no: 'next' },
-            { q: '¿Dices cómo te sientes o dónde estás? (how you feel, where you are)', yes: 'Usa **estoy**: «Estoy bien», «Estoy en casa».', no: 'Pregunta a tu profesor. Hoy solo necesitas soy y estoy.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ muy feliz.', options: ['Estoy', 'Soy'], answer: 0, why: 'Feliz es un estado: estoy.', en: 'I am very happy.' },
             { prompt: '___ de Australia.', options: ['Soy', 'Estoy'], answer: 0, why: 'De dónde eres = identidad: soy.', en: 'I am from Australia.' },

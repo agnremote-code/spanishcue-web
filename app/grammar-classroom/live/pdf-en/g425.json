@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "la anécdota",
+   "en": "anecdote"
+  },
+  {
+   "es": "el marcador",
+   "en": "discourse marker"
+  },
+  {
+   "es": "la escena",
+   "en": "scene"
+  },
+  {
+   "es": "el hecho",
+   "en": "event"
+  },
+  {
+   "es": "la sorpresa",
+   "en": "surprise"
+  },
+  {
+   "es": "el final",
+   "en": "ending"
+  },
+  {
+   "es": "resulta que",
+   "en": "it turns out that"
+  },
+  {
+   "es": "al rato",
+   "en": "a while later"
+  },
+  {
+   "es": "de repente",
+   "en": "suddenly"
+  },
+  {
+   "es": "total, que",
+   "en": "anyway, the upshot is"
+  },
+  {
+   "es": "menos mal que",
+   "en": "thank goodness"
+  },
+  {
+   "es": "al final",
+   "en": "in the end"
+  },
+  {
+   "es": "por fin",
+   "en": "at last"
+  },
+  {
+   "es": "¡qué va!",
+   "en": "no way!"
+  },
+  {
+   "es": "el alivio",
+   "en": "relief"
+  },
+  {
+   "es": "el fondo",
+   "en": "background"
+  },
+  {
+   "es": "la boda",
+   "en": "wedding"
+  },
+  {
+   "es": "el oyente",
+   "en": "listener"
+  }
+ ],
+ "en": {
+  "Narración de anécdotas con marcadores": "Telling anecdotes with discourse markers",
+  "Contar una anécdota personal con escena, hechos, sorpresa y final, y reaccionar cuando otra persona te cuenta la suya.": "Telling a personal anecdote with a scene, events, a surprise and an ending, and reacting when another person tells you theirs.",
+  "Es correcto, pero plano: no hay escena, ni sorpresa, ni final.": "It’s correct, but flat: there’s no scene, no surprise and no ending.",
+  "Un marcador abre, otro cierra, y el oyente quiere saber el resto.": "One marker opens, another closes, and the listener wants to know the rest.",
+  "Ya conoces estas formas (clases 047–050, 086 y 087). Lo nuevo es usarlas **juntas**: la escena en imperfecto, los hechos en indefinido y, cuando hace falta volver atrás, el pluscuamperfecto.": "You already know these forms (classes 047–050, 086 and 087). What’s new is using them **together**: the scene in the imperfect, the events in the preterite and, when you need to go back, the pluperfect.",
+  "Los dos hechos casi a la vez: llegué y, en ese momento, salió. ¡Quizá lo vi salir!": "The two events almost at the same time: I arrived and, at that moment, it left. Maybe I saw it leave!",
+  "Primero salió el tren; después llegué yo. Lo perdí.": "First the train left; then I arrived. I missed it.",
+  "Los marcadores le dicen al oyente en qué parte de la historia estás. **Resulta que** presenta el problema; **al rato** dice que pasó un poco de tiempo; **de repente** anuncia la sorpresa; **total, que** resume y salta al resultado; **menos mal que** + indicativo valora algo que salvó la situación.": "Markers tell the listener which part of the story you’re in. **Resulta que** introduces the problem; **al rato** says a little time went by; **de repente** announces the surprise; **total, que** sums up and jumps to the result; **menos mal que** + indicative comments on something that saved the situation.",
+  "«Total, que…» y «¡Qué va!» son muy coloquiales: perfectos para hablar con amigos o compañeros, no para un informe. «Menos mal que» va con **indicativo**: «menos mal que **había** otro tren».": "“Total, que…” and “¡Qué va!” are very colloquial: perfect for talking with friends or colleagues, not for a report. “Menos mal que” takes the **indicative**: “menos mal que **había** otro tren”.",
+  "MIENTRAS + imperfecto · el fondo": "MIENTRAS + imperfect · the background",
+  "Mientras presenta la acción en curso, el fondo: imperfecto.": "Mientras presents the ongoing action, the background: imperfect.",
+  "DE REPENTE + indefinido · el hecho": "DE REPENTE + preterite · the event",
+  "De repente presenta un hecho puntual que interrumpe: indefinido.": "De repente presents a one-off event that interrupts: preterite.",
+  "AL FINAL · el resultado": "AL FINAL · the result",
+  "POR FIN · el alivio": "POR FIN · the relief",
+  "Sin reacciones, la persona que cuenta siente que no la escuchas. Una reacción corta cada dos o tres frases es suficiente.": "Without reactions, the person telling the story feels you aren’t listening. A short reaction every two or three sentences is enough.",
+  "¿Qué tal la boda?": "How was the wedding?"
+ }
+}

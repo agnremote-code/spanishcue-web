@@ -105,10 +105,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero mira el sustantivo.', blocks: [
-          { kind: 'decide', title: 'Piensa en un sustantivo y un adjetivo', steps: [
-            { q: '¿El adjetivo termina en **-o** o es una nacionalidad?', yes: 'Cambia por género y número: [[nuevo|blue]], [[nueva|blue]], [[nuevos|blue]], [[nuevas|blue]] · [[español|violet]], [[española|violet]].', no: 'next' },
-            { q: '¿El sustantivo es plural?', yes: 'Agrega **-s** (vocal) o **-es** (consonante): [[grandes|teal]], [[azules|teal]].', no: 'No cambia: una casa [[grande|teal]], un hotel [[grande|teal]].' },
-          ] },
           { kind: 'compare', title: 'Dos tipos de adjetivos', columns: [
             { tone: 'blue', label: 'CAMBIA POR GÉNERO', sentence: 'una sala [[pequeña|blue]] · un salón [[pequeño|blue]]', idea: 'Terminación -o: cuatro formas.', en: 'four forms' },
             { tone: 'teal', label: 'UNA FORMA', sentence: 'una sala [[grande|teal]] · un salón [[grande|teal]]', idea: 'Terminación -e o consonante: dos formas.', en: 'two forms' },

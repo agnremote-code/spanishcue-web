@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "el adjetivo resultativo",
+   "en": "resultative adjective"
+  },
+  {
+   "es": "tener + participio",
+   "en": "to have (something) done"
+  },
+  {
+   "es": "llevar + participio",
+   "en": "to have done so far"
+  },
+  {
+   "es": "dejar + participio",
+   "en": "to leave (something) done"
+  },
+  {
+   "es": "quedar(se) + participio",
+   "en": "to end up"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "el objeto directo",
+   "en": "direct object"
+  },
+  {
+   "es": "dejar dicho",
+   "en": "to leave word"
+  },
+  {
+   "es": "leído",
+   "en": "well-read"
+  },
+  {
+   "es": "atrevido",
+   "en": "daring"
+  },
+  {
+   "es": "callado",
+   "en": "quiet"
+  },
+  {
+   "es": "entendido",
+   "en": "expert"
+  },
+  {
+   "es": "agradecido",
+   "en": "grateful"
+  },
+  {
+   "es": "despierto",
+   "en": "awake"
+  },
+  {
+   "es": "frito",
+   "en": "fried"
+  },
+  {
+   "es": "impreso",
+   "en": "printed"
+  },
+  {
+   "es": "borracho",
+   "en": "drunk"
+  }
+ ],
+ "en": {
+  "Participios y adjetivos resultativos": "Participles and resultative adjectives",
+  "Contar qué tienes hecho, cuánto llevas, cómo dejaste las cosas y cómo quedaron, con el participio que concuerda cuando debe.": "Saying what you have done, how much you’ve done so far, how you left things and how they ended up, with a participle that agrees when it should.",
+  "El mismo participio, tres miradas": "The same participle, three views",
+  "La acción realizada. El participio no cambia: escrito.": "The action carried out. The participle doesn’t change: escrito.",
+  "El resultado que Marina tiene ahora, listo para usar. Concuerda con «páginas».": "The result Marina has now, ready to use. It agrees with “páginas”.",
+  "Cómo terminó una situación, muchas veces sin que nadie lo quisiera. Concuerda con «la ventana».": "How a situation ended, often without anyone wanting it. It agrees with “la ventana”.",
+  "Cuenta lo hecho **hasta ahora** en una tarea que **sigue abierta**, casi siempre con una cantidad: cinco libros, la mitad, doscientos kilómetros. El participio concuerda con el objeto. No lo confundas con **llevar + gerundio**, que mide el **tiempo** que dura la actividad.": "It tells what has been done **so far** in a task that **is still open**, almost always with a quantity: five books, half, two hundred kilometres. The participle agrees with the object. Don’t confuse it with **llevar + gerund**, which measures the **time** the activity lasts.",
+  "«Dejar dicho» y «dejar escrito» admiten una oración: «Dejé dicho que me llamaran». Entonces el participio no cambia. Con cosas se usan quedar y quedarse: «La ventana quedó / se quedó abierta»; con personas, lo normal es quedarse: «Me quedé dormida».": "“Dejar dicho” and “dejar escrito” accept a clause: “Dejé dicho que me llamaran”. Then the participle doesn’t change. With things, quedar and quedarse are used: “La ventana quedó / se quedó abierta”; with people, quedarse is normal: “Me quedé dormida”.",
+  "Según la RAE, **imprimir, freír y proveer** tienen dos participios válidos en los tiempos compuestos; como adjetivo se prefiere la forma irregular. «Frito» es la forma más usada, también con haber; con imprimir, las dos («he imprimido», «he impreso») se oyen y la preferencia cambia según la zona. **Despierto, suelto, electo** son solo adjetivos: «*me he despierto» es un error.": "According to the RAE, **imprimir, freír and proveer** have two valid participles in compound tenses; as an adjective the irregular form is preferred. “Frito” is the most used form, also with haber; with imprimir, both (“he imprimido”, “he impreso”) are heard and the preference varies by region. **Despierto, suelto, electo** are only adjectives: “*me he despierto” is a mistake.",
+  "Algunos participios se han hecho adjetivos con un sentido **activo**: describen a quien hace algo o lo provoca. Una persona **leída** ha leído mucho; una **atrevida** se atreve; una **callada** habla poco; una **entendida** sabe mucho de un tema; una **agradecida** da las gracias. Un viaje **cansado** cansa. Y **estar bebido** significa estar borracho, no «haber sido bebido».": "Some participles have become adjectives with an **active** meaning: they describe whoever does or causes something. A **leída** person has read a lot; an **atrevida** one dares; a **callada** one speaks little; an **entendida** one knows a lot about a subject; an **agradecida** one says thank you. A **cansado** journey is tiring. And **estar bebido** means being drunk, not “having been drunk”.",
+  "Todo casi listo": "Everything almost ready",
+  "TENER · LLEVAR · DEJAR": "TENER · LLEVAR · DEJAR",
+  "QUEDAR(SE) · IR · ANDAR": "QUEDAR(SE) · IR · ANDAR",
+  "Con haber, el participio no concuerda. Si quieres concordancia, cambia de verbo: llevar.": "With haber, the participle doesn’t agree. If you want agreement, change the verb: llevar.",
+  "Con tener, el participio concuerda con el objeto: tres páginas → escritas.": "With tener, the participle agrees with the object: tres páginas → escritas.",
+  "El objeto es un infinitivo: el participio queda en masculino singular, sea quien sea el sujeto.": "The object is an infinitive: the participle stays masculine singular, whoever the subject is.",
+  "«Despierto» es solo adjetivo (estoy despierto). Con haber: despertado.": "“Despierto” is only an adjective (estoy despierto). With haber: despertado.",
+  "Llegar no tiene objeto directo: tener + participio no es posible.": "Llegar has no direct object: tener + participle isn’t possible.",
+  "El tiempo va con gerundio; la cantidad de cosas hechas, con participio.": "Time goes with a gerund; the number of things done, with a participle."
+ }
+}

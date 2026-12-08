@@ -15,10 +15,10 @@ import { THEORY } from "./theory";
 import { spokenText } from "./voice-clips";
 import { promoWeekActive } from "../promo-config";
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_PERCENT } from "../promo-config";
-import { TRAINER_ACCESS_PATH, TRAINER_PATH, theoryRows, type Mood } from "./drill";
+import { TRAINER_ACCESS_PATH, TRAINER_PATH, formatCount, theoryRows, type Mood } from "./drill";
 import type { TenseKey } from "../conjugacion/engine";
 import {
-  DAILY_GOALS, DIALECT, DIALECTS, FREE_FREQUENCY_MAX, FREE_LIST_MAX, FREQUENCY_LIMITS, LEGACY_STORAGE_KEY, MOOD_NAMES, PRACTICE_MOODS,
+  DAILY_GOALS, DIALECT, DIALECTS, FREQUENCY_LIMITS, LEGACY_STORAGE_KEY, MOOD_NAMES, PRACTICE_MOODS,
   PRACTICE_TENSE, PRACTICE_TENSES, PRONOUNS, STORAGE_KEY_V2, VERBS_BY_FREQUENCY, answerPrefixOf, answersFor, cardOf, changeRating, check,
   checkVoice, conjugationOf, daily, diffMarks, dueCount, emptyState, frequencyRank, isDrillable, isIrregularForm, isNonPersonal, keyOf,
   linkQuery, parseList, parseState, poolFor, poolSize, pronounLabel, record, sanitizeSettings, selectNext, settingsFromLink, statsFor,
@@ -377,7 +377,10 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
           <span className="ent-summary-edit">Cambiar</span>
         </button>
       </div>
-      <p className="ent-meta">{size.toLocaleString("es")} formas en juego · {due} para repasar ahora</p>
+      <div className="ent-day" aria-label={`Meta del día: ${goal.done} de ${goal.goal}`}>
+        <span className="ent-day-bar" aria-hidden="true"><i style={{ width: `${goal.percent}%` }} /></span>
+        <p className="ent-meta">{formatCount(size)} formas en juego · {due} para repasar ahora</p>
+      </div>
 
       {celebrate && (
         <div className="ent-celebrate" role="status">
@@ -410,10 +413,12 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
               )}
             </div>
           </div>
-          {gloss && <p className="ent-gloss" lang="en">{gloss}</p>}
-          <p className="ent-verb" lang="es">{card.verb}</p>
-          <p className="ent-tense">{tenseInfo!.label}</p>
-          {card.pronoun !== "-" && <p className="ent-person" lang="es">{pronounLabel(card.tense, card.pronoun)}</p>}
+          <div className="ent-q" key={keyOf(card)}>
+            {gloss && <p className="ent-gloss" lang="en">{gloss}</p>}
+            <p className="ent-verb" lang="es">{card.verb}</p>
+            <p className="ent-tense">{tenseInfo!.label}</p>
+            {card.pronoun !== "-" && <p className="ent-person" lang="es">{pronounLabel(card.tense, card.pronoun)}</p>}
+          </div>
 
           {settings.mode === "flashcard" ? (
             <>
@@ -424,7 +429,7 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
                     {answers.length > 1 && <p className="ent-also" lang="es">También: {answers.slice(1).map((form) => fullAnswer(card, form)).join(", ")}</p>}
                     {isIrregularForm(card) && <p className="ent-irregular">Forma irregular</p>}
                   </>
-                ) : <p className="ent-hidden">Piénsalo y di la forma en voz alta</p>}
+                ) : <p className="ent-hidden"><span className="ent-slot" aria-hidden="true">?</span>Piénsalo y di la forma en voz alta</p>}
               </div>
               <div className="ent-actions">
                 {!revealed ? (
@@ -481,7 +486,7 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
           </span>
         </div>
       )}
-      {!pro && settings.tenses.every((tense) => !PRACTICE_TENSE.get(tense)!.pro) && <p className="ent-free-note">Versión gratis: presente e indefinido con los 100 verbos más usados.</p>}
+      {!pro && settings.tenses.every((tense) => !PRACTICE_TENSE.get(tense)!.pro) && <p className="ent-free-note">Versión gratis: presente e indefinido con todos los verbos.</p>}
 
       {theoryOpen && card && theoryTense && (
         <TheorySheet card={card} tense={theoryTense} vosotros={settings.pronouns.includes("vosotros")} onClose={() => { setTheoryOpen(false); if (settings.mode === "written") window.setTimeout(() => input.current?.focus(), 30); }} />
@@ -606,7 +611,6 @@ function VerbDetail({ verb, state, settings, updateSettings, canSpeakAloud, pro,
   const toggleCard = (key: string) => updateSettings({ excludedCards: excludedCards.has(key) ? settings.excludedCards.filter((item) => item !== key) : [...settings.excludedCards, key] });
   const statusFor = (card: Card) => statusOf(state.records[keyOf(card)] ? unpack(state.records[keyOf(card)]) : null);
   const rank = frequencyRank(verb);
-  const freeVerb = rank <= FREE_FREQUENCY_MAX;
 
   return (
     <section className="vt-panel ent-dict ent-detail" aria-labelledby="ent-verb-title">
@@ -629,7 +633,6 @@ function VerbDetail({ verb, state, settings, updateSettings, canSpeakAloud, pro,
         <button type="button" className={excluded ? "vt-primary" : "vt-ghost"} onClick={toggleVerb}>{excluded ? "Volver a practicar este verbo" : "No practicar este verbo"}</button>
         <a className="vt-link" href={verbPath(verb)} target="_blank" rel="noopener">Página completa de {verb} ↗</a>
       </div>
-      {!pro && !freeVerb && <p className="vt-notice">Este verbo está fuera de los 100 más usados: se practica con SpanishCue PRO. Las tablas se pueden consultar gratis.</p>}
       <p className="ent-legend">
         <span data-status="new">Nueva</span><span data-status="learning">Aprendiendo</span><span data-status="difficult">Difícil</span><span data-status="mastered">Dominada</span>
         <span className="ent-legend-irr">negrita = irregular</span> · toca ⊘ para excluir una forma
@@ -776,11 +779,10 @@ function SettingsPanel({ settings, updateSettings, pro, via, onLocked, canSpeakA
     updateSettings((current) => ({ ...current, tenses: PRACTICE_TENSES.map((tense) => tense.key).filter((item) => toggle(current.tenses, key).includes(item)) }));
   };
   const chooseFrequency = (value: number) => {
-    if (!pro && (value === 0 || value > FREE_FREQUENCY_MAX)) { onLocked(value ? `Los ${value} verbos más usados` : "Todos los verbos"); return; }
     updateSettings({ frequency: value, useList: false });
   };
   const saveList = () => {
-    const verbs = pro ? parsed.verbs : parsed.verbs.slice(0, FREE_LIST_MAX);
+    const verbs = parsed.verbs;
     updateSettings({ list: verbs, useList: verbs.length > 0 });
   };
   const copyLink = async () => {
@@ -791,7 +793,7 @@ function SettingsPanel({ settings, updateSettings, pro, via, onLocked, canSpeakA
   return (
     <section className="vt-panel ent-settings" aria-labelledby="ent-settings-title">
       <h2 id="ent-settings-title" className="vt-h">Ajustes</h2>
-      <p className="ent-meta">{poolSize(pool).toLocaleString("es")} formas en juego con estos filtros. Cambiar un filtro no borra tu progreso.</p>
+      <p className="ent-meta">{formatCount(poolSize(pool))} formas en juego con estos filtros. Cambiar un filtro no borra tu progreso.</p>
       {pro && <p className="vt-pro-on">{via === "pase" ? "Tu pase de alumno abre todos los tiempos y verbos." : "SpanishCue PRO: todos los tiempos y los verbos abiertos."}</p>}
 
       <Group title="Variante del español">
@@ -841,10 +843,9 @@ function SettingsPanel({ settings, updateSettings, pro, via, onLocked, canSpeakA
         <p className="ent-sub">Los más usados</p>
         <div className="vt-length ent-freq" role="radiogroup" aria-label="Cantidad de verbos">
           {FREQUENCY_LIMITS.map((value) => {
-            const lockedValue = !pro && (value === 0 || value > FREE_FREQUENCY_MAX);
             return (
-              <button type="button" role="radio" key={value} aria-checked={!settings.useList && settings.frequency === value} data-locked={lockedValue || undefined} onClick={() => chooseFrequency(value)}>
-                {lockedValue && "🔒 "}{value || "Todos"}
+              <button type="button" role="radio" key={value} aria-checked={!settings.useList && settings.frequency === value} onClick={() => chooseFrequency(value)}>
+                {value || "Todos"}
               </button>
             );
           })}
@@ -870,7 +871,6 @@ function SettingsPanel({ settings, updateSettings, pro, via, onLocked, canSpeakA
           <textarea id="ent-list" rows={2} lang="es" spellCheck={false} autoCapitalize="off" placeholder="tener, pedir, dormir, conducir…" value={listText} onChange={(event) => setListText(event.target.value)} />
           <small>
             {parsed.verbs.length} {parsed.verbs.length === 1 ? "verbo" : "verbos"}
-            {!pro && parsed.verbs.length > FREE_LIST_MAX && ` · gratis se practican los primeros ${FREE_LIST_MAX}`}
             {parsed.unknown.length > 0 && ` · no reconocidos: ${parsed.unknown.slice(0, 5).join(", ")}`}
           </small>
           <div className="ent-row">
@@ -946,7 +946,7 @@ function ProNote({ what, onClose, compact }: { what?: string; onClose?: () => vo
   if (compact) {
     return (
       <aside className="ent-pro-strip" aria-label="SpanishCue PRO">
-        <span><b>PRO</b> abre los 18 tiempos y formas, más de 1.200 verbos y listas sin límite.</span>
+        <span><b>PRO</b> abre los 18 tiempos y formas: imperfecto, futuro, subjuntivo, imperativo, compuestos y más.</span>
         <a className="vt-link" href={href}>{label} →</a>
       </aside>
     );
@@ -955,11 +955,10 @@ function ProNote({ what, onClose, compact }: { what?: string; onClose?: () => vo
     <aside className="vt-pro" aria-label="SpanishCue PRO">
       {onClose && <button type="button" className="vt-pro-close" onClick={onClose} aria-label="Cerrar">×</button>}
       <p className="vt-pro-kicker">SpanishCue PRO</p>
-      <p className="vt-pro-title">{what ? `${what} es parte de PRO` : "Practica todos los tiempos y más de 1.200 verbos"}</p>
+      <p className="vt-pro-title">{what ? `${what} es parte de PRO` : "Practica los 18 tiempos y formas"}</p>
       <ul>
         <li>Imperfecto, futuro, condicional, subjuntivo, imperativo, compuestos, gerundio y participio</li>
-        <li>Todos los verbos del diccionario y listas sin límite</li>
-        <li>Además, toda la biblioteca de clases listas para dar</li>
+                <li>Además, toda la biblioteca de clases listas para dar</li>
       </ul>
       <div className="vt-pro-cta"><a className="vt-primary" href={href}>{label}</a></div>
       <p className="vt-pro-student">¿Eres alumno? Si tu profe tiene SpanishCue PRO, abre su enlace de alumno y aquí tendrás todo abierto.</p>

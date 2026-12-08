@@ -88,18 +88,13 @@ export const lesson: LiveLesson = {
             { prompt: 'Si Irene no hablara inglés, no ___ el proyecto de Toronto el año pasado.', options: ['habría conseguido', 'consiguiera', 'conseguiría'], answer: 0, why: 'Rasgo actual (habla inglés) y resultado pasado («el año pasado»): condicional compuesto, habría conseguido.', en: 'If Irene didn’t speak English, she wouldn’t have won the Toronto project last year.' },
           ] },
         ] },
-        { title: 'El mapa completo · The full map', mascot: '/brand/mascot/speaking.webp', coach: 'Dos preguntas bastan. Two questions are enough.', blocks: [
+        { title: 'El mapa completo · The full map', mascot: '/brand/mascot/speaking.webp', blocks: [
           { kind: 'table', title: 'Cuatro combinaciones · Four combinations', head: ['Condición', 'Resultado', 'Ejemplo'], rows: [
             ['Ahora o siempre · si + imperfecto de subjuntivo', 'Ahora · condicional simple', 'Si [[viviera|blue]] en Bogotá, [[iría|teal]] a todas las reuniones.'],
             ['Pasado · si + pluscuamperfecto de subjuntivo', 'Pasado · condicional compuesto', 'Si [[hubiera visto|violet]] tu mensaje, [[habría ido|orange]] a la reunión de 2020.'],
             ['Pasado · si + pluscuamperfecto de subjuntivo', 'Ahora · condicional simple', 'Si no [[hubiera estudiado|violet]] Arquitectura, ahora no [[conocería|teal]] a Irene.'],
             ['Ahora o siempre · si + imperfecto de subjuntivo', 'Pasado · condicional compuesto', 'Si [[fuera|blue]] más puntual, [[habría llegado|orange]] a la comida.'],
           ], note: 'Las dos primeras filas son las hipótesis «puras» (clases 131 a 134); las dos últimas son las mixtas de esta clase.' },
-          { kind: 'decide', title: '¿Qué combinación necesitas? · Which combination?', steps: [
-            { q: '¿La condición es un hecho concreto del pasado y el resultado es cómo serían las cosas hoy?', yes: 'Mixta 1: «Si **hubiera aceptado** la beca, ahora **viviría** en Berlín».', no: 'next' },
-            { q: '¿La condición es un rasgo o una situación que dura, y el resultado es un hecho pasado?', yes: 'Mixta 2: «Si **fuera** más puntual, **habría llegado** a la comida».', no: 'next' },
-            { q: '¿La condición y el resultado son los dos del pasado?', yes: 'Pasado puro: «Si **hubiera visto** el mensaje, **habría ido**».', no: 'Presente puro: «Si **viviera** en Bogotá, **iría** a todas las reuniones».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Si no ___ a Irene en primer curso, ahora no seríamos amigos.', options: ['conociera', 'habría conocido', 'hubiera conocido'], answer: 2, why: 'Conocer a Irene es un hecho pasado (primer curso) y el resultado es actual: hubiera conocido → seríamos.', en: 'If I hadn’t met Irene in first year, we wouldn’t be friends now.' },
             { prompt: 'Si Daniel no fuera tan cabezota, ___ la alarma anoche, como le dije.', options: ['pondría', 'habría puesto', 'pusiera'], answer: 1, why: 'Rasgo permanente (es cabezota) y resultado pasado («anoche»): condicional compuesto, habría puesto.', en: 'If Daniel weren’t so stubborn, he would have set the alarm last night, as I told him.' },

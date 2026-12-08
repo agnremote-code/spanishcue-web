@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el relativo",
+   "en": "relative pronoun"
+  },
+  {
+   "es": "la preposición",
+   "en": "preposition"
+  },
+  {
+   "es": "el artículo",
+   "en": "article"
+  },
+  {
+   "es": "la contracción",
+   "en": "contraction"
+  },
+  {
+   "es": "con la que",
+   "en": "with whom, with which"
+  },
+  {
+   "es": "del que",
+   "en": "of which, about whom"
+  },
+  {
+   "es": "al que",
+   "en": "to whom, to which"
+  },
+  {
+   "es": "a quien",
+   "en": "to whom"
+  },
+  {
+   "es": "quienes",
+   "en": "who (plural)"
+  },
+  {
+   "es": "donde",
+   "en": "where"
+  },
+  {
+   "es": "depender de",
+   "en": "to depend on"
+  },
+  {
+   "es": "adaptarse a",
+   "en": "to adapt to"
+  },
+  {
+   "es": "interesarse por",
+   "en": "to be interested in"
+  },
+  {
+   "es": "el local",
+   "en": "premises"
+  },
+  {
+   "es": "la arquitecta",
+   "en": "architect"
+  },
+  {
+   "es": "el diseñador",
+   "en": "designer"
+  },
+  {
+   "es": "la fotógrafa",
+   "en": "photographer"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  }
+ ],
+ "en": {
+  "Relativos con preposición": "Relative pronouns with prepositions",
+  "Identificar con precisión personas, lugares y documentos con «con la que», «del que», «a quien» sin perder la preposición que pide el verbo.": "Identifying people, places and documents precisely with “con la que”, “del que”, “a quien” without losing the preposition the verb requires.",
+  "«Hablar» pide «con»: hablar **con** alguien.": "“Hablar” requires “con”: hablar **con** alguien.",
+  "«Con» se coloca delante del relativo. «La» concuerda con «arquitecta».": "“Con” goes before the relative. “La” agrees with “arquitecta”.",
+  "PREP. + ARTÍCULO + QUE": "PREP. + ARTICLE + QUE",
+  "La **preposición** depende del verbo de la relativa (hablar **con**, depender **de**, adaptarse **a**, interesarse **por**). El **artículo** concuerda en género y número con el nombre al que se refiere. Sirve para personas y cosas.": "The **preposition** depends on the verb in the relative clause (hablar **con**, depender **de**, adaptarse **a**, interesarse **por**). The **article** agrees in gender and number with the noun it refers to. It works for people and things.",
+  "Con «a» y «de» + «el», haz la contracción: **al que**, **del que**.": "With “a” and “de” + “el”, make the contraction: **al que**, **del que**.",
+  "La preposición no cambia con el género del nombre: cambia el artículo (el, la, los, las).": "The preposition doesn’t change with the gender of the noun: the article changes (el, la, los, las).",
+  "PREP. + QUIEN / QUIENES": "PREP. + QUIEN / QUIENES",
+  "**Quien** (singular) y **quienes** (plural) se usan **solo para personas** y **nunca llevan artículo**. Con preposición, alternan con «el / la / los / las que»: las dos formas son correctas. «Quien» suena un poco más formal.": "**Quien** (singular) and **quienes** (plural) are used **only for people** and **never take an article**. With a preposition, they alternate with “el / la / los / las que”: both forms are correct. “Quien” sounds a bit more formal.",
+  "Solo personas. Sin artículo. Concuerda en número: quien / quienes.": "Only people. No article. It agrees in number: quien / quienes.",
+  "Personas y cosas. El artículo concuerda: el / la / los / las.": "People and things. The article agrees: el / la / los / las.",
+  "El **artículo** vuelve al nombre anterior: si cambias el nombre, cambia el artículo, pero la **preposición se queda** (depende del verbo). Para lugares, también puedes usar **donde** en lugar de «en el que».": "The **article** points back to the previous noun: if you change the noun, the article changes, but the **preposition stays** (it depends on the verb). For places, you can also use **donde** instead of “en el que”.",
+  "La preposición «en» se mantiene en las cuatro: viene de «trabajar en».": "The preposition “en” stays in all four: it comes from “trabajar en”.",
+  "Andrea y Óscar, dos diseñadores, visitan un local para compartir con otros profesionales. Los recibe Laura, la arquitecta.": "Andrea and Óscar, two designers, visit premises to share with other professionals. Laura, the architect, shows them round.",
+  "Un mes después, Andrea presenta el espacio a Clara, una fotógrafa que se une al proyecto.": "A month later, Andrea presents the space to Clara, a photographer who is joining the project.",
+  "PREP. + EL / LA / LOS / LAS QUE": "PREP. + EL / LA / LOS / LAS QUE",
+  "«Adaptarse a»: la preposición no puede desaparecer.": "“Adaptarse a”: the preposition can’t disappear.",
+  "La preposición va delante del relativo y no se repite el pronombre.": "The preposition goes before the relative and the pronoun isn’t repeated.",
+  "«Quien» nunca lleva artículo.": "“Quien” never takes an article.",
+  "«Informe» es masculino: el artículo es «el» (de + el = del), no «lo».": "“Informe” is masculine: the article is “el” (de + el = del), not “lo”.",
+  "El artículo concuerda con «sala», femenino.": "The article agrees with “sala”, feminine.",
+  "No repitas la preposición ni el pronombre: «en la que» ya los incluye.": "Don’t repeat the preposition or the pronoun: “en la que” already includes them."
+ }
+}

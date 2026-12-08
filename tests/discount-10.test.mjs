@@ -79,7 +79,9 @@ test('checkout route: the 10% offer needs no account (pay first, account after) 
   assert.doesNotMatch(route, /discount_account_required/);
   const button = await readFile('app/acceso/CheckoutButton.tsx', 'utf8');
   assert.doesNotMatch(button, /Inicia sesión para reclamar tu 10/);
-  assert.match(route, /offer === "promo" \|\| offer === "discount10" \|\| offer === "daypass" \|\| offer === "annual88" \? null : referralCode/);
+  // «Trae a un colega» (2026-12-08): the code travels only with the half-price monthly, the annual and the 3 months.
+  assert.match(route, /referralOk && \(offer === "referral50" \|\| offer === "annual" \|\| offer === "quarterly"\) \? referralCode : null/);
+  assert.equal((route.match(/referralCode: checkoutReferral/g) || []).length, 2);
 });
 
 test('card: hidden while the better US$0.99 week is open to the teacher, and for PRO accounts', async () => {

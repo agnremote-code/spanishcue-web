@@ -9,7 +9,7 @@ const c = (slug, ids, title, kicker, art, focus = 'center') => ({ slug, ids, tit
 
 export const CLASSICS = [
   c('la-ciudad-no-duerme', [221], 'La ciudad no duerme', 'Modo Play', 'la-ciudad-no-duerme'),
-  c('entrenador-personal', [216], 'Entrenador personal', 'Modo Play', 'entrenador-personal'),
+  c('entrenador-personal', [216], 'Entrenador personal', 'Conversación', 'entrenador-personal'),
   c('vida-despues-de-los-30', [215], 'La vida después de los 30', 'Exploración visual', 'vida-despues-de-los-30'),
   c('de-eso-si-hablo', [205], 'De eso sí hablo', 'Tableros', 'de-eso-si-hablo'),
   c('no-es-tan-simple', [206], 'No es tan simple', 'Tableros', 'no-es-tan-simple'),
@@ -70,4 +70,9 @@ export const CLASSICS = [
   c('el-billete-ganador', [], 'El billete ganador', 'Conversación', 'el-billete-ganador'),
   c('un-dia-sin-pantallas', [], 'Un día sin pantallas', 'Conversación', 'un-dia-sin-pantallas'),
   c('el-tribunal-de-las-cosas-pequenas', [], 'El tribunal de las cosas pequeñas', 'Conversación', 'el-tribunal-de-las-cosas-pequenas'),
+  // 2026-12-03: weekly new classics (ids 290–291).
+  c('mi-mascota-manda', [], 'Mi mascota manda', 'Conversación', 'mi-mascota-manda'),
+  c('dormir-es-un-lujo', [], 'Dormir es un lujo', 'Conversación', 'dormir-es-un-lujo'),
+  // 2026-12-08: «Habla ya» series (id 294).
+  c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
 ];

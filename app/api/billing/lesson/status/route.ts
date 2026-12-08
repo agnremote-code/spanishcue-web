@@ -2,7 +2,8 @@ import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-policy";
 import { lessons, } from "../../../../lesson-catalog";
 import { localLessonPath } from "../../../../access-policy";
-import { verifiedPaddleLessonPurchase } from "../../../../lesson-sale-server";
+import { verifiedPaddleLessonPurchase, verifiedPaddlePackPurchase } from "../../../../lesson-sale-server";
+import { packLevelFromId, packName, packPath } from "../../../../lesson-packs";
 import { paddleConfig, paddleReady } from "../../../../paddle-config";
 import { getPaddleTransaction } from "../../../../paddle-server";
 import { lessonPurchaseById, ownsLesson, recordLessonPurchase } from "../../../../../db/lesson-purchases";
@@ -19,18 +20,20 @@ export async function GET(request: Request) {
   if (!purchase) {
     const paddle = paddleConfig(env);
     if (!paddleReady(paddle)) return Response.json({ status: "pending" }, { headers: noStore });
-    const verified = await getPaddleTransaction(paddle, transactionId).then(tx => verifiedPaddleLessonPurchase(tx, paddle)).catch(() => null);
+    const verified = await getPaddleTransaction(paddle, transactionId).then(tx => verifiedPaddleLessonPurchase(tx, paddle) ?? verifiedPaddlePackPurchase(tx, paddle)).catch(() => null);
     if (!verified) return Response.json({ status: "pending" }, { headers: noStore });
     await recordLessonPurchase(env.DB, verified);
     purchase = { lessonId: verified.lessonId, email: verified.email, userId: verified.userId };
   }
-  const lesson = lessons.find(item => item.id === purchase.lessonId);
+  const pack = packLevelFromId(purchase.lessonId);
+  // A pack's thank-you button opens the pack page, which lists its classes.
+  const lesson = pack ? undefined : lessons.find(item => item.id === purchase.lessonId);
   const userId = accountIdFromHeaders(request.headers);
   const owned = Boolean(userId && await ownsLesson(env.DB, { userId, email: emailFromHeaders(request.headers) }, purchase.lessonId));
   const [user, domain] = purchase.email.split("@");
   return Response.json({
-    status: "paid", owned, lessonId: purchase.lessonId, title: lesson?.title ?? "",
-    path: lesson ? localLessonPath(lesson) : null,
+    status: "paid", owned, pack: Boolean(pack), lessonId: purchase.lessonId, title: pack ? packName(pack) : lesson?.title ?? "",
+    path: pack ? packPath(pack) : lesson ? localLessonPath(lesson) : null,
     // Only a hint of the address, enough for the buyer to recognise it.
     emailHint: `${user.slice(0, 2)}***@${domain}`,
   }, { headers: noStore });

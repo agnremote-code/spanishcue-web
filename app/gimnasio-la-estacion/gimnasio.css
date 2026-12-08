@@ -1,0 +1,320 @@
+/* Gimnasio La Estación · an old railway hall turned gym: the green-black of
+   the riveted iron, the red of the brick, the cream of the enamel signs and
+   the amber of the station clock. The departures board shows the members'
+   goals, never a score. */
+.gym { --ink: #1c211e; --muted: #5d625c; --paper: rgba(246, 241, 228, .97); --blue: #1f3a30; --red: #9a3b26; --green: #2f6146; --amber: #e3a93a; --line: rgba(28, 33, 30, .16);
+  position: fixed; inset: 0; overflow: hidden; background: #141813; color: var(--ink); font-family: "Helvetica Neue", "Segoe UI", system-ui, sans-serif; }
+.gym button, .gym select { font: inherit; color: inherit; cursor: pointer; }
+.gym kbd { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 .35em; border: 1px solid currentColor; border-radius: 4px; font: 600 .72rem/1 ui-monospace, monospace; opacity: .8; }
+.gym-world, .gym-canvas { position: absolute; inset: 0; }
+.gym-canvas canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+.gym-fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 2; animation: gym-fade .7s ease-out; }
+@keyframes gym-fade { from { opacity: 1; } to { opacity: 0; } }
+.gym-loading { position: absolute; inset: 0; display: grid; place-items: center; color: #dfe8ee; letter-spacing: .08em; }
+.gym-flat { position: absolute; inset: 0; background: linear-gradient(180deg, #2a3a34, #5a4a3a 70%, #8a5a3a); }
+
+/* Title */
+.gym-title { position: absolute; inset: 0; display: grid; align-items: center; justify-items: start; padding: 4vh 5vw; background: linear-gradient(90deg, rgba(16,20,17,.92) 0%, rgba(16,20,17,.62) 45%, rgba(16,20,17,0) 78%); z-index: 5; overflow-y: auto; color: #eef2f3; }
+.gym-title-card { max-width: 580px; }
+.gym-kicker { display: inline-flex; gap: .5rem; align-items: center; margin: 0 0 .9rem; padding: .3rem .6rem; background: var(--red); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; border-radius: 3px; }
+.gym-title h1 { margin: 0; font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: .95; letter-spacing: -.02em; color: #fff; }
+.gym-tagline { margin: .7rem 0 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); font-style: italic; color: #f0d08a; }
+.gym-lede { margin: 1rem 0 1.5rem; color: #c3ccd2; font-size: 1rem; line-height: 1.55; max-width: 50ch; }
+.gym-label { margin: 0 0 .5rem; color: #9fb6c8; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; }
+.gym-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem; margin-bottom: 1rem; }
+.gym-levels button { display: grid; gap: .15rem; text-align: left; padding: .6rem .7rem; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); border-radius: 6px; color: #eef2f3; }
+.gym-levels button b { font-size: 1.15rem; }
+.gym-levels button small { color: #a9b5bd; font-size: .72rem; line-height: 1.3; }
+.gym-levels .is-on { background: rgba(154,59,38,.6); border-color: #e8c070; }
+.gym-note { margin: .8rem 0 0; color: #d5e2ea; font-size: .88rem; line-height: 1.45; max-width: 52ch; }
+.gym-enter { margin-top: 1.3rem; padding: .9rem 2rem; border: 0; border-radius: 6px; background: var(--red); color: #fff !important; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; font-size: .9rem; box-shadow: 0 10px 30px rgba(154,59,38,.4); }
+.gym-help { margin: .9rem 0 0; color: #9aa7b0; font-size: .8rem; line-height: 1.45; }
+
+/* HUD */
+.gym-hud { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; padding: 12px 16px; pointer-events: none; z-index: 3; }
+.gym-hud > * { pointer-events: auto; }
+.gym-where { display: grid; padding: .45rem .85rem; background: var(--blue); color: #fff; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,.35); max-width: 46vw; }
+.gym-where span { font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; opacity: .85; font-weight: 700; }
+.gym-where b { font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gym-hud-right { display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.gym-progress { padding: .42rem .7rem; background: var(--paper); border-radius: 4px; font-size: .8rem; color: var(--muted); }
+.gym-hud-right > button, .gym-secondary { padding: .45rem .8rem; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; font-size: .84rem; color: var(--ink); }
+.gym-hud-right > button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.gym-secondary:disabled { opacity: .4; cursor: default; }
+.gym-primary { padding: .55rem 1rem; border: 0; border-radius: 4px; background: var(--green); color: #fff !important; font-weight: 700; }
+.gym-mode { background: var(--paper); border-radius: 4px; }
+.gym-hud .gym-mode small { display: none; }
+.gym-hud .gym-mode button { padding: .4rem .7rem; }
+.gym-prompt { position: absolute; left: 50%; bottom: 9vh; transform: translateX(-50%); z-index: 3; }
+.gym-prompt button { display: flex; gap: .6rem; align-items: center; padding: .7rem 1.15rem; background: var(--paper); border: 2px solid var(--blue); border-radius: 6px; font-size: 1rem; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.gym-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; padding: .4rem .8rem; background: rgba(4,6,10,.62); border-radius: 4px; color: #d0d8de; font-size: .78rem; z-index: 2; white-space: nowrap; max-width: calc(100% - 32px); overflow: hidden; text-overflow: ellipsis; }
+.gym-announce { position: absolute; top: 70px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: .6rem; align-items: center; margin: 0; width: max-content; max-width: min(560px, calc(100% - 32px)); padding: .6rem .9rem; background: #111a22; color: #ffe9a8; border-left: 4px solid #f2b705; border-radius: 4px; font-size: .9rem; line-height: 1.4; animation: gym-in .4s ease both; }
+@keyframes gym-in { from { opacity: 0; transform: translate(-50%, -8px); } }
+
+/* Map */
+.gym-mapbox { position: absolute; right: 16px; bottom: 16px; z-index: 3; padding: 6px; background: var(--paper); border-radius: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.4); cursor: zoom-in; }
+.gym-mapbox.is-big { right: 50%; bottom: 50%; transform: translate(50%, 50%); width: min(720px, calc(100% - 32px)); cursor: default; }
+.gym-mapbox p { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center; margin: .5rem .3rem .2rem; font-size: .84rem; color: var(--muted); }
+.gym-map { display: block; width: 100%; height: auto; }
+.gym-map-spot { fill: #fff; stroke: var(--red); stroke-width: .3; cursor: pointer; }
+.gym-map-done { fill: #b0a69a; stroke: #7a6e62; stroke-width: .2; cursor: pointer; }
+.gym-map-me { fill: var(--red); stroke: #fff; stroke-width: .15; }
+
+/* Panels */
+.gym-panel { position: absolute; z-index: 4; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(540px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow-y: auto; padding: 1.1rem 1.2rem; background: var(--paper); border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.gym-panel h2 { margin: 0 0 .9rem; font-size: 1.4rem; font-weight: 800; }
+.gym-list ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; }
+.gym-list li button { width: 100%; position: relative; display: grid; text-align: left; padding: .5rem .7rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.gym-list li button small { color: var(--muted); font-size: .76rem; }
+.gym-list li button.is-done { border-color: var(--green); background: #eef7f1; }
+.gym-list li button i { position: absolute; right: .6rem; top: .5rem; color: var(--green); font-style: normal; font-weight: 800; }
+.gym-row { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; }
+
+/* Conversation card: a clipboard on the right. */
+.gym-card { position: absolute; z-index: 4; top: 16px; right: 16px; bottom: 16px; width: min(480px, calc(100% - 32px)); display: flex; flex-direction: column; background: var(--paper); border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.55); border-top: 6px solid var(--blue); }
+.gym-card-head { display: flex; justify-content: space-between; gap: .8rem; padding: .8rem 1.1rem .3rem; }
+.gym-card-head p { margin: 0; display: grid; gap: .1rem; }
+.gym-card-head span { color: var(--blue); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 800; }
+.gym-card-head em { font-style: normal; color: var(--muted); font-size: .84rem; }
+.gym-close { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 1.2rem; line-height: 1; flex: none; }
+.gym-card-body { flex: 1; overflow-y: auto; padding: 0 1.1rem 1rem; outline: none; }
+.gym-card-body h2 { margin: .1rem 0 .7rem; font-size: 1.45rem; font-weight: 800; line-height: 1.15; }
+.gym-en { display: block; margin-top: .15rem; color: #6d7a84; font-size: .86em; font-style: italic; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.gym-line { margin: 0 0 .7rem; font-size: 1.03rem; line-height: 1.55; }
+.gym-dialogue { list-style: none; margin: 0 0 .8rem; padding: 0; display: grid; gap: .45rem; }
+.gym-dialogue li { display: grid; gap: .1rem; padding: .5rem .7rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; line-height: 1.45; }
+.gym-dialogue b { color: var(--blue); font-size: .78rem; letter-spacing: .04em; }
+.gym-ask { margin: .2rem 0 .4rem; font-weight: 700; line-height: 1.4; }
+.gym-say { margin: 0 0 .45rem; color: var(--muted); font-size: .8rem; }
+.gym-options { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.gym-options button { width: 100%; display: flex; gap: .7rem; align-items: flex-start; text-align: left; padding: .65rem .8rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; font-size: 1rem; line-height: 1.4; transition: border-color .15s, background .15s; }
+.gym-options button:hover, .gym-options button:focus-visible { border-color: var(--blue); background: #f1f4ec; }
+.gym-said { display: grid; gap: .5rem; }
+.gym-chosen { margin: 0; padding: .55rem .8rem; border-left: 4px solid var(--blue); background: #eaf0e6; border-radius: 0 6px 6px 0; }
+.gym-chosen span { display: block; color: var(--blue); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 800; margin-bottom: .1rem; }
+.gym-reply { margin: 0; line-height: 1.55; }
+.gym-end { margin: .4rem 0 0; padding: .7rem .85rem; border-left: 4px solid var(--red); background: #f8ece4; border-radius: 0 6px 6px 0; line-height: 1.5; }
+.gym-talk { margin-top: 1.1rem; padding-top: .9rem; border-top: 2px dashed var(--line); }
+.gym-talk h3 { margin: 0 0 .5rem; color: var(--green); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 800; }
+.gym-talk ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem; }
+.gym-talk li button { background: none; border: 0; padding: .2rem 0; text-align: left; color: var(--muted); font-size: .98rem; line-height: 1.45; }
+.gym-talk li.is-now button { color: var(--ink); font-size: 1.12rem; font-weight: 600; }
+.gym-words { margin-top: 1rem; color: var(--muted); }
+.gym-words summary { cursor: pointer; font-size: .8rem; color: var(--blue); font-weight: 700; }
+.gym-words ul { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.gym-words li { padding: .25rem .55rem; border: 1px solid var(--line); background: #fff; border-radius: 999px; font-size: .84rem; color: var(--ink); }
+.gym-words li .gym-en { display: inline; margin-left: .3rem; }
+.gym-card-foot { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; padding: .65rem 1.1rem .85rem; border-top: 1px solid var(--line); }
+.gym-toggle { margin-left: auto; display: flex; gap: .35rem; align-items: center; color: var(--muted); font-size: .8rem; }
+.gym-primary kbd { border-color: currentColor; }
+
+/* Touch */
+.gym-joy { position: absolute; left: 22px; bottom: 26px; width: 120px; height: 120px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: rgba(4,6,10,.35); z-index: 3; touch-action: none; }
+.gym-joy span { position: absolute; left: 35px; top: 35px; width: 50px; height: 50px; border-radius: 50%; background: rgba(255,255,255,.6); }
+.gym-touch-actions { position: absolute; right: 18px; bottom: 150px; z-index: 3; display: flex; gap: 10px; }
+.gym-touch-actions button { width: 60px; height: 60px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(4,6,10,.55); color: #fff; font: 700 1.2rem/1 inherit; display: grid; place-items: center; touch-action: none; }
+.gym-touch-actions small { display: block; font-size: .58rem; letter-spacing: .06em; text-transform: uppercase; margin-top: -10px; }
+
+@media (max-width: 760px) {
+  .gym-title { background: linear-gradient(0deg, rgba(4,6,10,.95) 35%, rgba(4,6,10,.5) 100%); align-items: end; }
+  .gym-levels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gym-card { top: auto; left: 12px; right: 12px; bottom: 12px; width: auto; max-height: 68%; }
+  .gym-list ol { grid-template-columns: 1fr; }
+  .gym-progress, .gym-hint { display: none; }
+  .gym-hud { flex-direction: column; padding: 10px 12px; }
+  .gym-where { max-width: 100%; }
+  .gym-mapbox:not(.is-big) { top: 150px; bottom: auto; right: 12px; padding: 4px; }
+  .gym-hud .gym-mode b { font-size: .8rem; }
+  .gym-hud-right > button { padding: .4rem .6rem; font-size: .8rem; }
+  .gym-announce { top: 140px; font-size: .82rem; }
+}
+
+/* Anyone at the winery: what they tell you when you walk up and press E. */
+.gym-person { top: auto; bottom: 16px; transform: translate(-50%, 0); }
+@media (min-width: 900px) { .gym-person { left: auto; right: 16px; transform: none; width: min(460px, 40%); } }
+.gym-person .gym-kicker { margin: 0 0 .2rem; text-transform: none; letter-spacing: .02em; font-size: .8rem; }
+.gym-person h2 { margin-bottom: .6rem; }
+.gym-person-say { margin: 0 0 .6rem; font-size: 1.08rem; line-height: 1.5; }
+.gym-person-ask { margin: .2rem 0 .3rem; font-size: 1.02rem; }
+.gym-person-en { margin: 0 0 .5rem; color: var(--muted); font-size: .92rem; }
+.gym-person-tip { margin: .6rem 0 .8rem; color: var(--muted); font-size: .85rem; }
+
+/* The clock of the day and the storm */
+.gym-day { display: flex; gap: .5rem; align-items: stretch; }
+.gym-clock { display: grid; place-items: center; padding: .35rem .7rem; background: #2a1a1c; color: var(--amber); border-radius: 4px; font: 700 1.05rem/1 ui-monospace, "SFMono-Regular", monospace; letter-spacing: .08em; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.gym-announce small { display: block; color: #9fd8b0; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+
+
+/* This year's page of the book of the winery, in handwriting. */
+.gym-board { position: absolute; left: 16px; top: 78px; z-index: 3; display: grid; gap: .3rem; width: min(300px, calc(100% - 32px)); max-height: 60vh; overflow-y: auto; padding: .7rem .9rem .8rem; text-align: left; background: #fbf6e8; border: 0; border-top: 3px solid var(--red); border-radius: 3px; box-shadow: 0 8px 24px rgba(0,0,0,.35); transform: rotate(-1.2deg); font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; color: #2a2a4a; }
+.gym-board-title { font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--red); font-size: .62rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+.gym-board ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .25rem; font-size: .82rem; line-height: 1.3; }
+.gym-board li small, .gym-wrote small, .gym-toast li small { display: block; color: #6a6a7a; font-size: .74em; }
+.gym-board em { font-size: .8rem; color: #6a5f55; }
+.gym-board-more { color: #6a5f55; font-size: .74rem; }
+.gym-wrote { margin: .8rem 0 0; padding: .6rem .8rem; background: #fbf6e8; border-left: 4px solid var(--amber); font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; color: #2a2a4a; }
+.gym-wrote span { display: block; font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--red); font-size: .62rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .2rem; }
+.gym-toast { margin: 1rem 0; padding: 1rem 1.1rem; background: #fbf6e8; border: 1px solid #e0d2b0; border-radius: 4px; font-family: Georgia, serif; }
+.gym-toast h3 { margin: 0 0 .5rem; color: var(--red); }
+.gym-toast ol { margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; line-height: 1.4; }
+.gym-toast-end { margin: .8rem 0 0; font-size: 1.2rem; font-weight: 700; color: var(--red); }
+.gym-toast-tip { margin: .4rem 0 0; font-family: "Helvetica Neue", system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
+.gym-list ol { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .4rem; }
+@media (max-width: 720px) { .gym-mapbox .gym-map { width: 96px; height: 114px; } }
+
+/* The valley on the map: fields, the vine rows, the track, the winery, the rooms. */
+.gym-map-field { fill: #2a2a34; }
+.gym-map-plaza { fill: #5a564e; }
+.gym-map-roof { fill: #8a6e58; }
+.gym-map-tower { fill: #c8b89a; stroke: #f0d08a; stroke-width: .4; }
+.gym-map-crowd { fill: #3a3440; }
+.gym-map-water { fill: #3a6a8a; }
+.gym-map-lift { fill: #ffc860; stroke: #2a2010; stroke-width: .25; cursor: default; }
+.gym-map-wash { stroke: #f4f0e0; stroke-width: .25; stroke-dasharray: .5 .4; }
+.gym-map-house { fill: #7a7068; stroke: #14213d; stroke-width: .4; }
+.gym-map-room { fill: #c8bca8; stroke: #14213d; stroke-width: .3; }
+.gym-map-thing { fill: #4a3a2a; }
+.gym-mapbox .gym-map { width: 150px; height: 178px; }
+.gym-mapbox:not(.is-big) { width: auto; }
+.gym-mapbox.is-big .gym-map { width: auto; height: min(78vh, 118vw); }
+.gym-flash { position: absolute; inset: 0; background: #dfe8ff; opacity: 0; pointer-events: none; z-index: 2; transition: opacity .5s ease-out; }
+
+@media (max-width: 720px) { .gym-mapbox:not(.is-big) .gym-map { width: 96px; height: 114px; } }
+
+/* Phones: the HUD ends near 223px at 390×844, so the book page and the map start below it,
+   and the «E» prompt sits above the joystick and the touch buttons, never on them. */
+@media (max-width: 760px) {
+  .gym-mapbox:not(.is-big) { top: 236px; bottom: auto; }
+  .gym-board { top: 236px; bottom: auto; left: 12px; width: min(220px, calc(100% - 100px)); max-height: 24vh; }
+  .gym-prompt { bottom: 224px; }
+}
+
+/* While the title card is open, the loading line stays hidden behind it. */
+.gym:has(.gym-title) .gym-loading { display: none; }
+/* Touch screens have no E key: the prompt shows only its words. */
+@media (hover: none) and (pointer: coarse) { .gym-prompt kbd { display: none; } }
+.gym-day .gym-count { display: grid; place-items: center; padding: .35rem .6rem; background: #14213d; color: #f4e8c8; border-radius: 4px; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+
+/* Phones: the clock and the storm share the first row with the place name, so the HUD
+   (place and time, the mode, the buttons) still ends above 236px at 390×844. */
+@media (max-width: 760px) {
+  .gym-hud { flex-direction: row; flex-wrap: wrap; }
+  .gym-where { flex: 1 1 0; min-width: 0; padding: .4rem .65rem; }
+  .gym-day { flex: none; }
+  .gym-day .gym-count { font-size: .64rem; padding: .3rem .45rem; }
+  .gym-hud-right { flex: 1 1 100%; }
+}
+
+/* Phones: while a scene, a person or a listening is open, the HUD keeps only the place
+   and the clock, so the card has the screen; the place name may take two lines. In
+   Comprensión auditiva the listening badge sits under the HUD, left of the map, never
+   on the mode switch or the buttons. */
+@media (max-width: 760px) {
+  .gym[data-busy] .gym-hud-right { display: none; }
+  .gym[data-busy] .gym-card { max-height: calc(100% - 104px); }
+  .gym-where b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.12; font-size: .95rem; }
+  .gym-where span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .58rem; letter-spacing: .08em; }
+  .gym-mapbox:not(.is-big), .gym-board { top: 244px; }
+  .gym-person { box-sizing: border-box; }
+  body:has(.gym) .e3-badge.e3-badge { box-sizing: border-box; top: 248px; bottom: auto; left: 12px; right: auto; transform: none; max-width: calc(100% - 136px); }
+}
+
+/* The floor switch on the map, the wishes and the midnight. */
+.gym-floors { display: flex; gap: .3rem; margin: 0 0 .35rem; }
+.gym-floors button { padding: .25rem .55rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); font-size: .74rem; }
+.gym-floors .is-on { background: var(--blue); color: #fff; border-color: var(--blue); }
+.gym-finale { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; padding: 16px; pointer-events: none; text-align: center; color: #fff; }
+.gym-finale > div { pointer-events: auto; max-width: 640px; width: 100%; }
+.gym-stroke { font: 800 clamp(4rem, 18vw, 9rem)/1 Georgia, serif; color: #f0d08a; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+.gym-stroke-label { margin: .4rem 0 0; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; color: #e8eef2; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+.gym-farewell { margin: 0 0 .6rem; font: italic 1.1rem/1.4 Georgia, serif; color: #f4e8c8; text-shadow: 0 2px 12px rgba(0,0,0,.8); }
+.gym-year { margin: 0; font: 800 clamp(2.6rem, 11vw, 5.6rem)/1 Georgia, serif; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.7); }
+.gym-toast-line { margin: .5rem 0 0; font-size: 1.15rem; color: #f0d08a; text-shadow: 0 2px 12px rgba(0,0,0,.8); min-height: 1.5em; }
+.gym-gracias { margin: 1.2rem auto 0; padding: .8rem 1rem; max-width: 46ch; background: rgba(16,20,17,.72); border-radius: 6px; font-size: .95rem; line-height: 1.45; color: #f4f0e8; }
+.gym-gracias small { display: block; margin-top: .3rem; color: #b8c4d0; }
+.gym-finale .gym-row { justify-content: center; margin-top: 1rem; }
+.gym-wishes { margin: .8rem auto 0; padding: .6rem .9rem; max-width: 52ch; max-height: 24vh; overflow-y: auto; background: rgba(246,244,238,.94); color: var(--ink); border-radius: 6px; text-align: left; font-size: .85rem; }
+.gym-wishes li { margin: .2rem 0; }
+@media (max-width: 760px) {
+  .gym-stroke { font-size: 5rem; }
+  .gym-gracias { font-size: .85rem; }
+  .gym-wishes { max-height: 20vh; }
+}
+/* Phones: the wish wall folds to its title until tapped, and the plaza
+   announcements sit below it instead of over the Nivel button. */
+@media (max-width: 760px) {
+  .gym-board:not(.is-open) > :not(.gym-board-title) { display: none; }
+  .gym-announce { top: 300px; }
+}
+
+/* ── Gimnasio La Estación ─────────────────────────────────────────────── */
+
+/* HUD: the station clock and the day. */
+.gym-day { display: flex; flex-direction: column; align-items: stretch; gap: 2px; }
+.gym-clock { background: #10140f; color: var(--amber); border: 2px solid #3a463c; }
+.gym-date { padding: .15rem .5rem; background: var(--paper); border-radius: 3px; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: center; }
+.gym-en-toggle { min-width: 2.6rem; font-weight: 800; letter-spacing: .08em; }
+.gym-hud-right > .gym-en-toggle[aria-pressed="true"], .gym-card-foot .gym-en-toggle[aria-pressed="true"] { background: var(--red); color: #fff; border-color: var(--red); }
+.gym-card-foot .gym-en-toggle { padding: .45rem .7rem; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; }
+
+/* The departures board on the HUD: black slate, cream letters, no handwriting. */
+.gym-board { background: #121612; color: #f1e7cc; border-top: 3px solid var(--amber); transform: none; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+.gym-board-title { font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--amber); }
+.gym-board ul { list-style: none; padding-left: 0; font-size: .76rem; text-transform: uppercase; letter-spacing: .03em; }
+.gym-board li { padding: .2rem .3rem; background: #1d231d; border-radius: 2px; }
+.gym-board li b { color: var(--amber); margin-right: .3rem; }
+.gym-board li small { display: block; color: #a9b0a4; text-transform: none; font-size: .9em; }
+.gym-board em { color: #b8b4a4; font-size: .8rem; }
+.gym-board-more { color: #a9b0a4; }
+
+/* The board flips after a choice: each letter turns on its own flap. */
+.gym-wrote { background: #121612; color: #f1e7cc; border-left-color: var(--amber); font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+.gym-wrote span { font-family: "Helvetica Neue", system-ui, sans-serif; color: var(--amber); }
+.gym-wrote small { display: block; margin-top: .3rem; color: #b8b4a4; font-family: "Helvetica Neue", system-ui, sans-serif; }
+.gym-flaps { display: flex; flex-wrap: wrap; gap: 2px; line-height: 1; }
+.gym-flaps i { display: inline-grid; place-items: center; min-width: .9em; padding: .18em .08em; background: #232a23; border-radius: 2px; font-style: normal; font-size: .9rem; font-weight: 700; color: #f6ecd0; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06); background-image: linear-gradient(180deg, transparent 49%, rgba(0,0,0,.55) 50%, transparent 52%); }
+.gym-flaps.is-flipping i { animation: gym-flap .42s cubic-bezier(.3,.7,.4,1) both; transform-origin: 50% 50%; }
+@keyframes gym-flap { 0% { transform: rotateX(90deg); opacity: .2; } 60% { transform: rotateX(-12deg); opacity: 1; } 100% { transform: rotateX(0); } }
+@media (prefers-reduced-motion: reduce) { .gym-flaps.is-flipping i { animation: none; } }
+
+/* «Corrige como entrenador»: the client does something wrong, you say the fix. */
+.gym-drill { margin-top: 1.1rem; padding: .85rem .9rem; background: #eef1e8; border: 1px solid #cfd8c6; border-left: 4px solid var(--green); border-radius: 0 6px 6px 0; }
+.gym-drill h3 { margin: 0 0 .3rem; color: var(--green); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 800; }
+.gym-drill-tip { margin: 0 0 .6rem; color: var(--muted); font-size: .84rem; }
+.gym-drill ol { margin: 0; padding-left: 1.2rem; display: grid; gap: .55rem; }
+.gym-drill li { line-height: 1.45; }
+.gym-drill-see { margin: 0 0 .3rem; }
+.gym-drill-say { margin: 0; padding: .4rem .6rem; background: #fff; border-left: 3px solid var(--red); border-radius: 0 4px 4px 0; font-weight: 600; animation: gym-reveal .3s ease both; }
+.gym-drill .gym-secondary { padding: .3rem .7rem; font-size: .82rem; background: #fff; }
+@keyframes gym-reveal { from { opacity: 0; transform: translateY(-3px); } }
+
+/* The whole board at the final scene, inside the card. */
+.gym-toast { background: #121612; color: #f1e7cc; border-color: #3a463c; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+.gym-toast h3 { color: var(--amber); font-family: "Helvetica Neue", system-ui, sans-serif; font-size: .9rem; letter-spacing: .06em; }
+.gym-toast li { text-transform: uppercase; font-size: .84rem; letter-spacing: .02em; }
+.gym-toast li small { color: #a9b0a4; text-transform: none; }
+.gym-toast-end { color: var(--amber); }
+.gym-toast-tip { color: #b8b4a4; }
+
+/* Half past eight under the clock: ¡ÁNIMO! and the thank-you. */
+.gym-finale { background: radial-gradient(ellipse at center, rgba(16,20,17,.35), rgba(16,20,17,0) 70%); }
+.gym-finale-kicker { margin: 0 0 .4rem; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; color: var(--amber); text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+.gym-finale-h { margin: 0; font: 800 clamp(2.4rem, 9vw, 4.8rem)/1 "Helvetica Neue", system-ui, sans-serif; letter-spacing: -.02em; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.7); }
+.gym-cheer { margin: .7rem 0 0; min-height: 1.6em; font: 800 clamp(1.4rem, 5vw, 2.4rem)/1.2 "Helvetica Neue", system-ui, sans-serif; color: #f0d08a; text-transform: uppercase; letter-spacing: .04em; text-shadow: 0 3px 18px rgba(0,0,0,.8); }
+.gym-cheer small { display: block; font-size: .45em; font-weight: 600; text-transform: none; letter-spacing: 0; color: #e8eee6; }
+.gym-board-all { margin: .9rem auto 0; padding: .6rem .9rem .6rem 2rem; max-width: 56ch; max-height: 30vh; overflow-y: auto; background: #121612; color: #f1e7cc; border-top: 3px solid var(--amber); border-radius: 4px; text-align: left; font: .8rem/1.45 ui-monospace, "SFMono-Regular", Menlo, monospace; text-transform: uppercase; }
+.gym-board-all li { margin: .15rem 0; }
+.gym-board-all b { color: var(--amber); margin-right: .3rem; }
+@media (max-width: 760px) { .gym-board-all { max-height: 22vh; } }
+
+/* The station on the map: the hall, the track, the rails and the platform, the gallery. */
+.gym-map-field { fill: #3b3a34; }
+.gym-map-track { fill: #9a4a34; }
+.gym-map-rails { stroke: #c8c0a8; stroke-width: .5; stroke-dasharray: .8 .5; }
+.gym-map-anden { fill: #8a8676; }
+.gym-map-loco { fill: #1f3a30; stroke: #e3a93a; stroke-width: .3; }
+.gym-map-stairs { fill: #b8a888; stroke: #1f3a30; stroke-width: .3; }
+.gym-map-under { fill: #8a5040; stroke: #1f3a30; stroke-width: .3; }
+.gym-map-gallery { fill: #6a6458; stroke: #1f3a30; stroke-width: .3; }
+.gym-map-spot { stroke: var(--red); }
+.gym-map-me { fill: var(--red); }

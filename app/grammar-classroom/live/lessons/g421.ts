@@ -85,11 +85,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Ser o estar? · Ser or estar?', mascot: '/brand/mascot/standing.webp', coach: 'Busca las pistas. Look for the clues.', blocks: [
-          { kind: 'decide', title: '¿Ser + participio o estar + participio?', steps: [
-            { q: '¿Hay una fecha o un momento de la acción (en 1890, ayer, a las seis) o un agente con «por» (por la alcaldesa)?', yes: 'Es la **acción**: ser + participio. «La puerta **fue abierta** a las seis por la alcaldesa».', no: 'next' },
-            { q: '¿Describes cómo está o cómo estaba algo (ahora, hoy, ya, cuando llegamos)?', yes: 'Es el **estado**: estar + participio. «Ya **está abierta**», «**estaba abierta** cuando llegamos».', no: 'next' },
-            { q: '¿Hablas de cuánto tiempo duró un estado (cuarenta años, todo el invierno)?', yes: 'Estar en indefinido: «**estuvo cerrada** cuarenta años».', no: 'Pregúntate: ¿quiero contar qué pasó o describir cómo está?' },
-          ] },
           { kind: 'compare', title: 'El tiempo verbal también ayuda · The tense helps too', columns: [
             { tone: 'orange', label: 'ACCIÓN · fue + participio', sentence: 'El museo [[fue inaugurado|orange]] [[ayer|teal]].', idea: 'Un hecho de un momento concreto: la inauguración.', en: 'The museum was opened yesterday. (the opening ceremony)' },
             { tone: 'blue', label: 'ESTADO · está + participio', sentence: 'El museo [[ya|teal]] [[está abierto|blue]].', idea: 'El resultado ahora: puedes visitarlo.', en: 'The museum is already open. (you can visit it now)' },

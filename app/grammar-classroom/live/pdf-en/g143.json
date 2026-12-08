@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito imperfecto",
+   "en": "imperfect (past)"
+  },
+  {
+   "es": "antes",
+   "en": "before, in the past"
+  },
+  {
+   "es": "cuando era joven",
+   "en": "when I was young"
+  },
+  {
+   "es": "todos los sábados",
+   "en": "every Saturday"
+  },
+  {
+   "es": "cada mañana",
+   "en": "every morning"
+  },
+  {
+   "es": "de pequeño / de pequeña",
+   "en": "as a child"
+  },
+  {
+   "es": "mientras",
+   "en": "while"
+  },
+  {
+   "es": "el barrio",
+   "en": "neighbourhood"
+  },
+  {
+   "es": "la panadería",
+   "en": "bakery"
+  },
+  {
+   "es": "el árbol",
+   "en": "tree"
+  },
+  {
+   "es": "había",
+   "en": "there was, there were"
+  },
+  {
+   "es": "era / iba / veía",
+   "en": "was / went / saw (imperfect)"
+  },
+  {
+   "es": "llover",
+   "en": "to rain"
+  },
+  {
+   "es": "la etapa",
+   "en": "period, stage of life"
+  },
+  {
+   "es": "el hábito",
+   "en": "habit"
+  },
+  {
+   "es": "el fondo",
+   "en": "background"
+  }
+ ],
+ "en": {
+  "Pretérito imperfecto": "Imperfect",
+  "Describir cómo eran las cosas antes, contar hábitos del pasado y presentar una acción que estaba en desarrollo.": "Describing how things used to be, telling past habits and presenting an action that was in progress.",
+  "El imperfecto **describe** lugares, personas, cosas y situaciones del pasado. También la **edad**, la **hora** y el **tiempo** que hacía. Es el fondo de una historia.": "The imperfect describes places, people, things and situations in the past. Also age, time of day and the weather. It is the background of a story.",
+  "Imperfecto regular": "Regular imperfect",
+  "-ar → **-aba**. -er e -ir → **-ía** (siempre con tilde). Yo y él / ella tienen la misma forma: el contexto o el pronombre deciden.": "-ar → -aba. -er and -ir → -ía (always with an accent). Yo and él / ella have the same form: the context or the pronoun decides.",
+  "Solo tres irregulares": "Only three irregular verbs",
+  "Todos los demás verbos son regulares en imperfecto, también tener (tenía), hacer (hacía) o poder (podía).": "All the other verbs are regular in the imperfect, including tener (tenía), hacer (hacía) and poder (podía).",
+  "Nosotros lleva tilde": "Nosotros has an accent",
+  "Cuenta acciones que **se repetían** en una etapa del pasado. No importa cuándo terminó el hábito.": "It tells actions that were repeated during a period in the past. It doesn’t matter when the habit ended.",
+  "Antes y ahora": "Then and now",
+  "Un hábito de una etapa pasada.": "A habit from a past period.",
+  "El hábito de hoy.": "Today’s habit.",
+  "Presenta una acción **en desarrollo**, sin principio ni fin. Muchas veces es el fondo de otro **hecho**, que va en indefinido.": "It presents an action in progress, with no beginning or end. It is often the background to another event, which goes in the preterite.",
+  "El fondo y el hecho": "The background and the event",
+  "La acción en desarrollo: la vemos desde dentro.": "The action in progress: we see it from inside.",
+  "Lo que pasó en ese momento: una acción completa.": "What happened at that moment: a complete action.",
+  "Hoy, solo el fondo": "Today, only the background",
+  "En esta clase practicamos el **imperfecto**. El indefinido aparece solo para el hecho que interrumpe. La relación completa entre los dos pasados se estudia en otra clase.": "In this class we practise the imperfect. The preterite only appears for the event that interrupts. The full relationship between the two past tenses is studied in another class.",
+  "Una imagen para recordar": "A picture to remember",
+  "El imperfecto es como una **foto** o un video sin principio ni fin: describe la escena. El indefinido es la **noticia**: lo que pasó.": "The imperfect is like a photo or a video with no beginning or end: it describes the scene. The preterite is the news: what happened.",
+  "Una entrevista para la escuela": "An interview for school",
+  "Lucas tiene que hacer un trabajo sobre su barrio. Le pregunta a su abuela Rosa cómo era antes.": "Lucas has to do a project about his neighbourhood. He asks his grandmother Rosa what it used to be like.",
+  "Abuela, ¿cómo [[era|blue]] el barrio cuando eras joven?": "Grandma, what was the neighbourhood like when you were young?",
+  "Uy, muy diferente. [[Era|blue]] más pequeño y [[había|blue]] muchos árboles.": "Oh, very different. It was smaller and there were lots of trees.",
+  "¿Y [[había|blue]] tiendas?": "And were there shops?",
+  "Solo una panadería y un mercado. [[Todos los sábados íbamos|teal]] al mercado con mi madre.": "Only a bakery and a market. Every Saturday we went to the market with my mother.",
+  "¿Y qué hacías después de la escuela?": "And what did you do after school?",
+  "[[Jugaba|teal]] en la calle con mis amigas. No [[teníamos|blue]] televisión.": "I played in the street with my friends. We didn’t have a television.",
+  "¿En serio? ¿Y cómo conociste al abuelo?": "Really? And how did you meet Grandpa?",
+  "Una tarde, mientras [[esperaba|violet]] el autobús, él [[se acercó|orange]] y me [[preguntó|orange]] la hora.": "One afternoon, while I was waiting for the bus, he came up and asked me the time.",
+  "¡Qué romántico! ¿Qué hora [[era|blue]]?": "How romantic! What time was it?",
+  "[[Eran las seis|blue]] y [[llovía|blue]] muchísimo. Yo [[tenía|blue]] diecinueve años.": "It was six o’clock and it was pouring with rain. I was nineteen.",
+  "¿Y el abuelo [[trabajaba|teal]] en el barrio?": "And did Grandpa work in the neighbourhood?",
+  "Sí, en la panadería. [[Cada mañana me guardaba|teal]] el pan más fresco.": "Yes, in the bakery. Every morning he kept the freshest bread for me.",
+  "Formas": "Forms",
+  "-ar → **-aba**; -er / -ir → **-ía**. Solo tres irregulares: **era**, **iba**, **veía**. Con nosotros, tilde: hablábamos, éramos, íbamos.": "-ar → -aba; -er / -ir → -ía. Only three irregular verbs: era, iba, veía. With nosotros, an accent: hablábamos, éramos, íbamos.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Es una descripción: imperfecto.": "It’s a description: imperfect.",
+  "Iba se escribe con b.": "Iba is spelt with b.",
+  "Con -er, la terminación es -ía.": "With -er, the ending is -ía.",
+  "Con nosotros, la tilde: íbamos.": "With nosotros, the accent: íbamos.",
+  "La edad es descripción: tenía.": "Age is description: tenía.",
+  "«Cada verano» es un hábito: imperfecto.": "“Cada verano” is a habit: imperfect."
+ }
+}

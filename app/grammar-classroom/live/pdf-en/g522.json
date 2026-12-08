@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "la cortesía estratégica",
+   "en": "strategic politeness"
+  },
+  {
+   "es": "la imagen",
+   "en": "face (in pragmatics)"
+  },
+  {
+   "es": "la imagen positiva",
+   "en": "positive face"
+  },
+  {
+   "es": "la imagen negativa",
+   "en": "negative face"
+  },
+  {
+   "es": "el interlocutor",
+   "en": "interlocutor"
+  },
+  {
+   "es": "salir bien parado",
+   "en": "to come off well"
+  },
+  {
+   "es": "el acto de habla",
+   "en": "speech act"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "discrepar",
+   "en": "to disagree"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "la sequedad",
+   "en": "curtness"
+  },
+  {
+   "es": "el prefacio",
+   "en": "preface"
+  },
+  {
+   "es": "condescendiente",
+   "en": "condescending"
+  },
+  {
+   "es": "el malestar",
+   "en": "unease"
+  },
+  {
+   "es": "el congreso",
+   "en": "conference"
+  },
+  {
+   "es": "la cena de gala",
+   "en": "gala dinner"
+  },
+  {
+   "es": "tutearse",
+   "en": "to address each other as tú"
+  }
+ ],
+ "en": {
+  "Cortesía estratégica y amenaza a la imagen": "Strategic politeness and face threat",
+  "Pedir, rechazar, discrepar y criticar dosificando la cortesía según la relación, y reparar una conversación que se tensa.": "Request, refuse, disagree and criticise while dosing politeness according to the relationship, and repair a conversation that is getting tense.",
+  "Informa bien, pero niega en seco y no deja nada a la clienta.": "It informs well, but refuses flatly and leaves the client nothing.",
+  "El mismo «no», con agradecimiento, razón y alternativa: la clienta conserva algo.": "The same «no», with thanks, a reason and an alternative: the client keeps something.",
+  "LA IMAGEN · DOS NECESIDADES": "FACE · TWO NEEDS",
+  "Cada interlocutor quiere **salir bien parado**. Una crítica daña sobre todo la **imagen positiva** (me valoran menos); una petición o una orden, la **negativa** (me quitan libertad). Por eso la cortesía no es decoración: es la forma de decir lo necesario **sin coste para la relación**.": "Every interlocutor wants to **come off well**. A criticism mainly damages **positive face** (they value me less); a request or an order, **negative face** (they take away my freedom). That is why politeness is not decoration: it is the way to say what is necessary **at no cost to the relationship**.",
+  "ACTOS QUE AMENAZAN LA IMAGEN": "ACTS THAT THREATEN FACE",
+  "No hay una fórmula cortés para todo. Pedirle un bolígrafo a una amiga pesa poco; pedirle a una clienta que cambie el programa a dos semanas del congreso pesa mucho. **El peso decide la dosis**: con poco peso, la cortesía exagerada suena rara; con mucho, la sequedad ofende.": "There is no polite formula for everything. Asking a friend for a pen weighs little; asking a client to change the programme two weeks before the conference weighs a lot. **The weight decides the dose**: with little weight, exaggerated politeness sounds odd; with a lot, curtness offends.",
+  "Un mismo enunciado puede amenazar varias imágenes a la vez: una queja critica (positiva) y además pide que el otro haga algo (negativa).": "The same utterance can threaten several faces at once: a complaint criticises (positive) and also asks the other person to do something (negative).",
+  "Cada recurso actúa sobre una parte del acto: el **tiempo** lo aleja, la **pregunta** deja salida, el **impersonal** quita a la persona del centro, el **diminutivo** y la **duda** reducen su tamaño. Combinar dos o tres basta casi siempre; más, y el mensaje se pierde.": "Each device acts on one part of the act: **tense** distances it, a **question** leaves a way out, the **impersonal** takes the person out of the centre, the **diminutive** and **doubt** reduce its size. Combining two or three is almost always enough; more, and the message gets lost.",
+  "**Igual** + indicativo, con el valor de ‘a lo mejor’, es coloquial y frecuente en España y en algunas zonas de América; su extensión varía. **A lo mejor** es general en el habla. En un correo formal, mejor **quizá** o **tal vez**.": "**Igual** + indicative, meaning ‘maybe’, is colloquial and common in Spain and in some parts of Latin America; how widespread it is varies. **A lo mejor** is general in speech. In a formal email, **quizá** or **tal vez** is better.",
+  "El nivel 4 es propio de textos muy formales; en un correo de trabajo entre personas que se tutean puede sonar **frío o irónico**. «Le rogaría tuviera a bien» (sin «que») es un uso administrativo tradicional.": "Level 4 is typical of very formal texts; in a work email between people who use tú it can sound **cold or ironic**. «Le rogaría tuviera a bien» (without «que»; I would kindly ask you to) is a traditional administrative usage.",
+  "Estas secuencias no esconden el mensaje: lo **preparan**. El «no», el desacuerdo o la crítica llegan enteros, pero el otro recibe antes algo que protege su imagen: reconocimiento, una razón que no le culpa, una salida.": "These sequences do not hide the message: they **prepare** it. The «no», the disagreement or the criticism arrive in full, but the other person first receives something that protects their face: recognition, a reason that does not blame them, a way out.",
+  "Las mismas fórmulas que en una carta oficial son neutras, en una relación de confianza **marcan distancia**. Si alguien sube la cortesía de golpe, conviene leerlo como una señal de **malestar** y responder bajándola: volver al tú, nombrar el problema, ofrecer una solución.": "The same formulas that are neutral in an official letter **mark distance** in a close relationship. If someone suddenly raises the level of politeness, it is best to read it as a sign of **unease** and respond by lowering it: go back to tú, name the problem, offer a solution.",
+  "Hilo: «Cena de gala, XII Congreso»": "Thread: «Gala dinner, 12th Conference»",
+  "Ocho correos en tres días entre la doctora Elena Carmona, presidenta del comité organizador, Valeria Ochoa, de Altavista Eventos, y, al final, Rodrigo Saldaña, director de la agencia. Hasta ahora se tuteaban.": "Eight emails over three days between Dr Elena Carmona, chair of the organising committee, Valeria Ochoa, from Altavista Eventos, and, at the end, Rodrigo Saldaña, the agency director. Until now they had been using tú.",
+  "EL ACTO Y SU PESO": "THE ACT AND ITS WEIGHT",
+  "«Importar» lleva el infinitivo sin preposición. Con otra persona como sujeto: «¿Te importaría que lo revisara Julián?».": "«Importar» takes the infinitive without a preposition. With another person as subject: «¿Te importaría que lo revisara Julián?» (Would you mind if Julián checked it?).",
+  "El prefacio queda anulado si lo que sigue es un juicio sobre la persona. Discrepa de la idea, no de quien la tiene.": "The preface is cancelled out if what follows is a judgment about the person. Disagree with the idea, not with the person who holds it.",
+  "La fórmula salva la imagen del otro porque quien habla asume la culpa. Dirigida al otro, se convierte en reproche.": "The formula saves the other person's face because the speaker takes the blame. Directed at the other person, it becomes a reproach.",
+  "Exceso de atenuación: el mensaje se pierde y quien habla suena inseguro. Dos recursos y un dato concreto bastan.": "Too much softening: the message gets lost and the speaker sounds insecure. Two devices and one concrete fact are enough.",
+  "El diminutivo puede sonar condescendiente en un contexto profesional distante; «un pequeño error» atenúa sin ese riesgo.": "The diminutive can sound condescending in a distant professional context; «un pequeño error» (a small mistake) softens without that risk."
+ }
+}

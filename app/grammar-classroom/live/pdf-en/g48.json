@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "ser",
+   "en": "to be (identity, description)"
+  },
+  {
+   "es": "estar",
+   "en": "to be (location, state)"
+  },
+  {
+   "es": "hay",
+   "en": "there is, there are"
+  },
+  {
+   "es": "el barrio",
+   "en": "neighbourhood"
+  },
+  {
+   "es": "la plaza",
+   "en": "square"
+  },
+  {
+   "es": "el parque",
+   "en": "park"
+  },
+  {
+   "es": "la farmacia",
+   "en": "chemist’s, pharmacy"
+  },
+  {
+   "es": "el supermercado",
+   "en": "supermarket"
+  },
+  {
+   "es": "tranquilo / tranquila",
+   "en": "quiet, calm"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "contento / contenta",
+   "en": "happy"
+  },
+  {
+   "es": "abierto / abierta",
+   "en": "open"
+  },
+  {
+   "es": "cerrado / cerrada",
+   "en": "closed"
+  },
+  {
+   "es": "lejos de",
+   "en": "far from"
+  }
+ ],
+ "en": {}
+}

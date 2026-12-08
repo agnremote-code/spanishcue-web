@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el acta",
+   "en": "minutes (of a meeting)"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "el destinatario",
+   "en": "recipient"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness, courtesy"
+  },
+  {
+   "es": "la impersonalidad",
+   "en": "impersonality"
+  },
+  {
+   "es": "el condicional de cortesía",
+   "en": "polite conditional"
+  },
+  {
+   "es": "el plural de modestia",
+   "en": "plural of modesty"
+  },
+  {
+   "es": "el verbo vacío",
+   "en": "empty (light) verb"
+  },
+  {
+   "es": "el relleno",
+   "en": "padding, filler"
+  },
+  {
+   "es": "la locución",
+   "en": "set phrase"
+  },
+  {
+   "es": "desaconsejar",
+   "en": "to advise against"
+  },
+  {
+   "es": "proceder",
+   "en": "to proceed, to be appropriate"
+  },
+  {
+   "es": "cabe señalar que",
+   "en": "it should be noted that"
+  },
+  {
+   "es": "el expositor",
+   "en": "exhibitor"
+  },
+  {
+   "es": "la firma",
+   "en": "signature"
+  },
+  {
+   "es": "el libro de estilo",
+   "en": "style guide"
+  },
+  {
+   "es": "la propuesta",
+   "en": "proposal"
+  },
+  {
+   "es": "la sede",
+   "en": "venue, headquarters"
+  }
+ ],
+ "en": {
+  "Estilo formal: impersonalidad, cortesía y precisión": "Formal style: impersonality, politeness and precision",
+  "Redactar correos, actas e informes formales: impersonales con el modo justo, usted coherente y palabras exactas.": "Write formal emails, minutes and reports: impersonal forms in the right mood, consistent usted and exact words.",
+  "Tuteo con una desconocida, palabras comodín (lo de, poner, el tema) y una locución desaconsejada.": "Using tú with a stranger, catch-all words (lo de, poner, el tema) and a phrase that style guides advise against.",
+  "Usted sostenido (le, su), condicional de cortesía y sustantivos exactos.": "Sustained usted (le, su), polite conditional and exact nouns.",
+  "Para **recomendar, valorar o pedir**, el texto formal usa una expresión impersonal y **subjuntivo** si hay un sujeto concreto («Se recomienda que **los expositores lleguen**…») o **infinitivo** si vale para cualquiera («Se recomienda **llegar** temprano»). Para **afirmar o subrayar un hecho**, **cabe señalar / destacar que** + **indicativo**: no se valora, se informa. **Procede** + infinitivo (= corresponde, es lo adecuado) es propio de actas y documentos administrativos.": "To **recommend, evaluate or request**, formal writing uses an impersonal expression and the **subjunctive** if there is a specific subject («Se recomienda que **los expositores lleguen**…» = It is recommended that exhibitors arrive…) or the **infinitive** if it applies to anyone («Se recomienda **llegar** temprano» = Arriving early is recommended). To **state or highlight a fact**, **cabe señalar / destacar que** + **indicative**: you are not evaluating, you are informing. **Procede** + infinitive (= it is appropriate, it is the right step) is typical of minutes and administrative documents.",
+  "El estilo formal prefiere los sustantivos, pero **un verbo vacío + sustantivo** muchas veces solo alarga: «**Se recomienda que se proceda a la revisión** del contrato» dice lo mismo que «**Se recomienda revisar** el contrato». Los libros de estilo critican este relleno. El sustantivo se justifica cuando **añade información** («una **revisión externa** del contrato») o en fórmulas fijas de las actas («**Se procede a la votación**»).": "Formal style prefers nouns, but **an empty verb + noun** often just makes things longer: «**Se recomienda que se proceda a la revisión** del contrato» says the same as «**Se recomienda revisar** el contrato» (It is recommended to review the contract). Style guides criticise this padding. The noun is justified when it **adds information** («una **revisión externa** del contrato» = an external review of the contract) or in fixed formulas in minutes («**Se procede a la votación**» = The vote is held).",
+  "= corresponde, es lo adecuado. Impersonal, útil en actas e informes.": "= it is appropriate, it is the right step. Impersonal, useful in minutes and reports.",
+  "= empezó a hacer. Casi siempre sobra: «El comité buscó otro espacio».": "= began to do. It is almost always unnecessary: «El comité buscó otro espacio» (The committee looked for another space).",
+  "El error típico no es elegir usted o tú, sino **mezclarlos**: «Le escribo para pedir**te**…». Si «su» resulta ambiguo (¿de usted o de él?), se aclara: «el informe **de usted**». En la escritura formal se prefiere «se lo envío» aunque los destinatarios sean varias personas.": "The typical mistake is not choosing usted or tú, but **mixing them**: «Le escribo para pedir**te**…». If «su» is ambiguous (yours or his?), clarify it: «el informe **de usted**» (your report). In formal writing «se lo envío» is preferred even when the recipients are several people.",
+  "PLURAL DE MODESTIA Y CORTESÍA SIN EXCESOS": "PLURAL OF MODESTY AND POLITENESS WITHOUT EXCESS",
+  "Quien escribe en nombre de una institución habla en **plural** («**Consideramos** que la fecha es adecuada»), aunque firme una sola persona: es el **plural de modestia** o institucional. Y no se cambia a mitad de texto («creo… consideramos…»). La cortesía ya la conoces; en C1 se trata de **dosificarla**: «Quería preguntarle si sería posible que pudiera…» acumula tres atenuadores; «**¿Podría** enviarnos el plano?» o «**Le agradeceríamos que** nos enviara el plano» bastan.": "Whoever writes on behalf of an institution speaks in the **plural** («**Consideramos** que la fecha es adecuada» = We consider the date suitable), even if only one person signs: this is the **plural of modesty** or institutional plural. And you do not switch halfway through the text («creo… consideramos…»). You already know politeness; at C1 the point is to **dose it**: «Quería preguntarle si sería posible que pudiera…» piles up three softeners; «**¿Podría** enviarnos el plano?» (Could you send us the plan?) or «**Le agradeceríamos que** nos enviara el plano» (We would be grateful if you sent us the plan) are enough.",
+  "El DPD (RAE) desaconseja «en base a» y el uso de «a nivel de» sin idea de niveles («a nivel de presupuesto»); «a nivel del mar» o «una reunión a nivel de ministros» son correctos. «Con base en» es muy frecuente en América; «sobre la base de», en España; ambas son correctas.": "The DPD (RAE) advises against «en base a» and against «a nivel de» when there is no idea of levels («a nivel de presupuesto»); «a nivel del mar» (at sea level) or «una reunión a nivel de ministros» (a meeting at ministerial level) are correct. «Con base en» is very common in Latin America; «sobre la base de», in Spain; both are correct.",
+  "Antes de enviar el acta": "Before sending the minutes",
+  "Martes, nueve de la mañana, en la oficina de la Corporación. Natalia y Felipe revisan el acta del comité de la feria y el correo para la administradora del polideportivo. La directora, Mercedes Ospina, pasa a firmar.": "Tuesday, nine in the morning, at the Corporation's office. Natalia and Felipe are reviewing the minutes of the fair committee and the email to the sports centre manager. The director, Mercedes Ospina, comes by to sign.",
+  "Recomendar es influir: «se recomienda que» pide subjuntivo.": "Recommending is influencing: «se recomienda que» requires the subjunctive.",
+  "«Cabe señalar que» afirma un hecho: indicativo.": "«Cabe señalar que» states a fact: indicative.",
+  "Dos verbos vacíos y dos sustantivos para decir «revisar».": "Two empty verbs and two nouns just to say «revisar» (to review).",
+  "Mezcla de usted (le escribo) y tú (pedirte): hay que mantener una persona.": "A mix of usted (le escribo) and tú (pedirte): you have to keep one form of address.",
+  "No hay niveles: «a nivel de» es aquí un relleno impreciso.": "There are no levels here: «a nivel de» is vague padding.",
+  "El DPD desaconseja «en base a».": "The DPD advises against «en base a»."
+ }
+}

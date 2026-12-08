@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la correlación temporal",
+   "en": "sequence of tenses"
+  },
+  {
+   "es": "el plano",
+   "en": "time frame, plane"
+  },
+  {
+   "es": "el ancla temporal",
+   "en": "time anchor"
+  },
+  {
+   "es": "el doble acceso",
+   "en": "double access"
+  },
+  {
+   "es": "la subordinada",
+   "en": "subordinate clause"
+  },
+  {
+   "es": "vigente",
+   "en": "still valid"
+  },
+  {
+   "es": "el condicional compuesto",
+   "en": "conditional perfect"
+  },
+  {
+   "es": "el pluscuamperfecto",
+   "en": "pluperfect"
+  },
+  {
+   "es": "el estilo indirecto libre",
+   "en": "free indirect style"
+  },
+  {
+   "es": "el deíctico",
+   "en": "deictic word"
+  },
+  {
+   "es": "el narrador",
+   "en": "narrator"
+  },
+  {
+   "es": "el cierre",
+   "en": "closing"
+  },
+  {
+   "es": "la cadena",
+   "en": "chain"
+  },
+  {
+   "es": "involuntario",
+   "en": "unintentional"
+  },
+  {
+   "es": "pendiente",
+   "en": "pending"
+  },
+  {
+   "es": "la crónica",
+   "en": "chronicle"
+  },
+  {
+   "es": "la anotación",
+   "en": "note"
+  },
+  {
+   "es": "en pie",
+   "en": "still standing"
+  }
+ ],
+ "en": {
+  "Correlaciones temporales complejas y cambios de plano": "Complex tense sequences and changes of time frame",
+  "Encadenar subordinadas con tiempos coherentes, elegir el ancla temporal y cambiar de plano en un relato solo cuando lo decides tú.": "Chain subordinate clauses with coherent tenses, choose the time anchor and switch time frame in a story only when you decide to.",
+  "El futuro se mide desde el momento en que ella lo dijo. Siempre es posible.": "The future is measured from the moment she said it. It is always possible.",
+  "El sábado sigue por delante cuando hablo: lo puedo medir desde hoy.": "Saturday is still ahead when I speak: I can measure it from today.",
+  "El cierre ya pasó: «cerrará» es imposible.": "The closing has already happened: «cerrará» is impossible.",
+  "LA CORRELACIÓN Y SUS DOS ANCLAS": "SEQUENCE OF TENSES AND ITS TWO ANCHORS",
+  "La gramática académica llama a la segunda opción **doble acceso**: el verbo subordinado se interpreta desde el hecho referido **y** desde el momento en que hablas. No es un error ni una relajación: es una **decisión** que dice que el contenido sigue en pie.": "Academic grammar calls the second option **double access**: the subordinate verb is interpreted from the reported event **and** from the moment you speak. It is not a mistake or a relaxation: it is a **decision** that says the content still stands.",
+  "La correlación con el pasado **siempre** es posible. La del ahora es una opción cuando quien habla asume que el contenido sigue vigente; si ya no lo está, suena a error.": "Sequence from the past is **always** possible. Anchoring in the present is an option when the speaker assumes the content is still valid; if it no longer is, it sounds like a mistake.",
+  "En «Me aseguró que, cuando llegara, ya **habría terminado**», «aseguró» es pasado; «terminar» es futuro desde ese pasado, pero **anterior** a otro momento futuro, «cuando llegara». Por eso, condicional **compuesto**. La cadena no admite mezclar anclas a mitad de camino.": "In «Me aseguró que, cuando llegara, ya **habría terminado**» (He assured me that when I arrived he would already have finished), «aseguró» is past; «terminar» is future from that past, but **prior** to another future moment, «cuando llegara». Hence the **conditional perfect**. The chain does not allow mixing anchors halfway through.",
+  "«Llegara» y «llegase» son equivalentes en la correlación. Si el contenido sigue vigente, la cadena entera puede anclarse en el ahora; lo que no funciona es empezar en un plano y terminar en otro.": "«Llegara» and «llegase» are equivalent in the sequence. If the content is still valid, the whole chain can be anchored in the present; what does not work is starting in one time frame and ending in another.",
+  "El narrador acerca el momento clave al lector y luego vuelve al pasado, con fronteras claras.": "The narrator brings the key moment closer to the reader and then returns to the past, with clear boundaries.",
+  "Oímos lo que piensa ella, sin «pensó que», con los tiempos del narrador y los deícticos de ella («mañana»).": "We hear what she thinks, without «pensó que», with the narrator's tenses and her deictic words («mañana»).",
+  "Dos planos en la misma oración, sin motivo: el lector se pierde.": "Two time frames in the same sentence for no reason: the reader gets lost.",
+  "«La última sesión»": "«The last session»",
+  "Martes por la tarde, sala de trabajo de la biblioteca. Lucía Arrieta tiene impresa la crónica de Fernando Quiroga, llena de anotaciones en lápiz.": "Tuesday afternoon, the library work room. Lucía Arrieta has Fernando Quiroga's chronicle printed out, full of pencil notes.",
+  "El cierre ya pasó: el ancla en el ahora es imposible.": "The closing has already happened: anchoring in the present is impossible.",
+  "Anterioridad con «ya»: la norma es el pluscuamperfecto.": "Prior action with «ya»: the norm is the pluperfect.",
+  "La cadena empieza en el pasado y salta al presente a mitad de camino.": "The chain starts in the past and jumps to the present halfway through.",
+  "Salto involuntario de plano dentro de una misma oración.": "Unintentional change of time frame within the same sentence.",
+  "La petición ya no está pendiente: el presente de subjuntivo no tiene ancla posible.": "The request is no longer pending: the present subjunctive has no possible anchor."
+ }
+}

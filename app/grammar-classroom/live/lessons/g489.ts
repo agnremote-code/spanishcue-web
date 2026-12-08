@@ -94,11 +94,6 @@ export const lesson: LiveLesson = {
               { es: 'Mándale el informe a Nuria, [[o mejor|orange]], llévaselo en persona.', en: 'Send Nuria the report, or better still, take it to her in person: an improved plan.' },
               { es: 'La charla es el jueves a las siete, [[digo|orange]], a las ocho.', en: 'The talk is on Thursday at seven, I mean, at eight: an instant fix of a slip.' },
             ] },
-          { kind: 'decide', title: '¿Explicar o rectificar? · Explain or correct?', steps: [
-            { q: '¿Sigue siendo verdad lo que has dicho primero?', yes: 'Explicas: «es decir», «esto es», «o sea», «en otras palabras».', no: 'Rectificas: pasa a la siguiente pregunta.' },
-            { q: '¿Es un lapsus (fecha, nombre, cifra) en una conversación informal?', yes: '«digo» (o «mejor dicho»).', no: 'Siguiente pregunta.' },
-            { q: '¿Mejoras una propuesta o un plan?', yes: '«o mejor».', no: '«mejor dicho» para corregir; «más bien» para matizar una descripción.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Somos veinte vecinos en la comunidad, ___, dieciocho: dos pisos están vacíos.', options: ['mejor dicho', 'a saber', 'es decir'], answer: 0, why: 'El primer dato era falso y se sustituye: «mejor dicho». «Es decir» mantendría «veinte» y lo explicaría.', en: 'There are twenty of us in the building, or rather eighteen: two flats are empty.' },
             { prompt: 'Podemos reunirnos el lunes, ___, el martes por la tarde, que hay más gente libre.', options: ['en suma', 'o mejor', 'esto es'], answer: 1, why: 'Se mejora una propuesta: «o mejor». «Esto es» explicaría el lunes, no lo cambiaría.', en: 'We could meet on Monday, or better still, on Tuesday afternoon, when more people are free.' },

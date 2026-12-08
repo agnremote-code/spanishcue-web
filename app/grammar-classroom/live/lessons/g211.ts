@@ -102,18 +102,13 @@ export const lesson: LiveLesson = {
             { prompt: 'Hoy no trabajo ___ estudio: ¡descanso!', options: ['y', 'ni', 'pero'], answer: 1, why: 'Dos acciones negativas: «no… ni».' },
           ] },
         ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Una pregunta y ya sabes cuál usar.', blocks: [
+        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'table', title: 'Las cuatro palabras', head: ['Palabra', 'Para qué', 'Ejemplo'], rows: [
             ['[[y|blue]] (e)', 'sumar dos ideas', 'Trabajo [[y|blue]] estudio.'],
             ['[[o|teal]]', 'elegir entre opciones', '¿Café [[o|teal]] té?'],
             ['[[pero|orange]]', 'marcar un contraste', 'Es caro, [[pero|orange]] es bueno.'],
             ['[[ni|violet]]', 'negar dos cosas', 'No como carne [[ni|violet]] pescado.'],
           ], note: 'Antes de «pero» va coma. Antes de «y», «o» y «ni», normalmente no.' },
-          { kind: 'decide', title: 'Piensa en tus dos ideas y responde', steps: [
-            { q: '¿Las dos ideas son negativas (no… no…)?', yes: 'Usa **no… ni**: «No corro [[ni|violet]] nado».', no: 'next' },
-            { q: '¿Hay que elegir una opción?', yes: 'Usa **o**: «¿Cocinamos [[o|teal]] salimos?».', no: 'next' },
-            { q: '¿La segunda idea es una dificultad o algo diferente?', yes: 'Usa **pero**: «Es cómoda, [[pero|orange]] está lejos».', no: 'Usa **y**: «Es práctica [[y|blue]] divertida».' },
-          ] },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

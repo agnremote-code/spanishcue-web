@@ -1,0 +1,109 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito perfecto",
+   "en": "present perfect"
+  },
+  {
+   "es": "haber",
+   "en": "to have (auxiliary)"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "hoy",
+   "en": "today"
+  },
+  {
+   "es": "esta semana",
+   "en": "this week"
+  },
+  {
+   "es": "este año",
+   "en": "this year"
+  },
+  {
+   "es": "alguna vez",
+   "en": "ever"
+  },
+  {
+   "es": "nunca",
+   "en": "never"
+  },
+  {
+   "es": "ya",
+   "en": "already"
+  },
+  {
+   "es": "todavía no",
+   "en": "not yet"
+  },
+  {
+   "es": "la novedad",
+   "en": "news, something new"
+  },
+  {
+   "es": "la experiencia",
+   "en": "experience"
+  },
+  {
+   "es": "la presentación",
+   "en": "presentation"
+  },
+  {
+   "es": "las diapositivas",
+   "en": "slides"
+  },
+  {
+   "es": "perder",
+   "en": "to lose"
+  },
+  {
+   "es": "hecho / escrito / visto / dicho",
+   "en": "done / written / seen / said"
+  }
+ ],
+ "en": {
+  "Pretérito perfecto": "Present perfect",
+  "Contar novedades de hoy o de esta semana, hablar de tus experiencias y explicar resultados que se ven ahora.": "Telling news from today or this week, talking about your experiences and explaining results you can see now.",
+  "Presente de haber + participio": "Present of haber + participle",
+  "Participio regular: **-ar → -ado** (hablado), **-er / -ir → -ido** (comido, vivido). Vosotros se usa en España; en América Latina, ustedes.": "Regular participle: -ar → -ado (hablado), -er / -ir → -ido (comido, vivido). Vosotros is used in Spain; in Latin America, ustedes.",
+  "El participio no cambia": "The participle doesn’t change",
+  "Usamos el perfecto con un período que **incluye el presente**: el día, la semana o el año en que estamos. Contamos novedades.": "We use the present perfect with a period that includes the present: the day, week or year we are in. We tell news.",
+  "Vas a escuchar también": "You will also hear",
+  "En muchos países de América Latina, para algo de hoy se usa a menudo el indefinido: «Hoy **hablé** con el profesor». En España se prefiere «Hoy **he hablado**». Las dos formas se entienden; en esta clase practicamos el perfecto.": "In many Latin American countries the preterite is often used for something that happened today: “Hoy hablé con el profesor”. In Spain people prefer “Hoy he hablado”. Both are understood; in this class we practise the present perfect.",
+  "Hablamos de **experiencias de la vida** sin decir cuándo pasaron. También de tareas que **ya** están hechas o que **todavía no** están hechas.": "We talk about life experiences without saying when they happened. Also about tasks that are already done or not done yet.",
+  "Ya o todavía no": "Ya or todavía no",
+  "La tarea está hecha.": "The task is done.",
+  "La tarea está pendiente: la voy a hacer.": "The task is still pending: I’m going to do it.",
+  "La acción pasó antes, pero **su resultado se ve ahora**. Por eso la contamos con el perfecto.": "The action happened before, but its result can be seen now. That’s why we tell it with the present perfect.",
+  "Participios irregulares frecuentes": "Common irregular participles",
+  "Primero aprende los regulares (-ado, -ido). Estos ocho irregulares son muy frecuentes: apréndelos de memoria.": "Learn the regular ones first (-ado, -ido). These eight irregular ones are very common: learn them by heart.",
+  "Palabras que ayudan": "Words that help",
+  "Con el perfecto: **hoy**, **esta mañana**, **esta semana**, **este año**, **alguna vez**, **nunca**, **ya**, **todavía no**, **dos veces**.": "With the present perfect: hoy, esta mañana, esta semana, este año, alguna vez, nunca, ya, todavía no, dos veces.",
+  "Reunión del equipo": "Team meeting",
+  "Viernes por la tarde. Ana, Leo y Marta se reúnen para preparar la presentación final del curso.": "Friday afternoon. Ana, Leo and Marta meet to prepare the final presentation of the course.",
+  "Bueno, ¿cómo vamos? [[Esta semana hemos trabajado|blue]] mucho.": "Right, how are we doing? We’ve worked a lot this week.",
+  "Sí. [[Hoy he terminado|blue]] las diapositivas de la segunda parte.": "Yes. Today I’ve finished the slides for the second part.",
+  "¡Genial! Yo [[ya he elegido|teal]] las fotos. ¿Y tú, Marta?": "Great! I’ve already chosen the photos. And you, Marta?",
+  "Tengo un problema: [[he perdido|orange]] la carpeta de imágenes y no puedo enviar mi parte.": "I have a problem: I’ve lost the image folder and I can’t send my part.",
+  "¿La has buscado en el correo? A veces la guardamos ahí.": "Have you looked for it in your email? Sometimes we save it there.",
+  "Sí, pero no está. [[Todavía no he hablado|teal]] con el profesor.": "Yes, but it isn’t there. I haven’t spoken to the teacher yet.",
+  "Yo [[he hablado con él esta mañana|blue]]. Dice que podemos hacer cambios hasta el viernes.": "I spoke to him this morning. He says we can make changes until Friday.",
+  "Perfecto. Oigan, ¿[[alguna vez han presentado|teal]] un trabajo juntas?": "Perfect. Hey, have you ever given a presentation together?",
+  "No, [[nunca hemos presentado|teal]] nada juntas. Por eso quiero practicar.": "No, we’ve never presented anything together. That’s why I want to practise.",
+  "Yo [[he hecho|teal]] presentaciones antes, pero con este grupo es nuevo.": "I’ve given presentations before, but with this group it’s new.",
+  "¡Miren! [[Han abierto|orange]] la sala de reuniones. Podemos practicar ahora.": "Look! They’ve opened the meeting room. We can practise now.",
+  "Cómo se forma": "How it is formed",
+  "**he, has, ha, hemos, habéis, han** + participio (-ado, -ido). El participio no cambia y no se separa de haber. Irregulares: hecho, escrito, visto, dicho, puesto, vuelto, abierto, roto.": "He, has, ha, hemos, habéis, han + participle (-ado, -ido). The participle doesn’t change and isn’t separated from haber. Irregular: hecho, escrito, visto, dicho, puesto, vuelto, abierto, roto.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Escribir tiene participio irregular: escrito.": "Escribir has an irregular participle: escrito.",
+  "«No» va antes de haber. Haber y el participio no se separan.": "“No” goes before haber. Haber and the participle are not separated.",
+  "El participio no cambia con haber: llegado.": "The participle doesn’t change with haber: llegado.",
+  "El perfecto se forma con haber, no con tener.": "The present perfect is formed with haber, not with tener.",
+  "Con yo, haber es «he».": "With yo, haber is “he”.",
+  "«Ayer» es un tiempo cerrado: con ayer se usa el indefinido.": "“Ayer” is a finished time: with ayer you use the preterite."
+ }
+}

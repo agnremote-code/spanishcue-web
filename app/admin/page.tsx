@@ -38,6 +38,7 @@ export default async function Admin() {
         <p><Link href="/admin/embudo">Embudo: del conjugador a la venta →</Link></p>
         <p><Link href="/admin/newsletter">Newsletter: emails capturados →</Link></p>
         <p><Link href="/admin/reportes">Reportes de clases →</Link></p>
+        <p><Link href="/admin/referidos">Trae a un colega: comisiones a pagar →</Link></p>
         <p><Link href="/admin/partners">Partners: solicitudes y comisiones →</Link></p>
         <p><Link href="/admin/academias">Solicitudes de demo de academias →</Link></p>
         <p><Link href="/admin/seguridad">Seguridad: rastrear copias y cuentas compartidas →</Link></p>

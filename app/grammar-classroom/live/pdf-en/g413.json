@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "lo que",
+   "en": "what, the thing that"
+  },
+  {
+   "es": "lo de",
+   "en": "the matter of, the thing about"
+  },
+  {
+   "es": "todo lo que",
+   "en": "everything that"
+  },
+  {
+   "es": "lo bueno",
+   "en": "the good thing"
+  },
+  {
+   "es": "lo malo",
+   "en": "the bad thing"
+  },
+  {
+   "es": "lo importante",
+   "en": "the important thing"
+  },
+  {
+   "es": "lo mismo",
+   "en": "the same thing"
+  },
+  {
+   "es": "el asunto",
+   "en": "matter"
+  },
+  {
+   "es": "el tema",
+   "en": "topic"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "la cualidad",
+   "en": "quality"
+  },
+  {
+   "es": "la novedad",
+   "en": "news, something new"
+  },
+  {
+   "es": "el ascensor",
+   "en": "lift"
+  },
+  {
+   "es": "las obras",
+   "en": "building work"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "budget"
+  },
+  {
+   "es": "la reunión de vecinos",
+   "en": "residents’ meeting"
+  },
+  {
+   "es": "el vecino",
+   "en": "neighbour"
+  },
+  {
+   "es": "preocupar",
+   "en": "to worry"
+  }
+ ],
+ "en": {
+  "Lo que y lo de: referencias a ideas": "Lo que and lo de: referring to ideas",
+  "Presentar temas, problemas y opiniones sin repetir nombres: lo que me preocupa es…, lo de ayer, lo bueno es que…": "Introducing topics, problems and opinions without repeating nouns: lo que me preocupa es…, lo de ayer, lo bueno es que…",
+  "IDEA · lo que + verbo": "IDEA · lo que + verb",
+  "Una cosa sin nombre: lo que = la cosa que.": "A thing with no name: lo que = the thing that.",
+  "Un asunto que todos conocen: no hace falta explicarlo.": "A matter everyone knows: there’s no need to explain it.",
+  "Una parte del tema: la parte buena.": "One part of the topic: the good part.",
+  "**Lo que** no se refiere a un nombre masculino ni femenino, sino a una idea: la cosa que, las cosas que (en inglés, **what**). Es muy útil para poner el foco: empiezas con «lo que…» y el verbo **ser** presenta al final lo importante. Con un nombre plural después, lo normal es **son**. Para decir «everything (that)»: **todo lo que**, nunca «todo que».": "**Lo que** doesn’t refer to a masculine or feminine noun, but to an idea: the thing that, the things that (in English, **what**). It’s very useful for putting the focus: you start with “lo que…” and the verb **ser** presents the important thing at the end. With a plural noun after it, the normal form is **son**. To say “everything (that)”: **todo lo que**, never “todo que”.",
+  "**Lo de** señala un asunto que las dos personas ya conocen, sin explicarlo otra vez. En inglés: «the thing about…», «the business with…», «what happened with…». Es muy frecuente en la conversación. Fíjate: después de «lo de» no va un verbo conjugado. Con verbo conjugado usas **lo que**: «lo de ayer», pero «lo que pasó ayer».": "**Lo de** points to a matter both people already know, without explaining it again. In English: “the thing about…”, “the business with…”, “what happened with…”. It’s very common in conversation. Notice: after “lo de” there’s no conjugated verb. With a conjugated verb you use **lo que**: “lo de ayer”, but “lo que pasó ayer”.",
+  "LO DE + adverbio / nombre": "LO DE + adverb / noun",
+  "Sin verbo: el asunto de ayer. Más breve, más coloquial.": "No verb: yesterday’s matter. Shorter, more colloquial.",
+  "LO QUE + verbo": "LO QUE + verb",
+  "Con verbo conjugado (pasó): lo que.": "With a conjugated verb (pasó): lo que.",
+  "ASPECTO · LO + ADJETIVO": "ASPECT · LO + ADJECTIVE",
+  "**Lo + adjetivo** convierte una cualidad en un tema: lo bueno = la parte buena; lo importante = la cosa importante. El adjetivo va siempre en **masculino singular**, aunque hables de algo femenino o plural: «lo bueno de las obras», nunca «la buena». Si después cuentas un hecho con **es que**, usas indicativo: «Lo malo es que el ascensor **es** muy viejo». **Lo mismo** = the same (thing).": "**Lo + adjective** turns a quality into a topic: lo bueno = the good part; lo importante = the important thing. The adjective is always **masculine singular**, even when you’re talking about something feminine or plural: “lo bueno de las obras”, never “la buena”. If you then report a fact with **es que**, you use the indicative: “Lo malo es que el ascensor **es** muy viejo”. **Lo mismo** = the same (thing).",
+  "EL / LA + adjetivo · una persona o cosa": "EL / LA + adjective · a person or thing",
+  "Hay un nombre detrás: el vecino nuevo.": "There’s a noun behind it: the new neighbour.",
+  "LO + adjetivo · una idea": "LO + adjective · an idea",
+  "No hay nombre: la novedad, lo que es nuevo.": "There’s no noun: the novelty, what is new.",
+  "QUE · después de un nombre": "QUE · after a noun",
+  "El nombre está justo antes (clase 066).": "The noun is just before it (class 066).",
+  "EL QUE / LA QUE · un nombre conocido": "EL QUE / LA QUE · a known noun",
+  "No repites «ascensor», pero existe: el que (clase 112).": "You don’t repeat “ascensor”, but it exists: el que (class 112).",
+  "LO QUE · una idea": "LO QUE · an idea",
+  "No hay ningún nombre: unas palabras, una idea.": "There’s no noun at all: some words, an idea.",
+  "QUÉ · una pregunta": "QUÉ · a question",
+  "Pregunta o exclamación: con tilde.": "Question or exclamation: with an accent.",
+  "La reunión de vecinos": "The residents’ meeting",
+  "CON NOMBRE · QUE / EL QUE": "WITH A NOUN · QUE / EL QUE",
+  "«Everything (that)» es **todo lo que**. El «lo» no desaparece.": "“Everything (that)” is **todo lo que**. The “lo” doesn’t disappear.",
+  "Después de «lo de» no va un verbo conjugado: con verbo, **lo que**.": "After “lo de” there’s no conjugated verb: with a verb, **lo que**.",
+  "La parte buena: **lo** + adjetivo en masculino singular.": "The good part: **lo** + masculine singular adjective.",
+  "Hablas de un presupuesto (un nombre conocido): **el que**, no lo que.": "You’re talking about a budget (a known noun): **el que**, not lo que."
+ }
+}
