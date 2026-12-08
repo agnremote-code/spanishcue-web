@@ -271,3 +271,17 @@ main.es{color:var(--es-ink)}
 .es[data-escena="gimnasio"] .es-hero h1{font-weight:400;letter-spacing:.01em}
 .es[data-escena="gimnasio"] .es-cover{transform:rotate(1.5deg);border-radius:22px}
 .es[data-escena="gimnasio"] .es-starters-line li{border-color:#ffd2c7}
+
+/* Ciudad (2026-12-08): golden hour in a colourful Hispanic city, tram yellow on deep indigo */
+.es[data-escena="ciudad"]{
+  --es-scrim:rgba(42,40,80,.5);
+  --es-frame:linear-gradient(135deg,#ffc53d,#f28c9b 50%,#6b5bb8);--es-frame-pad:12px;
+  --es-screen:#fffaf2;--es-screen-ink:#2a2850;--es-screen-2:#5b5790;
+  --es-primary:#2a2850;--es-primary-ink:#ffe38a;--es-ring:#ffc53d;
+  --es-display:"Fraunces",Georgia,serif;--es-label:"Space Grotesk",var(--cx-body);
+  --es-chip:#2a2850;--es-chip-ink:#ffe38a;
+  --es-c1:#e8684a;--es-c2:#2f8f9d;--es-c3:#f2a31b;--es-c4:#6b5bb8;--es-c5:#e35d7a;--es-c6:#1f6f8b
+}
+.es[data-escena="ciudad"]{background:#f59fa8}
+.es[data-escena="ciudad"] .es-hero h1{font-weight:800;letter-spacing:-.01em}
+.es[data-escena="ciudad"] .es-cover{transform:rotate(-1deg);border-radius:20px}

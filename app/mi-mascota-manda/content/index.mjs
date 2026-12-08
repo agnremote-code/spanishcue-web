@@ -1,4 +1,4 @@
-// Mi mascota manda · the seven levels, each authored on its own.
+// Lo que de verdad importa (ID 290, route /mi-mascota-manda): the seven levels, each authored on its own.
 import a0 from './a0.mjs';
 import a1 from './a1.mjs';
 import a2 from './a2.mjs';
