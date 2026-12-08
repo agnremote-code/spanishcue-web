@@ -213,3 +213,12 @@ test('A1 stays in the present: the past-form guard catches the 2026-11-20 defect
   assert.equal(found.length, 3, found.join('\n'));
   assert.deepEqual(checkLevel('A2', CONTENT.A2).filter((m) => /past form/.test(m)), [], 'A2 and up may use the past');
 });
+
+test('the guests get real bodies on computers; the children and the bride keep their drawn look', () => {
+  const world = readFileSync('app/la-boda/World3D.tsx', 'utf8');
+  assert.match(world, /const real = !low && new URLSearchParams\(window\.location\.search\)\.get\('real'\) !== '0'/, 'phones and ?real=0 stay drawn');
+  assert.match(world, /enableRealPeople\(real, p => p\.rig\.full\.age === 'child' \|\| \(p\.rig\.full\.top === 'dress' && p\.rig\.full\.topColor === BRIDE_GOWN\)\)/);
+  assert.ok(world.indexOf('enableRealPeople(real') < world.indexOf('buildEstancia(scene'), 'switched on before the guests are built');
+  assert.match(world.slice(world.lastIndexOf('return () => {')), /enableRealPeople\(false\)/, 'switched off on unmount');
+  assert.match(readFileSync('app/la-boda/layout.mjs', 'utf8'), /const BRIDE = L\([^)]*'dress', '#fbf8f2'/, 'BRIDE_GOWN matches the bride in layout.mjs');
+});
