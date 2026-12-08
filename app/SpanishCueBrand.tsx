@@ -40,10 +40,10 @@ export const SPANISH_SPEAKING_COUNTRY_COUNT = countries.length;
 export type SpanishCueBrandVariant = "full" | "compact" | "micro";
 
 /** The official SC logo (blue SC with gold detail), used everywhere the brand mark appears. */
-export const SPANISHCUE_LOGO_SRC = "/brand/spanishcue-logo.png";
+export const SPANISHCUE_LOGO_SRC = "/brand/spanishcue-logo-96.webp";
 
 function SpanishCueMonogram({className=""}:{className?:string}) {
-  return <img className={`sc-monogram ${className}`} src={SPANISHCUE_LOGO_SRC} alt="" width="256" height="256" aria-hidden="true" />;
+  return <img className={`sc-monogram ${className}`} src={SPANISHCUE_LOGO_SRC} alt="" width="96" height="96" aria-hidden="true" />;
 }
 
 export function SpanishCueBrand({variant="full",tone="auto",context,className=""}:{variant?:SpanishCueBrandVariant;tone?:"auto"|"light"|"dark";context?:string;className?:string}) {
