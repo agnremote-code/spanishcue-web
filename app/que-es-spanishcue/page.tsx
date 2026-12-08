@@ -160,20 +160,21 @@ function jsonLd(nowMs: number) {
   });
   const paid = [offer("SpanishCue PRO mensual", MONTHLY_CENTS, "mes", "P1M"), offer("SpanishCue PRO anual", annualCentsAt(nowMs), "año", "P1Y")];
   const free = { "@type": "Offer", name: "Cuenta gratis", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock", url: `${SITE_ORIGIN}${FREE_CLASS_HREF}` };
-  return {
+  const webPage = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    inLanguage: "es",
+    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    about: { "@id": `${url}#app` },
+    dateModified: QUE_ES_MODIFIED,
+  };
+  const graph = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": `${url}#webpage`,
-        url,
-        name: title,
-        description,
-        inLanguage: "es",
-        isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
-        about: { "@id": `${url}#app` },
-        dateModified: QUE_ES_MODIFIED,
-      },
       {
         "@type": "SoftwareApplication",
         "@id": `${url}#app`,
@@ -197,6 +198,7 @@ function jsonLd(nowMs: number) {
       },
     ],
   };
+  return [webPage, graph];
 }
 
 /** Server clock at request time: the founder price closes by date, so the copy follows the clock. */
@@ -212,7 +214,7 @@ export default function QueEsSpanishCuePage() {
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={jsonLd(nowMs)} />
+          {jsonLd(nowMs).map((data, index) => <JsonLd key={index} data={data} />)}
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Qué es SpanishCue", href: QUE_ES_PATH }]} />
