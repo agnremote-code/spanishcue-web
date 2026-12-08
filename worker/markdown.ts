@@ -34,7 +34,7 @@ export function wantsMarkdown(request: Request): boolean {
 
 /** Open pages that have a Markdown twin: anonymous, identical for everyone, indexable. */
 export function hasMarkdownTwin(pathname: string): boolean {
-  if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return false;
+  if (pathname === "/sitemap.xml" || pathname.startsWith("/sitemap-") || pathname === "/robots.txt") return false;
   // The home is personalised for signed-in teachers, but its Markdown is always rendered anonymously (worker markdownTwin).
   if (pathname === "/") return true;
   if (/\.[a-z0-9]{2,5}$/i.test(pathname)) return false;

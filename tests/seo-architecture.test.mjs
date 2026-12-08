@@ -222,7 +222,7 @@ test("the homepage never ships hidden text and carries site-wide Organization an
   assert.match(schema, /BRAND_ALTERNATE_NAMES = \["SpanishCue", "Spanish Cue", "spanishcue", "spanishcue.com"\]/);
   // Only profiles the owner runs: the LinkedIn company page, the SpanishCue YouTube channel and the
   // @spanishcue Pinterest account (SEO plan step 7). Personal or unused networks stay out.
-  assert.match(schema, /BRAND_PROFILES = \[\s*"https:\/\/www\.linkedin\.com\/company\/144023469",\s*"https:\/\/www\.youtube\.com\/channel\/UCCLhj6h2hmjGQZ3XVLyrpUg",\s*"https:\/\/www\.pinterest\.com\/spanishcue\/",\s*\]/);
+  assert.match(schema, /BRAND_PROFILES = \[\s*"https:\/\/www\.linkedin\.com\/company\/144023469",\s*"https:\/\/www\.youtube\.com\/channel\/UCCLhj6h2hmjGQZ3XVLyrpUg",\s*"https:\/\/www\.pinterest\.com\/spanishcue\/",\s*"https:\/\/issuu\.com\/spanishcue",\s*"https:\/\/spanishcue\.gumroad\.com\/",\s*"https:\/\/spanishcue-material-ele\.blogspot\.com\/",\s*\]/);
   assert.doesNotMatch(schema, /facebook|instagram|twitter|x\.com|tiktok/i, "only profiles the owner runs may be declared");
   assert.match(schema, /"@type": \["Organization", "EducationalOrganization"\]/);
 });

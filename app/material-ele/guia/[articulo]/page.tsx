@@ -20,6 +20,7 @@ import PrintButton from "../../PrintButton";
 import print from "../../print.module.css";
 import gd from "../../guia.module.css";
 import { PACKS_PATH } from "../../../lesson-packs";
+import { CatalogFact } from "../../../growth/CatalogFact";
 
 /** Varied anchors toward /packs (Ale 2026-12-03: never the same keyword anchor on every page). */
 const PACK_ANCHORS = ["O compra solo la gramática de un nivel, pago único →", "Packs de gramática por nivel →", "Ver los packs A1–C2 con PDF →", "Prefiero pagar una vez por nivel →"];
@@ -89,6 +90,7 @@ export default async function GuiaPage({ params }: Props) {
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
             <ElePageDates dates={dates} />
+            <CatalogFact className={gd.lead} />
             </div>
           </section>
 
