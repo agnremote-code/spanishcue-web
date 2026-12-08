@@ -216,7 +216,7 @@ test('PRO by default: route, catalog, cover, preview, shared engine, realistic l
   assert.match(world, /createFramePacer/, 'the frame pacer');
   assert.match(world, /worldPixelRatio|ratioCap/, 'the pixel cap');
   assert.match(world, /createCharlas\(/, 'everyone without a scene talks (charlas-3d)');
-  assert.match(world, /enableRealPeople\(real\)/, 'realistic people on computers');
+  assert.match(world, /enableRealPeople\(real \|\| \(low && [^;]*, undefined, low\)/, 'realistic people on computers');
   assert.match(world, /loadEnvironment\(/, 'image-based light on computers');
   assert.match(world, /realParam !== '0'/, '?real=0 turns the realistic look off');
   assert.match(world, /!low && /, 'phones stay light');

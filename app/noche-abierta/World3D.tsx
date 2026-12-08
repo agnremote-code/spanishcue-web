@@ -181,7 +181,7 @@ export default function World3D(props: WorldProps) {
     scene.add(...indoorLights);
 
     // People with real bodies: for now only when asked for with ?real=1, until the whole city is measured on a computer.
-    enableRealPeople(!low && new URLSearchParams(window.location.search).get('real') === '1');
+    enableRealPeople(new URLSearchParams(window.location.search).get('real') === '1', undefined, low);
     const city: City = buildCity({ shadows: !low, crowd: !low });
     scene.add(city.root);
     // The districts around the centre, streamed in and out by distance.

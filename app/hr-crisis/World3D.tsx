@@ -97,7 +97,7 @@ export default function World3D(props: WorldProps) {
     let building: ReturnType<typeof buildOficina>;
     let hero: ReturnType<typeof createTizia>;
     // Realistic mode gives everyone in the office a real body (skin, hair, clothes) that follows the same poses.
-    enableRealPeople(real);
+    enableRealPeople(real || (low && realParam !== '0'), undefined, low);
     try { building = buildOficina(scene, { low, shadows: !low, real }); hero = (real ? createRealTizia : createTizia)({ pais: live.current.pais }, !low); }
     catch (error) {
       console.error(error);
