@@ -111,7 +111,8 @@ export function llmsTxt(): string {
     "",
     "## Guías para profesores de español",
     "",
-    ...guiaPages.map((page) => link(page.h1, page.path, page.description)),
+    // Title only: the full guides (with their short answers) are in /llms-full.txt, and /llms.txt must stay under 24,000 characters.
+    ...guiaPages.map((page) => link(page.title, page.path)),
     "",
     "## Material gratis para imprimir o proyectar",
     "",
