@@ -100,9 +100,15 @@ test('analytics respects consent and emits verified_purchase only with verified 
     assert.equal(window.localStorage.length,0,'UTMs cannot persist without marketing consent');
     analytics.trackMarketingEvent('checkout_start');
     assert.ok(!window.dataLayer.some(x=>x.event==='verified_purchase'));
+    const gtagCalls=[];window.gtag=(...args)=>gtagCalls.push(args);
     analytics.trackMarketingEvent('subscription_first_paid',{transaction_id:'txn_verified',value:2,currency:'USD'});
     assert.equal(window.dataLayer.filter(x=>x.event==='verified_purchase').length,1);
+    const purchase=gtagCalls.filter(c=>c[0]==='event'&&c[1]==='purchase');
+    assert.equal(purchase.length,1,'GA4 revenue needs exactly one reserved purchase event');
+    assert.equal(purchase[0][2].transaction_id,'txn_verified');assert.equal(purchase[0][2].value,2);
+    assert.ok(!window.dataLayer.some(x=>x.event==='purchase'),'purchase never enters the marketing event list');
     analytics.trackMarketingEvent('subscription_first_paid',{transaction_id:'txn_missing_revenue'});
     assert.equal(window.dataLayer.filter(x=>x.event==='verified_purchase').length,1);
+    assert.equal(gtagCalls.filter(c=>c[1]==='purchase').length,1,'no purchase without verified revenue');
   } finally { dom.window.close();delete globalThis.window;delete globalThis.document;delete globalThis.CustomEvent; }
 });

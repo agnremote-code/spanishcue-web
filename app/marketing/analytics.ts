@@ -271,6 +271,14 @@ export function trackMarketingEvent(
     if (typeof properties.value === "number" && Number.isFinite(properties.value) && properties.value > 0
         && typeof properties.currency === "string" && /^[A-Z]{3}$/.test(properties.currency)) {
       trackMarketingEvent("verified_purchase", properties);
+      // GA4 only fills «Total revenue» (and revenue per channel, e.g. chatgpt.com) from its
+      // reserved ecommerce event, which is the property's only key event (2026-12-08).
+      window.gtag?.("event", "purchase", {
+        transaction_id: String(properties.transaction_id),
+        value: properties.value,
+        currency: properties.currency,
+        items: [{ item_id: `spanishcue-pro-${properties.plan === "trial" ? "trial" : typeof properties.plan === "string" ? clean(properties.plan) ?? "monthly" : "monthly"}`, item_name: "SpanishCue PRO", price: properties.value, quantity: 1 }],
+      });
     }
     return;
   }
