@@ -803,8 +803,11 @@ export default function Library({
   const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic">("all");
   const [grammarTopic, setGrammarTopic] = useState("all");
   // Sort chosen by the teacher; null = the section's default (Gramática by level, Conversación newest first).
-  const [sortChoice, setSortChoice] = useState<"recent" | "oldest" | "level" | null>(null);
-  useEffect(() => setSortChoice(null), [category, conversationMode]);
+  // Kept per section: switching section falls back to that section's default.
+  const sortSection = `${category}:${conversationMode}`;
+  const [sortState, setSortState] = useState<{ section: string; value: "recent" | "oldest" | "level" } | null>(null);
+  const sortChoice = sortState?.section === sortSection ? sortState.value : null;
+  const setSortChoice = (value: "recent" | "oldest" | "level") => setSortState({ section: sortSection, value });
   const [query, setQuery] = useState("");
   const [catalogSearchActive, setCatalogSearchActive] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
