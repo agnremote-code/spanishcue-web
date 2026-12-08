@@ -85,6 +85,9 @@ const publicRoots = new Set([
   // Copy button of the embeddable conjugator page (public, no account data).
   "app/material-ele/EmbedSnippet.tsx",
   "app/newsletter/GiftSignup.tsx",
+  // Plan SEO 2026-12-08: copy button of the CC BY infographics and the email → PDF form of /descargas (public copy only).
+  "app/infografias/EmbedCode.tsx",
+  "app/descargas/DownloadSignup.tsx",
   "app/Library.tsx",
   // Public demo imports geometry/physics only; server allowlists every lesson payload.
   "app/immersive/ImmersiveLanding.tsx",
