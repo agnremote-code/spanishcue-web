@@ -10,14 +10,15 @@
 // where the student completes the mission alone.
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
-import { ageWord, numberWord, type Bi, type Bloque, type Ejercicio, type HablaYaContent, type HablaYaMeta } from './types';
+import { avance, lineasDe, presentacion, type Raw } from './arma';
+import { numberWord, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta } from './types';
 import '../clasicas.css';
 import './habla-ya.css';
 
 type Slide =
   | { kind: 'portada' }
-  | { kind: 'frases' | 'ojo' | 'practica' | 'habla' | 'numeros'; bloque: number }
-  | { kind: 'roleplay' } | { kind: 'identidad' } | { kind: 'modelo' } | { kind: 'desafio' } | { kind: 'resumen' };
+  | { kind: 'frases' | 'ojo' | 'arma' | 'habla' | 'numeros'; bloque: number }
+  | { kind: 'presentacion' } | { kind: 'roleplay' } | { kind: 'desafio' } | { kind: 'resumen' };
 
 const LETTERS = [...'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'];
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
@@ -66,98 +67,57 @@ function Phrase({ v, en }: { v: Bi; en: boolean }) {
   return <li className="hy-phrase"><Say text={v.es} /><span className="hy-phrase-es">{v.es}</span>{en && <small className="hy-en" lang="en">{v.en}</small>}</li>;
 }
 
-function shuffled<T>(list: T[], seed: number): T[] {
-  const out = [...list];
-  let s = seed * 9301 + 49297;
-  for (let i = out.length - 1; i > 0; i--) {
-    s = (s * 9301 + 49297) % 233280;
-    const j = Math.floor((s / 233280) * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  if (out.join(' ') === list.join(' ') && out.length > 1) [out[0], out[1]] = [out[1], out[0]];
-  return out;
-}
-
-function Elegir({ item, en }: { item: Extract<Ejercicio, { tipo: 'elegir' }>; en: boolean }) {
-  const [picked, setPicked] = useState<number | null>(null);
-  return <div className="hy-ex">
-    <div className="hy-ex-head">{item.pista && <span className="hy-pista">{item.pista}</span>}<T v={item.pregunta} en={en} as="p" className="hy-ex-q" /></div>
-    <div className="hy-options">
-      {item.opciones.map((o, i) => {
-        const state = picked === null ? '' : i === item.correcta ? ' is-right' : i === picked ? ' is-wrong' : ' is-dim';
-        return <button type="button" key={o} className={`hy-option${state}`} disabled={picked !== null && picked === item.correcta} onClick={() => { setPicked(i); chime(i === item.correcta); if (i === item.correcta) speak(o); }}>{o}</button>;
-      })}
-    </div>
-    {picked !== null && picked !== item.correcta && <button type="button" className="hy-link" onClick={() => setPicked(null)}>Otra vez</button>}
-  </div>;
-}
-
-function Ordenar({ item, en, seed }: { item: Extract<Ejercicio, { tipo: 'ordenar' }>; en: boolean; seed: number }) {
-  const pool = useMemo(() => shuffled(item.palabras.map((w, i) => ({ w, i })), seed).map((x) => x.i), [item.palabras, seed]);
-  const [chosen, setChosen] = useState<number[]>([]);
-  const done = chosen.length === item.palabras.length;
-  const right = done && chosen.every((idx, pos) => item.palabras[idx] === item.palabras[pos]);
-  useEffect(() => { if (done) { chime(right); if (right) speak(item.palabras.join(' ')); } }, [done, right, item.palabras]);
-  return <div className="hy-ex">
-    <div className="hy-ex-head"><span className="hy-pista">🧩</span><T v={item.pregunta} en={en} as="p" className="hy-ex-q" /></div>
-    <div className={`hy-built${done ? (right ? ' is-right' : ' is-wrong') : ''}`} aria-live="polite">
-      {chosen.length ? chosen.map((idx, pos) => <button type="button" key={pos} className="hy-word is-placed" onClick={() => setChosen((c) => c.filter((_, p) => p !== pos))}>{item.palabras[idx]}</button>) : <span className="hy-built-hint">Toca las palabras en orden</span>}
-    </div>
-    <div className="hy-words">
-      {pool.map((idx) => <button type="button" key={idx} className="hy-word" disabled={chosen.includes(idx)} onClick={() => setChosen((c) => [...c, idx])}>{item.palabras[idx]}</button>)}
-    </div>
-    {done && !right && <button type="button" className="hy-link" onClick={() => setChosen([])}>Otra vez</button>}
-  </div>;
-}
-
-function Practica({ bloque, en, index, onDone }: { bloque: Bloque; en: boolean; index: number; onDone: () => void }) {
-  const [at, setAt] = useState(0);
-  const item = bloque.practica[at];
-  return <div className="hy-practica">
-    <div className="hy-dots" role="tablist" aria-label="Ejercicios">
-      {bloque.practica.map((_, i) => <button type="button" role="tab" key={i} aria-selected={i === at} className={i === at ? 'is-on' : ''} onClick={() => setAt(i)}>{i + 1}</button>)}
-    </div>
-    {item.tipo === 'elegir' ? <Elegir key={`${index}-${at}`} item={item} en={en} /> : <Ordenar key={`${index}-${at}`} item={item} en={en} seed={index * 10 + at + 3} />}
-    <div className="hy-practica-nav">
-      <button type="button" className="hy-btn is-ghost" disabled={at === 0} onClick={() => setAt((a) => a - 1)}>← Anterior</button>
-      {at < bloque.practica.length - 1
-        ? <button type="button" className="hy-btn" onClick={() => setAt((a) => a + 1)}>Siguiente ejercicio →</button>
-        : <button type="button" className="hy-btn" onClick={onDone}>¡A hablar! →</button>}
-    </div>
-  </div>;
-}
-
 function Numeros({ bloque, en }: { bloque: Bloque; en: boolean }) {
   const numeros = bloque.numeros!;
   const [n, setN] = useState(34);
-  const [who, setWho] = useState<number | null>(null);
-  const personas = bloque.personas ?? [];
-  const persona = who === null ? null : personas[who];
   return <div className="hy-num">
     <div className="hy-num-builder">
-      <p className="hy-kicker">Arma un número</p>
+      <p className="hy-kicker">Desliza el contador</p>
       <div className="hy-num-big"><b>{n}</b><span>{numberWord(n, numeros)}</span></div>
       <input type="range" min={0} max={100} value={n} onChange={(e) => setN(Number(e.target.value))} aria-label="Número" />
       <div className="hy-num-row">
         <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.max(0, v - 1))}>−1</button>
         <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(100, v + 1))}>+1</button>
         <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(100, v + 10))}>+10</button>
-        <button type="button" className="hy-btn" onClick={() => speak(`Tengo ${ageWord(n, numeros)} años`)}>🔊 Tengo {ageWord(n, numeros)} años</button>
+        <button type="button" className="hy-btn" onClick={() => speak(numberWord(n, numeros))}>🔊 {numberWord(n, numeros)}</button>
       </div>
-      <ul className="hy-rules">{numeros.reglas.map((r) => <T key={r.es} v={r} en={en} as="li" />)}</ul>
     </div>
     <div className="hy-num-people">
-      <p className="hy-kicker">¿Cuántos años tiene?</p>
-      <div className="hy-people">
-        {personas.map((p, i) => <button type="button" key={p.nombre} className={`hy-person${who === i ? ' is-on' : ''}`} onClick={() => setWho(i)}><span aria-hidden="true">{p.emoji}</span>{p.nombre}</button>)}
-      </div>
-      <div className="hy-person-say">
-        {persona ? <>
-          <p className="hy-person-q">¿Cuántos años tiene {persona.nombre}?</p>
-          <details><summary>Ver respuesta</summary><p><b>{persona.nombre} tiene {ageWord(persona.edad, numeros)} años.</b> <Say text={`${persona.nombre} tiene ${ageWord(persona.edad, numeros)} años`} /> <small>({persona.edad})</small></p></details>
-        </> : <p className="hy-person-q is-hint">Toca a una persona: el alumno adivina su edad y la dice en voz alta.</p>}
-      </div>
+      <p className="hy-kicker">Cómo funcionan</p>
+      <ul className="hy-rules">{numeros.reglas.map((r) => <T key={r.es} v={r} en={en} as="li" />)}</ul>
     </div>
+  </div>;
+}
+
+/** «Arma tu frase»: the student answers about HIMSELF and sees (and hears) his own sentences. */
+function Arma({ bloque, en, raw, setRaw, ella }: { bloque: Bloque; en: boolean; raw: Raw; setRaw: (id: string, value: Raw[string]) => void; ella: boolean }) {
+  return <div className="hy-arma">
+    {(bloque.arma ?? []).map((part) => {
+      const lines = lineasDe(part, bloque, raw, ella);
+      const v = raw[part.id];
+      return <div className="hy-part" key={part.id}>
+        <T v={part.label} en={en} as="p" className="hy-part-q" />
+        {part.tipo === 'chips' && <div className="hy-chips">{part.opciones.map((o, i) => <button type="button" key={o.es} aria-pressed={v === i} className={`hy-chip is-pick${v === i ? ' is-on' : ''}`} onClick={() => setRaw(part.id, v === i ? null : i)}>{ella && o.ella ? o.ella : o.es}{en && <small lang="en">{o.en}</small>}</button>)}</div>}
+        {part.tipo === 'gustos' && <div className="hy-chips">{part.opciones.map((o, i) => { const list = Array.isArray(v) ? v : []; const on = list.includes(i); return <button type="button" key={o.es} aria-pressed={on} className={`hy-chip is-pick${on ? ' is-on' : ''}`} onClick={() => setRaw(part.id, on ? list.filter((x) => x !== i) : [...list, i].slice(-3))}>{o.es}{en && <small lang="en">{o.en}</small>}</button>; })}</div>}
+        {part.tipo === 'texto' && <label className="hy-input"><span>{part.plantilla.split('{x}')[0]}</span><input type="text" value={typeof v === 'string' ? v : ''} placeholder={part.ejemplo} maxLength={60} onChange={(e) => setRaw(part.id, e.target.value)} /><span>{part.plantilla.split('{x}')[1]}</span></label>}
+        {part.tipo === 'pais' && (() => { const val = v && typeof v === 'object' && !Array.isArray(v) ? v : { pais: null, otro: '' }; return <>
+          <div className="hy-chips">{bloque.nacionalidades?.map((x, i) => <button type="button" key={x.pais} aria-pressed={val.pais === i} className={`hy-chip is-pick${val.pais === i ? ' is-on' : ''}`} onClick={() => setRaw(part.id, { pais: val.pais === i ? null : i, otro: '' })}>{x.pais}</button>)}</div>
+          <label className="hy-input"><span>Otro país: Soy de</span><input type="text" value={val.otro} placeholder="Corea del Sur" maxLength={40} onChange={(e) => setRaw(part.id, { pais: null, otro: e.target.value })} /><span>.</span></label>
+        </>; })()}
+        {part.tipo === 'edad' && bloque.numeros && (() => { const age = typeof v === 'number' && v >= 0 ? v : 30; return <div className="hy-num-builder is-inline">
+          <div className="hy-num-big"><b>{typeof v === 'number' && v < 0 ? '—' : age}</b><span>{typeof v === 'number' && v < 0 ? 'prefiero no decirlo' : numberWord(age, bloque.numeros)}</span></div>
+          <input type="range" min={1} max={100} value={age} onChange={(e) => setRaw(part.id, Number(e.target.value))} aria-label="Tu edad" />
+          <div className="hy-num-row">
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, Math.max(1, age - 1))}>−1</button>
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, Math.min(100, age + 1))}>+1</button>
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, -1)}>Prefiero no decirlo</button>
+          </div>
+        </div>; })()}
+        <div className={`hy-mine${lines ? ' is-on' : ''}`} aria-live="polite">
+          {lines ? lines.map((l) => <p key={l.id}><Say text={l.es} /> <b>{l.es}</b>{en && <small className="hy-en" lang="en">{l.en}</small>}</p>) : <p className="hy-mine-hint">{part.tipo === 'texto' && part.opcional ? 'Opcional' : 'Tu frase aparece aquí'}</p>}
+        </div>
+      </div>;
+    })}
   </div>;
 }
 
@@ -181,8 +141,9 @@ function Extra({ bloque, en }: { bloque: Bloque; en: boolean }) {
   </div>;
 }
 
-function Desafio({ content, en }: { content: HablaYaContent; en: boolean }) {
+function Desafio({ content, en, mine }: { content: HablaYaContent; en: boolean; mine: { id: string; es: string }[] }) {
   const d = content.desafio;
+  const [script, setScript] = useState(false);
   const [left, setLeft] = useState(d.segundos);
   const [running, setRunning] = useState(false);
   const [ticks, setTicks] = useState<boolean[]>(() => d.checklist.map(() => false));
@@ -208,7 +169,9 @@ function Desafio({ content, en }: { content: HablaYaContent; en: boolean }) {
       <div className="hy-num-row">
         <button type="button" className="hy-btn" onClick={() => { if (running) { setRunning(false); return; } endAt.current = Date.now() + (left || d.segundos) * 1000; if (!left) setLeft(d.segundos); setRunning(true); }}>{running ? '⏸ Pausa' : left === d.segundos ? '▶ Empezar' : left ? '▶ Seguir' : '↺ Otra vez'}</button>
         <button type="button" className="hy-btn is-ghost" onClick={() => { setRunning(false); setLeft(d.segundos); setTicks(d.checklist.map(() => false)); }}>Reiniciar</button>
+        {mine.length > 0 && <button type="button" className="hy-btn is-ghost" aria-pressed={script} onClick={() => setScript((v) => !v)}>{script ? 'Tapar mi guion' : 'Ver mi guion'}</button>}
       </div>
+      {script && <ol className="hy-script">{mine.map((m) => <li key={m.id}>{m.es}</li>)}</ol>}
       <ul className="hy-check">
         {d.checklist.map((c, i) => <li key={c.es}><button type="button" aria-pressed={ticks[i]} className={ticks[i] ? 'is-on' : ''} onClick={() => setTicks((tk) => tk.map((v, j) => (j === i ? !v : v)))}><span className="hy-check-box" aria-hidden="true">{ticks[i] ? '✓' : ''}</span><T v={c} en={en} /></button></li>)}
       </ul>
@@ -231,7 +194,10 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
   const [en, setEn] = useState(false);
   const [at, setAt] = useState(0);
   const [role, setRole] = useState(0);
-  const [card, setCard] = useState<number | null>(null);
+  const [raw, setRawState] = useState<Raw>({});
+  const [ella, setElla] = useState(false);
+  const setRaw = useCallback((id: string, value: Raw[string]) => setRawState((r) => ({ ...r, [id]: value })), []);
+  const mine = useMemo(() => presentacion(content, raw, ella), [content, raw, ella]);
   const [pdf, setPdf] = useState<'idle' | 'working' | 'error'>('idle');
   const touch = useRef<{ x: number; y: number } | null>(null);
 
@@ -240,9 +206,11 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
     content.bloques.forEach((b, i) => {
       out.push({ kind: 'frases', bloque: i });
       if (b.numeros) out.push({ kind: 'numeros', bloque: i });
-      out.push({ kind: 'ojo', bloque: i }, { kind: 'practica', bloque: i }, { kind: 'habla', bloque: i });
+      out.push({ kind: 'ojo', bloque: i });
+      if (b.arma?.length) out.push({ kind: 'arma', bloque: i });
+      out.push({ kind: 'habla', bloque: i });
     });
-    out.push({ kind: 'roleplay' }, { kind: 'identidad' }, { kind: 'modelo' }, { kind: 'desafio' }, { kind: 'resumen' });
+    out.push({ kind: 'presentacion' }, { kind: 'roleplay' }, { kind: 'desafio' }, { kind: 'resumen' });
     return out;
   }, [content.bloques]);
 
@@ -270,7 +238,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
     setPdf('working');
     try {
       const { downloadHablaYaPdf } = await import('./pdf');
-      await downloadHablaYaPdf(content);
+      await downloadHablaYaPdf(content, mine);
       setPdf('idle');
     } catch {
       setPdf('error');
@@ -318,8 +286,11 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
             {b!.dato && <div className="hy-dato"><p className="hy-kicker">💡 Dato de viaje</p><T v={b!.dato} en={en} as="p" /></div>}
           </div>
         </Panel>;
-      case 'practica':
-        return <Panel tag={tagOf('Práctica rápida')} title={b!.titulo} en={en}><Practica bloque={b!} en={en} index={s.bloque} onDone={() => go(i + 1)} /></Panel>;
+      case 'arma':
+        return <Panel tag={tagOf('Arma tu frase')} title={{ es: 'Ahora con TUS datos', en: 'Now with YOUR details' }} sub={{ es: 'Elige o escribe: la frase es tuya, con «yo». Tócala para escucharla y dila en voz alta.', en: 'Choose or type: the sentence is yours, with «yo». Tap it to hear it and say it out loud.' }} en={en}>
+          {b!.arma!.some((p) => p.tipo === 'chips' && p.opciones.some((o) => o.ella) || p.tipo === 'pais') && <div className="hy-seg is-who" role="group" aria-label="Hombre o mujer"><span>Hablo como</span><button type="button" aria-pressed={!ella} onClick={() => setElla(false)}>hombre</button><button type="button" aria-pressed={ella} onClick={() => setElla(true)}>mujer</button></div>}
+          <Arma bloque={b!} en={en} raw={raw} setRaw={setRaw} ella={ella} />
+        </Panel>;
       case 'habla':
         return <Panel tag={tagOf('Tu turno')} title={{ es: '¡Ahora habla tú!', en: 'Now you speak!' }} en={en}>
           <ol className="hy-talk">{b!.habla.map((h) => <T key={h.es} v={h} en={en} as="li" />)}</ol>
@@ -336,35 +307,22 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
           </div>
         </Panel>;
       }
-      case 'identidad': {
-        const id = card === null ? null : content.identidades[card];
-        return <Panel tag="Juego" title={{ es: 'Identidad secreta', en: 'Secret identity' }} sub={{ es: 'Saca una tarjeta y preséntate como esa persona. El profe te hace preguntas.', en: 'Draw a card and introduce yourself as that person. The teacher asks you questions.' }} en={en}>
-          <div className="hy-id-wrap">
-            <button type="button" className="hy-btn is-big" onClick={() => setCard((c) => { let next = Math.floor(Math.random() * content.identidades.length); if (next === c) next = (next + 1) % content.identidades.length; return next; })}>🎲 Sacar tarjeta</button>
-            {id ? <div className="hy-id" key={card}>
-              <div className="hy-id-photo" aria-hidden="true">{id.emoji}</div>
-              <dl>
-                <dt>Nombre</dt><dd>{id.nombre}</dd>
-                <dt>De</dt><dd>{id.de}</dd>
-                <dt>Vive en</dt><dd>{id.vive}</dd>
-                <dt>Edad</dt><dd>{id.edad}</dd>
-                <dt>Trabajo</dt><dd>{id.trabajo.es}{en && <small className="hy-en" lang="en">{id.trabajo.en}</small>}</dd>
-                <dt>Español</dt><dd>{id.porque.es}{en && <small className="hy-en" lang="en">{id.porque.en}</small>}</dd>
-              </dl>
-            </div> : <div className="hy-id is-back" aria-hidden="true"><span>PASAPORTE</span></div>}
+      case 'presentacion': {
+        const { done, total } = avance(content, raw, ella);
+        return <Panel tag="Tu presentación" title={{ es: 'Esta es tu presentación', en: 'This is your introduction' }} sub={{ es: 'Todo lo que armaste, junto y en orden. Escúchala, léela dos veces en voz alta y después tápala.', en: 'Everything you built, together and in order. Listen to it, read it out loud twice and then cover it.' }} en={en}>
+          <div className="hy-model">
+            <div className="hy-num-row">
+              <button type="button" className="hy-btn" disabled={!mine.length} onClick={() => speak(mine.map((m) => m.es).join(' '))}>🔊 Escuchar mi presentación</button>
+              <button type="button" className="hy-btn is-ghost" onClick={() => setRawState({})}>Borrar y empezar otra</button>
+              <span className="hy-count">{done}/{total}</span>
+            </div>
+            {mine.length ? <ul className="hy-phrases is-mine">{mine.map((m) => <Phrase key={m.id} v={m} en={en} />)}</ul> : <p className="hy-why">Todavía no hay frases: vuelve a las paradas y completa «Arma tu frase».</p>}
           </div>
         </Panel>;
       }
-      case 'modelo':
-        return <Panel tag="Modelo" title={{ es: 'Así suena una presentación completa', en: 'This is what a full introduction sounds like' }} sub={{ es: 'Escúchala, cambia los datos por los tuyos y practícala una vez en voz alta.', en: 'Listen to it, swap the details for yours and practise it once out loud.' }} en={en}>
-          <div className="hy-model">
-            <button type="button" className="hy-btn" onClick={() => speak(content.modelo.map((m) => m.es).join(' '))}>🔊 Escuchar todo</button>
-            <ul className="hy-phrases is-model">{content.modelo.map((m) => <Phrase key={m.es} v={m} en={en} />)}</ul>
-          </div>
-        </Panel>;
       case 'desafio':
         return <Panel tag="Desafío final" title={content.desafio.titulo} sub={content.desafio.consigna} en={en}>
-          <Desafio content={content} en={en} />
+          <Desafio content={content} en={en} mine={mine} />
           <div className="hy-reverse"><T v={content.desafio.vuelta} en={en} as="p" className="hy-kicker" /><div className="hy-chips">{content.desafio.preguntas.map((q) => <button type="button" key={q.es} className="hy-chip" onClick={() => speak(q.es)}>{q.es}{en && <small lang="en">{q.en}</small>}</button>)}</div></div>
         </Panel>;
       case 'resumen':

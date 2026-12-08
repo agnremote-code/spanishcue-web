@@ -949,6 +949,198 @@
     {
       "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
       "text": "Everything from today on one page"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Now with YOUR details"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Choose or type: the sentence is yours, with «yo». Tap it to hear it and say it out loud."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "This is your introduction"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Everything you built, together and in order. Listen to it, read it out loud twice and then cover it."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I like ${list(chosen.map((o) => o.en)).replace(/ y /, ' and ')}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": " and "
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "{x}"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "It is spelt like this."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am from ${n.pais}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am from ${other}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I prefer not to say my age."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am ${v} years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you greet right now?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good morning."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good evening."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How are you today?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am very well."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am fine."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am so-so."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do your friends call you? (optional)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My friends call me {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you live now?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live in {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you? Move the counter."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have my own business."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a student."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you work or study? (optional)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work at {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Why are you learning Spanish?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I travel a lot."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because my partner speaks Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I live in a Spanish-speaking country."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I want to talk to my family."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I love Latin culture."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you like? Choose two or three."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "travelling"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "cooking"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "reading"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "dancing"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "walking"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "coffee"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "music"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "football"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "the beach"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "films"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "the mountains"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Mexican food"
     }
   ]
 }
