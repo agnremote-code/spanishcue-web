@@ -18,6 +18,7 @@ export const legacyResourceSlugToLessonId: ReadonlyMap<string, number> = new Map
   ["spanish-conversation-activity-a2-b1-estados-unidos", 36],
   ["spanish-conversation-activity-a2-b1-reino-unido-en-relieve", 32],
   ["spanish-conversation-activity-b1-entrenador-personal", 216],
+  ["spanish-conversation-activity-c1-preguntas-que-dan-ganas-de-hablar", 11],
   ["spanish-conversation-activity-a0-c2-mi-mascota-manda", 290],
   ["spanish-conversation-activity-b1-irlanda-en-relieve", 33],
   ["spanish-conversation-activity-b1-israel-en-capas", 25],
