@@ -90,7 +90,7 @@ export default function World3D(props: WorldProps) {
     let building: Casa;
     let hero: ReturnType<typeof createHero>;
     // Everyone in the house gets a real body (skin, hair, clothes) that follows the same poses: before any person is built.
-    enableRealPeople(real);
+    enableRealPeople(real || (low && realParam !== '0'), undefined, low);
     try { building = buildCasa(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);

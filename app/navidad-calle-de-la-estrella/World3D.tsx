@@ -92,7 +92,7 @@ export default function World3D(props: WorldProps) {
     let building: Navidad;
     let hero: ReturnType<typeof createHero>;
     // Realistic mode gives every picker a real body (skin, hair, clothes) that follows the same poses.
-    enableRealPeople(real);
+    enableRealPeople(real || (low && realParam !== '0'), undefined, low);
     try { building = buildNavidad(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);

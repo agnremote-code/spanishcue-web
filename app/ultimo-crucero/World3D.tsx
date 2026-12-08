@@ -91,7 +91,7 @@ export default function World3D(props: WorldProps) {
     let building: Barco;
     let hero: ReturnType<typeof createHero>;
     // Realistic mode gives everyone on board a real body (skin, hair, clothes) that follows the same poses.
-    enableRealPeople(real);
+    enableRealPeople(real || (low && realParam !== '0'), undefined, low);
     try { building = buildBarco(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);

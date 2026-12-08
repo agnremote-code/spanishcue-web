@@ -189,7 +189,7 @@ test('PRO by default: route, catalog, cover, preview, shared engine, realistic l
   const world = readFileSync('app/la-vendimia/World3D.tsx', 'utf8');
   assert.match(world, /from '\.\.\/noche-abierta\/hero3d'/);
   assert.match(world, /from '\.\.\/noche-abierta\/world3d\.mjs'/);
-  assert.match(world, /enableRealPeople\(real\)/, 'realistic people on computers');
+  assert.match(world, /enableRealPeople\(real \|\| \(low && [^;]*, undefined, low\)/, 'realistic people on computers');
   assert.match(world, /loadEnvironment\(/, 'image-based light on computers');
   assert.match(world, /realParam !== '0'/, '?real=0 turns the realistic look off');
   assert.match(world, /!low && /, 'phones stay light');
