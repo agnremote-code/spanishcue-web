@@ -7,7 +7,7 @@ import type { MessageKey } from "./i18n/messages";
 import { trackMarketingEvent } from "./marketing/analytics";
 import { CookieSettingsButton } from "./privacy/CookieConsent";
 import ArsPrice from "./marketing/ArsPrice";
-import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
+import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, SITE_CLASS_COUNT, SITE_ROUTE_COUNT, usd } from "./site-facts";
 
 /** Where «Probar una clase gratis» goes: a free grammar class (ID 350), which asks for a free account after 30 s. The 3D demos stay one tap away. */
 const FREE_DEMO_PATH = "/gramatica/indefinido-e-imperfecto";
@@ -221,6 +221,7 @@ export function SpanishCueFooter() {
         <nav aria-label={es ? "Cuenta" : "Account"}><b>{es ? "Cuenta" : "Account"}</b><Link href="/ingresar?modo=registro">{es ? "Crear cuenta gratis" : "Create free account"}</Link><Link href="/ingresar?modo=entrar">{es ? "Iniciar sesión" : "Sign in"}</Link><Link href="/cuenta">{es ? "Gestionar suscripción" : "Manage subscription"}</Link></nav>
         <nav aria-label={es ? "Legal y privacidad" : "Legal and privacy"}><b>{es ? "Legal y privacidad" : "Legal and privacy"}</b><Link href="/terms">{es ? "Términos" : "Terms"}</Link><Link href="/privacy">{es ? "Privacidad" : "Privacy"}</Link><Link href="/cookies">Cookies</Link><Link href="/contact">{es ? "Contacto / Soporte" : "Contact / Support"}</Link><Link href="/subscription-terms">{es ? "Suscripción" : "Subscription"}</Link><Link href="/refunds">{es ? "Reembolsos" : "Refunds"}</Link><Link href="/legal">{es ? "Aviso legal" : "Legal notice"}</Link><Link href="/refunds#arrepentimiento">{es ? "Botón de arrepentimiento" : "Revoke a purchase"}</Link><CookieSettingsButton /></nav>
       </div>
+      <p className="sc-footer-disclaimer sc-footer-fact">{es ? `SpanishCue en cifras: ${SITE_CLASS_COUNT} clases · ${SITE_ROUTE_COUNT} rutas (gramática, conversación, escucha, fonética y vocabulario) · de A1 a C2.` : `SpanishCue in numbers: ${SITE_CLASS_COUNT} lessons · ${SITE_ROUTE_COUNT} tracks (grammar, conversation, listening, pronunciation and vocabulary) · A1 to C2.`}</p>
       <p className="sc-footer-disclaimer">{es ? "SPANISHCUE utiliza el PCIC como referencia curricular. No está afiliado ni respaldado por el Instituto Cervantes." : "SPANISHCUE uses the PCIC as a curriculum reference. It is not affiliated with or endorsed by Instituto Cervantes."}</p>
       <div className="sc-footer-bottom"><span>{t("footer.copy")}</span><span>SPANISHCUE · {es ? "Clases visuales para profesores de español" : "Visual lessons for Spanish teachers"}</span></div>
     </footer>

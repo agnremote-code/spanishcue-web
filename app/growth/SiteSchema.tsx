@@ -8,13 +8,17 @@ import { SITE_NAME, SITE_ORIGIN } from "../seo";
  * declared. `alternateName` lists the spellings people type for the brand so
  * Google ties «spanishcue», «Spanish Cue» and «SpanishCue» to this site
  * instead of correcting them to unrelated words; `sameAs` lists only profiles
- * the owner actually runs.
+ * the owner actually runs. The entity's source of truth is /nosotros.jsonld at the repo root;
+ * tests/entity-source.test.mjs keeps this file equal to it.
  */
 export const BRAND_ALTERNATE_NAMES = ["SpanishCue", "Spanish Cue", "spanishcue", "spanishcue.com"];
 export const BRAND_PROFILES = [
   "https://www.linkedin.com/company/144023469",
   "https://www.youtube.com/channel/UCCLhj6h2hmjGQZ3XVLyrpUg",
   "https://www.pinterest.com/spanishcue/",
+  "https://issuu.com/spanishcue",
+  "https://spanishcue.gumroad.com/",
+  "https://spanishcue-material-ele.blogspot.com/",
 ];
 
 export default function SiteSchema() {
