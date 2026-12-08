@@ -20,4 +20,5 @@ export const CLASES = [
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
   // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.
   { id: 11, slug: 'advanced-conversation', title: 'Preguntas que dan ganas de hablar' },
+  { id: 17, slug: 'life-roulette', title: 'La ruleta de tu vida' },
 ];

@@ -1,0 +1,870 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale) under his standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): English support under every Spanish line of A0 and A1 of «Vivir en la ciudad» (ID 296) and «Dormir es un lujo» (ID 291), whose questions were rewritten on 2026-12-08 at Ale's request (cmsg_01Gr5R4j3t2Yet65UcmhcVhAH52Jvp1FEWbB7SU8JpVnJg: every class mixes many varied adult life topics, never only the title's theme).",
+  "additions": [
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Sleeping well is a luxury, and there are many more: resting, breakfast, holidays, your phone, your hobbies and beautiful places. Short questions about your life."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Resting"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do when you wake up very early on a Sunday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which pillow or blanket do you like for sleeping?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do to rest ten minutes at work?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What small ritual do you do before turning off the light?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which place outside home is good for a nap?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I sleep…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "To rest…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I like sleeping with…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Breakfast"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you have for breakfast on a normal Tuesday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which mug do you use for your morning drink?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which hotel breakfast do you love?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which bread or cereal do you always buy?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "For breakfast I have…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "In the morning I drink…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I always buy…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Holidays"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you almost always forget when you pack?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which hotel, campsite or country house do you remember?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which souvenir do you have at home?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which month do you choose to rest from work?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which island do you want to visit one day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "In my suitcase I take…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I prefer… because…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I want to visit…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "My phone"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which app do you delete and install again?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which photo on your phone do you show everyone?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Who do you phone instead of texting?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which wallpaper do you have now?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which ringtone plays when someone calls you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "First I open…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I call…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "At night the phone is…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Hobbies"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which hobby have you had for years?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which collection do you have or want to have?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which phone or board game do you like?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "What do you do with your hands to relax: paint, cook, sew?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which class do you want to take this year?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "For years…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I collect…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I want to take a class in…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Beautiful places"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which mountain or volcano in your country do you want to climb?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which landscape in your country do you recommend?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Where do you watch the best sunset from?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which famous building do you want to see in person?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Which nice garden or square do you visit with friends?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "Near my home…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a0.mjs",
+      "text": "I want to see…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Talk about many topics: your nights, work, transport, health, books and series and food from around the world. You answer and give an example."
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My nights"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What wakes you up in the middle of the night?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which sound helps you sleep: rain, a fan, nothing?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which nightmare did you often have as a child?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "… wakes me up"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "This week I dreamed…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Work and schedules"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which work meeting seems useless to you?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which work tool can you not lose?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which new colleague do you help in your team?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do in your lunch break?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which colleague makes you laugh at work?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I finish at…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I like … most"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "In my break…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Transport"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which stop or station do you use every morning?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which curious person do you see on public transport?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which means of transport in your city do you never use?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which car, motorbike or bicycle do you have or want?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which means of transport do you use on holiday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I go by…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "On the underground…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I spend… minutes"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Health"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "What do you do when you have a cold?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How many glasses of water do you drink a day?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which vitamin or supplement do people take in your home?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which cream or product do you use every night?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which vegetable have you eaten happily since you were a child?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "When I am ill…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "My family uses…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I like eating…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Books and series"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which book did you read at school and still remember?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which series do you recommend to your friends now?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which writer from your country do you recommend?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which film villain do you find interesting?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "How many episodes do you watch in a row on a Saturday?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I remember the book…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "… is like me"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "World food"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which Mexican, Indian or Japanese food have you tried?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which spice or hot sauce do you like?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which foreign dish can you make?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which tropical fruit do you want to try?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "Which international market or supermarket do you know?"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I tried…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I can make…"
+    },
+    {
+      "path": "app/dormir-es-un-lujo/content/a1.mjs",
+      "text": "I want to try…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "The city is only the starting point: your neighbourhood, food, your week, your clothes, your music and your celebrations. Short questions about your life."
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My neighbourhood"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which small shop in your neighbourhood do you want to save?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which tree or plant grows near your front door?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What new place do you want in your area?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Where do you walk when you have time?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which seller in your area knows your name?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "In my neighbourhood there is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I like walking around…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "… is missing"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Food"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which ingredient do you put in almost all your meals?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which fast food do you order late at night?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which vegetable can you never eat?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which foreign restaurant do you recommend to your friends?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which typical sweet from your country do you explain to tourists?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I can cook…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "When I am sad I eat…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I love … food"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My week"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which day of the week seems longest to you?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you do on Monday evenings?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What is the busiest moment of your week?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which activity do you wait for all week?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which task do you always leave for Friday?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "On Mondays…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "All week I wait for…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Clothes and style"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What clothes do you wear to be comfortable?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which accessory do you always wear: watch, ring, glasses?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which old piece of clothing do you not want to throw away?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which piece of clothing makes you feel elegant?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which clothes from your family do you still wear?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "To be comfortable I wear…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My colour is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I buy clothes at…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Music and films"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which band did you listen to at fifteen?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which film always makes you cry?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which instrument do you want to play one day?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which singer have you liked since you were a child?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which actor or actress do you really like?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "In the shower I sing…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I watch … many times"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I go to the cinema with…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Celebrations"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which song does your family sing at birthdays?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which holiday do you spend with your family?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which board game do you bring out at family gatherings?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Do you dance at parties or do you prefer to talk?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which celebration from another country do you want to see?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "For my birthday…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I really look forward to…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "At a party I prefer…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Spin the wheel and talk about many topics: neighbours, sport, cooking, presents, the weather and your weekend. You answer and give an example."
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Neighbours"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which neighbour helps you with parcels?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What do you ask a neighbour for when there is a problem?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Who waters your plants when you travel?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which neighbour in your building has an interesting life?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What smell comes from your neighbours' flat?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My neighbour is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "A good neighbour…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "When there is noise, I…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Sport"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which important match do you remember from your life?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which extreme sport scares you?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which exercise do you do without going to the gym?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which team shirt do you have in your wardrobe?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which sport did you play at school?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I watch…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I want to learn…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I do not like… because…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Cooking at home"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What food smell comes from your kitchen on Mondays?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which dish of your mother's or father's do you try to copy?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which quick dinners do you make in ten minutes?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which dish do you want to learn to make?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Do you prefer to cook alone or with someone?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "In my home … cooks"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "When I have no time…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I want to make…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Presents"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which useless present do you keep out of love?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "For which person do you look for a present for weeks?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which experience do you give instead of an object?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which card or letter you received do you keep?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "How much money do you spend on a normal present?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I like to receive…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "It is hard to choose…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I spend about…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "The weather"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which month of the year gives you most energy?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What plan do you have for a stormy afternoon?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "How does your mood change with the cold?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "How do you sleep on summer nights?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which snow, beach or desert do you want to see?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "When it rains…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "In the cold I feel…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "The weekend"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What is your perfect Saturday like?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which series do you watch on Sunday on the sofa?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which bar or café do you choose to start the weekend?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which housework do you do at the weekend?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which short trip do you take on a sunny Saturday?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My perfect Saturday…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "On Sunday…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I prefer… because…"
+    }
+  ]
+}

@@ -21,6 +21,7 @@ import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/in
 import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
 import { CONTENT as advancedConversation } from '../advanced-conversation/content/index.mjs';
+import { CONTENT as lifeRoulette } from '../life-roulette/content/index.mjs';
 
 const CONTENT: Record<string, ClassicContent> = {
   'speed-dating-de-personajes': speedDatingDePersonajes,
@@ -41,6 +42,7 @@ const CONTENT: Record<string, ClassicContent> = {
   'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
   'habla-ya-restaurante': hablaYaRestaurante as unknown as ClassicContent,
   'advanced-conversation': advancedConversation,
+  'life-roulette': lifeRoulette,
 };
 
 export async function loadClassicContent(slug: string): Promise<ClassicContent | undefined> {

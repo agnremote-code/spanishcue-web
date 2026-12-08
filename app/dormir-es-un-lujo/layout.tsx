@@ -3,7 +3,7 @@ import type {ReactNode} from "react";
 
 export const metadata:Metadata={
   title:"Dormir es un lujo · Clase de conversación A0–C2 | SPANISHCUE",
-  description:"Pantallas en la cama, siestas, madrugadores y trasnochadores, el cambio de hora y el negocio del sueño: das vuelta una carta y hablas de cómo descansas. Seis temas y treinta preguntas por nivel, de A0 bilingüe a C2.",
+  description:"Descansar es solo el punto de partida: das vuelta una carta y hablas de mil temas de la vida, del desayuno y los viajes al estrés, la privacidad o el perdón. Seis temas distintos y treinta preguntas por nivel, de A0 bilingüe a C2.",
   alternates:{canonical:"https://spanishcue.com/dormir-es-un-lujo"},
   openGraph:{images:["/conversation-classics/dormir-es-un-lujo.webp"]},
 };
