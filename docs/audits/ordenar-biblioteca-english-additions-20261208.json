@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), chose «Apruebo» on the decision card «¿Aprobás las 5 frases en inglés del selector de orden (versión EN)?» on 2026-12-08 04:57Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhAJbg1zXvuW8e2m96f8qt6sh) in the thread «Ordenar clases por más recientes»: labels of the library sort control in the English UI.",
+  "additions": [
+    {
+      "path": "app/Library.tsx",
+      "text": "Sort lessons"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "Sort:"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "Newest"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "Oldest"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "By level"
+    }
+  ]
+}

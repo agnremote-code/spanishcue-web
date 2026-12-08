@@ -15,6 +15,7 @@ import type { Text } from './levels.d.mts';
 import { CAST } from './story.mjs';
 import { STORAGE_KEY, choose, closeScene, createState, doneFor, isLocked, normaliseLevel, openScene, patientById, progress, resetLevel, restore, sceneView, serialise, setFloor, setLevel, undo } from './engine-core.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode, type Mode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import PremiumPanel from '../immersive/PremiumPanel';
 import { setShoutMuted } from '../escucha-3d/shout';
@@ -199,26 +200,12 @@ export default function HospitalGame({ demo }: { demo?: { signedIn: boolean } })
     {ready && !has3d && <div className="hs-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="hs-title" aria-labelledby="hs-title-h">
-      <div className="hs-title-card">
-        <p className="hs-kicker">Hospital público · Guardia 24 horas</p>
-        <h1 id="hs-title-h">Hospital San Casi Vivo</h1>
-        <p className="hs-tagline">Entrás por una consulta. Salís con una historia.</p>
-        <p className="hs-lede">Cuatro plantas, veinte sectores y veintiún círculos blancos. Cada uno es una escena distinta con gente que espera, sangra, cobra, opera o se queja. Tú decides qué decir y después conversas.</p>
-        <p className="hs-label">Elige el nivel</p>
-        <div className="hs-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="hs-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas una escena nueva de la misma historia, con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="hs-enter" onClick={enter}>Entrar al hospital</button>
-        <p className="hs-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. El ascensor y las escaleras llevan a las otras plantas.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/hospital-san-casi-vivo/portada.webp" kicker="Hospital público · Guardia 24 h" title="Hospital San Casi Vivo"
+          hook="Entras por una consulta y sales con una historia."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar al hospital" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} El ascensor y las escaleras llevan a las otras plantas.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="hs-hud">

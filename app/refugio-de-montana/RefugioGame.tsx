@@ -21,6 +21,7 @@ import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
 import './refugio.css';
 import MusicVolume, { useMusicVolume } from '../escucha-3d/MusicVolume';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 
 const World3D = dynamic(() => import('./World3D'), { ssr: false, loading: () => <div className="rf-loading">Subiendo al Refugio Cumbre Blanca…</div> });
 const LETTERS = ['A', 'B', 'C'];
@@ -220,26 +221,11 @@ export default function RefugioGame() {
     {ready && !has3d && <div className="rf-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="rf-title" aria-labelledby="rf-title-h">
-      <div className="rf-title-card">
-        <p className="rf-kicker">{NIGHT.refugio} · {NIGHT.altitude} m · {NIGHT.paso}</p>
-        <h1 id="rf-title-h">Refugio de montaña</h1>
-        <p className="rf-tagline">A las seis y diez de la tarde un alud tapa la única carretera del paso, tres kilómetros más abajo. Un autobús internacional y cinco coches dan la vuelta y suben al refugio: treinta y cinco personas, veinticuatro camas y una sola noche. Esta noche haces el turno de noche. Tina, la guardiana, lleva treinta inviernos aquí y este es el último. La máquina pisanieves sube a las siete, al amanecer.</p>
-        <p className="rf-lede">Un refugio de piedra entero en la nieve de los Andes: la terraza, el cuarto de las botas, el comedor con la estufa de hierro, la radio, las literas grandes y las pequeñas, la cocina sin gas, el cuarto de secado, la capilla de la despensa, la leñera, la estación meteorológica, el mirador y la carretera con el autobús. Dieciocho círculos blancos con alguien que tiene un problema esta noche (un perro en la nieve, un tobillo hinchado, una olla de salteñas, un empresario que quiere bajar a pie) y diecisiete personas más. Cada respuesta escribe una línea en el libro del refugio.</p>
-        <p className="rf-label">Elige el nivel</p>
-        <div className="rf-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="rf-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en el refugio (la radio de rescate, la cocina, las literas, la carretera), con voces de diecinueve países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="rf-enter" onClick={enter}>Entrar al refugio</button>
-        <p className="rf-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier persona del refugio.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/refugio-de-montana/portada.webp" kicker={`Los Andes · ${NIGHT.altitude} m`} title="Refugio de montaña"
+      hook="Un alud cierra la carretera. Treinta y cinco personas, una sola noche y tú en el turno de noche."
+      levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+      mode={<ModeSwitch mode={mode} onChange={setMode} />} enterLabel="Entrar al refugio" onEnter={enter}
+      help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas lo que pasa en el refugio y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'}</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="rf-hud">

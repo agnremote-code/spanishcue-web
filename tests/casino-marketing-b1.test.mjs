@@ -232,8 +232,9 @@ test('without WebGL the same scenes open from a list',async()=>{
     act(()=>root.render(React.createElement(Page)));
     await act(async()=>{await new Promise(r=>dom.window.setTimeout(r,20));});
     assert.match(doc.querySelector('h1').textContent,/El Gran Meridiano/);
-    assert.equal(doc.querySelector('.gm-levels [aria-checked="true"] b').textContent,'A1');
-    click(doc.querySelector('.gm-enter'));
+    assert.equal(doc.querySelector('.p3d-levels [aria-checked="true"]').textContent,'A1');
+    assert.ok(doc.querySelector('.p3d-opts[aria-label="¿Con cuánto dinero entra?"]'),'A1 asks how much money');
+    click(doc.querySelector('.p3d-enter'));
     const scenes=doc.querySelectorAll('.gm-list-floor li button');
     assert.equal(scenes.length,30);
     click(scenes[0]);
@@ -249,10 +250,10 @@ test('without WebGL the same scenes open from a list',async()=>{
     // A0: no money and no listening switch on the title screen; the card reads in Spanish with English under it.
     click(doc.querySelector('.gm-close'));
     click([...doc.querySelectorAll('.gm-hud button')].find(b=>/Nivel/.test(b.textContent)));
-    click([...doc.querySelectorAll('.gm-levels button')].find(b=>b.querySelector('b')?.textContent==='A0'));
-    assert.equal(doc.querySelector('.gm-money'),null,'A0 asks no money');
+    click([...doc.querySelectorAll('.p3d-levels button')].find(b=>b.textContent==='A0'));
+    assert.equal(doc.querySelector('.p3d-opts[aria-label="¿Con cuánto dinero entra?"]'),null,'A0 asks no money');
     assert.equal(doc.querySelector('.e3-mode'),null,'A0 has no listening switch');
-    click(doc.querySelector('.gm-enter'));
+    click(doc.querySelector('.p3d-enter'));
     click(doc.querySelectorAll('.gm-list-floor li button')[0]);
     assert.equal(doc.querySelector('#gm-card-h').textContent,CONTENT.A0.portero.title.es+CONTENT.A0.portero.title.en);
     assert.equal(doc.querySelector('.gm-line .gm-en').textContent,CONTENT.A0.portero.line.en);

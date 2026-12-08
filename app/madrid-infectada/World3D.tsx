@@ -25,11 +25,12 @@ import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } f
 import { angleBetween, canUseKeys, escapeSolids, followYaw, inputFrom, keyAction, stepPlayer, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
 import { putMascot } from '../mundo-real/mascota';
+import { enableRealPeople } from '../mundo-real/persona';
 import { animatePerson, setMood, setPose } from '../noche-abierta/people3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
 import { insultFor, shout } from '../escucha-3d/shout';
 import { canvas, createBubbles, disposeGroup, keepPeopleClear, makeWalker, spotRing, stepWalker, type Box, type Light, type Talker, type Walker } from '../mundo-3d/kit3d';
-import { boat as boatModel, buildZone, disposeBoat, helicopter, zombieLook, type Zone3D } from './madrid3d';
+import { boat as boatModel, buildZone, disposeBoat, helicopter, zombieLook, ZOMBIE_SKIN, type Zone3D } from './madrid3d';
 import { buildCity, type City3D } from './city3d';
 import { CITY_BOUNDS, ENCOUNTERS, METRO_EXITS, arrivalOf, encounterSpot, feederSpots, toWorld, turnOf, whereIs, zombieGround } from './city.mjs';
 import { createCharlas, onFreeGround } from '../charlas-3d/charlas3d';
@@ -87,6 +88,9 @@ const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 const GREET = ['¡Eh! ¡Aquí!', '¿Estás sano?', 'Ven, que no muerdo.', '¿Llevas vacunas?', 'Por fin alguien.', 'Psst… acércate.', 'No hagas ruido…', '¿Los has visto?', '¡Por aquí, rápido!'];
 const keyOf = (spotZone: Map<string, string>, id: string) => (id.startsWith('calle/') ? id : `${spotZone.get(id) ?? ''}/${id}`);
 
+/** The watcher's grey skin: like the infected, it stays drawn. */
+const WATCHER_SKIN = '#c8ccc4';
+
 export default function World3D(props: WorldProps) {
   const live = useRef(props);
   useEffect(() => { live.current = props; });
@@ -124,9 +128,15 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     let gear: ReturnType<typeof gearUp>;
     let city: City3D;
+    // Computers give the survivors real bodies (skin, hair, clothes) that follow the same poses; phones
+    // and ?real=0 keep them drawn. The infected (and the watcher) stay drawn: green skin and blood are theirs.
+    const real = !low && params.get('real') !== '0';
+    const infected = new Set<string>([...ZOMBIE_SKIN, WATCHER_SKIN]);
+    enableRealPeople(real, p => infected.has(p.rig.full.skin));
     try { hero = createHero(!low); putMascot(hero, !low); gear = gearUp(hero); city = keepPeopleClear(buildCity({ low, shadows: !low })) as City3D; }
     catch (error) {
       console.error(error);
+      enableRealPeople(false);
       renderer.dispose(); renderer.domElement.remove();
       const t = window.setTimeout(() => live.current.onFail(), 0);
       return () => window.clearTimeout(t);
@@ -188,7 +198,7 @@ export default function World3D(props: WorldProps) {
       return { person: w.person, pose: 'walk', seed: z.seed };
     });
     // The watcher: someone standing still at the end of a street, gone when you come closer.
-    const watcherRig = makeWalker(city.group, [{ x: 0, z: 0 }, { x: 0, z: 0 }], 4444, 0, { ...zombieLook(4444), skin: '#c8ccc4', top: 'coat', topColor: '#1a1a1c', extras: [] } as never, false);
+    const watcherRig = makeWalker(city.group, [{ x: 0, z: 0 }, { x: 0, z: 0 }], 4444, 0, { ...zombieLook(4444), skin: WATCHER_SKIN, top: 'coat', topColor: '#1a1a1c', extras: [] } as never, false);
     setPose(watcherRig.person, 'stand'); setMood(watcherRig.person, 'neutral'); watcherRig.person.root.visible = false;
     let watcher: { x: number; z: number; t: number } | null = null, nextWatch = 25 + Math.random() * 20;
 
@@ -909,6 +919,7 @@ export default function World3D(props: WorldProps) {
 
     return () => {
       disposed = true;
+      enableRealPeople(false);
       cancelAnimationFrame(frame);
       charlas.dispose();
       window.clearTimeout(touchTimer);
