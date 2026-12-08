@@ -261,4 +261,6 @@ export const comparativaBySlug = new Map(comparativas.map((page) => [page.slug, 
 export const comparativaPath = (page: Comparativa) => `${COMPARATIVAS_PATH}/${page.slug}`;
 /** «Pack de gramática o suscripción» (Ale, 2026-12-03): SpanishCue's own ways to pay, compared. */
 export const PACK_VS_SUB_PATH = `${COMPARATIVAS_PATH}/pack-de-gramatica-vs-suscripcion`;
-export const comparativaPaths = [COMPARATIVAS_PATH, ...comparativas.map(comparativaPath), PACK_VS_SUB_PATH];
+/** «SpanishCue vs crear desde cero / Word y Excel» (app/comparativas/metodos.ts; paths written here to avoid an import cycle). */
+export const METODO_SLUGS = ["spanishcue-vs-crear-material-desde-cero", "spanishcue-vs-word-y-excel"];
+export const comparativaPaths = [COMPARATIVAS_PATH, ...comparativas.map(comparativaPath), PACK_VS_SUB_PATH, ...METODO_SLUGS.map((slug) => `${COMPARATIVAS_PATH}/${slug}`)];

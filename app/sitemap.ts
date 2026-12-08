@@ -1,4 +1,5 @@
 import { PAU_MODIFIED, PAU_PATH } from "./pau-2027/data";
+import { DESCARGAS_DATE, DESCARGAS_PATH, descargaPath, descargas } from "./descargas/data";
 import { INFOGRAFIAS_DATE, INFOGRAFIAS_PATH, infografiaPath, infografias } from "./infografias/data";
 import { COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPaths } from "./comparativas/data";
 import { isPrunedNoindexPath, isPrunedPath } from "./seo-prune";
@@ -159,7 +160,10 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/sistema-verbal", priority: 0.6, changeFrequency: "monthly" },
   { path: INFOGRAFIAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: INFOGRAFIAS_DATE },
   ...infografias.map((item) => ({ path: infografiaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: INFOGRAFIAS_DATE })),
+  { path: DESCARGAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: DESCARGAS_DATE },
+  ...descargas.map((item) => ({ path: descargaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: DESCARGAS_DATE })),
   { path: "/material-ele/conjugador-para-tu-web", priority: 0.75, changeFrequency: "monthly" },
+  { path: "/material-ele/preguntas-para-tu-web", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/autoestudio", priority: 0.7, changeFrequency: "monthly" },
   ...autoestudioLevelPaths.map((path) => ({ path, priority: 0.6, changeFrequency: "monthly" as Frequency })),
   ...[...freeAutoestudioModules].map((path) => ({ path, priority: 0.5, changeFrequency: "monthly" as Frequency })),

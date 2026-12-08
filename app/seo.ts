@@ -193,6 +193,8 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path.startsWith("/material-ele/") ||
     path === "/infografias" ||
     path.startsWith("/infografias/") ||
+    path === "/descargas" ||
+    path.startsWith("/descargas/") ||
     // Crawler endpoints: identical for every visitor and fetched constantly by
     // bots, so the edge answers them instead of the Worker (2026-11-02 incident).
     path === "/sitemap.xml" ||
