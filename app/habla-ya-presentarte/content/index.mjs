@@ -5,6 +5,8 @@
 // interactive practice, «tu turno» speaking, role-plays and a final challenge.
 // Everything is bilingual; the English stays hidden until the EN toggle is on.
 const t = (es, en) => ({ es, en });
+// An option of «Arma tu frase»: a full first-person sentence, with its feminine form when it changes.
+const o = (es, en, ella) => (ella ? { es, en, ella } : { es, en });
 
 export const CONTENT = {
   serie: t('Habla ya', 'Speak now'),
@@ -50,11 +52,14 @@ export const CONTENT = {
         { mal: 'Buenas noches = solo para irse a dormir', bien: 'Buenas noches = hola y adiós de noche', por: t('Al llegar a una cena a las nueve también dices «buenas noches».', 'When you arrive at a dinner at nine you also say «buenas noches».') },
       ],
       dato: t('La «tarde» va del almuerzo hasta que oscurece; en España, hasta las nueve de la noche en verano.', 'The «tarde» runs from lunch until it gets dark; in Spain, until nine at night in summer.'),
-      practica: [
-        { tipo: 'elegir', pista: '☀️ 9:00', pregunta: t('Llegas a la recepción del hotel.', 'You arrive at the hotel reception.'), opciones: ['Buenos días.', 'Buenas noches.', 'Hasta mañana.'], correcta: 0 },
-        { tipo: 'elegir', pista: '🌤️ 16:00', pregunta: t('Entras a una farmacia.', 'You walk into a pharmacy.'), opciones: ['Buenas noches.', 'Buenas tardes.', 'Buenos tardes.'], correcta: 1 },
-        { tipo: 'elegir', pista: '🌙 22:00', pregunta: t('Llegas a una cena con amigos.', 'You arrive at a dinner with friends.'), opciones: ['Buenos días.', 'Hasta luego.', 'Buenas noches.'], correcta: 2 },
-        { tipo: 'elegir', pista: '🙂', pregunta: t('Te preguntan «¿Cómo estás?».', 'Someone asks you «¿Cómo estás?».'), opciones: ['Bien, gracias. ¿Y tú?', 'Me llamo bien.', 'Hasta luego.'], correcta: 0 },
+      arma: [
+        { tipo: 'chips', id: 'saludo', label: t('¿Cómo saludas ahora?', 'How do you greet right now?'), opciones: [
+          o('¡Hola! Buenos días.', 'Hi! Good morning.'), o('¡Hola! Buenas tardes.', 'Hi! Good afternoon.'), o('¡Hola! Buenas noches.', 'Hi! Good evening.'),
+        ] },
+        { tipo: 'chips', id: 'estado', label: t('¿Cómo estás hoy?', 'How are you today?'), opciones: [
+          o('Estoy muy bien.', 'I am very well.'), o('Estoy bien.', 'I am fine.'), o('Estoy más o menos.', 'I am so-so.'),
+          o('Estoy cansado.', 'I am tired.', 'Estoy cansada.'), o('Estoy muy contento.', 'I am very happy.', 'Estoy muy contenta.'),
+        ] },
       ],
       habla: [
         t('Saluda al profe según la hora que es ahora mismo.', 'Greet the teacher according to the time it is right now.'),
@@ -83,11 +88,9 @@ export const CONTENT = {
         { mal: 'Me llamo es Ana.', bien: 'Me llamo Ana.', por: t('«Me llamo» ya es el verbo completo: no lleva «es».', '«Me llamo» is already the whole verb: no «es».') },
       ],
       alfabeto: ['a', 'be', 'ce', 'de', 'e', 'efe', 'ge', 'hache', 'i', 'jota', 'ka', 'ele', 'eme', 'ene', 'eñe', 'o', 'pe', 'cu', 'erre', 'ese', 'te', 'u', 'uve', 'uve doble', 'equis', 'ye', 'zeta'],
-      practica: [
-        { tipo: 'ordenar', pregunta: t('Pregunta el nombre.', 'Ask for the name.'), palabras: ['¿Cómo', 'te', 'llamas?'] },
-        { tipo: 'ordenar', pregunta: t('Di tu nombre.', 'Say your name.'), palabras: ['Me', 'llamo', 'Lucas.'] },
-        { tipo: 'ordenar', pregunta: t('En la recepción del hotel.', 'At the hotel reception.'), palabras: ['¿Cómo', 'se', 'escribe', 'su', 'apellido?'] },
-        { tipo: 'elegir', pista: '🤝', pregunta: t('Laura conoce a Pedro. ¿Qué dice Laura?', 'Laura meets Pedro. What does Laura say?'), opciones: ['Encantado.', 'Encantada.', 'Estoy Laura.'], correcta: 1 },
+      arma: [
+        { tipo: 'texto', id: 'nombre', deletrear: true, label: t('¿Cómo te llamas?', 'What is your name?'), plantilla: 'Me llamo {x}.', en: 'My name is {x}.', ejemplo: 'Ana Martín' },
+        { tipo: 'texto', id: 'apodo', opcional: true, label: t('¿Cómo te llaman tus amigos? (opcional)', 'What do your friends call you? (optional)'), plantilla: 'Mis amigos me llaman {x}.', en: 'My friends call me {x}.', ejemplo: 'Anita' },
       ],
       habla: [
         t('Di tu nombre completo y deletrea tu apellido.', 'Say your full name and spell your surname.'),
@@ -128,11 +131,9 @@ export const CONTENT = {
         { mal: 'Soy de estadounidense.', bien: 'Soy de Estados Unidos. / Soy estadounidense.', por: t('«De» va con el país, nunca con la nacionalidad.', '«De» goes with the country, never with the nationality.') },
         { mal: 'Soy Inglesa.', bien: 'Soy inglesa.', por: t('En español las nacionalidades van en minúscula.', 'In Spanish nationalities are written in lowercase.') },
       ],
-      practica: [
-        { tipo: 'elegir', pista: '🇫🇷 ♀', pregunta: t('Claire es de Francia. Claire es…', 'Claire is from France. Claire is…'), opciones: ['francés', 'francesa', 'de francesa'], correcta: 1 },
-        { tipo: 'elegir', pista: '🇩🇪 ♂', pregunta: t('Jonas es de Alemania. Jonas es…', 'Jonas is from Germany. Jonas is…'), opciones: ['alemán', 'alemana', 'Alemán'], correcta: 0 },
-        { tipo: 'elegir', pista: '🇨🇦', pregunta: t('Emma y Noah son de Canadá. Son…', 'Emma and Noah are from Canada. They are…'), opciones: ['canadiense', 'canadienses', 'de canadienses'], correcta: 1 },
-        { tipo: 'ordenar', pregunta: t('Pregunta dónde vive.', 'Ask where they live.'), palabras: ['¿Dónde', 'vives', 'ahora?'] },
+      arma: [
+        { tipo: 'pais', id: 'pais', label: t('¿De dónde eres?', 'Where are you from?') },
+        { tipo: 'texto', id: 'ciudad', label: t('¿Dónde vives ahora?', 'Where do you live now?'), plantilla: 'Vivo en {x}.', en: 'I live in {x}.', ejemplo: 'Chicago' },
       ],
       habla: [
         t('¿De dónde eres y dónde vives ahora?', 'Where are you from and where do you live now?'),
@@ -165,21 +166,8 @@ export const CONTENT = {
           t('Con «años», uno se acorta: tengo veintiún años, treinta y un años.', 'With «años», uno gets shorter: tengo veintiún años, treinta y un años.'),
         ],
       },
-      personas: [
-        { emoji: '👶', nombre: 'Martina', edad: 2 },
-        { emoji: '🧒', nombre: 'Mateo', edad: 9 },
-        { emoji: '🧑‍🎓', nombre: 'Sofía', edad: 19 },
-        { emoji: '🧑', nombre: 'Diego', edad: 27 },
-        { emoji: '👩‍💼', nombre: 'Carmen', edad: 45 },
-        { emoji: '👨‍🦳', nombre: 'Jorge', edad: 63 },
-        { emoji: '👵', nombre: 'Rosa', edad: 88 },
-        { emoji: '🎂', nombre: 'Don Ramón', edad: 100 },
-      ],
-      practica: [
-        { tipo: 'elegir', pista: '34', pregunta: t('¿Cómo dices tu edad?', 'How do you say your age?'), opciones: ['Soy treinta y cuatro.', 'Tengo treinta y cuatro años.', 'Tengo treinta cuatro años.'], correcta: 1 },
-        { tipo: 'elegir', pista: '21', pregunta: t('Lucas tiene… años.', 'Lucas is… years old.'), opciones: ['veinte y uno', 'veintiún', 'veintiuno años'], correcta: 1 },
-        { tipo: 'elegir', pista: '57', pregunta: t('¿Cuál es el 57?', 'Which one is 57?'), opciones: ['cincuenta y siete', 'cincuentisiete', 'setenta y cinco'], correcta: 0 },
-        { tipo: 'ordenar', pregunta: t('Pregunta la edad.', 'Ask the age.'), palabras: ['¿Cuántos', 'años', 'tienes?'] },
+      arma: [
+        { tipo: 'edad', id: 'edad', label: t('¿Cuántos años tienes? Mueve el contador.', 'How old are you? Move the counter.') },
       ],
       habla: [
         t('¿Cuántos años tienes? Si prefieres, inventa una edad.', 'How old are you? If you prefer, make up an age.'),
@@ -221,11 +209,15 @@ export const CONTENT = {
         { mal: 'Soy un profesor.', bien: 'Soy profesor.', por: t('Con la profesión no se dice «un» ni «una».', 'With a job you do not say «un» or «una».') },
         { mal: 'Trabajo como un médico.', bien: 'Trabajo como médico. / Soy médico.', por: t('Igual con «trabajo como»: sin artículo.', 'Same with «trabajo como»: no article.') },
       ],
-      practica: [
-        { tipo: 'elegir', pista: '👩‍⚕️', pregunta: t('Elena trabaja en un hospital. Elena es…', 'Elena works in a hospital. Elena is…'), opciones: ['una médica', 'médica', 'médico'], correcta: 1 },
-        { tipo: 'elegir', pista: '❓', pregunta: t('Quieres saber el trabajo de alguien.', 'You want to know someone’s job.'), opciones: ['¿Qué eres trabajo?', '¿A qué te dedicas?', '¿Dónde dedicas?'], correcta: 1 },
-        { tipo: 'ordenar', pregunta: t('Di dónde trabajas.', 'Say where you work.'), palabras: ['Trabajo', 'en', 'un', 'banco.'] },
-        { tipo: 'ordenar', pregunta: t('Di qué estudias.', 'Say what you study.'), palabras: ['Estudio', 'Arquitectura', 'en', 'Boston.'] },
+      arma: [
+        { tipo: 'chips', id: 'trabajo', label: t('¿A qué te dedicas?', 'What do you do?'), opciones: [
+          o('Soy profesor.', 'I am a teacher.', 'Soy profesora.'), o('Soy médico.', 'I am a doctor.', 'Soy médica.'), o('Soy enfermero.', 'I am a nurse.', 'Soy enfermera.'),
+          o('Soy ingeniero.', 'I am an engineer.', 'Soy ingeniera.'), o('Soy abogado.', 'I am a lawyer.', 'Soy abogada.'), o('Soy programador.', 'I am a programmer.', 'Soy programadora.'),
+          o('Soy diseñador.', 'I am a designer.', 'Soy diseñadora.'), o('Soy cocinero.', 'I am a cook.', 'Soy cocinera.'), o('Soy vendedor.', 'I am a salesperson.', 'Soy vendedora.'),
+          o('Soy contador.', 'I am an accountant.', 'Soy contadora.'), o('Tengo mi propia empresa.', 'I have my own business.'), o('Soy estudiante.', 'I am a student.'),
+          o('Estoy jubilado.', 'I am retired.', 'Estoy jubilada.'), o('Ahora no trabajo.', 'I am not working right now.'),
+        ] },
+        { tipo: 'texto', id: 'lugar', opcional: true, label: t('¿Dónde trabajas o estudias? (opcional)', 'Where do you work or study? (optional)'), plantilla: 'Trabajo en {x}.', en: 'I work at {x}.', ejemplo: 'una empresa de tecnología' },
       ],
       habla: [
         t('¿A qué te dedicas? Di tu trabajo y dónde trabajas.', 'What do you do? Say your job and where you work.'),
@@ -251,10 +243,19 @@ export const CONTENT = {
         { mal: 'Me gusta las playas.', bien: 'Me gustan las playas.', por: t('Una cosa: me gusta. Varias cosas: me gustan.', 'One thing: me gusta. Several things: me gustan.') },
         { mal: 'Yo gusto la música.', bien: 'Me gusta la música.', por: t('«Gustar» funciona al revés: la música te gusta a ti.', '«Gustar» works the other way round: the music is pleasing to you.') },
       ],
-      practica: [
-        { tipo: 'elegir', pista: '🏖️🏖️', pregunta: t('Completa: Me ___ las playas de Cancún.', 'Complete: Me ___ las playas de Cancún.'), opciones: ['gusta', 'gustan', 'gusto'], correcta: 1 },
-        { tipo: 'elegir', pista: '🎶', pregunta: t('Completa: Me ___ bailar salsa.', 'Complete: Me ___ bailar salsa.'), opciones: ['encanta', 'encantan', 'encanto'], correcta: 0 },
-        { tipo: 'ordenar', pregunta: t('Di por qué aprendes.', 'Say why you are learning.'), palabras: ['Aprendo', 'español', 'porque', 'viajo', 'a', 'Perú.'] },
+      arma: [
+        { tipo: 'chips', id: 'razon', label: t('¿Por qué aprendes español?', 'Why are you learning Spanish?'), opciones: [
+          o('Aprendo español porque viajo mucho.', 'I am learning Spanish because I travel a lot.'),
+          o('Aprendo español porque mi pareja habla español.', 'I am learning Spanish because my partner speaks Spanish.'),
+          o('Aprendo español para mi trabajo.', 'I am learning Spanish for my job.'),
+          o('Aprendo español porque vivo en un país hispano.', 'I am learning Spanish because I live in a Spanish-speaking country.'),
+          o('Aprendo español porque quiero hablar con mi familia.', 'I am learning Spanish because I want to talk to my family.'),
+          o('Aprendo español porque me encanta la cultura latina.', 'I am learning Spanish because I love Latin culture.'),
+        ] },
+        { tipo: 'gustos', id: 'gustos', label: t('¿Qué te gusta? Elige dos o tres.', 'What do you like? Choose two or three.'), opciones: [
+          o('viajar', 'travelling'), o('cocinar', 'cooking'), o('leer', 'reading'), o('bailar', 'dancing'), o('caminar', 'walking'),
+          o('el café', 'coffee'), o('la música', 'music'), o('el fútbol', 'football'), o('la playa', 'the beach'), o('el cine', 'films'), o('la montaña', 'the mountains'), o('la comida mexicana', 'Mexican food'),
+        ] },
       ],
       habla: [
         t('¿Por qué aprendes español? Da tu razón real.', 'Why are you learning Spanish? Give your real reason.'),
@@ -279,11 +280,6 @@ export const CONTENT = {
       ],
       ojo: [
         { mal: 'Estoy embarazada. (para decir que tienes vergüenza)', bien: 'Me da vergüenza. / Qué vergüenza.', por: t('«Embarazada» es pregnant. Para embarrassed: «me da vergüenza».', '«Embarazada» means pregnant. For embarrassed: «me da vergüenza».') },
-      ],
-      practica: [
-        { tipo: 'elegir', pista: '🗣️💨', pregunta: t('El taxista habla muy rápido.', 'The taxi driver speaks very fast.'), opciones: ['Más despacio, por favor.', 'Hasta mañana.', 'Me llamo despacio.'], correcta: 0 },
-        { tipo: 'elegir', pista: '🤔', pregunta: t('Escuchas una palabra nueva: «guagua».', 'You hear a new word: «guagua».'), opciones: ['¿Cómo te llamas?', '¿Qué significa «guagua»?', 'Soy de guagua.'], correcta: 1 },
-        { tipo: 'ordenar', pregunta: t('Pide que repitan.', 'Ask them to repeat.'), palabras: ['¿Puedes', 'repetir,', 'por', 'favor?'] },
       ],
       habla: [
         t('El profe habla rápido a propósito: usa un salvavidas cada vez que lo necesites.', 'The teacher speaks fast on purpose: use a lifesaver each time you need one.'),
@@ -334,14 +330,8 @@ export const CONTENT = {
     },
   ],
 
-  identidades: [
-    { emoji: '🏄‍♀️', nombre: 'Kayla', de: 'Sídney, Australia', vive: 'Lima', edad: 26, trabajo: t('profesora de surf', 'surf instructor'), porque: t('vive con su novio peruano', 'she lives with her Peruvian boyfriend') },
-    { emoji: '👨‍🍳', nombre: 'Luca', de: 'Nápoles, Italia', vive: 'Buenos Aires', edad: 38, trabajo: t('cocinero', 'cook'), porque: t('tiene una pizzería en Palermo', 'he has a pizzeria in Palermo') },
-    { emoji: '👩‍💻', nombre: 'Priya', de: 'Bombay, India', vive: 'Austin', edad: 31, trabajo: t('programadora', 'programmer'), porque: t('trabaja con un equipo de Colombia', 'she works with a team in Colombia') },
-    { emoji: '👴', nombre: 'Frank', de: 'Chicago, Estados Unidos', vive: 'Valencia', edad: 71, trabajo: t('jubilado', 'retired'), porque: t('quiere hablar con sus vecinos', 'he wants to talk to his neighbours') },
-    { emoji: '🎸', nombre: 'Yuki', de: 'Osaka, Japón', vive: 'La Habana', edad: 23, trabajo: t('estudiante de música', 'music student'), porque: t('le encanta la salsa', 'she loves salsa') },
-    { emoji: '🩺', nombre: 'Thomas', de: 'Múnich, Alemania', vive: 'Ciudad de Guatemala', edad: 44, trabajo: t('médico', 'doctor'), porque: t('trabaja en una clínica rural', 'he works at a rural clinic') },
-  ],
+
+  despedida: t('¡Mucho gusto! Hasta luego.', 'Nice to meet you! See you later.'),
 
   desafio: {
     segundos: 60,
@@ -369,16 +359,6 @@ export const CONTENT = {
     ],
   },
 
-  modelo: [
-    t('¡Hola! Buenas tardes.', 'Hi! Good afternoon.'),
-    t('Me llamo Sam Miller. Se escribe ese, a, eme.', 'My name is Sam Miller. It is spelt S, A, M.'),
-    t('Soy de Estados Unidos, de Denver, pero ahora vivo en Londres.', 'I am from the United States, from Denver, but now I live in London.'),
-    t('Tengo treinta y dos años.', 'I am thirty-two years old.'),
-    t('Soy diseñador y trabajo desde casa.', 'I am a designer and I work from home.'),
-    t('Aprendo español porque en abril viajo a Colombia con mi pareja.', 'I am learning Spanish because in April I am travelling to Colombia with my partner.'),
-    t('Me encanta el café y me gusta mucho caminar por la ciudad.', 'I love coffee and I really like walking around the city.'),
-    t('¡Mucho gusto! Hasta luego.', 'Nice to meet you! See you later.'),
-  ],
 
   siguiente: t('Próxima clase de la serie: Pedir en un bar o restaurante.', 'Next class in the series: Ordering at a bar or restaurant.'),
 };

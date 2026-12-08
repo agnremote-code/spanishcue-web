@@ -1,25 +1,29 @@
 // «Habla ya» series (2026-12-08): survival-Spanish classes built around one real mission.
 export type Bi = { es: string; en: string };
 export type Ojo = { mal: string; bien: string; por: Bi };
-export type Ejercicio =
-  | { tipo: 'elegir'; pista?: string; pregunta: Bi; opciones: string[]; correcta: number }
-  | { tipo: 'ordenar'; pregunta: Bi; palabras: string[] };
+/** One first-person option; `ella` is the feminine sentence when it changes. */
+export type Opcion = { es: string; en: string; ella?: string };
+/** «Arma tu frase» (Ale 2026-12-08): the student builds HIS OWN sentences, always with «yo». */
+export type Parte =
+  | { tipo: 'chips'; id: string; label: Bi; opciones: Opcion[] }
+  | { tipo: 'gustos'; id: string; label: Bi; opciones: Opcion[] }
+  | { tipo: 'texto'; id: string; label: Bi; plantilla: string; en: string; ejemplo: string; opcional?: boolean; deletrear?: boolean }
+  | { tipo: 'pais'; id: string; label: Bi }
+  | { tipo: 'edad'; id: string; label: Bi };
 export type Bloque = {
   id: string; icon: string; titulo: Bi; meta: Bi; frases: Bi[]; ojo: Ojo[]; dato?: Bi;
-  practica: Ejercicio[]; habla: Bi[];
+  arma?: Parte[]; habla: Bi[];
   alfabeto?: string[];
   nacionalidades?: { pais: string; el: string; ella: string }[];
   profesiones?: { el: string; ella: string; en: string }[];
   numeros?: { base: string[]; decenas: Record<string, string>; reglas: Bi[] };
-  personas?: { emoji: string; nombre: string; edad: number }[];
 };
 export type Roleplay = { id: string; icon: string; titulo: Bi; escena: Bi; profe: Bi; pasos: Bi[] };
-export type Identidad = { emoji: string; nombre: string; de: string; vive: string; edad: number; trabajo: Bi; porque: Bi };
 export type HablaYaContent = {
   serie: Bi; numero: number; titulo: Bi; lema: Bi; mision: Bi; paraQuien: Bi; logros: Bi[];
-  bloques: Bloque[]; roleplays: Roleplay[]; identidades: Identidad[];
+  bloques: Bloque[]; roleplays: Roleplay[]; despedida: Bi;
   desafio: { segundos: number; titulo: Bi; consigna: Bi; checklist: Bi[]; vuelta: Bi; preguntas: Bi[] };
-  modelo: Bi[]; siguiente: Bi;
+  siguiente: Bi;
 };
 export type HablaYaMeta = { slug: string; title: string; accent: string };
 

@@ -118,7 +118,7 @@
 .hy .hy-num-big{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:10px 0}
 .hy .hy-num-big b{font-family:var(--cx-display);font-size:clamp(70px,9vw,128px);line-height:.9;color:var(--hy-coral)}
 .hy .hy-num-big span{font-size:clamp(26px,3vw,44px);font-weight:800;color:var(--hy-deep)}
-.hy .hy-num input[type=range]{width:100%;accent-color:var(--hy-coral);height:32px}
+.hy .hy-num-builder input[type=range]{width:100%;accent-color:var(--hy-coral);height:32px}
 .hy .hy-num-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .hy .hy-rules{margin:16px 0 0;padding-left:20px;display:grid;gap:6px;font-size:16px}
 .hy .hy-people{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
@@ -171,8 +171,8 @@
 .hy .hy-check-box{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--cx-line);display:grid;place-items:center;font-weight:900;color:#fff}
 .hy .hy-check button.is-on .hy-check-box{background:var(--hy-mint);border-color:var(--hy-mint)}
 .hy .hy-score{margin-top:10px;font-family:var(--cx-display);font-size:28px;color:var(--hy-deep)}
-.hy .hy-stamp-big{position:absolute;left:0;top:70px;display:grid;place-items:center;padding:12px 16px;border:6px double var(--hy-red);border-radius:18px;color:var(--hy-red);font-family:var(--cx-display);font-weight:800;font-size:clamp(20px,2vw,28px);letter-spacing:.04em;transform:rotate(-12deg);background:rgba(255,255,255,.9);animation:hy-stamp .45s cubic-bezier(.2,1.6,.4,1);pointer-events:none}
-.hy .hy-stamp-big small{font-size:14px;letter-spacing:.2em}
+.hy .hy-stamp-big{position:absolute;left:0;top:calc(clamp(170px,20vw,240px) + 28px);width:clamp(170px,20vw,240px);box-sizing:border-box;text-align:center;display:grid;place-items:center;padding:10px 8px;border:6px double var(--hy-red);border-radius:18px;color:var(--hy-red);font-family:var(--cx-display);font-weight:800;font-size:clamp(17px,1.7vw,24px);letter-spacing:.02em;line-height:1.05;transform:rotate(-12deg);background:rgba(255,255,255,.9);animation:hy-stamp .45s cubic-bezier(.2,1.6,.4,1);pointer-events:none}
+.hy .hy-stamp-big small{font-size:12px;letter-spacing:.18em;margin-top:4px}
 @keyframes hy-stamp{from{transform:rotate(-12deg) scale(2.4);opacity:0}to{transform:rotate(-12deg) scale(1);opacity:1}}
 .hy .hy-reverse{margin-top:26px;border-top:2px dashed var(--cx-line);padding-top:18px;display:grid;gap:10px}
 
@@ -204,3 +204,24 @@
   .hy .hy-count{display:none}
 }
 @media (prefers-reduced-motion:reduce){.hy .hy-track,.hy .hy-stamp-big,.hy .hy-id,.hy .hy-option.is-wrong,.hy .hy-built.is-wrong{transition:none;animation:none}}
+
+/* «Arma tu frase» (2026-12-08): the student's own sentences */
+.hy .hy-arma{display:grid;gap:18px}
+.hy .hy-part{border-radius:var(--cx-r-md);background:var(--hy-sky);padding:clamp(14px,2vw,22px);display:grid;gap:12px}
+.hy .hy-part-q{font-size:clamp(18px,1.7vw,23px);font-weight:800;color:var(--hy-deep)}
+.hy .hy-chip.is-pick{transition:background .15s,border-color .15s}
+.hy .hy-chip.is-on{background:var(--hy-deep);border-color:var(--hy-deep);color:#fff}
+.hy .hy-chip.is-on small{color:#cfe3ff}
+.hy .hy-input{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:clamp(18px,1.7vw,23px);font-weight:800;color:var(--hy-deep)}
+.hy .hy-input input{flex:1 1 220px;min-width:0;padding:12px 16px;border-radius:14px;border:2px solid color-mix(in srgb,var(--hy-sea) 30%,#fff);background:#fff;font:inherit;color:var(--hy-coral)}
+.hy .hy-input input:focus{outline:none;border-color:var(--hy-coral)}
+.hy .hy-mine{border-radius:16px;border:2px dashed color-mix(in srgb,var(--hy-sea) 30%,transparent);background:#fff;padding:12px 16px;min-height:58px;display:grid;gap:6px}
+.hy .hy-mine.is-on{border-style:solid;border-color:var(--hy-mint)}
+.hy .hy-mine p{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:clamp(20px,2vw,28px);color:var(--hy-deep)}
+.hy .hy-mine .hy-en{flex-basis:100%;margin:0 0 0 48px}
+.hy .hy-mine-hint{font-size:16px!important;color:var(--cx-muted)!important;font-weight:600}
+.hy .hy-seg.is-who{display:inline-flex;align-items:center;margin-bottom:14px}
+.hy .hy-seg.is-who span{padding:0 12px;font-weight:700;color:var(--cx-ink-2)}
+.hy .hy-num-builder.is-inline{background:#fff;border-radius:16px;padding:14px}
+.hy .hy-script{margin:14px 0 0;padding:14px 14px 14px 34px;border-radius:14px;background:var(--hy-sky);display:grid;gap:4px;font-size:17px;font-weight:700;color:var(--hy-deep)}
+.hy .hy-phrases.is-mine{grid-template-columns:repeat(auto-fill,minmax(380px,1fr))}
