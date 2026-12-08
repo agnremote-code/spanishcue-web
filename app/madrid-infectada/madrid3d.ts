@@ -750,7 +750,7 @@ export function landmark(group: THREE.Group, l: Record<string, unknown> & { kind
 }
 
 // ------------------------------------------------------------------ people
-const ZOMBIE_SKIN = ['#8e9a82', '#9aa08a', '#7a8670', '#a3a594', '#8b8f9a', '#9a9078'];
+export const ZOMBIE_SKIN = ['#8e9a82', '#9aa08a', '#7a8670', '#a3a594', '#8b8f9a', '#9a9078'];
 export function zombieLook(seed: number) {
   const rand = random(seed);
   return {

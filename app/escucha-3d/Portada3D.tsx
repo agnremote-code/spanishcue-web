@@ -9,7 +9,7 @@ import './portada3d.css';
 
 export type Portada3DLevel = { id: string; label: string; hint?: string };
 
-export default function Portada3D({ cover, kicker, title, hook, levels, level, onLevel, mode, enterLabel, onEnter, help, accent = '#f2b84b' }: {
+export default function Portada3D({ cover, kicker, title, hook, levels, level, onLevel, mode, extra, enterLabel, onEnter, help, accent = '#f2b84b' }: {
   cover: string;
   kicker?: ReactNode;
   title: ReactNode;
@@ -19,6 +19,8 @@ export default function Portada3D({ cover, kicker, title, hook, levels, level, o
   onLevel: (id: string) => void;
   /** The class's ModeSwitch (Conversación / Comprensión auditiva). */
   mode?: ReactNode;
+  /** A pre-game choice the class cannot default (kept small, above the button). */
+  extra?: ReactNode;
   enterLabel: string;
   onEnter: () => void;
   /** Controls and how the class works, shown only when asked. */
@@ -33,15 +35,15 @@ export default function Portada3D({ cover, kicker, title, hook, levels, level, o
   // The cover leans towards the pointer (and the phone's tilt), a few pixels only.
   useEffect(() => {
     const el = root.current;
-    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!el || typeof window.matchMedia !== 'function' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let frame = 0, tx = 0, ty = 0, x = 0, y = 0;
-    const tick = () => { x += (tx - x) * 0.08; y += (ty - y) * 0.08; el.style.setProperty('--px', x.toFixed(3)); el.style.setProperty('--py', y.toFixed(3)); frame = Math.abs(tx - x) + Math.abs(ty - y) > 0.001 ? requestAnimationFrame(tick) : 0; };
-    const aim = (nx: number, ny: number) => { tx = Math.max(-1, Math.min(1, nx)); ty = Math.max(-1, Math.min(1, ny)); if (!frame) frame = requestAnimationFrame(tick); };
-    const move = (e: PointerEvent) => aim(e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1);
+    const tick = () => { x += (tx - x) * 0.08; y += (ty - y) * 0.08; el.style.setProperty('--px', x.toFixed(3)); el.style.setProperty('--py', y.toFixed(3)); frame = Math.abs(tx - x) + Math.abs(ty - y) > 0.001 ? window.requestAnimationFrame(tick) : 0; };
+    const aim = (nx: number, ny: number) => { tx = Math.max(-1, Math.min(1, nx)); ty = Math.max(-1, Math.min(1, ny)); if (!frame) frame = window.requestAnimationFrame(tick); };
+    const move = (e: PointerEvent) => aim(e.clientX / window.innerWidth * 2 - 1, e.clientY / window.innerHeight * 2 - 1);
     const tilt = (e: DeviceOrientationEvent) => { if (e.gamma != null && e.beta != null) aim(e.gamma / 30, (e.beta - 45) / 30); };
-    addEventListener('pointermove', move);
-    addEventListener('deviceorientation', tilt);
-    return () => { removeEventListener('pointermove', move); removeEventListener('deviceorientation', tilt); cancelAnimationFrame(frame); };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('deviceorientation', tilt);
+    return () => { window.removeEventListener('pointermove', move); window.removeEventListener('deviceorientation', tilt); window.cancelAnimationFrame(frame); };
   }, []);
 
   // Enter starts the class from the keyboard.
@@ -51,8 +53,8 @@ export default function Portada3D({ cover, kicker, title, hook, levels, level, o
       if (e.key === 'Enter' && !e.repeat && !(t && /^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(t.tagName))) { e.preventDefault(); onEnter(); }
       if (e.key === 'Escape') setHelpOpen(false);
     };
-    addEventListener('keydown', key);
-    return () => removeEventListener('keydown', key);
+    window.addEventListener('keydown', key);
+    return () => window.removeEventListener('keydown', key);
   }, [onEnter]);
 
   return <section ref={root} className={loaded ? 'p3d is-loaded' : 'p3d'} style={{ ['--p3d-accent' as string]: accent }} aria-labelledby="p3d-title">
@@ -67,6 +69,7 @@ export default function Portada3D({ cover, kicker, title, hook, levels, level, o
       </div>
       {current?.hint && <p className="p3d-hint" aria-live="polite">{current.hint}</p>}
       {mode && <div className="p3d-mode">{mode}</div>}
+      {extra && <div className="p3d-extra">{extra}</div>}
       <div className="p3d-actions">
         <button type="button" className="p3d-enter" onClick={onEnter}><span>{enterLabel}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg></button>
         {help && <button type="button" className="p3d-help-btn" aria-expanded={helpOpen} onClick={() => setHelpOpen(o => !o)}>Cómo se juega</button>}
@@ -87,5 +90,17 @@ export function Controles3D({ children }: { children?: ReactNode }) {
     <p><kbd>N</kbd><span>nitro</span></p>
     <p><kbd>E</kbd><span>hablar</span></p>
     {children}
+  </div>;
+}
+
+/** A small pill choice for the cover (teaching mode, starting money…). */
+export function Opciones3D<T extends string>({ label, options, value, onChange }: {
+  label: string;
+  options: readonly { id: T; label: string; hint?: string }[];
+  value: T;
+  onChange: (id: T) => void;
+}) {
+  return <div className="p3d-opts" role="radiogroup" aria-label={label}>
+    {options.map(o => <button key={o.id} type="button" role="radio" aria-checked={value === o.id} className={value === o.id ? 'is-on' : undefined} title={o.hint} onClick={() => onChange(o.id)}>{o.label}</button>)}
   </div>;
 }

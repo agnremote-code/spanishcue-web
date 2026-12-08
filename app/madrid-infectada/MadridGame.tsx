@@ -12,6 +12,7 @@
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D, Opciones3D } from '../escucha-3d/Portada3D';
 import { StudentBar } from '../grammar-classroom/live/StudentBar';
 import type { SyncState } from '../grammar-classroom/live/store';
 import { setShoutMuted } from '../escucha-3d/shout';
@@ -307,32 +308,13 @@ export default function MadridGame() {
     {(!entered || flat) && <div className="mi-backdrop" aria-hidden="true"><i /><i /><i /></div>}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="mi-title" aria-labelledby="mi-title-h">
-      <div className="mi-title-card">
-        <p className="mi-kicker">Conversación 3D · Todo Madrid · {TOTAL} escenas · {STREET_TOTAL} sobrevivientes · A0–C2</p>
-        <h1 id="mi-title-h">Madrid infectada <span>El último brote</span></h1>
-        <p className="mi-lede">Un virus ha escapado de un laboratorio y Madrid está aislada. Tu mascota llega con una vacuna experimental, una mochila de dosis y una pistola que dispersa la nube. Madrid entera es tuya: de Sol a la Gran Vía y Malasaña, de la Plaza Mayor al Palacio Real y la Plaza de la Armería, del Templo de Debod a Cibeles, la Puerta de Alcalá, el Retiro, Atocha y Madrid Río, con el Metro por debajo. Las calles están llenas de muertos que caminan. Escucha a quien sigue vivo y cuenta lo que tú harías.</p>
-        <p className="mi-label">Elige el nivel</p>
-        <div className="mi-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={level === l.id} className={level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>{circlesDone(state, l.id).length + streetDone(state, l.id).length > 0 && <em>{circlesDone(state, l.id).length}/{TOTAL} · 💬 {streetDone(state, l.id).length}</em>}
-          </button>)}
-        </div>
-        <div className="mi-options-row">
-          <div className="mi-teach" role="radiogroup" aria-label="Cómo se usa">
-            <button type="button" role="radio" aria-checked={teaching === 'profesor'} onClick={() => changeTeaching('profesor')}><b>Con profesor</b><small>Progreso por alumno</small></button>
-            <button type="button" role="radio" aria-checked={teaching === 'solo'} onClick={() => changeTeaching('solo')}><b>Por mi cuenta</b><small>Progreso en este navegador</small></button>
-          </div>
-          <ModeSwitch mode={mode} onChange={switchMode} />
-        </div>
-        {teaching === 'profesor' && <div className="mi-studentbar"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}
-        <p className="mi-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: cada zona tiene su propia escucha de la misma historia, con la voz de sus personajes. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo blanco hay una escena de la historia, y por las calles hay sobrevivientes (💬) que también quieren hablar. Cada escena tiene su diálogo y «TU TURNO»: dos preguntas sobre tu vida real.'}</p>
-        <button type="button" className="mi-enter" onClick={enter}>{state.arrived ? 'Volver a Madrid' : 'Entrar en Madrid'}</button>
-        <p className="mi-help">Flechas o WASD para caminar · Espacio para saltar · Shift para correr · N para el nitro · F para disparar a la nube o a un zombi · E para hablar o bajar al metro. En el móvil: joystick y botones. La llegada dura unos 12 segundos y se puede omitir.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/madrid-infectada/portada.webp" kicker="Madrid · El último brote" title="Madrid infectada"
+          hook="Un virus escapó de un laboratorio y llegas con la única vacuna a una Madrid aislada."
+          levels={LEVELS.map(l => { const n = circlesDone(state, l.id).length, m = streetDone(state, l.id).length; return n + m > 0 ? { ...l, hint: `${l.hint} · ${n}/${TOTAL} · 💬 ${m}` } : l; })} level={level} onLevel={id => setState(s => setLevel(s, id as State['level']))}
+          mode={<ModeSwitch mode={mode} onChange={switchMode} />}
+          extra={<><Opciones3D label="Cómo se usa" options={[{ id: 'profesor', label: 'Con profesor', hint: 'Progreso por alumno' }, { id: 'solo', label: 'Por mi cuenta', hint: 'Progreso en este navegador' }] as const} value={teaching} onChange={changeTeaching} />{teaching === 'profesor' && <div className="p3d-extra-full"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}</>}
+          enterLabel={state.arrived ? 'Volver a Madrid' : 'Entrar en Madrid'} onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco hay una escena de la historia, y por las calles hay sobrevivientes (💬) que también quieren hablar.'} La llegada dura unos 12 segundos y se puede omitir.</p><Controles3D><p><kbd>F</kbd><span>disparar</span></p></Controles3D></>} />}
 
     {/* ------------------------------------------------ the arrival */}
     {entered && intro && has3d && <div className="mi-intro">
