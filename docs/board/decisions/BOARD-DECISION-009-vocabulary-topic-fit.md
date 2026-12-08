@@ -2,7 +2,7 @@
 
 - Date: 2026-12-08 (Tuesday SEO routine, W50 plan item 5, [assessments/2026-W49.md](../assessments/2026-W49.md) §6)
 - Proposed by: Alejandro (CEO, technical SEO). Drafted by the facilitator in Alejandro's slot; Alejandro was not run as a separate agent (see §Votes).
-- Status: **DRAFT v1, open for the votes of Sofia and Martin.**
+- Status: **v2, adopted pending the delta votes.** v1 drew APPROVE WITH CHANGES from Martin (allowlist changes) and from Sofia (three text changes, no blockers). All of them are applied in v2 (see §v2 changes and §Votes).
 - Labels: every claim is VERIFIED (with its source), UNKNOWN or HYPOTHESIS. Generator facts come from running `app/material-ele/temas.ts` with esbuild on branch `claude/seo-tuesday-2026-12-08` (main `f4a4c5ab` plus docs). Search Console figures come from [evidence/2026-12-08-search-console.md](../evidence/2026-12-08-search-console.md) (28 days, 11-08..12-05).
 
 ## 1. The question
@@ -16,7 +16,7 @@ The question: **should a vocabulary topic list grammar and phonetics classes at 
 **2.2 Size (VERIFIED, generator run).**
 | Group | Level pages | Level pages listing a grammar or phonetics class | Such listings | Level pages that would fall below 2 classes if those were removed |
 |---|---|---|---|---|
-| vocabulario | 97 | **58** | 117 | 3 |
+| vocabulario | 97 | **58** | 117 | 3 (blanket filter); **1** under the §3.2 allowlist (Sofia, VERIFIED) |
 | funciones | 79 | 57 | 135 | 0 |
 | cultura | 49 | 13 | 23 | 3 (all `variedades-del-espanol`) |
 
@@ -28,7 +28,7 @@ The 12-01 run counted 45 vocabulary level pages; the catalogue has grown since. 
 
 So a blanket type filter is wrong, and so is the status quo.
 
-**2.4 Traffic at stake (VERIFIED, evidence §3).** Six vocabulary level pages had impressions in 28 days: 9 clicks and 78 impressions in total. `emociones-y-sentimientos/b2` (6 / 46) and `/c1` (1 / 9) each list one regex-accident grammar class (429 and 494). The only page with impressions that would retire under §3 is `numeros-horas-y-fechas/b2` (0 clicks, 3 impressions), whose second class is the accident 459. Vocabulary level pages bring under 2% of site clicks, so the traffic risk is small either way (HYPOTHESIS that a page losing one listed class keeps its rank).
+**2.4 Traffic at stake (VERIFIED, evidence §3).** Six vocabulary level pages had impressions in 28 days: 9 clicks and 78 impressions in total. `emociones-y-sentimientos/b2` (6 / 46) and `/c1` (1 / 9) each list one regex-accident grammar class (429 and 494). The only page that retires under §3 is `numeros-horas-y-fechas/b2` (0 clicks, 3 impressions), whose second class is the accident 459. It is the only retirement (Sofia's simulation and the implementation's generator diff, both VERIFIED). Vocabulary level pages bring under 2% of site clicks, so the traffic risk is small either way (HYPOTHESIS that a page losing one listed class keeps its rank).
 
 ## 3. Decision (proposed)
 **3.1 Vocabulary topics follow the grammar rule in mirror form.** A vocabulary topic lists conversation, listening and vocabulary classes matched by its regex. A **grammar or phonetics class joins a vocabulary topic only when it is named explicitly in that topic's `ids`**, because it really teaches that topic's words. This is the same mechanism the grammar group already uses (`:230`).
@@ -37,13 +37,18 @@ So a blanket type filter is wrong, and so is the status quo.
 | Vocabulary topic | Grammar classes kept via `ids` |
 |---|---|
 | informacion-personal | 239, 311 |
-| compras-y-dinero | 45, 338, 549, 551 |
+| compras-y-dinero | 45, 549, 551 |
 | ropa-y-descripcion-fisica | 335, 375 |
 | el-cuerpo-y-la-salud | 335, 362 |
-| emociones-y-sentimientos | 392 |
+| emociones-y-sentimientos | 361, 392 |
 | numeros-horas-y-fechas | 45, 338, 549, 551 |
+| comida-y-restaurante | 332 |
+| trabajo-y-profesiones | 311 |
+| viajes-y-transporte | 338 |
 
 Every other grammar or phonetics listing leaves the vocabulary pages. Each of those classes is still listed on its grammar topic, so no class loses its way in.
+
+**3.2a Free classes (Sofia change 3, VERIFIED).** Two topics lose their only free class: `familia` (239 and 312 leave; topic page and `familia/a1` go from 1 free class to 0) and `ropa-y-descripcion-fisica` (350 and 331 leave; topic page and `ropa/a2` go from 1 to 0). Every free-class sentence is computed from the list, so the copy stays true (H6). The loss of a free entry point is accepted: a class does not belong on a vocabulary page because it is free. Whether 239 «Clase inicial» belongs in `familia` is Martin's call in his delta vote.
 
 **3.3 URL stability (BOARD-DECISION-007 H7).** Any published vocabulary level page that drops below 2 classes is added to `retiredTemaLevelPaths` and 308-redirects to its topic page, in the same PR. The existing test (`tests/material-ele-copy-quality.test.mjs:79-91`) enforces this. No slug changes; no noindex.
 
@@ -60,7 +65,13 @@ Every other grammar or phonetics listing leaves the vocabulary pages. Each of th
 - Martin finds that a removed grammar class is the only class teaching a vocabulary topic at some level: add it to `ids`.
 - A vocabulary level page with clicks loses rank after the change (re-measured at the BOARD-DECISION-007 date, 2027-02-16): reopen.
 
+## v2 changes (2026-12-08)
+- **Martin 1–5 (VERIFIED by Martin from `app/grammar-classroom/live/lessons/gNNN.ts`):** 338 moved from compras-y-dinero to viajes-y-transporte (it teaches time words at a train ticket desk, g338.ts:25-26,164) and kept in números; 311 added to trabajo-y-profesiones (g311.ts:17-18); 332 added to comida-y-restaurante (g332.ts:20-21, restaurant choice); 361 added to emociones-y-sentimientos (g361.ts:25-26, «se puso nerviosa»). Checked and left out: 360, 312, 331, 327, 547; 499 left as a HYPOTHESIS. §3.5 confirmed.
+- **Sofia 1–2:** §2.2/§2.4 now say one page retires under the allowlist; 117 is the count of all grammar/phonetics listings on vocabulary level pages, of which 102 fall outside the allowlist on main (Sofia, VERIFIED).
+- **Sofia 3:** §3.2a free-class note added.
+- **Sofia engineering notes:** every allowlisted class already matches its topic's regex, so `ids` only stops it being filtered out (a future `ids` entry that does not match would add a class; the published-paths fixture test would catch a new level page). The allowlist is exported as `vocabularyGrammarIds` for the guard. About 10 pages show fewer copied goals, warm-ups or prompts (e.g. `tecnologia-y-medios/b1` prompts 8 → 0); SEO effect HYPOTHESIS. `numeros-horas-y-fechas/b2` joins the 2027-02-16 re-measure list. No smoke-script change needed.
+
 ## Votes
 - Alejandro (proposer): the draft was written by the facilitator in Alejandro's slot, not by a separate Alejandro agent, so it is **not counted as a vote**. The decision is adopted only if both Sofia and Martin approve.
-- Sofia: pending.
-- Martin: pending.
+- Sofia: VOTE APPROVE WITH CHANGES on v1 (0 blockers; changes 1–3 applied in v2). Delta and code review: pending.
+- Martin: VOTE APPROVE WITH CHANGES on v1 (changes 1–5 applied in v2). Delta: pending.
