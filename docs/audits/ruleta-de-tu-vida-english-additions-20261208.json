@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale) under his standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): English support under every Spanish line of A0 and A1 of «La ruleta de tu vida» (ID 17, route /life-roulette), rebuilt on the escenas engine with all levels A0–C2 on 2026-12-08 (general adult life topics, cmsg_01Gr5R4j3t2Yet65UcmhcVhAQpmAfVxEVs59DCdAwzdR59).",
+  "additions": [
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Spin the wheel: your home, your childhood, your family, your body, your world and your plans. Short questions to talk about your life."
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "My home"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which part of your home says a lot about you?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which plant, photo or picture brightens your home?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which window in your home has the best view?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Who visits your home often?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which childhood home do you remember well?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "In my home…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I want to have…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "… visits me"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "When I was little"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What did you play with your siblings or cousins?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which cartoon did you watch as a child?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What mischief did you get up to as a child?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which adult made you laugh when you were a child?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What were you afraid of at six?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I played…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I watched…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "… told me stories"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Family"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which gesture did you inherit from your mom or dad?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What does your family do together on Sundays?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which word does your mom or dad use a lot?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which family story do they always tell at celebrations?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which family celebration do you like most in the year?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I look like…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "On Sundays…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "… always says"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "My body and my health"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What do you do to feel strong?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What does your body teach you when you are sad?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What drink do you have every morning?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which part of your body hurts when you are tired?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which healthy habit do you want to start this month?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "To feel strong…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "In the morning I drink…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "This month I want…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "My world"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What in the world gives you hope?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which language sounds like music to you?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which country would you like to understand better?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What unfair thing do you see near your home?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which famous person do you like?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "This week I heard…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I think … is beautiful"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "In my neighbourhood…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "My plans"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What small goal do you have for this week?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What plan do you have with a friend?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What do you want to buy with your next salary?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which new place near home do you want to see?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which difficult thing do you want to finish soon?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I am going to…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I want to buy…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "I want to finish…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "The wheel picks a topic from your life: home, friendships, health, travel, routines and dreams. You answer and give an example."
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Home"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which object turns an empty flat into your home?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Who would you like to share a flat with, and who never?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which household task helps you think?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What is your neighbourhood like at eight in the evening?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which piece of furniture or corner would you change tomorrow?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "A home needs…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "I hate…, but … relaxes me"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "I would change…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Friendships"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What do you and your friends do when someone is sad?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which new friend have you had for a short time?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which friendship began in a strange place?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "How often do you see your group of friends?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which message from a friend made you happy this month?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "When someone is sad…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "… taught me"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "We see each other…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Health and energy"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What recharges your batteries on a Sunday?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which small change improved your health?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "How do you look after yourself in the very cold months?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which sport did you watch as a child that you do not watch anymore?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which health tip from your grandmother do you still follow?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "… gives me energy"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "When I am ill…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "My grandmother used to say…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Trips"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which trip made you miss home?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which travel story do you always tell?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which food from a trip do you still remember?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What kind of traveller are you?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which corner of your country moves you?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "The longest trip was…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "On the first day…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "I always recommend…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Routines"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which daily ritual makes you feel good?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which part of the day is your favourite out of habit?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which of your parents' routines do you repeat without meaning to?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which routine of yours surprises your friends?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which new routine would you like to try for a month?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "I would not change…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "On Mondays…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "In summer…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Dreams"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which childhood dream did you make come true?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What would you like to learn even if it is difficult?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which person encourages you to follow your goals?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "What dream do you have for your family?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "Which dream of yours seems impossible but is not?"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "That dream came true when…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "I would like to learn…"
+    },
+    {
+      "path": "app/life-roulette/content/a1.mjs",
+      "text": "With a free month…"
+    }
+  ]
+}

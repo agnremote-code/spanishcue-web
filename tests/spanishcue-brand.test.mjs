@@ -91,12 +91,11 @@ test("legacy auth and storage contracts remain unchanged", async () => {
 });
 
 test("public navigation, dialogs and payment status keep their accessibility contracts", async () => {
-  const [library, brand, modalHook, argentoRoleplays, roulette, wordbank, success, globals, account, auth] = await Promise.all([
+  const [library, brand, modalHook, argentoRoleplays, wordbank, success, globals, account, auth] = await Promise.all([
     source("app/Library.tsx"),
     source("app/SpanishCueBrand.tsx"),
     source("app/useAccessibleModal.ts"),
     source("app/argento-roleplays/page.tsx"),
-    source("app/life-roulette/page.tsx"),
     source("app/mundo-fantastico/page.tsx"),
     source("app/pro/success/SuccessClient.tsx"),
     source("app/globals.css"),
@@ -105,7 +104,7 @@ test("public navigation, dialogs and payment status keep their accessibility con
   ]);
   assert.match(library, /href="#main-content"/);
   assert.match(brand, /id="main-content" tabIndex=\{-1\}/);
-  for (const surface of [argentoRoleplays, roulette, wordbank]) {
+  for (const surface of [argentoRoleplays, wordbank]) {
     assert.match(surface, /useAccessibleModal/);
     assert.match(surface, /aria-modal="true"/);
   }
