@@ -281,7 +281,7 @@ test('vocabulary topics list grammar and phonetics classes only from their allow
   if((category==='Gramática'||category==='Fonética')&&!(m.vocabularyGrammarIds.get(p.slug)??[]).includes(id))bad.push(`${p.path}: ${id}`);
  }
  assert.deepEqual(bad,[]);
- for(const path of ['/material-ele/vocabulario/emociones-y-sentimientos','/material-ele/vocabulario/emociones-y-sentimientos/b2'])assert.ok(!m.temaPageByPath.get(path)?.lessonIds.includes(429)&&!m.temaLevelPageByPath.get(path)?.lessonIds.includes(429),`429 still on ${path}`);
+ for(const page of [m.temaPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos'),m.temaLevelPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos/b2')]){assert.ok(page,'emociones pages must exist');assert.ok(!page.lessonIds.includes(429),`429 still on ${page.path}`);}
  // The allowlisted classes are listed on their topic page.
  for(const [slug,ids] of m.vocabularyGrammarIds){const topic=m.temaPageByPath.get(`/material-ele/vocabulario/${slug}`);for(const id of ids)assert.ok(topic.lessonIds.includes(id),`${slug} lost allowlisted ${id}`);}
  assert.ok(m.temaPageByPath.get('/material-ele/vocabulario/numeros-horas-y-fechas').lessonIds.includes(551),'números keeps «Los números cardinales»');
