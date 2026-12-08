@@ -377,7 +377,10 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
           <span className="ent-summary-edit">Cambiar</span>
         </button>
       </div>
-      <p className="ent-meta">{formatCount(size)} formas en juego · {due} para repasar ahora</p>
+      <div className="ent-day" aria-label={`Meta del día: ${goal.done} de ${goal.goal}`}>
+        <span className="ent-day-bar" aria-hidden="true"><i style={{ width: `${goal.percent}%` }} /></span>
+        <p className="ent-meta">{formatCount(size)} formas en juego · {due} para repasar ahora</p>
+      </div>
 
       {celebrate && (
         <div className="ent-celebrate" role="status">
@@ -410,10 +413,12 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
               )}
             </div>
           </div>
-          {gloss && <p className="ent-gloss" lang="en">{gloss}</p>}
-          <p className="ent-verb" lang="es">{card.verb}</p>
-          <p className="ent-tense">{tenseInfo!.label}</p>
-          {card.pronoun !== "-" && <p className="ent-person" lang="es">{pronounLabel(card.tense, card.pronoun)}</p>}
+          <div className="ent-q" key={keyOf(card)}>
+            {gloss && <p className="ent-gloss" lang="en">{gloss}</p>}
+            <p className="ent-verb" lang="es">{card.verb}</p>
+            <p className="ent-tense">{tenseInfo!.label}</p>
+            {card.pronoun !== "-" && <p className="ent-person" lang="es">{pronounLabel(card.tense, card.pronoun)}</p>}
+          </div>
 
           {settings.mode === "flashcard" ? (
             <>
@@ -424,7 +429,7 @@ function Practice({ ready, state, settings, commit, updateSettings, canListen, c
                     {answers.length > 1 && <p className="ent-also" lang="es">También: {answers.slice(1).map((form) => fullAnswer(card, form)).join(", ")}</p>}
                     {isIrregularForm(card) && <p className="ent-irregular">Forma irregular</p>}
                   </>
-                ) : <p className="ent-hidden">Piénsalo y di la forma en voz alta</p>}
+                ) : <p className="ent-hidden"><span className="ent-slot" aria-hidden="true">?</span>Piénsalo y di la forma en voz alta</p>}
               </div>
               <div className="ent-actions">
                 {!revealed ? (
