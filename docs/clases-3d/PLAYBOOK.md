@@ -60,14 +60,40 @@ PR #325; check later ones in LECCIONES.md). A class has:
   and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g; never self-approve),
   `scripts/check-<slug>.mjs`, `tests/<slug>.test.mjs`, and the world's floors in
   the WORLDS registry of `tests/3d-sin-fantasmas.test.mjs`.
-- Cover: cinematic illustrated key art from an image model (adult, painterly,
-  animated-film quality, no text, its own protagonist), never a game screenshot
-  and NEVER a hand-drawn SVG/HTML scene (Ale, 2026-11-24: «espantosas»). Canva
-  `generate-image` if credits remain; otherwise ChatGPT through Remote Control on
-  Ale's Mac (16:10 PNG pushed to a temp branch). Art at
-  `scripts/covers/art/<slug>.webp` (16:10), add it to WORLDS in
-  `scripts/covers/render.mjs`, render to `public/<slug>/portada.webp`
-  1200×750 < 120 KB, and bump `COVER_VERSION` when redrawing an existing cover.
+- Cover: see "Covers (every class)" below. Art at `scripts/covers/art/<slug>.webp`
+  (16:10 for 3D worlds), add it to WORLDS in `scripts/covers/render.mjs`, render to
+  `public/<slug>/portada.webp` 1200×750 < 120 KB, and bump `COVER_VERSION` when
+  redrawing an existing cover.
+
+## Covers (every class: 3D, clásicas, Habla ya, country, future ones)
+
+Standard since 2026-12-08 (Ale: the flat vector covers «se ven horribles»):
+
+- Made with **ChatGPT image generation** in Claude in Chrome on Ale's Mac (his
+  logged-in chatgpt.com, a background tab in the Claude window, closed after).
+  Canva `generate-image` only as fallback; NEVER hand-drawn SVG/HTML scenes, game
+  screenshots or emoji/icon collages.
+- Style: cinematic 3D animated feature-film key art, warm golden light, appealing
+  realistic-looking humans with natural proportions (no chibi, Lego or crude faces),
+  its own protagonist, consistent with the library. No text, letters or readable signs.
+  Main characters in the right half; lower-left third darker and clean for the title.
+- Prompt preamble that works: "Create an image. Wide landscape 16:9 format. Cinematic
+  3D animated feature-film key art (premium animated movie poster quality), warm
+  golden-hour lighting, rich detailed environment, shallow depth of field. Appealing,
+  expressive characters with natural human proportions and believable, attractive
+  faces: not chibi, not Lego, not flat vector, not crude. Keep the lower-left third of
+  the frame slightly darker and uncluttered so a title can sit there. Absolutely no
+  text, letters, numbers, logos or readable signs anywhere. Scene: ...". Ask for 16:10
+  for 3D worlds. Say "generate it now" in every message (phrases like "from now on"
+  only update ChatGPT memory without drawing).
+- Save: on chatgpt.com run in the page `fetch(img.src)` of the newest
+  "Generated image" and click an `<a download>` → ~/Downloads (PNG 1672×941).
+  Convert with sharp to `scripts/covers/art/<slug>.webp` 1600×900 q80 (~220 KB;
+  `.flop()` it if the protagonist ended up on the left), then
+  `node scripts/covers/render.mjs clasicas <slug>` (or `mundos <slug>`). render.mjs
+  uses sharp when python3 lacks Pillow; on the Mac pass
+  `PLAYWRIGHT_MODULE=<playwright 1.64 index.mjs>` matching the cached Chromium.
+- Output WebP < 120 KB, `COVER_VERSION` bumped, Worker bundle stays < 27 MiB.
 
 ## Non-negotiable rules (Ale)
 

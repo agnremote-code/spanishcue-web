@@ -1,6 +1,7 @@
 // The covers of the classic (not 3D) conversation lessons, set like animated
 // film key art: a painted scene (scripts/covers/art/<art>.webp, made with
-// Canva's image generator) under a film-poster title. The levels of a family
+// ChatGPT image generation since 2026-12-08; recipe in docs/clases-3d/PLAYBOOK.md)
+// under a film-poster title. The levels of a family
 // share one scene and differ in the level badge.
 //   node scripts/covers/render.mjs clasicas [slug]
 // app/conversation-classic-covers.ts maps the lesson ids to these files.
