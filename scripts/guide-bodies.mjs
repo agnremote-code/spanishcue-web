@@ -67,7 +67,10 @@ export function trimGuideModule(code, file, light) {
   const end = code.indexOf("\n];", start);
   if (end < 0) throw new Error(`${file}: end of ${source.exportName} not found`);
   const head = code.slice(start, code.indexOf("=", start) + 1);
-  return `${code.slice(0, start)}${head} JSON.parse(${JSON.stringify(JSON.stringify(light[file]))});${code.slice(end + 3)}`;
+  // Guides authored in side modules (app/material-ele/guias-longtail*.ts) are spread into the array;
+  // once the array is card data, drop those imports so their prose never reaches the bundle.
+  const prefix = code.slice(0, start).replace(/^import \{ longtailGuias\d* \} from "\.\/guias-longtail[^"]*";\n/gm, "");
+  return `${prefix}${head} JSON.parse(${JSON.stringify(JSON.stringify(light[file]))});${code.slice(end + 3)}`;
 }
 
 /** The Worker-build replacement of app/guide-bodies.ts. */
