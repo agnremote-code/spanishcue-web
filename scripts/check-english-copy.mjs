@@ -230,6 +230,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
   'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
   'docs/audits/ruleta-de-tu-vida-english-additions-20261208.json',
+  'docs/audits/clasicas-temas-variados-english-additions-20261208.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

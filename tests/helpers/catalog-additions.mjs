@@ -15,7 +15,7 @@ const additions = [
   ...courseLessons,
   {
     // 2026-12-08: Vivir en la ciudad (ID 296, A0–C2), the first daily new classic on the escenas engine (new escena «ciudad», formato ruleta), question banks like IDs 246–255.
-    id:296,path:'/vivir-en-la-ciudad',files:/^(?:app\/vivir-en-la-ciudad\/|public\/conversation-classics\/vivir-en-la-ciudad\.webp$|scripts\/covers\/art\/vivir-en-la-ciudad\.webp$|public\/conversation-previews\/296\.mp4$|docs\/audits\/vivir-en-la-ciudad-english-additions-20261208\.json$)/,
+    id:296,path:'/vivir-en-la-ciudad',files:/^(?:app\/vivir-en-la-ciudad\/|public\/conversation-classics\/vivir-en-la-ciudad\.webp$|scripts\/covers\/art\/vivir-en-la-ciudad\.webp$|public\/conversation-previews\/296\.mp4$|docs\/audits\/vivir-en-la-ciudad-english-additions-20261208\.json$|docs\/audits\/clasicas-temas-variados-english-additions-20261208\.json$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
