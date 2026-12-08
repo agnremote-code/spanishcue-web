@@ -14,7 +14,10 @@ import {
   annualCentsAt,
   usd,
 } from "../site-facts";
+import preplyReviews from "../preply-reviews.json";
 import styles from "../growth/growth.module.css";
+
+const PREPLY_REVIEW_COUNT = preplyReviews.reviews.length;
 
 /**
  * Page for the query «SpanishCue opiniones» (Ale, 2026-12-08: keyword 3 of
@@ -218,6 +221,7 @@ export default function SpanishCueOpinionesPage() {
                 </figure>
               ))}
               <p style={{ marginTop: 18 }}>Fijate en lo que se repite: estructura sin aburrimiento, mucho trabajo previo y una exigencia que acompaña el nivel del alumno. Eso es lo que la biblioteca te ahorra preparar. Lo que no te puede dar es la otra mitad de esas reseñas, el trato con el alumno, que sigue dependiendo de vos.</p>
+              <p>Ale usó las clases de SpanishCue con esos alumnos. Las {PREPLY_REVIEW_COUNT} reseñas públicas de Preply están completas y sin editar en <Link className={styles.textLink} href="/spanishcue-reviews">SpanishCue reviews</Link>.</p>
             </div>
           </section>
 

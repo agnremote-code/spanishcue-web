@@ -132,6 +132,8 @@ export default async function PricingPage() {
     </div>}
 
     {/* Smaller doors, below and quiet: the US$1 pass, the level pack and Plan Centro. Spanish only until their English is approved. */}
+    {/* Ale, 2026-12-08: his real Preply reviews, from students taught with these lessons (not teachers reviewing the platform). */}
+    <p className="pricing-whatsapp"><Link href="/spanishcue-reviews" data-placement="pricing_reviews">{es ? "Reseñas reales en Preply de alumnos que aprendieron con estas clases" : "Real Preply reviews from students taught with these lessons"} →</Link></p>
     {/* Phase 6 (Ale, 2026-12-08): a direct line to Ale before buying, his WhatsApp. */}
     {!fullAccess && <p className="pricing-whatsapp"><a href={`https://wa.me/${BAUTI_WHATSAPP}?text=${encodeURIComponent(es ? "Hola Ale, tengo una duda sobre SpanishCue PRO." : "Hi Ale, I have a question about SpanishCue PRO.")}`} target="_blank" rel="noopener noreferrer" data-placement="pricing_whatsapp">{es ? "¿Dudas antes de contratar? Escríbele a Ale por WhatsApp" : "Questions before you subscribe? Message Ale on WhatsApp"} →</a></p>}
 
