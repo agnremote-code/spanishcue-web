@@ -195,7 +195,7 @@ export default function World3D(props: WorldProps) {
       if (intro) { free(intro.group); intro = null; }
       if (id === 'umbral' && !low) mirror ??= createMirror();
       // Angels, demons and souls with real bodies on computers; phones keep the light drawn figures. ?real=0 turns it off.
-      enableRealPeople(!low && params.get('real') !== '0');
+      enableRealPeople(params.get('real') !== '0', undefined, low);
       let built: Place3D;
       try { built = BUILDERS[id]({ low, shadows: !low, mirror: mirror ?? undefined }); } finally { enableRealPeople(false); }
       const rings = new Map<string, TalkCircle>();

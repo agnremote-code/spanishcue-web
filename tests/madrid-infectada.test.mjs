@@ -166,7 +166,7 @@ test('the catalog cover is a 1200×750 lossy WebP like the other 3D covers', () 
 
 test('the survivors get real bodies on computers; the infected and the watcher keep their drawn look', () => {
   assert.match(world, /const real = !low && params\.get\('real'\) !== '0'/, 'phones and ?real=0 stay drawn');
-  assert.match(world, /enableRealPeople\(real, p => infected\.has\(p\.rig\.full\.skin\)\)/);
+  assert.match(world, /enableRealPeople\(real \|\| \(low && [^;]*\), p => infected\.has\(p\.rig\.full\.skin\), low\)/);
   assert.match(world, /new Set<string>\(\[\.\.\.ZOMBIE_SKIN, WATCHER_SKIN\]\)/);
   assert.ok(world.indexOf('enableRealPeople(real') < world.indexOf('buildCity({'), 'switched on before the city people are built');
   assert.match(world.slice(world.lastIndexOf('return () => {')), /enableRealPeople\(false\)/, 'switched off on unmount');

@@ -224,7 +224,9 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/refugio-de-montana-english-additions-20261207.json',
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
+  'docs/audits/vivir-en-la-ciudad-english-additions-20261208.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
+  'docs/audits/seo-nonstop-english-additions-20261208.json',
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
   'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
   'docs/audits/ruleta-de-tu-vida-english-additions-20261208.json',
@@ -293,6 +295,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(referralCashPath))reviewed.push(...JSON.parse(readFileSync(referralCashPath,'utf8')).changes);
   const pricingWhatsappPath=resolve(root,'docs/audits/pricing-whatsapp-english-20261208.json');
   if(existsSync(pricingWhatsappPath))reviewed.push(...JSON.parse(readFileSync(pricingWhatsappPath,'utf8')).changes);
+  const pricingFaqPresentPath=resolve(root,'docs/audits/pricing-faq-presente-english-20261208.json');
+  if(existsSync(pricingFaqPresentPath))reviewed.push(...JSON.parse(readFileSync(pricingFaqPresentPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

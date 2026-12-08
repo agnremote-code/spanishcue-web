@@ -4,6 +4,7 @@ import { breadcrumbSchema, collectionPageSchema } from "../growth/schema";
 import { EleBuyBand, EleTopbar, ElePageDates, eleMetadata } from "../material-ele/components";
 import { Respuesta } from "../material-ele/ListoParaClase";
 import { COMPARATIVAS_CHECKED, COMPARATIVAS_DATE, COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativaPath, comparativas, dimensions, others, spanishcue } from "./data";
+import { metodoPages, metodoPath } from "./metodos";
 import styles from "../growth/growth.module.css";
 import ele from "../material-ele/material-ele.module.css";
 
@@ -55,6 +56,9 @@ export default function ComparativasPage() {
           </Section>
           <Section title="Planes de SpanishCue">
             <ul><li><Link className={styles.textLink} href={PACK_VS_SUB_PATH}>Pack de gramática o suscripción: ¿qué conviene a un profesor de español?</Link></li></ul>
+          </Section>
+          <Section title="SpanishCue frente a otras formas de preparar clase">
+            <ul>{metodoPages.map((page) => <li key={page.slug}><Link className={styles.textLink} href={metodoPath(page)}>{page.h1}</Link></li>)}</ul>
           </Section>
           <EleBuyBand />
         </div>

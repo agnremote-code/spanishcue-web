@@ -55,8 +55,8 @@ test("visible library features use distinct official mascot poses", async () => 
     source("app/autoestudio/LibraryEntry.tsx"),
   ]);
   for (const asset of [
-    "/autoestudio/mascot/writing.webp",
-    "/brand/mascot/walking.webp",
+    "/autoestudio/mascot/writing-sm.webp",
+    "/brand/mascot/walking-sm.webp",
   ]) {
     assert.match(library, new RegExp(asset.replaceAll("/", "\\/")));
   }

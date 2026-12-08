@@ -27,7 +27,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: ["/api/"] },
       { userAgent: [...BLOCKED_CRAWLERS], disallow: "/" },
     ],
-    sitemap: "https://spanishcue.com/sitemap.xml",
+    sitemap: ["https://spanishcue.com/sitemap.xml", "https://spanishcue.com/sitemap-new.xml", "https://spanishcue.com/sitemap-pages.xml", "https://spanishcue.com/sitemap-resources.xml"],
     host: "https://spanishcue.com",
   };
 }

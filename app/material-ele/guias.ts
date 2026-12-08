@@ -186,14 +186,14 @@ export const guiaPages: GuiaPage[] = [
     h1: "Cómo preparar una clase de español en 10 minutos (con ejemplos por nivel)",
     kicker: "Guía para profesores de ELE",
     intro:
-      "Preparar una clase de español no debería costar más que darla. Si cada sesión de 45 minutos te lleva una hora de búsqueda, recorte y montaje, el problema no eres tú: es que trabajas con materia prima en vez de con clases. Esta guía te da un método de diez minutos que funciona con cualquier alumno, un ejemplo concreto por nivel y los enlaces a las clases ya montadas para que mañana solo tengas que elegir, abrir y enseñar.",
+      "¿Pierdes horas preparando clases cada semana? Preparar una clase de español no debería costar más que darla. Si cada sesión de 45 minutos te lleva una hora de búsqueda, recorte y montaje, el problema no eres tú: es que trabajas con materia prima en vez de con clases. Esta guía te da un método de diez minutos que funciona con cualquier alumno, un ejemplo concreto por nivel y los enlaces a las clases ya montadas para que mañana solo tengas que elegir, abrir y enseñar.",
     keywords: ["preparar clases de español rápido", "cómo preparar una clase de español", "planificar una clase de ELE", "plan de clase de español", "clases de español listas", "profesor de español online"],
     published: "2026-11-02",
     lessonIds: [239, 350, 389, 439, 468, 515],
     sections: [
       {
         id: "por-que-tarda",
-        title: "Por qué preparar una clase tarda tanto (y qué cambia cuando no)",
+        title: "¿Por qué pierdo horas preparando clases? (y qué cambia cuando no)",
         blocks: [
           { type: "p", text: "La preparación se come el tiempo en tres sitios: buscar (abrir diez pestañas para encontrar una actividad decente), adaptar (recortar un PDF pensado para un grupo de veinte y convertirlo en algo que sirva para un alumno por videollamada) y montar (pegar la explicación, los ejercicios, el audio y las preguntas en un documento que puedas compartir en pantalla). Ninguno de los tres es enseñar." },
           { type: "p", text: "Cuando el material ya viene secuenciado, el único trabajo real es decidir **qué** necesita tu alumno hoy. Ese es el paso que vale tu tiempo, y es el único que esta guía te pide hacer con cuidado. El resto se resuelve con enlaces." },
@@ -384,14 +384,14 @@ export const guiaPages: GuiaPage[] = [
     h1: "Actividades de conversación en español para adultos: de las preguntas a los mundos 3D",
     kicker: "Guía para profesores de ELE",
     intro:
-      "Los adultos no quieren jugar a ser niños ni hablar de temas de manual. Quieren contar su trabajo, quejarse de su casero, decidir qué hacer en un aeropuerto cerrado o convencer a un vecino en una reunión de consorcio. Esta guía reúne las actividades de conversación que funcionan con adultos, de principiantes a C2, explica cómo llevarlas sin que se conviertan en un interrogatorio y enlaza cada una a la página donde ya está lista.",
+      "¿Tus alumnos no hablan en clase, o contestan con una palabra y esperan la siguiente pregunta? Casi nunca es timidez: es la actividad. Los adultos no quieren jugar a ser niños ni hablar de temas de manual. Quieren contar su trabajo, quejarse de su casero, decidir qué hacer en un aeropuerto cerrado o convencer a un vecino en una reunión de consorcio. Esta guía reúne las actividades de conversación que funcionan con adultos, de principiantes a C2, explica cómo llevarlas sin que se conviertan en un interrogatorio y enlaza cada una a la página donde ya está lista.",
     keywords: ["actividades de conversación en español", "actividades de conversación para adultos", "conversación ELE", "temas de conversación en español", "roleplays en español", "juegos de conversación ELE"],
     published: "2026-11-02",
     lessonIds: [36, 223, 240, 244, 245, 243],
     sections: [
       {
         id: "que-funciona",
-        title: "Qué hace que una actividad de conversación funcione con adultos",
+        title: "Mis alumnos no hablan en clase: qué hace que una actividad funcione con adultos",
         blocks: [
           { type: "p", text: "Tres condiciones. Primera: el alumno habla de algo que le importa o que tiene que resolver, no de un tema abstracto. «¿Qué opinas de la tecnología?» produce silencio; «¿Qué aplicación borrarías hoy del teléfono y por qué?» produce tres minutos. Segunda: hay una decisión o un desenlace, para que hablar sirva para algo. Tercera: el nivel está controlado por el profesor, no por el tema; la misma situación se puede jugar en A1 con frases mínimas y en C2 leyendo el subtexto." },
           { type: "p", text: "Todo lo que sigue cumple las tres." },
@@ -677,7 +677,7 @@ export const guiaPages: GuiaPage[] = [
     h1: "Cómo dar clases de español online: pantalla, ritmo y materiales que funcionan",
     kicker: "Guía para profesores de ELE",
     intro:
-      "Dar clases de español online no es dar la misma clase de siempre delante de una cámara. Cambia lo que el alumno ve, cambia el ritmo y cambia lo que cuenta como material. Esta guía reúne lo que funciona en clases particulares y grupos pequeños por videollamada: cómo preparar la pantalla, cómo repartir los 45 minutos, qué compartir en cada nivel y cómo conseguir que el alumno hable más que tú.",
+      "¿Hablas tú más que tu alumno en la clase online? Dar clases de español online no es dar la misma clase de siempre delante de una cámara. Cambia lo que el alumno ve, cambia el ritmo y cambia lo que cuenta como material. Esta guía reúne lo que funciona en clases particulares y grupos pequeños por videollamada: cómo preparar la pantalla, cómo repartir los 45 minutos, qué compartir en cada nivel y cómo conseguir que el alumno hable más que tú.",
     keywords: ["cómo dar clases de español online", "clases de español online", "enseñar español online", "profesor de español online", "dar clases de ELE online", "material para clases de español online"],
     published: "2026-11-03",
     lessonIds: [239, 332, 358, 390, 36, 28],
@@ -2765,8 +2765,8 @@ export const guiaPages: GuiaPage[] = [
     description: "Ocho actividades de Navidad para la última semana de clase de español, de A1 a B2: nivel, tiempo, objetivo y qué decir. Para imprimir o proyectar.",
     h1: "Actividades de Navidad para la última semana de clase (A1–B2)",
     kicker: "Guía estacional · Diciembre",
-    intro: "Ocho actividades de Navidad listas para la última semana antes de las vacaciones, de A1 a B2. Cada una dice nivel, minutos, objetivo y la frase con la que arrancar. Esta página se imprime en PDF con el botón de arriba.",
-    keywords: ["actividades de navidad para clase de español", "navidad ELE", "actividades navideñas español", "última clase antes de navidad español", "navidad clase de español adultos"],
+    intro: "Material ELE de Navidad para la última semana antes de las vacaciones: ocho actividades de A1 a B2, cada una con nivel, minutos, objetivo y la frase con la que arrancar. También está en PDF gratis, al final de esta guía.",
+    keywords: ["actividades de navidad para clase de español", "material ELE navidad", "navidad ELE", "actividades navideñas español", "última clase antes de navidad español", "navidad clase de español adultos"],
     published: "2026-12-03",
     lessonIds: [389, 288, 289, 332],
     sections: [
@@ -2843,6 +2843,7 @@ export const guiaPages: GuiaPage[] = [
         id: "imprimir",
         title: "Cómo imprimir y corregir",
         blocks: [
+          { type: "p", text: "Si prefieres el cuadernillo ya maquetado, descarga el [material ELE de Navidad en PDF](/descargas/material-ele-de-navidad): dos páginas con las ocho actividades y los datos de la Navidad hispana, con licencia CC BY." },
           { type: "p", text: "El botón de imprimir de esta página genera un PDF con las ocho actividades. Cada actividad enlazada tiene su propia ficha con pasos, frases modelo y corrección. Para corregir sin cortar la conversación, apunta los errores mientras hablan y dedica los tres últimos minutos a los tres más repetidos." },
           { type: "p", text: "Si quieres ejercicios con soluciones para el mismo repaso, usa los de [pronombres de objeto](/material-ele/ejercicio/pronombres-de-objeto) y [subjuntivo](/material-ele/ejercicio/subjuntivo)." },
         ],

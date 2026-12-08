@@ -15,7 +15,10 @@
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
  * (rutas de clase reales: 375). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 372;
+export const SITE_CLASS_COUNT: number = 373;
+/** Rutas (categorías) de la biblioteca con clases publicadas: gramática, conversación, escucha, fonética y vocabulario.
+ * tests/catalog-fact.test.mjs la mantiene igual al catálogo. */
+export const SITE_ROUTE_COUNT: number = 5;
 
 /** Mensual habitual (desde el 2026-11-04; Ale, 2026-12-03: «el precio base es 19,90»). El test de
  * US$12,90 (2026-12-01 a 2026-12-03) terminó: quienes se suscribieron a ese precio lo conservan. */

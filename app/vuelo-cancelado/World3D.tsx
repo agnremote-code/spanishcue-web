@@ -92,7 +92,7 @@ export default function World3D(props: WorldProps) {
     let hero: ReturnType<typeof createHero>;
     // People with real bodies (skin, hair, clothes) on computers; phones keep the light drawn figures. ?real=0 turns it off.
     const realParam = new URLSearchParams(window.location.search).get('real');
-    enableRealPeople(!low && realParam !== '0');
+    enableRealPeople(realParam !== '0', undefined, low);
     // The photographic scenery waits for ?real=2 until the office version is measured stable on the owner's laptop.
     try { airport = buildAirport(scene, { low, shadows: !low, real: !low && realParam === '2', cries: CRIES, onCry: (cry, volume) => { if (live.current.paused || live.current.sceneId || live.current.personId) return; if (cry) shout(cry, volume); live.current.onCry(volume); }, onThunder: (delay, strength) => live.current.onThunder(delay, strength) }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {

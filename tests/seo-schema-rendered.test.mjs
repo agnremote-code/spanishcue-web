@@ -46,7 +46,7 @@ test('the homepage declares the brand as an educational organization with the pr
  assert.deepEqual(org['@type'],['Organization','EducationalOrganization']);
  assert.equal(org.name,'SPANISHCUE');
  assert.ok(org.alternateName.includes('SpanishCue')&&org.alternateName.includes('Spanish Cue'));
- assert.deepEqual(org.sameAs,['https://www.linkedin.com/company/144023469','https://www.youtube.com/channel/UCCLhj6h2hmjGQZ3XVLyrpUg','https://www.pinterest.com/spanishcue/']);
+ assert.deepEqual(org.sameAs,['https://www.linkedin.com/company/144023469','https://www.youtube.com/channel/UCCLhj6h2hmjGQZ3XVLyrpUg','https://www.pinterest.com/spanishcue/','https://issuu.com/spanishcue','https://spanishcue.gumroad.com/','https://spanishcue-material-ele.blogspot.com/']);
 });
 
 // Mission phase 3: authored pages name one person, level hubs are courses, free worksheets and exercises are learning resources.

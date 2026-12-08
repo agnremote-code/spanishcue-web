@@ -217,7 +217,7 @@ test('PRO by default: route, catalog, cover, preview, shared engine, realistic l
   const world = readFileSync(`${DIR}/World3D.tsx`, 'utf8');
   assert.match(world, /from '\.\.\/noche-abierta\/hero3d'/);
   assert.match(world, /from '\.\.\/noche-abierta\/world3d\.mjs'/);
-  assert.match(world, /enableRealPeople\(real\);\s*\n\s*try \{ building = buildCasa\(/, 'real people are switched on before anyone is built');
+  assert.match(world, /enableRealPeople\(real \|\| \(low && realParam !== .0.\), undefined, low\);\s*\n\s*try \{ building = buildCasa\(/, 'real people are switched on before anyone is built');
   assert.match(world, /realParam !== '0'/, '?real=0 turns the realistic look off');
   assert.match(world, /loadEnvironment\(renderer, scene, '[a-z_0-9]+\.hdr'/);
   const casa = readFileSync(`${DIR}/casa3d.ts`, 'utf8');

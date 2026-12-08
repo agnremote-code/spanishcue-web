@@ -1,4 +1,6 @@
 import { PAU_MODIFIED, PAU_PATH } from "./pau-2027/data";
+import { DESCARGAS_DATE, DESCARGAS_PATH, descargaPath, descargas } from "./descargas/data";
+import { INFOGRAFIAS_DATE, INFOGRAFIAS_PATH, infografiaPath, infografias } from "./infografias/data";
 import { COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPaths } from "./comparativas/data";
 import { isPrunedNoindexPath, isPrunedPath } from "./seo-prune";
 import type { MetadataRoute } from "next";
@@ -62,6 +64,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/para-profesores", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aprender-espanol", priority: 0.8, changeFrequency: "monthly" },
   { path: "/spanish-teacher-resources", priority: 0.9, changeFrequency: "weekly", lastModified: "2026-12-02" },
+  { path: "/ready-to-teach-spanish-lessons", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/lp/spanish-teacher-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: "/lp/online-spanish-teaching-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: CONVERSATION_HUB_PATH, priority: 0.9, changeFrequency: "weekly" },
@@ -102,9 +105,15 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: MATERIAL_ELE_PATH, priority: 0.95, changeFrequency: "weekly" },
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
   ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
-  { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/material-ele-por-nivel", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/recursos-para-dar-clases-de-espanol-online", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/como-preparar-una-clase-de-espanol-en-10-minutos", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/spanishcue-opiniones", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/cuanto-cuesta-spanishcue", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/materiales-ele-para-profesores", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
   // Coverage audit 2026-12-02 (citabilidad phase 6): indexable pages linked from the home that the sitemap missed.
   { path: "/clase-gratis", priority: 0.5, changeFrequency: "monthly" },
@@ -156,7 +165,12 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/free-spanish-lesson", priority: 0.7, changeFrequency: "monthly" },
   { path: "/online-spanish-teaching-resources", priority: 0.6, changeFrequency: "monthly" },
   { path: "/sistema-verbal", priority: 0.6, changeFrequency: "monthly" },
+  { path: INFOGRAFIAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: INFOGRAFIAS_DATE },
+  ...infografias.map((item) => ({ path: infografiaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: INFOGRAFIAS_DATE })),
+  { path: DESCARGAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: DESCARGAS_DATE },
+  ...descargas.map((item) => ({ path: descargaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: DESCARGAS_DATE })),
   { path: "/material-ele/conjugador-para-tu-web", priority: 0.75, changeFrequency: "monthly" },
+  { path: "/material-ele/preguntas-para-tu-web", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/autoestudio", priority: 0.7, changeFrequency: "monthly" },
   ...autoestudioLevelPaths.map((path) => ({ path, priority: 0.6, changeFrequency: "monthly" as Frequency })),
   ...[...freeAutoestudioModules].map((path) => ({ path, priority: 0.5, changeFrequency: "monthly" as Frequency })),
@@ -181,6 +195,7 @@ function pageMedia(path: string, lessonIds: readonly number[]): Media {
 const mediaByPath = new Map<string, Media>([...temaPages, ...temaLevelPages].map((page) => [page.path, pageMedia(page.path, page.lessonIds)]));
 for (const page of [...elePages, ...guiaPages]) mediaByPath.set(page.path, pageMedia(page.path, page.lessonIds));
 for (const page of plantillas) mediaByPath.set(page.path, { images: [canonicalUrl(plantillaFiles(page.slug).preview)] });
+for (const item of infografias) mediaByPath.set(infografiaPath(item), { images: [canonicalUrl(item.image.webp), canonicalUrl(item.image.png)] });
 mediaByPath.set(PLANTILLAS_PATH, { images: plantillas.map((page) => canonicalUrl(plantillaFiles(page.slug).preview)) });
 
 function entry(path: string, priority: number, changeFrequency: Frequency, lastModified?: string, media?: Media): Entry {

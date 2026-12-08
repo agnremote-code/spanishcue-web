@@ -87,7 +87,8 @@ export async function generateMetadata(): Promise<Metadata> {
     verification: { other: { "msvalidate.01": "B1C9538B7AB87595B7CADD8319423320", "p:domain_verify": "3f2e6392e9ec5cb99718ca9008737782" } },
     robots: isSearchPrivatePath(pathname)
       ? { index: false, follow: false }
-      : { index: true, follow: true },
+      // Google Discover needs large image previews (plan SEO 2026-12-08, nivel 4).
+      : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   };
 }
 

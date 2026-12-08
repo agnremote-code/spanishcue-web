@@ -1,5 +1,6 @@
 import { PAU_PATH } from "./pau-2027/data";
 import { COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativas } from "./comparativas/data";
+import { metodoPages, metodoPath } from "./comparativas/metodos";
 import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
@@ -68,7 +69,13 @@ export function llmsTxt(): string {
     "",
     link("Inicio", "/", "qué es SpanishCue y cómo se usa en clase"),
     link("SpanishCue", "/spanishcue", "qué es SpanishCue, por qué existe, qué incluye, qué no incluye y cuánto cuesta"),
+    link("Material ELE por nivel", "/material-ele-por-nivel", "mapa de los seis niveles de A1 a C2: qué puede hacer el alumno, gramática, temas, qué tipo de clase funciona y el error típico del profe"),
+    link("Recursos para dar clases de español online", "/recursos-para-dar-clases-de-espanol-online", "el kit del profe online por capas: equipo, material en pantalla, audio, interacción, tarea y seguimiento"),
+    link("Cómo preparar una clase de español en 10 minutos", "/como-preparar-una-clase-de-espanol-en-10-minutos", "hoja de plan de diez minutos para copiar, tres casos reales y qué hacer cuando no hay tiempo"),
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
+    link("SpanishCue opiniones", "/spanishcue-opiniones", "opiniones sobre SpanishCue: reseñas de alumnos de Ale, puntos fuertes, puntos flojos y para quién no es"),
+    link("Cuánto cuesta SpanishCue", "/cuanto-cuesta-spanishcue", "precios de SpanishCue: cuenta gratis, PRO mensual y anual, costo por clase, garantía de 30 días y cancelación"),
+    link("Materiales ELE para profesores", "/materiales-ele-para-profesores", "el kit de materiales ELE por tarea: explicar, practicar, escuchar, hacer hablar, tarea y repaso; qué es gratis y qué es PRO"),
     link("Clases de español en 3D", "/clases-de-espanol-en-3d", `qué es una clase en 3D, cómo se da por videollamada y los ${worlds3d} mundos de SpanishCue`),
     link("El mejor material para profesores de ELE", "/mejor-material-para-profesores-de-ele", "qué material conviene según cómo das clase: online, presencial, DELE, conversación o gratis"),
     link("Material ELE", MATERIAL_ELE_PATH, "portada del material gratuito para profesores: niveles, guías, temas y actividades"),
@@ -76,14 +83,16 @@ export function llmsTxt(): string {
     link("Packs de gramática por nivel", PACKS_PATH, `todas las clases PRO de gramática de un nivel, con PDF, por ${usd(LEVEL_PACK_CENTS, "es")} y pago único`),
     link("Para academias", "/academias", "licencias para academias y equipos de profesores"),
     link("Spanish teacher resources", "/spanish-teacher-resources", "English guide to interactive lessons, printable worksheets and speaking practice"),
+    link("Ready-to-teach Spanish lessons for online tutors", "/ready-to-teach-spanish-lessons", "English answer: a subscription of ready-to-teach Spanish lessons for italki, Preply and Zoom tutors, how a lesson runs on screen share, prices and a free plan"),
     link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
     link("Autoestudio de español", "/autoestudio", "curso por nivel y por semana para practicar entre clases"),
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
-    link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
+    link("Clases de español listas para enseñar", "/clases-de-espanol-listas-para-dar", "qué tiene que traer una clase lista para enseñar, cómo adaptarla en cinco minutos y cómo darla sin que suene enlatada"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
     link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
     link("SpanishCue en cifras", "/datos/catalogo-spanishcue-en-cifras", "datos propios citables: clases por categoría y nivel, qué abre cada pack de gramática, fichas gratis por nivel y CSV; con el contexto del Instituto Cervantes (24.069.206 estudiantes de español en 2025)"),
     link("Comparativas de material ELE", COMPARATIVAS_PATH, `SpanishCue frente a Twinkl, TpT, Wordwall, Liveworksheets, Señor Wooly y Rockalingua, y ${comparativas.filter((page) => page.kind === "alternativas").length} páginas de alternativas, con datos de sus páginas públicas`),
+    ...metodoPages.map((page) => link(page.h1, metodoPath(page), page.description)),
     link("Pack de gramática o suscripción", PACK_VS_SUB_PATH, `pack de gramática de un nivel (${usd(LEVEL_PACK_CENTS)}, pago único) frente a PRO mensual o anual: qué incluye cada uno y cuándo conviene`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
     link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),

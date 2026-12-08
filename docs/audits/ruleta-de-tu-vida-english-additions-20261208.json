@@ -441,6 +441,14 @@
     {
       "path": "app/life-roulette/content/a1.mjs",
       "text": "With a free month…"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "What colour do you want for your ideal home?"
+    },
+    {
+      "path": "app/life-roulette/content/a0.mjs",
+      "text": "Which new piece of furniture do you want to buy?"
     }
   ]
 }

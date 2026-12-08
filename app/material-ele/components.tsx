@@ -1,6 +1,7 @@
 import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
+import { preload } from "react-dom";
 import Link from "next/link";
 import { isPrunedNoindexPath } from "../seo-prune";
 import { catalogLessons } from "../conversation-families/catalog";
@@ -34,7 +35,7 @@ export function eleMetadata(path: string, title: string, description: string, im
     title,
     description,
     alternates: { canonical: canonicalUrl(path), ...(languageAlternates(path) ? { languages: languageAlternates(path) } : {}) },
-    robots: { index: !isPrunedNoindexPath(path), follow: true },
+    robots: { index: !isPrunedNoindexPath(path), follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: { title, description, url: canonicalUrl(path), type: "website", locale: "es_ES", images: [ogImage] },
     twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : socialPreviewUrl] },
   };
@@ -55,6 +56,8 @@ export function ElePageDates({ dates }: { dates: PageDates }) {
 export function ElePreviewVideo({ lesson, pathname }: { lesson: NonNullable<ReturnType<typeof elePreviewLesson>>; pathname: string }) {
   const name = `Así se ve la clase «${lesson.title}»`;
   const description = `${lesson.subtitle} Grabación de la clase interactiva de SpanishCue (${lesson.level}), tal como la ve el alumno en pantalla.`;
+  // The poster is usually the page's LCP: let the browser fetch it from the <head> with high priority.
+  preload(lesson.image, { as: "image", fetchPriority: "high" });
   return (
     <figure className={ele.preview}>
       <JsonLd data={videoObjectSchema({ name, description, thumbnail: lesson.image, contentPath: lesson.video, uploadDate: lesson.addedAt, pathname })} />

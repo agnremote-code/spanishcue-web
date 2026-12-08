@@ -100,7 +100,7 @@ export default function World3D(props: WorldProps) {
     const camera = new THREE.PerspectiveCamera(58, 1, 0.08, 1200);
     let city: Gimnasio;
     let hero: ReturnType<typeof createHero>;
-    enableRealPeople(real);
+    enableRealPeople(real || (low && realParam !== '0'), undefined, low);
     try { city = buildGimnasio(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low, 'entrenador'); }
     catch (error) {
       console.error(error);

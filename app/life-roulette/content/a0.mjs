@@ -7,8 +7,8 @@ export default {
       icon: "🏠", title: t("Mi casa", "My home"),
       questions: [
         t("¿Qué parte de tu casa dice mucho de ti?", "Which part of your home says a lot about you?"),
-        t("¿Qué planta, foto o cuadro alegra tu casa?", "Which plant, photo or picture brightens your home?"),
-        t("¿Qué ventana de tu casa tiene la mejor vista?", "Which window in your home has the best view?"),
+        t("¿Qué color quieres para tu casa ideal?", "What colour do you want for your ideal home?"),
+        t("¿Qué mueble nuevo quieres comprar?", "Which new piece of furniture do you want to buy?"),
         t("¿Quién visita tu casa con frecuencia?", "Who visits your home often?"),
         t("¿Qué casa de tu infancia recuerdas bien?", "Which childhood home do you remember well?"),
       ],
