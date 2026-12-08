@@ -1,4 +1,4 @@
-import { SITE_CLASS_COUNT } from "../site-facts";
+import { SITE_CLASS_COUNT, CENTRO_TEACHERS, CENTRO_STUDENTS, PRICE_LABELS } from "../site-facts";
 import type { Metadata } from 'next';
 import { env } from 'cloudflare:workers';
 import { headers } from 'next/headers';
@@ -80,18 +80,17 @@ export default async function Academias() {
     ['We try a real lesson', 'Explore the 3D worlds and materials that best fit your team.'],
     ['We agree on the next step', 'Discuss access and licensing for your school, without starting subscriptions automatically.'],
   ];
-  // Plan Academia, price approved by Ale (decision card, 2026-11-26). Spanish page only.
+  // Plan Centro (Ale, 2026-12-08: /academias uses the same Centro plan as /pricing). Spanish page only.
   const academyPlans = [
-    ['Hasta 5 profesores', 'US$79/mes', 'O US$790 al año. Menos que 5 suscripciones individuales.'],
-    ['Hasta 15 profesores', 'US$149/mes', 'O US$1.490 al año. Para academias con varios grupos y niveles.'],
-    ['Más de 15 profesores', 'A medida', 'Escríbenos y armamos el plan con tu academia.'],
+    [`Plan Centro · hasta ${CENTRO_TEACHERS} profesores`, PRICE_LABELS.es.centro, `Hasta ${CENTRO_STUDENTS} alumnos. Un solo pago al año para todo tu equipo.`],
+    [`Más de ${CENTRO_TEACHERS} profesores`, 'A medida', 'Escríbenos y armamos el plan con tu academia.'],
   ];
   const faqs = es ? [
     ['¿Podemos probarlo antes de decidir?', 'Sí. Puedes explorar la demo 3D gratuita y solicitar una demostración centrada en las necesidades de tu academia.'],
     ['¿Sustituye nuestro programa de español?', 'Puedes utilizar la biblioteca como apoyo a tu programa. Tus profesores deciden qué materiales incorporar y en qué momento.'],
     ['¿Cada profesor utiliza su propia cuenta?', 'Sí. Las cuentas actuales son individuales. Los accesos y condiciones para equipos se consultan en la demo; no se comparten contraseñas.'],
     panelReady ? ['¿Hay un panel para administrar mi academia?', 'Sí. Registra tu academia en el panel, invita a tus profesores por email y ve quién forma parte del equipo. Las licencias para el acceso completo se acuerdan con SpanishCue después de la demo.'] : ['¿Ya existe un panel para administrar mi academia?', 'Todavía no. La gestión de instituciones, las invitaciones y la asignación de licencias desde un panel están pendientes de implementación. Puedes solicitar una demo y consultar las opciones de acceso actuales.'],
-    ['¿Cuánto cuesta para una academia?', 'Plan Academia: US$79 al mes hasta 5 profesores o US$149 al mes hasta 15 (pago anual: US$790 o US$1.490). Incluye 14 días de prueba con tu equipo. Para más de 15 profesores, escríbenos. Los planes de profesores independientes siguen disponibles.'],
+    ['¿Cuánto cuesta para una academia?', `Plan Centro: ${PRICE_LABELS.es.centro} para ${CENTRO_TEACHERS} profesores y hasta ${CENTRO_STUDENTS} alumnos. Para más de ${CENTRO_TEACHERS} profesores, escríbenos. Los planes de profesores independientes siguen disponibles.`],
   ] : [
     ['Can we try it before deciding?', 'Yes. Explore the free 3D demo and request a demonstration focused on your school’s needs.'],
     ['Does it replace our Spanish curriculum?', 'Use the library alongside your programme. Your teachers choose which materials to include and when.'],
