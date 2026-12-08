@@ -16776,6 +16776,102 @@
       "text": "Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre sin cuenta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Todavía no hay reseñas públicas de profesores: SpanishCue es un proyecto de 2026 y preferimos no mostrar opiniones que no podamos respaldar. Lo que sí podés leer son las reseñas de los alumnos particulares de Ale, que hablan de las clases de las que sale la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Los pagos se procesan con tarjeta o PayPal a través de proveedores de pago conocidos; SpanishCue no guarda los datos de tu tarjeta. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Si trabajás sin pantalla, si das clase a niños o si buscás algo para que el alumno estudie solo. En esos tres casos SpanishCue no es la mejor opción, aunque las demás opiniones te convenzan.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Sí. Si usás SpanishCue con tus alumnos, escribinos desde el mail de tu cuenta con lo que te sirvió y lo que no. Las críticas concretas son las que más ayudan a mejorar la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Fijate en lo que se repite: estructura sin aburrimiento, mucho trabajo previo y una exigencia que acompaña el nivel del alumno. Eso es lo que la biblioteca te ahorra preparar. Lo que no te puede dar es la otra mitad de esas reseñas, el trato con el alumno, que sigue dependiendo de vos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "No es un ejercicio suelto que tenés que rodear con otra cosa. Cada clase va de la teoría al cierre oral, en orden, y dura alrededor de una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Podés usar una clase con un alumno real antes de decidir. Si no te convence, no perdiste nada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Un alumno solo puede practicar, pero la clase supone a alguien que guíe, corrija y converse. Si buscás un curso autónomo, hay opciones más adecuadas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "al año, sin permanencia, con tarjeta o PayPal. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Los planes completos están en",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Una forma de evaluarlo: pensá cuántas horas de preparación te lleva una clase nueva y cuánto vale tu hora. Si el plan mensual te ahorra una sola hora de preparación al mes, ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Tenés alumnos de varios niveles en la misma semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Querés que tus alumnos hablen más y que vos expliques menos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Trabajás sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Ninguna reseña, tampoco esta página, reemplaza dar una clase con tu próximo alumno. Abrí la de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": ", que no pide cuenta, y usala tal cual. Si después de esa hora pensás que te ahorra trabajo, la",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }
