@@ -18,4 +18,6 @@ export const CLASES = [
   { id: 296, slug: 'vivir-en-la-ciudad', title: 'Vivir en la ciudad' },
   // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
+  // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.
+  { id: 11, slug: 'advanced-conversation', title: 'Preguntas que dan ganas de hablar' },
 ];
