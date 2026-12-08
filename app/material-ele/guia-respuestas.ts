@@ -244,4 +244,29 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Prepara dos preguntas de cierre y una actividad de reserva.",
     ],
   },
+  "como-ensenar-los-verbos-reflexivos": {
+    answer:
+      "Los verbos reflexivos se enseñan en tres etapas: la rutina diaria en A1 (me levanto, me ducho), la posición del pronombre con perífrasis en A1 y A2 (voy a ducharme) y los cambios de significado en A2 y B1 (ir e irse, dormir y dormirse). Conviene presentar el pronombre como parte del verbo desde el principio.",
+    steps: ["Empieza con diez verbos de rutina y una narración del día.", "Practica la posición del pronombre con ir a, tener que y estar + gerundio.", "Trabaja en B1 las parejas que cambian de significado y los verbos de cambio."],
+  },
+  "como-ensenar-el-presente-de-indicativo": {
+    answer:
+      "El presente de indicativo se enseña empezando por ser, estar, tener e ir, que el alumno necesita desde el primer día; luego los regulares en -ar, -er e -ir, y después los irregulares agrupados por patrón (cambio vocálico, primera persona irregular). Entre cada grupo, clases de conversación sobre la vida del alumno.",
+    steps: ["Presenta la forma en una pregunta real antes de mostrar la tabla.", "Agrupa los irregulares por patrón, no verbo por verbo.", "Cierra cada clase con preguntas personales en presente."],
+  },
+  "como-ensenar-el-estilo-indirecto": {
+    answer:
+      "El estilo indirecto se enseña desde su función, contar lo que otra persona dijo, en tres pasos: transmitir en presente sin cambiar tiempos (B1), transmitir en pasado con los cambios básicos de tiempo (B1) y peticiones con subjuntivo (B2). La práctica funciona con mensajes de voz y recados reales.",
+    steps: ["Empieza con un recado que el alumno tiene que pasar a otra persona.", "Introduce los cambios de tiempo con «dijo que» y una tabla breve.", "Termina con peticiones: «me pidió que lo llamara»."],
+  },
+  "como-ensenar-los-comparativos": {
+    answer:
+      "Los comparativos se enseñan a partir de una elección real: primero más que, menos que y tan como en A1, luego los irregulares mejor, peor, mayor y menor y el superlativo en A2, y estructuras como «cuanto más, más» en B1 y B2. Con un alumno, comparar su vida con la del profesor da práctica intensiva.",
+    steps: ["Presenta dos opciones y pide al alumno que elija y justifique.", "Enseña mejor y peor junto al error típico «más bueno».", "Cierra con una comparación personal: ciudad, trabajo o costumbres."],
+  },
+  "como-ensenar-el-preterito-pluscuamperfecto": {
+    answer:
+      "El pretérito pluscuamperfecto se enseña como la herramienta que ordena una historia: marca una acción anterior a otra acción pasada («cuando llegué, el tren ya había salido»). Se presenta en B1 con una línea del tiempo, después del contraste de indefinido e imperfecto, y se practica con escenas, excusas y experiencias.",
+    steps: ["Muestra dos versiones de una historia y pregunta qué pasó primero.", "Coloca frases en una línea del tiempo antes de dar la forma.", "Practica con «cuando llegué, ya…» y excusas."],
+  },
 };
