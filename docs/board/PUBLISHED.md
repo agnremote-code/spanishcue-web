@@ -17,6 +17,18 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-08 — Material ELE vocabulary topics: grammar classes only when they teach the topic's words (SEO/page, repair)
+- URL(s):
+  - the 19 `https://spanishcue.com/material-ele/vocabulario/<tema>` topic pages and their level pages. lessonIds changed on 72 vocabulary pages (the class-count H1 on 54); no title or path changed; no page outside the vocabulary group changed (generator diff, facilitator and Sofia separately).
+  - **Retired:** `/material-ele/vocabulario/numeros-horas-y-fechas/b2` now 308-redirects to `/material-ele/vocabulario/numeros-horas-y-fechas` (`retiredTemaLevelPaths`).
+  - Example: `/material-ele/vocabulario/emociones-y-sentimientos/b2` no longer lists grammar class 429.
+- Level(s) / objectives: no lesson content changed. [BOARD-DECISION-009](decisions/BOARD-DECISION-009-vocabulary-topic-fit.md) (Martin N4/N5): a grammar or phonetics class joins a vocabulary topic only through its allowlist (9 topics).
+- PR / merged SHA / production deploy run: PR #717 → `a529946a4cf8a58f5f4b940ad6fa9a63b7e51f05` (merged 02:52:03Z; tree identical to PR head `281fc6dc`). CI + Auto Merge [47971283647](https://github.com/agnremote-code/spanishcue-web/actions/runs/47971283647), Deploy Staging [47974272939](https://github.com/agnremote-code/spanishcue-web/actions/runs/47974272939) (staging smoke passed) and Deploy Production [47974877776](https://github.com/agnremote-code/spanishcue-web/actions/runs/47974877776): all succeeded.
+- Production smoke evidence: "Production smoke" passed (job 147169712460, step 03:01:17–03:01:26Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped. **The changed URLs, including the new 308, were not smoked individually.** The sandbox proxy refuses spanishcue.com (`CONNECT tunnel failed, response 403`).
+- Concept file / LQG review file: not a lesson. Evidence: [evidence/2026-12-08-search-console.md](evidence/2026-12-08-search-console.md). Record: [transcripts/2026-12-08-tuesday-seo.md](transcripts/2026-12-08-tuesday-seo.md).
+- Built by / reviewed by: facilitator (code). Sofia: CODE APPROVE (0 blockers, notes applied). Martin: allowlist and DELTA APPROVE.
+- Known limitations: `familia` and `ropa-y-descripcion-fisica` no longer list a free class (accepted, §3.2a). About 10 vocabulary pages show fewer copied goals or prompts. Functions and culture topics are unchanged by design.
+
 ## 2026-12-01 — Material ELE level pages: no list-order claims, vocabulary intros that name grammar classes (SEO/page, repair)
 - URL(s):
   - every `https://spanishcue.com/material-ele/<grupo>/<tema>/<nivel>` page (352). Order line changed on 183 pages, FAQ on 304, intro on 58 vocabulary pages. Meta description changed only on the 80 grammar level pages. No URL, title, H1 or lessonIds changed (verified on Sofia's regeneration).
