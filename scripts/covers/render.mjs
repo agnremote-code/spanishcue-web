@@ -47,6 +47,7 @@ const WORLDS = [
   ['reino', 'public/reino/portada.webp'],
   ['la-feria-de-villaluz', 'public/la-feria-de-villaluz/portada.webp'],
   ['navidad-calle-de-la-estrella', 'public/navidad-calle-de-la-estrella/portada.webp'],
+  ['refugio-de-montana', 'public/refugio-de-montana/portada.webp'],
 ];
 if (name === 'mas-alla' || name === 'mundos') {
   for (const [art, path, fit = 'cover16x10'] of WORLDS) {
