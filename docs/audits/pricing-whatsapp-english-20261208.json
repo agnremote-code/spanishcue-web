@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule 2026-12-04 (Ale): English texts are always approved. WhatsApp line on /pricing, Ale sent his number 2026-12-08 for phase 6.",
+  "changes": [
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Questions before you subscribe? Message Ale on WhatsApp"
+    }
+  ]
+}

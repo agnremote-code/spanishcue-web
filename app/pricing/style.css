@@ -42,3 +42,4 @@
 .pricing-more a{color:#bfd6ec;font-size:13.5px;font-weight:700;text-decoration:none}.pricing-more a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){.pricing-grid.pricing-grid-three{grid-template-columns:1fr;max-width:480px}.pricing-grid-three>article.pricing-pro{order:-2}.pricing-grid-three>article.pricing-monthly{order:-1}}
 .pricing-invite.is-invited{display:block}
+.pricing-whatsapp{width:min(820px,calc(100% - 40px));margin:22px auto 0;text-align:center}.pricing-whatsapp a{display:inline-block;padding:11px 18px;border:1px solid #25d36699;border-radius:999px;background:#25d3661a;color:#c9f7da;font-size:14.5px;font-weight:800;text-decoration:none}.pricing-whatsapp a:hover{background:#25d36633}

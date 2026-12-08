@@ -285,6 +285,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(pricingEnCentroPath))reviewed.push(...JSON.parse(readFileSync(pricingEnCentroPath,'utf8')).changes);
   const referralCashPath=resolve(root,'docs/audits/referidos-efectivo-english-20261208.json');
   if(existsSync(referralCashPath))reviewed.push(...JSON.parse(readFileSync(referralCashPath,'utf8')).changes);
+  const pricingWhatsappPath=resolve(root,'docs/audits/pricing-whatsapp-english-20261208.json');
+  if(existsSync(pricingWhatsappPath))reviewed.push(...JSON.parse(readFileSync(pricingWhatsappPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };
