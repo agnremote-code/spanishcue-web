@@ -72,6 +72,7 @@ export function llmsTxt(): string {
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
     link("SpanishCue opiniones", "/spanishcue-opiniones", "opiniones sobre SpanishCue: reseñas de alumnos de Ale, puntos fuertes, puntos flojos y para quién no es"),
     link("Cuánto cuesta SpanishCue", "/cuanto-cuesta-spanishcue", "precios de SpanishCue: cuenta gratis, PRO mensual y anual, costo por clase, garantía de 30 días y cancelación"),
+    link("Materiales ELE para profesores", "/materiales-ele-para-profesores", "el kit de materiales ELE por tarea: explicar, practicar, escuchar, hacer hablar, tarea y repaso; qué es gratis y qué es PRO"),
     link("Clases de español en 3D", "/clases-de-espanol-en-3d", `qué es una clase en 3D, cómo se da por videollamada y los ${worlds3d} mundos de SpanishCue`),
     link("El mejor material para profesores de ELE", "/mejor-material-para-profesores-de-ele", "qué material conviene según cómo das clase: online, presencial, DELE, conversación o gratis"),
     link("Material ELE", MATERIAL_ELE_PATH, "portada del material gratuito para profesores: niveles, guías, temas y actividades"),

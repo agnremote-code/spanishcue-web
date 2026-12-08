@@ -16962,6 +16962,108 @@
       "text": "clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás para explicar, practicar, escuchar y hacer hablar, qué hace bueno a cada uno y qué tenés gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La tabla gigante que el alumno mira sin leer, o la explicación que solo funciona si vos la decís en voz alta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Con material para explicar, practicar, escuchar y hacer hablar ya podés dar una clase completa. Si das clase online, que todo se vea bien en pantalla compartida es tan importante como el contenido.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. En SpanishCue tenés ${fichasGratis.length} fichas completas con soluciones, un conjugador de más de 1.200 verbos y ${FREE_PLAN_CLASSES} clases enteras en la cuenta gratis, sin tarjeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás de verdad para una clase completa",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Hay miles de materiales ELE dando vueltas y la mayoría resuelve una sola parte de la clase. Esta guía ordena el kit por tareas: qué material necesitás para explicar, practicar, escuchar, hacer hablar, dejar tarea y repasar, qué hace bueno a cada uno y qué parte podés tener gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Una clase de idiomas que funciona tiene seis momentos, aunque no siempre en el mismo orden. Para cada uno hay un tipo de material que ayuda y uno que estorba. Revisá tu carpeta con esta lista: lo que falte es lo que te hace preparar a último momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Qué materiales ELE tenés gratis en SpanishCue",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La capa suelta la podés armar sin pagar nada. En SpanishCue está abierta para cualquier profesor:",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Tenés alumnos de varios niveles y necesitás material de A1 a C2 en el mismo lugar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "No son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Preparás exámenes oficiales y necesitás su formato exacto.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Buscás un curso para que el alumno estudie sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Empezá por lo gratis",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Bajá una ficha para tu próximo alumno y, si querés ver la capa completa, abrí una clase entera desde la cuenta gratis, que no pide tarjeta. Con esas dos cosas vas a saber qué te falta en tu carpeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }

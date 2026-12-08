@@ -169,6 +169,7 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/spanishcue" ||
     path === "/spanishcue-opiniones" ||
     path === "/cuanto-cuesta-spanishcue" ||
+    path === "/materiales-ele-para-profesores" ||
     path === "/prensa" ||
     path === "/clases-de-espanol-en-3d" ||
     path === "/mejor-material-para-profesores-de-ele" ||
