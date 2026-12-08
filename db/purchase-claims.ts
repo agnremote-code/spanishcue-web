@@ -85,10 +85,12 @@ export async function markPurchaseCheckout(db: D1Database, claimId: string, prov
     provider = ?, status = 'checkout', provider_subscription_id = COALESCE(?, provider_subscription_id),
     provider_payment_id = COALESCE(?, provider_payment_id), approval_url = COALESCE(?, approval_url), updated_at = ?
     WHERE claim_id = ? AND status IN ('started', 'checkout') AND (provider IS NULL OR provider = ?)
-      AND (provider_subscription_id IS NULL OR provider_subscription_id = ?)
-      AND (provider_payment_id IS NULL OR provider_payment_id = ?)`)
+      AND (? IS NULL OR provider_subscription_id IS NULL OR provider_subscription_id = ?)
+      AND (? IS NULL OR provider_payment_id IS NULL OR provider_payment_id = ?)`)
+    // A field this call does not set (null) must not block it: Paddle's subscription.created arrives with only the
+    // subscription id while the checkout already stored the transaction id (2026-12-05 guest purchase stuck in «checkout»).
     .bind(provider, input.subscriptionId ?? null, input.paymentId ?? null, input.approvalUrl ?? null,
-      now(), claimId, provider, input.subscriptionId ?? null, input.paymentId ?? null).run();
+      now(), claimId, provider, input.subscriptionId ?? null, input.subscriptionId ?? null, input.paymentId ?? null, input.paymentId ?? null).run();
   if ((result.meta.changes ?? 0) !== 1) throw new Error("purchase_checkout_changed");
 }
 
