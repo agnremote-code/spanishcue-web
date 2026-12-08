@@ -187,8 +187,13 @@ function jsonLd(nowMs: number, faq: { question: string; answer: string }[]) {
   };
 }
 
+/** Server clock at request time: the founder price closes by date, so the copy follows the clock. */
+function requestTime() {
+  return Date.now();
+}
+
 export default function SpanishCuePage() {
-  const nowMs = Date.now();
+  const nowMs = requestTime();
   const price = priceCopy(nowMs);
   const faq = buildFaq(price.annual);
   return (
