@@ -113,3 +113,21 @@ export function groupLessonsByLevel(lessons, levels = ['A0','A1','A2','B1','B2',
 export function levelForCategory(lessons, currentLevel, nextCategory) {
   return currentLevel === 'Todos' || availableLevels(lessons,nextCategory).includes(currentLevel) ? currentLevel : 'Todos';
 }
+
+/** Library sort: «recent»/«oldest» follow the catalog id (ids grow as classes are published); «level» goes A0→C2 keeping the curriculum order inside each level. */
+export const LIBRARY_SORTS = ['recent', 'oldest', 'level'];
+export function defaultLibrarySort(category) {
+  return category === 'Gramática' || category === 'Todas' ? 'level' : 'recent';
+}
+export function sortLessons(lessons, sort = 'level') {
+  const levels = ['A0','A1','A2','B1','B2','C1','C2'];
+  const levelIndex = lesson => {
+    const first = String(lesson.level || '').match(/[ABC][012]/)?.[0];
+    const index = first ? levels.indexOf(first) : -1;
+    return index === -1 ? levels.length : index;
+  };
+  const items = [...lessons];
+  if (sort === 'recent') return items.sort((a, b) => b.id - a.id);
+  if (sort === 'oldest') return items.sort((a, b) => a.id - b.id);
+  return items.sort((a, b) => levelIndex(a) - levelIndex(b));
+}

@@ -17,6 +17,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, CONFESSIONS, SHOW, STORY, nightClock, nightPhase } from './story.mjs';
 import { STORAGE_KEY, captionsFor, choose, closeScene, createState, doneFor, invitadoById, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -214,26 +215,12 @@ export default function RealityGame() {
     {ready && !has3d && <div className="lc-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="lc-title" aria-labelledby="lc-title-h">
-      <div className="lc-title-card">
-        <p className="lc-kicker"><span className="lc-rec" aria-hidden="true" />{SHOW.name} · {SHOW.edition} · Día {SHOW.day}</p>
-        <h1 id="lc-title-h">La casa</h1>
-        <p className="lc-tagline">Gala en directo. Esta noche entras como la Sorpresa: cuarenta cámaras, dieciséis desconocidos y un sillón rojo donde La Voz te pregunta lo que nadie te pregunta fuera.</p>
-        <p className="lc-lede">Una noche entera en la casa, de las diez a la última confesión del amanecer: el salón, la cocina, el dormitorio, el baño con un espejo que mira, la piscina, el cuarto de castigo y el pasillo de producción. Dieciocho círculos blancos con alguien que tiene un problema (una alianza, una nominación, un secreto a punto de salir, un romance inventado para la audiencia) y más gente con su propia historia. Cada respuesta se convierte en un rótulo del programa sobre ti.</p>
-        <p className="lc-label">Elige el nivel</p>
-        <div className="lc-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="lc-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en la casa (confesiones, conspiraciones en voz baja, órdenes de producción), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="lc-enter" onClick={enter}>Entrar en la casa</button>
-        <p className="lc-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier persona de la casa.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/la-casa-del-reality/portada.webp" kicker={`Gala en directo · Día ${SHOW.day}`} title="La casa"
+          hook="Entras como la Sorpresa: cuarenta cámaras, dieciséis desconocidos y un sillón rojo con preguntas difíciles."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar en la casa" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier persona de la casa.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="lc-hud">

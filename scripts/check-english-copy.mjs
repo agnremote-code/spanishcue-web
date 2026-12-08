@@ -104,7 +104,7 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
-  'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
+  'docs/audits/ordenar-biblioteca-english-additions-20261208.json',
   'docs/audits/seo-tutor-cost-title-english-additions-20261207.json',
   'docs/audits/verdad-general-g140-english-additions-20261207.json',
   'docs/audits/monedas-solo-monedas-english-additions-20261202.json',
@@ -225,6 +225,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
+  'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

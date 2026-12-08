@@ -20,6 +20,7 @@ import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import MusicVolume, { useMusicVolume } from '../escucha-3d/MusicVolume';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { GAMES } from '../escucha-3d/games.mjs';
 import type { Pose } from './World3D';
 import type { TiziaGesture, TiziaMood } from './tizia3d';
@@ -388,22 +389,13 @@ export default function HrGame() {
     {has3d && <World3D pais={profile.pais} level={level} open={listening ? GAMES.hr.spots : open} done={listening ? heard : state.done} taskId={taskId ?? (listenAt || null)} paused={Boolean(panel) || !entered || listenAt !== undefined} intro={!entered} mood={mood} gesture={gesture}
       onSpot={openTask} onNear={setNear} onPose={setPose} onFail={() => setHas3d(false)} />}
 
-    {!entered && <section className="hr-title">
-      <div className="hr-title-card">
-        <p className="hr-kicker">SPANISHCUE · Experiencia 3D para {profile.nombre} {country?.emoji}</p>
-        <h1>HR CRISIS<span>La empresa es un caos</span></h1>
-        <p className="hr-lead">{f('{nombre} es [la nueva responsable|el nuevo responsable] de {area} en Caos y Asociados. Las entrevistas, las quejas, las nóminas, los cambios y la dirección: todo es urgente. Y todo se resuelve en español.')}</p>
-        <div className="hr-levels" role="radiogroup" aria-label="Nivel">
-          {LEVEL_IDS.map(l => <button key={l} type="button" role="radio" aria-checked={level === l} className={level === l ? 'on' : ''} onClick={() => setProfile(p => ({ ...p, nivel: l }))}>{l}</button>)}
-        </div>
-        <p className="hr-level-note">{rules.label}</p>
-        <ModeSwitch mode={mode} onChange={switchMode} className="hr-mode" />
-        <button type="button" className="hr-enter" onClick={enter}>Entrar en la empresa</button>
-        <p className="hr-keys">WASD o flechas para caminar · arrastra para mirar · espacio para saltar · N nitro · E para hablar</p>
-        <ProfileForm key={JSON.stringify(profile)} profile={profile} onSave={p => setProfile(p)} />
-        {state.done.length > 0 && <p className="hr-note">{state.done.length} de {TASKS.length} tareas hechas. <button type="button" className="hr-link" onClick={() => { if (window.confirm('¿Empezar de cero? Se borra el progreso y el cuaderno.')) setStateRaw(createState()); }}>Empezar de cero</button></p>}
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/hr-crisis/portada.webp" kicker={`Caos y Asociados · ${profile.nombre} ${country?.emoji ?? ""}`.trim()} title="HR Crisis"
+          hook="Entrevistas, quejas, nóminas y una dirección imposible: todo es urgente y todo se resuelve en español."
+          levels={LEVEL_IDS.map(l => ({ id: l, label: l, hint: LEVEL_RULES[l as keyof typeof LEVEL_RULES]?.label }))} level={level} onLevel={id => setProfile(p => ({ ...p, nivel: id }))}
+          mode={<ModeSwitch mode={mode} onChange={switchMode} />}
+          extra={state.done.length > 0 && <><span className="p3d-extra-label">{state.done.length} de {TASKS.length} tareas hechas</span><button type="button" className="p3d-link" onClick={() => { if (window.confirm('¿Empezar de cero? Se borra el progreso y el cuaderno.')) setStateRaw(createState()); }}>Empezar de cero</button></>}
+          enterLabel="Entrar en la empresa" onEnter={enter}
+          help={<><p>Antes de entrar puedes cambiar el nombre, la nacionalidad y el área del personaje.</p><ProfileForm key={JSON.stringify(profile)} profile={profile} onSave={p => setProfile(p)} /><Controles3D /></>} />}
 
     {entered && <>
       <header className="hr-hud">

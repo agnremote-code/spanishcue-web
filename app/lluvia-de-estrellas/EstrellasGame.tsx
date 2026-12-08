@@ -16,6 +16,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, NIGHT, STORY, nightClock, sceneTime, skyPhase } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -218,26 +219,12 @@ export default function EstrellasGame() {
     {ready && !has3d && <div className="le-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="le-title" aria-labelledby="le-title-h">
-      <div className="le-title-card">
-        <p className="le-kicker">{NIGHT.camping} · {NIGHT.altitude} m · {NIGHT.desert}</p>
-        <h1 id="le-title-h">Lluvia de estrellas</h1>
-        <p className="le-tagline">Esta noche cae la lluvia de estrellas más grande en sesenta años, y el pico es a las 03:12. Celeste, la guía del camping, quiere que las sesenta y cuatro personas lo vean juntas desde el mirador. Te pide ayuda. Lo que nadie sabe es que a ella le da miedo la oscuridad.</p>
-        <p className="le-lede">Un camping entero en el desierto de Ancoyo, a 3600 metros: la entrada, el estacionamiento, las carpas, las caravanas, la fogata, la carpa cocina, el corral de las llamas, las duchas, el observatorio, la casucha minera, el salar y el mirador. Dieciocho círculos blancos con alguien que tiene un problema esta noche (una urna olvidada a novecientos kilómetros, una llama a punto de parir, un astrofísico que no lo es, un minero que nunca vio una estrella fugaz) y diecisiete campistas más. Cada respuesta escribe una línea en la libreta de Celeste.</p>
-        <p className="le-label">Elige el nivel</p>
-        <div className="le-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="le-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en el camping (la radio, la fogata, la cocina, el observatorio), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="le-enter" onClick={enter}>Entrar al camping</button>
-        <p className="le-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier campista.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/lluvia-de-estrellas/portada.webp" kicker={`Camping del desierto · ${NIGHT.altitude} m`} title="Lluvia de estrellas"
+          hook="Esta noche cae la mayor lluvia de estrellas en sesenta años, y Celeste necesita tu ayuda."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar al camping" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier campista.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="le-hud">
