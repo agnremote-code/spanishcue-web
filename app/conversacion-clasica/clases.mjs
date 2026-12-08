@@ -12,7 +12,7 @@ export const CLASES = [
   { id: 254, slug: 'un-dia-sin-pantallas', title: 'Un día sin pantallas' },
   { id: 255, slug: 'el-tribunal-de-las-cosas-pequenas', title: 'El tribunal de las cosas pequeñas' },
   // Weekly new classics (from 2026-12-03), on the escenas engine.
-  { id: 290, slug: 'mi-mascota-manda', title: 'Mi mascota manda' },
+  { id: 290, slug: 'mi-mascota-manda', title: 'Lo que de verdad importa' },
   { id: 291, slug: 'dormir-es-un-lujo', title: 'Dormir es un lujo' },
   // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },

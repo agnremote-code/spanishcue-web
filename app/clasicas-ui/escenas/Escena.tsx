@@ -110,11 +110,11 @@ function Cine() {
   </svg>;
 }
 
-// Parque (2026-12-03, Mi mascota manda): a sunny city park, round trees, a bench,
-// a ball, a kite and a trail of paw prints across the grass.
+// Parque (2026-12-03): a sunny city park, round trees, a bench, a ball, a kite and
+// wild flowers in the grass (the paw prints left with the pets theme, 2026-12-08).
 function Parque() {
-  const paw = (x: number, y: number, r: number, k: number) => <g key={k} transform={`translate(${x} ${y}) rotate(${r})`} fill="#2f7d4f" opacity=".32">
-    <ellipse cx="0" cy="8" rx="13" ry="11" /><circle cx="-13" cy="-8" r="5.5" /><circle cx="-4" cy="-14" r="5.5" /><circle cx="6" cy="-14" r="5.5" /><circle cx="14" cy="-7" r="5.5" />
+  const flower = (x: number, y: number, c: string, k: number) => <g key={k} transform={`translate(${x} ${y})`}>
+    {[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={9 * Math.cos(a * Math.PI / 180)} cy={9 * Math.sin(a * Math.PI / 180)} r="6" fill={c} />)}<circle r="5" fill="#ffd84a" />
   </g>;
   return <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs><linearGradient id="es-pa-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7cd3ff" /><stop offset=".7" stopColor="#c9f0ff" /><stop offset="1" stopColor="#eafbe6" /></linearGradient></defs>
@@ -128,7 +128,7 @@ function Parque() {
     <g transform="translate(560 600)"><rect x="0" y="0" width="220" height="16" rx="6" fill="#c46b3c" /><rect x="0" y="-36" width="220" height="14" rx="6" fill="#c46b3c" /><rect x="18" y="16" width="12" height="44" fill="#5b3a29" /><rect x="190" y="16" width="12" height="44" fill="#5b3a29" /></g>
     <g transform="translate(1530 860)"><circle r="34" fill="#ffb400" /><path d="M-34 0 C-12 -16 12 16 34 0 M0 -34 C-14 -10 14 10 0 34" stroke="#fff" strokeWidth="5" fill="none" /></g>
     <path d="M0 790 C400 760 800 810 1600 770 V900 H0Z" fill="#3fae63" />
-    {[[80, 860, -20], [190, 820, -10], [300, 850, 0], [420, 800, 10], [880, 845, 20], [990, 800, 15], [1110, 835, 25]].map(([x, y, r], i) => paw(x, y, r, i))}
+    {([[80, 860, '#fff'], [190, 820, '#ff8fab'], [300, 850, '#fff'], [420, 800, '#ffb3c6'], [880, 845, '#fff'], [990, 800, '#ff8fab'], [1110, 835, '#fff']] as const).map(([x, y, c], i) => flower(x, y, c, i))}
   </svg>;
 }
 
