@@ -245,9 +245,9 @@ function dyed(base: THREE.MeshStandardMaterial, top: string, bottom: string) {
 // ------------------------------------------------------------ finishes
 // What keeps the cast from reading as mannequins: skin that lets light bleed
 // past the shadow line and has a soft sheen, wet eyes with a catchlight and a
-// real iris colour, brows in the person's own hair colour, and hair with a
-// silky edge. The real bodies only exist on desktop (every world passes
-// `!low` to enableRealPeople), so these heavier materials never reach phones.
+// real iris colour, and hair whose strands show instead of a solid shell.
+// The real bodies only exist on desktop (every world passes `!low` to
+// enableRealPeople), so these heavier materials never reach phones.
 
 /** Light that enters the skin comes out past the shadow line, reddened: a wrapped diffuse term on top of the physical one. */
 const SKIN_SCATTER = /* glsl */ `
@@ -312,27 +312,16 @@ function eyeFinish(src: THREE.MeshStandardMaterial, iris: string) {
   });
 }
 
-/** Brows and lashes in the person's own hair colour (the photo's are near black). */
-function browFinish(src: THREE.MeshStandardMaterial, hair: string, lashes: boolean) {
-  const c = new THREE.Color(hair), hsl = { h: 0, s: 0, l: 0 };
-  c.getHSL(hsl);
-  const colour = lashes ? new THREE.Color('#140d0a').lerp(c, hsl.l > 0.55 ? 0.35 : 0.15) : c.multiplyScalar(hsl.l > 0.55 ? 0.7 : 0.85);
-  return variant(`cejas|${src.uuid}|${colour.getHexString()}`, () => {
-    const m = src.clone();
-    m.color.copy(colour); m.roughness = 0.7;
-    m.onBeforeCompile = shader => { shader.fragmentShader = shader.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\ndiffuseColor.rgb = diffuse;'); };
-    m.customProgramCacheKey = () => 'cejas-teñidas';
-    return m;
-  });
-}
-
-/** Hair in the person's colour with a silky sheen along its edges. */
+/** Hair in the person's colour, its strands in relief and a soft sheen, never a pitch-black shell. */
 function hairFinish(src: THREE.MeshStandardMaterial, hair: string) {
   return variant(`pelo|${src.uuid}|${hair}`, () => {
+    // Black hair is never pitch black: a floor keeps the strands of the photo visible.
     const colour = new THREE.Color(hair).multiplyScalar(2.6);
+    const floor = 0.05 - Math.max(colour.r, colour.g, colour.b);
+    if (floor > 0) colour.addScalar(floor * 0.8);
     return physicalFrom(src, {
-      color: colour, roughness: 0.62, specularIntensity: 0.35,
-      sheen: 0.22, sheenRoughness: 0.45, sheenColor: new THREE.Color(hair).multiplyScalar(3).lerp(new THREE.Color('#d8c4a8'), 0.25),
+      color: colour, roughness: 0.5, specularIntensity: 0.55, bumpMap: src.map, bumpScale: 2,
+      sheen: 0.3, sheenRoughness: 0.4, sheenColor: new THREE.Color(hair).multiplyScalar(3).lerp(new THREE.Color('#d8c4a8'), 0.35),
     });
   });
 }
@@ -385,14 +374,11 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   tone.setRGB(grey + (tone.r - grey) * 0.45, grey + (tone.g - grey) * 0.45, grey + (tone.b - grey) * 0.45);
   const darkSkin = w.body.endsWith('afr');
   body.material = variant(`${w.body}|${w.skin}|${L.skin}`, () => skinFinish(body.material as THREE.MeshStandardMaterial, skinTexture(w.skin), tone, darkSkin));
-  // Eyes, brows and lashes are the person's own.
+  // The person's own eye colour.
   const iris = pick(darkSkin ? IRIS_DARK : IRIS_LIGHT, L.seed * 7 + 3);
   model.traverse(o => {
     const mesh = o as THREE.Mesh;
-    if (!mesh.isMesh || mesh === body) return;
-    const m = mesh.material as THREE.MeshStandardMaterial;
-    if (/low-poly/i.test(m.name)) mesh.material = eyeFinish(m, iris);
-    else if (/eyebrow|eyelash/i.test(m.name)) mesh.material = browFinish(m, L.hairColor, /eyelash/i.test(m.name));
+    if (mesh.isMesh && /low-poly/i.test((mesh.material as THREE.Material).name)) mesh.material = eyeFinish(mesh.material as THREE.MeshStandardMaterial, iris);
   });
 
   // Clothes, shoes and hair ride the body's own skeleton.
