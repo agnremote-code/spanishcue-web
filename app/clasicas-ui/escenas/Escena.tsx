@@ -2,7 +2,7 @@
 // classes. Each theme is a flat, modern illustration drawn in SVG (no photos,
 // no screenshots) that sits behind the hero and the topic stage. Colours come
 // from the theme tokens in escenas.css, so one drawing works in every size.
-export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine', 'parque', 'noche', 'gimnasio'] as const;
+export const ESCENAS = ['arcade', 'fiesta', 'atardecer', 'reino', 'pop', 'cine', 'parque', 'noche', 'gimnasio', 'ciudad'] as const;
 export type EscenaId = (typeof ESCENAS)[number];
 
 function Arcade() {
@@ -211,7 +211,65 @@ function Gimnasio() {
   </svg>;
 }
 
-const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine, parque: Parque, noche: Noche, gimnasio: Gimnasio };
+// Ciudad (2026-12-08, Vivir en la ciudad): a Hispanic city at golden hour.
+// Peach and lilac sky, a far skyline, a row of colourful façades with lit
+// windows, balconies with plants, a yellow tram, street lamps, a zebra
+// crossing and a few birds. Warm and modern, never a photo.
+function Ciudad() {
+  const fronts: [number, number, number, string, string][] = [
+    [0, 380, 170, '#e8684a', '#ffd9c7'], [170, 330, 150, '#2f8f9d', '#d3f1f2'], [320, 420, 130, '#f2b33d', '#fff1cf'],
+    [450, 300, 180, '#6b5bb8', '#e3defa'], [630, 400, 140, '#e8684a', '#ffe1d3'], [770, 350, 160, '#1f6f8b', '#d6eef6'],
+    [930, 430, 120, '#f28c9b', '#ffe6ea'], [1050, 310, 170, '#f2b33d', '#fff3d6'], [1220, 390, 140, '#2f8f9d', '#dcf3f3'],
+    [1360, 340, 130, '#e8684a', '#ffdcd0'], [1490, 410, 110, '#6b5bb8', '#e6e1fb'],
+  ];
+  return <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="es-ci-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7d6fd6" /><stop offset=".45" stopColor="#f59fa8" /><stop offset=".8" stopColor="#ffd39a" /></linearGradient>
+      <linearGradient id="es-ci-road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3b3f6b" /><stop offset="1" stopColor="#24264a" /></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#es-ci-sky)" />
+    <circle cx="1180" cy="250" r="120" fill="#fff1c9" opacity=".9" />
+    <circle cx="1180" cy="250" r="180" fill="#fff1c9" opacity=".25" />
+    <g fill="#fff" opacity=".55"><ellipse cx="300" cy="140" rx="120" ry="26" /><ellipse cx="380" cy="120" rx="80" ry="24" /><ellipse cx="900" cy="90" rx="140" ry="22" /></g>
+    <g fill="#9a7fc9" opacity=".75">
+      {[[60, 230, 60], [130, 180, 50], [190, 250, 70], [520, 200, 46], [580, 150, 40], [640, 230, 70], [1000, 210, 60], [1290, 170, 54], [1350, 230, 80], [1450, 190, 50]].map(([x, y, w], i) => <rect key={i} x={x} y={y} width={w} height={700 - y} />)}
+      <path d="M580 150 L600 90 L620 150Z" /><path d="M1290 170 L1317 110 L1344 170Z" />
+      <path d="M760 260 a70 70 0 0 1 140 0 V700 H760Z" /><rect x="822" y="150" width="16" height="50" />
+    </g>
+    {fronts.map(([x, y, w, c, win], i) => <g key={i}>
+      <rect x={x} y={y} width={w} height={700 - y} fill={c} />
+      <rect x={x - 6} y={y - 14} width={w + 12} height="18" rx="4" fill="#2a2850" opacity=".85" />
+      {Array.from({ length: Math.floor((620 - y) / 80) }, (_, r) => [0, 1].map((k) => {
+        const wx = x + 22 + k * (w - 74); const wy = y + 34 + r * 80;
+        return <g key={`${r}-${k}`}>
+          <rect x={wx} y={wy} width="30" height="46" rx="15" ry="15" fill={(r + k + i) % 3 ? win : '#ffe38a'} />
+          <rect x={wx - 8} y={wy + 44} width="46" height="6" rx="3" fill="#2a2850" />
+          {(r + i) % 2 === 0 && <g fill="#3fae63"><circle cx={wx + 2} cy={wy + 42} r="7" /><circle cx={wx + 15} cy={wy + 39} r="8" /><circle cx={wx + 28} cy={wy + 42} r="7" /></g>}
+        </g>;
+      }))}
+      <rect x={x + w / 2 - 18} y="640" width="36" height="60" rx="18" fill="#2a2850" opacity=".8" />
+    </g>)}
+    <path d="M40 220 q30 -24 60 0 M120 180 q20 -16 40 0 M1420 110 q26 -20 52 0 M1500 150 q18 -14 36 0" fill="none" stroke="#2a2850" strokeWidth="4" strokeLinecap="round" />
+    <rect y="700" width="1600" height="200" fill="url(#es-ci-road)" />
+    <rect y="696" width="1600" height="22" fill="#c9c3e6" />
+    <line x1="0" y1="610" x2="1600" y2="610" stroke="#2a2850" strokeWidth="3" />
+    <g transform="translate(420 650)">
+      <line x1="150" y1="-40" x2="150" y2="0" stroke="#2a2850" strokeWidth="4" />
+      <rect x="0" y="0" width="420" height="120" rx="30" fill="#ffc53d" />
+      <rect x="0" y="86" width="420" height="16" fill="#e8684a" />
+      {[0, 1, 2, 3, 4].map((k) => <rect key={k} x={26 + k * 78} y="20" width="58" height="50" rx="10" fill="#fff7dc" />)}
+      <g fill="#2a2850"><circle cx="80" cy="124" r="16" /><circle cx="340" cy="124" r="16" /></g>
+    </g>
+    <g fill="#fff" opacity=".85">{Array.from({ length: 8 }, (_, k) => <rect key={k} x={1040 + k * 44} y="760" width="26" height="110" rx="4" />)}</g>
+    {[180, 960, 1500].map((x, i) => <g key={i}>
+      <rect x={x} y="520" width="10" height="190" fill="#2a2850" />
+      <path d={`M${x - 20} 520 h50 l-10 -30 h-30z`} fill="#2a2850" />
+      <circle cx={x + 5} cy="530" r="16" fill="#ffe38a" opacity=".55" />
+    </g>)}
+  </svg>;
+}
+
+const DRAW: Record<EscenaId, () => React.JSX.Element> = { arcade: Arcade, fiesta: Fiesta, atardecer: Atardecer, reino: Reino, pop: Pop, cine: Cine, parque: Parque, noche: Noche, gimnasio: Gimnasio, ciudad: Ciudad };
 
 export function Escena({ id, className = 'es-art' }: { id: EscenaId; className?: string }) {
   const Draw = DRAW[id];
