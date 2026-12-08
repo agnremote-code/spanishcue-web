@@ -1,155 +1,323 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
-import { catalogSummary } from "../growth/lessons";
-import { faqPageSchema, webPageSchema } from "../growth/schema";
-import { EleBuyBand, EleLessonGrid, EleTopbar, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata } from "../material-ele/components";
+import { Breadcrumbs, Faq, GrowthFooter, JsonLd } from "../growth/components";
+import { faqPageSchema, organizationRef } from "../growth/schema";
+import { EleTopbar, eleMetadata } from "../material-ele/components";
 import { MATERIAL_ELE_PATH } from "../material-ele/data";
-import { ACTIVIDADES_PATH } from "../material-ele/actividades";
-import { FICHAS_PATH, fichaPages } from "../material-ele/fichas";
-import { GUIAS_PATH } from "../material-ele/guias";
+import { immersiveWorldGameByLessonId } from "../resource-seo";
+import { SITE_ORIGIN } from "../seo";
+import {
+  FREE_PLAN_3D_WORLDS,
+  FREE_PLAN_CLASSES,
+  MONTHLY_CENTS,
+  SITE_CLASS_COUNT,
+  amount,
+  annualCentsAt,
+  usd,
+} from "../site-facts";
 import styles from "../growth/growth.module.css";
-import ele from "../material-ele/material-ele.module.css";
 
 /**
- * Answer page for the question teachers ask search assistants: «¿qué plataformas
- * tienen clases de español ya preparadas para compartir en pantalla?». It sorts
- * the options by format, says plainly what each kind is good for, and puts the
- * short answer first so ChatGPT, Copilot or Perplexity can quote it whole.
- * Facts about other sites come only from their public pages on CHECKED (no
- * prices: they change). Counts come from the catalog, never typed by hand.
+ * Page for the query «clases de español listas para enseñar» (Ale,
+ * 2026-12-08: keyword 6 of his SEO queue; rewrite of the 2026-11-20
+ * platforms comparison at the same URL, which keeps its authority). Angle:
+ * how to teach a ready-made class so it does not feel canned: what «ready»
+ * means, a five-minute adaptation before class, what to do during and after,
+ * and a checklist to judge any ready class. No other sites are named (Ale's
+ * brief: no third-party links or competitors).
+ *
+ * Ale's rules: rioplatense «vos» (exemptions in
+ * docs/audits/neutral-spanish-20261003/exemptions.json), at most three body
+ * links to spanishcue.com, figures from app/site-facts.ts and the catalog,
+ * three verbatim reviews of his private classes with his disclaimer, never
+ * reused, and no rating markup of any kind.
  */
 export const LISTAS_PATH = "/clases-de-espanol-listas-para-dar";
-const CHECKED = "20 de noviembre de 2026";
-const title = "Clases de español listas para dar online: plataformas y cómo elegir";
-const description =
-  "Qué plataformas ofrecen clases de español ya preparadas para compartir en pantalla, en qué se diferencian de las fichas y cómo elegir según cómo das clase.";
+export const LISTAS_MODIFIED = "2026-12-08";
 
-export const metadata = eleMetadata(LISTAS_PATH, `${title} | SpanishCue`, description);
+const FREE_CLASS_HREF = "/gramatica/indefinido-e-imperfecto";
+const WORLDS_3D = immersiveWorldGameByLessonId.size;
+const title = "Clases de español listas para enseñar: cómo usarlas";
+const description = "Clases de español listas para enseñar: qué tiene que traer una, cómo adaptarla en 5 minutos a tu alumno y cómo darla sin que suene enlatada.";
 
-const answer = `Una clase de español «lista para dar» es una sesión completa, con objetivo, práctica y cierre oral, que abres en el navegador y compartes en pantalla sin preparar nada. Hay tres tipos de recursos: plataformas de clases interactivas completas (como SpanishCue), bibliotecas de fichas y actividades descargables (como ProfeDeELE o Profe de Español) y herramientas para crear tus propias actividades (como Wordwall).`;
+const baseMetadata = eleMetadata(LISTAS_PATH, title, description);
+export const metadata = {
+  ...baseMetadata,
+  openGraph: { ...baseMetadata.openGraph, title, description, siteName: "SpanishCue" },
+  twitter: { card: "summary_large_image", title, description },
+} satisfies Metadata;
 
-const kinds: { kind: string; examples: string; what: string; bestFor: string }[] = [
+type Review = { quote: string; translation: string; name: string; role: string; date: string; tag: string };
+
+/** Verbatim excerpts, from Ale's export of his private-student reviews (2024–2026). */
+export const listasReviews: Review[] = [
   {
-    kind: "Clases interactivas completas",
-    examples: "SpanishCue, Lesson Here",
-    what: "La sesión entera en el navegador: teoría, práctica, audio y conversación, en orden. Se comparte en pantalla por Zoom, Meet, Preply o italki.",
-    bestFor: "Clases particulares online y grupos pequeños de adultos, cuando quieres dejar de preparar.",
+    tag: "Sobre el material",
+    quote: "SpanishCue is great! He tailors my lessons to my learning goals and has learned specific things about my industry to better facilitate my learning.",
+    translation: "¡SpanishCue es genial! Adapta mis clases a mis objetivos y aprendió cosas específicas de mi sector para ayudarme a aprender mejor.",
+    name: "Clyde",
+    role: "alumno particular",
+    date: "febrero de 2025",
   },
   {
-    kind: "Bibliotecas de fichas y actividades",
-    examples: "ProfeDeELE, Profe de Español, Lección-E",
-    what: "Fichas, secuencias y actividades por nivel y tema, muchas para descargar e imprimir, a veces con ejercicios interactivos.",
-    bestFor: "Clase presencial, trabajo sobre papel o completar el libro que ya usas.",
+    tag: "Sobre el método",
+    quote: "SpanishCue is a fantastic tutor. He understands how I learn and adapts to the way I think. He is an excellent teacher and a lot of fun to learn from.",
+    translation: "SpanishCue es un profesor fantástico. Entiende cómo aprendo y se adapta a mi forma de pensar. Es un excelente profesor y es muy divertido aprender con él.",
+    name: "Todd",
+    role: "alumno particular",
+    date: "noviembre de 2025",
   },
   {
-    kind: "Herramientas para crear actividades",
-    examples: "Wordwall, Genially",
-    what: "Plantillas de juegos y cuestionarios que creas tú o tomas de otros profesores. No son específicas de ELE ni vienen ordenadas por nivel MCER.",
-    bestFor: "Repasar vocabulario o gramática con un juego que ya tienes pensado.",
-  },
-  {
-    kind: "Material gratis por nivel",
-    examples: "VideoELE, Material ELE de SpanishCue",
-    what: "Vídeos, fichas, ejercicios con soluciones y preguntas de conversación abiertos, sin registro.",
-    bestFor: "Probar formatos o resolver una clase concreta sin pagar.",
+    tag: "Sobre la progresión",
+    quote: "SpanishCue is the perfect language partner; he adjusts to exactly what I need in the moment. I never feel overwhelmed or embarrassed because he's so attentive.",
+    translation: "SpanishCue es el compañero ideal para aprender el idioma: se ajusta exactamente a lo que necesito en cada momento. Nunca me siento abrumado ni avergonzado, porque está muy atento.",
+    name: "Joshua",
+    role: "alumno particular",
+    date: "julio de 2026",
   },
 ];
 
 const checklist = [
-  "**Nivel declarado**: cada clase dice si es A1, B1 o C1 y qué se espera que el alumno haga al terminar.",
-  "**Secuencia completa**: presenta, practica con corrección y termina con producción oral; un ejercicio suelto es media clase.",
-  "**Se ve bien en pantalla compartida**: letra grande, nada que descargar ni montar antes de empezar.",
-  "**Conversación con motivo**: el alumno habla para resolver algo, no solo para contestar una lista de preguntas.",
-  "**Prueba gratis**: puedes abrir una clase entera antes de pagar, no solo una vista previa.",
-  "**Sin permanencia**: puedes cancelar cuando quieras.",
+  { what: "Dice el nivel y el objetivo", why: "Sabés antes de abrirla qué va a poder hacer el alumno al terminar, en una frase." },
+  { what: "Trae la secuencia entera", why: "Presenta, practica con corrección y termina con el alumno hablando. Un ejercicio suelto es media clase." },
+  { what: "Se ve bien compartida", why: "Letra grande, un paso por pantalla y nada para descargar o montar antes de empezar." },
+  { what: "Hace hablar con motivo", why: "Las preguntas llevan al alumno a contar, opinar o resolver algo, no a contestar sí o no." },
+  { what: "Te deja salirte", why: "Podés saltar una parte, volver atrás o estirar la conversación sin romper la clase." },
+  { what: "Se prueba entera gratis", why: "Una clase completa, no una vista previa de tres pantallas." },
 ];
 
-const faq = [
-  { question: "¿Qué es una clase de español lista para dar?", answer: "Una sesión completa, con objetivo, práctica guiada y cierre de conversación, que abres y das sin preparar materiales aparte. Se diferencia de una ficha en que ya trae el orden de la clase y el momento de hablar." },
-  { question: "¿Qué plataforma uso para dar clases de español online con material preparado?", answer: `Depende de cómo das clase. Si compartes pantalla en clases particulares, una plataforma de clases interactivas completas como SpanishCue (${catalogSummary.total} clases de A1 a C2) te ahorra la preparación. Si das clase presencial sobre papel, te sirve más una biblioteca de fichas descargables.` },
-  { question: "¿Hay clases de español listas para dar gratis?", answer: `Sí. SpanishCue tiene ${catalogSummary.free} clases gratis (la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído) y ${fichaPages.length} fichas de gramática para imprimir sin registro. VideoELE también ofrece material abierto.` },
-  { question: "¿Las clases sirven para Preply, italki o Zoom?", answer: "Las clases interactivas se abren en el navegador, así que funcionan con cualquier videollamada que permita compartir pantalla: Zoom, Google Meet, Teams, Preply o italki." },
-  { question: "¿Cuánto cuesta SpanishCue?", answer: `${PRICE_LABEL}, con tarjeta o PayPal, sin permanencia. También hay plan anual. Las clases marcadas GRATIS se abren sin pagar.` },
-];
+function buildFaq(annual: string) {
+  return [
+    {
+      question: "¿Qué es una clase de español lista para enseñar?",
+      answer: "Una sesión completa, con objetivo, práctica corregida y cierre oral, que abrís y das sin preparar materiales aparte. Se diferencia de una ficha en que ya trae el orden de la clase y el momento de hablar.",
+    },
+    {
+      question: "¿No queda una clase enlatada?",
+      answer: "Solo si la leés de punta a punta sin mirar al alumno. Con cinco minutos de adaptación antes (elegir qué saltear, cambiar dos ejemplos, preparar una pregunta personal) la clase es tuya.",
+    },
+    {
+      question: "¿Sirven para Zoom, Meet o Teams?",
+      answer: "Sí. Las clases se abren en el navegador y se comparten como cualquier pestaña, en cualquier videollamada que permita compartir pantalla.",
+    },
+    {
+      question: "¿Hay clases listas para enseñar gratis?",
+      answer: `Sí. La cuenta gratis de SpanishCue no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D. La clase de indefinido e imperfecto se abre incluso sin cuenta.`,
+    },
+    {
+      question: "¿Cuánto cuesta tener todas las clases?",
+      answer: `El plan PRO abre las ${SITE_CLASS_COUNT} clases por ${usd(MONTHLY_CENTS, "es")} al mes o ${annual} al año, sin permanencia y con 30 días de garantía sobre el primer pago.`,
+    },
+    {
+      question: "¿Sirven para alumnos de cualquier nivel?",
+      answer: "Para adultos de cualquier nivel, desde principiantes absolutos hasta C2. Las clases del nivel inicial tienen apoyo en inglés que activás solo si hace falta. No están pensadas para niños.",
+    },
+  ];
+}
+
+function jsonLd(nowMs: number) {
+  const url = `${SITE_ORIGIN}${LISTAS_PATH}`;
+  const returnPolicy = {
+    "@type": "MerchantReturnPolicy",
+    returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+    merchantReturnDays: 30,
+    refundType: "https://schema.org/FullRefund",
+    returnFees: "https://schema.org/FreeReturn",
+    description: "Garantía de 30 días sobre el primer pago de cada cuenta.",
+  };
+  const offer = (name: string, cents: number, unit: string, duration: string) => ({
+    "@type": "Offer",
+    name,
+    price: amount(cents, "en"),
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    url: `${SITE_ORIGIN}/pricing`,
+    hasMerchantReturnPolicy: returnPolicy,
+    priceSpecification: { "@type": "UnitPriceSpecification", price: amount(cents, "en"), priceCurrency: "USD", unitText: unit, billingDuration: duration },
+  });
+  const paid = [offer("SpanishCue PRO mensual", MONTHLY_CENTS, "mes", "P1M"), offer("SpanishCue PRO anual", annualCentsAt(nowMs), "año", "P1Y")];
+  const free = { "@type": "Offer", name: "Cuenta gratis", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock", url: `${SITE_ORIGIN}${FREE_CLASS_HREF}` };
+  const webPage = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    inLanguage: "es",
+    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    about: { "@id": `${url}#app` },
+    dateModified: LISTAS_MODIFIED,
+  };
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${url}#app`,
+        name: "SpanishCue",
+        url: SITE_ORIGIN,
+        applicationCategory: "EducationalApplication",
+        operatingSystem: "Web",
+        inLanguage: ["es", "en"],
+        description: `Biblioteca de ${SITE_CLASS_COUNT} clases de español interactivas y listas para enseñar, de A1 a C2, para profesores de español como lengua extranjera.`,
+        audience: { "@type": "EducationalAudience", educationalRole: "teacher" },
+        publisher: organizationRef,
+        offers: [free, ...paid],
+      },
+      {
+        "@type": "Product",
+        "@id": `${url}#product`,
+        name: "SpanishCue PRO",
+        brand: { "@type": "Brand", name: "SpanishCue" },
+        description: `Acceso completo a las ${SITE_CLASS_COUNT} clases de SpanishCue, con ${WORLDS_3D} mundos 3D de conversación y comprensión auditiva.`,
+        offers: paid,
+      },
+    ],
+  };
+  return [webPage, graph];
+}
+
+/** Server clock at request time: the founder price closes by date, so the copy follows the clock. */
+function requestTime() {
+  return Date.now();
+}
 
 export default function ListasParaDarPage() {
-  const free = eleLessonCards([239, 36, 40, 41, 332, 350, 358, 374, 389, 402, 436, 461, 480, 507, 523]);
+  const nowMs = requestTime();
+  const annual = usd(annualCentsAt(nowMs), "es");
+  const faq = buildFaq(annual);
   return (
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={webPageSchema({ pathname: LISTAS_PATH, name: title, description, inLanguage: "es", about: ["clases de español listas para dar", "plataformas para profesores de español", "material ELE interactivo", "clases de español online"] })} />
+          {jsonLd(nowMs).map((data, index) => <JsonLd key={index} data={data} />)}
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar />
-          <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Clases listas para dar", href: LISTAS_PATH }]} />
+          <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Clases listas para enseñar", href: LISTAS_PATH }]} />
+
           <section className={styles.hero}>
-            <p className={styles.eyebrow}>Para profesores de español online</p>
-            <h1 className={styles.title}>{title}</h1>
-            <p className={styles.lead}>Si das clases de español por videollamada, la pregunta no es dónde hay más material, sino dónde está la clase ya armada para abrir y compartir. Esta página ordena las opciones por formato y te dice cuál encaja con tu forma de enseñar.</p>
+            <p className={styles.eyebrow}>Para profes con poco tiempo</p>
+            <h1 className={styles.title}>Clases de español listas para enseñar: cómo darlas para que suenen tuyas</h1>
+            <p className={styles.lead}>
+              Usar una clase ya armada no es hacer trampa: es dejar de rehacer lo que ya existe para ocuparte de lo que solo vos podés hacer, que es escuchar al alumno. Esta guía explica qué tiene que traer una buena clase lista para enseñar y cómo adaptarla en cinco minutos para que no suene enlatada.
+            </p>
             <div className={styles.heroActions}>
-              <Link className={styles.primaryButton} href="#gratis">Probar una clase gratis</Link>
-              <Link className={styles.secondaryButton} href={MATERIAL_ELE_PATH}>Ver Material ELE gratis</Link>
+              <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir una clase gratis</Link>
             </div>
           </section>
 
           <section className={styles.section} id="en-pocas-palabras" aria-labelledby="en-pocas-palabras-title">
-            <h2 id="en-pocas-palabras-title">En pocas palabras</h2>
-            <div className={styles.panel}><p>{answer}</p></div>
+            <h2 id="en-pocas-palabras-title">Qué son las clases de español listas para enseñar</h2>
+            <div className={styles.panel}>
+              <p>Una clase de español lista para enseñar es una sesión completa que abrís y das sin preparar materiales aparte. Trae un objetivo claro, una explicación corta, práctica que se corrige, un momento de escucha y un cierre donde el alumno habla. Se diferencia de una ficha en que ya tiene el orden de la clase: no tenés que decidir qué va primero ni rellenar los huecos con otra cosa.</p>
+              <p>En SpanishCue hay {SITE_CLASS_COUNT} clases así, de A1 a C2, hechas para compartir en pantalla o proyectar. Pero esta guía sirve para cualquier clase ya armada que uses, venga de donde venga.</p>
+            </div>
           </section>
 
-          <Section title="Los cuatro tipos de recursos, lado a lado" intro={`Descripciones tomadas de las páginas públicas de cada sitio el ${CHECKED}. Sin precios, porque cambian: cada sitio los publica en su web.`}>
-            <div className={ele.tableWrap}>
-              <table className={ele.compare}>
-                <thead><tr><th scope="col">Tipo</th><th scope="col">Ejemplos</th><th scope="col">Qué te da</th><th scope="col">Para quién encaja</th></tr></thead>
-                <tbody>
-                  {kinds.map((row) => (
-                    <tr key={row.kind}><th scope="row">{row.kind}</th><td>{row.examples}</td><td>{row.what}</td><td>{row.bestFor}</td></tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className={styles.footnote}>Todos son proyectos independientes y marcas de sus propietarios. SpanishCue no tiene relación con ninguno. Para una comparación más detallada con un sitio concreto, mira <Link className={styles.textLink} href="/alternativa-a-profedeele">SpanishCue y ProfeDeELE</Link>.</p>
-          </Section>
-
-          <Section title="Seis cosas que mirar antes de elegir">
+          <section className={styles.section} aria-labelledby="checklist-title">
+            <h2 id="checklist-title">Seis cosas que tiene que traer una clase lista para enseñar</h2>
             <div className={styles.panel}>
-              <ol>{checklist.map((item) => { const [, bold, rest] = item.match(/^\*\*(.+?)\*\*(.*)$/) ?? [, "", item]; return <li key={item}><strong>{bold}</strong>{rest}</li>; })}</ol>
+              <p>Antes de confiarle una hora de clase a un material ajeno, revisá esto. Si falta alguna, vas a terminar preparando igual.</p>
+              <ol>
+                {checklist.map((item) => (
+                  <li key={item.what}><strong>{item.what}.</strong> {item.why}</li>
+                ))}
+              </ol>
             </div>
-          </Section>
+          </section>
 
-          <Section title="Cómo es una clase de SpanishCue por dentro">
-            <div className={styles.twoCol}>
-              <article className={styles.panel}>
-                <h3>Lo que trae</h3>
-                <ul>
-                  <li>{catalogSummary.grammar} clases de gramática por uso, con teoría primero, práctica corregida y tarea oral.</li>
-                  <li>{catalogSummary.conversation} clases de conversación, muchas en mundos 3D donde cada escena da un motivo para hablar, con modo de comprensión auditiva.</li>
-                  <li>Niveles de A1 a C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia.</li>
-                  <li>Progreso guardado por alumno en tu cuenta.</li>
-                </ul>
-              </article>
-              <article className={styles.panel}>
-                <h3>Cómo se usa</h3>
-                <ul>
-                  <li>Eliges el nivel y el objetivo de la clase.</li>
-                  <li>La abres en el navegador y compartes pantalla.</li>
-                  <li>Guías al alumno; las indicaciones para el profesor ya están en la clase.</li>
-                  <li>Si quieres papel, cada clase de gramática tiene su <Link className={styles.textLink} href={FICHAS_PATH}>ficha para imprimir</Link>.</li>
-                </ul>
-              </article>
+          <section className={styles.section} aria-labelledby="antes-title">
+            <h2 id="antes-title">Antes de la clase: la adaptación de cinco minutos</h2>
+            <div className={styles.panel}>
+              <p>Una clase lista no se da a ciegas. Se recorre rápido antes, con tu alumno en la cabeza. Cinco minutos alcanzan si sabés qué buscar.</p>
+              <ol>
+                <li><strong>Minuto 1: mirá el objetivo.</strong> ¿Es lo que tu alumno necesita hoy? Si no, buscá otra clase. Si sí, seguí.</li>
+                <li><strong>Minuto 2: decidí qué saltear.</strong> Si el alumno ya maneja la regla, la teoría puede ser un repaso de un minuto. Si es nueva, quedate ahí todo lo que haga falta.</li>
+                <li><strong>Minuto 3: elegí dos ejemplos para cambiar.</strong> Si tu alumno es enfermera, el ejemplo del restaurante puede pasar al hospital. Lo decís en voz alta, no hace falta editar nada.</li>
+                <li><strong>Minuto 4: prepará una pregunta personal.</strong> Una sola, sobre su vida, que use lo que van a ver. Es la que abre o cierra la clase y la que el alumno recuerda.</li>
+                <li><strong>Minuto 5: pensá la tarea.</strong> La parte de escritura puede quedar para la casa si la conversación se estira.</li>
+              </ol>
             </div>
-            <p>¿Necesitas material suelto? El <Link className={styles.textLink} href={ACTIVIDADES_PATH}>banco de actividades ELE</Link> y las <Link className={styles.textLink} href={GUIAS_PATH + "/como-dar-clases-de-espanol-online"}>guía para dar clases de español online</Link> son gratis.</p>
-          </Section>
+          </section>
 
-          <Section id="gratis" title="Prueba una clase completa, gratis" intro="Sin tarjeta. Ábrela y compártela con tu alumno hoy.">
-            <EleLessonGrid lessons={free} />
-            <p><Link className={styles.textLink} href={PRICING_PATH}>Ver el plan con todas las clases ({PRICE_LABEL}) →</Link></p>
-          </Section>
+          <section className={styles.section} aria-labelledby="durante-title">
+            <h2 id="durante-title">Durante la clase: la pantalla guía, vos decidís</h2>
+            <div className={styles.panel}>
+              <p>La ventaja de una clase armada es que no tenés que pensar qué viene después. Eso te libera para lo importante.</p>
+              <ul>
+                <li><strong>Mirá al alumno, no la pantalla.</strong> La clase ya sabe qué sigue; vos ocupate de notar dónde se traba.</li>
+                <li><strong>Usá los ejercicios como excusa para hablar.</strong> Cuando el alumno responde bien, preguntale por qué. Cuando responde mal, pedile otro ejemplo antes de corregir.</li>
+                <li><strong>Estirá la conversación cuando prende.</strong> Si una pregunta abre un tema que le interesa, quedate ahí. Es la mejor parte de la clase y no está en ningún guion.</li>
+                <li><strong>Cortá cuando no prende.</strong> Si una actividad no funciona con este alumno, saltala sin culpa. Para eso la clase está dividida en etapas.</li>
+              </ul>
+            </div>
+          </section>
 
-          <Section title="Preguntas frecuentes">
+          <section className={styles.section} aria-labelledby="despues-title">
+            <h2 id="despues-title">Después: anotá una cosa</h2>
+            <div className={styles.panel}>
+              <p>Al terminar, anotá en una línea qué le costó al alumno y qué le gustó. La próxima clase lista que abras ya no es genérica: sabés qué estirar y qué saltear. Con SpanishCue podés además dejarle tarea y ver su progreso desde tu cuenta.</p>
+              <p>Así, una biblioteca de clases ya armadas se convierte en un programa hecho a medida, sin que hayas preparado una sola diapositiva.</p>
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="spanishcue-title">
+            <h2 id="spanishcue-title">Las clases listas para enseñar de SpanishCue</h2>
+            <div className={styles.panel}>
+              <p>SpanishCue reúne {SITE_CLASS_COUNT} clases listas para enseñar: gramática, conversación, escucha, fonética y vocabulario, desde principiantes absolutos hasta C2. Las de gramática siguen siempre las mismas etapas, de entender a cerrar, y traen notas para el profesor. Además hay {WORLDS_3D} mundos 3D de conversación, con un modo de comprensión auditiva en la misma escena.</p>
+              <p>La cuenta gratis, sin tarjeta, incluye {FREE_PLAN_CLASSES} clases completas y {FREE_PLAN_3D_WORLDS} mundo 3D. El plan PRO abre todo por {usd(MONTHLY_CENTS, "es")} al mes o {annual} al año, sin permanencia. Los detalles están en <Link className={styles.textLink} href="/pricing">la página de precios</Link>, y si buscás material suelto para complementar, tenés el <Link className={styles.textLink} href={MATERIAL_ELE_PATH}>material ELE gratis</Link>.</p>
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="resenas-title">
+            <h2 id="resenas-title">Adaptar es la clave, según los alumnos de Ale</h2>
+            <p className={styles.sectionIntro}>Reseñas de alumnos de clases particulares, de 2024 a 2026. Texto sin editar salvo el nombre de la marca.</p>
+            <div className={styles.panel}>
+              <p>Estas opiniones son de alumnos particulares de Ale, el profesor que hace SpanishCue, y hablan de sus clases, no de la plataforma. Las tres dicen lo mismo con otras palabras: lo que el alumno valora es que la clase se ajuste a él. Una clase lista para enseñar te da la base; el ajuste lo ponés vos.</p>
+              {listasReviews.map((review) => (
+                <figure key={review.name} style={{ margin: "18px 0 0" }}>
+                  <p className={styles.eyebrow} style={{ margin: "0 0 6px" }}>{review.tag}</p>
+                  <blockquote lang="en" style={{ margin: 0, fontStyle: "italic" }}>«{review.quote}»</blockquote>
+                  <p style={{ margin: "6px 0 0" }}>({review.translation})</p>
+                  <figcaption style={{ margin: "6px 0 0", fontWeight: 700 }}>{review.name}, {review.role}, {review.date}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="para-quien-title">
+            <h2 id="para-quien-title">Para quién sí y para quién no</h2>
+            <div className={styles.panel}>
+              <h3>Sí, si…</h3>
+              <ul>
+                <li>Das clases de español a adultos, online o con proyector.</li>
+                <li>Preparar te lleva más que dar la clase.</li>
+                <li>Querés una estructura que te deje improvisar.</li>
+              </ul>
+              <h3 style={{ marginTop: 18 }}>No, si…</h3>
+              <ul>
+                <li>Das clase a niños.</li>
+                <li>Trabajás solo con papel, sin pantalla.</li>
+                <li>Necesitás seguir al pie de la letra un libro o un examen oficial.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="faq-title">
+            <h2 id="faq-title">Preguntas frecuentes sobre clases de español listas para enseñar</h2>
             <Faq items={faq} />
-          </Section>
-          <EleBuyBand />
+          </section>
+
+          <section className={styles.section} aria-labelledby="cierre-title">
+            <h2 id="cierre-title">Probá la adaptación de cinco minutos hoy</h2>
+            <div className={styles.panel}>
+              <p>Abrí la clase de indefinido e imperfecto, que no pide cuenta, y hacé el ejercicio de los cinco minutos pensando en tu próximo alumno. Después dala. Vas a ver cuánto de la clase es tuya aunque no la hayas armado.</p>
+              <div className={styles.heroActions}>
+                <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
+              </div>
+            </div>
+          </section>
         </div>
       </main>
       <GrowthFooter />
