@@ -163,6 +163,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: DESCARGAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: DESCARGAS_DATE },
   ...descargas.map((item) => ({ path: descargaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: DESCARGAS_DATE })),
   { path: "/material-ele/conjugador-para-tu-web", priority: 0.75, changeFrequency: "monthly" },
+  { path: "/material-ele/preguntas-para-tu-web", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/autoestudio", priority: 0.7, changeFrequency: "monthly" },
   ...autoestudioLevelPaths.map((path) => ({ path, priority: 0.6, changeFrequency: "monthly" as Frequency })),
   ...[...freeAutoestudioModules].map((path) => ({ path, priority: 0.5, changeFrequency: "monthly" as Frequency })),
