@@ -21,7 +21,7 @@ export default {
         t("¿Qué plan sencillo con amigos te hace muy feliz?", "What simple plan with friends makes you very happy?"),
         t("¿Qué sabes de tus vecinos y qué saben ellos de ti?", "What do you know about your neighbours, and what do they know about you?"),
         t("¿Qué amigo vive lejos y cómo hablan?", "Which friend lives far away, and how do you talk?"),
-        t("¿Qué regalo hecho a mano guardas todavía?", "What handmade gift do you still keep?"),
+        t("¿Qué regalo pequeño te hizo llorar de emoción?", "What small gift made you cry with emotion?"),
       ],
       starters: [t("Lo o la conocí en…", "I met him or her at…"), t("Con mis vecinos…", "With my neighbors…"), t("Me regalaron…", "They gave me…")],
     },
