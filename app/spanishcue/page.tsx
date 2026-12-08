@@ -49,7 +49,7 @@ export const SPANISHCUE_MODIFIED = "2026-12-08";
 const FREE_CLASS_HREF = "/gramatica/indefinido-e-imperfecto";
 const WORLDS_3D = immersiveWorldGameByLessonId.size;
 const title = "SpanishCue: clases de español listas para enseñar";
-const description = `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español para profesores de ELE, de A0 a C2. Qué es, por qué existe y cuánto cuesta.`;
+const description = `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español para profesores de ELE, de A1 a C2. Qué es, por qué existe y cuánto cuesta.`;
 const heroImage = pageImage([350]);
 
 export const metadata = eleMetadata(SPANISHCUE_PATH, title, description, heroImage);
@@ -114,7 +114,7 @@ function buildFaq(annual: string) {
     },
     {
       question: "¿Hay clases para alumnos que empiezan de cero?",
-      answer: "Sí. La progresión va de A0 a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
+      answer: "Sí. La progresión empieza desde cero y llega a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
     },
   ];
 }
@@ -167,7 +167,7 @@ function jsonLd(nowMs: number, faq: { question: string; answer: string }[]) {
         applicationCategory: "EducationalApplication",
         operatingSystem: "Web",
         inLanguage: ["es", "en"],
-        description: `Biblioteca de ${SITE_CLASS_COUNT} clases de español interactivas y listas para enseñar, de A0 a C2, para profesores de español como lengua extranjera.`,
+        description: `Biblioteca de ${SITE_CLASS_COUNT} clases de español interactivas y listas para enseñar, de A1 a C2, para profesores de español como lengua extranjera.`,
         audience: { "@type": "EducationalAudience", educationalRole: "teacher" },
         publisher: organizationRef,
         ...(heroImage ? { image: `${SITE_ORIGIN}${heroImage}` } : {}),
@@ -204,7 +204,7 @@ export default function SpanishCuePage() {
             <p className={styles.eyebrow}>Qué es y por qué existe</p>
             <h1 className={styles.title}>SpanishCue: la biblioteca de clases para profesores de español</h1>
             <p className={styles.lead}>
-              SpanishCue es una biblioteca de {SITE_CLASS_COUNT} clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va de A0 a C2.
+              SpanishCue es una biblioteca de {SITE_CLASS_COUNT} clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va desde el primer día de un principiante hasta C2.
             </p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir una clase gratis</Link>
@@ -254,7 +254,7 @@ export default function SpanishCuePage() {
               <h3>Qué incluye</h3>
               <ul>
                 <li>{SITE_CLASS_COUNT} clases reales en 5 rutas: gramática, conversación, escucha, fonética y vocabulario.</li>
-                <li>Progresión de A0 a C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia. Las tablas de conjugación incluyen el voseo.</li>
+                <li>Progresión desde principiantes absolutos hasta C2, con el MCER y el Plan Curricular del Instituto Cervantes como referencia. Las tablas de conjugación incluyen el voseo.</li>
                 <li>{WORLDS_3D} mundos 3D de conversación: el alumno recorre una escena y habla para resolverla. Cada mundo tiene también un modo de comprensión auditiva.</li>
                 <li>Un entrenador de verbos con repetición espaciada: lo que el alumno falla vuelve a aparecer hasta que lo domina.</li>
                 <li>Un índice de material ELE con {temaPages.length} temas y {indiceCount.toLocaleString("es-AR")} páginas, y {fichasGratis.length} fichas gratis con soluciones.</li>

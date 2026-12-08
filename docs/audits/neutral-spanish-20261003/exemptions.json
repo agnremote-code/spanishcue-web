@@ -16497,13 +16497,13 @@
     },
     {
       "path": "app/spanishcue/page.tsx",
-      "text": "Sí. La progresión va de A0 a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
+      "text": "Sí. La progresión empieza desde cero y llega a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
     {
       "path": "app/spanishcue/page.tsx",
-      "text": "clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va de A0 a C2.",
+      "text": "clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va desde el primer día de un principiante hasta C2.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
@@ -16534,6 +16534,24 @@
     {
       "path": "app/spanishcue/page.tsx",
       "text": "La clase trae la secuencia completa. Vos guiás, corregís y decidís cuándo frenar o saltar una parte.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lunes, un alumno A2 que viene a hablar de su viaje: abrís una clase de pasados y la usás tal cual. Miércoles, una alumna B2 que prepara entrevistas de trabajo: elegís una clase de conectores para opinar y saltás la parte que ya domina. Viernes, un principiante absoluto: abrís la clase inicial y activás el apoyo en inglés. Tres niveles distintos, cero diapositivas nuevas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lo que sí hacés vos es lo que ninguna biblioteca puede hacer: escuchar al alumno, notar dónde se traba y decidir qué viene después. SpanishCue te saca de encima la parte repetida del trabajo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Los mundos 3D merecen una aclaración. No son un juego aparte: son clases de conversación. El alumno entra, por ejemplo, a una recepción de hospital o a un refugio de montaña, y para avanzar tiene que preguntar, explicar o negociar en español. Vos lo acompañás desde tu pantalla. Funcionan en el navegador, sin anteojos de realidad virtual.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
@@ -16606,24 +16624,6 @@
     {
       "path": "app/spanishcue/page.tsx",
       "text": "Probá una clase con tu próximo alumno",
-      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
-      "category": "regional-pedagogy"
-    },
-    {
-      "path": "app/spanishcue/page.tsx",
-      "text": "Lunes, un alumno A2 que viene a hablar de su viaje: abrís una clase de pasados y la usás tal cual. Miércoles, una alumna B2 que prepara entrevistas de trabajo: elegís una clase de conectores para opinar y saltás la parte que ya domina. Viernes, un principiante absoluto: abrís la clase inicial y activás el apoyo en inglés. Tres niveles distintos, cero diapositivas nuevas.",
-      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
-      "category": "regional-pedagogy"
-    },
-    {
-      "path": "app/spanishcue/page.tsx",
-      "text": "Lo que sí hacés vos es lo que ninguna biblioteca puede hacer: escuchar al alumno, notar dónde se traba y decidir qué viene después. SpanishCue te saca de encima la parte repetida del trabajo.",
-      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
-      "category": "regional-pedagogy"
-    },
-    {
-      "path": "app/spanishcue/page.tsx",
-      "text": "Los mundos 3D merecen una aclaración. No son un juego aparte: son clases de conversación. El alumno entra, por ejemplo, a una recepción de hospital o a un refugio de montaña, y para avanzar tiene que preguntar, explicar o negociar en español. Vos lo acompañás desde tu pantalla. Funcionan en el navegador, sin anteojos de realidad virtual.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     }
