@@ -21,7 +21,7 @@ const docs: Doc[] = [
   ...comparativas.map((page) => ({ path: comparativaPath(page), title: page.h1, description: page.description })),
   { path: PAU_PATH, title: "PAU 2027 (EBAU, Selectividad): fechas por comunidad y examen de Lengua", description: "Fechas publicadas por comunidad, las que faltan y la estructura del examen de Lengua, con fuentes y CSV." },
   { path: "/conjugacion", title: "Conjugación de verbos en español", description: "Más de 1.200 verbos conjugados en todos los tiempos, con irregularidades y ejercicio." },
-  { path: "/que-es-spanishcue", title: "Qué es SpanishCue", description: "Datos clave: qué incluye, para quién es, precios y quién lo hace." },
+  { path: "/que-es-spanishcue", title: "Qué es SpanishCue", description: "Qué es SpanishCue pieza por pieza: qué trae cada clase, qué suma la plataforma, precios y qué no es." },
 ];
 
 const fold = (text: string) => text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");

@@ -71,8 +71,10 @@ export const CLASSICS = [
   c('un-dia-sin-pantallas', [], 'Un día sin pantallas', 'Conversación', 'un-dia-sin-pantallas'),
   c('el-tribunal-de-las-cosas-pequenas', [], 'El tribunal de las cosas pequeñas', 'Conversación', 'el-tribunal-de-las-cosas-pequenas'),
   // 2026-12-03: weekly new classics (ids 290–291).
-  c('mi-mascota-manda', [], 'Mi mascota manda', 'Conversación', 'mi-mascota-manda'),
+  c('mi-mascota-manda', [], 'Lo que de verdad importa', 'Conversación', 'clasicas-ruta'),
   c('dormir-es-un-lujo', [], 'Dormir es un lujo', 'Conversación', 'dormir-es-un-lujo'),
+  // 2026-12-08: daily new classics.
+  c('vivir-en-la-ciudad', [], 'Vivir en la ciudad', 'Conversación', 'vivir-en-la-ciudad'),
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),

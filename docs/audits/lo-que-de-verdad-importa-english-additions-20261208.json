@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale) under his standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): English support under every Spanish line of A0 and A1 of «Lo que de verdad importa» (ID 290, route /mi-mascota-manda), rewritten on 2026-12-08 at Ale's request (cmsg_01Gr5R4j3t2Yet65UcmhcVhAQpmAfVxEVs59DCdAwzdR59: general adult life topics instead of a pets micro-niche).",
+  "additions": [
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Today you talk about what matters: your time, your people, what makes you happy and what you want to change."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My time"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What do you not have time for this week?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which person deserves more hours of your week?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "At what moments do you feel the day is short?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What little moment of the week do you keep for yourself?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which hour of the day is your thinking time?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I have no time for…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I want more time with…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Only for me is…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My people"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who understands your silences?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which person takes care of you without saying it?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who do you rarely say thank you to?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which faraway person do you miss today?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Next to whom can you be yourself without fear?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… knows me"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I miss…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I laugh with…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What makes me happy"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What free thing makes you very happy?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What small moment of this week do you keep in your heart?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What cheers you up on a bad day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which word describes your happiness?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What simple thing makes you feel rich?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… makes me happy"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Yesterday…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I feel rich when…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Work and studies"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which part of your daily effort makes you proud?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which job do you admire even if it is not for you?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What does your job teach you about life?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What tires you more: work or people?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What is the real reason behind your daily effort?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I like…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I admire…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I work for…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My fears"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What scares you a little today?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What fear did you have as a child that you have lost?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Who gives you courage when you are scared?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What big dream makes you a little dizzy?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What words calm you down at a difficult moment?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I am not afraid of … anymore"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "When I am nervous…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "My changes"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What is different in your life since January?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What do you want to change tomorrow?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which new habit do you like a lot?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "Which opinion of yours is new this year?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "What about you is never going to change?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "This year…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "I want to change…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a0.mjs",
+      "text": "… is never going to change"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "You talk about your priorities: time, people, money, good days and the person you want to be."
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Priorities"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you put first in your diary every week?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What important thing do you always leave for later?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you say yes to too often?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you do out of duty, and what out of love?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which obligation of your week would you like to erase forever?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "First I put…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I always leave … for later"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I do it out of love:…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Family and friends"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What did you learn from your family without noticing?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which friend always tells you the truth?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you show affection to the people you love?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which new person came into your life this year?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which ritual from your home do you want to pass on to your children or nephews and nieces?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "My family taught me…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I show affection with…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I want to keep…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Money and things"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What expensive thing did not make you happier?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you spend money on and never regret?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which object in your home would you save from a fire?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What did your parents teach you about money?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you really need to live calmly?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "… did not make me happier"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I would save…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "To live well I need…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A good day"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What has to happen in the morning to have a good day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What do you need to end the day in peace?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which recent day was special for no reason?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What small detail changes your mood completely?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What would your perfect Saturday with little money be like?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "A good day starts with…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "To end in peace…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "My perfect Saturday…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Courage"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What difficult step did you take even though you were shaking?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What would you like to try if you were not afraid?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which person in your family was brave at a hard moment?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Who is it hardest for you to say no to?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which difficult conversation do you have pending?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I was brave when…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "If I were not afraid…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "It is hard for me to say no when…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "The person I want to be"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which quality of yours do you want to make stronger?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you want your friends to remember you?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "What sentence do you repeat to yourself on hard days?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "Which older person is a role model for you?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "How do you imagine yourself at seventy, on a normal day?"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I want to be more…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "I want them to remember me as…"
+    },
+    {
+      "path": "app/mi-mascota-manda/content/a1.mjs",
+      "text": "At sixty I want…"
+    }
+  ]
+}
