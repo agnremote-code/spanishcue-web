@@ -67,6 +67,7 @@ export function llmsTxt(): string {
     "## Páginas principales",
     "",
     link("Inicio", "/", "qué es SpanishCue y cómo se usa en clase"),
+    link("SpanishCue", "/spanishcue", "qué es SpanishCue, por qué existe, qué incluye, qué no incluye y cuánto cuesta"),
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
     link("Clases de español en 3D", "/clases-de-espanol-en-3d", `qué es una clase en 3D, cómo se da por videollamada y los ${worlds3d} mundos de SpanishCue`),
     link("El mejor material para profesores de ELE", "/mejor-material-para-profesores-de-ele", "qué material conviene según cómo das clase: online, presencial, DELE, conversación o gratis"),

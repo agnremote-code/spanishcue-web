@@ -103,6 +103,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
   ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/spanishcue", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-02" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
   // Coverage audit 2026-12-02 (citabilidad phase 6): indexable pages linked from the home that the sitemap missed.

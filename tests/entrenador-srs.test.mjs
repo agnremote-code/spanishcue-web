@@ -155,7 +155,7 @@ test('selection: due first, failed card waits its cooldown, new by frequency, ne
   state = m.record(state, first.card, 'hard', 'flashcard', 20, {}, T0).state;
   const shown = [];
   let last = m.keyOf(first.card);
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 12; i++) {
     const pick = m.selectNext(state, pool, { now: T0 + i * 1000, lastKey: last, random: () => 0.5 });
     shown.push(m.keyOf(pick.card));
     state = m.record(state, pick.card, 'easy', 'flashcard', 20, {}, T0 + i * 1000).state;
@@ -224,4 +224,26 @@ test('page wiring: public chunk, starts FREE, no lookbehind', () => {
   assert.match(app, /TRAINER_ACCESS_PATH/);
   assert.doesNotMatch(app + read('app/practicar-conjugacion/srs.ts'), /\(\?<[=!]/, 'no regex lookbehind (Safari)');
   assert.match(read('app/practicar-conjugacion/page.tsx'), /<EntrenadorApp \/>/);
+});
+
+test('variety: the same verb does not come back within VERB_GAP cards, failed forms wait the cooldown', () => {
+  const pool = m.poolFor(m.sanitizeSettings({}, false).settings);
+  let state = m.emptyState();
+  let last;
+  let seed = 11;
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const verbs = [];
+  const shownAt = new Map();
+  for (let i = 0; i < 80; i++) {
+    const pick = m.selectNext(state, pool, { now: T0 + i * 8000, lastKey: last, random });
+    const key = m.keyOf(pick.card);
+    if (shownAt.has(key)) assert.ok(i - shownAt.get(key) > m.COOLDOWN, `${key} came back after ${i - shownAt.get(key)} cards`);
+    shownAt.set(key, i);
+    verbs.push(pick.card.verb);
+    state = m.record(state, pick.card, random() < 0.4 ? 'hard' : 'easy', 'flashcard', 20, {}, T0 + i * 8000).state;
+    last = key;
+  }
+  for (let i = 1; i < verbs.length; i++) {
+    assert.ok(!verbs.slice(Math.max(0, i - m.VERB_GAP), i).includes(verbs[i]), `${verbs[i]} repeated at card ${i}`);
+  }
 });

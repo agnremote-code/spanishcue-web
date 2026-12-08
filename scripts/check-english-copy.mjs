@@ -220,6 +220,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
   'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
   'docs/audits/refugio-de-montana-english-additions-20261207.json',
+  'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
 ];
 export function loadApprovedAdditions(root) {
@@ -282,6 +283,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(pricingThreePlansReviewedPath))reviewed.push(...JSON.parse(readFileSync(pricingThreePlansReviewedPath,'utf8')).changes);
   const pricingEnCentroPath=resolve(root,'docs/audits/pricing-en-centro-faq-20261207.json');
   if(existsSync(pricingEnCentroPath))reviewed.push(...JSON.parse(readFileSync(pricingEnCentroPath,'utf8')).changes);
+  const referralCashPath=resolve(root,'docs/audits/referidos-efectivo-english-20261208.json');
+  if(existsSync(referralCashPath))reviewed.push(...JSON.parse(readFileSync(referralCashPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

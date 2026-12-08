@@ -8,6 +8,7 @@ import { getFounderOfferStatus, promoWeekEligible } from "../../../../../db/bill
 import { DISCOUNT_10_OFFERED, promoWeekActive } from "../../../../promo-config";
 import { authorizePurchaseClaim, getOrCreatePurchaseClaim } from "../../../../purchase-claim-cookie";
 import { referralCodeFromCookie } from "../../../../referrals-server";
+import { referralCodeOwner } from "../../../../../db/referrals";
 import { lockPurchaseCheckout, markPurchaseCheckout, releasePurchaseCheckout } from "../../../../../db/purchase-claims";
 import { isPaddleDayPassCheckout } from "../../../../day-pass";
 import { annualPassOfferSource } from "../../../../../db/day-pass";
@@ -60,6 +61,17 @@ export async function POST(request: Request) {
     returnTo = safeRelativeReturnPath(typeof requested.returnTo === "string" && requested.returnTo.length <= 300 ? requested.returnTo : null);
   } catch { return Response.json({ error: "Solicitud no válida." }, { status: 400 }); }
 
+  // «Trae a un colega» (Ale, 2026-12-08): with a valid colleague link, the monthly checks out at half price for
+  // the first month. A signed-in account gets it only if it never paid before and the link is not its own.
+  let referralOk = Boolean(referralCode);
+  if (referralCode) {
+    const owner = await referralCodeOwner(env.DB, referralCode);
+    referralOk = Boolean(owner) && owner !== userId && (!userId || await promoWeekEligible(env.DB, userId));
+  }
+  if (offer === "monthly" && referralOk) offer = "referral50";
+  // The colleague's code travels with subscriptions only (monthly at half, annual, 3 months): never with one-offs or other promos.
+  const checkoutReferral = referralOk && (offer === "referral50" || offer === "annual" || offer === "quarterly") ? referralCode : null;
+
   // Legacy 1-day trial (then US$15.50/month): closed, never sold again (app/paddle-config.ts).
   if (offer === "trial" && !PADDLE_TRIAL_OFFERED) return Response.json({ error: "Esta oferta ya no está disponible.", code: "offer_closed" }, { status: 410 });
 
@@ -105,7 +117,7 @@ export async function POST(request: Request) {
       try {
         const transactionId = await createPaddleCheckoutTransaction(paddle, {
           claimId: claim.claimId, offerCode: billing.founderOffer.code, offer, attribution,
-          referralCode: offer === "daypass" ? null : referralCode,
+          referralCode: checkoutReferral,
         });
         await markPurchaseCheckout(env.DB, claim.claimId, "paddle", { paymentId: transactionId });
         return Response.json({ transactionId, clientToken: paddle.clientToken }, { headers });
@@ -119,8 +131,8 @@ export async function POST(request: Request) {
       offer,
       offerCode: billing.founderOffer.code,
       attribution,
-      // The promo week and the 10% offer do not stack with «Invitá a un colega».
-      referralCode: offer === "promo" || offer === "discount10" || offer === "daypass" || offer === "annual88" || offer === "quarterly" ? null : referralCode,
+      // The promo week, the 10% offer and one-off purchases do not stack with «Trae a un colega».
+      referralCode: checkoutReferral,
       fromPass,
     });
     return Response.json(
