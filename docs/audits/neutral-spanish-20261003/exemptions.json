@@ -16569,7 +16569,7 @@
     },
     {
       "path": "app/spanishcue/page.tsx",
-      "text": ", con un solo pago. Pagás con tarjeta o PayPal. El detalle de cada plan está en",
+      "text": "Cómo pagás.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
