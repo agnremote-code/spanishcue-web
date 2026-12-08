@@ -85,7 +85,7 @@ export default function MejorMaterialPage() {
                 </tbody>
               </table>
             </div>
-            <p className={styles.footnote}>Todos son proyectos independientes y marcas de sus propietarios. SpanishCue no tiene relación con ninguno. Comparaciones más detalladas: <Link className={styles.textLink} href="/clases-de-espanol-listas-para-dar">clases listas para dar online</Link> y <Link className={styles.textLink} href="/alternativa-a-profedeele">SpanishCue y ProfeDeELE</Link>.</p>
+            <p className={styles.footnote}>Todos son proyectos independientes y marcas de sus propietarios. SpanishCue no tiene relación con ninguno. Más detalle: <Link className={styles.textLink} href="/alternativa-a-profedeele">SpanishCue y ProfeDeELE</Link> y <Link className={styles.textLink} href="/clases-de-espanol-listas-para-dar">cómo usar clases listas para enseñar</Link>.</p>
           </Section>
 
           <Section title="Seis cosas que mirar antes de elegir">

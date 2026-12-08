@@ -83,7 +83,7 @@ export function llmsTxt(): string {
     link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
     link("Autoestudio de español", "/autoestudio", "curso por nivel y por semana para practicar entre clases"),
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),
-    link("Clases de español listas para dar online", "/clases-de-espanol-listas-para-dar", "qué plataformas ofrecen clases preparadas para compartir en pantalla y cómo elegir"),
+    link("Clases de español listas para enseñar", "/clases-de-espanol-listas-para-dar", "qué tiene que traer una clase lista para enseñar, cómo adaptarla en cinco minutos y cómo darla sin que suene enlatada"),
     link("Alternativa a ProfeDeELE", "/alternativa-a-profedeele", "comparativa de formatos entre sitios de material ELE"),
     link("PAU 2027: fechas y examen de Lengua", PAU_PATH, "dossier con fuentes: fechas publicadas por comunidad, las que faltan, estructura del examen de Lengua Castellana y Literatura II y CSV descargable"),
     link("SpanishCue en cifras", "/datos/catalogo-spanishcue-en-cifras", "datos propios citables: clases por categoría y nivel, qué abre cada pack de gramática, fichas gratis por nivel y CSV; con el contexto del Instituto Cervantes (24.069.206 estudiantes de español en 2025)"),

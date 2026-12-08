@@ -136,7 +136,7 @@ export default function MaterialElePage() {
 
           <nav className={styles.linkList} aria-label="Más recursos">
             <Link href="/recursos">Biblioteca de clases: todas, una por una</Link>
-            <Link href="/clases-de-espanol-listas-para-dar">Clases de español listas para dar: plataformas</Link>
+            <Link href="/clases-de-espanol-listas-para-dar">Clases de español listas para enseñar</Link>
             <Link href="/mejor-material-para-profesores-de-ele">El mejor material ELE según cómo das clase</Link>
             <Link href="/clases-de-espanol-en-3d">Clases de español en 3D</Link>
             <Link href="/que-es-spanishcue">Qué es SpanishCue</Link>
