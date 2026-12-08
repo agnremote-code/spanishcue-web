@@ -8,14 +8,16 @@
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { CLASES } from "../app/conversacion-clasica/clases.mjs";
+import { HABLA_YA } from "../app/clasicas-ui/habla-ya/series.mjs";
 
 export async function clasicasData(root = process.cwd()) {
   const bodies = {};
-  for (const { slug } of CLASES) {
+  const all = [...CLASES, ...HABLA_YA];
+  for (const { slug } of all) {
     const { CONTENT } = await import(pathToFileURL(resolve(root, `app/${slug}/content/index.mjs`)).href);
     bodies[slug] = JSON.stringify(CONTENT);
   }
-  return { slugs: CLASES.map((c) => c.slug), bodies };
+  return { slugs: all.map((c) => c.slug), bodies };
 }
 
 /** The server-side loader the Worker build uses instead of the question sources. */
