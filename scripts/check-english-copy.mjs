@@ -225,6 +225,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
+  'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
