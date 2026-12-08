@@ -22,6 +22,8 @@ export function availableLevels(lessons, category = 'Todas') {
   return ['A0','A1','A2','B1','B2','C1','C2'].filter(level => present.has(level));
 }
 
+export const SURVIVAL_COLLECTION = 'Supervivencia · Intensivo';
+
 /** Return the exact lesson collection opened by a category/family action. */
 export function familyLessonsForCategory(
   lessons,
@@ -49,6 +51,12 @@ export function familyLessonsForCategory(
   if (conversationMode === 'worlds3d' || conversationMode === 'classic') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && Boolean(lesson.world3d) === (conversationMode === 'worlds3d') &&
       !(conversationMode === 'worlds3d' && lesson.countryCollection));
+  }
+  // «Supervivencia · Intensivo» (Ale 2026-12-08): the survival series has its own shelf inside
+  // Clásicas, in series order; its classes stay in the general Clásicas grid too.
+  if (conversationMode === 'survival') {
+    return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === SURVIVAL_COLLECTION)
+      .sort((a,b) => a.id - b.id);
   }
   if (conversationMode === 'countries3d') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && lesson.world3d && lesson.countryCollection)

@@ -75,4 +75,5 @@ export const CLASSICS = [
   c('dormir-es-un-lujo', [], 'Dormir es un lujo', 'Conversación', 'dormir-es-un-lujo'),
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
+  c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),
 ];

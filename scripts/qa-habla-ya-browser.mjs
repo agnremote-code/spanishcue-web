@@ -31,29 +31,50 @@ const errors = [];
 const open = async (w, h) => { const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1, acceptDownloads: true }); page.on('pageerror', (e) => errors.push(String(e))); await page.goto(`http://localhost:${port}/`); await page.waitForTimeout(1200); return page; };
 const toBlock = async (p, block, kind) => { await p.evaluate(() => document.activeElement?.blur?.()); for (let i = 0; i < 60; i++) { const ok = await p.locator(`.hy-slide.is-current.hy-s-${kind}[data-block="${block}"]`).count(); if (ok) { await p.waitForTimeout(700); return; } await p.keyboard.press('ArrowRight'); await p.waitForTimeout(80); } throw new Error(`no slide ${block}/${kind}`); };
 const snap = async (p, name) => { await p.waitForTimeout(650); await p.screenshot({ path: resolve(out, `${slug}-${name}.png`) }); };
+const { CONTENT } = await import(resolve(repo, `app/${slug}/content/index.mjs`));
 const p = await open(1440, 900);
-await snap(p, '01-portada');
-await toBlock(p, 'nombre', 'frases'); await snap(p, '02-frases-nombre');
 const cur = (sel, opts) => p.locator(`.hy-slide.is-current ${sel}`, opts);
-await toBlock(p, 'edad', 'numeros'); await snap(p, '03-numeros');
+await snap(p, '01-portada');
+const firstWithDialog = CONTENT.bloques.find((b) => b.dialogo?.length);
+if (firstWithDialog) { await toBlock(p, firstWithDialog.id, 'dialogo'); await snap(p, '02-dialogo'); }
+const withNumbers = CONTENT.bloques.find((b) => b.numeros);
+if (withNumbers) { await toBlock(p, withNumbers.id, 'numeros'); await snap(p, '03-numeros'); }
 await p.keyboard.press('Home');
-for (let i = 0; i < 40; i++) { if (await p.locator('.hy-slide.is-current.hy-s-portada').count()) break; await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(60); }
+for (let i = 0; i < 80; i++) { if (await p.locator('.hy-slide.is-current.hy-s-portada').count()) break; await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(40); }
 await p.waitForTimeout(600);
-await toBlock(p, 'saludar', 'arma'); await cur('.hy-chip', { hasText: 'Buenas tardes' }).first().click(); await cur('.hy-chip').nth(4).click(); await snap(p, '04-arma-saludo');
-await toBlock(p, 'nombre', 'arma'); await cur('input').first().fill('Lucas Miller'); await snap(p, '05-arma-nombre');
-await toBlock(p, 'origen', 'arma'); await cur('.hy-chip', { hasText: 'Canadá' }).click(); await cur('input').nth(1).fill('Toronto'); await snap(p, '06-arma-origen');
-await toBlock(p, 'edad', 'arma'); await cur('input[type=range]').fill('41'); await snap(p, '07-arma-edad');
-await toBlock(p, 'trabajo', 'arma'); await cur('.hy-chip', { hasText: 'Soy diseñador.' }).click(); await cur('input').fill('una agencia de viajes');
-await toBlock(p, 'porque', 'arma'); await cur('.hy-chip').nth(0).click(); for (const g of ['cocinar', 'el café', 'la playa']) await cur('.hy-chip', { hasText: g }).first().click(); await snap(p, '08-arma-gustos');
-await toBlock(p, 'presentacion', 'presentacion'); await snap(p, '09-presentacion');
-await toBlock(p, 'roleplay', 'roleplay'); await snap(p, '10-roleplay');
-await toBlock(p, 'desafio', 'desafio'); for (const b of await cur('.hy-check button').all()) await b.click(); await cur('.hy-btn', { hasText: 'Ver mi guion' }).click(); await snap(p, '11-desafio');
+// Answer every «Arma tu frase» part like a student would: one chip, an own text, the counter.
+const own = { nombre: 'Lucas Miller', apodo: 'Lu', ciudad: 'Toronto', lugar: 'una agencia de viajes', mascota: 'un perro que se llama Toby' };
+let shot = 4;
+for (const b of CONTENT.bloques) {
+  if (!b.arma?.length) continue;
+  await toBlock(p, b.id, 'arma');
+  const parts = await cur('.hy-part').all();
+  for (const [k, part] of b.arma.entries()) {
+    const box = parts[k];
+    if (part.tipo === 'chips') await box.locator('.hy-chip').nth(Math.min(1, part.opciones.length - 1)).click();
+    if (part.tipo === 'gustos') for (const i of [1, 5, 8]) await box.locator('.hy-chip').nth(i).click();
+    if (part.tipo === 'pais') await box.locator('.hy-chip', { hasText: 'Canadá' }).click();
+    if (part.tipo === 'texto') await box.locator('input').fill(own[part.id] ?? part.ejemplo);
+    if (part.tipo === 'edad') await box.locator('input[type=range]').fill('41');
+    if (part.tipo === 'cantidad') await box.locator('input[type=range]').fill('345');
+  }
+  if (b.arma.some((x) => x.deletrear)) await cur('.hy-abc-drop summary').click();
+  await p.evaluate(() => document.activeElement?.blur?.());
+  await snap(p, `${String(shot++).padStart(2, '0')}-arma-${b.id}`);
+}
+await toBlock(p, 'presentacion', 'presentacion'); await snap(p, `${String(shot++).padStart(2, '0')}-tuyo`);
+if (CONTENT.ruleta) { await toBlock(p, 'ruleta', 'ruleta'); await cur('.hy-btn', { hasText: 'Girar' }).click(); await p.waitForTimeout(1600); await cur('.hy-btn', { hasText: 'Ver una idea' }).click(); await snap(p, `${String(shot++).padStart(2, '0')}-ruleta`); }
+await toBlock(p, 'roleplay', 'roleplay'); await snap(p, `${String(shot++).padStart(2, '0')}-roleplay`);
+await toBlock(p, 'desafio', 'desafio'); for (const b of await cur('.hy-check button').all()) await b.click(); await cur('.hy-btn', { hasText: 'Ver mi guion' }).click(); await snap(p, `${String(shot++).padStart(2, '0')}-desafio`);
 await toBlock(p, 'resumen', 'resumen');
 const [download] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), p.locator('.hy-slide.is-current .hy-btn.is-big').click()]);
-await download.saveAs(resolve(out, `${slug}.pdf`)); await snap(p, '12-resumen');
+await download.saveAs(resolve(out, `${slug}.pdf`)); await snap(p, `${String(shot++).padStart(2, '0')}-resumen`);
+console.log('slides', await p.locator('.hy-slide').count());
 await p.close();
-const m = await open(390, 844); await snap(m, '13-movil-portada'); await toBlock(m, 'nombre', 'arma'); await m.locator('.hy-slide.is-current input').first().fill('Sofía'); await snap(m, '14-movil-arma');
-await m.locator('.hy-top-btn', { hasText: 'EN' }).click(); await snap(m, '15-movil-en');
+const m = await open(390, 844); await snap(m, '90-movil-portada');
+const firstArma = CONTENT.bloques.find((b) => b.arma?.length);
+await toBlock(m, firstArma.id, 'arma'); await snap(m, '91-movil-arma');
+await m.locator('.hy-top-btn', { hasText: 'EN' }).click(); await snap(m, '92-movil-en');
 await browser.close(); server.close();
 console.log(errors.length ? `page errors:\n${errors.join('\n')}` : 'no page errors');
 console.log('ok', out);

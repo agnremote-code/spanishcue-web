@@ -9,26 +9,45 @@ export type Parte =
   | { tipo: 'gustos'; id: string; label: Bi; opciones: Opcion[] }
   | { tipo: 'texto'; id: string; label: Bi; plantilla: string; en: string; ejemplo: string; opcional?: boolean; deletrear?: boolean }
   | { tipo: 'pais'; id: string; label: Bi }
-  | { tipo: 'edad'; id: string; label: Bi };
+  | { tipo: 'edad'; id: string; label: Bi }
+  /** A number picked with the counter Ale loves, spelt out inside a first-person sentence ({n}). */
+  | { tipo: 'cantidad'; id: string; label: Bi; plantilla: string; en: string; min: number; max: number; step: number; inicial: number };
+/** One line of a short real-life dialogue; `quien` is the speaker shown on the left. */
+export type Linea2 = { quien: string; es: string; en: string };
 export type Bloque = {
   id: string; icon: string; titulo: Bi; meta: Bi; frases: Bi[]; ojo: Ojo[]; dato?: Bi;
   arma?: Parte[]; habla: Bi[];
+  /** A short real-life exchange the student listens to before speaking. */
+  dialogo?: Linea2[];
   alfabeto?: string[];
   nacionalidades?: { pais: string; el: string; ella: string }[];
   profesiones?: { el: string; ella: string; en: string }[];
-  numeros?: { base: string[]; decenas: Record<string, string>; reglas: Bi[] };
+  numeros?: { base: string[]; decenas: Record<string, string>; centenas?: Record<string, string>; reglas: Bi[]; max?: number; inicial?: number; step?: number };
 };
 export type Roleplay = { id: string; icon: string; titulo: Bi; escena: Bi; profe: Bi; pasos: Bi[] };
 export type HablaYaContent = {
   serie: Bi; numero: number; titulo: Bi; lema: Bi; mision: Bi; paraQuien: Bi; logros: Bi[];
-  bloques: Bloque[]; roleplays: Roleplay[]; despedida: Bi;
+  bloques: Bloque[]; roleplays: Roleplay[]; despedida?: Bi;
+  /** Titles of the slide that gathers the student's own lines («Tu presentación», «Tu pedido»…). */
+  tuyo?: { tag: string; titulo: Bi; sub: Bi; escuchar: string };
+  /** «¿Qué te dicen?»: real questions people ask; a wheel picks one and the student answers about himself. */
+  ruleta?: { titulo: Bi; sub: Bi; preguntas: (Bi & { pista?: Bi })[] };
+  duracion?: string;
   desafio: { segundos: number; titulo: Bi; consigna: Bi; checklist: Bi[]; vuelta: Bi; preguntas: Bi[] };
   siguiente: Bi;
 };
 export type HablaYaMeta = { slug: string; title: string; accent: string };
 
-/** Spanish words for 0–100, built from the class's own number table. */
+/** Spanish words for 0–1000, built from the class's own number table. */
 export function numberWord(n: number, numeros: NonNullable<Bloque['numeros']>): string {
+  if (n >= 100 && numeros.centenas) {
+    if (n === 100) return numeros.decenas['100'] ?? 'cien';
+    if (n >= 1000) return numeros.centenas['1000'] ?? 'mil';
+    const hundreds = Math.floor(n / 100) * 100;
+    const rest = n % 100;
+    const head = numeros.centenas[String(hundreds)];
+    return rest ? `${head} ${numberWord(rest, numeros)}` : head === 'ciento' ? 'cien' : head;
+  }
   if (n < 30) return numeros.base[n];
   const tens = Math.floor(n / 10) * 10;
   const unit = n % 10;
