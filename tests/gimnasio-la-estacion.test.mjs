@@ -239,7 +239,7 @@ test('the world: shared engine, mascot as trainer, realistic look on computers, 
   assert.match(world, /createFramePacer/, 'frame pacer');
   assert.match(world, /worldPixelRatio/, 'pixel cap');
   assert.match(world, /createCharlas/, 'charlas circles');
-  assert.match(world, /enableRealPeople\(real\)/, 'realistic people on computers');
+  assert.match(world, /enableRealPeople\(real \|\| \(low && [^;]*, undefined, low\)/, 'realistic people on computers');
   assert.match(world, /loadEnvironment\(/, 'image-based light on computers');
   assert.match(world, /realParam !== '0'/, '?real=0 turns the realistic look off');
   assert.match(world, /!low && /, 'phones stay light');

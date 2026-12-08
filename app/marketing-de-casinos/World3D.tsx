@@ -75,7 +75,7 @@ export default function World3D(props: WorldProps) {
     const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 1600);
     let casino: Casino;
     // People with real bodies (skin, hair, clothes) on computers; phones keep the light drawn figures. ?real=0 turns it off.
-    enableRealPeople(!low && new URLSearchParams(window.location.search).get('real') !== '0');
+    enableRealPeople(new URLSearchParams(window.location.search).get('real') !== '0', undefined, low);
     try { casino = buildCasino(scene, { low, shadows: !low }); }
     catch (error) {
       console.error(error);

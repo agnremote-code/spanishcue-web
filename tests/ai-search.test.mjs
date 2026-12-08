@@ -58,9 +58,10 @@ test('the «clases listas para dar» answer page is indexed, Spanish-first and l
  assert.ok(s.llmsTxt().includes('https://spanishcue.com'+path));
  assert.equal(s.isEdgeCacheablePath(path),true);assert.equal(s.isEnglishDefaultPath(path),false);assert.equal(s.isSearchPrivatePath(path),false);
  const page=readFileSync('app/clases-de-espanol-listas-para-dar/page.tsx','utf8');
- assert.ok(page.indexOf('en-pocas-palabras')<page.indexOf('lado a lado'),'short answer first');
- assert.doesNotMatch(page,/\d+ ?€|US?\$\d|\$\d/,'no hand-typed prices; PRICE_LABEL only');
- assert.match(page,/const CHECKED = "/,'facts about other sites carry their check date');
+ assert.ok(page.indexOf('en-pocas-palabras')>0&&page.indexOf('en-pocas-palabras')<page.indexOf('Preguntas frecuentes'),'short answer first');
+ assert.doesNotMatch(page,/\d+ ?€|US?\$\d|\$\d/,'no hand-typed prices; site-facts only');
+ // Rewritten 2026-12-08 (Ale, SEO queue keyword 6): no other sites are named, so no check date is needed.
+ assert.doesNotMatch(page,/ProfeDeELE|Wordwall|Genially|VideoELE|Lesson Here/,'names no other site');
 });
 
 test('the 2026-12-02 answer pages (entity, 3D, best material) are indexed, short-answer-first and free of hand-typed numbers',async()=>{

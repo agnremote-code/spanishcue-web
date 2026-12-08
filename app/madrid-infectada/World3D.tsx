@@ -132,7 +132,7 @@ export default function World3D(props: WorldProps) {
     // and ?real=0 keep them drawn. The infected (and the watcher) stay drawn: green skin and blood are theirs.
     const real = !low && params.get('real') !== '0';
     const infected = new Set<string>([...ZOMBIE_SKIN, WATCHER_SKIN]);
-    enableRealPeople(real, p => infected.has(p.rig.full.skin));
+    enableRealPeople(real || (low && params.get('real') !== '0'), p => infected.has(p.rig.full.skin), low);
     try { hero = createHero(!low); putMascot(hero, !low); gear = gearUp(hero); city = keepPeopleClear(buildCity({ low, shadows: !low })) as City3D; }
     catch (error) {
       console.error(error);

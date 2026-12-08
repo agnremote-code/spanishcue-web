@@ -88,7 +88,7 @@ export default function World3D(props: WorldProps) {
     // and ?real=0 keep them drawn. The children and the bride's gown stay drawn: the real bodies are
     // adults in everyday clothes.
     const real = !low && new URLSearchParams(window.location.search).get('real') !== '0';
-    enableRealPeople(real, p => p.rig.full.age === 'child' || (p.rig.full.top === 'dress' && p.rig.full.topColor === BRIDE_GOWN));
+    enableRealPeople(real || (low && new URLSearchParams(window.location.search).get('real') !== '0'), p => p.rig.full.age === 'child' || (p.rig.full.top === 'dress' && p.rig.full.topColor === BRIDE_GOWN), low);
     try { building = buildEstancia(scene, { low, shadows: !low }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);

@@ -16806,6 +16806,870 @@
       "text": "Muéstralos como variantes según el país del alumno. SpanishCue incluye vos en todas sus tablas de conjugación.",
       "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Todavía no hay reseñas públicas de profesores: SpanishCue es un proyecto de 2026 y preferimos no mostrar opiniones que no podamos respaldar. Lo que sí podés leer son las reseñas de los alumnos particulares de Ale, que hablan de las clases de las que sale la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Los pagos se procesan con tarjeta o PayPal a través de proveedores de pago conocidos; SpanishCue no guarda los datos de tu tarjeta. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Si trabajás sin pantalla, si das clase a niños o si buscás algo para que el alumno estudie solo. En esos tres casos SpanishCue no es la mejor opción, aunque las demás opiniones te convenzan.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Sí. Si usás SpanishCue con tus alumnos, escribinos desde el mail de tu cuenta con lo que te sirvió y lo que no. Las críticas concretas son las que más ayudan a mejorar la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Fijate en lo que se repite: estructura sin aburrimiento, mucho trabajo previo y una exigencia que acompaña el nivel del alumno. Eso es lo que la biblioteca te ahorra preparar. Lo que no te puede dar es la otra mitad de esas reseñas, el trato con el alumno, que sigue dependiendo de vos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "No es un ejercicio suelto que tenés que rodear con otra cosa. Cada clase va de la teoría al cierre oral, en orden, y dura alrededor de una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Podés usar una clase con un alumno real antes de decidir. Si no te convence, no perdiste nada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Un alumno solo puede practicar, pero la clase supone a alguien que guíe, corrija y converse. Si buscás un curso autónomo, hay opciones más adecuadas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "al año, sin permanencia, con tarjeta o PayPal. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Los planes completos están en",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Una forma de evaluarlo: pensá cuántas horas de preparación te lleva una clase nueva y cuánto vale tu hora. Si el plan mensual te ahorra una sola hora de preparación al mes, ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Tenés alumnos de varios niveles en la misma semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Querés que tus alumnos hablen más y que vos expliques menos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Trabajás sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Ninguna reseña, tampoco esta página, reemplaza dar una clase con tu próximo alumno. Abrí la de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": ", que no pide cuenta, y usala tal cual. Si después de esa hora pensás que te ahorra trabajo, la",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "El plan PRO mensual cuesta ${p.monthly} por mes. Si pagás el anual (${p.annual}), sale ${p.annualPerMonth} por mes.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Escribís a soporte desde el mail de tu cuenta y se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Los dos planes PRO abren exactamente lo mismo. La única diferencia es cada cuánto pagás y cuánto ahorrás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": ". Y no se gastan: una clase la podés dar con todos los alumnos que quieras, todas las veces que quieras.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Esta es la cuenta que más importa. Pensá cuánto tardás en armar una clase nueva desde cero: buscar el tema, juntar ejemplos, hacer las diapositivas, pensar las preguntas del final. Si son dos horas y cobrás tus clases a quince dólares, cada clase que no preparás te ahorra treinta. Con que SpanishCue te ahorre una sola preparación por mes, el plan mensual ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Qué tenés gratis y qué abre PRO",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "conserva ese precio en cada renovación, aunque el anual nuevo cueste más. Si ya sabés que vas a usar SpanishCue todo el año, esa es la diferencia concreta entre entrar ahora o después.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cómo pagás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cancelás desde Mi cuenta. Se frenan las renovaciones y el acceso sigue hasta que termina el período que pagaste. Ojo con un detalle: el precio fundador se conserva mientras la suscripción siga activa; si cancelás y volvés más adelante, pagás el precio de ese momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "La biblioteca sale de las clases particulares de Ale, el profesor que hace SpanishCue. Estas opiniones son de sus alumnos y hablan de esas clases, no de la plataforma, pero describen lo que pagás con PRO: clases preparadas de antemano, que exigen sin aburrir.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés alumnos de distintos niveles y temas a la vez.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Probalo antes de pagar un dólar",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás para explicar, practicar, escuchar y hacer hablar, qué hace bueno a cada uno y qué tenés gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La tabla gigante que el alumno mira sin leer, o la explicación que solo funciona si vos la decís en voz alta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Con material para explicar, practicar, escuchar y hacer hablar ya podés dar una clase completa. Si das clase online, que todo se vea bien en pantalla compartida es tan importante como el contenido.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. En SpanishCue tenés ${fichasGratis.length} fichas completas con soluciones, un conjugador de más de 1.200 verbos y ${FREE_PLAN_CLASSES} clases enteras en la cuenta gratis, sin tarjeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás de verdad para una clase completa",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Hay miles de materiales ELE dando vueltas y la mayoría resuelve una sola parte de la clase. Esta guía ordena el kit por tareas: qué material necesitás para explicar, practicar, escuchar, hacer hablar, dejar tarea y repasar, qué hace bueno a cada uno y qué parte podés tener gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Una clase de idiomas que funciona tiene seis momentos, aunque no siempre en el mismo orden. Para cada uno hay un tipo de material que ayuda y uno que estorba. Revisá tu carpeta con esta lista: lo que falte es lo que te hace preparar a último momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Qué materiales ELE tenés gratis en SpanishCue",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La capa suelta la podés armar sin pagar nada. En SpanishCue está abierta para cualquier profesor:",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Tenés alumnos de varios niveles y necesitás material de A1 a C2 en el mismo lugar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "No son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Preparás exámenes oficiales y necesitás su formato exacto.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Buscás un curso para que el alumno estudie sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Empezá por lo gratis",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Bajá una ficha para tu próximo alumno y, si querés ver la capa completa, abrí una clase entera desde la cuenta gratis, que no pide tarjeta. Con esas dos cosas vas a saber qué te falta en tu carpeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Sabés antes de abrirla qué va a poder hacer el alumno al terminar, en una frase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Podés saltar una parte, volver atrás o estirar la conversación sin romper la clase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una sesión completa, con objetivo, práctica corregida y cierre oral, que abrís y das sin preparar materiales aparte. Se diferencia de una ficha en que ya trae el orden de la clase y el momento de hablar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Solo si la leés de punta a punta sin mirar al alumno. Con cinco minutos de adaptación antes (elegir qué saltear, cambiar dos ejemplos, preparar una pregunta personal) la clase es tuya.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Usar una clase ya armada no es hacer trampa: es dejar de rehacer lo que ya existe para ocuparte de lo que solo vos podés hacer, que es escuchar al alumno. Esta guía explica qué tiene que traer una buena clase lista para enseñar y cómo adaptarla en cinco minutos para que no suene enlatada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una clase de español lista para enseñar es una sesión completa que abrís y das sin preparar materiales aparte. Trae un objetivo claro, una explicación corta, práctica que se corrige, un momento de escucha y un cierre donde el alumno habla. Se diferencia de una ficha en que ya tiene el orden de la clase: no tenés que decidir qué va primero ni rellenar los huecos con otra cosa.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Antes de confiarle una hora de clase a un material ajeno, revisá esto. Si falta alguna, vas a terminar preparando igual.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una clase lista no se da a ciegas. Se recorre rápido antes, con tu alumno en la cabeza. Cinco minutos alcanzan si sabés qué buscar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 1: mirá el objetivo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "¿Es lo que tu alumno necesita hoy? Si no, buscá otra clase. Si sí, seguí.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 2: decidí qué saltear.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si el alumno ya maneja la regla, la teoría puede ser un repaso de un minuto. Si es nueva, quedate ahí todo lo que haga falta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 3: elegí dos ejemplos para cambiar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si tu alumno es enfermera, el ejemplo del restaurante puede pasar al hospital. Lo decís en voz alta, no hace falta editar nada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 4: prepará una pregunta personal.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 5: pensá la tarea.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Durante la clase: la pantalla guía, vos decidís",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "La ventaja de una clase armada es que no tenés que pensar qué viene después. Eso te libera para lo importante.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Mirá al alumno, no la pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "La clase ya sabe qué sigue; vos ocupate de notar dónde se traba.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Usá los ejercicios como excusa para hablar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si una pregunta abre un tema que le interesa, quedate ahí. Es la mejor parte de la clase y no está en ningún guion.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Después: anotá una cosa",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Al terminar, anotá en una línea qué le costó al alumno y qué le gustó. La próxima clase lista que abras ya no es genérica: sabés qué estirar y qué saltear. Con SpanishCue podés además dejarle tarea y ver su progreso desde tu cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": ", y si buscás material suelto para complementar, tenés el",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Estas opiniones son de alumnos particulares de Ale, el profesor que hace SpanishCue, y hablan de sus clases, no de la plataforma. Las tres dicen lo mismo con otras palabras: lo que el alumno valora es que la clase se ajuste a él. Una clase lista para enseñar te da la base; el ajuste lo ponés vos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Querés una estructura que te deje improvisar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Trabajás solo con papel, sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Necesitás seguir al pie de la letra un libro o un examen oficial.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Probá la adaptación de cinco minutos hoy",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Abrí la clase de indefinido e imperfecto, que no pide cuenta, y hacé el ejercicio de los cinco minutos pensando en tu próximo alumno. Después dala. Vas a ver cuánto de la clase es tuya aunque no la hayas armado.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Cómo preparar una clase de español en 10 minutos: una hoja de plan para copiar, tres casos reales y qué hacer cuando no tenés ni 10 minutos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sí, si no empezás de cero. Los diez minutos son para decidir: el objetivo, la clase, qué saltear, la pregunta de entrada y el cierre. Si además tenés que buscar y armar el material, no alcanza ni una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Prepará una clase un nivel por debajo del que creés y tres preguntas de conversación. Si responde con soltura, subís en la misma clase. Tres respuestas te dicen más que un test.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sí. La hoja es la misma. Cambia el soporte: proyectás en vez de compartir pantalla, y si trabajás con papel, imprimís la ficha del tema.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "No. Funciona con cualquier material ya armado. Si querés probarlo con clases completas, la cuenta gratis de SpanishCue no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Abrí una clase de gramática completa y dala tal cual. Ya trae la secuencia, las preguntas y el cierre. Tu única decisión es el nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Diez minutos alcanzan para preparar una buena clase de español si dejás de fabricar material y te dedicás solo a decidir. Acá tenés una hoja de plan de diez preguntas cronometradas, tres casos reales y un plan para los días en que no tenés ni eso.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Si preparar te lleva una hora, casi seguro que no estás preparando: estás fabricando. Buscás un texto, armás diapositivas, inventás ejercicios y pensás preguntas desde cero. Eso no entra en diez minutos ni en treinta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Copiala en un papel o en una nota del teléfono y completala antes de cada clase. El ejemplo es de un alumno A2 que quiere hablar de su fin de semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Fijate que no hay ningún paso de «buscar» ni de «armar». Si en el minuto 2 no encontrás una clase que cubra el objetivo, el problema no es tu preparación: es que te falta material. Resolvelo una vez y no todos los días.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Es el caso más fácil. Ya sabés su nivel, qué le cuesta y de qué le gusta hablar. La hoja te lleva cinco minutos: elegís la clase siguiente en su recorrido, salteás lo que ya domina y preparás una pregunta sobre algo que te contó la semana pasada. Esa pregunta vale más que cualquier calentamiento genérico.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Elegí la clase por el nivel del alumno más flojo y prepará la conversación para el más fuerte. En el minuto 7 pensá una tarea con dos versiones: la simple («contá qué hiciste») y la exigente («contá qué hiciste y qué harías distinto»). Todos trabajan sobre lo mismo, cada uno a su altura.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "No prepares una clase de diagnóstico: prepará una clase normal un nivel por debajo de lo que te dijo y tres preguntas de conversación de dificultad creciente. En los primeros minutos escuchás cómo responde y decidís si subís. Así la primera clase ya es una clase de verdad, no un examen.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Cuando no tenés ni 10 minutos",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Probalo con la clase de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": ", que se abre sin cuenta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Si siempre te sobra la mitad, preparás el doble de lo necesario.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sin las tres frases finales, el alumno no sabe qué aprendió y vos no sabés qué preparar la próxima vez.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "La hoja funciona con cualquier material ya armado. Si no tenés uno, SpanishCue es una biblioteca de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": ". Para el material suelto, tenés las",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Trabajás con adultos, online o con proyector.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Ya tenés material ordenado o estás dispuesto a tenerlo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Querés crear todo tu material desde cero: eso lleva horas, y está bien que las lleve.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Seguís un libro de texto al pie de la letra: ahí la clase ya está decidida.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Probá la hoja con tu próxima clase",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Copiá la hoja, abrí una clase ya armada y cronometrá los diez minutos. Si la clase de indefinido e imperfecto encaja con tu próximo alumno, empezá por ahí: no pide cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Un profesor realmente muy bueno, que se ajusta a lo que le pedís, pero para mí lo más importante es que sus clases se disfrutan y siempre siento que podemos tener conversaciones divertidas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Conexión estable, auriculares con micrófono, una cámara y material que se lea bien en pantalla compartida. Con eso ya podés dar una clase completa; lo demás mejora la experiencia pero no es imprescindible.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Sí. En SpanishCue tenés fichas con soluciones, un conjugador y actividades sin registro, y la cuenta gratis, sin tarjeta, incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Menos explicación en pantalla y más preguntas abiertas que lleguen a su vida. Una buena regla: si vos hablás más de la mitad del tiempo, el material está haciendo poco.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Para dar clases de español online no hace falta un estudio ni diez programas abiertos. Hacen falta cinco capas bien resueltas: equipo, material para la pantalla, audio, interacción y seguimiento. Esta guía separa lo imprescindible de lo que podés sumar después.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Empezá por la columna de lo imprescindible. Cuando eso funciona sin pensar, sumá de la otra columna solo lo que te resuelva un problema concreto.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Si querés sumar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "La mayoría de los profes que pasan a dar clases online invierten primero en el micrófono y la cámara, y está bien. Pero el alumno pasa la hora mirando otra cosa: lo que vos compartís. Y ahí es donde más se nota la improvisación.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "abrís la clase en una pestaña, la recorrés en cinco minutos y anotás una pregunta personal para tu alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "charlan dos minutos con la cámara y sin compartir nada. Ahí escuchás cómo llega.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "compartís la pestaña. La pantalla lleva el orden; vos corregís, preguntás y decidís qué saltear.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "dejás de compartir y volvés a la cámara. El alumno te cuenta en tres frases qué puede decir ahora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "mandás la tarea y anotás en una línea qué le costó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Para verlo funcionando, abrí la clase de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Material que tenés que explicar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "En una clase online el silencio incomoda, y la tentación es llenarlo. Dejá que el alumno lo llene.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "mundos 3D de conversación que el alumno recorre desde su navegador, y desde tu cuenta podés dejar tareas y ver el progreso de cada alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": ". Y para material suelto, tenés las",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Empezás a dar clases de español online o querés ordenar cómo las das.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Trabajás con adultos, en clases particulares o grupos chicos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Sentís que preparás mucho y la clase igual sale improvisada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Buscás una comparación de plataformas de videollamada: acá no las nombramos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Probá una clase hecha para la pantalla",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "La mejor forma de ver si tu kit está completo es dar una clase con material pensado para compartir. La de indefinido e imperfecto no pide cuenta: compartila en tu próxima videollamada y fijate qué capa te falta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Usos estilísticos, cambios de registro, variedades del español (tú, vos, usted, ustedes, vosotros).",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Sí, con cuidado. Una clase de un nivel por debajo sirve para repasar o para un día de cansancio; una de un nivel por arriba sirve si la usás solo para la conversación. Lo que no conviene es saltar dos niveles.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "«Contar un viaje» define mejor la clase que «A2». Buscá material que lleve a ese objetivo dentro del nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "tenés además fichas, ejercicios y preguntas de conversación para cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Para ver cómo es una clase de nivel A2, abrí la de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Querés elegir material con un criterio claro y no por intuición.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Empezás a dar clases y necesitás una referencia rápida de cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Necesitás el temario exacto de un examen oficial.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Buscás un curso para aprender solo, sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Empezá por el nivel de tu próximo alumno",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Buscá en la tabla el nivel de la persona con la que tenés clase mañana, leé su fila y elegí el material con esa lista en la cabeza. Si es A2, la clase de indefinido e imperfecto ya está lista y no pide cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }

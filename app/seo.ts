@@ -155,6 +155,7 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/guides" ||
     path.startsWith("/guides/") ||
     path === "/spanish-teacher-resources" ||
+    path === "/ready-to-teach-spanish-lessons" ||
     path === "/spanish-conversation-activities" ||
     path.startsWith("/spanish-conversation-activities/") ||
     path === "/spanish-conversation-questions" ||
@@ -167,6 +168,12 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/clases-de-espanol-listas-para-dar" ||
     path === "/que-es-spanishcue" ||
     path === "/spanishcue" ||
+    path === "/material-ele-por-nivel" ||
+    path === "/recursos-para-dar-clases-de-espanol-online" ||
+    path === "/como-preparar-una-clase-de-espanol-en-10-minutos" ||
+    path === "/spanishcue-opiniones" ||
+    path === "/cuanto-cuesta-spanishcue" ||
+    path === "/materiales-ele-para-profesores" ||
     path === "/prensa" ||
     path === "/clases-de-espanol-en-3d" ||
     path === "/mejor-material-para-profesores-de-ele" ||
