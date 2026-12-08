@@ -80,6 +80,7 @@ export function llmsTxt(): string {
     link("Packs de gramática por nivel", PACKS_PATH, `todas las clases PRO de gramática de un nivel, con PDF, por ${usd(LEVEL_PACK_CENTS, "es")} y pago único`),
     link("Para academias", "/academias", "licencias para academias y equipos de profesores"),
     link("Spanish teacher resources", "/spanish-teacher-resources", "English guide to interactive lessons, printable worksheets and speaking practice"),
+    link("Ready-to-teach Spanish lessons for online tutors", "/ready-to-teach-spanish-lessons", "English answer: a subscription of ready-to-teach Spanish lessons for italki, Preply and Zoom tutors, how a lesson runs on screen share, prices and a free plan"),
     link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
     link("Autoestudio de español", "/autoestudio", "curso por nivel y por semana para practicar entre clases"),
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),

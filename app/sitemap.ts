@@ -64,6 +64,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/para-profesores", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aprender-espanol", priority: 0.8, changeFrequency: "monthly" },
   { path: "/spanish-teacher-resources", priority: 0.9, changeFrequency: "weekly", lastModified: "2026-12-02" },
+  { path: "/ready-to-teach-spanish-lessons", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/lp/spanish-teacher-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: "/lp/online-spanish-teaching-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: CONVERSATION_HUB_PATH, priority: 0.9, changeFrequency: "weekly" },
