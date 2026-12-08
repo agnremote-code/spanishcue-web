@@ -106,6 +106,8 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/material-ele-por-nivel", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/recursos-para-dar-clases-de-espanol-online", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/como-preparar-una-clase-de-espanol-en-10-minutos", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue-opiniones", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
