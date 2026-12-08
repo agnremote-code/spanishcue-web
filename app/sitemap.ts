@@ -1,4 +1,5 @@
 import { PAU_MODIFIED, PAU_PATH } from "./pau-2027/data";
+import { INFOGRAFIAS_DATE, INFOGRAFIAS_PATH, infografiaPath, infografias } from "./infografias/data";
 import { COMPARATIVAS_DATE, COMPARATIVAS_PATH, comparativaPaths } from "./comparativas/data";
 import { isPrunedNoindexPath, isPrunedPath } from "./seo-prune";
 import type { MetadataRoute } from "next";
@@ -156,6 +157,8 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/free-spanish-lesson", priority: 0.7, changeFrequency: "monthly" },
   { path: "/online-spanish-teaching-resources", priority: 0.6, changeFrequency: "monthly" },
   { path: "/sistema-verbal", priority: 0.6, changeFrequency: "monthly" },
+  { path: INFOGRAFIAS_PATH, priority: 0.6, changeFrequency: "monthly", lastModified: INFOGRAFIAS_DATE },
+  ...infografias.map((item) => ({ path: infografiaPath(item), priority: 0.7, changeFrequency: "monthly" as Frequency, lastModified: INFOGRAFIAS_DATE })),
   { path: "/material-ele/conjugador-para-tu-web", priority: 0.75, changeFrequency: "monthly" },
   { path: "/autoestudio", priority: 0.7, changeFrequency: "monthly" },
   ...autoestudioLevelPaths.map((path) => ({ path, priority: 0.6, changeFrequency: "monthly" as Frequency })),
@@ -181,6 +184,7 @@ function pageMedia(path: string, lessonIds: readonly number[]): Media {
 const mediaByPath = new Map<string, Media>([...temaPages, ...temaLevelPages].map((page) => [page.path, pageMedia(page.path, page.lessonIds)]));
 for (const page of [...elePages, ...guiaPages]) mediaByPath.set(page.path, pageMedia(page.path, page.lessonIds));
 for (const page of plantillas) mediaByPath.set(page.path, { images: [canonicalUrl(plantillaFiles(page.slug).preview)] });
+for (const item of infografias) mediaByPath.set(infografiaPath(item), { images: [canonicalUrl(item.image.webp), canonicalUrl(item.image.png)] });
 mediaByPath.set(PLANTILLAS_PATH, { images: plantillas.map((page) => canonicalUrl(plantillaFiles(page.slug).preview)) });
 
 function entry(path: string, priority: number, changeFrequency: Frequency, lastModified?: string, media?: Media): Entry {

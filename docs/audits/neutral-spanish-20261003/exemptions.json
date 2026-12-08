@@ -16626,6 +16626,30 @@
       "text": "Probá una clase con tu próximo alumno",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Afirmativo y negativo (habla, hablá, no hables)",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "¿Por qué aparece «hablá» en el imperativo?",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Es el imperativo de vos, que se usa en Argentina, Uruguay, Paraguay y Centroamérica. SpanishCue muestra vos junto a tú en todas sus tablas de conjugación.",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Conjugador de verbos con vos",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
     }
   ]
 }
