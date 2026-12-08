@@ -41,3 +41,4 @@
 .pricing-more{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;width:min(1120px,calc(100% - 40px));margin:34px auto 0;padding-top:22px;border-top:1px solid #ffffff18}
 .pricing-more a{color:#bfd6ec;font-size:13.5px;font-weight:700;text-decoration:none}.pricing-more a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){.pricing-grid.pricing-grid-three{grid-template-columns:1fr;max-width:480px}.pricing-grid-three>article.pricing-pro{order:-2}.pricing-grid-three>article.pricing-monthly{order:-1}}
+.pricing-invite.is-invited{display:block}

@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
 import { headers } from "next/headers";
+import { referralCodeFromCookie } from "../referrals-server";
+import { REFERRAL_HALF_CENTS } from "../promo-config";
 import CheckoutButton from "../acceso/CheckoutButton";
 import { emailFromHeaders, fullAccessFromHeaders, signedInFromHeaders } from "../access-policy";
 import LanguageSwitcher from "../i18n/LanguageSwitcher";
@@ -55,6 +57,8 @@ export default async function PricingPage() {
   const cardCheckoutLive = checkoutLive && paddleReady(paddleConfig(env));
   const priceLabel = checkoutLive && !cardCheckoutLive ? usd(Math.round(config.founderOffer.priceUsd * 100), es ? "es" : "en") : usd(MONTHLY_CENTS, es ? "es" : "en");
   const accountEmail = emailFromHeaders(requestHeaders) || "";
+  // «Trae a un colega»: a visitor who came through a colleague's link sees the half-price first month (the checkout applies it).
+  const invited = Boolean(referralCodeFromCookie(requestHeaders.get("cookie")));
   // The annual the checkout charges now: US$99 for new buyers once the founder price closes (Ale, 2026-12-03).
   const annualCents = annualCentsAt();
   const annual = annualLabels(annualCents, es ? "es" : "en");
@@ -97,7 +101,7 @@ export default async function PricingPage() {
           <ul>{proFeatures.map((item) => <li key={item}>✓ {item}</li>)}</ul>
           {fullAccess ? <Link className="pricing-open-library" href="/">{es ? "Abrir mi biblioteca" : "Open my library"} →</Link> : <CheckoutButton signedIn={signedIn} returnTo="/" variant="plan" plan="monthly" />}
           <p className="pricing-fine">{es ? "Se renueva cada mes. Precio final, impuestos incluidos." : "Renews every month. Final price, taxes included."}</p>
-          {!fullAccess && <p id="invitacion" className="pricing-invite">{es ? "Te invitó un colega: pagas tu primer mes y el segundo es gratis (suscripción mensual con tarjeta)." : "A colleague invited you: pay your first month and the second one is free (monthly card subscription)."}</p>}
+          {!fullAccess && <p id="invitacion" className={`pricing-invite${invited ? " is-invited" : ""}`}>{es ? `Te invitó un colega: tu primer mes cuesta ${usd(REFERRAL_HALF_CENTS, "es")}, la mitad. Después ${usd(MONTHLY_CENTS, "es")}/mes con tarjeta.` : `A colleague invited you: your first month costs ${usd(REFERRAL_HALF_CENTS, "en")}, half price. Then ${usd(MONTHLY_CENTS, "en")}/month by card.`}</p>}
         </article>
 
         <article className="pricing-pro">
