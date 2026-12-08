@@ -71,6 +71,8 @@ function fixMaterials(root: THREE.Object3D) {
     else { m.transparent = false; m.depthWrite = true; m.alphaTest = 0; }
     m.metalness = 0;
     if (/body|skin/.test(name)) m.roughness = 0.55;
+    // Teeth a little warm and not glassy (pure white wet teeth read as dentures).
+    if (/teeth/.test(name)) { m.roughness = 0.38; m.color.set('#efe4d6'); }
   });
 }
 
@@ -240,6 +242,90 @@ function dyed(base: THREE.MeshStandardMaterial, top: string, bottom: string) {
   });
 }
 
+// ------------------------------------------------------------ finishes
+// What keeps the cast from reading as mannequins: skin that lets light bleed
+// past the shadow line and has a soft sheen, wet eyes with a catchlight and a
+// real iris colour, and hair whose strands show instead of a solid shell.
+// The real bodies only exist on desktop (every world passes `!low` to
+// enableRealPeople), so these heavier materials never reach phones.
+
+/** Light that enters the skin comes out past the shadow line, reddened: a wrapped diffuse term on top of the physical one. */
+const SKIN_SCATTER = /* glsl */ `
+uniform vec3 uScatter;
+void RE_Direct_Skin( const in IncidentLight directLight, const in vec3 geometryPosition, const in vec3 geometryNormal, const in vec3 geometryViewDir, const in vec3 geometryClearcoatNormal, const in PhysicalMaterial material, inout ReflectedLight reflectedLight ) {
+  RE_Direct_Physical( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight );
+  float ndl = dot( geometryNormal, directLight.direction );
+  float wrap = clamp( ( ndl + 0.5 ) / 1.5, 0.0, 1.0 ) - saturate( ndl );
+  reflectedLight.directDiffuse += directLight.color * wrap * uScatter * BRDF_Lambert( material.diffuseColor );
+}
+#undef RE_Direct
+#define RE_Direct RE_Direct_Skin
+`;
+
+function physicalFrom(src: THREE.MeshStandardMaterial, extra: THREE.MeshPhysicalMaterialParameters) {
+  return new THREE.MeshPhysicalMaterial({
+    name: src.name, map: src.map, normalMap: src.normalMap, normalScale: src.normalScale.clone(), color: src.color.clone(),
+    side: src.side, transparent: src.transparent, depthWrite: src.depthWrite, alphaTest: src.alphaTest, metalness: 0, ...extra,
+  });
+}
+
+/** Photographed skin, toned to the person, with scattering, a soft sheen and the photo's own relief as fine bumps. */
+function skinFinish(src: THREE.MeshStandardMaterial, map: THREE.Texture, tone: THREE.Color, dark: boolean) {
+  const m = physicalFrom(src, {
+    map, color: tone, roughness: dark ? 0.5 : 0.52, specularIntensity: dark ? 0.5 : 0.6,
+    sheen: dark ? 0.2 : 0.35, sheenRoughness: 0.55, sheenColor: new THREE.Color(dark ? '#6e5a52' : '#ffd2c0'),
+    bumpMap: map, bumpScale: 0.9,
+  });
+  const scatter = new THREE.Color(dark ? '#3a1d14' : '#a8422a');
+  m.onBeforeCompile = shader => {
+    shader.uniforms.uScatter = { value: scatter };
+    shader.fragmentShader = shader.fragmentShader.replace('#include <lights_physical_pars_fragment>', `#include <lights_physical_pars_fragment>\n${SKIN_SCATTER}`);
+  };
+  m.customProgramCacheKey = () => 'piel-real';
+  return m;
+}
+
+// Iris colours: mostly browns, the lighter ones only for lighter skins.
+const IRIS_DARK = ['#3b2414', '#4a2c17', '#2e1c10', '#553420'];
+const IRIS_LIGHT = ['#4a2c17', '#5c3a1e', '#6b5a2e', '#4f6a3a', '#45657e', '#3b2414', '#5a6e7a'];
+
+/** Wet eyes: the photo's red iris recoloured to a real one, a clear coat, and a small catchlight that always faces the camera. */
+function eyeFinish(src: THREE.MeshStandardMaterial, iris: string) {
+  return variant(`ojos|${src.uuid}|${iris}`, () => {
+    const m = physicalFrom(src, { roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.03, specularIntensity: 0.8 });
+    const uIris = { value: new THREE.Color(iris) };
+    m.onBeforeCompile = shader => {
+      shader.uniforms.uIris = uIris;
+      shader.fragmentShader = shader.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uIris;')
+        .replace('#include <map_fragment>', `#include <map_fragment>
+          vec3 eyeC = diffuseColor.rgb;
+          float eyeSat = max( eyeC.r, max( eyeC.g, eyeC.b ) ) - min( eyeC.r, min( eyeC.g, eyeC.b ) );
+          float eyeIris = smoothstep( 0.06, 0.2, eyeSat );
+          float eyeLum = dot( eyeC, vec3( 0.2126, 0.7152, 0.0722 ) );
+          diffuseColor.rgb = mix( mix( eyeC, vec3( eyeLum ), 0.6 ) * 1.08, uIris * clamp( eyeLum * 35.0, 1.5, 5.0 ), eyeIris );`)
+        .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+          vec3 eyeR = reflect( - normalize( vViewPosition ), normal );
+          totalEmissiveRadiance += vec3( smoothstep( 0.965, 0.985, dot( eyeR, normalize( vec3( -0.3, 0.45, 0.85 ) ) ) ) * 0.9 );`);
+    };
+    m.customProgramCacheKey = () => 'ojos-reales';
+    return m;
+  });
+}
+
+/** Hair in the person's colour, its strands in relief and a soft sheen, never a pitch-black shell. */
+function hairFinish(src: THREE.MeshStandardMaterial, hair: string) {
+  return variant(`pelo|${src.uuid}|${hair}`, () => {
+    // Black hair is never pitch black: a floor keeps the strands of the photo visible.
+    const colour = new THREE.Color(hair).multiplyScalar(2.6);
+    const floor = 0.05 - Math.max(colour.r, colour.g, colour.b);
+    if (floor > 0) colour.addScalar(floor * 0.8);
+    return physicalFrom(src, {
+      color: colour, roughness: 0.5, specularIntensity: 0.55, bumpMap: src.map, bumpScale: 2,
+      sheen: 0.3, sheenRoughness: 0.4, sheenColor: new THREE.Color(hair).multiplyScalar(3).lerp(new THREE.Color('#d8c4a8'), 0.35),
+    });
+  });
+}
+
 const maskedGeometry = new Map<string, THREE.BufferGeometry>();
 /** The body without the skin its clothes cover (so it never pokes through them). Shares every vertex buffer with the original. */
 function uncovered(geometry: THREE.BufferGeometry, bits: number) {
@@ -283,10 +369,16 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   const mean = cat.pieles[w.skin] ?? cat.pieles[w.skin.replace(/^[a-z]+_/, 'young_')];
   const want = new THREE.Color(L.skin), have = new THREE.Color().setRGB(mean[0], mean[1], mean[2], THREE.SRGBColorSpace);
   const tone = new THREE.Color(clamp(want.r / have.r, 0.45, 1.25), clamp(want.g / have.g, 0.45, 1.25), clamp(want.b / have.b, 0.45, 1.25));
-  body.material = variant(`${w.body}|${w.skin}|${L.skin}`, () => {
-    const m = (body.material as THREE.MeshStandardMaterial).clone();
-    m.map = skinTexture(w.skin); m.color.copy(tone);
-    return m;
+  // Poster skin colours are more saturated than skin: keep their brightness, take only part of their hue (else faces turn orange).
+  const grey = (tone.r + tone.g + tone.b) / 3;
+  tone.setRGB(grey + (tone.r - grey) * 0.45, grey + (tone.g - grey) * 0.45, grey + (tone.b - grey) * 0.45);
+  const darkSkin = w.body.endsWith('afr');
+  body.material = variant(`${w.body}|${w.skin}|${L.skin}`, () => skinFinish(body.material as THREE.MeshStandardMaterial, skinTexture(w.skin), tone, darkSkin));
+  // The person's own eye colour.
+  const iris = pick(darkSkin ? IRIS_DARK : IRIS_LIGHT, L.seed * 7 + 3);
+  model.traverse(o => {
+    const mesh = o as THREE.Mesh;
+    if (mesh.isMesh && /low-poly/i.test((mesh.material as THREE.Material).name)) mesh.material = eyeFinish(mesh.material as THREE.MeshStandardMaterial, iris);
   });
 
   // Clothes, shoes and hair ride the body's own skeleton.
@@ -305,7 +397,7 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   };
   wear(outfit, m => dyed(m, L.topColor, L.top === 'dress' ? L.topColor : L.bottomColor));
   wear(shoes, m => m);
-  if (hair) wear(hair, m => variant(`${m.uuid}|${L.hairColor}`, () => { const c = m.clone(); c.color.set(L.hairColor).multiplyScalar(2.6); return c; }));
+  if (hair) wear(hair, m => hairFinish(m, L.hairColor));
 
   const build = L.build === 'heavy' ? 1.16 : L.build === 'slim' ? 0.95 : L.build === 'athletic' ? 1.04 : 1;
   // A world may ask for its own finish (a soul made of light): it gets every material of the real body.

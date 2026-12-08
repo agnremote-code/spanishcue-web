@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale) under his standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of «Preguntas que dan ganas de hablar» (ID 11), rebuilt as an A0–C2 classic on the escenas engine.",
+  "additions": [
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Short questions to talk about your life: your day, your people, your city, what you like and what you dream about."
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My day"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "At what hour of the day do you feel most like yourself?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What do you take off first when you get home: shoes, watch or worries?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Which day of the week has a special colour for you?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Whose voice are you happy to hear almost every day?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What small thing makes you happy today?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My favorite moment is…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Every day…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "It makes me happy…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My people"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Who in your family makes you cry with laughter?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Which of your friendships is older than your phone?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Who finds out about your good news first?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Which grandparent or older neighbour teaches you something important?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What family dish does nobody else cook the same way?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My … is very…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I have known … since…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I admire … because…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Food and flavors"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What flavour is, for you, the taste of home?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What can you cook without looking at a recipe?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What food is your hug on a grey day?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What new flavour did you discover this year?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What foreign dish makes you curious and scared at the same time?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "It reminds me of…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "When I am sad I eat…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I want to try…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My city"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Where do you sit in your city to watch people?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What sounds of your street do you know by heart?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Which street do you walk down when you want to think?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What would you change in your neighborhood?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What place in your city is not in the guidebooks but should be?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I really like…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "From my window I hear…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "Things I like"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What music plays in your home on Saturdays?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What is a perfect Sunday, with no clock, like for you?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What old object in your home will you never throw away?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What colour represents you today?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What series or movie do you watch many times?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I sing…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "On my day off…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "It is special because…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My dreams"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What country calls you even though you do not know it?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What language do you want to speak very well?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What is your dream house like?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What new thing do you want to be able to do before December?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "What job is your dream?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "I want to visit…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "My ideal house has…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a0.mjs",
+      "text": "This year I want…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "You talk about your habits, important people, your free time and what you would like to do."
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "My habits"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What small luxury do you allow yourself at weekends?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you do in the last ten minutes before sleeping?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What small habit changed your week?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you see from the window on your daily route?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you always do when it rains?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "On Sundays I usually…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Before sleeping…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I want to start…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Friends and neighbors"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Who knows your secrets without being family?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What simple plan with friends makes you very happy?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you know about your neighbours, and what do they know about you?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which friend lives far away, and how do you talk?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What small gift made you cry with emotion?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I met him or her at…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "With my neighbors…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "They gave me…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Shopping and money"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What small purchase makes your whole week happier?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What product from your country do you look for when you are far away?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What shop in your neighbourhood would you like to save?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which purchase was a mistake, and which one was a great choice?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What are you saving for now, even if it is a little?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I spend money on…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I prefer… because…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "To save…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Short trips"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What place near your city do you visit to rest?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What strange object do you pack out of habit?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which landscape gives you more energy: sea, mountains or city?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which famous person would you take a road trip with?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you keep from each trip: photos, objects or stories?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "To rest I go to…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I always carry…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I prefer… because…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Screens and free time"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "At what moment of the day do you put your phone away?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which app would you delete to have more time?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What do you discover when the internet goes off at home?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What sport or activity do you do to move?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What childhood activity do you want to take up again?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I use my phone…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Without internet…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I want to start…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Plans and wishes"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What little plan do you have to treat yourself this week?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Which part of your routine would you swap for something more fun?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "In what kind of place do you imagine yourself at seventy?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What special celebration are you waiting for?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "What promise from this year can you still keep?"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I am going to…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "I would like…"
+    },
+    {
+      "path": "app/advanced-conversation/content/a1.mjs",
+      "text": "Before the end of the year…"
+    }
+  ]
+}
