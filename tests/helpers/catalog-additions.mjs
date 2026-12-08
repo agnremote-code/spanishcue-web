@@ -92,7 +92,7 @@ const additions = [
   },
   {
     // 2026-12-03: Mi mascota manda (A0–C2), a weekly new classic on the escenas engine (app/clasicas-ui/escenas), question banks like IDs 246–255.
-    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$|public\/conversation-previews\/290\.mp4$)/,
+    id:290,path:'/mi-mascota-manda',files:/^(?:app\/mi-mascota-manda\/|public\/conversation-classics\/mi-mascota-manda\.webp$|scripts\/covers\/art\/mi-mascota-manda\.webp$|public\/conversation-previews\/290\.mp4$|docs\/audits\/lo-que-de-verdad-importa-english-additions-20261208\.json$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
