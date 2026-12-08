@@ -16,6 +16,7 @@ import {
   usd,
 } from "../site-facts";
 import styles from "../growth/growth.module.css";
+import ele from "../material-ele/material-ele.module.css";
 
 /**
  * Page for the query «material ELE por nivel A1–C2» (Ale, 2026-12-08:
@@ -190,9 +191,10 @@ export default function Page() {
           <section className={styles.section} aria-labelledby="resumen-title">
             <h2 id="resumen-title">El material ELE por nivel, en una tabla</h2>
             <div className={styles.panel}>
-              <table style={{ width: "100%", borderCollapse: "collapse" }}>
+              <div className={ele.tableWrap}>
+              <table className={ele.compare}>
                 <thead>
-                  <tr><th style={{ textAlign: "left" }}>Nivel</th><th style={{ textAlign: "left" }}>El alumno puede…</th><th style={{ textAlign: "left" }}>Clases en SpanishCue</th></tr>
+                  <tr><th scope="col">Nivel</th><th scope="col">El alumno puede…</th><th scope="col">Clases en SpanishCue</th></tr>
                 </thead>
                 <tbody>
                   {levels.map((level) => (
@@ -200,6 +202,7 @@ export default function Page() {
                   ))}
                 </tbody>
               </table>
+              </div>
               <p style={{ marginTop: 14 }}>Algunas clases sirven para dos niveles, por eso la suma de la columna puede superar el total de la biblioteca.</p>
             </div>
           </section>

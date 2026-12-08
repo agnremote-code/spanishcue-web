@@ -20,6 +20,7 @@ import {
   usd,
 } from "../site-facts";
 import styles from "../growth/growth.module.css";
+import ele from "../material-ele/material-ele.module.css";
 
 /**
  * Page for the query «cuánto cuesta SpanishCue» (Ale, 2026-12-08: keyword 4
@@ -217,9 +218,10 @@ export default function CuantoCuestaSpanishCuePage() {
           <section className={styles.section} id="en-pocas-palabras" aria-labelledby="resumen-title">
             <h2 id="resumen-title">Cuánto cuesta SpanishCue, en una tabla</h2>
             <div className={styles.panel}>
-              <table style={{ width: "100%", borderCollapse: "collapse" }}>
+              <div className={ele.tableWrap}>
+              <table className={ele.compare}>
                 <thead>
-                  <tr><th style={{ textAlign: "left" }}>Plan</th><th style={{ textAlign: "left" }}>Precio</th><th style={{ textAlign: "left" }}>Qué incluye</th></tr>
+                  <tr><th scope="col">Plan</th><th scope="col">Precio</th><th scope="col">Qué incluye</th></tr>
                 </thead>
                 <tbody>
                   <tr><td>Gratis</td><td>US$0, sin tarjeta</td><td>{FREE_PLAN_CLASSES} clases completas y {FREE_PLAN_3D_WORLDS} mundo 3D</td></tr>
@@ -227,6 +229,7 @@ export default function CuantoCuestaSpanishCuePage() {
                   <tr><td>PRO anual</td><td>{p.annual} por año</td><td>Lo mismo que el mensual, {p.saving}% más barato</td></tr>
                 </tbody>
               </table>
+              </div>
               <p style={{ marginTop: 14 }}>Los dos planes PRO abren exactamente lo mismo. La única diferencia es cada cuánto pagás y cuánto ahorrás.</p>
             </div>
           </section>
