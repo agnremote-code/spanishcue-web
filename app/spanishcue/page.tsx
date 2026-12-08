@@ -11,15 +11,11 @@ import { immersiveWorldGameByLessonId } from "../resource-seo";
 import { SITE_ORIGIN } from "../seo";
 import {
   ANNUAL_CENTS,
-  DAY_PASS_CENTS,
-  DAY_PASS_HOURS,
   FOUNDER_LIMIT,
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
-  LEVEL_PACK_CENTS,
   MONTHLY_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
-  QUARTERLY_CENTS,
   SITE_CLASS_COUNT,
   amount,
   annualCentsAt,
@@ -143,7 +139,6 @@ function jsonLd(nowMs: number, faq: { question: string; answer: string }[]) {
     { "@type": "Offer", name: "Cuenta gratis", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock", url: `${SITE_ORIGIN}${FREE_CLASS_HREF}` },
     offer("SpanishCue PRO mensual", MONTHLY_CENTS, "mes", "P1M"),
     offer("SpanishCue PRO anual", annualCentsAt(nowMs), "año", "P1Y"),
-    offer("SpanishCue PRO 3 meses", QUARTERLY_CENTS, "3 meses", "P3M"),
   ];
   return {
     "@context": "https://schema.org",
@@ -280,10 +275,10 @@ export default function SpanishCuePage() {
             <h2 id="precio-title">Cuánto cuesta SpanishCue</h2>
             <div className={styles.panel}>
               <p><strong>Gratis.</strong> La cuenta gratis no pide tarjeta. Incluye {FREE_PLAN_CLASSES} clases completas y {FREE_PLAN_3D_WORLDS} mundo 3D de conversación, para probar con alumnos reales antes de decidir.</p>
-              <p><strong>PRO.</strong> Abre toda la biblioteca. Cuesta {usd(MONTHLY_CENTS, "es")} por mes o {price.annual} por año. El anual sale primero en la página de precios porque es el más barato por clase. También hay un plan de 3 meses por {usd(QUARTERLY_CENTS, "es")}.</p>
+              <p><strong>PRO.</strong> Abre toda la biblioteca. Cuesta {usd(MONTHLY_CENTS, "es")} por mes o {price.annual} por año. El anual sale primero en la página de precios porque es el más barato por clase.</p>
               <p><strong>Precio fundador.</strong> {price.founder}</p>
               <p><strong>Garantía.</strong> Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué.</p>
-              <p><strong>Otras opciones.</strong> Un pase de {DAY_PASS_HOURS} horas por {usd(DAY_PASS_CENTS, "es")} y packs de gramática por nivel por {usd(LEVEL_PACK_CENTS, "es")}, con un solo pago. Pagás con tarjeta o PayPal. El detalle de cada plan está en <Link className={styles.textLink} href="/pricing">la página de precios</Link>.</p>
+              <p><strong>Cómo pagás.</strong> Con tarjeta o PayPal. El detalle de cada plan está en <Link className={styles.textLink} href="/pricing">la página de precios</Link>.</p>
             </div>
           </section>
 

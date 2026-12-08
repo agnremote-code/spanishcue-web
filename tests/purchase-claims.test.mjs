@@ -653,3 +653,18 @@ test('retry repairs a payment saved just before access grant failed', async () =
   assert.equal(sqlite.prepare("SELECT event_name FROM billing_outbox_events").get()?.event_name, 'first_subscription_paid');
   sqlite.close();
 });
+
+test('Paddle subscription.created can add the subscription id after the checkout stored the transaction id (2026-12-05)', async () => {
+  const claims = await claimModule();
+  const sqlite = await database();
+  const db = asD1(sqlite);
+  const claim = await claims.createPurchaseClaim(db, { environment: 'live', offerCode: 'founder-1000-usd15-monthly', returnTo: '/', secret: claims.newClaimSecret() });
+  await claims.markPurchaseCheckout(db, claim.claimId, 'paddle', { paymentId: 'txn_guest' });
+  await claims.markPurchaseCheckout(db, claim.claimId, 'paddle', { subscriptionId: 'sub_guest' });
+  const row = sqlite.prepare('SELECT provider_payment_id p, provider_subscription_id s, status FROM billing_purchase_claims WHERE claim_id = ?').get(claim.claimId);
+  assert.deepEqual({ ...row }, { p: 'txn_guest', s: 'sub_guest', status: 'checkout' });
+  // A different id is still refused.
+  await assert.rejects(claims.markPurchaseCheckout(db, claim.claimId, 'paddle', { subscriptionId: 'sub_other' }), /purchase_checkout_changed/);
+  await assert.rejects(claims.markPurchaseCheckout(db, claim.claimId, 'paddle', { paymentId: 'txn_other' }), /purchase_checkout_changed/);
+  sqlite.close();
+});

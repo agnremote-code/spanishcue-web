@@ -14,6 +14,21 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-08: Habla ya 2 · En el restaurante (ID 295, A0–A1), second PRO class of the survival series («Supervivencia · Intensivo»), same engine as 294.
+    id:295,path:'/habla-ya-restaurante',files:/^(?:app\/habla-ya-restaurante\/|public\/conversation-classics\/habla-ya-restaurante\.webp$|scripts\/covers\/art\/habla-ya-restaurante\.webp$|public\/conversation-previews\/295\.mp4$|docs\/audits\/habla-ya-restaurante-english-additions-20261208\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:295,')&&line.includes('path:"/habla-ya-restaurante"')?[i]:[]);
+        assert.equal(at.length,1,'one habla-ya-restaurante catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',293,294,295],',',293,294],']],
+      'app/conversation-preview-videos.ts':[[',293,294,295]);',',293,294]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/habla-ya-restaurante-english-additions-20261208.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 379);','assert.equal(lessons.length, 378);'],['293,294,295,216].includes(lesson.id)','293,294,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,49);","l.levels?.includes('A0')).length,48);"],['assert.equal(a1Lessons.length, 130);','assert.equal(a1Lessons.length, 129);'],["relative.startsWith('app/habla-ya-restaurante/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/372(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/371(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-08: Habla ya 1 · Presentarte (ID 294, A0–A1), first PRO class of the «Habla ya» survival-Spanish series (app/clasicas-ui/habla-ya), one mission per class.
     id:294,path:'/habla-ya-presentarte',files:/^(?:app\/habla-ya-presentarte\/|app\/clasicas-ui\/habla-ya\/|public\/conversation-classics\/habla-ya-presentarte\.webp$|scripts\/covers\/art\/habla-ya-presentarte\.webp$|scripts\/qa-habla-ya-browser\.mjs$|public\/conversation-previews\/294\.mp4$|docs\/audits\/habla-ya-presentarte-english-additions-20261208\.json$)/,
     edits:{
@@ -953,7 +968,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -964,7 +979,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

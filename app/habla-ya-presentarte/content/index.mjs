@@ -7,6 +7,8 @@
 const t = (es, en) => ({ es, en });
 // An option of «Arma tu frase»: a full first-person sentence, with its feminine form when it changes.
 const o = (es, en, ella) => (ella ? { es, en, ella } : { es, en });
+// One line of a short real dialogue.
+const d = (quien, es, en) => ({ quien, es, en });
 
 export const CONTENT = {
   serie: t('Habla ya', 'Speak now'),
@@ -14,8 +16,8 @@ export const CONTENT = {
   titulo: t('Presentarte', 'Introduce yourself'),
   lema: t('Tu primera conversación real en español.', 'Your first real conversation in Spanish.'),
   mision: t(
-    'Al final de esta clase te presentas solo o sola durante 60 segundos, sin leer: saludas, dices tu nombre, de dónde eres, dónde vives, tu edad, a qué te dedicas y por qué aprendes español. Después haces tres preguntas a otra persona.',
-    'By the end of this class you introduce yourself on your own for 60 seconds, without reading: you say hello, your name, where you are from, where you live, your age, what you do and why you are learning Spanish. Then you ask another person three questions.',
+    'Al final de esta clase te presentas solo o sola durante 90 segundos, sin leer: saludas, dices tu nombre y lo deletreas, de dónde eres, dónde vives, tu edad, tu familia, a qué te dedicas, por qué aprendes español y qué haces en este viaje. Después respondes las preguntas que la gente te hace de verdad y reaccionas como alguien de aquí.',
+    'By the end of this class you introduce yourself on your own for 90 seconds, without reading: you say hello, your name and how to spell it, where you are from, where you live, your age, your family, what you do, why you are learning Spanish and what you are doing on this trip. Then you answer the questions people really ask you and react like a local.',
   ),
   paraQuien: t('Para viajeros y para quien empieza de cero.', 'For travellers and for anyone starting from zero.'),
   logros: [
@@ -23,8 +25,11 @@ export const CONTENT = {
     t('Decir mi nombre y deletrearlo', 'Say my name and spell it'),
     t('Decir de dónde soy y dónde vivo', 'Say where I am from and where I live'),
     t('Decir mi edad con los números del 0 al 100', 'Say my age with the numbers from 0 to 100'),
+    t('Hablar de mi familia, mi pareja y mis mascotas', 'Talk about my family, my partner and my pets'),
     t('Explicar a qué me dedico', 'Explain what I do'),
     t('Decir por qué aprendo español y qué me gusta', 'Say why I am learning Spanish and what I like'),
+    t('Contar qué hago en este viaje y cuánto tiempo me quedo', 'Say what I am doing on this trip and how long I am staying'),
+    t('Reaccionar y seguir la conversación como alguien de aquí', 'React and keep the conversation going like a local'),
     t('Salvarme cuando no entiendo', 'Get by when I do not understand'),
   ],
 
@@ -61,6 +66,13 @@ export const CONTENT = {
           o('Estoy cansado.', 'I am tired.', 'Estoy cansada.'), o('Estoy muy contento.', 'I am very happy.', 'Estoy muy contenta.'),
         ] },
       ],
+      dialogo: [
+        d('Señora', '¡Buenos días!', 'Good morning!'),
+        d('Tú', '¡Buenos días! ¿Cómo está?', 'Good morning! How are you?'),
+        d('Señora', 'Muy bien, gracias. ¿Y usted?', 'Very well, thanks. And you?'),
+        d('Tú', 'Bien, gracias. ¡Hasta luego!', 'Fine, thanks. See you later!'),
+        d('Señora', '¡Hasta luego, que le vaya bien!', 'See you, have a good day!'),
+      ],
       habla: [
         t('Saluda al profe según la hora que es ahora mismo.', 'Greet the teacher according to the time it is right now.'),
         t('¿Cómo estás hoy, de verdad? Responde con una frase.', 'How are you today, really? Answer with one sentence.'),
@@ -91,6 +103,13 @@ export const CONTENT = {
       arma: [
         { tipo: 'texto', id: 'nombre', deletrear: true, label: t('¿Cómo te llamas?', 'What is your name?'), plantilla: 'Me llamo {x}.', en: 'My name is {x}.', ejemplo: 'Ana Martín' },
         { tipo: 'texto', id: 'apodo', opcional: true, label: t('¿Cómo te llaman tus amigos? (opcional)', 'What do your friends call you? (optional)'), plantilla: 'Mis amigos me llaman {x}.', en: 'My friends call me {x}.', ejemplo: 'Anita' },
+      ],
+      dialogo: [
+        d('Recepción', 'Buenas tardes. ¿A nombre de quién está la reserva?', 'Good afternoon. Whose name is the booking under?'),
+        d('Tú', 'A nombre de Ana Martín.', 'Under Ana Martín.'),
+        d('Recepción', '¿Martín con te o con de?', 'Martín with a t or with a d?'),
+        d('Tú', 'Con te: eme, a, erre, te, i, ene.', 'With a t: M, A, R, T, I, N.'),
+        d('Recepción', 'Perfecto, señora Martín. Bienvenida.', 'Perfect, Ms Martín. Welcome.'),
       ],
       habla: [
         t('Di tu nombre completo y deletrea tu apellido.', 'Say your full name and spell your surname.'),
@@ -135,6 +154,13 @@ export const CONTENT = {
         { tipo: 'pais', id: 'pais', label: t('¿De dónde eres?', 'Where are you from?') },
         { tipo: 'texto', id: 'ciudad', label: t('¿Dónde vives ahora?', 'Where do you live now?'), plantilla: 'Vivo en {x}.', en: 'I live in {x}.', ejemplo: 'Chicago' },
       ],
+      dialogo: [
+        d('Taxista', '¿De dónde eres? ¿De Estados Unidos?', 'Where are you from? The United States?'),
+        d('Tú', 'No, soy de Canadá. Soy canadiense.', 'No, I am from Canada. I am Canadian.'),
+        d('Taxista', '¡Ah, mira! ¿De qué parte?', 'Oh, look! Which part?'),
+        d('Tú', 'De Toronto. Pero ahora vivo en Chicago.', 'From Toronto. But now I live in Chicago.'),
+        d('Taxista', 'Mi hermano vive en Chicago. ¡Qué frío!', 'My brother lives in Chicago. So cold!'),
+      ],
       habla: [
         t('¿De dónde eres y dónde vives ahora?', 'Where are you from and where do you live now?'),
         t('¿Qué ciudad sientes como tu casa?', 'Which city feels like home to you?'),
@@ -169,10 +195,67 @@ export const CONTENT = {
       arma: [
         { tipo: 'edad', id: 'edad', label: t('¿Cuántos años tienes? Mueve el contador.', 'How old are you? Move the counter.') },
       ],
+      dialogo: [
+        d('Diego', '¿Cuántos años tienes?', 'How old are you?'),
+        d('Tú', 'Tengo cuarenta y dos. ¿Y tú?', 'I am forty-two. And you?'),
+        d('Diego', 'Yo tengo veintinueve.', 'I am twenty-nine.'),
+        d('Tú', '¡Qué joven!', 'So young!'),
+        d('Diego', 'Bueno, mañana cumplo treinta.', 'Well, tomorrow I turn thirty.'),
+        d('Tú', '¡Feliz cumpleaños por adelantado!', 'Happy birthday in advance!'),
+      ],
       habla: [
         t('¿Cuántos años tienes? Si prefieres, inventa una edad.', 'How old are you? If you prefer, make up an age.'),
         t('¿Cuántos años tienes por dentro? ¿Por qué?', 'How old are you on the inside? Why?'),
         t('Di la edad de tres personas de tu familia o de tus amigos.', 'Say the age of three people in your family or among your friends.'),
+      ],
+    },
+    {
+      id: 'familia', icon: '👨‍👩‍👧',
+      titulo: t('Tu familia', 'Your family'),
+      meta: t('Pareja, hijos y mascotas: lo que la gente pregunta en la segunda frase.', 'Partner, children and pets: what people ask in the second sentence.'),
+      frases: [
+        t('Estoy casado. / Estoy casada.', 'I am married.'),
+        t('Estoy soltero. / Estoy soltera.', 'I am single.'),
+        t('Tengo pareja.', 'I have a partner.'),
+        t('Estoy divorciado. / Estoy divorciada.', 'I am divorced.'),
+        t('Tengo dos hijos.', 'I have two children.'),
+        t('Tengo una hija de seis años.', 'I have a six-year-old daughter.'),
+        t('No tengo hijos.', 'I do not have children.'),
+        t('Tengo un perro que se llama Max.', 'I have a dog called Max.'),
+        t('Vivo con mi pareja.', 'I live with my partner.'),
+        t('¿Tienes hijos?', 'Do you have children?'),
+        t('¿Estás casado? / ¿Estás casada?', 'Are you married?'),
+      ],
+      ojo: [
+        { mal: 'Mis parientes viven en Ohio. (para decir «mis padres»)', bien: 'Mis padres viven en Ohio.', por: t('«Parientes» son todos los familiares (relatives). Parents = «padres».', '«Parientes» means relatives. Parents = «padres».') },
+        { mal: 'Estoy casado con dos hijos.', bien: 'Estoy casado y tengo dos hijos.', por: t('Te casas con una persona; los hijos se «tienen».', 'You marry a person; children you «have».') },
+        { mal: 'Tengo dos niños. (si son adultos)', bien: 'Tengo dos hijos.', por: t('«Hijos» sirve a cualquier edad; «niños» suena a que son pequeños.', '«Hijos» works at any age; «niños» sounds like they are little.') },
+      ],
+      dato: t('En muchos países hispanos preguntar por la familia en la primera charla es normal y amable, no indiscreto. Si no quieres hablar de eso: «Prefiero no hablar de eso».', 'In many Spanish-speaking countries asking about family in a first chat is normal and friendly, not nosy. If you do not want to talk about it: «Prefiero no hablar de eso».'),
+      dialogo: [
+        d('Abuela', '¿Y tú estás casado, mijo?', 'And are you married, dear?'),
+        d('Tú', 'No, pero tengo pareja. Se llama Sam.', 'No, but I have a partner. Their name is Sam.'),
+        d('Abuela', '¿Y tienen hijos?', 'And do you have children?'),
+        d('Tú', 'No, no tenemos hijos. Tenemos un gato.', 'No, we do not have children. We have a cat.'),
+        d('Abuela', '¡Ay, un gato! ¿Cómo se llama?', 'Oh, a cat! What is its name?'),
+        d('Tú', 'Se llama Luna.', 'Its name is Luna.'),
+      ],
+      arma: [
+        { tipo: 'chips', id: 'pareja', label: t('¿Pareja?', 'Partner?'), opciones: [
+          o('Estoy casado.', 'I am married.', 'Estoy casada.'), o('Tengo pareja.', 'I have a partner.'), o('Estoy soltero.', 'I am single.', 'Estoy soltera.'),
+          o('Estoy divorciado.', 'I am divorced.', 'Estoy divorciada.'), o('Prefiero no hablar de eso.', 'I prefer not to talk about that.'),
+        ] },
+        { tipo: 'chips', id: 'hijos', label: t('¿Hijos?', 'Children?'), opciones: [
+          o('No tengo hijos.', 'I do not have children.'), o('Tengo un hijo.', 'I have a son.'), o('Tengo una hija.', 'I have a daughter.'),
+          o('Tengo dos hijos.', 'I have two children.'), o('Tengo tres hijos.', 'I have three children.'), o('Tengo nietos.', 'I have grandchildren.'),
+        ] },
+        { tipo: 'texto', id: 'mascota', opcional: true, label: t('¿Tienes mascota? Escribe cuál y su nombre (opcional)', 'Do you have a pet? Write which and its name (optional)'), plantilla: 'Tengo {x}.', en: 'I have {x}.', ejemplo: 'un perro que se llama Max' },
+      ],
+      habla: [
+        t('Habla de tu familia: ¿con quién vives?', 'Talk about your family: who do you live with?'),
+        t('¿Quién de tu familia se parece más a ti? ¿En qué?', 'Who in your family is most like you? In what way?'),
+        t('Enséñale al profe una foto de tu familia o de tu mascota y preséntalos.', 'Show the teacher a photo of your family or your pet and introduce them.'),
+        t('Pregúntale al profe por su familia: dos preguntas.', 'Ask the teacher about their family: two questions.'),
       ],
     },
     {
@@ -219,6 +302,13 @@ export const CONTENT = {
         ] },
         { tipo: 'texto', id: 'lugar', opcional: true, label: t('¿Dónde trabajas o estudias? (opcional)', 'Where do you work or study? (optional)'), plantilla: 'Trabajo en {x}.', en: 'I work at {x}.', ejemplo: 'una empresa de tecnología' },
       ],
+      dialogo: [
+        d('Lucía', '¿Y a qué te dedicas?', 'And what do you do?'),
+        d('Tú', 'Soy enfermera. Trabajo en un hospital.', 'I am a nurse. I work in a hospital.'),
+        d('Lucía', '¡Qué trabajo tan importante! ¿Te gusta?', 'What an important job! Do you like it?'),
+        d('Tú', 'Sí, me encanta, pero es muy cansado. ¿Y tú?', 'Yes, I love it, but it is very tiring. And you?'),
+        d('Lucía', 'Yo soy profesora de música.', 'I am a music teacher.'),
+      ],
       habla: [
         t('¿A qué te dedicas? Di tu trabajo y dónde trabajas.', 'What do you do? Say your job and where you work.'),
         t('¿Qué es lo mejor de tu trabajo o de tus estudios?', 'What is the best thing about your job or your studies?'),
@@ -257,11 +347,105 @@ export const CONTENT = {
           o('el café', 'coffee'), o('la música', 'music'), o('el fútbol', 'football'), o('la playa', 'the beach'), o('el cine', 'films'), o('la montaña', 'the mountains'), o('la comida mexicana', 'Mexican food'),
         ] },
       ],
+      dialogo: [
+        d('Mesero', '¡Qué bien hablas español! ¿Dónde aprendiste?', 'You speak Spanish so well! Where did you learn?'),
+        d('Tú', 'Gracias, estoy aprendiendo. Tengo clases en línea.', 'Thanks, I am learning. I have online classes.'),
+        d('Mesero', '¿Y por qué español?', 'And why Spanish?'),
+        d('Tú', 'Porque me encanta viajar y me gusta mucho la comida mexicana.', 'Because I love travelling and I really like Mexican food.'),
+        d('Mesero', '¡Pues está en el lugar correcto!', 'Well, you are in the right place!'),
+      ],
       habla: [
         t('¿Por qué aprendes español? Da tu razón real.', 'Why are you learning Spanish? Give your real reason.'),
         t('¿Qué país hispano quieres conocer primero?', 'Which Spanish-speaking country do you want to visit first?'),
         t('Di dos cosas que te gustan y una que no te gusta.', 'Say two things you like and one you do not like.'),
         t('¿Qué palabra en español te gusta por cómo suena?', 'Which Spanish word do you like because of how it sounds?'),
+      ],
+    },
+    {
+      id: 'viaje', icon: '🧳',
+      titulo: t('Tu viaje', 'Your trip'),
+      meta: t('Lo primero que te preguntan cuando viajas: qué haces aquí, cuánto te quedas, con quién.', 'The first thing they ask you when you travel: what you are doing here, how long you are staying, who with.'),
+      frases: [
+        t('Estoy de vacaciones.', 'I am on holiday.'),
+        t('Estoy aquí por trabajo.', 'I am here for work.'),
+        t('Es mi primera vez en México.', 'It is my first time in Mexico.'),
+        t('Es mi segunda vez aquí.', 'It is my second time here.'),
+        t('Llegué ayer.', 'I arrived yesterday.'),
+        t('Me quedo dos semanas.', 'I am staying two weeks.'),
+        t('Viajo solo. / Viajo sola.', 'I am travelling alone.'),
+        t('Viajo con mi pareja.', 'I am travelling with my partner.'),
+        t('Después voy a Oaxaca.', 'Afterwards I am going to Oaxaca.'),
+        t('Me encanta esta ciudad.', 'I love this city.'),
+        t('¿Qué me recomiendas visitar?', 'What do you recommend I visit?'),
+      ],
+      ojo: [
+        { mal: 'Estoy en vacaciones.', bien: 'Estoy de vacaciones.', por: t('Vacaciones y viaje van con «de»: estoy de vacaciones, estoy de viaje.', 'Holiday and trip go with «de»: estoy de vacaciones, estoy de viaje.') },
+        { mal: 'Me quedo por dos semanas en el hotel por la playa.', bien: 'Me quedo dos semanas en un hotel cerca de la playa.', por: t('Para el tiempo no hace falta «por»; y «near» es «cerca de».', 'For time you do not need «por»; and near is «cerca de».') },
+        { mal: 'Estoy excitado por el viaje.', bien: 'Estoy muy emocionado con el viaje. / Estoy muy emocionada.', por: t('«Excitado» tiene sentido sexual. Excited = «emocionado».', '«Excitado» has a sexual meaning. Excited = «emocionado».') },
+      ],
+      dato: t('«¿Primera vez aquí?» es la pregunta más común en un taxi o un bar. Si dices «es mi primera vez», casi siempre te recomiendan un lugar para comer.', '«First time here?» is the most common question in a taxi or a bar. If you say «es mi primera vez», they almost always recommend a place to eat.'),
+      dialogo: [
+        d('Taxista', '¿Primera vez en la ciudad?', 'First time in the city?'),
+        d('Tú', 'Sí, es mi primera vez. Llegué ayer.', 'Yes, it is my first time. I arrived yesterday.'),
+        d('Taxista', '¿Y cuánto tiempo se queda?', 'And how long are you staying?'),
+        d('Tú', 'Me quedo diez días. Después voy a la playa.', 'I am staying ten days. Afterwards I am going to the beach.'),
+        d('Taxista', '¿Viene de vacaciones o por trabajo?', 'Are you here on holiday or for work?'),
+        d('Tú', 'De vacaciones, con mi pareja. ¿Qué me recomienda visitar?', 'On holiday, with my partner. What do you recommend I visit?'),
+      ],
+      arma: [
+        { tipo: 'chips', id: 'motivo', label: t('¿Qué haces aquí?', 'What are you doing here?'), opciones: [
+          o('Estoy de vacaciones.', 'I am on holiday.'), o('Estoy aquí por trabajo.', 'I am here for work.'), o('Estoy aquí para estudiar español.', 'I am here to study Spanish.'),
+          o('Vivo aquí.', 'I live here.'), o('Estoy visitando a mi familia.', 'I am visiting my family.'), o('Todavía no viajo: estoy preparando mi viaje.', 'I am not travelling yet: I am planning my trip.'),
+        ] },
+        { tipo: 'chips', id: 'vez', label: t('¿Es tu primera vez?', 'Is it your first time?'), opciones: [
+          o('Es mi primera vez aquí.', 'It is my first time here.'), o('Es mi segunda vez aquí.', 'It is my second time here.'), o('Vengo mucho, me encanta.', 'I come a lot, I love it.'),
+        ] },
+        { tipo: 'chips', id: 'tiempo', label: t('¿Cuánto tiempo te quedas?', 'How long are you staying?'), opciones: [
+          o('Me quedo una semana.', 'I am staying a week.'), o('Me quedo dos semanas.', 'I am staying two weeks.'), o('Me quedo un mes.', 'I am staying a month.'), o('Me quedo tres meses.', 'I am staying three months.'), o('No sé todavía.', 'I do not know yet.'),
+        ] },
+        { tipo: 'chips', id: 'conquien', label: t('¿Con quién viajas?', 'Who are you travelling with?'), opciones: [
+          o('Viajo solo.', 'I am travelling alone.', 'Viajo sola.'), o('Viajo con mi pareja.', 'I am travelling with my partner.'), o('Viajo con mi familia.', 'I am travelling with my family.'), o('Viajo con amigos.', 'I am travelling with friends.'),
+        ] },
+      ],
+      habla: [
+        t('Cuenta tu próximo viaje (o tu viaje soñado): adónde, cuánto tiempo y con quién.', 'Talk about your next trip (or your dream trip): where, how long and who with.'),
+        t('¿Qué es lo primero que quieres comer o ver allí?', 'What is the first thing you want to eat or see there?'),
+        t('¿Viajas mejor solo o acompañado? ¿Por qué?', 'Do you travel better alone or with someone? Why?'),
+        t('Pídele al profe una recomendación para tu viaje.', 'Ask the teacher for a recommendation for your trip.'),
+      ],
+    },
+    {
+      id: 'reaccionar', icon: '😮',
+      titulo: t('Reaccionar y seguir', 'React and keep going'),
+      meta: t('Una charla no es un examen: reacciona, devuelve la pregunta y la conversación sigue sola.', 'A chat is not an exam: react, return the question and the conversation keeps going by itself.'),
+      frases: [
+        t('¿Y tú?', 'And you?'),
+        t('¡Qué bien!', 'How nice! / Great!'),
+        t('¡Qué interesante!', 'How interesting!'),
+        t('¿En serio?', 'Really?'),
+        t('¡No me digas!', 'No way!'),
+        t('Yo también.', 'Me too.'),
+        t('Yo tampoco.', 'Me neither.'),
+        t('¡Igualmente!', 'Likewise! / You too!'),
+        t('¡Qué padre! (México) / ¡Qué chévere! (Colombia) / ¡Qué guay! (España)', 'Cool! (Mexico / Colombia / Spain)'),
+        t('Bueno, me tengo que ir. ¡Fue un placer!', 'Well, I have to go. It was a pleasure!'),
+      ],
+      ojo: [
+        { mal: 'Yo también no.', bien: 'Yo tampoco.', por: t('Para estar de acuerdo con algo negativo: «tampoco».', 'To agree with something negative: «tampoco».') },
+        { mal: '—Mucho gusto. —Mucho gusto también.', bien: '—Mucho gusto. —Igualmente.', por: t('Para devolver «mucho gusto» o «buen viaje», lo natural es «igualmente».', 'To return «mucho gusto» or «buen viaje», the natural answer is «igualmente».') },
+      ],
+      dato: t('Devolver la pregunta («¿y tú?») es la regla de oro: si solo respondes, la otra persona piensa que no quieres hablar.', 'Returning the question («¿y tú?») is the golden rule: if you only answer, the other person thinks you do not want to talk.'),
+      dialogo: [
+        d('Sofía', 'Soy de Medellín.', 'I am from Medellín.'),
+        d('Tú', '¡Qué bien! Yo voy a Medellín en enero.', 'Great! I am going to Medellín in January.'),
+        d('Sofía', '¿En serio? ¡Qué chévere! No me gusta el frío de aquí.', 'Really? Cool! I do not like the cold here.'),
+        d('Tú', 'Yo tampoco. Bueno, me tengo que ir. ¡Mucho gusto!', 'Me neither. Well, I have to go. Nice to meet you!'),
+        d('Sofía', '¡Igualmente! ¡Buen viaje!', 'Likewise! Have a good trip!'),
+      ],
+      habla: [
+        t('El profe dice cinco frases sobre su vida: reacciona a cada una con una frase distinta.', 'The teacher says five sentences about their life: react to each one with a different phrase.'),
+        t('Responde y devuelve la pregunta: ¿de dónde eres?, ¿te gusta el café?, ¿tienes hermanos?', 'Answer and return the question: where are you from?, do you like coffee?, do you have siblings?'),
+        t('Termina la charla con elegancia: despídete y di algo amable.', 'End the chat gracefully: say goodbye and say something kind.'),
       ],
     },
     {
@@ -280,6 +464,13 @@ export const CONTENT = {
       ],
       ojo: [
         { mal: 'Estoy embarazada. (para decir que tienes vergüenza)', bien: 'Me da vergüenza. / Qué vergüenza.', por: t('«Embarazada» es pregnant. Para embarrassed: «me da vergüenza».', '«Embarazada» means pregnant. For embarrassed: «me da vergüenza».') },
+      ],
+      dialogo: [
+        d('Señor', 'Oye, ¿sabes si el camión para aquí o en la otra esquina?', 'Hey, do you know if the bus stops here or on the other corner?'),
+        d('Tú', 'Perdón, no entiendo. Más despacio, por favor.', 'Sorry, I do not understand. More slowly, please.'),
+        d('Señor', '¿El autobús... para... aquí?', 'The bus... stops... here?'),
+        d('Tú', 'Ah, no sé, lo siento. Estoy aprendiendo español.', 'Oh, I do not know, sorry. I am learning Spanish.'),
+        d('Señor', 'No te preocupes. ¡Gracias!', 'Do not worry. Thanks!'),
       ],
       habla: [
         t('El profe habla rápido a propósito: usa un salvavidas cada vez que lo necesites.', 'The teacher speaks fast on purpose: use a lifesaver each time you need one.'),
@@ -333,9 +524,32 @@ export const CONTENT = {
 
   despedida: t('¡Mucho gusto! Hasta luego.', 'Nice to meet you! See you later.'),
 
+  ruleta: {
+    titulo: t('Las preguntas que te van a hacer', 'The questions people will ask you'),
+    sub: t('Gira la ruleta: suena una pregunta real, como en un taxi, un hostel o una fiesta. Responde con TUS datos y devuelve la pregunta.', 'Spin the wheel: a real question plays, like in a taxi, a hostel or a party. Answer with YOUR details and return the question.'),
+    preguntas: [
+      { ...t('¿De dónde eres?', 'Where are you from?'), pista: t('Soy de… ¿Y tú?', 'I am from… And you?') },
+      { ...t('¿Cómo te llamas?', 'What is your name?'), pista: t('Me llamo… Mucho gusto.', 'My name is… Nice to meet you.') },
+      { ...t('¿Cómo se escribe tu apellido?', 'How do you spell your surname?'), pista: t('Se escribe… (letra por letra)', 'It is spelt… (letter by letter)') },
+      { ...t('¿Primera vez aquí?', 'First time here?'), pista: t('Sí, es mi primera vez. / No, es mi segunda vez.', 'Yes, it is my first time. / No, it is my second time.') },
+      { ...t('¿Cuánto tiempo te quedas?', 'How long are you staying?'), pista: t('Me quedo… semanas.', 'I am staying… weeks.') },
+      { ...t('¿Viajas solo?', 'Are you travelling alone?'), pista: t('Sí, viajo solo. / No, viajo con…', 'Yes, I travel alone. / No, I travel with…') },
+      { ...t('¿A qué te dedicas?', 'What do you do?'), pista: t('Soy… / Trabajo en…', 'I am a… / I work at…') },
+      { ...t('¿Cuántos años tienes?', 'How old are you?'), pista: t('Tengo… años. / Prefiero no decirlo.', 'I am… years old. / I prefer not to say.') },
+      { ...t('¿Tienes hijos?', 'Do you have children?'), pista: t('Sí, tengo… / No, no tengo hijos.', 'Yes, I have… / No, I do not have children.') },
+      { ...t('¡Qué bien hablas! ¿Dónde aprendiste?', 'You speak so well! Where did you learn?'), pista: t('Gracias, estoy aprendiendo. Tengo clases en línea.', 'Thanks, I am learning. I have online classes.') },
+      { ...t('¿Por qué aprendes español?', 'Why are you learning Spanish?'), pista: t('Aprendo español porque…', 'I am learning Spanish because…') },
+      { ...t('¿Te gusta la comida de aquí?', 'Do you like the food here?'), pista: t('Sí, me encanta… / Me gusta mucho…', 'Yes, I love… / I really like…') },
+      { ...t('¿Dónde vives?', 'Where do you live?'), pista: t('Vivo en… ¿Y tú?', 'I live in… And you?') },
+      { ...t('¿Qué te gusta hacer?', 'What do you like doing?'), pista: t('Me gusta… y…', 'I like… and…') },
+      { ...t('¿Hablas inglés?', 'Do you speak English?'), pista: t('Sí, soy de… Hablo inglés y un poco de español.', 'Yes, I am from… I speak English and a little Spanish.') },
+      { ...t('¿Me repites tu nombre?', 'Can you tell me your name again?'), pista: t('Claro: me llamo… Se escribe…', 'Sure: my name is… It is spelt…') },
+    ],
+  },
+
   desafio: {
-    segundos: 60,
-    titulo: t('Desafío final: 60 segundos', 'Final challenge: 60 seconds'),
+    segundos: 90,
+    titulo: t('Desafío final: 90 segundos', 'Final challenge: 90 seconds'),
     consigna: t('Te presentas solo o sola, sin mirar la pantalla. El profe marca cada punto que dices.', 'You introduce yourself on your own, without looking at the screen. The teacher ticks each point you say.'),
     checklist: [
       t('Saludo', 'Greeting'),
@@ -343,9 +557,11 @@ export const CONTENT = {
       t('De dónde soy', 'Where I am from'),
       t('Dónde vivo', 'Where I live'),
       t('Edad (tengo… años)', 'Age (tengo… años)'),
+      t('Mi familia', 'My family'),
       t('A qué me dedico', 'What I do'),
       t('Por qué aprendo español', 'Why I am learning Spanish'),
       t('Algo que me gusta', 'Something I like'),
+      t('Mi viaje: qué hago aquí y cuánto me quedo', 'My trip: what I am doing here and how long I am staying'),
       t('Despedida', 'Goodbye'),
     ],
     vuelta: t('Ahora al revés: haz tres preguntas al profe y escucha sus respuestas.', 'Now the other way round: ask the teacher three questions and listen to the answers.'),
@@ -356,9 +572,11 @@ export const CONTENT = {
       t('¿Cuántos años tienes?', 'How old are you?'),
       t('¿A qué te dedicas?', 'What do you do?'),
       t('¿Qué te gusta hacer?', 'What do you like doing?'),
+      t('¿Tienes hijos?', 'Do you have children?'),
+      t('¿Qué me recomiendas visitar?', 'What do you recommend I visit?'),
     ],
   },
 
 
-  siguiente: t('Próxima clase de la serie: Pedir en un bar o restaurante.', 'Next class in the series: Ordering at a bar or restaurant.'),
+  siguiente: t('Próxima clase de la serie: En el restaurante.', 'Next class in the series: At the restaurant.'),
 };

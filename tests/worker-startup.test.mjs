@@ -91,7 +91,7 @@ test("classic conversation question banks ship as encrypted blobs and decrypt in
   await import(pathToFileURL(resolve(server, "index.js")).href);
   const classes = (await import(pathToFileURL(resolve(server, "private-clasicas-assets.js")).href)).default;
   const slugs = Object.keys(classes);
-  assert.equal(slugs.length, 14, "every classic class has an encrypted record");
+  assert.equal(slugs.length, 15, "every classic class has an encrypted record");
   const assets = { fetch: async (request) => new Response(await readFile(client + new URL(request.url).pathname)) };
   for (const slug of slugs) {
     assert.match(classes[slug].assetPath, /^\/_protected-clasicas\/[0-9a-f]{64}\.bin$/, slug);
