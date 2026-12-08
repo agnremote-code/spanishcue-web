@@ -103,7 +103,7 @@ function loadPaddle() {
  * choices for acquisition landings: direct monthly subscription first,
  * PayPal second. Existing paid trials remain supported in the billing system.
  */
-export default function CheckoutButton({ signedIn, returnTo, variant = "default", paddleOnly = false, discount10 = false, only, label, onPaddleOverlayChange }: { signedIn: boolean; returnTo: string; variant?: "default" | "landing"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
+export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, onPaddleOverlayChange }: { signedIn: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
   const { locale, t } = useI18n();
   const [status, setStatus] = useState<"idle" | "paypal" | "paddle" | "confirming" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -118,7 +118,9 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   const [waiverNudge, setWaiverNudge] = useState(false);
   const waiverRef = useRef<HTMLInputElement>(null);
   function waiverMissing() {
-    if (waiver) return false;
+    // The /pricing plan cards sell in one click: the consent sentence sits next to «Contratar»,
+    // and pressing it is the express request (Ale, 2026-12-04).
+    if (waiver || variant === "plan") return false;
     setWaiverNudge(true);
     waiverRef.current?.focus();
     waiverRef.current?.scrollIntoView?.({ block: "center", behavior: "smooth" });
@@ -322,6 +324,7 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   }
   // The landing variant renders its final layout (disabled) while the status
   // loads, so the purchase controls never push the rest of the page down.
+  if (variant === "plan") return planCheckout(founder);
   if (variant === "landing" && founder === undefined) return landingCheckout(null);
   if (founder === undefined) return <div className="checkout-action" aria-live="polite"><p>{locale === "es" ? "Comprobando disponibilidad…" : "Checking availability…"}</p></div>;
 
@@ -400,6 +403,33 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
       : "Pay first, then link the purchase to your account for PRO access."}</p>
     {status === "error" && <small role="alert">{message}</small>}
   </div>;
+
+  /** One plan card on /pricing: a single big «Contratar» that opens the checkout, PayPal as a quiet alternative. */
+  function planCheckout(loaded: FounderStatus | null | undefined) {
+    const es = locale === "es";
+    const pending = loaded === undefined;
+    const open = Boolean(loaded?.available && loaded.checkoutAvailable);
+    const paddleBusy = status === "paddle" || status === "confirming";
+    if (loaded === null || (loaded && !loaded.checkoutAvailable)) return <div className="checkout-action checkout-plan">
+      <button className="checkout-plan-button" type="button" disabled>{es ? "Próximamente" : "Coming soon"}</button>
+    </div>;
+    const cardOk = plan === "annual" ? (pending || Boolean(loaded?.annualCheckoutAvailable)) : (pending || Boolean(loaded?.paddleCheckoutAvailable));
+    const paypalOk = plan === "monthly" && !paddleOnly && Boolean(loaded?.checkoutLive);
+    const primary = cardOk ? () => checkoutPaddle(plan) : paypalOk ? checkoutPayPal : undefined;
+    return <div className="checkout-action checkout-plan" aria-busy={pending}>
+      {loaded?.mode === "sandbox" && <strong className="checkout-availability closed">{es ? "PRUEBA SANDBOX · no es un cobro real" : "SANDBOX TEST · not a real charge"}</strong>}
+      {loaded && !loaded.available && <strong className="checkout-availability closed">{es ? "Oferta fundadora completa" : "Founder offer fully claimed"}</strong>}
+      <button className="checkout-plan-button" type="button" onClick={primary} disabled={busy || pending || !open || !primary}>
+        {paddleBusy || status === "paypal" ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? "Contratar" : "Subscribe")}
+      </button>
+      {cardOk && paypalOk && <button className="checkout-plan-paypal" type="button" onClick={checkoutPayPal} disabled={busy || !open}>
+        {es ? "o pagar con PayPal" : "or pay with PayPal"}
+      </button>}
+      {/* The real founder counter (server), only on the annual card and only while the founder price is open. */}
+      {plan === "annual" && loaded?.available && loaded.founderClose?.open && <p className="checkout-plan-founder">{founderCountdownCopy(loaded.remaining).counter}</p>}
+      {status === "error" && <small role="alert">{message}</small>}
+    </div>;
+  }
 
   function landingCheckout(loaded: FounderStatus | null) {
     const es = locale === "es";

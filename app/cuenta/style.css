@@ -293,3 +293,7 @@
   .cx-first-student { grid-template-columns: minmax(0, 1fr); }
   .cx-first-student-form { grid-template-columns: minmax(0, 1fr); }
 }
+.cx-referral-payout { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin: 4px 0 10px; }
+.cx-referral-payout label { display: grid; gap: 4px; flex: 1 1 240px; font-size: 13px; font-weight: 700; }
+.cx-referral-payout input { padding: 9px 11px; border: 1px solid var(--cx-line, #d6dbe6); border-radius: 10px; font: inherit; background: transparent; color: inherit; }
+.cx-referral-payout small { flex-basis: 100%; }

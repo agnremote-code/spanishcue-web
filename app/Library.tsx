@@ -64,6 +64,7 @@ import {
   availableLevels,
   familyLessonsForCategory,
   groupLessonsByLevel,
+  SURVIVAL_COLLECTION,
 } from "./library-filters.mjs";
 
 type Category =
@@ -798,7 +799,7 @@ export default function Library({
   const [level, setLevel] = useState("Todos");
   // The home opens on the Gramática route (Ale, 2026-11-04); visitors can still switch to Conversación.
   const [category, setCategory] = useState<"Todas" | Category>("Gramática");
-  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic">("all");
+  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival">("all");
   const [grammarTopic, setGrammarTopic] = useState("all");
   const [query, setQuery] = useState("");
   const [catalogSearchActive, setCatalogSearchActive] = useState(false);
@@ -829,9 +830,10 @@ export default function Library({
     selectedLevel?.focus();
   }, [level]);
   const conversationFamilyLabel = (
-    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic",
+    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival",
   ) => {
     if (mode === "all") return locale === "es" ? "TODAS" : "ALL";
+    if (mode === "survival") return locale === "es" ? "CLÁSICAS · SUPERVIVENCIA" : "CLASSICS · SURVIVAL";
     if (mode === "worlds3d") return locale === "es" ? "MUNDOS 3D" : "3D WORLDS";
     if (mode === "countries3d") return locale === "es" ? "MUNDOS 3D · PAÍSES" : "3D WORLDS · COUNTRIES";
     if (mode === "classic") return locale === "es" ? "CLÁSICAS" : "CLASSICS";
@@ -912,6 +914,7 @@ export default function Library({
   const collectionBadgeFor = (lesson: Lesson) => {
     if (lesson.category === "Conversación") {
       if (lesson.countryCollection) return locale === "es" ? "PAÍSES" : "COUNTRIES";
+      if (lesson.collection === SURVIVAL_COLLECTION) return locale === "es" ? "SUPERVIVENCIA" : "SURVIVAL";
       if (lesson.conversationMode === "play") return locale === "es" ? "MODO PLAY" : "PLAY MODE";
       if (lesson.conversationMode === "boards") return locale === "es" ? "TABLEROS" : "BOARDS";
       return locale === "es" ? "UNIVERSOS" : "WORLDS";
@@ -1785,7 +1788,7 @@ export default function Library({
               const cover = value === "worlds3d"
                 ? (noche ? { ...noche, image: "/noche-abierta/preview.webp" } : items[0])
                 : { id: -2, title: locale === "es" ? "Clásicas" : "Classics", image: "/conversation-classics/ruta-clasicas.webp" };
-              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d");
+              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d") || (value === "classic" && conversationMode === "survival");
               return (
                 <button
                   key={value}
@@ -1840,6 +1843,32 @@ export default function Library({
                 }}>{open
                   ? (locale === "es" ? "← Volver a todos los mundos 3D" : "← Back to all 3D worlds")
                   : (locale === "es" ? `Ver los ${countries.length} países →` : `See the ${countries.length} countries →`)}</button>
+              </div>
+            </section>
+          );
+        })()}
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "survival") && !catalogSearchActive && (() => {
+          const survival = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "survival" }) as Lesson[];
+          if (!survival.length) return null;
+          const open = conversationMode === "survival";
+          return (
+            <section className={`countries3d-shelf survival-shelf${open ? " is-open" : ""}`} aria-labelledby="survival-title">
+              <img src={survival[0].image} alt="" loading="lazy" decoding="async" width="1200" height="800" />
+              <div>
+                <small>{locale === "es" ? "CLÁSICAS · SERIE" : "CLASSICS · SERIES"}</small>
+                <h3 id="survival-title">{locale === "es" ? "Supervivencia · Intensivo" : "Survival · Intensive"}</h3>
+                <p>{locale === "es"
+                  ? `Para viajeros y principiantes que quieren hablar ya: una misión real por clase (presentarte, comer fuera…), frases de la vida real, el alumno arma todo con sus propios datos y termina con un desafío. ${survival.length} ${survival.length === 1 ? "clase" : "clases"}, con PDF.`
+                  : `For travellers and beginners who want to speak now: one real mission per class (introduce yourself, eat out…), real-life phrases, students build everything with their own details and finish with a challenge. ${survival.length} ${survival.length === 1 ? "class" : "classes"}, with PDF.`}</p>
+                <ul aria-hidden="true">{survival.map((lesson) => <li key={lesson.id}><img src={lesson.image} alt="" loading="lazy" decoding="async" /></li>)}</ul>
+                <button type="button" aria-pressed={open} onClick={() => {
+                  trackMarketingEvent("filter_used", { filter: "conversation_mode", value: open ? "classic" : "survival" });
+                  setConversationMode(open ? "classic" : "survival");
+                  setLevel("Todos");
+                  scrollToResults();
+                }}>{open
+                  ? (locale === "es" ? "← Volver a todas las clásicas" : "← Back to all classics")
+                  : (locale === "es" ? `Ver la serie (${survival.length}) →` : `See the series (${survival.length}) →`)}</button>
               </div>
             </section>
           );

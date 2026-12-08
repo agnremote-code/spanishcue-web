@@ -155,3 +155,9 @@ test('the paywall of a PRO grammar class offers «el pack de su nivel», and /pr
   assert.equal(s.packLevelFromId(s.packIdForLesson(pro.id)), 'B1');
   assert.equal(s.packIdForLesson(350), null);
 });
+
+test('pack pages give Google a Product image (Merchant listings: image is required)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const src = await readFile(new URL('../app/packs/[nivel]/page.tsx', import.meta.url), 'utf8');
+  assert.match(src, /"@type": "Product"[\s\S]{0,400}image: "https:\/\/spanishcue\.com\/og\.png"/);
+});

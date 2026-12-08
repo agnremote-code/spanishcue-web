@@ -17,6 +17,8 @@ import { CONTENT as elTribunalDeLasCosasPequenas } from '../el-tribunal-de-las-c
 import { CONTENT as miMascotaManda } from '../mi-mascota-manda/content/index.mjs';
 import { CONTENT as dormirEsUnLujo } from '../dormir-es-un-lujo/content/index.mjs';
 import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
+import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
+import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
 import { CONTENT as advancedConversation } from '../advanced-conversation/content/index.mjs';
 
 const CONTENT: Record<string, ClassicContent> = {
@@ -33,6 +35,9 @@ const CONTENT: Record<string, ClassicContent> = {
   'mi-mascota-manda': miMascotaManda,
   'dormir-es-un-lujo': dormirEsUnLujo,
   'entrenador-personal': entrenadorPersonal,
+  // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
+  'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
+  'habla-ya-restaurante': hablaYaRestaurante as unknown as ClassicContent,
   'advanced-conversation': advancedConversation,
 };
 

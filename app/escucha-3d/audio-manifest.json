@@ -8725,6 +8725,636 @@
    "seconds": 93.07,
    "src": "/audio/escucha-3d/reality-c2-veredicto.mp3"
   },
+  "refugio/a0-amanecer": {
+   "hash": "a183932b57a0fbb3d078",
+   "seconds": 31.37,
+   "src": "/audio/escucha-3d/refugio-a0-amanecer.mp3"
+  },
+  "refugio/a0-bajar": {
+   "hash": "776e59ef43c0ef7a1bb9",
+   "seconds": 27.33,
+   "src": "/audio/escucha-3d/refugio-a0-bajar.mp3"
+  },
+  "refugio/a0-cenizas": {
+   "hash": "7372601d0e51c55558e3",
+   "seconds": 33.79,
+   "src": "/audio/escucha-3d/refugio-a0-cenizas.mp3"
+  },
+  "refugio/a0-cocina": {
+   "hash": "978fff996e05aa4395fb",
+   "seconds": 30.48,
+   "src": "/audio/escucha-3d/refugio-a0-cocina.mp3"
+  },
+  "refugio/a0-conductor": {
+   "hash": "598c676d7af1e45384a3",
+   "seconds": 29.8,
+   "src": "/audio/escucha-3d/refugio-a0-conductor.mp3"
+  },
+  "refugio/a0-cumbres": {
+   "hash": "aa899026c06146ea55f0",
+   "seconds": 28.12,
+   "src": "/audio/escucha-3d/refugio-a0-cumbres.mp3"
+  },
+  "refugio/a0-cumple": {
+   "hash": "31583317f2d2f268b07d",
+   "seconds": 30.57,
+   "src": "/audio/escucha-3d/refugio-a0-cumple.mp3"
+  },
+  "refugio/a0-dedos": {
+   "hash": "a5c341d49acb62606ccf",
+   "seconds": 29.44,
+   "src": "/audio/escucha-3d/refugio-a0-dedos.mp3"
+  },
+  "refugio/a0-lista": {
+   "hash": "8b3950ba003e94ab67d7",
+   "seconds": 25.44,
+   "src": "/audio/escucha-3d/refugio-a0-lista.mp3"
+  },
+  "refugio/a0-llegada": {
+   "hash": "a02478cefd1fd4a3f964",
+   "seconds": 31.87,
+   "src": "/audio/escucha-3d/refugio-a0-llegada.mp3"
+  },
+  "refugio/a0-lunamiel": {
+   "hash": "5ab39a10c904f3fb2ff3",
+   "seconds": 35.38,
+   "src": "/audio/escucha-3d/refugio-a0-lunamiel.mp3"
+  },
+  "refugio/a0-nieve": {
+   "hash": "0d243aa8c92d2cd1e0c4",
+   "seconds": 33.96,
+   "src": "/audio/escucha-3d/refugio-a0-nieve.mp3"
+  },
+  "refugio/a0-olla": {
+   "hash": "1af5e90963cffe03d3b9",
+   "seconds": 35.35,
+   "src": "/audio/escucha-3d/refugio-a0-olla.mp3"
+  },
+  "refugio/a0-perro": {
+   "hash": "7a4b5c18160b95ae1ed9",
+   "seconds": 29.49,
+   "src": "/audio/escucha-3d/refugio-a0-perro.mp3"
+  },
+  "refugio/a0-pronostico": {
+   "hash": "8065bd7808e5193cc66f",
+   "seconds": 35.47,
+   "src": "/audio/escucha-3d/refugio-a0-pronostico.mp3"
+  },
+  "refugio/a0-ronquidos": {
+   "hash": "c0d269848b372040fb5c",
+   "seconds": 30.12,
+   "src": "/audio/escucha-3d/refugio-a0-ronquidos.mp3"
+  },
+  "refugio/a0-senal": {
+   "hash": "17150fefff34faaf785a",
+   "seconds": 28.2,
+   "src": "/audio/escucha-3d/refugio-a0-senal.mp3"
+  },
+  "refugio/a0-tobillo": {
+   "hash": "dfb5bff8927cfa47e912",
+   "seconds": 31.34,
+   "src": "/audio/escucha-3d/refugio-a0-tobillo.mp3"
+  },
+  "refugio/a1-amanecer": {
+   "hash": "66fac839847851683ee0",
+   "seconds": 36.28,
+   "src": "/audio/escucha-3d/refugio-a1-amanecer.mp3"
+  },
+  "refugio/a1-bajar": {
+   "hash": "e3cfef45d200268159b8",
+   "seconds": 38.72,
+   "src": "/audio/escucha-3d/refugio-a1-bajar.mp3"
+  },
+  "refugio/a1-cenizas": {
+   "hash": "aa3d6514396f7b7c2341",
+   "seconds": 40.99,
+   "src": "/audio/escucha-3d/refugio-a1-cenizas.mp3"
+  },
+  "refugio/a1-cocina": {
+   "hash": "6b960ad5eb48756d0c57",
+   "seconds": 39.19,
+   "src": "/audio/escucha-3d/refugio-a1-cocina.mp3"
+  },
+  "refugio/a1-conductor": {
+   "hash": "0d9f0a24f56e91ab0380",
+   "seconds": 32.64,
+   "src": "/audio/escucha-3d/refugio-a1-conductor.mp3"
+  },
+  "refugio/a1-cumbres": {
+   "hash": "afd4dccc6a98be9dc720",
+   "seconds": 36.79,
+   "src": "/audio/escucha-3d/refugio-a1-cumbres.mp3"
+  },
+  "refugio/a1-cumple": {
+   "hash": "b011d2741e6008d5778f",
+   "seconds": 36.98,
+   "src": "/audio/escucha-3d/refugio-a1-cumple.mp3"
+  },
+  "refugio/a1-dedos": {
+   "hash": "755081198b8ec09866c3",
+   "seconds": 39.82,
+   "src": "/audio/escucha-3d/refugio-a1-dedos.mp3"
+  },
+  "refugio/a1-lista": {
+   "hash": "0f0e0749395187f29db5",
+   "seconds": 40.78,
+   "src": "/audio/escucha-3d/refugio-a1-lista.mp3"
+  },
+  "refugio/a1-llegada": {
+   "hash": "77a76d26bb2daec495ad",
+   "seconds": 38.78,
+   "src": "/audio/escucha-3d/refugio-a1-llegada.mp3"
+  },
+  "refugio/a1-lunamiel": {
+   "hash": "d58b864e1a91f525add7",
+   "seconds": 34.18,
+   "src": "/audio/escucha-3d/refugio-a1-lunamiel.mp3"
+  },
+  "refugio/a1-nieve": {
+   "hash": "2c185d75c15969c97f2a",
+   "seconds": 39.84,
+   "src": "/audio/escucha-3d/refugio-a1-nieve.mp3"
+  },
+  "refugio/a1-olla": {
+   "hash": "156494453a2ff296f628",
+   "seconds": 37.27,
+   "src": "/audio/escucha-3d/refugio-a1-olla.mp3"
+  },
+  "refugio/a1-perro": {
+   "hash": "c1e27154cb63783ce7a0",
+   "seconds": 37.03,
+   "src": "/audio/escucha-3d/refugio-a1-perro.mp3"
+  },
+  "refugio/a1-pronostico": {
+   "hash": "4e61c8da0742870c9f7b",
+   "seconds": 38.5,
+   "src": "/audio/escucha-3d/refugio-a1-pronostico.mp3"
+  },
+  "refugio/a1-ronquidos": {
+   "hash": "a80dca493cbc562790ce",
+   "seconds": 37.99,
+   "src": "/audio/escucha-3d/refugio-a1-ronquidos.mp3"
+  },
+  "refugio/a1-senal": {
+   "hash": "54bc3698275f55631c9f",
+   "seconds": 38.86,
+   "src": "/audio/escucha-3d/refugio-a1-senal.mp3"
+  },
+  "refugio/a1-tobillo": {
+   "hash": "c51105fe462f401e33f9",
+   "seconds": 30.81,
+   "src": "/audio/escucha-3d/refugio-a1-tobillo.mp3"
+  },
+  "refugio/a2-amanecer": {
+   "hash": "d07dc56249c7c11fb2a0",
+   "seconds": 44.18,
+   "src": "/audio/escucha-3d/refugio-a2-amanecer.mp3"
+  },
+  "refugio/a2-bajar": {
+   "hash": "c86b9b76c670bea8f49c",
+   "seconds": 52.29,
+   "src": "/audio/escucha-3d/refugio-a2-bajar.mp3"
+  },
+  "refugio/a2-cenizas": {
+   "hash": "a8fd106e2c25e8ec551b",
+   "seconds": 48.11,
+   "src": "/audio/escucha-3d/refugio-a2-cenizas.mp3"
+  },
+  "refugio/a2-cocina": {
+   "hash": "a86d86857b43c39cc830",
+   "seconds": 47.42,
+   "src": "/audio/escucha-3d/refugio-a2-cocina.mp3"
+  },
+  "refugio/a2-conductor": {
+   "hash": "81ced54116f358a3b9aa",
+   "seconds": 46.33,
+   "src": "/audio/escucha-3d/refugio-a2-conductor.mp3"
+  },
+  "refugio/a2-cumbres": {
+   "hash": "eeba199c5e805bfd6513",
+   "seconds": 45.28,
+   "src": "/audio/escucha-3d/refugio-a2-cumbres.mp3"
+  },
+  "refugio/a2-cumple": {
+   "hash": "999126936e9ae23ed07d",
+   "seconds": 49.36,
+   "src": "/audio/escucha-3d/refugio-a2-cumple.mp3"
+  },
+  "refugio/a2-dedos": {
+   "hash": "7fb6640230bd3dd0d483",
+   "seconds": 45.78,
+   "src": "/audio/escucha-3d/refugio-a2-dedos.mp3"
+  },
+  "refugio/a2-lista": {
+   "hash": "fd6fba67adf6870f73dc",
+   "seconds": 42.26,
+   "src": "/audio/escucha-3d/refugio-a2-lista.mp3"
+  },
+  "refugio/a2-llegada": {
+   "hash": "a2a64885cf3472c3f802",
+   "seconds": 49.82,
+   "src": "/audio/escucha-3d/refugio-a2-llegada.mp3"
+  },
+  "refugio/a2-lunamiel": {
+   "hash": "901b62b20c8f85c525d6",
+   "seconds": 46.62,
+   "src": "/audio/escucha-3d/refugio-a2-lunamiel.mp3"
+  },
+  "refugio/a2-nieve": {
+   "hash": "257f3a6a065b68cc208b",
+   "seconds": 46.74,
+   "src": "/audio/escucha-3d/refugio-a2-nieve.mp3"
+  },
+  "refugio/a2-olla": {
+   "hash": "683ae1d7f554c4bff796",
+   "seconds": 43.31,
+   "src": "/audio/escucha-3d/refugio-a2-olla.mp3"
+  },
+  "refugio/a2-perro": {
+   "hash": "f234fb1ddc6a395d6ec3",
+   "seconds": 49.1,
+   "src": "/audio/escucha-3d/refugio-a2-perro.mp3"
+  },
+  "refugio/a2-pronostico": {
+   "hash": "48b92b8f5b858ece22ad",
+   "seconds": 46.79,
+   "src": "/audio/escucha-3d/refugio-a2-pronostico.mp3"
+  },
+  "refugio/a2-ronquidos": {
+   "hash": "4ad239909858174b9abf",
+   "seconds": 51.21,
+   "src": "/audio/escucha-3d/refugio-a2-ronquidos.mp3"
+  },
+  "refugio/a2-senal": {
+   "hash": "b5b791b7e8e81f7ab33b",
+   "seconds": 47.18,
+   "src": "/audio/escucha-3d/refugio-a2-senal.mp3"
+  },
+  "refugio/a2-tobillo": {
+   "hash": "c374b50eaa7bc482b5e5",
+   "seconds": 46.98,
+   "src": "/audio/escucha-3d/refugio-a2-tobillo.mp3"
+  },
+  "refugio/b1-amanecer": {
+   "hash": "2a8b030e9655a5bb9713",
+   "seconds": 53.99,
+   "src": "/audio/escucha-3d/refugio-b1-amanecer.mp3"
+  },
+  "refugio/b1-bajar": {
+   "hash": "e0516e2977c8791399e0",
+   "seconds": 62.5,
+   "src": "/audio/escucha-3d/refugio-b1-bajar.mp3"
+  },
+  "refugio/b1-cenizas": {
+   "hash": "a703141e982fff26ead2",
+   "seconds": 60.73,
+   "src": "/audio/escucha-3d/refugio-b1-cenizas.mp3"
+  },
+  "refugio/b1-cocina": {
+   "hash": "f53e82d5a35a336410d6",
+   "seconds": 56.58,
+   "src": "/audio/escucha-3d/refugio-b1-cocina.mp3"
+  },
+  "refugio/b1-conductor": {
+   "hash": "41adf4920ce049b82fc9",
+   "seconds": 58.57,
+   "src": "/audio/escucha-3d/refugio-b1-conductor.mp3"
+  },
+  "refugio/b1-cumbres": {
+   "hash": "eb46529b07e4d7504c9a",
+   "seconds": 57.75,
+   "src": "/audio/escucha-3d/refugio-b1-cumbres.mp3"
+  },
+  "refugio/b1-cumple": {
+   "hash": "7209f8309523a8df3c8e",
+   "seconds": 58.45,
+   "src": "/audio/escucha-3d/refugio-b1-cumple.mp3"
+  },
+  "refugio/b1-dedos": {
+   "hash": "baede502badb720e033f",
+   "seconds": 52.79,
+   "src": "/audio/escucha-3d/refugio-b1-dedos.mp3"
+  },
+  "refugio/b1-lista": {
+   "hash": "e06e8833840e2db64a0a",
+   "seconds": 60.25,
+   "src": "/audio/escucha-3d/refugio-b1-lista.mp3"
+  },
+  "refugio/b1-llegada": {
+   "hash": "946ed66d32c4e0ac0241",
+   "seconds": 57.63,
+   "src": "/audio/escucha-3d/refugio-b1-llegada.mp3"
+  },
+  "refugio/b1-lunamiel": {
+   "hash": "d8e776207929f4c1b228",
+   "seconds": 59.55,
+   "src": "/audio/escucha-3d/refugio-b1-lunamiel.mp3"
+  },
+  "refugio/b1-nieve": {
+   "hash": "83b5bc808d9c82f2d6e2",
+   "seconds": 56.7,
+   "src": "/audio/escucha-3d/refugio-b1-nieve.mp3"
+  },
+  "refugio/b1-olla": {
+   "hash": "99783d79649459a474cc",
+   "seconds": 56.96,
+   "src": "/audio/escucha-3d/refugio-b1-olla.mp3"
+  },
+  "refugio/b1-perro": {
+   "hash": "0bcf1ac6fef73988818e",
+   "seconds": 53.19,
+   "src": "/audio/escucha-3d/refugio-b1-perro.mp3"
+  },
+  "refugio/b1-pronostico": {
+   "hash": "840c3e759af149fc47c4",
+   "seconds": 57.11,
+   "src": "/audio/escucha-3d/refugio-b1-pronostico.mp3"
+  },
+  "refugio/b1-ronquidos": {
+   "hash": "70487ffab319c5d4146a",
+   "seconds": 60.93,
+   "src": "/audio/escucha-3d/refugio-b1-ronquidos.mp3"
+  },
+  "refugio/b1-senal": {
+   "hash": "0d229b0e163ea579c435",
+   "seconds": 61.11,
+   "src": "/audio/escucha-3d/refugio-b1-senal.mp3"
+  },
+  "refugio/b1-tobillo": {
+   "hash": "8c0d0efc782407a1b86f",
+   "seconds": 56.68,
+   "src": "/audio/escucha-3d/refugio-b1-tobillo.mp3"
+  },
+  "refugio/b2-amanecer": {
+   "hash": "8b656ebae1dbaf354094",
+   "seconds": 75.78,
+   "src": "/audio/escucha-3d/refugio-b2-amanecer.mp3"
+  },
+  "refugio/b2-bajar": {
+   "hash": "041f2825e108e9c28536",
+   "seconds": 69.32,
+   "src": "/audio/escucha-3d/refugio-b2-bajar.mp3"
+  },
+  "refugio/b2-cenizas": {
+   "hash": "077f97a6cd863ff1db17",
+   "seconds": 69.29,
+   "src": "/audio/escucha-3d/refugio-b2-cenizas.mp3"
+  },
+  "refugio/b2-cocina": {
+   "hash": "08f21141b2f0ce3b7ef4",
+   "seconds": 71.01,
+   "src": "/audio/escucha-3d/refugio-b2-cocina.mp3"
+  },
+  "refugio/b2-conductor": {
+   "hash": "db4e2fe36e23a10d8aa2",
+   "seconds": 72.2,
+   "src": "/audio/escucha-3d/refugio-b2-conductor.mp3"
+  },
+  "refugio/b2-cumbres": {
+   "hash": "47412d7b3de3a239d0ea",
+   "seconds": 68.24,
+   "src": "/audio/escucha-3d/refugio-b2-cumbres.mp3"
+  },
+  "refugio/b2-cumple": {
+   "hash": "83145044abf8696b9068",
+   "seconds": 72.24,
+   "src": "/audio/escucha-3d/refugio-b2-cumple.mp3"
+  },
+  "refugio/b2-dedos": {
+   "hash": "30eb123e60a8f7239483",
+   "seconds": 67.44,
+   "src": "/audio/escucha-3d/refugio-b2-dedos.mp3"
+  },
+  "refugio/b2-lista": {
+   "hash": "9a41ff3d2315f727513f",
+   "seconds": 70.28,
+   "src": "/audio/escucha-3d/refugio-b2-lista.mp3"
+  },
+  "refugio/b2-llegada": {
+   "hash": "0e76e4099403dd42edfc",
+   "seconds": 73.19,
+   "src": "/audio/escucha-3d/refugio-b2-llegada.mp3"
+  },
+  "refugio/b2-lunamiel": {
+   "hash": "bc72982c259a38ed5fae",
+   "seconds": 71.14,
+   "src": "/audio/escucha-3d/refugio-b2-lunamiel.mp3"
+  },
+  "refugio/b2-nieve": {
+   "hash": "ca0dc50855648ff40449",
+   "seconds": 72.99,
+   "src": "/audio/escucha-3d/refugio-b2-nieve.mp3"
+  },
+  "refugio/b2-olla": {
+   "hash": "c54b54221242c04b3ce5",
+   "seconds": 74.19,
+   "src": "/audio/escucha-3d/refugio-b2-olla.mp3"
+  },
+  "refugio/b2-perro": {
+   "hash": "52e17842d3c2df41738a",
+   "seconds": 74.16,
+   "src": "/audio/escucha-3d/refugio-b2-perro.mp3"
+  },
+  "refugio/b2-pronostico": {
+   "hash": "093506ca79c4f125e549",
+   "seconds": 69.56,
+   "src": "/audio/escucha-3d/refugio-b2-pronostico.mp3"
+  },
+  "refugio/b2-ronquidos": {
+   "hash": "dfc5686623cf6e0a74c7",
+   "seconds": 72.97,
+   "src": "/audio/escucha-3d/refugio-b2-ronquidos.mp3"
+  },
+  "refugio/b2-senal": {
+   "hash": "017555d9ab7e48760d48",
+   "seconds": 70.55,
+   "src": "/audio/escucha-3d/refugio-b2-senal.mp3"
+  },
+  "refugio/b2-tobillo": {
+   "hash": "619ea930725abc70ca59",
+   "seconds": 67.88,
+   "src": "/audio/escucha-3d/refugio-b2-tobillo.mp3"
+  },
+  "refugio/c1-amanecer": {
+   "hash": "185656fce03ae56b746d",
+   "seconds": 78.77,
+   "src": "/audio/escucha-3d/refugio-c1-amanecer.mp3"
+  },
+  "refugio/c1-bajar": {
+   "hash": "7df6a639df1f599e6fc3",
+   "seconds": 78.24,
+   "src": "/audio/escucha-3d/refugio-c1-bajar.mp3"
+  },
+  "refugio/c1-cenizas": {
+   "hash": "584266c39fe42ef35cd9",
+   "seconds": 85.2,
+   "src": "/audio/escucha-3d/refugio-c1-cenizas.mp3"
+  },
+  "refugio/c1-cocina": {
+   "hash": "c66117d9129fef3f5ab2",
+   "seconds": 82.87,
+   "src": "/audio/escucha-3d/refugio-c1-cocina.mp3"
+  },
+  "refugio/c1-conductor": {
+   "hash": "ffd44b4de9faf8e77139",
+   "seconds": 81.41,
+   "src": "/audio/escucha-3d/refugio-c1-conductor.mp3"
+  },
+  "refugio/c1-cumbres": {
+   "hash": "bfb56b5b5682dda61a94",
+   "seconds": 75.32,
+   "src": "/audio/escucha-3d/refugio-c1-cumbres.mp3"
+  },
+  "refugio/c1-cumple": {
+   "hash": "b029089c4f9c117d1680",
+   "seconds": 83.88,
+   "src": "/audio/escucha-3d/refugio-c1-cumple.mp3"
+  },
+  "refugio/c1-dedos": {
+   "hash": "172afebc43a6bd406a3f",
+   "seconds": 74.6,
+   "src": "/audio/escucha-3d/refugio-c1-dedos.mp3"
+  },
+  "refugio/c1-lista": {
+   "hash": "b3943875a574957b8895",
+   "seconds": 77.74,
+   "src": "/audio/escucha-3d/refugio-c1-lista.mp3"
+  },
+  "refugio/c1-llegada": {
+   "hash": "cbf7caed155f32b829f9",
+   "seconds": 86.23,
+   "src": "/audio/escucha-3d/refugio-c1-llegada.mp3"
+  },
+  "refugio/c1-lunamiel": {
+   "hash": "632a8ef5879444d574de",
+   "seconds": 77.66,
+   "src": "/audio/escucha-3d/refugio-c1-lunamiel.mp3"
+  },
+  "refugio/c1-nieve": {
+   "hash": "61c1e8ae86a91ae0bb45",
+   "seconds": 77.0,
+   "src": "/audio/escucha-3d/refugio-c1-nieve.mp3"
+  },
+  "refugio/c1-olla": {
+   "hash": "e35d920ba74eeffc3d6a",
+   "seconds": 78.41,
+   "src": "/audio/escucha-3d/refugio-c1-olla.mp3"
+  },
+  "refugio/c1-perro": {
+   "hash": "006b78d84b5e3b93e249",
+   "seconds": 81.65,
+   "src": "/audio/escucha-3d/refugio-c1-perro.mp3"
+  },
+  "refugio/c1-pronostico": {
+   "hash": "5855394e20319709b9ca",
+   "seconds": 78.29,
+   "src": "/audio/escucha-3d/refugio-c1-pronostico.mp3"
+  },
+  "refugio/c1-ronquidos": {
+   "hash": "2e673a3a149718262d85",
+   "seconds": 77.42,
+   "src": "/audio/escucha-3d/refugio-c1-ronquidos.mp3"
+  },
+  "refugio/c1-senal": {
+   "hash": "6a6326dbdb1eedbbd5de",
+   "seconds": 79.87,
+   "src": "/audio/escucha-3d/refugio-c1-senal.mp3"
+  },
+  "refugio/c1-tobillo": {
+   "hash": "7e4ebfe50b3049b5f90d",
+   "seconds": 87.4,
+   "src": "/audio/escucha-3d/refugio-c1-tobillo.mp3"
+  },
+  "refugio/c2-amanecer": {
+   "hash": "376c7b659471b4d87425",
+   "seconds": 94.71,
+   "src": "/audio/escucha-3d/refugio-c2-amanecer.mp3"
+  },
+  "refugio/c2-bajar": {
+   "hash": "602e662c9b9c9d9c5ddb",
+   "seconds": 97.8,
+   "src": "/audio/escucha-3d/refugio-c2-bajar.mp3"
+  },
+  "refugio/c2-cenizas": {
+   "hash": "75e79528c2f0fe00bd51",
+   "seconds": 91.81,
+   "src": "/audio/escucha-3d/refugio-c2-cenizas.mp3"
+  },
+  "refugio/c2-cocina": {
+   "hash": "dbdc19ed3e5d3a2bd99f",
+   "seconds": 87.16,
+   "src": "/audio/escucha-3d/refugio-c2-cocina.mp3"
+  },
+  "refugio/c2-conductor": {
+   "hash": "9c2f8357471b500f3b10",
+   "seconds": 102.95,
+   "src": "/audio/escucha-3d/refugio-c2-conductor.mp3"
+  },
+  "refugio/c2-cumbres": {
+   "hash": "87d927c15ebe1e6f8dd7",
+   "seconds": 92.26,
+   "src": "/audio/escucha-3d/refugio-c2-cumbres.mp3"
+  },
+  "refugio/c2-cumple": {
+   "hash": "dbfbb84bd26399466295",
+   "seconds": 98.0,
+   "src": "/audio/escucha-3d/refugio-c2-cumple.mp3"
+  },
+  "refugio/c2-dedos": {
+   "hash": "9aa1fcccd5ec7837b820",
+   "seconds": 91.77,
+   "src": "/audio/escucha-3d/refugio-c2-dedos.mp3"
+  },
+  "refugio/c2-lista": {
+   "hash": "b18c7aaffd59fd9f0508",
+   "seconds": 93.99,
+   "src": "/audio/escucha-3d/refugio-c2-lista.mp3"
+  },
+  "refugio/c2-llegada": {
+   "hash": "0be948368aed1f3bea59",
+   "seconds": 93.48,
+   "src": "/audio/escucha-3d/refugio-c2-llegada.mp3"
+  },
+  "refugio/c2-lunamiel": {
+   "hash": "5fa026a6e9004de3b15a",
+   "seconds": 89.69,
+   "src": "/audio/escucha-3d/refugio-c2-lunamiel.mp3"
+  },
+  "refugio/c2-nieve": {
+   "hash": "3863adb4e21c79defb93",
+   "seconds": 86.14,
+   "src": "/audio/escucha-3d/refugio-c2-nieve.mp3"
+  },
+  "refugio/c2-olla": {
+   "hash": "5fcc0fa0c9de555730cf",
+   "seconds": 87.74,
+   "src": "/audio/escucha-3d/refugio-c2-olla.mp3"
+  },
+  "refugio/c2-perro": {
+   "hash": "f9f4a44dd501ff4247c1",
+   "seconds": 91.01,
+   "src": "/audio/escucha-3d/refugio-c2-perro.mp3"
+  },
+  "refugio/c2-pronostico": {
+   "hash": "f06482099a969b97f640",
+   "seconds": 98.92,
+   "src": "/audio/escucha-3d/refugio-c2-pronostico.mp3"
+  },
+  "refugio/c2-ronquidos": {
+   "hash": "0ded66056350706761d6",
+   "seconds": 82.86,
+   "src": "/audio/escucha-3d/refugio-c2-ronquidos.mp3"
+  },
+  "refugio/c2-senal": {
+   "hash": "3422cc5c42546ed8f25b",
+   "seconds": 90.45,
+   "src": "/audio/escucha-3d/refugio-c2-senal.mp3"
+  },
+  "refugio/c2-tobillo": {
+   "hash": "5310ba7a1c044f798084",
+   "seconds": 94.07,
+   "src": "/audio/escucha-3d/refugio-c2-tobillo.mp3"
+  },
   "reino/a0-aldren": {
    "hash": "8868b055c257929986b7",
    "seconds": 42.68,

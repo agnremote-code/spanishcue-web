@@ -1,18 +1,19 @@
 import type { LiveLesson } from '../types';
 
 /**
- * Lesson 549 · A2 · Números, dinero y monedas del mundo hispano (course unit G249,
- * extension requested by the owner on 2026-11-16; studied after G070).
+ * Lesson 549 · A2 · Las monedas del mundo hispano (course unit G249, renamed 2026-12-02: numbers
+ * now have their own class, so this one is only about currencies; extension requested by the owner
+ * on 2026-11-16; studied after G070).
  * One scene: Lucía, a Mexican traveller, crosses the Spanish-speaking world (Madrid,
  * Ciudad de México, Lima, Santiago, Buenos Aires) and has to count, pay and bargain in
  * a different currency at every stop. In the voice message Lucía (Mexican voice) tells
  * her friend Marta about her first day with Argentine pesos.
- * Content: cien / ciento, hundreds with gender (doscientas libras), mil, un millón de;
- * asking and saying prices (¿cuánto cuesta / cuestan?, ¿cuánto es?); paying (en
- * efectivo, con tarjeta, el cambio / el vuelto) and asking for a discount; currencies
- * country by country, with a full step on Argentina (billetes, luca, mango, plata).
- * Mistakes: *un mil pesos, *ciento pesos, *doscientos libras, *un millón pesos,
- * *ciento y veinte, *¿cuánto cuesta los zapatos? Instructions use tú; the Argentine
+ * Content: currency words (la moneda, billetes y monedas, céntimos / centavos, plurals such as
+ * soles / colones), exchanging money (cambiar a / por, ¿a cuánto está el dólar?, el tipo de cambio,
+ * el cajero, la comisión), currency symbols, asking prices, paying (cash, card, phone, QR, transfer)
+ * and currencies country by country, with a full step on Argentina. Number building lives in its
+ * own class. Mistakes: *sols, *el Euro, *cambiar dólares en pesos, *¿cuánto está el dólar?,
+ * *billetas, *¿cuánto cuesta los zapatos? Instructions use tú; the Argentine
  * lines keep vos on purpose (regional pedagogy). Prices are examples, not real quotes.
  * 2026-12-02 (owner): added a step on modern payments (Apple Pay / Google Pay, contactless
  * NFC, QR, digital wallets, transfers, cuotas) with each country's app (Bizum, CoDi/SPEI, Nequi,
@@ -21,30 +22,25 @@ import type { LiveLesson } from '../types';
 export const lesson: LiveLesson = {
   id: 549,
   level: 'A2',
-  title: 'Números, dinero y monedas del mundo hispano',
-  subtitle: 'Decir precios, pagar y pedir descuento en pesos, euros, soles y dólares, con una parada especial en Argentina.',
+  title: 'Las monedas del mundo hispano',
+  subtitle: 'La moneda de cada país, cambiar dinero, preguntar precios y pagar en efectivo, con tarjeta, con QR o por transferencia, con una parada especial en Argentina.',
   legend: [
-    { tone: 'teal', label: 'NÚMEROS · cien, doscientas, mil, un millón de (numbers)' },
+    { tone: 'teal', label: 'CANTIDADES · cuánto en cada moneda (amounts)' },
     { tone: 'orange', label: 'PRECIOS · ¿cuánto cuesta?, cuesta, son… (prices)' },
     { tone: 'violet', label: 'PAGAR · en efectivo, con tarjeta, el vuelto (paying)' },
     { tone: 'blue', label: 'MONEDAS · peso, euro, sol, dólar (currencies)' },
   ],
-  optionNotes: {
-    'un mil pesos': 'Delante de «mil» no se dice «un»: **mil pesos**.',
-    'ciento pesos': 'Justo delante del nombre se dice **cien**: cien pesos. «Ciento» solo sigue con otro número: ciento veinte.',
-    'un millón pesos': '«Millón» necesita **de** delante del nombre: un millón **de** pesos.',
-  },
   stages: [
     {
       id: 'entender', label: 'Entender', icon: '✎', mascot: '/brand/mascot/pointing.webp',
       title: '¿Cuánto cuesta?', coach: 'Cada país, su moneda. Each country, its currency.',
       steps: [
         { title: 'El viaje de Lucía · Lucía’s trip', blocks: [
-          { kind: 'lead', text: 'Lucía es mexicana y este año viaja por cinco ciudades: Madrid, Ciudad de México, Lima, Santiago y Buenos Aires. En cada lugar cambia la moneda: paga un café con **dos euros** en Madrid, con **cincuenta pesos** en México, con **ocho soles** en Lima y con **tres mil quinientos pesos** en Buenos Aires. Hoy aprendes a decir números grandes, preguntar precios, pagar y pedir descuento en cualquier país hispano.', en: 'Lucía is Mexican and this year she travels through five cities: Madrid, Mexico City, Lima, Santiago and Buenos Aires. The currency changes in each place: she pays for a coffee with two euros in Madrid, fifty pesos in Mexico, eight soles in Lima and three thousand five hundred pesos in Buenos Aires. Today you learn to say big numbers, ask prices, pay and ask for a discount in any Spanish-speaking country.' },
+          { kind: 'lead', text: 'Lucía es mexicana y este año viaja por cinco ciudades: Madrid, Ciudad de México, Lima, Santiago y Buenos Aires. En cada lugar cambia la moneda: paga un café con **euros** en Madrid, con **pesos mexicanos** en México, con **soles** en Lima, con **pesos chilenos** en Santiago y con **pesos argentinos** en Buenos Aires. Hoy aprendes cómo se llama la moneda de cada país, cómo cambiar dinero, cómo preguntar precios y cómo pagar en cualquier país hispano.', en: 'Lucía is Mexican and this year she travels through five cities: Madrid, Mexico City, Lima, Santiago and Buenos Aires. The currency changes in each place: she pays for a coffee with euros in Madrid, Mexican pesos in Mexico, soles in Lima, Chilean pesos in Santiago and Argentine pesos in Buenos Aires. Today you learn the name of each country’s currency, how to exchange money, how to ask prices and how to pay in any Spanish-speaking country.' },
           { kind: 'tip', icon: '🧾', title: 'Precios de ejemplo · Example prices', text: 'Los precios de esta clase son **ejemplos para practicar**. Los precios reales cambian con el tiempo, sobre todo en países con inflación alta.', en: 'The prices in this class are examples for practice. Real prices change over time, especially in countries with high inflation.' },
-          { kind: 'guide', text: { teacher: 'Tú lees las tres frases y tu alumno repite. Después tu alumno dice qué parte de cada frase es el número, cuál es la moneda y cuál es la forma de pagar.', self: 'Lee las tres frases en voz alta. ¿Dónde está el número, dónde la moneda y dónde la forma de pagar? (Find the number, the currency and the way of paying.)' } },
+          { kind: 'guide', text: { teacher: 'Tú lees las tres frases y tu alumno repite. Después tu alumno dice qué parte de cada frase es la moneda, cuál es el precio y cuál es la forma de pagar.', self: 'Lee las tres frases en voz alta. ¿Dónde está la moneda, dónde el precio y dónde la forma de pagar? (Find the currency, the price and the way of paying.)' } },
           { kind: 'compare', title: 'Tres cosas que necesitas · Three things you need', columns: [
-            { tone: 'teal', label: 'EL NÚMERO', sentence: 'Son [[tres mil quinientos|teal]] pesos.', idea: 'Números grandes: cientos, miles, millones.', en: 'It’s three thousand five hundred pesos.' },
+            { tone: 'blue', label: 'LA MONEDA', sentence: 'En Lima pago con [[soles|blue]].', idea: 'Cada país tiene su moneda.', en: 'In Lima I pay with soles.' },
             { tone: 'orange', label: 'EL PRECIO', sentence: '¿[[Cuánto cuesta|orange]] el café?', idea: 'Preguntar y decir cuánto cuesta algo.', en: 'How much is the coffee?' },
             { tone: 'violet', label: 'EL PAGO', sentence: 'Pago [[en efectivo|violet]].', idea: 'Decir cómo pagas: en efectivo, con tarjeta.', en: 'I’m paying in cash.' },
           ] },
@@ -53,37 +49,38 @@ export const lesson: LiveLesson = {
             { prompt: '«Pago en efectivo» quiere decir que pago…', options: ['con billetes y monedas.', 'con la tarjeta del banco.', 'mañana.'], answer: 0, why: 'En efectivo = con billetes y monedas (cash).', en: '“Pago en efectivo” means that I pay…' },
           ] },
         ] },
-        { title: 'Cien, doscientos, mil, un millón · Big numbers', mascot: '/brand/mascot/studying.webp', coach: 'Cien pesos, ciento veinte pesos.', blocks: [
-          { kind: 'concept', tone: 'teal', label: 'CIENTOS', question: '¿Cómo digo 100, 120, 200, 500?', en: 'How do I say 100, 120, 200, 500?', formula: ['100 → cien · 101–199 → ciento + número', '200–900 + nombre masculino → doscientos pesos', '200–900 + nombre femenino → doscientas libras'],
-            meaning: '**Cien** va solo o justo delante del nombre: cien pesos. Si sigue otro número, es **ciento**: ciento veinte pesos. De 200 a 900 el número **concuerda con el nombre**: doscient**os** euros, doscient**as** libras. Tres formas son irregulares: **quinientos** (500), **setecientos** (700) y **novecientos** (900).',
+        { title: 'Monedas, billetes y cambio · Currency, notes and exchange', mascot: '/brand/mascot/studying.webp', coach: '¿A cuánto está el dólar?', blocks: [
+          { kind: 'link', title: 'Antes: Clase 251 · Los números cardinales: del 0 a los millones', text: 'Esta clase usa precios con números grandes. Si tu alumno todavía duda con cien, ciento, mil o un millón de, repasa antes la clase de los números cardinales.', href: '/gramatica/numeros-cardinales-del-cero-a-los-millones', label: 'Ir a la clase 251' },
+          { kind: 'concept', tone: 'blue', label: 'LA MONEDA', question: '¿Qué palabras necesito para hablar de la moneda?', en: 'Which words do I need to talk about currency?', formula: ['la moneda = el dinero oficial de un país (el euro, el sol)', 'los billetes (de papel) · las monedas (de metal)', 'el euro tiene céntimos · el peso tiene centavos'],
+            meaning: '**Moneda** tiene dos sentidos: el dinero oficial de un país («La moneda de Perú es **el sol**») y las piezas de metal («No tengo monedas, solo billetes»). Las monedas de otros países son **divisas** o **moneda extranjera**. Cada moneda se divide en partes pequeñas: **céntimos** en España, **centavos** en América.',
             examples: [
-              { es: 'El libro cuesta [[cien|teal]] pesos y la revista, [[ciento veinte|teal]].', en: 'The book costs one hundred pesos and the magazine, one hundred and twenty.' },
-              { es: 'Cambié [[quinientos|teal]] dólares y [[doscientas|teal]] libras.', en: 'I exchanged five hundred dollars and two hundred pounds.' },
-              { es: 'El hotel cuesta [[setecientos cincuenta|teal]] soles por semana.', en: 'The hotel costs seven hundred and fifty soles a week.' },
+              { es: 'La [[moneda|blue]] de Perú es el sol.', en: 'The currency of Peru is the sol.' },
+              { es: 'Solo tengo [[billetes|blue]] grandes; no tengo [[monedas|blue]].', en: 'I only have big notes; I have no coins.' },
+              { es: 'El chicle cuesta cincuenta [[centavos|blue]].', en: 'The chewing gum costs fifty cents.' },
             ],
-            note: 'La **y** solo va entre decenas y unidades: cuarenta **y** cinco, ciento cuarenta **y** cinco. No se dice «ciento y cinco»: se dice **ciento cinco**.' },
-          { kind: 'concept', tone: 'teal', label: 'MILES Y MILLONES', question: '¿Cómo digo 1.000, 2.500, 1.000.000?', en: 'How do I say 1,000, 2,500, 1,000,000?', formula: ['1.000 → mil (sin «un») · 2.000 → dos mil', '1.000.000 → un millón de + nombre', '2.000.000 → dos millones de + nombre'],
-            meaning: '**Mil** no cambia y no lleva «un»: mil pesos, tres mil pesos, veinte mil pesos. **Millón** sí tiene plural y necesita **de** delante del nombre: un millón **de** pesos, dos millones **de** pesos. Si después del millón hay más números, no hay «de»: un millón quinientos mil pesos.',
+            note: 'El nombre de la moneda va con **minúscula** y hace el plural como cualquier nombre: un sol → dos **soles**, un colón → dos **colones**, un dólar → dos **dólares**, un bolívar → dos **bolívares**, un quetzal → dos **quetzales**.' },
+          { kind: 'concept', tone: 'blue', label: 'CAMBIAR DINERO', question: '¿Cómo cambio dinero en otro país?', en: 'How do I exchange money in another country?', formula: ['cambiar dólares a (o por) pesos', '¿A cuánto está el dólar? → el tipo de cambio', 'la casa de cambio · el banco · el cajero automático'],
+            meaning: 'Para cambiar una moneda por otra vas a una **casa de cambio** o a un banco: «Quiero **cambiar** cien dólares **a** pesos». El valor de una moneda en otra es **el tipo de cambio** (en Argentina también **la cotización**), y por eso se pregunta **¿A cuánto está el dólar?** También puedes **sacar dinero** del **cajero automático** con tu tarjeta. Lo que te cobran por el servicio es **la comisión**.',
             examples: [
-              { es: 'El café cuesta [[tres mil quinientos|teal]] pesos.', en: 'The coffee costs three thousand five hundred pesos.' },
-              { es: 'El alquiler es de [[un millón de|teal]] pesos chilenos.', en: 'The rent is one million Chilean pesos.' },
-              { es: 'Tengo [[veintiún|teal]] euros y [[veintiuna|teal]] libras.', en: 'I have twenty-one euros and twenty-one pounds.' },
+              { es: 'Quiero [[cambiar|blue]] doscientos dólares [[a|blue]] soles.', en: 'I want to change two hundred dollars into soles.' },
+              { es: '—¿[[A cuánto está|blue]] el euro? —Está a veinte pesos mexicanos.', en: '“What is the euro at?” “It’s at twenty Mexican pesos.”' },
+              { es: 'Voy a [[sacar dinero|blue]] del [[cajero|blue]]. ¿Cobra [[comisión|blue]]?', en: 'I’m going to take money out of the cashpoint. Does it charge a fee?' },
             ],
-            note: '**Uno** pierde la -o delante de un nombre masculino: veinti**ún** euros, treinta y **un** pesos. Con nombre femenino es **una**: veinti**una** libras.' },
-          { kind: 'table', title: 'Los números del dinero · Money numbers', head: ['Número', 'Se dice', 'Ejemplo'], rows: [
-            ['100', '[[cien|teal]]', 'cien euros'],
-            ['150', '[[ciento cincuenta|teal]]', 'ciento cincuenta soles'],
-            ['200', '[[doscientos / doscientas|teal]]', 'doscientos pesos · doscientas libras'],
-            ['500', '[[quinientos / quinientas|teal]]', 'quinientos dólares'],
-            ['700 · 900', '[[setecientos|teal]] · [[novecientos|teal]]', 'novecientos pesos'],
-            ['1.000', '[[mil|teal]]', 'mil pesos'],
-            ['15.000', '[[quince mil|teal]]', 'quince mil pesos'],
-            ['1.000.000', '[[un millón de|teal]]', 'un millón de guaraníes'],
-          ], note: 'En España y en casi toda Sudamérica se escribe 1.500,50 (punto para los miles, coma para los decimales). En México y Centroamérica se escribe 1,500.50.' },
+            note: 'En México, Colombia y otros países también se dice **retirar dinero**. Atención: **el cambio** también es el dinero que te devuelven cuando pagas (en América, **el vuelto**).' },
+          { kind: 'table', title: 'Símbolos de las monedas · Currency symbols', head: ['Moneda', 'Símbolo', 'Se lee…'], rows: [
+            ['[[el euro|blue]]', '€', '2 € → dos euros'],
+            ['[[el dólar estadounidense|blue]]', 'US$ · USD', 'US$ 50 → cincuenta dólares'],
+            ['[[el peso|blue]] (México, Argentina, Chile, Colombia…)', '$', '$ 200 → doscientos pesos'],
+            ['[[el sol|blue]] (Perú)', 'S/', 'S/ 8 → ocho soles'],
+            ['[[el boliviano|blue]] (Bolivia)', 'Bs', 'Bs 30 → treinta bolivianos'],
+            ['[[el colón|blue]] (Costa Rica)', '₡', '₡ 1.000 → mil colones'],
+            ['[[el quetzal|blue]] (Guatemala)', 'Q', 'Q 25 → veinticinco quetzales'],
+          ], note: 'En España el símbolo del euro va **detrás**: 2 €. En América el símbolo va **delante**: $ 200, S/ 8. Y en América **$** casi siempre quiere decir pesos, no dólares.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
-            { prompt: 'El taxi cuesta 1.000 pesos: «Son ___».', options: ['un mil pesos', 'mil pesos', 'miles pesos'], answer: 1, why: 'Mil no lleva «un» ni plural: mil pesos.', en: 'The taxi costs 1,000 pesos: “It’s a thousand pesos.”' },
-            { prompt: 'La chaqueta cuesta 200 libras: «Cuesta ___ libras».', options: ['doscientos', 'doscientas', 'dos cientos'], answer: 1, why: 'Las libras: femenino → doscientas.', en: 'The jacket costs 200 pounds.' },
-            { prompt: 'El boleto cuesta 120 soles: «Cuesta ___ soles».', options: ['cien veinte', 'ciento y veinte', 'ciento veinte'], answer: 2, why: 'Con otro número detrás: ciento. Sin «y»: ciento veinte.', en: 'The ticket costs 120 soles.' },
+            { prompt: '«No tengo monedas» quiere decir…', options: ['No tengo piezas de metal.', 'No tengo cuenta en el banco.', 'No tengo pasaporte.'], answer: 0, why: 'Las monedas son las piezas de metal; los billetes son de papel.', en: '“No tengo monedas” means…' },
+            { prompt: 'En la casa de cambio quieres saber el valor del dólar: «¿___ el dólar?»', options: ['A cuánto está', 'Cuánto cuesta de', 'Qué moneda es'], answer: 0, why: 'El tipo de cambio: ¿A cuánto está el dólar?', en: 'At the exchange office you want to know the value of the dollar.' },
+            { prompt: 'El plural de «sol» es…', options: ['sols', 'soles', 'solos'], answer: 1, why: 'Sol → soles, como colón → colones.', en: 'The plural of “sol” is…' },
+            { prompt: '«S/ 8» se lee…', options: ['ocho soles', 'ocho dólares', 'ocho pesos'], answer: 0, why: 'S/ es el símbolo del sol peruano.', en: '“S/ 8” is read…' },
           ] },
         ] },
         { title: 'Preguntar y decir precios · Asking and saying prices', mascot: '/brand/mascot/speaking.webp', coach: '¿Cuánto cuesta? ¿Cuánto cuestan?', blocks: [
@@ -252,18 +249,18 @@ export const lesson: LiveLesson = {
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: '¿Dónde está el error? Where is the mistake?', blocks: [
           { kind: 'guide', text: { teacher: 'Tú lees la frase con el error y tu alumno explica qué falla. Después aparece la corrección y tu alumno la lee en voz alta.', self: 'Lee cada frase y busca el error. Toca para ver la corrección y léela en voz alta. (Find the mistake, then read the correction aloud.)' } },
           { kind: 'mistakes', title: '¿Dónde está el error? · Where is the mistake?', items: [
-            { wrong: 'El taxi cuesta un mil pesos.', right: 'El taxi cuesta mil pesos.', why: 'Mil no lleva «un». (No “un” before mil.)' },
-            { wrong: 'Tengo ciento pesos.', right: 'Tengo cien pesos.', why: 'Justo delante del nombre: cien. (Cien right before the noun.)' },
-            { wrong: 'Cambié doscientos libras.', right: 'Cambié doscientas libras.', why: 'Las libras → doscientas. (Hundreds agree with the noun.)' },
-            { wrong: 'La casa cuesta un millón pesos.', right: 'La casa cuesta un millón de pesos.', why: 'Millón + de + nombre. (Millón needs “de”.)' },
-            { wrong: 'Son ciento y veinte euros.', right: 'Son ciento veinte euros.', why: 'La «y» solo va entre decenas y unidades. (“Y” only between tens and units.)' },
+            { wrong: 'En Perú pago con sols.', right: 'En Perú pago con soles.', why: 'El plural de sol es soles. (Plural: soles.)' },
+            { wrong: 'La moneda de España es el Euro.', right: 'La moneda de España es el euro.', why: 'Las monedas van con minúscula. (Currency names are lowercase.)' },
+            { wrong: 'Quiero cambiar dólares en pesos.', right: 'Quiero cambiar dólares a pesos.', why: 'Cambiar una moneda a (o por) otra. (Cambiar … a / por …)' },
+            { wrong: '¿Cuánto está el dólar?', right: '¿A cuánto está el dólar?', why: 'Para el tipo de cambio: ¿A cuánto está…? (Use “a”.)' },
+            { wrong: 'No tengo monedas, solo billetas.', right: 'No tengo monedas, solo billetes.', why: 'Es el billete, los billetes. (Billete, not “billeta”.)' },
             { wrong: '¿Cuánto cuesta los zapatos?', right: '¿Cuánto cuestan los zapatos?', why: 'Los zapatos → cuestan. (The verb agrees with the thing.)' },
           ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
-            { prompt: 'El alquiler cuesta 1.000.000 de pesos chilenos: «Cuesta ___».', options: ['un millón pesos', 'un millón de pesos', 'mil mil pesos'], answer: 1, why: 'Un millón de + nombre.', en: 'The rent is 1,000,000 Chilean pesos.' },
-            { prompt: 'Tengo 500 pesos: «Tengo ___ pesos».', options: ['cinco cientos', 'quinientos', 'cincocientos'], answer: 1, why: '500 es irregular: quinientos.', en: 'I have 500 pesos.' },
+            { prompt: 'En Costa Rica pagas con dos mil ___.', options: ['colóns', 'colones', 'colón'], answer: 1, why: 'Colón → colones, como sol → soles.', en: 'In Costa Rica you pay with two thousand colones.' },
+            { prompt: 'En la casa de cambio: «Quiero cambiar cien dólares ___ euros».', options: ['a', 'en', 'de'], answer: 0, why: 'Cambiar una moneda a otra.', en: 'At the exchange office: “I want to change a hundred dollars into euros.”' },
           ] },
-          { kind: 'teacher', text: 'Cierre de Entender: di tres precios en voz alta (por ejemplo 150, 2.500 y 1.000.000) con monedas distintas. Tu alumno los escribe en cifras y después dice el precio de tres cosas de su país.' },
+          { kind: 'teacher', text: 'Cierre de Entender: di tres países y tu alumno dice la moneda, su plural y su símbolo. Después tu alumno explica cómo cambiaría dinero en uno de esos países y cómo pagaría allí.' },
         ] },
       ],
     },
@@ -331,21 +328,21 @@ export const lesson: LiveLesson = {
         { title: 'De ciudad en ciudad · From city to city', blocks: [
           { kind: 'choice', items: [
             { context: 'Madrid. Un bocadillo cuesta 4,50 €. (Madrid. A sandwich costs €4.50.)', prompt: '«Son cuatro euros ___ cincuenta».', options: ['y', 'con', 'de'], answer: 1, why: 'Los decimales del precio: con.', en: '“It’s four euros fifty.”' },
-            { context: 'Ciudad de México. Unos tacos cuestan 100 pesos. (Mexico City. Some tacos cost 100 pesos.)', prompt: '«Son ___ pesos».', options: ['ciento', 'cien', 'un cien'], answer: 1, why: 'Justo delante del nombre: cien.', en: '“It’s a hundred pesos.”' },
+            { context: 'Ciudad de México. Lucía llega con dólares. (Mexico City. Lucía arrives with dollars.)', prompt: 'Quiero cambiar dólares ___ pesos mexicanos.', options: ['a', 'en', 'con'], answer: 0, why: 'Cambiar una moneda a otra.', en: 'I want to change dollars into Mexican pesos.' },
             { context: 'Lima. Lucía mira dos entradas para un museo. (Lima. Lucía looks at two museum tickets.)', prompt: '¿Cuánto ___ las entradas?', options: ['cuesta', 'cuestan', 'costar'], answer: 1, why: 'Las entradas: plural → cuestan.', en: 'How much are the tickets?' },
-            { context: 'Santiago. Un almuerzo cuesta 12.000 pesos chilenos. (Santiago. Lunch costs 12,000 Chilean pesos.)', prompt: '«Son ___ pesos».', options: ['doce mil', 'doce miles', 'doce mil de'], answer: 0, why: 'Mil no tiene plural ni «de»: doce mil pesos.', en: '“It’s twelve thousand pesos.”' },
+            { context: 'Santiago. Lucía ve un cartel: «$ 12.000». (Santiago. Lucía sees a sign.)', prompt: 'En Chile, «$ 12.000» son doce mil…', options: ['pesos chilenos', 'dólares', 'euros'], answer: 0, why: 'En Chile el símbolo $ es el peso chileno.', en: 'In Chile, “$ 12.000” is twelve thousand…' },
             { context: 'Buenos Aires. Lucía no tiene billetes. (Buenos Aires. Lucía has no notes.)', prompt: '¿Puedo pagar ___?', options: ['en tarjeta', 'con tarjeta', 'por tarjeta'], answer: 1, why: 'Con tarjeta.', en: 'Can I pay by card?' },
-            { context: 'Londres. Una amiga cambia dinero. (London. A friend exchanges money.)', prompt: 'Cambió ___ libras.', options: ['trescientos', 'trescientas', 'tres cientos'], answer: 1, why: 'Las libras → trescientas.', en: 'She exchanged three hundred pounds.' },
+            { context: 'San José, Costa Rica. Lucía paga un taxi. (San José, Costa Rica. Lucía pays for a taxi.)', prompt: 'Pagó cinco mil ___.', options: ['colones', 'colóns', 'soles'], answer: 0, why: 'La moneda de Costa Rica es el colón; plural: colones.', en: 'She paid five thousand colones.' },
           ] },
         ] },
         { title: 'Encuentra el error · Find the mistake', blocks: [
           { kind: 'fix', items: [
-            { sentence: 'El pasaje cuesta un mil quinientos pesos.', ok: false, options: ['El pasaje cuesta mil quinientos pesos.', 'El pasaje cuesta uno mil quinientos pesos.', 'El pasaje cuesta mil y quinientos pesos.'], answer: 0, why: 'Mil no lleva «un» ni «y».' },
-            { sentence: 'Las entradas cuestan doscientos pesos cada una.', ok: true, why: 'Correcta: los pesos → doscientos; las entradas → cuestan.' },
-            { sentence: 'El departamento cuesta dos millones pesos.', ok: false, options: ['El departamento cuesta dos millón de pesos.', 'El departamento cuesta dos millones de pesos.', 'El departamento cuesta dos mil millones pesos.'], answer: 1, why: 'Millones + de + nombre.' },
+            { sentence: 'En Perú se paga con sols.', ok: false, options: ['En Perú se paga con soles.', 'En Perú se paga con solos.', 'En Perú se paga con sol.'], answer: 0, why: 'El plural de sol es soles.' },
+            { sentence: 'Las entradas cuestan doscientos pesos cada una.', ok: true, why: 'Correcta: las entradas → cuestan.' },
+            { sentence: 'Quiero cambiar euros en dólares.', ok: false, options: ['Quiero cambiar euros a dólares.', 'Quiero cambiar euros de dólares.', 'Quiero cambiar euros con dólares.'], answer: 0, why: 'Cambiar una moneda a (o por) otra.' },
             { sentence: '¿Puedo pagar con tarjeta o solo en efectivo?', ok: true, why: 'Correcta: con tarjeta, en efectivo.' },
-            { sentence: 'Tengo veintiuno euros en la cartera.', ok: false, options: ['Tengo veintiuna euros en la cartera.', 'Tengo veinte y uno euros en la cartera.', 'Tengo veintiún euros en la cartera.'], answer: 2, why: 'Delante de nombre masculino: veintiún.' },
-            { sentence: 'Son ciento cincuenta y cinco soles.', ok: true, why: 'Correcta: ciento + cincuenta y cinco.' },
+            { sentence: '¿Cuánto está el dólar hoy?', ok: false, options: ['¿A cuánto está el dólar hoy?', '¿En cuánto está el dólar hoy?', '¿Cuánto es el dólar hoy?'], answer: 0, why: 'Para el tipo de cambio: ¿A cuánto está…?' },
+            { sentence: 'La moneda de Bolivia es el boliviano.', ok: true, why: 'Correcta: en Bolivia se paga con bolivianos.' },
           ] },
         ] },
         { title: 'En el restaurante · At the restaurant', blocks: [
@@ -361,18 +358,18 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['cuestan', '¿Cuánto', 'zapatos?', 'estos'], accept: ['¿Cuánto cuestan estos zapatos?'], en: 'How much are these shoes?' },
-            { tiles: ['pesos', 'Son', 'quinientos', 'tres', 'mil'], accept: ['Son tres mil quinientos pesos'], en: 'It’s three thousand five hundred pesos.' },
+            { tiles: ['está', '¿A', 'dólar?', 'el', 'cuánto'], accept: ['¿A cuánto está el dólar?'], en: 'What is the dollar at?' },
             { tiles: ['descuento?', '¿Me', 'un', 'hace'], accept: ['¿Me hace un descuento?'], en: 'Will you give me a discount?' },
             { tiles: ['efectivo', 'pagar', 'Prefiero', 'en'], accept: ['Prefiero pagar en efectivo'], en: 'I prefer to pay in cash.' },
-            { tiles: ['de', 'un', 'pesos', 'millón', 'Cuesta'], accept: ['Cuesta un millón de pesos'], en: 'It costs a million pesos.' },
+            { tiles: ['a', 'dólares', 'Quiero', 'cambiar', 'soles'], accept: ['Quiero cambiar dólares a soles'], en: 'I want to change dollars into soles.' },
           ] },
         ] },
-        { title: 'Del número a la palabra · From figures to words', blocks: [
-          { kind: 'rewrite', title: 'Escribe el número con letras · Write the number in words', items: [
-            { prompt: 'Son 250 pesos.', instruction: 'Escribe la frase con el número en letras.', accept: ['Son doscientos cincuenta pesos'] },
-            { prompt: 'Cuesta 1.500 pesos.', instruction: 'Escribe la frase con el número en letras.', accept: ['Cuesta mil quinientos pesos'] },
-            { prompt: 'Son 100 euros.', instruction: 'Escribe la frase con el número en letras.', accept: ['Son cien euros'] },
-            { prompt: 'Cuesta 20.000 pesos.', instruction: 'Escribe la frase con el número en letras.', accept: ['Cuesta veinte mil pesos'] },
+        { title: 'Del símbolo a la palabra · From symbols to words', blocks: [
+          { kind: 'rewrite', title: 'Escribe la moneda con letras · Write the currency in words', items: [
+            { prompt: 'Cuesta S/ 8.', instruction: 'Escribe la frase con el precio y la moneda en letras.', accept: ['Cuesta ocho soles'] },
+            { prompt: 'Son 2 €.', instruction: 'Escribe la frase con el precio y la moneda en letras.', accept: ['Son dos euros'] },
+            { prompt: 'Cuesta US$ 10.', instruction: 'Escribe la frase con el precio y la moneda en letras.', accept: ['Cuesta diez dólares'] },
+            { prompt: 'Son Q 25.', instruction: 'Escribe la frase con el precio y la moneda en letras.', accept: ['Son veinticinco quetzales'] },
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno hace de vendedor: elige tres objetos de la mesa, les pone precio en una moneda hispana y tú preguntas, pides descuento y pagas.' },
         ] },
@@ -383,7 +380,7 @@ export const lesson: LiveLesson = {
       title: 'Un audio de Lucía', coach: 'Primero escucha sin leer. Listen first, read later.',
       steps: [
         { title: 'Primer día en Buenos Aires · First day in Buenos Aires', blocks: [
-          { kind: 'guide', text: { teacher: 'Primera escucha: la idea general. Segunda escucha: tu alumno anota todos los números que oye. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para anotar los números que oyes. (Listen once for the gist, once to write down the numbers.)' } },
+          { kind: 'guide', text: { teacher: 'Primera escucha: la idea general. Segunda escucha: tu alumno anota las monedas, los precios y las formas de pago que oye. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para anotar los números que oyes. (Listen once for the gist, once to write down the numbers.)' } },
           { kind: 'listen', title: 'Un audio de Lucía para Marta', channel: 'MENSAJE DE VOZ · DE LUCÍA PARA MARTA', src: '/audio/grammar-live/549.mp3',
             before: 'Lucía llega a Buenos Aires y manda un audio a su amiga Marta. ¿Qué crees que cuenta sobre el dinero? (What do you think she says about money?)',
             gist: { prompt: '¿Cuál es la idea general? · What is the main idea?', options: ['Lucía cuenta cómo usa el dinero en su primer día en Buenos Aires.', 'Lucía perdió su tarjeta en un taxi.', 'Lucía quiere volver a México porque todo es caro.'], answer: 0, why: 'Habla de cambiar dólares, de los precios, de una compra y de cómo paga.', en: 'What is the main idea?' },
@@ -405,7 +402,7 @@ export const lesson: LiveLesson = {
       title: 'Tu dinero, tu moneda', coach: 'Habla de precios reales. Talk about real prices.',
       steps: [
         { title: 'Habla de tu país · Talk about your country', blocks: [
-          { kind: 'guide', text: { teacher: 'Tú haces las preguntas y tu alumno responde con números completos. Repite su frase con la forma correcta y sigue con la repregunta.', self: 'Lee cada pregunta, responde en voz alta con números completos y, si quieres, escribe tu respuesta. (Read each question and answer aloud with full numbers.)' } },
+          { kind: 'guide', text: { teacher: 'Tú haces las preguntas y tu alumno responde con el nombre de la moneda y precios completos. Repite su frase con la forma correcta y sigue con la repregunta.', self: 'Lee cada pregunta, responde en voz alta con números completos y, si quieres, escribe tu respuesta. (Read each question and answer aloud with full numbers.)' } },
           { kind: 'talk', cards: [
             { q: '¿Cuál es la moneda de tu país? ¿Qué billetes y monedas hay? · What is your country’s currency? Which notes and coins are there?', followUps: ['¿Qué billete usas más? (Which note do you use most?)', '¿Usas monedas? (Do you use coins?)'], phrases: ['La moneda de mi país es [[el…|blue]]', 'Hay billetes de [[cinco, diez, veinte…|teal]]', 'Uso mucho el billete de…'], hint: 'La moneda es… · Hay billetes de…', example: 'La moneda de mi país es la libra. Hay billetes de cinco, diez, veinte y cincuenta libras. Uso mucho el billete de diez.', next: 'Ahora, los precios.' },
             { q: '¿Cuánto cuestan estas cosas en tu ciudad: un café, un menú, el transporte? · How much are these things in your city?', followUps: ['¿Es caro o barato para ti? (Is it expensive or cheap for you?)', '¿Qué es lo más caro? (What is the most expensive thing?)'], phrases: ['Un café [[cuesta|orange]]…', 'Los billetes de metro [[cuestan|orange]]…', 'Es [[caro|orange]] / [[barato|orange]] porque…'], hint: 'Cuesta + singular · Cuestan + plural.', example: 'En mi ciudad un café cuesta tres libras con cincuenta y un menú cuesta quince libras. El transporte es caro: el billete de metro cuesta casi tres libras.', next: 'Ahora, cómo pagas.' },
@@ -417,29 +414,29 @@ export const lesson: LiveLesson = {
     },
     {
       id: 'escribir', label: 'Escribir', icon: '✍', mascot: '/autoestudio/mascot/writing.webp',
-      title: 'Guía de precios', coach: 'Números con letras. Numbers in words.',
+      title: 'Guía de precios', coach: 'Tu moneda, tus precios. Your currency, your prices.',
       steps: [
         { title: 'Un mensaje para un amigo que viaja · A message for a travelling friend', blocks: [
-          { kind: 'guide', text: { teacher: 'Se puede escribir en clase o como tarea. Revisan juntos los números con letras y la concordancia de cuesta / cuestan.', self: 'Escribe tu mensaje y toca «Revisar mi texto». Después revisa los números: cien, doscientas, mil. (Write your message and tap “Revisar mi texto”.)' } },
+          { kind: 'guide', text: { teacher: 'Se puede escribir en clase o como tarea. Revisan juntos el nombre de la moneda, su plural y la concordancia de cuesta / cuestan.', self: 'Escribe tu mensaje y toca «Revisar mi texto». Después revisa la moneda: el nombre, el plural y la minúscula. (Write your message and tap “Revisar mi texto”.)' } },
           { kind: 'write', title: '¿Cuánto dinero necesito? · How much money do I need?', situation: 'Un amigo hispano va a visitar tu ciudad y te pregunta cuánto dinero necesita. Escríbele un mensaje con los precios. (A Spanish-speaking friend is going to visit your city and asks how much money he needs. Write him a message with the prices.)', task: [
             'Di cuál es la moneda y qué billetes hay. (Say what the currency is and which notes there are.)',
-            'Di cuánto cuestan tres cosas, con los números en letras. (Say how much three things cost, with the numbers in words.)',
+            'Di cuánto cuestan tres cosas en tu moneda. (Say how much three things cost in your currency.)',
             'Di qué es caro y qué es barato. (Say what is expensive and what is cheap.)',
-            'Explica cómo se paga: en efectivo, con tarjeta. (Explain how people pay.)',
+            'Explica cómo se paga: en efectivo, con tarjeta, con el celular o con QR. (Explain how people pay.)',
             'Da un consejo sobre el cambio o la propina. (Give a tip about exchanging money or tipping.)',
           ], starters: ['¡Hola!', 'Aquí la moneda es…', 'Hay billetes de…', 'Un café cuesta…', 'Los taxis cuestan…', 'Es caro / barato…', 'Puedes pagar con…', 'Un consejo: …'],
-            words: ['cien', 'doscientos', 'mil', 'un millón de', 'cuesta', 'cuestan', 'caro', 'barato', 'en efectivo', 'con tarjeta', 'el cambio', 'la propina'],
+            words: ['la moneda', 'los billetes', 'cambiar', 'el cajero', 'cuesta', 'cuestan', 'caro', 'barato', 'en efectivo', 'con tarjeta', 'con QR', 'la propina'],
             model: '¡Hola, Diego! Aquí la moneda es el peso mexicano. Hay billetes de [[veinte|teal]], [[cincuenta|teal]], [[cien|teal]], [[doscientos|teal]] y [[quinientos|teal]] pesos. Un café [[cuesta|orange]] [[cincuenta|teal]] pesos y unos tacos [[cuestan|orange]] [[cien|teal]] pesos. El metro es muy barato: [[cuesta|orange]] [[cinco|teal]] pesos. Los hoteles del centro son caros: una noche [[cuesta|orange]] [[mil quinientos|teal]] pesos. En los restaurantes puedes pagar [[con tarjeta|violet]], pero en los mercados solo [[en efectivo|violet]]. Un consejo: cambia dinero en el banco y deja [[propina|violet]] del diez por ciento. ¡Te espero!',
             minWords: 55,
             checks: [
               { label: 'Un precio con cuesta o cuestan (a price with cuesta / cuestan)', pattern: '(?:^|[^\\p{L}])(?:cuestan?|valen?|salen?)\\s+(?:\\p{L}+|\\d)', tip: 'Por ejemplo: «Un café cuesta cincuenta pesos».' },
-              { label: 'Un número grande con letras: cien, doscientos, mil… (a big number in words)', pattern: '(?:^|[^\\p{L}])(?:cien(?:to)?|doscient[oa]s|trescient[oa]s|cuatrocient[oa]s|quinient[oa]s|seiscient[oa]s|setecient[oa]s|ochocient[oa]s|novecient[oa]s|mil|mill[oó]n(?:es)?)(?![\\p{L}])', tip: 'Por ejemplo: «cien pesos», «mil quinientos pesos».' },
-              { label: 'Una forma de pago: en efectivo, con tarjeta (a way of paying)', pattern: '(?:^|[^\\p{L}])(?:en\\s+efectivo|con\\s+(?:la\\s+)?tarjeta|por\\s+transferencia)(?![\\p{L}])', tip: 'Por ejemplo: «Puedes pagar con tarjeta».' },
+              { label: 'El nombre de una moneda: el peso, el euro, el sol… (a currency name)', pattern: '(?:^|[^\\p{L}])(?:pesos?|euros?|sol(?:es)?|d[oó]lar(?:es)?|col[oó]n(?:es)?|colones|bolivianos?|quetzal(?:es)?|guaran[ií](?:es)?|lempiras?|c[oó]rdobas?|bol[ií]var(?:es)?|balboas?|libras?)(?![\\p{L}])', tip: 'Por ejemplo: «Aquí la moneda es el peso mexicano».' },
+              { label: 'Una forma de pago: en efectivo, con tarjeta (a way of paying)', pattern: '(?:^|[^\\p{L}])(?:en\\s+efectivo|con\\s+(?:la\\s+)?tarjeta|con\\s+(?:el\\s+)?(?:celular|m[oó]vil|tel[eé]fono|QR)|por\\s+transferencia)(?![\\p{L}])', tip: 'Por ejemplo: «Puedes pagar con tarjeta o con QR».' },
             ],
             warnings: [
-              { pattern: '(?:^|[^\\p{L}])un\\s+mil(?![\\p{L}])', why: 'Delante de «mil» no va «un»: **mil pesos**.' },
-              { pattern: '(?:^|[^\\p{L}])ciento\\s+(?:pesos|euros|d[oó]lares|soles|libras)(?![\\p{L}])', why: 'Justo delante del nombre: **cien** pesos, cien euros.' },
-              { pattern: '(?:^|[^\\p{L}])mill[oó]n(?:es)?\\s+(?:pesos|euros|d[oó]lares|soles|libras)(?![\\p{L}])', why: 'Millón + **de** + nombre: un millón **de** pesos.' },
+              { pattern: '(?:^|[^\\p{L}])sols(?![\\p{L}])', why: 'El plural de sol es **soles**.' },
+              { pattern: '(?:^|[^\\p{L}])billetas(?![\\p{L}])', why: 'Es **el billete**, los billetes.' },
+              { pattern: '(?:^|[^\\p{L}])(?:el|la)\\s+(?:Euro|Peso|Sol|Dólar|Dolar)(?![\\p{L}])', why: 'Las monedas van con minúscula: **el euro, el peso, el sol**.' },
             ] },
         ] },
       ],
@@ -450,22 +447,22 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Lo esencial · The essentials', blocks: [
           { kind: 'recap', items: [
-            { tone: 'teal', label: 'NÚMEROS', formula: 'cien · ciento veinte · doscientas · mil · un millón de', example: 'Son tres mil quinientos pesos.', caption: 'mil sin «un»; millón con «de»; 200–900 concuerdan', en: 'mil without “un”; millón with “de”; 200–900 agree' },
+            { tone: 'teal', label: 'CAMBIO', formula: 'cambiar dólares a pesos · ¿A cuánto está el dólar? · el cajero', example: 'Quiero cambiar cien dólares a soles.', caption: 'cambiar a / por; ¿a cuánto está…? para el tipo de cambio', en: 'cambiar a / por; ¿a cuánto está…? asks the exchange rate' },
             { tone: 'orange', label: 'PRECIOS', formula: '¿Cuánto cuesta / cuestan? · ¿Cuánto es? · Son…', example: '¿Cuánto cuestan los zapatos?', caption: 'costar concuerda con la cosa', en: 'costar agrees with the thing' },
-            { tone: 'violet', label: 'PAGAR', formula: 'en efectivo · con tarjeta · el cambio / el vuelto', example: '¿Me hace un descuento si pago en efectivo?', caption: 'cada forma de pago con su preposición', en: 'each way of paying has its preposition' },
-            { tone: 'blue', label: 'MONEDAS', formula: 'euro · peso · sol · dólar · una luca = mil pesos', example: 'En Argentina, veinte lucas son veinte mil pesos.', caption: 'cada país, su moneda y sus palabras', en: 'each country, its currency and its words' },
+            { tone: 'violet', label: 'PAGAR', formula: 'en efectivo · con tarjeta · con QR · por transferencia', example: '¿Me hace un descuento si pago en efectivo?', caption: 'cada forma de pago con su preposición', en: 'each way of paying has its preposition' },
+            { tone: 'blue', label: 'MONEDAS', formula: 'el euro · el peso · el sol → soles · el colón → colones · una luca = mil pesos', example: 'En Argentina, veinte lucas son veinte mil pesos.', caption: 'cada país, su moneda y sus palabras', en: 'each country, its currency and its words' },
           ] },
-          { kind: 'tip', icon: '🔑', title: 'La clave · The key', text: 'Tres pasos en cualquier país: **pregunta** (¿Cuánto cuesta? ¿Cuánto es?), **entiende el número** (cien, quinientos, mil, un millón de) y **paga** (en efectivo o con tarjeta, y espera el vuelto). En Argentina, además, cuenta en miles: una luca = mil pesos.', en: 'Three steps in any country: ask (¿Cuánto cuesta? ¿Cuánto es?), understand the number (cien, quinientos, mil, un millón de) and pay (in cash or by card, and wait for your change). In Argentina, also count in thousands: una luca = a thousand pesos.' },
+          { kind: 'tip', icon: '🔑', title: 'La clave · The key', text: 'Tres pasos en cualquier país: **conoce la moneda** (el sol, el peso, el euro), **cámbiala** (¿A cuánto está el dólar?) y **paga** (en efectivo, con tarjeta, con el celular o con QR). En Argentina, además, cuenta en lucas: una luca = mil pesos.', en: 'Three steps in any country: know the currency (el sol, el peso, el euro), exchange it (¿A cuánto está el dólar?) and pay (in cash, by card, by phone or by QR). In Argentina, also count in “lucas”: una luca = a thousand pesos.' },
         ] },
         { title: 'Desafío final · Final challenge', mascot: '/brand/mascot/standing-crossed.webp', blocks: [
           { kind: 'choice', title: 'Seis frases, sin ayuda · Six sentences, no help', items: [
-            { prompt: 'El museo cuesta 100 pesos: «Cuesta ___ pesos».', options: ['cien', 'ciento', 'un ciento'], answer: 0, why: 'Justo delante del nombre: cien.', en: 'The museum costs 100 pesos.' },
+            { prompt: 'En Perú pagas con ___.', options: ['soles', 'sols', 'pesos peruanos'], answer: 0, why: 'La moneda de Perú es el sol; plural: soles.', en: 'In Peru you pay with…' },
             { prompt: '¿Cuánto ___ estas gafas de sol?', options: ['cuesta', 'cuestan', 'es'], answer: 1, why: 'Las gafas: plural → cuestan.', en: 'How much are these sunglasses?' },
             { prompt: 'No tengo efectivo. ¿Puedo pagar ___ el celular?', options: ['con', 'en', 'por'], answer: 0, why: 'Con el celular, con QR, con tarjeta. Por transferencia.', en: 'I have no cash. Can I pay with my phone?' },
-            { prompt: 'El coche cuesta 2.000.000 de pesos: «Cuesta dos ___ pesos».', options: ['millón de', 'millones', 'millones de'], answer: 2, why: 'Plural: millones, y con «de» delante del nombre.', en: 'The car costs 2,000,000 pesos.' },
+            { prompt: 'En la casa de cambio: «¿___ está el dólar hoy?»', options: ['A cuánto', 'Cuánto', 'En cuánto'], answer: 0, why: 'Para el tipo de cambio: ¿A cuánto está…?', en: 'At the exchange office: “What is the dollar at today?”' },
             { prompt: 'En el mercado solo puedes pagar ___ efectivo.', options: ['con', 'en', 'por'], answer: 1, why: 'En efectivo.', en: 'At the market you can only pay in cash.' },
             { prompt: 'En Buenos Aires: «Son cinco lucas» = «Son ___ pesos».', options: ['cinco mil', 'quinientos', 'cinco millones de'], answer: 0, why: 'Una luca = mil pesos.', en: 'In Buenos Aires: “Son cinco lucas” = “It’s … pesos”.' },
-            { prompt: 'Pagaste 700 libras: «Pagué ___ libras».', options: ['sietecientas', 'setecientos', 'setecientas'], answer: 2, why: '700 es irregular (sete-) y concuerda con libras: setecientas.', en: 'You paid 700 pounds.' },
+            { prompt: 'En México ves «$ 300». Son trescientos…', options: ['pesos mexicanos', 'dólares', 'euros'], answer: 0, why: 'En México el símbolo $ son pesos.', en: 'In Mexico you see “$ 300”. That is three hundred…' },
           ] },
         ] },
         { title: 'Ampliación · Porcentajes y expresiones', mascot: '/autoestudio/mascot/noting.webp', coach: 'Opcional: un paso más. Optional: one step further.', blocks: [
@@ -478,7 +475,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Tus errores y el siguiente paso · Your mistakes and the next step', blocks: [
           { kind: 'review' },
-          { kind: 'link', title: 'Siguiente: Clase 071 · Alguno, ninguno, mucho, poco, demasiado', text: 'Ya dices números grandes, preguntas precios y pagas en cualquier país: «¿Cuánto cuesta?», «Son tres mil quinientos pesos», «Pago en efectivo». La clase 071 retoma la ruta del curso: «Alguno, ninguno, mucho, poco, demasiado».', en: 'You can now say big numbers, ask prices and pay in any country: “¿Cuánto cuesta?”, “Son tres mil quinientos pesos”, “Pago en efectivo”. Class 071 returns to the main route of the course: “Alguno, ninguno, mucho, poco, demasiado”.', href: '/gramatica/alguno-ninguno-mucho-poco-demasiado', label: 'Ir a la clase 071' },
+          { kind: 'link', title: 'Siguiente: Clase 071 · Alguno, ninguno, mucho, poco, demasiado', text: 'Ya conoces la moneda de cada país, cambias dinero y pagas en cualquier país: «¿A cuánto está el dólar?», «En Perú pago con soles», «¿Puedo pagar con QR?». La clase 071 retoma la ruta del curso: «Alguno, ninguno, mucho, poco, demasiado».', en: 'You now know each country’s currency, exchange money and pay in any country: “¿A cuánto está el dólar?”, “En Perú pago con soles”, “¿Puedo pagar con QR?”. Class 071 returns to the main route of the course: “Alguno, ninguno, mucho, poco, demasiado”.', href: '/gramatica/alguno-ninguno-mucho-poco-demasiado', label: 'Ir a la clase 071' },
           { kind: 'restart' },
           { kind: 'teacher', text: 'Pregunta de cierre: tu alumno resume en tres frases lo que se lleva de la clase y da un ejemplo propio de cada punto. Tarea: terminar o reescribir el texto de Escribir.' },
         ] },

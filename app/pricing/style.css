@@ -10,11 +10,35 @@
 
 .pricing-pass-link{width:min(1050px,calc(100% - 40px));margin:0 auto 16px;text-align:center;font-size:15px;font-weight:800}.pricing-pass-link a{color:var(--pp-cyan)}
 
-/* Three plans: Centro on the right, larger (owner, 2026-12-01). */
-.pricing-grid:has(>.pricing-centro){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.16fr);align-items:center;width:min(1180px,calc(100% - 40px))}.pricing-grid>article.pricing-centro{padding:clamp(32px,4.6vw,56px);border-color:#ffffff40;background:linear-gradient(160deg,#10284f,#081b3c)}.pricing-centro .pricing-amount b{font-size:clamp(54px,6.6vw,78px)}.pricing-grid article>a.pricing-centro-cta{background:transparent;color:#bdeaff!important}
-@media(max-width:980px){.pricing-grid:has(>.pricing-centro){grid-template-columns:1fr}}
-
-/* «El pack de su nivel»: one quiet line under the plan cards. */
-.pricing-packs{max-width:1080px;margin:18px auto 0;padding:0 16px;text-align:center;font-size:15px}
-.pricing-packs a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.pricing-other-plans{margin:6px 0 0;font-size:14px;opacity:.85}
+/* Three plans side by side (Ale, 2026-12-04): Free, Monthly, Annual featured. One big button each, aligned at the bottom. */
+.pricing-intro{padding:clamp(44px,6vw,72px) 0 34px}.pricing-intro h1{font-size:clamp(36px,4.6vw,58px);letter-spacing:-2.4px;line-height:1}.pricing-intro>p{font-size:17px}
+.pricing-grid.pricing-grid-three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;width:min(1120px,calc(100% - 40px))}
+.pricing-grid>article{display:flex;flex-direction:column;padding:clamp(26px,3vw,36px)}
+.pricing-grid h2{margin:10px 0 0;font-size:22px}
+.pricing-card-label{align-self:flex-start;padding:5px 0;font-size:11px;letter-spacing:1.4px}
+.pricing-amount{margin:18px 0 8px;flex-wrap:nowrap}.pricing-amount b{font-size:clamp(40px,4.2vw,54px);white-space:nowrap}.pricing-amount span{white-space:nowrap}
+.pricing-grid article>p.pricing-sub{min-height:0;margin:0;color:#c9d8ea;font-size:15px;line-height:1.5}.pricing-sub b{color:#fff}
+.pricing-grid ul{min-height:0;gap:11px;margin:20px 0;padding:20px 0;flex:1 0 auto;align-content:start}.pricing-grid li{font-size:15px}
+.pricing-grid>article.pricing-pro{border:2px solid #67dcff;background:linear-gradient(160deg,#0d4796,#071f47);box-shadow:0 28px 90px #0009,0 0 60px #1aa3ff33}
+.pricing-best{padding:5px 11px;border-radius:999px;background:#ffd76a;color:#14213d!important}
+.pricing-grid article>a.pricing-free-cta,.pricing-open-library{display:block;padding:16px;border:1px solid #9ae6ff;border-radius:12px;background:transparent;color:#e8f7ff!important;text-align:center;font-size:17px;font-weight:900;text-decoration:none}
+.pricing-grid article>a.pricing-free-cta:hover{background:#ffffff12}
+.pricing-free-more{margin:12px 0 0;text-align:center;font-size:13px;color:#b9cae0}.pricing-free-more a{color:#bdeaff;text-decoration:underline;text-underline-offset:3px}
+.pricing-page .checkout-plan{display:grid;gap:8px;margin:0}
+.pricing-page .checkout-plan .checkout-plan-button{width:100%;min-height:58px;padding:14px;border:0;border-radius:12px;background:#5ed5ff;color:#04173a;font:inherit;font-size:19px;font-weight:950;letter-spacing:.2px;cursor:pointer;box-shadow:0 12px 30px -12px #5ed5ffaa}
+.pricing-page .pricing-pro .checkout-plan .checkout-plan-button{background:#ffd76a;box-shadow:0 12px 30px -12px #ffd76aaa}
+.pricing-page .checkout-plan .checkout-plan-button:hover:not(:disabled){filter:brightness(1.07)}
+.pricing-page .checkout-plan .checkout-plan-button:disabled{opacity:.6;cursor:default}
+.pricing-page .checkout-plan .checkout-plan-paypal{justify-self:center;padding:4px 8px;border:0;background:transparent;color:#cfe9ff;font:inherit;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pricing-page .checkout-plan-founder{margin:4px 0 0;color:#ffe9a8;font-size:12.5px;line-height:1.45;text-align:center}
+.pricing-page .checkout-plan small{color:#ffb4b4;font-size:13px}
+.pricing-page .checkout-plan .checkout-availability{font-size:12px}
+.pricing-grid article>p.pricing-fine{min-height:0;margin:10px 0 0;color:#9fb5cc;font-size:12px;line-height:1.45;text-align:center}
+.pricing-terms{width:min(820px,calc(100% - 40px));margin:26px auto 0;text-align:center;color:#a9bed6;font-size:13px;line-height:1.5}
+.pricing-terms p{margin:0 0 8px}.pricing-terms b{color:#ffd76a}.pricing-terms a{color:#d7edff;text-decoration:underline;text-underline-offset:3px}
+.pricing-terms .pricing-waiver{font-size:11.5px;color:#8ea6c0}
+.pricing-terms .pricing-legal-links{justify-content:center;margin-top:6px}.pricing-terms .pricing-legal-links a{font-size:11.5px;color:#b7cbe0}
+.pricing-more{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;width:min(1120px,calc(100% - 40px));margin:34px auto 0;padding-top:22px;border-top:1px solid #ffffff18}
+.pricing-more a{color:#bfd6ec;font-size:13.5px;font-weight:700;text-decoration:none}.pricing-more a:hover{color:#fff;text-decoration:underline}
+@media(max-width:900px){.pricing-grid.pricing-grid-three{grid-template-columns:1fr;max-width:480px}.pricing-grid-three>article.pricing-pro{order:-2}.pricing-grid-three>article.pricing-monthly{order:-1}}
+.pricing-invite.is-invited{display:block}

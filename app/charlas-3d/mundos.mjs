@@ -238,6 +238,21 @@ export const CASTS = {
     r('Una pareja que entrena junta', 'Se animan el uno al otro en cada serie.', ['amor', 'deporte']),
     r('Un hombre con un batido verde', 'Te da a probar su batido: «Sabe raro, pero es sano».', ['comida', 'salud']),
   ],
+  // Refugio de montaña: the stranded travellers of the bus and the cars without a scene of their own.
+  refugio: [
+    r('Una pasajera envuelta en una manta', 'Se sopla las manos: «En Santiago hacía veinte grados esta mañana».', ['viaje', 'tiempo']),
+    r('Un señor que reparte mate', 'Te ofrece el mate: «Para el frío, nada mejor».', ['comida', 'persona']),
+    r('Una chica que dibuja la estufa', 'Dibuja el fuego en un cuaderno, muy concentrada.', ['arte', 'fuego']),
+    r('Un hombre que mira la carretera', 'Mira hacia la curva: «Tres kilómetros más abajo, y estaríamos debajo».', ['accidente', 'miedo']),
+    r('Una abuela que teje junto al fuego', 'Teje una bufanda y te pregunta de dónde eres.', ['familia', 'fuego']),
+    r('Un chico con la batería al uno por ciento', 'Apaga el móvil: «Me lo guardo para avisar a mi madre».', ['tecnologia', 'familia']),
+    r('Una pareja que comparte un chocolate', 'Parten la tableta en tres y te dan un trozo.', ['amor', 'comida']),
+    r('Un estudiante con un libro de física', 'Calcula cuánta nieve cae por hora, por diversión.', ['naturaleza', 'juego']),
+    r('Una mujer que cuenta un viaje antiguo', 'Recuerda otra nevada, en 1984, en este mismo paso.', ['historia', 'viaje']),
+    r('Un hombre que ayuda con la leña', 'Trae otro tronco: «Esta estufa tiene más hambre que nosotros».', ['trabajo', 'fuego']),
+    r('Una niña asomada a la ventana', 'Pega la nariz al cristal para ver caer la nieve.', ['infancia', 'naturaleza']),
+    r('Un viajero con las botas mojadas', 'Pone los calcetines a secar: «Mañana, a la aventura otra vez».', ['aventura', 'supervivencia']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),

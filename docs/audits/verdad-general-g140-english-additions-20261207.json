@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "authorization": "Ale's standing rule (project instructions, 2026-12-04): all English text is ALWAYS APPROVED; register the rule as the approval. Request by Ale on 2026-12-04 08:15Z in the thread «Renombrar «Siempre es así» a verdad general» (message cmsg_01Gr5R4j3t2Yet65UcmhcVhAGQvqJAxXqSR1B3dKkJumfT: «siempre es asi no, verdad general»): the present-tense uses category «Siempre es así» becomes «Verdad general» (EN «General truth») in grammar class 140.",
+  "additions": [
+    {
+      "path": "app/grammar-classroom/live/english/g140.json",
+      "text": "General truth · something that is always true"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g140.json",
+      "text": "GENERAL TRUTH"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g140.json",
+      "text": "Your student gives three true sentences: a routine, an action happening now and a general truth. You ask: «Routine, now or general truth?»."
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g140.json",
+      "text": "Routine, now or general truth?"
+    },
+    {
+      "path": "app/grammar-classroom/live/english/g140.json",
+      "text": "General truth"
+    }
+  ]
+}

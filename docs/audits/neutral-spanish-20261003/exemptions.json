@@ -16464,6 +16464,168 @@
       "text": "traés",
       "category": "regional-pedagogy",
       "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El género y el número los pone **la cosa**, no el dueño: Nico tiene dos llaves → son **suyas** (no «suyos»). Con **vos** se usa la misma forma que con tú: «Nico, ¿esta campera es **tuya**?».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250), tabla de posesivos tónicos pedida por el propietario el 2026-12-04: vos aparece en todas las tablas de pronombres (regla del 2026-12-01)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "¿Cuántos años **tenés**?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. La clase de indefinido e imperfecto se abre sin cuenta, así que la podés usar hoy con un alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Escribís a soporte desde el mail de tu cuenta y se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Sí. La progresión empieza desde cero y llega a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va desde el primer día de un principiante hasta C2.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Si das clases de español, ya conocés la cuenta. Una clase de una hora te pide otra hora de preparación, a veces dos. Buscás un tema, juntás ejemplos, armás diapositivas y pensás qué preguntar al final para que el alumno hable. Al día siguiente llega otro alumno, con otro nivel, y empezás de nuevo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Elegís por nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Abrís la clase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Se abre en el navegador. No hay que descargar nada ni preparar un PowerPoint aparte. Si das clase online, compartís esa pestaña; si estás en el aula, la proyectás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "La clase trae la secuencia completa. Vos guiás, corregís y decidís cuándo frenar o saltar una parte.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lunes, un alumno A2 que viene a hablar de su viaje: abrís una clase de pasados y la usás tal cual. Miércoles, una alumna B2 que prepara entrevistas de trabajo: elegís una clase de conectores para opinar y saltás la parte que ya domina. Viernes, un principiante absoluto: abrís la clase inicial y activás el apoyo en inglés. Tres niveles distintos, cero diapositivas nuevas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lo que sí hacés vos es lo que ninguna biblioteca puede hacer: escuchar al alumno, notar dónde se traba y decidir qué viene después. SpanishCue te saca de encima la parte repetida del trabajo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Los mundos 3D merecen una aclaración. No son un juego aparte: son clases de conversación. El alumno entra, por ejemplo, a una recepción de hospital o a un refugio de montaña, y para avanzar tiene que preguntar, explicar o negociar en español. Vos lo acompañás desde tu pantalla. Funcionan en el navegador, sin anteojos de realidad virtual.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "No reemplaza tu criterio docente. Vos elegís qué clase sirve, qué parte saltear y cuándo volver atrás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Cómo pagás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Preparás cada clase desde cero y querés recuperar esas horas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Trabajás con alumnos de niveles distintos en la misma semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Querés que el alumno hable más y que vos expliques menos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Buscás un curso para aprender español sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Trabajás casi siempre con fichas en papel y sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Necesitás material de otra lengua que no sea el español.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Probá una clase con tu próximo alumno",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }

@@ -1,0 +1,1662 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. «Habla ya 1 · Presentarte» (ID 294), the first class of the new «Habla ya» survival-Spanish series (requested by Ale 2026-12-08, thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAJdhZF32f5tnH1ZqpTdnkUB), bilingual A0–A1 under the EN toggle. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Speak now"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Introduce yourself"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your first real conversation in Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "By the end of this class you introduce yourself on your own for 60 seconds, without reading: you say hello, your name, where you are from, where you live, your age, what you do and why you are learning Spanish. Then you ask another person three questions."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For travellers and for anyone starting from zero."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say hello and goodbye depending on the time of day"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say my name and spell it"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say where I am from and where I live"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say my age with the numbers from 0 to 100"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Explain what I do"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say why I am learning Spanish and what I like"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Get by when I do not understand"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Saying hello"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Open and close a conversation like a local."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! / Hello!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Good morning."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Good afternoon."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Good evening. / Good night."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How are things?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How are you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Fine, thanks. And you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Very well."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "So-so."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Bye."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "See you later."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "See you tomorrow."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Días is masculine (buenos); tardes and noches are feminine (buenas)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "When you arrive at a dinner at nine you also say «buenas noches»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The «tarde» runs from lunch until it gets dark; in Spain, until nine at night in summer."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You arrive at the hotel reception."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You walk into a pharmacy."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You arrive at a dinner with friends."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Someone asks you «¿Cómo estás?»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Greet the teacher according to the time it is right now."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How are you today, really? Answer with one sentence."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you greet your friends in your language? And in Spanish?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your name"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your name, ask for one and spell it at a hotel."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is Ana."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am Ana."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is Ana Martín."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your name?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your name? (formal)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Nice to meet you."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Pleased to meet you. (if you are a man)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Pleased to meet you. (if you are a woman)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you spell it?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is spelt A, N, A."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "To say who you are, always «soy»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Me llamo» is already the whole verb: no «es»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask for the name."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your name."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "At the hotel reception."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Laura meets Pedro. What does Laura say?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your full name and spell your surname."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Who chose your name? Do you like it?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do your friends call you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask the teacher their name and answer «mucho gusto»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where you are from"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your country, your nationality and the city where you live."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from the United States."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am American."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from Toronto, in Canada."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live in London."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Now I live in Madrid."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where are you from?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you live?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "And you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«De» goes with the country, never with the nationality."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "In Spanish nationalities are written in lowercase."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Claire is from France. Claire is…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Jonas is from Germany. Jonas is…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Emma and Noah are from Canada. They are…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask where they live."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where are you from and where do you live now?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Which city feels like home to you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is nice about your city? Say two things."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your age and the numbers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "In Spanish you «have» your age. You learn the numbers from 0 to 100 to say it."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am thirty-four years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you? (formal)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My sister is twenty years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I prefer not to say."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "In English you are your age (I am 34); in Spanish you have it (tengo 34 años)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Careful with the ñ: «años» means years; without the ñ it is a very different word."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "From 0 to 15 every number has its own name."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "From 16 to 29 they are written as one word: dieciséis, veintiocho."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "From 31 on you use «y»: treinta y uno, cuarenta y cinco."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "With «años», uno gets shorter: tengo veintiún años, treinta y un años."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you say your age?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Lucas is… years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Which one is 57?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask the age."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you? If you prefer, make up an age."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you on the inside? Why?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say the age of three people in your family or among your friends."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What you do"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your job or what you study, without the typical English mistake."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a teacher. (woman)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am an engineer. (man)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work in a hospital."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work at a tech company."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work from home."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I study Medicine."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am retired."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am not working right now."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you do?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your job?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "teacher"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "doctor"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "nurse"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "engineer"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "lawyer"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "programmer"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "designer"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "cook"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "salesperson"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "student"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "accountant"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "business owner"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "With a job you do not say «un» or «una»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Same with «trabajo como»: no article."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Elena works in a hospital. Elena is…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You want to know someone’s job."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say where you work."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say what you study."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you do? Say your job and where you work."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is the best thing about your job or your studies?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "As a child, what job did you want to have?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Why Spanish"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Tell your reason for learning and something you like: that keeps the conversation going."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I am travelling to Mexico in March."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because my partner is Colombian."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish for my job."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I speak English and a little Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like Peruvian food."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like travelling."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I love Latin music."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not like the cold."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "One thing: me gusta. Several things: me gustan."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Gustar» works the other way round: the music is pleasing to you."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Complete: Me ___ las playas de Cancún."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Complete: Me ___ bailar salsa."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say why you are learning."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Why are you learning Spanish? Give your real reason."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Which Spanish-speaking country do you want to visit first?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say two things you like and one you do not like."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Which Spanish word do you like because of how it sounds?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Lifesavers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "When you understand nothing, these phrases save the conversation."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Sorry, I do not understand."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "More slowly, please."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Can you repeat, please?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you say «cheers» in Spanish?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What does «chévere» mean?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you speak English?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Thanks for your patience."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Embarazada» means pregnant. For embarrassed: «me da vergüenza»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The taxi driver speaks very fast."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You hear a new word: «guagua»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask them to repeat."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The teacher speaks fast on purpose: use a lifesaver each time you need one."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask how to say in Spanish a word you need for your trip."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The hostel in Cusco"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is your first night. In the hostel kitchen another traveller is making coca tea."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The teacher is Valeria, Chilean, 29, a mountain guide."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say hello for the time of day."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your name and ask hers."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask where she is from and say where you are from."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say what brings you to Peru."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say goodbye: «Hasta mañana, buenas noches»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The birthday party"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "A friend invites you to his cousin’s birthday in Mexico City. You do not know anyone."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The teacher is Rodrigo, the cousin, 41, a cook, very curious."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Introduce yourself and say «mucho gusto»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask how old the cousin is turning."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answer what you do."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say something you like about Mexico."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Use a lifesaver when you do not understand."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your first day on the team"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "A video call with your new team in Madrid. It is your turn to introduce yourself to everyone."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The teacher is Marta, the team leader, 52; she uses «usted» at first."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Greet everyone: «Buenos días a todos»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say your name, where you are from and where you live."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Explain your job on the team."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say why you are learning Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask Marta something."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "surf instructor"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "she lives with her Peruvian boyfriend"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "cook"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "he has a pizzeria in Palermo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "programmer"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "she works with a team in Colombia"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "retired"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "he wants to talk to his neighbours"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "music student"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "she loves salsa"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "doctor"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "he works at a rural clinic"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Final challenge: 60 seconds"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You introduce yourself on your own, without looking at the screen. The teacher ticks each point you say."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Greeting"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Name"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where I am from"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where I live"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Age (tengo… años)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What I do"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Why I am learning Spanish"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Something I like"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Goodbye"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Now the other way round: ask the teacher three questions and listen to the answers."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your name?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where are you from?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you live?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you do?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you like doing?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good afternoon."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is Sam Miller. It is spelt S, A, M."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from the United States, from Denver, but now I live in London."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am thirty-two years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a designer and I work from home."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because in April I am travelling to Colombia with my partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I love coffee and I really like walking around the city."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Nice to meet you! See you later."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Next class in the series: Ordering at a bar or restaurant."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "From 0 to 100, no fear"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "The trap everybody falls into"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Now you speak!"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Real scene: use it all"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Secret identity"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Draw a card and introduce yourself as that person. The teacher asks you questions."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "This is what a full introduction sounds like"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Listen to it, swap the details for yours and practise it once out loud."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Everything from today on one page"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Now with YOUR details"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Choose or type: the sentence is yours, with «yo». Tap it to hear it and say it out loud."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "This is your introduction"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Everything you built, together and in order. Listen to it, read it out loud twice and then cover it."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I like ${list(chosen.map((o) => o.en)).replace(/ y /, ' and ')}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": " and "
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "{x}"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "It is spelt like this."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am from ${n.pais}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am from ${other}."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I prefer not to say my age."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "I am ${v} years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you greet right now?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good morning."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good evening."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How are you today?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am very well."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am fine."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am so-so."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do your friends call you? (optional)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My friends call me {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you live now?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live in {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How old are you? Move the counter."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have my own business."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a student."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where do you work or study? (optional)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work at {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Why are you learning Spanish?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I travel a lot."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because my partner speaks Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I live in a Spanish-speaking country."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I want to talk to my family."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I love Latin culture."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you like? Choose two or three."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "travelling"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "cooking"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "reading"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "dancing"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "walking"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "coffee"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "music"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "football"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "the beach"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "films"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "the mountains"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Mexican food"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "CLASSICS · SURVIVAL"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "SURVIVAL"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "CLASSICS · SERIES"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "Survival · Intensive"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "For travellers and beginners who want to speak now: one real mission per class (introduce yourself, eat out…), real-life phrases, students build everything with their own details and finish with a challenge. ${survival.length} ${survival.length === 1 ? \"class\" : \"classes\"}, with PDF."
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "class"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "classes"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "← Back to all classics"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "See the series (${survival.length}) →"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Listen to a real exchange"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Listen, repeat each line and then act it out with the teacher using your own details."
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Prices: from 0 to 1000"
+    },
+    {
+      "path": "app/clasicas-ui/habla-ya/arma.ts",
+      "text": "{n}"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "By the end of this class you introduce yourself on your own for 90 seconds, without reading: you say hello, your name and how to spell it, where you are from, where you live, your age, your family, what you do, why you are learning Spanish and what you are doing on this trip. Then you answer the questions people really ask you and react like a local."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Talk about my family, my partner and my pets"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say what I am doing on this trip and how long I am staying"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "React and keep the conversation going like a local"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your family"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Partner, children and pets: what people ask in the second sentence."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am married."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am single."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am divorced."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have two children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a six-year-old daughter."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a dog called Max."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live with my partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you have children?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Are you married?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Parientes» means relatives. Parents = «padres»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You marry a person; children you «have»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Hijos» works at any age; «niños» sounds like they are little."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "In many Spanish-speaking countries asking about family in a first chat is normal and friendly, not nosy. If you do not want to talk about it: «Prefiero no hablar de eso»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Partner?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I prefer not to talk about that."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Children?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a son."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a daughter."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have three children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have grandchildren."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you have a pet? Write which and its name (optional)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have {x}."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Talk about your family: who do you live with?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Who in your family is most like you? In what way?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Show the teacher a photo of your family or your pet and introduce them."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask the teacher about their family: two questions."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Your trip"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The first thing they ask you when you travel: what you are doing here, how long you are staying, who with."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am on holiday."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am here for work."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is my first time in Mexico."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is my second time here."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I arrived yesterday."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying two weeks."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am travelling alone."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am travelling with my partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Afterwards I am going to Oaxaca."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I love this city."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you recommend I visit?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Holiday and trip go with «de»: estoy de vacaciones, estoy de viaje."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For time you do not need «por»; and near is «cerca de»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Excitado» has a sexual meaning. Excited = «emocionado»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«First time here?» is the most common question in a taxi or a bar. If you say «es mi primera vez», they almost always recommend a place to eat."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What are you doing here?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am here to study Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live here."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am visiting my family."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am not travelling yet: I am planning my trip."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Is it your first time?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is my first time here."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I come a lot, I love it."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How long are you staying?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying a week."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying a month."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying three months."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not know yet."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Who are you travelling with?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am travelling with my family."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am travelling with friends."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Talk about your next trip (or your dream trip): where, how long and who with."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is the first thing you want to eat or see there?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you travel better alone or with someone? Why?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ask the teacher for a recommendation for your trip."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "React and keep going"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "A chat is not an exam: react, return the question and the conversation keeps going by itself."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How nice! / Great!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How interesting!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Really?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "No way!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Me too."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Me neither."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Likewise! / You too!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cool! (Mexico / Colombia / Spain)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Well, I have to go. It was a pleasure!"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "To agree with something negative: «tampoco»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "To return «mucho gusto» or «buen viaje», the natural answer is «igualmente»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Returning the question («¿y tú?») is the golden rule: if you only answer, the other person thinks you do not want to talk."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The teacher says five sentences about their life: react to each one with a different phrase."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answer and return the question: where are you from?, do you like coffee?, do you have siblings?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "End the chat gracefully: say goodbye and say something kind."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "The questions people will ask you"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Spin the wheel: a real question plays, like in a taxi, a hostel or a party. Answer with YOUR details and return the question."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from… And you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is… Nice to meet you."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How do you spell your surname?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is spelt… (letter by letter)"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "First time here?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, it is my first time. / No, it is my second time."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying… weeks."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Are you travelling alone?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, I travel alone. / No, I travel with…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a… / I work at…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am… years old. / I prefer not to say."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, I have… / No, I do not have children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You speak so well! Where did you learn?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Thanks, I am learning. I have online classes."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you like the food here?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, I love… / I really like…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live in… And you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like… and…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, I am from… I speak English and a little Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Can you tell me your name again?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Sure: my name is… It is spelt…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Final challenge: 90 seconds"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My trip: what I am doing here and how long I am staying"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Next class in the series: At the restaurant."
+    }
+  ]
+}

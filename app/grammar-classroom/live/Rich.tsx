@@ -57,16 +57,23 @@ export const UI_EN: Readonly<Record<string, string>> = {
   '¡Bien! Eso es.': 'Great! That’s it.', 'Casi. Lee la pista y prueba otra vez.': 'Almost. Read the hint and try again.',
 };
 
-/** The English for a Spanish line of this lesson (its own `en`, the lesson dictionary or the interface words). */
+/** The English for a Spanish line of this lesson. The lesson dictionary is the full,
+ *  line-by-line translation, so it wins over an older short `en` helper written next to
+ *  the Spanish (those often covered only one sentence of the paragraph). */
+export const englishFor = (dict: Record<string, string> | undefined, spanish?: string, own?: string) =>
+  spanish !== undefined ? dict?.[spanish] ?? own ?? UI_EN[spanish] : own;
+
 export function useEnglish() {
   const { english, dict } = useLive();
-  return (spanish?: string, own?: string) => english && spanish !== undefined ? own ?? dict?.[spanish] ?? UI_EN[spanish] : english ? own : undefined;
+  return (spanish?: string, own?: string) => english ? englishFor(dict, spanish, own) : undefined;
 }
 
-/** Optional English support, shown only when the learner turns it on. `of` looks the Spanish up; `tight` sits inside buttons, titles and cells. */
-export function English({ text, of, tight }: { text?: string; of?: string; tight?: boolean }) {
-  const line = useEnglish()(of, text);
-  return line ? <small className={tight ? 'gl-en gl-en-tight' : 'gl-en'} lang="en"><Rich text={line} marks={false} /></small> : null;
+/** Optional English support, shown only when the learner turns it on. `of` looks the Spanish up; `tight` sits inside buttons, titles and cells;
+ *  `gloss` is a short meaning beside a label pill, on the same line. */
+export function English({ text, of, tight, gloss }: { text?: string; of?: string; tight?: boolean; gloss?: boolean }) {
+  const line = useEnglish()(gloss && text ? undefined : of, text);
+  const cls = gloss ? 'gl-en gl-en-gloss' : tight ? 'gl-en gl-en-tight' : 'gl-en';
+  return line ? <small className={cls} lang="en"><Rich text={line} marks={false} /></small> : null;
 }
 
 /** The variant of a text for the current mode. */

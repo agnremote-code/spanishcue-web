@@ -50,6 +50,7 @@ export default async function PackPage({ params }: Props) {
   const jsonLd = {
     "@context": "https://schema.org", "@type": "Product", name: packName(level),
     description: `${lessons.length} clases PRO de gramática ${level} para profesores de español. Pago único, acceso permanente.`,
+    image: "https://spanishcue.com/og.png",
     brand: { "@type": "Brand", name: "SpanishCue" },
     offers: { "@type": "Offer", price: (LEVEL_PACK_CENTS / 100).toFixed(2), priceCurrency: "USD", availability: "https://schema.org/InStock", url: `https://spanishcue.com${packPath(level)}` },
   };

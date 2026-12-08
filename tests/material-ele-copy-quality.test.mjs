@@ -267,3 +267,22 @@ test('vocabulary level intros call only scene classes scenes',()=>{
  }
  assert.ok(mixed>0,'no vocabulary page lists a non-scene class');
 });
+
+// BOARD-DECISION-009 (Martin N4/N5, 2026-12-08): a vocabulary topic lists a grammar or phonetics class only when its
+// topic names it in `ids` (it really teaches that topic's words). Regex accidents such as class 429 (influence verbs in
+// the past) under emociones-y-sentimientos, or 459 (advanced aspectual periphrases) under números, stay on their grammar topic.
+test('vocabulary topics list grammar and phonetics classes only from their allowlist',()=>{
+ const byId=new Map(m.lessonsForTest.map((l)=>[l.id,l]));
+ const pages=[...m.temaPages,...m.temaLevelPages].filter((p)=>p.group==='vocabulario');
+ assert.ok(pages.length>50,`only ${pages.length} vocabulary pages`);
+ const bad=[];
+ for(const p of pages)for(const id of p.lessonIds){
+  const category=byId.get(id).category;
+  if((category==='Gramática'||category==='Fonética')&&!(m.vocabularyGrammarIds.get(p.slug)??[]).includes(id))bad.push(`${p.path}: ${id}`);
+ }
+ assert.deepEqual(bad,[]);
+ for(const page of [m.temaPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos'),m.temaLevelPageByPath.get('/material-ele/vocabulario/emociones-y-sentimientos/b2')]){assert.ok(page,'emociones pages must exist');assert.ok(!page.lessonIds.includes(429),`429 still on ${page.path}`);}
+ // The allowlisted classes are listed on their topic page.
+ for(const [slug,ids] of m.vocabularyGrammarIds){const topic=m.temaPageByPath.get(`/material-ele/vocabulario/${slug}`);for(const id of ids)assert.ok(topic.lessonIds.includes(id),`${slug} lost allowlisted ${id}`);}
+ assert.ok(m.temaPageByPath.get('/material-ele/vocabulario/numeros-horas-y-fechas').lessonIds.includes(551),'números keeps «Los números cardinales»');
+});

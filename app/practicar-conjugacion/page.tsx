@@ -7,7 +7,6 @@ import { CONJUGACION_PATH, TOP_VERBS, verbos } from "../conjugacion/verbos";
 import { IRREGULARES_PATH, tiempoPages } from "../conjugacion/tiempos";
 import { HUB_PATH } from "../jugar/worlds.mjs";
 import { DRILL_TENSES, formatCount, TRAINER_PATH } from "./drill";
-import { FREE_FREQUENCY_MAX, FREE_LIST_MAX } from "./srs";
 import EntrenadorApp from "./EntrenadorApp";
 import "./trainer.css";
 
@@ -21,11 +20,11 @@ const proTenses = DRILL_TENSES.filter((tense) => tense.pro);
 
 const faq = [
   { question: "¿Cómo funciona el entrenador de verbos?", answer: "Cada tarjeta es una sola forma: un verbo, un tiempo y una persona (por ejemplo, comer · indefinido · nosotros). En modo Tarjetas piensas la respuesta, la muestras y marcas Difícil o Fácil. En modo Escribir la escribes o la dices en voz alta y se corrige sola, con la parte que cambia marcada." },
-  { question: "¿Qué es la repetición espaciada?", answer: "Cada forma tiene su propio historial. Las que marcas Fácil vuelven cada vez más tarde: 30 minutos, un día, tres días, una semana, dos semanas, un mes, dos meses. Las que marcas Difícil vuelven después de unas pocas tarjetas, sin repetirse seguidas. Saber «tengo» no marca como sabido «tuve»: cada forma avanza sola." },
-  { question: "¿En qué orden salen los verbos?", answer: "Primero los repasos que tocan hoy, después las formas que te costaron y, por último, formas nuevas de los verbos más usados (ser, estar, tener, hacer, ir…). Cada pocas tarjetas entra una forma nueva aunque haya repasos." },
+  { question: "¿Qué es la repetición espaciada?", answer: "Cada forma tiene su propio historial. Si la sabes la primera vez que sale, no vuelve hasta dentro de tres días; después, cada vez más tarde: una semana, dos semanas, un mes, dos meses. Las que marcas Difícil vuelven después de unas pocas tarjetas, sin repetirse seguidas, hasta que te salen. Saber «tengo» no marca como sabido «tuve»: cada forma avanza sola." },
+  { question: "¿En qué orden salen los verbos?", answer: "Primero los repasos que tocan hoy, después las formas que te costaron y, por último, formas nuevas. Los verbos se turnan: sale una forma de ser, otra de estar, de tener, de hacer, de ir… y van entrando verbos nuevos, de los más usados a los menos usados, hasta recorrer los más de 1.200 verbos del diccionario." },
   { question: "¿Puedo practicar el voseo o el español de España?", answer: "Sí. En Ajustes eliges la variante: Latinoamérica (tú, ustedes), España (tú, vosotros), Río de la Plata (vos hablás, ustedes) o Chile. La variante decide las personas que salen; puedes sumar otras a mano." },
   { question: "¿Necesito una cuenta?", answer: "No. El entrenador es gratis y guarda en este navegador tu progreso, tu meta diaria, tu racha, tus ajustes y los verbos o formas que excluyes." },
-  { question: "¿Qué incluye la versión gratis?", answer: `${freeTenses.map((tense) => tense.label.toLowerCase()).join(" y ")}, con los ${FREE_FREQUENCY_MAX} verbos más usados y listas propias de hasta ${FREE_LIST_MAX} verbos. Con SpanishCue PRO se abren además ${proTenses.map((tense) => tense.label.toLowerCase()).join(", ")}, el gerundio, el participio, estar + gerundio y los ${formatCount(verbos.length)} verbos del diccionario.` },
+  { question: "¿Qué incluye la versión gratis?", answer: `${freeTenses.map((tense) => tense.label.toLowerCase()).join(" y ")}, con los ${formatCount(verbos.length)} verbos del diccionario y listas propias sin límite. Con SpanishCue PRO se abren además ${proTenses.map((tense) => tense.label.toLowerCase()).join(", ")}, el gerundio, el participio y estar + gerundio.` },
   { question: "¿Las tildes cuentan?", answer: "Por defecto sí, porque en español una tilde cambia la palabra (hablo y habló no son lo mismo). Si escribes desde un teclado sin tildes, desactiva «Las tildes cuentan» en Ajustes: el entrenador te avisará igual de la tilde que falta. Al responder hablando, las tildes no se oyen y no cuentan." },
   { question: "¿Puedo usarlo con mis alumnos?", answer: "Sí. Elige los tiempos, la variante y tu lista de verbos y pulsa «Copiar enlace para tus alumnos»: el enlace abre el entrenador con esa misma práctica. Si tienes SpanishCue PRO, tus alumnos con tu enlace de alumno tienen todos los tiempos abiertos." },
 ];
