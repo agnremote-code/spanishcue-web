@@ -1,5 +1,6 @@
 import { ANNUAL_CENTS, POST_FOUNDER_ANNUAL_CENTS, QUARTERLY_CENTS, QUARTERLY_MONTHS, annualCentsAt, usd } from "./site-facts";
 import { CURRENT_MONTHLY_CENTS, NONCATALOG_MONTHLY_CENTS } from "./promo-config";
+import { REFERRAL_HALF_CENTS, REFERRAL_HALF_CODE, REFERRAL_HALF_THEN_CENTS } from "./promo-config";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_CODE, ANNUAL_PASS_THEN_CENTS, DISCOUNT_10_CENTS, DISCOUNT_10_CODE, DISCOUNT_10_THEN_CENTS, PROMO_ALLOWED_DAYS, PROMO_WEEK_CENTS, PROMO_WEEK_CODE, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS } from "./promo-config";
 import { paddleDayPassPrice } from "./day-pass";
 import { PADDLE_MONTHLY_PRICE_ID, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_TRIAL_PRICE_ID, PADDLE_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID, PADDLE_LEGACY_ANNUAL_CENTS, PADDLE_MONTHLY_CENTS, PADDLE_TRIAL_CENTS, PADDLE_ANNUAL_CENTS, PADDLE_PRODUCT_ID, PADDLE_REFERRAL_DISCOUNT_ID, type PaddleRuntimeConfig, type PaddleOffer } from "./paddle-config";
@@ -108,6 +109,7 @@ export async function createPaddleCheckoutTransaction(
         : input.offer === "annual88" ? { price: paddleAnnualPassPrice(), quantity: 1 }
         : input.offer === "promo" ? { price: paddlePromoPrice(), quantity: 1 }
         : input.offer === "discount10" ? { price: paddleDiscount10Price(), quantity: 1 }
+        : input.offer === "referral50" ? { price: paddleReferralHalfPrice(), quantity: 1 }
         : input.offer === "annual" ? { price: paddleAnnualPrice(), quantity: 1 }
         : input.offer === "quarterly" ? { price: paddleQuarterlyPrice(), quantity: 1 }
         : input.offer === "trial" ? { price_id: config.trialPriceId, quantity: 1 }
@@ -209,6 +211,25 @@ export function paddleDiscount10Price() {
     tax_mode: "internal",
     quantity: { minimum: 1, maximum: 1 },
     custom_data: { spanishcue_promo: DISCOUNT_10_CODE },
+  };
+}
+
+/** «Trae a un colega»: a non-catalog price of the PRO product whose first month (a paid one-month trial
+ * period) costs half the regular monthly, then the regular monthly. Nothing in the Paddle catalog changes. */
+export function paddleReferralHalfPrice() {
+  return {
+    product_id: PADDLE_PRODUCT_ID,
+    name: `First month half price (${usd(REFERRAL_HALF_CENTS, "en")}), then ${usd(REFERRAL_HALF_THEN_CENTS, "en")}/month`,
+    description: `SpanishCue PRO offer ${REFERRAL_HALF_CODE}: first month ${usd(REFERRAL_HALF_CENTS, "en")}, then ${usd(REFERRAL_HALF_THEN_CENTS, "en")} monthly`,
+    unit_price: { amount: String(REFERRAL_HALF_THEN_CENTS), currency_code: "USD" },
+    billing_cycle: { interval: "month", frequency: 1 },
+    trial_period: {
+      interval: "month", frequency: 1, requires_payment_method: true,
+      unit_price: { amount: String(REFERRAL_HALF_CENTS), currency_code: "USD" },
+    },
+    tax_mode: "internal",
+    quantity: { minimum: 1, maximum: 1 },
+    custom_data: { spanishcue_promo: REFERRAL_HALF_CODE },
   };
 }
 
@@ -316,7 +337,7 @@ export function validatePaddleSubscription(subscription: PaddleSubscription, con
     : {};
   if (custom[customKey] !== userId) return false;
   return paddleOffer(subscription, config) !== null
-    && (subscription.status !== "trialing" || ["trial", "promo", "discount10", "annual88"].includes(String(paddleOffer(subscription, config))));
+    && (subscription.status !== "trialing" || ["trial", "promo", "discount10", "annual88", "referral50"].includes(String(paddleOffer(subscription, config))));
 }
 
 export function validatePaddleTransaction(transaction: PaddleTransaction, config: PaddleRuntimeConfig, userId: string, customKey: "spanishcue_user_id" | "spanishcue_claim_id" = "spanishcue_user_id") {
@@ -385,6 +406,11 @@ export function paddleOffer(entity: Pick<PaddleTransaction, "items">, config: Pa
       && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
       && trial?.interval === "month" && trial.frequency === 1 && trial.requires_payment_method !== false
       && trial.unit_price?.amount === String(DISCOUNT_10_CENTS) && trial.unit_price.currency_code === "USD") return "discount10";
+  // «Trae a un colega»: the same safeguards, exactly one paid month at half price, then the regular monthly.
+  if (amount === String(REFERRAL_HALF_THEN_CENTS) && typeof price.id === "string" && price.id.startsWith("pri_")
+      && ![config.priceId, config.trialPriceId, config.annualPriceId, PADDLE_LEGACY_MONTHLY_PRICE_ID, PADDLE_LEGACY_ANNUAL_PRICE_ID].includes(price.id)
+      && trial?.interval === "month" && trial.frequency === 1 && trial.requires_payment_method !== false
+      && trial.unit_price?.amount === String(REFERRAL_HALF_CENTS) && trial.unit_price.currency_code === "USD") return "referral50";
   // The paid trial (not offered on the site) keeps its original US$15.50 base price.
   if (amount === "1550" && config.trialPriceId && config.trialPriceId !== config.priceId && price.id === config.trialPriceId
       && trial?.interval === "day" && trial.frequency === 1 && trial.requires_payment_method !== false
@@ -403,6 +429,7 @@ function paddleTransactionAmountValid(transaction: PaddleTransaction, config: Pa
   return offer !== null && (amount === Number(transaction.items?.[0].price?.unit_price?.amount) || (offer === "trial" && amount === PADDLE_TRIAL_CENTS)
     || (offer === "promo" && amount === PROMO_WEEK_CENTS)
     || (offer === "discount10" && amount === DISCOUNT_10_CENTS)
+    || (offer === "referral50" && amount === REFERRAL_HALF_CENTS)
     || (offer === "annual88" && amount === ANNUAL_PASS_CENTS)
     || referralFreeMonth(transaction, offer));
 }
@@ -419,12 +446,13 @@ export function paddleCompletedPayment(transaction: PaddleTransaction, subscript
       || transaction.customer_id !== subscription.customer_id) return null;
   const amountCents = Number(transaction.details?.totals?.total);
   const isTrial = offer === "promo" ? amountCents === PROMO_WEEK_CENTS : offer === "discount10" ? amountCents === DISCOUNT_10_CENTS
+    : offer === "referral50" ? amountCents === REFERRAL_HALF_CENTS
     : offer === "annual88" ? amountCents === ANNUAL_PASS_CENTS : amountCents === PADDLE_TRIAL_CENTS;
   // The promo lasts as many days as its own price says (10, or 7 on the original terms).
   const promoDays = Number(transaction.items?.[0].price?.trial_period?.frequency);
   const trialSeconds = (offer === "promo" ? promoDays : 1) * 86400;
   // The discounted first month is a calendar month (28 to 31 days), like a regular monthly period.
-  const trialLengthValid = (seconds: number) => offer === "discount10" ? seconds >= 28 * 86400 && seconds <= 31 * 86400
+  const trialLengthValid = (seconds: number) => offer === "discount10" || offer === "referral50" ? seconds >= 28 * 86400 && seconds <= 31 * 86400
     : offer === "annual88" ? seconds >= 365 * 86400 && seconds <= 366 * 86400 : seconds === trialSeconds;
   const period = transaction.billing_period ?? (isTrial && subscription.status === "trialing" ? subscription.current_billing_period : null);
   const start = typeof period?.starts_at === "string" ? Math.floor(Date.parse(period.starts_at) / 1000) : NaN;

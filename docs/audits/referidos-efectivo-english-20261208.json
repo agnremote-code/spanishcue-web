@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule 2026-12-04 (Ale): English texts are always approved, never ask. Applied to «Trae a un colega» (Ale chose on the decision card 2026-12-08 «Sí: 30 % en efectivo + mes a mitad»): the account referral panel and the /pricing invitation note replace the «second month free» copy on purpose.",
+  "changes": [
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "A colleague invited you: your first month costs ${usd(REFERRAL_HALF_CENTS, \"en\")}, half price. Then ${usd(MONTHLY_CENTS, \"en\")}/month by card."
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "I use SPANISHCUE for my Spanish lessons. With my link your first month is half price (${half}): ${url}"
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Saved."
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "We couldn’t save the email."
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Bring a colleague"
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "${REFERRAL_COMMISSION_PERCENT}% of their first payment, in cash. They start with their first month at half price."
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Share your link. When a colleague pays their first subscription, we pay you 30% of that payment by PayPal after 30 days."
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Your invitation link"
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Your PayPal email for payouts"
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Save"
+    },
+    {
+      "path": "app/cuenta/ReferralPanel.tsx",
+      "kind": "english-added",
+      "text": "Colleagues who paid: ${qualified} · To be paid: ${usd(pendingCents, \"en\")} · Paid: ${usd(paidCents, \"en\")}."
+    }
+  ]
+}

@@ -13,6 +13,7 @@ import { lessons } from "../lesson-catalog";
 import { catalogLessons } from "../conversation-families/catalog";
 import { resolveFirebaseAccount } from "../../db/accounts";
 import { referralSummary } from "../../db/referrals";
+import ReferralPanel from "./ReferralPanel";
 import "./style.css";
 import SubscriptionManager from "./SubscriptionManager";
 import { DASHBOARD_TABS, dashboardTabFromValue, dashT, dateLabel, type DashKey, type DashLesson, type DashboardTab } from "./copy";
@@ -59,7 +60,7 @@ export default async function Account({
 
   const accountId = accountIdFromHeaders(requestHeaders);
   let referral: Awaited<ReturnType<typeof referralSummary>> | null = null;
-  // Free teachers invite too: their free month stays queued until they subscribe (app/referrals-server.ts).
+  // Free teachers invite too: the 30 % cash commission does not need PRO (db/referrals.ts).
   if (tab === "suscripcion" && !session.isOwner && accountId) {
     try { referral = await referralSummary(env.DB, accountId); } catch { referral = null; }
   }
@@ -135,13 +136,7 @@ export default async function Account({
                 {!fullAccess && <Link className="cx-btn is-primary" href="/pricing">{t("sub.upgrade")}</Link>}
               </section>
               {!session.isOwner && <SubscriptionManager fullAccess={fullAccess} />}
-              {referral && <section className="cx-panel cx-referral" aria-labelledby="referral-title">
-                <header><h2 id="referral-title">{es ? "Invita a un colega" : "Invite a colleague"}</h2></header>
-                <p>{es ? (fullAccess ? "Comparte tu enlace. Cuando un profesor se suscribe y paga su primer mes, su segundo mes es gratis y tú también recibes un mes gratis." : "Comparte tu enlace. Cuando un colega se suscribe y paga su primer mes, su segundo mes es gratis y a ti te queda un mes gratis guardado para cuando actives PRO.") : "Share your link. When a teacher subscribes and pays their first month, their second month is free and you get a free month too."}</p>
-                <input className="cx-referral-link" readOnly value={referralUrl} aria-label={es ? "Tu enlace de invitación" : "Your invitation link"} />
-                <p className="cx-actions"><a className="cx-btn is-primary" href={`https://wa.me/?text=${encodeURIComponent((es ? "Uso SPANISHCUE para mis clases de español. Con mi enlace tu segundo mes es gratis: " : "I use SPANISHCUE for my Spanish lessons. With my link your second month is free: ") + referralUrl)}`} target="_blank" rel="noopener noreferrer">WhatsApp</a> <a className="cx-btn" href={`mailto:?subject=${encodeURIComponent("SPANISHCUE")}&body=${encodeURIComponent((es ? "Con mi enlace tu segundo mes de SPANISHCUE es gratis: " : "With my link your second month of SPANISHCUE is free: ") + referralUrl)}`}>Email</a></p>
-                <p className="cx-muted">{es ? `Colegas suscritos: ${referral.qualified} · Meses gratis pendientes: ${referral.pending} · Usados: ${referral.used}. El mes gratis se aplica a la suscripción mensual con tarjeta.` : `Colleagues subscribed: ${referral.qualified} · Free months pending: ${referral.pending} · Used: ${referral.used}. The free month applies to the monthly card subscription.`}</p>
-              </section>}
+              {referral && <ReferralPanel es={es} url={referralUrl} qualified={referral.qualified} pendingCents={referral.pendingCents} paidCents={referral.paidCents} paypalEmail={referral.paypalEmail} />}
             </div>}
             {tab === "ajustes" && <div className="cx-settings">
               <section className="cx-panel"><header><h2>{t("set.profile")}</h2></header>
