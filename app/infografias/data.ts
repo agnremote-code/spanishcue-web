@@ -57,6 +57,7 @@ export const infografias: Infografia[] = [
     ],
     faq: [
       { question: "¿Cuántos tiempos verbales tiene el español?", answer: "Diecisiete en este mapa: diez de indicativo (incluidos los dos condicionales), seis de subjuntivo y el imperativo. Dos formas de subjuntivo, el futuro simple y el futuro perfecto, solo aparecen hoy en textos legales y fórmulas fijas." },
+      { question: "¿Es el mismo «mapa operativo» de la gramática cognitiva?", answer: "No. El mapa operativo del sistema verbal de José Plácido Ruiz Campillo ordena las formas por su lógica (espacio actual e inactual, perspectiva del hablante). Este mapa es otra cosa: ordena los tiempos por el nivel del MCER en que se enseñan, para planificar un curso." },
       { question: "¿En qué nivel se enseña el subjuntivo?", answer: "El presente de subjuntivo se presenta en B1, junto con el pretérito perfecto de subjuntivo. El imperfecto y el pluscuamperfecto de subjuntivo son de B2." },
       { question: "¿Puedo usar la infografía en mi blog o en clase?", answer: "Sí. Tiene licencia Creative Commons BY 4.0: puedes copiarla, imprimirla, insertarla y adaptarla, también con fines comerciales, siempre que cites a SpanishCue con un enlace a esta página." },
       { question: "¿Por qué aparece «hablá» en el imperativo?", answer: "Es el imperativo de vos, que se usa en Argentina, Uruguay, Paraguay y Centroamérica. SpanishCue muestra vos junto a tú en todas sus tablas de conjugación." },

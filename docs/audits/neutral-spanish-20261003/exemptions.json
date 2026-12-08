@@ -16650,6 +16650,12 @@
       "text": "Conjugador de verbos con vos",
       "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guia-frescura.ts",
+      "text": "Llegué, abrí la puerta y vi el regalo.",
+      "reason": "«abrí» es la primera persona del pretérito indefinido (yo abrí), no un imperativo de vos: ejemplo de la tabla de indefinido e imperfecto.",
+      "category": "neutral-context"
     }
   ]
 }

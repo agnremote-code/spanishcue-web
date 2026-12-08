@@ -21,6 +21,8 @@ import print from "../../print.module.css";
 import gd from "../../guia.module.css";
 import { PACKS_PATH } from "../../../lesson-packs";
 import { CatalogFact } from "../../../growth/CatalogFact";
+import { FRESCURA_LABEL, guiaFrescura } from "../../guia-frescura";
+import ele from "../../material-ele.module.css";
 
 /** Varied anchors toward /packs (Ale 2026-12-03: never the same keyword anchor on every page). */
 const PACK_ANCHORS = ["O compra solo la gramática de un nivel, pago único →", "Packs de gramática por nivel →", "Ver los packs A1–C2 con PDF →", "Prefiero pagar una vez por nivel →"];
@@ -50,6 +52,7 @@ export default async function GuiaPage({ params }: Props) {
   const dates = pageDates(page.path);
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
+  const frescura = guiaFrescura[page.slug];
   const extract = guiaExtractable(page, respuesta);
   const words = page.sections.reduce((sum, section) => sum + blockWords(section.blocks) + (section.subsections ?? []).reduce((n, sub) => n + blockWords(sub.blocks), 0), 0);
   const minutes = Math.max(3, Math.round(words / 220));
@@ -93,6 +96,19 @@ export default async function GuiaPage({ params }: Props) {
             <CatalogFact className={gd.lead} />
             </div>
           </section>
+
+          {frescura ? (
+            <section className={gd.card} id="resumen" aria-labelledby="resumen-title">
+              <p className={gd.kicker}>Actualizado en {FRESCURA_LABEL}</p>
+              <h2 id="resumen-title">{frescura.caption}</h2>
+              <div className={ele.tableWrap}>
+                <table className={ele.compare}>
+                  <thead><tr>{frescura.head.map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr></thead>
+                  <tbody>{frescura.rows.map((row) => <tr key={row.join("|")}><th scope="row">{row[0]}</th><td>{row[1]}</td><td>{row[2]}</td></tr>)}</tbody>
+                </table>
+              </div>
+            </section>
+          ) : null}
 
           <div className={gd.layout}>
           <aside className={`${gd.toc} ${print.noPrint}`} aria-label="Índice de la guía">
