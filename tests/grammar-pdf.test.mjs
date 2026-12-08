@@ -17,6 +17,13 @@ test('every sheet file belongs to a live class and is attached to it', async () 
   }
 });
 
+test('every live grammar class ships its topic-sheet PDF (new classes included)', () => {
+  // Ale, 2026-12-08: class 250 went live without its PDF. A new grammar class is not done
+  // until app/grammar-classroom/live/pdf-en/g<id>.json exists (vocabulary + missing English).
+  const missing = m.liveLessonIds.filter(id => !sheetIds.includes(id));
+  assert.deepEqual(missing, [], `grammar classes without PDF sheet: ${missing.join(', ')}`);
+});
+
 test('a finished sheet is bilingual: theory with English, a real vocabulary list, exercises and a key', async () => {
   for (const id of sheetIds) {
     const lesson = await m.loadLiveLesson(id);
