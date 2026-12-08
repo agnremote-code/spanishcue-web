@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { SpanishCueBrand } from "../SpanishCueBrand";
@@ -48,7 +49,19 @@ const title = "SpanishCue: clases de español listas para enseñar";
 const description = `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español para profesores de ELE, de A1 a C2. Qué es, por qué existe y cuánto cuesta.`;
 const heroImage = pageImage([350]);
 
-export const metadata = eleMetadata(SPANISHCUE_PATH, title, description, heroImage);
+/** Share preview (Ale, 2026-12-08): a video call between a teacher and a student, 1200×630. */
+const OG_IMAGE = { url: `${SITE_ORIGIN}/social/spanishcue-pagina-marca-og.jpg`, width: 1200, height: 630, alt: "Clase de indefinido e imperfecto compartida en una videollamada" };
+const baseMetadata = eleMetadata(SPANISHCUE_PATH, title, description);
+export const metadata = {
+  ...baseMetadata,
+  openGraph: { ...baseMetadata.openGraph, title, description, siteName: "SpanishCue", images: [OG_IMAGE] },
+  twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE.url] },
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/icon-192.png", sizes: "192x192", type: "image/png" }],
+    shortcut: "/favicon.svg",
+    apple: "/apple-touch-icon.png",
+  },
+} satisfies Metadata;
 
 type Review = { quote: string; translation: string; name: string; date: string; tag: string };
 
