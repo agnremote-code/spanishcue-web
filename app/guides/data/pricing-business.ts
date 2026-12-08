@@ -13,7 +13,8 @@ export const pricingBusinessGuides: TeachingGuide[] = [
   {
     ...businessCommon,
     slug: "online-spanish-tutor-rates",
-    title: "How Much Does a Spanish Tutor Cost? Online Rates Compared",
+    // SEO run 2026-12-07: «spanish tutor cost» (288 impr.) and «spanish tutor pricing» (78) rank ~8.7 with 0 clicks; the title now names the query and shows the answer.
+    title: "Spanish Tutor Cost: US$17–25 per Lesson Online, Compared",
     description:
       "Preply lists US$17 per 50-minute Spanish lesson on average and Superprof US lists US$25 per hour. Compare four-lesson costs and a tutor’s pay after prep time.",
     lastReviewed: "2026-12-02",
