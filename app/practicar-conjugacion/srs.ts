@@ -356,7 +356,9 @@ export function poolSize(pool: Pool) {
 export const STEPS = [5, 30, 1440, 1440 * 3, 1440 * 7, 1440 * 14, 1440 * 30, 1440 * 60];
 export const MASTERED_STEP = 4;
 /** A failed form waits at least this many other exercises before it may return. */
-export const COOLDOWN = 3;
+export const COOLDOWN = 7;
+/** The same verb does not come back within this many exercises while other verbs are available. */
+export const VERB_GAP = 5;
 /** Every Nth exercise brings a new form when there is one, even with reviews waiting. */
 export const NEW_EVERY = 4;
 /** EASY on a form never seen before: it is known, so it waits 3 days (step 3). */
@@ -545,6 +547,7 @@ export function selectNext(state: TrainerState, pool: Pool, options: { now?: num
   const random = options.random ?? Math.random;
   if (!pool.verbs.length || !pool.tenses.length) return null;
   const counter = state.count;
+  const recent = recentVerbs(state, options.lastKey);
   const cooling = (r: LearningRecord) => counter - r.seenAt <= COOLDOWN;
   const due: { card: Card; score: number }[] = [];
   const difficult: { card: Card; score: number }[] = [];
@@ -558,18 +561,35 @@ export function selectNext(state: TrainerState, pool: Pool, options: { now?: num
     else if (r.lastHard) difficult.push({ card, score: counter - r.seenAt + r.difficulty / 25 });
     else rest.push({ card, score: -(r.due - minutes) });
   }
+  // Variety: a verb seen in the last VERB_GAP exercises waits while any other verb can be shown.
+  const varied = (items: { card: Card; score: number }[]) => items.filter((item) => !recent.has(item.card.verb));
   const best = (items: { card: Card; score: number }[]) => items.reduce((top, item) => (item.score > top.score ? item : top)).card;
-  const fresh = () => newCard(state, pool, options.lastKey, random);
+  const fresh = (avoid: Set<string>) => newCard(state, pool, options.lastKey, random, avoid);
   const timeForNew = counter % NEW_EVERY === NEW_EVERY - 1 && due.length < 40;
-  if (timeForNew) { const card = fresh(); if (card) return { card, source: "new" }; }
+  const dueVaried = varied(due);
+  const difficultVaried = varied(difficult);
+  if (timeForNew) { const card = fresh(recent); if (card) return { card, source: "new" }; }
+  if (dueVaried.length) return { card: best(dueVaried), source: "due" };
+  if (difficultVaried.length) return { card: best(difficultVaried), source: "difficult" };
+  const card = fresh(recent);
+  if (card) return { card, source: "new" };
+  // Nothing new outside the recent verbs: relax the variety rule before repeating a form.
   if (due.length) return { card: best(due), source: "due" };
   if (difficult.length) return { card: best(difficult), source: "difficult" };
-  const card = fresh();
-  if (card) return { card, source: "new" };
+  const relaxed = fresh(new Set());
+  if (relaxed) return { card: relaxed, source: "new" };
   if (rest.length) return { card: best(rest), source: "review" };
   // Only the last card is left: show it again rather than nothing.
   const last = options.lastKey ? cardOf(options.lastKey) : null;
   return last && inPool(last, pool) ? { card: last, source: "review" } : null;
+}
+
+/** Verbs of the last VERB_GAP exercises (plus the card on screen). */
+export function recentVerbs(state: TrainerState, lastKey?: string) {
+  const verbs = new Set<string>();
+  if (lastKey) verbs.add(lastKey.slice(0, lastKey.indexOf("|")));
+  for (const event of state.history.slice(-VERB_GAP)) verbs.add(event.k.slice(0, event.k.indexOf("|")));
+  return verbs;
 }
 
 /**
@@ -578,7 +598,7 @@ export function selectNext(state: TrainerState, pool: Pool, options: { now?: num
  * So the session moves through ser, estar, tener, hacer, ir… one form each, then a second form of
  * each, and new verbs keep coming in, instead of drilling every person of the same verb in a row.
  */
-export function newCard(state: TrainerState, pool: Pool, lastKey?: string, random = Math.random): Card | null {
+export function newCard(state: TrainerState, pool: Pool, lastKey?: string, random = Math.random, avoid: Set<string> = new Set()): Card | null {
   const slots = slotsOf(pool);
   if (!slots.length) return null;
   const lastVerb = lastKey?.split("|")[0];
@@ -598,7 +618,7 @@ export function newCard(state: TrainerState, pool: Pool, lastKey?: string, rando
     const verb = pool.verbs[index];
     const count = seen.get(verb) ?? 0;
     if (index >= window && best.length) break;
-    if (count > bestCount) continue;
+    if (count > bestCount || avoid.has(verb)) continue;
     const cards = freshSlots(verb);
     if (!cards.length) continue;
     if (count < bestCount) { bestCount = count; best = []; }
