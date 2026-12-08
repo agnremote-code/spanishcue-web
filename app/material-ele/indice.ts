@@ -5,6 +5,7 @@ import { ACTIVIDADES_PATH, CORTAS_PATH, actividadPages, cortasDescription, corta
 import { temaGroups, temaLevelPages, temaPages } from "./temas";
 import { lessons } from "../lesson-catalog";
 import { guiaPages } from "./guias";
+import { FRESCURA_DAY, guiaFrescura } from "./guia-frescura";
 import { FICHAS_PATH, fichaPages, fichasDescription, fichasPublished, fichasTitle } from "./fichas";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, fichasGratisDescription, fichasGratisPublished, fichasGratisTitle, packPath } from "./fichas-gratis";
 import { PLANTILLAS_PATH, plantillas, plantillasDescription, plantillasPublished, plantillasTitle } from "./plantillas";
@@ -40,7 +41,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
     row(CORTAS_PATH, cortasTitle, cortasDescription, "Portadas", cortasPublished, [], false),
   ] },
   { id: "niveles", title: "Material ELE por nivel", entries: eleLevels.map((page) => row(page.path, page.title, page.description, "Por nivel", published.levels, page.lessonIds)) },
-  { id: "guias-largas", title: "Guías completas para profesores", entries: guiaPages.map((page) => row(page.path, page.title, page.description, "Guías completas", page.published, page.lessonIds)) },
+  { id: "guias-largas", title: "Guías completas para profesores", entries: guiaPages.map((page) => { const entry = row(page.path, page.title, page.description, "Guías completas", page.published, page.lessonIds); return guiaFrescura[page.slug] ? { ...entry, modified: latest(entry.modified, FRESCURA_DAY) } : entry; }) },
   { id: "guias", title: "Guías por tema con fichas imprimibles", entries: eleTopics.map((page) => row(page.path, page.title, page.description, "Guías", published.topics, page.lessonIds)) },
   { id: "indices", title: "Índices de temas", entries: temaGroups.map((group) => row(group.path, group.title, group.description, group.label, group.id === "formatos" ? published.formatos : published.groups, temaPages.filter((page) => page.group === group.id).flatMap((page) => page.lessonIds), false)) },
   ...temaGroups.map((group) => ({ id: `temas-${group.id}`, title: `${group.label}: temas`, entries: temaPages.filter((page) => page.group === group.id).map((page) => row(page.path, page.title, page.description, group.label, temaPublished(group.id), page.lessonIds)) })),

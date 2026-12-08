@@ -34,7 +34,7 @@ export function eleMetadata(path: string, title: string, description: string, im
     title,
     description,
     alternates: { canonical: canonicalUrl(path), ...(languageAlternates(path) ? { languages: languageAlternates(path) } : {}) },
-    robots: { index: !isPrunedNoindexPath(path), follow: true },
+    robots: { index: !isPrunedNoindexPath(path), follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: { title, description, url: canonicalUrl(path), type: "website", locale: "es_ES", images: [ogImage] },
     twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : socialPreviewUrl] },
   };

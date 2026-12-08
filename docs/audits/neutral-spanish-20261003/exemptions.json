@@ -16628,6 +16628,36 @@
       "category": "regional-pedagogy"
     },
     {
+      "path": "app/infografias/data.ts",
+      "text": "Afirmativo y negativo (habla, hablá, no hables)",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "¿Por qué aparece «hablá» en el imperativo?",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Es el imperativo de vos, que se usa en Argentina, Uruguay, Paraguay y Centroamérica. SpanishCue muestra vos junto a tú en todas sus tablas de conjugación.",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Conjugador de verbos con vos",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guia-frescura.ts",
+      "text": "Llegué, abrí la puerta y vi el regalo.",
+      "reason": "«abrí» es la primera persona del pretérito indefinido (yo abrí), no un imperativo de vos: ejemplo de la tabla de indefinido e imperfecto.",
+      "category": "neutral-context"
+    },
+    {
       "path": "app/que-es-spanishcue/page.tsx",
       "text": "Ejercicios que el alumno resuelve en la pantalla y ve corregidos al instante. Vos no necesitás tener la clave al lado.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",

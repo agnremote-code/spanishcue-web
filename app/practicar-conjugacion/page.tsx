@@ -11,7 +11,9 @@ import EntrenadorApp from "./EntrenadorApp";
 import "./trainer.css";
 
 const title = "Practicar conjugación de verbos en español: entrenador gratis | SpanishCue";
-const description = "Entrenador de verbos en español con repetición espaciada: tarjetas Difícil / Fácil o respuesta escrita, España, Latinoamérica o voseo rioplatense, meta diaria y estadísticas. Gratis y sin registro.";
+// Snippet targeting (plan SEO 2026-12-08, nivel 4): the results ranking above lead with their verb count, so the
+// description opens with ours, read from the conjugator.
+const description = `Entrenador de conjugación gratis con ${formatCount(verbos.length)} verbos en español: presente e indefinido sin registro, repetición espaciada, voseo y meta diaria.`;
 
 export const metadata = eleMetadata(TRAINER_PATH, title, description);
 
