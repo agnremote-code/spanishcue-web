@@ -69,6 +69,7 @@ export function llmsTxt(): string {
     "",
     link("Inicio", "/", "qué es SpanishCue y cómo se usa en clase"),
     link("SpanishCue", "/spanishcue", "qué es SpanishCue, por qué existe, qué incluye, qué no incluye y cuánto cuesta"),
+    link("Material ELE por nivel", "/material-ele-por-nivel", "mapa de los seis niveles de A1 a C2: qué puede hacer el alumno, gramática, temas, qué tipo de clase funciona y el error típico del profe"),
     link("Recursos para dar clases de español online", "/recursos-para-dar-clases-de-espanol-online", "el kit del profe online por capas: equipo, material en pantalla, audio, interacción, tarea y seguimiento"),
     link("Cómo preparar una clase de español en 10 minutos", "/como-preparar-una-clase-de-espanol-en-10-minutos", "hoja de plan de diez minutos para copiar, tres casos reales y qué hacer cuando no hay tiempo"),
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
