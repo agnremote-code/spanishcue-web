@@ -31,8 +31,8 @@ export const pricingBusinessGuides: TeachingGuide[] = [
       "Spanish tutor hourly rate",
       "price online Spanish lessons",
     ],
-    relatedHref: "/resources",
-    relatedLabel: "Reduce prep time with ready-to-teach resources",
+    relatedHref: "/free-spanish-lesson",
+    relatedLabel: "Teaching Spanish? Try a free ready-to-teach lesson",
     relatedLessonIds: [15, 18, 108],
     relatedGuideSlugs: [
       "real-hourly-rate-online-spanish-tutor",
