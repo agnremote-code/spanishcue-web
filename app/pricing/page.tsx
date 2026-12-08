@@ -12,6 +12,7 @@ import { localeFromHeaders } from "../i18n/messages";
 import { MarketingLink } from "../marketing/MarketingSections";
 import { SpanishCueBrand } from "../SpanishCueBrand";
 import "./style.css";
+import { BAUTI_WHATSAPP } from "../bauti/copy";
 import { env } from "cloudflare:workers";
 import { legalOperator } from "../legal/operator";
 import { billingConfig, paypalReady } from "../billing-config";
@@ -131,6 +132,9 @@ export default async function PricingPage() {
     </div>}
 
     {/* Smaller doors, below and quiet: the US$1 pass, the level pack and Plan Centro. Spanish only until their English is approved. */}
+    {/* Phase 6 (Ale, 2026-12-08): a direct line to Ale before buying, his WhatsApp. */}
+    {!fullAccess && <p className="pricing-whatsapp"><a href={`https://wa.me/${BAUTI_WHATSAPP}?text=${encodeURIComponent(es ? "Hola Ale, tengo una duda sobre SpanishCue PRO." : "Hi Ale, I have a question about SpanishCue PRO.")}`} target="_blank" rel="noopener noreferrer" data-placement="pricing_whatsapp">{es ? "¿Dudas antes de contratar? Escríbele a Ale por WhatsApp" : "Questions before you subscribe? Message Ale on WhatsApp"} →</a></p>}
+
     <section className="pricing-more" aria-label={es ? "Otras opciones" : "Other options"}>
       {es && !fullAccess && <Link href="/pase">Pase de 24 horas por US$1 →</Link>}
       <Link href={PACKS_PATH} data-pack-offer="pricing">{es ? `Pack de gramática por nivel: todas sus clases PRO por ${packPriceLabel()}, un solo pago →` : `Grammar pack per level: all its PRO lessons for ${usd(LEVEL_PACK_CENTS, "en")}, one payment →`}</Link>

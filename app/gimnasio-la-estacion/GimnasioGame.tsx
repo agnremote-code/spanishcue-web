@@ -18,9 +18,10 @@ import {
 } from './layout.mjs';
 import { LEVELS, loadLevel } from './levels.mjs';
 import type { LevelContent, Text } from './levels.d.mts';
-import { ANIMOS, CAST, DAY, GRACIAS, STORY, dayClock, dayPhase, sceneTime } from './story.mjs';
+import { ANIMOS, CAST, GRACIAS, STORY, dayClock, dayPhase, sceneTime } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -295,26 +296,12 @@ export default function GimnasioGame() {
     {ready && !has3d && <div className="gym-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="gym-title" aria-labelledby="gym-title-h">
-      <div className="gym-title-card">
-        <p className="gym-kicker">Lunes 4 de enero de 2027 · {DAY.city} · Estación del Norte</p>
-        <h1 id="gym-title-h">Gimnasio La Estación</h1>
-        <p className="gym-tagline">Es el primer lunes del año y hoy se apuntan {DAY.newMembers} personas con propósitos nuevos. Marcelo, el entrenador jefe, se rompió la pierna esquiando el día 1. Inés te contrató el sábado: hoy es tu primer día como entrenador personal del gimnasio.</p>
-        <p className="gym-lede">Una estación de tren de 1912, de hierro y cristal, convertida en gimnasio: el gran reloj sobre las antiguas taquillas, el viejo tablero de salidas, las cintas, las pesas, el ring en la antigua consigna, la pista junto a las vías y la locomotora Rosalía de 1925 convertida en rocódromo. Dieciocho clientes con un problema y diecisiete personas más con ganas de hablar. Corriges la técnica, motivas y adaptas; cada respuesta hace girar una fila del tablero, y a las ocho y media se lee entero bajo el reloj.</p>
-        <p className="gym-label">Elige el nivel</p>
-        <div className="gym-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="gym-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa hoy en el gimnasio (la megafonía de la estación, los socios, las llamadas de Marcelo, la radio), con voces de muchos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué le dices al cliente, ves la consecuencia, corriges como entrenador y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="gym-enter" onClick={enter}>Entrar en la estación</button>
-        <p className="gym-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. El círculo dorado al pie de la escalera de hierro sube al altillo. Con E también hablas con cualquier persona.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/gimnasio-la-estacion/portada.webp" kicker="Primer lunes del año" title="Gimnasio La Estación"
+          hook="Hoy empiezas a entrenar a quienes llegan con propósitos nuevos, y el entrenador jefe está lesionado."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar en la estación" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} El círculo dorado al pie de la escalera de hierro sube al altillo.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="gym-hud">

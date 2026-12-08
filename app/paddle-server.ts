@@ -90,7 +90,9 @@ async function paddleJson<T>(config: PaddleRuntimeConfig, path: string, init: Re
       detail: safePaddleDiagnostic(body.error?.detail, config, 400),
       requestId: safePaddleDiagnostic(body.meta?.request_id, config, 80),
     });
-    throw new Error(`paddle_api_${response.status}`);
+    // Paddle's error code travels with the failure (webhook ledger error_code) so a 403 says which permission is missing.
+    const code = safePaddleDiagnostic(body.error?.code, config, 40)?.replace(/[^a-z0-9_]/gi, "");
+    throw new Error(`paddle_api_${response.status}${code ? `_${code}` : ""}`);
   }
   if (!body.data) throw new Error(`paddle_api_${response.status}`);
   return body.data;

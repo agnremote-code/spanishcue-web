@@ -406,9 +406,12 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   attachRealBody(person, template, model, build, original);
 }
 
-/** Every person the worlds create from now on gets a real body as soon as its files arrive. */
-export function enableRealPeople(on = true) {
+/** Every person the worlds create from now on gets a real body as soon as its files arrive.
+ *  `keepDrawn` names the people a world keeps drawn (children and the bride's gown at La boda,
+ *  the infected in Madrid): the real bodies are adults in everyday clothes. */
+export function enableRealPeople(on = true, keepDrawn?: (person: Person) => boolean) {
   personHooks.created = on ? person => {
+    if (keepDrawn?.(person)) return;
     // What the person is made of now; whatever its world puts on it afterwards (a cast, a dressing, a lanyard) is kept on the real body.
     const original = new Set<THREE.Object3D>();
     person.rig.body.traverse(o => { original.add(o); });

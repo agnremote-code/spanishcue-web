@@ -11,6 +11,7 @@ import { LEVELS, type Text } from './levels.mjs';
 import { MONEY, STORAGE_KEY, choose, closeScene, createState, doneFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setFloor, setLevel, setMoney, undo } from './engine.mjs';
 import { setShoutMuted } from '../escucha-3d/shout';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D, Opciones3D } from '../escucha-3d/Portada3D';
 import './casino.css';
 
 const World3D = dynamic(() => import('./World3D'), { ssr: false, loading: () => <div className="gm-loading">Abriendo las puertas del casino…</div> });
@@ -122,33 +123,13 @@ export default function CasinoGame() {
     {ready && !has3d && <div className="gm-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="gm-title" aria-labelledby="gm-title-h">
-      <div className="gm-title-card">
-        <p className="gm-kicker">Las Vegas · Casino · Hotel</p>
-        <h1 id="gm-title-h">El Gran Meridiano</h1>
-        <p className="gm-lede">Valentina llega al Strip con una ficha dorada en el bolso: «Piso 3 · Medianoche». Tres pisos, treinta escenas y una noche para descubrir quién la espera arriba.</p>
-        <p className="gm-label">Elige el nivel</p>
-        <div className="gm-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={[state.level === l.id ? 'is-on' : '', l.track ? 'gm-track' : ''].join(' ').trim() || undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        {!a0 && <ModeSwitch mode={mode} onChange={setMode} />}
-        {mode === 'escucha' && <p className="gm-note">Comprensión auditiva: en cada círculo blanco escuchas una escena con voces de distintos países. Dos escuchas, preguntas, completar y leer.</p>}
-        {level.track && <p className="gm-note">Marketing es una sección aparte: Valentina es la nueva directora de marketing del casino. Nivel A2 con términos técnicos, una decisión por escena y después la conversación.</p>}
-        {a0 && <p className="gm-note">A0: todo en español y en inglés. Frases muy cortas.<small className="gm-en" lang="en">A0: everything in Spanish and English. Very short sentences.</small></p>}
-        {!level.track && !a0 && <>
-          <p className="gm-label">¿Con cuánto dinero entra?</p>
-          <div className="gm-levels gm-money" role="radiogroup" aria-label="Dinero">
-            {MONEY.map(m => <button key={m.id} type="button" role="radio" aria-checked={state.money === m.id} className={state.money === m.id ? 'is-on' : undefined} onClick={() => setState(s => setMoney(s, m.id))}>
-              <b>{m.label}</b><small>{m.hint}</small>
-            </button>)}
-          </div>
-        </>}
-        <button type="button" className="gm-enter" onClick={() => setEntered(true)}>Entrar al casino</button>
-        <p className="gm-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar y párate en los círculos blancos para hablar.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/marketing-de-casinos/portada.webp" kicker="Las Vegas · Casino · Hotel" title="El Gran Meridiano"
+          hook="Valentina tiene una ficha dorada, «Piso 3 · Medianoche», y una noche para descubrir quién la espera."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={a0 ? undefined : <ModeSwitch mode={mode} onChange={setMode} />}
+          extra={!level.track && !a0 && <><span className="p3d-extra-label">Dinero</span><Opciones3D label="¿Con cuánto dinero entra?" options={MONEY} value={state.money} onChange={id => setState(s => setMoney(s, id))} /></>}
+          enterLabel="Entrar al casino" onEnter={() => setEntered(true)}
+          help={<><p>En cada círculo blanco hay una escena: eliges qué decir y después conversas.{level.track ? ' Marketing es una sección aparte, en A2 con términos técnicos.' : ''}</p>{a0 && <p>A0: todo en español y en inglés. Frases muy cortas.<small className="gm-en" lang="en">A0: everything in Spanish and English. Very short sentences.</small></p>}<Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="gm-hud">

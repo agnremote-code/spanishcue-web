@@ -14,6 +14,7 @@ import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } f
 import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, createFramePacer, skipHiddenMatrices, worldPixelRatio, exposeForQa } from '../noche-abierta/world3d.mjs';
 import { animateHero, createHero } from '../noche-abierta/hero3d';
 import { putMascot } from '../mundo-real/mascota';
+import { enableRealPeople } from '../mundo-real/persona';
 import { BOUNDS, SPAWN, cameraBlockers, ceilingAt, circleStep, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
 import { buildEstancia, talking as talkingNow, type Estancia, type Npc, type Mover } from './estancia3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
@@ -41,6 +42,9 @@ export type WorldProps = {
 
 type Api = { joy: { x: number; y: number }; held: Set<string>; clear: () => void; interact: () => void; jump: () => void; nitro: { on: boolean } };
 const SITTING = new Set(['sit', 'lean', 'lie', 'sleep']);
+
+/** The bride's gown colour (layout.mjs BRIDE): she keeps her drawn gown. */
+const BRIDE_GOWN = '#fbf8f2';
 
 export default function World3D(props: WorldProps) {
   const live = useRef(props);
@@ -80,9 +84,15 @@ export default function World3D(props: WorldProps) {
     const camera = new THREE.PerspectiveCamera(58, 1, 0.08, 900);
     let building: Estancia;
     let hero: ReturnType<typeof createHero>;
+    // Computers give the guests real bodies (skin, hair, clothes) that follow the same poses; phones
+    // and ?real=0 keep them drawn. The children and the bride's gown stay drawn: the real bodies are
+    // adults in everyday clothes.
+    const real = !low && new URLSearchParams(window.location.search).get('real') !== '0';
+    enableRealPeople(real, p => p.rig.full.age === 'child' || (p.rig.full.top === 'dress' && p.rig.full.topColor === BRIDE_GOWN));
     try { building = buildEstancia(scene, { low, shadows: !low }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
+      enableRealPeople(false);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();
       const t = window.setTimeout(() => live.current.onFail(), 0);
       return () => window.clearTimeout(t);
@@ -409,6 +419,7 @@ export default function World3D(props: WorldProps) {
       cancelAnimationFrame(frame);
       window.clearTimeout(touchTimer);
       observer.disconnect();
+      enableRealPeople(false);
       window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('keyup', onKeyUp);
       window.removeEventListener('blur', onBlur);

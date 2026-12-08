@@ -15,6 +15,7 @@ import type { Text } from './levels.d.mts';
 import { BUILDING, CAST, clipboard, eveningClock } from './story.mjs';
 import { STORAGE_KEY, choose, closeScene, createState, doneFor, normaliseLevel, openScene, vecinoById, progress, resetLevel, restore, sceneView, serialise, setFloor, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode, type Mode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -203,26 +204,12 @@ export default function ConsorcioGame() {
     {ready && !has3d && <div className="ec-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="ec-title" aria-labelledby="ec-title-h">
-      <div className="ec-title-card">
-        <p className="ec-kicker">{BUILDING.address} · {BUILDING.name}</p>
-        <h1 id="ec-title-h">El consorcio</h1>
-        <p className="ec-tagline">Hoy te mudas al {BUILDING.flat}. A las 21:00 hay asamblea en la terraza, y el acta la escribes tú.</p>
-        <p className="ec-lede">La planta baja, siete pisos y la terraza: dieciocho círculos blancos y treinta vecinos. La psicóloga del 1.° B, la batería del 1.° C, una gotera, catorce gatos, un ataúd en cuotas, una herencia, una obra secreta y un ascensor de 1958 que nadie quiere pagar. Tú decides qué decir y después conversas.</p>
-        <p className="ec-label">Elige el nivel</p>
-        <div className="ec-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="ec-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas una escena nueva de la misma historia, con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="ec-enter" onClick={enter}>Entrar al edificio</button>
-        <p className="ec-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. El ascensor de reja y la escalera llevan a cada piso y a la terraza.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/el-consorcio/portada.webp" kicker="Edificio de 1958 · Asamblea" title="El consorcio"
+          hook="Hoy te mudas y a las 21:00 hay asamblea en la terraza: el acta la escribes tú."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar al edificio" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} El ascensor de reja y la escalera llevan a cada piso.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="ec-hud">
