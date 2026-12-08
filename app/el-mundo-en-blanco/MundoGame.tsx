@@ -10,6 +10,7 @@
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D, Opciones3D } from '../escucha-3d/Portada3D';
 import { StudentBar } from '../grammar-classroom/live/StudentBar';
 import type { SyncState } from '../grammar-classroom/live/store';
 import { setShoutMuted } from '../escucha-3d/shout';
@@ -252,33 +253,13 @@ export default function MundoGame() {
     {(!entered || flat) && <div className="mb-backdrop" aria-hidden="true"><i /><i /><i /><span /></div>}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="mb-title" aria-labelledby="mb-title-h">
-      <div className="mb-title-card">
-        <p className="mb-kicker">Conversación 3D · {TOTAL} encuentros · {TOTAL} preguntas que devuelven el color · A0–C2</p>
-        <h1 id="mb-title-h">El mundo <span>en blanco</span></h1>
-        <p className="mb-lede">Un mundo entero plegado en papel se ha quedado sin tinta: el mar, el bosque, la ciudad y la montaña son blancos y nadie recuerda su color. Tú llegas con el último lápiz. Doce seres de papel te esperan: una grulla que nunca supo si su deseo se cumplió, un barco que jamás tocó el agua, una ballena que carga un pueblo en la espalda. Cada uno te hace una sola pregunta, de las que se piensan despacio. Cuando respondes, su tinta vuelve y el color inunda su rincón del mundo. No hay respuestas correctas: al final, las tuyas forman tu página.</p>
-        <p className="mb-label">Elige el nivel</p>
-        <div className="mb-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={level === l.id} className={level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>{doneFor(state, l.id as State['level']).length > 0 && <em>{doneFor(state, l.id as State['level']).length}/{TOTAL}</em>}
-          </button>)}
-        </div>
-        <div className="mb-options-row">
-          <div className="mb-teach" role="radiogroup" aria-label="Cómo se usa">
-            <button type="button" role="radio" aria-checked={teaching === 'profesor'} onClick={() => changeTeaching('profesor')}><b>Con profesor</b><small>Progreso por alumno</small></button>
-            <button type="button" role="radio" aria-checked={teaching === 'solo'} onClick={() => changeTeaching('solo')}><b>Por mi cuenta</b><small>Progreso en este navegador</small></button>
-          </div>
-          <ModeSwitch mode={mode} onChange={switchMode} />
-        </div>
-        {teaching === 'profesor' && <div className="mb-studentbar"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}
-        <p className="mb-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: cada región del mundo tiene su propia escucha, con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: junto a cada círculo de tinta hay un encuentro breve (puedes saltarlo) y una pregunta profunda con tres papeles para elegir. Después, tres preguntas más para seguir hablando. Al cerrar el encuentro, el color vuelve.'}</p>
-        <button type="button" className="mb-enter" onClick={enter}>{state.arrived ? 'Volver al mundo' : 'Abrir el mundo'}</button>
-        {state.arrived && <button type="button" className="mb-restart is-title" onClick={startOver}>⟲ Empezar de cero (el mundo vuelve a estar en blanco)</button>}
-        <p className="mb-help">Flechas o WASD para caminar · Espacio para saltar · Shift para correr · N para el nitro · E para hablar. En el móvil: joystick y botones. La llegada dura nueve segundos y se puede omitir.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/el-mundo-en-blanco/portada.webp" kicker="Mundo de papel · Doce encuentros" title="El mundo en blanco"
+          hook="Un mundo de papel perdió su color y tú llegas con el último lápiz."
+          levels={LEVELS.map(l => { const n = doneFor(state, l.id as State['level']).length; return n > 0 ? { ...l, hint: `${l.hint} · ${n}/${TOTAL}` } : l; })} level={level} onLevel={id => setState(s => setLevel(s, id as State['level']))}
+          mode={<ModeSwitch mode={mode} onChange={switchMode} />}
+          extra={<><Opciones3D label="Cómo se usa" options={[{ id: 'profesor', label: 'Con profesor', hint: 'Progreso por alumno' }, { id: 'solo', label: 'Por mi cuenta', hint: 'Progreso en este navegador' }] as const} value={teaching} onChange={changeTeaching} />{teaching === 'profesor' && <div className="p3d-extra-full"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}{state.arrived && <button type="button" className="p3d-link" onClick={startOver}>Empezar de cero</button>}</>}
+          enterLabel={state.arrived ? 'Volver al mundo' : 'Abrir el mundo'} onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'Junto a cada círculo de tinta hay un encuentro breve y una pregunta profunda; al responder, el color vuelve.'} La llegada dura nueve segundos y se puede omitir.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ the arrival */}
     {entered && intro && <div className="mb-intro">

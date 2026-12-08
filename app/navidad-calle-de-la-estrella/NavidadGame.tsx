@@ -13,9 +13,10 @@ import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent a
 import { ANNOUNCEMENTS, ATRIO, BOUNDS, EAST_WALK, FONDO, HOUSES, PLAZA, ROAD, SCENES, SECTORS, STAR, TABLE, WEST_WALK, sceneById } from './layout.mjs';
 import { LEVELS, loadLevel } from './levels.mjs';
 import type { LevelContent, Text } from './levels.d.mts';
-import { CAST, LUCES_IDS, NIGHT, STORY, WISHES, nightClock, nightPhase, sceneTime } from './story.mjs';
+import { CAST, LUCES_IDS, STORY, WISHES, nightClock, nightPhase, sceneTime } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -225,26 +226,12 @@ export default function NavidadGame() {
     {ready && !has3d && <div className="nb-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="nb-title" aria-labelledby="nb-title-h">
-      <div className="nb-title-card">
-        <p className="nb-kicker">{NIGHT.date} · de las seis de la tarde a medianoche</p>
-        <h1 id="nb-title-h">Nochebuena en la Calle de la Estrella</h1>
-        <p className="nb-tagline">En la Calle de la Estrella pasa algo que nadie sabe explicar: cada Nochebuena, en la acera de los números pares nieva, y en la de los impares es una noche de verano. Dieciséis casas, y cada una celebra como en un país distinto. Son las seis de la tarde, Doña Pura tiene una lista de dieciocho tareas y la Estrella de la plaza, que cuelga ahí desde {NIGHT.starYear}, solo se enciende a medianoche si nadie en la calle pasa la noche solo ni peleado. El año pasado no se encendió.</p>
-        <p className="nb-lede">Una calle entera: la acera del invierno con muñecos de nieve y pinos, la acera del verano con palmeras, piscina y luciérnagas, la raya blanca del medio, la mesa larga encima de la raya, el atrio del coro y la plaza de la Estrella. Dieciocho círculos blancos con un vecino que necesita ayuda (una posada que no encuentra posada, sesenta hallacas por videollamada, un pan de pascua quemado, dos hermanos que no se hablan desde marzo, un viudo que cena solo) y diecisiete vecinos más. Cada vecino al que ayudas enciende una bombilla de la guirnalda; a medianoche, brindis, fuegos artificiales y la Estrella.</p>
-        <p className="nb-label">Elige el nivel</p>
-        <div className="nb-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="nb-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en la calle (las cocinas, el coro, los mensajes de voz, la mesa larga), con voces de muchos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="nb-enter" onClick={enter}>Entrar en la calle</button>
-        <p className="nb-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier vecino de la calle.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/navidad-calle-de-la-estrella/portada.webp" kicker="Nochebuena · De seis a medianoche" title="Nochebuena en la Calle de la Estrella"
+          hook="En una acera nieva y en la otra es verano: dieciséis casas celebran como en dieciséis países."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar en la calle" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier vecino de la calle.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="nb-hud">
