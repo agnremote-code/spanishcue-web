@@ -217,4 +217,76 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Guarda lo que escriban para recuperarlo en marzo con el pretérito perfecto.",
     ],
   },
+  "clase-de-prueba-de-espanol-online": {
+    answer:
+      "Una buena clase de prueba de español dura unos 30 minutos y hace tres cosas: diagnostica con preguntas abiertas, enseña una sola cosa que el alumno note al momento y cierra con un plan de cuatro semanas dicho en voz alta. Hablar poco y corregir solo dos o tres errores es lo que más convierte.",
+    steps: [
+      "Diagnostica con tres o cuatro preguntas de su nivel y anota los errores que se repiten.",
+      "Dedica diez minutos a corregir el error más útil y vuelve a la pregunta inicial.",
+      "Cierra con lo que viste, lo que propones y en cuánto tiempo.",
+    ],
+  },
+  "alumno-de-espanol-que-no-habla": {
+    answer:
+      "Un alumno de español no habla por una de tres causas: la pregunta no le da nada que decir, le falta la estructura para decirlo o teme equivocarse. Se resuelve cambiando a preguntas personales con una decisión, dando un modelo antes de pedir la respuesta y corrigiendo al final, no en el momento.",
+    steps: [
+      "Observa cuál de las tres causas es antes de cambiar de actividad.",
+      "Da tu respuesta como modelo y deja frases de arranque en pantalla.",
+      "Anota los errores y corrígelos todos juntos al final.",
+    ],
+  },
+  "cuanto-tiempo-preparar-una-clase-de-espanol": {
+    answer:
+      "Preparar una clase de español desde cero puede llevar más tiempo que darla; con material que ya trae contexto, práctica y cierre, unos diez minutos alcanzan. El tiempo se va en buscar, adaptar y montar piezas sueltas; lo único que no conviene saltarse es decidir el objetivo.",
+    steps: [
+      "Escribe el objetivo de la clase en una frase.",
+      "Elige una clase o ficha de su nivel que ya traiga la secuencia completa.",
+      "Prepara dos preguntas de cierre y una actividad de reserva.",
+    ],
+  },
+  "como-ensenar-los-verbos-reflexivos": {
+    answer:
+      "Los verbos reflexivos se enseñan en tres etapas: la rutina diaria en A1 (me levanto, me ducho), la posición del pronombre con perífrasis en A1 y A2 (voy a ducharme) y los cambios de significado en A2 y B1 (ir e irse, dormir y dormirse). Conviene presentar el pronombre como parte del verbo desde el principio.",
+    steps: ["Empieza con diez verbos de rutina y una narración del día.", "Practica la posición del pronombre con ir a, tener que y estar + gerundio.", "Trabaja en B1 las parejas que cambian de significado y los verbos de cambio."],
+  },
+  "como-ensenar-el-presente-de-indicativo": {
+    answer:
+      "El presente de indicativo se enseña empezando por ser, estar, tener e ir, que el alumno necesita desde el primer día; luego los regulares en -ar, -er e -ir, y después los irregulares agrupados por patrón (cambio vocálico, primera persona irregular). Entre cada grupo, clases de conversación sobre la vida del alumno.",
+    steps: ["Presenta la forma en una pregunta real antes de mostrar la tabla.", "Agrupa los irregulares por patrón, no verbo por verbo.", "Cierra cada clase con preguntas personales en presente."],
+  },
+  "como-ensenar-el-estilo-indirecto": {
+    answer:
+      "El estilo indirecto se enseña desde su función, contar lo que otra persona dijo, en tres pasos: transmitir en presente sin cambiar tiempos (B1), transmitir en pasado con los cambios básicos de tiempo (B1) y peticiones con subjuntivo (B2). La práctica funciona con mensajes de voz y recados reales.",
+    steps: ["Empieza con un recado que el alumno tiene que pasar a otra persona.", "Introduce los cambios de tiempo con «dijo que» y una tabla breve.", "Termina con peticiones: «me pidió que lo llamara»."],
+  },
+  "como-ensenar-los-comparativos": {
+    answer:
+      "Los comparativos se enseñan a partir de una elección real: primero más que, menos que y tan como en A1, luego los irregulares mejor, peor, mayor y menor y el superlativo en A2, y estructuras como «cuanto más, más» en B1 y B2. Con un alumno, comparar su vida con la del profesor da práctica intensiva.",
+    steps: ["Presenta dos opciones y pide al alumno que elija y justifique.", "Enseña mejor y peor junto al error típico «más bueno».", "Cierra con una comparación personal: ciudad, trabajo o costumbres."],
+  },
+  "como-ensenar-el-preterito-pluscuamperfecto": {
+    answer:
+      "El pretérito pluscuamperfecto se enseña como la herramienta que ordena una historia: marca una acción anterior a otra acción pasada («cuando llegué, el tren ya había salido»). Se presenta en B1 con una línea del tiempo, después del contraste de indefinido e imperfecto, y se practica con escenas, excusas y experiencias.",
+    steps: ["Muestra dos versiones de una historia y pregunta qué pasó primero.", "Coloca frases en una línea del tiempo antes de dar la forma.", "Practica con «cuando llegué, ya…» y excusas."],
+  },
+  "como-ensenar-las-oraciones-condicionales": {
+    answer:
+      "Las oraciones condicionales se enseñan en tres etapas que dependen de la probabilidad que ve el hablante: el si real con presente en A2, el si hipotético con imperfecto de subjuntivo y condicional en B1, y el si imposible con pluscuamperfecto en B2. Cada etapa termina con decisiones, deseos o arrepentimientos reales del alumno.",
+    steps: ["Empieza con planes reales: si llueve, me quedo en casa.", "Presenta el imperfecto de subjuntivo desde el indefinido (tuvieron, tuviera).", "Practica con fantasías en B1 y arrepentimientos en B2."],
+  },
+  "como-ensenar-los-articulos": {
+    answer:
+      "Los artículos se enseñan separando tres decisiones que el alumno toma a la vez: el género y el número del sustantivo, la elección entre determinado e indeterminado, y si hace falta artículo o no. En A1 se trabajan las dos primeras con descripciones de espacios; en A2, los usos con gustos, cuerpo, ropa y profesiones.",
+    steps: ["Clasifica objetos por género y número con el, la, un, una.", "Contrasta «hay un banco» con «el banco está en la esquina».", "Practica gustos y cuerpo: me gusta el café, me duele la cabeza."],
+  },
+  "como-ensenar-las-oraciones-de-relativo": {
+    answer:
+      "Las oraciones de relativo se enseñan en tres etapas: que y donde para describir en A2, preposición con artículo y quien en B1 («la persona con la que trabajo»), y el contraste entre indicativo y subjuntivo, cuyo y lo cual entre B1 y B2. Se practican definiendo cosas y personas sin decir su nombre.",
+    steps: ["Empieza con definiciones: es una cosa que sirve para…", "Enseña que la preposición va delante con artículo.", "Contrasta «busco un piso que tiene» y «que tenga»."],
+  },
+  "como-ensenar-el-se-impersonal-y-la-pasiva": {
+    answer:
+      "El se impersonal se enseña empezando por lo que el alumno ve en la calle: carteles, normas y recetas en A2 (se alquila, no se puede fumar). En B1 se usa para comparar costumbres con concordancia (se venden pisos) y en B2 se añade la pasiva con ser para textos formales y noticias.",
+    steps: ["Muestra carteles reales con se alquila, se vende, se busca.", "Explica la concordancia con un cartel en singular y otro en plural.", "Practica recetas en A2 y costumbres del propio país en B1."],
+  },
 };

@@ -16778,6 +16778,36 @@
       "category": "regional-pedagogy"
     },
     {
+      "path": "app/material-ele/guias-longtail.ts",
+      "text": "Laura trabaja en turismo y quiere hablar mejor con clientes de España. En los primeros minutos le preguntas por su último viaje y por su trabajo. Habla con ganas, pero dice «ayer fui a la playa y hacía un día bonito y comí paella y era muy rica», mezclando bien y mal los pasados, y usa «tú» con todos los clientes.",
+      "reason": "«comí» es la primera persona del pretérito indefinido (yo comí), no un imperativo de vos: frase de alumna citada como ejemplo de pasados.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "**A2:** [la mañana del desastre](/material-ele/actividad/la-manana-del-desastre): narrar en pasado una mañana en la que todo salió mal (me dormí, no me duché, me fui sin desayunar).",
+      "reason": "«dormí» es la primera persona del pretérito indefinido (yo me dormí), no un imperativo de vos.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "**Regulares en -ar**, los más frecuentes: hablar, trabajar, estudiar, vivir llega después. La [ficha de presente de indicativo](/material-ele/ficha/presente-de-indicativo) tiene la tabla con vos incluido.",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "¿Incluyo vos y vosotros en la tabla?",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "Muéstralos como variantes según el país del alumno. SpanishCue incluye vos en todas sus tablas de conjugación.",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
       "path": "app/spanishcue-opiniones/page.tsx",
       "text": "Todavía no hay reseñas públicas de profesores: SpanishCue es un proyecto de 2026 y preferimos no mostrar opiniones que no podamos respaldar. Lo que sí podés leer son las reseñas de los alumnos particulares de Ale, que hablan de las clases de las que sale la biblioteca.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",

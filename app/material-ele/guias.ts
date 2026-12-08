@@ -3,6 +3,9 @@ import { MATERIAL_ELE_PATH } from "./data";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages, preguntasPages } from "./actividades";
 import { temasByGroup } from "./temas";
 import { catalogSummary } from "../growth/lessons";
+import { longtailGuias } from "./guias-longtail";
+import { longtailGuias2 } from "./guias-longtail-ensenar";
+import { longtailGuias3 } from "./guias-longtail-ensenar-b";
 
 /**
  * Long-form guides of Material ELE: one page per pillar query a teacher types
@@ -3067,6 +3070,9 @@ export const guiaPages: GuiaPage[] = [
     ],
     related: ["futuro", "condicional", "perifrasis-verbales", "preguntas-de-conversacion"],
   },
+  ...longtailGuias,
+  ...longtailGuias2,
+  ...longtailGuias3,
 ];
 
 /** «Cómo enseñar…» guides that belong to a grammar topic page: the topic is
