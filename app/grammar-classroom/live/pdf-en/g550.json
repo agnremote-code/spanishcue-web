@@ -1,0 +1,128 @@
+{
+ "vocab": [
+  {
+   "es": "el pronombre sujeto",
+   "en": "subject pronoun"
+  },
+  {
+   "es": "el objeto directo",
+   "en": "direct object"
+  },
+  {
+   "es": "el objeto indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "el pronombre reflexivo",
+   "en": "reflexive pronoun"
+  },
+  {
+   "es": "la preposición",
+   "en": "preposition"
+  },
+  {
+   "es": "conmigo",
+   "en": "with me"
+  },
+  {
+   "es": "contigo",
+   "en": "with you"
+  },
+  {
+   "es": "el posesivo",
+   "en": "possessive"
+  },
+  {
+   "es": "el demostrativo",
+   "en": "demonstrative"
+  },
+  {
+   "es": "el relativo",
+   "en": "relative pronoun"
+  },
+  {
+   "es": "el interrogativo",
+   "en": "question word"
+  },
+  {
+   "es": "la mudanza",
+   "en": "move (house)"
+  },
+  {
+   "es": "la caja",
+   "en": "box"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "el vecino",
+   "en": "neighbour"
+  },
+  {
+   "es": "prestar",
+   "en": "to lend"
+  },
+  {
+   "es": "despertarse",
+   "en": "to wake up"
+  },
+  {
+   "es": "irse",
+   "en": "to leave, to go away"
+  },
+  {
+   "es": "dormirse",
+   "en": "to fall asleep"
+  },
+  {
+   "es": "la campera",
+   "en": "jacket (River Plate)"
+  }
+ ],
+ "en": {
+  "Todos los pronombres juntos: el gran mix": "All the pronouns together: the big mix",
+  "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.": "Subject, direct and indirect object, reflexives, «se lo», «conmigo», «el mío», «que» and «dónde» in a single class, with the reason behind each confusion and vos in every table.",
+  "¿QUIÉN LO HACE?": "WHO DOES IT?",
+  "Sujeto: yo, tú, vos, usted, él, ella… Casi siempre se omite.": "Subject: yo, tú, vos, usted, él, ella… It is almost always left out.",
+  "¿QUÉ? ¿A QUIÉN?": "WHAT? TO WHOM?",
+  "Objeto directo (lo, la) e indirecto (le, les).": "Direct object (lo, la) and indirect object (le, les).",
+  "¿A SÍ MISMO?": "TO ONESELF?",
+  "Reflexivos y verbos con «se»: me, te, se, nos, os.": "Reflexives and verbs with «se»: me, te, se, nos, os.",
+  "Si la respuesta es no, pasa a la pregunta siguiente. Si ninguna encaja, quizás es un posesivo (el mío), un demostrativo (este) o un relativo (que).": "If the answer is no, go to the next question. If none fits, it may be a possessive (el mío = mine), a demonstrative (este = this one) or a relative (que = that, who).",
+  "Mira las columnas del medio: en **yo, tú, vos, nosotros y vosotros** la forma es la misma para directo, indirecto y reflexivo (me, te, nos, os). Solo la **tercera persona** cambia: lo/la, le, se. Por eso los errores casi siempre están en la tercera persona. **Vos** usa los mismos pronombres que tú (te, el tuyo); solo cambia después de preposición: «a vos», «con vos».": "Look at the middle columns: for **yo, tú, vos, nosotros and vosotros** the form is the same for direct, indirect and reflexive (me, te, nos, os). Only the **third person** changes: lo/la, le, se. That is why mistakes are almost always in the third person. **Vos** uses the same pronouns as tú (te, el tuyo); it only changes after a preposition: «a vos», «con vos».",
+  "Después de preposición y posesivos": "After prepositions, and possessives",
+  "Después de preposición solo cambian **yo → mí** y **tú → ti**, más las formas especiales **conmigo** y **contigo**. El posesivo pronombre va con artículo y concuerda con la cosa: el mío, la mía, los míos, las mías.": "After a preposition only **yo → mí** and **tú → ti** change, plus the special forms **conmigo** (with me) and **contigo** (with you). The possessive pronoun takes an article and agrees with the thing: el mío, la mía, los míos, las mías (mine).",
+  "El verbo ya dice quién es la persona: **vivo** = yo, **vivís** = vos. Por eso el pronombre sujeto se **omite** casi siempre. Lo usas para **contrastar** dos personas, para **aclarar** cuando la forma del verbo sirve para dos personas (él / ella / usted) o para dar énfasis. Para cosas y animales no hay pronombre sujeto: «¿La mesa? **Es** nueva» (no «Ella es nueva», ni «Eso es nueva»).": "The verb already tells you who the person is: **vivo** = I live, **vivís** = you (vos) live. That is why the subject pronoun is almost always **left out**. You use it to **contrast** two people, to **clarify** when the verb form works for two people (él / ella / usted) or for emphasis. There is no subject pronoun for things and animals: «¿La mesa? **Es** nueva» (The table? It's new; not «Ella es nueva», nor «Eso es nueva»).",
+  "Repetir «yo» en cada frase suena insistente o enfadado: «Yo llegué ayer, yo busqué piso, yo…». Úsalo solo cuando aporta algo.": "Repeating «yo» in every sentence sounds insistent or annoyed: «Yo llegué ayer, yo busqué piso, yo…» (I arrived yesterday, I looked for a flat, I…). Use it only when it adds something.",
+  "**Lo** también reemplaza una idea completa: «¿Sabés que mañana hay paro de colectivos? —Sí, **lo** sé».": "**Lo** also replaces a whole idea: «¿Sabés que mañana hay paro de colectivos? —Sí, **lo** sé» (Do you know there's a bus strike tomorrow? —Yes, I know).",
+  "El objeto indirecto es la persona que **recibe** algo o a quien le pasa algo: dar, decir, mandar, regalar, prestar, preguntar, explicar. **Le** no cambia con el género: «**Le** doy la llave a Nico» y «**Le** doy la llave a Sofía». Es muy normal decir los dos: el pronombre y la persona: «**Le** escribo **a mi madre**». No es una repetición incorrecta: en español se usa así.": "The indirect object is the person who **receives** something or to whom something happens: dar, decir, mandar, regalar, prestar, preguntar, explicar (give, say, send, give as a present, lend, ask, explain). **Le** does not change with gender: «**Le** doy la llave a Nico» and «**Le** doy la llave a Sofía» (I give the key to Nico / to Sofía). It is very normal to say both, the pronoun and the person: «**Le** escribo **a mi madre**» (I'm writing to my mother). It is not an incorrect repetition: this is how Spanish works.",
+  "Con **gustar, encantar, interesar, doler** la persona es indirecta: «**Le** gusta el barrio», «**Me** duele la espalda» (no «lo gusta», no «yo gusto»).": "With **gustar, encantar, interesar, doler** (like, love, interest, hurt) the person is indirect: «**Le** gusta el barrio» (He likes the neighbourhood), «**Me** duele la espalda» (My back hurts); not «lo gusta», not «yo gusto».",
+  "Truco: si en la frase ya hay una «cosa» que se da, se dice o se manda, la persona es **indirecta** (le). Si la persona es lo único que recibe la acción, es **directa** (lo, la).": "Tip: if the sentence already has a «thing» that is given, said or sent, the person is **indirect** (le). If the person is the only thing receiving the action, it is **direct** (lo, la).",
+  "Cuando hay dos pronombres, primero va la **persona** (indirecto) y después la **cosa** (directo): «¿La llave? **Te la** doy». En tercera persona hay una regla especial: **le** y **les** se convierten en **se** delante de lo, la, los, las. «Le doy la llave» → «**Se la** doy». Así que este «se» no es reflexivo: es el «le» disfrazado.": "When there are two pronouns, the **person** (indirect) comes first and then the **thing** (direct): «¿La llave? **Te la** doy» (The key? I'll give it to you). In the third person there is a special rule: **le** and **les** become **se** before lo, la, los, las. «Le doy la llave» → «**Se la** doy» (I give it to him/her). So this «se» is not reflexive: it is «le» in disguise.",
+  "Como «se» puede ser a él, a ella, a usted, a ellos…, puedes aclarar con «a + persona»: «**Se lo** doy **a ella**».": "Since «se» can mean to him, to her, to you (usted), to them…, you can clarify with «a + person»: «**Se lo** doy **a ella**» (I give it to her).",
+  "Orden de los pronombres juntos: **se** primero, después **te / os**, después **me / nos**, y al final **lo, la, los, las**.": "Order of pronouns together: **se** first, then **te / os**, then **me / nos**, and finally **lo, la, los, las**.",
+  "Con un verbo conjugado, el pronombre va **antes** y separado: «**Te lo** explico». Con **infinitivo** (explicar), **gerundio** (explicando) e **imperativo afirmativo** (explica, explicá) va **después** y **pegado** formando una sola palabra: «explicártelo», «explicándotelo», «explícamelo». Con dos verbos («voy a explicar», «estoy explicando», «quiero explicar») puedes elegir: **antes del primero** o **pegado al segundo**. Nunca en el medio.": "With a conjugated verb, the pronoun goes **before** it and separately: «**Te lo** explico» (I'll explain it to you). With the **infinitive** (explicar), **gerund** (explicando) and **affirmative imperative** (explica, explicá) it goes **after** and **attached**, forming a single word: «explicártelo», «explicándotelo», «explícamelo». With two verbs («voy a explicar», «estoy explicando», «quiero explicar») you can choose: **before the first** or **attached to the second**. Never in the middle.",
+  "Al pegar pronombres, la palabra se alarga y muchas veces necesita **tilde** para mantener el acento en su sitio: da → **dámelo**, explicar → explicár**telo**, comprando → compr**án**dolo.": "When you attach pronouns, the word gets longer and often needs a **written accent** to keep the stress in its place: da → **dámelo** (give it to me), explicar → explicár**telo**, comprando → compr**án**dolo.",
+  "El imperativo de **vos** lleva el acento en la última sílaba (contá, pasá, decí); con un pronombre pegado ese acento se mantiene: contá → **contámelo**, decí → **decime**. En negativo, vos usa la forma de tú: «No me lo cuentes».": "The **vos** imperative has the stress on the last syllable (contá, pasá, decí); with an attached pronoun that stress stays: contá → **contámelo** (tell me it), decí → **decime** (tell me). In the negative, vos uses the tú form: «No me lo cuentes» (Don't tell me).",
+  "Un verbo es **reflexivo** cuando la persona que hace la acción también la recibe: «Sofía **se** despierta» (se despierta a sí misma). Si la acción va a otra persona o cosa, no hay «se»: «Sofía **despierta** a Nico» → «Sofía **lo** despierta». Con partes del cuerpo y ropa, el español usa reflexivo + artículo, no posesivo: «**Me** lavo **las** manos» (no «lavo mis manos»).": "A verb is **reflexive** when the person doing the action also receives it: «Sofía **se** despierta» (Sofía wakes up: she wakes herself). If the action goes to another person or thing, there is no «se»: «Sofía **despierta** a Nico» (Sofía wakes Nico up) → «Sofía **lo** despierta» (Sofía wakes him up). With body parts and clothes, Spanish uses a reflexive + article, not a possessive: «**Me** lavo **las** manos» (I wash my hands; not «lavo mis manos»).",
+  "Con **nos** y **se** en plural también hay acciones recíprocas (uno al otro): «Sofía y Nico **se** ayudan», «Nosotros **nos** escribimos todos los días».": "With **nos** and plural **se** there are also reciprocal actions (each other): «Sofía y Nico **se** ayudan» (Sofía and Nico help each other), «Nosotros **nos** escribimos todos los días» (We write to each other every day).",
+  "El pronombre reflexivo siempre es de la **misma persona** que el verbo: yo → me, vos → te. «Yo se levanto» o «Nosotros se levantamos» son errores muy frecuentes.": "The reflexive pronoun is always the **same person** as the verb: yo → me, vos → te. «Yo se levanto» or «Nosotros se levantamos» are very common mistakes.",
+  "Después de preposición solo cambian **yo → mí** y **tú → ti**; el resto es igual que el sujeto: para **él**, sin **nosotros**, de **ustedes**, para **vos**. Con «con» hay formas especiales: **conmigo** y **contigo** (con vos, en cambio, es regular). **Mí** lleva tilde (pronombre); **mi** sin tilde es posesivo: «**mi** casa». «Ti» nunca lleva tilde.": "After a preposition only **yo → mí** and **tú → ti** change; the rest are the same as the subject: para **él** (for him), sin **nosotros** (without us), de **ustedes** (of you), para **vos** (for you). With «con» there are special forms: **conmigo** and **contigo** (con vos, however, is regular). **Mí** takes an accent (pronoun); **mi** without an accent is a possessive: «**mi** casa» (my house). «Ti» never takes an accent.",
+  "**A mí me…, a ti te…, a vos te…**: con gustar y verbos parecidos es normal decir el pronombre tónico para contrastar: «**A mí me** encanta el barrio; **a vos te** gusta más Palermo». Pero el pronombre átono (me, te, le) **no puede faltar**: «A mí gusta» es un error.": "**A mí me…, a ti te…, a vos te…**: with gustar and similar verbs it is normal to say the stressed pronoun to contrast: «**A mí me** encanta el barrio; **a vos te** gusta más Palermo» (I love the neighbourhood; you like Palermo better). But the unstressed pronoun (me, te, le) **cannot be left out**: «A mí gusta» is a mistake.",
+  "Los **posesivos** y los **demostrativos** también funcionan como pronombres: reemplazan el nombre. El posesivo concuerda con **la cosa**, no con el dueño: «la caja de Nico» → «**la suya**»; «los libros de Sofía» → «**los suyos**». Después de **ser** normalmente va sin artículo: «Es **mía**». Los demostrativos **esto, eso, aquello** (neutros) se usan para algo que no tiene nombre o no sabes qué es: «¿Qué es **eso**?».": "**Possessives** and **demonstratives** also work as pronouns: they replace the noun. The possessive agrees with **the thing**, not the owner: «la caja de Nico» → «**la suya**» (Nico's box → his); «los libros de Sofía» → «**los suyos**» (Sofía's books → hers). After **ser** it normally goes without an article: «Es **mía**» (It's mine). The demonstratives **esto, eso, aquello** (neuter) are used for something that has no name or that you don't know what it is: «¿Qué es **eso**?» (What's that?).",
+  "Con vos el posesivo es el de tú: «¿Es **tuyo**, Nico?». **El suyo** puede ser de él, de ella, de usted o de ellos: si no está claro, se dice «**el de él**», «**el de ella**».": "With vos the possessive is the tú one: «¿Es **tuyo**, Nico?» (Is it yours, Nico?). **El suyo** can belong to him, her, you (usted) or them: if it is not clear, say «**el de él**» (his), «**el de ella**» (hers).",
+  "Posesivos tónicos: todas las formas": "Stressed possessives: all the forms",
+  "El género y el número los pone **la cosa**, no el dueño: Nico tiene dos llaves → son **suyas** (no «suyos»). Con **vos** se usa la misma forma que con tú: «Nico, ¿esta campera es **tuya**?».": "Gender and number come from **the thing**, not the owner: Nico has two keys → they are **suyas** (his; not «suyos»). With **vos** you use the same form as with tú: «Nico, ¿esta campera es **tuya**?» (Nico, is this jacket yours?).",
+  "Mi o mío: tres lugares distintos": "Mi or mío: three different places",
+  "Nunca juntes artículo y forma corta: «el mi cuarto» ✗. Y nunca uses la forma corta sola: «es mi» ✗ → **es mío**.": "Never combine an article and the short form: «el mi cuarto» ✗. And never use the short form alone: «es mi» ✗ → **es mío** (it's mine).",
+  "Los **relativos** unen dos frases y evitan repetir un nombre: «Tengo una vecina. La vecina es muy simpática» → «Tengo una vecina **que** es muy simpática». **Que** sirve para personas y cosas; **quien** solo para personas, sobre todo después de preposición (la amiga **con quien** vivo); **donde** para lugares (el barrio **donde** vivo). Los **interrogativos** preguntan y llevan tilde: **¿Qué** traés?, **¿Quién** llamó?, **¿Dónde** pongo esto?, **¿Cuál** es tu cuarto?": "**Relatives** join two sentences and avoid repeating a noun: «Tengo una vecina. La vecina es muy simpática» → «Tengo una vecina **que** es muy simpática» (I have a neighbour who is very nice). **Que** works for people and things; **quien** only for people, especially after a preposition (la amiga **con quien** vivo = the friend I live with); **donde** for places (el barrio **donde** vivo = the neighbourhood where I live). **Question words** ask and take an accent: **¿Qué** traés? (What are you bringing?), **¿Quién** llamó? (Who called?), **¿Dónde** pongo esto? (Where do I put this?), **¿Cuál** es tu cuarto? (Which is your room?)",
+  "En inglés el relativo a veces desaparece («the box you brought»); en español **nunca**: «la caja **que** trajiste».": "In English the relative sometimes disappears («the box you brought»); in Spanish **never**: «la caja **que** trajiste».",
+  "Algunos verbos cambian de significado con el pronombre. No son reflexivos de verdad (nadie se hace nada a sí mismo): el pronombre cambia **la idea** del verbo. «**Voy** al centro» dice adónde. «**Me voy**» dice que sales del lugar donde estás. «**Duermo** ocho horas» es el estado; «**Me dormí** en el sillón» es el momento de empezar. Esta es solo una introducción: en B1 verás muchos más.": "Some verbs change meaning with the pronoun. They are not truly reflexive (nobody does anything to themselves): the pronoun changes **the idea** of the verb. «**Voy** al centro» (I'm going to the centre) says where to. «**Me voy**» (I'm leaving) says you are leaving the place where you are. «**Duermo** ocho horas» (I sleep eight hours) is the state; «**Me dormí** en el sillón» (I fell asleep in the armchair) is the moment it starts. This is only an introduction: you will see many more at B1.",
+  "El pronombre sigue a la persona del verbo: me voy, te vas, vos te vas, se va, nos vamos, os vais, se van. Y se coloca como los demás: «Me voy a ir» = «Voy a irme».": "The pronoun follows the person of the verb: me voy, te vas, vos te vas, se va, nos vamos, os vais, se van. And it is placed like the others: «Me voy a ir» = «Voy a irme» (I'm going to leave).",
+  "La mudanza": "The move",
+  "Con gustar la persona es indirecta: le. (Gustar takes le.)": "With gustar the person is indirect: le. (Gustar takes le.)",
+  "Con + yo = conmigo. (Con + yo = conmigo.)": "Con + yo = conmigo. (Con + yo = conmigo.)"
+ }
+}
