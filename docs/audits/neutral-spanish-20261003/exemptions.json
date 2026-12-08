@@ -16872,6 +16872,96 @@
       "text": ", que no pide cuenta, y usala tal cual. Si después de esa hora pensás que te ahorra trabajo, la",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "El plan PRO mensual cuesta ${p.monthly} por mes. Si pagás el anual (${p.annual}), sale ${p.annualPerMonth} por mes.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Escribís a soporte desde el mail de tu cuenta y se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Los dos planes PRO abren exactamente lo mismo. La única diferencia es cada cuánto pagás y cuánto ahorrás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": ". Y no se gastan: una clase la podés dar con todos los alumnos que quieras, todas las veces que quieras.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Esta es la cuenta que más importa. Pensá cuánto tardás en armar una clase nueva desde cero: buscar el tema, juntar ejemplos, hacer las diapositivas, pensar las preguntas del final. Si son dos horas y cobrás tus clases a quince dólares, cada clase que no preparás te ahorra treinta. Con que SpanishCue te ahorre una sola preparación por mes, el plan mensual ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Qué tenés gratis y qué abre PRO",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "conserva ese precio en cada renovación, aunque el anual nuevo cueste más. Si ya sabés que vas a usar SpanishCue todo el año, esa es la diferencia concreta entre entrar ahora o después.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cómo pagás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cancelás desde Mi cuenta. Se frenan las renovaciones y el acceso sigue hasta que termina el período que pagaste. Ojo con un detalle: el precio fundador se conserva mientras la suscripción siga activa; si cancelás y volvés más adelante, pagás el precio de ese momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "La biblioteca sale de las clases particulares de Ale, el profesor que hace SpanishCue. Estas opiniones son de sus alumnos y hablan de esas clases, no de la plataforma, pero describen lo que pagás con PRO: clases preparadas de antemano, que exigen sin aburrir.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés alumnos de distintos niveles y temas a la vez.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Probalo antes de pagar un dólar",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }
