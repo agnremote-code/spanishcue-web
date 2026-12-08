@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-08 (Tuesday SEO routine): run started 02:09Z, plan item W50-5** (branch `claude/seo-tuesday-2026-12-08`, base main `f4a4c5ab`). Mon 12-07: **no marker** (no Monday board branch or PR found). Fri 12-04 records are in **draft #706, never marked ready** (4 commits, 98 behind main). Subscription usage: **UNKNOWN**.
 - **2026-12-04 (Friday 3D + assessment routine): PR #701** (branch `claude/friday-assessment-20261204`, base main `6fd26004`). Run-start marker pushed at 02:10Z (`3f26235a`, W49 item 0). Thu 12-03 left its records (#670). Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents, both as Alejandro. One did the G4 review of the repair; the other wrote the W49 assessment from the facilitator's facts sheet. Sofia and Martin were not convened: Martin authored the strings on 12-02 and may not review them, and no build work was needed. The facilitator relayed one delta request to the G4 reviewer. There were no messages between executives, so there is no transcript.
   - **Unit: gated repair, HR Crisis A1 (HR1 + HR5)**, W49 item 8. LQG file: [hr-crisis-repair-a1-past-20261204.md](../audits/hr-crisis-repair-a1-past-20261204.md).
