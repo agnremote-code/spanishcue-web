@@ -269,4 +269,24 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "El pretérito pluscuamperfecto se enseña como la herramienta que ordena una historia: marca una acción anterior a otra acción pasada («cuando llegué, el tren ya había salido»). Se presenta en B1 con una línea del tiempo, después del contraste de indefinido e imperfecto, y se practica con escenas, excusas y experiencias.",
     steps: ["Muestra dos versiones de una historia y pregunta qué pasó primero.", "Coloca frases en una línea del tiempo antes de dar la forma.", "Practica con «cuando llegué, ya…» y excusas."],
   },
+  "como-ensenar-las-oraciones-condicionales": {
+    answer:
+      "Las oraciones condicionales se enseñan en tres etapas que dependen de la probabilidad que ve el hablante: el si real con presente en A2, el si hipotético con imperfecto de subjuntivo y condicional en B1, y el si imposible con pluscuamperfecto en B2. Cada etapa termina con decisiones, deseos o arrepentimientos reales del alumno.",
+    steps: ["Empieza con planes reales: si llueve, me quedo en casa.", "Presenta el imperfecto de subjuntivo desde el indefinido (tuvieron, tuviera).", "Practica con fantasías en B1 y arrepentimientos en B2."],
+  },
+  "como-ensenar-los-articulos": {
+    answer:
+      "Los artículos se enseñan separando tres decisiones que el alumno toma a la vez: el género y el número del sustantivo, la elección entre determinado e indeterminado, y si hace falta artículo o no. En A1 se trabajan las dos primeras con descripciones de espacios; en A2, los usos con gustos, cuerpo, ropa y profesiones.",
+    steps: ["Clasifica objetos por género y número con el, la, un, una.", "Contrasta «hay un banco» con «el banco está en la esquina».", "Practica gustos y cuerpo: me gusta el café, me duele la cabeza."],
+  },
+  "como-ensenar-las-oraciones-de-relativo": {
+    answer:
+      "Las oraciones de relativo se enseñan en tres etapas: que y donde para describir en A2, preposición con artículo y quien en B1 («la persona con la que trabajo»), y el contraste entre indicativo y subjuntivo, cuyo y lo cual entre B1 y B2. Se practican definiendo cosas y personas sin decir su nombre.",
+    steps: ["Empieza con definiciones: es una cosa que sirve para…", "Enseña que la preposición va delante con artículo.", "Contrasta «busco un piso que tiene» y «que tenga»."],
+  },
+  "como-ensenar-el-se-impersonal-y-la-pasiva": {
+    answer:
+      "El se impersonal se enseña empezando por lo que el alumno ve en la calle: carteles, normas y recetas en A2 (se alquila, no se puede fumar). En B1 se usa para comparar costumbres con concordancia (se venden pisos) y en B2 se añade la pasiva con ser para textos formales y noticias.",
+    steps: ["Muestra carteles reales con se alquila, se vende, se busca.", "Explica la concordancia con un cartel en singular y otro en plural.", "Practica recetas en A2 y costumbres del propio país en B1."],
+  },
 };
