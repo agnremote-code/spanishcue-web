@@ -217,4 +217,31 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Guarda lo que escriban para recuperarlo en marzo con el pretérito perfecto.",
     ],
   },
+  "clase-de-prueba-de-espanol-online": {
+    answer:
+      "Una buena clase de prueba de español dura unos 30 minutos y hace tres cosas: diagnostica con preguntas abiertas, enseña una sola cosa que el alumno note al momento y cierra con un plan de cuatro semanas dicho en voz alta. Hablar poco y corregir solo dos o tres errores es lo que más convierte.",
+    steps: [
+      "Diagnostica con tres o cuatro preguntas de su nivel y anota los errores que se repiten.",
+      "Dedica diez minutos a corregir el error más útil y vuelve a la pregunta inicial.",
+      "Cierra con lo que viste, lo que propones y en cuánto tiempo.",
+    ],
+  },
+  "alumno-de-espanol-que-no-habla": {
+    answer:
+      "Un alumno de español no habla por una de tres causas: la pregunta no le da nada que decir, le falta la estructura para decirlo o teme equivocarse. Se resuelve cambiando a preguntas personales con una decisión, dando un modelo antes de pedir la respuesta y corrigiendo al final, no en el momento.",
+    steps: [
+      "Observa cuál de las tres causas es antes de cambiar de actividad.",
+      "Da tu respuesta como modelo y deja frases de arranque en pantalla.",
+      "Anota los errores y corrígelos todos juntos al final.",
+    ],
+  },
+  "cuanto-tiempo-preparar-una-clase-de-espanol": {
+    answer:
+      "Preparar una clase de español desde cero puede llevar más tiempo que darla; con material que ya trae contexto, práctica y cierre, unos diez minutos alcanzan. El tiempo se va en buscar, adaptar y montar piezas sueltas; lo único que no conviene saltarse es decidir el objetivo.",
+    steps: [
+      "Escribe el objetivo de la clase en una frase.",
+      "Elige una clase o ficha de su nivel que ya traiga la secuencia completa.",
+      "Prepara dos preguntas de cierre y una actividad de reserva.",
+    ],
+  },
 };

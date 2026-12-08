@@ -1,4 +1,10 @@
-# Long tails programáticos · batch 1 (espera OK de Ale)
+# Long tails programáticos · batch 1 (hecho 2026-12-08)
+
+Ale (09:34Z): «usá tu criterio para SEO», sin esperar OK entre batches.
+
+Resultado: 1 y 2 ya existían (guías de Reyes Magos y de propósitos de año nuevo, 2026-12-03), así que no se duplicaron. Se escribieron 3, 4 y 5 como guías nuevas: /material-ele/guia/clase-de-prueba-de-espanol-online, /material-ele/guia/alumno-de-espanol-que-no-habla, /material-ele/guia/cuanto-tiempo-preparar-una-clase-de-espanol (app/material-ele/guias-longtail.ts).
+
+## Propuesta original
 
 Criterio: demanda real de profes (búsquedas vistas en Google/PAA), una página con material propio que ya existe, sin duplicar páginas del sitio ni de la cola del hilo de marca.
 

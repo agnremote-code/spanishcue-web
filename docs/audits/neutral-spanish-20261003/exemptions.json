@@ -16776,6 +16776,12 @@
       "text": "Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre sin cuenta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail.ts",
+      "text": "Laura trabaja en turismo y quiere hablar mejor con clientes de España. En los primeros minutos le preguntas por su último viaje y por su trabajo. Habla con ganas, pero dice «ayer fui a la playa y hacía un día bonito y comí paella y era muy rica», mezclando bien y mal los pasados, y usa «tú» con todos los clientes.",
+      "reason": "«comí» es la primera persona del pretérito indefinido (yo comí), no un imperativo de vos: frase de alumna citada como ejemplo de pasados.",
+      "category": "neutral-context"
     }
   ]
 }
