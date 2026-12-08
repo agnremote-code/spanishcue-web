@@ -44,11 +44,12 @@ test('the owner table is followed for the named verbs', () => {
   assert.equal(at('mantener'), '/gramatica/indefinido-e-imperfecto');
 });
 
-test('no family sends more than 150 verbs to one destination, and the review list is the «más buscados» list', () => {
+test('no family sends more than 150 verbs to one destination, and no verb is left waiting for review', () => {
   const counts = new Map();
   for (const row of rows) if (row.destination !== 'pase') counts.set(`${row.family}→${row.destination}`, (counts.get(`${row.family}→${row.destination}`) || 0) + 1);
   for (const [key, count] of counts) assert.ok(count <= 150, `${key}: ${count}`);
-  assert.deepEqual(rows.filter(row => row.revisar).map(row => row.verb).sort(), [...m.TOP_VERBS].sort());
+  assert.deepEqual(rows.filter(row => row.revisar).map(row => row.verb), []);
+  for (const verb of ['jugar', 'seguir']) assert.equal(m.classForVerb(verb).path, '/gramatica/presente-con-cambio-vocalico', verb);
   for (const family of m.FAMILIES) for (const verb of family.verbs) assert.ok(m.verbos.includes(verb), `${family.family}: ${verb} is not a conjugated verb`);
 });
 
