@@ -2765,8 +2765,8 @@ export const guiaPages: GuiaPage[] = [
     description: "Ocho actividades de Navidad para la última semana de clase de español, de A1 a B2: nivel, tiempo, objetivo y qué decir. Para imprimir o proyectar.",
     h1: "Actividades de Navidad para la última semana de clase (A1–B2)",
     kicker: "Guía estacional · Diciembre",
-    intro: "Ocho actividades de Navidad listas para la última semana antes de las vacaciones, de A1 a B2. Cada una dice nivel, minutos, objetivo y la frase con la que arrancar. Esta página se imprime en PDF con el botón de arriba.",
-    keywords: ["actividades de navidad para clase de español", "navidad ELE", "actividades navideñas español", "última clase antes de navidad español", "navidad clase de español adultos"],
+    intro: "Material ELE de Navidad para la última semana antes de las vacaciones: ocho actividades de A1 a B2, cada una con nivel, minutos, objetivo y la frase con la que arrancar. También está en PDF gratis, al final de esta guía.",
+    keywords: ["actividades de navidad para clase de español", "material ELE navidad", "navidad ELE", "actividades navideñas español", "última clase antes de navidad español", "navidad clase de español adultos"],
     published: "2026-12-03",
     lessonIds: [389, 288, 289, 332],
     sections: [
@@ -2843,6 +2843,7 @@ export const guiaPages: GuiaPage[] = [
         id: "imprimir",
         title: "Cómo imprimir y corregir",
         blocks: [
+          { type: "p", text: "Si prefieres el cuadernillo ya maquetado, descarga el [material ELE de Navidad en PDF](/descargas/material-ele-de-navidad): dos páginas con las ocho actividades y los datos de la Navidad hispana, con licencia CC BY." },
           { type: "p", text: "El botón de imprimir de esta página genera un PDF con las ocho actividades. Cada actividad enlazada tiene su propia ficha con pasos, frases modelo y corrección. Para corregir sin cortar la conversación, apunta los errores mientras hablan y dedica los tres últimos minutos a los tres más repetidos." },
           { type: "p", text: "Si quieres ejercicios con soluciones para el mismo repaso, usa los de [pronombres de objeto](/material-ele/ejercicio/pronombres-de-objeto) y [subjuntivo](/material-ele/ejercicio/subjuntivo)." },
         ],

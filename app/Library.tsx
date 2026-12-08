@@ -1757,7 +1757,7 @@ export default function Library({
               aria-pressed={category === "Gramática"}
             >
               <span className="route-mascot">
-                <img src="/autoestudio/mascot/writing.webp" alt="" loading="lazy" decoding="async" />
+                <img src="/autoestudio/mascot/writing-sm.webp" alt="" width="111" height="320" loading="lazy" decoding="async" />
               </span>
               <div>
                 <small>{t("common.route", { number: "01" })}</small>
@@ -1772,7 +1772,7 @@ export default function Library({
               aria-pressed={category === "Conversación"}
             >
               <span className="route-mascot">
-                <img src="/brand/mascot/walking.webp" alt="" loading="lazy" decoding="async" />
+                <img src="/brand/mascot/walking-sm.webp" alt="" width="213" height="320" loading="lazy" decoding="async" />
               </span>
               <div>
                 <small>{t("common.route", { number: "02" })}</small>

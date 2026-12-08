@@ -81,6 +81,25 @@ export const descargas: Descarga[] = [
     ],
     keywords: ["checklist clase ELE", "preparar una clase de español en 10 minutos", "plantilla para preparar clases de español"],
   },
+  {
+    slug: "material-ele-de-navidad",
+    title: "Material ELE de Navidad A1–B2 (PDF gratis)",
+    description: "Material ELE de Navidad gratis en PDF: 8 actividades para la última semana de clase, de A1 a B2, con objetivo, minutos y frase para arrancar. Licencia CC BY.",
+    h1: "Material ELE de Navidad: 8 actividades A1–B2 (PDF gratis)",
+    answer: "Un PDF gratis de 2 páginas con 8 actividades de Navidad para clases de español, de A1 a B2. Cada actividad dice nivel, minutos (de 8 a 15), objetivo gramatical y la frase con la que arrancar, y al final hay 7 datos de la Navidad hispana para abrir conversación. Licencia CC BY: puedes imprimirlo, adaptarlo y compartirlo.",
+    definition: "El material ELE de Navidad es un cuadernillo de actividades con tema navideño que hace hablar a los alumnos en la última semana de clase de español, ordenado por nivel del MCER.",
+    file: "/descargas/material-ele-navidad-a1-b2-spanishcue.pdf",
+    pages: 2,
+    og: "/descargas/og-navidad.jpg",
+    includes: ["8 actividades: 2 de A1, 2 de A2, 2 de A2–B1, 1 de B1 y 1 de B2", "Objetivo gramatical y minutos de cada una", "Qué cambia de un nivel a otro", "7 datos de la Navidad hispana para preguntas de apertura"],
+    table: { head: ["Nivel", "Actividades"], rows: [["A1", "La mesa de Nochebuena, Mi familia en Navidad"], ["A2", "Regalos para todos"], ["A2–B1", "¿A quién se lo regalas?, El peor regalo de mi vida"], ["B1", "Deseos para el año que viene, En mi país se celebra así"], ["B2", "Debate: ¿Papá Noel o los Reyes?"]] },
+    faq: [
+      { question: "¿Sirve si mis alumnos no celebran la Navidad?", answer: "Sí. La actividad «En mi país se celebra así» compara la fiesta familiar más importante de cada alumno con la Navidad hispana, sin dar nada por supuesto." },
+      { question: "¿Cuántas actividades caben en una clase?", answer: "Tres en una clase de 45 minutos: una corta de entrada, una larga en el centro y una de cierre." },
+      { question: "¿Hay una versión web?", answer: "Sí: la guía «Actividades de Navidad para clase de español» tiene las mismas ocho actividades con enlaces a la ficha completa de cada una." },
+    ],
+    keywords: ["material ELE navidad", "material ELE de Navidad PDF", "actividades de Navidad para clase de español A1 B2"],
+  },
 ];
 
 export const descargaBySlug = new Map(descargas.map((item) => [item.slug, item]));
