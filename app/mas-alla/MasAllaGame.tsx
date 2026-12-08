@@ -11,6 +11,7 @@
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D, Opciones3D } from '../escucha-3d/Portada3D';
 import { StudentBar } from '../grammar-classroom/live/StudentBar';
 import type { SyncState } from '../grammar-classroom/live/store';
 import { setShoutMuted } from '../escucha-3d/shout';
@@ -302,33 +303,13 @@ export default function MasAllaGame() {
     {(!entered || flat) && <div className="ma-backdrop" aria-hidden="true"><i className="is-up" /><i className="is-down" /><span /></div>}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="ma-title" aria-labelledby="ma-title-h">
-      <div className="ma-title-card">
-        <p className="ma-kicker">Conversación 3D para adultos · {TOTAL} encuentros · 12 preguntas que no se olvidan · A0–C2</p>
-        <h1 id="ma-title-h">Más allá <span>Cielo e infierno</span></h1>
-        <p className="ma-lede">Tienes ochenta y nueve años y mueres en una cama de hospital, con tu familia alrededor. Tu alma sube. En el Umbral te dejan elegir adónde ir primero: al Cielo o al Infierno. En los dos hay ángeles, demonios y almas que quieren hablar contigo. Cada encuentro es breve y termina con una sola pregunta, honda, de las que se piensan despacio. No hay respuestas correctas: al final verás el retrato de tu alma.</p>
-        <p className="ma-label">Elige el nivel</p>
-        <div className="ma-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={level === l.id} className={level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>{doneFor(state, l.id as State['level']).length > 0 && <em>{doneFor(state, l.id as State['level']).length}/{TOTAL}</em>}
-          </button>)}
-        </div>
-        <div className="ma-options-row">
-          <div className="ma-teach" role="radiogroup" aria-label="Cómo se usa">
-            <button type="button" role="radio" aria-checked={teaching === 'profesor'} onClick={() => changeTeaching('profesor')}><b>Con profesor</b><small>Progreso por alumno</small></button>
-            <button type="button" role="radio" aria-checked={teaching === 'solo'} onClick={() => changeTeaching('solo')}><b>Por mi cuenta</b><small>Progreso en este navegador</small></button>
-          </div>
-          <ModeSwitch mode={mode} onChange={switchMode} />
-        </div>
-        {teaching === 'profesor' && <div className="ma-studentbar"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}
-        <p className="ma-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: cada zona del Cielo y del Infierno tiene su propia escucha, con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo blanco hay un encuentro breve (puedes saltarlo) y una pregunta profunda con su propia forma de responder: una balanza, unas velas, un espejo roto, un reloj… Después, dos preguntas más para seguir hablando.'}</p>
-        <button type="button" className="ma-enter" onClick={enter}>{state.arrived ? 'Volver al más allá' : 'Cerrar los ojos'}</button>
-        {state.arrived && <button type="button" className="ma-restart is-title" onClick={startOver}>⟲ Empezar de cero (ver la intro otra vez)</button>}
-        <p className="ma-help">Flechas o WASD para caminar · Espacio para saltar · Shift para correr · N para el nitro · E para hablar o cruzar. En el móvil: joystick y botones. La muerte dura diez segundos y se puede omitir. Contenido para adultos: muerte, culpa y castigo, tratados con respeto.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/mas-alla/portada.webp" kicker="Para adultos · Cielo e infierno" title="Más allá"
+          hook="Mueres a los ochenta y nueve años y, en el Umbral, eliges: Cielo o Infierno."
+          levels={LEVELS.map(l => { const n = doneFor(state, l.id as State['level']).length; return n > 0 ? { ...l, hint: `${l.hint} · ${n}/${TOTAL}` } : l; })} level={level} onLevel={id => setState(s => setLevel(s, id as State['level']))}
+          mode={<ModeSwitch mode={mode} onChange={switchMode} />}
+          extra={<><Opciones3D label="Cómo se usa" options={[{ id: 'profesor', label: 'Con profesor', hint: 'Progreso por alumno' }, { id: 'solo', label: 'Por mi cuenta', hint: 'Progreso en este navegador' }] as const} value={teaching} onChange={changeTeaching} />{teaching === 'profesor' && <div className="p3d-extra-full"><StudentBar lessonId={LESSON_ID} level={level} studentId={studentId} onSelect={selectStudent} onReset={() => setState(s => resetLevel(s))} sync={remote ? sync : 'local'} /></div>}{state.arrived && <button type="button" className="p3d-link" onClick={startOver}>Empezar de cero</button>}</>}
+          enterLabel={state.arrived ? 'Volver al más allá' : 'Cerrar los ojos'} onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco hay un encuentro breve y una pregunta profunda con su propia forma de responder.'} La muerte dura diez segundos y se puede omitir. Contenido para adultos, tratado con respeto.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ the death */}
     {entered && view === 'intro' && <div className="ma-intro">

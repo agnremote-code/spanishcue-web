@@ -16,6 +16,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, DAY, STORY, dayClock, sceneTime, stormPhase } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -222,26 +223,12 @@ export default function VendimiaGame() {
     {ready && !has3d && <div className="vd-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="vd-title" aria-labelledby="vd-title-h">
-      <div className="vd-title-card">
-        <p className="vd-kicker">{DAY.bodega} · {DAY.valley} · {DAY.sierra}</p>
-        <h1 id="vd-title-h">La vendimia</h1>
-        <p className="vd-tagline">Último día de la vendimia en la Bodega Tres Lunas. A las siete de la mañana quedan cuatro hectáreas de uva en las cepas, y la radio dice que a las ocho de la tarde llega una tormenta. Hoy vienes a echar una mano. Don Fermín tiene 84 años y no quiere jubilarse; su hija Inés tiene en la mesa un contrato para vender la bodega y debe firmarlo, o no, antes de las nueve.</p>
-        <p className="vd-lede">Una bodega familiar entera bajo la sierra: el patio, las hileras en la ladera, la viña vieja, la loma del pastor, el lagar con su prensa de 1952, la nave de las barricas, la sala de catas, el despacho, la cocina de campo, la mesa larga, el cobertizo de los tractores y las casetas de los temporeros. Dieciocho círculos blancos con alguien que tiene un problema hoy (un sumiller sin olfato, un anillo perdido en una caja de uva, un niño que quiere pisar la uva, un tractor de 1974 que no arranca) y diecisiete personas más. Cada respuesta escribe una línea en el libro de la bodega.</p>
-        <p className="vd-label">Elige el nivel</p>
-        <div className="vd-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="vd-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en la bodega (la radio del valle, la cuadrilla, la cocina, el lagar), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="vd-enter" onClick={enter}>Entrar a la bodega</button>
-        <p className="vd-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier persona de la bodega.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/la-vendimia/portada.webp" kicker="Bodega Tres Lunas · Último día" title="La vendimia"
+          hook="Quedan cuatro hectáreas de uva y a las ocho llega la tormenta: hoy vienes a echar una mano."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar a la bodega" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier persona de la bodega.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="vd-hud">

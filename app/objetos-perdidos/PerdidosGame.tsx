@@ -16,6 +16,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, OFFICE, STORY, nightPhase, shiftClock } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -232,26 +233,12 @@ export default function PerdidosGame() {
     {stairsAt > 0 && <div key={stairsAt} className="op-stairs" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="op-title" aria-labelledby="op-title-h">
-      <div className="op-title-card">
-        <p className="op-kicker">{OFFICE.city} · turno de noche</p>
-        <h1 id="op-title-h">Objetos perdidos</h1>
-        <p className="op-tagline">Anoche fue la Noche de los Faroles, la fiesta más grande de {OFFICE.city}. Hoy empiezas en el turno de noche de la oficina municipal de objetos perdidos, y la jefa ha apostado a que no devuelves doce cosas a sus dueños antes del relevo de las siete.</p>
-        <p className="op-lede">Una oficina entera: la calle con la farmacia de guardia, la sala de espera y el mostrador, la sala de los teléfonos, las estanterías de paraguas y de llaves, la cámara fría, el archivo de cuarenta años, la sala de objetos grandes, el muelle de carga y la azotea. Dieciocho círculos blancos con alguien que busca algo (una dentadura que acabó dentro de una tuba, un guante de 1986, una canoa con dos dueños, un loro con dos casas) y diecisiete personas más. Cada respuesta escribe una línea del libro de la noche.</p>
-        <p className="op-label">Elige el nivel</p>
-        <div className="op-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="op-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en la oficina (el mostrador, los teléfonos, el muelle, la azotea), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="op-enter" onClick={enter}>Empezar el turno</button>
-        <p className="op-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier persona. La puerta amarilla del muelle sube a la azotea.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/objetos-perdidos/portada.webp" kicker={`${OFFICE.city} · Turno de noche`} title="Objetos perdidos"
+          hook="Empiezas el turno de noche y la jefa apuesta a que no devuelves doce objetos antes de las siete."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Empezar el turno" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} La puerta amarilla del muelle sube a la azotea.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="op-hud">

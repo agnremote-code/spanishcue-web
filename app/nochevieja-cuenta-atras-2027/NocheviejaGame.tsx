@@ -17,6 +17,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { BRINDIS, CAST, GRACIAS, NIGHT, STORY, clockRuns, countdown, nightClock, nightPhase, sceneTime } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -276,26 +277,12 @@ export default function NocheviejaGame() {
     {ready && !has3d && <div className="nv-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="nv-title" aria-labelledby="nv-title-h">
-      <div className="nv-title-card">
-        <p className="nv-kicker">31 de diciembre de 2026 · {NIGHT.city} · Plaza del Reloj</p>
-        <h1 id="nv-title-h">Nochevieja: la cuenta atrás a 2027</h1>
-        <p className="nv-tagline">Son las nueve de la noche en Monteclaro y el reloj de la torre, el que da las doce campanadas para toda la ciudad, se ha parado a las nueve menos trece. En la azotea del edificio Aurora, los vecinos preparan la fiesta y la presidenta acaba de descubrir que no hay uvas. Quedan tres horas para despedir 2026.</p>
-        <p className="nv-lede">Una ciudad entera en la última noche del año: la plaza llena, la Torre del Reloj de 1866, la frutería que no cierra nunca, la ambulancia de guardia, el año viejo de papel maché y, siete pisos más arriba, la fiesta de la azotea con su escenario, su DJ sin música y el viejo tendedero donde se cuelgan los deseos. Dieciocho círculos blancos con alguien que necesita ayuda esta noche y diecisiete personas más con ganas de hablar. Cada respuesta cuelga un papel en el muro de los deseos, y a las doce se lee en voz alta.</p>
-        <p className="nv-label">Elige el nivel</p>
-        <div className="nv-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="nv-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa esta noche (Radio Monteclaro, la megafonía de la plaza, los vecinos, las llamadas de lejos), con voces de muchos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="nv-enter" onClick={enter}>Entrar en la plaza</button>
-        <p className="nv-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. El círculo dorado del portal sube a la azotea. Con E también hablas con cualquier persona.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/nochevieja-cuenta-atras-2027/portada.webp" kicker={`31 de diciembre · ${NIGHT.city}`} title="Nochevieja: la cuenta atrás a 2027"
+          hook="El reloj de la torre se ha parado a las nueve menos trece, y sin él no hay campanadas."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar en la plaza" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} El círculo dorado del portal sube a la azotea.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="nv-hud">
