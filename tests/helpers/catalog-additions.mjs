@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-07: Refugio de montaña (ID 293, A0–C2), a PRO 3D night in a mountain refuge of the Andes cut off by an avalanche, wired like Gimnasio La Estación.
+    id:293,path:'/refugio-de-montana',files:/^(?:app\/refugio-de-montana\/|app\/escucha-3d\/content\/refugio\/|public\/refugio-de-montana\/|public\/audio\/escucha-3d\/refugio-|tests\/refugio-de-montana\.test\.mjs$|scripts\/check-refugio-de-montana\.mjs$|public\/conversation-previews\/293\.mp4$|docs\/audits\/refugio-de-montana-english-additions-20261207\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:293,')&&line.includes('path:"/refugio-de-montana"')?[i]:[]);
+        assert.equal(at.length,1,'one refugio catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',289,290,291,292,293],',',289,290,291,292],']],
+      'app/conversation-preview-videos.ts':[[',290,291,292,293]);',',290,291,292]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/refugio-de-montana-english-additions-20261207.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/refugio-de-montana.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 377);','assert.equal(lessons.length, 376);'],['289,290,291,292,293,216].includes(lesson.id)','289,290,291,292,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,47);","l.levels?.includes('A0')).length,46);"],['assert.equal(a1Lessons.length, 128);','assert.equal(a1Lessons.length, 127);'],["relative.startsWith('app/refugio-de-montana/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/370(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/369(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-03: Gimnasio La Estación (ID 292, A0–C2), a PRO 3D gym in a 1912 railway station where the student is the personal trainer, wired like Nochevieja.
     id:292,path:'/gimnasio-la-estacion',files:/^(?:app\/gimnasio-la-estacion\/|app\/escucha-3d\/content\/gimnasio\/|public\/gimnasio-la-estacion\/|public\/audio\/escucha-3d\/gimnasio-|public\/mundo-real\/mascota\/entrenador\.glb$|tests\/gimnasio-la-estacion\.test\.mjs$|scripts\/check-gimnasio-la-estacion\.mjs$|scripts\/gimnasio-questions\.mjs$|scripts\/mundo-real\/mascota\/entrenador\.py$|scripts\/covers\/art\/gimnasio-la-estacion\.webp$|public\/conversation-previews\/292\.mp4$|docs\/audits\/gimnasio-la-estacion-english-additions-20261203\.json$|docs\/clases-3d\/brief-gimnasio-20261203\.md$)/,
     edits:{
@@ -922,7 +938,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -933,7 +949,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

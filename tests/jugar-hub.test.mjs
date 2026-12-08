@@ -61,6 +61,7 @@ test("scene totals and save keys match each world's own engine", async () => {
     "navidad-calle-de-la-estrella": "../app/navidad-calle-de-la-estrella/engine.mjs",
     "nochevieja-cuenta-atras-2027": "../app/nochevieja-cuenta-atras-2027/engine.mjs",
     "gimnasio-la-estacion": "../app/gimnasio-la-estacion/engine.mjs",
+    "refugio-de-montana": "../app/refugio-de-montana/engine.mjs",
     "el-consorcio": "../app/el-consorcio/engine.mjs",
     "marketing-de-casinos": "../app/marketing-de-casinos/engine.mjs",
   };

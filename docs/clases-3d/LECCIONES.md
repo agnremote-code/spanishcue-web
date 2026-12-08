@@ -4,6 +4,10 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
+## Semana 6 · 2026-12-07 · Refugio de montaña (293)
+
+Una sola clase por semana, una ronda de crítica (Ale, 2026-12-01). El crítico cazó: estrellas mientras nevaba (falta un check de clima contra la hora de cada círculo), pasado en presente en A0/A1 otra vez («Aníbal odia el frío» de un muerto), llamadas por teléfono sin cobertura (solo radio) y un C2 que era C1 con sinónimos. Ideas para checks: clima vs. `snowing()`, muertos o ausentes en presente en A0/A1, acciones de teléfono solo donde hay señal. Portada provisional otra vez.
+
 ## Semana 5 · 2026-11-30 · Tinta Brava (286) y La vendimia (287)
 
 - **El chequeo de longitud solo ponía piso**: con «la más corta ≥ 25 %» los

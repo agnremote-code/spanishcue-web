@@ -219,6 +219,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
   'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
   'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
+  'docs/audits/refugio-de-montana-english-additions-20261207.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
 ];
 export function loadApprovedAdditions(root) {
