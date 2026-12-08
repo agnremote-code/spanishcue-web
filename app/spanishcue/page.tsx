@@ -49,8 +49,8 @@ const title = "SpanishCue: clases de español listas para enseñar";
 const description = `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español para profesores de ELE, de A1 a C2. Qué es, por qué existe y cuánto cuesta.`;
 const heroImage = pageImage([350]);
 
-/** Share preview (Ale, 2026-12-08): a video call between a teacher and a student, 1200×630. */
-const OG_IMAGE = { url: `${SITE_ORIGIN}/social/spanishcue-pagina-marca-og.jpg`, width: 1200, height: 630, alt: "Clase de indefinido e imperfecto compartida en una videollamada" };
+/** Share preview (Ale, 2026-12-08): image Ale had generated with ChatGPT, cropped to 1200×630. */
+const OG_IMAGE = { url: `${SITE_ORIGIN}/social/spanishcue-pagina-marca-og.jpg`, width: 1200, height: 630, alt: "SpanishCue: tu próxima clase de español, lista en 1 minuto. Un profesor con auriculares comparte una clase en pantalla con una alumna" };
 const baseMetadata = eleMetadata(SPANISHCUE_PATH, title, description);
 export const metadata = {
   ...baseMetadata,
