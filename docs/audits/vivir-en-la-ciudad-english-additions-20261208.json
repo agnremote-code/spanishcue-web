@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): chose «Sí, registralo y publicá» on the decision card «¿Registro el inglés A0/A1 de 'Vivir en la ciudad' como aprobado?» on 2026-12-08 07:14Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhADoKyCyuJZkTJpV4FwRtpBJ) in the thread «Clásica nueva diaria (1 por día)», in line with his standing project rule of 2026-12-04 (English copy always approved). English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the daily classic class Vivir en la ciudad (296).",
+  "additions": [
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "The city is the place where your life happens. You talk about your street, your home, your people and the city of your dreams."
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My street"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which shop on your street do you visit most?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What sound do you hear from your window?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What is the street where you live like?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Who says «good morning» to you on your street?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you see first when you open your front door?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "On my street there is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "From my window I hear…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "… says hello to me"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My home"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which window in your home has the best view?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which corner of your home can nobody else touch?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you buy first for your home if you win a prize?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What plant, photo or object makes your home happy?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Who sleeps under the same roof as you?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "The best view is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My place is…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Under my roof sleeps…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Getting around"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "How do you get to your work or your classes?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "How many minutes do you travel every day?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you see through the bus or train window?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which place in your city is far for you?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Where do you happily go on foot?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I go by…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I travel… minutes"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I walk to…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Eating and going out"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which café in your city has your favourite table?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What food do they sell on your corner?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Where do you take a friend who visits your city?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you do for free in your city on a Saturday?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which market in your city has tasty things?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My favourite table is at…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "On my corner they sell…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I take him or her to…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My people here"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Who do you talk to in your neighbourhood?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which friend can walk to your home?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Where in your city do you make friends?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which neighbour lends you things?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "Which relative of yours lives far from you?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I talk to…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I make friends at…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My… lives in…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My ideal city"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What does your ideal city have?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "In which city in the world do you imagine yourself living?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What do you want near your home: beach, mountains or a river?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What shop, park or train does your city need?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "What is better for you: lots of people or lots of calm?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My ideal city has…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "I imagine myself in…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a0.mjs",
+      "text": "My city needs…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Living in a city is an everyday adventure. You talk about your routine, your neighbours, your moves and your favourite places."
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My day in the city"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What do you see on the way from home to work?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which part of your daily route do you like most?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Where do you have lunch on work days?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What do you do while you wait for the bus or the metro?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "At what time does your neighbourhood sleep?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "On the way I see…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I have lunch at…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "While I wait…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Places with a story"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which square or street holds a memory of yours?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "On which street did something important happen in your life?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which building in your city do you want to draw?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which shop from your childhood closed forever?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which secret corner do you recommend to a tourist?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "In that square…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I want to draw…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My neighbours"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What are the people who live next door like?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What did you once lend a neighbour?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What music or voices come from the other homes?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What party or celebration is there in your neighbourhood?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which person from your childhood neighbourhood do you remember?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My neighbours are…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I lent him or her…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "In my neighbourhood we celebrate…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Moving house"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "How many homes have you lived in until today?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which box from your move did you never open?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which object do you always take to a new home?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What do you look for first in a new neighbourhood?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which home from the past appears in your dreams?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My homes were…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "That box holds…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I always take…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Free time"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Where do you go in your city on grey days?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Where do you walk when you need to think?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which museum, cinema or theatre do you sometimes visit?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which event in your city do you wait for all year?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which square do you use to rest for a while?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "On grey days I go to…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I walk through…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I wait for…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "City and countryside"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What do you miss about nature when you are in the city?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Which city noise do you look for when there is too much silence?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "In which city or town were your grandparents born?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "What animals do you see in your city?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "Where do you want to live at eighty?"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I miss…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "My grandparents were born in…"
+    },
+    {
+      "path": "app/vivir-en-la-ciudad/content/a1.mjs",
+      "text": "I would like to live in…"
+    }
+  ]
+}

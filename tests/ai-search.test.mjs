@@ -75,7 +75,10 @@ test('the 2026-12-02 answer pages (entity, 3D, best material) are indexed, short
   assert.ok(page.indexOf('en-pocas-palabras')>0&&page.indexOf('en-pocas-palabras')<page.indexOf('Preguntas frecuentes'),`${path}: short answer before the FAQ`);
   assert.match(page,/faqPageSchema\(faq, "es"\)/,path);
   assert.doesNotMatch(page,/\d+ ?€|US?\$ ?\d|\$\d/,`${path}: prices only from site-facts`);
-  assert.doesNotMatch(page,/\+ ?\d+ (profesores|academias)|\d+ (profesores|alumnos) (usan|confían)|reseñas|testimonio/i,`${path}: no invented social proof`);
+  assert.doesNotMatch(page,/\+ ?\d+ (profesores|academias)|\d+ (profesores|alumnos) (usan|confían)/i,`${path}: no invented social proof`);
+  // Ale (2026-12-08, SEO queue keyword 2): /que-es-spanishcue quotes up to three verbatim reviews of his private classes, with his fixed disclaimer and no rating markup.
+  if(path==='/que-es-spanishcue'){assert.match(page,/Reseñas de alumnos de clases particulares, de 2024 a 2026\. Texto sin editar salvo el nombre de la marca\./,path);assert.doesNotMatch(page,/AggregateRating|"Review"/,path);assert.ok((page.match(/^    tag: "/gm)||[]).length<=3,path);}
+  else assert.doesNotMatch(page,/reseñas|testimonio/i,`${path}: no invented social proof`);
   assert.doesNotMatch(page,/"\d{2,} (clases|mundos)/,`${path}: counts come from the catalog`);
  }
 });
