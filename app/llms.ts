@@ -12,6 +12,8 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
 import { INDICE_PATH, FEED_PATH } from "./material-ele/indice";
 import { SITE_ORIGIN } from "./seo";
+import { DESCARGAS_PATH, descargas } from "./descargas/data";
+import { INFOGRAFIAS_PATH, infografias } from "./infografias/data";
 import { CATALOGO_PATH, CITATION_PATH, LLMS_FULL_PATH, citationLines } from "./citabilidad";
 
 export const LLMS_PATH = "/llms.txt";
@@ -111,6 +113,8 @@ export function llmsTxt(): string {
     link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
     link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "actividades cortas de A1 a B2 para calentar, cerrar o rellenar una clase"),
     link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos, errores frecuentes y tabla por niveles"),
+    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis con licencia CC BY: actividades, preguntas de conversación, checklist y material de Navidad`),
+    link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías con licencia CC BY para descargar, imprimir o insertar en una web: mapa del sistema verbal y clase ELE en 10 pasos`),
     link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas abiertas en una lista"),
     link("Feed Atom de Material ELE", FEED_PATH),
     "",
