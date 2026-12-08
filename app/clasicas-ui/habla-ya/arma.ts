@@ -1,23 +1,28 @@
 // «Arma tu frase» (Ale 2026-12-08): every student builds HIS OWN introduction, always with «yo»,
 // from what he picks or types. Pure helpers shared by the slides and the PDF.
-import { ageWord, type Bloque, type HablaYaContent, type Opcion, type Parte } from './types';
+import { ageWord, numberWord, type Bloque, type HablaYaContent, type Opcion, type Parte } from './types';
 
 /** What the student chose, by part id: option index, typed text, list of indexes, age or country. */
 export type Raw = Record<string, number | string | number[] | { pais: number | null; otro: string } | null | undefined>;
 export type Linea = { id: string; es: string; en: string };
 
-const LETTERS = [...'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'];
+export const LETTERS = [...'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'];
 const pick = (o: Opcion, ella: boolean) => (ella && o.ella ? o.ella : o.es);
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
 
+/** The letters of the first word of a name with their Spanish names, for the spelling tiles. */
+export function letras(name: string, alfabeto: string[]): { letra: string; nombre: string }[] {
+  const first = clean(name).split(' ')[0] ?? '';
+  return [...first.toUpperCase()].flatMap((ch) => {
+    const base = ch === 'Ñ' ? ch : ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const i = LETTERS.indexOf(base);
+    return i >= 0 ? [{ letra: base, nombre: alfabeto[i] }] : [];
+  });
+}
+
 /** «Se escribe: ele, u, ce, a.» for the first word of a name, with the class's own alphabet. */
 export function spell(name: string, alfabeto: string[]): string {
-  const first = clean(name).split(' ')[0] ?? '';
-  const names = [...first.toUpperCase()].map((ch) => {
-    const base = ch === 'Ñ' ? ch : ch.normalize('NFD').replace(/[̀-ͯ]/g, '');
-    const i = LETTERS.indexOf(base);
-    return i >= 0 ? alfabeto[i] : '';
-  }).filter(Boolean);
+  const names = letras(name, alfabeto).map((l) => l.nombre);
   return names.length ? `Se escribe: ${names.join(', ')}.` : '';
 }
 
@@ -62,6 +67,11 @@ export function lineasDe(part: Parte, bloque: Bloque, raw: Raw, ella: boolean): 
       if (v < 0) return [{ id: part.id, es: 'Prefiero no decir mi edad.', en: 'I prefer not to say my age.' }];
       return [{ id: part.id, es: `Tengo ${ageWord(v, bloque.numeros)} años.`, en: `I am ${v} years old.` }];
     }
+    case 'cantidad': {
+      if (typeof v !== 'number' || !bloque.numeros) return null;
+      const word = numberWord(v, bloque.numeros).replace(/veintiuno$/, 'veintiún').replace(/ y uno$/, ' y un').replace(/^uno$/, 'un');
+      return [{ id: part.id, es: part.plantilla.replace('{n}', word), en: part.en.replace('{n}', String(v)) }];
+    }
   }
 }
 
@@ -69,7 +79,7 @@ export function lineasDe(part: Parte, bloque: Bloque, raw: Raw, ella: boolean): 
 export function presentacion(content: HablaYaContent, raw: Raw, ella: boolean): Linea[] {
   const out: Linea[] = [];
   for (const b of content.bloques) for (const part of b.arma ?? []) out.push(...(lineasDe(part, b, raw, ella) ?? []));
-  if (out.length) out.push({ id: 'despedida', ...content.despedida });
+  if (out.length && content.despedida) out.push({ id: 'despedida', ...content.despedida });
   return out;
 }
 

@@ -10,17 +10,16 @@
 // where the student completes the mission alone.
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
-import { avance, lineasDe, presentacion, type Raw } from './arma';
-import { numberWord, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta } from './types';
+import { avance, letras, lineasDe, presentacion, LETTERS, type Raw } from './arma';
+import { numberWord, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
 import '../clasicas.css';
 import './habla-ya.css';
 
 type Slide =
   | { kind: 'portada' }
-  | { kind: 'frases' | 'ojo' | 'arma' | 'habla' | 'numeros'; bloque: number }
-  | { kind: 'presentacion' } | { kind: 'roleplay' } | { kind: 'desafio' } | { kind: 'resumen' };
+  | { kind: 'frases' | 'dialogo' | 'ojo' | 'arma' | 'habla' | 'numeros'; bloque: number }
+  | { kind: 'presentacion' } | { kind: 'ruleta' } | { kind: 'roleplay' } | { kind: 'desafio' } | { kind: 'resumen' };
 
-const LETTERS = [...'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'];
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
 /** Device voice in Spanish: tap any phrase to hear it. Notes in brackets are not read. */
@@ -38,6 +37,24 @@ function speak(text: string) {
     u.rate = 0.9;
     synth.speak(u);
   } catch { /* no speech engine: the text is still on screen */ }
+}
+
+/** Several lines in a row (a whole dialogue or the student's script), one utterance each. */
+function speakAll(texts: string[]) {
+  try {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    synth.cancel();
+    const voices = synth.getVoices();
+    const voice = voices.find((v) => /^es[-_](MX|US|419)/i.test(v.lang)) ?? voices.find((v) => /^es\b/i.test(v.lang));
+    for (const text of texts) {
+      const u = new SpeechSynthesisUtterance(text.replace(/\([^)]*\)/g, '').replace(/[«»]/g, '').trim());
+      if (voice) u.voice = voice;
+      u.lang = voice?.lang ?? 'es-MX';
+      u.rate = 0.9;
+      synth.speak(u);
+    }
+  } catch { /* no speech engine */ }
 }
 
 function chime(ok: boolean) {
@@ -69,16 +86,19 @@ function Phrase({ v, en }: { v: Bi; en: boolean }) {
 
 function Numeros({ bloque, en }: { bloque: Bloque; en: boolean }) {
   const numeros = bloque.numeros!;
-  const [n, setN] = useState(34);
+  const max = numeros.max ?? 100;
+  const step = numeros.step ?? 1;
+  const [n, setN] = useState(numeros.inicial ?? 34);
   return <div className="hy-num">
     <div className="hy-num-builder">
       <p className="hy-kicker">Desliza el contador</p>
       <div className="hy-num-big"><b>{n}</b><span>{numberWord(n, numeros)}</span></div>
-      <input type="range" min={0} max={100} value={n} onChange={(e) => setN(Number(e.target.value))} aria-label="Número" />
+      <input type="range" min={0} max={max} step={step} value={n} onChange={(e) => setN(Number(e.target.value))} aria-label="Número" />
       <div className="hy-num-row">
-        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.max(0, v - 1))}>−1</button>
-        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(100, v + 1))}>+1</button>
-        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(100, v + 10))}>+10</button>
+        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.max(0, v - step))}>−{step}</button>
+        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(max, v + step))}>+{step}</button>
+        <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(max, v + step * 10))}>+{step * 10}</button>
+        {max > 100 && <button type="button" className="hy-btn is-ghost" onClick={() => setN((v) => Math.min(max, v + 100))}>+100</button>}
         <button type="button" className="hy-btn" onClick={() => speak(numberWord(n, numeros))}>🔊 {numberWord(n, numeros)}</button>
       </div>
     </div>
@@ -99,10 +119,14 @@ function Arma({ bloque, en, raw, setRaw, ella }: { bloque: Bloque; en: boolean; 
         <T v={part.label} en={en} as="p" className="hy-part-q" />
         {part.tipo === 'chips' && <div className="hy-chips">{part.opciones.map((o, i) => <button type="button" key={o.es} aria-pressed={v === i} className={`hy-chip is-pick${v === i ? ' is-on' : ''}`} onClick={() => setRaw(part.id, v === i ? null : i)}>{ella && o.ella ? o.ella : o.es}{en && <small lang="en">{o.en}</small>}</button>)}</div>}
         {part.tipo === 'gustos' && <div className="hy-chips">{part.opciones.map((o, i) => { const list = Array.isArray(v) ? v : []; const on = list.includes(i); return <button type="button" key={o.es} aria-pressed={on} className={`hy-chip is-pick${on ? ' is-on' : ''}`} onClick={() => setRaw(part.id, on ? list.filter((x) => x !== i) : [...list, i].slice(-3))}>{o.es}{en && <small lang="en">{o.en}</small>}</button>; })}</div>}
-        {part.tipo === 'texto' && <label className="hy-input"><span>{part.plantilla.split('{x}')[0]}</span><input type="text" value={typeof v === 'string' ? v : ''} placeholder={part.ejemplo} maxLength={60} onChange={(e) => setRaw(part.id, e.target.value)} /><span>{part.plantilla.split('{x}')[1]}</span></label>}
+        {part.tipo === 'texto' && <>
+          <label className="hy-input"><span>{part.plantilla.split('{x}')[0]}</span><input type="text" value={typeof v === 'string' ? v : ''} placeholder="escribe aquí lo tuyo" maxLength={60} onChange={(e) => setRaw(part.id, e.target.value)} /><span>{part.plantilla.split('{x}')[1]}</span></label>
+          <p className="hy-example">Ejemplo: <i>{part.plantilla.replace('{x}', part.ejemplo)}</i> → tú escribes el tuyo.</p>
+          {part.deletrear && bloque.alfabeto && <Deletreo name={typeof v === 'string' ? v : ''} alfabeto={bloque.alfabeto} />}
+        </>}
         {part.tipo === 'pais' && (() => { const val = v && typeof v === 'object' && !Array.isArray(v) ? v : { pais: null, otro: '' }; return <>
           <div className="hy-chips">{bloque.nacionalidades?.map((x, i) => <button type="button" key={x.pais} aria-pressed={val.pais === i} className={`hy-chip is-pick${val.pais === i ? ' is-on' : ''}`} onClick={() => setRaw(part.id, { pais: val.pais === i ? null : i, otro: '' })}>{x.pais}</button>)}</div>
-          <label className="hy-input"><span>Otro país: Soy de</span><input type="text" value={val.otro} placeholder="Corea del Sur" maxLength={40} onChange={(e) => setRaw(part.id, { pais: null, otro: e.target.value })} /><span>.</span></label>
+          <label className="hy-input"><span>Otro país: Soy de</span><input type="text" value={val.otro} placeholder="escribe tu país" maxLength={40} onChange={(e) => setRaw(part.id, { pais: null, otro: e.target.value })} /><span>.</span></label>
         </>; })()}
         {part.tipo === 'edad' && bloque.numeros && (() => { const age = typeof v === 'number' && v >= 0 ? v : 30; return <div className="hy-num-builder is-inline">
           <div className="hy-num-big"><b>{typeof v === 'number' && v < 0 ? '—' : age}</b><span>{typeof v === 'number' && v < 0 ? 'prefiero no decirlo' : numberWord(age, bloque.numeros)}</span></div>
@@ -113,11 +137,91 @@ function Arma({ bloque, en, raw, setRaw, ella }: { bloque: Bloque; en: boolean; 
             <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, -1)}>Prefiero no decirlo</button>
           </div>
         </div>; })()}
+        {part.tipo === 'cantidad' && bloque.numeros && (() => { const n = typeof v === 'number' ? v : part.inicial; return <div className="hy-num-builder is-inline">
+          <div className="hy-num-big"><b>{n}</b><span>{numberWord(n, bloque.numeros)}</span></div>
+          <input type="range" min={part.min} max={part.max} step={part.step} value={n} onChange={(e) => setRaw(part.id, Number(e.target.value))} aria-label={part.label.es} />
+          <div className="hy-num-row">
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, Math.max(part.min, n - part.step))}>−{part.step}</button>
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, Math.min(part.max, n + part.step))}>+{part.step}</button>
+            <button type="button" className="hy-btn is-ghost" onClick={() => setRaw(part.id, Math.min(part.max, n + part.step * 10))}>+{part.step * 10}</button>
+          </div>
+        </div>; })()}
         <div className={`hy-mine${lines ? ' is-on' : ''}`} aria-live="polite">
           {lines ? lines.map((l) => <p key={l.id}><Say text={l.es} /> <b>{l.es}</b>{en && <small className="hy-en" lang="en">{l.en}</small>}</p>) : <p className="hy-mine-hint">{part.tipo === 'texto' && part.opcional ? 'Opcional' : 'Tu frase aparece aquí'}</p>}
         </div>
       </div>;
     })}
+  </div>;
+}
+
+/** Spelling help right where the student types his name: his letters as tiles, and the whole alphabet one tap away. */
+function Deletreo({ name, alfabeto }: { name: string; alfabeto: string[] }) {
+  const tiles = letras(name, alfabeto);
+  return <div className="hy-spell">
+    {tiles.length > 0 && <div className="hy-spell-tiles" aria-label="Tu nombre letra por letra">
+      {tiles.map((l, k) => <button type="button" key={k} onClick={() => speak(l.nombre)}><b>{l.letra}</b><span>{l.nombre}</span></button>)}
+      <button type="button" className="hy-btn is-ghost" onClick={() => speakAll(tiles.map((l) => l.nombre))}>🔊 Deletrear</button>
+    </div>}
+    <details className="hy-abc-drop">
+      <summary>🔤 Ver el abecedario (toca una letra para oírla)</summary>
+      <div className="hy-abc">{alfabeto.map((l, k) => <button type="button" key={l} onClick={() => speak(l)}><b>{LETTERS[k] ?? ''}</b><span>{l}</span></button>)}</div>
+    </details>
+  </div>;
+}
+
+/** A short real exchange: listen to all of it, or tap one line. */
+function Dialogo({ lines, en }: { lines: Linea2[]; en: boolean }) {
+  const speakers = [...new Set(lines.map((l) => l.quien))];
+  return <div className="hy-dialog">
+    <button type="button" className="hy-btn" onClick={() => speakAll(lines.map((l) => l.es))}>🔊 Escuchar el diálogo</button>
+    <ol>{lines.map((l, k) => <li key={k} className={speakers.indexOf(l.quien) % 2 ? 'is-right' : ''}>
+      <span className="hy-who">{l.quien}</span>
+      <button type="button" className="hy-bubble" onClick={() => speak(l.es)}>{l.es}{en && <small className="hy-en" lang="en">{l.en}</small>}</button>
+    </li>)}</ol>
+  </div>;
+}
+
+/** «¿Qué te dicen?»: the wheel lands on a real question, says it, and the student answers about himself. */
+function Ruleta({ data, en }: { data: NonNullable<HablaYaContent['ruleta']>; en: boolean }) {
+  const [at, setAt] = useState(0);
+  const [spinning, setSpinning] = useState(false);
+  const [idea, setIdea] = useState(false);
+  const [seen, setSeen] = useState<number[]>([]);
+  const q = data.preguntas[at];
+  function spin() {
+    if (spinning) return;
+    setIdea(false);
+    const pool = data.preguntas.map((_, k) => k).filter((k) => !seen.includes(k));
+    const options = pool.length ? pool : data.preguntas.map((_, k) => k);
+    const target = options[Math.floor(Math.random() * options.length)];
+    if (reduced()) { setAt(target); setSeen((s) => (pool.length ? [...s, target] : [target])); speak(data.preguntas[target].es); return; }
+    setSpinning(true);
+    let ticks = 0;
+    const id = window.setInterval(() => {
+      ticks += 1;
+      setAt(Math.floor(Math.random() * data.preguntas.length));
+      if (ticks >= 12) {
+        window.clearInterval(id);
+        setAt(target);
+        setSeen((s) => (pool.length ? [...s, target] : [target]));
+        setSpinning(false);
+        speak(data.preguntas[target].es);
+      }
+    }, 90);
+  }
+  return <div className="hy-wheel">
+    <div className={`hy-wheel-card${spinning ? ' is-spinning' : ''}`} aria-live="polite">
+      <p className="hy-kicker">Te dicen…</p>
+      <p className="hy-wheel-q">{q.es}</p>
+      {en && <small className="hy-en" lang="en">{q.en}</small>}
+      {idea && q.pista && <p className="hy-wheel-idea">💬 {q.pista.es}{en && <small className="hy-en" lang="en">{q.pista.en}</small>}</p>}
+    </div>
+    <div className="hy-num-row">
+      <button type="button" className="hy-btn is-big" onClick={spin} disabled={spinning}>🎡 Girar</button>
+      <button type="button" className="hy-btn is-ghost" onClick={() => speak(q.es)}>🔊 Otra vez</button>
+      {q.pista && <button type="button" className="hy-btn is-ghost" aria-pressed={idea} onClick={() => setIdea((x) => !x)}>{idea ? 'Tapar la idea' : '¿Te trabás? Ver una idea'}</button>}
+      <span className="hy-count">{seen.length}/{data.preguntas.length}</span>
+    </div>
   </div>;
 }
 
@@ -205,14 +309,17 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
     const out: Slide[] = [{ kind: 'portada' }];
     content.bloques.forEach((b, i) => {
       out.push({ kind: 'frases', bloque: i });
+      if (b.dialogo?.length) out.push({ kind: 'dialogo', bloque: i });
       if (b.numeros) out.push({ kind: 'numeros', bloque: i });
       out.push({ kind: 'ojo', bloque: i });
       if (b.arma?.length) out.push({ kind: 'arma', bloque: i });
       out.push({ kind: 'habla', bloque: i });
     });
-    out.push({ kind: 'presentacion' }, { kind: 'roleplay' }, { kind: 'desafio' }, { kind: 'resumen' });
+    out.push({ kind: 'presentacion' });
+    if (content.ruleta?.preguntas.length) out.push({ kind: 'ruleta' });
+    out.push({ kind: 'roleplay' }, { kind: 'desafio' }, { kind: 'resumen' });
     return out;
-  }, [content.bloques]);
+  }, [content.bloques, content.ruleta]);
 
   const go = useCallback((next: number) => setAt(Math.max(0, Math.min(slides.length - 1, next))), [slides.length]);
   useEffect(() => {
@@ -273,8 +380,14 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
             <Extra bloque={b!} en={en} />
           </div>
         </Panel>;
+      case 'dialogo':
+        return <Panel tag={tagOf('Así suena de verdad')} title={{ es: 'Escucha una charla real', en: 'Listen to a real exchange' }} sub={{ es: 'Escúchala, repite cada línea y después hazla con el profe cambiando los datos por los tuyos.', en: 'Listen, repeat each line and then act it out with the teacher using your own details.' }} en={en}>
+          <Dialogo lines={b!.dialogo!} en={en} />
+        </Panel>;
+      case 'ruleta':
+        return <Panel tag="¿Qué te dicen?" title={content.ruleta!.titulo} sub={content.ruleta!.sub} en={en}><Ruleta data={content.ruleta!} en={en} /></Panel>;
       case 'numeros':
-        return <Panel tag={tagOf('Los números')} title={{ es: 'Del 0 al 100, sin miedo', en: 'From 0 to 100, no fear' }} en={en}><Numeros bloque={b!} en={en} /></Panel>;
+        return <Panel tag={tagOf('Los números')} title={(b!.numeros!.max ?? 100) > 100 ? { es: 'Precios: del 0 al 1000', en: 'Prices: from 0 to 1000' } : { es: 'Del 0 al 100, sin miedo', en: 'From 0 to 100, no fear' }} en={en}><Numeros bloque={b!} en={en} /></Panel>;
       case 'ojo':
         return <Panel tag={tagOf('Ojo con esto')} title={{ es: 'La trampa que todos pisan', en: 'The trap everybody falls into' }} en={en}>
           <div className="hy-traps">
@@ -289,6 +402,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
       case 'arma':
         return <Panel tag={tagOf('Arma tu frase')} title={{ es: 'Ahora con TUS datos', en: 'Now with YOUR details' }} sub={{ es: 'Elige o escribe: la frase es tuya, con «yo». Tócala para escucharla y dila en voz alta.', en: 'Choose or type: the sentence is yours, with «yo». Tap it to hear it and say it out loud.' }} en={en}>
           {b!.arma!.some((p) => p.tipo === 'chips' && p.opciones.some((o) => o.ella) || p.tipo === 'pais') && <div className="hy-seg is-who" role="group" aria-label="Hombre o mujer"><span>Hablo como</span><button type="button" aria-pressed={!ella} onClick={() => setElla(false)}>hombre</button><button type="button" aria-pressed={ella} onClick={() => setElla(true)}>mujer</button></div>}
+          <p className="hy-own">✍️ Son <b>tus</b> datos reales. Lo que aparece como «Ejemplo» es solo un modelo: cámbialo por lo tuyo.</p>
           <Arma bloque={b!} en={en} raw={raw} setRaw={setRaw} ella={ella} />
         </Panel>;
       case 'habla':
@@ -309,10 +423,11 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
       }
       case 'presentacion': {
         const { done, total } = avance(content, raw, ella);
-        return <Panel tag="Tu presentación" title={{ es: 'Esta es tu presentación', en: 'This is your introduction' }} sub={{ es: 'Todo lo que armaste, junto y en orden. Escúchala, léela dos veces en voz alta y después tápala.', en: 'Everything you built, together and in order. Listen to it, read it out loud twice and then cover it.' }} en={en}>
+        const tuyo = content.tuyo ?? { tag: 'Tu presentación', titulo: { es: 'Esta es tu presentación', en: 'This is your introduction' }, sub: { es: 'Todo lo que armaste, junto y en orden. Escúchala, léela dos veces en voz alta y después tápala.', en: 'Everything you built, together and in order. Listen to it, read it out loud twice and then cover it.' }, escuchar: 'Escuchar mi presentación' };
+        return <Panel tag={tuyo.tag} title={tuyo.titulo} sub={tuyo.sub} en={en}>
           <div className="hy-model">
             <div className="hy-num-row">
-              <button type="button" className="hy-btn" disabled={!mine.length} onClick={() => speak(mine.map((m) => m.es).join(' '))}>🔊 Escuchar mi presentación</button>
+              <button type="button" className="hy-btn" disabled={!mine.length} onClick={() => speakAll(mine.map((m) => m.es))}>🔊 {tuyo.escuchar}</button>
               <button type="button" className="hy-btn is-ghost" onClick={() => setRawState({})}>Borrar y empezar otra</button>
               <span className="hy-count">{done}/{total}</span>
             </div>
@@ -344,7 +459,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
       <button type="button" className={`hy-top-btn${en ? ' is-on' : ''}`} aria-pressed={en} onClick={() => setEn((v) => !v)} title="Mostrar el inglés debajo del español">EN</button>
       <button type="button" className="hy-top-btn" onClick={downloadPdf} title="Descargar la clase en PDF" aria-busy={pdf === 'working'}>{pdf === 'working' ? '…' : 'PDF'}</button>
     </ClassicTopBar>
-    <nav className="hy-passport" aria-label="Paradas de la clase">
+    <nav className={`hy-passport${stops.length > 9 ? ' is-many' : ''}`} aria-label="Paradas de la clase">
       {stops.map((s, k) => <button type="button" key={s.label} className={`hy-stop${k < currentStop ? ' is-done' : ''}${k === currentStop ? ' is-here' : ''}`} onClick={() => go(firstSlideOf(k))} title={s.label}>
         <span className="hy-stop-icon" aria-hidden="true">{s.icon}</span><span className="hy-stop-label">{s.label}</span>
       </button>)}

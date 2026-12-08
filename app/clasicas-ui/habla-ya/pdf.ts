@@ -1,6 +1,6 @@
 import pdfMake from 'pdfmake/build/pdfmake';
 import type { Linea } from './arma';
-import { numberWord, type Bi, type HablaYaContent } from './types';
+import { numberWord, type Bi, type HablaYaContent, type Parte } from './types';
 
 /**
  * Browser only, loaded on the first click of «PDF» (build/ssr-client-only-plugin.ts keeps it out of the
@@ -43,6 +43,20 @@ const table = (rows: Content[][], widths: (string | number)[] = ['*', '*']): Con
   layout: { hLineWidth: () => 0.5, vLineWidth: () => 0, hLineColor: () => '#d9e2ef', fillColor: (i: number) => (i % 2 ? SKY : null), paddingTop: () => 4, paddingBottom: () => 4 },
 });
 
+const BLANK = '________________________';
+/** The fill-in line of one «Arma tu frase» part, for the printed handout. */
+function blankLine(part: Parte): { line: string; choices: string } {
+  let line = '';
+  let choices = '';
+  if (part.tipo === 'texto') line = part.plantilla.replace('{x}', BLANK);
+  if (part.tipo === 'pais') line = `Soy de ${BLANK}. Soy ${BLANK}.`;
+  if (part.tipo === 'edad') line = `Tengo ${BLANK} años.`;
+  if (part.tipo === 'cantidad') line = part.plantilla.replace('{n}', BLANK);
+  if (part.tipo === 'gustos') { line = `Me gusta ${BLANK} y ${BLANK}.`; choices = part.opciones.map((o) => o.es).join(' · '); }
+  if (part.tipo === 'chips') choices = part.opciones.map((o) => (o.ella ? `${o.es} / ${o.ella}` : o.es)).join('   ·   ');
+  return { line, choices };
+}
+
 export function hablaYaDocument(c: HablaYaContent, mine: Linea[] = []): TDocumentDefinitions {
   const body: Content[] = [];
   body.push(
@@ -59,13 +73,14 @@ export function hablaYaDocument(c: HablaYaContent, mine: Linea[] = []): TDocumen
   c.bloques.forEach((b, bi_) => {
     body.push(h2(plain(b.titulo.es), bi_ + 1), { text: `${b.meta.es}  ·  ${b.meta.en}`, color: '#5b6577', fontSize: 9.5, margin: [0, 0, 0, 4] });
     body.push(h3('Frases listas · Ready-made phrases'), table(b.frases.map((f) => [{ text: plain(f.es), bold: true, color: NAVY }, { text: plain(f.en), italics: true, color: '#5b6577' }])));
+    if (b.dialogo?.length) body.push(h3('Así suena de verdad · A real exchange'), table(b.dialogo.map((l) => [{ text: l.quien, bold: true, color: CORAL }, { stack: [{ text: plain(l.es), color: NAVY }, { text: plain(l.en), italics: true, color: '#5b6577', fontSize: 9 }] }]), [70, '*']));
     if (b.alfabeto) body.push(h3('El alfabeto · The alphabet'), { text: b.alfabeto.join(' · '), fontSize: 10 });
     if (b.nacionalidades) body.push(h3('Países y nacionalidades · Countries and nationalities'), table([[{ text: 'País', bold: true }, { text: 'Él', bold: true }, { text: 'Ella', bold: true }], ...b.nacionalidades.map((n) => [n.pais, n.el, n.ella] as Content[])], ['*', '*', '*']));
     if (b.profesiones) body.push(h3('Profesiones · Jobs'), table([[{ text: 'Él', bold: true }, { text: 'Ella', bold: true }, { text: 'English', bold: true }], ...b.profesiones.map((p) => [p.el, p.ella, { text: p.en, italics: true }] as Content[])], ['*', '*', '*']));
     if (b.numeros) {
       const n = b.numeros;
       const cols = [0, 1, 2, 3].map((col) => ({ stack: Array.from({ length: 8 }, (_, r) => col * 8 + r).filter((k) => k < 30).map((k) => ({ text: [{ text: `${k}  `, bold: true, color: CORAL }, n.base[k]], fontSize: 10 })) }));
-      body.push(h3('Los números · Numbers'), { columns: cols, columnGap: 10 }, { text: Object.entries(n.decenas).map(([k, v]) => `${k} ${v}`).join(' · '), margin: [0, 6, 0, 2], fontSize: 10, bold: true, color: NAVY }, { text: `31 ${numberWord(31, n)} · 45 ${numberWord(45, n)} · 99 ${numberWord(99, n)}`, fontSize: 10 }, { ul: n.reglas.map((r) => ({ text: [r.es, { text: `  ${r.en}`, italics: true, color: '#5b6577' }], fontSize: 9.5 })), margin: [0, 4, 0, 0] });
+      body.push(h3('Los números · Numbers'), { columns: cols, columnGap: 10 }, { text: Object.entries(n.decenas).map(([k, v]) => `${k} ${v}`).join(' · '), margin: [0, 6, 0, 2], fontSize: 10, bold: true, color: NAVY }, { text: `31 ${numberWord(31, n)} · 45 ${numberWord(45, n)} · 99 ${numberWord(99, n)}`, fontSize: 10 }, ...(n.centenas ? [{ text: Object.entries(n.centenas).map(([k, v]) => `${k} ${v}`).join(' · '), margin: [0, 4, 0, 0], fontSize: 10, bold: true, color: NAVY }, { text: `150 ${numberWord(150, n)} · 275 ${numberWord(275, n)} · 580 ${numberWord(580, n)}`, fontSize: 10 }] : []), { ul: n.reglas.map((r) => ({ text: [r.es, { text: `  ${r.en}`, italics: true, color: '#5b6577' }], fontSize: 9.5 })), margin: [0, 4, 0, 0] });
     }
     body.push(h3('Ojo · Watch out'));
     b.ojo.forEach((o) => body.push({ text: [{ text: 'No: ', bold: true, color: '#dc2626' }, { text: o.mal, decoration: 'lineThrough', color: '#dc2626' }, '    ', { text: 'Sí: ', bold: true, color: '#16a34a' }, { text: o.bien, bold: true, color: '#16a34a' }], margin: [0, 2, 0, 0] }, { text: `${o.por.es}  ${o.por.en}`, fontSize: 9, color: '#5b6577', margin: [0, 0, 0, 4] }));
@@ -73,17 +88,10 @@ export function hablaYaDocument(c: HablaYaContent, mine: Linea[] = []): TDocumen
     if (b.arma?.length) {
       body.push(h3('Arma tu frase · Build your own sentence'));
       b.arma.forEach((part) => {
-        const blank = '________________________';
-        let line = '';
-        let choices = '';
-        if (part.tipo === 'texto') line = part.plantilla.replace('{x}', blank);
-        if (part.tipo === 'pais') line = `Soy de ${blank}. Soy ${blank}.`;
-        if (part.tipo === 'edad') line = `Tengo ${blank} años.`;
-        if (part.tipo === 'gustos') { line = `Me gusta ${blank} y ${blank}.`; choices = part.opciones.map((o) => o.es).join(' · '); }
-        if (part.tipo === 'chips') choices = part.opciones.map((o) => (o.ella ? `${o.es} / ${o.ella}` : o.es)).join('   ·   ');
+        const { line, choices } = blankLine(part);
         body.push({ text: [{ text: plain(part.label.es), bold: true, color: NAVY }, { text: `  ${part.label.en}`, italics: true, color: '#5b6577', fontSize: 9 }], margin: [0, 4, 0, 1] });
         if (choices) body.push({ text: choices, fontSize: 9.5, color: '#374151', margin: [10, 0, 0, 1] });
-        body.push({ text: line || blank + blank, color: '#9aa7ba', margin: [10, 2, 0, 3] });
+        body.push({ text: line || BLANK + BLANK, color: '#9aa7ba', margin: [10, 2, 0, 3] });
       });
     }
     body.push(h3('Tu turno · Your turn'), { ol: b.habla.map((h) => bi(h)), margin: [0, 0, 0, 2] });
@@ -91,9 +99,10 @@ export function hablaYaDocument(c: HablaYaContent, mine: Linea[] = []): TDocumen
   body.push({ text: '', pageBreak: 'after' });
   body.push(h2('Roleplay'));
   c.roleplays.forEach((r) => body.push({ text: plain(r.titulo.es), bold: true, color: SEA, fontSize: 12, margin: [0, 8, 0, 1] }, { text: `${r.escena.es}  ${r.profe.es}`, fontSize: 10 }, { ol: r.pasos.map((p) => ({ text: p.es, fontSize: 10 })), margin: [0, 2, 0, 0] }));
-  body.push(h2('Mi presentación · My introduction'));
+  if (c.ruleta) body.push(h2(`${plain(c.ruleta.titulo.es)} · ${plain(c.ruleta.titulo.en)}`), { text: c.ruleta.sub.es, fontSize: 10, margin: [0, 0, 0, 4] }, table(c.ruleta.preguntas.map((q) => [{ stack: [{ text: plain(q.es), bold: true, color: NAVY }, { text: plain(q.en), italics: true, color: '#5b6577', fontSize: 9 }] }, { text: q.pista ? plain(q.pista.es) : '', fontSize: 9.5, color: '#374151' }])));
+  body.push(h2(`${plain(c.tuyo?.titulo.es ?? 'Mi presentación')} · ${plain(c.tuyo?.titulo.en ?? 'My introduction')}`));
   if (mine.length) body.push({ stack: mine.map((m) => ({ text: [{ text: `${m.es} `, color: NAVY, bold: true }, { text: m.en, italics: true, color: '#5b6577', fontSize: 9 }], margin: [0, 2, 0, 2] })) });
-  else body.push({ stack: ['¡Hola! Buenos días / Buenas tardes / Buenas noches.', 'Me llamo ________________. Se escribe: ________________.', 'Soy de ________________. Soy ________________.', 'Vivo en ________________.', 'Tengo ________________ años.', 'Soy ________________. / Trabajo en ________________.', 'Aprendo español porque ________________.', 'Me gusta ________________ y ________________.', c.despedida.es].map((text) => ({ text, margin: [0, 5, 0, 5] })) });
+  else body.push({ stack: [...c.bloques.flatMap((b) => (b.arma ?? []).map((part) => { const { line, choices } = blankLine(part); return line || `${choices.split('   ·   ')[0]} / ${BLANK}`; })), ...(c.despedida ? [c.despedida.es] : [])].map((text) => ({ text, margin: [0, 5, 0, 5] })) });
   body.push(h2(plain(c.desafio.titulo.es)), { text: c.desafio.consigna.es, margin: [0, 0, 0, 4] }, { columns: [0, 1].map((col) => ({ stack: c.desafio.checklist.filter((_, i) => i % 2 === col).map((x) => ({ text: `[  ]  ${x.es}`, margin: [0, 3, 0, 3] })) })) }, { text: c.desafio.vuelta.es, bold: true, color: SEA, margin: [0, 10, 0, 2] }, { text: c.desafio.preguntas.map((q) => q.es).join('   ·   '), fontSize: 10 });
   body.push({ text: c.siguiente.es, italics: true, color: CORAL, margin: [0, 14, 0, 0] });
   return {
