@@ -22,39 +22,99 @@ type Slide =
 
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
-/** Device voice in Spanish: tap any phrase to hear it. Notes in brackets are not read. */
-function speak(text: string) {
-  try {
-    const synth = window.speechSynthesis;
-    if (!synth) return;
-    synth.cancel();
-    const clean = text.replace(/\([^)]*\)/g, '').replace(/[«»]/g, '').trim();
-    const u = new SpeechSynthesisUtterance(clean);
-    const voices = synth.getVoices();
-    const voice = voices.find((v) => /^es[-_](MX|US|419)/i.test(v.lang)) ?? voices.find((v) => /^es\b/i.test(v.lang));
-    if (voice) u.voice = voice;
-    u.lang = voice?.lang ?? 'es-MX';
-    u.rate = 0.9;
-    synth.speak(u);
-  } catch { /* no speech engine: the text is still on screen */ }
+// Voices (2026-12-09): Ale heard the device voice (on a Mac Chrome can pick a robotic,
+// English-sounding one) and called it horrible. Every fixed line of the class is now
+// recorded with native neural voices (es-MX Dalia / Jorge, scripts/generate-habla-ya-audio.py)
+// and played from MP3 sprites; the manifest is keyed by a hash of the spoken text. Only the
+// student's own typed sentences (his name, his city…) fall back to the best Spanish voice
+// of the device, never a novelty or English one.
+const cleanSpoken = (text: string) => text.replace(/\([^)]*\)/g, '').replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();
+function fnv1a(text: string) {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(text)) { h ^= b; h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(16).padStart(8, '0');
 }
-
-/** Several lines in a row (a whole dialogue or the student's script), one utterance each. */
-function speakAll(texts: string[]) {
-  try {
-    const synth = window.speechSynthesis;
-    if (!synth) return;
-    synth.cancel();
-    const voices = synth.getVoices();
-    const voice = voices.find((v) => /^es[-_](MX|US|419)/i.test(v.lang)) ?? voices.find((v) => /^es\b/i.test(v.lang));
-    for (const text of texts) {
-      const u = new SpeechSynthesisUtterance(text.replace(/\([^)]*\)/g, '').replace(/[«»]/g, '').trim());
+type Clip = [string, number, number];
+let clips: Record<string, Clip> | null = null;
+let clipsFor = '';
+function loadClips(slug: string) {
+  if (clipsFor === slug || typeof window === 'undefined') return;
+  clipsFor = slug;
+  clips = null;
+  fetch(`/datos/habla-ya-voz/${slug}.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => { if (clipsFor === slug) clips = (data as { clips?: Record<string, Clip> } | null)?.clips ?? null; })
+    .catch(() => { /* device voice stays as the fallback */ });
+}
+// Novelty and low-quality system voices that sound robotic or English (macOS «Eddy», «Flo», «Grandpa»…).
+const BAD_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|compact|espeak)/i;
+const GOOD_VOICE = /(natural|online|neural|premium|enhanced|mejorada|google|paulina|m[oó]nica|dalia|jorge|elena|tom[aá]s|salom[eé]|helena|sabina|laura|pablo|ximena|elvira|[aá]lvaro)/i;
+function bestSpanishVoice(): SpeechSynthesisVoice | null {
+  const voices = window.speechSynthesis.getVoices().filter((v) => /^es([-_]|$)/i.test(v.lang) && !BAD_VOICE.test(v.name));
+  const score = (v: SpeechSynthesisVoice) => (GOOD_VOICE.test(v.name) ? 0 : 2) + (/^es[-_](MX|419|US|AR|CO)/i.test(v.lang) ? 0 : 1);
+  return voices.sort((a, b) => score(a) - score(b))[0] ?? null;
+}
+let player: HTMLAudioElement | null = null;
+let queueId = 0;
+function stopAll() {
+  queueId++;
+  player?.pause();
+  player = null;
+  try { window.speechSynthesis?.cancel(); } catch { /* no engine */ }
+}
+/** Plays one line: the recorded clip when there is one, else the device's best Spanish voice. Resolves when it ends. */
+function playOne(text: string, id: number): Promise<void> {
+  return new Promise((resolve) => {
+    if (id !== queueId) { resolve(); return; }
+    const clean = cleanSpoken(text);
+    const clip = clips?.[fnv1a(clean)];
+    if (clip && typeof Audio !== 'undefined') {
+      const [file, start, end] = clip;
+      const a = new Audio(`/audio/habla-ya/${file}#t=${start},${end}`);
+      player = a;
+      let done = false;
+      const finish = () => { if (done) return; done = true; a.pause(); resolve(); };
+      a.addEventListener('pause', finish);
+      a.addEventListener('ended', finish);
+      a.addEventListener('timeupdate', () => { if (a.currentTime >= end) finish(); });
+      a.play().catch(() => { done = true; speakDevice(clean).then(resolve); });
+      return;
+    }
+    speakDevice(clean).then(resolve);
+  });
+}
+function speakDevice(clean: string): Promise<void> {
+  return new Promise((resolve) => {
+    try {
+      const synth = window.speechSynthesis;
+      if (!synth || !clean) { resolve(); return; }
+      const u = new SpeechSynthesisUtterance(clean);
+      const voice = bestSpanishVoice();
       if (voice) u.voice = voice;
       u.lang = voice?.lang ?? 'es-MX';
       u.rate = 0.9;
+      u.onend = () => resolve();
+      u.onerror = () => resolve();
       synth.speak(u);
-    }
-  } catch { /* no speech engine */ }
+    } catch { resolve(); }
+  });
+}
+
+/** Tap any phrase to hear it. Notes in brackets are not read. */
+function speak(text: string) {
+  stopAll();
+  void playOne(text, queueId);
+}
+
+/** Several lines in a row (a whole dialogue or the student's script). */
+async function speakAll(texts: string[]) {
+  stopAll();
+  const id = queueId;
+  for (const text of texts) {
+    if (id !== queueId) return;
+    await playOne(text, id);
+    await new Promise((r) => window.setTimeout(r, 250));
+  }
 }
 
 function chime(ok: boolean) {
@@ -297,6 +357,7 @@ function Panel({ tag, title, children, en, sub }: { tag: string; title: Bi; chil
 export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content: HablaYaContent }) {
   const [en, setEn] = useState(false);
   const [at, setAt] = useState(0);
+  useEffect(() => { loadClips(meta.slug); return () => stopAll(); }, [meta.slug]);
   const [role, setRole] = useState(0);
   const [raw, setRawState] = useState<Raw>({});
   const [ella, setElla] = useState(false);

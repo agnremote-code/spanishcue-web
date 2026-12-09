@@ -75,7 +75,8 @@ export const CONTENT = {
       ],
       habla: [
         t('Saluda al profe según la hora que es ahora mismo.', 'Greet the teacher according to the time it is right now.'),
-        t('¿Cómo estás hoy, de verdad? Responde con una frase.', 'How are you today, really? Answer with one sentence.'),
+        t('Saluda, pregunta «¿cómo estás?» y responde cuando el profe te lo pregunte a ti: di cómo estás y por qué (tres frases).', 'Say hello, ask «¿cómo estás?» and answer when the teacher asks you: say how you are and why (three sentences).'),
+        t('Entras a una tienda, a un hotel y a una fiesta: saluda en cada lugar y despídete al salir.', 'You walk into a shop, a hotel and a party: greet in each place and say goodbye when you leave.'),
         t('¿Cómo saludas a tus amigos en tu idioma? ¿Y en español?', 'How do you greet your friends in your language? And in Spanish?'),
       ],
     },
@@ -112,6 +113,7 @@ export const CONTENT = {
         d('Recepción', 'Perfecto, señora Martín. Bienvenida.', 'Perfect, Ms Martín. Welcome.'),
       ],
       habla: [
+        t('Presentación en cadena: saluda + «me llamo…» + deletrea tu apellido + «mucho gusto».', 'Chain introduction: hello + «me llamo…» + spell your surname + «mucho gusto».'),
         t('Di tu nombre completo y deletrea tu apellido.', 'Say your full name and spell your surname.'),
         t('¿Quién eligió tu nombre? ¿Te gusta?', 'Who chose your name? Do you like it?'),
         t('¿Cómo te llaman tus amigos?', 'What do your friends call you?'),
@@ -162,6 +164,7 @@ export const CONTENT = {
         d('Taxista', 'Mi hermano vive en Chicago. ¡Qué frío!', 'My brother lives in Chicago. So cold!'),
       ],
       habla: [
+        t('Presentación en cadena: saludo + nombre + de dónde eres + dónde vives. Sin mirar.', 'Chain introduction: greeting + name + where you are from + where you live. Without looking.'),
         t('¿De dónde eres y dónde vives ahora?', 'Where are you from and where do you live now?'),
         t('¿Qué ciudad sientes como tu casa?', 'Which city feels like home to you?'),
         t('¿Qué tiene de bonito tu ciudad? Di dos cosas.', 'What is nice about your city? Say two things.'),
@@ -204,6 +207,7 @@ export const CONTENT = {
         d('Tú', '¡Feliz cumpleaños por adelantado!', 'Happy birthday in advance!'),
       ],
       habla: [
+        t('Presentación en cadena: saludo + nombre + origen + dónde vives + tu edad.', 'Chain introduction: greeting + name + origin + where you live + your age.'),
         t('¿Cuántos años tienes? Si prefieres, inventa una edad.', 'How old are you? If you prefer, make up an age.'),
         t('¿Cuántos años tienes por dentro? ¿Por qué?', 'How old are you on the inside? Why?'),
         t('Di la edad de tres personas de tu familia o de tus amigos.', 'Say the age of three people in your family or among your friends.'),
@@ -252,6 +256,7 @@ export const CONTENT = {
         { tipo: 'texto', id: 'mascota', opcional: true, label: t('¿Tienes mascota? Escribe cuál y su nombre (opcional)', 'Do you have a pet? Write which and its name (optional)'), plantilla: 'Tengo {x}.', en: 'I have {x}.', ejemplo: 'un perro que se llama Max' },
       ],
       habla: [
+        t('Presentación en cadena: todo lo anterior + tu familia (con quién vives, hijos, pareja o mascota).', 'Chain introduction: everything so far + your family (who you live with, children, partner or pet).'),
         t('Habla de tu familia: ¿con quién vives?', 'Talk about your family: who do you live with?'),
         t('¿Quién de tu familia se parece más a ti? ¿En qué?', 'Who in your family is most like you? In what way?'),
         t('Enséñale al profe una foto de tu familia o de tu mascota y preséntalos.', 'Show the teacher a photo of your family or your pet and introduce them.'),
@@ -310,6 +315,7 @@ export const CONTENT = {
         d('Lucía', 'Yo soy profesora de música.', 'I am a music teacher.'),
       ],
       habla: [
+        t('Presentación en cadena: todo lo anterior + a qué te dedicas y dónde trabajas o estudias.', 'Chain introduction: everything so far + what you do and where you work or study.'),
         t('¿A qué te dedicas? Di tu trabajo y dónde trabajas.', 'What do you do? Say your job and where you work.'),
         t('¿Qué es lo mejor de tu trabajo o de tus estudios?', 'What is the best thing about your job or your studies?'),
         t('De niño o de niña, ¿qué trabajo querías tener?', 'As a child, what job did you want to have?'),
@@ -355,6 +361,7 @@ export const CONTENT = {
         d('Mesero', '¡Pues está en el lugar correcto!', 'Well, you are in the right place!'),
       ],
       habla: [
+        t('Presentación en cadena: todo lo anterior + por qué aprendes español + dos cosas que te gustan.', 'Chain introduction: everything so far + why you are learning Spanish + two things you like.'),
         t('¿Por qué aprendes español? Da tu razón real.', 'Why are you learning Spanish? Give your real reason.'),
         t('¿Qué país hispano quieres conocer primero?', 'Which Spanish-speaking country do you want to visit first?'),
         t('Di dos cosas que te gustan y una que no te gusta.', 'Say two things you like and one you do not like.'),
@@ -408,6 +415,7 @@ export const CONTENT = {
         ] },
       ],
       habla: [
+        t('Presentación completa: todo lo anterior + tu viaje. Ya es tu presentación entera, de 60 a 90 segundos.', 'Full introduction: everything so far + your trip. That is your whole introduction now, 60 to 90 seconds.'),
         t('Cuenta tu próximo viaje (o tu viaje soñado): adónde, cuánto tiempo y con quién.', 'Talk about your next trip (or your dream trip): where, how long and who with.'),
         t('¿Qué es lo primero que quieres comer o ver allí?', 'What is the first thing you want to eat or see there?'),
         t('¿Viajas mejor solo o acompañado? ¿Por qué?', 'Do you travel better alone or with someone? Why?'),
@@ -475,6 +483,51 @@ export const CONTENT = {
       habla: [
         t('El profe habla rápido a propósito: usa un salvavidas cada vez que lo necesites.', 'The teacher speaks fast on purpose: use a lifesaver each time you need one.'),
         t('Pregunta cómo se dice en español una palabra que necesitas para tu viaje.', 'Ask how to say in Spanish a word you need for your trip.'),
+      ],
+    },
+    {
+      id: 'todo-junto', icon: '🎤',
+      titulo: t('Todo junto: tu presentación', 'All together: your introduction'),
+      meta: t('Escucha una presentación completa, completa la plantilla con tus datos y responde la entrevista.', 'Listen to a full introduction, fill in the template with your details and answer the interview.'),
+      frases: [
+        t('¡Hola! Buenas tardes.', 'Hi! Good afternoon.'),
+        t('Me llamo Lucía Bennett. Se escribe: be, e, ene, ene, e, te, te.', 'My name is Lucía Bennett. It is spelt: B, E, N, N, E, T, T.'),
+        t('Soy de Canadá, de Toronto, pero vivo en Londres.', 'I am from Canada, from Toronto, but I live in London.'),
+        t('Tengo treinta y cuatro años.', 'I am thirty-four years old.'),
+        t('Estoy casada y tengo una hija de cinco años.', 'I am married and I have a five-year-old daughter.'),
+        t('Soy enfermera. Trabajo en un hospital.', 'I am a nurse. I work in a hospital.'),
+        t('Aprendo español porque quiero viajar por América Latina.', 'I am learning Spanish because I want to travel around Latin America.'),
+        t('Me gusta cocinar, la música y la playa.', 'I like cooking, music and the beach.'),
+        t('Estoy de vacaciones. Es mi primera vez en México y me quedo dos semanas.', 'I am on holiday. It is my first time in Mexico and I am staying two weeks.'),
+        t('Hablo inglés, francés y un poco de español.', 'I speak English, French and a little Spanish.'),
+        t('¡Mucho gusto! Hasta luego.', 'Nice to meet you! See you later.'),
+        t('Ahora tú: Me llamo… Soy de… Vivo en… Tengo… años.', 'Now you: Me llamo… Soy de… Vivo en… Tengo… años.'),
+        t('Soy… / Trabajo en… Aprendo español porque… Me gusta…', 'I am a… / I work at… I am learning Spanish because… I like…'),
+      ],
+      ojo: [
+        { mal: 'Soy 34 años', bien: 'Tengo 34 años', por: t('La edad va con «tener», nunca con «ser».', 'Age goes with «tener», never with «ser».') },
+        { mal: 'Soy una enfermera', bien: 'Soy enfermera', por: t('Con la profesión no se dice «un / una».', 'You do not say «un / una» with a job.') },
+        { mal: 'Mi nombre es… (siempre)', bien: 'Me llamo…', por: t('«Mi nombre es» es correcto pero formal; en la calle se dice «me llamo».', '«Mi nombre es» is correct but formal; on the street people say «me llamo».') },
+      ],
+      dialogo: [
+        d('Profe', '¿Cómo te llamas?', 'What is your name?'),
+        d('Tú', 'Me llamo Lucía. ¿Y tú?', 'My name is Lucía. And you?'),
+        d('Profe', 'Yo me llamo Andrés. ¿De dónde eres?', 'My name is Andrés. Where are you from?'),
+        d('Tú', 'Soy de Canadá, pero vivo en Londres.', 'I am from Canada, but I live in London.'),
+        d('Profe', '¿Cuántos años tienes?', 'How old are you?'),
+        d('Tú', 'Tengo treinta y cuatro años.', 'I am thirty-four years old.'),
+        d('Profe', '¿A qué te dedicas?', 'What do you do?'),
+        d('Tú', 'Soy enfermera. ¿Y tú?', 'I am a nurse. And you?'),
+        d('Profe', 'Soy profesor de español. ¿Por qué aprendes español?', 'I am a Spanish teacher. Why are you learning Spanish?'),
+        d('Tú', 'Porque quiero viajar por América Latina.', 'Because I want to travel around Latin America.'),
+        d('Profe', '¡Qué bien! Mucho gusto, Lucía.', 'Great! Nice to meet you, Lucía.'),
+        d('Tú', 'Igualmente. ¡Hasta luego!', 'Likewise. See you later!'),
+      ],
+      habla: [
+        t('Escucha a Lucía y di qué recuerdas de ella: nombre, país, edad, trabajo y por qué aprende español.', 'Listen to Lucía and say what you remember about her: name, country, age, job and why she is learning Spanish.'),
+        t('Completa la plantilla en voz alta con TUS datos: me llamo…, soy de…, vivo en…, tengo… años, soy…, aprendo español porque…, me gusta…', 'Fill in the template out loud with YOUR details: me llamo…, soy de…, vivo en…, tengo… años, soy…, aprendo español porque…, me gusta…'),
+        t('Entrevista: el profe te hace las preguntas del diálogo y tú respondes con tus datos y devuelves cada pregunta («¿y tú?»).', 'Interview: the teacher asks you the questions from the dialogue and you answer with your details and return each question («¿y tú?»).'),
+        t('Ahora preséntate de corrido, como Lucía, en un minuto como mínimo: diez frases tuyas, sin leer.', 'Now introduce yourself in one go, like Lucía, for at least one minute: ten sentences of your own, without reading.'),
       ],
     },
   ],
