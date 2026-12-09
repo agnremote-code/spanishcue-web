@@ -69,6 +69,14 @@ PR #325; check later ones in LECCIONES.md). A class has:
 
 Standard since 2026-12-08 (Ale: the flat vector covers «se ven horribles»):
 
+- **HARD RULE (Ale 2026-12-09, third time): a class is NEVER published with a
+  provisional cover.** No escenas SVG render, no vector stand-in, no "fix it
+  later". If Chrome on Ale's Mac is offline (or ChatGPT fails), HOLD the PR (do
+  not open it as ready / do not merge) and ask Ale in one line to turn Chrome on;
+  publish only once the ChatGPT cover is in. `tests/cover-art-chatgpt.test.mjs`
+  (in `npm test`) fails any flat stand-in in `scripts/covers/art/`; never weaken
+  it or add exceptions.
+
 - Made with **ChatGPT image generation** in Claude in Chrome on Ale's Mac (his
   logged-in chatgpt.com, a background tab in the Claude window, closed after).
   Canva `generate-image` only as fallback; NEVER hand-drawn SVG/HTML scenes, game
