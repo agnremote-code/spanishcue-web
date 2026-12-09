@@ -216,3 +216,91 @@ test('lint: a name after a colon is mid-sentence, and a digit gap gets its own m
   const digit = provableKey([item({ gaps: 'Son las [3] de la [tarde].' })], voices);
   assert.ok(digit.some(m => m.includes('«3» is written in digits')), String(digit));
 });
+
+// ------------------------------------------------------------------ BOARD-DECISION-008 Part B, condition 3.1(d)
+const manifestCheck = (args) => {
+  const run = spawnSync('python3', [SCRIPT, ...args, '--manifest-only'], { encoding: 'utf8' });
+  assert.equal(run.error, undefined);
+  let json = null;
+  try { json = JSON.parse(run.stdout); } catch { /* reported below */ }
+  assert.ok(json, `manifest output is JSON: ${run.stdout.slice(0, 300)} ${run.stderr.slice(0, 600)}`);
+  return { status: run.status, ...json };
+};
+const REAL_MANIFEST = JSON.parse(readFileSync('app/escucha-3d/audio-manifest.json', 'utf8'));
+const writeManifest = (clips) => {
+  const path = join(mkdtempSync(join(tmpdir(), 'provable-manifest-')), 'audio-manifest.json');
+  writeFileSync(path, JSON.stringify({ clips }));
+  return path;
+};
+const bodaKeys = () => Object.keys(REAL_MANIFEST.clips).filter(k => k.startsWith('boda/b1-'));
+
+test('Part B: the clip digest is one generator function, used by the generator and called (never copied) by the checker', () => {
+  const gen = readFileSync('scripts/generate-escucha-3d-audio.py', 'utf8');
+  assert.match(gen, /\ndef clip_digest\(level, item\):\n/);
+  assert.match(gen, /digest = clip_digest\(level, item\)\n/, 'main() uses the function');
+  assert.equal((gen.match(/RATE\[level\], item\['speakers'\], item\['lines'\]/g) || []).length, 1, 'the clip digest is computed in one place only');
+  const chk = readFileSync(SCRIPT, 'utf8');
+  assert.match(chk, /GEN\.clip_digest\(level, item\)/);
+  assert.doesNotMatch(chk, /hashlib|sha256/, 'the checker never re-implements the digest');
+});
+
+test('Part B: a level whose real clips match the manifest is current (boda B1 on main)', () => {
+  assert.ok(bodaKeys().length > 0);
+  const r = manifestCheck(['boda', 'B1']);
+  assert.equal(r.status, 0, JSON.stringify(r.stale));
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.stale, []);
+});
+
+test('Part B: a mismatched hash, a missing entry or an entry without a hash makes the level stale (fails closed)', () => {
+  const [first, second, third] = bodaKeys();
+  const clips = structuredClone(REAL_MANIFEST.clips);
+  clips[first] = { ...clips[first], hash: '0'.repeat(20) };
+  delete clips[second];
+  clips[third] = { ...clips[third] };
+  delete clips[third].hash;
+  const r = manifestCheck(['boda', 'B1', '--manifest', writeManifest(clips)]);
+  assert.equal(r.status, 1);
+  assert.equal(r.ok, false);
+  const by = Object.fromEntries(r.stale.map(s => [s.key, s.reason]));
+  assert.match(by[first], /^manifest hash 0{20} != generator digest [0-9a-f]{20}$/);
+  assert.equal(by[second], 'no manifest entry');
+  assert.equal(by[third], 'manifest entry has no hash');
+  assert.equal(r.stale.length, 3, 'only the three altered clips are listed');
+});
+
+test('Part B: an unreadable or empty manifest makes every clip stale', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'provable-manifest-'));
+  const broken = join(dir, 'broken.json');
+  writeFileSync(broken, '{not json');
+  const r = manifestCheck(['boda', 'B1', '--manifest', broken]);
+  assert.equal(r.status, 1);
+  assert.equal(r.stale.length, bodaKeys().length);
+  assert.ok(r.stale.every(s => s.reason.startsWith('manifest unreadable')));
+  const empty = manifestCheck(['boda', 'B1', '--manifest', writeManifest({})]);
+  assert.equal(empty.status, 1);
+  assert.ok(empty.stale.every(s => s.reason === 'no manifest entry'));
+  assert.ok(manifestCheck(['boda', 'B1', '--manifest', join(dir, 'missing.json')]).stale.length > 0);
+});
+
+test('Part B: the digest the checker expects is the generator\'s own (a VERSION bump makes every clip stale)', () => {
+  const out = py(`items = json.load(open('app/escucha-3d/content/boda/b1.json'))['items']
+before = chk.manifest_status('boda', 'B1', items)
+chk.GEN.VERSION += 1
+after = chk.manifest_status('boda', 'B1', items)
+print(json.dumps({'before': len(before), 'after': len(after), 'items': len(items)}))`);
+  assert.equal(out.before, 0);
+  assert.equal(out.after, out.items);
+});
+
+test('Part B: a stale clip makes the full run NOT VALID and the report lists it', () => {
+  const source = readFileSync(SCRIPT, 'utf8');
+  assert.match(source, /stale = manifest_status\(game, level, items, args\.manifest\)/);
+  assert.match(source, /report\['tool_valid'\] = \(report\['seeded'\]\['valid'\] and not stale\) if report\['seeded'\] else None/);
+  assert.match(source, /'manifest': \{'rule': 'BOARD-DECISION-008 Part B, condition 3\.1\(d\)', 'ok': not stale, 'stale': stale\}/);
+  const md = py(`r = {'game': 'g', 'level': 'B1', 'rule': 'r', 'code_sha': 'x', 'casting': 'c', 'models': ['m'], 'margin': 0.02, 'seeded': None, 'clips': [],
+     'tool_valid': None, 'all_pass': False, 'manifest': {'ok': False, 'stale': [{'key': 'g/b1-x', 'reason': 'no manifest entry'}]}}
+print(json.dumps(chk.markdown(r)))`);
+  assert.match(md, /NOT VALID, these clips are stale/);
+  assert.match(md, /- g\/b1-x: no manifest entry/);
+});
