@@ -139,6 +139,7 @@ export default function MaterialElePage() {
             <Link href="/clases-de-espanol-listas-para-dar">Clases de español listas para enseñar</Link>
             <Link href="/mejor-material-para-profesores-de-ele">El mejor material ELE según cómo das clase</Link>
             <Link href="/clases-de-espanol-en-3d">Clases de español en 3D</Link>
+            <Link href="/material-interactivo-subjuntivo-b1-b2">Material interactivo para el subjuntivo B1-B2</Link>
             <Link href="/que-es-spanishcue">Qué es SpanishCue</Link>
             <Link href="/alternativa-a-profedeele">Alternativa a ProfeDeELE: comparación</Link>
             <Link href="/comparativas">Comparativas: Twinkl, TpT, Wordwall y más</Link>
