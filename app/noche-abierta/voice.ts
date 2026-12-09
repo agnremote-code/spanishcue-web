@@ -7,6 +7,8 @@
 // read; the questions for the learner are never spoken. Bilingual lines read
 // their Spanish half only. Off with the «Voces» switch (kept per device).
 import { BI_BREAK } from './bilingual.mjs';
+// macOS novelty voices (Eddy, Flo, Grandpa…) sound robotic and English: never use them (Ale 2026-12-09).
+const NOVELTY_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|espeak)/i;
 
 export const VOICE_KEY = 'spanishcue:noche-abierta:voces';
 export type Speaker = { body?: string | null; level?: string };
@@ -28,7 +30,7 @@ function spanishVoice(gender: 'm' | 'f' | null): SpeechSynthesisVoice | null {
   const synth = synthOf();
   if (!synth) return null;
   if (!warmed) { warmed = true; synth.addEventListener('voiceschanged', () => { /* the list fills in; the next line reads it */ }); }
-  const voices = synth.getVoices().filter(voice => /^es([-_]|$)/i.test(voice.lang));
+  const voices = synth.getVoices().filter(voice => /^es([-_]|$)/i.test(voice.lang) && !NOVELTY_VOICE.test(voice.name));
   if (!voices.length) return null;
   const order = ['es-ar', 'es-mx', 'es-es', 'es-us', 'es-co', 'es-cl', 'es-pe', 'es-uy', 'es-ve'];
   const rank = (voice: SpeechSynthesisVoice) => { const at = order.indexOf(voice.lang.toLowerCase().replace('_', '-')); return at < 0 ? order.length : at; };

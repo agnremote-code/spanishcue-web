@@ -25,6 +25,8 @@ import { GAMES } from '../escucha-3d/games.mjs';
 import type { Pose } from './World3D';
 import type { TiziaGesture, TiziaMood } from './tizia3d';
 import './hr.css';
+// macOS novelty voices (Eddy, Flo, Grandpa…) sound robotic and English: never use them (Ale 2026-12-09).
+const NOVELTY_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|espeak)/i;
 
 const World3D = dynamic(() => import('./World3D'), { ssr: false, loading: () => <div className="hr-loading">Abriendo las puertas de Caos y Asociados…</div> });
 
@@ -48,7 +50,7 @@ function speak(text: string, rate: number, on: boolean) {
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text.replace(/^[A-ZÁÉÍÓÚ][a-záéíóú]+: /, ''));
     u.lang = 'es-ES'; u.rate = rate;
-    const voice = window.speechSynthesis.getVoices().find(v => v.lang?.startsWith('es'));
+    const voice = window.speechSynthesis.getVoices().find(v => v.lang?.startsWith('es') && !NOVELTY_VOICE.test(v.name));
     if (voice) u.voice = voice;
     window.speechSynthesis.speak(u);
   } catch { /* no voice available */ }

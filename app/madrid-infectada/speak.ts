@@ -1,3 +1,5 @@
+// macOS novelty voices (Eddy, Flo, Grandpa…) sound robotic and English: never use them (Ale 2026-12-09).
+const NOVELTY_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|espeak)/i;
 // Madrid infectada · the scene read aloud by the browser's voice, line by
 // line, with the line being read highlighted. Peninsular voices (es-ES) are
 // preferred; women and men get a different voice or pitch when the browser
@@ -8,7 +10,7 @@ const synth = () => (typeof window !== 'undefined' && 'speechSynthesis' in windo
 export const canSpeak = () => Boolean(synth());
 
 function pickVoice(gender: 'f' | 'm' | null) {
-  const voices = synth()?.getVoices() ?? [];
+  const voices = (synth()?.getVoices() ?? []).filter(v => !NOVELTY_VOICE.test(v.name));
   const spain = voices.filter(v => /^es[-_]ES/i.test(v.lang));
   const spanish = spain.length ? spain : voices.filter(v => /^es/i.test(v.lang));
   if (!spanish.length) return null;
