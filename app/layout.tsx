@@ -1,5 +1,7 @@
 import DayPassBanner from "./pase/DayPassBanner";
 import FichaPassBar from "./marketing/FichaPassBar";
+import PromoStickyBar from "./marketing/PromoStickyBar";
+import SiteExitOffer from "./marketing/SiteExitOffer";
 import { FICHA_PASS_PATHS } from "./marketing/ficha-pass-paths";
 import { dayPassExpiresFromHeaders, serverNowSeconds } from "./day-pass-headers";
 import type { Metadata } from "next";
@@ -135,6 +137,9 @@ export default async function RootLayout({
           {freeVersionBar && <FreeVersionBar />}
           {children}
           {!fullAccess && FICHA_PASS_PATHS.test(pathname) && <FichaPassBar />}
+          {/* Owner 2026-12-09 «más CTA para no suscriptos»: bottom offer bar + one leaving offer per session on every browsing page (conjugator included), never for PRO or an active day pass. */}
+          {freeVersionBar && !dayPassExpires && <PromoStickyBar />}
+          {freeVersionBar && !dayPassExpires && <SiteExitOffer />}
           {dayPassExpires && <DayPassBanner expiresAt={dayPassExpires} serverNow={serverNowSeconds()} />}
           {!fullAccess && (freeLesson || pathname === "/" || pathname === "/sistema-verbal" || pathname === "/choose-conversation") && <ProDiscovery signedIn={signedIn} />}
           <LessonReportRoutes lessons={reportLessons} signedIn={signedIn} />
