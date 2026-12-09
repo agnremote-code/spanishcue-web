@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale asked on 2026-12-09 (thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA8eh591orCwxNrqeik8Ys3t) to fix «Habla ya 1 · Presentarte» before his class: new «Todo junto» stop and chain-introduction tasks, bilingual under the EN toggle. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Say hello, ask «¿cómo estás?» and answer when the teacher asks you: say how you are and why (three sentences)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You walk into a shop, a hotel and a party: greet in each place and say goodbye when you leave."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: hello + «me llamo…» + spell your surname + «mucho gusto»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: greeting + name + where you are from + where you live. Without looking."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: greeting + name + origin + where you live + your age."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: everything so far + your family (who you live with, children, partner or pet)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: everything so far + what you do and where you work or study."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Chain introduction: everything so far + why you are learning Spanish + two things you like."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Full introduction: everything so far + your trip. That is your whole introduction now, 60 to 90 seconds."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "All together: your introduction"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Listen to a full introduction, fill in the template with your details and answer the interview."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is Lucía Bennett. It is spelt: B, E, N, N, E, T, T."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from Canada, from Toronto, but I live in London."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am married and I have a five-year-old daughter."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a nurse. I work in a hospital."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because I want to travel around Latin America."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like cooking, music and the beach."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am on holiday. It is my first time in Mexico and I am staying two weeks."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I speak English, French and a little Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Now you: Me llamo… Soy de… Vivo en… Tengo… años."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a… / I work at… I am learning Spanish because… I like…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Age goes with «tener», never with «ser»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "You do not say «un / una» with a job."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«Mi nombre es» is correct but formal; on the street people say «me llamo»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Listen to Lucía and say what you remember about her: name, country, age, job and why she is learning Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Fill in the template out loud with YOUR details: me llamo…, soy de…, vivo en…, tengo… años, soy…, aprendo español porque…, me gusta…"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Interview: the teacher asks you the questions from the dialogue and you answer with your details and return each question («¿y tú?»)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Now introduce yourself in one go, like Lucía, for at least one minute: ten sentences of your own, without reading."
+    }
+  ]
+}
