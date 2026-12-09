@@ -514,9 +514,9 @@ export const guiaPages: GuiaPage[] = [
   {
     slug: "ejercicios-ele-con-soluciones",
     path: `${GUIAS_PATH}/ejercicios-ele-con-soluciones`,
-    title: `Ejercicios ELE con soluciones: ${exercises} gratis por nivel y tema`,
+    title: `Ejercicios ELE con soluciones: ${exercises} ejercicios gratis por nivel y tema`,
     description:
-      "Gratis y sin registro: ejercicios ELE con soluciones por nivel y por tema (ser y estar, pasados, subjuntivo, por y para) y tres formas de corregirlos en clase.",
+      "Ejercicios ELE con soluciones, gratis y sin registro: por nivel y por tema (ser y estar, pasados, subjuntivo, por y para…), con tres formas de corregirlos en clase.",
     h1: "Ejercicios ELE con soluciones: por nivel, por tema y listos para corregir en clase",
     kicker: "Guía para profesores de ELE",
     intro:
