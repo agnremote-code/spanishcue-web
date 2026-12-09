@@ -25,6 +25,7 @@ for (const b of c.bloques) {
     if (p.tipo === 'pais') for (const x of b.nacionalidades ?? []) { add(`Soy de ${x.pais}. Soy ${x.el}.`, 'm'); add(`Soy de ${x.pais}. Soy ${x.ella}.`); }
   }
 }
+for (const p of c.pasos ?? []) { add(p.pregunta.es); for (const e of p.ejemplos) add(e); }
 for (const q of c.ruleta?.preguntas ?? []) add(q.es);
 for (const q of c.desafio.preguntas) add(q.es);
 add(c.despedida?.es);

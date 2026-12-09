@@ -11,12 +11,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
 import { avance, letras, lineasDe, presentacion, LETTERS, type Raw } from './arma';
-import { numberWord, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
+import { numberWord, type Paso, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
 import '../clasicas.css';
 import './habla-ya.css';
 
 type Slide =
   | { kind: 'portada' }
+  | { kind: 'paso'; paso: number }
   | { kind: 'frases' | 'dialogo' | 'ojo' | 'arma' | 'habla' | 'numeros'; bloque: number }
   | { kind: 'presentacion' } | { kind: 'ruleta' } | { kind: 'roleplay' } | { kind: 'desafio' } | { kind: 'resumen' };
 
@@ -345,6 +346,26 @@ function Desafio({ content, en, mine }: { content: HablaYaContent; en: boolean; 
   </div>;
 }
 
+/** «Paso a paso»: the big question, the pattern with a blank, two examples, and the introduction growing below. */
+function PasoSlide({ pasos, i, en }: { pasos: Paso[]; i: number; en: boolean }) {
+  const final = i >= pasos.length;
+  const p = pasos[Math.min(i, pasos.length - 1)];
+  return <div className="hy-panel hy-paso">
+    <p className="hy-tag">{final ? 'Todo junto' : `Preséntate · paso ${i + 1} de ${pasos.length}`}</p>
+    {final
+      ? <h2 className="hy-paso-q">¡Ahora preséntate entero!{en && <small className="hy-en" lang="en">Now introduce yourself, all of it!</small>}</h2>
+      : <>
+        <h2 className="hy-paso-q"><Say text={p.pregunta.es} /> {p.pregunta.es}{en && <small className="hy-en" lang="en">{p.pregunta.en}</small>}</h2>
+        <p className="hy-paso-model">{p.modelo}{en && <small className="hy-en" lang="en">{p.en}</small>}</p>
+        <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
+      </>}
+    <div className={`hy-paso-mine${final ? ' is-final' : ''}`}>
+      <p className="hy-kicker">Mi presentación</p>
+      <p>{pasos.slice(0, final ? pasos.length : i + 1).map((x, k) => <span key={x.modelo} className={!final && k === i ? 'is-new' : ''}>{x.modelo} </span>)}</p>
+    </div>
+  </div>;
+}
+
 function Panel({ tag, title, children, en, sub }: { tag: string; title: Bi; children: ReactNode; en: boolean; sub?: Bi }) {
   return <div className="hy-panel">
     <p className="hy-tag">{tag}</p>
@@ -368,6 +389,8 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
 
   const slides = useMemo<Slide[]>(() => {
     const out: Slide[] = [{ kind: 'portada' }];
+    (content.pasos ?? []).forEach((_, i) => out.push({ kind: 'paso', paso: i }));
+    if (content.pasos?.length) out.push({ kind: 'paso', paso: content.pasos.length });
     content.bloques.forEach((b, i) => {
       out.push({ kind: 'frases', bloque: i });
       if (b.dialogo?.length) out.push({ kind: 'dialogo', bloque: i });
@@ -380,7 +403,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
     if (content.ruleta?.preguntas.length) out.push({ kind: 'ruleta' });
     out.push({ kind: 'roleplay' }, { kind: 'desafio' }, { kind: 'resumen' });
     return out;
-  }, [content.bloques, content.ruleta]);
+  }, [content.bloques, content.ruleta, content.pasos]);
 
   const go = useCallback((next: number) => setAt(Math.max(0, Math.min(slides.length - 1, next))), [slides.length]);
   useEffect(() => {
@@ -397,7 +420,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
   const current = slides[at];
   // The passport: one stamp per block, then «Roleplay» and «Desafío».
   const stops = [...content.bloques.map((b) => ({ icon: b.icon, label: b.titulo.es })), { icon: '🎭', label: 'Roleplay' }, { icon: '🏁', label: 'Desafío' }];
-  const stopOf = (s: Slide) => ('bloque' in s ? s.bloque : s.kind === 'portada' ? -1 : s.kind === 'desafio' || s.kind === 'resumen' ? content.bloques.length + 1 : content.bloques.length);
+  const stopOf = (s: Slide) => ('bloque' in s ? s.bloque : s.kind === 'portada' || s.kind === 'paso' ? -1 : s.kind === 'desafio' || s.kind === 'resumen' ? content.bloques.length + 1 : content.bloques.length);
   const currentStop = stopOf(current);
   const firstSlideOf = (stop: number) => slides.findIndex((s) => stopOf(s) === stop);
 
@@ -434,6 +457,8 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
             <ul>{content.logros.map((l, k) => <li key={l.es}><span className="hy-mini-stamp">{stops[k]?.icon ?? '✓'}</span><T v={l} en={en} /></li>)}</ul>
           </div>
         </div>;
+      case 'paso':
+        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>

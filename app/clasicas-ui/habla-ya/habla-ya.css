@@ -260,3 +260,16 @@
 .hy .hy-passport.is-many .hy-stop{flex:0 0 auto;padding:6px}
 .hy .hy-passport.is-many .hy-stop:not(.is-here) .hy-stop-label{display:none}
 .hy .hy-passport.is-many .hy-stop.is-here{padding-right:14px}
+
+/* «Paso a paso» (2026-12-09): one big question, the pattern, the introduction growing. */
+.hy .hy-paso { display: flex; flex-direction: column; gap: 1rem; }
+.hy .hy-paso-q { margin: 0; font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.1; font-weight: 800; display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.hy .hy-paso-q .hy-en { flex-basis: 100%; font-size: 1.1rem; }
+.hy .hy-paso-model { margin: 0; font-size: clamp(1.5rem, 3.2vw, 2.3rem); font-weight: 700; color: var(--cx-accent, #e8505b); }
+.hy .hy-paso-model .hy-en { display: block; font-size: 1rem; color: inherit; opacity: .7; }
+.hy .hy-paso-ej { list-style: none; margin: 0; padding: 0; display: flex; gap: .6rem 1.4rem; flex-wrap: wrap; font-size: 1.15rem; opacity: .85; }
+.hy .hy-paso-ej li { display: flex; align-items: center; gap: .4rem; }
+.hy .hy-paso-mine { margin-top: auto; padding: 1rem 1.2rem; border-radius: 16px; background: color-mix(in srgb, var(--cx-accent, #e8505b) 9%, white); border: 2px solid color-mix(in srgb, var(--cx-accent, #e8505b) 30%, white); }
+.hy .hy-paso-mine p:last-child { margin: .3rem 0 0; font-size: 1.15rem; line-height: 1.6; }
+.hy .hy-paso-mine .is-new { font-weight: 800; color: var(--cx-accent, #e8505b); }
+.hy .hy-paso-mine.is-final p:last-child { font-size: clamp(1.25rem, 2.4vw, 1.7rem); }

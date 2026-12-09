@@ -33,6 +33,22 @@ export const CONTENT = {
     t('Salvarme cuando no entiendo', 'Get by when I do not understand'),
   ],
 
+  // «Paso a paso» (Ale 2026-12-09): the core of the class. The teacher asks the big question,
+  // the student answers with the pattern, and his introduction grows one line per screen.
+  pasos: [
+    { pregunta: t('¡Hola! ¿Qué tal?', 'Hi! How are you?'), modelo: '¡Hola! Buenos días / Buenas tardes / Buenas noches.', en: 'Hi! Good morning / Good afternoon / Good evening.', ejemplos: ['¡Hola! Buenas tardes.', '¡Hola! Buenas noches.'] },
+    { pregunta: t('¿Cómo te llamas?', 'What is your name?'), modelo: 'Me llamo ______.', en: 'My name is ______.', ejemplos: ['Me llamo Lucía.', 'Me llamo John Smith.'] },
+    { pregunta: t('¿De dónde eres?', 'Where are you from?'), modelo: 'Soy de ______.', en: 'I am from ______.', ejemplos: ['Soy de Canadá.', 'Soy de Estados Unidos, de Texas.'] },
+    { pregunta: t('¿Dónde vives?', 'Where do you live?'), modelo: 'Vivo en ______.', en: 'I live in ______.', ejemplos: ['Vivo en Londres.', 'Vivo en Chicago.'] },
+    { pregunta: t('¿Cuántos años tienes?', 'How old are you?'), modelo: 'Tengo ______ años.', en: 'I am ______ years old.', ejemplos: ['Tengo treinta y cuatro años.', 'Tengo veinticinco años.'] },
+    { pregunta: t('¿Tienes familia? ¿Hijos? ¿Pareja?', 'Do you have family? Children? A partner?'), modelo: 'Estoy casado / casada. Tengo ______ hijos.', en: 'I am married. I have ______ children.', ejemplos: ['Estoy casada y tengo una hija.', 'Estoy soltero. No tengo hijos.'] },
+    { pregunta: t('¿A qué te dedicas?', 'What do you do?'), modelo: 'Soy ______. Trabajo en ______.', en: 'I am a ______. I work at ______.', ejemplos: ['Soy enfermera. Trabajo en un hospital.', 'Soy ingeniero. Trabajo en una empresa.'] },
+    { pregunta: t('¿Qué idiomas hablas?', 'What languages do you speak?'), modelo: 'Hablo ______ y un poco de español.', en: 'I speak ______ and a little Spanish.', ejemplos: ['Hablo inglés y un poco de español.', 'Hablo inglés, francés y un poco de español.'] },
+    { pregunta: t('¿Por qué aprendes español?', 'Why are you learning Spanish?'), modelo: 'Aprendo español porque ______.', en: 'I am learning Spanish because ______.', ejemplos: ['Aprendo español porque quiero viajar.', 'Aprendo español porque mi pareja es mexicana.'] },
+    { pregunta: t('¿Qué te gusta hacer?', 'What do you like doing?'), modelo: 'Me gusta ______ y ______.', en: 'I like ______ and ______.', ejemplos: ['Me gusta cocinar y leer.', 'Me gusta el fútbol y la música.'] },
+    { pregunta: t('¡Mucho gusto!', 'Nice to meet you!'), modelo: '¡Mucho gusto! Hasta luego.', en: 'Nice to meet you! See you later.', ejemplos: ['¡Mucho gusto! Hasta luego.', 'Igualmente. ¡Chao!'] },
+  ],
+
   bloques: [
     {
       id: 'saludar', icon: '👋',
