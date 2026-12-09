@@ -11,10 +11,9 @@ import {trackMarketingEvent} from './analytics';
  *  one on /pricing, with its real monthly equivalent and the founder close while it is open. */
 export default function FreeVersionBar(){
  const {locale}=useI18n();const es=locale==='es';
- const now=Date.now();
- const annual=annualCentsAt(now);
+ const annual=annualCentsAt();
  const perMonth=Math.round(annual/12);
- const founder=founderPriceOpen(now);
+ const founder=founderPriceOpen();
  const lead=es
   ?(founder?` · Precio fundador hasta el ${founderClosesLabel()}.`:' · Prueba las clases marcadas FREE.')
   :(founder?' · Founder price until Dec 15.':' · Try the lessons marked FREE.');
