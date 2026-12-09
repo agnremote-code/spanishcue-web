@@ -8,10 +8,11 @@
 // student really reaches by the end. Each class is a passport: every block is a
 // stop that gets stamped; the class ends with role-plays and a timed challenge
 // where the student completes the mission alone.
+import { createPortal } from 'react-dom';
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
 import { avance, letras, lineasDe, presentacion, LETTERS, type Raw } from './arma';
-import { numberWord, type Paso, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
+import { ageWord, numberWord, type Paso, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
 import '../clasicas.css';
 import './habla-ya.css';
 
@@ -347,7 +348,40 @@ function Desafio({ content, en, mine }: { content: HablaYaContent; en: boolean; 
 }
 
 /** «Paso a paso»: the big question, the pattern with a blank, two examples, and the introduction growing below. */
-function PasoSlide({ pasos, i, en }: { pasos: Paso[]; i: number; en: boolean }) {
+/** 0–100 chart: click a number and it pops up big, spelt out and spoken. */
+function TablaNumeros({ numeros }: { numeros: NonNullable<Bloque['numeros']> }) {
+  const [n, setN] = useState<number | null>(null);
+  const open = (v: number) => { const x = Math.max(0, Math.min(100, v)); setN(x); speak(numberWord(x, numeros)); };
+  useEffect(() => {
+    if (n === null) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setN(null);
+      if (e.key === 'ArrowRight') { e.preventDefault(); e.stopPropagation(); open(n + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); e.stopPropagation(); open(n - 1); }
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  });
+  return <div className="hy-tabla">
+    <div className="hy-tabla-grid">{Array.from({ length: 101 }, (_, k) => <button type="button" key={k} className={k % 10 === 0 ? 'is-ten' : ''} onClick={() => open(k)}>{k}</button>)}</div>
+    {n !== null && typeof document !== 'undefined' && createPortal(<div className="hy-tabla-pop" role="dialog" aria-modal="true" onClick={(e) => { if (e.target === e.currentTarget) setN(null); }}>
+      <div className="hy-tabla-card">
+        <b>{n}</b>
+        <p className="hy-tabla-word">{numberWord(n, numeros)}</p>
+        <p className="hy-tabla-age">Tengo {ageWord(n, numeros)} años.</p>
+        <div className="hy-tabla-row">
+          <button type="button" className="hy-btn is-ghost" onClick={() => open(n - 1)}>←</button>
+          <button type="button" className="hy-btn" onClick={() => speak(numberWord(n, numeros))}>🔊 Otra vez</button>
+          <button type="button" className="hy-btn is-ghost" onClick={() => speak(`Tengo ${ageWord(n, numeros)} años.`)}>🔊 Tengo… años</button>
+          <button type="button" className="hy-btn is-ghost" onClick={() => open(n + 1)}>→</button>
+          <button type="button" className="hy-btn is-ghost" onClick={() => setN(null)}>Cerrar ✕</button>
+        </div>
+      </div>
+    </div>, document.querySelector('main.hy') ?? document.body)}
+  </div>;
+}
+
+function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros'] }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
   return <div className="hy-panel hy-paso">
@@ -358,6 +392,7 @@ function PasoSlide({ pasos, i, en }: { pasos: Paso[]; i: number; en: boolean }) 
         <h2 className="hy-paso-q"><Say text={p.pregunta.es} /> {p.pregunta.es}{en && <small className="hy-en" lang="en">{p.pregunta.en}</small>}</h2>
         <p className="hy-paso-model">{p.modelo}{en && <small className="hy-en" lang="en">{p.en}</small>}</p>
         <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
+        {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
       </>}
     <div className={`hy-paso-mine${final ? ' is-final' : ''}`}>
       <p className="hy-kicker">Mi presentación</p>
@@ -458,7 +493,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
           </div>
         </div>;
       case 'paso':
-        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} />;
+        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>
