@@ -20,8 +20,46 @@ import { paddleConfig, paddleReady } from "../paddle-config";
 import FounderAccessForm from "../acceso/FounderAccessForm";
 import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
 import ArsPrice from "../marketing/ArsPrice";
+import { serializeJsonLd } from "../growth/schema";
 
 export const dynamic = "force-dynamic";
+
+/** Product + Offer structured data for the prices the checkout charges right now (server clock), so search
+ * engines and AI assistants quote SpanishCue PRO with the live monthly and annual amounts. Only emitted while
+ * card checkout is live; amounts come from site-facts, never typed by hand. No ratings are declared. */
+function pricingJsonLd(annualCents: number) {
+  const url = "https://spanishcue.com/pricing";
+  const returnPolicy = {
+    "@type": "MerchantReturnPolicy",
+    returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+    merchantReturnDays: 30,
+    refundType: "https://schema.org/FullRefund",
+    returnFees: "https://schema.org/FreeReturn",
+  };
+  const price = (cents: number) => (cents / 100).toFixed(2);
+  const offer = (name: string, cents: number, unit: string, duration: string) => ({
+    "@type": "Offer",
+    name,
+    price: price(cents),
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    url,
+    hasMerchantReturnPolicy: returnPolicy,
+    priceSpecification: { "@type": "UnitPriceSpecification", price: price(cents), priceCurrency: "USD", unitText: unit, billingDuration: duration },
+  });
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${url}#product`,
+    name: "SpanishCue PRO",
+    brand: { "@type": "Brand", name: "SpanishCue" },
+    url,
+    image: socialPreviewUrl,
+    description: `Acceso completo a las ${SITE_CLASS_COUNT} clases de español interactivas de SpanishCue, de A1 a C2, para profesores de español: gramática, conversación, escucha, mundos 3D y clases nuevas cada semana.`,
+    offers: [offer("SpanishCue PRO anual", annualCents, "año", "P1Y"), offer("SpanishCue PRO mensual", MONTHLY_CENTS, "mes", "P1M")],
+  };
+}
+
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = localeFromHeaders(await headers());
@@ -71,6 +109,7 @@ export default async function PricingPage() {
   const conversationCta = { href: "/demo/noche-abierta", labelKey: "nav.viewLesson" as const, event: "cta_click" as const, intent: "view_lesson" as const };
 
   return <main className="pricing-page" id="main-content">
+    {cardCheckoutLive && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(pricingJsonLd(annualCents)) }} />}
     <a className="skip-link" href="#pricing-title">{es ? "Saltar al contenido" : "Skip to content"}</a>
     <header className="pricing-nav"><Link href="/" aria-label="SPANISHCUE"><SpanishCueBrand variant="compact" tone="light" /></Link><nav aria-label={es ? "Navegación principal" : "Main navigation"}><Link href="/">← {es ? "Biblioteca" : "Library"}</Link><LanguageSwitcher className="page-language" /></nav></header>
     <section className="pricing-intro" aria-labelledby="pricing-title">
