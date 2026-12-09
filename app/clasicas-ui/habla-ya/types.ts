@@ -25,7 +25,10 @@ export type Bloque = {
   numeros?: { base: string[]; decenas: Record<string, string>; centenas?: Record<string, string>; reglas: Bi[]; max?: number; inicial?: number; step?: number };
 };
 export type Roleplay = { id: string; icon: string; titulo: Bi; escena: Bi; profe: Bi; pasos: Bi[] };
+/** «Paso a paso» (Ale 2026-12-09): one big question per screen, the answer pattern with a blank and the introduction growing below. */
+export type Paso = { pregunta: Bi; modelo: string; en: string; ejemplos: string[] };
 export type HablaYaContent = {
+  pasos?: Paso[];
   serie: Bi; numero: number; titulo: Bi; lema: Bi; mision: Bi; paraQuien: Bi; logros: Bi[];
   bloques: Bloque[]; roleplays: Roleplay[]; despedida?: Bi;
   /** Titles of the slide that gathers the student's own lines («Tu presentación», «Tu pedido»…). */

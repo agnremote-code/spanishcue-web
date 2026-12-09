@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale asked on 2026-12-09 (thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA8eh591orCwxNrqeik8Ys3t) to fix «Habla ya 1 · Presentarte» before his class: new «Todo junto» stop and chain-introduction tasks, bilingual under the EN toggle. This manifest approves only the exact English literals listed below.",
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale asked on 2026-12-09 (thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA8eh591orCwxNrqeik8Ys3t) to fix «Habla ya 1 · Presentarte» before his class: new «Todo junto» stop and chain-introduction tasks, bilingual under the EN toggle. This manifest approves only the exact English literals listed below. Also the «Paso a paso» screens added the same day at Ale's request («necesitan presentarse, punto»).",
   "additions": [
     {
       "path": "app/habla-ya-presentarte/content/index.mjs",
@@ -113,6 +113,62 @@
     {
       "path": "app/habla-ya-presentarte/content/index.mjs",
       "text": "Now introduce yourself in one go, like Lucía, for at least one minute: ten sentences of your own, without reading."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! How are you?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hi! Good morning / Good afternoon / Good evening."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live in ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am ______ years old."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you have family? Children? A partner?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am married. I have ______ children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a ______. I work at ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What languages do you speak?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I speak ______ and a little Spanish."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am learning Spanish because ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like ______ and ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Nice to meet you!"
     }
   ]
 }
