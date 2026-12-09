@@ -121,6 +121,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   ...["/legal", "/subscription-terms", "/refunds"].map((path) => ({ path, priority: 0.2, changeFrequency: "yearly" as Frequency })),
   { path: "/clases-de-espanol-en-3d", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mejor-material-para-profesores-de-ele", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/material-interactivo-subjuntivo-b1-b2", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-09" },
   ...guiaPages.map((page) => ({ path: page.path, priority: 0.85, changeFrequency: "monthly" as Frequency })),
   ...elePages.map((page) => ({ path: page.path, priority: page.kind === "level" ? 0.85 : 0.8, changeFrequency: "monthly" as Frequency })),
   ...temaGroups.map((group) => ({ path: group.path, priority: 0.85, changeFrequency: "weekly" as Frequency })),

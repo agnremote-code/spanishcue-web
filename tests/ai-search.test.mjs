@@ -68,7 +68,7 @@ test('the 2026-12-02 answer pages (entity, 3D, best material) are indexed, short
  const {build}=await import('esbuild');
  const r2=await build({stdin:{contents:'export {isEdgeCacheablePath,isEnglishDefaultPath,isSearchPrivatePath} from "./app/seo.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {llmsTxt} from "./app/llms.ts";',resolveDir:process.cwd(),loader:'ts'},bundle:true,write:false,format:'esm',platform:'node'});
  const s=await import('data:text/javascript;base64,'+Buffer.from(r2.outputFiles[0].text).toString('base64'));
- for(const path of ['/que-es-spanishcue','/clases-de-espanol-en-3d','/mejor-material-para-profesores-de-ele']){
+ for(const path of ['/que-es-spanishcue','/clases-de-espanol-en-3d','/mejor-material-para-profesores-de-ele','/material-interactivo-subjuntivo-b1-b2']){
   assert.ok(s.sitemap().some(x=>x.url==='https://spanishcue.com'+path),path);
   assert.ok(s.llmsTxt().includes('https://spanishcue.com'+path),path);
   assert.equal(s.isEdgeCacheablePath(path),true,path);assert.equal(s.isEnglishDefaultPath(path),false,path);assert.equal(s.isSearchPrivatePath(path),false,path);

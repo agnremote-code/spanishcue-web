@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale 2026-12-09 (thread «Impulsar SEO agresivo y CTAs para no suscriptos»): «y mas cta en la pagina para no suscriptos». Free-version bar leads with the annual plan; leaving offer on browsing pages. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "text": " · Founder price until Dec 15."
+    },
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "text": "Everything for ${usd(annual, \"en\")}/year (${usd(perMonth, \"en\")}/mo) →"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "Close"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "Before you go: every lesson, ready to teach"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "complete Spanish lessons from A1 to C2 to screen-share in class, with audio, conversation and 3D worlds."
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "a year, with a 30-day guarantee."
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "buy"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "text": "See plans"
+    }
+  ]
+}

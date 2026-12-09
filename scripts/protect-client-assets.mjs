@@ -98,6 +98,7 @@ const publicRoots = new Set([
   "app/marketing/FreeVersionBar.tsx",
   // Fixed offer bar at the bottom of the public SEO pages: copy and a /pricing link only.
   "app/marketing/PromoStickyBar.tsx",
+  "app/marketing/SiteExitOffer.tsx",
   // Material ELE share card (copy HTML / link) on public topic and activity pages.
   "app/material-ele/ShareSnippet.tsx",
   "app/immersive/PremiumPanel.tsx",

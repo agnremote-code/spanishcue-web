@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { SpanishCueFooter } from "../SpanishCueBrand";
 import EmailGiftPopup from "../newsletter/EmailGiftPopup";
-import PromoStickyBar from "../marketing/PromoStickyBar";
 import { promoWeekActive } from "../promo-config";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels, type ConversationLevel } from "./conversation-levels";
 import type { LessonCardData } from "./lessons";
@@ -145,7 +144,6 @@ export function GrowthFooter({ emailGift = true }: { emailGift?: boolean } = {})
     <div className={styles.footerWrap}>
       <SpanishCueFooter />
       {emailGift && <EmailGiftPopup />}
-      <PromoStickyBar />
     </div>
   );
 }
