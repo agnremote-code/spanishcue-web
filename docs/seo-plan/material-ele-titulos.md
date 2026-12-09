@@ -20,3 +20,6 @@ Estos temas ya enlazan a sus clases con las tarjetas de clase de la página, as�
 Copy en app/material-ele/seo-rewrites.ts (entradas marcadas «titles: tanda material-ele») y en app/material-ele/guias.ts para la guía de ejercicios. Títulos de 55 a 58 caracteres; metas de 149 a 155.
 
 **Medición:** el 9/12, junto con las 18 fichas, comparando CTR y clics de los 7 días desde el deploy contra los 7 anteriores, con las páginas de control al lado.
+
+## Resultado a 7 días (9/12/2026) y reversión
+GSC (Windsor), 24–30/11 contra 2–6/12 (los datos llegan hasta el 6/12): las 8 páginas pasaron de 37 clics / 559 impresiones (CTR 6,6 %) a 9 / 347 (CTR 2,6 %). Los controles quedaron iguales (10,6 % → 10,1 %) y el resto de /material-ele bajó poco (8,3 % → 7,4 %). En /material-ele/futuro, con el puesto estable (≈7–9), el CTR cayó de 8,5 % a 4,4 %. La fórmula «gratis + cuenta gratis/PRO» no ganó: se vuelve al título y la meta anteriores en las 8 páginas, y no se aplica a la tanda siguiente.
