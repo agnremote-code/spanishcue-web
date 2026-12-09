@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-09 (Wednesday 3D routine): run started 02:10Z, plan items W50-2/W50-3** (branch `claude/wed-3d-20261209`, base main `09734f95`). Tue 12-08 records were in **draft #720, never marked ready** (lock busy); merged unchanged into this branch so they reach main with this PR. Mon 12-07 still has no marker. Subscription usage: **UNKNOWN**.
 - **2026-12-08 (Tuesday SEO routine): PR #717** (branch `claude/seo-tuesday-2026-12-08`, base main `f4a4c5ab`). Run-start marker pushed at 02:09Z (W50 item 0). Mon 12-07: **no marker** (no Monday board branch or PR found, VERIFIED from the PR list and remote branches). Subscription usage: **UNKNOWN**.
   - **Fri 12-04 records (W50 item 0):** they sat in draft #706 (reviewed, left draft while the merge lock was busy). This run merged that branch unchanged into #717 (`git merge`, no conflict), so they reach main with this PR; GitHub marks #706 merged once its head is on main (`ci-automerge.yml` uses merge commits).
   - **W50 item 5: DONE.**
