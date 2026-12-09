@@ -224,6 +224,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/refugio-de-montana-english-additions-20261207.json',
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
+  'docs/audits/habla-ya-presentarte-todo-junto-english-additions-20261209.json',
   'docs/audits/vivir-en-la-ciudad-english-additions-20261208.json',
   'docs/audits/si-pudiera-volver-atras-english-additions-20261209.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
