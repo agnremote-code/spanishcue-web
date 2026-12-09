@@ -334,7 +334,7 @@ export const growthGuias: GuiaPage[] = [
         title: "Qué hacer cuando el alumno ya decidió irse",
         blocks: [
           { type: "p", text: "A veces las señales llegan tarde y el alumno escribe para despedirse. No insistas ni ofrezcas un descuento de inmediato: pregunta, con curiosidad real, qué le habría hecho seguir. La respuesta te sirve para los alumnos que vienen, y muchas veces abre una puerta: un alumno que se iba por falta de tiempo acepta una clase cada dos semanas, y uno que se aburría acepta probar un formato distinto durante un mes." },
-          { type: "p", text: "Si se va igual, despídete bien. Ofrécele dejar la puerta abierta, dale un resumen de lo que logró en este tiempo y una recomendación concreta para seguir solo (una serie, un pódcast, un ejercicio semanal). Un alumno que se va contento vuelve más a menudo de lo que parece, y casi siempre recomienda al profesor a un amigo o a un colega." },
+          { type: "p", text: "Si se va igual, despídete bien. Ofrécele dejar la puerta abierta, envíale un resumen de lo que logró en este tiempo y una recomendación concreta para seguir solo (una serie, un pódcast, un ejercicio semanal). Un alumno que se va contento vuelve más a menudo de lo que parece, y casi siempre recomienda al profesor a un amigo o a un colega." },
           { type: "p", text: "Por último, anota la razón en una lista. Con cinco o seis despedidas aparece un patrón (horarios, aburrimiento, falta de objetivo) y sabes exactamente qué cambiar en tus clases. Si el patrón es el aburrimiento con alumnos adultos, la página de [ELE para adultos](/material-ele/formatos/ele-para-adultos) reúne clases y actividades pensadas para ellos." },
         ],
       },
