@@ -289,4 +289,29 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "El se impersonal se enseña empezando por lo que el alumno ve en la calle: carteles, normas y recetas en A2 (se alquila, no se puede fumar). En B1 se usa para comparar costumbres con concordancia (se venden pisos) y en B2 se añade la pasiva con ser para textos formales y noticias.",
     steps: ["Muestra carteles reales con se alquila, se vende, se busca.", "Explica la concordancia con un cartel en singular y otro en plural.", "Practica recetas en A2 y costumbres del propio país en B1."],
   },
+  "actividades-de-subjuntivo-b2": {
+    answer:
+      "En B2 el alumno ya conjuga el presente de subjuntivo; lo que le falta es elegir el modo mientras habla. Funciona una secuencia de cinco semanas: influencia en pasado, imperfecto de subjuntivo, temporales y finales, como si y condicionales, y por último la elección entre indicativo y subjuntivo, siempre con actividades orales.",
+    steps: ["Completa primero la forma que falta: el imperfecto de subjuntivo.", "Dedica cada semana a un contexto nuevo con una actividad oral.", "Cierra con un debate que mezcle todos los contextos."],
+  },
+  "juegos-de-gramatica-para-clase-de-espanol": {
+    answer:
+      "Un juego de gramática funciona cuando la estructura es la única forma de ganar: adivinar con ser y estar, encontrar contradicciones con los pasados, negociar con el subjuntivo. Con un solo alumno online, el profesor hace de rival y el tablero va en pantalla compartida.",
+    steps: ["Elige un juego que practique una sola estructura.", "Explica las reglas en una frase y juega diez o quince minutos.", "Corrige al final los tres errores más repetidos."],
+  },
+  "por-que-abandonan-los-alumnos-de-espanol": {
+    answer:
+      "Un alumno de español abandona sobre todo cuando deja de notar que avanza o cuando las clases se vuelven previsibles. El precio y el horario suelen ser la excusa. Se evita mostrando el progreso cada mes, variando el formato de las clases y conectando el contenido con la vida real del alumno.",
+    steps: ["Fija un objetivo concreto con el alumno en la primera clase.", "Graba un minuto de conversación y repítelo a los tres meses.", "Cambia el formato cada semana manteniendo la misma estructura de clase."],
+  },
+  "metodo-comunicativo-en-clase-de-espanol": {
+    answer:
+      "El método comunicativo enseña la lengua usándola para hacer algo con sentido: el alumno habla más que el profesor, hay un vacío de información y la gramática aparece al servicio de una tarea. No elimina la gramática; la coloca después del input y antes de la tarea final.",
+    steps: ["Empieza con un texto, audio o situación donde aparezca la estructura.", "Practica la forma con apoyo y en contexto, no con frases sueltas.", "Termina con una tarea que tenga un resultado: un plan, una decisión, un acuerdo."],
+  },
+  "conseguir-alumnos-en-preply-e-italki-sin-quemarte": {
+    answer:
+      "En Preply e italki el perfil decide si el alumno te abre, el video si reserva la prueba y la clase de prueba si se queda. Para no quemarte con la agenda llena, necesitas un banco de clases completas por nivel y una nota por alumno, de modo que preparar cada clase lleve cinco minutos.",
+    steps: ["Escribe el perfil para un tipo de alumno concreto.", "Termina cada clase de prueba con un plan de cuatro semanas.", "Elige clases de un banco ya armado en lugar de crear cada material."],
+  },
 };
