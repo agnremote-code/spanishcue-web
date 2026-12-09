@@ -26,6 +26,8 @@ import {
   type Card, type CardPronoun, type Checked, type Dialect, type LearningStatus, type Pick, type PracticeTense, type PronounKey, type Rating,
   type TrainerSettings, type TrainerState, type Undo,
 } from "./srs";
+// macOS novelty voices (Eddy, Flo, Grandpa…) sound robotic and English: never use them (Ale 2026-12-09).
+const NOVELTY_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|espeak)/i;
 
 type Tab = "practicar" | "verbos" | "progreso" | "ajustes";
 type Last = { card: Card; rating: Rating; undo: Undo; mode: TrainerSettings["mode"]; verdict?: Checked["verdict"]; typed?: string };
@@ -71,7 +73,7 @@ function speakWithBrowser(text: string, dialect: Dialect) {
   const synth = window.speechSynthesis;
   synth.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
-  const voices = synth.getVoices();
+  const voices = synth.getVoices().filter((item) => !NOVELTY_VOICE.test(item.name));
   const wanted = DIALECT.get(dialect)!.voice;
   const voice = wanted.map((lang) => voices.find((item) => item.lang.replace("_", "-").startsWith(lang))).find(Boolean) ?? voices.find((item) => item.lang.startsWith("es"));
   if (voice) utterance.voice = voice;

@@ -2,6 +2,8 @@
 
 import { audioKey } from "../curriculum/audio-key";
 import type { Voice } from "../curriculum/types";
+// macOS novelty voices (Eddy, Flo, Grandpa…) sound robotic and English: never use them (Ale 2026-12-09).
+const NOVELTY_VOICE = /(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|espeak)/i;
 
 export type Clip = { text: string; voice?: Voice };
 export type AudioMap = Record<string, string>;
@@ -21,7 +23,7 @@ export function audioSupported(): boolean {
 }
 
 function refreshVoices() {
-  cachedVoices = voiceEngine?.getVoices() ?? [];
+  cachedVoices = (voiceEngine?.getVoices() ?? []).filter((voice) => !NOVELTY_VOICE.test(voice.name));
 }
 
 /** Listen before reading: Android/Chromium may initially return an empty list. */
