@@ -14,6 +14,21 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-09: Si pudiera volver atrás (ID 297, A0–C2), daily new classic on the escenas engine (formato dado), 42 different life topics, question banks like IDs 246–255.
+    id:297,path:'/si-pudiera-volver-atras',files:/^(?:app\/si-pudiera-volver-atras\/|public\/conversation-classics\/si-pudiera-volver-atras\.webp$|scripts\/covers\/art\/si-pudiera-volver-atras\.webp$|public\/conversation-previews\/297\.mp4$|docs\/audits\/si-pudiera-volver-atras-english-additions-20261209\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:297,')&&line.includes('path:"/si-pudiera-volver-atras"')?[i]:[]);
+        assert.equal(at.length,1,'one si-pudiera-volver-atras catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',294,295,296,297],',',294,295,296],']],
+      'app/conversation-preview-videos.ts':[[',294,295,296,297]);',',294,295,296]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/si-pudiera-volver-atras-english-additions-20261209.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 381);','assert.equal(lessons.length, 380);'],['296,297,216].includes(lesson.id)','296,216].includes(lesson.id)'],["l.levels?.includes('A0')).length,51);","l.levels?.includes('A0')).length,50);"],['assert.equal(a1Lessons.length, 132);','assert.equal(a1Lessons.length, 131);'],["relative.startsWith('app/si-pudiera-volver-atras/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/374(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/373(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-08: Vivir en la ciudad (ID 296, A0–C2), the first daily new classic on the escenas engine (new escena «ciudad», formato ruleta), question banks like IDs 246–255.
     id:296,path:'/vivir-en-la-ciudad',files:/^(?:app\/vivir-en-la-ciudad\/|public\/conversation-classics\/vivir-en-la-ciudad\.webp$|scripts\/covers\/art\/vivir-en-la-ciudad\.webp$|public\/conversation-previews\/296\.mp4$|docs\/audits\/vivir-en-la-ciudad-english-additions-20261208\.json$|docs\/audits\/clasicas-temas-variados-english-additions-20261208\.json$)/,
     edits:{
@@ -690,9 +705,9 @@ const repairs = [
       'app/lesson-catalog.ts': [[NEW_17_ROW, OLD_17_ROW]],
       'scripts/check-english-copy.mjs': [["\n  'docs/audits/ruleta-de-tu-vida-english-additions-20261208.json',", '']],
       'tests/level-cleanup.test.mjs': [
-        ["296,216,11,17].includes(lesson.id)", "296,216,11].includes(lesson.id)"],
-        ["l.levels?.includes('A0')).length,52);", "l.levels?.includes('A0')).length,51);"],
-        ["assert.equal(a1Lessons.length, 133);", "assert.equal(a1Lessons.length, 132);"],
+        ["296,297,216,11,17].includes(lesson.id)", "296,297,216,11].includes(lesson.id)"],
+        ["l.levels?.includes('A0')).length,53);", "l.levels?.includes('A0')).length,52);"],
+        ["assert.equal(a1Lessons.length, 134);", "assert.equal(a1Lessons.length, 133);"],
         ["relative.startsWith('app/advanced-conversation/')||relative.startsWith('app/life-roulette/')||", "relative.startsWith('app/advanced-conversation/')||"],
       ],
     },
@@ -720,9 +735,9 @@ const repairs = [
       'app/lesson-catalog.ts': [[NEW_11_ROW, OLD_11_ROW]],
       'scripts/check-english-copy.mjs': [["\n  'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',", '']],
       'tests/level-cleanup.test.mjs': [
-        ["290,291,292,293,294,295,296,216,11].includes(lesson.id)", "290,291,292,293,294,295,296,216].includes(lesson.id)"],
-        ["l.levels?.includes('A0')).length,51);", "l.levels?.includes('A0')).length,50);"],
-        ["assert.equal(a1Lessons.length, 132);", "assert.equal(a1Lessons.length, 131);"],
+        ["290,291,292,293,294,295,296,297,216,11].includes(lesson.id)", "290,291,292,293,294,295,296,297,216].includes(lesson.id)"],
+        ["l.levels?.includes('A0')).length,52);", "l.levels?.includes('A0')).length,51);"],
+        ["assert.equal(a1Lessons.length, 133);", "assert.equal(a1Lessons.length, 132);"],
         ["relative.startsWith('app/entrenador-personal/')||relative.startsWith('app/advanced-conversation/')||", "relative.startsWith('app/entrenador-personal/')||"],
       ],
     },
@@ -1051,7 +1066,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -1062,7 +1077,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {
