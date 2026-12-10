@@ -4,7 +4,7 @@ import { Breadcrumbs, CtaBand, GrowthFooter, GrowthTopbar, JsonLd, Section } fro
 import { webPageSchema } from "../growth/schema";
 import { canonicalUrl } from "../seo";
 import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
-import { FREE_PLAN_CLASSES } from "../site-facts";
+import { FREE_PLAN_CLASSES, MONTHLY_CENTS, SITE_CLASS_COUNT, annualCentsAt, usd } from "../site-facts";
 import data from "../preply-reviews.json";
 import styles from "../growth/growth.module.css";
 
@@ -38,7 +38,16 @@ export const metadata: Metadata = {
 
 const dateLabel = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 
+/** Server clock at request time: the annual price changes when the founder price closes. */
+function requestTime() {
+  return Date.now();
+}
+
 export default function SpanishCueReviewsPage() {
+  const annualCents = annualCentsAt(requestTime());
+  const annual = usd(annualCents, "en");
+  const annualPerMonth = usd(Math.round(annualCents / 12), "en");
+  const monthly = usd(MONTHLY_CENTS, "en");
   return (
     <>
       <main className={styles.page} lang="en">
@@ -49,7 +58,11 @@ export default function SpanishCueReviewsPage() {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Real reviews, unedited</p>
             <h1 className={styles.title}>Students who learned with SpanishCue lessons: {total} reviews on Preply</h1>
-            <p className={styles.lead}>Ale, the Spanish teacher who makes SpanishCue, teaches on Preply under the name «SpanishCue» and uses the library&apos;s lessons with his students. These are all of his public Preply reviews, from {first} to {last}.</p>
+            <p className={styles.lead}>{total} public Preply reviews, {fiveStar} with five stars, from students Ale taught with SpanishCue lessons. Ale, the Spanish teacher who makes SpanishCue, teaches on Preply under the name «SpanishCue» and uses the library&apos;s lessons with his students. These are all of his public Preply reviews, from {first} to {last}.</p>
+            <div className={styles.heroActions}>
+              <Link className={styles.primaryButton} href="/pricing#anual">Get the yearly plan: {annual}</Link>
+              <Link className={styles.secondaryButton} href="/gramatica/indefinido-e-imperfecto">Open a free lesson</Link>
+            </div>
           </section>
 
           <section className={styles.section} id="in-short" aria-labelledby="in-short-title">
@@ -57,6 +70,24 @@ export default function SpanishCueReviewsPage() {
             <div className={styles.panel}>
               <p>{total} public reviews on Preply, {fiveStar} of them with five stars, written by students Ale taught with the SpanishCue lessons. They review the lessons as students, not the platform as teachers. Every review is copied as published; Preply translated the ones marked below.</p>
               <p>Check them on the source: <a className={styles.textLink} href={data.source} rel="noopener" target="_blank">Ale&apos;s Preply profile</a>.</p>
+            </div>
+          </section>
+
+          <section className={styles.section} id="what-it-costs" aria-labelledby="what-it-costs-title">
+            <h2 id="what-it-costs-title">What it costs to teach with the same lessons</h2>
+            <div className={styles.panel}>
+              <p>SpanishCue is a tool for teaching Spanish: {SITE_CLASS_COUNT} interactive lessons a teacher opens and teaches, online or with a projector.</p>
+              <table>
+                <thead>
+                  <tr><th scope="col">Plan</th><th scope="col">Price</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>PRO yearly</td><td>{annual} a year ({annualPerMonth} a month)</td></tr>
+                  <tr><td>PRO monthly</td><td>{monthly} a month, no commitment</td></tr>
+                  <tr><td>Free account</td><td>US$0, {FREE_PLAN_CLASSES} complete lessons, no card</td></tr>
+                </tbody>
+              </table>
+              <p>Every plan and payment option is on the <Link className={styles.textLink} href="/spanishcue-pricing">SpanishCue pricing page</Link>.</p>
             </div>
           </section>
 
@@ -78,7 +109,7 @@ export default function SpanishCueReviewsPage() {
             </div>
           </Section>
 
-          <CtaBand title="Teach the same lessons" copy={`Open ${FREE_PLAN_CLASSES} complete lessons free, without a card.`} primary={{ href: "/gramatica/indefinido-e-imperfecto", label: "Open a free lesson" }} secondary={{ href: "/spanishcue-pricing", label: "See pricing" }} />
+          <CtaBand title="Teach the same lessons" copy={`Open ${FREE_PLAN_CLASSES} complete lessons free, without a card.`} primary={{ href: "/pricing#anual", label: "Get the yearly plan" }} secondary={{ href: "/gramatica/indefinido-e-imperfecto", label: "Open a free lesson" }} />
         </div>
       </main>
       <GrowthFooter />
