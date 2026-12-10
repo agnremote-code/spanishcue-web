@@ -559,6 +559,12 @@ for (const [slug, body] of Object.entries(clasicasBodies)) {
     if (workerText.includes(probe)) throw new Error(`Habla ya ${slug} content is still inside the Worker bundle`);
     continue;
   }
+  // «Learn with Chunks» classes (app/clasicas-ui/chunks): one deck of chunks.
+  if (Array.isArray(parsed.chunks)) {
+    const probe = parsed.chunks[3].uso.es;
+    if (workerText.includes(probe)) throw new Error(`Chunks ${slug} content is still inside the Worker bundle`);
+    continue;
+  }
   for (const level of Object.values(parsed)) {
     const question = level.categorias[2].questions[3];
     const probe = typeof question === "string" ? question : question.es;

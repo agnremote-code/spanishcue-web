@@ -1,11 +1,11 @@
 name: Habla ya audio
 
-# Records the native-voice clips (es-MX Dalia / Jorge) for new lines of the «Habla ya» classes
+# Records the native-voice clips (es-MX Dalia / Jorge) for new lines of the «Habla ya» and «Learn with Chunks» classes
 # and commits them back to the branch. Append-only: existing sprites are never rewritten.
 on:
   push:
-    branches: ["claude/habla-ya-*", "claude/presentarte-*"]
-    paths: ["app/habla-ya-*/content/**", "scripts/habla-ya-audio-texts.mjs", "scripts/append-habla-ya-audio.py", ".github/workflows/habla-ya-audio.yml"]
+    branches: ["claude/habla-ya-*", "claude/presentarte-*", "claude/chunks-*"]
+    paths: ["app/habla-ya-*/content/**", "app/chunks-*/content/**", "scripts/chunks-audio-texts.mjs", "app/clasicas-ui/chunks/voz.ts", "scripts/habla-ya-audio-texts.mjs", "scripts/append-habla-ya-audio.py", ".github/workflows/habla-ya-audio.yml"]
   workflow_dispatch:
 
 permissions:
@@ -38,6 +38,17 @@ jobs:
             [ -f "public/datos/habla-ya-voz/$slug.json" ] || continue
             node --experimental-strip-types scripts/habla-ya-audio-texts.mjs "$slug" > "/tmp/$slug.json"
             python scripts/append-habla-ya-audio.py "$slug" "/tmp/$slug.json"
+          done
+          # «Learn with Chunks» (2026-12-10): same voices and sprites; a new class gets its first
+          # sprites from the generator, later lines are appended without rewriting cached files.
+          for dir in app/chunks-*/; do
+            slug=$(basename "$dir")
+            node --experimental-strip-types scripts/chunks-audio-texts.mjs "$slug" > "/tmp/$slug.json"
+            if [ -f "public/datos/habla-ya-voz/$slug.json" ]; then
+              python scripts/append-habla-ya-audio.py "$slug" "/tmp/$slug.json"
+            else
+              python scripts/generate-habla-ya-audio.py "$slug" "/tmp/$slug.json"
+            fi
           done
       - name: Commit audio
         run: |

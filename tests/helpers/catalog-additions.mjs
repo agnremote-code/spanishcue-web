@@ -14,6 +14,24 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-10: «Learn with Chunks» 1–3 (IDs 298–300, A1–B1), lexical-approach series on its own engine (app/clasicas-ui/chunks), included in PRO.
+    id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/learn-with-chunks-english-additions-20261210\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        for(const [id,slug] of [[300,'chunks-combinaciones-nativas'],[299,'chunks-hablar-de-ti'],[298,'chunks-para-charlar']]){
+          const at=lines.flatMap((line,i)=>line.startsWith(`  {id:${id},`)&&line.includes(`path:"/${slug}"`)?[i]:[]);
+          assert.equal(at.length,1,`one ${slug} catalog entry`);lines.splice(at[0],1);
+        }
+        return lines.join('\n');
+      },[',296,297,298,299,300],',',296,297],']],
+      'app/conversation-preview-videos.ts':[[',296,297,298,299,300]);',',296,297]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/learn-with-chunks-english-additions-20261210.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 384);','assert.equal(lessons.length, 381);'],['assert.equal(a1Lessons.length, 136);','assert.equal(a1Lessons.length, 134);']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/377(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/374(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-09: Si pudiera volver atrás (ID 297, A0–C2), daily new classic on the escenas engine (formato dado), 42 different life topics, question banks like IDs 246–255.
     id:297,path:'/si-pudiera-volver-atras',files:/^(?:app\/si-pudiera-volver-atras\/|public\/conversation-classics\/si-pudiera-volver-atras\.webp$|scripts\/covers\/art\/si-pudiera-volver-atras\.webp$|public\/conversation-previews\/297\.mp4$|docs\/audits\/si-pudiera-volver-atras-english-additions-20261209\.json$)/,
     edits:{

@@ -67,6 +67,7 @@ import {
   sortLessons,
   defaultLibrarySort,
   SURVIVAL_COLLECTION,
+  CHUNKS_COLLECTION,
 } from "./library-filters.mjs";
 
 type Category =
@@ -801,7 +802,7 @@ export default function Library({
   const [level, setLevel] = useState("Todos");
   // The home opens on the Gramática route (Ale, 2026-11-04); visitors can still switch to Conversación.
   const [category, setCategory] = useState<"Todas" | Category>("Gramática");
-  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival">("all");
+  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival" | "chunks">("all");
   const [grammarTopic, setGrammarTopic] = useState("all");
   // Sort chosen by the teacher; null = the section's default (Gramática by level, Conversación newest first).
   // Kept per section: switching section falls back to that section's default.
@@ -838,10 +839,11 @@ export default function Library({
     selectedLevel?.focus();
   }, [level]);
   const conversationFamilyLabel = (
-    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival",
+    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival" | "chunks",
   ) => {
     if (mode === "all") return locale === "es" ? "TODAS" : "ALL";
     if (mode === "survival") return locale === "es" ? "CLÁSICAS · SUPERVIVENCIA" : "CLASSICS · SURVIVAL";
+    if (mode === "chunks") return "LEARN WITH CHUNKS";
     if (mode === "worlds3d") return locale === "es" ? "MUNDOS 3D" : "3D WORLDS";
     if (mode === "countries3d") return locale === "es" ? "MUNDOS 3D · PAÍSES" : "3D WORLDS · COUNTRIES";
     if (mode === "classic") return locale === "es" ? "CLÁSICAS" : "CLASSICS";
@@ -923,6 +925,7 @@ export default function Library({
     if (lesson.category === "Conversación") {
       if (lesson.countryCollection) return locale === "es" ? "PAÍSES" : "COUNTRIES";
       if (lesson.collection === SURVIVAL_COLLECTION) return locale === "es" ? "SUPERVIVENCIA" : "SURVIVAL";
+      if (lesson.collection === CHUNKS_COLLECTION) return "CHUNKS";
       if (lesson.conversationMode === "play") return locale === "es" ? "MODO PLAY" : "PLAY MODE";
       if (lesson.conversationMode === "boards") return locale === "es" ? "TABLEROS" : "BOARDS";
       return locale === "es" ? "UNIVERSOS" : "WORLDS";
@@ -1797,7 +1800,7 @@ export default function Library({
               const cover = value === "worlds3d"
                 ? (noche ? { ...noche, image: "/noche-abierta/preview.webp" } : items[0])
                 : { id: -2, title: locale === "es" ? "Clásicas" : "Classics", image: "/conversation-classics/ruta-clasicas.webp" };
-              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d") || (value === "classic" && conversationMode === "survival");
+              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d") || (value === "classic" && (conversationMode === "survival" || conversationMode === "chunks"));
               return (
                 <button
                   key={value}
@@ -1856,9 +1859,9 @@ export default function Library({
             </section>
           );
         })()}
-        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "survival") && !catalogSearchActive && (() => {
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "survival" || conversationMode === "chunks") && !catalogSearchActive && (() => {
           const survival = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "survival" }) as Lesson[];
-          if (!survival.length) return null;
+          if (!survival.length || conversationMode === "chunks") return null;
           const open = conversationMode === "survival";
           return (
             <section className={`countries3d-shelf survival-shelf${open ? " is-open" : ""}`} aria-labelledby="survival-title">
@@ -1878,6 +1881,32 @@ export default function Library({
                 }}>{open
                   ? (locale === "es" ? "← Volver a todas las clásicas" : "← Back to all classics")
                   : (locale === "es" ? `Ver la serie (${survival.length}) →` : `See the series (${survival.length}) →`)}</button>
+              </div>
+            </section>
+          );
+        })()}
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "chunks") && !catalogSearchActive && (() => {
+          const series = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "chunks" }) as Lesson[];
+          if (!series.length) return null;
+          const open = conversationMode === "chunks";
+          return (
+            <section className={`countries3d-shelf survival-shelf chunks-shelf${open ? " is-open" : ""}`} aria-labelledby="chunks-title">
+              <img src={series[0].image} alt="" loading="lazy" decoding="async" width="1200" height="800" />
+              <div>
+                <small>{locale === "es" ? "CLÁSICAS · SERIE NUEVA" : "CLASSICS · NEW SERIES"}</small>
+                <h3 id="chunks-title">Learn with Chunks</h3>
+                <p>{locale === "es"
+                  ? `Español en bloques, como lo aprende el cerebro (método léxico): escuchas una charla real, te fijas en los chunks, los repites con audio nativo, los armas, los recuerdas de memoria y los usas. Incluida en PRO. ${series.length} ${series.length === 1 ? "clase" : "clases"}, con PDF.`
+                  : `Spanish in blocks, the way the brain learns it (lexical approach): listen to a real chat, notice the chunks, repeat them with native audio, build them, recall them from memory and use them. Included in PRO. ${series.length} ${series.length === 1 ? "class" : "classes"}, with PDF.`}</p>
+                <ul aria-hidden="true">{series.map((lesson) => <li key={lesson.id}><img src={lesson.image} alt="" loading="lazy" decoding="async" /></li>)}</ul>
+                <button type="button" aria-pressed={open} onClick={() => {
+                  trackMarketingEvent("filter_used", { filter: "conversation_mode", value: open ? "classic" : "chunks" });
+                  setConversationMode(open ? "classic" : "chunks");
+                  setLevel("Todos");
+                  scrollToResults();
+                }}>{open
+                  ? (locale === "es" ? "← Volver a todas las clásicas" : "← Back to all classics")
+                  : (locale === "es" ? `Ver la serie (${series.length}) →` : `See the series (${series.length}) →`)}</button>
               </div>
             </section>
           );

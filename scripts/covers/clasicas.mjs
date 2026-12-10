@@ -80,4 +80,8 @@ export const CLASSICS = [
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),
+  // 2026-12-10: «Learn with Chunks» series (ids 298–300).
+  c('chunks-para-charlar', [], 'Chunks: Para charlar', 'Learn with Chunks', 'chunks-para-charlar'),
+  c('chunks-hablar-de-ti', [], 'Chunks: Para hablar de ti', 'Learn with Chunks', 'chunks-hablar-de-ti'),
+  c('chunks-combinaciones-nativas', [], 'Chunks: Combinaciones nativas', 'Learn with Chunks', 'chunks-combinaciones-nativas'),
 ];
