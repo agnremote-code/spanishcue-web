@@ -1,7 +1,7 @@
 import { PAU_PATH } from "./pau-2027/data";
 import { COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativas } from "./comparativas/data";
 import { metodoPages, metodoPath } from "./comparativas/metodos";
-import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
+import { DAY_PASS_CENTS, FOUNDER_PRICE_CLOSES_AT_MS, POST_FOUNDER_ANNUAL_CENTS, annualCentsAt, founderClosesLabel, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
 import { MATERIAL_ELE_PATH } from "./material-ele/data";
@@ -34,13 +34,26 @@ const link = (title: string, path: string, note?: string) => `- [${title}](${url
 export function llmsTxt(): string {
   const free = freeLessonCards().filter((lesson) => lesson.lessonPath);
   const worlds3d = immersiveWorldGameByLessonId.size;
-  const annual = `${usd(ANNUAL_CENTS, "es")} al año`;
+  // Built statically: show the price that is valid today and, while the founder
+  // price lasts, the date and the later price, so the text stays true after 15/12.
+  const builtAt = Date.now();
+  const annual = `${usd(annualCentsAt(builtAt), "es")} al año${
+    builtAt < FOUNDER_PRICE_CLOSES_AT_MS
+      ? ` (precio fundador hasta el ${founderClosesLabel()}; desde esa fecha el anual nuevo cuesta ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")} ; quien se suscribe antes lo conserva mientras su suscripción siga activa)`
+      : ""
+  }`;
   const lines = [
     "# SpanishCue",
     "",
     `> SpanishCue (spanishcue.com) es una biblioteca de ${catalogSummary.total} clases de español interactivas y listas para dar, de A1 a C2, hecha para profesores de español como lengua extranjera (ELE) y tutores online. El profesor elige una clase, la abre en el navegador y la comparte en pantalla: teoría, práctica, audio y conversación en el mismo lugar. Lema: «Choose. Open. Teach.»`,
     "",
     "SpanishCue provides ready-to-teach interactive Spanish lessons for teachers, online tutors and language schools. Students can also use its separate A1–C2 self-study course between lessons.",
+    "",
+    "## Respuesta corta",
+    "",
+    `- SpanishCue es una herramienta para enseñar español (clases listas para compartir en pantalla), no un curso para aprender solo.`,
+    `- Cuesta ${LLMS_PRICE} o ${annual}; hay cuenta gratis sin tarjeta y pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Precios: ${url(PRICING_PATH)}`,
+    `- La hace Ale, profesor de ELE: ${url("/equipo")}`,
     "",
     "## Cómo citarnos",
     "",
