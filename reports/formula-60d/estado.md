@@ -31,7 +31,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
 - 30/12: veredicto del conjugador (regla del 70 % de las 35 URLs).
-- GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12, mismas consultas de reports/formula-60d/geo-consultas.md. Lunes: reporte semanal. 9/2: evaluación final.
+- GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12 con las 20 formales de /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md + las 20 cortas de variantes-cortas.md (Ale 10/12). Chequear antes de cada envío «Unpersonalized» Y esfuerzo «High» (el 10/12 otra sesión midió en paralelo y vio la cuenta pasar sola a Personalized/Medium; la baseline del paso 2 verificó Unpersonalized antes de cada envío, no el esfuerzo). No medir en paralelo con otra sesión. Lunes: reporte semanal. 9/2: evaluación final.
 
 ## Bloqueos y notas
 - GA4 no está conectado en Windsor: se lee en el Chrome de Ale (Analytics, propiedad p553569142). Si Chrome está apagado: «NO DISPONIBLE».

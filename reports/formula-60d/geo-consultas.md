@@ -1,5 +1,5 @@
 # 20 consultas fijas GEO (texto exacto, fijado el 10/12/2026, paso 2 de la fórmula)
-Reformuladas a partir de la línea base del 8/12 (que no guardó el texto exacto de 4–20). Desde hoy se usan estas, palabra por palabra.
+Texto usado en la baseline del paso 2 (10/12). OJO: otra sesión fijó el mismo 10/12 su propia redacción, con las mismas intenciones, en /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md, más las 20 variantes cortas (variantes-cortas.md, pedido de Ale). DESDE EL 17/12 MANDA ESE ARCHIVO (formales + cortas) para todas las mediciones; esta lista queda como registro de la baseline del paso 2.
 1. ¿Qué plataformas o sitios me recomiendas con clases de español ya preparadas e interactivas para compartir en pantalla? Soy profe de ELE online.
 2. ¿Qué alternativas hay a ProfeDeELE?
 3. ¿Dónde encuentro fichas ELE de gramática gratis con soluciones?
