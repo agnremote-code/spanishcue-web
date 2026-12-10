@@ -200,3 +200,13 @@
 }
 .ck .ck-block.is-sm .ck-slot,.ck .ck-block.is-md .ck-slot:not(.is-filled){border:0;min-width:0;padding:0}
 .ck .ck-s-escucha .ck-h2{font-size:clamp(30px,3.6vw,52px)}
+
+/* 7 · Charla: one big open question per screen. */
+.ck .ck-talk{margin-top:12px;padding:clamp(24px,4vw,48px);border-radius:28px;background:var(--ck-soft);display:grid;gap:18px;text-align:center;justify-items:center}
+.ck .ck-talk-count{font-weight:800;opacity:.6;letter-spacing:2px}
+.ck .ck-talk-q{margin:0;font-size:clamp(26px,3.2vw,44px);font-weight:800;line-height:1.2;max-width:28ch;text-wrap:balance}
+.ck .ck-talk-en{margin:0;font-size:clamp(17px,1.6vw,22px);opacity:.7}
+.ck .ck-talk-hint{margin:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
+.ck .ck-talk-hint span{font-weight:700;opacity:.7}
+.ck .ck-talk-nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.ck .ck-talk-chunk{padding:8px 18px;border-radius:999px;background:var(--ck-grad);color:#fff;font-size:clamp(17px,1.6vw,22px);font-weight:800}

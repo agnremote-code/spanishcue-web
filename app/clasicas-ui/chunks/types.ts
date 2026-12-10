@@ -20,6 +20,8 @@ export type Chunk = {
 };
 export type Linea = { quien: string; /** Chunks of the lesson are marked [[like this]]. */ es: string; en: string };
 export type Completa = { situacion: Bi; opciones: string[]; ok: number };
+/** Deep, open, varied conversation question (Ale 2026-12-03); `chunk` = one of the lesson's chunks that fits the answer. */
+export type Pregunta = { es: string; en: string; chunk?: string };
 export type Tareas = { icon: string; titulo: Bi; escena: Bi; usa: string[] };
 export type ChunksContent = {
   serie: Bi; numero: number; titulo: Bi; lema: Bi; nivel: string; duracion: string;
@@ -32,6 +34,7 @@ export type ChunksContent = {
   arma: Bi[];
   completa: Completa[];
   tareas: Tareas[];
+  preguntas: Pregunta[];
   siguiente: Bi;
 };
 export type ChunksMeta = { slug: string; title: string; accent: string };

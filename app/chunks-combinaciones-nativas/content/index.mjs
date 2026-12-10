@@ -168,5 +168,22 @@ export const CONTENT = {
     { icon: '🤝', titulo: { es: 'El vecino nuevo', en: 'The new neighbour' }, escena: { es: 'El profe es tu vecino nuevo y necesita ayuda. Ofrece ayuda, haz preguntas y propón un plan para el fin de semana.', en: 'The teacher is your new neighbour and needs help. Offer help, ask questions and suggest a plan for the weekend.' }, usa: ['echar una mano', 'hacer una pregunta', 'dar un paseo', 'pasarlo bien'] },
     { icon: '⚖️', titulo: { es: 'La gran decisión', en: 'The big decision' }, escena: { es: 'Tienes que elegir entre dos trabajos en dos países. Explica tus dudas; el profe opina y tú respondes.', en: 'You must choose between two jobs in two countries. Explain your doubts; the teacher gives an opinion and you respond.' }, usa: ['tomar una decisión', 'tener razón', 'prestar atención', 'cumplir ___ años'] },
   ],
+  // Ale 2026-12-03 rule: deep, open, varied questions that go beyond the theme.
+  preguntas: [
+    { es: '¿Cuál fue la decisión más difícil que tomaste en los últimos años?', en: 'What was the hardest decision you made in the last few years?', chunk: 'tomar una decisión' },
+    { es: '¿Qué pregunta te gustaría hacerle a alguien famoso, vivo o muerto?', en: 'What question would you like to ask someone famous, alive or dead?', chunk: 'hacer una pregunta' },
+    { es: '¿En qué discusión reciente tenías razón, pero preferiste no decirlo?', en: 'In what recent argument were you right but chose not to say it?', chunk: 'tener razón' },
+    { es: '¿Vives con prisa o sabes ir despacio? ¿Qué te gustaría cambiar?', en: 'Do you live in a hurry or do you know how to slow down? What would you like to change?', chunk: 'tener prisa' },
+    { es: '¿Cuándo te diste cuenta de que ya eras adulto o adulta?', en: 'When did you realise you were already an adult?', chunk: 'darse cuenta de ___' },
+    { es: '¿Con quién lo pasas mejor y por qué?', en: 'Who do you have the best time with, and why?', chunk: 'pasarlo bien' },
+    { es: '¿Dónde te gusta dar un paseo cuando necesitas pensar?', en: 'Where do you like to go for a walk when you need to think?', chunk: 'dar un paseo' },
+    { es: '¿A qué le prestas más atención ahora que hace unos años?', en: 'What do you pay more attention to now than a few years ago?', chunk: 'prestar atención' },
+    { es: '¿Qué haces cuando un amigo te pide que le eches una mano y no tienes tiempo?', en: 'What do you do when a friend asks you for a hand and you have no time?', chunk: 'echar una mano' },
+    { es: '¿Qué te parece más importante en un trabajo: el sueldo, el horario o la gente?', en: 'What seems most important to you in a job: the salary, the schedule or the people?' },
+    { es: '¿Qué error te enseñó más que cualquier éxito?', en: 'Which mistake taught you more than any success?', chunk: 'pedir perdón' },
+    { es: '¿Cuál es la cola más larga que hiciste en tu vida? ¿Valió la pena?', en: 'What is the longest queue you ever stood in? Was it worth it?', chunk: 'hacer cola' },
+    { es: 'Si pudieras vivir un año en otra ciudad, ¿cuál elegirías y qué harías allí?', en: 'If you could live for a year in another city, which would you choose and what would you do there?' },
+    { es: '¿Qué hábito pequeño mejoró tu vida más de lo que esperabas?', en: 'What small habit improved your life more than you expected?' },
+  ],
   siguiente: { es: 'Repasa estos chunks mañana, en tres días y en una semana. Pronto llegan más clases de la serie.', en: 'Review these chunks tomorrow, in three days and in a week. More classes in the series are coming soon.' },
 };
