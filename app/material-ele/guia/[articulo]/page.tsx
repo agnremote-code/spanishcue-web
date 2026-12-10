@@ -92,7 +92,7 @@ export default async function GuiaPage({ params }: Props) {
               <PrintButton />
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
-            <ElePageDates dates={dates} />
+            <ElePageDates dates={dates} byline />
             <CatalogFact className={gd.lead} />
             </div>
           </section>

@@ -25,8 +25,10 @@ export const authorNode = { "@type": "Person", "@id": `${SITE_ORIGIN}${TEAM_PATH
 export const authorProfile = {
   ...authorNode,
   jobTitle: "Profesor de español como lengua extranjera",
-  description: "Profesor de español como lengua extranjera con más de diez años dando clases. Dirige SpanishCue.",
+  description: "Profesor de español como lengua extranjera con más de diez años dando clases. Dirige SpanishCue, una herramienta para enseñar español.",
   worksFor: organizationRef,
+  // Only profiles the owner runs himself (Preply tutor profile, public evidence in app/growth/teaching-proof.ts).
+  sameAs: ["https://preply.com/en/tutor/4226888"],
   knowsLanguage: ["es", "en"],
   knowsAbout: ["Enseñanza de español como lengua extranjera", "Gramática del español", "Clases de conversación", "MCER", "PCIC"],
 } as const;
