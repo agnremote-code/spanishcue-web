@@ -58,7 +58,7 @@ export default function SpanishCueReviewsPage() {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Real reviews, unedited</p>
             <h1 className={styles.title}>Students who learned with SpanishCue lessons: {total} reviews on Preply</h1>
-            <p className={styles.lead}>{total} public Preply reviews, {fiveStar} with five stars, from students Ale taught with SpanishCue lessons. Ale, the Spanish teacher who makes SpanishCue, teaches on Preply under the name «SpanishCue» and uses the library&apos;s lessons with his students. These are all of his public Preply reviews, from {first} to {last}.</p>
+            <p className={styles.lead}>{total} public Preply reviews, {fiveStar === total ? "all" : fiveStar} with five stars, from students Ale taught with SpanishCue lessons. Ale, the Spanish teacher who makes SpanishCue, teaches on Preply under the name «SpanishCue» and uses the library&apos;s lessons with his students. These are all of his public Preply reviews, from {first} to {last}.</p>
             <div className={styles.heroActions}>
               <Link className={styles.primaryButton} href="/pricing#anual">Get the yearly plan: {annual}</Link>
               <Link className={styles.secondaryButton} href="/gramatica/indefinido-e-imperfecto">Open a free lesson</Link>

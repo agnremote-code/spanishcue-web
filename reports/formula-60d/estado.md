@@ -2,7 +2,7 @@
 
 Tarea diaria (Ale, 10/12/2026: «pegalo y ejecuta»), del 10/12/2026 al 9/2/2027. Leer este archivo ANTES de cada corrida.
 
-- **Día actual:** 1 hecho y verificado en prod (10/12, main bfc44964). **Mañana: día 2** (/cuanto-cuesta-spanishcue + /spanishcue-reviews · baseline GEO 20 consultas × 3 corridas).
+- **Paso actual:** pasos 1, 2 y 3 hechos el 10/12 (paso 2 en prod main 6fba03e0; paso 3 en el PR de las 11:30 UTC). **Próximo: paso 4** (página de autor de Ale + About · clasificar URLs sin impresiones). La tarea corre cada 4 h y hace el paso siguiente.
 - Log diario: `reports/formula-60d/AAAA-MM-DD.md`. Datos crudos de baseline: `/mnt/project-files/seo/formula-60d/baseline-20261210/`.
 
 ## Baseline congelada (día 1)
@@ -13,7 +13,7 @@ Tarea diaria (Ale, 10/12/2026: «pegalo y ejecuta»), del 10/12/2026 al 9/2/2027
 | GSC | 1–7/12 vs 24–30/11 | 333 vs 175 clics · 28.894 vs 17.733 impr. |
 | GA4 (p553569142) | 28 d 12/11–9/12 | 745 usuarios · 1.247 sesiones · purchase 0 · ingresos US$0 |
 | /admin/embudo | histórico al 10/12 | teacher_lead 15 (11 en el período visible) · pro_subscription 1 (8/12) · day_pass_purchase 0 · conjugation_to_lesson 0 · widget_copy 0 |
-| GEO ChatGPT | — | PENDIENTE (día 2) |
+| GEO ChatGPT (10/12, 20 consultas × 3, 2 de 3) | — | 10 de 20 presentes, las 10 con cita y enlace (30/60 pts). Compra 11 y 12: sí. Ausentes 2, 4, 5, 6, 9, 14, 17. Detalle reports/formula-60d/geo-baseline-20261210.md. Meta 13/20. Próxima: 17/12 |
 
 ## Embudo por etapas (GA4, 28 d, usuarios)
 visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup_start 50 → signup_complete 11 → checkout_start 1 → purchase 0 (GA4) / 1 verificada en el panel (venta del 3/12, registrada el 8/12).
@@ -24,11 +24,14 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 |---|---|---|---|---|---|---|
 | E1 | Respuesta con precios arriba (+ancla #anual) | /pricing | 10/12 | 7/1 (28 d contenido) · CTA: ≥100 sesiones | +20 % impr. o +15 % clics; checkout_start desde /pricing | GSC 90 d: 12 impr., 0 clics, pos. 3,75 · GA4 pricing_view 92 eventos/59 usuarios (28 d) |
 | E2 | Tabla de precios + CTA al anual | /spanishcue-pricing | 10/12 (página nueva, sale con este PR) | 7/1 | contenido 28 d | 0 (no existía en prod) |
+| E3 | Respuesta con precios arriba + CTA al anual | /cuanto-cuesta-spanishcue | 10/12 (PR #785) | 7/1 | 28 d contenido; con 0 de baseline: aparecer en GSC + clics a /pricing | GSC 90 d: 0 impr. |
+| E4 | Lead con conteo + tabla de precios + CTA al anual | /spanishcue-reviews | 10/12 (PR #785) | 7/1 | igual que E3 | GSC 90 d: 0 impr. |
+| E5 | Tarjeta del pase US$1 con pago en un clic bajo los planes (solo ES) | /pricing | 10/12 (paso 3) | 7/1 o 20 inicios de checkout | checkout ≥20 inicios; CTA ≥100 sesiones | checkout_start desde precios: 1 usuario/28 d; day_pass_purchase 0 |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
 - 30/12: veredicto del conjugador (regla del 70 % de las 35 URLs).
-- GEO completa cada 7 días desde el día 2. Lunes: reporte semanal. 9/2: evaluación final.
+- GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12 con las 20 formales de /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md + las 20 cortas de variantes-cortas.md (Ale 10/12). Chequear antes de cada envío «Unpersonalized» Y esfuerzo «High» (el 10/12 otra sesión midió en paralelo y vio la cuenta pasar sola a Personalized/Medium; la baseline del paso 2 verificó Unpersonalized antes de cada envío, no el esfuerzo). No medir en paralelo con otra sesión. Lunes: reporte semanal. 9/2: evaluación final.
 
 ## Bloqueos y notas
 - GA4 no está conectado en Windsor: se lee en el Chrome de Ale (Analytics, propiedad p553569142). Si Chrome está apagado: «NO DISPONIBLE».

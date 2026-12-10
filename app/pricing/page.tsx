@@ -1,4 +1,4 @@
-import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, CENTRO_STUDENTS, CENTRO_TEACHERS, LEVEL_PACK_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, dollars, CENTRO_STUDENTS, CENTRO_TEACHERS, LEVEL_PACK_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
@@ -166,6 +166,18 @@ export default async function PricingPage() {
       </article>}
     </section>
 
+    {/* Fórmula 60 días, paso 3 (2026-12-10): the funnel loses most between seeing prices and opening the payment
+        (GA4 28 d: 59 users saw prices, 1 opened a checkout). One measurable change: the US$1 day pass, until now a small
+        link at the bottom, sits right under the plans with its own one-click checkout, for the teacher who is not ready
+        to pay a year yet. Measured by checkout_start plan=daypass on /pricing and day_pass_purchase in /admin/embudo. */}
+    {es && cardCheckoutLive && !fullAccess && <section className="pricing-pass" id="pase" aria-labelledby="pricing-pass-title" data-placement="pricing_pass_card">
+      <div>
+        <h2 id="pricing-pass-title">¿Todavía no sabes si te sirve? Prueba todo PRO {DAY_PASS_HOURS} horas por {dollars(DAY_PASS_CENTS)}.</h2>
+        <p>Las {SITE_CLASS_COUNT} clases completas y los mundos 3D durante {DAY_PASS_HOURS} horas. Pago único, no se renueva y no hace falta cuenta hasta después. Si te quedas con el anual, te descontamos el dólar.</p>
+      </div>
+      <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" label={`Empezar mis ${DAY_PASS_HOURS} horas · ${dollars(DAY_PASS_CENTS)}`} />
+    </section>}
+
     {checkoutLive && !fullAccess && <div className="pricing-terms">
       <p><b>{es ? "Garantía de 30 días." : "30-day guarantee."}</b> {es ? "Si SPANISHCUE PRO no te sirve, te devolvemos tu primer pago." : "If SPANISHCUE PRO isn’t right for you, we refund your first payment."} <Link href="/refunds">{es ? "Cómo funciona" : "How it works"}</Link></p>
       <p className="pricing-waiver">{es ? "Al tocar «Contratar» pides acceso inmediato a PRO y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días. La garantía de 30 días de tu primer pago sigue vigente. Paga primero y después vinculas la compra a tu cuenta." : "By pressing «Subscribe» you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies. Pay first, then link the purchase to your account."}</p>
@@ -179,7 +191,7 @@ export default async function PricingPage() {
     {!fullAccess && <p className="pricing-whatsapp"><a href={`https://wa.me/${BAUTI_WHATSAPP}?text=${encodeURIComponent(es ? "Hola Ale, tengo una duda sobre SpanishCue PRO." : "Hi Ale, I have a question about SpanishCue PRO.")}`} target="_blank" rel="noopener noreferrer" data-placement="pricing_whatsapp">{es ? "¿Dudas antes de contratar? Escríbele a Ale por WhatsApp" : "Questions before you subscribe? Message Ale on WhatsApp"} →</a></p>}
 
     <section className="pricing-more" aria-label={es ? "Otras opciones" : "Other options"}>
-      {es && !fullAccess && <Link href="/pase">Pase de 24 horas por US$1 →</Link>}
+      {es && !fullAccess && !cardCheckoutLive && <Link href="/pase">Pase de 24 horas por US$1 →</Link>}
       <Link href={PACKS_PATH} data-pack-offer="pricing">{es ? `Pack de gramática por nivel: todas sus clases PRO por ${packPriceLabel()}, un solo pago →` : `Grammar pack per level: all its PRO lessons for ${usd(LEVEL_PACK_CENTS, "en")}, one payment →`}</Link>
       <Link className="pricing-centro" href="/contact">{es ? `Plan Centro: ${usd(CENTRO_ANNUAL_CENTS, "es")}/año, hasta ${CENTRO_TEACHERS} docentes y ${CENTRO_STUDENTS} alumnos →` : `School plan: ${usd(CENTRO_ANNUAL_CENTS, "en")}/year, up to ${CENTRO_TEACHERS} teachers and ${CENTRO_STUDENTS} students →`}</Link>
     </section>
