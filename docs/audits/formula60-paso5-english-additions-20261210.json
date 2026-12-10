@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale's 2026-12-10 task «Fórmula SEO/GEO 60 días», step 5 (short answer + index on /guides/online-spanish-tutor-rates).",
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale's 2026-12-10 task «Fórmula SEO/GEO 60 días», steps 5–6 (short answer + index on /guides/online-spanish-tutor-rates, link to the Spanish rates page).",
   "additions": [
     {
       "path": "app/guides/[slug]/page.tsx",
@@ -45,6 +45,14 @@
     {
       "path": "app/guides/data/pricing-business.ts",
       "text": "Online Spanish lessons usually cost US$17–25. In December 2026 Preply listed an average of US$17 per 50-minute lesson and Superprof US an average of US$25 per hour, so four lessons cost about US$68–100."
+    },
+    {
+      "path": "app/guides/[slug]/page.tsx",
+      "text": ". Pricing in Spanish:"
+    },
+    {
+      "path": "app/guides/[slug]/page.tsx",
+      "text": "cuánto cobrar por una clase de español"
     }
   ]
 }

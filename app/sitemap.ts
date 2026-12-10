@@ -116,6 +116,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue-opiniones", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/cuanto-cuesta-spanishcue", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/cuanto-cobrar-por-clase-de-espanol", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-10" },
   { path: "/materiales-ele-para-profesores", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/prensa", priority: 0.5, changeFrequency: "monthly", lastModified: "2026-12-02" },
   // Coverage audit 2026-12-02 (citabilidad phase 6): indexable pages linked from the home that the sitemap missed.
