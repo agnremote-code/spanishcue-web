@@ -1896,8 +1896,8 @@ export default function Library({
                 <small>{locale === "es" ? "CLÁSICAS · SERIE NUEVA" : "CLASSICS · NEW SERIES"}</small>
                 <h3 id="chunks-title">Learn with Chunks</h3>
                 <p>{locale === "es"
-                  ? `Español en bloques, como lo aprende el cerebro (método léxico): escuchas una charla real, te fijas en los chunks, los repites con audio nativo, los armas, los recuerdas de memoria y los usas. Incluida en PRO. ${series.length} ${series.length === 1 ? "clase" : "clases"}, con PDF.`
-                  : `Spanish in blocks, the way the brain learns it (lexical approach): listen to a real chat, notice the chunks, repeat them with native audio, build them, recall them from memory and use them. Included in PRO. ${series.length} ${series.length === 1 ? "class" : "classes"}, with PDF.`}</p>
+                  ? `Español en bloques, como lo aprende el cerebro (método léxico): un chunk grande por pantalla, lo escuchas con audio nativo, lo repites y lo haces tuyo con tu propia palabra. Desde A0. Incluida en PRO. ${series.length} ${series.length === 1 ? "clase" : "clases"}, con PDF.`
+                  : `Spanish in blocks, the way the brain learns it (lexical approach): one big chunk per screen, hear it with native audio, repeat it and make it yours with your own word. From A0. Included in PRO. ${series.length} ${series.length === 1 ? "class" : "classes"}, with PDF.`}</p>
                 <ul aria-hidden="true">{series.map((lesson) => <li key={lesson.id}><img src={lesson.image} alt="" loading="lazy" decoding="async" /></li>)}</ul>
                 <button type="button" aria-pressed={open} onClick={() => {
                   trackMarketingEvent("filter_used", { filter: "conversation_mode", value: open ? "classic" : "chunks" });

@@ -207,7 +207,7 @@ export const CONTENT = {
     { es: '¿Qué te encanta hacer los domingos?', en: 'What do you love doing on Sundays?', chunk: 'Me encanta ___.' },
     { es: '¿Qué no te gusta nada de tu rutina?', en: 'What do you not like at all about your routine?', chunk: 'No me gusta ___.' },
     { es: '¿Qué trabajo querías tener de niño o de niña?', en: 'What job did you want as a child?', chunk: 'Trabajo en ___.' },
-    { es: '¿Qué edad es la mejor de la vida? ¿Por qué?', en: 'What is the best age in life? Why?', chunk: 'Tengo ___ años.' },
+    { es: '¿Qué quieres aprender a los ochenta años?', en: 'What do you want to learn when you are eighty?', chunk: 'Tengo ___ años.' },
     { es: '¿Qué persona de tu familia es más parecida a ti?', en: 'Which person in your family is most like you?', chunk: 'Tengo ___.' },
     { es: '¿Qué idioma quieres aprender después del español?', en: 'Which language do you want to learn after Spanish?', chunk: 'Hablo ___.' },
     { es: '¿Qué tres palabras te describen bien?', en: 'Which three words describe you well?' },
