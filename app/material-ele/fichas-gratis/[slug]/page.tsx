@@ -7,6 +7,8 @@ import { faqPageSchema, learningResourceSchema, webPageSchema, collectionPageSch
 import { ElePageDates, eleMetadata } from "../../components";
 import { pageDates } from "../../indice";
 import { fichaContent } from "../../ficha-content";
+import { CLEANUP_PILOT_SLUGS } from "../../piloto-limpieza";
+import { canonicalUrl } from "../../../seo";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichaGratisBySlug, fichasGratis, packLevelBySlug, packPath, packSlug } from "../../fichas-gratis";
 import PrintButton from "../../PrintButton";
 import { FichaSheet, FreeBadge, FreeFooter, FreeHeader } from "../free-components";
@@ -30,7 +32,10 @@ export async function generateMetadata({ params }: Props) {
   const level = packLevelBySlug.get(slug);
   if (level) return eleMetadata(packPath(level), packTitle(level), packDescription(level, fichasGratis.filter((page) => page.level === level).length));
   const page = fichaGratisBySlug.get(slug);
-  return page ? eleMetadata(page.freePath, page.freeTitle, page.freeDescription) : {};
+  if (!page) return {};
+  const metadata = eleMetadata(page.freePath, page.freeTitle, page.freeDescription);
+  // Piloto de limpieza (fórmula 60 días, paso 13): canonical a la ficha del mismo tema.
+  return CLEANUP_PILOT_SLUGS.has(page.slug) ? { ...metadata, alternates: { canonical: canonicalUrl(page.path) } } : metadata;
 }
 
 const printHeader = (level: string) => (
