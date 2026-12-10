@@ -5,6 +5,7 @@ import { PACK_LEVELS, PACKS_PATH, packFaq, packLessons, packPath, packPriceLabel
 import { faqPageSchema } from "../growth/schema";
 import PackFaq from "./PackFaq";
 import "./packs.css";
+import { socialPreviewImage } from "../social-preview";
 
 const price = packPriceLabel();
 const title = `Comprar material ELE: packs de gramática A1–C2 en PDF · ${price}`;
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: `https://spanishcue.com${PACKS_PATH}` },
-  openGraph: { title, description, url: `https://spanishcue.com${PACKS_PATH}` },
+  openGraph: { title, description, url: `https://spanishcue.com${PACKS_PATH}`, images: [socialPreviewImage] },
   robots: { index: true, follow: true },
 };
 
