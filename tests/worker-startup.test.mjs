@@ -98,6 +98,8 @@ test("classic conversation question banks ship as encrypted blobs and decrypt in
     const content = await globalThis.__spanishcueClasicas.load(assets, slug);
     // «Habla ya» classes (app/clasicas-ui/habla-ya) carry one bilingual mission, not seven levels.
     if (slug.startsWith("habla-ya-")) { assert.ok(content.bloques.length >= 6, slug); continue; }
+    // «Learn with Chunks» classes (app/clasicas-ui/chunks) carry 12 chunks and a closing open-question «Charla».
+    if (slug.startsWith("chunks-")) { assert.ok(content.chunks.length >= 10 && content.preguntas.length >= 10, slug); continue; }
     assert.deepEqual(Object.keys(content), ["A0", "A1", "A2", "B1", "B2", "C1", "C2"], slug);
     assert.equal(content.B1.categorias.length, 6, slug);
   }
