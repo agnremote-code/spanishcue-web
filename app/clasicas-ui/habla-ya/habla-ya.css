@@ -269,10 +269,18 @@
 .hy .hy-paso-model .hy-en { display: block; font-size: 1rem; color: inherit; opacity: .7; }
 .hy .hy-paso-ej { list-style: none; margin: 0; padding: 0; display: flex; gap: .6rem 1.4rem; flex-wrap: wrap; font-size: 1.15rem; opacity: .85; }
 .hy .hy-paso-ej li { display: flex; align-items: center; gap: .4rem; }
+.hy .hy-paso-nota { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--hy-deep); }
+.hy .hy-paso-nota .hy-en { display: block; font-size: .95rem; font-weight: 600; opacity: .7; }
+.hy .hy-paso-opts { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; }
+.hy .hy-paso-opts .hy-kicker { margin: 0 0 .35rem; }
 .hy .hy-paso-mine { margin-top: auto; padding: 1rem 1.2rem; border-radius: 16px; background: color-mix(in srgb, var(--cx-accent, #e8505b) 9%, white); border: 2px solid color-mix(in srgb, var(--cx-accent, #e8505b) 30%, white); }
 .hy .hy-paso-mine p:last-child { margin: .3rem 0 0; font-size: 1.15rem; line-height: 1.6; }
 .hy .hy-paso-mine .is-new { font-weight: 800; color: var(--cx-accent, #e8505b); }
 .hy .hy-paso-mine.is-final p:last-child { font-size: clamp(1.25rem, 2.4vw, 1.7rem); }
+.hy .hy-paso-mine.is-long p:last-child, .hy .hy-paso-mine.is-long .hy-paso-par p:last-child { font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.55; margin: .15rem 0 0; }
+.hy .hy-paso-par + .hy-paso-par { margin-top: .7rem; }
+.hy .hy-paso-par-t { margin: 0; font-weight: 800; color: var(--cx-accent, #e8505b); font-size: 1rem; }
+.hy .hy-paso-par-t .hy-en { font-weight: 600; opacity: .7; }
 
 /* 0–100 chart with pop-up (2026-12-09). */
 .hy .hy-tabla-grid { display: grid; grid-template-columns: repeat(17, minmax(0, 1fr)); gap: 5px; }

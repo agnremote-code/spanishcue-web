@@ -26,7 +26,15 @@ export type Bloque = {
 };
 export type Roleplay = { id: string; icon: string; titulo: Bi; escena: Bi; profe: Bi; pasos: Bi[] };
 /** «Paso a paso» (Ale 2026-12-09): one big question per screen, the answer pattern with a blank and the introduction growing below. */
-export type Paso = { pregunta: Bi; modelo: string; en: string; ejemplos: string[]; /** Clickable 0–100 chart with a pop-up (Ale 2026-12-09: «no saben los números»). */ tabla?: boolean };
+export type Paso = {
+  pregunta: Bi; modelo: string; en: string; ejemplos: string[]; /** Clickable 0–100 chart with a pop-up (Ale 2026-12-09: «no saben los números»). */ tabla?: boolean;
+  /** Ready answers to fill the blank, grouped, each with audio (Ale 2026-12-10: «no saben cómo negar», soltero, divorciado…). */
+  opciones?: { label: Bi; items: Opcion[] }[];
+  /** One-line tip under the pattern (e.g. how to say no). */
+  nota?: Bi;
+  /** Opens a new paragraph of the final introduction, with its title (Ale 2026-12-10: four paragraphs). */
+  parrafo?: Bi;
+};
 export type HablaYaContent = {
   pasos?: Paso[];
   serie: Bi; numero: number; titulo: Bi; lema: Bi; mision: Bi; paraQuien: Bi; logros: Bi[];
