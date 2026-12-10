@@ -81,7 +81,10 @@ export const CLASSICS = [
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),
   // 2026-12-10: «Learn with Chunks» series (ids 298–300).
-  c('chunks-para-charlar', [], 'Chunks: Para charlar', 'Learn with Chunks', 'chunks-para-charlar'),
-  c('chunks-hablar-de-ti', [], 'Chunks: Para hablar de ti', 'Learn with Chunks', 'chunks-hablar-de-ti'),
-  c('chunks-combinaciones-nativas', [], 'Chunks: Combinaciones nativas', 'Learn with Chunks', 'chunks-combinaciones-nativas'),
+  // Ale 2026-12-10: chunks covers much prettier than, and different from, the
+  // regular ones → own template scripts/covers/chunks.html (series logo, class
+  // number, title as snapping tiles) and their own candy-block ChatGPT scenes.
+  { ...c('chunks-para-charlar', [], 'Chunks: Para charlar', 'Learn with Chunks', 'chunks-para-charlar'), template: 'chunks', num: 1, level: 'A1–A2', tiles: ['Para', 'charlar'] },
+  { ...c('chunks-hablar-de-ti', [], 'Chunks: Para hablar de ti', 'Learn with Chunks', 'chunks-hablar-de-ti'), template: 'chunks', num: 2, level: 'A1–A2', tiles: ['Para hablar', 'de ti'] },
+  { ...c('chunks-combinaciones-nativas', [], 'Chunks: Combinaciones nativas', 'Learn with Chunks', 'chunks-combinaciones-nativas'), template: 'chunks', num: 3, level: 'A2–B1', tiles: ['Combinaciones', 'nativas'] },
 ];

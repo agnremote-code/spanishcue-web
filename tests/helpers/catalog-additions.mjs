@@ -15,7 +15,7 @@ const additions = [
   ...courseLessons,
   {
     // 2026-12-10: «Learn with Chunks» 1–3 (IDs 298–300, A1–B1), lexical-approach series on its own engine (app/clasicas-ui/chunks), included in PRO.
-    id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/learn-with-chunks-english-additions-20261210\.json$)/,
+    id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/(?:learn-with-chunks|chunks-charla)-english-additions-20261210\.json$|scripts\/covers\/chunks\.html$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
@@ -26,7 +26,7 @@ const additions = [
         return lines.join('\n');
       },[',296,297,298,299,300],',',296,297],']],
       'app/conversation-preview-videos.ts':[[',296,297,298,299,300]);',',296,297]);']],
-      'scripts/check-english-copy.mjs':[["\n  'docs/audits/learn-with-chunks-english-additions-20261210.json',",'']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/chunks-charla-english-additions-20261210.json',\n  'docs/audits/learn-with-chunks-english-additions-20261210.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 384);','assert.equal(lessons.length, 381);'],['assert.equal(a1Lessons.length, 136);','assert.equal(a1Lessons.length, 134);']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/377(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/374(?:<!-- -->|\\s)+clases totales/);']],
     },

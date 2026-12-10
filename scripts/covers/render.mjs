@@ -83,7 +83,7 @@ if (name === 'mas-alla' || name === 'mundos') {
     if (only && cover.slug !== only) continue;
     const fresh = await browser.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
     await fresh.addInitScript(k => { window.COVER = k; }, { ...cover, artUrl: art(cover.art) });
-    await fresh.goto(url);
+    await fresh.goto(cover.template ? pathToFileURL(resolve(repo, 'scripts/covers', `${cover.template}.html`)).href : url);
     await fresh.waitForFunction(() => document.title === 'ready');
     const png = await fresh.locator('#cover').screenshot();
     await fresh.close();

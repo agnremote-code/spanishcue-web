@@ -51,6 +51,7 @@ await snap(p, '06-arma');
 await to(p, 'completa'); await cur('.ck-option').nth(CONTENT.completa[0].ok === 0 ? 1 : 0).click(); await cur('.ck-option').nth(CONTENT.completa[0].ok).click(); await snap(p, '07-completa');
 await to(p, 'recupera'); await cur('.ck-btn', { hasText: 'Mostrar' }).click(); await snap(p, '08-recupera');
 await to(p, 'tareas'); await cur('.ck-chip').first().click(); await snap(p, '09-tareas');
+await to(p, 'charla'); await cur('.ck-btn', { hasText: 'Otra pregunta' }).click(); await snap(p, '10-charla');
 await to(p, 'repaso');
 const [download] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), cur('.ck-btn.is-big').click()]);
 await download.saveAs(resolve(out, `${slug}.pdf`)); await snap(p, '10-repaso');

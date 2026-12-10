@@ -18,7 +18,7 @@ import './chunks.css';
 
 type Slide =
   | { kind: 'portada' } | { kind: 'escucha' } | { kind: 'chunk'; i: number }
-  | { kind: 'arma' } | { kind: 'completa' } | { kind: 'recupera' } | { kind: 'tareas' } | { kind: 'repaso' };
+  | { kind: 'arma' } | { kind: 'completa' } | { kind: 'recupera' } | { kind: 'tareas' } | { kind: 'charla' } | { kind: 'repaso' };
 
 const STEPS: { kind: Slide['kind'][]; n: string; label: Bi }[] = [
   { kind: ['escucha'], n: '1', label: { es: 'Escucha', en: 'Listen' } },
@@ -27,6 +27,7 @@ const STEPS: { kind: Slide['kind'][]; n: string; label: Bi }[] = [
   { kind: ['completa'], n: '4', label: { es: 'Elige', en: 'Choose' } },
   { kind: ['recupera'], n: '5', label: { es: 'Recuerda', en: 'Recall' } },
   { kind: ['tareas'], n: '6', label: { es: 'Úsalo', en: 'Use it' } },
+  { kind: ['charla'], n: '7', label: { es: 'Charla', en: 'Talk' } },
 ];
 
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
@@ -260,6 +261,21 @@ function Tareas({ tasks, en }: { tasks: ChunksContent['tareas']; en: boolean }) 
   </div>;
 }
 
+function Charla({ items, en }: { items: ChunksContent['preguntas']; en: boolean }) {
+  const [q, setQ] = useState(0);
+  const item = items[q];
+  return <div className="ck-talk">
+    <p className="ck-talk-count">{q + 1}/{items.length}</p>
+    <p className="ck-talk-q">{item.es}</p>
+    {en && <p className="ck-talk-en" lang="en">{item.en}</p>}
+    {item.chunk && <p className="ck-talk-hint"><span>Prueba con</span><b className="ck-talk-chunk">{item.chunk.replace(SLOT, '…')}</b></p>}
+    <div className="ck-talk-nav">
+      <button type="button" className="ck-btn" disabled={q === 0} onClick={() => setQ(q - 1)}>← Anterior</button>
+      <button type="button" className="ck-btn is-big" disabled={q === items.length - 1} onClick={() => setQ(q + 1)}>Otra pregunta →</button>
+    </div>
+  </div>;
+}
+
 function Panel({ tag, title, sub, en, children }: { tag: string; title: Bi; sub?: Bi; en: boolean; children: ReactNode }) {
   return <div className="ck-panel">
     <p className="ck-tag">{tag}</p>
@@ -279,8 +295,9 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
   const slides = useMemo<Slide[]>(() => [
     { kind: 'portada' }, { kind: 'escucha' },
     ...content.chunks.map((_, i) => ({ kind: 'chunk' as const, i })),
-    { kind: 'arma' }, { kind: 'completa' }, { kind: 'recupera' }, { kind: 'tareas' }, { kind: 'repaso' },
-  ], [content.chunks]);
+    { kind: 'arma' }, { kind: 'completa' }, { kind: 'recupera' }, { kind: 'tareas' },
+    ...(content.preguntas?.length ? [{ kind: 'charla' as const }] : []), { kind: 'repaso' },
+  ], [content.chunks, content.preguntas]);
   const go = useCallback((next: number) => { stopAll(); setAt(Math.max(0, Math.min(slides.length - 1, next))); }, [slides.length]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -341,6 +358,8 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
         return <Panel tag="5 · Recuerda" title={{ es: 'De memoria, en voz alta', en: 'From memory, out loud' }} sub={{ es: 'Ves el significado: di el chunk antes de mirar. Si no sale, vuelve en un rato. Recordar es lo que lo fija.', en: 'You see the meaning: say the chunk before you look. If it does not come, it comes back later. Recalling is what makes it stick.' }} en={en}><Recupera chunks={content.chunks} /></Panel>;
       case 'tareas':
         return <Panel tag="6 · Úsalo" title={{ es: 'Ahora en una charla de verdad', en: 'Now in a real conversation' }} sub={{ es: 'Con el profe o con un compañero. Marca cada chunk cuando lo uses.', en: 'With the teacher or a classmate. Tick each chunk when you use it.' }} en={en}><Tareas tasks={content.tareas} en={en} /></Panel>;
+      case 'charla':
+        return <Panel tag="7 · Charla" title={{ es: 'Hablemos de verdad', en: 'Let’s really talk' }} sub={{ es: 'Preguntas abiertas sobre la vida. No hay respuesta correcta: cuenta, explica y da ejemplos. Si sale un chunk de hoy, mejor.', en: 'Open questions about life. There is no right answer: tell, explain and give examples. If one of today’s chunks comes out, even better.' }} en={en}><Charla items={content.preguntas} en={en} /></Panel>;
       case 'repaso':
         return <Panel tag="Tus chunks" title={{ es: `Los ${content.chunks.length} chunks de hoy`, en: `Today's ${content.chunks.length} chunks` }} sub={{ es: 'Toca cualquiera para escucharlo. Repásalos con este plan: así pasan a la memoria de largo plazo.', en: 'Tap any of them to hear it. Review them with this plan: that is how they move into long-term memory.' }} en={en}>
           <div className="ck-deck">{content.chunks.map((c) => <button type="button" key={c.es} className="ck-deck-card" onClick={() => void speak(spokenChunk(c.es))}><Block text={c.es} size="sm" /><small lang="en">{c.en}</small></button>)}</div>

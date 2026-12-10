@@ -211,5 +211,22 @@ export const CONTENT = {
     { icon: '🔮', titulo: { es: 'Planes y ganas', en: 'Plans and wishes' }, escena: { es: 'Cuenta tres planes para este año: uno seguro, uno que piensas y uno que es solo un deseo.', en: 'Talk about three plans for this year: one certain, one you are considering and one that is just a wish.' }, usa: ['Tengo que ___', 'Estoy pensando en ___', 'Tengo ganas de ___'] },
     { icon: '🕵️', titulo: { es: '¿Verdad o mentira?', en: 'True or false?' }, escena: { es: 'Di cinco frases sobre ti con las plantillas: cuatro verdaderas y una falsa. El profe adivina cuál es la mentira. Después cambien.', en: 'Say five sentences about yourself with the frames: four true and one false. The teacher guesses the lie. Then swap.' }, usa: ['Ya no ___', 'Acabo de ___', 'Lo que más me gusta es ___', 'Estoy a punto de ___'] },
   ],
+  // Ale 2026-12-03 rule: deep, open, varied questions that go beyond the theme.
+  preguntas: [
+    { es: '¿Qué tienes ganas de hacer este año que nunca hiciste?', en: 'What do you feel like doing this year that you have never done?', chunk: 'Tengo ganas de ___' },
+    { es: '¿Qué cosa sencilla te encanta y a otras personas les parece aburrida?', en: 'What simple thing do you love that other people find boring?', chunk: 'Me encanta ___' },
+    { es: '¿Cómo suele ser tu domingo perfecto, desde que te levantas?', en: 'What is your perfect Sunday usually like, from the moment you get up?', chunk: 'Suelo ___' },
+    { es: '¿Qué te cuesta más en tu día a día: levantarte temprano, decir que no o desconectar del móvil?', en: 'What is hardest for you day to day: getting up early, saying no or switching off your phone?', chunk: 'Me cuesta ___' },
+    { es: '¿Qué echas de menos de cuando eras niño o niña?', en: 'What do you miss from when you were a child?', chunk: 'Echo de menos ___' },
+    { es: '¿Qué acabas de descubrir hace poco: una serie, un lugar, una costumbre?', en: 'What have you just discovered recently: a show, a place, a habit?', chunk: 'Acabo de ___' },
+    { es: '¿Qué cosa hacías antes y ya no haces? ¿Lo echas de menos?', en: 'What did you use to do that you no longer do? Do you miss it?', chunk: 'Ya no ___' },
+    { es: '¿Qué persona te cambió la forma de ver la vida?', en: 'Which person changed the way you see life?' },
+    { es: '¿Qué significa para ti tener éxito, y quién te enseñó esa idea?', en: 'What does being successful mean to you, and who taught you that idea?' },
+    { es: '¿Qué trabajo harías si el dinero no importara?', en: 'What job would you do if money did not matter?', chunk: 'Tengo ganas de ___' },
+    { es: '¿Qué objeto de tu casa nunca tirarías? ¿Por qué?', en: 'Which object in your home would you never throw away? Why?', chunk: 'Me encanta ___' },
+    { es: '¿Cuándo fue la última vez que te sentiste muy orgulloso u orgullosa de ti?', en: 'When was the last time you felt very proud of yourself?' },
+    { es: '¿Qué rutina de una persona que admiras copiarías mañana mismo?', en: 'Which routine of someone you admire would you copy starting tomorrow?', chunk: 'Suelo ___' },
+    { es: '¿Qué le dirías a la persona que eras hace cinco años?', en: 'What would you say to the person you were five years ago?', chunk: 'Ya no ___' },
+  ],
   siguiente: { es: 'Próxima clase: «Chunks 3 · Combinaciones que suenan nativas», los verbos que van con cada palabra.', en: 'Next class: «Chunks 3 · Combinations that sound native», the verbs that go with each word.' },
 };

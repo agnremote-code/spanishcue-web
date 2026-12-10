@@ -165,5 +165,22 @@ export const CONTENT = {
     { icon: '📰', titulo: { es: 'Noticias locas', en: 'Crazy news' }, escena: { es: 'El profe te cuenta cinco noticias (buenas, malas y raras). Reacciona a cada una con un chunk distinto, sin repetir.', en: 'The teacher tells you five pieces of news (good, bad and strange). React to each one with a different chunk, without repeating.' }, usa: ['¿En serio?', '¡Qué ___!', 'Ya veo.', 'No pasa nada.'] },
     { icon: '🚪', titulo: { es: 'Me tengo que ir', en: 'I have to go' }, escena: { es: 'Están charlando y tienes prisa. Cambia de tema una vez y después cierra la charla con amabilidad.', en: 'You are chatting and you are in a hurry. Change the subject once and then close the chat politely.' }, usa: ['Por cierto, ___', 'Bueno, te dejo.', 'Todo bien, ¿y tú?'] },
   ],
+  // Ale 2026-12-03 rule: deep, open, varied questions that go beyond the theme.
+  preguntas: [
+    { es: '¿Con quién te gustaría tomar un café hoy, aunque hace años que no lo ves?', en: 'Who would you like to have a coffee with today, even if you have not seen them for years?', chunk: '¡Cuánto tiempo!' },
+    { es: '¿Qué noticia de tu vida le contarías primero a un amigo que no ves desde hace un año?', en: 'What news from your life would you tell first to a friend you have not seen for a year?', chunk: '¿Qué me cuentas?' },
+    { es: '¿Qué cosa pequeña te pone de buen humor un lunes por la mañana?', en: 'What small thing puts you in a good mood on a Monday morning?', chunk: '¡Qué ___!' },
+    { es: '¿Qué te parece más difícil: empezar una conversación con un desconocido o terminarla?', en: 'What seems harder to you: starting a conversation with a stranger or ending it?', chunk: 'Bueno, te dejo.' },
+    { es: '¿Cuál fue la última noticia que te sorprendió de verdad?', en: 'What was the last piece of news that really surprised you?', chunk: '¡No me digas!' },
+    { es: 'Si mañana no tuvieras que trabajar ni estudiar, ¿qué harías?', en: 'If tomorrow you did not have to work or study, what would you do?', chunk: '¿En serio?' },
+    { es: '¿Qué haces cuando alguien llega muy tarde a una cita contigo?', en: 'What do you do when someone arrives very late to meet you?', chunk: 'No pasa nada.' },
+    { es: '¿Qué comida de tu infancia te gustaría volver a probar?', en: 'What food from your childhood would you like to taste again?', chunk: 'Por cierto, ___' },
+    { es: '¿Hay algún lugar de tu ciudad al que siempre llevas a las visitas? ¿Por qué ese?', en: 'Is there a place in your city you always take visitors to? Why that one?' },
+    { es: '¿Qué es para ti un buen fin de semana?', en: 'What is a good weekend for you?', chunk: 'Todo bien, ¿y tú?' },
+    { es: '¿Qué conversación de esta semana te hizo pensar?', en: 'What conversation this week made you think?', chunk: 'Ya veo.' },
+    { es: '¿Prefieres los mensajes de voz, los de texto o las llamadas? ¿Por qué?', en: 'Do you prefer voice messages, text messages or calls? Why?' },
+    { es: '¿Qué te gustaría aprender este año que no tiene nada que ver con tu trabajo?', en: 'What would you like to learn this year that has nothing to do with your job?', chunk: 'Me alegro mucho.' },
+    { es: '¿Qué consejo le darías a alguien que llega por primera vez a tu país?', en: 'What advice would you give someone arriving in your country for the first time?' },
+  ],
   siguiente: { es: 'Próxima clase: «Chunks 2 · Para hablar de ti», frases-plantilla para contar tu vida.', en: 'Next class: «Chunks 2 · Talking about yourself», sentence frames to tell your story.' },
 };

@@ -80,6 +80,9 @@ export function chunksDocument(c: ChunksContent): TDocumentDefinitions {
   });
   body.push(h2('Úsalo'));
   c.tareas.forEach((u) => body.push({ text: plain(u.titulo.es), bold: true, color: VIOLET, margin: [0, 6, 0, 1] }, { text: u.escena.es, fontSize: 10 }, { text: `Usa: ${u.usa.join(' · ')}`, fontSize: 9.5, color: MUTED, margin: [0, 2, 0, 0] }));
+  if (c.preguntas?.length) {
+    body.push(h2('Charla'), { ol: c.preguntas.map((q) => ({ text: q.es, fontSize: 10.5, margin: [0, 0, 0, 4] })) });
+  }
   body.push(h2('Plan de repaso'), {
     table: { widths: ['*', '*', '*', '*'], body: [[
       ...[['Hoy', 'Escúchalos y repítelos'], ['Mañana', 'Recuerda sin mirar'], ['En 3 días', 'Úsalos en una charla'], ['En 1 semana', 'Escríbelos de memoria']].map(([d, t]) => ({ stack: [{ text: `[  ]  ${d}`, bold: true, color: VIOLET }, { text: t, fontSize: 9.5 }], fillColor: SOFT, margin: [6, 6, 6, 6] })),
