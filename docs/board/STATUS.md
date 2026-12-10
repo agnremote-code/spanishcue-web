@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-09 by the Wednesday 3D routine (scheduled cloud run; two fresh subagents as Alejandro; see "Current work")._
+_Last updated: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; IN PROGRESS, see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -83,6 +83,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-10 (Thursday reliability routine): IN PROGRESS.** Branch `claude/thursday-review-20261210`, base main `c7ebcc68`. Run-start marker (W50 item 0). Wed 12-09 left its records (#768, merged `b0038b2a`). Subscription usage: **UNKNOWN**.
 - **2026-12-09 (Wednesday 3D routine): NO 3D unit shipped. PR #765** (branch `claude/wed-3d-20261209`, base main `09734f95`). Run-start marker pushed at 02:10Z (`4f379f4d`, W50 item 0). Subscription usage: **UNKNOWN**.
   - **Records check (W50 item 0):** Tue 12-08 records were in **draft #720, never marked ready** (lock busy). This run merged that branch unchanged into #765, so they reach main with this PR; GitHub marks #720 merged once its head is on main. Mon 12-07 still has no marker, so W50 item 1 (the ranked owner list) is **still open**.
   - **Board:** two fresh subagents, both as Alejandro: one did the code review of the Part B commit, the other the Taller G4 delta review. Sofia and Martin were not convened: the facilitator wrote the scripts-only commit (Sofia's planned item), and no content was authored. No messages between executives, so there is no transcript.
