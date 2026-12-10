@@ -44,10 +44,10 @@ export function eleMetadata(path: string, title: string, description: string, im
 }
 
 /** Visible publication line: the same dates the WebPage schema and the sitemap carry. */
-export function ElePageDates({ dates }: { dates: PageDates }) {
+export function ElePageDates({ dates, byline = false }: { dates: PageDates; byline?: boolean }) {
   return (
     <p className={ele.dates}>
-      <span>SpanishCue</span>
+      {byline ? <span>Por <Link href="/equipo" rel="author">Ale</Link>, profesor de ELE</span> : <span>SpanishCue</span>}
       {" · "}Publicado el <time dateTime={dates.datePublished}>{formatDateEs(dates.datePublished)}</time>
       {dates.dateModified !== dates.datePublished ? <>{" · "}Actualizado el <time dateTime={dates.dateModified}>{formatDateEs(dates.dateModified)}</time></> : null}
     </p>
