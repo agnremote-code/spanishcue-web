@@ -38,7 +38,7 @@ import ele from "../material-ele/material-ele.module.css";
  * the queue, and no rating markup of any kind.
  */
 export const PRECIO_PATH = "/cuanto-cuesta-spanishcue";
-export const PRECIO_MODIFIED = "2026-12-08";
+export const PRECIO_MODIFIED = "2026-12-10";
 
 const FREE_CLASS_HREF = "/gramatica/indefinido-e-imperfecto";
 const WORLDS_3D = immersiveWorldGameByLessonId.size;
@@ -211,8 +211,15 @@ export default function CuantoCuestaSpanishCuePage() {
             <p className={styles.eyebrow}>Precios con la cuenta hecha</p>
             <h1 className={styles.title}>Cuánto cuesta SpanishCue: {p.monthly} al mes o {p.annual} al año</h1>
             <p className={styles.lead}>
-              SpanishCue tiene una cuenta gratis sin tarjeta y un solo plan pago, PRO, que se paga por mes o por año. Acá están los dos precios, cuánto sale cada clase, qué cambia entre gratis y PRO, y qué pasa si te arrepentís.
+              SpanishCue, la biblioteca de {SITE_CLASS_COUNT} clases interactivas para enseñar español, cuesta {p.annual} al año con el plan PRO anual ({p.annualPerMonth} por mes, unos {p.annualPerClass} por clase) o {p.monthly} al mes sin permanencia. La cuenta gratis no pide tarjeta e incluye {FREE_PLAN_CLASSES} clases completas. Todo pago tiene 30 días de garantía.
             </p>
+            <p className={styles.lead}>
+              Abajo están las cuentas por clase y por hora de preparación, qué cambia entre gratis y PRO{p.open ? `, la fecha en que el anual sube a ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")}` : ""} y qué pasa si te arrepentís.
+            </p>
+            <div className={styles.heroActions}>
+              <Link className={styles.primaryButton} href="/pricing#anual">Quiero el anual a {p.annual}</Link>
+              <Link className={styles.secondaryButton} href={FREE_CLASS_HREF}>Probar una clase gratis</Link>
+            </div>
           </section>
 
           <section className={styles.section} id="en-pocas-palabras" aria-labelledby="resumen-title">
@@ -231,6 +238,10 @@ export default function CuantoCuestaSpanishCuePage() {
               </table>
               </div>
               <p style={{ marginTop: 14 }}>Los dos planes PRO abren exactamente lo mismo. La única diferencia es cada cuánto pagás y cuánto ahorrás.</p>
+              <p>El anual cuesta {p.saving}% menos que doce meses del mensual.</p>
+              <div className={styles.heroActions}>
+                <Link className={styles.primaryButton} href="/pricing#anual">Elegir el anual</Link>
+              </div>
             </div>
           </section>
 
@@ -330,7 +341,8 @@ export default function CuantoCuestaSpanishCuePage() {
             <div className={styles.panel}>
               <p>La forma más honesta de saber si vale lo que cuesta es usarlo una vez. La clase de indefinido e imperfecto se abre sin cuenta; la cuenta gratis suma {FREE_PLAN_CLASSES} clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.</p>
               <div className={styles.heroActions}>
-                <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
+                <Link className={styles.primaryButton} href="/pricing#anual">Quiero el anual a {p.annual}</Link>
+                <Link className={styles.secondaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
               </div>
             </div>
           </section>
