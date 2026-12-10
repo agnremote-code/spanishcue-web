@@ -110,7 +110,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - The three regression tests fail against main's code (`git stash` of `app/` and `worker/`) and pass with the fix.
     - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit` and `validate:artifact` were not run.
     - CI on every pushed head: no failed check suite.
-  - **Release of #776:** pipeline check at 02:21Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c7ebcc68`, PR mergeable (clean). Marked ready at 02:21:36Z, after the full suite and Alejandro's APPROVE. Then (VERIFIED):
+  - **Release of #776:** pipeline check at 02:21Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c7ebcc68`, PR mergeable (clean). Marked ready at 02:21:35Z, after the full suite and Alejandro's APPROVE. Then (VERIFIED):
     - Merged at 02:50:53Z as **`88ffd142`**; its tree is identical to PR head `06b98dbd`. CI + Auto Merge [48455824271](https://github.com/agnremote-code/spanishcue-web/actions/runs/48455824271).
     - Staging [48459777495](https://github.com/agnremote-code/spanishcue-web/actions/runs/48459777495) succeeded.
     - Production [48460399520](https://github.com/agnremote-code/spanishcue-web/actions/runs/48460399520) succeeded (job 148859013427). It deployed SHA `88ffd142` (Worker deploy 02:58:57–02:59:55Z). "Production smoke" passed (03:00:15–03:00:24Z, `"passed": true` twice, origin https://spanishcue.com), and the rollback was skipped.
@@ -122,7 +122,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
       - the backfill is an owner admin action;
       - and the sandbox proxy refuses spanishcue.com (HTTP 403).
     - No PUBLISHED.md entry: nothing a learner sees changed, apart from the PDF button now working for pack buyers.
-    - Records: this records PR (`claude/thursday-review-records-20261210`, docs only).
+    - Records: this records PR #777 (`claude/thursday-review-records-20261210`, docs only). A fresh agent as Alejandro checked it against the API: APPROVE WITH CHANGES (the ready time, 02:21:36Z → 02:21:35Z), applied.
   - **Next action:**
     1. Fri 12-11: W50 item 4 (A1 repair), the W50 assessment, and this records PR if it is still a draft (run the pipeline check, then mark it ready; docs only).
     2. Billing owner: N3 (guest referral discount for past subscribers, and the commission base), N2 from 12-03, M1, L1. #360/#283 are still open (rule 6).
