@@ -255,7 +255,15 @@ export function EleBuyBand() {
       <h2>{promo ? "Todas las clases, todos los niveles: tus primeros 10 días por US$0,99." : `Todas las clases, todos los niveles, ${PRICE_LABEL}.`}</h2>
       <p>Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno. {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
       <div className={styles.heroActions}>
-        <Link className={ele.buyButton} href={PRICING_PATH}>{promo ? `${PROMO_LABEL} →` : `Suscribirse · ${PRICE_LABEL}`}</Link>
+        {promo ? (
+          <Link className={ele.buyButton} href={PRICING_PATH}>{`${PROMO_LABEL} →`}</Link>
+        ) : (
+          <>
+            {/* Fórmula 60 d paso 9: the main button goes to the annual plan (featured plan); monthly stays one click away. */}
+            <Link className={ele.buyButton} href={`${PRICING_PATH}#anual`}>Elegir el plan anual, el más barato</Link>
+            <Link className={styles.secondaryButton} href={PRICING_PATH}>{`Mensual · ${PRICE_LABEL}`}</Link>
+          </>
+        )}
         <Link className={styles.secondaryButton} href={FREE_CLASS_PATH}>Probar una clase gratis</Link>
       </div>
     </section>
