@@ -1,0 +1,1438 @@
+{
+  "version": 1,
+  "authorization": "Approved under Ale's standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»), and Ale's 2026-12-10 order to extend «Learn with Chunks» from beginner levels and keep it simple (project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAHP73Eu2j3NUB9QbawHdnGL). Adds the A0 classes 600–602, the simplified step label and the updated series shelf text. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English.",
+  "additions": [
+    {
+      "path": "app/Library.tsx",
+      "text": "Spanish in blocks, the way the brain learns it (lexical approach): one big chunk per screen, hear it with native audio, repeat it and make it yours with your own word. From A0. Included in PRO. ${series.length} ${series.length === 1 ? \"class\" : \"classes\"}, with PDF."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Talking about me"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "12 frames: you change the ending and say who you are."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "«Vivo en ___» works for your whole life: you only change the ending. Today you learn twelve frames and build your introduction."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "First day at dance class"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Sofía and Tom meet at a salsa class. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Hi! My name is Sofía. And you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Hi, Sofía. My name is Tom. Nice to meet you."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Nice to meet you. Where are you from?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Canada, but I live in Lima."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "How nice! And what do you do here?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in a hotel. I am learning Spanish."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "You speak very well! I really like dancing. And you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Well… I do not like dancing much. But I love the music!"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Haha. How old are you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am thirty. I have two children."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Well, Tom, let us dance!"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Oh… one moment!"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "The most natural way to say your name."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Hi, my name is Ana."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Pedro, and you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Lucía."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Marco."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Aisha."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "It is not wrong, but it sounds formal, like on a form. Between people you say «Me llamo…»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Nice to meet you."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "After you say your names. The other person answers the same: «Mucho gusto»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Tom. Nice to meet you."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "—Nice to meet you. —Likewise."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I’m from …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "To say your country or home town."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Brazil."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Toronto, in Canada."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from the United States."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Germany."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Japan."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I live in …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "For the city where you live now. It can be different from «Soy de…»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Italy, but I live in Madrid."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I live downtown."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I live in London."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I live in a small town."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I live downtown."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I’m … years old."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Age goes with «tengo»: in Spanish you «have» years."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am twenty-five years old."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My son is six years old."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am twenty."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am thirty-five."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am fifty."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "In English it is «I am»; in Spanish age goes with «tengo»: «Tengo 30 años»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in / at …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "For your workplace. If you study: «Estudio ___»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in a bank."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work from home."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in a hospital."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in a school."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work from home."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "For what you like. A thing or an action comes after it: «me gusta el café», «me gusta leer»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like football."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like cooking."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like travelling."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like music."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I like reading."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "The block works the other way round from English: «Me gusta el café»."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I don’t like …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Same as «Me gusta», with «no» at the start."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I do not like the cold."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I do not like getting up early."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I do not like the cold."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I do not like running."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I do not like traffic."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Stronger than «me gusta». For your passions."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love the sea."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love dancing."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love chocolate."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love dancing."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love my job."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "For family, pets and the things you have."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have a dog."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have two sisters."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have a cat."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have two children."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I have a bike."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak …"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "For your languages. Languages are written in lower case."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak English and French."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak a little Spanish."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak English."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak German."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I speak Portuguese."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I’m learning Spanish."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "A block that opens doors: people smile and help you."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Sorry, I am learning Spanish."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am learning Spanish to travel."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "My name is Ana. Nice to meet you."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am from Canada, but I live in Lima."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am thirty years old."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I work in a hotel."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I love music."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "I am learning Spanish."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "You want to say your age."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Someone introduces you to a new person."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "You want to say you like coffee."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "You were born in Germany."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Your job is in a school."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Dancing is your passion."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Your introduction"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Introduce yourself to the teacher in six sentences. Everything must be true."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "True or false?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Say four sentences about yourself: three true and one false. The teacher guesses the lie."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "The party"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "You are at a party and the teacher is a new person. You introduce yourselves and look for something in common."
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What does your name mean? Who chose it?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What do you like about the city where you live?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What do you miss about your country when you travel?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What do you love doing on Sundays?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What do you not like at all about your routine?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What job did you want as a child?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What do you want to learn when you are eighty?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Which person in your family is most like you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Which language do you want to learn after Spanish?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Which three words describe you well?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What object do you always carry with you?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "What would you like to do in Spanish in a year?"
+    },
+    {
+      "path": "app/chunks-a0-hablar-de-mi/content/index.mjs",
+      "text": "Next class: «Chunks 1 · Para charlar», the blocks to start, keep going and close a chat."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Ordering"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "12 blocks to order in a café, a shop or a restaurant."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With «¿Me da ___?» and «¿Cuánto cuesta?» you can already buy things in any country. You change the ending and it works for everything."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "In a café in Bogotá"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Daniel orders breakfast. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Good morning. What can I get you?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Good morning. Can I have a coffee with milk, please?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Sure. Large or small?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Large. Do you have cheese bread?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Yes, freshly made. Anything else?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Nothing else, thanks."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "To have here?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "No, to take away. How much is it?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "That is twelve thousand pesos."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I pay by card?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Yes, of course. Here you are."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Thanks! Have a nice day."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have …?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The block to ask for things everywhere: café, shop, market. Put what you want in the middle."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have a water, please?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have two, please?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have a coffee?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have the menu?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have a bag?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "It is a translation of «Can I have…?». In Spanish you say «¿Me da…?» or «¿Me pone…?»."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I want … / I’d like …"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Direct and normal in Latin America. With «por favor» it sounds kind."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I would like an orange juice, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I want this one."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I would like a tea."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I want this T-shirt."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "I would like a table for two."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, …"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "In a restaurant, when the waiter asks each person."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, the soup."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "And for me, the same."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, the chicken."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, a salad."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, the same."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have …?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "To ask if they have something in the shop or on the menu."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have almond milk?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have another colour?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have still water?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have another size?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have something vegetarian?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "How much is it?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "To ask the price of one thing. For several: «¿Cuánto cuestan?»."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Excuse me, how much is it?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "How much is this one?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With …"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "To say what you want in your food or drink. The opposite is «sin»."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "A tea with lemon."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With ice, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With milk."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With ice."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "With cheese."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Without …"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For allergies, tastes or diets. Very useful in a restaurant."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "A burger without onion."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Without sugar, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Without sugar."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Without gluten."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Not spicy."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Anything else?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "They always ask it at the end. You have to recognise it when you hear it."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "—Anything else? —Yes, a water."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Anything else for you?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Nothing else, thanks."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The answer to finish your order."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "No, nothing else, thanks."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Nothing else. How much is it?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "To take away. / To go."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "When you do not eat there. To eat there: «para tomar aquí»."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "A coffee to go, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Is it to go? —Yes, to go."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I pay by card?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Before you pay, especially in small places."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Excuse me, can I pay by card?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I pay in cash?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "In English it is «by card»; in Spanish the word is «con»: «con tarjeta»."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The bill, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "In a restaurant, to pay. You can say it or mime writing."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Excuse me, the bill, please."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Could you bring us the bill, please?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I have a coffee, please?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "For me, a salad without onion."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you have still water?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Nothing else, thanks."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "A tea with lemon to go."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Can I pay by card?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You finished eating and want to pay."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The waiter says: «¿Algo más?». You do not want anything else."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You want to know the price of a T-shirt."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You want a coffee and drink it in the street."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You only have a card, no cash."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You are allergic to onion."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The café"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The teacher is the waiter. Order a full breakfast for yourself, with your real tastes."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "The clothes shop"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You want to buy a present. Ask if they have another size or colour, and the price."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Dinner with friends"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "You have dinner in a restaurant. You order for yourself, the waiter asks and at the end you pay."
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What is your perfect breakfast?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What food do you not like at all?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you prefer to cook or eat out? Why?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What did you buy this week that made you happy?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What is expensive in your country and cheap in another?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What is your favourite restaurant? What do you always order?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you pay by card, with your phone or in cash?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Which dish from your childhood do you want to eat today?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What present would you like to get?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Do you drink coffee, tea or nothing in the morning?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Who do you like to eat with on Sundays?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "What do you never buy, even when it is cheap?"
+    },
+    {
+      "path": "app/chunks-a0-para-pedir/content/index.mjs",
+      "text": "Next class: «Chunks A0 · Para hablar de mí», the blocks to say who you are."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "First phrases"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "12 blocks to get by in Spanish from day one."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You do not need grammar to say «No entiendo»: it is one block. Today you learn twelve and you can already ask for help in Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "In the street, with a map"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Emma has just arrived in Mexico and asks a man something. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me. Do you speak English?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "No, sorry. Only Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Oh, one moment. The metro?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Go straight on and turn left at the second street."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I do not understand. More slowly, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Straight on… and to the left."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Can you repeat?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Straight. Left."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Oh, yes! How do you say «map»?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Mapa. You say «mapa»."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Thank you very much."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You are welcome. Welcome!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me. / Sorry."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To get someone’s attention before you ask, or to say sorry."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me, the bathroom?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Oops, sorry!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I don’t understand."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The most useful block of day one. Say it calmly: people help you."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Sorry, I do not understand."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I do not understand well."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "It is not wrong, but it is long. The short, natural block is «No entiendo»."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Can you repeat?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "When you did not hear well. It is polite: it uses «usted»."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Sorry, can you repeat?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Can you repeat, please?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "More slowly, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "When people speak very fast. It works in every country."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "More slowly, please. I am a beginner."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "A little more slowly, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say …?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To ask for a word you do not know. Put the word in your language at the end."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say «car» in Spanish?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say this?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say this?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say «key»?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say «bill»?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "That sounds like you are asking how the other person says it. The block is «¿Cómo se dice…?»."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What does … mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To ask the meaning of a word you hear or read."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What does «derecho» mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Sorry, what does that mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What does that mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What does «salida» mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What does «ahorita» mean?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Do you speak English?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "For an emergency or a hard errand. If the answer is no, carry on in Spanish: you can!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me, do you speak English?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Does anyone speak English?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I speak a little Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To let people know you are a beginner. People speak more slowly and patiently."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Hi. I speak a little Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I only speak a little Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "It is a word-for-word translation. In Spanish it is «un poco de español»."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "One moment."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To ask for time while you think, look for something or check your phone."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "One moment, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "One moment… done!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Thank you very much."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Warmer than just «gracias». Use it a lot."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Thank you very much for the help!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Thank you very much, very kind."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You’re welcome."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The answer to «gracias». It comes out on its own, like a reflex."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "—Thanks. —You are welcome."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You are welcome, all the best!"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Where is …?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "To look for a place. Put the place at the end."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Where is the bathroom?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me, where is the metro?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Where is the bathroom?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Where is the metro?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Where is the pharmacy?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Sorry, I do not understand."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "More slowly, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "How do you say «key»?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "I speak a little Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Excuse me, where is the bathroom?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "One moment, please."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Someone is speaking very fast."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Someone says «gracias» to you."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You do not know the word «key» in Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You need the bathroom in a restaurant."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You did not hear the answer well."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "You want to say that you are a beginner."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Lost in the city"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The teacher is a person in the street who talks fast. You are looking for a place and do not understand everything."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The human dictionary"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Ask the teacher five words you want to know. They answer only in Spanish."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The hard phone call"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "The teacher calls you about a parcel. You are a beginner and ask for time and help."
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Why do you want to learn Spanish?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Which Spanish-speaking country do you want to visit first?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Which Spanish word do you really like?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What scares you when you speak another language?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What do you do when you do not understand someone?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What is your favourite place in your city?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Who helps you a lot in your life?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What music do you listen to in the morning?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Which food from another country do you love?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What languages do you speak? Which is the hardest?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Which word in your language is impossible to translate?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "What makes you happy on a normal day?"
+    },
+    {
+      "path": "app/chunks-a0-primeras-frases/content/index.mjs",
+      "text": "Next class: «Chunks A0 · Para pedir», the blocks to order in a café, a shop or a restaurant."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Listen, repeat, make it yours"
+    }
+  ]
+}

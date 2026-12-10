@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { CHUNKS } from '../app/clasicas-ui/chunks/series.mjs';
 const [slug, dir] = process.argv.slice(2);
 const { id } = CHUNKS.find((c) => c.slug === slug);
-const shots = ['01-portada', '02-escucha', '05-chunk-hueco', '06-arma', '08-recupera'].map((n) => resolve(dir, `${slug}-${n}.png`));
+const shots = ['01-portada', '02-chunk-1', '03-chunk-hueco', '04-chunk-tuyo', '06-charla'].map((n) => resolve(dir, `${slug}-${n}.png`));
 const inputs = shots.flatMap((s) => ['-loop', '1', '-t', '2', '-i', s]);
 let f = '';
 let last = '[0:v]';

@@ -17,6 +17,8 @@ export type Chunk = {
   ojo?: { mal: string; por: Bi };
   /** Fillers for the open slot (substitution drill). */
   huecos?: Hueco[];
+  /** A number slider fills the slot (ages, prices): the counter Ale loves. */
+  numero?: { min: number; max: number; inicio: number };
 };
 export type Linea = { quien: string; /** Chunks of the lesson are marked [[like this]]. */ es: string; en: string };
 export type Completa = { situacion: Bi; opciones: string[]; ok: number };

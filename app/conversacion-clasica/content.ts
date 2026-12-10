@@ -25,6 +25,9 @@ import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/i
 import { CONTENT as chunksParaCharlar } from '../chunks-para-charlar/content/index.mjs';
 import { CONTENT as chunksHablarDeTi } from '../chunks-hablar-de-ti/content/index.mjs';
 import { CONTENT as chunksCombinacionesNativas } from '../chunks-combinaciones-nativas/content/index.mjs';
+import { CONTENT as chunksA0PrimerasFrases } from '../chunks-a0-primeras-frases/content/index.mjs';
+import { CONTENT as chunksA0ParaPedir } from '../chunks-a0-para-pedir/content/index.mjs';
+import { CONTENT as chunksA0HablarDeMi } from '../chunks-a0-hablar-de-mi/content/index.mjs';
 import { CONTENT as advancedConversation } from '../advanced-conversation/content/index.mjs';
 import { CONTENT as lifeRoulette } from '../life-roulette/content/index.mjs';
 
@@ -52,6 +55,9 @@ const CONTENT: Record<string, ClassicContent> = {
   'chunks-para-charlar': chunksParaCharlar as unknown as ClassicContent,
   'chunks-hablar-de-ti': chunksHablarDeTi as unknown as ClassicContent,
   'chunks-combinaciones-nativas': chunksCombinacionesNativas as unknown as ClassicContent,
+  'chunks-a0-primeras-frases': chunksA0PrimerasFrases as unknown as ClassicContent,
+  'chunks-a0-para-pedir': chunksA0ParaPedir as unknown as ClassicContent,
+  'chunks-a0-hablar-de-mi': chunksA0HablarDeMi as unknown as ClassicContent,
   'advanced-conversation': advancedConversation,
   'life-roulette': lifeRoulette,
 };
