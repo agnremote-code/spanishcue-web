@@ -133,7 +133,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
                 <p>
                   Are you the tutor setting the price? Every lesson you prepare from scratch lowers your real hourly rate. SpanishCue is a tool for
                   teaching Spanish: {SITE_CLASS_COUNT} ready-to-teach lessons, with the yearly plan as the cheapest way in.{" "}
-                  <Link href="/pricing#anual">See the yearly plan price</Link>.
+                  <Link href="/pricing#anual">See the yearly plan price</Link>. Pricing in Spanish:{" "}
+                  <Link href="/cuanto-cobrar-por-clase-de-espanol">cuánto cobrar por una clase de español</Link>.
                 </p>
               ) : null}
               <nav aria-label="On this page">
