@@ -7,7 +7,7 @@ import { isPrunedNoindexPath } from "../seo-prune";
 import { catalogLessons } from "../conversation-families/catalog";
 import { lessonCards, type LessonCardData } from "../growth/lessons";
 import { canonicalUrl, languageAlternates } from "../seo";
-import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
+import { fichasPreviewImage, materialElePreviewImage } from "../social-preview";
 import { JsonLd } from "../growth/components";
 import { elePreviewLesson, formatDateEs, pageImage } from "./media";
 import ExerciseCheck from "./ExerciseCheck";
@@ -30,14 +30,16 @@ export const FREE_CLASS_PATH = "/gramatica/indefinido-e-imperfecto";
 
 /** Page metadata; `image` is the page's own featured class picture (the cover of its first class), so every page shares a different picture and Google can show it next to the result. */
 export function eleMetadata(path: string, title: string, description: string, image?: string): Metadata {
-  const ogImage = image ? { url: canonicalUrl(image), alt: title } : socialPreviewImage;
+  // Without a class cover: the premium Material ELE card, or the fichas card on worksheet pages (never the PDF render).
+  const fallback = /\/fichas?(-gratis|-para-profes)?(\/|$)/.test(path) ? fichasPreviewImage : materialElePreviewImage;
+  const ogImage = image ? { url: canonicalUrl(image), alt: title } : fallback;
   return {
     title,
     description,
     alternates: { canonical: canonicalUrl(path), ...(languageAlternates(path) ? { languages: languageAlternates(path) } : {}) },
     robots: { index: !isPrunedNoindexPath(path), follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: { title, description, url: canonicalUrl(path), type: "website", locale: "es_ES", images: [ogImage] },
-    twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : socialPreviewUrl] },
+    twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : fallback.url] },
   };
 }
 

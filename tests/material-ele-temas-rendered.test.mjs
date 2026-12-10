@@ -26,7 +26,7 @@ for(const path of paths)test(`topic index serves Spanish HTML with the right rob
  if(path.split('/').length>=4)assert.match(d.querySelector('main').textContent,/Compartir en tu aula virtual/);
  if(path.split('/').length>=4){
   // Its own picture (the cover of its first class), visible dates, and the class recording described as a VideoObject.
-  assert.notEqual(d.querySelector('meta[property="og:image"]').content,'https://spanishcue.com/social/spanishcue-og-v2.jpg',path);
+  assert.notEqual(d.querySelector('meta[property="og:image"]').content,'https://spanishcue.com/social/spanishcue-og-v3.jpg',path);
   assert.match(d.querySelector('meta[property="og:image"]').content,/^https:\/\/spanishcue\.com\//);
   const page=schemas.find(s=>s['@type']==='WebPage');assert.match(page.datePublished,/^\d{4}-\d{2}-\d{2}$/);assert.ok(page.dateModified>=page.datePublished);assert.equal(page.image,d.querySelector('meta[property="og:image"]').content);
   assert.match(d.querySelector('main').textContent,/Publicado el \d+ de [a-z]+ de 20\d\d/);
