@@ -57,8 +57,10 @@ export function familyLessonsForCategory(
   // Clásicas, in series order; its classes stay in the general Clásicas grid too.
   // «Learn with Chunks» (Ale 2026-12-10): the lexical-approach series, same kind of shelf.
   if (conversationMode === 'chunks') {
+    // A0 classes first (2026-12-10: the series starts from zero), then series order.
+    const rank = lesson => (lesson.level === 'A0' ? 0 : 1);
     return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === CHUNKS_COLLECTION)
-      .sort((a,b) => a.id - b.id);
+      .sort((a,b) => rank(a) - rank(b) || a.id - b.id);
   }
   if (conversationMode === 'survival') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === SURVIVAL_COLLECTION)

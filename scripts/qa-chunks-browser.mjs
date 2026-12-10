@@ -35,31 +35,21 @@ const { CONTENT } = await import(resolve(repo, `app/${slug}/content/index.mjs`))
 const p = await open(1440, 900);
 const cur = (sel, o) => p.locator(`.ck-slide.is-current ${sel}`, o);
 await snap(p, '01-portada');
-await to(p, 'escucha'); await cur('.ck-btn', { hasText: 'Fíjate' }).click(); await snap(p, '02-escucha');
-await to(p, 'chunk'); await snap(p, '03-chunk-1');
-const framed = CONTENT.chunks.findIndex((c) => c.huecos);
-const withOjo = CONTENT.chunks.findIndex((c) => c.ojo);
+await to(p, 'chunk'); await snap(p, '02-chunk-1');
+const framed = CONTENT.chunks.findIndex((c) => c.huecos && !c.numero);
+const counter = CONTENT.chunks.findIndex((c) => c.numero);
 await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(300);
-if (withOjo >= 0) { await to(p, 'chunk', withOjo); await snap(p, '04-chunk-ojo'); }
-await p.keyboard.press('Home');
-for (let i = 0; i < 40; i++) { if (await p.locator('.ck-slide.is-current.ck-s-escucha').count()) break; await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(60); }
-if (framed >= 0) { await to(p, 'chunk', framed); await cur('.ck-chip').nth(1).click(); await snap(p, '05-chunk-hueco'); }
-await to(p, 'arma');
-const pieces = CONTENT.arma[0].es.split('|').map((x) => x.trim());
-for (const piece of pieces) await cur('.ck-pieces .ck-piece', { hasText: piece }).first().click();
-await snap(p, '06-arma');
-await to(p, 'completa'); await cur('.ck-option').nth(CONTENT.completa[0].ok === 0 ? 1 : 0).click(); await cur('.ck-option').nth(CONTENT.completa[0].ok).click(); await snap(p, '07-completa');
-await to(p, 'recupera'); await cur('.ck-btn', { hasText: 'Mostrar' }).click(); await snap(p, '08-recupera');
-await to(p, 'tareas'); await cur('.ck-chip').first().click(); await snap(p, '09-tareas');
-await to(p, 'charla'); await cur('.ck-btn', { hasText: 'Otra pregunta' }).click(); await snap(p, '10-charla');
-await to(p, 'repaso');
+if (framed >= 0) { await to(p, 'chunk', framed); await cur('.ck-chip').nth(1).click(); await snap(p, '03-chunk-hueco'); await cur('.ck-own-input').fill('mi palabra'); await p.evaluate(() => document.activeElement?.blur()); await snap(p, '04-chunk-tuyo'); }
+if (counter >= 0) { for (let i = 0; i < 40 && !(await p.locator('.ck-slide.is-current.ck-s-portada').count()); i++) { await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(60); } await to(p, 'chunk', counter); await cur('.ck-own-num input').fill('42'); await p.evaluate(() => document.activeElement?.blur()); await snap(p, '05-chunk-numero'); }
+await to(p, 'charla'); await cur('.ck-btn', { hasText: 'Otra pregunta' }).click(); await snap(p, '06-charla');
+await to(p, 'repaso'); await snap(p, '07-repaso');
 const [download] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), cur('.ck-btn.is-big').click()]);
-await download.saveAs(resolve(out, `${slug}.pdf`)); await snap(p, '10-repaso');
+await download.saveAs(resolve(out, `${slug}.pdf`)); await snap(p, '08-pdf');
 console.log('slides', await p.locator('.ck-slide').count());
 await p.close();
 const m = await open(390, 844); await snap(m, '90-movil-portada');
 await to(m, 'chunk'); await snap(m, '91-movil-chunk');
-await m.locator('.ck-top-btn', { hasText: 'EN' }).click(); await to(m, 'arma'); await snap(m, '92-movil-arma-en');
+await m.locator('.ck-top-btn', { hasText: 'EN' }).click(); await to(m, 'charla'); await snap(m, '92-movil-charla-en');
 await browser.close(); server.close();
 console.log(errors.length ? `page errors:\n${errors.join('\n')}` : 'no page errors');
 console.log('ok', out);
