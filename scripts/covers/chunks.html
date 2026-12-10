@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- «Learn with Chunks» series covers (1600×900). Ale 2026-12-10: the chunks
+     covers must look much prettier than, and different from, the regular
+     classic covers. Same painted ChatGPT scene (scripts/covers/art/<art>.webp)
+     but its own set: a candy gradient frame, the series logo built from
+     snapped blocks, a big class number and the title set as chunk tiles that
+     click together. Text stays between y 130 and 770 so the 184 px library
+     cards keep it. Rendered by scripts/covers/render.mjs (template 'chunks'). -->
+<html><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Josefin+Sans:wght@700&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000}
+#cover{position:relative;width:1600px;height:900px;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#ff3d8b,#ff8a3d 30%,#ffd23f 55%,#21d4c4 80%,#7b5cff)}
+.frame{position:absolute;inset:18px;border-radius:34px;overflow:hidden;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),0 0 60px rgba(0,0,0,.35)}
+#art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fade{position:absolute;inset:0;background:
+  radial-gradient(120% 90% at 0% 100%,rgba(28,6,48,.92) 0%,rgba(28,6,48,.7) 34%,rgba(28,6,48,0) 62%),
+  linear-gradient(90deg,rgba(28,6,48,.55) 0%,rgba(28,6,48,0) 48%)}
+.glow{position:absolute;left:-120px;bottom:-160px;width:820px;height:620px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,61,139,.42),rgba(123,92,255,.18) 60%,transparent);filter:blur(10px)}
+.spark{position:absolute;width:var(--s);height:var(--s);left:var(--x);top:var(--y);background:#fff;opacity:.9;
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);filter:drop-shadow(0 0 8px #fff)}
+.text{position:absolute;left:78px;top:150px;bottom:130px;width:820px;display:flex;flex-direction:column;justify-content:flex-end}
+.series{display:flex;align-items:center;gap:18px}
+.logo{display:grid;grid-template-columns:repeat(2,30px);gap:5px;transform:rotate(-8deg)}
+.logo i{display:block;width:30px;height:30px;border-radius:9px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.3)}
+.logo i:nth-child(1){background:#ff3d8b}.logo i:nth-child(2){background:#ffd23f}
+.logo i:nth-child(3){background:#21d4c4}.logo i:nth-child(4){background:#ff8a3d}
+.series span{font:700 27px/1 'Josefin Sans',sans-serif;letter-spacing:7px;text-transform:uppercase;
+  background:linear-gradient(90deg,#ffe36e,#ff9ec4,#7ff3e6);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.num{position:absolute;right:46px;top:40px;width:150px;height:150px;border-radius:40px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#ffd23f,#ff8a3d 55%,#ff3d8b);transform:rotate(7deg);
+  box-shadow:inset 0 -10px 0 rgba(0,0,0,.16),inset 0 6px 0 rgba(255,255,255,.35),0 18px 40px rgba(0,0,0,.4);
+  font:400 104px/1 'Lilita One',sans-serif;color:#fff;text-shadow:0 5px 0 rgba(120,20,60,.45)}
+.num small{position:absolute;top:14px;font:700 15px/1 'Josefin Sans',sans-serif;letter-spacing:3px;opacity:.9}
+.tiles{display:flex;flex-wrap:wrap;align-items:center;margin-top:26px;gap:0}
+.tile{position:relative;padding:20px 40px 12px 40px;margin-right:-12px;margin-bottom:14px;border-radius:26px;
+  font:400 var(--size)/1 'Lilita One',sans-serif;letter-spacing:1px;color:#fff;white-space:nowrap;
+  box-shadow:inset 0 -11px 0 rgba(0,0,0,.2),inset 0 5px 0 rgba(255,255,255,.3),0 16px 34px rgba(10,0,30,.5);
+  text-shadow:0 4px 0 rgba(0,0,0,.22)}
+.tile::after{content:'';position:absolute;right:-17px;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:inherit;z-index:2}
+.tile:last-child::after{display:none}
+.tile:nth-child(1){background:#ff3d8b;transform:rotate(-2.5deg);z-index:3}
+.tile:nth-child(2){background:#19bfb0;transform:rotate(1.5deg) translateY(6px);z-index:2}
+.tile:nth-child(3){background:#ff8a3d;transform:rotate(-1deg);z-index:1}
+.mark{margin-top:18px;display:flex;align-items:center;gap:14px;font:700 20px/1 'Josefin Sans',sans-serif;letter-spacing:5px;text-transform:uppercase}
+.mark em{font-style:normal;padding:8px 14px 6px;border-radius:999px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.5);letter-spacing:3px}
+</style>
+<div id="cover"><div class="frame"><img id="art" alt=""><div class="fade"></div><div class="glow"></div>
+<i class="spark" style="--s:34px;--x:640px;--y:170px"></i><i class="spark" style="--s:20px;--x:720px;--y:250px"></i>
+<i class="spark" style="--s:26px;--x:80px;--y:120px"></i><i class="spark" style="--s:16px;--x:880px;--y:700px"></i>
+<div class="num" id="num"><small>CLASE</small><span id="n"></span></div>
+<div class="text"><div class="series"><div class="logo"><i></i><i></i><i></i><i></i></div><span>Learn with Chunks</span></div>
+<div class="tiles" id="tiles"></div><div class="mark">SpanishCue <em id="lvl"></em></div></div></div></div>
+<script>
+(async () => {
+  const k = window.COVER;
+  const root = document.getElementById('cover');
+  const tiles = k.tiles || [k.title];
+  const longest = Math.max(...tiles.map(t => t.length));
+  root.style.setProperty('--size', (longest > 12 ? 82 : longest > 9 ? 96 : 112) + 'px');
+  document.getElementById('tiles').innerHTML = tiles.map(t => `<span class="tile"></span>`).join('');
+  document.querySelectorAll('.tile').forEach((el, i) => { el.textContent = tiles[i]; });
+  if (k.num) document.getElementById('n').textContent = k.num; else document.getElementById('num').remove();
+  if (k.level) document.getElementById('lvl').textContent = k.level; else document.getElementById('lvl').remove();
+  const img = document.getElementById('art');
+  img.style.objectPosition = k.focus || 'center';
+  img.src = k.artUrl;
+  await img.decode();
+  await document.fonts.ready;
+  document.title = 'ready';
+})();
+</script>
+</html>
