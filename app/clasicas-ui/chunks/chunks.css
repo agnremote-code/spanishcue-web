@@ -201,7 +201,7 @@
 .ck .ck-block.is-sm .ck-slot,.ck .ck-block.is-md .ck-slot:not(.is-filled){border:0;min-width:0;padding:0}
 .ck .ck-s-escucha .ck-h2{font-size:clamp(30px,3.6vw,52px)}
 
-/* 7 · Charla: one big open question per screen. */
+/* 2 · Habla: one big open question per screen. */
 .ck .ck-talk{margin-top:12px;padding:clamp(24px,4vw,48px);border-radius:28px;background:var(--ck-soft);display:grid;gap:18px;text-align:center;justify-items:center}
 .ck .ck-talk-count{font-weight:800;opacity:.6;letter-spacing:2px}
 .ck .ck-talk-q{margin:0;font-size:clamp(26px,3.2vw,44px);font-weight:800;line-height:1.2;max-width:28ch;text-wrap:balance}
@@ -210,3 +210,17 @@
 .ck .ck-talk-hint span{font-weight:700;opacity:.7}
 .ck .ck-talk-nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .ck .ck-talk-chunk{padding:8px 18px;border-radius:999px;background:var(--ck-grad);color:#fff;font-size:clamp(17px,1.6vw,22px);font-weight:800}
+.ck .ck-mine-list{width:min(640px,100%);text-align:left;background:#fff;border-radius:22px;padding:18px 26px}
+.ck .ck-mine-list ol{margin:8px 0 0;padding-left:1.4em;display:grid;gap:6px;font-size:clamp(18px,1.8vw,24px);font-weight:700}
+/* Simple chunk screen (Ale 2026-12-10): one centred column, the student's own ending. */
+.ck .ck-chunk.is-simple{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.ck .ck-chunk.is-simple .ck-hero-chunk{margin:6px 0 0}
+.ck .ck-chunk.is-simple .ck-row{justify-content:center}
+.ck .ck-own{display:grid;gap:12px;justify-items:center;width:min(620px,100%)}
+.ck .ck-own-input{width:100%;min-height:62px;padding:10px 22px;border-radius:20px;border:3px solid var(--ck-violet);font:inherit;font-size:clamp(22px,2.4vw,30px);font-weight:700;text-align:center;background:#fff;color:var(--ck-ink)}
+.ck .ck-own-num{display:flex;align-items:center;gap:16px;width:100%;font-weight:700}
+.ck .ck-own-num input{flex:1;accent-color:var(--ck-violet);height:36px}
+.ck .ck-own-num b{min-width:3ch;font-size:clamp(34px,4vw,52px);color:var(--ck-violet)}
+.ck .ck-examples.is-simple{list-style:none;margin:0;padding:0;display:grid;gap:8px;justify-items:start;font-size:clamp(18px,1.7vw,22px);font-weight:700}
+.ck .ck-examples.is-simple li{display:flex;align-items:center;gap:10px}
+.ck .ck-use-line{margin:0;max-width:60ch;opacity:.72;font-size:clamp(15px,1.4vw,18px)}
