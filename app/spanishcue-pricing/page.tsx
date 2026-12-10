@@ -48,9 +48,11 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description, images: [socialPreviewUrl] },
 };
 
-function prices(nowMs: number) {
+/** Prices at the server clock (default argument keeps the impure clock read out of render). */
+function prices(nowMs: number = Date.now()) {
   const annualCents = annualCentsAt(nowMs);
   return {
+    nowMs,
     open: founderPriceOpen(nowMs),
     annualCents,
     monthly: usd(MONTHLY_CENTS, "en"),
@@ -120,14 +122,13 @@ function jsonLd(nowMs: number) {
 }
 
 export default function SpanishCuePricingPage() {
-  const nowMs = Date.now();
-  const p = prices(nowMs);
+  const p = prices();
   const faq = buildFaq(p);
   return (
     <>
       <main className={styles.page} lang="en">
         <div className={styles.shell}>
-          {jsonLd(nowMs).map((data, index) => <JsonLd key={index} data={data} />)}
+          {jsonLd(p.nowMs).map((data, index) => <JsonLd key={index} data={data} />)}
           <JsonLd data={faqPageSchema(faq, "en")} />
           <GrowthTopbar />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Pricing", href: PRICING_EN_PATH }]} />

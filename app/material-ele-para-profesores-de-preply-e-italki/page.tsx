@@ -51,9 +51,8 @@ function buildFaq(monthly: string, annual: string) {
 }
 
 export default function PreplyItalkiPage() {
-  const nowMs = Date.now();
   const monthly = usd(MONTHLY_CENTS, "es");
-  const annual = usd(annualCentsAt(nowMs), "es");
+  const annual = usd(annualCentsAt(), "es");
   const faq = buildFaq(monthly, annual);
   return (
     <>
