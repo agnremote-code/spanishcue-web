@@ -2,7 +2,7 @@
 
 Tarea diaria (Ale, 10/12/2026: «pegalo y ejecuta»), del 10/12/2026 al 9/2/2027. Leer este archivo ANTES de cada corrida.
 
-- **Paso actual:** pasos 1, 2 y 3 hechos el 10/12 (paso 2 en prod main 6fba03e0; paso 3 en el PR de las 11:30 UTC). **Próximo: paso 4** (página de autor de Ale + About · clasificar URLs sin impresiones). La tarea corre cada 4 h y hace el paso siguiente.
+- **Paso actual: ARRANQUE COMPLETO (10/12).** Pasos 1–6 y 8–13 hechos el 10/12 (PRs #783–#785, #788–#795); el **paso 7** (lectura de títulos) es el **16/12**. Desde ahora, modo diario: solo la primera corrida después de las 07:00 UTC trabaja, con 1 ejecución del backlog (orden en el log del paso 12) y el análisis de los experimentos vencidos.
 - Log diario: `reports/formula-60d/AAAA-MM-DD.md`. Datos crudos de baseline: `/mnt/project-files/seo/formula-60d/baseline-20261210/`.
 
 ## Baseline congelada (día 1)
@@ -27,13 +27,23 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 | E3 | Respuesta con precios arriba + CTA al anual | /cuanto-cuesta-spanishcue | 10/12 (PR #785) | 7/1 | 28 d contenido; con 0 de baseline: aparecer en GSC + clics a /pricing | GSC 90 d: 0 impr. |
 | E4 | Lead con conteo + tabla de precios + CTA al anual | /spanishcue-reviews | 10/12 (PR #785) | 7/1 | igual que E3 | GSC 90 d: 0 impr. |
 | E5 | Tarjeta del pase US$1 con pago en un clic bajo los planes (solo ES) | /pricing | 10/12 (paso 3) | 7/1 o 20 inicios de checkout | checkout ≥20 inicios; CTA ≥100 sesiones | checkout_start desde precios: 1 usuario/28 d; day_pass_purchase 0 |
+| E6 | Firma de Ale + Person con sameAs (Preply) + /equipo y /about orientados al profe | /equipo, /about, /material-ele/guia/* | 10/12 (PR #789) | 7/1 + GEO 17/12 | contenido 28 d; GEO | /equipo 3 impr./90 d, /about 0; GEO 10/20 |
+| E7 | Respuesta corta + índice + línea profe | /spanish-conversation-questions | 10/12 (PR #790) | 7/1 | +20 % impr. o +15 % clics | 25 clics / 1.037 impr. (90 d) |
+| E8 | Respuesta corta + nota para tutores | /guides/online-spanish-tutor-rates | 10/12 (PR #790) | 7/1 (el título se lee aparte el 16/12) | igual | 0 / 654 (90 d) |
+| E9 | Página nueva de tarifas, lado del profe | /cuanto-cobrar-por-clase-de-espanol | 10/12 (PR #791) | 7/1 | aparecer en GSC + clics a /pricing | 0 |
+| E10 | Respuesta con alternativas arriba | /alternativa-a-profedeele | 10/12 (PR #792) | GEO 17/12 y 7/1; contenido 7/1 | consulta GEO 2 presente | GEO 0/3; 2 clics / 13 impr. |
+| E11 | EleBuyBand: botón principal al anual | /material-ele/* | 10/12 (PR #793) | ≥100 sesiones por variante | checkout_start del anual | pricing_view 59 / checkout_start 1 (28 d) |
+| E12 | Piloto de limpieza: 50 fichas-gratis sin impresiones con canonical a su ficha y fuera del sitemap; 8 de control | /material-ele/fichas-gratis/* (lista en app/material-ele/piloto-limpieza.ts) | 10/12 (PR #795) | **31/12** (21 d) | destinos frente al control; pausa si los clics totales caen más de 10 % | /ficha/* 25 clics / 738 impr. (90 d) |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
 - 30/12: veredicto del conjugador (regla del 70 % de las 35 URLs).
+- 31/12: lectura del piloto de limpieza E12 (21 días).
 - GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12 con las 20 formales de /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md + las 20 cortas de variantes-cortas.md (Ale 10/12). Chequear antes de cada envío «Unpersonalized» Y esfuerzo «High» (el 10/12 otra sesión midió en paralelo y vio la cuenta pasar sola a Personalized/Medium; la baseline del paso 2 verificó Unpersonalized antes de cada envío, no el esfuerzo). No medir en paralelo con otra sesión. Lunes: reporte semanal. 9/2: evaluación final.
 
 ## Bloqueos y notas
+- 10/12: Chrome de Ale desconectado durante la corrida del arranque. Bing Webmaster, el informe de IA generativa de GSC y GA4 quedaron NO DISPONIBLES (paso 10): repetir con Chrome.
+- llms.txt muestra el anual con su fecha de cambio (paso 11). Las guías estáticas nunca llevan el precio anual.
 - GA4 no está conectado en Windsor: se lee en el Chrome de Ale (Analytics, propiedad p553569142). Si Chrome está apagado: «NO DISPONIBLE».
 - /admin/embudo solo cuenta eventos de servidor; checkout_start y signup_complete viven solo en GA4.
 - Eventos de las CTAs del 9/12 (seo_sticky_bar, site_exit_offer) no aparecen en GA4 en 28 d: revisar el día 3 si disparan.

@@ -20,6 +20,7 @@ import { elePreviewLesson } from "./material-ele/media";
 import { guiaPages } from "./material-ele/guias";
 import { FICHAS_PATH, fichaPages } from "./material-ele/fichas";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, packPath } from "./material-ele/fichas-gratis";
+import { CLEANUP_PILOT_SLUGS } from "./material-ele/piloto-limpieza";
 import { PLANTILLAS_PATH, plantillaFiles, plantillas } from "./material-ele/plantillas";
 import { CONJUGACION_PATH, verbPath, verbos } from "./conjugacion/verbos";
 import { SPANISH_VERBS_PATH, verbPathEn } from "./conjugacion/verbos-en";
@@ -135,7 +136,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: CORTAS_PATH, priority: 0.85, changeFrequency: "monthly" },
   ...bancoPaths.map((path) => ({ path, priority: 0.7, changeFrequency: "monthly" as Frequency })),
   { path: FICHAS_GRATIS_PATH, priority: 0.9, changeFrequency: "weekly" },
-  ...fichasGratis.map((page) => ({ path: page.freePath, priority: 0.8, changeFrequency: "monthly" as Frequency })),
+  ...fichasGratis.filter((page) => !CLEANUP_PILOT_SLUGS.has(page.slug)).map((page) => ({ path: page.freePath, priority: 0.8, changeFrequency: "monthly" as Frequency })),
   ...FICHAS_GRATIS_LEVELS.map((level) => ({ path: packPath(level), priority: 0.75, changeFrequency: "monthly" as Frequency })),
   // Material by coursebook unit and worksheet answer keys (owner, 2026-12-02; batch 1, 20 URLs).
   { path: MANUALES_PATH, priority: 0.8, changeFrequency: "weekly", lastModified: manualesPublished },

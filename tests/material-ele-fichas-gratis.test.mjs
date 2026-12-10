@@ -5,7 +5,7 @@ import test from 'node:test';
 import {readFileSync,readdirSync} from 'node:fs';
 import {join} from 'node:path';
 import {build} from 'esbuild';
-const r=await build({stdin:{contents:'export * from "./app/material-ele/fichas-gratis.ts"; export {fichaContent} from "./app/material-ele/ficha-content.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {indiceEntries} from "./app/material-ele/indice.ts"; export {isSearchPrivatePath,isEdgeCacheablePath} from "./app/seo.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm'});
+const r=await build({stdin:{contents:'export * from "./app/material-ele/fichas-gratis.ts"; export {fichaContent} from "./app/material-ele/ficha-content.ts"; export {default as sitemap} from "./app/sitemap.ts"; export {indiceEntries} from "./app/material-ele/indice.ts"; export {isSearchPrivatePath,isEdgeCacheablePath} from "./app/seo.ts"; export {CLEANUP_PILOT_SLUGS,CLEANUP_CONTROL_SLUGS} from "./app/material-ele/piloto-limpieza.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm'});
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 
 test('a large set of complete worksheets across every level',async()=>{
@@ -27,7 +27,8 @@ test('a large set of complete worksheets across every level',async()=>{
 test('free section is indexed: sitemap, index, public and edge-cached',()=>{
  const urls=new Set(m.sitemap().map(x=>x.url));
  for(const path of [m.FICHAS_GRATIS_PATH,...m.fichasGratis.map(p=>p.freePath),...m.FICHAS_GRATIS_LEVELS.map(m.packPath)]){
-  assert.ok(urls.has('https://spanishcue.com'+path),path);
+  const pilot=m.fichasGratis.some(p=>p.freePath===path&&m.CLEANUP_PILOT_SLUGS.has(p.slug));
+  assert.equal(urls.has('https://spanishcue.com'+path),!pilot,path);
   assert.ok(m.indiceEntries.some(x=>x.path===path),path);
   assert.equal(m.isSearchPrivatePath(path),false);assert.equal(m.isEdgeCacheablePath(path),true);
  }
@@ -67,4 +68,14 @@ test('owner 2026-12-01: every ficha carries the day pass line, the fixed bar and
  for(const text of['Ficha gratis. La clase entera de 60 min, con audio y conversación →','Abrir en PRO','¿Te llevas la ficha?','La clase entera de esto mismo está montada: teoría, audio y conversación. $1 por 24 horas.','Abrir la clase','Solo la ficha','href="/pase"','ficha_sticky_bar','(min-width: 1024px) and (pointer: fine)','sessionStorage'])assert.ok(bar.includes(text),text);
  assert.doesNotMatch(bar,/setBarClosed|closeBar/);
  assert.match(readFileSync('app/layout.tsx','utf8'),/FICHA_PASS_PATHS\.test\(pathname\) && <FichaPassBar \/>/);
+});
+
+test('cleanup pilot (formula 60d, paso 13): 50 fichas, never tanda 1, each with its own ficha, control apart',()=>{
+ assert.equal(m.CLEANUP_PILOT_SLUGS.size,50);
+ for(const slug of m.CLEANUP_PILOT_SLUGS){
+  const page=m.fichaGratisBySlug.get(slug);assert.ok(page,slug);
+  assert.ok(!m.FICHAS_TANDA1[slug],slug);
+  assert.ok(page.path.startsWith('/material-ele/ficha/'),slug);
+ }
+ for(const slug of m.CLEANUP_CONTROL_SLUGS){assert.ok(m.fichaGratisBySlug.get(slug),slug);assert.ok(!m.CLEANUP_PILOT_SLUGS.has(slug),slug);}
 });

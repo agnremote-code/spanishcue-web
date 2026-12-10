@@ -4,6 +4,8 @@ import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { fichaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, GrowthFooter, Section } from "../../../growth/components";
 import { EleTopbar, eleMetadata } from "../../components";
+import { CLEANUP_PILOT_SLUGS } from "../../piloto-limpieza";
+import { canonicalUrl } from "../../../seo";
 import { MATERIAL_ELE_PATH } from "../../data";
 import { fichaContent } from "../../ficha-content";
 import { FICHAS_GRATIS_LEVELS, fichaGratisBySlug, fichasGratis, packLevelBySlug, packPath, packSlug } from "../../fichas-gratis";
@@ -27,7 +29,10 @@ export async function generateMetadata({ params }: Props) {
   const level = packLevelBySlug.get(slug);
   if (level) return eleMetadata(packPath(level), packTitle(level), `Las fichas ELE ${level} completas y gratis en un solo PDF: teoría, errores típicos, ejercicios y soluciones. Sin registro.`);
   const page = fichaGratisBySlug.get(slug);
-  return page ? eleMetadata(page.freePath, page.freeTitle, page.freeDescription) : {};
+  if (!page) return {};
+  const metadata = eleMetadata(page.freePath, page.freeTitle, page.freeDescription);
+  // Piloto de limpieza (fórmula 60 días, paso 13): sin cadena de canonicals, directo a la ficha.
+  return CLEANUP_PILOT_SLUGS.has(page.slug) ? { ...metadata, alternates: { canonical: canonicalUrl(page.path) } } : metadata;
 }
 
 const crumbs = (name: string, href: string) => <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Fichas completas para profes", href: FICHAS_PROFES_PATH }, { name, href }]} />;
