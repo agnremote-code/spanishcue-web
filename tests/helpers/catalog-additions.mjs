@@ -15,7 +15,7 @@ const additions = [
   ...courseLessons,
   {
     // 2026-12-10: «Learn with Chunks» A0 1–3 (IDs 600–602), beginner decks on the simplified chunks engine (one chunk per screen, own word, Habla), included in PRO.
-    id:600,path:'/chunks-a0-primeras-frases',files:/^(?:app\/chunks-a0-[a-z-]+\/|public\/conversation-previews\/(?:600|601|602)\.mp4$|docs\/audits\/chunks-a0-english-additions-20261210\.json$)/,
+    id:600,path:'/chunks-a0-primeras-frases',files:/^(?:app\/chunks-a0-[a-z-]+\/|public\/conversation-classics\/chunks-a0-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-a0-[a-z-]+\.webp$|public\/audio\/habla-ya\/chunks-a0-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-a0-[a-z-]+\.json$|public\/conversation-previews\/(?:600|601|602)\.mp4$|docs\/audits\/chunks-a0-english-additions-20261210\.json$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');
