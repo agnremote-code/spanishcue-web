@@ -2,7 +2,7 @@
 
 Tarea diaria (Ale, 10/12/2026: «pegalo y ejecuta»), del 10/12/2026 al 9/2/2027. Leer este archivo ANTES de cada corrida.
 
-- **Día actual:** 1 hecho (10/12). **Mañana: día 2** (/cuanto-cuesta-spanishcue + /spanishcue-reviews · baseline GEO 20 consultas × 3 corridas).
+- **Día actual:** 1 hecho y verificado en prod (10/12, main bfc44964). **Mañana: día 2** (/cuanto-cuesta-spanishcue + /spanishcue-reviews · baseline GEO 20 consultas × 3 corridas).
 - Log diario: `reports/formula-60d/AAAA-MM-DD.md`. Datos crudos de baseline: `/mnt/project-files/seo/formula-60d/baseline-20261210/`.
 
 ## Baseline congelada (día 1)
