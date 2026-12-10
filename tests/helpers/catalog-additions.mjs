@@ -14,6 +14,21 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-10: Cambiar de vida (ID 301, A0–C2), daily new classic on the escenas engine (formato cartas), 42 different life topics, question banks like IDs 246–255.
+    id:301,path:'/cambiar-de-vida',files:/^(?:app\/cambiar-de-vida\/|public\/conversation-classics\/cambiar-de-vida\.webp$|scripts\/covers\/art\/cambiar-de-vida\.webp$|public\/conversation-previews\/301\.mp4$|docs\/audits\/cambiar-de-vida-english-additions-20261210\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:301,')&&line.includes('path:"/cambiar-de-vida"')?[i]:[]);
+        assert.equal(at.length,1,'one cambiar-de-vida catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',298,299,300,301],',',298,299,300],']],
+      'app/conversation-preview-videos.ts':[[',298,299,300,301]);',',298,299,300]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/cambiar-de-vida-english-additions-20261210.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 385);','assert.equal(lessons.length, 384);'],['296,297,301,216,11,17].includes(lesson.id)','296,297,216,11,17].includes(lesson.id)'],["l.levels?.includes('A0')).length,54);","l.levels?.includes('A0')).length,53);"],['assert.equal(a1Lessons.length, 137);','assert.equal(a1Lessons.length, 136);'],["relative.startsWith('app/cambiar-de-vida/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/378(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/377(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-10: «Learn with Chunks» 1–3 (IDs 298–300, A1–B1), lexical-approach series on its own engine (app/clasicas-ui/chunks), included in PRO.
     id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/(?:learn-with-chunks|chunks-charla)-english-additions-20261210\.json$|scripts\/covers\/chunks\.html$)/,
     edits:{
@@ -1087,7 +1102,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -1098,7 +1113,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {
