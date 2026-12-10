@@ -110,9 +110,21 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - The three regression tests fail against main's code (`git stash` of `app/` and `worker/`) and pass with the fix.
     - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit` and `validate:artifact` were not run.
     - CI on every pushed head: no failed check suite.
-  - **Release of #776:** pipeline check at 02:21Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c7ebcc68`, PR mergeable (clean). Marked ready after the full suite and Alejandro's APPROVE. The merge, staging, production and smoke evidence go in a follow-up records PR.
+  - **Release of #776:** pipeline check at 02:21Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c7ebcc68`, PR mergeable (clean). Marked ready at 02:21:35Z, after the full suite and Alejandro's APPROVE. Then (VERIFIED):
+    - Merged at 02:50:53Z as **`88ffd142`**; its tree is identical to PR head `06b98dbd`. CI + Auto Merge [48455824271](https://github.com/agnremote-code/spanishcue-web/actions/runs/48455824271).
+    - Staging [48459777495](https://github.com/agnremote-code/spanishcue-web/actions/runs/48459777495) succeeded.
+    - Production [48460399520](https://github.com/agnremote-code/spanishcue-web/actions/runs/48460399520) succeeded (job 148859013427). It deployed SHA `88ffd142` (Worker deploy 02:58:57–02:59:55Z). "Production smoke" passed (03:00:15–03:00:24Z, `"passed": true` twice, origin https://spanishcue.com), and the rollback was skipped.
+    - main = production = `88ffd142`.
+    - The smoke also shows Paddle `lastEventAt` `1796869880` = 2026-12-10 02:31:20Z: live webhooks keep arriving.
+    - **The changed behaviour was not smoked individually in production:**
+      - the pack buyer's PDF needs a real pack buyer's session;
+      - the 429 needs 11 POSTs from one IP;
+      - the backfill is an owner admin action;
+      - and the sandbox proxy refuses spanishcue.com (HTTP 403).
+    - No PUBLISHED.md entry: nothing a learner sees changed, apart from the PDF button now working for pack buyers.
+    - Records: this records PR #777 (`claude/thursday-review-records-20261210`, docs only). A fresh agent as Alejandro checked it against the API: APPROVE WITH CHANGES (the ready time, 02:21:36Z → 02:21:35Z), applied.
   - **Next action:**
-    1. Fri 12-11: W50 item 4 (A1 repair), the W50 assessment, and the #776 records PR if it is still a draft.
+    1. Fri 12-11: W50 item 4 (A1 repair), the W50 assessment, and this records PR if it is still a draft (run the pipeline check, then mark it ready; docs only).
     2. Billing owner: N3 (guest referral discount for past subscribers, and the commission base), N2 from 12-03, M1, L1. #360/#283 are still open (rule 6).
     3. Next Thursday (12-17): the BOARD-DECISION-005 review; T1 (the 39 unwired test files: check each one, then wire in the ones that pass); L4 and review note b/d if #556 has merged. Sofia's 6(b) A1 lint scope and NB5 on Feria/Hospital were not done this run.
 - **2026-12-09 (Wednesday 3D routine): NO 3D unit shipped. PR #765** (branch `claude/wed-3d-20261209`, base main `09734f95`). Run-start marker pushed at 02:10Z (`4f379f4d`, W50 item 0). Subscription usage: **UNKNOWN**.
