@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale's 2026-12-08 requests (thread «Convertir ChatGPT en canal de ventas», wave 2: «metamosle al seo de chat gpt»; reviews: «ya te di testimonios! son reales … con todos ellos usé esta plataforma»). Link on /pricing to the page with his real Preply reviews.",
+  "changes": [
+    { "path": "app/pricing/page.tsx", "kind": "english-added", "text": "Real Preply reviews from students taught with these lessons" }
+  ]
+}
