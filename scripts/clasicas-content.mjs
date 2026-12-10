@@ -9,10 +9,11 @@ import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { CLASES } from "../app/conversacion-clasica/clases.mjs";
 import { HABLA_YA } from "../app/clasicas-ui/habla-ya/series.mjs";
+import { CHUNKS } from "../app/clasicas-ui/chunks/series.mjs";
 
 export async function clasicasData(root = process.cwd()) {
   const bodies = {};
-  const all = [...CLASES, ...HABLA_YA];
+  const all = [...CLASES, ...HABLA_YA, ...CHUNKS];
   for (const { slug } of all) {
     const { CONTENT } = await import(pathToFileURL(resolve(root, `app/${slug}/content/index.mjs`)).href);
     bodies[slug] = JSON.stringify(CONTENT);

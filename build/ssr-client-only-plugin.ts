@@ -36,6 +36,8 @@ const EFFECT_ONLY_IMPORTS: Record<string, RegExp> = {
   "app/grammar-classroom/live/PdfButton.tsx": /import\(\s*'\.\/pdf\/download'\s*\)/g,
   // «Habla ya» class handout (pdfmake), drawn only after a click.
   "app/clasicas-ui/habla-ya/HablaYa.tsx": /import\(\s*'\.\/pdf'\s*\)/g,
+  // «Learn with Chunks» deck (pdfmake), drawn only after a click.
+  "app/clasicas-ui/chunks/Chunks.tsx": /import\(\s*'\.\/pdf'\s*\)/g,
 };
 
 const NOCHE_STREET = "app/noche-abierta/street.mjs";

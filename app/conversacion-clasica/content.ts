@@ -21,6 +21,9 @@ import { CONTENT as siPudieraVolverAtras } from '../si-pudiera-volver-atras/cont
 import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
 import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
+import { CONTENT as chunksParaCharlar } from '../chunks-para-charlar/content/index.mjs';
+import { CONTENT as chunksHablarDeTi } from '../chunks-hablar-de-ti/content/index.mjs';
+import { CONTENT as chunksCombinacionesNativas } from '../chunks-combinaciones-nativas/content/index.mjs';
 import { CONTENT as advancedConversation } from '../advanced-conversation/content/index.mjs';
 import { CONTENT as lifeRoulette } from '../life-roulette/content/index.mjs';
 
@@ -43,6 +46,10 @@ const CONTENT: Record<string, ClassicContent> = {
   // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
   'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
   'habla-ya-restaurante': hablaYaRestaurante as unknown as ClassicContent,
+  // «Learn with Chunks» series (2026-12-10): its own content shape, read by app/clasicas-ui/chunks.
+  'chunks-para-charlar': chunksParaCharlar as unknown as ClassicContent,
+  'chunks-hablar-de-ti': chunksHablarDeTi as unknown as ClassicContent,
+  'chunks-combinaciones-nativas': chunksCombinacionesNativas as unknown as ClassicContent,
   'advanced-conversation': advancedConversation,
   'life-roulette': lifeRoulette,
 };

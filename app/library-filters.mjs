@@ -23,6 +23,7 @@ export function availableLevels(lessons, category = 'Todas') {
 }
 
 export const SURVIVAL_COLLECTION = 'Supervivencia · Intensivo';
+export const CHUNKS_COLLECTION = 'Learn with Chunks';
 
 /** Return the exact lesson collection opened by a category/family action. */
 export function familyLessonsForCategory(
@@ -54,6 +55,11 @@ export function familyLessonsForCategory(
   }
   // «Supervivencia · Intensivo» (Ale 2026-12-08): the survival series has its own shelf inside
   // Clásicas, in series order; its classes stay in the general Clásicas grid too.
+  // «Learn with Chunks» (Ale 2026-12-10): the lexical-approach series, same kind of shelf.
+  if (conversationMode === 'chunks') {
+    return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === CHUNKS_COLLECTION)
+      .sort((a,b) => a.id - b.id);
+  }
   if (conversationMode === 'survival') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === SURVIVAL_COLLECTION)
       .sort((a,b) => a.id - b.id);
