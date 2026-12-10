@@ -48,8 +48,13 @@ const PREPS = [0, 15, 30, 60];
 const GOALS = [800, 1200, 1600];
 const LOADS = [60, 80];
 
+/** Server clock at request time: the founder price closes by date, so the copy follows the clock. */
+function requestTime() {
+  return Date.now();
+}
+
 export default function CuantoCobrarPage() {
-  const annualCents = annualCentsAt(Date.now());
+  const annualCents = annualCentsAt(requestTime());
   const annualPerMonth = usd(Math.round(annualCents / 12), "es");
   return (
     <>
