@@ -105,9 +105,16 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Two staging failures were refusals by "Promote verified staging SHA" for the same two SHAs (expected). The other two ([47145059642](https://github.com/agnremote-code/spanishcue-web/actions/runs/47145059642), [47147036196](https://github.com/agnremote-code/spanishcue-web/actions/runs/47147036196), 12-03) were staging rollbacks after `scripts/lesson-reports-smoke.mjs` stopped finding `aria-label="Ayúdanos a mejorar"`. The smoke-forgetting pattern again; staging caught it, and the rollback ran.
     - No `automation/merge-lock` at 02:03Z.
     - **The Paddle webhook silence has ended (VERIFIED):** `lastEventAt` is `1796848628`, which is **2026-12-09 20:37:08Z** (smoke 48401303779). It was `1793797447` (11-04) on 12-03. `destination: unavailable` remains; its reason now reads `paddle_api_403_forbidden`. Owner item (3) is reduced to the 403 on the destination check.
-  - **Checks (local, Linux):** CHECKS_RESULT
-  - **Release of #776:** RELEASE_RESULT
-  - **Next action:** NEXT_RESULT
+  - **Checks (local, Linux):**
+    - Full `npm test` at `a74251ec` (the code is `0bdc1b3f`; later commits are docs only), with full history fetched, a fresh `npm ci` and `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`: exit 0, **2,370 pass, 0 fail** across 48 test runs.
+    - The three regression tests fail against main's code (`git stash` of `app/` and `worker/`) and pass with the fix.
+    - eslint on the changed files: clean. `git diff --check`: clean. `tsc --noEmit` and `validate:artifact` were not run.
+    - CI on every pushed head: no failed check suite.
+  - **Release of #776:** pipeline check at 02:21Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c7ebcc68`, PR mergeable (clean). Marked ready after the full suite and Alejandro's APPROVE. The merge, staging, production and smoke evidence go in a follow-up records PR.
+  - **Next action:**
+    1. Fri 12-11: W50 item 4 (A1 repair), the W50 assessment, and the #776 records PR if it is still a draft.
+    2. Billing owner: N3 (guest referral discount for past subscribers, and the commission base), N2 from 12-03, M1, L1. #360/#283 are still open (rule 6).
+    3. Next Thursday (12-17): the BOARD-DECISION-005 review; T1 (the 39 unwired test files: check each one, then wire in the ones that pass); L4 and review note b/d if #556 has merged. Sofia's 6(b) A1 lint scope and NB5 on Feria/Hospital were not done this run.
 - **2026-12-09 (Wednesday 3D routine): NO 3D unit shipped. PR #765** (branch `claude/wed-3d-20261209`, base main `09734f95`). Run-start marker pushed at 02:10Z (`4f379f4d`, W50 item 0). Subscription usage: **UNKNOWN**.
   - **Records check (W50 item 0):** Tue 12-08 records were in **draft #720, never marked ready** (lock busy). This run merged that branch unchanged into #765, so they reach main with this PR; GitHub marks #720 merged once its head is on main. Mon 12-07 still has no marker, so W50 item 1 (the ranked owner list) is **still open**.
   - **Board:** two fresh subagents, both as Alejandro: one did the code review of the Part B commit, the other the Taller G4 delta review. Sofia and Martin were not convened: the facilitator wrote the scripts-only commit (Sofia's planned item), and no content was authored. No messages between executives, so there is no transcript.
