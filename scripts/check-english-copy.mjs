@@ -240,6 +240,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
   'docs/audits/ruleta-de-tu-vida-english-additions-20261208.json',
   'docs/audits/clasicas-temas-variados-english-additions-20261208.json',
+  'docs/audits/formula60-paso5-english-additions-20261210.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

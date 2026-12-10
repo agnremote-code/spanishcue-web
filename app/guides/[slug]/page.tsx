@@ -6,7 +6,7 @@ import { guideWithBody } from "../../guide-bodies";
 import { lessons, type Lesson } from "../../lesson-catalog";
 import { resourceLevelLabel, resourcePathForLesson } from "../../resource-seo";
 import { formatReviewedDate, guideModifiedDate } from "../guide-format";
-import { DAY_PASS_CENTS, dollars } from "../../site-facts";
+import { DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../../site-facts";
 import GrammarTopicPage from '../../growth/GrammarTopicPage';
 import { grammarTopicByPath } from '../../growth/grammar-topics';
 import { grammarMetadata } from '../../growth/grammar-metadata';
@@ -48,6 +48,8 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
     },
   };
 }
+
+const sectionId = (heading: string) => heading.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export default async function GuidePage({ params }: GuidePageProps) {
   const { slug } = await params;
@@ -123,6 +125,25 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <p className={styles.lead}>{guide.description}</p>
           </header>
 
+          {guide.shortAnswer ? (
+            <aside className={styles.platformNote} id="short-answer">
+              <strong>Short answer</strong>
+              <p>{guide.shortAnswer}</p>
+              {guide.tutorNote ? (
+                <p>
+                  Are you the tutor setting the price? Every lesson you prepare from scratch lowers your real hourly rate. SpanishCue is a tool for
+                  teaching Spanish: {SITE_CLASS_COUNT} ready-to-teach lessons, with the yearly plan as the cheapest way in.{" "}
+                  <Link href="/pricing#anual">See the yearly plan price</Link>.
+                </p>
+              ) : null}
+              <nav aria-label="On this page">
+                <p><b>On this page:</b> {guide.sections.map((section, index) => (
+                  <span key={section.heading}>{index ? " · " : ""}<a href={`#${sectionId(section.heading)}`}>{section.heading}</a></span>
+                ))}</p>
+              </nav>
+            </aside>
+          ) : null}
+
           {guide.platform ? (
             <aside className={styles.platformNote}>
               <strong>Platform information reviewed: {formatReviewedDate(guide.lastReviewed!)}</strong>
@@ -134,7 +155,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
           <div className={styles.articleBody}>
             {guide.sections.map((section) => (
-              <section key={section.heading}>
+              <section key={section.heading} id={guide.shortAnswer ? sectionId(section.heading) : undefined}>
                 <h2>{section.heading}</h2>
                 {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 {section.table && (

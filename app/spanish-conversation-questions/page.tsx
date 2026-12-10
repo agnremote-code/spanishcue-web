@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs, CtaBand, GrowthFooter, GrowthTopbar, JsonLd, Section } from "../growth/components";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels } from "../growth/conversation-levels";
-import { conversationQuestions, questionCountByLevel, questionTopics } from "../growth/conversation-questions";
+import { conversationQuestions, questionCountByLevel, questionTopics, questionsForLevel } from "../growth/conversation-questions";
 import { webPageSchema } from "../growth/schema";
 import { canonicalUrl } from "../seo";
 import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
@@ -59,6 +59,32 @@ export default function ConversationQuestionsPage() {
                 <li key={level.slug}><a href={`#${level.slug}`}>{level.code} <small>{questionCountByLevel[level.code]}</small></a></li>
               ))}
             </ul>
+          </section>
+
+          <section className={styles.panel} id="short-answer" aria-labelledby="short-answer-title">
+            <h2 id="short-answer-title">Short answer: three questions per level to start</h2>
+            <p>
+              This page has {total} Spanish conversation questions sorted by CEFR level and topic, each with an English gloss and a sample
+              answer. If you need one right now, start with these and ask «¿Por qué?» after every answer:
+            </p>
+            <ul>
+              {conversationLevels.map((level) => (
+                <li key={level.slug}><b>{level.code}:</b> {questionsForLevel(level.code).slice(0, 3).map((q) => `«${q.es}»`).join(" · ")}</li>
+              ))}
+            </ul>
+            <nav aria-label="On this page">
+              <p><b>On this page:</b>{" "}
+                <a className={styles.textLink} href="#question-topic">question bank and filters</a> ·{" "}
+                <a className={styles.textLink} href="#model-answers">follow-up questions</a> ·{" "}
+                <a className={styles.textLink} href="#how-to-use">how to use them in class</a> ·{" "}
+                <a className={styles.textLink} href="#by-level">full lessons by level</a>
+              </p>
+            </nav>
+            <p>
+              Teaching these questions to students? SpanishCue is a tool for teaching Spanish: ready-to-teach interactive lessons that turn one
+              question into a 45-minute class. <Link className={styles.textLink} href="/pricing#anual">See the yearly plan</Link> or{" "}
+              <Link className={styles.textLink} href="/mexico">open a free lesson</Link>.
+            </p>
           </section>
 
           <QuestionBank

@@ -13,6 +13,9 @@ export const pricingBusinessGuides: TeachingGuide[] = [
   {
     ...businessCommon,
     slug: "online-spanish-tutor-rates",
+    shortAnswer:
+      "Online Spanish lessons usually cost US$17–25. In December 2026 Preply listed an average of US$17 per 50-minute lesson and Superprof US an average of US$25 per hour, so four lessons cost about US$68–100.",
+    tutorNote: true,
     // SEO run 2026-12-07: «spanish tutor cost» (288 impr.) and «spanish tutor pricing» (78) rank ~8.7 with 0 clicks; the title now names the query and shows the answer.
     title: "Spanish Tutor Cost: US$17–25 per Lesson Online, Compared",
     description:
