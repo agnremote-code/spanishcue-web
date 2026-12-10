@@ -381,6 +381,31 @@ function TablaNumeros({ numeros }: { numeros: NonNullable<Bloque['numeros']> }) 
   </div>;
 }
 
+/** «Estoy casado.» + «Estoy casada.» → «Estoy casado / casada.» (only the last word changes). */
+function opcionLabel(x: { es: string; ella?: string }) {
+  if (!x.ella) return x.es;
+  const a = x.es.replace(/\.$/, '').split(' ');
+  const b = x.ella.replace(/\.$/, '').split(' ');
+  return a.length === b.length && a.slice(0, -1).join(' ') === b.slice(0, -1).join(' ') ? `${a.join(' ')} / ${b[b.length - 1]}.` : `${x.es} / ${x.ella}`;
+}
+/** The introduction growing below each step. With paragraphs (`parrafo`), a step shows only its own
+ *  paragraph so the box never overflows; the final slide shows the whole introduction, paragraph by paragraph. */
+function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; final: boolean; en: boolean }) {
+  const groups: { titulo?: Bi; items: { p: Paso; k: number }[] }[] = [];
+  pasos.forEach((p, k) => { if (!groups.length || p.parrafo) groups.push({ titulo: p.parrafo, items: [] }); groups[groups.length - 1].items.push({ p, k }); });
+  const line = (items: { p: Paso; k: number }[]) => items.filter(({ k }) => final || k <= i).map(({ p, k }) => <span key={p.modelo} className={!final && k === i ? 'is-new' : ''}>{p.modelo} </span>);
+  if (groups.length < 2) return <div className={`hy-paso-mine${final ? ' is-final' : ''}`}><p className="hy-kicker">Mi presentación</p><p>{line(groups[0]?.items ?? [])}</p></div>;
+  if (final) return <div className="hy-paso-mine is-final is-long">
+    <p className="hy-kicker">Mi presentación · {groups.length} párrafos</p>
+    {groups.map((g, n) => <div key={n} className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>}</p><p>{line(g.items)}</p></div>)}
+  </div>;
+  const n = groups.findIndex((g) => g.items.some(({ k }) => k === i));
+  const g = groups[n];
+  return <div className="hy-paso-mine">
+    <p className="hy-kicker">Mi presentación · párrafo {n + 1} de {groups.length}{g.titulo ? ` · ${g.titulo.es}` : ''}</p>
+    <p>{line(g.items)}</p>
+  </div>;
+}
 function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros'] }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
@@ -391,13 +416,15 @@ function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: bo
       : <>
         <h2 className="hy-paso-q"><Say text={p.pregunta.es} /> {p.pregunta.es}{en && <small className="hy-en" lang="en">{p.pregunta.en}</small>}</h2>
         <p className="hy-paso-model">{p.modelo}{en && <small className="hy-en" lang="en">{p.en}</small>}</p>
+        {p.nota && <p className="hy-paso-nota">💡 {p.nota.es}{en && <small className="hy-en" lang="en">{p.nota.en}</small>}</p>}
+        {p.opciones && <div className="hy-paso-opts">{p.opciones.map((g) => <div key={g.label.es}>
+          <p className="hy-kicker">{g.label.es}{en && <small className="hy-en" lang="en"> · {g.label.en}</small>}</p>
+          <div className="hy-chips">{g.items.map((x) => <button type="button" key={x.es} className="hy-chip" onClick={() => speakAll(x.ella ? [x.es, x.ella] : [x.es])}>{opcionLabel(x)}{en && <small lang="en">{x.en}</small>}</button>)}</div>
+        </div>)}</div>}
         <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
         {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
       </>}
-    <div className={`hy-paso-mine${final ? ' is-final' : ''}`}>
-      <p className="hy-kicker">Mi presentación</p>
-      <p>{pasos.slice(0, final ? pasos.length : i + 1).map((x, k) => <span key={x.modelo} className={!final && k === i ? 'is-new' : ''}>{x.modelo} </span>)}</p>
-    </div>
+    <MiPresentacion pasos={pasos} i={i} final={final} en={en} />
   </div>;
 }
 

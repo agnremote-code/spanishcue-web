@@ -1,0 +1,50 @@
+name: Habla ya audio
+
+# Records the native-voice clips (es-MX Dalia / Jorge) for new lines of the «Habla ya» classes
+# and commits them back to the branch. Append-only: existing sprites are never rewritten.
+on:
+  push:
+    branches: ["claude/habla-ya-*", "claude/presentarte-*"]
+    paths: ["app/habla-ya-*/content/**", "scripts/habla-ya-audio-texts.mjs", "scripts/append-habla-ya-audio.py", ".github/workflows/habla-ya-audio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: habla-ya-audio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install synthesis tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+          pip install -U edge-tts
+      - name: Synthesize new lines
+        run: |
+          for dir in app/habla-ya-*/; do
+            slug=$(basename "$dir")
+            [ -f "public/datos/habla-ya-voz/$slug.json" ] || continue
+            node --experimental-strip-types scripts/habla-ya-audio-texts.mjs "$slug" > "/tmp/$slug.json"
+            python scripts/append-habla-ya-audio.py "$slug" "/tmp/$slug.json"
+          done
+      - name: Commit audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A public/audio/habla-ya public/datos/habla-ya-voz
+          if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
+          git commit -m "Record native voices for new Habla ya lines"
+          git pull --rebase origin ${GITHUB_REF_NAME}
+          git push origin HEAD:${GITHUB_REF_NAME}
