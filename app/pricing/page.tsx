@@ -115,7 +115,9 @@ export default async function PricingPage() {
     <section className="pricing-intro" aria-labelledby="pricing-title">
       <span>{es ? "PRECIOS SIMPLES" : "SIMPLE PRICING"}</span>
       <h1 id="pricing-title">{checkoutLive ? (es ? "Empieza gratis. Desbloquea todo cuando lo necesites." : "Start free. Unlock everything when you need it.") : (es ? "Empieza gratis. PRO abre próximamente." : "Start free. PRO is launching soon.")}</h1>
-      <p>{checkoutLive ? (es ? "Prueba clases completas sin tarjeta. PRO abre la biblioteca entera sin límites de acceso." : "Try complete lessons with no card. PRO opens the entire library with unlimited access.") : (es ? `Prueba gratis ${PRICE_LABELS.es.free}. Puedes reservar el precio previsto de PRO, pero hoy no se realizan cobros.` : `Try ${PRICE_LABELS.en.free} free. You can reserve the planned PRO price, but no charges are taken today.`)}</p>
+      {/* Fórmula 60 días, día 1 (2026-12-10): the answer first. With card checkout live the lead states the real prices
+          (annual first, from site-facts and the server clock) and what SpanishCue is: a tool to TEACH Spanish. */}
+      <p>{cardCheckoutLive ? (es ? `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases interactivas listas para enseñar español. PRO cuesta ${usd(annualCents, "es")} al año (${usd(Math.round(annualCents / 12), "es")} al mes, ${annual.perClass}) o ${usd(MONTHLY_CENTS, "es")} al mes sin permanencia. La cuenta gratis trae ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin tarjeta.` : `SpanishCue is a library of ${SITE_CLASS_COUNT} interactive, ready-to-teach Spanish lessons. PRO costs ${usd(annualCents, "en")} a year (${usd(Math.round(annualCents / 12), "en")} a month, ${annual.perClass}) or ${usd(MONTHLY_CENTS, "en")} a month with no commitment. The free account includes ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, no card.`) : checkoutLive ? (es ? "Prueba clases completas sin tarjeta. PRO abre la biblioteca entera sin límites de acceso." : "Try complete lessons with no card. PRO opens the entire library with unlimited access.") : (es ? `Prueba gratis ${PRICE_LABELS.es.free}. Puedes reservar el precio previsto de PRO, pero hoy no se realizan cobros.` : `Try ${PRICE_LABELS.en.free} free. You can reserve the planned PRO price, but no charges are taken today.`)}</p>
     </section>
 
     {/* Three plans side by side, nothing else in the way: Free, Monthly, Annual (featured). One «Contratar» per paid plan
@@ -144,7 +146,7 @@ export default async function PricingPage() {
           {!fullAccess && <p id="invitacion" className={`pricing-invite${invited ? " is-invited" : ""}`}>{es ? `Te invitó un colega: tu primer mes cuesta ${usd(REFERRAL_HALF_CENTS, "es")}, la mitad. Después ${usd(MONTHLY_CENTS, "es")}/mes con tarjeta.` : `A colleague invited you: your first month costs ${usd(REFERRAL_HALF_CENTS, "en")}, half price. Then ${usd(MONTHLY_CENTS, "en")}/month by card.`}</p>}
         </article>
 
-        <article className="pricing-pro">
+        <article className="pricing-pro" id="anual">
           <div className="pricing-card-label pricing-best">{es ? `MEJOR PRECIO · ${annual.saveUpper}` : `BEST VALUE · ${annual.saveUpper}`}</div>
           <h2>{es ? "PRO anual" : "PRO annual"}</h2>
           <div className="pricing-amount"><b>{usd(annualCents, es ? "es" : "en")}</b><span>{es ? "/ año" : "/ year"}</span></div>

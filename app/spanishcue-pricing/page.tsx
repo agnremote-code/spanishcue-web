@@ -9,7 +9,9 @@ import {
   FOUNDER_PRICE_CLOSES_AT_MS,
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
+  LEVEL_PACK_CENTS,
   MONTHLY_CENTS,
+  QUARTERLY_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -29,7 +31,9 @@ import styles from "../growth/growth.module.css";
  * No reviews, ratings or counts are invented; no rating markup.
  */
 export const PRICING_EN_PATH = "/spanishcue-pricing";
-const MODIFIED = "2026-12-08";
+const MODIFIED = "2026-12-10";
+/** The yearly card on /pricing (anchor added 2026-12-10): the buying CTA of this page goes straight to it. */
+const ANNUAL_CHECKOUT_HREF = "/pricing#anual";
 const FREE_CLASS_HREF = "/gramatica/indefinido-e-imperfecto";
 const FOUNDER_CLOSES_EN = new Date(FOUNDER_PRICE_CLOSES_AT_MS).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Argentina/Buenos_Aires" });
 const title = "SpanishCue pricing: what it costs and what you get";
@@ -130,19 +134,26 @@ export default function SpanishCuePricingPage() {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Pricing, with the math done</p>
             <h1 className={styles.title}>SpanishCue pricing: {p.monthly} a month or {p.annual} a year</h1>
-            <p className={styles.lead}>One free account with no card and one paid plan, PRO, paid monthly or yearly. Here are both prices, what each lesson costs, what PRO adds and what happens if you change your mind.</p>
+            <p className={styles.lead}>SpanishCue is a library of {SITE_CLASS_COUNT} ready-to-teach Spanish lessons for teachers and tutors. PRO costs {p.annual} a year ({p.annualPerMonth} a month, {p.annualPerLesson} per lesson) or {p.monthly} a month. The free account is US$0 with no card: {FREE_PLAN_CLASSES} complete lessons and {FREE_PLAN_3D_WORLDS} 3D world.</p>
+            <div className={styles.heroActions}><Link className={styles.primaryButton} href={ANNUAL_CHECKOUT_HREF} data-placement="spanishcue_pricing_hero_annual">Get the yearly plan</Link> <Link className={styles.secondaryButton} href={FREE_CLASS_HREF} data-placement="spanishcue_pricing_hero_free">Open a free lesson</Link></div>
           </section>
 
           <section className={styles.section} id="in-short" aria-labelledby="in-short-title">
-            <h2 id="in-short-title">In short</h2>
-            <div className={styles.panel}>
-              <ul>
-                <li><strong>Free</strong>: US$0, no card. {FREE_PLAN_CLASSES} complete lessons and {FREE_PLAN_3D_WORLDS} 3D world.</li>
-                <li><strong>PRO monthly</strong>: {p.monthly} a month. All {SITE_CLASS_COUNT} lessons.</li>
-                <li><strong>PRO yearly</strong>: {p.annual} a year. The same as monthly, {p.saving}% cheaper.</li>
-              </ul>
-              <p>Both PRO plans open exactly the same lessons. The only difference is how often you pay.</p>
+            <h2 id="in-short-title">All SpanishCue prices in one table</h2>
+            <div className={`${styles.panel} ${styles.tableWrap}`}>
+              <table>
+                <caption>SpanishCue plans and prices in US dollars</caption>
+                <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What you get</th><th scope="col">Best for</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">PRO yearly</th><td>{p.annual} a year ({p.annualPerMonth}/month)</td><td>All {SITE_CLASS_COUNT} lessons, {p.saving}% cheaper than monthly</td><td>Teachers who teach every week</td></tr>
+                  <tr><th scope="row">PRO monthly</th><td>{p.monthly} a month</td><td>All {SITE_CLASS_COUNT} lessons, cancel anytime</td><td>Trying PRO for a month or two</td></tr>
+                  <tr><th scope="row">PRO 3 months</th><td>{usd(QUARTERLY_CENTS, "en")} every 3 months</td><td>All {SITE_CLASS_COUNT} lessons, card only</td><td>A term or a short course</td></tr>
+                  <tr><th scope="row">Grammar pack per level</th><td>{usd(LEVEL_PACK_CENTS, "en")}, one payment</td><td>Every PRO grammar lesson of one level, permanent</td><td>Teaching one level only</td></tr>
+                  <tr><th scope="row">Free</th><td>US$0, no card</td><td>{FREE_PLAN_CLASSES} complete lessons and {FREE_PLAN_3D_WORLDS} 3D world</td><td>Seeing a full lesson first</td></tr>
+                </tbody>
+              </table>
             </div>
+            <p>All PRO plans open exactly the same lessons. The only difference is how often you pay.</p>
           </section>
 
           <Section title="The math: per month, per lesson, per hour of prep">
@@ -171,7 +182,7 @@ export default function SpanishCuePricingPage() {
           <Section title="Frequently asked questions">
             <Faq items={faq} />
           </Section>
-          <CtaBand title="Try a full lesson free" copy={`Open ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world without a card.`} primary={{ href: FREE_CLASS_HREF, label: "Open a free lesson" }} secondary={{ href: "/pricing", label: "Subscribe" }} />
+          <CtaBand title={`Teach all ${SITE_CLASS_COUNT} lessons for ${p.annual} a year`} copy={`That is ${p.annualPerLesson} per lesson, with a 30-day guarantee on your first payment. Not sure yet? Open ${FREE_PLAN_CLASSES} complete lessons free, no card.`} primary={{ href: ANNUAL_CHECKOUT_HREF, label: "Get the yearly plan" }} secondary={{ href: FREE_CLASS_HREF, label: "Open a free lesson" }} />
         </div>
       </main>
       <GrowthFooter />
