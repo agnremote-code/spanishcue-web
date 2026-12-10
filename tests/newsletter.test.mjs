@@ -226,6 +226,27 @@ test('backfill: accounts since 5-nov get the first mail once; owner, paying and 
   assert.equal(sqlite.prepare("SELECT status FROM newsletter_subscribers WHERE normalized_email='ya@example.test'").get().status, 'unsubscribed');
 });
 
+test('backfill: emails enrollAccount rejects never fill a batch or keep remaining above 0 (Thursday review L3)', async () => {
+  const { sqlite, mod, calls } = await setup();
+  const env = globalThis.__NEWSLETTER_TEST_ENV;
+  env.CHESPANISH_OWNER_EMAIL = 'Dueno@Example.test';
+  sqlite.exec(`CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, email TEXT, normalized_email TEXT, role TEXT, status TEXT, created_at INTEGER);
+    CREATE TABLE IF NOT EXISTS access_grants (user_id TEXT); CREATE TABLE IF NOT EXISTS billing_purchase_claims (normalized_email TEXT);
+    DELETE FROM users; DELETE FROM newsletter_subscribers;`);
+  const since = mod.ACCOUNT_BACKFILL_SINCE;
+  const add = (id, email, created) => sqlite.prepare('INSERT INTO users VALUES (?,?,?,?,?,?)').run(id, email, email.toLowerCase(), 'teacher', 'active', created);
+  // More invalid accounts than one batch, all older than the valid one.
+  for (let i = 0; i < mod.ACCOUNT_BACKFILL_BATCH + 1; i += 1) add(`bad${i}`, `sin-arroba-${i}.example.test`, since + i);
+  add('good', 'Buena@Example.test', since + 100);
+  assert.deepEqual((await mod.pendingBackfillAccounts(env.DB, env.CHESPANISH_OWNER_EMAIL)).map(r => r.email), ['Buena@Example.test']);
+  calls.length = 0;
+  const result = await mod.runAccountBackfill(env, (input, init) => fetch(input, init), 'https://spanishcue.test', env.CHESPANISH_OWNER_EMAIL, 0);
+  assert.deepEqual(result, { processed: 1, sent: 1, remaining: 0 });
+  assert.deepEqual(calls.filter(c => c.url === 'https://api.resend.com/emails').map(c => JSON.parse(c.init.body).to[0]), ['buena@example.test']);
+  const status = await mod.backfillStatus(new Request('https://spanishcue.test/api/admin/newsletter/cuentas', { headers: { 'x-chespanish-owner': '1', origin: 'https://spanishcue.test' } }));
+  assert.deepEqual(await status.json(), { remaining: 0 });
+});
+
 test('account welcome carries a single offer: US$0,99 week until 30-nov, then the featured annual (10 % month retired 2026-12-01)', async () => {
   const { mod } = await setup();
   const beforeEnd = Date.UTC(2026, 10, 30, 23, 0) / 1000;

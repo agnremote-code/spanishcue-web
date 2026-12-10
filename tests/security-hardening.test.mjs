@@ -9,10 +9,13 @@ const { RATE_LIMITED_POSTS, rateLimitKey, rateLimited, rateLimitResponse } = awa
 const post = (path, ip = "203.0.113.7") => new Request(`https://spanishcue.com${path}`, { method: "POST", headers: ip ? { "cf-connecting-ip": ip } : {} });
 
 test("only the anonymous cost endpoints are limited, per deployment and IP", () => {
-  assert.deepEqual([...RATE_LIMITED_POSTS].sort(), ["/api/academy-demo", "/api/billing/checkout", "/api/billing/paddle/checkout", "/api/founder-access", "/api/funnel", "/api/newsletter", "/api/partners/apply", "/api/phonetics/speech-attempt"]);
+  assert.deepEqual([...RATE_LIMITED_POSTS].sort(), ["/api/academy-demo", "/api/billing/checkout", "/api/billing/paddle/checkout", "/api/billing/paddle/lesson-checkout", "/api/billing/paddle/pack-checkout", "/api/founder-access", "/api/funnel", "/api/newsletter", "/api/partners/apply", "/api/phonetics/speech-attempt"]);
   assert.equal(rateLimitKey(post("/api/academy-demo"), "/api/academy-demo", undefined), "production:/api/academy-demo:203.0.113.7");
   assert.equal(rateLimitKey(post("/api/founder-access"), "/api/founder-access", undefined), "production:/api/founder-access:203.0.113.7");
   assert.equal(rateLimitKey(post("/api/billing/checkout"), "/api/billing/checkout", "staging"), "staging:/api/billing/checkout:203.0.113.7");
+  // One-time Paddle checkouts create a provider transaction per anonymous POST (Thursday review 2026-12-10).
+  assert.equal(rateLimitKey(post("/api/billing/paddle/pack-checkout"), "/api/billing/paddle/pack-checkout", undefined), "production:/api/billing/paddle/pack-checkout:203.0.113.7");
+  assert.equal(rateLimitKey(post("/api/billing/paddle/lesson-checkout"), "/api/billing/paddle/lesson-checkout", undefined), "production:/api/billing/paddle/lesson-checkout:203.0.113.7");
   // Webhooks, page loads and GETs are never limited here.
   assert.equal(rateLimitKey(post("/api/billing/paddle/webhook"), "/api/billing/paddle/webhook", undefined), null);
   assert.equal(rateLimitKey(new Request("https://spanishcue.com/api/founder-access"), "/api/founder-access", undefined), null);
