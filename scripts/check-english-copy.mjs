@@ -236,6 +236,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/vivir-en-la-ciudad-english-additions-20261208.json',
   'docs/audits/si-pudiera-volver-atras-english-additions-20261209.json',
   'docs/audits/cambiar-de-vida-english-additions-20261210.json',
+  'docs/audits/lo-que-el-dinero-no-compra-english-additions-20261211.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
   'docs/audits/seo-nonstop-english-additions-20261208.json',
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
