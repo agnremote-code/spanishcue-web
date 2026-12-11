@@ -423,6 +423,28 @@ function PasoDeletreo({ alfabeto }: { alfabeto: string[] }) {
     </div>}
   </div>;
 }
+/** Birthday step: tap a day and a month, the date sentence builds itself and can be heard. */
+function PasoCalendario({ cal, numeros, en }: { cal: NonNullable<Paso['calendario']>; numeros?: Bloque['numeros']; en: boolean }) {
+  const [dia, setDia] = useState<number | null>(null);
+  const [mes, setMes] = useState<number | null>(null);
+  const word = (n: number) => (numeros ? numberWord(n, numeros) : String(n));
+  const frase = dia != null && mes != null ? `Mi cumpleaños es el ${word(dia)} de ${cal.meses[mes].es}.` : null;
+  return <div className="hy-paso-cal">
+    <div>
+      <p className="hy-kicker">Los meses{en && <small className="hy-en" lang="en"> · The months</small>}</p>
+      <div className="hy-cal-meses">{cal.meses.map((m, k) => <button type="button" key={m.es} aria-pressed={mes === k} onClick={() => { setMes(k); speak(m.es); }}>{m.es}{en && <small lang="en">{m.en}</small>}</button>)}</div>
+    </div>
+    <div>
+      <p className="hy-kicker">Los días del mes · toca un número para oírlo{en && <small className="hy-en" lang="en"> · Days of the month</small>}</p>
+      <div className="hy-cal-dias">{Array.from({ length: 31 }, (_, k) => k + 1).map((n) => <button type="button" key={n} aria-pressed={dia === n} onClick={() => { setDia(n); speak(word(n)); }}><b>{n}</b><span>{word(n)}</span></button>)}</div>
+    </div>
+    {frase && <p className="hy-cal-frase"><button type="button" className="hy-btn is-ghost" onClick={() => speakAll([word(dia!), cal.meses[mes!].es])}>🔊</button> {frase}</p>}
+    <div>
+      <p className="hy-kicker">Los días de la semana{en && <small className="hy-en" lang="en"> · Days of the week</small>}</p>
+      <div className="hy-chips">{cal.semana.map((d) => <button type="button" key={d.es} className="hy-chip" onClick={() => speak(d.es)}>{d.es}{en && <small lang="en">{d.en}</small>}</button>)}</div>
+    </div>
+  </div>;
+}
 function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros']; alfabeto?: string[] }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
@@ -441,6 +463,7 @@ function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: numb
         <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
         {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
         {p.alfabeto && alfabeto && <PasoDeletreo alfabeto={alfabeto} />}
+        {p.calendario && <PasoCalendario cal={p.calendario} numeros={numeros} en={en} />}
       </>}
     <MiPresentacion pasos={pasos} i={i} final={final} en={en} />
   </div>;
