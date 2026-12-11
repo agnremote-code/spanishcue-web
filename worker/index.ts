@@ -399,13 +399,15 @@ const app = {
     const shareSession=(autoestudio || shareApi || topicAudio)
       ? await verifyShareSession(routedHeaders.get("cookie"),env).catch(()=>null)
       : null;
-    applyShareHeaders(verifiedHeaders,shareSession);
     // A pass opens PRO weeks, topics and topic audio only while its teacher has full access.
     // Passes from free teachers (FREE_HOMEWORK_LEARNERS) keep the public preview weeks only.
-    const sharePremium=Boolean(shareSession)&&(premiumAutoestudio||topicAudio);
-    const shareFull=sharePremium
+    // Students of the owner or of a PRO teacher are never locked: every week of every level opens.
+    const shareTeacherFull=Boolean(shareSession)&&(autoestudio||topicAudio)
       ? Boolean(await studentWorldPass(routedHeaders.get("cookie"),env).catch(()=>null))
       : false;
+    applyShareHeaders(verifiedHeaders,shareSession,shareTeacherFull);
+    const sharePremium=Boolean(shareSession)&&(premiumAutoestudio||topicAudio);
+    const shareFull=sharePremium&&shareTeacherFull;
     const owner=ownerFromHeaders(verifiedHeaders);
     const fullAccess=fullAccessFromHeaders(verifiedHeaders);
     // Teacher's pass (app/jugar/student-pass.ts): a student with a valid pass from a
@@ -450,7 +452,7 @@ const app = {
       setSecurityHeaders(headers,url,verifiedLocale);
       return new Response('Forbidden',{status:403,headers});
     }
-    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession)))) {
+    if ((administrative&&!owner)||(lesson&&!isFreeLesson(lesson.id)&&!fullAccess&&!gifted&&!studentWorld&&!ownedLesson)||(premiumBoard&&!fullAccess)||(premiumAutoestudio&&!fullAccess&&!(shareFull&&shareAllowsPath(pathname,shareSession,true)))) {
       if(pathname.startsWith('/api/')) {
         const headers = new Headers({'content-type':'application/json','Cache-Control':'private, no-store'});
         setSecurityHeaders(headers,url,verifiedLocale);

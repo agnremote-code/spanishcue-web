@@ -62,7 +62,7 @@ test('a PRO teacher\'s pass opens the hub worlds, their chunks and their audio',
 test('the pass never reaches teacher pages, other classes, other chunks or other audio', { skip: !enabled }, async () => {
   const headers = { cookie: await proPass() };
   const { teacherOnly } = await chunks();
-  for (const path of ['/la-ciudad-de-los-motores', '/autoestudio/b1/semana-3', '/cuenta?tab=alumnos', teacherOnly, OTHER_AUDIO]) {
+  for (const path of ['/la-ciudad-de-los-motores', '/cuenta?tab=alumnos', teacherOnly, OTHER_AUDIO]) {
     const response = await get(path, headers);
     // A PRO class may answer with its public block (never the class); everything else stays closed.
     if (path === '/la-ciudad-de-los-motores') assert.ok(deniesPaidLesson(response), path);
