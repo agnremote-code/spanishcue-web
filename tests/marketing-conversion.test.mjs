@@ -32,7 +32,7 @@ test("conversion CTA state is centralized for visitor, free and pro audiences", 
   assert.equal(ctas.primaryCtaFor("free", demo).href, "/pricing");
   assert.equal(ctas.primaryCtaFor("pro", demo).href, "#library-results");
   assert.equal(ctas.secondaryCtaFor("visitor", demo).href, demo);
-  assert.match(ctas.subscriptionCtaFor("visitor").href, /returnTo=%2Facceso/);
+  assert.equal(ctas.subscriptionCtaFor("visitor").href, "/pricing#anual"); // pay first, account after (no sign-up wall)
 });
 
 test("free lessons prompt registration after thirty active seconds", () => {

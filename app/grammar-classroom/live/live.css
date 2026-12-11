@@ -478,3 +478,4 @@ button .gl-en-tight,a .gl-en-tight,.gl-badge .gl-en-tight{color:inherit;opacity:
 
 /* Free class wall at 60 % (owner plan 2026-12-01). */
 .gl-free-wall{margin:22px 0 4px;padding:22px clamp(18px,3vw,28px);border:1px solid #075de733;border-radius:18px;background:linear-gradient(135deg,#eef5ff,#f7fbff)}.gl-free-wall p{margin:0 0 16px;font-size:17px;font-weight:700;line-height:1.5;color:#0b1f3f}.gl-free-wall div{display:flex;flex-wrap:wrap;gap:10px}.gl-free-wall a{text-decoration:none}.gl-locked-stage button{opacity:.62}.gl-locked-stage small{font-weight:800}
+.gl-free-wall .checkout-action{flex:0 1 320px;min-width:0}.gl-free-wall-consent{display:block;margin-top:10px;font-size:12px;line-height:1.45;color:#40506a}

@@ -1,3 +1,4 @@
+import InlineProOffer from "../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "./PopularLinks";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
@@ -36,6 +37,7 @@ export function TemaGroupIndexPage({ group }: { group: TemaGroup }) {
             </div>
             <ElePageDates dates={pageDates(group.path)} />
           </section>
+          <InlineProOffer />
           <div id="indice" />
           <TemaIndex group={group.id} />
           <EleNewsletterInline source={group.path} />

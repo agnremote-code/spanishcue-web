@@ -15,6 +15,8 @@ import { resolveFirebaseAccount } from "../../db/accounts";
 import { referralSummary } from "../../db/referrals";
 import ReferralPanel from "./ReferralPanel";
 import "./style.css";
+import CheckoutButton from "../acceso/CheckoutButton";
+import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, dollars } from "../site-facts";
 import SubscriptionManager from "./SubscriptionManager";
 import { DASHBOARD_TABS, dashboardTabFromValue, dashT, dateLabel, type DashKey, type DashLesson, type DashboardTab } from "./copy";
 import { SectionBoundary } from "./ui";
@@ -121,6 +123,16 @@ export default async function Account({
             {tab === "inicio" && !fullAccess ? <h2>{t(`head.${tab}` as DashKey)}</h2> : <h1>{t(`head.${tab}` as DashKey)}</h1>}
             <p>{t(`head.${tab}Copy` as DashKey)}</p>
           </header>
+
+          {/* Mission «primera venta» (2026-12-11): a free account just created is the warmest visitor we get. The US$1 day pass opens in one click here (no hop to /pase). */}
+          {tab === "inicio" && !fullAccess && <section className="cx-pass-offer" data-placement="account_home">
+            <div>
+              <strong>{locale === "es" ? "Tu cuenta está lista. ¿Quieres abrir todas las clases ahora?" : "Your account is ready. Want to open every lesson now?"}</strong>
+              <p>{locale === "es" ? `Las ${SITE_CLASS_COUNT} clases completas durante ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}. Pago único: no se renueva.` : `All ${SITE_CLASS_COUNT} complete lessons for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}. One payment: no renewal.`}</p>
+            </div>
+            <CheckoutButton signedIn returnTo="/pase/gracias" only="daypass" inlineConsent placement="account_home" label={locale === "es" ? `Activar mi pase de ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)}` : `Start my ${DAY_PASS_HOURS} h pass · ${dollars(DAY_PASS_CENTS, "en")}`} />
+            <small>{locale === "es" ? "Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días." : "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."}</small>
+          </section>}
 
           <SectionBoundary>
             {tab === "inicio" && <Overview lessons={dashLessons} homeworkEnabled homeworkFree={!fullAccess} plan={plan} />}
