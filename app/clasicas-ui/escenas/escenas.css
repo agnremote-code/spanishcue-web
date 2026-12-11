@@ -23,6 +23,9 @@ main.es{color:var(--es-ink)}
 .es .cx-seg{background:color-mix(in srgb,var(--es-surface) 70%,transparent);border-color:var(--es-surface-line)}
 .es .cx-seg button{color:var(--es-surface-ink)}
 .es .cx-seg button[aria-checked="true"]{background:var(--es-primary);color:var(--es-primary-ink)}
+.es-en-toggle{min-width:46px;height:40px;margin-left:8px;padding:0 12px;border-radius:999px;border:2px solid var(--es-surface-line,var(--cx-line));background:var(--es-surface,#fff);color:var(--es-surface-ink,var(--cx-ink));font-weight:800;font-size:14px;flex:none}
+.es-en-toggle.is-on{background:var(--es-primary,var(--cx-ink));border-color:var(--es-primary,var(--cx-ink));color:var(--es-primary-ink,#fff)}
+.es-en-ui{font-size:.78em;opacity:.85}
 .es-en{display:block;margin-top:.3em;font-size:.6em;font-weight:500;font-style:italic;opacity:.78;font-family:var(--cx-body);letter-spacing:0;text-transform:none}
 
 /* Buttons */
@@ -337,3 +340,5 @@ main.es.es.es :is(.es-carta,.es-estacion) b{text-shadow:none}
 main.es.es.es .es-cara{border-width:4px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.1)}
 main.es.es.es :is(.es-bank-cat,.es-ideas,.es-circuito-meter){border:1px solid var(--es-surface-line);box-shadow:0 1px 2px rgba(14,21,37,.04)}
 main.es.es.es .es-stage:fullscreen{background:#f7f7fa}
+/* EN on: the topic pill grows a second line, so the card leaves room under it. */
+main.es.es.es .es-screen:has(.es-screen-label .es-en){padding-top:clamp(76px,7vw,92px)}
