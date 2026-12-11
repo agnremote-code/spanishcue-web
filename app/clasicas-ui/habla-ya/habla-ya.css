@@ -294,3 +294,24 @@
 .hy .hy-tabla-word { font-size: clamp(34px, 6vw, 64px); font-weight: 800; margin: .4rem 0 .6rem; }
 .hy .hy-tabla-age { font-size: clamp(20px, 2.6vw, 28px); margin: 0 0 1rem; }
 .hy .hy-tabla-row { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+
+/* Spelling step of «Paso a paso» (2026-12-11) */
+.hy .hy-paso-abc{display:grid;gap:10px;margin-top:6px}
+.hy .hy-paso-abc .hy-abc{margin-top:0}
+.hy .hy-paso-abc-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700;color:var(--hy-deep)}
+.hy .hy-paso-abc-name input{font:inherit;font-size:20px;padding:8px 14px;border-radius:12px;border:2px solid var(--cx-line);min-width:220px;background:#fff}
+
+/* Calendar on the birthday step (2026-12-11) */
+.hy .hy-paso-cal{display:grid;gap:12px;margin-top:6px}
+.hy .hy-cal-meses{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:6px}
+.hy .hy-cal-meses button,.hy .hy-cal-dias button{display:flex;flex-direction:column;align-items:center;padding:6px 4px;border-radius:12px;border:2px solid var(--cx-line);background:#fff;font-weight:700;font-size:16px;color:var(--hy-deep)}
+.hy .hy-cal-meses small{font-size:11px;font-weight:500;color:var(--cx-ink-2)}
+.hy .hy-cal-dias{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:6px;margin-top:6px}
+.hy .hy-cal-dias b{font-family:var(--cx-display);font-size:22px;color:var(--hy-coral);line-height:1}
+.hy .hy-cal-dias span{font-size:11px;font-weight:600;color:var(--cx-ink-2)}
+.hy .hy-cal-meses button[aria-pressed=true],.hy .hy-cal-dias button[aria-pressed=true]{border-color:var(--hy-coral);background:color-mix(in srgb,var(--hy-coral) 10%,#fff)}
+.hy .hy-cal-frase{font-size:24px;font-weight:800;color:var(--hy-coral);display:flex;align-items:center;gap:10px;margin:0}
+@media (max-width:640px){.hy .hy-cal-meses{grid-template-columns:repeat(3,1fr)}}
+
+.hy .hy-paso-prev summary{cursor:pointer;list-style:revert;opacity:.8}
+.hy .hy-paso-prev[open] summary{opacity:1}

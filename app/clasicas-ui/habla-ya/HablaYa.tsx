@@ -45,7 +45,12 @@ function loadClips(slug: string) {
   clips = null;
   fetch(`/datos/habla-ya-voz/${slug}.json`)
     .then((r) => (r.ok ? r.json() : null))
-    .then((data) => { if (clipsFor === slug) clips = (data as { clips?: Record<string, Clip> } | null)?.clips ?? null; })
+    .then((data) => {
+      if (clipsFor !== slug) return;
+      clips = (data as { clips?: Record<string, Clip> } | null)?.clips ?? null;
+      // Decode every sprite up front so a tap plays at once (Ale 2026-12-11: «tiene delay», «se reproduce 2 veces»).
+      for (const file of new Set(Object.values(clips ?? {}).map((c) => c[0]))) void decodeSprite(file);
+    })
     .catch(() => { /* device voice stays as the fallback */ });
 }
 // Novelty and low-quality system voices that sound robotic or English (macOS «Eddy», «Flo», «Grandpa»…).
@@ -56,10 +61,37 @@ function bestSpanishVoice(): SpeechSynthesisVoice | null {
   const score = (v: SpeechSynthesisVoice) => (GOOD_VOICE.test(v.name) ? 0 : 2) + (/^es[-_](MX|419|US|AR|CO)/i.test(v.lang) ? 0 : 1);
   return voices.sort((a, b) => score(a) - score(b))[0] ?? null;
 }
+// Web Audio sprites (2026-12-11): a fresh <audio src="…#t=a,b"> per tap reloaded the MP3 (delay) and stopped
+// only on the next «timeupdate», up to ~250 ms late, so the start of the NEXT clip leaked in (heard as a
+// second word). Decoded buffers play the exact segment, instantly; <audio> stays only as a fallback.
+let ctx: AudioContext | null = null;
+const sprites = new Map<string, Promise<AudioBuffer | null>>();
+const decoded = new Map<string, AudioBuffer>();
+function audioCtx(): AudioContext | null {
+  if (ctx) return ctx;
+  const AC = typeof window !== 'undefined' ? (window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext) : undefined;
+  if (!AC) return null;
+  try { ctx = new AC(); } catch { ctx = null; }
+  return ctx;
+}
+function decodeSprite(file: string): Promise<AudioBuffer | null> {
+  const known = sprites.get(file);
+  if (known) return known;
+  const c = audioCtx();
+  const job = !c ? Promise.resolve(null) : fetch(`/audio/habla-ya/${file}`)
+    .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
+    .then((buf) => c.decodeAudioData(buf))
+    .then((b) => { decoded.set(file, b); return b; })
+    .catch(() => { sprites.delete(file); return null; });
+  sprites.set(file, job);
+  return job;
+}
+let source: AudioBufferSourceNode | null = null;
 let player: HTMLAudioElement | null = null;
 let queueId = 0;
 function stopAll() {
   queueId++;
+  if (source) { const s = source; source = null; try { s.onended = null; s.stop(); } catch { /* already stopped */ } }
   player?.pause();
   player = null;
   try { window.speechSynthesis?.cancel(); } catch { /* no engine */ }
@@ -70,6 +102,20 @@ function playOne(text: string, id: number): Promise<void> {
     if (id !== queueId) { resolve(); return; }
     const clean = cleanSpoken(text);
     const clip = clips?.[fnv1a(clean)];
+    const c = clip ? audioCtx() : null;
+    const buf = clip ? decoded.get(clip[0]) : undefined;
+    if (clip && c && buf) {
+      const [, start, end] = clip;
+      const node = c.createBufferSource();
+      node.buffer = buf;
+      node.connect(c.destination);
+      source = node;
+      node.onended = () => { if (source === node) source = null; resolve(); };
+      const go = () => { if (id !== queueId) { resolve(); return; } try { node.start(0, start, Math.max(0.05, end - start)); } catch { resolve(); } };
+      if (c.state === 'suspended') c.resume().then(go, go); else go();
+      return;
+    }
+    if (clip) void decodeSprite(clip[0]);
     if (clip && typeof Audio !== 'undefined') {
       const [file, start, end] = clip;
       const a = new Audio(`/audio/habla-ya/${file}#t=${start},${end}`);
@@ -388,8 +434,8 @@ function opcionLabel(x: { es: string; ella?: string }) {
   const b = x.ella.replace(/\.$/, '').split(' ');
   return a.length === b.length && a.slice(0, -1).join(' ') === b.slice(0, -1).join(' ') ? `${a.join(' ')} / ${b[b.length - 1]}.` : `${x.es} / ${x.ella}`;
 }
-/** The introduction growing below each step. With paragraphs (`parrafo`), a step shows only its own
- *  paragraph so the box never overflows; the final slide shows the whole introduction, paragraph by paragraph. */
+/** The introduction growing below each step. With paragraphs (`parrafo`), every paragraph reached so far is
+ *  shown, one under the other; the final slide shows the whole introduction, paragraph by paragraph. */
 function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; final: boolean; en: boolean }) {
   const groups: { titulo?: Bi; items: { p: Paso; k: number }[] }[] = [];
   pasos.forEach((p, k) => { if (!groups.length || p.parrafo) groups.push({ titulo: p.parrafo, items: [] }); groups[groups.length - 1].items.push({ p, k }); });
@@ -399,14 +445,54 @@ function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; fin
     <p className="hy-kicker">Mi presentación · {groups.length} párrafos</p>
     {groups.map((g, n) => <div key={n} className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>}</p><p>{line(g.items)}</p></div>)}
   </div>;
+  // Ale 2026-12-11: previous paragraphs stay one tap away (collapsed, in order) for doubts; the current one is open.
   const n = groups.findIndex((g) => g.items.some(({ k }) => k === i));
-  const g = groups[n];
-  return <div className="hy-paso-mine">
-    <p className="hy-kicker">Mi presentación · párrafo {n + 1} de {groups.length}{g.titulo ? ` · ${g.titulo.es}` : ''}</p>
-    <p>{line(g.items)}</p>
+  return <div className="hy-paso-mine is-long">
+    <p className="hy-kicker">Mi presentación · párrafo {n + 1} de {groups.length}</p>
+    {groups.slice(0, n).map((g, m) => <details key={m} className="hy-paso-par hy-paso-prev"><summary className="hy-paso-par-t">{m + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>} · ver</summary><p>{line(g.items)}</p></details>)}
+    <div className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {groups[n].titulo?.es}{en && groups[n].titulo && <small className="hy-en" lang="en"> · {groups[n].titulo!.en}</small>}</p><p>{line(groups[n].items)}</p></div>
   </div>;
 }
-function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros'] }) {
+/** Spelling screen of «Paso a paso» (Ale 2026-12-11: «tenía spelling y todo»): the whole alphabet always
+ *  visible with audio, and a box where the student types his name to see and hear it letter by letter. */
+function PasoDeletreo({ alfabeto }: { alfabeto: string[] }) {
+  const [name, setName] = useState('');
+  const tiles = letras(name, alfabeto);
+  return <div className="hy-paso-abc">
+    <p className="hy-kicker">El abecedario · toca una letra para oírla</p>
+    <div className="hy-abc">{alfabeto.map((l, k) => <button type="button" key={l} onClick={() => speak(l)}><b>{LETTERS[k] ?? ''}</b><span>{l}</span></button>)}</div>
+    <label className="hy-paso-abc-name"><span>Escribe tu nombre:</span>
+      <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Ana" autoComplete="off" spellCheck={false} />
+    </label>
+    {tiles.length > 0 && <div className="hy-spell-tiles" aria-label="Tu nombre letra por letra">
+      {tiles.map((l, k) => <button type="button" key={k} onClick={() => speak(l.nombre)}><b>{l.letra}</b><span>{l.nombre}</span></button>)}
+      <button type="button" className="hy-btn is-ghost" onClick={() => speakAll(tiles.map((l) => l.nombre))}>🔊 Deletrear</button>
+    </div>}
+  </div>;
+}
+/** Birthday step: tap a day and a month, the date sentence builds itself and can be heard. */
+function PasoCalendario({ cal, numeros, en }: { cal: NonNullable<Paso['calendario']>; numeros?: Bloque['numeros']; en: boolean }) {
+  const [dia, setDia] = useState<number | null>(null);
+  const [mes, setMes] = useState<number | null>(null);
+  const word = (n: number) => (numeros ? numberWord(n, numeros) : String(n));
+  const frase = dia != null && mes != null ? `Mi cumpleaños es el ${word(dia)} de ${cal.meses[mes].es}.` : null;
+  return <div className="hy-paso-cal">
+    <div>
+      <p className="hy-kicker">Los meses{en && <small className="hy-en" lang="en"> · The months</small>}</p>
+      <div className="hy-cal-meses">{cal.meses.map((m, k) => <button type="button" key={m.es} aria-pressed={mes === k} onClick={() => { setMes(k); speak(m.es); }}>{m.es}{en && <small lang="en">{m.en}</small>}</button>)}</div>
+    </div>
+    <div>
+      <p className="hy-kicker">Los días del mes · toca un número para oírlo{en && <small className="hy-en" lang="en"> · Days of the month</small>}</p>
+      <div className="hy-cal-dias">{Array.from({ length: 31 }, (_, k) => k + 1).map((n) => <button type="button" key={n} aria-pressed={dia === n} onClick={() => { setDia(n); speak(word(n)); }}><b>{n}</b><span>{word(n)}</span></button>)}</div>
+    </div>
+    {frase && <p className="hy-cal-frase"><button type="button" className="hy-btn is-ghost" onClick={() => speakAll([word(dia!), cal.meses[mes!].es])}>🔊</button> {frase}</p>}
+    <div>
+      <p className="hy-kicker">Los días de la semana{en && <small className="hy-en" lang="en"> · Days of the week</small>}</p>
+      <div className="hy-chips">{cal.semana.map((d) => <button type="button" key={d.es} className="hy-chip" onClick={() => speak(d.es)}>{d.es}{en && <small lang="en">{d.en}</small>}</button>)}</div>
+    </div>
+  </div>;
+}
+function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros']; alfabeto?: string[] }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
   return <div className="hy-panel hy-paso">
@@ -423,6 +509,8 @@ function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: bo
         </div>)}</div>}
         <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
         {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
+        {p.alfabeto && alfabeto && <PasoDeletreo alfabeto={alfabeto} />}
+        {p.calendario && <PasoCalendario cal={p.calendario} numeros={numeros} en={en} />}
       </>}
     <MiPresentacion pasos={pasos} i={i} final={final} en={en} />
   </div>;
@@ -520,7 +608,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
           </div>
         </div>;
       case 'paso':
-        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} />;
+        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} alfabeto={content.bloques.find((x) => x.alfabeto)?.alfabeto} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>

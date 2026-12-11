@@ -25,7 +25,7 @@ for (const b of c.bloques) {
     if (p.tipo === 'pais') for (const x of b.nacionalidades ?? []) { add(`Soy de ${x.pais}. Soy ${x.el}.`, 'm'); add(`Soy de ${x.pais}. Soy ${x.ella}.`); }
   }
 }
-for (const p of c.pasos ?? []) { add(p.pregunta.es); for (const e of p.ejemplos) add(e); for (const g of p.opciones ?? []) for (const o of g.items) { add(o.es, o.ella ? 'm' : 'f'); add(o.ella); } }
+for (const p of c.pasos ?? []) { for (const x of [...(p.calendario?.meses ?? []), ...(p.calendario?.semana ?? [])]) add(x.es); add(p.pregunta.es); for (const e of p.ejemplos) add(e); for (const g of p.opciones ?? []) for (const o of g.items) { add(o.es, o.ella ? 'm' : 'f'); add(o.ella); } }
 for (const q of c.ruleta?.preguntas ?? []) add(q.es);
 for (const q of c.desafio.preguntas) add(q.es);
 add(c.despedida?.es);
