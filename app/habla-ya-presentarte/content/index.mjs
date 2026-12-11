@@ -47,7 +47,7 @@ export const CONTENT = {
       ] }],
       ejemplos: ['Estoy muy bien, gracias.', 'Estoy un poco cansada, gracias.'] },
     { pregunta: t('¿Cómo te llamas?', 'What is your name?'), modelo: 'Me llamo ______. Mis amigos me llaman ______.', en: 'My name is ______. My friends call me ______.', ejemplos: ['Me llamo Robert. Mis amigos me llaman Bob.', 'Me llamo Lucía.'] },
-    { pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'] },
+    { pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'], alfabeto: true },
     { pregunta: t('¿De dónde eres?', 'Where are you from?'), modelo: 'Soy de ______. Soy ______.', en: 'I am from ______. I am ______ (nationality).', ejemplos: ['Soy de Canadá. Soy canadiense.', 'Soy de Estados Unidos, de Texas. Soy estadounidense.'] },
     { pregunta: t('¿Dónde vives?', 'Where do you live?'), modelo: 'Vivo en ______.', en: 'I live in ______.', ejemplos: ['Vivo en Londres.', 'Vivo en Chicago.'] },
     { pregunta: t('¿Desde cuándo vives allí?', 'How long have you lived there?'), modelo: 'Vivo allí desde hace ______ años.', en: 'I have lived there for ______ years.',

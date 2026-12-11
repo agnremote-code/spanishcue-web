@@ -34,6 +34,8 @@ export type Paso = {
   nota?: Bi;
   /** Opens a new paragraph of the final introduction, with its title (Ale 2026-12-10: four paragraphs). */
   parrafo?: Bi;
+  /** Shows the whole alphabet with audio + «type your name» letter tiles (Ale 2026-12-11: spelling). */
+  alfabeto?: boolean;
 };
 export type HablaYaContent = {
   pasos?: Paso[];

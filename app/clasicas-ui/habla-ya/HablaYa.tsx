@@ -406,7 +406,24 @@ function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; fin
     <p>{line(g.items)}</p>
   </div>;
 }
-function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros'] }) {
+/** Spelling screen of «Paso a paso» (Ale 2026-12-11: «tenía spelling y todo»): the whole alphabet always
+ *  visible with audio, and a box where the student types his name to see and hear it letter by letter. */
+function PasoDeletreo({ alfabeto }: { alfabeto: string[] }) {
+  const [name, setName] = useState('');
+  const tiles = letras(name, alfabeto);
+  return <div className="hy-paso-abc">
+    <p className="hy-kicker">El abecedario · toca una letra para oírla</p>
+    <div className="hy-abc">{alfabeto.map((l, k) => <button type="button" key={l} onClick={() => speak(l)}><b>{LETTERS[k] ?? ''}</b><span>{l}</span></button>)}</div>
+    <label className="hy-paso-abc-name"><span>Escribe tu nombre:</span>
+      <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Ana" autoComplete="off" spellCheck={false} />
+    </label>
+    {tiles.length > 0 && <div className="hy-spell-tiles" aria-label="Tu nombre letra por letra">
+      {tiles.map((l, k) => <button type="button" key={k} onClick={() => speak(l.nombre)}><b>{l.letra}</b><span>{l.nombre}</span></button>)}
+      <button type="button" className="hy-btn is-ghost" onClick={() => speakAll(tiles.map((l) => l.nombre))}>🔊 Deletrear</button>
+    </div>}
+  </div>;
+}
+function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros']; alfabeto?: string[] }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
   return <div className="hy-panel hy-paso">
@@ -423,6 +440,7 @@ function PasoSlide({ pasos, i, en, numeros }: { pasos: Paso[]; i: number; en: bo
         </div>)}</div>}
         <ul className="hy-paso-ej">{p.ejemplos.map((e) => <li key={e}><Say text={e} /> {e}</li>)}</ul>
         {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
+        {p.alfabeto && alfabeto && <PasoDeletreo alfabeto={alfabeto} />}
       </>}
     <MiPresentacion pasos={pasos} i={i} final={final} en={en} />
   </div>;
@@ -520,7 +538,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
           </div>
         </div>;
       case 'paso':
-        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} />;
+        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} alfabeto={content.bloques.find((x) => x.alfabeto)?.alfabeto} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>

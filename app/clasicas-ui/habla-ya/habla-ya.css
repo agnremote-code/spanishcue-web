@@ -294,3 +294,9 @@
 .hy .hy-tabla-word { font-size: clamp(34px, 6vw, 64px); font-weight: 800; margin: .4rem 0 .6rem; }
 .hy .hy-tabla-age { font-size: clamp(20px, 2.6vw, 28px); margin: 0 0 1rem; }
 .hy .hy-tabla-row { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+
+/* Spelling step of «Paso a paso» (2026-12-11) */
+.hy .hy-paso-abc{display:grid;gap:10px;margin-top:6px}
+.hy .hy-paso-abc .hy-abc{margin-top:0}
+.hy .hy-paso-abc-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700;color:var(--hy-deep)}
+.hy .hy-paso-abc-name input{font:inherit;font-size:20px;padding:8px 14px;border-radius:12px;border:2px solid var(--cx-line);min-width:220px;background:#fff}
