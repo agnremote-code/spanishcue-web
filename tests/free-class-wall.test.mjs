@@ -31,7 +31,8 @@ test('free class wall (owner 2026-12-01): every free live class is cut on the se
 
 test('free class wall: literal copy, buttons to /pase and /pricing, PRO gets the whole class from a server-checked route', async () => {
   assert.equal(m.FREE_WALL_TEXT, 'Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.');
-  assert.equal(m.FREE_WALL_PASS_LABEL, 'Pase de un día · $1');
+  assert.equal(m.FREE_WALL_PASS_LABEL, 'Continuar la clase · $1');
+  assert.equal(m.DAY_PASS_LINK_LABEL, 'Pase de un día · $1');
   assert.equal(m.FREE_WALL_PLANS_LABEL, 'Ver planes');
   const room = await readFile('app/grammar-classroom/live/LiveClassroom.tsx', 'utf8');
   assert.match(room, /href="\/pase"/);
