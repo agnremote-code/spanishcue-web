@@ -1,0 +1,1614 @@
+{
+  "version": 1,
+  "authorization": "Ale approved these exact English literals on 2026-12-11 on a decision card in thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA5fd7caAvrdmaArHnV9C11U (option «Sí, aprobá todo ese inglés» to «¿Apruebo ya el inglés nuevo de Habla ya 2 (paso a paso) y de la clase 3?»). They are the EN-toggle translations and metadata of «Habla ya 3 · Moverte por la ciudad» (ID 603). This manifest approves only the literals listed below.",
+  "additions": [
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Speak now"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Getting around the city"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask, understand the answer and get there: on foot, by metro, by bus or by taxi."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "By the end of this class you get around a new city on your own in Spanish: you stop someone in the street, ask how to get there, understand left, right, straight on, blocks and minutes, buy a ticket, take the metro or the bus, get a taxi, say where you are going and what to do if you get lost."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "For travellers and for anyone starting from zero. After «At the restaurant»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Stop someone in the street politely"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask where a place is and how to get there"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Understand left, right, straight on and the corner"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Understand distances: blocks, metres and minutes"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Buy a ticket and take the metro"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Take the bus and ask them to tell you when to get off"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Get a taxi or a ride app and say where you are going"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask for help when you get lost"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Now do the whole journey, start to finish!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I ask"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Yes? Can I help you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, can you help me? I am looking for ______."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Places"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for the metro."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for a pharmacy."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for a cash machine."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for a toilet."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for my hotel."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for the bus stop."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What are you looking for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is ______?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "«Está» for a specific place: ¿Dónde está el museo? (where is the museum?). «Hay» for any one: ¿Hay un cajero por aquí? (is there a cash machine around here?)."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Questions"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is the museum?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is the station?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a cash machine around here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a toilet around here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where do you want to go?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to ______?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Destinations"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to the beach?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to the airport?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to this address?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you walking?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it far? Can you walk there?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it far?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it near?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you walk there?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am walking."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I understand the answer"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Go straight on and turn right."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "So, straight on and to the ______."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Directions"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Straight on."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the right."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the left."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "On the corner."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "At the end of the street."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Opposite the bank."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is three blocks away."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "______ blocks away?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In Latin America people say «cuadra» (block); in Spain, «calle»: Está a tres cuadras. / Está a tres calles."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "{n} blocks away?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is about ten minutes."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "______ minutes on foot?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "{n} minutes on foot?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Did you understand me?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Sorry, more slowly, please. Can you repeat it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "When you do not understand"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "More slowly, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you repeat it, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you show me on the map?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you write it down for me, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Yes, I understand. Thank you very much!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Metro and bus"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What do you need?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A ticket to ______, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "«Boleto» in Latin America; «billete» in Spain. «Ida» is one way; «ida y vuelta» is return."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Tickets"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "One ticket, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Two tickets, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A return ticket, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A metro card, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is fifteen pesos."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it ______ pesos?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it {n} pesos?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which line are you taking?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which line goes to ______? Where do I change?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Questions"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which line goes to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where do I change lines?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In which direction?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many stops is it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Does this one go to the station?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are you going?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am going to ______. Will you tell me where to get off?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In Mexico the bus is «el camión»; in Argentina, «el colectivo»; in Spain, «el autobús» or «el bus»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "On the bus"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Does this bus go to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Will you tell me where to get off, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it the next stop?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am getting off here, thanks."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Taxi and arrival"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Hi, where can I take you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Hi. To ______, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In the taxi"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the airport, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To this address, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the Plaza hotel, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the bus station, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you in a hurry?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is it, roughly? How long does it take?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Questions"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is it, roughly?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How long does it take?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you use the meter?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am in a bit of a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am not in a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where shall I drop you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me ______, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Getting out"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me here, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me on the corner, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me at the door, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Stop here, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you lost?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Yes, I am lost. I am at ______."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Asking for help"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are we?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What is this street called?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you call me a taxi?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "No, thanks. I know where I am now."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "All the best!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Thank you very much for everything! Very kind!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Stopping someone in the street"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How to start without scaring anyone: perdón, disculpe and a short question."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, can you help me?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, a question."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you from here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am not from here."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for this address."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is the station?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a pharmacy around here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Thank you very much, very kind."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "For where a place is, use «estar»: ¿Dónde está…?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "With «un, una» (any one) use «hay»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "«Disculpe» and «perdón» open any conversation in the street. In many countries people use «usted» with older strangers; with young people, «tú» is fine."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do you start?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, can you help me?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, a question."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Hi, sorry. I am not from here."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What are you looking for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is the station?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a pharmacy around here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a cash machine around here?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do I get to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is a local in the street: stop them and ask for a place you need today."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What places do you always look for when you arrive in a new city?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you prefer to ask a person or look at the map on your phone? Why?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Left, right, straight on"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Understand the answer: the words that always come up when someone explains the way."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Go straight on."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Turn right."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Turn left."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "On the corner."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "At the traffic lights."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Cross the street."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "At the end of the street."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Next to the bank."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Opposite the church."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Behind the market."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "«Derecha» is right; «recto» or «derecho» is straight on. Do not mix them up!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "After «enfrente», «al lado», «detrás» comes «de»: de + el = del."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In Mexico and Colombia many people say «siga derecho» for «straight on». If in doubt, ask: «¿Derecho es recto o a la derecha?». It is a normal doubt, even among natives."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Repeat the directions to confirm"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "So, straight on and to the right."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "So, left at the traffic lights."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "So, I cross the street and it is on the corner."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Does «derecho» mean straight on or right?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher gives you directions on a map: follow them with your finger and repeat them."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Now you: explain how to get from your home to the nearest bakery."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you find your way easily in a new city or do you always get lost?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it far? Blocks and minutes"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Understand how far it is: blocks, metres and minutes, with the numbers from 0 to 100."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it far?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is very near."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is two blocks away."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is five minutes on foot."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is twenty minutes by bus."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is about a hundred metres away."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you walk there?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You had better take a taxi."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Distance: «estar a»: Está a dos cuadras, a diez minutos."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do not forget the «a» before the distance."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In Latin America people count «cuadras» (blocks). In Spain they say «calles»: Está a dos calles. «Ahorita» in Mexico can mean now… or in a while."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "From 0 to 15 every number has its own name."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "From 16 to 29 they are written as one word: dieciséis, veintiocho."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "From 31 on you use «y»: treinta y uno, cuarenta y cinco."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Before a noun, uno gets shorter: un minuto, veintiún minutos."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What do they tell you? Move the counter and confirm it."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it {n} minutes away?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What do you decide?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Then I will walk."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Then I will take the bus."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Then I will take a taxi."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many minutes is your work from your home? How do you get there?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much do you walk on a normal day? And on holiday?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many minutes do you walk at most before taking a taxi?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The metro and tickets"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Buy the ticket, choose the line, change lines and leave by the right exit."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "One ticket, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is the ticket?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A metro card, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which line goes to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In which direction?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where do I change lines?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many stops is it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which is the exit for the museum?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The machine is not working."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Billete (Spain), boleto (Mexico, Argentina), tiquete (Colombia): they all mean ticket."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Change lines, change trains: with «de»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In many cities you pay with a rechargeable card (in Mexico City the «tarjeta de movilidad», in Madrid the «tarjeta transporte», in Buenos Aires the «SUBE»). You buy it once and top it up."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "At the ticket office, what do you ask for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "One ticket, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Two tickets, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A metro card, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask about the line"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which line goes to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where do I change lines?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many stops is it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is the ticket clerk: buy your ticket and ask about the line."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is there a metro in your city? Do you use it? What do you think of it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The bus"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Find the stop, check the bus goes where you are going and ask them to tell you when to get off."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where is the bus stop?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Does this bus go to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which bus goes to the beach?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How often does it come?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can I pay by card?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Will you tell me where to get off, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it the next stop?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am getting off here, thanks."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, is this seat free?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You «se baja» (get off) a bus, train or taxi, and «se sube» (get on) when you go in."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Buses are called by their number in Spanish: el quince, el ciento dos."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In Mexico the city bus is «el camión» and a smaller one «el pesero». In Argentina it is «el colectivo» or «el bondi». To get off, press the bell or say loudly «¡en la esquina, por favor!»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You get on the bus. What do you ask?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Does this bus go to the centre?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can I pay by card?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Will you tell me where to get off, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How do you get off?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Is it the next stop?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am getting off here, thanks."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "At the corner, please!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is the driver: get on, pay and ask them to tell you when to get off."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which transport do you use most: bus, metro, car or bike?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Tell about a time you missed your stop. What did you do?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Taxis and ride apps"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Get a taxi, say where you are going, ask the price and get out where you want."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you call me a taxi?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the airport, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To this address, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is it, roughly?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you use the meter?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How long does it take?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am in a bit of a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me on the corner, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Here is fine, thanks."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can I have a receipt, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A direct order sounds rude: say «por favor» and explain that you are in a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In the street people ask simply: ¿cuánto cuesta?, ¿cuánto es?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "In many cities it is safer to order a taxi with an app or at an official rank (in Mexico, «sitio de taxis»). Before getting in, ask the price if there is no meter."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are you going?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the airport, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To this address, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the centre, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To the bus station, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you ask anything?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How much is it, roughly?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you use the meter?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How long does it take?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where do you get out?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me here, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you drop me on the corner, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Here is fine, thanks."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is the taxi driver: tell them where you are going, ask the price and get out where you want."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Do you use ride apps when you travel? Which ones?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Have you ever had a problem with a taxi? Tell the story."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "When you get lost"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Say you are lost, explain where you are and ask for help without panicking."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Excuse me, I am lost."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are we?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What is this street called?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you show me on the map?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I do not have internet."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "My hotel is near the square."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "More slowly, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you write it down for me, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "«Estoy perdiendo» means I am losing (a match). Lost = perdido or perdida."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is a state right now: «estar»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Keep a photo of the hotel card with the address on your phone: you show it to the taxi driver or anyone and that is it. Police, pharmacies and shops can always help you."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You got lost. What do you say?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are we?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What is this street called?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I do not have internet."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What do you ask for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you show me on the map?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you write it down for me, please?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can you call me a taxi?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You are lost in the teacher’s city: explain where you are and where you are going."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Did you ever get lost on a trip? How did you sort it out?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What do you do first when you have no internet in a new city?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Looking for a pharmacy in Madrid"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You have a headache, it is Sunday and you do not know the area. You stop a lady in the street."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is Carmen, an older local: kind, but she talks fast and gives lots of details."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Stop her politely."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask if there is an open pharmacy nearby."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask her to speak more slowly."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Repeat the directions to confirm."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Say thank you and goodbye."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The Mexico City metro at rush hour"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You have to get to the Zócalo. The station is packed and you do not know which line to take."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is Lupita, the ticket clerk, and then a passenger in a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Buy a card and ask how much it is."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask which line goes to the Zócalo and in which direction."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask where you change lines."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "On the train, ask a passenger how many stops are left."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask which is the right exit."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "An airport taxi in Bogotá"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You arrive at night, tired, with the hotel address on your phone."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is don Jairo, the taxi driver: very chatty, he asks you about everything."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Say hello and say where you are going."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask how much it costs and how long it takes."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Answer a personal question from the driver."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask him to drop you at the hotel door."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Pay and ask for a receipt."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Lost in Buenos Aires without internet"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You went for a walk in San Telmo, your map ran out of battery and you do not know how to get back to the hotel."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher is Facu, a guy at a kiosk: friendly, he says «colectivo» and «cuadras»."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Say you are lost and have no internet."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask where you are and what the street is called."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Explain what your hotel is near."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask if it is far or if there is a bus."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask him to write it down and say thank you."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Thank you very much, very kind! See you."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "This is your journey around the city"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Everything you chose, in the real order of a day in the city. Listen to it, read it out loud twice and then do it with the teacher without looking."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What people say to you in the street"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Spin the wheel: a real line from someone in the street, a bus driver or a taxi driver plays. Answer fast, like in real life."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Can I help you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Yes, please. I am looking for the metro."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What are you looking for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am looking for a pharmacy."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you on foot or by car?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am walking."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Go straight on and turn left."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "So, straight on and left. Thanks!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is five blocks away."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Five blocks? Perfect."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is about twenty minutes on foot."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Then I had better take a taxi."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Return?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "No, just one way, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Line three, northbound."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "How many stops is it?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where are you going?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "I am going to the centre. Will you tell me where to get off?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The next one is yours."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Thanks! I am getting off here."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where can I take you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "To this address, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Which way do you want me to go?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "However you like. I do not know the city."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "There is a lot of traffic now."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "No problem. I am not in a hurry."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Where shall I drop you?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "On the corner, please."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is a hundred and fifty."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "A hundred and fifty? Here you are."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Are you lost?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Yes, a bit. Where are we?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Final challenge: from the street to the hotel"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "The teacher plays every part: a local, the ticket clerk, the bus driver and the taxi driver. You go from the centre to your hotel in three minutes, without looking at the screen. The teacher ticks each point and throws in a surprise."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Stop someone politely"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask where a place is"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask how to get there"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask if it is far"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Repeat the directions to confirm"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask them to speak more slowly"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Buy a ticket"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask which line or which bus"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Ask them to tell you where to get off"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Tell the taxi driver where you are going"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Sort out the teacher’s surprise"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Say thank you and goodbye"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Now the other way round: the teacher is the lost tourist and you are a local. Use these phrases."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "What are you looking for?"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Go straight on."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Turn right at the corner."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "It is two blocks away."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "You had better take a taxi."
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "All the best!"
+    },
+    {
+      "path": "app/habla-ya-ciudad/content/index.mjs",
+      "text": "Next class in the series: At the hotel (checking in, problems in the room and asking for what you need)."
+    }
+  ]
+}
