@@ -554,7 +554,7 @@ for (const [id, body] of Object.entries(autoestudioBodies)) {
 for (const [slug, body] of Object.entries(clasicasBodies)) {
   const parsed = JSON.parse(body);
   // «Habla ya» classes (app/clasicas-ui/habla-ya) carry one mission, not seven levels of questions.
-  if (Array.isArray(parsed.bloques)) {
+  if (Array.isArray(parsed.bloques) && !Array.isArray(parsed.chunks)) {
     const probe = parsed.bloques[2].habla[0].es;
     if (workerText.includes(probe)) throw new Error(`Habla ya ${slug} content is still inside the Worker bundle`);
     continue;

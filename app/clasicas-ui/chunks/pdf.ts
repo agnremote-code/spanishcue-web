@@ -43,7 +43,7 @@ export function chunksDocument(c: ChunksContent): TDocumentDefinitions {
     { text: c.titulo.es, fontSize: 34, bold: true, color: INK, margin: [0, 2, 0, 0] },
     { text: c.lema.es, color: MUTED, margin: [0, 2, 0, 10] },
     {
-      table: { widths: ['*'], body: [[{ stack: [{ text: 'CÓMO SE APRENDE UN CHUNK', bold: true, color: VIOLET, fontSize: 9, characterSpacing: 1 }, { text: 'Escucha → fíjate → repite en voz alta → ármalo → elígelo → recuérdalo sin mirar → úsalo en una charla. Apréndelo entero, como una sola palabra.', margin: [0, 4, 0, 0] }], margin: [10, 8, 10, 8], fillColor: SOFT }]] },
+      table: { widths: ['*'], body: [[{ stack: [{ text: 'CÓMO SE APRENDE UN CHUNK', bold: true, color: VIOLET, fontSize: 9, characterSpacing: 1 }, { text: 'Escucha el chunk → repítelo en voz alta → practícalo con pistas → responde una pregunta real con él → repásalo en un diálogo → úsalo para hablar de ti. Apréndelo entero, como una sola palabra.', margin: [0, 4, 0, 0] }], margin: [10, 8, 10, 8], fillColor: SOFT }]] },
       layout: 'noBorders',
     },
     h2(`Tus ${c.chunks.length} chunks`),
@@ -62,6 +62,8 @@ export function chunksDocument(c: ChunksContent): TDocumentDefinitions {
             { text: k.uso.es, fontSize: 9.5, color: '#374151', margin: [0, 2, 0, 2] },
             ...k.ejemplos.map((e) => ({ text: `• ${plain(e.es)}`, fontSize: 10, color: INK })),
             ...(k.huecos ? [{ text: `Cambia el final: ${k.huecos.map((h) => fill(k.es, h.es)).join(' · ')}`, fontSize: 9, color: MUTED, margin: [0, 2, 0, 0] }] : []),
+            ...(k.practica?.length ? [{ text: `Practica: ${k.practica.map((p) => p.di.es).join(' · ')}`, fontSize: 9, color: MUTED, margin: [0, 2, 0, 0] }] : []),
+            ...(k.pregunta ? [{ text: [{ text: `${k.pregunta.es}  `, bold: true, color: INK }, { text: `→ ${k.pregunta.modelo.es}`, color: VIOLET }], fontSize: 9.5, margin: [0, 2, 0, 0] }] : []),
             ...(k.ojo ? [{ text: [{ text: 'No: ', bold: true, color: '#e11d48' }, { text: k.ojo.mal, decoration: 'lineThrough', color: '#e11d48' }, { text: `   ${k.ojo.por.es}`, color: MUTED }], fontSize: 9, margin: [0, 2, 0, 0] }] : []),
           ] },
         ]],
@@ -78,10 +80,15 @@ export function chunksDocument(c: ChunksContent): TDocumentDefinitions {
     const parts = l.es.split(/(\[\[.*?\]\])/g).filter(Boolean).map((p) => (p.startsWith('[[') ? { text: p.slice(2, -2), bold: true, color: VIOLET } : { text: p, color: INK }));
     body.push({ columns: [{ width: 70, text: l.quien, bold: true, color: MUTED, fontSize: 10 }, { width: '*', text: parts.length ? parts : unmark(l.es) }], margin: [0, 2, 0, 2] });
   });
-  body.push(h2('Úsalo'));
-  c.tareas.forEach((u) => body.push({ text: plain(u.titulo.es), bold: true, color: VIOLET, margin: [0, 6, 0, 1] }, { text: u.escena.es, fontSize: 10 }, { text: `Usa: ${u.usa.join(' · ')}`, fontSize: 9.5, color: MUTED, margin: [0, 2, 0, 0] }));
+  (c.bloques ?? []).forEach((b, n) => {
+    body.push(h2(`Repaso ${n + 1} · ${plain(b.titulo.es)}`));
+    b.lineas.forEach((l) => {
+      const parts = l.es.split(/(\[\[.*?\]\])/g).filter(Boolean).map((p) => (p.startsWith('[[') ? { text: p.slice(2, -2), bold: true, color: VIOLET } : { text: p, color: INK }));
+      body.push({ columns: [{ width: 90, text: l.quien, bold: true, color: MUTED, fontSize: 10 }, { width: '*', text: parts.length ? parts : unmark(l.es) }], margin: [0, 2, 0, 2] });
+    });
+  });
   if (c.preguntas?.length) {
-    body.push(h2('Charla'), { ol: c.preguntas.map((q) => ({ text: q.es, fontSize: 10.5, margin: [0, 0, 0, 4] })) });
+    body.push(h2('Habla'), { ol: c.preguntas.map((q) => ({ stack: [{ text: q.es, fontSize: 10.5 }, ...(q.modelo ? [{ text: `Ejemplo: ${q.modelo.es}`, fontSize: 9.5, color: MUTED }] : [])], margin: [0, 0, 0, 5] })) });
   }
   body.push(h2('Plan de repaso'), {
     table: { widths: ['*', '*', '*', '*'], body: [[

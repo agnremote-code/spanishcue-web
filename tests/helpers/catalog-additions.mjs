@@ -41,7 +41,7 @@ const additions = [
         return lines.join('\n');
       },[',298,299,300,600,601,602],',',298,299,300],']],
       'app/conversation-preview-videos.ts':[[',298,299,300,600,601,602]);',',298,299,300]);']],
-      'scripts/check-english-copy.mjs':[["\n  'docs/audits/chunks-a0-english-additions-20261210.json',",'']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/chunks-rehacer-english-additions-20261211.json',",''],["\n  'docs/audits/chunks-a0-english-additions-20261210.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 387);','assert.equal(lessons.length, 384);'],['296,297,216,11,17,600,601,602].includes','296,297,216,11,17].includes'],["includes('A0')).length,56);","includes('A0')).length,53);"],["relative.startsWith('app/clasicas-ui/chunks/')||relative.startsWith('app/chunks-a0-')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/380(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/377(?:<!-- -->|\\s)+clases totales/);']],
     },
@@ -50,7 +50,7 @@ const additions = [
   {id:602,path:'/chunks-a0-hablar-de-mi',files:/^$/,edits:{}},
   {
     // 2026-12-10: «Learn with Chunks» 1–3 (IDs 298–300, A1–B1), lexical-approach series on its own engine (app/clasicas-ui/chunks), included in PRO.
-    id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/(?:learn-with-chunks|chunks-charla)-english-additions-20261210\.json$|scripts\/covers\/chunks\.html$)/,
+    id:298,path:'/chunks-para-charlar',files:/^(?:app\/chunks-(?:para-charlar|hablar-de-ti|combinaciones-nativas)\/|app\/clasicas-ui\/chunks\/|public\/conversation-classics\/chunks-[a-z-]+\.webp$|scripts\/covers\/art\/chunks-[a-z-]+\.webp$|public\/conversation-previews\/(?:298|299|300)\.mp4$|public\/audio\/habla-ya\/chunks-[a-z-]+-\d+\.mp3$|public\/datos\/habla-ya-voz\/chunks-[a-z-]+\.json$|scripts\/(?:chunks-audio-texts|qa-chunks-browser|record-chunks-preview)\.mjs$|docs\/audits\/(?:learn-with-chunks|chunks-charla)-english-additions-20261210\.json$|docs\/audits\/chunks-rehacer-english-additions-20261211\.json$|scripts\/covers\/chunks\.html$)/,
     edits:{
       'app/lesson-catalog.ts':[text=>{
         const lines=text.split('\n');

@@ -14,7 +14,12 @@ for (const k of c.chunks) {
   add(spokenChunk(k.es));
   for (const e of k.ejemplos) add(e.es, 'm');
   for (const h of k.huecos ?? []) add(fill(k.es, h.es));
+  // 2026-12-11: practice cards, the question each chunk answers and its model answer.
+  for (const p of k.practica ?? []) add(p.di.es);
+  if (k.pregunta) { add(k.pregunta.es, 'm'); add(k.pregunta.modelo.es); }
 }
+for (const b of c.bloques ?? []) for (const l of b.lineas) add(unmark(l.es), b.voces[l.quien] ?? 'f');
+for (const q of c.preguntas ?? []) { add(q.es, 'm'); if (q.modelo) add(q.modelo.es); }
 for (const a of c.arma) add(a.es.split('|').map((p) => p.trim()).join(' '));
 for (const q of c.completa) add(q.opciones[q.ok]);
 console.log(JSON.stringify([...out].map(([text, voice]) => ({ text, voice }))));

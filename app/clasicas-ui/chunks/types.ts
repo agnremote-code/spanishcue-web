@@ -19,11 +19,22 @@ export type Chunk = {
   huecos?: Hueco[];
   /** A number slider fills the slot (ages, prices): the counter Ale loves. */
   numero?: { min: number; max: number; inicio: number };
+  /** Guided practice (Ale 2026-12-11: «faltan muchísimas páginas»): a cue the student answers aloud
+   *  with this chunk; the teacher taps to show the sentence and hear it. */
+  practica?: Practica[];
+  /** A simple real question that this very chunk answers, with a model answer. */
+  pregunta?: PreguntaChunk;
 };
+export type Practica = { emoji: string; pista: Bi; di: Bi };
+export type PreguntaChunk = { es: string; en: string; modelo: Bi };
+/** Mini dialogue after a group of chunks: the [[marked]] chunks are hidden until tapped. */
+export type Bloque = { despues: number; titulo: Bi; escena: Bi; voces: Record<string, 'f' | 'm'>; lineas: Linea[] };
 export type Linea = { quien: string; /** Chunks of the lesson are marked [[like this]]. */ es: string; en: string };
 export type Completa = { situacion: Bi; opciones: string[]; ok: number };
 /** Deep, open, varied conversation question (Ale 2026-12-03); `chunk` = one of the lesson's chunks that fits the answer. */
-export type Pregunta = { es: string; en: string; chunk?: string };
+/** Ale 2026-12-11: «si es básico el chunk, ¿cómo van a responder cosas tan complejas?» → every
+ *  question is answerable with the lesson's chunks; `modelo` is a simple model answer. */
+export type Pregunta = { es: string; en: string; chunk?: string; modelo?: Bi };
 export type Tareas = { icon: string; titulo: Bi; escena: Bi; usa: string[] };
 export type ChunksContent = {
   serie: Bi; numero: number; titulo: Bi; lema: Bi; nivel: string; duracion: string;
@@ -37,6 +48,7 @@ export type ChunksContent = {
   completa: Completa[];
   tareas: Tareas[];
   preguntas: Pregunta[];
+  bloques?: Bloque[];
   siguiente: Bi;
 };
 export type ChunksMeta = { slug: string; title: string; accent: string };

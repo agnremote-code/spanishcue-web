@@ -7,21 +7,28 @@
 // and ends with a spaced review plan (tomorrow, in 3 days, in a week).
 // Ale 2026-12-10: «más simple pero para enseñar bien» → teacher-led, one chunk per screen,
 // only three kinds of screen (chunk, charla, repaso); no extra sections.
+// Ale 2026-12-11: «le faltan muchísimas páginas… no sirve» + questions too hard for the chunk →
+// every chunk now gets three screens (learn it, guided practice with cues, one real question it
+// answers), a short dialogue reviews each group of chunks, and «Habla» only asks what the
+// day's chunks can answer, each with a model answer.
 // Visual brief: the «Habla ya 1 · Presentarte» look Ale loves (one huge idea per slide,
 // audio on every phrase, slides that slide), made more premium: every chunk is drawn as one
 // solid block, never as loose words.
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
-import { fill, spokenChunk, SLOT, type Bi, type Chunk, type ChunksContent, type ChunksMeta } from './types';
+import { fill, spokenChunk, unmark, SLOT, type Bi, type Bloque, type Chunk, type ChunksContent, type ChunksMeta } from './types';
 import { loadClips, speak, stopAll } from './voz';
 import '../clasicas.css';
 import './chunks.css';
 
-type Slide = { kind: 'portada' } | { kind: 'chunk'; i: number } | { kind: 'charla' } | { kind: 'repaso' };
+type Slide = { kind: 'portada' } | { kind: 'chunk'; i: number } | { kind: 'practica'; i: number } | { kind: 'pregunta'; i: number }
+  | { kind: 'bloque'; b: number } | { kind: 'charla' } | { kind: 'repaso' };
 
 const STEPS: { kind: Slide['kind'][]; n: string; label: Bi }[] = [
-  { kind: ['chunk'], n: '1', label: { es: 'Escucha, repite y hazlo tuyo', en: 'Listen, repeat, make it yours' } },
-  { kind: ['charla'], n: '2', label: { es: 'Habla', en: 'Talk' } },
+  { kind: ['chunk'], n: '1', label: { es: 'Aprende', en: 'Learn' } },
+  { kind: ['practica', 'pregunta'], n: '2', label: { es: 'Practica', en: 'Practise' } },
+  { kind: ['bloque'], n: '3', label: { es: 'Repasa', en: 'Review' } },
+  { kind: ['charla'], n: '4', label: { es: 'Habla', en: 'Talk' } },
 ];
 
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
@@ -90,17 +97,89 @@ function ChunkSlide({ c, i, total, en, mine, setMine }: { c: Chunk; i: number; t
   </div>;
 }
 
+/** A frame shown as a short hint: «Soy de …», never «Soy de … .». */
+const hint = (chunk: string) => chunk.replace(/\s*___\s*([.!?]?)$/, ' …').replace(SLOT, '…');
+
+/** Guided practice: the student answers each cue aloud with the chunk, then the teacher taps to check. */
+function PracticaSlide({ c, i, en }: { c: Chunk; i: number; en: boolean }) {
+  const [open, setOpen] = useState<Set<number>>(new Set());
+  const items = c.practica ?? [];
+  const show = (k: number) => { setOpen((o) => new Set(o).add(k)); void speak(items[k].di.es); };
+  return <div className="ck-panel ck-practice">
+    <p className="ck-tag">Practica · chunk {i + 1}</p>
+    <h2 className="ck-mini-chunk" lang="es"><Block text={c.es} size="md" /></h2>
+    <p className="ck-sub">Mira la pista y dilo en voz alta con el chunk. Después toca la tarjeta para comprobar.{en && <small className="ck-en" lang="en">Look at the cue and say it aloud with the chunk. Then tap the card to check.</small>}</p>
+    <div className="ck-cards">{items.map((p, k) => <button type="button" key={p.di.es} className={`ck-card${open.has(k) ? ' is-open' : ''}`} onClick={() => show(k)} aria-label={open.has(k) ? p.di.es : `Pista: ${p.pista.es}`}>
+      <span className="ck-card-emoji" aria-hidden="true">{p.emoji}</span>
+      <span className="ck-card-cue">{p.pista.es}{en && <small className="ck-en" lang="en">{p.pista.en}</small>}</span>
+      <span className="ck-card-answer" lang="es">{open.has(k) ? <>{p.di.es}{en && <small className="ck-en" lang="en">{p.di.en}</small>}</> : 'Toca para ver'}</span>
+    </button>)}</div>
+    <button type="button" className="ck-btn is-ghost" onClick={() => setOpen(new Set(items.map((_, k) => k)))}>Mostrar todas</button>
+  </div>;
+}
+
+/** One real question that this chunk answers: the student replies about their own life. */
+function PreguntaSlide({ c, i, en, mine }: { c: Chunk; i: number; en: boolean; mine: string }) {
+  const [seen, setSeen] = useState(false);
+  const q = c.pregunta!;
+  const own = mine.trim();
+  return <div className="ck-panel ck-ask">
+    <p className="ck-tag">Responde · chunk {i + 1}</p>
+    <p className="ck-ask-q" lang="es">{q.es} <Say text={q.es} big /></p>
+    {en && <p className="ck-talk-en" lang="en">{q.en}</p>}
+    <p className="ck-talk-hint"><span>Responde con</span><b className="ck-talk-chunk">{hint(c.es)}</b></p>
+    {own && c.es.includes(SLOT) && <p className="ck-ask-mine"><span>Tu respuesta</span><b>{fill(c.es, own)}</b></p>}
+    <div className="ck-ask-model">
+      {seen
+        ? <p><Say text={q.modelo.es} /><span>{q.modelo.es}{en && <small className="ck-en" lang="en">{q.modelo.en}</small>}</span></p>
+        : <button type="button" className="ck-btn is-ghost" onClick={() => { setSeen(true); void speak(q.modelo.es); }}>👀 Ver un ejemplo</button>}
+    </div>
+  </div>;
+}
+
+/** Review: a short dialogue that uses the last chunks; each hidden chunk opens on tap. */
+function BloqueSlide({ b, n, en }: { b: Bloque; n: number; en: boolean }) {
+  const [open, setOpen] = useState<Set<number>>(new Set());
+  const all = () => setOpen(new Set(b.lineas.map((_, k) => k)));
+  return <div className="ck-panel ck-review">
+    <p className="ck-tag">Repaso {n}</p>
+    <T v={b.titulo} en={en} as="h2" className="ck-h2" />
+    <T v={b.escena} en={en} as="p" className="ck-sub" />
+    <ol className="ck-dialog">{b.lineas.map((l, k) => {
+      const shown = open.has(k);
+      const parts = l.es.split(/(\[\[[^\]]+\]\])/);
+      return <li key={k} className={`ck-line is-${b.voces[l.quien] ?? 'f'}${shown ? ' is-open' : ''}`}>
+        <b className="ck-who">{l.quien}</b>
+        <button type="button" className="ck-line-text" lang="es" onClick={() => { setOpen((o) => new Set(o).add(k)); void speak(unmark(l.es)); }}>
+          {parts.map((part, j) => part.startsWith('[[')
+            ? <span key={j} className={`ck-gap${shown ? ' is-open' : ''}`}>{shown ? part.slice(2, -2) : '? ? ?'}</span>
+            : <span key={j}>{part}</span>)}
+          {en && shown && <small className="ck-en" lang="en">{l.en}</small>}
+        </button>
+      </li>;
+    })}</ol>
+    <button type="button" className="ck-btn is-ghost" onClick={all}>Mostrar todo</button>
+  </div>;
+}
+
 function Charla({ items, en }: { items: ChunksContent['preguntas']; en: boolean }) {
   const [q, setQ] = useState(0);
+  const [seen, setSeen] = useState(false);
   const item = items[q];
+  const move = (n: number) => { setQ(n); setSeen(false); stopAll(); };
   return <div className="ck-talk">
     <p className="ck-talk-count">{q + 1}/{items.length}</p>
-    <p className="ck-talk-q">{item.es}</p>
+    <p className="ck-talk-q">{item.es} <Say text={item.es} /></p>
     {en && <p className="ck-talk-en" lang="en">{item.en}</p>}
-    {item.chunk && <p className="ck-talk-hint"><span>Prueba con</span><b className="ck-talk-chunk">{item.chunk.replace(SLOT, '…')}</b></p>}
+    {item.chunk && <p className="ck-talk-hint"><span>Responde con</span><b className="ck-talk-chunk">{hint(item.chunk)}</b></p>}
+    {item.modelo && <div className="ck-ask-model">
+      {seen
+        ? <p><Say text={item.modelo.es} /><span>{item.modelo.es}{en && <small className="ck-en" lang="en">{item.modelo.en}</small>}</span></p>
+        : <button type="button" className="ck-btn is-ghost" onClick={() => { setSeen(true); void speak(item.modelo!.es); }}>👀 Ver un ejemplo</button>}
+    </div>}
     <div className="ck-talk-nav">
-      <button type="button" className="ck-btn" disabled={q === 0} onClick={() => setQ(q - 1)}>← Anterior</button>
-      <button type="button" className="ck-btn is-big" disabled={q === items.length - 1} onClick={() => setQ(q + 1)}>Otra pregunta →</button>
+      <button type="button" className="ck-btn" disabled={q === 0} onClick={() => move(q - 1)}>← Anterior</button>
+      <button type="button" className="ck-btn is-big" disabled={q === items.length - 1} onClick={() => move(q + 1)}>Otra pregunta →</button>
     </div>
   </div>;
 }
@@ -123,11 +202,18 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
   const touch = useRef<{ x: number; y: number } | null>(null);
   useEffect(() => { loadClips(meta.slug); return () => stopAll(); }, [meta.slug]);
 
-  const slides = useMemo<Slide[]>(() => [
-    { kind: 'portada' },
-    ...content.chunks.map((_, i) => ({ kind: 'chunk' as const, i })),
-    ...(content.preguntas?.length ? [{ kind: 'charla' as const }] : []), { kind: 'repaso' },
-  ], [content.chunks, content.preguntas]);
+  const slides = useMemo<Slide[]>(() => {
+    const out: Slide[] = [{ kind: 'portada' }];
+    content.chunks.forEach((c, i) => {
+      out.push({ kind: 'chunk', i });
+      if (c.practica?.length) out.push({ kind: 'practica', i });
+      if (c.pregunta) out.push({ kind: 'pregunta', i });
+      (content.bloques ?? []).forEach((b, k) => { if (b.despues === i) out.push({ kind: 'bloque', b: k }); });
+    });
+    if (content.preguntas?.length) out.push({ kind: 'charla' });
+    out.push({ kind: 'repaso' });
+    return out;
+  }, [content.chunks, content.preguntas, content.bloques]);
   const go = useCallback((next: number) => { stopAll(); setAt(Math.max(0, Math.min(slides.length - 1, next))); }, [slides.length]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -141,8 +227,9 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
   }, [at, go]);
 
   const current = slides[at];
-  const stepOf = (s: Slide) => STEPS.findIndex((x) => x.kind.includes(s.kind));
-  const step = current.kind === 'repaso' ? STEPS.length : stepOf(current);
+  const steps = STEPS.filter((x) => slides.some((sl) => x.kind.includes(sl.kind)));
+  // A step is done once the class has passed its last screen (steps 1–3 alternate chunk by chunk).
+  const lastOf = (x: typeof STEPS[number]) => slides.reduce((m, sl, k) => (x.kind.includes(sl.kind) ? k : m), -1);
 
   async function downloadPdf() {
     if (pdf === 'working') return;
@@ -172,14 +259,20 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
             <p className="ck-count-big"><b>{content.chunks.length}</b><span>chunks<br />hoy</span></p>
             <div className="ck-what"><p className="ck-kicker">¿Qué es un chunk?</p><p>Un bloque de palabras que la gente dice siempre junto. Lo aprendes entero, como si fuera una sola palabra, y sale solo cuando hablas.</p>{en && <small className="ck-en" lang="en">A block of words people always say together. You learn it whole, as if it were a single word, and it comes out on its own when you speak.</small>}</div>
             <T v={content.idea} en={en} as="p" className="ck-idea" />
-            <ol className="ck-method">{STEPS.map((x) => <li key={x.n}><b>{x.n}</b>{x.label.es}</li>)}</ol>
+            <ol className="ck-method">{steps.map((x) => <li key={x.n}><b>{x.n}</b>{x.label.es}</li>)}</ol>
             <p className="ck-meta">{content.duracion} · audio con voces nativas · PDF</p>
           </div>
         </div>;
+      case 'practica':
+        return <PracticaSlide c={content.chunks[s.i]} i={s.i} en={en} />;
+      case 'pregunta':
+        return <PreguntaSlide c={content.chunks[s.i]} i={s.i} en={en} mine={mine[s.i] ?? ''} />;
+      case 'bloque':
+        return <BloqueSlide b={content.bloques![s.b]} n={s.b + 1} en={en} />;
       case 'chunk':
         return <ChunkSlide c={content.chunks[s.i]} i={s.i} total={content.chunks.length} en={en} mine={mine[s.i] ?? ''} setMine={(v) => setMine((m) => ({ ...m, [s.i]: v }))} />;
       case 'charla':
-        return <Panel tag="2 · Habla" title={{ es: 'Hablemos de verdad', en: 'Let’s really talk' }} sub={{ es: 'Preguntas abiertas sobre la vida. No hay respuesta correcta: cuenta, explica y da ejemplos. Si sale un chunk de hoy, mejor.', en: 'Open questions about life. There is no right answer: tell, explain and give examples. If one of today’s chunks comes out, even better.' }} en={en}><Charla items={content.preguntas} en={en} /></Panel>;
+        return <Panel tag="4 · Habla" title={{ es: 'Ahora habla tú', en: 'Now you talk' }} sub={{ es: 'Preguntas que puedes contestar con los chunks de hoy. Primero responde con el chunk; después agrega una cosa más.', en: 'Questions you can answer with today’s chunks. First answer with the chunk; then add one more thing.' }} en={en}><Charla items={content.preguntas} en={en} /></Panel>;
       case 'repaso':
         return <Panel tag="Tus chunks" title={{ es: `Los ${content.chunks.length} chunks de hoy`, en: `Today's ${content.chunks.length} chunks` }} sub={{ es: 'Toca cualquiera para escucharlo. Repásalos con este plan: así pasan a la memoria de largo plazo.', en: 'Tap any of them to hear it. Review them with this plan: that is how they move into long-term memory.' }} en={en}>
           <div className="ck-deck">{content.chunks.map((c) => <button type="button" key={c.es} className="ck-deck-card" onClick={() => void speak(spokenChunk(c.es))}><Block text={c.es} size="sm" /><small lang="en">{c.en}</small></button>)}</div>
@@ -202,10 +295,14 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
       <button type="button" className="ck-top-btn" onClick={downloadPdf} title="Descargar los chunks en PDF" aria-busy={pdf === 'working'}>{pdf === 'working' ? '…' : 'PDF'}</button>
     </ClassicTopBar>
     <nav className="ck-steps" aria-label="Pasos de la clase">
-      {STEPS.map((x, k) => <button type="button" key={x.n} className={`ck-step${k < step ? ' is-done' : ''}${k === step ? ' is-here' : ''}`} onClick={() => go(slides.findIndex((sl) => x.kind.includes(sl.kind)))}>
-        <b>{k < step ? '✓' : x.n}</b><span>{x.label.es}</span>
-      </button>)}
-      {current.kind === 'chunk' && <span className="ck-step-sub">{current.i + 1}/{content.chunks.length}</span>}
+      {steps.map((x) => {
+        const here = x.kind.includes(current.kind);
+        const done = !here && at > lastOf(x);
+        return <button type="button" key={x.n} className={`ck-step${done ? ' is-done' : ''}${here ? ' is-here' : ''}`} onClick={() => { const next = slides.findIndex((sl, k) => k > at && x.kind.includes(sl.kind)); go(next >= 0 ? next : slides.findIndex((sl) => x.kind.includes(sl.kind))); }}>
+          <b>{done ? '✓' : x.n}</b><span>{x.label.es}</span>
+        </button>;
+      })}
+      {'i' in current && <span className="ck-step-sub">chunk {current.i + 1}/{content.chunks.length}</span>}
     </nav>
     <div className="ck-stage"
       onTouchStart={(e) => { touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }}
@@ -213,7 +310,7 @@ export default function Chunks({ meta, content }: { meta: ChunksMeta; content: C
         const start = touch.current; touch.current = null;
         if (!start) return;
         const dx = e.changedTouches[0].clientX - start.x; const dy = e.changedTouches[0].clientY - start.y;
-        if ((e.target as HTMLElement).closest('.ck-chips,.ck-own')) return;
+        if ((e.target as HTMLElement).closest('.ck-chips,.ck-own,.ck-cards')) return;
         if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4) go(at + (dx < 0 ? 1 : -1));
       }}>
       <div className="ck-track" style={{ transform: `translateX(${-at * 100}%)`, transition: reduced() ? 'none' : undefined }}>

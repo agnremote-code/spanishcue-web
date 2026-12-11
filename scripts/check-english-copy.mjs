@@ -106,6 +106,7 @@ export function filterReviewedChanges(findings, reviewed) {
 export const APPROVAL_MANIFESTS = [
   'docs/audits/formula60-dia1-english-additions-20261210.json',
   'docs/audits/habla-ya-presentarte-negar-largo-english-additions-20261210.json',
+  'docs/audits/chunks-rehacer-english-additions-20261211.json',
   'docs/audits/chunks-a0-english-additions-20261210.json',
   'docs/audits/chunks-charla-english-additions-20261210.json',
   'docs/audits/learn-with-chunks-english-additions-20261210.json',
