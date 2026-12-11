@@ -1,7 +1,5 @@
-import { headers } from "next/headers";
 import Link from "next/link";
 import CheckoutButton from "../acceso/CheckoutButton";
-import { signedInFromHeaders } from "../access-policy";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 
 /**
@@ -9,11 +7,10 @@ import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollar
  * every offer on the teacher pages was a link to another page (bars, bands at the bottom). This card sits right
  * under the hero of the pages where teachers land (material-ele topics/levels/formats, guides, exercise banks,
  * downloads) and opens the US$1 day-pass checkout in one click, with the annual one link away.
- * Shown only to visitors without PRO: the CSS keys on body.has-free-bar, which the layout sets for them.
+ * Static (no request headers, the pages are prerendered). Shown only to visitors without PRO: the CSS keys on body.has-free-bar, which the layout sets for them.
  * Measured by checkout_start plan=daypass placement=inline_offer (GA4 custom dimension `placement`).
  */
-export default async function InlineProOffer({ topic, locale = "es" }: { topic?: string; locale?: "es" | "en" }) {
-  const signedIn = signedInFromHeaders(await headers());
+export default function InlineProOffer({ topic, locale = "es" }: { topic?: string; locale?: "es" | "en" }) {
   const annual = annualCentsAt();
   const es = locale === "es";
   return <section className="inline-pro-offer" aria-label={es ? "Clases completas" : "Complete lessons"} data-placement="inline_offer">
@@ -24,7 +21,8 @@ export default async function InlineProOffer({ topic, locale = "es" }: { topic?:
         : `${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2. Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}: one payment, no renewal.`}</p>
     </div>
     <div className="inline-pro-offer-actions">
-      <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" inlineConsent placement="inline_offer" label={es ? `Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción` : `Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")} · no subscription`} />
+      {/* No request headers: these pages are prerendered. After paying, /pro/claim binds the pass to the account (or creates it). */}
+      <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement="inline_offer" label={es ? `Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción` : `Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")} · no subscription`} />
       <Link href="/pricing#anual" data-placement="inline_offer_annual">{es ? `o todo el año por ${usd(annual, "es")} (${usd(Math.round(annual / 12), "es")}/mes) →` : `or the whole year for ${usd(annual, "en")} →`}</Link>
       <small>{es ? "Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días." : "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."}</small>
     </div>
