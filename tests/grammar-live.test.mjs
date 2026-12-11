@@ -288,7 +288,7 @@ test('the A0 first class: bilingual by default, the grandparents story, the real
     const wall=v.$('[data-free-wall]');assert.ok(wall,'the wall closes the free part');
     assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.'));
     // One-click pass checkout right on the wall (mission «primera venta», 2026-12-11): no hop to /pase.
-    assert.ok(wall.querySelector('.checkout-action'),'the wall sells the pass in one click (the button shows once the checkout status loads)');assert.ok(wall.textContent.includes('Pago único, no se renueva.'));
+    assert.ok(wall.querySelector('.checkout-action'),'the wall sells the pass in one click (the button shows once the checkout status loads)');assert.ok(wall.textContent.includes('Pago único, sin suscripción'));
     assert.equal(wall.querySelector('a[href="/pricing"]').textContent,'Ver planes');
     assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the PRO part');
   }finally{await v.close();}

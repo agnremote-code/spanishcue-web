@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { trackMarketingEvent } from '../../marketing/analytics';
-import { FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL } from './free-wall';
+import { DAY_PASS_LINK_LABEL, FREE_WALL_PLANS_LABEL } from './free-wall';
 import type { LiveLesson } from './types';
 
 type State = 'idle' | 'working' | 'pro' | 'error';
@@ -38,7 +38,7 @@ export default function PdfButton({ lessonId }: { lessonId: number }) {
     {state === 'pro' && <span className="gl-pdf-pop" role="dialog" aria-label="PDF del tema">
       <b>El PDF completo del tema es PRO.</b>
       <span>Teoría, vocabulario, ejercicios y respuestas, listo para imprimir.</span>
-      <Link href="/pase" className="gl-primary" onClick={() => trackMarketingEvent('cta_click', { placement: 'grammar_pdf', cta_type: 'day_pass', destination: '/pase' })}>{FREE_WALL_PASS_LABEL}</Link>
+      <Link href="/pase" className="gl-primary" onClick={() => trackMarketingEvent('cta_click', { placement: 'grammar_pdf', cta_type: 'day_pass', destination: '/pase' })}>{DAY_PASS_LINK_LABEL}</Link>
       <Link href="/pricing" className="gl-ghost">{FREE_WALL_PLANS_LABEL}</Link>
       <button type="button" className="gl-pdf-close" onClick={() => setState('idle')} aria-label="Cerrar">×</button>
     </span>}

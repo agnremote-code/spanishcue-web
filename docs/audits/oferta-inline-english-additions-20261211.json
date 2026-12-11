@@ -25,6 +25,22 @@
     {
       "path": "app/marketing/InlineProOffer.tsx",
       "text": "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "text": "Your account is ready. Want to open every lesson now?"
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "text": "All ${SITE_CLASS_COUNT} complete lessons for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, \"en\")}. One payment: no renewal."
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "text": "Start my ${DAY_PASS_HOURS} h pass · ${dollars(DAY_PASS_CENTS, \"en\")}"
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "text": "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."
     }
   ]
 }
