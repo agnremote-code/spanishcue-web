@@ -1766,8 +1766,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué oficio extraño te gustaría probar una semana?",
-     "model": "Me gustaría probar camas en un hotel."
+     "q": "¿Qué oficio extraño quieres probar una semana?",
+     "model": "Quiero probar camas en un hotel."
     },
     {
      "q": "¿Qué haces para parecer descansado o descansada?",
