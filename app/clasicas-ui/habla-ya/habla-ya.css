@@ -319,3 +319,11 @@
 /* Number/price slider on a «Paso a paso» step (2026-12-11) */
 .hy .hy-paso-cont{display:grid;gap:8px;margin-top:6px;max-width:640px}
 .hy .hy-paso-cont input[type=range]{width:100%}
+
+/* «Sin ayuda»: English key words only (2026-12-11) */
+.hy .hy-claves-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:10px}
+.hy .hy-claves-par{background:#fff;border:2px solid var(--cx-line);border-radius:16px;padding:12px 16px}
+.hy .hy-claves-t{margin:0 0 6px;font-weight:800;color:var(--hy-coral);text-transform:uppercase;letter-spacing:.04em;font-size:.95rem}
+.hy .hy-claves-par ol{margin:0;padding-left:1.6em;display:grid;gap:4px}
+.hy .hy-claves-par li{font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:700;color:var(--hy-deep)}
+.hy .hy-claves-par li small{font-weight:500;color:var(--cx-ink-2);font-size:.8em}

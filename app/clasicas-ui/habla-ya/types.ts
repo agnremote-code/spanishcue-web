@@ -41,6 +41,8 @@ export type Paso = {
   calendario?: { meses: Bi[]; semana: Bi[] };
   /** Price/number slider with audio (uses the class's `numeros`); `{n}` in `frase` becomes the number in words. */
   contador?: { frase: string; en: string; inicial?: number };
+  /** Key word in English for the «solo con palabras clave» slide after «Todo junto» (Ale 2026-12-11). */
+  clave?: Bi;
 };
 /** Labels of «Paso a paso» for classes that are not an introduction (restaurant: «Mi pedido»). */
 export type PasosTexto = { caja: string; tag: string; final: Bi };

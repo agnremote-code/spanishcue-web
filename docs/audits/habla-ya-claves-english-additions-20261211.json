@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "authorization": "Ale asked for these English key words himself on 2026-12-11 (thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA5fd7caAvrdmaArHnV9C11U, message cmsg_01Gr5R4j3t2Yet65UcmhcVhARp3sQHckaAqbji7aBRSPJG: «agrega algo así como age, profession, studies, family… para que con esas palabras en inglés se presente sin ayuda»), and approved all new Habla ya English the same day on a decision card («Sí, aprobá todo ese inglés»). They are the «Sin ayuda» key-word slide of Habla ya 1 and 2. This manifest approves only the literals listed below.",
+  "additions": [
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Saludo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cómo estoy hoy"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Nombre y apodo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Deletreo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "País y nacionalidad"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Ciudad"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Desde cuándo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cómo es mi ciudad"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Edad"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cumpleaños"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Pareja e hijos"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Con quién vivo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Hermanos"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Dónde vive mi familia"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cómo es mi familia"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Mascotas"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Trabajo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Horario"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "¿Me gusta mi trabajo?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Idiomas"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Desde cuándo estudio español"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Por qué español"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "¿Es difícil el español?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Lo que me gusta"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Lo que no me gusta"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Deporte"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Fines de semana"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Comida favorita"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Por qué estoy aquí"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Cuánto tiempo me quedo"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Lugares para visitar"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Despedida"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Saludo y mesa para…"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Reserva"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Dónde sentarme"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "La carta"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Bebida"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hielo"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Todavía no / recomendación"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Primero y segundo"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "¿Qué lleva? ¿Pica?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Punto de la carne"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Alergias y dieta"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Cambios"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Qué tal la comida"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Pedir algo más"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Postre o café"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Pedir la cuenta"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Confirmar el precio"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Cómo pago"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Propina"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Gracias y despedida"
+    }
+  ]
+}

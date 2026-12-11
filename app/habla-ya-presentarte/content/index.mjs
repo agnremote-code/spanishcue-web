@@ -39,31 +39,31 @@ export const CONTENT = {
   // paragraph), and every personal step offers ready answers including how to say no.
   pasos: [
     // ── Párrafo 1 · Quién soy
-    { parrafo: t('Quién soy', 'Who I am'), pregunta: t('¡Hola! ¿Qué tal?', 'Hi! How are you?'), modelo: '¡Hola! Buenos días / Buenas tardes / Buenas noches.', en: 'Hi! Good morning / Good afternoon / Good evening.', ejemplos: ['¡Hola! Buenas tardes.', '¡Hola! Buenas noches.'] },
-    { pregunta: t('¿Cómo estás hoy?', 'How are you today?'), modelo: 'Estoy ______, gracias.', en: 'I am ______, thank you.',
+    { clave: t('Greeting', 'Saludo'), parrafo: t('Quién soy', 'Who I am'), pregunta: t('¡Hola! ¿Qué tal?', 'Hi! How are you?'), modelo: '¡Hola! Buenos días / Buenas tardes / Buenas noches.', en: 'Hi! Good morning / Good afternoon / Good evening.', ejemplos: ['¡Hola! Buenas tardes.', '¡Hola! Buenas noches.'] },
+    { clave: t('How I am today', 'Cómo estoy hoy'), pregunta: t('¿Cómo estás hoy?', 'How are you today?'), modelo: 'Estoy ______, gracias.', en: 'I am ______, thank you.',
       opciones: [{ label: t('¿Cómo estás?', 'How are you?'), items: [
         o('Estoy muy bien.', 'I am very well.'), o('Estoy bien.', 'I am fine.'), o('Estoy más o menos.', 'I am so-so.'),
         o('Estoy cansado.', 'I am tired.', 'Estoy cansada.'), o('Estoy contento.', 'I am happy.', 'Estoy contenta.'), o('No estoy muy bien.', 'I am not very well.'),
       ] }],
       ejemplos: ['Estoy muy bien, gracias.', 'Estoy un poco cansada, gracias.'] },
-    { pregunta: t('¿Cómo te llamas?', 'What is your name?'), modelo: 'Me llamo ______. Mis amigos me llaman ______.', en: 'My name is ______. My friends call me ______.', ejemplos: ['Me llamo Robert. Mis amigos me llaman Bob.', 'Me llamo Lucía.'] },
-    { pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'], alfabeto: true },
-    { pregunta: t('¿De dónde eres?', 'Where are you from?'), modelo: 'Soy de ______. Soy ______.', en: 'I am from ______. I am ______ (nationality).', ejemplos: ['Soy de Canadá. Soy canadiense.', 'Soy de Estados Unidos, de Texas. Soy estadounidense.'] },
-    { pregunta: t('¿Dónde vives?', 'Where do you live?'), modelo: 'Vivo en ______.', en: 'I live in ______.', ejemplos: ['Vivo en Londres.', 'Vivo en Chicago.'] },
-    { pregunta: t('¿Desde cuándo vives allí?', 'How long have you lived there?'), modelo: 'Vivo allí desde hace ______ años.', en: 'I have lived there for ______ years.',
+    { clave: t('Name and nickname', 'Nombre y apodo'), pregunta: t('¿Cómo te llamas?', 'What is your name?'), modelo: 'Me llamo ______. Mis amigos me llaman ______.', en: 'My name is ______. My friends call me ______.', ejemplos: ['Me llamo Robert. Mis amigos me llaman Bob.', 'Me llamo Lucía.'] },
+    { clave: t('Spelling', 'Deletreo'), pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'], alfabeto: true },
+    { clave: t('Country and nationality', 'País y nacionalidad'), pregunta: t('¿De dónde eres?', 'Where are you from?'), modelo: 'Soy de ______. Soy ______.', en: 'I am from ______. I am ______ (nationality).', ejemplos: ['Soy de Canadá. Soy canadiense.', 'Soy de Estados Unidos, de Texas. Soy estadounidense.'] },
+    { clave: t('City', 'Ciudad'), pregunta: t('¿Dónde vives?', 'Where do you live?'), modelo: 'Vivo en ______.', en: 'I live in ______.', ejemplos: ['Vivo en Londres.', 'Vivo en Chicago.'] },
+    { clave: t('How long there', 'Desde cuándo'), pregunta: t('¿Desde cuándo vives allí?', 'How long have you lived there?'), modelo: 'Vivo allí desde hace ______ años.', en: 'I have lived there for ______ years.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Vivo allí desde hace un año.', 'I have lived there for a year.'), o('Vivo allí desde hace muchos años.', 'I have lived there for many years.'),
         o('Vivo allí desde siempre.', 'I have always lived there.'), o('Vivo allí desde hace poco.', 'I have lived there for a short time.'),
       ] }],
       ejemplos: ['Vivo allí desde hace diez años.', 'Vivo allí desde hace dos años.'] },
-    { pregunta: t('¿Cómo es tu ciudad?', 'What is your city like?'), modelo: 'Mi ciudad es ______ y ______.', en: 'My city is ______ and ______.',
+    { clave: t('What my city is like', 'Cómo es mi ciudad'), pregunta: t('¿Cómo es tu ciudad?', 'What is your city like?'), modelo: 'Mi ciudad es ______ y ______.', en: 'My city is ______ and ______.',
       opciones: [{ label: t('Palabras útiles', 'Useful words'), items: [
         o('Mi ciudad es grande.', 'My city is big.'), o('Mi ciudad es pequeña.', 'My city is small.'), o('Mi ciudad es bonita.', 'My city is pretty.'),
         o('Mi ciudad es tranquila.', 'My city is quiet.'), o('Mi ciudad es muy cara.', 'My city is very expensive.'), o('Mi ciudad no es muy bonita.', 'My city is not very pretty.'),
       ] }],
       ejemplos: ['Mi ciudad es grande y bonita.', 'Mi ciudad es pequeña y tranquila.'] },
-    { pregunta: t('¿Cuántos años tienes?', 'How old are you?'), modelo: 'Tengo ______ años.', en: 'I am ______ years old.', ejemplos: ['Tengo treinta y cuatro años.', 'Tengo veinticinco años.'], tabla: true },
-    { pregunta: t('¿Cuándo es tu cumpleaños?', 'When is your birthday?'), modelo: 'Mi cumpleaños es el ______ de ______.', en: 'My birthday is on the ______ of ______.', ejemplos: ['Mi cumpleaños es el doce de mayo.', 'Mi cumpleaños es el tres de octubre.'],
+    { clave: t('Age', 'Edad'), pregunta: t('¿Cuántos años tienes?', 'How old are you?'), modelo: 'Tengo ______ años.', en: 'I am ______ years old.', ejemplos: ['Tengo treinta y cuatro años.', 'Tengo veinticinco años.'], tabla: true },
+    { clave: t('Birthday', 'Cumpleaños'), pregunta: t('¿Cuándo es tu cumpleaños?', 'When is your birthday?'), modelo: 'Mi cumpleaños es el ______ de ______.', en: 'My birthday is on the ______ of ______.', ejemplos: ['Mi cumpleaños es el doce de mayo.', 'Mi cumpleaños es el tres de octubre.'],
       nota: t('Primero el día, después el mes: el doce de mayo. El día 1 se dice «el primero» o «el uno».', 'Day first, then the month: el doce de mayo (12 May). The 1st is «el primero» or «el uno».'),
       calendario: {
         meses: [t('enero', 'January'), t('febrero', 'February'), t('marzo', 'March'), t('abril', 'April'), t('mayo', 'May'), t('junio', 'June'),
@@ -73,7 +73,7 @@ export const CONTENT = {
 
     // ── Párrafo 2 · Mi familia
     // Ale 2026-12-10: «no saben cómo negar»; single, divorced, widowed… need their own answers too.
-    { parrafo: t('Mi familia', 'My family'), pregunta: t('¿Tienes familia? ¿Hijos? ¿Pareja?', 'Do you have family? Children? A partner?'), modelo: 'Estoy ______. Tengo ______ hijos. / No tengo hijos.', en: 'I am ______ (married, single, divorced…). I have ______ children. / I do not have children.',
+    { clave: t('Partner and children', 'Pareja e hijos'), parrafo: t('Mi familia', 'My family'), pregunta: t('¿Tienes familia? ¿Hijos? ¿Pareja?', 'Do you have family? Children? A partner?'), modelo: 'Estoy ______. Tengo ______ hijos. / No tengo hijos.', en: 'I am ______ (married, single, divorced…). I have ______ children. / I do not have children.',
       nota: t('Para decir que no, pon «no» delante del verbo: No estoy casado. No tengo hijos.', 'To say no, put «no» before the verb: No estoy casado (I am not married). No tengo hijos (I do not have children).'),
       opciones: [
         { label: t('Pareja', 'Partner'), items: [
@@ -90,46 +90,46 @@ export const CONTENT = {
         ] },
       ],
       ejemplos: ['Estoy casada y tengo una hija.', 'No, no estoy casado. No tengo hijos.', 'Estoy divorciada y tengo dos hijos.'] },
-    { pregunta: t('¿Con quién vives?', 'Who do you live with?'), modelo: 'Vivo con ______. / Vivo solo / sola.', en: 'I live with ______. / I live alone.',
+    { clave: t('Who I live with', 'Con quién vivo'), pregunta: t('¿Con quién vives?', 'Who do you live with?'), modelo: 'Vivo con ______. / Vivo solo / sola.', en: 'I live with ______. / I live alone.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Vivo con mi pareja.', 'I live with my partner.'), o('Vivo con mi familia.', 'I live with my family.'), o('Vivo con mis padres.', 'I live with my parents.'),
         o('Vivo con amigos.', 'I live with friends.'), o('Vivo solo.', 'I live alone.', 'Vivo sola.'),
       ] }],
       ejemplos: ['Vivo con mi esposa y mis dos hijos.', 'Vivo sola con mi gato.'] },
-    { pregunta: t('¿Tienes hermanos?', 'Do you have brothers or sisters?'), modelo: 'Tengo ______ hermanos. / No tengo hermanos.', en: 'I have ______ brothers and sisters. / I do not have brothers or sisters.',
+    { clave: t('Brothers and sisters', 'Hermanos'), pregunta: t('¿Tienes hermanos?', 'Do you have brothers or sisters?'), modelo: 'Tengo ______ hermanos. / No tengo hermanos.', en: 'I have ______ brothers and sisters. / I do not have brothers or sisters.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Tengo un hermano.', 'I have a brother.'), o('Tengo una hermana.', 'I have a sister.'), o('Tengo dos hermanos.', 'I have two brothers / siblings.'),
         o('No tengo hermanos.', 'I do not have brothers or sisters.'), o('Soy hijo único.', 'I am an only child.', 'Soy hija única.'),
       ] }],
       ejemplos: ['Tengo una hermana. Se llama Kate.', 'No tengo hermanos. Soy hijo único.'] },
-    { pregunta: t('¿Dónde vive tu familia?', 'Where does your family live?'), modelo: 'Mis padres viven en ______.', en: 'My parents live in ______.', ejemplos: ['Mis padres viven en Florida.', 'Mi familia vive en Toronto, muy cerca de mí.'] },
-    { pregunta: t('¿Cómo es tu familia?', 'What is your family like?'), modelo: 'Mi familia es ______.', en: 'My family is ______.',
+    { clave: t('Where my family lives', 'Dónde vive mi familia'), pregunta: t('¿Dónde vive tu familia?', 'Where does your family live?'), modelo: 'Mis padres viven en ______.', en: 'My parents live in ______.', ejemplos: ['Mis padres viven en Florida.', 'Mi familia vive en Toronto, muy cerca de mí.'] },
+    { clave: t('What my family is like', 'Cómo es mi familia'), pregunta: t('¿Cómo es tu familia?', 'What is your family like?'), modelo: 'Mi familia es ______.', en: 'My family is ______.',
       opciones: [{ label: t('Palabras útiles', 'Useful words'), items: [
         o('Mi familia es grande.', 'My family is big.'), o('Mi familia es pequeña.', 'My family is small.'), o('Mi familia es muy divertida.', 'My family is a lot of fun.'), o('Mi familia no es muy grande.', 'My family is not very big.'),
       ] }],
       ejemplos: ['Mi familia es pequeña pero muy divertida.', 'Mi familia es muy grande: tengo veinte primos.'] },
-    { pregunta: t('¿Tienes mascotas?', 'Do you have pets?'), modelo: 'Tengo un ______ que se llama ______. / No tengo mascotas.', en: 'I have a ______ called ______. / I do not have pets.',
+    { clave: t('Pets', 'Mascotas'), pregunta: t('¿Tienes mascotas?', 'Do you have pets?'), modelo: 'Tengo un ______ que se llama ______. / No tengo mascotas.', en: 'I have a ______ called ______. / I do not have pets.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Tengo un perro.', 'I have a dog.'), o('Tengo un gato.', 'I have a cat.'), o('Tengo dos gatos.', 'I have two cats.'), o('No tengo mascotas.', 'I do not have pets.'),
       ] }],
       ejemplos: ['Tengo un perro que se llama Max.', 'No tengo mascotas, pero me gustan los perros.'] },
 
     // ── Párrafo 3 · Mi trabajo y el español
-    { parrafo: t('Mi trabajo y el español', 'My work and Spanish'), pregunta: t('¿A qué te dedicas?', 'What do you do?'), modelo: 'Soy ______. Trabajo en ______.', en: 'I am a ______. I work at ______.',
+    { clave: t('Job and workplace', 'Trabajo'), parrafo: t('Mi trabajo y el español', 'My work and Spanish'), pregunta: t('¿A qué te dedicas?', 'What do you do?'), modelo: 'Soy ______. Trabajo en ______.', en: 'I am a ______. I work at ______.',
       opciones: [{ label: t('Otras respuestas', 'Other answers'), items: [
         o('Soy estudiante.', 'I am a student.'), o('Trabajo desde casa.', 'I work from home.'), o('Estoy jubilado.', 'I am retired.', 'Estoy jubilada.'), o('Ahora no trabajo.', 'I am not working right now.'),
       ] }],
       ejemplos: ['Soy enfermera. Trabajo en un hospital.', 'Soy ingeniero. Trabajo en una empresa.'] },
-    { pregunta: t('¿Qué horario tienes?', 'What hours do you work?'), modelo: 'Trabajo de ______ a ______.', en: 'I work from ______ to ______.', ejemplos: ['Trabajo de nueve a cinco.', 'Trabajo de lunes a viernes.'] },
-    { pregunta: t('¿Te gusta tu trabajo?', 'Do you like your job?'), modelo: 'Me gusta mi trabajo porque es ______. / No me gusta mucho.', en: 'I like my job because it is ______. / I do not like it much.',
+    { clave: t('Working hours', 'Horario'), pregunta: t('¿Qué horario tienes?', 'What hours do you work?'), modelo: 'Trabajo de ______ a ______.', en: 'I work from ______ to ______.', ejemplos: ['Trabajo de nueve a cinco.', 'Trabajo de lunes a viernes.'] },
+    { clave: t('Do I like my job?', '¿Me gusta mi trabajo?'), pregunta: t('¿Te gusta tu trabajo?', 'Do you like your job?'), modelo: 'Me gusta mi trabajo porque es ______. / No me gusta mucho.', en: 'I like my job because it is ______. / I do not like it much.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Sí, me gusta mucho.', 'Yes, I like it a lot.'), o('Es muy interesante.', 'It is very interesting.'), o('Es un poco aburrido.', 'It is a bit boring.'), o('No me gusta mucho.', 'I do not like it much.'),
       ] }],
       ejemplos: ['Me gusta mi trabajo porque es interesante.', 'No me gusta mucho mi trabajo: es muy estresante.'] },
-    { pregunta: t('¿Qué idiomas hablas?', 'What languages do you speak?'), modelo: 'Hablo ______ y un poco de español.', en: 'I speak ______ and a little Spanish.', ejemplos: ['Hablo inglés y un poco de español.', 'Hablo inglés, francés y un poco de español.'] },
-    { pregunta: t('¿Desde cuándo estudias español?', 'How long have you been studying Spanish?'), modelo: 'Estudio español desde hace ______.', en: 'I have been studying Spanish for ______.', ejemplos: ['Estudio español desde hace tres meses.', 'Estudio español desde hace una semana.'] },
-    { pregunta: t('¿Por qué aprendes español?', 'Why are you learning Spanish?'), modelo: 'Aprendo español porque ______.', en: 'I am learning Spanish because ______.', ejemplos: ['Aprendo español porque quiero viajar.', 'Aprendo español porque mi pareja es mexicana.'] },
-    { pregunta: t('¿Es difícil el español?', 'Is Spanish difficult?'), modelo: 'Para mí, el español es ______.', en: 'For me, Spanish is ______.',
+    { clave: t('Languages', 'Idiomas'), pregunta: t('¿Qué idiomas hablas?', 'What languages do you speak?'), modelo: 'Hablo ______ y un poco de español.', en: 'I speak ______ and a little Spanish.', ejemplos: ['Hablo inglés y un poco de español.', 'Hablo inglés, francés y un poco de español.'] },
+    { clave: t('How long studying Spanish', 'Desde cuándo estudio español'), pregunta: t('¿Desde cuándo estudias español?', 'How long have you been studying Spanish?'), modelo: 'Estudio español desde hace ______.', en: 'I have been studying Spanish for ______.', ejemplos: ['Estudio español desde hace tres meses.', 'Estudio español desde hace una semana.'] },
+    { clave: t('Why Spanish', 'Por qué español'), pregunta: t('¿Por qué aprendes español?', 'Why are you learning Spanish?'), modelo: 'Aprendo español porque ______.', en: 'I am learning Spanish because ______.', ejemplos: ['Aprendo español porque quiero viajar.', 'Aprendo español porque mi pareja es mexicana.'] },
+    { clave: t('Is Spanish difficult?', '¿Es difícil el español?'), pregunta: t('¿Es difícil el español?', 'Is Spanish difficult?'), modelo: 'Para mí, el español es ______.', en: 'For me, Spanish is ______.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Para mí, el español es fácil.', 'For me, Spanish is easy.'), o('Para mí, el español es difícil.', 'For me, Spanish is difficult.'),
         o('Para mí, el español es muy bonito.', 'For me, Spanish is very beautiful.'), o('Para mí, el español no es fácil.', 'For me, Spanish is not easy.'),
@@ -137,24 +137,24 @@ export const CONTENT = {
       ejemplos: ['Para mí, el español es bonito pero difícil.', 'Para mí, el español es divertido.'] },
 
     // ── Párrafo 4 · Mis gustos y mi viaje
-    { parrafo: t('Mis gustos y mi viaje', 'What I like and my trip'), pregunta: t('¿Qué te gusta hacer?', 'What do you like doing?'), modelo: 'Me gusta ______ y ______.', en: 'I like ______ and ______.', ejemplos: ['Me gusta cocinar y leer.', 'Me gusta el fútbol y la música.'] },
-    { pregunta: t('¿Y qué no te gusta?', 'And what do you not like?'), modelo: 'No me gusta ______.', en: 'I do not like ______.', ejemplos: ['No me gusta el frío.', 'No me gusta levantarme temprano.'] },
-    { pregunta: t('¿Practicas algún deporte?', 'Do you play any sport?'), modelo: 'Juego al ______. / No practico deportes.', en: 'I play ______. / I do not play sports.',
+    { clave: t('Things I like', 'Lo que me gusta'), parrafo: t('Mis gustos y mi viaje', 'What I like and my trip'), pregunta: t('¿Qué te gusta hacer?', 'What do you like doing?'), modelo: 'Me gusta ______ y ______.', en: 'I like ______ and ______.', ejemplos: ['Me gusta cocinar y leer.', 'Me gusta el fútbol y la música.'] },
+    { clave: t('Things I do not like', 'Lo que no me gusta'), pregunta: t('¿Y qué no te gusta?', 'And what do you not like?'), modelo: 'No me gusta ______.', en: 'I do not like ______.', ejemplos: ['No me gusta el frío.', 'No me gusta levantarme temprano.'] },
+    { clave: t('Sport', 'Deporte'), pregunta: t('¿Practicas algún deporte?', 'Do you play any sport?'), modelo: 'Juego al ______. / No practico deportes.', en: 'I play ______. / I do not play sports.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Juego al fútbol.', 'I play soccer.'), o('Juego al tenis.', 'I play tennis.'), o('Corro.', 'I run.'), o('Nado.', 'I swim.'), o('Voy al gimnasio.', 'I go to the gym.'), o('No practico deportes.', 'I do not play sports.'),
       ] }],
       ejemplos: ['Juego al tenis los sábados.', 'No practico deportes, pero camino mucho.'] },
-    { pregunta: t('¿Qué haces los fines de semana?', 'What do you do at the weekend?'), modelo: 'Los fines de semana ______.', en: 'At the weekend I ______.', ejemplos: ['Los fines de semana veo a mis amigos.', 'Los fines de semana descanso y cocino.'] },
-    { pregunta: t('¿Cuál es tu comida favorita?', 'What is your favourite food?'), modelo: 'Mi comida favorita es ______.', en: 'My favourite food is ______.', ejemplos: ['Mi comida favorita es la pizza.', 'Mi comida favorita son los tacos.'] },
-    { pregunta: t('¿Qué haces aquí?', 'What are you doing here?'), modelo: 'Estoy aquí de vacaciones / por trabajo.', en: 'I am here on holiday / for work.',
+    { clave: t('Weekends', 'Fines de semana'), pregunta: t('¿Qué haces los fines de semana?', 'What do you do at the weekend?'), modelo: 'Los fines de semana ______.', en: 'At the weekend I ______.', ejemplos: ['Los fines de semana veo a mis amigos.', 'Los fines de semana descanso y cocino.'] },
+    { clave: t('Favourite food', 'Comida favorita'), pregunta: t('¿Cuál es tu comida favorita?', 'What is your favourite food?'), modelo: 'Mi comida favorita es ______.', en: 'My favourite food is ______.', ejemplos: ['Mi comida favorita es la pizza.', 'Mi comida favorita son los tacos.'] },
+    { clave: t('Why I am here', 'Por qué estoy aquí'), pregunta: t('¿Qué haces aquí?', 'What are you doing here?'), modelo: 'Estoy aquí de vacaciones / por trabajo.', en: 'I am here on holiday / for work.',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('Estoy aquí de vacaciones.', 'I am here on holiday.'), o('Estoy aquí por trabajo.', 'I am here for work.'), o('Estoy aquí para estudiar español.', 'I am here to study Spanish.'),
         o('Vivo aquí.', 'I live here.'), o('Todavía no viajo.', 'I am not travelling yet.'),
       ] }],
       ejemplos: ['Estoy aquí de vacaciones con mi pareja.', 'Estoy aquí por trabajo.'] },
-    { pregunta: t('¿Cuánto tiempo te quedas?', 'How long are you staying?'), modelo: 'Me quedo ______ días / semanas.', en: 'I am staying ______ days / weeks.', ejemplos: ['Me quedo diez días.', 'Me quedo dos semanas.'] },
-    { pregunta: t('¿Qué quieres visitar?', 'What do you want to visit?'), modelo: 'Quiero visitar ______ y ______.', en: 'I want to visit ______ and ______.', ejemplos: ['Quiero visitar el museo y la playa.', 'Quiero visitar Madrid y Barcelona.'] },
-    { pregunta: t('¡Mucho gusto!', 'Nice to meet you!'), modelo: '¡Mucho gusto! Gracias por la conversación. Hasta luego.', en: 'Nice to meet you! Thank you for the chat. See you later.', ejemplos: ['¡Mucho gusto! Hasta luego.', 'Igualmente. ¡Chao!', 'Gracias por la conversación. ¡Hasta pronto!'] },
+    { clave: t('How long I am staying', 'Cuánto tiempo me quedo'), pregunta: t('¿Cuánto tiempo te quedas?', 'How long are you staying?'), modelo: 'Me quedo ______ días / semanas.', en: 'I am staying ______ days / weeks.', ejemplos: ['Me quedo diez días.', 'Me quedo dos semanas.'] },
+    { clave: t('Places to visit', 'Lugares para visitar'), pregunta: t('¿Qué quieres visitar?', 'What do you want to visit?'), modelo: 'Quiero visitar ______ y ______.', en: 'I want to visit ______ and ______.', ejemplos: ['Quiero visitar el museo y la playa.', 'Quiero visitar Madrid y Barcelona.'] },
+    { clave: t('Goodbye', 'Despedida'), pregunta: t('¡Mucho gusto!', 'Nice to meet you!'), modelo: '¡Mucho gusto! Gracias por la conversación. Hasta luego.', en: 'Nice to meet you! Thank you for the chat. See you later.', ejemplos: ['¡Mucho gusto! Hasta luego.', 'Igualmente. ¡Chao!', 'Gracias por la conversación. ¡Hasta pronto!'] },
   ],
 
 

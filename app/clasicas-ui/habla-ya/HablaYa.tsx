@@ -18,7 +18,7 @@ import './habla-ya.css';
 
 type Slide =
   | { kind: 'portada' }
-  | { kind: 'paso'; paso: number }
+  | { kind: 'paso'; paso: number } | { kind: 'claves' }
   | { kind: 'frases' | 'dialogo' | 'ojo' | 'arma' | 'habla' | 'numeros'; bloque: number }
   | { kind: 'presentacion' } | { kind: 'ruleta' } | { kind: 'roleplay' } | { kind: 'desafio' } | { kind: 'resumen' };
 
@@ -531,6 +531,23 @@ function PasoSlide({ pasos, i, en, numeros, alfabeto, texto = PASOS_TEXTO }: { p
   </div>;
 }
 
+/** After «Todo junto» (Ale 2026-12-11): only English key words, in the order of the steps and grouped
+ *  by paragraph, so the student says the whole thing in Spanish with no model text. */
+function ClavesSlide({ pasos, en }: { pasos: Paso[]; en: boolean }) {
+  const groups: { titulo?: Bi; items: Bi[] }[] = [];
+  pasos.forEach((p) => { if (!groups.length || p.parrafo) groups.push({ titulo: p.parrafo, items: [] }); if (p.clave) groups[groups.length - 1].items.push(p.clave); });
+  let n = 0;
+  return <div className="hy-panel hy-claves">
+    <p className="hy-tag">Sin ayuda</p>
+    <h2 className="hy-paso-q">Ahora solo con estas palabras<small className="hy-en" lang="en">Now with these key words only</small></h2>
+    <p className="hy-sub">Mira solo las palabras y dilo todo en español, en este orden, sin leer el texto.</p>
+    <div className="hy-claves-grid">{groups.map((g, k) => <div key={k} className="hy-claves-par">
+      {g.titulo && <p className="hy-claves-t">{k + 1}. {g.titulo.en}</p>}
+      <ol start={n + 1}>{g.items.map((c) => { n += 1; return <li key={c.en}>{c.en}{en && <small lang="es"> · {c.es}</small>}</li>; })}</ol>
+    </div>)}</div>
+  </div>;
+}
+
 function Panel({ tag, title, children, en, sub }: { tag: string; title: Bi; children: ReactNode; en: boolean; sub?: Bi }) {
   return <div className="hy-panel">
     <p className="hy-tag">{tag}</p>
@@ -556,6 +573,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
     const out: Slide[] = [{ kind: 'portada' }];
     (content.pasos ?? []).forEach((_, i) => out.push({ kind: 'paso', paso: i }));
     if (content.pasos?.length) out.push({ kind: 'paso', paso: content.pasos.length });
+    if (content.pasos?.some((p) => p.clave)) out.push({ kind: 'claves' });
     content.bloques.forEach((b, i) => {
       out.push({ kind: 'frases', bloque: i });
       if (b.dialogo?.length) out.push({ kind: 'dialogo', bloque: i });
@@ -585,7 +603,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
   const current = slides[at];
   // The passport: one stamp per block, then «Roleplay» and «Desafío».
   const stops = [...content.bloques.map((b) => ({ icon: b.icon, label: b.titulo.es })), { icon: '🎭', label: 'Roleplay' }, { icon: '🏁', label: 'Desafío' }];
-  const stopOf = (s: Slide) => ('bloque' in s ? s.bloque : s.kind === 'portada' || s.kind === 'paso' ? -1 : s.kind === 'desafio' || s.kind === 'resumen' ? content.bloques.length + 1 : content.bloques.length);
+  const stopOf = (s: Slide) => ('bloque' in s ? s.bloque : s.kind === 'portada' || s.kind === 'paso' || s.kind === 'claves' ? -1 : s.kind === 'desafio' || s.kind === 'resumen' ? content.bloques.length + 1 : content.bloques.length);
   const currentStop = stopOf(current);
   const firstSlideOf = (stop: number) => slides.findIndex((s) => stopOf(s) === stop);
 
@@ -624,6 +642,8 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
         </div>;
       case 'paso':
         return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} alfabeto={content.bloques.find((x) => x.alfabeto)?.alfabeto} texto={content.pasosTexto} />;
+      case 'claves':
+        return <ClavesSlide pasos={content.pasos!} en={en} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>
