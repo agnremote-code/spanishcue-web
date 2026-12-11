@@ -89,8 +89,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué frase dirías al entrar en un programa de televisión?",
-     "model": "Diría: «Hola, vengo a conocer gente»."
+     "q": "Entras en un programa de televisión. ¿Qué frase dices?",
+     "model": "Digo: «Hola, vengo a conocer gente»."
     },
     {
      "q": "¿Qué error pequeño te hace reír cuando lo recuerdas?",
@@ -660,8 +660,8 @@
      "model": "Ayudo a mi padre en su tienda."
     },
     {
-     "q": "¿Qué saludo mandarías a tu familia por la tele?",
-     "model": "Diría: «Mamá, como bien y duermo poco»."
+     "q": "¿Qué saludo quieres mandar a tu familia por la tele?",
+     "model": "Quiero decir: «Mamá, como bien y duermo poco»."
     }
    ],
    "gaps": "Sí. Y los [sábados] vienen muchos [clientes]. Yo siempre la [ayudo]. Mira, haz esto: cierra los [ojos] y cuenta clientes.",
@@ -882,8 +882,8 @@
      "model": "Me parece sincero mirar a los ojos."
     },
     {
-     "q": "¿Qué harías por salir en la tele?",
-     "model": "Cantaría en un concurso, pero no mentiría."
+     "q": "¿Qué puedes hacer para salir en la tele? ¿Y qué no?",
+     "model": "Puedo cantar en un concurso, pero no puedo mentir."
     }
    ],
    "gaps": "Es mi [contrato]. Soy [actriz]. Necesito salir en la [tele]. Yo soy [bombero].",
@@ -1100,8 +1100,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué cosa aburrida harías por un buen premio?",
-     "model": "Contaría arroz durante un día."
+     "q": "¿Qué cosa aburrida puedes hacer por un buen premio?",
+     "model": "Puedo contar arroz durante un día."
     },
     {
      "q": "¿Cuánto tiempo aguantas haciendo algo difícil?",
@@ -1215,8 +1215,8 @@
      "model": "Recuerdo un anuncio de galletas con un perro."
     },
     {
-     "q": "¿Qué producto anunciarías con gusto?",
-     "model": "Anunciaría bicicletas, porque las uso mucho."
+     "q": "¿Qué producto quieres anunciar en la tele? ¿Por qué?",
+     "model": "Quiero anunciar bicicletas, porque las uso mucho."
     },
     {
      "q": "¿Qué comida rechazas aunque sea gratis?",
@@ -1326,8 +1326,8 @@
      "model": "Me enfada mucho y cambio de canal."
     },
     {
-     "q": "¿A quién votarías para salir de tu clase o tu oficina?",
-     "model": "No votaría a nadie, me caen bien todos."
+     "q": "Hay nominaciones en tu clase o en tu oficina. ¿Por quién votas para salir?",
+     "model": "No voto por nadie, me caen bien todos."
     },
     {
      "q": "¿Qué haces cuando tu jefe te pide algo injusto?",
@@ -1441,8 +1441,8 @@
      "model": "Todos odian al villano de una serie, pero a mí me da pena."
     },
     {
-     "q": "¿Qué consejo práctico te dio una persona de otra generación?",
-     "model": "Mi vecina me dijo que cocinara siempre para dos días."
+     "q": "¿Qué consejo práctico te da siempre una persona mayor?",
+     "model": "Mi vecina siempre me dice: «Cocina para dos días»."
     }
    ],
    "gaps": "El país no te [conoce]. Ve una mujer que [grita]. Yo veo una mujer [cansada]. …Enséñame otra vez la [vuelta].",
@@ -1548,8 +1548,8 @@
      "model": "Un cantante de mi infancia ahora vende casas."
     },
     {
-     "q": "¿En qué gastarías un premio grande de la tele?",
-     "model": "Pagaría mi casa y viajaría con mi madre."
+     "q": "Ganas un premio grande en la tele. ¿Qué vas a hacer con el dinero?",
+     "model": "Voy a pagar mi casa y voy a viajar con mi madre."
     },
     {
      "q": "¿Qué comida fría te gusta a medianoche?",
@@ -1655,8 +1655,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué dejarías por ir con tu familia?",
-     "model": "Dejaría mi trabajo un tiempo."
+     "q": "Tu familia te necesita. ¿Qué dejas para ir con ella?",
+     "model": "Dejo mi trabajo un tiempo."
     },
     {
      "q": "¿Cómo te ayudan tus amigos cuando no tienes dinero?",
@@ -1885,8 +1885,8 @@
      "model": "Me gusta el apellido de mi madre, porque es raro."
     },
     {
-     "q": "¿Qué harías para ver a una persona querida?",
-     "model": "Viajaría muchas horas en autobús."
+     "q": "¿Qué haces tú para ver a una persona querida?",
+     "model": "Viajo muchas horas en autobús."
     }
    ],
    "gaps": "No. Hace cinco años que no [hablamos]. Entré en el [programa] para verlo los [domingos] en la [gala].",

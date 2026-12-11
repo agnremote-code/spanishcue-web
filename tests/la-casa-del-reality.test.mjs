@@ -256,3 +256,18 @@ test('unmount frees the GPU: texture slots, shadow map, bloom targets, the PMREM
   assert.match(cleanup, /renderer\.forceContextLoss\(\)/);
   assert.match(cleanup, /charlas\.dispose\(\)/);
 });
+
+// Board repair 2026-12-11 (W50 item 4; docs/audits/la-casa-repair-a1-listening-20261211.md).
+// A1 listening open questions and their model answers stay at A1: no conditional
+// (B1) and no imperfect subjunctive (B2). The 9 past-tense items are a later repair.
+test('A1 listening open questions and models use no conditional or imperfect subjunctive', () => {
+  const a1 = JSON.parse(readFileSync(new URL('../app/escucha-3d/content/reality/a1.json', import.meta.url), 'utf8'));
+  const aboveA1 = /\b\w+(?:ría|rías|ríamos|rían)\b|\b(?:cocinara|dijera|fuera|tuviera|hiciera|pudiera)\b/i;
+  const found = [];
+  for (const item of a1.items) {
+    for (const o of item.open ?? []) {
+      for (const text of [o.q, o.model]) if (aboveA1.test(text)) found.push(`${item.id}: ${text}`);
+    }
+  }
+  assert.deepEqual(found, []);
+});
