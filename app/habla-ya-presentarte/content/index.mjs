@@ -47,7 +47,7 @@ export const CONTENT = {
       ] }],
       ejemplos: ['Estoy muy bien, gracias.', 'Estoy un poco cansada, gracias.'] },
     { pregunta: t('¿Cómo te llamas?', 'What is your name?'), modelo: 'Me llamo ______. Mis amigos me llaman ______.', en: 'My name is ______. My friends call me ______.', ejemplos: ['Me llamo Robert. Mis amigos me llaman Bob.', 'Me llamo Lucía.'] },
-    { pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'] },
+    { pregunta: t('¿Cómo se escribe?', 'How do you spell it?'), modelo: 'Se escribe ______.', en: 'It is spelt ______.', ejemplos: ['Se escribe a, ene, a.', 'Se escribe jota, o, hache, ene.'], alfabeto: true },
     { pregunta: t('¿De dónde eres?', 'Where are you from?'), modelo: 'Soy de ______. Soy ______.', en: 'I am from ______. I am ______ (nationality).', ejemplos: ['Soy de Canadá. Soy canadiense.', 'Soy de Estados Unidos, de Texas. Soy estadounidense.'] },
     { pregunta: t('¿Dónde vives?', 'Where do you live?'), modelo: 'Vivo en ______.', en: 'I live in ______.', ejemplos: ['Vivo en Londres.', 'Vivo en Chicago.'] },
     { pregunta: t('¿Desde cuándo vives allí?', 'How long have you lived there?'), modelo: 'Vivo allí desde hace ______ años.', en: 'I have lived there for ______ years.',
@@ -63,7 +63,13 @@ export const CONTENT = {
       ] }],
       ejemplos: ['Mi ciudad es grande y bonita.', 'Mi ciudad es pequeña y tranquila.'] },
     { pregunta: t('¿Cuántos años tienes?', 'How old are you?'), modelo: 'Tengo ______ años.', en: 'I am ______ years old.', ejemplos: ['Tengo treinta y cuatro años.', 'Tengo veinticinco años.'], tabla: true },
-    { pregunta: t('¿Cuándo es tu cumpleaños?', 'When is your birthday?'), modelo: 'Mi cumpleaños es el ______ de ______.', en: 'My birthday is on the ______ of ______.', ejemplos: ['Mi cumpleaños es el doce de mayo.', 'Mi cumpleaños es el tres de octubre.'] },
+    { pregunta: t('¿Cuándo es tu cumpleaños?', 'When is your birthday?'), modelo: 'Mi cumpleaños es el ______ de ______.', en: 'My birthday is on the ______ of ______.', ejemplos: ['Mi cumpleaños es el doce de mayo.', 'Mi cumpleaños es el tres de octubre.'],
+      nota: t('Primero el día, después el mes: el doce de mayo. El día 1 se dice «el primero» o «el uno».', 'Day first, then the month: el doce de mayo (12 May). The 1st is «el primero» or «el uno».'),
+      calendario: {
+        meses: [t('enero', 'January'), t('febrero', 'February'), t('marzo', 'March'), t('abril', 'April'), t('mayo', 'May'), t('junio', 'June'),
+          t('julio', 'July'), t('agosto', 'August'), t('septiembre', 'September'), t('octubre', 'October'), t('noviembre', 'November'), t('diciembre', 'December')],
+        semana: [t('lunes', 'Monday'), t('martes', 'Tuesday'), t('miércoles', 'Wednesday'), t('jueves', 'Thursday'), t('viernes', 'Friday'), t('sábado', 'Saturday'), t('domingo', 'Sunday')],
+      } },
 
     // ── Párrafo 2 · Mi familia
     // Ale 2026-12-10: «no saben cómo negar»; single, divorced, widowed… need their own answers too.

@@ -34,6 +34,11 @@ export type Paso = {
   nota?: Bi;
   /** Opens a new paragraph of the final introduction, with its title (Ale 2026-12-10: four paragraphs). */
   parrafo?: Bi;
+  /** Shows the whole alphabet with audio + «type your name» letter tiles (Ale 2026-12-11: spelling). */
+  alfabeto?: boolean;
+  /** Calendar help (Ale 2026-12-11: «¿cómo se supone que saben meses, días y números?»): months and weekdays
+   *  with audio, plus days 1–31 that build the date sentence. */
+  calendario?: { meses: Bi[]; semana: Bi[] };
 };
 export type HablaYaContent = {
   pasos?: Paso[];
