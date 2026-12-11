@@ -312,3 +312,6 @@
 .hy .hy-cal-meses button[aria-pressed=true],.hy .hy-cal-dias button[aria-pressed=true]{border-color:var(--hy-coral);background:color-mix(in srgb,var(--hy-coral) 10%,#fff)}
 .hy .hy-cal-frase{font-size:24px;font-weight:800;color:var(--hy-coral);display:flex;align-items:center;gap:10px;margin:0}
 @media (max-width:640px){.hy .hy-cal-meses{grid-template-columns:repeat(3,1fr)}}
+
+.hy .hy-paso-prev summary{cursor:pointer;list-style:revert;opacity:.8}
+.hy .hy-paso-prev[open] summary{opacity:1}

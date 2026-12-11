@@ -445,11 +445,12 @@ function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; fin
     <p className="hy-kicker">Mi presentación · {groups.length} párrafos</p>
     {groups.map((g, n) => <div key={n} className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>}</p><p>{line(g.items)}</p></div>)}
   </div>;
-  // Ale 2026-12-11: paragraphs yes, but EVERYTHING said so far stays visible, one paragraph under the other.
+  // Ale 2026-12-11: previous paragraphs stay one tap away (collapsed, in order) for doubts; the current one is open.
   const n = groups.findIndex((g) => g.items.some(({ k }) => k === i));
   return <div className="hy-paso-mine is-long">
     <p className="hy-kicker">Mi presentación · párrafo {n + 1} de {groups.length}</p>
-    {groups.slice(0, n + 1).map((g, m) => <div key={m} className="hy-paso-par"><p className="hy-paso-par-t">{m + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>}</p><p>{line(g.items)}</p></div>)}
+    {groups.slice(0, n).map((g, m) => <details key={m} className="hy-paso-par hy-paso-prev"><summary className="hy-paso-par-t">{m + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>} · ver</summary><p>{line(g.items)}</p></details>)}
+    <div className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {groups[n].titulo?.es}{en && groups[n].titulo && <small className="hy-en" lang="en"> · {groups[n].titulo!.en}</small>}</p><p>{line(groups[n].items)}</p></div>
   </div>;
 }
 /** Spelling screen of «Paso a paso» (Ale 2026-12-11: «tenía spelling y todo»): the whole alphabet always
