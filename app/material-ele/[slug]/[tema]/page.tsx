@@ -1,3 +1,4 @@
+import InlineProOffer from "../../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import { ListoParaClase, NivelesTabla, Respuesta } from "../../ListoParaClase";
@@ -73,6 +74,7 @@ export default async function TemaPageRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          <InlineProOffer />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
           <RewriteSections rewrite={rewrite} />

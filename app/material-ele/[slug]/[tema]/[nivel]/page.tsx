@@ -1,3 +1,4 @@
+import InlineProOffer from "../../../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../../PopularLinks";
 import { ListoParaClase, Respuesta } from "../../../ListoParaClase";
@@ -78,6 +79,7 @@ export default async function TemaLevelRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          <InlineProOffer />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {audios.length ? <EleFreeAudios audios={audios} pathname={page.path} title={audios.length > 1 ? `${audios.length} audios gratis de comprensión auditiva ${page.level}` : `Audio gratis de comprensión auditiva ${page.level}`} intro="Para escuchar ahora, sin registro: el audio, las preguntas con sus respuestas, preguntas para conversar y la transcripción." /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}

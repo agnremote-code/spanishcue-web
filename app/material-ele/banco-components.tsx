@@ -1,3 +1,4 @@
+import InlineProOffer from "../marketing/InlineProOffer";
 import { ListoParaClase, Respuesta } from "./ListoParaClase";
 import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
@@ -50,6 +51,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
           </section>
+          <InlineProOffer />
           {children}
           {featured ? <div className={print.noPrint}><EleFeaturedLesson lesson={featured} /></div> : null}
           {lessons.length ? (

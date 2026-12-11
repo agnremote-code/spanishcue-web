@@ -1,3 +1,4 @@
+import InlineProOffer from "../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../PopularLinks";
 import { ListoParaClase, Respuesta } from "../ListoParaClase";
@@ -100,6 +101,7 @@ export default async function ElePage({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          <InlineProOffer topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} />
           {page.kind === "level" ? <EleLevelNav current={page.slug} /> : null}
           {preview ? <div className={print.noPrint}><ElePreviewVideo lesson={preview} pathname={page.path} /></div> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}

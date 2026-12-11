@@ -1,3 +1,4 @@
+import InlineProOffer from "../../marketing/InlineProOffer";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
@@ -63,6 +64,7 @@ export default async function DescargaPage({ params }: Props) {
             <p className={styles.sectionIntro}><strong>Qué es:</strong> {item.definition}</p>
             <ElePageDates dates={dates} />
           </section>
+          <InlineProOffer />
           <Section id="descargar" title="Recíbelo gratis" intro="Deja tu email y el PDF se descarga al instante. Lo usamos para la newsletter de SpanishCue para profes de ELE (una o dos veces al mes); puedes darte de baja cuando quieras.">
             <div className={styles.panel}><DownloadSignup source={path} file={item.file} label={item.h1.replace(/ \(PDF gratis\)$/, "")} /></div>
           </Section>

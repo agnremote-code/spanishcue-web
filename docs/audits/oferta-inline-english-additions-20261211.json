@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale 2026-12-11 (thread «Conseguir la primera venta PRO»): «mision no parar hasta conseguir primera venta», «todo para ejecutar hoy». One-click day-pass offer under the hero of teacher landing pages. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Complete lessons"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Teaching this week? The lesson is ready."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2. Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, \"en\")}: one payment, no renewal."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Open everything for ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, \"en\")}"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "or the whole year for ${usd(annual, \"en\")} →"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."
+    }
+  ]
+}
