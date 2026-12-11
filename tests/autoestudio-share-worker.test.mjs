@@ -20,11 +20,13 @@ test('a pass from a free teacher keeps the preview weeks and sends PRO weeks to 
  const location=new URL(locked.headers.get('location'),origin);assert.equal(location.pathname,'/autoestudio/claim');assert.equal(location.searchParams.get('profe'),'gratis');assert.equal(location.searchParams.get('semana'),'/autoestudio/a1/semana-3');
  assert.doesNotMatch(await locked.text(),/ae-module/);
 });
-test('real pass from a PRO teacher opens assigned paid week, but never another level, teacher API or dashboard',{skip:!enabled},async()=>{
+test('real pass from a PRO teacher opens every paid week of every level, but never the teacher API or dashboard',{skip:!enabled},async()=>{
  const headers={cookie:await accessPro()};const r=await fetch(`${origin}/autoestudio/a1/semana-3`,{headers,redirect:'manual'});assert.equal(r.status,200);const week=await r.text();assert.match(week,/ae-module/);
  // A translating browser must leave Homework alone: translated text nodes used to crash the player.
  assert.match(week,/<div class="notranslate ae-notranslate" translate="no"/);
- for(const path of ['/autoestudio/b1/semana-3','/autoestudio/b1/semana-3.rsc','/cuenta?tab=alumnos']){const r=await fetch(origin+path,{headers,redirect:'manual'});assert.notEqual(r.status,200,path);assert.doesNotMatch(await r.text(),/"listening"|ae-module/);}
+ // Students of the owner or a PRO teacher never meet a lock (Ale, 2026-12-11): other levels open too.
+ const other=await fetch(`${origin}/autoestudio/b1/semana-3`,{headers,redirect:'manual'});assert.equal(other.status,200);assert.match(await other.text(),/ae-module/);
+ for(const path of ['/cuenta?tab=alumnos']){const r=await fetch(origin+path,{headers,redirect:'manual'});assert.notEqual(r.status,200,path);assert.doesNotMatch(await r.text(),/"listening"|ae-module/);}
  const teacher=await fetch(`${origin}/api/autoestudio/passes`,{headers});assert.equal(teacher.status,401);
 });
 test('real Worker erases forged scoped headers including RSC',{skip:!enabled},async()=>{
