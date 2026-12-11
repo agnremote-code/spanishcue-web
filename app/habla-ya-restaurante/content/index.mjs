@@ -31,6 +31,126 @@ export const CONTENT = {
     t('Pedir sin saber cómo se llama', 'Order without knowing what it is called'),
   ],
 
+  // «Paso a paso» (Ale 2026-12-11: «aplicá los cambios de la primera clase a la segunda»): like Presentarte,
+  // the class opens with one big question per screen (what the waiter says), the student's answer pattern
+  // with a blank, ready answers with audio and «Mi pedido» growing below in four paragraphs.
+  pasosTexto: { caja: 'Mi pedido', tag: 'En el restaurante', final: t('¡Ahora haz todo el pedido de principio a fin!', 'Now do the whole order, start to finish!') },
+  pasos: [
+    // ── Párrafo 1 · Llego y me siento
+    { clave: t('Greeting and table for…', 'Saludo y mesa para…'), parrafo: t('Llego y me siento', 'I arrive and sit down'), pregunta: t('¡Buenas! ¿Cuántos son?', 'Hi! How many of you?'), modelo: 'Buenas noches. Una mesa para ______, por favor.', en: 'Good evening. A table for ______, please.',
+      opciones: [{ label: t('Respuestas', 'Answers'), items: [
+        o('Una mesa para uno, por favor.', 'A table for one, please.'), o('Una mesa para dos, por favor.', 'A table for two, please.'),
+        o('Somos cuatro.', 'There are four of us.'), o('Tengo una reserva.', 'I have a reservation.'),
+      ] }],
+      ejemplos: ['Buenas noches. Una mesa para dos, por favor.', 'Hola. Somos cuatro.'] },
+    { clave: t('Reservation', 'Reserva'), pregunta: t('¿Tienen reserva?', 'Do you have a reservation?'), modelo: 'Sí, a nombre de ______. / No, no tenemos reserva.', en: 'Yes, under the name ______. / No, we do not have a reservation.',
+      nota: t('Para decir que no, pon «no» delante del verbo: No tenemos reserva.', 'To say no, put «no» before the verb: No tenemos reserva (we do not have a reservation).'),
+      ejemplos: ['Sí, a nombre de Smith.', 'No, no tenemos reserva. ¿Hay mesa?'] },
+    { clave: t('Where to sit', 'Dónde sentarme'), pregunta: t('¿Dónde quieren sentarse?', 'Where do you want to sit?'), modelo: '¿Podemos sentarnos ______?', en: 'Can we sit ______?',
+      opciones: [{ label: t('Lugares', 'Places'), items: [
+        o('¿Podemos sentarnos afuera?', 'Can we sit outside?'), o('¿Podemos sentarnos adentro?', 'Can we sit inside?'),
+        o('¿Podemos sentarnos en la terraza?', 'Can we sit on the terrace?'), o('¿Podemos sentarnos junto a la ventana?', 'Can we sit by the window?'), o('Donde sea, gracias.', 'Anywhere, thanks.'),
+      ] }],
+      ejemplos: ['¿Podemos sentarnos afuera?', 'Donde sea, gracias.'] },
+    { clave: t('Menu', 'La carta'), pregunta: t('¿Les traigo la carta?', 'Shall I bring you the menu?'), modelo: 'Sí, la carta, por favor. ¿Tienen menú del día?', en: 'Yes, the menu, please. Do you have a set menu of the day?',
+      nota: t('«La carta» es la lista de platos. «El menú del día» es un precio fijo con primero, segundo y postre.', '«La carta» is the list of dishes. «El menú del día» is a fixed price with a starter, a main and a dessert.'),
+      ejemplos: ['Sí, la carta, por favor.', '¿Tienen menú del día?'] },
+
+    // ── Párrafo 2 · Pido de beber y de comer
+    { clave: t('Drink', 'Bebida'), parrafo: t('Pido de beber y de comer', 'I order drinks and food'), pregunta: t('¿Qué les traigo de tomar?', 'What can I get you to drink?'), modelo: 'Para mí, ______, por favor.', en: 'For me, ______, please.',
+      opciones: [{ label: t('Bebidas', 'Drinks'), items: [
+        o('Para mí, un agua sin gas, por favor.', 'For me, a still water, please.'), o('Para mí, un agua con gas, por favor.', 'For me, a sparkling water, please.'),
+        o('Para mí, una cerveza, por favor.', 'For me, a beer, please.'), o('Para mí, una copa de vino tinto, por favor.', 'For me, a glass of red wine, please.'),
+        o('Para mí, un refresco, por favor.', 'For me, a soft drink, please.'), o('Para mí, un café, por favor.', 'For me, a coffee, please.'),
+      ] }],
+      ejemplos: ['Para mí, una cerveza, por favor.', 'Para mí, un agua sin gas, por favor.'] },
+    { clave: t('Ice', 'Hielo'), pregunta: t('¿Con hielo?', 'With ice?'), modelo: 'Sí, con hielo. / No, sin hielo, gracias.', en: 'Yes, with ice. / No, without ice, thank you.',
+      opciones: [{ label: t('Respuestas', 'Answers'), items: [
+        o('Sí, con hielo.', 'Yes, with ice.'), o('No, sin hielo, gracias.', 'No, without ice, thank you.'), o('Bien fría, por favor.', 'Nice and cold, please.'), o('Natural, por favor.', 'Room temperature, please.'),
+      ] }],
+      ejemplos: ['No, sin hielo, gracias.', 'Sí, con hielo. Bien fría, por favor.'] },
+    { clave: t('Not yet / recommendation', 'Todavía no / recomendación'), pregunta: t('¿Ya saben qué van a pedir?', 'Do you know what you will order?'), modelo: 'Todavía no. ¿Qué me recomienda?', en: 'Not yet. What do you recommend?',
+      opciones: [{ label: t('Respuestas', 'Answers'), items: [
+        o('Todavía no. Un momento, por favor.', 'Not yet. One moment, please.'), o('¿Qué me recomienda?', 'What do you recommend?'),
+        o('¿Cuál es el plato de la casa?', 'What is the house dish?'), o('Sí, ya sabemos.', 'Yes, we know.'),
+      ] }],
+      ejemplos: ['Todavía no. ¿Qué me recomienda?', '¿Cuál es el plato de la casa?'] },
+    { clave: t('Starter and main', 'Primero y segundo'), pregunta: t('¿Qué le sirvo?', 'What can I serve you?'), modelo: 'De primero, ______. De segundo, ______.', en: 'As a starter, ______. As a main, ______.',
+      opciones: [{ label: t('Platos', 'Dishes'), items: [
+        o('De primero, una sopa.', 'As a starter, a soup.'), o('De primero, una ensalada.', 'As a starter, a salad.'),
+        o('De segundo, el pollo.', 'As a main, the chicken.'), o('De segundo, el pescado.', 'As a main, the fish.'), o('De segundo, la carne.', 'As a main, the meat.'), o('Lo mismo para mí.', 'The same for me.'),
+      ] }],
+      ejemplos: ['De primero, una ensalada. De segundo, el pescado.', 'De primero, una sopa. De segundo, el pollo.'] },
+    { clave: t('What is in it? Spicy?', '¿Qué lleva? ¿Pica?'), pregunta: t('¿Qué lleva este plato?', 'What is in this dish?'), modelo: '¿Qué lleva ______? ¿Es picante?', en: 'What is in ______? Is it spicy?',
+      opciones: [{ label: t('Preguntas', 'Questions'), items: [
+        o('¿Qué lleva?', 'What is in it?'), o('¿Es picante?', 'Is it spicy?'), o('¿Es grande?', 'Is it big?'), o('¿Viene con algo?', 'Does it come with anything?'),
+      ] }],
+      ejemplos: ['¿Qué lleva la ensalada de la casa?', '¿Es picante? No como picante.'] },
+    { clave: t('Meat: how cooked', 'Punto de la carne'), pregunta: t('¿Cómo quiere la carne?', 'How would you like the meat?'), modelo: 'La carne ______, por favor.', en: 'The meat ______, please.',
+      opciones: [{ label: t('Punto de la carne', 'How it is cooked'), items: [
+        o('La carne poco hecha, por favor.', 'The meat rare, please.'), o('La carne en su punto, por favor.', 'The meat medium, please.'), o('La carne bien hecha, por favor.', 'The meat well done, please.'),
+      ] }],
+      ejemplos: ['La carne en su punto, por favor.', 'La carne bien hecha, por favor.'] },
+
+    // ── Párrafo 3 · Durante la comida
+    { clave: t('Allergies and diet', 'Alergias y dieta'), parrafo: t('Durante la comida', 'During the meal'), pregunta: t('¿Alguna alergia?', 'Any allergies?'), modelo: 'Soy alérgico / alérgica a ______. / No como ______.', en: 'I am allergic to ______. / I do not eat ______.',
+      opciones: [
+        { label: t('Alergias y dietas', 'Allergies and diets'), items: [
+          o('Soy alérgico a los frutos secos.', 'I am allergic to nuts.', 'Soy alérgica a los frutos secos.'), o('Soy alérgico al marisco.', 'I am allergic to shellfish.', 'Soy alérgica al marisco.'),
+          o('Soy vegetariano.', 'I am vegetarian.', 'Soy vegetariana.'), o('No como carne.', 'I do not eat meat.'), o('No tomo alcohol.', 'I do not drink alcohol.'), o('Sin gluten, por favor.', 'Gluten-free, please.'),
+        ] },
+        { label: t('Sin alergias', 'No allergies'), items: [o('No, ninguna. Gracias.', 'No, none. Thank you.')] },
+      ],
+      ejemplos: ['Soy alérgica a los frutos secos.', 'No, ninguna. Gracias.'] },
+    { clave: t('Changes', 'Cambios'), pregunta: t('¿Algún cambio?', 'Any changes?'), modelo: '¿Me lo puede traer sin ______?', en: 'Can you bring it to me without ______?',
+      opciones: [{ label: t('Cambios', 'Changes'), items: [
+        o('¿Me lo puede traer sin cebolla?', 'Can you bring it without onion?'), o('¿Me lo puede traer sin picante?', 'Can you bring it without the spice?'),
+        o('La salsa aparte, por favor.', 'The sauce on the side, please.'), o('¿Puedo cambiar las papas por ensalada?', 'Can I swap the fries for salad?'),
+      ] }],
+      ejemplos: ['¿Me lo puede traer sin cebolla?', 'La salsa aparte, por favor.'] },
+    { clave: t('How the food is', 'Qué tal la comida'), pregunta: t('¿Qué tal todo?', 'How is everything?'), modelo: 'Todo muy rico, gracias. / Está ______.', en: 'Everything is delicious, thank you. / It is ______.',
+      opciones: [{ label: t('Respuestas', 'Answers'), items: [
+        o('Todo muy rico, gracias.', 'Everything is delicious, thank you.'), o('¡Está buenísimo!', 'It is really good!'),
+        o('Está un poco frío.', 'It is a bit cold.'), o('Está muy salado.', 'It is very salty.'), o('No está muy bueno.', 'It is not very good.'),
+      ] }],
+      ejemplos: ['Todo muy rico, gracias.', 'Perdón, está un poco frío.'] },
+    { clave: t('Ask for more', 'Pedir algo más'), pregunta: t('¿Necesitan algo más?', 'Do you need anything else?'), modelo: '¿Nos trae ______, por favor?', en: 'Could you bring us ______, please?',
+      opciones: [{ label: t('Pedir algo', 'Ask for something'), items: [
+        o('¿Nos trae más pan, por favor?', 'Could you bring us more bread, please?'), o('¿Nos trae otra cerveza, por favor?', 'Could you bring us another beer, please?'),
+        o('¿Me trae una servilleta, por favor?', 'Could you bring me a napkin, please?'), o('Falta un tenedor.', 'A fork is missing.'), o('No, gracias. Todo bien.', 'No, thanks. All good.'),
+      ] }],
+      ejemplos: ['¿Nos trae más pan, por favor?', 'No, gracias. Todo bien.'] },
+    { clave: t('Dessert or coffee', 'Postre o café'), pregunta: t('¿Les traigo la carta de postres?', 'Shall I bring the dessert menu?'), modelo: 'De postre, ______. / Un café, nada más.', en: 'For dessert, ______. / Just a coffee.',
+      opciones: [{ label: t('Postres', 'Desserts'), items: [
+        o('De postre, un flan.', 'For dessert, a flan.'), o('De postre, helado.', 'For dessert, ice cream.'), o('Un café solo, por favor.', 'An espresso, please.'), o('Nada más, gracias. Estoy lleno.', 'Nothing else, thanks. I am full.', 'Nada más, gracias. Estoy llena.'),
+      ] }],
+      ejemplos: ['De postre, un flan.', 'Nada más, gracias. Estoy llena.'] },
+
+    // ── Párrafo 4 · La cuenta
+    { clave: t('Ask for the bill', 'Pedir la cuenta'), parrafo: t('La cuenta', 'The bill'), pregunta: t('¿Algo más?', 'Anything else?'), modelo: 'No, gracias. La cuenta, por favor.', en: 'No, thank you. The bill, please.',
+      opciones: [{ label: t('Pedir la cuenta', 'Ask for the bill'), items: [
+        o('La cuenta, por favor.', 'The bill, please.'), o('¿Me cobra, por favor?', 'Can I pay, please?'), o('Disculpe, ¿cuánto es?', 'Excuse me, how much is it?'),
+      ] }],
+      ejemplos: ['No, gracias. La cuenta, por favor.', 'Disculpe, ¿me cobra, por favor?'] },
+    { clave: t('Confirm the price', 'Confirmar el precio'), pregunta: t('Son trescientos cincuenta pesos.', 'It is three hundred and fifty pesos.'), modelo: '¿Son ______ pesos?', en: 'Is it ______ pesos?',
+      nota: t('100 es «cien»; desde 101, «ciento…». Ojo: quinientos (500), setecientos (700), novecientos (900).', '100 is «cien»; from 101, «ciento…». Careful: quinientos (500), setecientos (700), novecientos (900).'),
+      contador: { frase: '¿Son {n} pesos?', en: 'Is it {n} pesos?', inicial: 350 },
+      ejemplos: ['¿Son trescientos cincuenta pesos?', 'Perdón, ¿cuánto es?'] },
+    { clave: t('How I pay', 'Cómo pago'), pregunta: t('¿Cómo va a pagar?', 'How will you pay?'), modelo: 'Pago con ______.', en: 'I am paying ______.',
+      opciones: [{ label: t('Pagar', 'Paying'), items: [
+        o('Pago con tarjeta.', 'I am paying by card.'), o('Pago en efectivo.', 'I am paying cash.'), o('¿Aceptan tarjeta?', 'Do you take cards?'),
+        o('¿Podemos pagar por separado?', 'Can we pay separately?'), o('Invito yo.', 'It is on me.'),
+      ] }],
+      ejemplos: ['Pago con tarjeta.', '¿Podemos pagar por separado?'] },
+    { clave: t('Tip', 'Propina'), pregunta: t('¿Le agrego la propina?', 'Shall I add the tip?'), modelo: 'Sí, el ______ por ciento, por favor. / Quédese con el cambio.', en: 'Yes, ______ percent, please. / Keep the change.',
+      opciones: [{ label: t('Propina', 'Tip'), items: [
+        o('El diez por ciento de propina, por favor.', 'A ten percent tip, please.'), o('Quédese con el cambio.', 'Keep the change.'), o('¿Está incluido el servicio?', 'Is service included?'),
+      ] }],
+      ejemplos: ['Sí, el diez por ciento, por favor.', 'Quédese con el cambio.'] },
+    { clave: t('Thank you and goodbye', 'Gracias y despedida'), pregunta: t('¡Gracias! ¡Que tengan buena noche!', 'Thank you! Have a good night!'), modelo: '¡Muchas gracias! Todo muy rico. ¡Hasta luego!', en: 'Thank you very much! Everything was delicious. See you later!',
+      ejemplos: ['¡Muchas gracias! Todo muy rico.', 'Igualmente. ¡Hasta luego!'] },
+  ],
+
   bloques: [
     {
       id: 'mesa', icon: '🚪',
