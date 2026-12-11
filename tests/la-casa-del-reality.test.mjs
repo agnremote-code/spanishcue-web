@@ -266,7 +266,7 @@ test('A1 listening open questions and models use no conditional or imperfect sub
   // forms the audit found. Words that only look like a conditional are allowed:
   // nouns/adjectives (fría, alegría…) and the imperfect of querer (a past-tense item, later repair).
   const ending = /^[a-záéíóúñü]+r(?:ía|ías|íamos|ían)$/i;
-  const allowed = new Set(['fría', 'frías', 'alegría', 'tecnología', 'categoría', 'librería', 'panadería', 'cafetería', 'quería', 'querías', 'querían', 'quieres']);
+  const allowed = new Set(['fría', 'frías', 'alegría', 'tecnología', 'categoría', 'librería', 'panadería', 'cafetería', 'quería', 'querías', 'querían']);
   const subjunctive = new Set(['cocinara', 'dijera', 'fuera', 'tuviera', 'hiciera', 'pudiera']);
   const found = [];
   for (const item of a1.items) {

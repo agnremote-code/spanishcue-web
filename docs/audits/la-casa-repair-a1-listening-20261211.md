@@ -23,7 +23,7 @@
 ## Gates
 - **G1:** objectives unchanged. The A1 open prompts now elicit A1 production.
 - **G3:** `npm run test:language` exit 0 (Martin, after this repair: 43/43; neutral-Spanish guard 0 findings across 3,505 files; English copy unchanged).
-- **G4** (author ≠ reviewer): G4_RESULT
+- **G4** (author ≠ reviewer): fresh agent as Alejandro, read-only, at `c598e548`: **APPROVE, 0 blockers.** It checked all 12 pairs (A1 forms per `objectives/a1.ts:169-170`, same form in question and model, link to each circle's dialogue, distinct questions), confirmed by script that main and branch are identical once `open[].q`/`model` are blanked, that open answers are not graded (`Escucha.tsx:270-275`), and that the guard finds 25 hits on main's file and 0 on the branch. Non-blocking notes: (1) the test comment's link to this file (the file was added in the same run); (2) the subjunctive check is a fixed word list, and the querer-imperfect allowlist entries should go when the past-tense repair lands; the dead `quieres` entry was removed; (3) optional: `nostalgia` «Quiero decir:» could read "I mean", «Quiero decirle:» is clearer (not applied: optional); (4) out of scope: `patrocinador` «aunque sea gratis» (present subjunctive as a chunk) and the 8 remaining past-tense items; (5) «entrar en» is correct everywhere.
 - **G5:** not applicable (text only, no rendered layout change).
 - **G6:** A1 stays in the catalogue `levels`; no H-severity finding.
 
