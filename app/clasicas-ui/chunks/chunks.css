@@ -224,3 +224,31 @@
 .ck .ck-examples.is-simple{list-style:none;margin:0;padding:0;display:grid;gap:8px;justify-items:start;font-size:clamp(18px,1.7vw,22px);font-weight:700}
 .ck .ck-examples.is-simple li{display:flex;align-items:center;gap:10px}
 .ck .ck-use-line{margin:0;max-width:60ch;opacity:.72;font-size:clamp(15px,1.4vw,18px)}
+/* 2026-12-11 (Ale: «le faltan muchísimas páginas»): practice, question and review screens. */
+.ck .ck-mini-chunk{margin:4px 0 0;display:flex;justify-content:center}
+.ck .ck-practice,.ck .ck-ask,.ck .ck-review{text-align:center}
+.ck .ck-practice .ck-sub,.ck .ck-review .ck-sub{margin-inline:auto}
+.ck .ck-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 14px;width:100%}
+.ck .ck-card{display:grid;gap:10px;justify-items:center;align-content:start;padding:22px 16px;border-radius:24px;border:2px dashed color-mix(in srgb,var(--cx-accent) 45%,transparent);background:#fff;cursor:pointer;font:inherit;color:inherit;min-height:200px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.ck .ck-card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(20,20,60,.10)}
+.ck .ck-card.is-open{border-style:solid;border-color:var(--cx-accent);background:var(--ck-soft)}
+.ck .ck-card-emoji{font-size:52px;line-height:1}
+.ck .ck-card-cue{font-size:clamp(18px,1.7vw,23px);font-weight:700;line-height:1.25}
+.ck .ck-card-answer{font-size:clamp(20px,2vw,27px);font-weight:800;color:var(--cx-accent);line-height:1.2}
+.ck .ck-card:not(.is-open) .ck-card-answer{font-size:15px;font-weight:700;opacity:.55;color:inherit;letter-spacing:.5px}
+.ck .ck-ask{display:grid;gap:18px;justify-items:center;align-content:center}
+.ck .ck-ask-q{margin:10px 0 0;font-size:clamp(36px,5vw,72px);font-weight:900;line-height:1.1;text-wrap:balance;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}
+.ck .ck-ask-mine{margin:0;display:grid;gap:4px;padding:14px 26px;border-radius:20px;background:var(--ck-soft)}
+.ck .ck-ask-mine span{font-size:14px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:.6}
+.ck .ck-ask-mine b{font-size:clamp(24px,2.6vw,34px)}
+.ck .ck-ask-model p{margin:0;display:flex;gap:12px;align-items:center;justify-content:center;font-size:clamp(22px,2.3vw,30px);font-weight:700}
+.ck .ck-ask-model span{display:grid}
+.ck .ck-dialog{list-style:none;margin:20px auto 16px;padding:0;display:grid;gap:12px;max-width:860px;text-align:left}
+.ck .ck-line{display:flex;gap:14px;align-items:flex-start}
+.ck .ck-line.is-m{flex-direction:row-reverse;text-align:right}
+.ck .ck-who{flex:0 0 auto;min-width:76px;padding:8px 12px;border-radius:14px;background:var(--ck-soft);font-size:15px;text-align:center}
+.ck .ck-line-text{flex:1;border:0;border-radius:20px;padding:14px 20px;background:#fff;box-shadow:0 4px 16px rgba(20,20,60,.08);font:inherit;font-size:clamp(19px,1.9vw,25px);line-height:1.4;color:inherit;text-align:inherit;cursor:pointer}
+.ck .ck-line-text .ck-en{display:block;font-size:.72em}
+.ck .ck-gap{display:inline-block;padding:0 10px;margin:0 2px;border-radius:10px;background:color-mix(in srgb,var(--cx-accent) 14%,#fff);border:2px dashed var(--cx-accent);color:var(--cx-accent);font-weight:800;letter-spacing:2px}
+.ck .ck-gap.is-open{border-style:solid;background:var(--cx-accent);color:#fff;letter-spacing:0}
+@media (max-width:640px){.ck .ck-cards{grid-template-columns:1fr 1fr;gap:10px}.ck .ck-card{min-height:150px;padding:14px 10px}.ck .ck-card-emoji{font-size:38px}.ck .ck-line,.ck .ck-line.is-m{flex-direction:column;text-align:left}}
