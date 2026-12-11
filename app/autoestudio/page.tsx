@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { fullAccessFromHeaders } from "../access-policy";
-import { shareSessionFromHeaders } from "./session-display";
+import { shareOpensAllLevels, shareSessionFromHeaders } from "./session-display";
 import AutoestudioLanding from "./AutoestudioLanding";
 import { publishedLevels } from "./curriculum/course";
 
@@ -12,6 +12,6 @@ export const metadata: Metadata = {
 
 export default async function Page() {
   const h = await headers();
-  const fullAccess = fullAccessFromHeaders(h);
+  const fullAccess = fullAccessFromHeaders(h) || shareOpensAllLevels(h);
   return <AutoestudioLanding levels={publishedLevels()} fullAccess={fullAccess} session={shareSessionFromHeaders(h)} />;
 }

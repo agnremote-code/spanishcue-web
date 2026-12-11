@@ -3,7 +3,7 @@ import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { fullAccessFromHeaders } from "../../access-policy";
 import { publishedLevels } from "../curriculum/course";
-import { shareSessionFromHeaders } from "../session-display";
+import { shareOpensAllLevels, shareSessionFromHeaders } from "../session-display";
 import LevelMap from "../LevelMap";
 import { homeworkTopics, topicPath } from "../topics";
 
@@ -30,5 +30,5 @@ export default async function Page({ params }: { params: Promise<{ level: string
   const h = await headers();
   const session = shareSessionFromHeaders(h);
   const topics = homeworkTopics.filter((topic) => topic.level === id).map((topic) => ({ href: topicPath(topic.slug), title: topic.title, canDo: topic.canDo, minutes: topic.minutes }));
-  return <LevelMap level={levels[index]} fullAccess={fullAccessFromHeaders(h) || session?.level === id} session={session} nextLevel={next ? { id: next.id, code: next.code } : null} topics={topics} />;
+  return <LevelMap level={levels[index]} fullAccess={fullAccessFromHeaders(h) || shareOpensAllLevels(h) || session?.level === id} session={session} nextLevel={next ? { id: next.id, code: next.code } : null} topics={topics} />;
 }
