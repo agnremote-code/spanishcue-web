@@ -315,3 +315,7 @@
 
 .hy .hy-paso-prev summary{cursor:pointer;list-style:revert;opacity:.8}
 .hy .hy-paso-prev[open] summary{opacity:1}
+
+/* Number/price slider on a «Paso a paso» step (2026-12-11) */
+.hy .hy-paso-cont{display:grid;gap:8px;margin-top:6px;max-width:640px}
+.hy .hy-paso-cont input[type=range]{width:100%}

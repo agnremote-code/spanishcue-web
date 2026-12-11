@@ -12,7 +12,7 @@ import { createPortal } from 'react-dom';
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ClassicTopBar } from '../TopBar';
 import { avance, letras, lineasDe, presentacion, LETTERS, type Raw } from './arma';
-import { ageWord, numberWord, type Paso, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
+import { ageWord, numberWord, type Paso, type PasosTexto, type Bi, type Bloque, type HablaYaContent, type HablaYaMeta, type Linea2 } from './types';
 import '../clasicas.css';
 import './habla-ya.css';
 
@@ -436,19 +436,20 @@ function opcionLabel(x: { es: string; ella?: string }) {
 }
 /** The introduction growing below each step. With paragraphs (`parrafo`), every paragraph reached so far is
  *  shown, one under the other; the final slide shows the whole introduction, paragraph by paragraph. */
-function MiPresentacion({ pasos, i, final, en }: { pasos: Paso[]; i: number; final: boolean; en: boolean }) {
+const PASOS_TEXTO: PasosTexto = { caja: 'Mi presentación', tag: 'Preséntate', final: { es: '¡Ahora preséntate entero!', en: 'Now introduce yourself, all of it!' } };
+function MiPresentacion({ pasos, i, final, en, caja = PASOS_TEXTO.caja }: { pasos: Paso[]; i: number; final: boolean; en: boolean; caja?: string }) {
   const groups: { titulo?: Bi; items: { p: Paso; k: number }[] }[] = [];
   pasos.forEach((p, k) => { if (!groups.length || p.parrafo) groups.push({ titulo: p.parrafo, items: [] }); groups[groups.length - 1].items.push({ p, k }); });
   const line = (items: { p: Paso; k: number }[]) => items.filter(({ k }) => final || k <= i).map(({ p, k }) => <span key={p.modelo} className={!final && k === i ? 'is-new' : ''}>{p.modelo} </span>);
-  if (groups.length < 2) return <div className={`hy-paso-mine${final ? ' is-final' : ''}`}><p className="hy-kicker">Mi presentación</p><p>{line(groups[0]?.items ?? [])}</p></div>;
+  if (groups.length < 2) return <div className={`hy-paso-mine${final ? ' is-final' : ''}`}><p className="hy-kicker">{caja}</p><p>{line(groups[0]?.items ?? [])}</p></div>;
   if (final) return <div className="hy-paso-mine is-final is-long">
-    <p className="hy-kicker">Mi presentación · {groups.length} párrafos</p>
+    <p className="hy-kicker">{caja} · {groups.length} párrafos</p>
     {groups.map((g, n) => <div key={n} className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>}</p><p>{line(g.items)}</p></div>)}
   </div>;
   // Ale 2026-12-11: previous paragraphs stay one tap away (collapsed, in order) for doubts; the current one is open.
   const n = groups.findIndex((g) => g.items.some(({ k }) => k === i));
   return <div className="hy-paso-mine is-long">
-    <p className="hy-kicker">Mi presentación · párrafo {n + 1} de {groups.length}</p>
+    <p className="hy-kicker">{caja} · párrafo {n + 1} de {groups.length}</p>
     {groups.slice(0, n).map((g, m) => <details key={m} className="hy-paso-par hy-paso-prev"><summary className="hy-paso-par-t">{m + 1}. {g.titulo?.es}{en && g.titulo && <small className="hy-en" lang="en"> · {g.titulo.en}</small>} · ver</summary><p>{line(g.items)}</p></details>)}
     <div className="hy-paso-par"><p className="hy-paso-par-t">{n + 1}. {groups[n].titulo?.es}{en && groups[n].titulo && <small className="hy-en" lang="en"> · {groups[n].titulo!.en}</small>}</p><p>{line(groups[n].items)}</p></div>
   </div>;
@@ -492,13 +493,26 @@ function PasoCalendario({ cal, numeros, en }: { cal: NonNullable<Paso['calendari
     </div>
   </div>;
 }
-function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros']; alfabeto?: string[] }) {
+/** Slider for prices or amounts on a «Paso a paso» step: the number, in words, inside the step's sentence, with audio. */
+function PasoContador({ c, numeros }: { c: NonNullable<Paso['contador']>; numeros: NonNullable<Bloque['numeros']> }) {
+  const max = numeros.max ?? 100;
+  const step = numeros.step ?? 1;
+  const [n, setN] = useState(c.inicial ?? numeros.inicial ?? 20);
+  const frase = c.frase.replace('{n}', numberWord(n, numeros));
+  return <div className="hy-paso-cont">
+    <p className="hy-kicker">Mueve el contador · toca 🔊 para oírlo</p>
+    <div className="hy-num-big"><b>{n}</b><span>{numberWord(n, numeros)}</span></div>
+    <input type="range" min={0} max={max} step={step} value={n} onChange={(e) => setN(Number(e.target.value))} aria-label="Número" />
+    <p className="hy-cal-frase"><button type="button" className="hy-btn is-ghost" onClick={() => speak(numberWord(n, numeros))}>🔊</button> {frase}</p>
+  </div>;
+}
+function PasoSlide({ pasos, i, en, numeros, alfabeto, texto = PASOS_TEXTO }: { pasos: Paso[]; i: number; en: boolean; numeros?: Bloque['numeros']; alfabeto?: string[]; texto?: PasosTexto }) {
   const final = i >= pasos.length;
   const p = pasos[Math.min(i, pasos.length - 1)];
   return <div className="hy-panel hy-paso">
-    <p className="hy-tag">{final ? 'Todo junto' : `Preséntate · paso ${i + 1} de ${pasos.length}`}</p>
+    <p className="hy-tag">{final ? 'Todo junto' : `${texto.tag} · paso ${i + 1} de ${pasos.length}`}</p>
     {final
-      ? <h2 className="hy-paso-q">¡Ahora preséntate entero!{en && <small className="hy-en" lang="en">Now introduce yourself, all of it!</small>}</h2>
+      ? <h2 className="hy-paso-q">{texto.final.es}{en && <small className="hy-en" lang="en">{texto.final.en}</small>}</h2>
       : <>
         <h2 className="hy-paso-q"><Say text={p.pregunta.es} /> {p.pregunta.es}{en && <small className="hy-en" lang="en">{p.pregunta.en}</small>}</h2>
         <p className="hy-paso-model">{p.modelo}{en && <small className="hy-en" lang="en">{p.en}</small>}</p>
@@ -511,8 +525,9 @@ function PasoSlide({ pasos, i, en, numeros, alfabeto }: { pasos: Paso[]; i: numb
         {p.tabla && numeros && <TablaNumeros numeros={numeros} />}
         {p.alfabeto && alfabeto && <PasoDeletreo alfabeto={alfabeto} />}
         {p.calendario && <PasoCalendario cal={p.calendario} numeros={numeros} en={en} />}
+        {p.contador && numeros && <PasoContador c={p.contador} numeros={numeros} />}
       </>}
-    <MiPresentacion pasos={pasos} i={i} final={final} en={en} />
+    <MiPresentacion pasos={pasos} i={i} final={final} en={en} caja={texto.caja} />
   </div>;
 }
 
@@ -608,7 +623,7 @@ export default function HablaYa({ meta, content }: { meta: HablaYaMeta; content:
           </div>
         </div>;
       case 'paso':
-        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} alfabeto={content.bloques.find((x) => x.alfabeto)?.alfabeto} />;
+        return <PasoSlide pasos={content.pasos!} i={s.paso} en={en} numeros={content.bloques.find((x) => x.numeros)?.numeros} alfabeto={content.bloques.find((x) => x.alfabeto)?.alfabeto} texto={content.pasosTexto} />;
       case 'frases':
         return <Panel tag={tagOf('Frases listas')} title={b!.titulo} sub={b!.meta} en={en}>
           <div className={`hy-frases${b!.alfabeto || b!.nacionalidades || b!.profesiones ? ' has-extra' : ''}`}>

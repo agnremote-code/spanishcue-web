@@ -39,9 +39,14 @@ export type Paso = {
   /** Calendar help (Ale 2026-12-11: «¿cómo se supone que saben meses, días y números?»): months and weekdays
    *  with audio, plus days 1–31 that build the date sentence. */
   calendario?: { meses: Bi[]; semana: Bi[] };
+  /** Price/number slider with audio (uses the class's `numeros`); `{n}` in `frase` becomes the number in words. */
+  contador?: { frase: string; en: string; inicial?: number };
 };
+/** Labels of «Paso a paso» for classes that are not an introduction (restaurant: «Mi pedido»). */
+export type PasosTexto = { caja: string; tag: string; final: Bi };
 export type HablaYaContent = {
   pasos?: Paso[];
+  pasosTexto?: PasosTexto;
   serie: Bi; numero: number; titulo: Bi; lema: Bi; mision: Bi; paraQuien: Bi; logros: Bi[];
   bloques: Bloque[]; roleplays: Roleplay[]; despedida?: Bi;
   /** Titles of the slide that gathers the student's own lines («Tu presentación», «Tu pedido»…). */
