@@ -77,8 +77,18 @@ export function annualCentsAt(nowMs: number = Date.now()) {
   return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : ANNUAL_CENTS;
 }
 /** Owner copy (2026-12-01): the founder counter, completed 2026-12-03 with what really changes on the close. */
-export function founderCountdownCopy(remaining: number) {
-  return { counter: `Quedan ${remaining} plazas a precio fundador: ${usd(ANNUAL_CENTS)}/año para siempre. El ${founderClosesLabel()} el anual pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
+/** 2026-12-11 (thread «fuga de precios»): the remaining-places number left the copy. With ~1,000 places left it read
+ * as «nobody buys» (abundance, not scarcity), so the founder line now carries only the real deadline: the last day at
+ * the founder price (the day before FOUNDER_PRICE_CLOSES_AT, Buenos Aires) with its weekday. `remaining` is kept in
+ * the signature for callers; it no longer shows. */
+export function founderLastDayLabel() {
+  const last = new Date(FOUNDER_PRICE_CLOSES_AT_MS - 3 * 3600 * 1000 - 1);
+  const weekday = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"][last.getUTCDay()];
+  return `${weekday} ${String(last.getUTCDate()).padStart(2, "0")}/${String(last.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+export function founderCountdownCopy(remaining?: number) {
+  void remaining;
+  return { counter: `Precio fundador: ${usd(ANNUAL_CENTS)}/año para siempre, hasta el ${founderLastDayLabel()}. Desde el ${founderClosesLabel()} el anual cuesta ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
 }
 /** Annual labels at a given annual price (the checkout and /pricing use the price the server charges now). */
 export function annualLabels(cents: number, locale: Locale = "es") {

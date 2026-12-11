@@ -8,7 +8,7 @@ import "./payment-options.css";
 import { checkoutAttribution, trackMarketingEvent } from "../marketing/analytics";
 import { consentFor } from "../privacy/consent";
 import ArsPrice from "../marketing/ArsPrice";
-import { MONTHLY_CENTS, PRICE_LABELS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, annualCentsAt, annualLabels, founderCountdownCopy, usd } from "../site-facts";
+import { MONTHLY_CENTS, PRICE_LABELS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS, SITE_CLASS_COUNT, annualCentsAt, annualLabels, founderCountdownCopy, usd } from "../site-facts";
 
 type FounderStatus = {
   dayPass?: { cardAvailable?: boolean; priceUsd?: number };
@@ -103,7 +103,7 @@ function loadPaddle() {
  * choices for acquisition landings: direct monthly subscription first,
  * PayPal second. Existing paid trials remain supported in the billing system.
  */
-export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, onPaddleOverlayChange }: { signedIn: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
+export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, inlineConsent = false, planExtras = true, onPaddleOverlayChange }: { signedIn: boolean; /** With `variant="plan"`: show the trust and after-payment lines under the button (off for a second button on the same card). */ planExtras?: boolean; /** The page shows the immediate-access consent sentence right under the button (like the /pricing plan cards), so no checkbox. */ inlineConsent?: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
   const { locale, t } = useI18n();
   const [status, setStatus] = useState<"idle" | "paypal" | "paddle" | "confirming" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -120,13 +120,14 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   function waiverMissing() {
     // The /pricing plan cards sell in one click: the consent sentence sits next to «Contratar»,
     // and pressing it is the express request (Ale, 2026-12-04).
-    if (waiver || variant === "plan") return false;
+    if (waiver || variant === "plan" || inlineConsent) return false;
     setWaiverNudge(true);
     waiverRef.current?.focus();
     waiverRef.current?.scrollIntoView?.({ block: "center", behavior: "smooth" });
     return true;
   }
   function waiverBox() {
+    if (variant === "plan" || inlineConsent) return null;
     const es = locale === "es";
     return <label className={`checkout-waiver${waiverNudge && !waiver ? " checkout-waiver-nudge" : ""}`}>
       <input ref={waiverRef} type="checkbox" checked={waiver} onChange={(event) => { setWaiver(event.target.checked); if (event.target.checked) setWaiverNudge(false); }} />
@@ -420,8 +421,13 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
       {loaded?.mode === "sandbox" && <strong className="checkout-availability closed">{es ? "PRUEBA SANDBOX · no es un cobro real" : "SANDBOX TEST · not a real charge"}</strong>}
       {loaded && !loaded.available && <strong className="checkout-availability closed">{es ? "Oferta fundadora completa" : "Founder offer fully claimed"}</strong>}
       <button className="checkout-plan-button" type="button" onClick={primary} disabled={busy || pending || !open || !primary}>
-        {paddleBusy || status === "paypal" ? (es ? "Abriendo el pago…" : "Opening checkout…") : (es ? "Contratar" : "Subscribe")}
+        {paddleBusy || status === "paypal" ? (es ? "Abriendo el pago…" : "Opening checkout…") : plan === "annual" ? (es ? `Desbloquear las ${SITE_CLASS_COUNT} clases` : `Unlock all ${SITE_CLASS_COUNT} lessons`) : (es ? "Empezar PRO mensual" : "Start PRO monthly")}
       </button>
+      {/* 2026-12-11 (fuga de precios): trust right under the button, in positive, and what happens after paying. */}
+      {planExtras && <p className="checkout-plan-trust"><PaymentBrands /><span>{es ? "Pago seguro con Paddle · Garantía de 30 días" : "Secure payment with Paddle · 30-day guarantee"}</span></p>}
+      {planExtras && <p className="checkout-plan-after">{signedIn
+        ? (es ? "PRO se activa en tu cuenta en cuanto se confirma el pago." : "PRO turns on in your account as soon as the payment is confirmed.")
+        : (es ? "Después de pagar entras con el mismo email y PRO queda activo." : "After paying, sign in with the same email and PRO is active.")}</p>}
       {cardOk && paypalOk && <button className="checkout-plan-paypal" type="button" onClick={checkoutPayPal} disabled={busy || !open}>
         {es ? "o pagar con PayPal" : "or pay with PayPal"}
       </button>}

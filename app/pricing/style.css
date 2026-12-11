@@ -33,6 +33,8 @@
 .pricing-page .checkout-plan-founder{margin:4px 0 0;color:#ffe9a8;font-size:12.5px;line-height:1.45;text-align:center}
 .pricing-page .checkout-plan small{color:#ffb4b4;font-size:13px}
 .pricing-page .checkout-plan .checkout-availability{font-size:12px}
+.pricing-page .checkout-plan-trust,.founder-card .checkout-plan-trust{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 8px;margin:2px 0 0;color:#cfe9ff;font-size:12.5px;font-weight:700;text-align:center}.checkout-plan-trust .payment-brands{display:inline-flex;gap:4px}.checkout-plan-trust .payment-brands svg{width:34px;height:auto}
+.pricing-page .checkout-plan-after{margin:0;color:#a9c2dd;font-size:12px;line-height:1.4;text-align:center}
 .pricing-grid article>p.pricing-fine{min-height:0;margin:10px 0 0;color:#9fb5cc;font-size:12px;line-height:1.45;text-align:center}
 .pricing-terms{width:min(820px,calc(100% - 40px));margin:26px auto 0;text-align:center;color:#a9bed6;font-size:13px;line-height:1.5}
 .pricing-terms p{margin:0 0 8px}.pricing-terms b{color:#ffd76a}.pricing-terms a{color:#d7edff;text-decoration:underline;text-underline-offset:3px}
@@ -43,5 +45,8 @@
 @media(max-width:900px){.pricing-grid.pricing-grid-three{grid-template-columns:1fr;max-width:480px}.pricing-grid-three>article.pricing-pro{order:-2}.pricing-grid-three>article.pricing-monthly{order:-1}}
 .pricing-invite.is-invited{display:block}
 .pricing-whatsapp{width:min(820px,calc(100% - 40px));margin:22px auto 0;text-align:center}.pricing-whatsapp a{display:inline-block;padding:11px 18px;border:1px solid #25d36699;border-radius:999px;background:#25d3661a;color:#c9f7da;font-size:14.5px;font-weight:800;text-decoration:none}.pricing-whatsapp a:hover{background:#25d36633}
-.pricing-pass{display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1050px,calc(100% - 40px));margin:22px auto 0;padding:24px clamp(22px,4vw,40px);border:1px dashed #67dcff8c;border-radius:22px;background:#ffffff0a}.pricing-pass h2{margin:0 0 8px;font-size:clamp(19px,2.2vw,24px);line-height:1.2}.pricing-pass p{margin:0;max-width:600px;color:var(--pp-muted);font-size:14px;line-height:1.55}.pricing-pass .checkout-action{flex:0 0 auto;min-width:240px}
+.pricing-pass{display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1050px,calc(100% - 40px));margin:22px auto 0;padding:24px clamp(22px,4vw,40px);border:1px dashed #67dcff8c;border-radius:22px;background:#ffffff0a}.pricing-pass h2{margin:0 0 8px;font-size:clamp(19px,2.2vw,24px);line-height:1.2}.pricing-pass p{margin:0;max-width:600px;color:var(--pp-muted);font-size:14px;line-height:1.55}.pricing-pass>div:first-child{flex:1 1 auto;min-width:0}.pricing-pass .checkout-action{flex:0 0 300px;min-width:0;max-width:340px}.pricing-pass .checkout-promo-button{width:100%}
 @media(max-width:720px){.pricing-pass{flex-direction:column;align-items:stretch}.pricing-pass .checkout-action{min-width:0}}
+
+/* 2026-12-11: reassurance chips above the plan cards. */
+.pricing-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:18px auto 0;padding:0;list-style:none;color:#cfe9ff;font-size:14px;font-weight:700}.pricing-trust li{margin:0}
