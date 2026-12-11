@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import InlineProOffer from "../marketing/InlineProOffer";
 import Link from "next/link";
 import { Breadcrumbs, CtaBand, GrowthFooter, GrowthTopbar, JsonLd, Section } from "../growth/components";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels } from "../growth/conversation-levels";
@@ -60,6 +61,7 @@ export default function ConversationQuestionsPage() {
               ))}
             </ul>
           </section>
+          <InlineProOffer locale="en" />
 
           <section className={styles.panel} id="short-answer" aria-labelledby="short-answer-title">
             <h2 id="short-answer-title">Short answer: three questions per level to start</h2>

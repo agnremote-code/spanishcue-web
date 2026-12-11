@@ -103,7 +103,7 @@ function loadPaddle() {
  * choices for acquisition landings: direct monthly subscription first,
  * PayPal second. Existing paid trials remain supported in the billing system.
  */
-export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, inlineConsent = false, planExtras = true, onPaddleOverlayChange }: { signedIn: boolean; /** With `variant="plan"`: show the trust and after-payment lines under the button (off for a second button on the same card). */ planExtras?: boolean; /** The page shows the immediate-access consent sentence right under the button (like the /pricing plan cards), so no checkbox. */ inlineConsent?: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
+export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, inlineConsent = false, planExtras = true, placement = "paywall", onPaddleOverlayChange }: { signedIn: boolean; /** GA4 `placement` of the click (custom dimension since 2026-12-11). */ placement?: string; /** With `variant="plan"`: show the trust and after-payment lines under the button (off for a second button on the same card). */ planExtras?: boolean; /** The page shows the immediate-access consent sentence right under the button (like the /pricing plan cards), so no checkbox. */ inlineConsent?: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
   const { locale, t } = useI18n();
   const [status, setStatus] = useState<"idle" | "paypal" | "paddle" | "confirming" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -196,12 +196,12 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
 
   async function checkoutPaddle(offer: "monthly" | "trial" | "annual" | "promo" | "discount10" | "daypass" | "annual88" | "quarterly" = "monthly") {
     if (starting.current || waiverMissing()) return;
-    trackMarketingEvent("cta_click", { placement: "paywall", cta_type: "subscribe_card", signed_in: signedIn });
+    trackMarketingEvent("cta_click", { placement, cta_type: "subscribe_card", signed_in: signedIn });
     if (!founder?.available || !founder.paddleCheckoutAvailable || (offer === "trial" && !founder.trialCheckoutAvailable) || ((offer === "annual" || offer === "quarterly") && !founder.annualCheckoutAvailable) || (offer === "promo" && !founder.promoWeek?.cardAvailable) || (offer === "discount10" && !founder.discount10?.cardAvailable) || (offer === "daypass" && !founder.dayPass?.cardAvailable) || (offer === "annual88" && (!founder.annualPass?.cardAvailable || founder.annualPass.eligible !== true))) return;
     starting.current = true;
     // One checkout_start per opened checkout; `plan` tells the trial apart and
     // `value` is the first real charge. Starting a checkout is not a purchase.
-    trackMarketingEvent("checkout_start", { plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? annualNow(founder) / 100 : offer === "quarterly" ? QUARTERLY_CENTS / 100 : MONTHLY_CENTS / 100, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : offer === "daypass" ? { value: 1 } : offer === "annual88" ? { value: 88 } : {}), currency: "USD", method: "paddle" });
+    trackMarketingEvent("checkout_start", { placement, plan: offer, value: offer === "trial" ? 2 : offer === "annual" ? annualNow(founder) / 100 : offer === "quarterly" ? QUARTERLY_CENTS / 100 : MONTHLY_CENTS / 100, ...(offer === "promo" ? { value: 0.99 } : offer === "discount10" ? { value: founder.discount10?.priceUsd ?? 17.91 } : offer === "daypass" ? { value: 1 } : offer === "annual88" ? { value: 88 } : {}), currency: "USD", method: "paddle" });
     setStatus("paddle");
     setMessage("");
     try {

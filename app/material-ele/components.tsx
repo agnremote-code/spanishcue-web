@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
+import { ANNUAL_CENTS, MONTHLY_CENTS, annualCentsAt, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { preload } from "react-dom";
@@ -260,7 +260,7 @@ export function EleBuyBand() {
         ) : (
           <>
             {/* Fórmula 60 d paso 9: the main button goes to the annual plan (featured plan); monthly stays one click away. */}
-            <Link className={ele.buyButton} href={`${PRICING_PATH}#anual`}>Elegir el plan anual, el más barato</Link>
+            <Link className={ele.buyButton} href={`${PRICING_PATH}#anual`}>{`Plan anual · ${usd(annualCentsAt(), "es")} (${usd(Math.round(annualCentsAt() / 12), "es")}/mes)`}</Link>
             <Link className={styles.secondaryButton} href={PRICING_PATH}>{`Mensual · ${PRICE_LABEL}`}</Link>
           </>
         )}

@@ -8,7 +8,8 @@ import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useS
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
 import type { LiveLesson, VisualKey } from './types';
-import { FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
+import { FREE_WALL_CONSENT, FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
+import CheckoutButton from '../../acceso/CheckoutButton';
 import { trackMarketingEvent } from '../../marketing/analytics';
 import PdfButton from './PdfButton';
 import './live.css';
@@ -249,9 +250,11 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
             {wall && isLast && <aside className="gl-free-wall" role="region" aria-label="Clase completa en PRO" data-free-wall={lesson.id}>
               <p>{FREE_WALL_TEXT}</p>
               <div>
-                <Link className="gl-primary" href="/pase" onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall', cta_type: 'day_pass', destination: '/pase' })}>{FREE_WALL_PASS_LABEL}</Link>
+                {/* Free class pages stay static (no request headers): after paying, /pro/claim binds the pass to the account. */}
+                <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement="free_class_wall" label={FREE_WALL_PASS_LABEL} />
                 <Link className="gl-ghost" href="/pricing" onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall', cta_type: 'view', destination: '/pricing' })}>{FREE_WALL_PLANS_LABEL}</Link>
               </div>
+              <small className="gl-free-wall-consent">{FREE_WALL_CONSENT}</small>
             </aside>}
           </div>
 

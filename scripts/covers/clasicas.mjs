@@ -78,6 +78,7 @@ export const CLASSICS = [
   c('vivir-en-la-ciudad', [], 'Vivir en la ciudad', 'Conversación', 'vivir-en-la-ciudad'),
   c('si-pudiera-volver-atras', [], 'Si pudiera volver atrás', 'Conversación', 'si-pudiera-volver-atras'),
   c('cambiar-de-vida', [], 'Cambiar de vida', 'Conversación', 'cambiar-de-vida'),
+  c('lo-que-el-dinero-no-compra', [], 'Lo que el dinero no compra', 'Conversación', 'lo-que-el-dinero-no-compra'),
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),

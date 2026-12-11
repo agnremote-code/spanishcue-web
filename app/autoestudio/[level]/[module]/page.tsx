@@ -8,7 +8,7 @@ import { moduleClips } from "../../curriculum/audio-clips";
 import { findModuleSummary, loadModule, neighbours } from "../../curriculum/course";
 import { levelMeta } from "../../curriculum/levels";
 import { objectiveTopics } from "../../curriculum/objective-topics";
-import { shareSessionFromHeaders } from "../../session-display";
+import { shareOpensAllLevels, shareSessionFromHeaders } from "../../session-display";
 import ModulePlayer from "../../ModulePlayer";
 import audioManifest from "../../audio-manifest.json";
 import { recommendationCatalog } from "../../errors/catalog";
@@ -34,7 +34,8 @@ export default async function Page({ params }: { params: Promise<{ level: string
   const h = await headers();
   const fullAccess = fullAccessFromHeaders(h);
   const session = shareSessionFromHeaders(h);
-  const levelAccess = fullAccess || session?.level === mod.level;
+  const allLevels = shareOpensAllLevels(h);
+  const levelAccess = fullAccess || allLevels || session?.level === mod.level;
   // The Worker already redirects locked requests; this keeps the page fail-closed too.
   if (!isFreeAutoestudioModule(path) && !levelAccess) {
     return (
@@ -55,7 +56,7 @@ export default async function Page({ params }: { params: Promise<{ level: string
   const related = mod.related ?? [];
   const recorded = (audioManifest as { clips: Record<string, string> }).clips;
   const clips = Object.fromEntries(moduleClips(mod).filter((clip) => recorded[clip.key]).map((clip) => [clip.key, recorded[clip.key]]));
-  const nextLocked = Boolean(next && !next.free && !fullAccess && session?.level !== next.level);
+  const nextLocked = Boolean(next && !next.free && !fullAccess && !allLevels && session?.level !== next.level);
   return (
     <ModulePlayer
       module={mod}

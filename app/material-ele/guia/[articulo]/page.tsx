@@ -1,3 +1,4 @@
+import InlineProOffer from "../../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import { notFound } from "next/navigation";
@@ -96,6 +97,7 @@ export default async function GuiaPage({ params }: Props) {
             <CatalogFact className={gd.lead} />
             </div>
           </section>
+          <InlineProOffer />
 
           {frescura ? (
             <section className={gd.card} id="resumen" aria-labelledby="resumen-title">
