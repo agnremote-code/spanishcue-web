@@ -17,6 +17,15 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-11 — «La casa del reality» A1 listening: open questions back to A1 (repair)
+- URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes the A1 Comprensión auditiva open questions only.
+- Level(s) / objectives: A1 only. 12 open-question pairs (question + model answer) no longer use the conditional (B1) or the imperfect subjunctive («cocinara», B2); they use the present, «querer/poder + infinitivo», «ir a» and «hay». No audio, dialogue, multiple-choice or gap item changed.
+- PR / merged SHA / production deploy run: PR #796 → `4e84127c873b1b089fb0537aea7adfec4b6e5941` (02:56:06Z). CI + Auto Merge 48698453244, Deploy Staging 48701992777 (staging smoke passed, promoted), Deploy Production 48702695996 (success).
+- Production smoke evidence: the workflow's "Production smoke" step passed (job 149705981384, 03:05:46–03:05:58Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com (HTTP 403).
+- Concept file / LQG review file: `docs/audits/la-casa-repair-a1-listening-20261211.md`. Strings: `docs/board/content/la-casa-a1-listening-repair-20261211.md`.
+- Built by / reviewed by: Martin (strings; 11 applied by him, 1 applied verbatim by the facilitator). G4: a fresh agent as Alejandro, APPROVE, 0 blockers.
+- Known limitations: the 8 remaining indefinido/imperfecto open items of the A1 listening (later repair); `veredicto` «Hago una foto» (Peninsular); `patrocinador` «aunque sea gratis» (present subjunctive as a chunk).
+
 ## 2026-12-08 — Material ELE vocabulary topics: grammar classes only when they teach the topic's words (SEO/page, repair)
 - URL(s):
   - the 19 `https://spanishcue.com/material-ele/vocabulario/<tema>` topic pages and their level pages. lessonIds changed on 72 vocabulary pages (the class-count H1 on 54); no title or path changed; no page outside the vocabulary group changed (generator diff, facilitator and Sofia separately).
