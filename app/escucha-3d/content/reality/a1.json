@@ -545,8 +545,8 @@
      "model": "Firmé el contrato del teléfono sin leerlo."
     },
     {
-     "q": "¿Qué palabras tuyas no te gustaría ver en un anuncio?",
-     "model": "No me gustaría ver mis mensajes de amor."
+     "q": "¿Qué palabras tuyas no quieres ver en un anuncio?",
+     "model": "No quiero ver mis mensajes de amor."
     },
     {
      "q": "¿Qué gestos usas para explicar algo sin palabras?",
