@@ -256,3 +256,27 @@ test('unmount frees the GPU: texture slots, shadow map, bloom targets, the PMREM
   assert.match(cleanup, /renderer\.forceContextLoss\(\)/);
   assert.match(cleanup, /charlas\.dispose\(\)/);
 });
+
+// Board repair 2026-12-11 (W50 item 4; docs/audits/la-casa-repair-a1-listening-20261211.md).
+// A1 listening open questions and their model answers stay at A1: no conditional
+// (B1) and no imperfect subjunctive (B2). The 9 past-tense items are a later repair.
+test('A1 listening open questions and models use no conditional or imperfect subjunctive', () => {
+  const a1 = JSON.parse(readFileSync(new URL('../app/escucha-3d/content/reality/a1.json', import.meta.url), 'utf8'));
+  // Conditional endings (-ría, -rías, -ríamos, -rían) and the imperfect subjunctive
+  // forms the audit found. Words that only look like a conditional are allowed:
+  // nouns/adjectives (fría, alegría…) and the imperfect of querer (a past-tense item, later repair).
+  const ending = /^[a-záéíóúñü]+r(?:ía|ías|íamos|ían)$/i;
+  const allowed = new Set(['fría', 'frías', 'alegría', 'tecnología', 'categoría', 'librería', 'panadería', 'cafetería', 'quería', 'querías', 'querían']);
+  const subjunctive = new Set(['cocinara', 'dijera', 'fuera', 'tuviera', 'hiciera', 'pudiera']);
+  const found = [];
+  for (const item of a1.items) {
+    for (const o of item.open ?? []) {
+      for (const text of [o.q, o.model]) {
+        for (const word of text.toLowerCase().match(/[a-záéíóúñü]+/g) ?? []) {
+          if ((ending.test(word) && !allowed.has(word)) || subjunctive.has(word)) found.push(`${item.id}: ${word}: ${text}`);
+        }
+      }
+    }
+  }
+  assert.deepEqual(found, []);
+});
