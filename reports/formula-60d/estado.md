@@ -34,6 +34,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 | E10 | Respuesta con alternativas arriba | /alternativa-a-profedeele | 10/12 (PR #792) | GEO 17/12 y 7/1; contenido 7/1 | consulta GEO 2 presente | GEO 0/3; 2 clics / 13 impr. |
 | E11 | EleBuyBand: botón principal al anual | /material-ele/* | 10/12 (PR #793) | ≥100 sesiones por variante | checkout_start del anual | pricing_view 59 / checkout_start 1 (28 d) |
 | E12 | Piloto de limpieza: 50 fichas-gratis sin impresiones con canonical a su ficha y fuera del sitemap; 8 de control | /material-ele/fichas-gratis/* (lista en app/material-ele/piloto-limpieza.ts) | 10/12 (PR #795) | **31/12** (21 d) | destinos frente al control; pausa si los clics totales caen más de 10 % | /ficha/* 25 clics / 738 impr. (90 d) |
+| E13 | Guía de Reyes → clase 3D de temporada (288, escena de Reyes) + FAQ | /material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol | 11/12 | 8/1 (28 d) | posición estable ±1,5 y clics a la clase 288; comparar CTR y posición, no volumen (estacional) | GSC 28 d: 22 clics / 89 impr. / pos. 4,2 |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
@@ -42,7 +43,9 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 - GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12 con las 20 formales de /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md + las 20 cortas de variantes-cortas.md (Ale 10/12). Chequear antes de cada envío «Unpersonalized» Y esfuerzo «High» (el 10/12 otra sesión midió en paralelo y vio la cuenta pasar sola a Personalized/Medium; la baseline del paso 2 verificó Unpersonalized antes de cada envío, no el esfuerzo). No medir en paralelo con otra sesión. Lunes: reporte semanal. 9/2: evaluación final.
 
 ## Bloqueos y notas
-- 10/12: Chrome de Ale desconectado durante la corrida del arranque. Bing Webmaster, el informe de IA generativa de GSC y GA4 quedaron NO DISPONIBLES (paso 10): repetir con Chrome.
+- 11/12: GA4 tiene 0 dimensiones personalizadas: `placement` de `cta_click` no se puede leer (por eso las CTAs del 9/12 «no aparecen»). Pedido a Ale: registrar placement, cta_type, plan y destination (alcance evento). Sin eso, E1/E5/E11 solo se leen por checkout_start total.
+- 11/12: informe de IA generativa de GSC abierto: mismos totales que web, sin desglose propio (no concluyente).
+- 10/12: Chrome de Ale desconectado durante la corrida del arranque. Bing Webmaster, el informe de IA generativa de GSC y GA4 quedaron NO DISPONIBLES (paso 10). 11/12: GSC IA y GA4 revisados; Bing queda para el lunes.
 - llms.txt muestra el anual con su fecha de cambio (paso 11). Las guías estáticas nunca llevan el precio anual.
 - GA4 no está conectado en Windsor: se lee en el Chrome de Ale (Analytics, propiedad p553569142). Si Chrome está apagado: «NO DISPONIBLE».
 - /admin/embudo solo cuenta eventos de servidor; checkout_start y signup_complete viven solo en GA4.
