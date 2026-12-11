@@ -116,7 +116,9 @@ test('founder close (owner copy 2026-12-01): real counter and 15/12, no US$24,90
   const facts = await load('export * from "./app/site-facts";');
   const copy = facts.founderCountdownCopy(998);
   // Completed 2026-12-03 (Ale's card «El anual sube a US$99 el 15/12»): the counter says what really changes.
-  assert.equal(copy.counter, 'Quedan 998 plazas a precio fundador: US$89/año para siempre. El 15/12 el anual pasa a US$99.');
+  // 2026-12-11: the remaining-places number left the copy («998 plazas» read as nobody buys); only the real deadline stays.
+  assert.equal(copy.counter, 'Precio fundador: US$89/año para siempre, hasta el lunes 14/12. Desde el 15/12 el anual cuesta US$99.');
+  assert.ok(!copy.counter.includes('998'));
   assert.equal(copy.rise, undefined);
   assert.ok(!(await readFile('app/acceso/CheckoutButton.tsx', 'utf8')).includes('24,90'));
   assert.equal(facts.FOUNDER_PRICE_CLOSES_AT_MS, Date.parse('2026-12-15T03:00:00Z'));

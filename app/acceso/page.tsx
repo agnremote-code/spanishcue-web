@@ -1,4 +1,4 @@
-import { MONTHLY_CENTS, usd } from "../site-facts";
+import { DAY_PASS_CENTS, DAY_PASS_HOURS, MONTHLY_CENTS, annualCentsAt, annualLabels, dollars, usd } from "../site-facts";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
@@ -68,6 +68,12 @@ export default async function Access({
   }
   const config = billingConfig(env);
   const priceLabel = usd(MONTHLY_CENTS, locale === "es" ? "es" : "en");
+  // 2026-12-11 (thread «fuga de precios»): GA4 28 d showed /acceso is where most «saw prices» visits happen (44 of 59
+  // users) and almost none opened a checkout. The paywall now sells like /pricing: the annual first with one click,
+  // the monthly second, no mandatory checkbox (the consent sentence sits under the buttons), no stacked 3-month row.
+  // The 10 % offer link (?oferta=descuento10) keeps the classic checkout that knows that offer.
+  const annualCents = annualCentsAt();
+  const annual = annualLabels(annualCents, locale === "es" ? "es" : "en");
   // In Sandbox the same paywall opens the test checkout; Live still requires
   // the legal operator data before the public billing flow is enabled.
   const readiness = billingReadiness(config, Boolean(legalOperator(env)));
@@ -149,6 +155,24 @@ export default async function Access({
             dayPassHref={saleCopy.dayPassHref} dayPassLine={saleCopy.dayPassLine} annualLine={saleCopy.annualLine} />
           {packLevel && locale === "es" ? <p className="checkout-action"><Link className="checkout-free-link" href={packPath(packLevel)} data-pack-offer={packLevel}>{`O el pack de su nivel: todas las clases de gramática ${packLevel} por ${packPriceLabel()} →`}</Link></p> : null}
           </> : <>
+          {checkoutLive && params.oferta !== "descuento10" ? <>
+          <div className="founder-badge">
+            <span aria-hidden="true">◆</span> {sandbox ? "PAYPAL SANDBOX · TEST" : locale === "es" ? `PRO ANUAL · ${annual.saveUpper}` : `PRO ANNUAL · ${annual.saveUpper}`}
+          </div>
+          <h2 id="founder-title">{t("paywall.subscriptionTitle")}</h2>
+          <div className="founder-price" aria-label={t("paywall.priceAria")}>
+            <strong>{usd(annualCents, locale === "es" ? "es" : "en")}</strong>
+            <span>{locale === "es" ? "/ año" : "/ year"}</span>
+          </div>
+          <p className="founder-price-copy">{locale === "es"
+            ? `${usd(Math.round(annualCents / 12), "es")} al mes · ${annual.perClass}. Acceso inmediato a toda la biblioteca, sin permanencia.`
+            : `${usd(Math.round(annualCents / 12), "en")} a month · ${annual.perClass}. Instant access to the whole library, no lock-in.`}</p>
+          <div className="acceso-plan acceso-plan-annual"><CheckoutButton signedIn={signedIn} returnTo={returnTo} variant="plan" plan="annual" /></div>
+          <p className="acceso-plan-or">{locale === "es" ? `O mes a mes: ${priceLabel}/mes, cancelas cuando quieras.` : `Or month to month: ${priceLabel}/month, cancel anytime.`}</p>
+          <div className="acceso-plan acceso-plan-monthly"><CheckoutButton signedIn={signedIn} returnTo={returnTo} variant="plan" plan="monthly" planExtras={false} /></div>
+          {locale === "es" && <p className="acceso-plan-pass"><Link href="/pase" data-placement="paywall_daypass">{`¿Prefieres probar antes? Todo PRO ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)} →`}</Link></p>}
+          <p className="acceso-plan-consent">{locale === "es" ? "Al pagar pides acceso inmediato a PRO y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días. La garantía de 30 días de tu primer pago sigue vigente." : "By paying you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies."} <Link href="/refunds">{locale === "es" ? "Cómo funciona la garantía" : "How the guarantee works"}</Link></p>
+          </> : <>
           <div className="founder-badge">
             <span aria-hidden="true">◆</span> {sandbox ? "PAYPAL SANDBOX · TEST" : checkoutLive ? t("paywall.founderOffer") : locale === "es" ? "PRO · checkout no configurado" : "PRO · checkout not configured"}
           </div>
@@ -168,10 +192,6 @@ export default async function Access({
               : `Planned Founder Price: ${priceLabel}/month. Public checkout is not active yet.`}</p>
 
           {checkoutLive ? <CheckoutButton signedIn={signedIn} returnTo={returnTo} discount10={params.oferta === "descuento10"} /> : <FounderAccessForm defaultEmail={accountEmail} priceLabel={`${priceLabel}/${locale === "es" ? "mes" : "month"}`} returnTo={returnTo} />}
-          {packLevel && locale === "es" ? <p className="checkout-action"><Link className="checkout-free-link" href={packPath(packLevel)} data-pack-offer={packLevel}>{`¿Solo esta clase de gramática? El pack de su nivel trae todas las clases ${packLevel} por ${packPriceLabel()}, en un solo pago →`}</Link></p> : null}
-          {resumableProvider && <p className="checkout-action"><Link className="checkout-free-link" href={`/pro/claim?provider=${resumableProvider}`}>
-            {locale === "es" ? "Continuar con mi pago confirmado" : "Continue with my confirmed payment"}
-          </Link></p>}
 
           <dl className="paywall-billing-facts">
             {checkoutLive ? <>
@@ -186,6 +206,12 @@ export default async function Access({
               <div><dt>{locale === "es" ? "Aviso" : "Notice"}</dt><dd>{locale === "es" ? "Antes de activar cobros" : "Before charges start"}</dd></div>
             </>}
           </dl>
+
+          </>}
+          {packLevel && locale === "es" ? <p className="checkout-action"><Link className="checkout-free-link" href={packPath(packLevel)} data-pack-offer={packLevel}>{`¿Solo esta clase de gramática? El pack de su nivel trae todas las clases ${packLevel} por ${packPriceLabel()}, en un solo pago →`}</Link></p> : null}
+          {resumableProvider && <p className="checkout-action"><Link className="checkout-free-link" href={`/pro/claim?provider=${resumableProvider}`}>
+            {locale === "es" ? "Continuar con mi pago confirmado" : "Continue with my confirmed payment"}
+          </Link></p>}
 
           {requestedLesson && (
             <div className="premium-intended">
