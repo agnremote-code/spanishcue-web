@@ -35,44 +35,44 @@ export const CONTENT = {
   pasosTexto: { caja: 'Mi trayecto', tag: 'Por la ciudad', final: t('¡Ahora haz todo el trayecto de principio a fin!', 'Now do the whole journey, start to finish!') },
   pasos: [
     // ── Párrafo 1 · Pregunto
-    { parrafo: t('Pregunto', 'I ask'), pregunta: t('¿Sí? ¿Te ayudo?', 'Yes? Can I help you?'), modelo: 'Perdón, ¿me puede ayudar? Busco ______.', en: 'Excuse me, can you help me? I am looking for ______.',
+    { clave: t('Excuse me + what I am looking for', 'Perdón + lo que busco'), parrafo: t('Pregunto', 'I ask'), pregunta: t('¿Sí? ¿Te ayudo?', 'Yes? Can I help you?'), modelo: 'Perdón, ¿me puede ayudar? Busco ______.', en: 'Excuse me, can you help me? I am looking for ______.',
       opciones: [{ label: t('Lugares', 'Places'), items: [
         o('Busco el metro.', 'I am looking for the metro.'), o('Busco una farmacia.', 'I am looking for a pharmacy.'), o('Busco un cajero.', 'I am looking for a cash machine.'),
         o('Busco un baño.', 'I am looking for a toilet.'), o('Busco mi hotel.', 'I am looking for my hotel.'), o('Busco la parada del autobús.', 'I am looking for the bus stop.'),
       ] }],
       ejemplos: ['Perdón, ¿me puede ayudar? Busco el metro.', 'Disculpe, busco una farmacia.'] },
-    { pregunta: t('¿Qué buscas?', 'What are you looking for?'), modelo: '¿Dónde está ______?', en: 'Where is ______?',
+    { clave: t('Where is…? / Is there…?', '¿Dónde está…? / ¿Hay…?'), pregunta: t('¿Qué buscas?', 'What are you looking for?'), modelo: '¿Dónde está ______?', en: 'Where is ______?',
       nota: t('«Está» para un lugar concreto: ¿Dónde está el museo? «Hay» para uno cualquiera: ¿Hay un cajero por aquí?', '«Está» for a specific place: ¿Dónde está el museo? (where is the museum?). «Hay» for any one: ¿Hay un cajero por aquí? (is there a cash machine around here?).'),
       opciones: [{ label: t('Preguntas', 'Questions'), items: [
         o('¿Dónde está el museo?', 'Where is the museum?'), o('¿Dónde está la estación?', 'Where is the station?'), o('¿Hay un cajero por aquí?', 'Is there a cash machine around here?'), o('¿Hay un baño por aquí?', 'Is there a toilet around here?'),
       ] }],
       ejemplos: ['¿Dónde está la estación de tren?', '¿Hay una farmacia por aquí?'] },
-    { pregunta: t('¿Adónde quieres ir?', 'Where do you want to go?'), modelo: '¿Cómo llego a ______?', en: 'How do I get to ______?',
+    { clave: t('How do I get to…?', '¿Cómo llego a…?'), pregunta: t('¿Adónde quieres ir?', 'Where do you want to go?'), modelo: '¿Cómo llego a ______?', en: 'How do I get to ______?',
       opciones: [{ label: t('Destinos', 'Destinations'), items: [
         o('¿Cómo llego al centro?', 'How do I get to the centre?'), o('¿Cómo llego a la playa?', 'How do I get to the beach?'), o('¿Cómo llego al aeropuerto?', 'How do I get to the airport?'), o('¿Cómo llego a esta dirección?', 'How do I get to this address?'),
       ] }],
       ejemplos: ['¿Cómo llego al centro?', 'Disculpe, ¿cómo llego a esta dirección?'] },
-    { pregunta: t('¿Vas a pie?', 'Are you walking?'), modelo: '¿Está lejos? ¿Se puede ir caminando?', en: 'Is it far? Can you walk there?',
+    { clave: t('Far or near? On foot?', '¿Lejos o cerca? ¿A pie?'), pregunta: t('¿Vas a pie?', 'Are you walking?'), modelo: '¿Está lejos? ¿Se puede ir caminando?', en: 'Is it far? Can you walk there?',
       opciones: [{ label: t('Respuestas', 'Answers'), items: [
         o('¿Está lejos?', 'Is it far?'), o('¿Está cerca?', 'Is it near?'), o('¿Se puede ir caminando?', 'Can you walk there?'), o('Voy a pie.', 'I am walking.'),
       ] }],
       ejemplos: ['¿Está lejos? ¿Se puede ir caminando?', 'Voy a pie. ¿Está cerca?'] },
 
     // ── Párrafo 2 · Entiendo la respuesta
-    { parrafo: t('Entiendo la respuesta', 'I understand the answer'), pregunta: t('Sigue todo recto y gira a la derecha.', 'Go straight on and turn right.'), modelo: 'Entonces, todo recto y a la ______.', en: 'So, straight on and to the ______.',
+    { clave: t('Repeat the directions', 'Repetir la indicación'), parrafo: t('Entiendo la respuesta', 'I understand the answer'), pregunta: t('Sigue todo recto y gira a la derecha.', 'Go straight on and turn right.'), modelo: 'Entonces, todo recto y a la ______.', en: 'So, straight on and to the ______.',
       opciones: [{ label: t('Direcciones', 'Directions'), items: [
         o('Todo recto.', 'Straight on.'), o('A la derecha.', 'To the right.'), o('A la izquierda.', 'To the left.'),
         o('En la esquina.', 'On the corner.'), o('Al final de la calle.', 'At the end of the street.'), o('Enfrente del banco.', 'Opposite the bank.'),
       ] }],
       ejemplos: ['Entonces, todo recto y a la derecha.', 'Entonces, a la izquierda en la esquina.'] },
-    { pregunta: t('Está a tres cuadras.', 'It is three blocks away.'), modelo: '¿A ______ cuadras?', en: '______ blocks away?',
+    { clave: t('Blocks', 'Cuadras'), pregunta: t('Está a tres cuadras.', 'It is three blocks away.'), modelo: '¿A ______ cuadras?', en: '______ blocks away?',
       nota: t('En América se dice «cuadra»; en España, «calle»: Está a tres cuadras. / Está a tres calles.', 'In Latin America people say «cuadra» (block); in Spain, «calle»: Está a tres cuadras. / Está a tres calles.'),
       contador: { frase: '¿A {n} cuadras?', en: '{n} blocks away?', inicial: 3 },
       ejemplos: ['¿A tres cuadras? Perfecto.', '¿A dos calles de aquí?'] },
-    { pregunta: t('Son unos diez minutos.', 'It is about ten minutes.'), modelo: '¿______ minutos caminando?', en: '______ minutes on foot?',
+    { clave: t('Minutes on foot', 'Minutos caminando'), pregunta: t('Son unos diez minutos.', 'It is about ten minutes.'), modelo: '¿______ minutos caminando?', en: '______ minutes on foot?',
       contador: { frase: '¿{n} minutos caminando?', en: '{n} minutes on foot?', inicial: 10 },
       ejemplos: ['¿Diez minutos caminando? Muy bien.', '¿Veinte minutos? Entonces tomo un taxi.'] },
-    { pregunta: t('¿Me entendiste?', 'Did you understand me?'), modelo: 'Perdón, más despacio, por favor. ¿Me lo repite?', en: 'Sorry, more slowly, please. Can you repeat it?',
+    { clave: t('Slower, please / repeat', 'Más despacio / repetir'), pregunta: t('¿Me entendiste?', 'Did you understand me?'), modelo: 'Perdón, más despacio, por favor. ¿Me lo repite?', en: 'Sorry, more slowly, please. Can you repeat it?',
       opciones: [{ label: t('Cuando no entiendes', 'When you do not understand'), items: [
         o('Más despacio, por favor.', 'More slowly, please.'), o('¿Me lo repite, por favor?', 'Can you repeat it, please?'),
         o('¿Me lo puede mostrar en el mapa?', 'Can you show me on the map?'), o('¿Me lo escribe, por favor?', 'Can you write it down for me, please?'), o('Sí, entiendo. ¡Muchas gracias!', 'Yes, I understand. Thank you very much!'),
@@ -80,23 +80,23 @@ export const CONTENT = {
       ejemplos: ['Perdón, más despacio, por favor.', '¿Me lo puede mostrar en el mapa?'] },
 
     // ── Párrafo 3 · Metro y autobús
-    { parrafo: t('Metro y autobús', 'Metro and bus'), pregunta: t('¿Qué necesita?', 'What do you need?'), modelo: 'Un boleto para ______, por favor.', en: 'A ticket to ______, please.',
+    { clave: t('Ticket', 'Boleto'), parrafo: t('Metro y autobús', 'Metro and bus'), pregunta: t('¿Qué necesita?', 'What do you need?'), modelo: 'Un boleto para ______, por favor.', en: 'A ticket to ______, please.',
       nota: t('«Boleto» en América; «billete» en España. «Ida» es solo ir; «ida y vuelta», ir y volver.', '«Boleto» in Latin America; «billete» in Spain. «Ida» is one way; «ida y vuelta» is return.'),
       opciones: [{ label: t('Boletos', 'Tickets'), items: [
         o('Un boleto, por favor.', 'One ticket, please.'), o('Dos boletos, por favor.', 'Two tickets, please.'), o('Un boleto de ida y vuelta, por favor.', 'A return ticket, please.'),
         o('Una tarjeta para el metro, por favor.', 'A metro card, please.'), o('¿Cuánto cuesta?', 'How much is it?'),
       ] }],
       ejemplos: ['Un boleto para el centro, por favor.', 'Dos billetes de ida y vuelta, por favor.'] },
-    { pregunta: t('Son quince pesos.', 'It is fifteen pesos.'), modelo: '¿Son ______ pesos?', en: 'Is it ______ pesos?',
+    { clave: t('Confirm the price', 'Confirmar el precio'), pregunta: t('Son quince pesos.', 'It is fifteen pesos.'), modelo: '¿Son ______ pesos?', en: 'Is it ______ pesos?',
       contador: { frase: '¿Son {n} pesos?', en: 'Is it {n} pesos?', inicial: 15 },
       ejemplos: ['¿Son quince pesos? Aquí tiene.', '¿Cuánto cuesta el boleto?'] },
-    { pregunta: t('¿Qué línea tomas?', 'Which line are you taking?'), modelo: '¿Qué línea va a ______? ¿Dónde cambio?', en: 'Which line goes to ______? Where do I change?',
+    { clave: t('Line and change', 'Línea y cambio'), pregunta: t('¿Qué línea tomas?', 'Which line are you taking?'), modelo: '¿Qué línea va a ______? ¿Dónde cambio?', en: 'Which line goes to ______? Where do I change?',
       opciones: [{ label: t('Preguntas', 'Questions'), items: [
         o('¿Qué línea va al centro?', 'Which line goes to the centre?'), o('¿Dónde cambio de línea?', 'Where do I change lines?'),
         o('¿En qué dirección?', 'In which direction?'), o('¿Cuántas paradas son?', 'How many stops is it?'), o('¿Este va a la estación?', 'Does this one go to the station?'),
       ] }],
       ejemplos: ['¿Qué línea va al centro?', '¿Cuántas paradas son? ¿Dónde cambio?'] },
-    { pregunta: t('¿Adónde va?', 'Where are you going?'), modelo: 'Voy a ______. ¿Me avisa dónde me bajo?', en: 'I am going to ______. Will you tell me where to get off?',
+    { clave: t('Where to get off', 'Dónde me bajo'), pregunta: t('¿Adónde va?', 'Where are you going?'), modelo: 'Voy a ______. ¿Me avisa dónde me bajo?', en: 'I am going to ______. Will you tell me where to get off?',
       nota: t('En México el autobús es «el camión»; en Argentina, «el colectivo»; en España, «el autobús» o «el bus».', 'In Mexico the bus is «el camión»; in Argentina, «el colectivo»; in Spain, «el autobús» or «el bus».'),
       opciones: [{ label: t('En el autobús', 'On the bus'), items: [
         o('¿Este autobús va al centro?', 'Does this bus go to the centre?'), o('¿Me avisa dónde me bajo, por favor?', 'Will you tell me where to get off, please?'),
@@ -105,30 +105,30 @@ export const CONTENT = {
       ejemplos: ['Voy al museo. ¿Me avisa dónde me bajo?', 'Perdón, ¿es la próxima parada?'] },
 
     // ── Párrafo 4 · Taxi y llegada
-    { parrafo: t('Taxi y llegada', 'Taxi and arrival'), pregunta: t('Buenas, ¿adónde lo llevo?', 'Hi, where can I take you?'), modelo: 'Buenas. A ______, por favor.', en: 'Hi. To ______, please.',
+    { clave: t('Destination', 'Destino'), parrafo: t('Taxi y llegada', 'Taxi and arrival'), pregunta: t('Buenas, ¿adónde lo llevo?', 'Hi, where can I take you?'), modelo: 'Buenas. A ______, por favor.', en: 'Hi. To ______, please.',
       opciones: [{ label: t('En el taxi', 'In the taxi'), items: [
         o('Al aeropuerto, por favor.', 'To the airport, please.'), o('A esta dirección, por favor.', 'To this address, please.'), o('Al hotel Plaza, por favor.', 'To the Plaza hotel, please.'), o('A la estación de autobuses, por favor.', 'To the bus station, please.'),
       ] }],
       ejemplos: ['Buenas. Al aeropuerto, por favor.', 'Buenas. A esta dirección, por favor.'] },
-    { pregunta: t('¿Va con prisa?', 'Are you in a hurry?'), modelo: '¿Cuánto cuesta más o menos? ¿Cuánto se tarda?', en: 'How much is it, roughly? How long does it take?',
+    { clave: t('Price and time', 'Precio y tiempo'), pregunta: t('¿Va con prisa?', 'Are you in a hurry?'), modelo: '¿Cuánto cuesta más o menos? ¿Cuánto se tarda?', en: 'How much is it, roughly? How long does it take?',
       opciones: [{ label: t('Preguntas', 'Questions'), items: [
         o('¿Cuánto cuesta más o menos?', 'How much is it, roughly?'), o('¿Cuánto se tarda?', 'How long does it take?'), o('¿Usa el taxímetro?', 'Do you use the meter?'),
         o('Tengo un poco de prisa.', 'I am in a bit of a hurry.'), o('No tengo prisa.', 'I am not in a hurry.'),
       ] }],
       ejemplos: ['¿Cuánto cuesta más o menos?', 'Tengo un poco de prisa. ¿Cuánto se tarda?'] },
-    { pregunta: t('¿Dónde lo dejo?', 'Where shall I drop you?'), modelo: '¿Me deja ______, por favor?', en: 'Can you drop me ______, please?',
+    { clave: t('Drop me here', 'Bajarme aquí'), pregunta: t('¿Dónde lo dejo?', 'Where shall I drop you?'), modelo: '¿Me deja ______, por favor?', en: 'Can you drop me ______, please?',
       opciones: [{ label: t('Bajarte', 'Getting out'), items: [
         o('¿Me deja aquí, por favor?', 'Can you drop me here, please?'), o('¿Me deja en la esquina, por favor?', 'Can you drop me on the corner, please?'),
         o('¿Me deja en la puerta, por favor?', 'Can you drop me at the door, please?'), o('Pare aquí, por favor.', 'Stop here, please.'),
       ] }],
       ejemplos: ['¿Me deja en la esquina, por favor?', 'Aquí está bien, gracias.'] },
-    { pregunta: t('¿Estás perdido?', 'Are you lost?'), modelo: 'Sí, estoy perdido / perdida. Estoy en ______.', en: 'Yes, I am lost. I am at ______.',
+    { clave: t('I am lost', 'Estoy perdido'), pregunta: t('¿Estás perdido?', 'Are you lost?'), modelo: 'Sí, estoy perdido / perdida. Estoy en ______.', en: 'Yes, I am lost. I am at ______.',
       opciones: [{ label: t('Pedir ayuda', 'Asking for help'), items: [
         o('Estoy perdido.', 'I am lost.', 'Estoy perdida.'), o('¿Dónde estamos?', 'Where are we?'), o('¿Cómo se llama esta calle?', 'What is this street called?'),
         o('¿Me puede llamar un taxi?', 'Can you call me a taxi?'), o('No, gracias. Ya sé dónde estoy.', 'No, thanks. I know where I am now.'),
       ] }],
       ejemplos: ['Sí, estoy perdida. ¿Cómo se llama esta calle?', 'Estoy perdido. ¿Dónde estamos?'] },
-    { pregunta: t('¡Que te vaya bien!', 'All the best!'), modelo: '¡Muchas gracias por todo! ¡Muy amable!', en: 'Thank you very much for everything! Very kind!',
+    { clave: t('Thank you and goodbye', 'Gracias y despedida'), pregunta: t('¡Que te vaya bien!', 'All the best!'), modelo: '¡Muchas gracias por todo! ¡Muy amable!', en: 'Thank you very much for everything! Very kind!',
       ejemplos: ['¡Muchas gracias! ¡Muy amable!', 'Gracias, igualmente. ¡Hasta luego!'] },
   ],
 
