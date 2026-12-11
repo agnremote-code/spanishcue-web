@@ -13,6 +13,8 @@ export const FREE_WALL_EXERCISES = 2;
 export const FREE_WALL_TEXT = 'Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.';
 export const FREE_WALL_PASS_LABEL = 'Pase de un día · $1';
 export const FREE_WALL_PLANS_LABEL = 'Ver planes';
+/** Under the one-click pass button on the wall (2026-12-11): pressing it is the express request for immediate access. */
+export const FREE_WALL_CONSENT = 'Pago único, no se renueva. Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días.';
 
 export type FreeWall = { lessonId: number; keptSteps: number; totalSteps: number; lockedStages: { id: string; label: string; icon: string }[] };
 

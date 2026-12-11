@@ -24,7 +24,7 @@ export default async function InlineProOffer({ topic, locale = "es" }: { topic?:
         : `${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2. Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}: one payment, no renewal.`}</p>
     </div>
     <div className="inline-pro-offer-actions">
-      <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" inlineConsent placement="inline_offer" label={es ? `Abrir todo ${DAY_PASS_HOURS} h por ${dollars(DAY_PASS_CENTS)}` : `Open everything for ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")}`} />
+      <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" inlineConsent placement="inline_offer" label={es ? `Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción` : `Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")} · no subscription`} />
       <Link href="/pricing#anual" data-placement="inline_offer_annual">{es ? `o todo el año por ${usd(annual, "es")} (${usd(Math.round(annual / 12), "es")}/mes) →` : `or the whole year for ${usd(annual, "en")} →`}</Link>
       <small>{es ? "Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días." : "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."}</small>
     </div>

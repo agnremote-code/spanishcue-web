@@ -12,9 +12,9 @@ const bootstrap=new JSDOM('<!doctype html><html><body></body></html>');
 globalThis.window=bootstrap.window;globalThis.document=bootstrap.window.document;
 const {createRoot}=await import('react-dom/client');
 const require=createRequire(import.meta.url);
-await build({entryPoints:['app/grammar-classroom/GrammarPage.tsx'],bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','next/link','next/navigation'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-page.cjs',logLevel:'error'});
+await build({stdin:{contents:"export {default} from './app/grammar-classroom/GrammarPage'; export {LocaleProvider} from './app/i18n/LocaleProvider';",resolveDir:process.cwd(),loader:'tsx'},bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','next/link','next/navigation'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-page.cjs',logLevel:'error'});
 await build({entryPoints:['app/grammar-classroom/live/registry.ts','app/grammar-classroom/live/store.tsx','app/grammar-classroom/live/writing.ts'],bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','three'],loader:{'.css':'empty'},outdir:'node_modules/.cache/grammar-live',logLevel:'error'});
-const Page=require('../node_modules/.cache/grammar-live-page.cjs').default;
+const {default:Page,LocaleProvider}=require('../node_modules/.cache/grammar-live-page.cjs');
 const {getLiveLesson,getLiveLessonInfo,liveLessonIds}=require('../node_modules/.cache/grammar-live/registry.js');
 await build({entryPoints:['app/grammar-classroom/lessons.ts'],bundle:true,platform:'node',format:'cjs',external:['react','react-dom','next/*'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-lessons.cjs',logLevel:'error'});
 const {classroomIds}=require('../node_modules/.cache/grammar-live-lessons.cjs');
@@ -28,7 +28,7 @@ function page(hash=''){
 async function mount(dom=page(),id=230){
   Object.assign(globalThis,{window:dom.window,self:dom.window,document:dom.window.document,HTMLElement:dom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true});
   dom.window.HTMLElement.prototype.scrollIntoView=function(){};dom.window.HTMLMediaElement.prototype.pause=function(){};dom.window.HTMLMediaElement.prototype.load=function(){};dom.window.scrollTo=()=>{};
-  const root=createRoot(document.getElementById('root'));const element=await Page({id});await act(async()=>root.render(element));
+  const root=createRoot(document.getElementById('root'));const element=await Page({id});await act(async()=>root.render(React.createElement(LocaleProvider,{initialLocale:'es'},element)));
   const $=s=>document.querySelector(s);const $$=s=>[...document.querySelectorAll(s)];
   return {dom,$,$$,click:async s=>{const el=typeof s==='string'?$(s):s;assert.ok(el,String(s));await act(async()=>el.click());},
     type:async(s,value)=>{const el=$(s);assert.ok(el,s);const proto=el.tagName==='TEXTAREA'?dom.window.HTMLTextAreaElement.prototype:dom.window.HTMLInputElement.prototype;await act(async()=>{Object.getOwnPropertyDescriptor(proto,'value').set.call(el,value);el.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});},
@@ -287,7 +287,8 @@ test('the A0 first class: bilingual by default, the grandparents story, the real
     await v.click('[data-stage="practicar"]');await v.click('[data-step="1"]');
     const wall=v.$('[data-free-wall]');assert.ok(wall,'the wall closes the free part');
     assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.'));
-    assert.equal(wall.querySelector('a[href="/pase"]').textContent,'Pase de un día · $1');
+    // One-click pass checkout right on the wall (mission «primera venta», 2026-12-11): no hop to /pase.
+    assert.ok(wall.querySelector('.checkout-action'),'the wall sells the pass in one click (the button shows once the checkout status loads)');assert.ok(wall.textContent.includes('Pago único, no se renueva.'));
     assert.equal(wall.querySelector('a[href="/pricing"]').textContent,'Ver planes');
     assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the PRO part');
   }finally{await v.close();}

@@ -16,7 +16,7 @@
     },
     {
       "path": "app/marketing/InlineProOffer.tsx",
-      "text": "Open everything for ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, \"en\")}"
+      "text": "Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, \"en\")} · no subscription"
     },
     {
       "path": "app/marketing/InlineProOffer.tsx",

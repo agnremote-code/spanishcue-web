@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import InlineProOffer from "../marketing/InlineProOffer";
 import Link from "next/link";
 import { Breadcrumbs, CtaBand, Faq, GrowthFooter, GrowthTopbar, JsonLd, LessonGrid, LevelStrip, Section } from "../growth/components";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels } from "../growth/conversation-levels";
@@ -89,6 +90,7 @@ export default function ConversationActivitiesHub() {
               <Link className={styles.secondaryButton} href={CONVERSATION_QUESTIONS_PATH}>Open the question bank</Link>
             </div>
           </section>
+          <InlineProOffer locale="en" />
 
           <Section id="levels" title="Choose the level" intro="Each level page has four complete activities with steps, the language they recycle, teacher tips, sentence frames, common mistakes and the SpanishCue lessons that fit that level.">
             <div className={styles.cardGrid}>
