@@ -206,7 +206,7 @@ export const CONTENT = {
       practica: [
         {
           emoji: '👶',
-          pista: { es: 'Tu amiga va a tener un bebé.', en: 'Your friend is going to have a baby.' },
+          pista: { es: 'Tu amiga está embarazada.', en: 'Your friend is pregnant.' },
           di: { es: '¡No me digas! ¡Qué bien!', en: 'No way! How great!' },
         },
         { emoji: '🏆', pista: { es: 'Tu amigo ganó un premio.', en: 'Your friend won a prize.' }, di: { es: '¡No me digas!', en: 'No way!' } },
@@ -620,16 +620,16 @@ export const CONTENT = {
       modelo: { es: '¿En serio? ¡Qué bien!', en: 'Really? How great!' },
     },
     {
-      es: 'Tu amiga dice: «Perdí el móvil». ¿Qué le dices?',
-      en: 'Your friend says: «I lost my phone». What do you say?',
+      es: 'Tu amiga dice: «Se me rompió el móvil». ¿Qué le dices?',
+      en: 'Your friend says: «My phone broke». What do you say?',
       chunk: '¡Qué ___!',
-      modelo: { es: '¡Qué pena! ¿Dónde?', en: 'What a shame! Where?' },
+      modelo: { es: '¡Qué pena! ¿Y ahora?', en: 'What a shame! What now?' },
     },
     {
       es: 'Cuenta algo sorprendente de tu vida. Tu compañero responde con un chunk.',
       en: 'Tell something surprising about your life. Your partner answers with a chunk.',
       chunk: '¡No me digas!',
-      modelo: { es: '—Corrí una maratón. —¡No me digas!', en: '—I ran a marathon. —No way!' },
+      modelo: { es: '—Hice una maratón. —¡No me digas!', en: '—I did a marathon. —No way!' },
     },
     {
       es: '¿Cuál fue tu última buena noticia?',

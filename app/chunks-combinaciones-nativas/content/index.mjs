@@ -528,8 +528,8 @@ export const CONTENT = {
         },
         {
           emoji: '🥳',
-          pista: { es: 'El año pasado llegaste a los 40.', en: 'Last year you reached 40.' },
-          di: { es: 'El año pasado cumplí cuarenta.', en: 'Last year I turned forty.' },
+          pista: { es: 'El año pasado tu hermano llegó a los 40.', en: 'Last year your brother reached 40.' },
+          di: { es: 'El año pasado mi hermano cumplió cuarenta.', en: 'Last year my brother turned forty.' },
         },
       ],
       pregunta: {

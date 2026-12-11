@@ -638,9 +638,9 @@ export const CONTENT = {
         { quien: 'Camarero', es: 'Claro. ¿Y para comer?', en: 'Sure. And to eat?' },
         { quien: 'Clienta', es: '[[Quiero]] un cruasán.', en: 'I’d like a croissant.' },
         { quien: 'Camarero', es: 'Lo siento, no hay cruasanes.', en: 'Sorry, there are no croissants.' },
-        { quien: 'Clienta', es: '[[¿Tiene]] pan con tomate?', en: 'Do you have bread with tomato?' },
+        { quien: 'Clienta', es: '[[¿Tiene]] tostadas?', en: 'Do you have toast?' },
         { quien: 'Camarero', es: 'Sí, claro.', en: 'Yes, of course.' },
-        { quien: 'Clienta', es: 'Perfecto. [[Para mí,]] pan con tomate.', en: 'Perfect. For me, bread with tomato.' },
+        { quien: 'Clienta', es: 'Perfecto. [[Para mí,]] tostadas con queso.', en: 'Perfect. For me, toast with cheese.' },
       ],
     },
     {
