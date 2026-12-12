@@ -2948,7 +2948,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "El botón de imprimir de esta página genera el PDF con las ocho actividades. Para el resto de la semana de vuelta, las [preguntas de conversación por nivel](/material-ele/preguntas-de-conversacion) y los [juegos para clase de español](/material-ele/juegos-para-clase-de-espanol) dan para varias sesiones sin preparar nada." },
           { type: "p", text: "Si los alumnos llegan con propósitos para el año, enlaza con las [actividades de propósitos de año nuevo](/material-ele/guia/propositos-de-ano-nuevo-actividades-ele)." },
-          { type: "p", text: "Si quieres una clase entera en pantalla, el mundo 3D [Nochebuena en la Calle de la Estrella](/recursos/actividad-de-conversacion-a0-c2-nochebuena-en-la-calle-de-la-estrella) tiene una escena de Reyes Magos contra Papá Noel y casas que celebran como en España, México, Puerto Rico y otros países. Sirve de A0 a C2 para comparar quién trae los regalos en cada casa. Es una clase PRO; las actividades de esta página son gratis." },
+          { type: "p", text: "Si quieres una clase entera en pantalla, el mundo 3D [Nochebuena en la Calle de la Estrella](/recursos/actividad-de-conversacion-a0-c2-nochebuena-en-la-calle-de-la-estrella) tiene una escena de Reyes Magos contra Papá Noel y casas que celebran como en España, México, Puerto Rico y otros países. Sirve para todos los niveles, de principiante a C2, para comparar quién trae los regalos en cada casa. Es una clase PRO; las actividades de esta página son gratis." },
         ],
       },
     ],
