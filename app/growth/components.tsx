@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { SpanishCueFooter } from "../SpanishCueBrand";
 import EmailGiftPopup from "../newsletter/EmailGiftPopup";
+import EndProOffer from "../marketing/EndProOffer";
 import { promoWeekActive } from "../promo-config";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels, type ConversationLevel } from "./conversation-levels";
 import type { LessonCardData } from "./lessons";
@@ -142,6 +143,8 @@ export function Faq({ items }: { items: { question: string; answer: string }[] }
 export function GrowthFooter({ emailGift = true }: { emailGift?: boolean } = {}) {
   return (
     <div className={styles.footerWrap}>
+      {/* Owner 2026-12-12: a strong «Desbloquear» close at the bottom of every teacher page (hidden for PRO by CSS). */}
+      <EndProOffer />
       <SpanishCueFooter />
       {emailGift && <EmailGiftPopup />}
     </div>
