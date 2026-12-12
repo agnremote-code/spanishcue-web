@@ -104,6 +104,7 @@ export function llmsTxt(): string {
     link("SpanishCue pricing (English)", "/spanishcue-pricing", "prices in US dollars: free plan without card, PRO monthly and yearly, cost per lesson, 30-day guarantee"),
     link("SpanishCue reviews", "/spanishcue-reviews", "all public Preply reviews, unedited, from students Ale taught with the SpanishCue lessons (learners, not teachers reviewing the platform)"),
     link("Material ELE para profesores de Preply e italki", "/material-ele-para-profesores-de-preply-e-italki", "clases listas para compartir pantalla en Preply, italki o Zoom, opciones, precios y plan gratis"),
+    link("Material ELE para adultos y empresas", "/material-ele-para-adultos-y-empresas", "clases de español para alumnos adultos y equipos de empresa: español profesional en 3D, conversación, precios y plan Centro"),
     link("Spanish conversation questions with sample answers", "/spanish-conversation-questions", "Spanish prompts and answers from A1 to C2, with English translations of the questions"),
     link("Autoestudio de español", "/autoestudio", "curso por nivel y por semana para practicar entre clases"),
     link("Sobre SpanishCue y su método", "/about", "metodología, MCER y PCIC (en inglés)"),

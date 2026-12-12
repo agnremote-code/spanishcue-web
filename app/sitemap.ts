@@ -69,6 +69,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/spanishcue-pricing", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue-reviews", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/material-ele-para-profesores-de-preply-e-italki", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/material-ele-para-adultos-y-empresas", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-12" },
   { path: "/lp/spanish-teacher-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: "/lp/online-spanish-teaching-resources", priority: 0.95, changeFrequency: "weekly" },
   { path: CONVERSATION_HUB_PATH, priority: 0.9, changeFrequency: "weekly" },
