@@ -1,0 +1,1546 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Lo que nadie te enseña (603).",
+  "additions": [
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What nobody teaches you is only the starting point: learning on your own, your name, drinks, numbers, days and your bag. Roll the dice and talk about your life."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Learning on your own"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What can you do that nobody taught you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which cooking trick do you discover on your own?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which video channel teaches you useful things?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What do you learn from a child?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Who teaches you to use a new phone?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I learn on my own to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I want to learn…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "… teaches me."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Your name"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What does your name mean?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What nice name does your grandmother have?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What nickname do you have in your family?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What name do you give your car or bike?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which name can't you pronounce well?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "My name was chosen by…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "My friends call me…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I like the name…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Drinks"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What do you drink when you wake up?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which drink do you associate with a party?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which drink do you never have?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which drink reminds you of your childhood?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which drink do you make for your guests?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "When it is hot I drink…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "In winter I prefer…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "In my country people drink…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "The numbers in your life"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which number seems pretty to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "How many friends do you invite to your birthday?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "How many birthdays do you know by heart?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "How many minutes do you walk to work?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "How many books are there in your home?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "My number is…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "My day starts at…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "… live with me."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "The days of the week"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which day of the week do you do the laundry?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which day of the week do you call your parents?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which day of the week do you go for a walk?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which day of the week do you cook for others?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which day of the week do you watch a film?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "On Mondays…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "On Friday nights…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Your bag"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What never leaves your backpack?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What strange thing do you carry in your bag?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which book do you have in your bag now?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "Which thing in your backpack was a gift from someone?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "What do you carry in your bag for a long day?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I always carry…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "I often forget…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a0.mjs",
+      "text": "In my pockets there is…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Six everyday topics: what you learned at home, markets, plants, childhood toys, letters and sweets. Roll the dice and tell."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What you learned at home"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What household thing did your mother teach you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which rule from your home do you still follow?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which dish did you learn to make by watching your family?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which piece of advice from your father do you remember?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What were you not taught at home?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "My mother taught me to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "At home the rule was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Nobody taught me to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Markets and shops"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which market stall do you visit first?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which market seller do you really like?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which shopkeeper do you know by name?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What is a typical market like in your country?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which day do you do the big shopping?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "At the market I buy…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I like the shop of…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I know…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Plants"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which plant always dies in your home?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Who looks after the plants in your family?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which flower do you buy for a birthday?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which plant do you give to a friend?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which fruit would you like to grow?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "At home there are…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "The plants are looked after by…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I would like to grow…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Childhood toys"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What was your favourite toy as a child?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Who gave you your first important toy?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What did you play with in the street?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which childhood toy would you give a child today?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which toy of today seems very strange to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "My favourite toy was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I still keep…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "In the street I played with…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Letters and postcards"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which love letter or friendship letter do you remember?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "What nice postcard did you ever receive?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Who do you send a postcard to from the beach?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Where do you keep important letters?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which birthday card do you not forget?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "My last letter was for…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I would write to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I keep letters in…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Sweets"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which sweet does your grandmother make for you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which dessert does your family make at Christmas?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which sweet from your country has honey or dulce de leche?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which sweet from another country do you want to try?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "Which sweet seems too sweet to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "As a child I ate…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a1.mjs",
+      "text": "I don't like … at all."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Six topics to share experiences: mistakes that teach, learning to drive, teachers, paperwork, compliments and asking for help."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Mistakes that teach"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What small mistake taught you something important?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What lesson did you learn late, when it was already a bit late?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What mistake do you repeat even though you know it is wrong?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "How do you react when someone corrects you in front of others?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which mistake of someone else helped you not to get it wrong?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "A mistake that taught me a lot…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "I still repeat…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "When people correct me…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Learning to drive"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Who taught you to drive or to ride a bike?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What was your first day behind the wheel like?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What makes you most nervous when you drive or travel by car?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "At what age should young people drive?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "How do you get around when you don't have a car?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "… taught me to drive."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "My first day was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "… makes me nervous."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Teachers"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which school teacher made you laugh a lot?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What made your best teacher special?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which teacher was very strict at your school?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What did you learn from a teacher outside class?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What quality does a good teacher need today?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "I remember…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "They were special because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "A good teacher needs…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Paperwork"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which piece of paperwork seems the most boring in the world to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Who helps you with difficult paperwork?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What do you do while you wait in a public office?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which paperwork did you do on your own for the first time?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which important document do you keep in a secret place?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "The most boring paperwork is…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "… helps me."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "While I wait…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Compliments"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which compliment did you receive that you don't forget?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "How do you respond when someone says something nice to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Who do you give compliments to easily?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which compliment seems false or strange to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Which part of you would you like people to notice more?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Once someone told me…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "When someone says something nice to me…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "I would like people to notice…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Asking for help"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Why do some people never ask anyone for help?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What big favour did you ask a neighbour?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What small help from a stranger do you remember?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What help were you given without asking for it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "What do you do when a friend won't accept your help?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "I find it hard to ask for help because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "First I call…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/a2.mjs",
+      "text": "Once a stranger…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Six topics to give opinions and share experiences: becoming an adult, saying no, looking after your body, break-ups, manners and advice."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Becoming an adult"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which adult responsibility took you by surprise?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "At what moment did you feel you were really an adult?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which grown-up thing still seems difficult to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What do you miss about when others decided for you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What would you explain to someone who has just turned eighteen?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Nobody explained to me that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "You feel like an adult when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Saying no"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Who do you find it almost impossible to refuse?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which commitment did you accept just to avoid looking bad?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "How do you say no without feeling guilty?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What changed in your life when you learned to set limits?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which no that someone told you ended up being a favour?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I find it hard to say no to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I accepted so as not to look bad…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Since I set limits…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Looking after your body"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which signal from your body have you learned to listen to over the years?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which healthy habit did you start late and wish you had started earlier?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "How has your relationship with your body changed since adolescence?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What do you do when stress shows in your body?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which health tip from your grandparents still works?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "My body warns me when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I wish I had started earlier to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "When I'm stressed…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Break-ups"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What do you learn from a break-up that you can't learn any other way?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "How do you get over the end of a long friendship?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What really helps someone with a broken heart?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What do you prefer after a break-up: cutting ties completely or staying friends?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which song or film do you associate with a difficult ending?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "From a break-up you learn…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "What helps most is…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Manners"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which rule of good manners seems old-fashioned to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which lack of manners bothers you a lot?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which polite custom from another country surprised you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "How would you teach manners to a child without lecturing?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which kind gesture from a stranger made your day?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "… seems old-fashioned to me."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "It really bothers me when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I was surprised that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Advice"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which advice did you get that you didn't understand at first?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which trusted person do you consult before an important decision?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which advice do you repeat to others but find hard to apply yourself?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "When is it better to listen than to give advice?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "Which famous piece of advice seems completely wrong to you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "At first I didn't understand…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "I ask … for advice."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b1.mjs",
+      "text": "It is better to listen when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Six topics to debate and nuance: what school doesn't teach, patience, prejudice, trends, family expectations and merit."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What school doesn't teach"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which practical subject should exist in every school and is never taught?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What did you learn outside the classroom that has served you more than any exam?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "To what extent does school prepare you for real life and not only for university?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which emotional skill would have saved you trouble if you had learned it young?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Who should teach how to manage money: the family or the education system?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "There should be a subject on…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Outside the classroom you learn…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Knowing … would have saved me trouble."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Patience"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "In which situations do you lose patience faster than you would like?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Is patience a natural talent or a muscle you train?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which project of yours only worked out because you waited for the right moment?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "How does the immediacy of the internet affect our ability to wait?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Where is the line between being patient and settling for little?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I lose patience when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Waiting helped me to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "The line lies in…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Prejudice"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What prejudice did you have about someone that collapsed when you really got to know them?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What prejudice do people of your age or profession suffer?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which prejudice of your own did you discover recently, and how did you notice it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What role do humour and jokes play in keeping stereotypes alive?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which travel experience forced you to revise a fixed idea about another country?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I had a prejudice about…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "It's hard to recognise because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I had to revise the idea that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Trends"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which trend did you follow enthusiastically that embarrasses you today?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Why do some trends come back every twenty years?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "To what extent do we choose our style or is it chosen for us?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which current trend do you think won't age well?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "How do trends influence ideas and words, not just clothes?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I'm embarrassed to have followed…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Trends come back because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "… won't age well."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Family expectations"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What did your family expect of you that never came true?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "How do you negotiate between what you want and what your parents expect?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which family expectation did you inherit without realising?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What pressure do young people feel today that your parents didn't?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "When did you stop living to please others, if you ever did?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "My family expected me to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I negotiated it like this…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Today young people feel…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Luck or effort"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What percentage of your current life do you put down to luck and what to effort?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Why do successful people tend to forget the role of luck?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "Which opportunity came to you by chance and changed everything?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "To what extent does the place where you were born decide your future?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "What do you think of the saying «where there's a will, there's a way»?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "I'd say … per cent is luck…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "By chance…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/b2.mjs",
+      "text": "That saying seems … to me."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Six topics to argue with nuance: learning to lose, authority, vulnerability, scientific doubt, the power of words and what we inherit."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Learning to lose"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which defeat taught you more about yourself than any victory you remember?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Why do you think so many countries hide failure instead of talking about it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What is the difference between knowing how to lose and giving up too soon?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "How should a parent teach a child to lose without killing the desire to compete?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which timely withdrawal now seems one of your best decisions?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "That defeat taught me that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Knowing how to lose is not the same as…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Quitting in time was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Authority"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What does a person have to do for you to respect their authority without questioning it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "How has the authority of doctors, teachers and parents changed in recent decades?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "When does disobeying an unjust rule become a moral obligation?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which boss or figure of power taught you how you never want to lead?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What weighs more in authority: what you earn or what the position gives you?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "I respect the authority of someone who…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Disobeying is legitimate when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "A bad example of leadership was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Vulnerability"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "With whom do you allow yourself to look fragile without fear of being judged?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Why is showing weakness still considered a risk at work?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which confession of yours strengthened a relationship instead of weakening it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Where does emotional honesty end and oversharing online begin?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What emotional education did the men in your family receive, and what did it cost?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "I let myself look fragile with…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Telling it brought us closer because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "The cost was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Scientific doubt"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which idea you took for granted turned out to be a myth when you looked into it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Why do so many people distrust experts today even though they live better thanks to them?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "How do you tell a reliable source when two studies say opposite things?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What place should intuition have compared with data when making decisions?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which unanswered scientific question would you like to see solved in your lifetime?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "I took it for granted that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "We distrust because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "For me, intuition…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "The power of words"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which sentence you were told as a child still echoes in your head?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "To what extent does the language you speak shape the way you think?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which word in your language has no translation and explains something about your culture?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "How does a public debate change when someone chooses a new name for a problem?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which words should stop being used, and which should we never lose?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "… still echoes."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "In my language there is the word…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "We should stop saying…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What we inherit"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which character trait did you inherit that you fight not to repeat?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which invisible inheritance, like a fear or a value, did you receive from your grandparents?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What responsibility do we have for the historical mistakes of earlier generations?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "Which inherited object do you keep even though it is neither pretty nor useful?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "What would you like to leave as a legacy that isn't money or property?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "I inherited…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "From my grandparents I got…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c1.mjs",
+      "text": "I would like to leave…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Six topics to think out loud: whether wisdom can be taught, irony, silence, justice, loyalty and the idea of progress."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Can wisdom be taught?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What distinguishes a wise person from one who is simply cultured or well informed?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which lessons do you think are only learned through suffering, or do we romanticise pain as a teacher?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What wisdom of older people is disappearing without anyone collecting it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Why does the most sensible advice usually come just when we aren't ready to hear it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which truth about life did you sense when young that only now you could put into words?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Wisdom doesn't consist in…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "I suspect we romanticise…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Today I could put it like this…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Irony"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "When is irony a form of intelligence, and when is it a shield to avoid commitment?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What is lost in a conversation when everything is said half-seriously and with ironic distance?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Why does irony travel so badly between cultures and even between generations?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which twist of fate in your own life still seems worthy of a novel?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Can a society saturated with sarcasm take its own problems seriously?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Irony helps me to…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Between cultures it gets lost because…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "A twist of fate was…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Silence"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which awkward silence have you learned to hold instead of filling it with words?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "In what circumstances does keeping silent make you complicit in what is happening?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What place does silence have in a life full of notifications, noise and screens?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which important things in your family were passed on precisely through what was never said?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Why do some cultures value silence in a conversation while others experience it as a failure?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Holding a silence helps when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Keeping quiet is complicity if…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "In my family it was never said…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Justice"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which injustice did you witness as a child that still shapes the way you see the world?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What should weigh more in a sentence: making amends to the victim or transforming the offender?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "To what extent have the legal and the just drifted apart in the world we live in?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "How does it affect coexistence when people feel that justice is slow or selective?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What would a fair society be for you, beyond the laws it has written down?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "As a child I saw that…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "… should weigh more."
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "A fair society would be…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Loyalty"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "How far does your loyalty go with a friend who has done something you disapprove of?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Does it make sense to talk about loyalty to a company in such a changing job market?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which conflict between loyalty and honesty did you have to live through, and how did you resolve it?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Why does betrayal by someone close hurt more than any attack by an enemy?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which inherited loyalties, to a club, a party or a homeland, did you decide to break?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "My loyalty goes as far as…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Honesty won when…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Some loyalties are worth breaking, like…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "The idea of progress"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "In what ways do you think we live better than our grandparents, and in which clearly worse?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What relationship do you see between technical and moral progress: do they go together or in opposite directions?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Which advance celebrated today could be seen as a mistake a hundred years from now?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "Who decides what counts as progress when countries' interests clash?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "What would you give up having if it guaranteed a more liveable world for your grandchildren?"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "We live better in…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "A hundred years from now…"
+    },
+    {
+      "path": "app/lo-que-nadie-te-ensena/content/c2.mjs",
+      "text": "I'd be willing to give up…"
+    }
+  ]
+}
