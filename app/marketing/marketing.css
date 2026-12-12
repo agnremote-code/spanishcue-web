@@ -62,3 +62,27 @@ body.has-free-bar .inline-pro-offer{display:flex;align-items:center;justify-cont
 .inline-pro-offer-actions small{color:#5d6b85;font-size:11px;line-height:1.4}
 @media(max-width:760px){body.has-free-bar .inline-pro-offer{flex-direction:column;align-items:stretch}.inline-pro-offer-actions{flex:auto;max-width:none}}
 @media print{.inline-pro-offer{display:none!important}}
+/* Owner 2026-12-12: closing «Desbloquear» offer at the bottom of every teacher page (EndProOffer). Red = the one high-contrast colour on the site's blue/white. */
+.end-pro-offer{display:none}
+body.has-free-bar .end-pro-offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);grid-template-areas:"eyebrow actions" "title actions" "list actions";column-gap:32px;align-items:start;max-width:1120px;margin:40px auto 28px;padding:30px 32px;border-radius:22px;background:linear-gradient(135deg,#0b1f45 0%,#142f66 100%);color:#fff;box-shadow:0 24px 60px -30px #0b1f45cc}
+html[lang="en"] body.has-free-bar .end-pro-offer-es,html:not([lang="en"]) body.has-free-bar .end-pro-offer-en{display:none}
+.end-pro-offer-eyebrow{grid-area:eyebrow;margin:0 0 8px;color:#ffd166;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.end-pro-offer h2{grid-area:title;margin:0 0 14px;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:#fff}
+.end-pro-offer ul{grid-area:list;margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.end-pro-offer li{position:relative;padding-left:26px;font-size:16px;line-height:1.45;color:#dbe6ff}
+.end-pro-offer li::before{content:"✓";position:absolute;left:0;top:0;color:#4ade80;font-weight:900}
+.end-pro-offer-actions{grid-area:actions;display:grid;gap:10px;align-self:center;text-align:center}
+.end-pro-offer-actions .checkout-action{margin:0}
+.end-pro-offer-actions .checkout-plan-button{width:100%;min-height:60px;border:0;border-radius:14px;background:#e11d2e;color:#fff;font:inherit;font-size:18px;font-weight:900;cursor:pointer;box-shadow:0 14px 30px -12px #e11d2ecc;transition:transform .15s,background .15s}
+.end-pro-offer-actions .checkout-plan-button:hover{background:#c8101f;transform:translateY(-1px)}
+.end-pro-offer-actions .checkout-plan-button:disabled{opacity:.75;cursor:default;transform:none}
+.end-pro-offer-actions .checkout-plan-trust,.end-pro-offer-actions .checkout-plan-after,.end-pro-offer-actions .checkout-plan-founder{margin:0;color:#dbe6ff;font-size:13px;line-height:1.4}
+.end-pro-offer-actions .checkout-plan-trust{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font-weight:700;color:#fff}
+.end-pro-offer-actions .checkout-plan-founder{color:#ffd166;font-weight:700}
+.end-pro-offer-actions .checkout-plan-paypal{border:0;background:none;color:#bcd0ff;text-decoration:underline;font:inherit;font-size:13px;cursor:pointer}
+.end-pro-offer-actions small{color:#a9b8d8;font-size:11px;line-height:1.4}
+.end-pro-offer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:2px 0 0}
+.end-pro-offer-links a{color:#fff;font-size:14px;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:820px){body.has-free-bar .end-pro-offer{grid-template-columns:1fr;grid-template-areas:"eyebrow" "title" "list" "actions";row-gap:0;margin:28px 0 20px;padding:24px 18px}.end-pro-offer-actions{margin-top:18px}}
+@media print{.end-pro-offer{display:none!important}}
+.mk-free-version a.mk-free-version-catalog{margin-left:10px;padding:0;border-radius:0;background:none;color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}.mk-free-version a.mk-free-version-catalog:hover,.mk-free-version a.mk-free-version-catalog:focus-visible{background:none;color:#ffd75e}@media(max-width:430px){.mk-free-version a.mk-free-version-catalog{display:none}}
