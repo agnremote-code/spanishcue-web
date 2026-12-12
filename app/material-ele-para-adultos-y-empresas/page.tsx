@@ -34,16 +34,16 @@ const needs = [
 const classes: { href: string; name: string; what: string }[] = [
   { href: "/hr-crisis", name: "HR Crisis: la empresa es un caos", what: "una oficina en 3D para español profesional, de A1 a C1: entrevistas de trabajo, quejas, nóminas con errores, reestructuración y una reunión con la dirección." },
   { href: "/vuelo-cancelado", name: "Vuelo cancelado", what: "reclamar, negociar y resolver un viaje de trabajo que sale mal." },
-  { href: "/el-restaurante-imposible", name: "El restaurante imposible", what: "conversación de A0 a C2 sobre la comida y la mesa: costumbres, precios, recuerdos, redes y cultura, un tema que todo adulto tiene para contar." },
+  { href: "/el-restaurante-imposible", name: "El restaurante imposible", what: "conversación para todos los niveles sobre la comida y la mesa: costumbres, precios, recuerdos, redes y cultura, un tema que todo adulto tiene para contar." },
   { href: "/la-entrevista-que-no-salio-al-aire", name: "La entrevista que no salió al aire", what: "comprensión auditiva C1 en una sala de edición: detectar evasivas, ironía y cambios de registro en una entrevista, y defender cómo se publica." },
-  { href: "/el-dia-que-todo-salio-mal", name: "El día que todo salió mal", what: "conversación de A0 a C2 sobre anécdotas, errores y cómo se resuelven los problemas, con preguntas para adultos." },
+  { href: "/el-dia-que-todo-salio-mal", name: "El día que todo salió mal", what: "conversación para todos los niveles sobre anécdotas, errores y cómo se resuelven los problemas, con preguntas para adultos." },
 ];
 
 function buildFaq(monthly: string, annual: string, centro: string) {
   return [
     { question: "¿Qué material uso para dar clases de español a adultos y empresas?", answer: `Material pensado para adultos, con situaciones de trabajo y mucha conversación, que se pueda dar sin preparar. SpanishCue tiene ${SITE_CLASS_COUNT} clases interactivas de A1 a C2 que se abren en el navegador y se comparten por pantalla o en el proyector: gramática con práctica que se corrige sola, conversación sobre la vida adulta y mundos 3D como una oficina para español profesional. PRO cuesta ${monthly} al mes o ${annual} al año, y para equipos hay un plan Centro de ${centro} al año.` },
     { question: "¿Sirve para clases de español en empresas?", answer: "Sí. Las clases funcionan en Zoom, Teams, Meet o en una sala con proyector, y el mundo 3D HR Crisis trabaja español profesional: entrevistas, quejas, nóminas, reuniones y decisiones con la dirección, de A1 a C1." },
-    { question: "¿Hay material para alumnos adultos principiantes?", answer: "Sí. Hay clases desde A0 y A1, con el inglés debajo del español en las de conversación para principiantes, y la gramática empieza por lo básico con ejemplos de la vida adulta." },
+    { question: "¿Hay material para alumnos adultos principiantes?", answer: "Sí. Hay clases desde el nivel principiante, con el inglés debajo del español en las de conversación para principiantes, y la gramática empieza por lo básico con ejemplos de la vida adulta." },
     { question: "¿Qué plan conviene a una academia o a un equipo de profesores?", answer: `El plan Centro cuesta ${centro} al año e incluye hasta ${CENTRO_TEACHERS} docentes y ${CENTRO_STUDENTS} alumnos. Un profesor solo usa PRO, mensual o anual.` },
     { question: "¿Quién hace las clases?", answer: "Ale, profesor de español con más de diez años de experiencia en clases particulares, con referencia al MCER y al PCIC." },
   ];
