@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,568
+Es posible que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,618 --> 00:00:08,902
+Es posible que mañana llueva.
+
+3
+00:00:09,818 --> 00:00:14,006
+Es posible que tengas razón.
+
+4
+00:00:15,018 --> 00:00:18,390
+Es posible que el tren ___ tarde.
+¿Cuál es?
+
+5
+00:00:19,468 --> 00:00:23,368
+Es posible que el tren llegue tarde.
+
+6
+00:00:23,418 --> 00:00:27,068
+Practica gratis en SpanishCue.

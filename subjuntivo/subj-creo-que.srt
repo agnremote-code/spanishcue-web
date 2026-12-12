@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,280
+Creo que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,330 --> 00:00:08,182
+Creo que tienes razón.
+
+3
+00:00:09,530 --> 00:00:13,478
+Creo que mañana lloverá.
+
+4
+00:00:14,730 --> 00:00:18,102
+Pienso que ese libro ___ muy bueno.
+¿Cuál es?
+
+5
+00:00:19,180 --> 00:00:23,080
+Pienso que ese libro es muy bueno.
+
+6
+00:00:23,130 --> 00:00:26,780
+Practica gratis en SpanishCue.

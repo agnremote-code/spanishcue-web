@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,304
+Quiero que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,354 --> 00:00:08,542
+Quiero que tú vengas a la fiesta.
+
+3
+00:00:09,554 --> 00:00:14,534
+Mis padres quieren que yo estudie medicina.
+
+4
+00:00:14,754 --> 00:00:18,126
+La profesora quiere que nosotros ___ más en clase.
+¿Cuál es?
+
+5
+00:00:19,204 --> 00:00:23,710
+La profesora quiere que nosotros hablemos más en clase.
+
+6
+00:00:23,760 --> 00:00:27,410
+Practica gratis en SpanishCue.

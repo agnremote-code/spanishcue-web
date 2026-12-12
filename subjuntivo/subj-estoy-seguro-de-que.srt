@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,808
+Estoy seguro de que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,858 --> 00:00:09,190
+Estoy seguro de que saldrá bien.
+
+3
+00:00:10,058 --> 00:00:13,958
+Sé que trabajas mucho.
+
+4
+00:00:15,258 --> 00:00:18,630
+Estamos seguros de que ella ___ la verdad.
+¿Cuál es?
+
+5
+00:00:19,708 --> 00:00:23,608
+Estamos seguros de que ella dice la verdad.
+
+6
+00:00:23,658 --> 00:00:27,308
+Practica gratis en SpanishCue.

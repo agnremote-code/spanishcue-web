@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,424
+Espero que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,474 --> 00:00:08,854
+Espero que te guste el regalo.
+
+3
+00:00:09,674 --> 00:00:14,414
+Espero que pases un buen fin de semana.
+
+4
+00:00:14,874 --> 00:00:18,246
+Esperamos que el tren no ___ retraso.
+¿Cuál es?
+
+5
+00:00:19,324 --> 00:00:23,224
+Esperamos que el tren no tenga retraso.
+
+6
+00:00:23,274 --> 00:00:26,924
+Practica gratis en SpanishCue.

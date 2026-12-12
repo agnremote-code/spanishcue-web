@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,040
+Ojalá: ¿indicativo o subjuntivo?
+
+2
+00:00:04,090 --> 00:00:08,230
+Ojalá mañana haga sol.
+
+3
+00:00:09,290 --> 00:00:13,838
+Ojalá podamos aprobar el examen.
+
+4
+00:00:14,490 --> 00:00:17,862
+Ojalá mi hermano ___ trabajo pronto.
+¿Cuál es?
+
+5
+00:00:18,940 --> 00:00:22,840
+Ojalá mi hermano encuentre trabajo pronto.
+
+6
+00:00:22,890 --> 00:00:26,540
+Practica gratis en SpanishCue.
