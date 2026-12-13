@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale 2026-12-12: «necesito mas cta… toda pagina… links que los lleven a ver la home y también abajo a comprar desbloquear». This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "text": "See all ${SITE_CLASS_COUNT} lessons"
+    }
+  ]
+}

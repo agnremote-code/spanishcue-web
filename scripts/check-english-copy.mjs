@@ -107,6 +107,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/habla-ya-claves-english-additions-20261211.json',
   'docs/audits/habla-ya-restaurante-pasos-english-additions-20261211.json',
   'docs/audits/oferta-inline-english-additions-20261211.json',
+  'docs/audits/cta-compra-english-additions-20261212.json',
   'docs/audits/habla-ya-presentarte-calendario-english-additions-20261211.json',
   'docs/audits/precios-checkout-un-clic-english-additions-20261211.json',
   'docs/audits/formula60-dia1-english-additions-20261210.json',

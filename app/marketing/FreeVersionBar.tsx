@@ -1,5 +1,5 @@
 'use client';
-import { annualCentsAt, founderClosesLabel, founderPriceOpen, usd } from "../site-facts";
+import { SITE_CLASS_COUNT, annualCentsAt, founderClosesLabel, founderPriceOpen, usd } from "../site-facts";
 import Link from 'next/link';
 import {useI18n} from '../i18n/LocaleProvider';
 import {trackMarketingEvent} from './analytics';
@@ -18,7 +18,7 @@ export default function FreeVersionBar(){
   ?(founder?` · Precio fundador hasta el ${founderClosesLabel()}.`:' · Prueba las clases marcadas FREE.')
   :(founder?' · Founder price until Dec 15.':' · Try the lessons marked FREE.');
  return <aside className="mk-free-version" aria-label={es?'Versión gratis de SpanishCue':'SpanishCue free version'}>
-  <p><b>{es?'Versión gratis':'Free version'}</b><span>{lead}</span></p>
+  <p><b>{es?'Versión gratis':'Free version'}</b><span>{lead}</span>{/* Owner 2026-12-12: a link to see what PRO opens (the home catalog) right at the top. */}<Link className="mk-free-version-catalog" href="/" onClick={()=>trackMarketingEvent('cta_click',{cta_type:'view',placement:'free_version_bar_catalog',destination:'/'})}>{es?`Ver las ${SITE_CLASS_COUNT} clases`:`See all ${SITE_CLASS_COUNT} lessons`}</Link></p>
   <Link href="/pricing" onClick={()=>trackMarketingEvent('cta_click',{cta_type:'buy',placement:'free_version_bar',destination:'/pricing'})}>{es?`Todo por ${usd(annual, "es")}/año (${usd(perMonth, "es")}/mes) →`:`Everything for ${usd(annual, "en")}/year (${usd(perMonth, "en")}/mo) →`}</Link>
  </aside>;
 }
