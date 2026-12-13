@@ -27,7 +27,7 @@ test('all former A0 lessons are A1 without A0 metadata', () => {
   }
   for (const lesson of lessons) {
     assert.ok(publicLevels.includes(lesson.level), `lesson ${lesson.id} has level ${lesson.level}`);
-    assert.equal(Boolean(lesson.levels?.includes('A0')), [24,25,29,30,32,33,36,210,223,226,227,228,229,236,237,238,240,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,259,260,261,264,263,286,287,288,289,290,291,292,293,294,295,296,297,301,302,603,216,11,17,600,601,602].includes(lesson.id), `lesson ${lesson.id}: A0 only when authored`);
+    assert.equal(Boolean(lesson.levels?.includes('A0')), [24,25,29,30,32,33,36,210,223,226,227,228,229,236,237,238,240,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,259,260,261,264,263,286,287,288,289,290,291,292,293,294,295,296,297,301,302,604,216,11,17,600,601,602].includes(lesson.id), `lesson ${lesson.id}: A0 only when authored`);
   }
 });
 
