@@ -5,6 +5,7 @@ import type { GuiaPage } from "./guias";
 import type { Plantilla } from "./plantillas";
 import type { TemaLevelPage, TemaPage } from "./temas";
 import { SITE_ORIGIN } from "../seo";
+import freeAudioClips from "./audios-gratis.json";
 
 /**
  * Extractability (owner plan «máxima citabilidad», phase 2, 2026-12-02). Two pieces per resource and topic page:
@@ -120,6 +121,13 @@ export function temaExtractable(page: TemaPage): Extractable {
 
 export function temaLevelExtractable(page: TemaLevelPage): Extractable {
   const free = page.freeCount ? ` ${page.freeCount === 1 ? "Una es gratis" : `${page.freeCount} son gratis`}.` : "";
+  // GEO nocturno 2026-12-13 (consulta 14/14c «actividades de comprensión auditiva A2»): on listening
+  // pages that have free clips, the answer names them first, because they open with no account.
+  const audios = page.tema.slug === "comprension-auditiva" ? freeAudioClips.filter((clip) => clip.level === page.level).length : 0;
+  if (audios) return {
+    answer: shortAnswer(`Comprensión auditiva ${page.level}: ${plural(audios, "audio gratis", "audios gratis")} sin registro, con preguntas, respuestas y transcripción, y ${plural(page.lessonIds.length, "clase interactiva", "clases interactivas")} con voces de distintos países para compartir en pantalla.`),
+    listo: topicListo(page.warmups, page.goals, page.speaking, page.name),
+  };
   return {
     answer: shortAnswer(`${page.name} en ${page.level}: ${plural(page.lessonIds.length, "clase interactiva", "clases interactivas")} escritas para ${page.level}, con teoría, práctica con corrección y conversación.${free}`),
     listo: topicListo(page.warmups, page.goals, page.speaking, page.name),
