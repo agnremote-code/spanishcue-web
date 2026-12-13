@@ -103,8 +103,8 @@ export const descargas: Descarga[] = [
     keywords: ["material ELE navidad", "material ELE de Navidad PDF", "actividades de Navidad para clase de español A1 B2"],
     related: [
       { href: "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", label: "Actividades de Navidad para clase de español", note: "La guía web con las mismas 8 actividades y la ficha completa de cada una (gratis)." },
-      { href: "/navidad-calle-de-la-estrella", label: "Nochebuena en la Calle de la Estrella", note: "Clase 3D de A0 a C2 para la última semana: 18 escenas en una calle donde cada casa celebra como un país distinto, con modo escucha (PRO)." },
-      { href: "/nochevieja-cuenta-atras-2027", label: "Nochevieja: la cuenta atrás a 2027", note: "Clase 3D de A0 a C2 para despedir el año: el reloj de la plaza se paró y quedan tres horas para las doce campanadas, en 18 escenas (PRO)." },
+      { href: "/navidad-calle-de-la-estrella", label: "Nochebuena en la Calle de la Estrella", note: "Clase 3D para todos los niveles, para la última semana: 18 escenas en una calle donde cada casa celebra como un país distinto, con modo escucha (PRO)." },
+      { href: "/nochevieja-cuenta-atras-2027", label: "Nochevieja: la cuenta atrás a 2027", note: "Clase 3D para todos los niveles, para despedir el año: el reloj de la plaza se paró y quedan tres horas para las doce campanadas, en 18 escenas (PRO)." },
       { href: "/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol", label: "Actividades de Reyes Magos en clase de español", note: "Para la primera clase de enero (gratis)." },
     ],
   },
