@@ -20,6 +20,7 @@ import { CONTENT as vivirEnLaCiudad } from '../vivir-en-la-ciudad/content/index.
 import { CONTENT as siPudieraVolverAtras } from '../si-pudiera-volver-atras/content/index.mjs';
 import { CONTENT as cambiarDeVida } from '../cambiar-de-vida/content/index.mjs';
 import { CONTENT as loQueElDineroNoCompra } from '../lo-que-el-dinero-no-compra/content/index.mjs';
+import { CONTENT as loQueNadieTeEnsena } from '../lo-que-nadie-te-ensena/content/index.mjs';
 import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
 import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
@@ -49,6 +50,7 @@ const CONTENT: Record<string, ClassicContent> = {
   'si-pudiera-volver-atras': siPudieraVolverAtras,
   'cambiar-de-vida': cambiarDeVida,
   'lo-que-el-dinero-no-compra': loQueElDineroNoCompra,
+  'lo-que-nadie-te-ensena': loQueNadieTeEnsena,
   'entrenador-personal': entrenadorPersonal,
   // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
   'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
