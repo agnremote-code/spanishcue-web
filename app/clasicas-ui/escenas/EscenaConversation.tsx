@@ -15,7 +15,7 @@
 //              (only for a couple of classes: Ale finds it slow as a default).
 // Only one question is ever on screen, big. The full bank stays one tap away
 // for the teacher at the bottom.
-import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LEVEL_IDS, type Bi, type Categoria, type ClassicContent, type ClassicMeta, type LevelId } from '../../conversacion-clasica/types';
 import { ClassicTopBar } from '../TopBar';
 import { Escena, type EscenaId } from './Escena';
@@ -30,9 +30,21 @@ const en = (v: Bi) => (typeof v === 'string' ? null : v.en);
 const two = (n: number) => String(n).padStart(2, '0');
 const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
-function Text({ value, as: Tag = 'span', className }: { value: Bi; as?: 'span' | 'p' | 'h2' | 'h3'; className?: string }) {
-  const english = en(value);
+// EN toggle (Ale 2026-12-11): every level, A0 to C2, carries its English, but
+// it only shows when the teacher turns «EN» on. Off by default, Spanish only.
+const EnContext = createContext(false);
+const ui = (es: string, en: string): Bi => ({ es, en });
+
+function Text({ value, as: Tag = 'span', className }: { value: Bi; as?: 'span' | 'p' | 'h2' | 'h3' | 'b'; className?: string }) {
+  const on = useContext(EnContext);
+  const english = on ? en(value) : null;
   return <Tag className={className}>{es(value)}{english && <small className="es-en" lang="en">{english}</small>}</Tag>;
+}
+
+/** Button and label copy: Spanish, with the English underneath only when EN is on. */
+function L({ es: text, en: english }: { es: string; en: string }) {
+  const on = useContext(EnContext);
+  return <>{text}{on && <small className="es-en es-en-ui" lang="en">{english}</small>}</>;
 }
 
 function readLevel(storageKey: string): LevelId | null {
@@ -99,16 +111,16 @@ function useDeck(level: LevelId, cats: Categoria[]) {
 }
 
 function QuestionCard({ cat, n, total, question, starters, onNext, nextLabel, onBack, backLabel }: {
-  cat: Categoria; n: number; total: number; question: Bi; starters: Bi[]; onNext: () => void; nextLabel: string; onBack?: () => void; backLabel?: string;
+  cat: Categoria; n: number; total: number; question: Bi; starters: Bi[]; onNext: () => void; nextLabel: Bi; onBack?: () => void; backLabel?: Bi;
 }) {
   return <div className="es-frame es-qcard" key={es(question)}>
     <div className="es-screen">
-      <p className="es-screen-label"><span>{cat.icon} {es(cat.title)}</span><span>{two(n)} / {two(total)}</span></p>
+      <p className="es-screen-label"><span>{cat.icon} <Text value={cat.title} /></span><span>{two(n)} / {two(total)}</span></p>
       <Text value={question} as="h2" className="es-topic es-question" />
-      <ul className="es-starters-line" aria-label="Para empezar">{starters.map((s, i) => <li key={i}>{es(s)}</li>)}</ul>
+      <ul className="es-starters-line" aria-label="Para empezar">{starters.map((s, i) => <li key={i}><Text value={s} /></li>)}</ul>
       <div className="es-timer-ctl">
-        <button type="button" className="es-btn is-primary" onClick={onNext}>{nextLabel}</button>
-        {onBack && <button type="button" className="es-btn" onClick={onBack}>{backLabel}</button>}
+        <button type="button" className="es-btn is-primary" onClick={onNext}><Text value={nextLabel} /></button>
+        {onBack && backLabel && <button type="button" className="es-btn" onClick={onBack}><Text value={backLabel} /></button>}
       </div>
     </div>
   </div>;
@@ -141,12 +153,12 @@ function Ruleta({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof use
         {cats.map((c, i) => <g key={i}><path d={arc(i)} className={`es-seg es-seg-${i % 6}`} /><text x={label(i)[0]} y={label(i)[1]} textAnchor="middle" dominantBaseline="central" fontSize="34">{c.icon}</text></g>)}
         <circle cx={cx} cy={cx} r="30" className="es-hub" />
       </svg>
-      <button type="button" className="es-btn is-primary es-spin" onClick={spin} disabled={spinning}>{spinning ? 'Girando…' : landed === null ? '¡Girar!' : 'Girar otra vez'}</button>
+      <button type="button" className="es-btn is-primary es-spin" onClick={spin} disabled={spinning}>{spinning ? <L es="Girando…" en="Spinning…" /> : landed === null ? <L es="¡Girar!" en="Spin!" /> : <L es="Girar otra vez" en="Spin again" />}</button>
     </div>
     <div className="es-ruleta-side" aria-live="polite">
       {landed !== null
-        ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel="Otra de este tema" onBack={spin} backLabel="Girar otra vez" />
-        : <div className="es-ruleta-hint"><b>{spinning ? '…' : 'Gira la ruleta'}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
+        ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel={ui('Otra de este tema', 'Another one on this topic')} onBack={spin} backLabel={ui('Girar otra vez', 'Spin again')} />
+        : <div className="es-ruleta-hint"><b>{spinning ? '…' : <L es="Gira la ruleta" en="Spin the wheel" />}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
     </div>
   </div>;
 }
@@ -173,12 +185,12 @@ function Dado({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof useDe
         {cats.slice(0, 6).map((c, i) => <span key={i} className={`es-cara es-cara-${i} es-seg-${i % 6}`}>{c.icon}</span>)}
       </div>
       <span className="es-dado-shadow" aria-hidden="true" />
-      <button type="button" className="es-btn is-primary es-tirar" onClick={roll} disabled={rolling}>{rolling ? 'Rodando…' : landed === null ? '🎲 ¡Tirar el dado!' : '🎲 Tirar otra vez'}</button>
+      <button type="button" className="es-btn is-primary es-tirar" onClick={roll} disabled={rolling}>{rolling ? <L es="Rodando…" en="Rolling…" /> : landed === null ? <L es="🎲 ¡Tirar el dado!" en="Roll the die!" /> : <L es="🎲 Tirar otra vez" en="Roll again" />}</button>
     </div>
     <div className="es-ruleta-side" aria-live="polite">
       {landed !== null
-        ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel="Otra de este tema" onBack={roll} backLabel="Tirar otra vez" />
-        : <div className="es-dado-hint"><b>{rolling ? '…' : 'Tira el dado'}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
+        ? <QuestionCard cat={cats[landed]} n={landed + 1} total={cats.length} question={deck.question(landed)} starters={cats[landed].starters} onNext={() => deck.next(landed)} nextLabel={ui('Otra de este tema', 'Another one on this topic')} onBack={roll} backLabel={ui('Tirar otra vez', 'Roll again')} />
+        : <div className="es-dado-hint"><b>{rolling ? '…' : <L es="Tira el dado" en="Roll the die" />}</b><span>{cats.map((c) => c.icon).join(' ')}</span></div>}
     </div>
   </div>;
 }
@@ -190,13 +202,13 @@ function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typ
   useEffect(() => { setOpen(null); setSeen([]); }, [level]);
   const flip = (i: number) => { setOpen(i); setSeen((s) => (s.includes(i) ? s : [...s, i])); };
   if (open !== null) return <div className="es-game es-cartas-open">
-    <QuestionCard cat={cats[open]} n={open + 1} total={cats.length} question={deck.question(open)} starters={cats[open].starters} onNext={() => deck.next(open)} nextLabel="Otra carta de este tema" onBack={() => { deck.next(open); setOpen(null); }} backLabel="Volver a la mesa" />
+    <QuestionCard cat={cats[open]} n={open + 1} total={cats.length} question={deck.question(open)} starters={cats[open].starters} onNext={() => deck.next(open)} nextLabel={ui('Otra carta de este tema', 'Another card on this topic')} onBack={() => { deck.next(open); setOpen(null); }} backLabel={ui('Volver a la mesa', 'Back to the table')} />
   </div>;
   return <div className="es-game es-cartas">
     {cats.map((c, i) => <button key={i} type="button" className={`es-carta es-seg-${i % 6}${seen.includes(i) ? ' is-seen' : ''}`} onClick={() => flip(i)} style={{ animationDelay: `${i * 70}ms` }}>
       <span className="es-carta-n">{two(i + 1)}</span>
       <span className="es-carta-icon" aria-hidden="true">{c.icon}</span>
-      <b>{es(c.title)}</b>
+      <Text value={c.title} as="b" />
     </button>)}
   </div>;
 }
@@ -219,26 +231,26 @@ function Circuito({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<t
     setOpen(pool[Math.floor(Math.random() * pool.length)]);
   };
   const meter = <div className="es-circuito-meter" role="status">
-    <span>💪 Repeticiones <b>{total}</b> / {max}</span>
+    <span>💪 <L es="Repeticiones" en="Reps" /> <b>{total}</b> / {max}</span>
     <span className="es-circuito-bar" aria-hidden="true"><i style={{ width: `${(total / max) * 100}%` }} /></span>
-    <button type="button" className="es-btn is-ghost" onClick={surprise}>🔀 Estación sorpresa</button>
+    <button type="button" className="es-btn is-ghost" onClick={surprise}>🔀 <L es="Estación sorpresa" en="Surprise station" /></button>
   </div>;
   if (open !== null) {
     const done = reps[open] >= REPS;
     return <div className="es-game es-circuito-open">
       {meter}
       <QuestionCard cat={cats[open]} n={reps[open] + (done ? 0 : 1)} total={REPS} question={deck.question(open)} starters={cats[open].starters}
-        onNext={() => (done ? surprise() : rep(open))} nextLabel={done ? '✔ Estación completa · otra' : '✔ Repetición hecha'}
-        onBack={() => setOpen(null)} backLabel="Volver al circuito" />
+        onNext={() => (done ? surprise() : rep(open))} nextLabel={done ? ui('✔ Estación completa · otra', 'Station complete · next one') : ui('✔ Repetición hecha', 'Rep done')}
+        onBack={() => setOpen(null)} backLabel={ui('Volver al circuito', 'Back to the circuit')} />
     </div>;
   }
   return <div className="es-game es-circuito">
     {meter}
     <div className="es-estaciones">
       {cats.map((c, i) => <button key={i} type="button" className={`es-estacion es-seg-${i % 6}${reps[i] >= REPS ? ' is-done' : ''}`} onClick={() => setOpen(i)} style={{ animationDelay: `${i * 70}ms` }}>
-        <span className="es-carta-n">Estación {i + 1}</span>
+        <span className="es-carta-n"><L es={`Estación ${i + 1}`} en={`Station ${i + 1}`} /></span>
         <span className="es-carta-icon" aria-hidden="true">{c.icon}</span>
-        <b>{es(c.title)}</b>
+        <Text value={c.title} as="b" />
         <span className="es-reps" aria-label={`${reps[i]} de ${REPS} repeticiones`}>{Array.from({ length: REPS }, (_, k) => <i key={k} className={k < reps[i] ? 'is-on' : ''} />)}</span>
       </button>)}
     </div>
@@ -269,43 +281,44 @@ function Timer({ cats, level }: { cats: Categoria[]; level: LevelId }) {
   const minutes = Math.floor(timer.left / 60); const seconds = two(timer.left % 60); const done = timer.left === 0;
   return <section className={`es-game es-stage${done ? ' is-done' : ''}${timer.running ? ' is-running' : ''}`} ref={stageRef}>
     <div className="es-frame" key={`${level}-${index}`}><div className="es-screen">
-      <p className="es-screen-label"><span>Tema {two(index + 1)}</span><span>{two(index + 1)} / {two(cats.length)}</span></p>
+      <p className="es-screen-label"><span><L es={`Tema ${two(index + 1)}`} en={`Topic ${two(index + 1)}`} /></span><span>{two(index + 1)} / {two(cats.length)}</span></p>
       <span className="es-screen-icon" aria-hidden="true">{topic.icon}</span>
       <Text value={topic.title} as="h2" className="es-topic" />
       <div className="es-timer" role="timer" aria-live="off" aria-label={`Quedan ${minutes} minutos y ${seconds} segundos`}>
         <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" className="es-ring-bg" /><circle cx="60" cy="60" r="54" className="es-ring" style={{ strokeDashoffset: `${(1 - timer.left / SECONDS) * 339.3}` }} /></svg>
-        <b>{done ? '¡Ya!' : `${minutes}:${seconds}`}</b>
+        <b>{done ? <L es="¡Ya!" en="Time!" /> : `${minutes}:${seconds}`}</b>
       </div>
       <div className="es-timer-ctl">
         {timer.running
-          ? <button type="button" className="es-btn is-primary" onClick={timer.pause}>⏸ Pausa</button>
-          : <button type="button" className="es-btn is-primary" onClick={timer.start}>▶ {done ? 'Otra vez' : timer.left < SECONDS ? 'Seguir' : '¡A hablar!'}</button>}
+          ? <button type="button" className="es-btn is-primary" onClick={timer.pause}>⏸ <L es="Pausa" en="Pause" /></button>
+          : <button type="button" className="es-btn is-primary" onClick={timer.start}>▶ {done ? <L es="Otra vez" en="Again" /> : timer.left < SECONDS ? <L es="Seguir" en="Continue" /> : <L es="¡A hablar!" en="Start talking!" />}</button>}
         <button type="button" className="es-btn" onClick={timer.reset} disabled={timer.left === SECONDS && !timer.running}>↺</button>
       </div>
     </div></div>
     <div className="es-stage-nav">
       <button type="button" className="es-btn" disabled={index === 0} onClick={() => choose(index - 1)}>←</button>
-      <button type="button" className="es-btn is-ghost" aria-pressed={ideas} onClick={() => setIdeas(!ideas)}>💡 Ideas</button>
+      <button type="button" className="es-btn is-ghost" aria-pressed={ideas} onClick={() => setIdeas(!ideas)}>💡 <L es="Ideas" en="Ideas" /></button>
       <button type="button" className="es-btn is-ghost" aria-pressed={sound} onClick={() => setSound(!sound)} aria-label={sound ? 'Silenciar la alarma' : 'Activar la alarma'}>{sound ? '🔔' : '🔕'}</button>
       <button type="button" className="es-btn is-ghost es-full" onClick={fullscreen} aria-label="Pantalla completa">⛶</button>
-      <button type="button" className="es-btn is-primary" disabled={index === cats.length - 1} onClick={() => choose(index + 1)}>Siguiente →</button>
+      <button type="button" className="es-btn is-primary" disabled={index === cats.length - 1} onClick={() => choose(index + 1)}><L es="Siguiente →" en="Next" /></button>
     </div>
     {ideas && <div className="es-ideas cx-rise"><ul>{topic.questions.map((q, i) => <li key={i}><Text value={q} /></li>)}</ul></div>}
   </section>;
 }
 
-const FORMATO: Record<Formato, { label: string; cta: string }> = {
-  ruleta: { label: '🎡 Ruleta', cta: 'Girar la ruleta' },
-  cartas: { label: '🃏 Cartas', cta: 'Dar vuelta una carta' },
-  dado: { label: '🎲 Dado', cta: 'Tirar el dado' },
-  circuito: { label: '🏋️ Circuito', cta: 'Empezar el circuito' },
-  timer: { label: '⏱ 3 minutos', cta: '¡A hablar 3 minutos!' },
+const FORMATO: Record<Formato, { label: string; cta: string; ctaEn: string }> = {
+  ruleta: { label: '🎡 Ruleta', cta: 'Girar la ruleta', ctaEn: 'Spin the wheel' },
+  cartas: { label: '🃏 Cartas', cta: 'Dar vuelta una carta', ctaEn: 'Turn over a card' },
+  dado: { label: '🎲 Dado', cta: 'Tirar el dado', ctaEn: 'Roll the die' },
+  circuito: { label: '🏋️ Circuito', cta: 'Empezar el circuito', ctaEn: 'Start the circuit' },
+  timer: { label: '⏱ 3 minutos', cta: '¡A hablar 3 minutos!', ctaEn: 'Talk for 3 minutes!' },
 };
 
 export default function EscenaConversation({ meta, content }: { meta: EscenaMeta; content: ClassicContent }) {
   const storageKey = `spanishcue.clasica.${meta.slug}.level`;
   const [level, setLevel] = useState<LevelId>('B1');
   const [bank, setBank] = useState(false);
+  const [english, setEnglish] = useState(false);
   // eslint-disable-next-line react-hooks/set-state-in-effect -- restore the saved level after hydration
   useEffect(() => { const saved = readLevel(storageKey); if (saved) setLevel(saved); }, [storageKey]);
   const pick = (next: LevelId) => {
@@ -320,19 +333,21 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
   const style = { '--cx-accent': meta.accent } as CSSProperties;
   const play = () => document.getElementById('es-juego')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
 
-  return <main className="cx es" data-escena={meta.escena} data-formato={meta.formato} style={style}>
+  const f = FORMATO[meta.formato];
+  return <EnContext.Provider value={english}><main className="cx es" data-escena={meta.escena} data-formato={meta.formato} style={style}>
     <Escena id={meta.escena} className="es-backdrop" />
     <ClassicTopBar title={meta.title} context={meta.kicker}>
       <div className="cx-seg es-levels" role="radiogroup" aria-label="Nivel">
         {LEVEL_IDS.map((id) => <button key={id} type="button" role="radio" aria-checked={id === level} onClick={() => pick(id)}>{id}</button>)}
       </div>
+      <button type="button" className={`es-en-toggle${english ? ' is-on' : ''}`} aria-pressed={english} onClick={() => setEnglish((v) => !v)} title="Mostrar el inglés debajo del español">EN</button>
     </ClassicTopBar>
 
     <header className="es-hero">
       <div className="es-hero-text cx-rise">
-        <p className="es-kicker">{FORMATO[meta.formato].label} · Nivel {level}</p>
+        <p className="es-kicker">{f.label} · <L es={`Nivel ${level}`} en={`Level ${level}`} /></p>
         <h1>{meta.title}</h1>
-        <button type="button" className="es-btn is-primary es-play" onClick={play}>{FORMATO[meta.formato].cta} <span aria-hidden="true">↓</span></button>
+        <button type="button" className="es-btn is-primary es-play" onClick={play}><L es={f.cta} en={f.ctaEn} /> <span aria-hidden="true">↓</span></button>
       </div>
       <figure className="es-cover cx-rise"><img src={meta.image} alt="" width="1200" height="750" /></figure>
     </header>
@@ -346,11 +361,11 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
     </section>
 
     <section className="es-bank-wrap">
-      <button type="button" className="es-btn is-ghost es-bank-toggle" aria-expanded={bank} onClick={() => setBank(!bank)}>{bank ? 'Ocultar' : 'Ver'} todas las preguntas · {level}</button>
+      <button type="button" className="es-btn is-ghost es-bank-toggle" aria-expanded={bank} onClick={() => setBank(!bank)}><L es={`${bank ? 'Ocultar' : 'Ver'} todas las preguntas · ${level}`} en={`${bank ? 'Hide' : 'Show'} all the questions`} /></button>
       {bank && <div className="es-bank cx-rise">{cats.map((c, i) => <div key={i} className="es-bank-cat">
-        <h3>{c.icon} {es(c.title)}</h3>
+        <h3>{c.icon} <Text value={c.title} /></h3>
         <ol>{c.questions.map((q, j) => <li key={j}><Text value={q} /></li>)}</ol>
       </div>)}</div>}
     </section>
-  </main>;
+  </main></EnContext.Provider>;
 }

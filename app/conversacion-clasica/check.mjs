@@ -1,7 +1,8 @@
 // Editorial checks for a classic conversation class at one level: a short
 // intro and a bank of six categories, each with five open questions about the
-// student's own life and two to four sentence starters. A0 and A1 carry the
-// English under every Spanish line. Pure: scripts/check-clasicas.mjs and the
+// student's own life and two to four sentence starters. Every level, A0 to C2,
+// carries the English under every Spanish line: the engine shows it only when
+// the teacher turns «EN» on (Ale 2026-12-11). Pure: scripts/check-clasicas.mjs and the
 // tests run it, together with the site-wide question index.
 import { WORD_LIMITS, similarity, NEAR_DUPLICATE, normalize } from '../conversacion-general/audit.mjs';
 
@@ -24,8 +25,8 @@ export function checkLevel(level, lesson) {
   const out = [];
   const bad = (where, m) => out.push(`${level} ${where}: ${m}`);
   if (!lesson) return [`${level}: missing`];
-  const bi = bilingual(level) ? (v) => Boolean(v && isText(v.es) && isText(v.en)) : isText;
-  const kind = bilingual(level) ? '{ es, en }' : 'Spanish text';
+  const bi = (v) => Boolean(v && isText(v.es) && isText(v.en) && v.es.trim() !== v.en.trim());
+  const kind = '{ es, en }';
   if (!bi(lesson.intro)) bad('intro', `missing or not ${kind}`);
   else if (/pide al alumno|pídele|el alumno debe/i.test(es(lesson.intro))) bad('intro', 'the student reads it: never «pide al alumno…»');
   const [min, max] = WORD_LIMITS[level];

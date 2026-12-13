@@ -26,12 +26,21 @@ export type GapPageView = GapPage & { family: GapFamily; path: string; title: st
 
 export const gapPath = (f: GapFamily, slug: string) => `${f.path}/${slug}`;
 
+/**
+ * Title v2 (Friday SEO task): pages with average position <= 20 and >= 200 impressions in 14 days.
+ * The previous title (variant B) and its data are logged in reports/titulos-v2.md.
+ */
+const TITLE_V2: Record<string, string> = {
+  // 2026-12-11: 219 impr. · pos. 11,6 · CTR 0,46 % (27/11–10/12). Main query «por qué» (98 impr., pos. 7,1).
+  "dudas/porque-o-por-que": "Por qué, porque o porqué: cuándo usar cada uno | SpanishCue",
+};
+
 export function gapPage(f: GapFamily, p: GapPage): GapPageView {
   const quiz = p.items.map((raw, i) => gapItem(raw, why(p), i));
   const examples = quiz.slice(0, 3).map(fill);
   const short = p.name.split(" (")[0];
   const heading = p.name.endsWith("?") ? `${p.name} Ejercicios` : `${p.name}: ejercicios`;
-  let title = `${heading} | SpanishCue`;
+  let title = TITLE_V2[`${f.key}/${p.slug}`] ?? `${heading} | SpanishCue`;
   if (title.length > 70) title = `${short}: ejercicios con solución | SpanishCue`;
   const lead = short.endsWith("?") ? short : `${short}:`;
   let description = `${p.rule} Ejercicio de ${quiz.length} frases con corrección al instante.`;

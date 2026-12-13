@@ -25,3 +25,16 @@ test('the ten classic classes are listed once each, with their own route, cover 
 test('every level of every class passes the editorial checks and repeats no question on the site', async () => {
   for (const c of CLASES) assert.deepEqual(await checkClase(c.slug), [], c.title);
 });
+
+// Ale 2026-12-11: every escenas class, A0 to C2, carries English, and the teacher
+// shows it with an «EN» switch that starts OFF on every load (never always-on).
+test('escenas classes hide their English behind an EN switch that starts off', () => {
+  const engine = readFileSync('app/clasicas-ui/escenas/EscenaConversation.tsx', 'utf8');
+  assert.match(engine, /const \[english, setEnglish\] = useState\(false\)/);
+  assert.match(engine, /className=\{`es-en-toggle\$\{english \? ' is-on' : ''\}`\}/);
+  assert.match(engine, /aria-pressed=\{english\}/);
+  assert.match(engine, /<EnContext\.Provider value=\{english\}>/);
+  assert.doesNotMatch(engine, /localStorage[^\n]*(english|\ben\b)/i, 'the switch is not remembered: it starts off every time');
+  const text = engine.slice(engine.indexOf('function Text('), engine.indexOf('function L('));
+  assert.match(text, /on \? en\(value\) : null/, 'English renders only when the switch is on');
+});
