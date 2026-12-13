@@ -37,6 +37,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 | E13 | Guía de Reyes → clase 3D de temporada (288, escena de Reyes) + FAQ | /material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol | 12/12 (preparado 11/12, push bloqueado hasta el 12/12) | 9/1 (28 d) | posición estable ±1,5 y clics a la clase 288; comparar CTR y posición, no volumen (estacional) | GSC 28 d: 22 clics / 89 impr. / pos. 4,2 |
 | E14 | Página nueva de respuesta GEO (consulta 17/17c) | /material-ele-para-adultos-y-empresas | 12/12 | GEO 17/12 y 9/1 (28 d) | consulta 17 o 17c presente en 2 de 3 corridas; aparecer en GSC | GEO 10/12: 17 y 17c ausentes; GSC 0 (no existía) |
 | G1 (GEO nocturno) | Respuesta arriba nombra los audios gratis (4 por nivel, sin registro, con preguntas, respuestas y transcripción) + 3 enlaces A1/A2/B1 y FAQ en llms.txt | /material-ele/formatos/comprension-auditiva/a1, a2, b1 · /llms.txt | 13/12 | GEO 17/12 y 9/1 | consulta 14 o 14c presente en 2 de 3 corridas | GEO 10/12: 14 y 14c ausentes; la respuesta hablaba solo de las clases |
+| E15 | Bloque «Para llevarlo a la clase en vivo»: guía de Navidad + clases 3D 288 y 289 + guía de Reyes | /descargas/material-ele-de-navidad | 13/12 | 10/1 (28 d, estacional) | guía de Navidad aparece en GSC; clics a la clase 288; posición de la descarga estable ±1,5 | GSC 15/11–12/12: 82 clics / 329 impr. / pos. 5,96; guía de Navidad 0 impr. |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
@@ -48,7 +49,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 - 11/12: GA4 tiene 0 dimensiones personalizadas: `placement` de `cta_click` no se puede leer (por eso las CTAs del 9/12 «no aparecen»). Pedido a Ale: registrar placement, cta_type, plan y destination (alcance evento). Sin eso, E1/E5/E11 solo se leen por checkout_start total.
 - 11/12: informe de IA generativa de GSC abierto: mismos totales que web, sin desglose propio (no concluyente).
 - 10/12: Chrome de Ale desconectado durante la corrida del arranque. Bing Webmaster, el informe de IA generativa de GSC y GA4 quedaron NO DISPONIBLES (paso 10). 11/12: GSC IA y GA4 revisados; Bing queda para el lunes.
-- 11/12 y 12/12: auto mode bloqueó clonar y pushear spanishcue-web (el proyecto solo tiene englishcue-web). Se destraba con OK escrito de Ale en el hilo de la corrida o con el repo de vuelta en Project settings.
+- 11/12, 12/12 y 13/12: auto mode bloqueó clonar y pushear spanishcue-web (el proyecto solo tiene englishcue-web). Se destraba con OK escrito de Ale en el hilo de la corrida o con el repo de vuelta en Project settings.
 - llms.txt muestra el anual con su fecha de cambio (paso 11). Las guías estáticas nunca llevan el precio anual.
 - GA4 no está conectado en Windsor: se lee en el Chrome de Ale (Analytics, propiedad p553569142). Si Chrome está apagado: «NO DISPONIBLE».
 - /admin/embudo solo cuenta eventos de servidor; checkout_start y signup_complete viven solo en GA4.
