@@ -21,6 +21,8 @@ export type Descarga = {
   table: { head: [string, string]; rows: [string, string][] };
   faq: { question: string; answer: string }[];
   keywords: string[];
+  /** Fórmula 60 d (13/12): enlaces internos de la descarga a la guía y a las clases del mismo tema. */
+  related?: { href: string; label: string; note: string }[];
 };
 
 export const descargas: Descarga[] = [
@@ -99,6 +101,12 @@ export const descargas: Descarga[] = [
       { question: "¿Hay una versión web?", answer: "Sí: la guía «Actividades de Navidad para clase de español» tiene las mismas ocho actividades con enlaces a la ficha completa de cada una." },
     ],
     keywords: ["material ELE navidad", "material ELE de Navidad PDF", "actividades de Navidad para clase de español A1 B2"],
+    related: [
+      { href: "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", label: "Actividades de Navidad para clase de español", note: "La guía web con las mismas 8 actividades y la ficha completa de cada una (gratis)." },
+      { href: "/navidad-calle-de-la-estrella", label: "Nochebuena en la Calle de la Estrella", note: "Clase 3D para todos los niveles, para la última semana: 18 escenas en una calle donde cada casa celebra como un país distinto, con modo escucha (PRO)." },
+      { href: "/nochevieja-cuenta-atras-2027", label: "Nochevieja: la cuenta atrás a 2027", note: "Clase 3D para todos los niveles, para despedir el año: el reloj de la plaza se paró y quedan tres horas para las doce campanadas, en 18 escenas (PRO)." },
+      { href: "/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol", label: "Actividades de Reyes Magos en clase de español", note: "Para la primera clase de enero (gratis)." },
+    ],
   },
 ];
 

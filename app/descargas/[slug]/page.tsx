@@ -80,6 +80,11 @@ export default async function DescargaPage({ params }: Props) {
             </div>
             <CatalogFact className={styles.sectionIntro} />
           </Section>
+          {item.related?.length ? (
+            <Section id="en-clase" title="Para llevarlo a la clase en vivo">
+              <ul>{item.related.map((link) => <li key={link.href}><Link className={styles.textLink} href={link.href}>{link.label}</Link>: {link.note}</li>)}</ul>
+            </Section>
+          ) : null}
           <Section id="licencia" title="Licencia">
             <p>Creative Commons <a className={styles.textLink} href={LICENSE_URL} rel="license">BY 4.0</a>: puedes copiar, imprimir, adaptar y compartir este material, también con fines comerciales, citando «SpanishCue» con un enlace a esta página.</p>
             <p><Link className={styles.textLink} href={DESCARGAS_PATH}>Todas las descargas gratis</Link> · <Link className={styles.textLink} href="/infografias">Infografías CC BY</Link></p>
