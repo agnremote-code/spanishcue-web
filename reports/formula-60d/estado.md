@@ -36,6 +36,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 | E12 | Piloto de limpieza: 50 fichas-gratis sin impresiones con canonical a su ficha y fuera del sitemap; 8 de control | /material-ele/fichas-gratis/* (lista en app/material-ele/piloto-limpieza.ts) | 10/12 (PR #795) | **31/12** (21 d) | destinos frente al control; pausa si los clics totales caen más de 10 % | /ficha/* 25 clics / 738 impr. (90 d) |
 | E13 | Guía de Reyes → clase 3D de temporada (288, escena de Reyes) + FAQ | /material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol | 12/12 (preparado 11/12, push bloqueado hasta el 12/12) | 9/1 (28 d) | posición estable ±1,5 y clics a la clase 288; comparar CTR y posición, no volumen (estacional) | GSC 28 d: 22 clics / 89 impr. / pos. 4,2 |
 | E14 | Página nueva de respuesta GEO (consulta 17/17c) | /material-ele-para-adultos-y-empresas | 12/12 | GEO 17/12 y 9/1 (28 d) | consulta 17 o 17c presente en 2 de 3 corridas; aparecer en GSC | GEO 10/12: 17 y 17c ausentes; GSC 0 (no existía) |
+| G1 (GEO nocturno) | Respuesta arriba nombra los audios gratis (4 por nivel, sin registro, con preguntas, respuestas y transcripción) + 3 enlaces A1/A2/B1 y FAQ en llms.txt | /material-ele/formatos/comprension-auditiva/a1, a2, b1 · /llms.txt | 13/12 | GEO 17/12 y 9/1 | consulta 14 o 14c presente en 2 de 3 corridas | GEO 10/12: 14 y 14c ausentes; la respuesta hablaba solo de las clases |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
