@@ -56,7 +56,7 @@ for (const b of CONTENT.bloques) {
     if (part.tipo === 'pais') await box.locator('.hy-chip', { hasText: 'Canadá' }).click();
     if (part.tipo === 'texto') await box.locator('input').fill(own[part.id] ?? part.ejemplo);
     if (part.tipo === 'edad') await box.locator('input[type=range]').fill('41');
-    if (part.tipo === 'cantidad') await box.locator('input[type=range]').fill('345');
+    if (part.tipo === 'cantidad') { const r = box.locator('input[type=range]'); const [lo, hi] = [Number(await r.getAttribute('min')), Number(await r.getAttribute('max'))]; await r.fill(String(lo <= 345 && 345 <= hi ? 345 : Math.round((lo + hi) / 2))); }
   }
   if (b.arma.some((x) => x.deletrear)) await cur('.hy-abc-drop summary').click();
   await p.evaluate(() => document.activeElement?.blur?.());
