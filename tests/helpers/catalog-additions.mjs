@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-14: La Noche de los Museos (ID 605, A0–C2), a PRO 3D night in a great city museum open free until three, where the student is the night guide, wired like Refugio de montaña.
+    id:605,path:'/noche-de-los-museos',files:/^(?:app\/noche-de-los-museos\/|app\/escucha-3d\/content\/museos\/|public\/noche-de-los-museos\/|public\/audio\/escucha-3d\/museos-|tests\/noche-de-los-museos\.test\.mjs$|scripts\/check-noche-de-los-museos\.mjs$|scripts\/covers\/art\/noche-de-los-museos\.webp$|public\/conversation-previews\/605\.mp4$|docs\/audits\/noche-de-los-museos-english-additions-20261214\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:605,')&&line.includes('path:"/noche-de-los-museos"')?[i]:[]);
+        assert.equal(at.length,1,'one noche-de-los-museos catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',600,601,602,603,604,605],',',600,601,602,603,604],']],
+      'app/conversation-preview-videos.ts':[[',602,603,604,605]);',',602,603,604]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/noche-de-los-museos-english-additions-20261214.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/noche-de-los-museos.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 392);','assert.equal(lessons.length, 391);'],['296,297,301,302,216,11,17,600,601,602,603,604,605].includes(lesson.id)','296,297,301,302,216,11,17,600,601,602,603,604].includes(lesson.id)'],["l.levels?.includes('A0')).length,61);","l.levels?.includes('A0')).length,60);"],['assert.equal(a1Lessons.length, 141);','assert.equal(a1Lessons.length, 140);'],["||relative.startsWith('app/noche-de-los-museos/')",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/385(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/384(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-12: Lo que nadie te enseña (ID 604, A0–C2), daily new classic on the escenas engine (formato dado), 42 different life topics, question banks like IDs 246–255.
     id:604,path:'/lo-que-nadie-te-ensena',files:/^(?:app\/lo-que-nadie-te-ensena\/|public\/conversation-classics\/lo-que-nadie-te-ensena\.webp$|scripts\/covers\/art\/lo-que-nadie-te-ensena\.webp$|public\/conversation-previews\/604\.mp4$|docs\/audits\/lo-que-nadie-te-ensena-english-additions-20261212\.json$)/,
     edits:{

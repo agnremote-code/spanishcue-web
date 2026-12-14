@@ -1,0 +1,3634 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-14): «La Noche de los Museos» (ID 605), a new A0–C2 3D conversation and listening class on one November night when the Museo de Valdelira stays open free until three in the morning, whose A0 level is fully bilingual (conversation, people at the museum, choices, the visitors' book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "A night in a great museum, in 3D: it opens free until three in the morning and the student is the guide for eighteen visitors with a story, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Inés and Rogelio talk at the door before opening."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Inés, look at the queue. It is very long."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes, two kilometres. And look at the leaflet."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "«Night of the Dead». Oh, no!"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "There are five thousand leaflets like that."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Well, there are skeletons in the museum."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "That is true. We are opening!"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the queue like?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How many leaflets are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does the leaflet say?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is in the museum, according to Rogelio?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How long do you wait in a queue?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you read when you arrive at a new place?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What word do you sometimes write wrong?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "queue"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "leaflet"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "skeletons"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Don Aurelio talks with Inés in front of a painting."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Madam, this woman is my great-grandmother."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Your great-grandmother? The painting is from 1898."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. Her name is Remedios. She is a cook."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Hmm. The card says: «Remedios, the cook of the house»."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I knew it! She has my nose."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who is the woman in the painting, for Aurelio?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What year is the painting from?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What job does Remedios have?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Remedios have, according to Aurelio?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who in your family has your nose?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What old photo is there in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does your family cook on Sundays?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "painting"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "record card"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "nose"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Julia and Martín look at a big painting."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I like this painting. It is very cheerful."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Cheerful? It is very sad. Look at the grey sky."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "The sky is blue."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is grey. And the horse is ugly."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is a cow, Julia."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Oh. Let us go to the café."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the painting like for Martín?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What colour is the sky for Julia?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What animal is in the painting?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where does Julia want to go?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What colour makes you happy?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you do on a first date?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who do you disagree with at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "cheerful"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "sad"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "ugly"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "cow"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "A boy talks with his father in the room of big bones."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Mateo! At last!"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Dad, you get lost. Not me."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I am in the café queue."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I am here, with the tyrannosaurus. Like on Sundays with grandma."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And what is this one called?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is a triceratops, Dad. It has three horns."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is the dad?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who does Mateo come with on Sundays?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Which dinosaur has three horns?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who gets lost, according to Mateo?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you go on Sundays?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Which dinosaur do you know?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you do when you cannot find someone?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "you get lost"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "horns"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Rogelio talks with Inés in a very old room."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Rogelio, what are you looking at?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "The people, as always. Thirty years here."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And the works of art?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I do not look at them. I look at hands and bags."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Look at this: a little clay horse. It is two thousand years old."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And here… there is a small finger. A child’s."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How many years has Rogelio worked here?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Rogelio look at?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the little horse made of?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Rogelio see on the little horse?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you look at first in a museum?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What old toy is there in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How old is your oldest thing?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "works of art"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "clay"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "finger"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Valeria talks with Inés in the courtyard, in front of a famous sculpture."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I want a photo with «The Embrace». Now."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "There is a queue of two hundred people."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "But I have a lot of followers."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And they really want it too."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Oh, no. My phone has no battery."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Here. A napkin and a pencil."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Valeria want a photo with?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How many people are in the queue?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is wrong with the phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Inés give her?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What photos do you take on holiday?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you do with no battery on your phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you draw when you have a pencil?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "followers"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "battery"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "napkin"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Doña Pilar talks with Inés next to a display case."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "That box is mine. It is my mother’s."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "You gave it to the museum in 1979."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. But there is a letter inside."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "A letter? From whom?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "From Andrés, my first boyfriend. I never read it."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Let us open it. Carefully."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Whose is the box at first?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What year does she give it?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is inside the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who is Andrés?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What thing of your mother’s do you keep?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you give your friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who writes you paper letters?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "box"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "gave (as a gift)"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "letter"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "boyfriend"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Bruno talks with Inés in the workshop, with a painting on the table."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Bruno, the painting goes out at half past eleven."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes, yes… Inés, there is a problem."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What problem?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Here there is a fly. Well, there was a fly."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And now?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Not now. I clean it. I think it is dirt."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What time does the painting go out?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Bruno do?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Bruno think at first?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you clean at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you do when you have a problem?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What insect is there in your garden?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I clean"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "fly"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "dirt"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Ernesto talks with Inés at a café table."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Ernesto? You here, in a cap?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Shh. I am listening to people. They are talking about my painting."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And what are they saying?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "A boy says: «A child paints this»."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Ha, ha. And what do you think?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I think the painting is upside down."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is Ernesto wearing?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What are people talking about?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does the student say?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is wrong with the painting?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you put on when you do not want to talk to anyone?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you paint or draw?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you hear in a café?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "cap"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "upside down"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "paints"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Fermín talks with Inés by the shop till."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Sorry. This belongs to the museum."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "A sock?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "No, what is inside. A little blue stone, from the bird mosaic."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "A tile! From when?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "From 1995. I am sixteen. Today I am forty-seven."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Thank you. The bird has its eye again."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is the little stone?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What colour is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What year is it from?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Which part of the bird is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What old thing from school do you keep?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you say when you return something?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What colours are in your clothes today?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "sock"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "mosaic tile"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "mosaic"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "birds"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Gabriel and Lucía are upstairs, with the city at night."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Lucía, look at the city. It is midnight."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. We met here, five years ago."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "That is why… Lucía, will you marry me?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Wait! I have a ring too."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "You too?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. So, yes. And yes."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What time is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "When did they meet?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Gabriel ask?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Lucía have?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you see your city from at night?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you see from your window at night?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What surprise do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "midnight"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "marry"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "ring"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Don Casimiro talks with a guard through the door."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Hello? Is anyone there? The door is locked!"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who is speaking?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Casimiro. I fall asleep on the bench."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "One moment. I have the key."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "There is no hurry. There are very nice tapestries here."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is half past twelve, sir."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How is the door?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where does he fall asleep?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who has the key?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you rest when you are away from home?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you do when a door does not open?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What nice thing is there in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "bench"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "key"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "tapestries"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "hurry"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Nuria shows Inés something downstairs, among boxes."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Inés, look at this box. Children’s drawings."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "From what year?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "From 1973. A school trip."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Hmm. That dinosaur…"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It says: «Inés S., eight years old». Is it you?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. It is me. I get lost that day."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is in the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What year are they from?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How old is Inés in the drawing?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What happens that day?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you draw as a child?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you go on school trips?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you keep in boxes?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "drawings"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "trip"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Anselmo talks with Inés at the entrance, by the turnstile."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Congratulations! You are visitor ten thousand."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Me? I only want to go to the toilet."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "There is a prize: a dinner here with the director."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "But my taxi is at the door."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And a photo in the newspaper."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Well… the toilet first, please."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What number is Anselmo?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Anselmo want?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is his taxi?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is in the prize, besides the dinner?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What prize do you want to win this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How do you go to your city centre?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What number is your house?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "prize"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "toilet"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "newspaper"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Doña Herminia talks with Inés in front of a display case."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "This head is not marble. It is plaster."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How do you know?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I am a history teacher. Look at the colour."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Well… yes. It is a copy."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And the original head?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is downstairs, in the basement, since 1936."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the head made of, according to Herminia?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What job does Herminia have?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the head in the case?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is the original?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What school subject do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What thing do you have that is a copy?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is in the basement of your building?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "marble"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "plaster"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "copy"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "basement"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Esperanza and Carla talk quietly in the dinosaur room."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Mum? Why are you back here?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I am wearing the uniform, dear. You are the doctor."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Mum, you teach me the names of the bones."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "With the mop, yes."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Then come. There is a chair in the front row."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is Esperanza?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is Esperanza wearing?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does she teach Carla?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where is there a chair?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Who teaches you important things?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What clothes do you wear to clean the house?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you sit in a talk?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "uniform"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "bones"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "mop"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "row"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Don Leopoldo gives some papers to Inés at the cloakroom."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Good evening. A complaint. Four pages."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Why, Don Leopoldo?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "The queue: two hours. Lots of noise. And the toilet."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I am sorry. Anything else?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Yes. The last line: «I am coming back next year»."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How many pages is the complaint?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How long does he wait in the queue?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does the complaint not talk about?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does the last line say?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you complain about a lot?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where do you go back every year?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you hear through the window at eleven?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "complaint"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "noise"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "I come back"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Inés and Rogelio close the big bronze door."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "It is three o’clock. There is nobody left."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Twelve thousand four hundred people, Rogelio."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "And the visitors’ book?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Here it is. A new page, full."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Read it aloud, please."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "How many people visit the museum?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What is the page of the book like?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Rogelio ask for?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What time do you finish your day?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What word do you write on a postcard?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What do you read aloud?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "nobody"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "visitors’ book"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "full"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Retired woman, in the queue on the square with a thermos"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I come every year with my sister. She is always late. I have a thermos of hot chocolate. Do you want some?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What do you drink when it is cold in the street?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Fine Arts student, with a sketchbook"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I study Fine Arts. I draw the people in the queue. It is my homework for Monday’s class. I already have twenty drawings."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What scribble do you make without thinking while you wait?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Guide for the night, in the hall with leaflets"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Today I hand out leaflets. The leaflet has a mistake: it says «Night of the Dead». People laugh a lot!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What sign with a spelling mistake have you seen in the street?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Baker, in the café with churros"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am a baker. I work at four in the morning. Tonight I am not working: I am eating churros at the museum."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What time does your work or school day start?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Nurse, resting in the café after her shift"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am a nurse. I finish my shift at ten. Then I come to the museum with my colleague. I like the café."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What do you do to rest after a long day?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Bookseller, browsing the books in the shop"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I have a small bookshop in my neighbourhood. Here I look at the art books. They are expensive, but very beautiful."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What book did you start and never finish?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Grandmother, sitting on a bench in the gallery"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am tired. My grandchildren are running around the museum. I look at this painting from the bench. It is a landscape with a river."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What view do you like to look at from your window?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Drawing teacher, looking very closely at a portrait"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am a drawing teacher at a secondary school. I am looking at the hands in this portrait. Hands are very difficult to draw."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What part of the body seems hardest to draw to you?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Retired architect, in the sculpture courtyard"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "This courtyard is almost three hundred years old. Look at the arches. I was an architect. I love old stones."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What old façade in your neighbourhood could you look at for hours?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Ten-year-old boy, looking at the Roman mosaic on the floor"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am ten. This floor is Roman. There are birds and fish. One bird is missing an eye!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What animal do you like to draw?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Archaeologist, looking at the amphorae in the room"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am an archaeologist. I work with very old objects. These amphorae are two thousand years old. They used to hold oil and wine."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What do you keep in the jars in your kitchen?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Carpenter, looking at the frames in the workshop"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I am a carpenter. I make furniture. Here I am looking at the picture frames. They are made of very old wood."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Which chair, table or wardrobe in your home came from another family?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Retired seamstress, in the tapestry room"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I was a seamstress for forty years. These tapestries are made of wool and silk. Look at the colours: they are four hundred years old!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What old item in your wardrobe do you keep out of affection?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Nine-year-old boy, pointing at the tyrannosaurus"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Look at the tyrannosaurus! It is huge. It has lots of teeth. My favourite dinosaur is the triceratops."
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What extinct animal would you like to see alive?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Biology student, waiting for the talk in her seat"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I study biology. I am waiting for the quarter past two talk. Doctor Mora is my teacher. She is very good!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Which teacher do you remember fondly?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Amateur photographer, on the roof terrace looking at the city"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I like taking photos at night. From the roof terrace I can see the cathedral and the river. How beautiful Valdelira is!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What photo of your city do you like most?"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "Roast chestnut seller, on the square"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "I sell roast chestnuts on the square. Tonight I sell a lot. There are lots of cold and hungry people!"
+    },
+    {
+      "path": "app/noche-de-los-museos/invitados.mjs",
+      "text": "What sweet from a street stall reminds you of the cold?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A mistake in the leaflet"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is eight in the evening. There is a very long queue on the square. Tonight the museum is free. You guide the people."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Hello. I am Inés, the head curator. Look at this leaflet."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It says «Night of the Dead». It is a mistake! There are five thousand leaflets."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Inés has a problem. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "We tell people the truth. It is funny."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! A mistake is a story."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "People read the leaflet and come in laughing."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I have a marker. I change the word at the door."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Very good. I have another marker."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Inés writes «Museums» on each leaflet."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is a game: who finds a skeleton?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A game! I have sweets for the winners."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The children look for skeletons. They win sweets."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do on a Saturday night?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where can you go in for free in your city?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you read in a long queue?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when there is a long queue?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you write with a marker?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the leaflet"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the queue"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "free"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the marker"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The lady in the painting"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the painting gallery. There are many paintings. An older man is looking at a portrait. He has a hat in his hand."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Good evening. My name is Aurelio. I am from Mexico."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "This lady in the painting is my great-grandmother. Her name is Remedios. It is true!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Aurelio is very happy. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In the archive there are papers about the painting. Let's look."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes, please! I want to see the paper."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The paper says «Remedios». Aurelio is right."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What is your great-grandmother like? Tell us, please."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "She is a cook. She is strong and very nice."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Aurelio talks about Remedios. Many people listen."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Look at the nose! It is the same as your nose."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is true! A photo, please."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Aurelio has a photo with his great-grandmother. They have the same nose."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What old name is there in your family?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Which part of your face comes from your grandmother?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In which room of your home are there photos?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What country is your family from?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What painting or photo is in your living room?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the painting"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the portrait"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the great-grandmother"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the nose"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Two different opinions"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are at the back of the gallery. A young woman and a young man are looking at a painting. It is their first date."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Julia. This painting is ugly. And you, Martín?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "For me it is pretty. She says «ugly», I say «pretty». Always."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Julia and Martín look at you. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Do you like museums? Really?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Well… not much. We prefer a coffee!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Julia and Martín go to the café. They are happy."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "There is a very ugly painting in room two. Shall we go?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What a horrible painting! We agree."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Finally, Julia and Martín hate the same painting."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is a game: each one invents the story of the painting."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I like it! This woman is a spy."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Julia and Martín invent stories. They never agree."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What colour seems pretty to you for a wall?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do on a first date?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What ugly thing do you have at home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where do you have coffee with your friends?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you think when you see a modern painting?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the date"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "ugly"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "pretty"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "to invent"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The lost dad"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the dinosaur hall. There is a huge tyrannosaurus. A little boy is alone. He is not crying."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Hello. My name is Mateo. I am seven."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "My dad is lost. Not me. I am here, with the tyrannosaurus."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Mateo is calm. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where is your dad? In the café?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! Dad always wants a coffee."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Dad is in the café queue, with a coffee in each hand."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Mateo, what do you know about dinosaurs?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Everything! I come every Sunday with my grandmother."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Mateo explains the dinosaurs to people. Then Dad arrives."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "There are loudspeakers. We say your dad's name."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "His name is Ramiro. Ramiro Salinas!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The loudspeakers say: «Ramiro, your son is with the tyrannosaurus»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What dinosaur do you know?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What dish is on your table on Sunday?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you order in a museum café?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What place in your city is good for children?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when you lose someone in a big shop?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the tyrannosaurus"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "lost"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the café"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the loudspeakers"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thirty years without looking"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the antiquities room. There are display cases with very old objects. A guard looks at the people, not at the objects."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Rogelio. I am from Cuba. I have worked here for thirty years."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In March I stop working. I look at the people, not the works. Never!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio smiles. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio, look at this little clay horse, please."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Oh! It has the print of a small finger."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio looks at a work for the first time: a little clay horse."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you know about this room?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I know everything about the floor. This board makes a noise. Listen!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio talks about the noisy boards. People walk carefully."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Until March, one work every day. Which one?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "This little horse. It is small, like me."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio chooses his work. He looks at it every day until March."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What is a hundred years old in your neighbourhood?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "How many years have you been at your job or school?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you look at in the street?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do every day at the same time?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Which month is beautiful in your country?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the display case"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the guard"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the clay"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the print"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Valeria's photo"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is ten o'clock. You are in the sculpture courtyard. There is a queue of two hundred people. Everyone wants a photo with «The Embrace»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Hi, I'm Valeria. I have lots of followers online."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I want a photo with the sculpture. But my phone has no battery!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Valeria is sad. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Here is a pencil and a napkin. Draw!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Draw? Well… it is fun!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Valeria draws «The Embrace» on a napkin. She likes it more than a photo."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The queue is for everyone. We wait here."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "OK, OK. I'll wait like everyone else."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Valeria waits in the queue. She says nothing bad."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Without a phone, look at the sculpture for ten minutes."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Hmm… Look! The woman has a ring."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Valeria looks at the sculpture and sees a small ring."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do with the old photos on your phone?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when your phone has no battery?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you draw well?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who do you hug a lot?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What sculpture is there in your city?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the sculpture"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the battery"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the napkin"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the ring"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A music box"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the antiquities room, next to a display case. Inside there is a music box. A very old lady is looking at it."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "My name is Pilar. I am eighty-six. I am from Uruguay."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "That box is my mother's. Inside there is a letter from Andrés, my first love."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Pilar looks at the letter. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Will you read the letter, Doña Pilar?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. Oh, Andrés… how funny he is!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Pilar reads Andrés's letter and laughs."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The box belongs to the museum. The letter is for you."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you. The letter goes to my house."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The box stays in the museum. The letter goes with Pilar."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Shall we listen to the music of the box?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. The music is enough for me."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The box plays. Pilar does not read the letter. She is happy."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What music is there in your home on Sundays?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What gift from your grandmother do you use today?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who writes you letters or messages?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you keep in a pretty box?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What song is special for you?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the music box"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "first love"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the mother"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The fly in the painting"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the restoration workshop. There are paints, brushes and an old painting with fruit. A man is very nervous."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Bruno, the restorer. I have a big problem."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In the painting there is a painted fly. And I erase it! It is a mistake."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Bruno is scared. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "We talk to Inés. She helps."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are right. I'm going now."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Bruno talks to Inés. The fly goes back on the painting."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "We write a sign: «Here there is a fly»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Ha! It is honest and funny."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "There is a new sign: «There was a fly here»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "People want to know how you work."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "OK. I explain my work… and my mistake."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Bruno explains his work to people. He talks about his mistake too."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What fruit is in your kitchen today?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when you make a mistake at work?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What colours do you use to paint?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who in your family has a toolbox?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who do you ask for help?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the workshop"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the fly"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the restorer"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The painter with a cap"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the museum café. It smells of chocolate. A man with a cap and sunglasses is listening to people."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Shh. I am Ernesto, the painter of «Blue Number 4». Nobody knows."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "My painting is upside down. Upside down for thirty-six years!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Ernesto laughs a little. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are the painter. We tell Inés the truth."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. Thirty-six years! How funny."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Ernesto tells the truth: the painting is upside down."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "People want the painting like this. It is pretty."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are right. Upside down is better."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The painting stays upside down. People are happy."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A boy says: «A child paints it». Will you talk to him?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! Off with the cap. Hello, I am the painter."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Ernesto talks to the boy. They both laugh."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you drink in a café?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What blue painting or blue photo do you like?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What clothes do you wear so as not to be seen?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What thing do you have upside down at home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What painter do you know?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the cap"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the painter"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "upside down"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the sunglasses"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A sock in the shop"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the museum shop. There are books and postcards. A man has a sock in his hand. He is nervous."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Hello. I am Fermín. Inside the sock there is a blue stone."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is from the Roman mosaic. It belongs to the museum. I have had it at home since 1995."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Fermín wants to return the stone. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Very good! The stone goes back to the mosaic."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you. Thirty-one years… at last!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The blue stone goes back to the bird mosaic."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Will you write a letter of apology? Without a name."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. A short letter, without a name."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Fermín writes a letter of apology. It has no signature."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you for the stone. And the sock?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Ah! The sock… for lost property."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The stone goes back. The sock is in lost property."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you buy in a souvenir shop?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What blue thing do you have?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What thing do you return to a shop?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you say when you apologise?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where do you keep your socks?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the sock"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the stone"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the mosaic"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the apology"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Two rings"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is midnight. You are on the roof terrace of the museum. It is cold. You see the cathedral and the river. A man has a small box."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Gabriel. There is a ring in the box. It is for Lucía."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Gabriel? I have a ring too. It is for you!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "There are two rings. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Two rings! You both ask at the same time."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Will you marry me? Yes! Yes!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "At midnight, Lucía and Gabriel say «yes» at the same time."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Gabriel, Lucía speaks first."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "OK. Lucía, I'm listening… Yes!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Lucía speaks first. Gabriel says «yes». Then he takes out his ring."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "And a wedding here, next year?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! Another Night of the Museums."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Lucía and Gabriel have a plan: their wedding is here, next year."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "From where do you see your whole city?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do at midnight?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where is it cold in your city at night?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who wears a ring in your family?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where is a party nice?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the roof terrace"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "midnight"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the wedding"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A man in the locked room"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is half past twelve. You are in the tapestry room. The door is locked. A very old man is on a bench."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Good evening. I am Casimiro. What time is it?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The door is locked. I can't get out! Rogelio has the key."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Casimiro is calm. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I call Rogelio. He opens the door."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you very much. What a night!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio opens the room. Casimiro walks out like a king."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Do you want to look at the tapestries a little more?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes, five more minutes. They are beautiful!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Casimiro looks at the tapestries for five more minutes."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Look: that clock doesn't work."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am a watchmaker! I'll fix it now."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Casimiro fixes the clock in the room. Then the key arrives."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What watch do you wear or have at home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when a door won't open?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where do you rest at home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who has the keys to your home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What old thing works well in your home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the tapestry"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the key"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the bench"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the clock"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A drawing from 1973"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is one o'clock. You are in the basement storeroom. There are lots of boxes and shelves. A young woman has an old paper."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Nuria, from the archive. Look: it is a drawing of a tyrannosaurus. It is from 1973."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It says «Inés S., 8 years old». It is by Inés, the curator!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Nuria is excited. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The drawing goes to the dinosaur hall!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! Next to the real tyrannosaurus."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The 1973 drawing goes up from the basement to the dinosaur hall."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is a present for Inés. In an envelope."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. It is better in private."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Nuria puts the drawing in an envelope for Inés."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Children draw a lot here. A room for their drawings?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What a good idea! A children's room."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Nuria has an idea: a room for the children's drawings."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you draw?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What is in your basement or your wardrobe?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What thing from your childhood is in your home today?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What child's drawing is on your fridge or wall?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "How many boxes are there in your home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the storeroom"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the basement"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the drawing"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the shelves"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Visitor ten thousand"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is twenty-five past one. You are in the hall. A man goes through the turnstile. There is music and applause!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What is happening? I am Anselmo. I am a taxi driver. I need the toilet, nothing else."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am visitor ten thousand? A dinner with the director? But I never go into museums!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Anselmo doesn't know what to do. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "First the toilet. Then, the dinner."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you! The toilet is urgent."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Anselmo goes to the toilet. Then he accepts the dinner."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Is there a couple in the queue? A present for them."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. The dinner for them. I look at the museum."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Anselmo gives his prize to a couple and looks round the museum."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "There are tired guides. Do you have the taxi here?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. I take them home for free."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Anselmo takes three guides home in his taxi, for free."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What taxi driver or driver do you know?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you win in a TV contest?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who do you have dinner with on Saturdays?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Which street in your city has a lot of light at night?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "How many people are there in your street?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the turnstile"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the taxi driver"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the toilet"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the dinner"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A plaster head"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the antiquities room. In the central display case there is a head of white marble. A lady looks at it with a magnifying glass."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Herminia. I am a history teacher. Look at this head."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is not marble. It is plaster. It is a copy!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Herminia is sure. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "We talk to Inés. She knows."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes. Finally an answer!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Inés says: «Herminia is right. It is a copy»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Why is it a copy? Explain, please."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "With pleasure. Everyone listen…"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Herminia gives a history class in the room. People listen."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "And the real head? Is it in the basement?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! It is there, for many years."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The museum promises: the real head comes up from the basement."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What school subject do you like?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What white thing is there in your home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Which teacher do you remember?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What thing do you buy original, not a copy?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you look at very carefully?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the marble"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the plaster"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the copy"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the magnifying glass"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Behind the skeleton"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is a quarter past two. You are in the dinosaur hall. There is a talk. A woman in a uniform is behind the skeleton."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Esperanza. I clean the museum. My daughter Carla gives the talk."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Mum! Why are you behind the dinosaur?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Esperanza is embarrassed. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Carla, the talk is for your mother."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Yes! This talk is for my mum."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Carla says: «This talk is for my mother». Everyone claps."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Esperanza, there is a chair in the front row."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In my uniform? Well… yes."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Esperanza is in the front row, in her uniform. She is very proud."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Esperanza knows a lot about dinosaurs."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A little… I clean this room every night."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A child asks. Carla doesn't know. Esperanza does!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where does someone in your family work?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you clean at home?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What job has a uniform in your city?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where do you sit in class?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Who in your family knows a lot?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the skeleton"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the uniform"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the talk"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the front row"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "A letter of complaint"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You are in the cloakroom. There are lots of coats. A very serious man has a big envelope."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Good evening. I am Leopoldo. Here is my complaint: four pages."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The queue is long. There is a lot of noise. The toilet doesn't work. I write a complaint every year."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Leopoldo gives you the envelope. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Thank you, sir. And the end of the letter?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The end is always the same: «I'll be back next year»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Leopoldo hands in complaint number twenty-eight. It ends: «I'll be back next year»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The museum has your twenty-seven letters. Will you read them?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "All of them? Ha! How serious I am in 1999."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Leopoldo reads his old letters and laughs a lot."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Is there something good tonight too?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Well… yes. The churros are good."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Leopoldo writes a new line: a word of praise."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you write every year?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What thing do you complain about a lot?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Where do you leave your coat at a party?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What good thing is there in your neighbourhood?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do when there is a lot of noise?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the cloakroom"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the complaint"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the coat"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "The bronze door"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is three in the morning. The museum is closing. The square is empty. Inés has the visitors' book."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is the end of the night. There are twelve thousand four hundred people today."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I have the key to the bronze door. Shall we close?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "First, we read the visitors' book. It is our tradition."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Inés gives you the book. What do you say?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I read people's sentences out loud."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Very good. We are listening."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You read the book at the door. Inés and Rogelio smile."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I write a sentence too: «Thank you for the night»."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "It is a perfect sentence."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "You write your sentence on the last line of the page."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio, you close the door this time."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Me? Well… it is my last Night here!"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Rogelio closes the bronze door. It is his last Night of the Museums."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What time do you get home on Saturdays?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you write on a birthday card?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What tradition does your family have?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you do at three in the morning on a Saturday?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What special night do you remember?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the door"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "bronze"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the visitors' book"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "the tradition"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the leaflet"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to correct"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the marker"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the queue"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the portrait"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the great-grandmother"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the scarf, handkerchief"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the record card"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the cook"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the date"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to agree"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "boring"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to invent"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to hate"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the tyrannosaurus"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to get lost"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the guided tour"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the loudspeakers"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the backpack"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the security guard"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to retire"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the floorboard"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the little horse"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the print"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the sculpture"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the battery"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the napkin"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to draw"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the donation"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the music box"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the wood"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "first love"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to be afraid"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the workshop"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the restorer"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the fly"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the still life"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the stain"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "upside down"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the cap"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the dark glasses"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the painter"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to cover oneself"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the mosaic tile"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the sock"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to give back"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the counter"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "embarrassment"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the roof terrace"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the bells"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to propose"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the ring"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the wedding"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the tapestry"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "closed, locked"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the key"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the watchmaker"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "stopped"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the basement"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the intern"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the folder"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the school trip"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the turnstile"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the taxi driver"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the prize"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the director"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the newspaper"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the marble"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the plaster"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the copy"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "to shine"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the teacher"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the uniform"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the cart"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the lectern"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the talk"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "hidden"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the cloakroom"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the complaint"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the notary"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "thick"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the bronze door"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the visitors' book"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the edition"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a1.mjs",
+      "text": "the tradition"
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Five thousand leaflets said «Night of the Dead», and the queue came in laughing."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Inés corrected the typo with a marker, leaflet by leaflet, at the door."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The typo became a game: whoever found a skeleton won a sweet."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The archive card proved Don Aurelio right: the lady in the portrait was called Remedios."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Aurelio told his great-grandmother’s life in front of the painting, and the room listened."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Aurelio took a photo with his great-grandmother: they have the same nose."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Julia and Martín admitted that museums bore them, and went off happily to the café."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Julia and Martín finally found a painting they both hate."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Julia and Martín played at inventing the story of each painting, without agreeing."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Mateo found his dad in the café queue, with a coffee in each hand."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Mateo gave a guided tour of the dinosaurs while they looked for his dad."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Over the loudspeakers: «Ramiro, your son is waiting for you by the tyrannosaurus»."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Rogelio looked at a work of art for the first time in thirty years: a little clay horse."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Rogelio told the story of the creaking floorboards, and nobody stepped on them the same way again."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Rogelio chose the piece he will look at every day until March."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "With no battery, Valeria drew «The Embrace» on a napkin, and liked it more than a photo."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Valeria queued with two hundred people, like everyone else, and did not complain."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Valeria looked at the sculpture for ten minutes without her phone, and discovered the woman’s ring."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Doña Pilar read Andrés’s letter, sixty-eight years late, and laughed."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The music box stayed in the museum, and the letter went home with Doña Pilar."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Doña Pilar decided not to read the letter: the box played, and that was enough."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Bruno confessed his mistake to Inés, and the fly went back on the still life before half past eleven."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Bruno put up a new label: «There was a fly here. Ask the restorer»."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Bruno explained to the public how a painting is restored, mistake included."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Ernesto confessed that «Blue Number 4» has been hanging upside down for thirty-six years."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Ernesto decided to leave the painting upside down: that is how the public loves it."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Ernesto took off his cap and talked with the person who said a child could paint his picture."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The blue tile went back to the bird mosaic, thirty-one years later."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Fermín wrote an apology letter for the display case, unsigned."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Fermín returned the tile, and the sock stayed in lost property."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "At midnight, on the roof, Lucía and Gabriel proposed to each other at the same time."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Gabriel let Lucía speak first, and said yes before taking out his ring."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Lucía and Gabriel decided to get married at next year’s Night of the Museums."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Rogelio opened the tapestry room, and Don Casimiro came out like a king."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Casimiro asked for five more minutes with the tapestries, now awake."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Casimiro fixed the stopped clock in the room while he waited for the key."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The 1973 tyrannosaurus drawing came up from the basement to the dinosaur room."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Nuria put the drawing in an envelope to give it to Inés in private."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Nuria proposed a room for the drawings of the children who visit the museum."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Anselmo, visitor ten thousand, accepted the dinner, but first went to the toilet."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Anselmo gave his prize to a couple in the queue and stayed to see the museum."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Anselmo drove three guides finishing their shift in his taxi, for free."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Inés confirmed that Doña Herminia is right: the head in the display case is a copy."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Doña Herminia gave an improvised history class next to the central display case."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "The museum promised to bring the original head up from the basement for the next Night."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Carla dedicated her talk to her mother, who was behind the skeleton."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Esperanza sat in the front row, in her uniform and very proud."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Esperanza answered a question from the audience that her daughter did not know."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Leopoldo handed in his twenty-eighth complaint, and ended: «I will be back next year»."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Leopoldo read his twenty-seven old letters and laughed at himself."
+    },
+    {
+      "path": "app/noche-de-los-museos/story.mjs",
+      "text": "Don Leopoldo added a new line to his complaint: a word of praise."
+    }
+  ]
+}
