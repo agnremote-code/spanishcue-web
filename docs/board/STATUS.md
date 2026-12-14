@@ -92,6 +92,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-14 (Monday 3D routine): run started 02:05Z, plan item W51-1 (Taller pass on #510)** (branch `claude/board-monday-20261214`, base main `19c60e11`). Fri 12-11 records are on main (#797, merged 03:31:50Z as `8b18a185`, VERIFIED). Subscription usage: **UNKNOWN**.
 - **2026-12-11 (Friday 3D + assessment routine): PR #796** (branch `claude/board-friday-2026-W50`, base main `9ebb4879`). Run-start marker pushed at 02:09Z (W50 item 0). Thu 12-10 left its records (#777, merged 03:25:43Z as `9c7be671`). Subscription usage: **UNKNOWN**.
   - **Board:** convened as fresh subagents. Martin authored the repair (2 rounds); a separate fresh agent as Alejandro did the G4 review; another fresh agent as Alejandro wrote the W50 assessment from the facilitator's facts sheet. Sofia was not convened (no build work). The executives did not message each other; the facilitator briefed them and relayed one follow-up to Martin. No inter-executive messages, so no transcript.
   - **Unit: gated repair, «La casa del reality» A1 listening** (W50 item 4). LQG file: [la-casa-repair-a1-listening-20261211.md](../audits/la-casa-repair-a1-listening-20261211.md); strings: [content/la-casa-a1-listening-repair-20261211.md](content/la-casa-a1-listening-repair-20261211.md).
