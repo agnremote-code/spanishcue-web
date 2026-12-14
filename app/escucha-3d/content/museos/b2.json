@@ -844,7 +844,7 @@
    "open": [
     {
      "q": "¿Qué miedo resultó ser un malentendido en tu vida?",
-     "model": "Creía que mi jefe estaba enfadado, y solo estaba cansado."
+     "model": "Creía que mi jefa me evitaba, y solo tenía mucho trabajo."
     },
     {
      "q": "¿Qué te parece más difícil: irte o quedarte?",
@@ -1220,7 +1220,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué sermón has dado que tú mismo o tú misma no cumplías?",
+     "q": "¿Qué sermón has dado que en realidad no cumplías?",
      "model": "Que no hay que mirar el móvil en la mesa."
     },
     {
@@ -2026,7 +2026,7 @@
     },
     {
      "s": 1,
-     "text": "Por supuesto, Don Leopoldo. Son las dos y treinta y cinco. ¿Cuál es el motivo de la queja?"
+     "text": "Por supuesto, Don Leopoldo. Son las tres menos veinticinco. ¿Cuál es el motivo de la queja?"
     },
     {
      "s": 0,

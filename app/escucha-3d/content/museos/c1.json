@@ -490,7 +490,7 @@
      "model": "Volver sola del colegio con siete años."
     },
     {
-     "q": "¿Qué lugar público te hacía sentir en casa cuando eras pequeño o pequeña?",
+     "q": "¿Qué lugar público te hacía sentir en casa durante tu infancia?",
      "model": "La biblioteca de mi barrio."
     }
    ],
@@ -949,7 +949,7 @@
     },
     {
      "s": 0,
-     "text": "En relojería discutíamos lo mismo. Hay quien cambia una pieza antigua por una nueva idéntica y la envejece para que no se note. Yo siempre grababa mis iniciales por dentro, muy pequeñas."
+     "text": "En relojería discutíamos lo mismo. Hay quien cambia una pieza antigua por otra idéntica y la envejece para que no se note. Yo siempre grababa mis iniciales por dentro, muy pequeñas."
     },
     {
      "s": 1,
@@ -1555,7 +1555,7 @@
     },
     {
      "q": "¿Qué secreto pequeño guardarías a cambio de un favor?",
-     "model": "Que un compañero llegó tarde por quedarse dormido."
+     "model": "Que un compañero llegó tarde porque no oyó el despertador."
     },
     {
      "q": "¿Dónde te ha vencido el sueño en el peor momento posible?",
@@ -1797,7 +1797,7 @@
      "q": "¿Por qué invita Anselmo al notario?",
      "infer": true,
      "options": [
-      "Quiere evitar a toda costa una nueva reclamación",
+      "Quiere evitar a toda costa otra reclamación",
       "Se siente inseguro ante la directora",
       "Le da pena verlo solo"
      ],

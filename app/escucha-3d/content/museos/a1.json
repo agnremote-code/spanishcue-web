@@ -93,8 +93,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué haces cuando cometes un error en el trabajo?",
-     "model": "Lo digo y lo arreglo."
+     "q": "¿Qué haces cuando ves un error en un cartel?",
+     "model": "Hago una foto y me río."
     },
     {
      "q": "¿Qué te hace sonreír en un mal día?",
@@ -650,7 +650,7 @@
    ],
    "choice": [
     {
-     "q": "¿Cuántos seguidores tiene la chica?",
+     "q": "¿Cuántos seguidores tiene Valeria?",
      "options": [
       "Trescientos ochenta mil",
       "Ochenta mil",
@@ -1025,7 +1025,7 @@
      "answer": 0
     },
     {
-     "q": "¿Quién puede hacer el cuadro, según el chico?",
+     "q": "¿Quién puede hacer el cuadro, según el estudiante?",
      "options": [
       "Su madre, que pinta",
       "Su hermano de cinco años",
@@ -1279,8 +1279,8 @@
    ],
    "open": [
     {
-     "q": "¿Dónde conociste a una persona importante para ti?",
-     "model": "En la universidad."
+     "q": "¿En qué lugar alto de tu ciudad hay una vista bonita?",
+     "model": "En la torre de la iglesia."
     },
     {
      "q": "¿Qué ropa recuerdas de un día especial?",
@@ -1521,7 +1521,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué guardas de cuando eras pequeño o pequeña?",
+     "q": "¿Qué guardas de tu infancia?",
      "model": "Un dibujo de mi casa."
     },
     {
@@ -1636,8 +1636,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué premio ganaste alguna vez?",
-     "model": "Gané un libro en el colegio."
+     "q": "¿Qué premio raro ganó alguien de tu familia?",
+     "model": "Mi tío ganó un jamón."
     },
     {
      "q": "¿Qué lugar de tu ciudad no conoces todavía?",
@@ -1870,11 +1870,11 @@
    ],
    "open": [
     {
-     "q": "¿Qué aprendiste de tu madre o de tu padre?",
-     "model": "Mi madre me enseñó a cocinar."
+     "q": "¿Qué trabajo de tu familia admiras?",
+     "model": "El trabajo de mi abuela, que era enfermera."
     },
     {
-     "q": "¿Qué te da vergüenza?",
+     "q": "¿Qué te da vergüenza hacer en público?",
      "model": "Cantar delante de otras personas."
     },
     {
@@ -2100,12 +2100,12 @@
    ],
    "open": [
     {
-     "q": "¿Qué haces al final de un día largo?",
-     "model": "Me doy una ducha."
+     "q": "¿Qué haces a las tres de la mañana un sábado?",
+     "model": "Normalmente leo en la cama."
     },
     {
-     "q": "¿Qué récord personal tienes?",
-     "model": "Caminé veinte kilómetros en un día."
+     "q": "¿Qué número grande recuerdas de este año?",
+     "model": "Veinte kilómetros: lo que caminé en un día."
     },
     {
      "q": "¿Qué escribes en tu diario o tu agenda?",

@@ -219,8 +219,8 @@
    ],
    "open": [
     {
-     "q": "¿A quién de tu familia te pareces?",
-     "qEn": "Who in your family do you look like?",
+     "q": "¿Quién de tu familia tiene tu nariz?",
+     "qEn": "Who in your family has your nose?",
      "model": "Me parezco a mi madre."
     },
     {
@@ -490,9 +490,9 @@
      "model": "Voy al parque."
     },
     {
-     "q": "¿Qué animal te gusta mucho?",
-     "qEn": "What animal do you like a lot?",
-     "model": "Me gusta el elefante."
+     "q": "¿Qué dinosaurio conoces?",
+     "qEn": "Which dinosaur do you know?",
+     "model": "Conozco el tiranosaurio."
     },
     {
      "q": "¿Qué haces cuando no encuentras a alguien?",
@@ -613,9 +613,9 @@
    ],
    "open": [
     {
-     "q": "¿Qué miras primero en una persona?",
-     "qEn": "What do you look at first in a person?",
-     "model": "Miro los ojos."
+     "q": "¿Qué miras primero en un museo?",
+     "qEn": "What do you look at first in a museum?",
+     "model": "Miro los cuadros."
     },
     {
      "q": "¿Qué juguete antiguo hay en tu familia?",
@@ -1012,9 +1012,9 @@
      "model": "Hablo con mi madre."
     },
     {
-     "q": "¿Qué insecto no te gusta?",
-     "qEn": "What insect do you not like?",
-     "model": "No me gustan los mosquitos."
+     "q": "¿Qué insecto hay en tu jardín?",
+     "qEn": "What insect is there in your garden?",
+     "model": "Hay mariposas."
     }
    ],
    "gaps": "¿Y [ahora]? Ahora no. La [limpio]. [Pienso] que es [suciedad].",
@@ -1108,8 +1108,8 @@
      "answer": 0
     },
     {
-     "q": "¿Qué dice el chico?",
-     "qEn": "What does the boy say?",
+     "q": "¿Qué dice el estudiante?",
+     "qEn": "What does the student say?",
      "options": [
       "Que es precioso",
       "Que lo pinta un niño",
@@ -1391,9 +1391,9 @@
    ],
    "open": [
     {
-     "q": "¿Dónde conoces a tus amigos?",
-     "qEn": "Where do you meet your friends?",
-     "model": "En el trabajo."
+     "q": "¿Desde dónde ves tu ciudad de noche?",
+     "qEn": "Where do you see your city from at night?",
+     "model": "Desde un puente."
     },
     {
      "q": "¿Qué ves desde tu ventana de noche?",
@@ -1780,8 +1780,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué premio te gusta ganar?",
-     "qEn": "What prize do you like to win?",
+     "q": "¿Qué premio quieres ganar este año?",
+     "qEn": "What prize do you want to win this year?",
      "model": "Un viaje."
     },
     {
@@ -1790,9 +1790,9 @@
      "model": "Voy en autobús."
     },
     {
-     "q": "¿Cuál es tu número favorito?",
-     "qEn": "What is your favourite number?",
-     "model": "El siete."
+     "q": "¿Qué número tiene tu casa?",
+     "qEn": "What number is your house?",
+     "model": "El doce."
     }
    ],
    "gaps": "Hay un [premio]: una [cena] aquí con la [directora]. Pero mi [taxi] está en la puerta.",
@@ -2041,8 +2041,8 @@
      "model": "Mi padre."
     },
     {
-     "q": "¿Qué ropa llevas para trabajar?",
-     "qEn": "What clothes do you wear to work?",
+     "q": "¿Qué ropa llevas para limpiar la casa?",
+     "qEn": "What clothes do you wear to clean the house?",
      "model": "Llevo vaqueros."
     },
     {
@@ -2174,9 +2174,9 @@
      "model": "Vuelvo a la playa."
     },
     {
-     "q": "¿Qué ruido no soportas?",
-     "qEn": "What noise can you not stand?",
-     "model": "Las motos."
+     "q": "¿Qué ruido hay en tu calle de noche?",
+     "qEn": "What noise is there in your street at night?",
+     "model": "Hay motos."
     }
    ],
    "gaps": "La [cola]: dos [horas]. Mucho [ruido]. Y el [baño].",
@@ -2292,8 +2292,8 @@
      "model": "A las once."
     },
     {
-     "q": "¿Qué escribes en un libro de visitas?",
-     "qEn": "What do you write in a visitors’ book?",
+     "q": "¿Qué palabra escribes en una postal?",
+     "qEn": "What word do you write on a postcard?",
      "model": "Escribo «gracias»."
     },
     {

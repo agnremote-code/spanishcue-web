@@ -70,7 +70,7 @@ export const INVITADOS = {
     who: { es: 'Abuela, sentada en un banco de la galería', en: 'Grandmother, sitting on a bench in the gallery' },
     basic: { es: 'Estoy cansada. Mis nietos corren por el museo. Yo miro este cuadro desde el banco. Es un paisaje con un río.', en: 'I am tired. My grandchildren are running around the museum. I look at this painting from the bench. It is a landscape with a river.' },
     basicAsk: { es: '¿Qué paisaje te gusta mirar desde tu ventana?', en: 'What view do you like to look at from your window?' },
-    mid: 'Mis tres nietos me han traído casi a rastras y ahora corren de sala en sala buscando el tiranosaurio. Yo me he quedado en este banco frente a un paisaje con un río. Se parece muchísimo al río de mi pueblo, donde aprendí a nadar con mis hermanos. Llevo media hora aquí y no tengo ninguna intención de moverme.',
+    mid: 'Mis tres nietos me han traído casi a rastras y ahora corren de sala en sala buscando el tiranosaurio. Yo me he quedado en este banco frente a un paisaje con un río. Se parece muchísimo al río de mi pueblo, donde mis hermanos y yo nadábamos de niños. Llevo media hora aquí y no tengo ninguna intención de moverme.',
     midAsk: '¿Qué lugar de tu infancia reconocerías en cualquier cuadro?',
     high: 'Cuando eres joven recorres un museo como quien hace una lista: este cuadro, visto; aquel, también. Con los años descubres que basta con uno, si es el adecuado. Este río pintado tiene la misma curva que el de mi pueblo, el que inundó la presa en 1968. Ese pueblo ya no existe en ningún mapa, pero existe aquí, en una pared, y eso me reconcilia un poco con lo que se perdió.',
     highAsk: '¿Qué lugar desaparecido te gustaría ver conservado en una imagen o en un relato?',
@@ -152,7 +152,7 @@ export const INVITADOS = {
     basicAsk: { es: '¿Qué profesor o profesora recuerdas con cariño?', en: 'Which teacher do you remember fondly?' },
     mid: 'La doctora Mora es mi profesora de paleontología en la universidad y es la mejor que he tenido. He llegado una hora antes para tener sitio en la primera fila. Lo curioso es que hace un rato he visto a una señora de la limpieza escondida detrás del diplodocus, mirándome con mucha atención. Ojalá no me esté guardando el sitio a alguien.',
     midAsk: '¿Qué clase o charla te hizo cambiar de opinión sobre una materia?',
-    high: 'Elegí biología por culpa de una profesora del instituto que nos llevó a ver este mismo esqueleto. Nos dijo que cada hueso era una frase de una carta escrita hace sesenta y cinco millones de años, y que nuestro trabajo era aprender a leerla. Desde entonces creo que los buenos profesores no enseñan contenidos: enseñan a mirar. Lo demás llega después, casi sin esfuerzo.',
+    high: 'Estudié biología por culpa de una profesora del instituto que nos llevó a ver este mismo esqueleto. Nos dijo que cada hueso era una frase de una carta escrita hace sesenta y cinco millones de años, y que nuestro trabajo era aprender a leerla. Desde entonces creo que los buenos profesores no enseñan contenidos: enseñan a mirar. Lo demás llega después, casi sin esfuerzo.',
     highAsk: '¿Qué metáfora de un profesor te ayudó a entender algo difícil?',
   },
   '15': {

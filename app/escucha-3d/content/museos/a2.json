@@ -93,7 +93,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué haces cuando algo sale mal en el último minuto?",
+     "q": "¿Qué haces cuando un plan importante falla a última hora?",
      "model": "Respiro y busco una solución rápida."
     },
     {
@@ -454,7 +454,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué tema conocías muy bien de pequeño o pequeña?",
+     "q": "¿Qué tema conocías muy bien en tu infancia?",
      "model": "Conocía todos los planetas."
     },
     {
@@ -1549,7 +1549,7 @@
      "model": "Recuerdo una momia egipcia."
     },
     {
-     "q": "¿Qué haces cuando te sientes solo o sola en un lugar nuevo?",
+     "q": "¿Qué haces cuando no conoces a nadie en un lugar nuevo?",
      "model": "Busco algo para dibujar o leer."
     },
     {
@@ -1922,7 +1922,7 @@
      "model": "Mirando a mi padre, a cocinar con paciencia."
     },
     {
-     "q": "¿Qué te daba vergüenza de tu familia de pequeño o pequeña?",
+     "q": "¿Qué cosa de tu familia te daba vergüenza en la infancia?",
      "model": "El coche viejo de mis padres."
     },
     {
