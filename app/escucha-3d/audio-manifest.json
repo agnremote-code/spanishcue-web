@@ -5727,6 +5727,636 @@
    "src": "/audio/escucha-3d-libre/mexico-b1-quintana-roo.mp3",
    "voice": "Ale (ElevenLabs)"
   },
+  "museos/a0-almacen": {
+   "hash": "0d68d2f9c58a3a7ed9b0",
+   "seconds": 37.66,
+   "src": "/audio/escucha-3d/museos-a0-almacen.mp3"
+  },
+  "museos/a0-apertura": {
+   "hash": "8eed4b3b675aa8e027ea",
+   "seconds": 32.66,
+   "src": "/audio/escucha-3d/museos-a0-apertura.mp3"
+  },
+  "museos/a0-azotea": {
+   "hash": "587a5bb2e2899cdccdd6",
+   "seconds": 35.52,
+   "src": "/audio/escucha-3d/museos-a0-azotea.mp3"
+  },
+  "museos/a0-bisabuela": {
+   "hash": "6640cca04b6dcb37ebd6",
+   "seconds": 33.52,
+   "src": "/audio/escucha-3d/museos-a0-bisabuela.mp3"
+  },
+  "museos/a0-cierre": {
+   "hash": "d61329e6f9db3f908727",
+   "seconds": 25.68,
+   "src": "/audio/escucha-3d/museos-a0-cierre.mp3"
+  },
+  "museos/a0-cita": {
+   "hash": "2b77020c419a39c61d92",
+   "seconds": 31.85,
+   "src": "/audio/escucha-3d/museos-a0-cita.mp3"
+  },
+  "museos/a0-copia": {
+   "hash": "7a36efb8cceb7db100f9",
+   "seconds": 32.04,
+   "src": "/audio/escucha-3d/museos-a0-copia.mp3"
+  },
+  "museos/a0-devolucion": {
+   "hash": "026203aa286d3116d041",
+   "seconds": 38.14,
+   "src": "/audio/escucha-3d/museos-a0-devolucion.mp3"
+  },
+  "museos/a0-donacion": {
+   "hash": "e284da6fec75d4efa778",
+   "seconds": 34.56,
+   "src": "/audio/escucha-3d/museos-a0-donacion.mp3"
+  },
+  "museos/a0-dormido": {
+   "hash": "0396d2d8e3a206dc5d72",
+   "seconds": 31.94,
+   "src": "/audio/escucha-3d/museos-a0-dormido.mp3"
+  },
+  "museos/a0-limpiadora": {
+   "hash": "fd3a6b97d3152d6a2f93",
+   "seconds": 27.91,
+   "src": "/audio/escucha-3d/museos-a0-limpiadora.mp3"
+  },
+  "museos/a0-perdido": {
+   "hash": "bb1b5e4fba0c5253b4aa",
+   "seconds": 33.14,
+   "src": "/audio/escucha-3d/museos-a0-perdido.mp3"
+  },
+  "museos/a0-pintor": {
+   "hash": "70c48080de517ea0d6d4",
+   "seconds": 31.3,
+   "src": "/audio/escucha-3d/museos-a0-pintor.mp3"
+  },
+  "museos/a0-queja": {
+   "hash": "690d9578d92e81329fc8",
+   "seconds": 31.56,
+   "src": "/audio/escucha-3d/museos-a0-queja.mp3"
+  },
+  "museos/a0-restaurador": {
+   "hash": "add4bc8c965f4734b5e9",
+   "seconds": 32.04,
+   "src": "/audio/escucha-3d/museos-a0-restaurador.mp3"
+  },
+  "museos/a0-selfie": {
+   "hash": "630d856b7ab7eff96505",
+   "seconds": 30.34,
+   "src": "/audio/escucha-3d/museos-a0-selfie.mp3"
+  },
+  "museos/a0-vigilante": {
+   "hash": "ba32ca6f774ddec93f8d",
+   "seconds": 33.74,
+   "src": "/audio/escucha-3d/museos-a0-vigilante.mp3"
+  },
+  "museos/a0-visitante": {
+   "hash": "d18cff81a9b1534314f0",
+   "seconds": 30.41,
+   "src": "/audio/escucha-3d/museos-a0-visitante.mp3"
+  },
+  "museos/a1-almacen": {
+   "hash": "0325d87ab607bd06fc05",
+   "seconds": 54.87,
+   "src": "/audio/escucha-3d/museos-a1-almacen.mp3"
+  },
+  "museos/a1-apertura": {
+   "hash": "b577442a79c037a8dde6",
+   "seconds": 48.75,
+   "src": "/audio/escucha-3d/museos-a1-apertura.mp3"
+  },
+  "museos/a1-azotea": {
+   "hash": "b0000188fbe1b0047398",
+   "seconds": 51.2,
+   "src": "/audio/escucha-3d/museos-a1-azotea.mp3"
+  },
+  "museos/a1-bisabuela": {
+   "hash": "d74cbe9af80313f75a4e",
+   "seconds": 49.06,
+   "src": "/audio/escucha-3d/museos-a1-bisabuela.mp3"
+  },
+  "museos/a1-cierre": {
+   "hash": "b731275cfc8f9a50ab0c",
+   "seconds": 42.84,
+   "src": "/audio/escucha-3d/museos-a1-cierre.mp3"
+  },
+  "museos/a1-cita": {
+   "hash": "779b34331b584423ebe6",
+   "seconds": 42.58,
+   "src": "/audio/escucha-3d/museos-a1-cita.mp3"
+  },
+  "museos/a1-copia": {
+   "hash": "af18e69fcedb28e5faf3",
+   "seconds": 49.32,
+   "src": "/audio/escucha-3d/museos-a1-copia.mp3"
+  },
+  "museos/a1-devolucion": {
+   "hash": "0def3178ed9752c308b3",
+   "seconds": 45.48,
+   "src": "/audio/escucha-3d/museos-a1-devolucion.mp3"
+  },
+  "museos/a1-donacion": {
+   "hash": "4c8015de6a9622d1789b",
+   "seconds": 50.79,
+   "src": "/audio/escucha-3d/museos-a1-donacion.mp3"
+  },
+  "museos/a1-dormido": {
+   "hash": "7f36989bee7e020972af",
+   "seconds": 52.66,
+   "src": "/audio/escucha-3d/museos-a1-dormido.mp3"
+  },
+  "museos/a1-limpiadora": {
+   "hash": "98c5af69d95133f36587",
+   "seconds": 45.22,
+   "src": "/audio/escucha-3d/museos-a1-limpiadora.mp3"
+  },
+  "museos/a1-perdido": {
+   "hash": "8672e72a4692d98d4094",
+   "seconds": 47.21,
+   "src": "/audio/escucha-3d/museos-a1-perdido.mp3"
+  },
+  "museos/a1-pintor": {
+   "hash": "375b09c2f3e29767bb73",
+   "seconds": 48.46,
+   "src": "/audio/escucha-3d/museos-a1-pintor.mp3"
+  },
+  "museos/a1-queja": {
+   "hash": "83745a81753c9166b1d8",
+   "seconds": 49.61,
+   "src": "/audio/escucha-3d/museos-a1-queja.mp3"
+  },
+  "museos/a1-restaurador": {
+   "hash": "e62d0ae70540c5e39240",
+   "seconds": 48.32,
+   "src": "/audio/escucha-3d/museos-a1-restaurador.mp3"
+  },
+  "museos/a1-selfie": {
+   "hash": "e47e2ce4a5ee5cb7bfc1",
+   "seconds": 51.65,
+   "src": "/audio/escucha-3d/museos-a1-selfie.mp3"
+  },
+  "museos/a1-vigilante": {
+   "hash": "ed42c6c4ddb173e45b08",
+   "seconds": 53.67,
+   "src": "/audio/escucha-3d/museos-a1-vigilante.mp3"
+  },
+  "museos/a1-visitante": {
+   "hash": "ade291c0d19b2fb24bfc",
+   "seconds": 45.51,
+   "src": "/audio/escucha-3d/museos-a1-visitante.mp3"
+  },
+  "museos/a2-almacen": {
+   "hash": "1371b5cfc272f2eb0e17",
+   "seconds": 62.24,
+   "src": "/audio/escucha-3d/museos-a2-almacen.mp3"
+  },
+  "museos/a2-apertura": {
+   "hash": "6bd29cc67e755c63c588",
+   "seconds": 53.19,
+   "src": "/audio/escucha-3d/museos-a2-apertura.mp3"
+  },
+  "museos/a2-azotea": {
+   "hash": "704ead85bd456362fdc4",
+   "seconds": 54.8,
+   "src": "/audio/escucha-3d/museos-a2-azotea.mp3"
+  },
+  "museos/a2-bisabuela": {
+   "hash": "6b87648a3bb6f880514a",
+   "seconds": 58.38,
+   "src": "/audio/escucha-3d/museos-a2-bisabuela.mp3"
+  },
+  "museos/a2-cierre": {
+   "hash": "a94dbc366a7138421170",
+   "seconds": 53.22,
+   "src": "/audio/escucha-3d/museos-a2-cierre.mp3"
+  },
+  "museos/a2-cita": {
+   "hash": "78db4aaccfaec2d12c1a",
+   "seconds": 50.67,
+   "src": "/audio/escucha-3d/museos-a2-cita.mp3"
+  },
+  "museos/a2-copia": {
+   "hash": "d4436ccd17f882823bd1",
+   "seconds": 53.19,
+   "src": "/audio/escucha-3d/museos-a2-copia.mp3"
+  },
+  "museos/a2-devolucion": {
+   "hash": "55217d8481953665ad2c",
+   "seconds": 56.96,
+   "src": "/audio/escucha-3d/museos-a2-devolucion.mp3"
+  },
+  "museos/a2-donacion": {
+   "hash": "f7f2266ed5fd3e55009c",
+   "seconds": 57.63,
+   "src": "/audio/escucha-3d/museos-a2-donacion.mp3"
+  },
+  "museos/a2-dormido": {
+   "hash": "9c53aeb044b3aece0fe6",
+   "seconds": 54.38,
+   "src": "/audio/escucha-3d/museos-a2-dormido.mp3"
+  },
+  "museos/a2-limpiadora": {
+   "hash": "42e219b93673f661a696",
+   "seconds": 54.05,
+   "src": "/audio/escucha-3d/museos-a2-limpiadora.mp3"
+  },
+  "museos/a2-perdido": {
+   "hash": "35af230217dd76523e47",
+   "seconds": 52.38,
+   "src": "/audio/escucha-3d/museos-a2-perdido.mp3"
+  },
+  "museos/a2-pintor": {
+   "hash": "ef7e4fb89699a7595681",
+   "seconds": 56.89,
+   "src": "/audio/escucha-3d/museos-a2-pintor.mp3"
+  },
+  "museos/a2-queja": {
+   "hash": "7bbdca041ed2feca22bc",
+   "seconds": 58.59,
+   "src": "/audio/escucha-3d/museos-a2-queja.mp3"
+  },
+  "museos/a2-restaurador": {
+   "hash": "715fd2b73fd53dfe6175",
+   "seconds": 54.3,
+   "src": "/audio/escucha-3d/museos-a2-restaurador.mp3"
+  },
+  "museos/a2-selfie": {
+   "hash": "32b7d22fc2e20134b2ef",
+   "seconds": 61.83,
+   "src": "/audio/escucha-3d/museos-a2-selfie.mp3"
+  },
+  "museos/a2-vigilante": {
+   "hash": "4690753c21de32af30e0",
+   "seconds": 58.52,
+   "src": "/audio/escucha-3d/museos-a2-vigilante.mp3"
+  },
+  "museos/a2-visitante": {
+   "hash": "f55bb08db62125a79c3d",
+   "seconds": 58.57,
+   "src": "/audio/escucha-3d/museos-a2-visitante.mp3"
+  },
+  "museos/b1-almacen": {
+   "hash": "3f22ee6dbf0ea6fb2cca",
+   "seconds": 72.75,
+   "src": "/audio/escucha-3d/museos-b1-almacen.mp3"
+  },
+  "museos/b1-apertura": {
+   "hash": "f036a8ef9686275750b8",
+   "seconds": 64.77,
+   "src": "/audio/escucha-3d/museos-b1-apertura.mp3"
+  },
+  "museos/b1-azotea": {
+   "hash": "b62656342558a53f2b12",
+   "seconds": 62.98,
+   "src": "/audio/escucha-3d/museos-b1-azotea.mp3"
+  },
+  "museos/b1-bisabuela": {
+   "hash": "88b10f7bf80055a21800",
+   "seconds": 64.72,
+   "src": "/audio/escucha-3d/museos-b1-bisabuela.mp3"
+  },
+  "museos/b1-cierre": {
+   "hash": "007dc8fd19feef7470e9",
+   "seconds": 60.47,
+   "src": "/audio/escucha-3d/museos-b1-cierre.mp3"
+  },
+  "museos/b1-cita": {
+   "hash": "ff2d05deabeac8a5fb74",
+   "seconds": 65.07,
+   "src": "/audio/escucha-3d/museos-b1-cita.mp3"
+  },
+  "museos/b1-copia": {
+   "hash": "3de774b0c89a81c1b827",
+   "seconds": 66.01,
+   "src": "/audio/escucha-3d/museos-b1-copia.mp3"
+  },
+  "museos/b1-devolucion": {
+   "hash": "aeef60a92785c9ca0f6c",
+   "seconds": 67.79,
+   "src": "/audio/escucha-3d/museos-b1-devolucion.mp3"
+  },
+  "museos/b1-donacion": {
+   "hash": "d8bdff5ca7288805dbc2",
+   "seconds": 65.03,
+   "src": "/audio/escucha-3d/museos-b1-donacion.mp3"
+  },
+  "museos/b1-dormido": {
+   "hash": "232d3a74130e8dc051e4",
+   "seconds": 69.03,
+   "src": "/audio/escucha-3d/museos-b1-dormido.mp3"
+  },
+  "museos/b1-limpiadora": {
+   "hash": "7fea28e2e8d6ed060415",
+   "seconds": 65.72,
+   "src": "/audio/escucha-3d/museos-b1-limpiadora.mp3"
+  },
+  "museos/b1-perdido": {
+   "hash": "205e1f1a76c75e1bc8ce",
+   "seconds": 63.08,
+   "src": "/audio/escucha-3d/museos-b1-perdido.mp3"
+  },
+  "museos/b1-pintor": {
+   "hash": "9de2e6eeb3567141550e",
+   "seconds": 70.89,
+   "src": "/audio/escucha-3d/museos-b1-pintor.mp3"
+  },
+  "museos/b1-queja": {
+   "hash": "b3c95463d54565db8af8",
+   "seconds": 69.53,
+   "src": "/audio/escucha-3d/museos-b1-queja.mp3"
+  },
+  "museos/b1-restaurador": {
+   "hash": "97babbdedefca759ed94",
+   "seconds": 73.08,
+   "src": "/audio/escucha-3d/museos-b1-restaurador.mp3"
+  },
+  "museos/b1-selfie": {
+   "hash": "bcf88461e156dda671a6",
+   "seconds": 65.67,
+   "src": "/audio/escucha-3d/museos-b1-selfie.mp3"
+  },
+  "museos/b1-vigilante": {
+   "hash": "cf152c93a30b20edcaff",
+   "seconds": 66.8,
+   "src": "/audio/escucha-3d/museos-b1-vigilante.mp3"
+  },
+  "museos/b1-visitante": {
+   "hash": "b8e02d249f8aee93e6ff",
+   "seconds": 69.9,
+   "src": "/audio/escucha-3d/museos-b1-visitante.mp3"
+  },
+  "museos/b2-almacen": {
+   "hash": "c6b104320053ebfc77da",
+   "seconds": 78.0,
+   "src": "/audio/escucha-3d/museos-b2-almacen.mp3"
+  },
+  "museos/b2-apertura": {
+   "hash": "e4c6bf2eef34efe2c56d",
+   "seconds": 69.73,
+   "src": "/audio/escucha-3d/museos-b2-apertura.mp3"
+  },
+  "museos/b2-azotea": {
+   "hash": "3432e0610604566f45c5",
+   "seconds": 72.56,
+   "src": "/audio/escucha-3d/museos-b2-azotea.mp3"
+  },
+  "museos/b2-bisabuela": {
+   "hash": "fe7fdc5b9717e7c208e6",
+   "seconds": 75.54,
+   "src": "/audio/escucha-3d/museos-b2-bisabuela.mp3"
+  },
+  "museos/b2-cierre": {
+   "hash": "494eed772259adba4a06",
+   "seconds": 69.25,
+   "src": "/audio/escucha-3d/museos-b2-cierre.mp3"
+  },
+  "museos/b2-cita": {
+   "hash": "fe2442e3a368b014f5a3",
+   "seconds": 71.73,
+   "src": "/audio/escucha-3d/museos-b2-cita.mp3"
+  },
+  "museos/b2-copia": {
+   "hash": "d5bf6017d293ab67e2d1",
+   "seconds": 71.36,
+   "src": "/audio/escucha-3d/museos-b2-copia.mp3"
+  },
+  "museos/b2-devolucion": {
+   "hash": "42a916327d7312b88a98",
+   "seconds": 72.51,
+   "src": "/audio/escucha-3d/museos-b2-devolucion.mp3"
+  },
+  "museos/b2-donacion": {
+   "hash": "e7c9d53f67baa4c52262",
+   "seconds": 72.42,
+   "src": "/audio/escucha-3d/museos-b2-donacion.mp3"
+  },
+  "museos/b2-dormido": {
+   "hash": "cc5ab1d0f95efda6c2ed",
+   "seconds": 77.29,
+   "src": "/audio/escucha-3d/museos-b2-dormido.mp3"
+  },
+  "museos/b2-limpiadora": {
+   "hash": "fe48173f119f339dd502",
+   "seconds": 69.27,
+   "src": "/audio/escucha-3d/museos-b2-limpiadora.mp3"
+  },
+  "museos/b2-perdido": {
+   "hash": "d89a98517264f6ad4500",
+   "seconds": 67.78,
+   "src": "/audio/escucha-3d/museos-b2-perdido.mp3"
+  },
+  "museos/b2-pintor": {
+   "hash": "c5b5cde4811639fe42dd",
+   "seconds": 66.01,
+   "src": "/audio/escucha-3d/museos-b2-pintor.mp3"
+  },
+  "museos/b2-queja": {
+   "hash": "59be7495426f5c647f97",
+   "seconds": 79.11,
+   "src": "/audio/escucha-3d/museos-b2-queja.mp3"
+  },
+  "museos/b2-restaurador": {
+   "hash": "1c3337a5f48dca3b4d44",
+   "seconds": 79.39,
+   "src": "/audio/escucha-3d/museos-b2-restaurador.mp3"
+  },
+  "museos/b2-selfie": {
+   "hash": "0fa9dcfc3e8fc96048b0",
+   "seconds": 74.96,
+   "src": "/audio/escucha-3d/museos-b2-selfie.mp3"
+  },
+  "museos/b2-vigilante": {
+   "hash": "d80939bd285296a77ac3",
+   "seconds": 71.03,
+   "src": "/audio/escucha-3d/museos-b2-vigilante.mp3"
+  },
+  "museos/b2-visitante": {
+   "hash": "054f7764cb15ca1d70f9",
+   "seconds": 69.03,
+   "src": "/audio/escucha-3d/museos-b2-visitante.mp3"
+  },
+  "museos/c1-almacen": {
+   "hash": "8689b51ce5b75683b8ad",
+   "seconds": 86.81,
+   "src": "/audio/escucha-3d/museos-c1-almacen.mp3"
+  },
+  "museos/c1-apertura": {
+   "hash": "da7b1119ab5abe564b32",
+   "seconds": 76.43,
+   "src": "/audio/escucha-3d/museos-c1-apertura.mp3"
+  },
+  "museos/c1-azotea": {
+   "hash": "7d905e554c0cd54a5033",
+   "seconds": 81.33,
+   "src": "/audio/escucha-3d/museos-c1-azotea.mp3"
+  },
+  "museos/c1-bisabuela": {
+   "hash": "452cc5d244ff7fc05ff9",
+   "seconds": 83.72,
+   "src": "/audio/escucha-3d/museos-c1-bisabuela.mp3"
+  },
+  "museos/c1-cierre": {
+   "hash": "e3e353e56de24b43506e",
+   "seconds": 83.73,
+   "src": "/audio/escucha-3d/museos-c1-cierre.mp3"
+  },
+  "museos/c1-cita": {
+   "hash": "610a7d1595406d7cd9f9",
+   "seconds": 78.2,
+   "src": "/audio/escucha-3d/museos-c1-cita.mp3"
+  },
+  "museos/c1-copia": {
+   "hash": "9841cabda8fd37ed4721",
+   "seconds": 93.2,
+   "src": "/audio/escucha-3d/museos-c1-copia.mp3"
+  },
+  "museos/c1-devolucion": {
+   "hash": "3d74d13745ed315f046f",
+   "seconds": 87.98,
+   "src": "/audio/escucha-3d/museos-c1-devolucion.mp3"
+  },
+  "museos/c1-donacion": {
+   "hash": "b68eb9901601d8a6d5f1",
+   "seconds": 83.13,
+   "src": "/audio/escucha-3d/museos-c1-donacion.mp3"
+  },
+  "museos/c1-dormido": {
+   "hash": "02b9617076bdd8b20eca",
+   "seconds": 86.18,
+   "src": "/audio/escucha-3d/museos-c1-dormido.mp3"
+  },
+  "museos/c1-limpiadora": {
+   "hash": "e3fd7086dd3b3531346d",
+   "seconds": 87.4,
+   "src": "/audio/escucha-3d/museos-c1-limpiadora.mp3"
+  },
+  "museos/c1-perdido": {
+   "hash": "c8b530c2fc665364f6f7",
+   "seconds": 90.29,
+   "src": "/audio/escucha-3d/museos-c1-perdido.mp3"
+  },
+  "museos/c1-pintor": {
+   "hash": "48302d5d6e2426dfcb09",
+   "seconds": 80.45,
+   "src": "/audio/escucha-3d/museos-c1-pintor.mp3"
+  },
+  "museos/c1-queja": {
+   "hash": "26c42d3fee96f8a10406",
+   "seconds": 85.75,
+   "src": "/audio/escucha-3d/museos-c1-queja.mp3"
+  },
+  "museos/c1-restaurador": {
+   "hash": "9f852fe50d6fbd3df087",
+   "seconds": 86.45,
+   "src": "/audio/escucha-3d/museos-c1-restaurador.mp3"
+  },
+  "museos/c1-selfie": {
+   "hash": "447a71e4aa395c1ec6c5",
+   "seconds": 86.09,
+   "src": "/audio/escucha-3d/museos-c1-selfie.mp3"
+  },
+  "museos/c1-vigilante": {
+   "hash": "0ff1058dc9a3797a58db",
+   "seconds": 81.98,
+   "src": "/audio/escucha-3d/museos-c1-vigilante.mp3"
+  },
+  "museos/c1-visitante": {
+   "hash": "9aef61738e668fa8880f",
+   "seconds": 92.52,
+   "src": "/audio/escucha-3d/museos-c1-visitante.mp3"
+  },
+  "museos/c2-almacen": {
+   "hash": "d50c443e2eb94d4c3dd2",
+   "seconds": 86.41,
+   "src": "/audio/escucha-3d/museos-c2-almacen.mp3"
+  },
+  "museos/c2-apertura": {
+   "hash": "a30eb0cc4b2d8cb0391f",
+   "seconds": 88.02,
+   "src": "/audio/escucha-3d/museos-c2-apertura.mp3"
+  },
+  "museos/c2-azotea": {
+   "hash": "f94b13a250ea600360af",
+   "seconds": 79.3,
+   "src": "/audio/escucha-3d/museos-c2-azotea.mp3"
+  },
+  "museos/c2-bisabuela": {
+   "hash": "f8289efdb7a0b4fd8e5a",
+   "seconds": 80.54,
+   "src": "/audio/escucha-3d/museos-c2-bisabuela.mp3"
+  },
+  "museos/c2-cierre": {
+   "hash": "5fc35de933446322dd00",
+   "seconds": 81.87,
+   "src": "/audio/escucha-3d/museos-c2-cierre.mp3"
+  },
+  "museos/c2-cita": {
+   "hash": "36ad97778bb77969b039",
+   "seconds": 78.76,
+   "src": "/audio/escucha-3d/museos-c2-cita.mp3"
+  },
+  "museos/c2-copia": {
+   "hash": "7a0265c9f0fd59111ee6",
+   "seconds": 85.41,
+   "src": "/audio/escucha-3d/museos-c2-copia.mp3"
+  },
+  "museos/c2-devolucion": {
+   "hash": "0ecfdc1da3674f7497b5",
+   "seconds": 75.16,
+   "src": "/audio/escucha-3d/museos-c2-devolucion.mp3"
+  },
+  "museos/c2-donacion": {
+   "hash": "eb40b095f5de47feac15",
+   "seconds": 77.9,
+   "src": "/audio/escucha-3d/museos-c2-donacion.mp3"
+  },
+  "museos/c2-dormido": {
+   "hash": "ab4725e179173aa49d33",
+   "seconds": 77.01,
+   "src": "/audio/escucha-3d/museos-c2-dormido.mp3"
+  },
+  "museos/c2-limpiadora": {
+   "hash": "52fec9a194fc6a6fe891",
+   "seconds": 80.08,
+   "src": "/audio/escucha-3d/museos-c2-limpiadora.mp3"
+  },
+  "museos/c2-perdido": {
+   "hash": "e59886336fbc72d26ec7",
+   "seconds": 79.47,
+   "src": "/audio/escucha-3d/museos-c2-perdido.mp3"
+  },
+  "museos/c2-pintor": {
+   "hash": "0867732e455310336563",
+   "seconds": 74.13,
+   "src": "/audio/escucha-3d/museos-c2-pintor.mp3"
+  },
+  "museos/c2-queja": {
+   "hash": "0a396e2406f8a9be9ca2",
+   "seconds": 88.38,
+   "src": "/audio/escucha-3d/museos-c2-queja.mp3"
+  },
+  "museos/c2-restaurador": {
+   "hash": "d7ba014cffef6fb2c964",
+   "seconds": 80.99,
+   "src": "/audio/escucha-3d/museos-c2-restaurador.mp3"
+  },
+  "museos/c2-selfie": {
+   "hash": "19d609dca27186c1ce59",
+   "seconds": 83.67,
+   "src": "/audio/escucha-3d/museos-c2-selfie.mp3"
+  },
+  "museos/c2-vigilante": {
+   "hash": "d4717ba940a0f8f79429",
+   "seconds": 77.13,
+   "src": "/audio/escucha-3d/museos-c2-vigilante.mp3"
+  },
+  "museos/c2-visitante": {
+   "hash": "e725b293ac1699bf73f0",
+   "seconds": 76.22,
+   "src": "/audio/escucha-3d/museos-c2-visitante.mp3"
+  },
   "navidad/a0-aguinaldo": {
    "hash": "9745f2ce29401ccd55de",
    "seconds": 12.15,
