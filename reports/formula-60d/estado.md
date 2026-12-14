@@ -47,6 +47,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 - GEO completa cada 7 días desde el paso 2 (10/12): próxima 17/12 con las 20 formales de /mnt/project-files/ia-busqueda/baseline-20q/consultas-formales.md + las 20 cortas de variantes-cortas.md (Ale 10/12). Chequear antes de cada envío «Unpersonalized» Y esfuerzo «High» (el 10/12 otra sesión midió en paralelo y vio la cuenta pasar sola a Personalized/Medium; la baseline del paso 2 verificó Unpersonalized antes de cada envío, no el esfuerzo). No medir en paralelo con otra sesión. Lunes: reporte semanal. 9/2: evaluación final.
 
 ## Bloqueos y notas
+- 14/12: GA4 8–14/12 con 0 checkout_start y 0 purchase (30 usuarios en precios). Código del evento intacto: no es error técnico. /admin/embudo y Bing Webmaster sin sesión en el Chrome de Ale: NO DISPONIBLE en el reporte del lunes.
 - 11/12: GA4 tiene 0 dimensiones personalizadas: `placement` de `cta_click` no se puede leer (por eso las CTAs del 9/12 «no aparecen»). Pedido a Ale: registrar placement, cta_type, plan y destination (alcance evento). Sin eso, E1/E5/E11 solo se leen por checkout_start total.
 - 11/12: informe de IA generativa de GSC abierto: mismos totales que web, sin desglose propio (no concluyente).
 - 10/12: Chrome de Ale desconectado durante la corrida del arranque. Bing Webmaster, el informe de IA generativa de GSC y GA4 quedaron NO DISPONIBLES (paso 10). 11/12: GSC IA y GA4 revisados; Bing queda para el lunes.
