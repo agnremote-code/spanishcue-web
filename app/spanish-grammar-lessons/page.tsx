@@ -13,7 +13,8 @@ import { courseRows } from '../grammar-classroom/course';
 import { teachingGuideBySlug } from '../teaching-guides';
 import styles from '../growth/growth.module.css';
 import grammar from '../growth/grammar.module.css';
-const title = 'Spanish Grammar Activities for Teachers | SPANISHCUE';
+// SEO run 2026-12-14: «spanish grammar» 513 impr. at position 8.3 with 0 clicks (28 d); the title now leads with the query and the page's real levels.
+const title = 'Spanish Grammar Lessons by Level, A1 to C1 | SPANISHCUE';
 const description = 'Ready-to-teach Spanish grammar lessons for adults, organized by CEFR level. Explore real classrooms, free activities, audio and practical teaching guides.';
 export const metadata = grammarMetadata(GRAMMAR_HUB_PATH, title, description);
 const grammarGuideSlugs = ['how-to-teach-spanish-grammar-communicatively','spanish-articles-el-la-un-una','spanish-demonstratives-lesson','spanish-possessive-adjectives-lesson','spanish-lesson-planning-45-minutes','psycholinguistics-for-spanish-teachers'];

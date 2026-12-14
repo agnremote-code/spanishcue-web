@@ -1,0 +1,7 @@
+{
+ "version": 1,
+ "authorization": "Standing owner rule: English copy is always approved (Ale, 2026-12-04, project memory: never ask for English). SEO run 2026-12-14: «spanish grammar» has 513 impressions at position 8.3 with 0 clicks in 28 days on /spanish-grammar-lessons, so only the hub title changes.",
+ "additions": [
+  {"path": "app/spanish-grammar-lessons/page.tsx", "text": "Spanish Grammar Lessons by Level, A1 to C1 | SPANISHCUE"}
+ ]
+}
