@@ -364,7 +364,7 @@ export default {
     ask: "Leopoldo espera tu respuesta. ¿Qué le dices?",
     options: [
       { say: "Muchas gracias, señor. ¿Cómo termina su carta?", reply: "Como siempre: «Volveré el año que viene».", end: "Don Leopoldo entrega su queja número veintiocho, y termina: «Volveré el año que viene».", mood: "smile" },
-      { say: "El museo tiene una carpeta con sus veintisiete cartas. ¿Quiere verlas?", reply: "¿Las tienen todas? ¡Qué serio soy en estas cartas!", end: "Don Leopoldo lee sus veintisiete cartas antiguas y se ríe de sí mismo.", mood: "laugh" },
+      { say: "El museo tiene una carpeta con sus veintisiete cartas. ¿Quiere verlas?", reply: "¿Las tienen todas? ¡Qué serio era en estas cartas!", end: "Don Leopoldo lee sus veintisiete cartas antiguas y se ríe de sí mismo.", mood: "laugh" },
       { say: "¿Y no hay nada bueno esta noche? Por ejemplo, los churros.", reply: "Bueno… los churros están buenos. Voy a escribirlo.", end: "Don Leopoldo añade una línea nueva a su queja: una felicitación.", mood: "surprised" },
     ],
     talk: [

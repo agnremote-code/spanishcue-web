@@ -466,7 +466,7 @@
      "model": "El parque donde corro cada mañana."
     },
     {
-     "q": "¿Qué sabías de niño o de niña que sorprendía a los adultos?",
+     "q": "¿Qué sabías en tu infancia que sorprendía a los adultos?",
      "model": "Me sabía las capitales de todos los países."
     },
     {
@@ -1958,7 +1958,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué aprendiste de niño o de niña acompañando a un adulto al trabajo?",
+     "q": "¿Qué aprendiste en tu infancia acompañando a un adulto al trabajo?",
      "model": "A tratar bien a los clientes."
     },
     {

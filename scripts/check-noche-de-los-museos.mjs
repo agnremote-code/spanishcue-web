@@ -122,6 +122,8 @@ const NUMBER_EIS = /(?<!\p{L})(?:dieciséis|veintiséis)(?!\p{L})/giu;
 // («eres la persona que…» is fine); the student also never says «soy el/la…».
 const ARTICLE_YOU = /(?<!\p{L})(?:eres|fuiste|serás|seas|fueras|serías)\s+(?:el|la|los|las)\s+(?!persona(?!\p{L}))\p{L}+/iu;
 const ARTICLE_ME = /(?<!\p{L})(?:soy|fui|seré|sería)\s+(?:el|la)\s+(?!persona(?!\p{L}))\p{L}+/iu;
+// «de niño», «de pequeña» about the student's own childhood give a gender: use «en tu infancia».
+const CHILD_YOU = /(?<!\p{L})de (?:niñ[oa]|pequeñ[oa]|chic[oa])(?!\p{L})/iu;
 const ROLE_YOU = /(?<!\p{L})como si fueras\s+(?:su|un|una|el|la|mi|tu)\s+\p{L}+|(?<!\p{L})bienvenid[oa]\s+a(?!\p{L})/iu;
 // The scene's vocabulary list only names words the scene really uses: every
 // content word of each entry must appear in the scene (line, dialogue, ask,
@@ -185,6 +187,7 @@ export function genderProblems(text, kind) {
   if (kind === 'scene') return out;
   if ((kind === 'you' || kind === 'reply') && VOCATIVE.test(t)) out.push(`gendered vocative «${t.match(VOCATIVE)[0].trim()}»`);
   if (PARTICIPLE_YOU.test(t)) out.push(`gendered «${t.match(PARTICIPLE_YOU)[0]}»`);
+  if ((kind === 'you' || kind === 'me') && CHILD_YOU.test(t)) out.push(`gendered «${t.match(CHILD_YOU)[0]}» (use «en tu infancia»)`);
   if ((kind === 'you' || kind === 'reply') && ROLE_YOU.test(t)) out.push(`gendered «${t.match(ROLE_YOU)[0]}»`);
   if ((kind === 'you' || kind === 'reply') && ARTICLE_YOU.test(t)) out.push(`gendered «${t.match(ARTICLE_YOU)[0]}»`);
   if (kind === 'me' && ARTICLE_ME.test(t)) out.push(`gendered «${t.match(ARTICLE_ME)[0]}»`);

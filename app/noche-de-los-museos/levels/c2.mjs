@@ -12,7 +12,7 @@ export default {
     options: [
       { say: "Uno con guiño: «Bienvenidos a la Noche de los Muertos: aquí los únicos difuntos son los dinosaurios, y están de excelente humor».", reply: "Descarado y exacto. Lo leeré yo misma por megafonía antes de que se enfríe.", end: "Inés proclamó la errata a viva voz, y la serpiente humana cruzó mi umbral carcajeándose.", mood: "laugh" },
       { say: "Uno de fe de erratas: «Donde dice Muertos, léase Museos. El personal enmienda a mano cada ejemplar, por respeto a usted».", reply: "Notarial y humilde. Que me traigan rotuladores: daremos ejemplo.", end: "Inés tachó y reescribió con tinta cada programa, y yo admiré aquella caligrafía de urgencia.", mood: "smile" },
-      { say: "Uno de convocatoria: «Se busca esqueleto. Quien lo encuentre entre estas paredes cobrará la recompensa en caramelos».", reply: "Una gincana macabra para menores. Me declaro incapaz de rechazarla.", end: "La errata devino cacería, y la chiquillería escudriñó mis rincones en busca de huesos.", mood: "surprised" },
+      { say: "Uno de convocatoria: «Se busca esqueleto. Quien lo encuentre entre estas paredes cobrará la recompensa en caramelos».", reply: "Una búsqueda del tesoro macabra para menores. Me declaro incapaz de rechazarla.", end: "La errata devino cacería, y la chiquillería escudriñó mis rincones en busca de huesos.", mood: "surprised" },
     ],
     talk: [
       "Si un edificio de tu ciudad pudiera hablar, ¿qué reproche le haría a quienes lo visitan con prisa?",
@@ -337,7 +337,7 @@ export default {
       { say: "«Aquí yacerá la copia el día que su original vuelva a la luz: la próxima Noche de los Museos».", reply: "Sería lo decente. Que la gente contemple, al fin, el rostro que salvaron aquellos dos conserjes.", end: "Me comprometí a desenterrar el mármol auténtico de mis sótanos para la edición venidera.", mood: "love" },
     ],
     talk: [
-      "¿Qué epitafio escribirías para una mentira piadosa que te contaron de niño y que hoy agradeces?",
+      "¿Qué epitafio escribirías para una mentira piadosa que te contaron en tu infancia y que hoy agradeces?",
       "¿Cuándo es legítimo que una institución exhiba una réplica sin anunciarlo a voces?",
       "¿Qué patrimonio de tu entorno sobrevivió gracias a gente sin cargo ni nombre en los libros?",
       "¿Qué se siente al ganar una discusión que tus mayores perdieron antes que tú?",

@@ -11,7 +11,7 @@ export default {
     options: [
       { say: "Yo daría la cara y haría de la errata un chiste propio. Quien se ríe primero de sí mismo desarma cualquier burla.", reply: "Adelantarse al escarnio… Es casi diplomacia. Que me traigan el micrófono antes de que me arrepienta.", end: "Inés anunció la errata en la puerta con una sonrisa, y la cola entró riéndose y guardándose el programa como pieza de coleccionista.", mood: "laugh" },
       { say: "Si movilizamos a diez personas con rotuladores, podemos enmendarlos sobre la marcha. Será artesanal, pero nadie podrá reprocharnos descuido.", reply: "Corrección manuscrita, a la antigua. Muy en la línea de esta casa. Pásame uno, que empiezo yo.", end: "Inés corrigió la errata con un rotulador, folleto a folleto, mientras la cola avanzaba a trancas y barrancas.", mood: "smile" },
-      { say: "Propongo darle la vuelta: quien localice un esqueleto en el museo se lleva un caramelo. La errata pasa de bochorno a reclamo.", reply: "Convertir un desliz en una gincana… Eso sí que es sacarle partido a una catástrofe.", end: "La errata se convirtió en un juego, y la chiquillería recorrió el palacio a la caza de esqueletos.", mood: "surprised" },
+      { say: "Propongo darle la vuelta: quien localice un esqueleto en el museo se lleva un caramelo. La errata pasa de bochorno a reclamo.", reply: "Convertir un desliz en una búsqueda del tesoro… Eso sí que es sacarle partido a una catástrofe.", end: "La errata se convirtió en un juego, y la chiquillería recorrió el palacio a la caza de esqueletos.", mood: "surprised" },
     ],
     talk: [
       "¿Qué estrategia te parece más eficaz para que una institución salga airosa de un error que ya es público?",
@@ -40,7 +40,7 @@ export default {
       "¿Por qué crees que las familias necesitan mitos fundacionales, aunque sean difíciles de demostrar?",
       "¿Qué opinas de que los museos rescaten la identidad de los modelos anónimos que aparecen en los cuadros?",
       "¿Qué detalle aparentemente insignificante de una imagen antigua te ha revelado algo sobre su época?",
-      "¿Hasta dónde llegarías para confirmar, aunque fuera tarde, una historia que te contaron de niño?",
+      "¿Hasta dónde llegarías para confirmar, aunque fuera tarde, una historia que te contaron en tu infancia?",
     ],
     words: ["la anomalía", "finisecular", "el daguerrotipo", "darse lustre", "salir de dudas"],
   },
@@ -81,7 +81,7 @@ export default {
       { say: "La vía más expeditiva es la megafonía. Si lo oye todo el museo, aparecerá en un santiamén.", reply: "¿Ante doce mil personas? Es una sanción proporcionada. Que digan su nombre completo.", end: "Por los altavoces se oyó: «Ramiro, tu hijo te espera junto al tiranosaurio», y Ramiro llegó a la carrera.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué saber dominabas de niño con una seriedad que hoy te resulta entrañable?",
+      "¿Qué saber dominabas en tu infancia con una seriedad que hoy te resulta entrañable?",
       "¿Cómo deberían los museos aprovechar la curiosidad infantil sin convertirla en simple entretenimiento?",
       "¿Qué opinas de los padres que delegan en los abuelos la educación cultural de sus hijos?",
       "¿Por qué crees que los dinosaurios ejercen una fascinación tan duradera sobre la infancia?",

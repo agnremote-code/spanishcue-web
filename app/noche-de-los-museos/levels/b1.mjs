@@ -81,9 +81,9 @@ export default {
       { say: "Lo más rápido es que lo llamen por los altavoces desde el mostrador.", reply: "¿Por los altavoces? Va a pasar mucha vergüenza. Me parece justo.", end: "Por los altavoces se oyó: «Ramiro, tu hijo te espera junto al tiranosaurio». Ramiro llegó corriendo y muy rojo.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué te obsesionaba de pequeño hasta el punto de saberlo todo?",
+      "¿Qué te obsesionaba en tu infancia hasta el punto de saberlo todo?",
       "¿Qué deberían hacer los padres si su hijo se pierde en un lugar lleno de gente?",
-      "¿Qué aprendiste de niño gracias a tus abuelos?",
+      "¿Qué aprendiste en tu infancia gracias a tus abuelos?",
       "¿Por qué crees que los dinosaurios fascinan tanto a los niños?",
       "¿Qué sabes hacer ahora que nadie de tu familia sabe hacer?",
     ],

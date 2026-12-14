@@ -161,7 +161,7 @@
     },
     {
      "s": 0,
-     "text": "Sí. Se llama Remedios. Es cocinera.",
+     "text": "Sí. Se llamaba Remedios. Era cocinera.",
      "en": "Yes. Her name is Remedios. She is a cook."
     },
     {
@@ -197,12 +197,12 @@
      "answer": 2
     },
     {
-     "q": "¿Qué trabajo tiene Remedios?",
-     "qEn": "What job does Remedios have?",
+     "q": "¿Qué trabajo tenía Remedios?",
+     "qEn": "What job did Remedios have?",
      "options": [
-      "Es cocinera",
-      "Es pintora",
-      "Es médica"
+      "Era cocinera",
+      "Era pintora",
+      "Era médica"
      ],
      "answer": 0
     },
@@ -234,7 +234,7 @@
      "model": "Cocinamos arroz con pollo."
     }
    ],
-   "gaps": "Sí. Se llama [Remedios]. Es [cocinera]. Mmm. La [ficha] dice: «Remedios, la cocinera de la [casa]».",
+   "gaps": "Sí. Se llamaba [Remedios]. Era [cocinera]. Mmm. La [ficha] dice: «Remedios, la cocinera de la [casa]».",
    "glossary": [
     {
      "word": "bisabuela",
@@ -417,12 +417,12 @@
     },
     {
      "s": 0,
-     "text": "Papá, tú te pierdes. Yo no.",
+     "text": "Papá, ¡tú estabas perdido! Yo no.",
      "en": "Dad, you get lost. Not me."
     },
     {
      "s": 1,
-     "text": "Yo estoy en la cola de la cafetería.",
+     "text": "Estaba en la cola de la cafetería.",
      "en": "I am in the café queue."
     },
     {
@@ -443,8 +443,8 @@
    ],
    "choice": [
     {
-     "q": "¿Dónde está el papá?",
-     "qEn": "Where is the dad?",
+     "q": "¿Dónde estaba el papá?",
+     "qEn": "Where was the dad?",
      "options": [
       "En el baño de arriba",
       "En la calle, fuera",
@@ -463,12 +463,12 @@
      "answer": 0
     },
     {
-     "q": "¿Qué dinosaurio tiene tres cuernos?",
-     "qEn": "Which dinosaur has three horns?",
+     "q": "¿Qué le explica Mateo al papá?",
+     "qEn": "What does Mateo explain to his dad?",
      "options": [
-      "El tiranosaurio",
-      "El triceratops",
-      "Ninguno"
+      "La hora del cierre",
+      "El nombre de un dinosaurio",
+      "Dónde está la salida del museo"
      ],
      "answer": 1
     },
@@ -503,9 +503,9 @@
    "gaps": "¿Y cómo se [llama] este? Es un [triceratops], papá. Tiene [tres] [cuernos].",
    "glossary": [
     {
-     "word": "pierdes",
+     "word": "perdido",
      "meaning": "de perderse: no saber dónde estás",
-     "en": "you get lost"
+     "en": "lost"
     },
     {
      "word": "cola",
@@ -571,7 +571,7 @@
    ],
    "choice": [
     {
-     "q": "¿Cuántos años trabaja Rogelio aquí?",
+     "q": "¿Cuántos años lleva Rogelio aquí?",
      "qEn": "How many years has Rogelio worked here?",
      "options": [
       "Treinta",
@@ -985,7 +985,7 @@
      "options": [
       "Pinta un gato",
       "Vende el cuadro",
-      "Limpia la mosca"
+      "Borra la mosca"
      ],
      "answer": 2
     },
@@ -1652,7 +1652,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué dibujas de niño o de niña?",
+     "q": "¿Qué dibujo de tu infancia recuerdas?",
      "qEn": "What do you draw as a child?",
      "model": "Dibujo casas."
     },

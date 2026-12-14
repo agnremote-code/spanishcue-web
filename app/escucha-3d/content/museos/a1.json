@@ -450,7 +450,7 @@
    ],
    "open": [
     {
-     "q": "¿Adónde ibas los domingos de pequeño o de pequeña?",
+     "q": "¿Adónde ibas los domingos en tu infancia?",
      "model": "Iba al parque con mi familia."
     },
     {
@@ -692,7 +692,7 @@
      "model": "Busco un enchufe."
     },
     {
-     "q": "¿Qué te gustaba dibujar de pequeño o de pequeña?",
+     "q": "¿Qué te gustaba dibujar en tu infancia?",
      "model": "Me gustaba dibujar animales."
     },
     {
@@ -1841,7 +1841,7 @@
      "answer": 0
     },
     {
-     "q": "¿Cuántos años limpió la sala?",
+     "q": "¿Cuántos años lleva limpiando la sala?",
      "options": [
       "Veinticinco",
       "Quince",

@@ -11,7 +11,7 @@ export default {
     ask: t("Inés tiene un problema. ¿Qué dices?", "Inés has a problem. What do you say?"),
     options: [
       { say: t("Decimos la verdad a la gente. Es divertido.", "We tell people the truth. It is funny."), reply: t("¡Sí! Un error es una historia.", "Yes! A mistake is a story."), end: t("La gente lee el folleto y entra riendo.", "People read the leaflet and come in laughing."), mood: "laugh" },
-      { say: t("Tengo un rotulador. Cambio la palabra en la puerta.", "I have a marker. I change the word at the door."), reply: t("Muy bien. Yo tengo otro rotulador.", "Very good. I have another marker."), end: t("Inés escribe «Museos» en cada folleto.", "Inés writes «Museums» on each leaflet."), mood: "smile" },
+      { say: t("Tengo un rotulador. Cambiamos la palabra en cada folleto.", "I have a marker. We change the word on every leaflet."), reply: t("Muy bien. Yo tengo otro rotulador.", "Very good. I have another marker."), end: t("Inés escribe «Museos» en cada folleto.", "Inés writes «Museums» on each leaflet."), mood: "smile" },
       { say: t("Es un juego: ¿quién encuentra un esqueleto?", "It is a game: who finds a skeleton?"), reply: t("¡Un juego! Tengo caramelos para los ganadores.", "A game! I have sweets for the winners."), end: t("Los niños buscan esqueletos. Ganan caramelos.", "The children look for skeletons. They win sweets."), mood: "surprised" },
     ],
     talk: [
@@ -33,7 +33,7 @@ export default {
     ask: t("Aurelio está muy contento. ¿Qué dices?", "Aurelio is very happy. What do you say?"),
     options: [
       { say: t("En el archivo hay papeles del cuadro. Vamos a mirar.", "In the archive there are papers about the painting. Let's look."), reply: t("¡Sí, por favor! Quiero ver el papel.", "Yes, please! I want to see the paper.") , end: t("El papel dice «Remedios». Aurelio tiene razón.", "The paper says «Remedios». Aurelio is right."), mood: "surprised" },
-      { say: t("¿Cómo es su bisabuela? Cuéntenos, por favor.", "What is your great-grandmother like? Tell us, please."), reply: t("Es cocinera. Es fuerte y muy simpática.", "She is a cook. She is strong and very nice."), end: t("Aurelio habla de Remedios. Muchas personas escuchan.", "Aurelio talks about Remedios. Many people listen."), mood: "love" },
+      { say: t("¿Qué sabe de su bisabuela? Cuéntenos, por favor.", "What do you know about your great-grandmother? Tell us, please."), reply: t("Era cocinera, aquí, en casa del pintor. Era fuerte y muy simpática.", "She was a cook, here, in the painter's house. She was strong and very nice."), end: t("Aurelio habla de Remedios. Muchas personas escuchan.", "Aurelio talks about Remedios. Many people listen."), mood: "love" },
       { say: t("¡Mire la nariz! Es igual que la nariz de usted.", "Look at the nose! It is the same as your nose."), reply: t("¡Es verdad! Una foto, por favor.", "It is true! A photo, please."), end: t("Aurelio tiene una foto con su bisabuela. Tienen la misma nariz.", "Aurelio has a photo with his great-grandmother. They have the same nose."), mood: "laugh" },
     ],
     talk: [
@@ -104,7 +104,7 @@ export default {
     ],
     talk: [
       t("¿Qué tiene cien años en tu barrio?", "What is a hundred years old in your neighbourhood?"),
-      t("¿Cuántos años tienes en tu trabajo o tu escuela?", "How many years have you been at your job or school?"),
+      t("¿Cuántos años llevas en tu trabajo o en tus estudios?", "How many years have you been in your job or your studies?"),
       t("¿Qué miras en la calle?", "What do you look at in the street?"),
       t("¿Qué haces cada día a la misma hora?", "What do you do every day at the same time?"),
       t("¿Qué mes es bonito en tu país?", "Which month is beautiful in your country?"),
@@ -160,7 +160,7 @@ export default {
     line: t("Estás en el taller de restauración. Hay pinturas, pinceles y un cuadro viejo con frutas. Un hombre está muy nervioso.", "You are in the restoration workshop. There are paints, brushes and an old painting with fruit. A man is very nervous."),
     dialogue: [
       ["bruno", t("Soy Bruno, el restaurador. Tengo un problema grande.", "I am Bruno, the restorer. I have a big problem.")],
-      ["bruno", t("En el cuadro hay una mosca pintada. ¡Y yo la borro! Es un error.", "In the painting there is a painted fly. And I erase it! It is a mistake.")],
+      ["bruno", t("En el cuadro había una mosca pintada. Ya no está. ¡La borré yo! Es un error.", "In the painting there was a painted fly. It is not there now. I erased it! It is a mistake.")],
     ],
     ask: t("Bruno tiene miedo. ¿Qué dices?", "Bruno is scared. What do you say?"),
     options: [
@@ -193,7 +193,7 @@ export default {
     talk: [
       t("¿Qué bebes en una cafetería?", "What do you drink in a café?"),
       t("¿Qué cuadro azul o foto azul te gusta?", "What blue painting or blue photo do you like?"),
-      t("¿Qué ropa llevas para no ser visible?", "What clothes do you wear so as not to be seen?"),
+      t("¿Qué llevas cuando no quieres hablar con nadie: gorra, gafas, cascos?", "What do you wear when you do not want to talk to anyone: cap, glasses, headphones?"),
       t("¿Qué cosa tienes al revés en tu casa?", "What thing do you have upside down at home?"),
       t("¿Qué pintor conoces?", "What painter do you know?"),
     ],
@@ -313,7 +313,7 @@ export default {
     title: t("Una cabeza de yeso", "A plaster head"),
     line: t("Estás en la sala de antigüedades. En la vitrina central hay una cabeza de mármol blanco. Una señora la mira con una lupa.", "You are in the antiquities room. In the central display case there is a head of white marble. A lady looks at it with a magnifying glass."),
     dialogue: [
-      ["herminia", t("Soy Herminia. Soy profesora de historia. Mira esta cabeza.", "I am Herminia. I am a history teacher. Look at this head.")],
+      ["herminia", t("Soy Herminia. Soy profesora de historia, jubilada. Mira esta cabeza.", "I am Herminia. I am a retired history teacher. Look at this head.")],
       ["herminia", t("No es de mármol. Es de yeso. ¡Es una copia!", "It is not marble. It is plaster. It is a copy!")],
     ],
     ask: t("Herminia está segura. ¿Qué dices?", "Herminia is sure. What do you say?"),
@@ -326,7 +326,7 @@ export default {
       t("¿Qué asignatura te gusta?", "What school subject do you like?"),
       t("¿Qué cosa blanca hay en tu casa?", "What white thing is there in your home?"),
       t("¿Qué profesor recuerdas?", "Which teacher do you remember?"),
-      t("¿Qué cosa compras original, no copia?", "What thing do you buy original, not a copy?"),
+      t("¿Qué compras siempre original, nunca copia?", "What do you always buy original, never a copy?"),
       t("¿Qué miras con mucho cuidado?", "What do you look at very carefully?"),
     ],
     words: [t("el mármol", "the marble"), t("el yeso", "the plaster"), t("la copia", "the copy"), t("la lupa", "the magnifying glass")],
@@ -363,7 +363,7 @@ export default {
     ask: t("Leopoldo te da el sobre. ¿Qué dices?", "Leopoldo gives you the envelope. What do you say?"),
     options: [
       { say: t("Gracias, señor. ¿Y el final de la carta?", "Thank you, sir. And the end of the letter?"), reply: t("El final es siempre igual: «Vuelvo el año que viene».", "The end is always the same: «I'll be back next year»."), end: t("Leopoldo da su queja número veintiocho. Termina: «Vuelvo el año que viene».", "Leopoldo hands in complaint number twenty-eight. It ends: «I'll be back next year»."), mood: "smile" },
-      { say: t("El museo tiene sus veintisiete cartas. ¿Las lee?", "The museum has your twenty-seven letters. Will you read them?"), reply: t("¿Todas? ¡Ja! Qué serio soy en 1999.", "All of them? Ha! How serious I am in 1999."), end: t("Leopoldo lee sus cartas viejas y ríe mucho.", "Leopoldo reads his old letters and laughs a lot."), mood: "laugh" },
+      { say: t("El museo tiene sus veintisiete cartas. ¿Las lee?", "The museum has your twenty-seven letters. Will you read them?"), reply: t("¿Todas? ¡Ja! Qué serio era en 1999.", "All of them? Ha! How serious I was in 1999."), end: t("Leopoldo lee sus cartas viejas y ríe mucho.", "Leopoldo reads his old letters and laughs a lot."), mood: "laugh" },
       { say: t("¿Hay algo bueno esta noche también?", "Is there something good tonight too?"), reply: t("Bueno… sí. Los churros son buenos.", "Well… yes. The churros are good."), end: t("Leopoldo escribe una línea nueva: una felicitación.", "Leopoldo writes a new line: a word of praise."), mood: "surprised" },
     ],
     talk: [
@@ -387,7 +387,7 @@ export default {
     options: [
       { say: t("Leo las frases de la gente en voz alta.", "I read people's sentences out loud."), reply: t("Muy bien. Escuchamos.", "Very good. We are listening."), end: t("Lees el libro en la puerta. Inés y Rogelio sonríen.", "You read the book at the door. Inés and Rogelio smile."), mood: "love" },
       { say: t("Escribo una frase también: «Gracias por la noche».", "I write a sentence too: «Thank you for the night»."), reply: t("Es una frase perfecta.", "It is a perfect sentence."), end: t("Escribes tu frase en la última línea de la página.", "You write your sentence on the last line of the page."), mood: "smile" },
-      { say: t("Rogelio, usted cierra la puerta esta vez.", "Rogelio, you close the door this time."), reply: t("¿Yo? Bueno… ¡es mi última noche aquí!", "Me? Well… it is my last Night here!"), end: t("Rogelio cierra la puerta de bronce. Es su última Noche de los Museos.", "Rogelio closes the bronze door. It is his last Night of the Museums."), mood: "sad" },
+      { say: t("Rogelio, usted cierra la puerta esta vez.", "Rogelio, you close the door this time."), reply: t("¿Yo? Bueno… ¡es mi última Noche de los Museos!", "Me? Well… it is my last Night of the Museums!"), end: t("Rogelio cierra la puerta de bronce. Es su última Noche de los Museos.", "Rogelio closes the bronze door. It is his last Night of the Museums."), mood: "sad" },
     ],
     talk: [
       t("¿A qué hora llegas a casa los sábados?", "What time do you get home on Saturdays?"),

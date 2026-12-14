@@ -81,7 +81,7 @@ export default {
       { say: "Lo más eficaz sería que lo llamaran por megafonía. Si lo oye todo el museo, aparecerá enseguida.", reply: "¿Delante de doce mil personas? Se lo merece. Que digan su nombre completo.", end: "Por los altavoces se oyó: «Ramiro, tu hijo te espera junto al tiranosaurio». Ramiro llegó muy colorado.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué tema dominabas de niño mejor que cualquier adulto de tu entorno?",
+      "¿Qué tema dominabas en tu infancia mejor que cualquier adulto de tu entorno?",
       "¿Qué deberían hacer los museos para que los niños se sientan protagonistas?",
       "Si pudieras recuperar la curiosidad que tenías a los siete años, ¿qué estudiarías?",
       "¿Qué recuerdo tienes de haber perdido de vista a alguien en un lugar abarrotado?",
@@ -282,7 +282,7 @@ export default {
       "¿Qué opinas de que los museos tengan almacenadas la mayoría de sus colecciones?",
       "¿Qué objeto de tu infancia te gustaría que alguien hubiera conservado?",
       "Si encontraras algo muy personal de un compañero de trabajo, ¿cómo se lo darías?",
-      "¿Qué experiencia de niño crees que decidió, en parte, tu profesión?",
+      "¿Qué experiencia de tu infancia crees que decidió, en parte, tu profesión?",
       "¿Qué debería guardar un museo de nuestra época para dentro de cien años?",
     ],
     words: ["se apilan", "zumba", "no figura", "dientes de sierra", "el inventario"],
