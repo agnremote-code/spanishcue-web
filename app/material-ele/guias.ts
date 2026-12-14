@@ -3084,8 +3084,10 @@ export const guiaPages: GuiaPage[] = [
 // General guides linked from the topic pages that earn the most impressions.
 const MATERIALES = "materiales-para-ensenar-espanol";
 const CONVERSACION_ADULTOS = "actividades-de-conversacion-en-espanol-para-adultos";
+// Fórmula 60 d, 14/12: la guía estacional de propósitos (pos. ~5 en su pico de enero) desde la página de futuro.
+const PROPOSITOS = "propositos-de-ano-nuevo-actividades-ele";
 const featuredGuidesByTopic: Record<string, string[]> = {
-  futuro: [CONVERSACION_ADULTOS, MATERIALES],
+  futuro: [CONVERSACION_ADULTOS, MATERIALES, PROPOSITOS],
   "comprension-auditiva": [CONVERSACION_ADULTOS, MATERIALES],
   "verbos-reflexivos": [CONVERSACION_ADULTOS, MATERIALES],
   condicional: [CONVERSACION_ADULTOS, MATERIALES],
