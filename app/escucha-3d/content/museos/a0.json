@@ -1,0 +1,2325 @@
+{
+ "game": "museos",
+ "level": "A0",
+ "items": [
+  {
+   "id": "apertura",
+   "title": "Una palabra equivocada",
+   "place": "El vestíbulo, junto a la cola",
+   "context": "Inés y Rogelio hablan en la puerta antes de abrir.",
+   "contextEn": "Inés and Rogelio talk at the door before opening.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Inés, mira la cola. Es muy larga.",
+     "en": "Inés, look at the queue. It is very long."
+    },
+    {
+     "s": 0,
+     "text": "Sí, dos kilómetros. Y mira el folleto.",
+     "en": "Yes, two kilometres. And look at the leaflet."
+    },
+    {
+     "s": 1,
+     "text": "«Noche de los Muertos». ¡Ay, no!",
+     "en": "«Night of the Dead». Oh, no!"
+    },
+    {
+     "s": 0,
+     "text": "Hay cinco mil folletos así.",
+     "en": "There are five thousand leaflets like that."
+    },
+    {
+     "s": 1,
+     "text": "Bueno, hay esqueletos en el museo.",
+     "en": "Well, there are skeletons in the museum."
+    },
+    {
+     "s": 0,
+     "text": "Es verdad. ¡Abrimos!",
+     "en": "That is true. We are opening!"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo es la cola?",
+     "qEn": "What is the queue like?",
+     "options": [
+      "Corta",
+      "Muy larga",
+      "Vacía de gente"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántos folletos hay?",
+     "qEn": "How many leaflets are there?",
+     "options": [
+      "Cinco mil",
+      "Quinientos folletos",
+      "Seis mil"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dice el folleto?",
+     "qEn": "What does the leaflet say?",
+     "options": [
+      "Museo cerrado",
+      "Noche de los Muertos",
+      "Gratis hoy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hay en el museo, según Rogelio?",
+     "qEn": "What is in the museum, according to Rogelio?",
+     "options": [
+      "Un cine pequeño",
+      "Mucha comida rica",
+      "Esqueletos"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuánto tiempo esperas en una cola?",
+     "qEn": "How long do you wait in a queue?",
+     "model": "Espero diez minutos."
+    },
+    {
+     "q": "¿Qué lees cuando llegas a un lugar nuevo?",
+     "qEn": "What do you read when you arrive at a new place?",
+     "model": "Leo el mapa."
+    },
+    {
+     "q": "¿Qué palabra escribes mal a veces?",
+     "qEn": "What word do you sometimes write wrong?",
+     "model": "Escribo mal «hacer»."
+    }
+   ],
+   "gaps": "«Noche de los [Muertos]». ¡Ay, no! Hay cinco [mil] folletos [así]. Bueno, hay [esqueletos] en el museo.",
+   "glossary": [
+    {
+     "word": "cola",
+     "meaning": "personas que esperan en fila",
+     "en": "queue"
+    },
+    {
+     "word": "folleto",
+     "meaning": "papel con información",
+     "en": "leaflet"
+    },
+    {
+     "word": "esqueletos",
+     "meaning": "los huesos de un cuerpo",
+     "en": "skeletons"
+    }
+   ]
+  },
+  {
+   "id": "bisabuela",
+   "title": "Una cara conocida",
+   "place": "La galería de pintura",
+   "context": "Don Aurelio habla con Inés delante de un cuadro.",
+   "contextEn": "Don Aurelio talks with Inés in front of a painting.",
+   "speakers": [
+    {
+     "name": "Aurelio",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Señora, esta mujer es mi bisabuela.",
+     "en": "Madam, this woman is my great-grandmother."
+    },
+    {
+     "s": 1,
+     "text": "¿Su bisabuela? El cuadro es de 1898.",
+     "en": "Your great-grandmother? The painting is from 1898."
+    },
+    {
+     "s": 0,
+     "text": "Sí. Se llama Remedios. Es cocinera.",
+     "en": "Yes. Her name is Remedios. She is a cook."
+    },
+    {
+     "s": 1,
+     "text": "Mmm. La ficha dice: «Remedios, la cocinera de la casa».",
+     "en": "Hmm. The card says: «Remedios, the cook of the house»."
+    },
+    {
+     "s": 0,
+     "text": "¡Lo sabía! Tiene mi nariz.",
+     "en": "I knew it! She has my nose."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién es la mujer del cuadro, para Aurelio?",
+     "qEn": "Who is the woman in the painting, for Aurelio?",
+     "options": [
+      "Su madre",
+      "Una actriz famosa de cine",
+      "Su bisabuela"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué año es el cuadro?",
+     "qEn": "What year is the painting from?",
+     "options": [
+      "Del año 1998",
+      "Del año 2008",
+      "De 1898"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué trabajo tiene Remedios?",
+     "qEn": "What job does Remedios have?",
+     "options": [
+      "Es cocinera",
+      "Es pintora",
+      "Es médica"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué tiene Remedios, según Aurelio?",
+     "qEn": "What does Remedios have, according to Aurelio?",
+     "options": [
+      "Sus ojos azules",
+      "Su pelo blanco",
+      "Su nariz"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A quién de tu familia te pareces?",
+     "qEn": "Who in your family do you look like?",
+     "model": "Me parezco a mi madre."
+    },
+    {
+     "q": "¿Qué foto antigua hay en tu casa?",
+     "qEn": "What old photo is there in your home?",
+     "model": "Hay una foto de mis abuelos."
+    },
+    {
+     "q": "¿Qué cocina tu familia los domingos?",
+     "qEn": "What does your family cook on Sundays?",
+     "model": "Cocinamos arroz con pollo."
+    }
+   ],
+   "gaps": "Sí. Se llama [Remedios]. Es [cocinera]. Mmm. La [ficha] dice: «Remedios, la cocinera de la [casa]».",
+   "glossary": [
+    {
+     "word": "bisabuela",
+     "meaning": "la madre de tu abuela o de tu abuelo",
+     "en": "great-grandmother"
+    },
+    {
+     "word": "cuadro",
+     "meaning": "una pintura",
+     "en": "painting"
+    },
+    {
+     "word": "ficha",
+     "meaning": "papel con datos",
+     "en": "record card"
+    },
+    {
+     "word": "nariz",
+     "meaning": "parte de la cara para oler",
+     "en": "nose"
+    }
+   ]
+  },
+  {
+   "id": "cita",
+   "title": "Dos opiniones",
+   "place": "La galería de pintura, al fondo",
+   "context": "Julia y Martín miran un cuadro grande.",
+   "contextEn": "Julia and Martín look at a big painting.",
+   "speakers": [
+    {
+     "name": "Julia",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Martín",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Me gusta este cuadro. Es muy alegre.",
+     "en": "I like this painting. It is very cheerful."
+    },
+    {
+     "s": 0,
+     "text": "¿Alegre? Es muy triste. Mira el cielo gris.",
+     "en": "Cheerful? It is very sad. Look at the grey sky."
+    },
+    {
+     "s": 1,
+     "text": "El cielo es azul.",
+     "en": "The sky is blue."
+    },
+    {
+     "s": 0,
+     "text": "Es gris. Y el caballo es feo.",
+     "en": "It is grey. And the horse is ugly."
+    },
+    {
+     "s": 1,
+     "text": "Es una vaca, Julia.",
+     "en": "It is a cow, Julia."
+    },
+    {
+     "s": 0,
+     "text": "Ay. Vamos a la cafetería.",
+     "en": "Oh. Let us go to the café."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo es el cuadro para Martín?",
+     "qEn": "What is the painting like for Martín?",
+     "options": [
+      "Muy triste",
+      "Feo",
+      "Alegre"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué color es el cielo para Julia?",
+     "qEn": "What colour is the sky for Julia?",
+     "options": [
+      "Azul claro",
+      "Verde y rojo",
+      "Gris"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué animal hay en el cuadro?",
+     "qEn": "What animal is in the painting?",
+     "options": [
+      "Un caballo negro",
+      "Un perro",
+      "Una vaca"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Adónde quiere ir Julia?",
+     "qEn": "Where does Julia want to go?",
+     "options": [
+      "A la puerta",
+      "A la cafetería",
+      "A la tienda del museo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué color te pone alegre?",
+     "qEn": "What colour makes you happy?",
+     "model": "El amarillo."
+    },
+    {
+     "q": "¿Qué haces en una primera cita?",
+     "qEn": "What do you do on a first date?",
+     "model": "Tomo un café y hablo."
+    },
+    {
+     "q": "¿Con quién no estás de acuerdo en casa?",
+     "qEn": "Who do you disagree with at home?",
+     "model": "Con mi hermano."
+    }
+   ],
+   "gaps": "¿Alegre? Es muy [triste]. Mira el [cielo] gris. El cielo es [azul]. Es [gris].",
+   "glossary": [
+    {
+     "word": "alegre",
+     "meaning": "contento, feliz",
+     "en": "cheerful"
+    },
+    {
+     "word": "triste",
+     "meaning": "lo contrario de alegre",
+     "en": "sad"
+    },
+    {
+     "word": "feo",
+     "meaning": "lo contrario de bonito",
+     "en": "ugly"
+    },
+    {
+     "word": "vaca",
+     "meaning": "animal grande que da leche",
+     "en": "cow"
+    }
+   ]
+  },
+  {
+   "id": "perdido",
+   "title": "¿Quién se pierde?",
+   "place": "La sala de los dinosaurios",
+   "context": "Un niño habla con su padre en la sala de los huesos grandes.",
+   "contextEn": "A boy talks with his father in the room of big bones.",
+   "speakers": [
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Ramiro",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¡Mateo! ¡Por fin!",
+     "en": "Mateo! At last!"
+    },
+    {
+     "s": 0,
+     "text": "Papá, tú te pierdes. Yo no.",
+     "en": "Dad, you get lost. Not me."
+    },
+    {
+     "s": 1,
+     "text": "Yo estoy en la cola de la cafetería.",
+     "en": "I am in the café queue."
+    },
+    {
+     "s": 0,
+     "text": "Yo estoy aquí, con el tiranosaurio. Como los domingos con la abuela.",
+     "en": "I am here, with the tyrannosaurus. Like on Sundays with grandma."
+    },
+    {
+     "s": 1,
+     "text": "¿Y cómo se llama este?",
+     "en": "And what is this one called?"
+    },
+    {
+     "s": 0,
+     "text": "Es un triceratops, papá. Tiene tres cuernos.",
+     "en": "It is a triceratops, Dad. It has three horns."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está el papá?",
+     "qEn": "Where is the dad?",
+     "options": [
+      "En el baño de arriba",
+      "En la calle, fuera",
+      "En la cola de la cafetería"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con quién viene Mateo los domingos?",
+     "qEn": "Who does Mateo come with on Sundays?",
+     "options": [
+      "Con la abuela",
+      "Con su mamá",
+      "Con su amiga del colegio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dinosaurio tiene tres cuernos?",
+     "qEn": "Which dinosaur has three horns?",
+     "options": [
+      "El tiranosaurio",
+      "El triceratops",
+      "Ninguno"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Quién se pierde, según Mateo?",
+     "qEn": "Who gets lost, according to Mateo?",
+     "options": [
+      "Su papá",
+      "Mateo",
+      "La abuela de Mateo"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Adónde vas los domingos?",
+     "qEn": "Where do you go on Sundays?",
+     "model": "Voy al parque."
+    },
+    {
+     "q": "¿Qué animal te gusta mucho?",
+     "qEn": "What animal do you like a lot?",
+     "model": "Me gusta el elefante."
+    },
+    {
+     "q": "¿Qué haces cuando no encuentras a alguien?",
+     "qEn": "What do you do when you cannot find someone?",
+     "model": "Llamo por teléfono."
+    }
+   ],
+   "gaps": "¿Y cómo se [llama] este? Es un [triceratops], papá. Tiene [tres] [cuernos].",
+   "glossary": [
+    {
+     "word": "pierdes",
+     "meaning": "de perderse: no saber dónde estás",
+     "en": "you get lost"
+    },
+    {
+     "word": "cola",
+     "meaning": "personas que esperan en fila",
+     "en": "queue"
+    },
+    {
+     "word": "cuernos",
+     "meaning": "partes duras en la cabeza de un animal",
+     "en": "horns"
+    }
+   ]
+  },
+  {
+   "id": "vigilante",
+   "title": "Una vida sin mirar",
+   "place": "La sala de antigüedades",
+   "context": "Rogelio habla con Inés en una sala muy antigua.",
+   "contextEn": "Rogelio talks with Inés in a very old room.",
+   "speakers": [
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Rogelio, ¿qué miras?",
+     "en": "Rogelio, what are you looking at?"
+    },
+    {
+     "s": 0,
+     "text": "A la gente, como siempre. Treinta años aquí.",
+     "en": "The people, as always. Thirty years here."
+    },
+    {
+     "s": 1,
+     "text": "¿Y las obras?",
+     "en": "And the works of art?"
+    },
+    {
+     "s": 0,
+     "text": "No las miro. Miro las manos y las bolsas.",
+     "en": "I do not look at them. I look at hands and bags."
+    },
+    {
+     "s": 1,
+     "text": "Mira esto: un caballito de barro. Tiene dos mil años.",
+     "en": "Look at this: a little clay horse. It is two thousand years old."
+    },
+    {
+     "s": 0,
+     "text": "Y aquí… hay un dedo pequeño. De un niño.",
+     "en": "And here… there is a small finger. A child’s."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántos años trabaja Rogelio aquí?",
+     "qEn": "How many years has Rogelio worked here?",
+     "options": [
+      "Treinta",
+      "Tres años",
+      "Trece años"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué mira Rogelio?",
+     "qEn": "What does Rogelio look at?",
+     "options": [
+      "Los cuadros",
+      "El techo de la sala",
+      "Las manos y las bolsas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué es el caballito?",
+     "qEn": "What is the little horse made of?",
+     "options": [
+      "De oro y plata",
+      "De madera oscura",
+      "De barro"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué ve Rogelio en el caballito?",
+     "qEn": "What does Rogelio see on the little horse?",
+     "options": [
+      "Un nombre",
+      "Una fecha",
+      "El dedo de un niño"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué miras primero en una persona?",
+     "qEn": "What do you look at first in a person?",
+     "model": "Miro los ojos."
+    },
+    {
+     "q": "¿Qué juguete antiguo hay en tu familia?",
+     "qEn": "What old toy is there in your family?",
+     "model": "Hay una muñeca de mi abuela."
+    },
+    {
+     "q": "¿Cuántos años tiene tu cosa más vieja?",
+     "qEn": "How old is your oldest thing?",
+     "model": "Tiene cuarenta años."
+    }
+   ],
+   "gaps": "No las [miro]. Miro las [manos] y las [bolsas]. Mira esto: un caballito de [barro].",
+   "glossary": [
+    {
+     "word": "obras",
+     "meaning": "cuadros, esculturas, piezas de arte",
+     "en": "works of art"
+    },
+    {
+     "word": "barro",
+     "meaning": "tierra con agua",
+     "en": "clay"
+    },
+    {
+     "word": "dedo",
+     "meaning": "parte de la mano",
+     "en": "finger"
+    }
+   ]
+  },
+  {
+   "id": "selfie",
+   "title": "La foto perfecta",
+   "place": "El patio de las esculturas",
+   "context": "Valeria habla con Inés en el patio, delante de una escultura famosa.",
+   "contextEn": "Valeria talks with Inés in the courtyard, in front of a famous sculpture.",
+   "speakers": [
+    {
+     "name": "Valeria",
+     "country": "Colombia",
+     "voice": "es-CO-SalomeNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Quiero una foto con «El abrazo». Ahora.",
+     "en": "I want a photo with «The Embrace». Now."
+    },
+    {
+     "s": 1,
+     "text": "Hay una cola de doscientas personas.",
+     "en": "There is a queue of two hundred people."
+    },
+    {
+     "s": 0,
+     "text": "Pero tengo muchos seguidores.",
+     "en": "But I have a lot of followers."
+    },
+    {
+     "s": 1,
+     "text": "Y ellos tienen muchas ganas.",
+     "en": "And they really want it too."
+    },
+    {
+     "s": 0,
+     "text": "Ay, no. Mi teléfono no tiene batería.",
+     "en": "Oh, no. My phone has no battery."
+    },
+    {
+     "s": 1,
+     "text": "Tome. Una servilleta y un lápiz.",
+     "en": "Here. A napkin and a pencil."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Con qué quiere una foto Valeria?",
+     "qEn": "What does Valeria want a photo with?",
+     "options": [
+      "Con «El abrazo»",
+      "Con un cuadro",
+      "Con Inés"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuántas personas hay en la cola?",
+     "qEn": "How many people are in the queue?",
+     "options": [
+      "Veinte personas",
+      "Doscientas",
+      "Dos mil personas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué problema tiene el teléfono?",
+     "qEn": "What is wrong with the phone?",
+     "options": [
+      "Está roto",
+      "Es viejo y muy lento",
+      "No tiene batería"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le da Inés?",
+     "qEn": "What does Inés give her?",
+     "options": [
+      "Un café con leche",
+      "Una servilleta y un lápiz",
+      "Una entrada nueva"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué fotos haces en vacaciones?",
+     "qEn": "What photos do you take on holiday?",
+     "model": "Hago fotos de la comida."
+    },
+    {
+     "q": "¿Qué haces sin batería en el teléfono?",
+     "qEn": "What do you do with no battery on your phone?",
+     "model": "Leo un libro."
+    },
+    {
+     "q": "¿Qué dibujas cuando tienes un lápiz?",
+     "qEn": "What do you draw when you have a pencil?",
+     "model": "Dibujo flores."
+    }
+   ],
+   "gaps": "Hay una [cola] de doscientas personas. Pero tengo muchos [seguidores]. Y ellos tienen muchas [ganas]. Ay, no. Mi teléfono no tiene [batería].",
+   "glossary": [
+    {
+     "word": "seguidores",
+     "meaning": "personas que ven tus fotos en internet",
+     "en": "followers"
+    },
+    {
+     "word": "batería",
+     "meaning": "la energía del teléfono",
+     "en": "battery"
+    },
+    {
+     "word": "servilleta",
+     "meaning": "papel para la boca en la mesa",
+     "en": "napkin"
+    }
+   ]
+  },
+  {
+   "id": "donacion",
+   "title": "Una cajita con música",
+   "place": "La sala de antigüedades, la vitrina de las donaciones",
+   "context": "Doña Pilar habla con Inés junto a una vitrina.",
+   "contextEn": "Doña Pilar talks with Inés next to a display case.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Esa caja es mía. Es de mi madre.",
+     "en": "That box is mine. It is my mother’s."
+    },
+    {
+     "s": 1,
+     "text": "Usted la regaló al museo en 1979.",
+     "en": "You gave it to the museum in 1979."
+    },
+    {
+     "s": 0,
+     "text": "Sí. Pero dentro hay una carta.",
+     "en": "Yes. But there is a letter inside."
+    },
+    {
+     "s": 1,
+     "text": "¿Una carta? ¿De quién?",
+     "en": "A letter? From whom?"
+    },
+    {
+     "s": 0,
+     "text": "De Andrés, mi primer novio. No la leo nunca.",
+     "en": "From Andrés, my first boyfriend. I never read it."
+    },
+    {
+     "s": 1,
+     "text": "Vamos a abrirla. Con cuidado.",
+     "en": "Let us open it. Carefully."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De quién es la caja al principio?",
+     "qEn": "Whose is the box at first?",
+     "options": [
+      "De su madre",
+      "De Inés",
+      "De una amiga"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿En qué año la regala?",
+     "qEn": "What year does she give it?",
+     "options": [
+      "En el año 1997",
+      "En 1979",
+      "En 2019"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hay dentro de la caja?",
+     "qEn": "What is inside the box?",
+     "options": [
+      "Un anillo",
+      "Dinero",
+      "Una carta"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién es Andrés?",
+     "qEn": "Who is Andrés?",
+     "options": [
+      "Su hermano mayor",
+      "Su hijo",
+      "Su primer novio"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cosa de tu madre guardas?",
+     "qEn": "What thing of your mother’s do you keep?",
+     "model": "Guardo un collar."
+    },
+    {
+     "q": "¿Qué regalas a tus amigos?",
+     "qEn": "What do you give your friends?",
+     "model": "Regalo libros."
+    },
+    {
+     "q": "¿Dónde guardas tus cartas?",
+     "qEn": "Where do you keep your letters?",
+     "model": "En una caja azul."
+    }
+   ],
+   "gaps": "Sí. Pero [dentro] hay una [carta]. ¿Una carta? ¿De [quién]? De Andrés, mi primer [novio].",
+   "glossary": [
+    {
+     "word": "caja",
+     "meaning": "objeto para guardar cosas",
+     "en": "box"
+    },
+    {
+     "word": "regaló",
+     "meaning": "dio sin pedir dinero",
+     "en": "gave (as a gift)"
+    },
+    {
+     "word": "carta",
+     "meaning": "texto en papel para otra persona",
+     "en": "letter"
+    },
+    {
+     "word": "novio",
+     "meaning": "pareja, chico que amas",
+     "en": "boyfriend"
+    }
+   ]
+  },
+  {
+   "id": "restaurador",
+   "title": "Algo falta",
+   "place": "El taller de restauración",
+   "context": "Bruno habla con Inés en el taller, con un cuadro en la mesa.",
+   "contextEn": "Bruno talks with Inés in the workshop, with a painting on the table.",
+   "speakers": [
+    {
+     "name": "Bruno",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Bruno, el cuadro sale a las once y media.",
+     "en": "Bruno, the painting goes out at half past eleven."
+    },
+    {
+     "s": 0,
+     "text": "Sí, sí… Inés, hay un problema.",
+     "en": "Yes, yes… Inés, there is a problem."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué problema?",
+     "en": "What problem?"
+    },
+    {
+     "s": 0,
+     "text": "Aquí hay una mosca. Bueno, había una mosca.",
+     "en": "Here there is a fly. Well, there was a fly."
+    },
+    {
+     "s": 1,
+     "text": "¿Y ahora?",
+     "en": "And now?"
+    },
+    {
+     "s": 0,
+     "text": "Ahora no. La limpio. Pienso que es suciedad.",
+     "en": "Not now. I clean it. I think it is dirt."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué hora sale el cuadro?",
+     "qEn": "What time does the painting go out?",
+     "options": [
+      "A las doce",
+      "A las once y media",
+      "A las nueve"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué animal hay en el cuadro?",
+     "qEn": "What animal is in the painting?",
+     "options": [
+      "Un gato blanco",
+      "Una mosca",
+      "Un pájaro azul"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hace Bruno?",
+     "qEn": "What does Bruno do?",
+     "options": [
+      "Pinta un gato",
+      "Vende el cuadro",
+      "Limpia la mosca"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué piensa Bruno al principio?",
+     "qEn": "What does Bruno think at first?",
+     "options": [
+      "Que es suciedad",
+      "Que es bonita",
+      "Que es un error de Inés"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué limpias en tu casa?",
+     "qEn": "What do you clean at home?",
+     "model": "Limpio la cocina."
+    },
+    {
+     "q": "¿Qué haces cuando tienes un problema?",
+     "qEn": "What do you do when you have a problem?",
+     "model": "Hablo con mi madre."
+    },
+    {
+     "q": "¿Qué insecto no te gusta?",
+     "qEn": "What insect do you not like?",
+     "model": "No me gustan los mosquitos."
+    }
+   ],
+   "gaps": "¿Y [ahora]? Ahora no. La [limpio]. [Pienso] que es [suciedad].",
+   "glossary": [
+    {
+     "word": "limpio",
+     "meaning": "de limpiar: quitar lo sucio",
+     "en": "I clean"
+    },
+    {
+     "word": "mosca",
+     "meaning": "insecto pequeño y negro",
+     "en": "fly"
+    },
+    {
+     "word": "suciedad",
+     "meaning": "lo que está sucio",
+     "en": "dirt"
+    }
+   ]
+  },
+  {
+   "id": "pintor",
+   "title": "Un cliente misterioso",
+   "place": "La cafetería",
+   "context": "Ernesto habla con Inés en una mesa de la cafetería.",
+   "contextEn": "Ernesto talks with Inés at a café table.",
+   "speakers": [
+    {
+     "name": "Ernesto",
+     "country": "Venezuela",
+     "voice": "es-VE-SebastianNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¿Ernesto? ¿Usted aquí, con gorra?",
+     "en": "Ernesto? You here, in a cap?"
+    },
+    {
+     "s": 0,
+     "text": "Shh. Escucho a la gente. Hablan de mi cuadro.",
+     "en": "Shh. I am listening to people. They are talking about my painting."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué dicen?",
+     "en": "And what are they saying?"
+    },
+    {
+     "s": 0,
+     "text": "Un chico dice: «Esto lo pinta un niño».",
+     "en": "A boy says: «A child paints this»."
+    },
+    {
+     "s": 1,
+     "text": "Ja, ja. ¿Y usted qué piensa?",
+     "en": "Ha, ha. And what do you think?"
+    },
+    {
+     "s": 0,
+     "text": "Pienso que el cuadro está al revés.",
+     "en": "I think the painting is upside down."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué lleva Ernesto?",
+     "qEn": "What is Ernesto wearing?",
+     "options": [
+      "Una gorra",
+      "Un sombrero grande",
+      "Gafas de sol"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De qué habla la gente?",
+     "qEn": "What are people talking about?",
+     "options": [
+      "De su cuadro",
+      "Del café",
+      "De la cola"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué dice el chico?",
+     "qEn": "What does the boy say?",
+     "options": [
+      "Que es precioso",
+      "Que lo pinta un niño",
+      "Que es caro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué problema tiene el cuadro?",
+     "qEn": "What is wrong with the painting?",
+     "options": [
+      "Está roto por un lado",
+      "Está al revés",
+      "No tiene color"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué te pones cuando no quieres hablar con nadie?",
+     "qEn": "What do you put on when you do not want to talk to anyone?",
+     "model": "Me pongo auriculares."
+    },
+    {
+     "q": "¿Qué pintas o dibujas tú?",
+     "qEn": "What do you paint or draw?",
+     "model": "Dibujo caras."
+    },
+    {
+     "q": "¿Qué escuchas en un café?",
+     "qEn": "What do you hear in a café?",
+     "model": "Escucho música y conversaciones."
+    }
+   ],
+   "gaps": "Shh. Escucho a la [gente]. Hablan de mi [cuadro]. ¿Y qué [dicen]? Un chico dice: «Esto lo pinta un [niño]».",
+   "glossary": [
+    {
+     "word": "gorra",
+     "meaning": "sombrero con visera",
+     "en": "cap"
+    },
+    {
+     "word": "al revés",
+     "meaning": "con la parte de arriba abajo",
+     "en": "upside down"
+    },
+    {
+     "word": "pinta",
+     "meaning": "hace un cuadro con colores",
+     "en": "paints"
+    }
+   ]
+  },
+  {
+   "id": "devolucion",
+   "title": "Una devolución",
+   "place": "La tienda del museo",
+   "context": "Fermín habla con Inés junto a la caja de la tienda.",
+   "contextEn": "Fermín talks with Inés by the shop till.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "Bolivia",
+     "voice": "es-BO-MarceloNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Perdón. Esto es del museo.",
+     "en": "Sorry. This belongs to the museum."
+    },
+    {
+     "s": 1,
+     "text": "¿Un calcetín?",
+     "en": "A sock?"
+    },
+    {
+     "s": 0,
+     "text": "No, lo de dentro. Una piedrita azul, del mosaico de las aves.",
+     "en": "No, what is inside. A little blue stone, from the bird mosaic."
+    },
+    {
+     "s": 1,
+     "text": "¡Una tesela! ¿De cuándo?",
+     "en": "A tile! From when?"
+    },
+    {
+     "s": 0,
+     "text": "De 1995. Tengo dieciséis años. Hoy tengo cuarenta y siete.",
+     "en": "From 1995. I am sixteen. Today I am forty-seven."
+    },
+    {
+     "s": 1,
+     "text": "Gracias. El pájaro tiene otra vez su ojo.",
+     "en": "Thank you. The bird has its eye again."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está la piedrita?",
+     "qEn": "Where is the little stone?",
+     "options": [
+      "En una bolsa",
+      "En una caja",
+      "Dentro de un calcetín"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué color es?",
+     "qEn": "What colour is it?",
+     "options": [
+      "Roja y verde",
+      "Azul",
+      "Blanca"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿De qué año es?",
+     "qEn": "What year is it from?",
+     "options": [
+      "2015",
+      "Del año 1959",
+      "De 1995"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué parte del pájaro es?",
+     "qEn": "Which part of the bird is it?",
+     "options": [
+      "El ojo",
+      "Un ala grande",
+      "El pico"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cosa antigua guardas de tu colegio?",
+     "qEn": "What old thing from school do you keep?",
+     "model": "Guardo un cuaderno."
+    },
+    {
+     "q": "¿Qué dices cuando devuelves algo?",
+     "qEn": "What do you say when you return something?",
+     "model": "Digo: «Perdón, gracias»."
+    },
+    {
+     "q": "¿Qué colores hay en tu ropa hoy?",
+     "qEn": "What colours are in your clothes today?",
+     "model": "Negro y blanco."
+    }
+   ],
+   "gaps": "No, lo de [dentro]. Una piedrita [azul], del [mosaico] de las [aves].",
+   "glossary": [
+    {
+     "word": "calcetín",
+     "meaning": "ropa para el pie",
+     "en": "sock"
+    },
+    {
+     "word": "tesela",
+     "meaning": "piedra pequeña de un mosaico",
+     "en": "mosaic tile"
+    },
+    {
+     "word": "mosaico",
+     "meaning": "dibujo hecho con piedras pequeñas",
+     "en": "mosaic"
+    },
+    {
+     "word": "aves",
+     "meaning": "pájaros",
+     "en": "birds"
+    }
+   ]
+  },
+  {
+   "id": "azotea",
+   "title": "Dos sorpresas",
+   "place": "La azotea",
+   "context": "Gabriel y Lucía están arriba, con la ciudad de noche.",
+   "contextEn": "Gabriel and Lucía are upstairs, with the city at night.",
+   "speakers": [
+    {
+     "name": "Gabriel",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "República Dominicana",
+     "voice": "es-DO-RamonaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Lucía, mira la ciudad. Es medianoche.",
+     "en": "Lucía, look at the city. It is midnight."
+    },
+    {
+     "s": 1,
+     "text": "Sí. Aquí nos conocemos, hace cinco años.",
+     "en": "Yes. We met here, five years ago."
+    },
+    {
+     "s": 0,
+     "text": "Por eso… Lucía, ¿te casas conmigo?",
+     "en": "That is why… Lucía, will you marry me?"
+    },
+    {
+     "s": 1,
+     "text": "¡Espera! Yo también tengo un anillo.",
+     "en": "Wait! I have a ring too."
+    },
+    {
+     "s": 0,
+     "text": "¿Tú también?",
+     "en": "You too?"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Entonces, sí. Y sí.",
+     "en": "Yes. So, yes. And yes."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hora es?",
+     "qEn": "What time is it?",
+     "options": [
+      "Las ocho",
+      "Medianoche",
+      "La una y media"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuándo se conocen?",
+     "qEn": "When did they meet?",
+     "options": [
+      "Hace un mes",
+      "Hace quince años",
+      "Hace cinco años"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pregunta Gabriel?",
+     "qEn": "What does Gabriel ask?",
+     "options": [
+      "Si tiene frío",
+      "Si quiere cenar",
+      "Si se casa con él"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene Lucía?",
+     "qEn": "What does Lucía have?",
+     "options": [
+      "Un anillo",
+      "Una flor roja",
+      "Una foto vieja"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Dónde conoces a tus amigos?",
+     "qEn": "Where do you meet your friends?",
+     "model": "En el trabajo."
+    },
+    {
+     "q": "¿Qué ves desde tu ventana de noche?",
+     "qEn": "What do you see from your window at night?",
+     "model": "Veo luces y coches."
+    },
+    {
+     "q": "¿Qué sorpresa te gusta?",
+     "qEn": "What surprise do you like?",
+     "model": "Una cena especial."
+    }
+   ],
+   "gaps": "Sí. Aquí nos [conocemos], hace [cinco] años. Por eso… Lucía, ¿te casas [conmigo]? ¡Espera! Yo también tengo un [anillo].",
+   "glossary": [
+    {
+     "word": "medianoche",
+     "meaning": "las doce de la noche",
+     "en": "midnight"
+    },
+    {
+     "word": "casas",
+     "meaning": "de casarse: unirse en matrimonio",
+     "en": "marry"
+    },
+    {
+     "word": "anillo",
+     "meaning": "joya para el dedo",
+     "en": "ring"
+    }
+   ]
+  },
+  {
+   "id": "dormido",
+   "title": "Una sala en silencio",
+   "place": "La sala de los tapices",
+   "context": "Don Casimiro habla con un vigilante por la puerta.",
+   "contextEn": "Don Casimiro talks with a guard through the door.",
+   "speakers": [
+    {
+     "name": "Casimiro",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¿Hola? ¿Hay alguien? ¡La puerta está cerrada!",
+     "en": "Hello? Is anyone there? The door is locked!"
+    },
+    {
+     "s": 1,
+     "text": "¿Quién habla?",
+     "en": "Who is speaking?"
+    },
+    {
+     "s": 0,
+     "text": "Casimiro. Me quedo dormido en el banco.",
+     "en": "Casimiro. I fall asleep on the bench."
+    },
+    {
+     "s": 1,
+     "text": "Un momento. Tengo la llave.",
+     "en": "One moment. I have the key."
+    },
+    {
+     "s": 0,
+     "text": "No hay prisa. Aquí hay tapices muy bonitos.",
+     "en": "There is no hurry. There are very nice tapestries here."
+    },
+    {
+     "s": 1,
+     "text": "Son las doce y media, señor.",
+     "en": "It is half past twelve, sir."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo está la puerta?",
+     "qEn": "How is the door?",
+     "options": [
+      "Abierta del todo",
+      "Cerrada",
+      "Rota"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde se queda dormido?",
+     "qEn": "Where does he fall asleep?",
+     "options": [
+      "En un sofá",
+      "En una silla de la cafetería",
+      "En el banco"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién tiene la llave?",
+     "qEn": "Who has the key?",
+     "options": [
+      "Casimiro",
+      "Nadie esta noche",
+      "Rogelio"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hora es?",
+     "qEn": "What time is it?",
+     "options": [
+      "Las doce y media",
+      "La una en punto",
+      "Las once"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Dónde descansas cuando estás fuera de casa?",
+     "qEn": "Where do you rest when you are away from home?",
+     "model": "En un parque."
+    },
+    {
+     "q": "¿Qué haces cuando una puerta no se abre?",
+     "qEn": "What do you do when a door does not open?",
+     "model": "Llamo a alguien."
+    },
+    {
+     "q": "¿Qué cosa bonita hay en tu casa?",
+     "qEn": "What nice thing is there in your home?",
+     "model": "Una lámpara roja."
+    }
+   ],
+   "gaps": "Un momento. Tengo la [llave]. No hay [prisa]. Aquí hay [tapices] muy [bonitos].",
+   "glossary": [
+    {
+     "word": "banco",
+     "meaning": "asiento largo",
+     "en": "bench"
+    },
+    {
+     "word": "llave",
+     "meaning": "objeto para abrir una puerta",
+     "en": "key"
+    },
+    {
+     "word": "tapices",
+     "meaning": "telas grandes con dibujos para la pared",
+     "en": "tapestries"
+    },
+    {
+     "word": "prisa",
+     "meaning": "necesidad de hacer algo rápido",
+     "en": "hurry"
+    }
+   ]
+  },
+  {
+   "id": "almacen",
+   "title": "Un papel muy viejo",
+   "place": "El almacén del sótano",
+   "context": "Nuria enseña algo a Inés abajo, entre cajas.",
+   "contextEn": "Nuria shows Inés something downstairs, among boxes.",
+   "speakers": [
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Inés, mire esta caja. Dibujos de niños.",
+     "en": "Inés, look at this box. Children’s drawings."
+    },
+    {
+     "s": 1,
+     "text": "¿De qué año?",
+     "en": "From what year?"
+    },
+    {
+     "s": 0,
+     "text": "De 1973. Una excursión del colegio.",
+     "en": "From 1973. A school trip."
+    },
+    {
+     "s": 1,
+     "text": "Mmm. Ese dinosaurio…",
+     "en": "Hmm. That dinosaur…"
+    },
+    {
+     "s": 0,
+     "text": "Dice: «Inés S., ocho años». ¿Es usted?",
+     "en": "It says: «Inés S., eight years old». Is it you?"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Soy yo. Me pierdo ese día.",
+     "en": "Yes. It is me. I get lost that day."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hay en la caja?",
+     "qEn": "What is in the box?",
+     "options": [
+      "Cartas de amor",
+      "Dibujos de niños",
+      "Fotos de familia"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿De qué año son?",
+     "qEn": "What year are they from?",
+     "options": [
+      "De 1973",
+      "De 1937",
+      "Del año 2003"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué edad tiene Inés en el dibujo?",
+     "qEn": "How old is Inés in the drawing?",
+     "options": [
+      "Dieciocho años",
+      "Tres años",
+      "Ocho años"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasa ese día?",
+     "qEn": "What happens that day?",
+     "options": [
+      "Inés gana un premio",
+      "Inés se pierde",
+      "Llueve mucho"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué dibujas de niño o de niña?",
+     "qEn": "What do you draw as a child?",
+     "model": "Dibujo casas."
+    },
+    {
+     "q": "¿Adónde vas de excursión con el colegio?",
+     "qEn": "Where do you go on school trips?",
+     "model": "Al zoo."
+    },
+    {
+     "q": "¿Qué guardas en cajas?",
+     "qEn": "What do you keep in boxes?",
+     "model": "Guardo fotos."
+    }
+   ],
+   "gaps": "¿De qué [año]? De 1973. Una [excursión] del [colegio]. Mmm. Ese [dinosaurio]…",
+   "glossary": [
+    {
+     "word": "caja",
+     "meaning": "objeto para guardar cosas",
+     "en": "box"
+    },
+    {
+     "word": "dibujos",
+     "meaning": "imágenes hechas con lápiz",
+     "en": "drawings"
+    },
+    {
+     "word": "excursión",
+     "meaning": "viaje corto con un grupo",
+     "en": "trip"
+    }
+   ]
+  },
+  {
+   "id": "visitante",
+   "title": "El número de la suerte",
+   "place": "El vestíbulo, el torniquete",
+   "context": "Anselmo habla con Inés en la entrada, junto al torniquete.",
+   "contextEn": "Anselmo talks with Inés at the entrance, by the turnstile.",
+   "speakers": [
+    {
+     "name": "Anselmo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¡Felicidades! Usted es el visitante diez mil.",
+     "en": "Congratulations! You are visitor ten thousand."
+    },
+    {
+     "s": 0,
+     "text": "¿Yo? Solo quiero ir al baño.",
+     "en": "Me? I only want to go to the toilet."
+    },
+    {
+     "s": 1,
+     "text": "Hay un premio: una cena aquí con la directora.",
+     "en": "There is a prize: a dinner here with the director."
+    },
+    {
+     "s": 0,
+     "text": "Pero mi taxi está en la puerta.",
+     "en": "But my taxi is at the door."
+    },
+    {
+     "s": 1,
+     "text": "Y una foto en el periódico.",
+     "en": "And a photo in the newspaper."
+    },
+    {
+     "s": 0,
+     "text": "Bueno… primero el baño, por favor.",
+     "en": "Well… the toilet first, please."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué número tiene Anselmo?",
+     "qEn": "What number is Anselmo?",
+     "options": [
+      "Cien",
+      "Mil cien",
+      "Diez mil"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué quiere Anselmo?",
+     "qEn": "What does Anselmo want?",
+     "options": [
+      "Ir al baño",
+      "Ver los cuadros",
+      "Un café"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde está su taxi?",
+     "qEn": "Where is his taxi?",
+     "options": [
+      "En el garaje",
+      "En la puerta",
+      "En otra calle"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hay en el premio, además de la cena?",
+     "qEn": "What is in the prize, besides the dinner?",
+     "options": [
+      "Un viaje a la playa",
+      "Una foto en el periódico",
+      "Dinero en un sobre"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué premio te gusta ganar?",
+     "qEn": "What prize do you like to win?",
+     "model": "Un viaje."
+    },
+    {
+     "q": "¿Cómo vas al centro de tu ciudad?",
+     "qEn": "How do you go to your city centre?",
+     "model": "Voy en autobús."
+    },
+    {
+     "q": "¿Cuál es tu número favorito?",
+     "qEn": "What is your favourite number?",
+     "model": "El siete."
+    }
+   ],
+   "gaps": "Hay un [premio]: una [cena] aquí con la [directora]. Pero mi [taxi] está en la puerta.",
+   "glossary": [
+    {
+     "word": "premio",
+     "meaning": "regalo para quien gana",
+     "en": "prize"
+    },
+    {
+     "word": "baño",
+     "meaning": "lugar con inodoro",
+     "en": "toilet"
+    },
+    {
+     "word": "periódico",
+     "meaning": "diario de noticias",
+     "en": "newspaper"
+    }
+   ]
+  },
+  {
+   "id": "copia",
+   "title": "Una cabeza blanca",
+   "place": "La sala de antigüedades, la vitrina central",
+   "context": "Doña Herminia habla con Inés delante de una vitrina.",
+   "contextEn": "Doña Herminia talks with Inés in front of a display case.",
+   "speakers": [
+    {
+     "name": "Herminia",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Esta cabeza no es de mármol. Es de yeso.",
+     "en": "This head is not marble. It is plaster."
+    },
+    {
+     "s": 1,
+     "text": "¿Cómo lo sabe?",
+     "en": "How do you know?"
+    },
+    {
+     "s": 0,
+     "text": "Soy profesora de historia. Mire el color.",
+     "en": "I am a history teacher. Look at the colour."
+    },
+    {
+     "s": 1,
+     "text": "Bueno… sí. Es una copia.",
+     "en": "Well… yes. It is a copy."
+    },
+    {
+     "s": 0,
+     "text": "¿Y la cabeza original?",
+     "en": "And the original head?"
+    },
+    {
+     "s": 1,
+     "text": "Está abajo, en el sótano, desde 1936.",
+     "en": "It is downstairs, in the basement, since 1936."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De qué es la cabeza, según Herminia?",
+     "qEn": "What is the head made of, according to Herminia?",
+     "options": [
+      "De oro",
+      "De yeso",
+      "De madera vieja"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué trabajo tiene Herminia?",
+     "qEn": "What job does Herminia have?",
+     "options": [
+      "Médica jubilada",
+      "Pintora de casas",
+      "Profesora de historia"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué es la cabeza de la vitrina?",
+     "qEn": "What is the head in the case?",
+     "options": [
+      "Nueva",
+      "Una copia",
+      "Un regalo de un rey"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde está la original?",
+     "qEn": "Where is the original?",
+     "options": [
+      "En el sótano",
+      "En otro país lejano",
+      "En la tienda"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué asignatura te gusta?",
+     "qEn": "What school subject do you like?",
+     "model": "Me gusta la historia."
+    },
+    {
+     "q": "¿Qué cosa tienes que es una copia?",
+     "qEn": "What thing do you have that is a copy?",
+     "model": "Una camiseta de un equipo."
+    },
+    {
+     "q": "¿Qué hay en el sótano de tu edificio?",
+     "qEn": "What is in the basement of your building?",
+     "model": "Hay bicicletas."
+    }
+   ],
+   "gaps": "Soy [profesora] de [historia]. Mire el [color]. Bueno… sí. Es una [copia].",
+   "glossary": [
+    {
+     "word": "mármol",
+     "meaning": "piedra blanca y dura",
+     "en": "marble"
+    },
+    {
+     "word": "yeso",
+     "meaning": "material blanco y blando",
+     "en": "plaster"
+    },
+    {
+     "word": "copia",
+     "meaning": "algo igual a otra cosa",
+     "en": "copy"
+    },
+    {
+     "word": "sótano",
+     "meaning": "piso debajo de la casa",
+     "en": "basement"
+    }
+   ]
+  },
+  {
+   "id": "limpiadora",
+   "title": "Madre e hija",
+   "place": "La sala de los dinosaurios, detrás del esqueleto",
+   "context": "Esperanza y Carla hablan en voz baja en la sala de los dinosaurios.",
+   "contextEn": "Esperanza and Carla talk quietly in the dinosaur room.",
+   "speakers": [
+    {
+     "name": "Esperanza",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    },
+    {
+     "name": "Carla",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¿Mamá? ¿Por qué estás aquí detrás?",
+     "en": "Mum? Why are you back here?"
+    },
+    {
+     "s": 0,
+     "text": "Llevo el uniforme, hija. Tú eres la doctora.",
+     "en": "I am wearing the uniform, dear. You are the doctor."
+    },
+    {
+     "s": 1,
+     "text": "Mamá, tú me enseñas los nombres de los huesos.",
+     "en": "Mum, you teach me the names of the bones."
+    },
+    {
+     "s": 0,
+     "text": "Con la fregona, sí.",
+     "en": "With the mop, yes."
+    },
+    {
+     "s": 1,
+     "text": "Pues ven. Hay una silla en la primera fila.",
+     "en": "Then come. There is a chair in the front row."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está Esperanza?",
+     "qEn": "Where is Esperanza?",
+     "options": [
+      "Detrás del esqueleto",
+      "En la calle, con frío y lluvia",
+      "En la cafetería"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué lleva Esperanza?",
+     "qEn": "What is Esperanza wearing?",
+     "options": [
+      "El uniforme",
+      "Un vestido de fiesta",
+      "Un abrigo rojo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le enseña a Carla?",
+     "qEn": "What does she teach Carla?",
+     "options": [
+      "A cocinar arroz",
+      "A pintar paredes",
+      "Los nombres de los huesos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde hay una silla?",
+     "qEn": "Where is there a chair?",
+     "options": [
+      "En la primera fila",
+      "Al fondo, de pie",
+      "En casa de Carla"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Quién te enseña cosas importantes?",
+     "qEn": "Who teaches you important things?",
+     "model": "Mi padre."
+    },
+    {
+     "q": "¿Qué ropa llevas para trabajar?",
+     "qEn": "What clothes do you wear to work?",
+     "model": "Llevo vaqueros."
+    },
+    {
+     "q": "¿Dónde te sientas en una charla?",
+     "qEn": "Where do you sit in a talk?",
+     "model": "En la primera fila."
+    }
+   ],
+   "gaps": "Mamá, tú me [enseñas] los [nombres] de los [huesos]. Con la [fregona], sí.",
+   "glossary": [
+    {
+     "word": "uniforme",
+     "meaning": "ropa igual para un trabajo",
+     "en": "uniform"
+    },
+    {
+     "word": "huesos",
+     "meaning": "partes duras del esqueleto",
+     "en": "bones"
+    },
+    {
+     "word": "fregona",
+     "meaning": "objeto para limpiar el suelo",
+     "en": "mop"
+    },
+    {
+     "word": "fila",
+     "meaning": "línea de sillas",
+     "en": "row"
+    }
+   ]
+  },
+  {
+   "id": "queja",
+   "title": "Una carta larga",
+   "place": "El guardarropa",
+   "context": "Don Leopoldo da unos papeles a Inés en el guardarropa.",
+   "contextEn": "Don Leopoldo gives some papers to Inés at the cloakroom.",
+   "speakers": [
+    {
+     "name": "Leopoldo",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Buenas noches. Una queja. Cuatro páginas.",
+     "en": "Good evening. A complaint. Four pages."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué, Don Leopoldo?",
+     "en": "Why, Don Leopoldo?"
+    },
+    {
+     "s": 0,
+     "text": "La cola: dos horas. Mucho ruido. Y el baño.",
+     "en": "The queue: two hours. Lots of noise. And the toilet."
+    },
+    {
+     "s": 1,
+     "text": "Lo siento. ¿Algo más?",
+     "en": "I am sorry. Anything else?"
+    },
+    {
+     "s": 0,
+     "text": "Sí. La última línea: «Vuelvo el año que viene».",
+     "en": "Yes. The last line: «I am coming back next year»."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas páginas tiene la queja?",
+     "qEn": "How many pages is the complaint?",
+     "options": [
+      "Cuatro",
+      "Una",
+      "Catorce páginas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuánto tiempo espera en la cola?",
+     "qEn": "How long does he wait in the queue?",
+     "options": [
+      "Dos horas",
+      "Diez minutos",
+      "Media hora"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De qué no habla la queja?",
+     "qEn": "What does the complaint not talk about?",
+     "options": [
+      "Del ruido",
+      "De los cuadros",
+      "Del baño"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué dice la última línea?",
+     "qEn": "What does the last line say?",
+     "options": [
+      "Que vuelve el año que viene",
+      "Que no vuelve nunca más al museo",
+      "Que quiere dinero"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿De qué te quejas mucho?",
+     "qEn": "What do you complain about a lot?",
+     "model": "Del tráfico."
+    },
+    {
+     "q": "¿Adónde vuelves cada año?",
+     "qEn": "Where do you go back every year?",
+     "model": "Vuelvo a la playa."
+    },
+    {
+     "q": "¿Qué ruido no soportas?",
+     "qEn": "What noise can you not stand?",
+     "model": "Las motos."
+    }
+   ],
+   "gaps": "La [cola]: dos [horas]. Mucho [ruido]. Y el [baño].",
+   "glossary": [
+    {
+     "word": "queja",
+     "meaning": "texto para decir que algo está mal",
+     "en": "complaint"
+    },
+    {
+     "word": "ruido",
+     "meaning": "sonido fuerte y molesto",
+     "en": "noise"
+    },
+    {
+     "word": "vuelvo",
+     "meaning": "de volver: venir otra vez",
+     "en": "I come back"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "title": "La última puerta",
+   "place": "La puerta de bronce",
+   "context": "Inés y Rogelio cierran la puerta grande de bronce.",
+   "contextEn": "Inés and Rogelio close the big bronze door.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Son las tres. Ya no hay nadie.",
+     "en": "It is three o’clock. There is nobody left."
+    },
+    {
+     "s": 0,
+     "text": "Doce mil cuatrocientas personas, Rogelio.",
+     "en": "Twelve thousand four hundred people, Rogelio."
+    },
+    {
+     "s": 1,
+     "text": "¿Y el libro de visitas?",
+     "en": "And the visitors’ book?"
+    },
+    {
+     "s": 0,
+     "text": "Aquí está. Una página nueva, llena.",
+     "en": "Here it is. A new page, full."
+    },
+    {
+     "s": 1,
+     "text": "Léala en voz alta, por favor.",
+     "en": "Read it aloud, please."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hora es?",
+     "qEn": "What time is it?",
+     "options": [
+      "Las dos y media",
+      "Las cuatro",
+      "Las tres"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas personas visitan el museo?",
+     "qEn": "How many people visit the museum?",
+     "options": [
+      "Mil doscientas",
+      "Doce mil cuatrocientas",
+      "Cuatrocientas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo está la página del libro?",
+     "qEn": "What is the page of the book like?",
+     "options": [
+      "Vacía",
+      "Llena",
+      "Rota"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué pide Rogelio?",
+     "qEn": "What does Rogelio ask for?",
+     "options": [
+      "Un café caliente y un bocadillo",
+      "Ir a casa ya",
+      "Leer la página en voz alta"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿A qué hora terminas tu día?",
+     "qEn": "What time do you finish your day?",
+     "model": "A las once."
+    },
+    {
+     "q": "¿Qué escribes en un libro de visitas?",
+     "qEn": "What do you write in a visitors’ book?",
+     "model": "Escribo «gracias»."
+    },
+    {
+     "q": "¿Qué lees en voz alta?",
+     "qEn": "What do you read aloud?",
+     "model": "Leo cuentos."
+    }
+   ],
+   "gaps": "Aquí está. Una [página] nueva, [llena]. Léala en [voz] [alta], por favor.",
+   "glossary": [
+    {
+     "word": "nadie",
+     "meaning": "ninguna persona",
+     "en": "nobody"
+    },
+    {
+     "word": "libro de visitas",
+     "meaning": "libro donde los visitantes escriben",
+     "en": "visitors’ book"
+    },
+    {
+     "word": "llena",
+     "meaning": "lo contrario de vacía",
+     "en": "full"
+    }
+   ]
+  }
+ ]
+}

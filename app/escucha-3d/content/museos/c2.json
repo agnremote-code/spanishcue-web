@@ -1,0 +1,1976 @@
+{
+ "game": "museos",
+ "level": "C2",
+ "items": [
+  {
+   "id": "apertura",
+   "title": "Una ovación por equivocarse",
+   "place": "El vestíbulo, junto a la cola",
+   "context": "Grabación para el archivo oral: la conservadora jefa resume los primeros minutos de la edición número veintiocho.",
+   "speakers": [
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Grabando. Inés, son las ocho y cinco. Cuéntenos cómo ha empezado esta edición."
+    },
+    {
+     "s": 1,
+     "text": "Con una errata y una ovación. Cinco mil folletos anuncian la «Noche de los Muertos», y yo, que llevo veintidós años presumiendo de rigor, he tenido que subirme a un banco del vestíbulo y confesarlo a gritos. La gente aplaudió. Creo que nunca me habían aplaudido tanto por equivocarme. Debe de ser que un museo que admite sus fallos resulta más creíble que uno que parece infalible. La cola, por cierto, daba la vuelta a tres manzanas: casi dos kilómetros de gente con paraguas, termos y niños dormidos en los hombros. Cuando empezamos, en 1999, había más vigilantes que visitantes. Lo que me sigue impresionando no es la cantidad, sino la paciencia. Nadie espera dos horas bajo la llovizna para ver un cuadro que puede buscar en el teléfono. Esperan porque quieren estar juntos delante de algo verdadero. Eso, que suena a frase de discurso, es lo único que he aprendido en este oficio."
+    },
+    {
+     "s": 0,
+     "text": "¿Y el folleto? ¿Lo van a retirar?"
+    },
+    {
+     "s": 1,
+     "text": "Ni hablar. Lo guardaremos en el archivo. Dentro de cincuenta años alguien se reirá con él, y esa risa también es patrimonio. Además, confieso que me ha hecho gracia: llevo toda la vida intentando que los museos parezcan menos solemnes."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué tono adopta Inés al hablar de su «rigor»?",
+     "infer": true,
+     "options": [
+      "Indignación contenida",
+      "Autoironía",
+      "Orgullo profesional"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué explica, según ella, la reacción del público?",
+     "infer": true,
+     "options": [
+      "Que admitir un fallo genera confianza",
+      "Que la gente estaba aburrida",
+      "Que el folleto era muy divertido"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué contraste establece con la primera edición?",
+     "options": [
+      "Que entonces se pagaba entrada",
+      "Que entonces había más personal que público",
+      "Que antes cerraban a medianoche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué decide conservar el folleto?",
+     "infer": true,
+     "options": [
+      "Porque tirarlo costaría dinero",
+      "Porque quiere venderlo en la tienda como objeto de coleccionista",
+      "Porque también el humor forma parte de la memoria"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué distingue la credibilidad de una institución que admite sus errores de la de una que se presenta como infalible?",
+     "model": "La primera inspira confianza; la segunda, sospecha."
+    },
+    {
+     "q": "¿Por qué crees que la gente sigue haciendo colas largas para ver en persona lo que podría ver en una pantalla?",
+     "model": "Porque la presencia compartida no se puede descargar."
+    },
+    {
+     "q": "¿Qué objetos fallidos o imperfectos merecerían, a tu juicio, conservarse como patrimonio?",
+     "model": "Los carteles con faltas de ortografía de otras épocas."
+    }
+   ],
+   "gaps": "Nadie espera dos [horas] bajo la [llovizna] para ver un [cuadro] que puede [buscar] en el teléfono.",
+   "glossary": [
+    {
+     "word": "errata",
+     "meaning": "error en un texto impreso"
+    },
+    {
+     "word": "ovación",
+     "meaning": "aplauso fuerte y largo"
+    },
+    {
+     "word": "infalible",
+     "meaning": "que nunca se equivoca"
+    },
+    {
+     "word": "llovizna",
+     "meaning": "lluvia muy fina"
+    },
+    {
+     "word": "termos",
+     "meaning": "recipientes que mantienen la temperatura"
+    }
+   ]
+  },
+  {
+   "id": "bisabuela",
+   "title": "Uno hereda caras",
+   "place": "La galería de pintura",
+   "context": "Grabación para el archivo oral: un visitante llegado de lejos cuenta lo que vivió frente a un óleo de 1898.",
+   "speakers": [
+    {
+     "name": "Aurelio",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Aurelio, tengo setenta y cuatro años y vengo de Guadalajara, en México. Vine a Valdelira con una fotografía en el bolsillo: la de un cuadro que mi familia conocía solo de oídas. Durante un siglo, en mi casa se contó que la bisabuela Remedios había posado para un pintor famoso, y durante un siglo nadie lo creyó del todo. Era la clase de historia que se cuenta en las sobremesas, entre la risa y la nostalgia, sin pedirle pruebas."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué sintió al verla?"
+    },
+    {
+     "s": 0,
+     "text": "Primero, una decepción absurda: la imaginaba más alta. Después, vértigo. Tenía mi nariz, la de mi hija, la de mi nieto. Uno cree que hereda apellidos y casas, y resulta que hereda caras. Ella se marchó en 1902, cocinera de veintidós años, sin saber que su retrato iba a quedarse aquí esperándonos. Me quedé un buen rato delante, sin decir nada, y una muchacha del museo me trajo una silla sin preguntarme. Ese gesto me desarmó más que el cuadro. Le he contado a la conservadora que el pañuelo de seda con el que le pagaron sigue en un cajón de mi hermana. Quizás lo traigamos. No para donarlo, sino para que el pañuelo y el cuadro, después de ciento veintiocho años, vuelvan a estar en la misma habitación."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué actitud tenía la familia ante la historia de la modelo?",
+     "infer": true,
+     "options": [
+      "Una fe absoluta y documentada en cada detalle",
+      "Vergüenza por el origen humilde de la mujer",
+      "Una mezcla de cariño y escepticismo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuál fue su primera reacción?",
+     "options": [
+      "Un llanto incontrolable",
+      "Una risa nerviosa",
+      "Una decepción por su estatura"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le conmovió especialmente?",
+     "infer": true,
+     "options": [
+      "Un gesto discreto de una trabajadora",
+      "La música de la sala",
+      "La luz sobre el lienzo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pretende al traer el pañuelo?",
+     "infer": true,
+     "options": [
+      "Donarlo al museo para siempre",
+      "Venderlo a un coleccionista europeo por una buena suma",
+      "Reunir simbólicamente dos objetos separados"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué rasgos o gestos has heredado de alguien a quien nunca conociste?",
+     "model": "La forma de reír de un abuelo que murió antes de que yo naciera."
+    },
+    {
+     "q": "¿Por qué algunas historias familiares sobreviven generaciones sin que nadie exija pruebas?",
+     "model": "Porque cumplen una función: nos dan un origen del que sentirnos orgullosos."
+    },
+    {
+     "q": "¿Qué gesto anónimo de un desconocido te desarmó en un momento delicado?",
+     "model": "Una enfermera que me trajo un café sin que se lo pidiera."
+    }
+   ],
+   "gaps": "Uno [cree] que [hereda] apellidos y [casas], y resulta que hereda [caras].",
+   "glossary": [
+    {
+     "word": "de oídas",
+     "meaning": "por lo que otros cuentan"
+    },
+    {
+     "word": "sobremesas",
+     "meaning": "charlas después de comer"
+    },
+    {
+     "word": "vértigo",
+     "meaning": "sensación de mareo"
+    },
+    {
+     "word": "desarmó",
+     "meaning": "dejó sin defensas"
+    }
+   ]
+  },
+  {
+   "id": "cita",
+   "title": "Mirando el techo",
+   "place": "La galería de pintura, al fondo",
+   "context": "Grabación para el archivo oral: dos personas que se conocieron por internet hace muy poco hacen balance de su visita.",
+   "speakers": [
+    {
+     "name": "Julia",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Martín",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Para el archivo: me llamo Julia, soy arquitecta y esta noche he descubierto que llevo dos semanas saliendo con un impostor. Lo cual estaría muy mal si yo no fuera otra."
+    },
+    {
+     "s": 1,
+     "text": "Protesto. Yo solo exageré mis aficiones; tú te inventaste una pasión por la pintura flamenca."
+    },
+    {
+     "s": 0,
+     "text": "Admitido. Lo interesante es lo que pasó después. Llevábamos once cuadros sin coincidir en nada, y de pronto confesamos. Y la confesión, en lugar de estropearlo, abrió una puerta. Hemos pasado una hora delante de las molduras del techo de la galería, que nadie mira, mientras él me explicaba por qué los retratados nunca enseñan los dientes. Al parecer, en el siglo XVII una sonrisa abierta era cosa de borrachos y de locos."
+    },
+    {
+     "s": 1,
+     "text": "Y de gente sin dentista."
+    },
+    {
+     "s": 0,
+     "text": "Eso. Pienso que las aplicaciones nos obligan a vendernos como un producto con todas las virtudes a la vista, y que lo único verdaderamente atractivo es lo que no cabe en un perfil: la manía, la torpeza, el entusiasmo raro. Si esto sale bien, dentro de unos años contaremos que nos enamoramos mirando el techo de un museo al que ninguno de los dos quería ir."
+    },
+    {
+     "s": 1,
+     "text": "¿Y si sale mal?"
+    },
+    {
+     "s": 0,
+     "text": "Entonces habremos aprendido algo sobre molduras."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué ironía señala Julia al principio?",
+     "infer": true,
+     "options": [
+      "Que él es arquitecto",
+      "Que el museo estaba cerrado esa tarde",
+      "Que ella también fingía"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué efecto tuvo la confesión mutua?",
+     "options": [
+      "Provocó una discusión larga",
+      "Los obligó a marcharse del museo",
+      "Mejoró la relación"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué no sonreían los retratados, según él?",
+     "options": [
+      "Posar duraba demasiadas horas",
+      "Los pintores lo prohibían",
+      "La sonrisa abierta se asociaba a borrachos y locos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué crítica hace Julia a las aplicaciones de citas?",
+     "infer": true,
+     "options": [
+      "Que cobran demasiado dinero",
+      "Que nos convierten en mercancía",
+      "Que fomentan citas en lugares aburridos y ruidosos"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué rasgo tuyo poco atractivo en un perfil resulta encantador en persona?",
+     "model": "Mi manía de corregir los menús de los restaurantes."
+    },
+    {
+     "q": "¿Qué opinas de presentarse a uno mismo como un producto en el mercado de las relaciones?",
+     "model": "Que es agotador y, a la larga, engañoso para ambas partes."
+    },
+    {
+     "q": "¿En qué situación una confesión incómoda ha mejorado una relación tuya?",
+     "model": "Cuando reconocí que no soportaba el plan favorito de mi pareja."
+    }
+   ],
+   "gaps": "lo único verdaderamente [atractivo] es lo que no [cabe] en un [perfil]: la [manía], la torpeza",
+   "glossary": [
+    {
+     "word": "impostor",
+     "meaning": "persona que finge ser otra"
+    },
+    {
+     "word": "molduras",
+     "meaning": "adornos en relieve en techos y paredes"
+    },
+    {
+     "word": "manía",
+     "meaning": "costumbre rara"
+    },
+    {
+     "word": "torpeza",
+     "meaning": "falta de habilidad"
+    }
+   ]
+  },
+  {
+   "id": "perdido",
+   "title": "Veinte minutos muy largos",
+   "place": "La sala de los dinosaurios",
+   "context": "Grabación para el archivo oral: un hombre de treinta y ocho años recuerda, todavía alterado, un rato de angustia.",
+   "speakers": [
+    {
+     "name": "Ramiro",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    },
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Ramiro, tengo treinta y ocho años y esta noche he vivido los veinte minutos más largos de mi vida en una sala llena de esqueletos. Fui a la cafetería a por dos cafés; la cola era de cuarenta minutos y, cuando volví sin café y sin paciencia, mi hijo no estaba donde lo había dejado. Todavía me tiemblan las piernas."
+    },
+    {
+     "s": 1,
+     "text": "Sí estaba. Estaba al lado del tiranosaurio."
+    },
+    {
+     "s": 0,
+     "text": "A cuatro metros, en efecto. Pero en mi cabeza ya lo había secuestrado media ciudad. Recorrí las tres plantas gritando su nombre. Cuando lo encontré, estaba rodeado de turistas alemanes, explicándoles en un inglés inventado por qué el cráneo es una réplica. Lo que me dejó sin palabras no fue el alivio, sino su cara de fastidio: le estaba interrumpiendo una conferencia. Ahí me di cuenta de algo incómodo. Él conoce este edificio mejor que yo, porque mi madre lo trae cada domingo y le deja moverse a su aire. El miedo era mío, no suyo. Supongo que ser padre consiste en aceptar que tu hijo tiene una vida en la que tú eres, como mucho, un visitante."
+    },
+    {
+     "s": 1,
+     "text": "Papá, ¿ya puedo seguir?"
+    },
+    {
+     "s": 0,
+     "text": "Diez minutos más. Y con el reloj puesto, que tu abuela me ha enseñado algo esta noche."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué revela la intervención del niño al principio?",
+     "infer": true,
+     "options": [
+      "Que se escondió a propósito de su padre",
+      "Que quería ir a la cafetería",
+      "Que él no se perdió"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hacía el niño cuando lo encontró?",
+     "options": [
+      "Explicar una pieza a unos turistas",
+      "Llorar junto a un vigilante",
+      "Dibujar el cráneo del tiranosaurio en un cuaderno"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué sorprendió más a Ramiro?",
+     "infer": true,
+     "options": [
+      "Que hablara alemán perfectamente",
+      "Que el niño estuviera molesto por la interrupción",
+      "Que la sala estuviera vacía"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué conclusión saca sobre la paternidad?",
+     "infer": true,
+     "options": [
+      "Que hay que aceptar la autonomía del hijo",
+      "Que conviene no separarse nunca de los hijos",
+      "Que los abuelos malcrían a los nietos"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué miedos de los adultos crees que los niños no comparten en absoluto?",
+     "model": "El miedo al ridículo; los niños se lanzan sin pensar en ello."
+    },
+    {
+     "q": "¿En qué espacios de tu vida eres, como mucho, un visitante?",
+     "model": "En el mundo de los videojuegos de mis sobrinos."
+    },
+    {
+     "q": "¿Cómo cambia la percepción del tiempo cuando alguien a quien quieres no aparece?",
+     "model": "Cada minuto se estira y la imaginación se vuelve cruel."
+    }
+   ],
+   "gaps": "El [miedo] era [mío], no [suyo]. [Supongo] que ser padre",
+   "glossary": [
+    {
+     "word": "secuestrado",
+     "meaning": "llevado por la fuerza"
+    },
+    {
+     "word": "alivio",
+     "meaning": "fin de una preocupación"
+    },
+    {
+     "word": "fastidio",
+     "meaning": "molestia"
+    },
+    {
+     "word": "a su aire",
+     "meaning": "con libertad, a su manera"
+    }
+   ]
+  },
+  {
+   "id": "vigilante",
+   "title": "Diez centímetros de barro",
+   "place": "La sala de antigüedades",
+   "context": "Grabación para el archivo oral: un hombre que se jubilará pronto elige hablar de una sola pieza.",
+   "speakers": [
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me pidieron que hablara de mis treinta años de noches, y yo quiero hablar de un caballito de barro de diez centímetros. Está en la sala de antigüedades, en una vitrina que casi nadie mira, entre dos ánforas mucho más elegantes. Tiene dos mil años y, en la pata trasera, la huella del dedo de un niño. Llegué a este museo en 1996, cubano, recién llegado, con un trabajo que nadie quería: vigilar de noche. Y una de esas primeras noches, con la linterna, vi la huella. Desde entonces lo saludo todas las mañanas antes de irme. Mi mujer dice que es la única relación estable que he tenido con un objeto."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué ese y no otro?"
+    },
+    {
+     "s": 0,
+     "text": "Porque me consuela. Durante siglos, los museos han guardado lo que hicieron los reyes, los generales, los genios. Ese caballito lo hizo alguien sin nombre, y un crío lo estropeó con el dedo. Nadie quería que durara, y ha durado más que imperios enteros. Cuando me jubile, en marzo, no voy a echar de menos los cuadros famosos. Voy a echar de menos esa pequeña prueba de que lo humilde también sobrevive. Y, si me dejan, vendré algún domingo a saludarlo como un visitante más."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde está la pieza dentro de la sala?",
+     "options": [
+      "Entre dos ánforas",
+      "En la vitrina central",
+      "Junto a la puerta de salida de emergencia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué sugiere sobre su llegada al museo?",
+     "infer": true,
+     "options": [
+      "Que vino como experto en arte",
+      "Que lo contrató un amigo cubano",
+      "Que empezó desde una posición poco valorada"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tono tiene el comentario de su mujer?",
+     "infer": true,
+     "options": [
+      "Celoso y amargo",
+      "Preocupado por su salud mental",
+      "Cariñosamente burlón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué idea de la historia defiende Rogelio?",
+     "infer": true,
+     "options": [
+      "Que solo los genios dejan huella",
+      "Que los imperios caen por culpa de los niños",
+      "Que lo anónimo merece tanta memoria como lo célebre"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto modesto te consuela más que cualquier obra maestra?",
+     "model": "Una libreta gastada donde mi padre apuntaba recetas."
+    },
+    {
+     "q": "¿Qué rastro anónimo de otras personas has encontrado en un lugar antiguo?",
+     "model": "Nombres grabados en un banco de piedra de una iglesia."
+    },
+    {
+     "q": "¿Por qué la historia oficial recuerda a generales y genios y olvida a quienes no tienen nombre?",
+     "model": "Porque la escriben quienes tienen poder para firmarla."
+    }
+   ],
+   "gaps": "Nadie [quería] que [durara], y ha durado más que [imperios] [enteros].",
+   "glossary": [
+    {
+     "word": "ánforas",
+     "meaning": "vasijas antiguas con dos asas"
+    },
+    {
+     "word": "linterna",
+     "meaning": "luz portátil"
+    },
+    {
+     "word": "consuela",
+     "meaning": "alivia la pena"
+    },
+    {
+     "word": "crío",
+     "meaning": "niño pequeño"
+    }
+   ]
+  },
+  {
+   "id": "selfie",
+   "title": "Doscientos brazos estirados",
+   "place": "El patio de las esculturas",
+   "context": "Grabación para el archivo oral: una creadora de contenido explica qué le pasó en el patio de las esculturas.",
+   "speakers": [
+    {
+     "name": "Valeria",
+     "country": "Colombia",
+     "voice": "es-CO-SalomeNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Soy Valeria, tengo veinticuatro años y trescientos ochenta mil seguidores, aunque esta noche, durante dos horas, no he tenido ninguno. A las diez y cinco se me murió el teléfono en plena cola para la foto con «El abrazo», la escultura más compartida de la ciudad. Doscientas personas delante de mí, todas con el brazo estirado. Y yo, sin batería, por primera vez mirando la obra en lugar de mirar la pantalla que mira la obra."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué vio?"
+    },
+    {
+     "s": 0,
+     "text": "Un hueco. Las manos de los dos no se tocan del todo; Matilde Roca lo hizo a propósito, en 1931. Un señor que estaba a mi lado, que luego resultó ser pintor, me dio una servilleta y un lápiz. Dibujé ese hueco fatal, con la mano temblando, como cuando tenía ocho años. Y me di cuenta de que llevaba años sin hacer nada que no pudiera publicar. Mañana colgaré el dibujo, sin filtros. Seguramente perderé seguidores. Me da igual: es lo más mío que he subido nunca. Mi representante me ha escrito diez mensajes preguntando dónde estaba el directo. Todavía no le he contestado. Esta noche, por una vez, prefiero que me echen de menos."
+    },
+    {
+     "s": 1,
+     "text": "¿Lo recomendaría?"
+    },
+    {
+     "s": 0,
+     "text": "Quedarse sin batería no se recomienda. Se celebra."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué ironía encierra la imagen de la cola?",
+     "infer": true,
+     "options": [
+      "Que todos miraban la obra a través de una pantalla",
+      "Que la escultura estaba cubierta",
+      "Que nadie sabía quién era la autora"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué detalle técnico de la escultura descubrió?",
+     "options": [
+      "Una firma escondida",
+      "Un espacio entre las manos",
+      "Una grieta reparada hace poco tiempo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le reveló el dibujo sobre su vida?",
+     "infer": true,
+     "options": [
+      "Que tenía talento para dibujar",
+      "Que echaba de menos su infancia",
+      "Que lo hacía todo pensando en publicarlo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué matiz añade la última frase?",
+     "infer": true,
+     "options": [
+      "Lo presenta como un peligro serio para los jóvenes",
+      "Lo convierte en algo positivo",
+      "Lo considera una desgracia"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué has dejado de hacer porque no se podía publicar ni compartir?",
+     "model": "Escribir poemas malos solo para mí."
+    },
+    {
+     "q": "¿Qué cambia en tu forma de mirar cuando no puedes registrar lo que ves?",
+     "model": "Me fijo en detalles que normalmente delego en la cámara."
+    },
+    {
+     "q": "¿Qué responsabilidad tiene alguien con miles de seguidores sobre lo que muestra?",
+     "model": "La de no vender como natural una vida completamente editada."
+    }
+   ],
+   "gaps": "Y me di [cuenta] de que llevaba [años] sin hacer [nada] que no pudiera [publicar].",
+   "glossary": [
+    {
+     "word": "seguidores",
+     "meaning": "personas que siguen una cuenta en redes"
+    },
+    {
+     "word": "estirado",
+     "meaning": "extendido del todo"
+    },
+    {
+     "word": "servilleta",
+     "meaning": "papel para limpiarse en la mesa"
+    },
+    {
+     "word": "filtros",
+     "meaning": "efectos que cambian una foto"
+    }
+   ]
+  },
+  {
+   "id": "donacion",
+   "title": "Culpas como plantas",
+   "place": "La sala de antigüedades, la vitrina de las donaciones",
+   "context": "Grabación para el archivo oral: una señora muy mayor relata lo que apareció dentro de un objeto que ella misma regaló al museo.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Pilar, nací en Montevideo hace ochenta y seis años y vivo en Valdelira desde 1960. En 1979 doné a este museo una caja de música de mi madre. Lo hice, para qué mentir, por cobardía: cada vez que sonaba aquel vals, me acordaba de Andrés, un muchacho que se fue a Buenos Aires en 1958 y al que prometí seguir. No fui detrás de él. Mi madre enfermó, después vino el viaje a España, después la vida. Esta noche, la conservadora abrió la caja delante de mí, con guantes y unas pinzas finísimas, y detrás del cilindro encontró una carta doblada. Era de Andrés. Llevaba sesenta y ocho años ahí dentro, esperando a que alguien tuviera el valor de mirar."
+    },
+    {
+     "s": 1,
+     "text": "¿Qué decía?"
+    },
+    {
+     "s": 0,
+     "text": "Eso es mío. Solo les diré que yo he vivido toda la vida creyendo que le había fallado, y él me había escrito exactamente lo contrario. Hay culpas que uno cuida como plantas, años y años, y un día uno descubre que nadie se las había pedido. La caja se queda con ustedes. Me llevo la carta y, si no les importa, también la sensación de haber llegado a tiempo a algo, aunque sea tarde. Y, a mi edad, eso es casi un milagro."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo valora ahora Pilar su donación de 1979?",
+     "infer": true,
+     "options": [
+      "Como un acto de cobardía",
+      "Como un gesto generoso hacia la ciudad",
+      "Como una decisión de su madre"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde estaba el papel?",
+     "options": [
+      "Bajo la tapa",
+      "Tras el cilindro",
+      "En un doble fondo de madera secreto"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué se niega a revelar el contenido?",
+     "infer": true,
+     "options": [
+      "Porque no sabe leer bien",
+      "Porque está escrita en otro idioma",
+      "Porque lo considera algo íntimo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué quiere decir con «culpas que uno cuida como plantas»?",
+     "infer": true,
+     "options": [
+      "Que le gusta la jardinería",
+      "Que las plantas le recuerdan a Andrés y a su juventud",
+      "Que alimentamos remordimientos innecesarios durante años"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué culpa has mantenido durante años sin que nadie te la exigiera?",
+     "model": "La de no haber llamado más a una amiga que se mudó lejos."
+    },
+    {
+     "q": "¿Qué significa para ti llegar a tiempo a algo aunque sea tarde?",
+     "model": "Reconciliarse con alguien cuando ya no se espera nada a cambio."
+    },
+    {
+     "q": "¿Qué partes de tu historia personal prefieres reservar aunque te lo pregunten?",
+     "model": "Las que afectan a personas que no pueden dar su versión."
+    }
+   ],
+   "gaps": "Hay [culpas] que uno [cuida] como [plantas], años y [años]",
+   "glossary": [
+    {
+     "word": "cobardía",
+     "meaning": "falta de valor"
+    },
+    {
+     "word": "pinzas",
+     "meaning": "herramienta para coger cosas pequeñas"
+    },
+    {
+     "word": "cilindro",
+     "meaning": "pieza redonda y alargada"
+    },
+    {
+     "word": "fallado",
+     "meaning": "decepcionado a alguien"
+    }
+   ]
+  },
+  {
+   "id": "restaurador",
+   "title": "Una paradoja de 1652",
+   "place": "El taller de restauración",
+   "context": "Grabación para el archivo oral: un profesional del museo habla de un fallo que lo tuvo en vela.",
+   "speakers": [
+    {
+     "name": "Bruno",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Bruno, llevo ocho años restaurando en este taller y ayer cometí el error más grave de mi carrera. Limpiando un bodegón de 1652, retiré una manchita oscura sobre una granada. No era suciedad: era una mosca pintada, un trampantojo. Los pintores de la época la ponían para que el espectador intentara espantarla. Era un chiste de casi cuatro siglos, y yo lo borré con un hisopo."
+    },
+    {
+     "s": 1,
+     "text": "¿Cómo se lo dijo a la conservadora?"
+    },
+    {
+     "s": 0,
+     "text": "Mal. Tartamudeando. Esperaba un despido y me encontré una pregunta técnica: si tenía fotografías previas. Las tenía. Esta noche he reconstruido la mosca con pigmentos reversibles, de modo que cualquier restaurador futuro pueda distinguir la mía de la original, aunque la original ya no exista. Es una paradoja curiosa: honrar algo que yo mismo eliminé. Un relojero jubilado que se coló en el taller me convenció de firmarla, minúscula, en el reverso del ala. Me ha hecho pensar que en mi oficio la humildad no consiste en ser invisible, sino en dejar constancia de dónde terminó el maestro y dónde empecé yo. Y he puesto una cartela junto al cuadro que dice: «Aquí había una mosca. Pregunten al restaurador». Ya me han preguntado catorce personas."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué función tenía el detalle borrado?",
+     "infer": true,
+     "options": [
+      "Tapaba un defecto del lienzo",
+      "Era una broma visual para el espectador",
+      "Indicaba la fecha del cuadro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué revela la reacción de la conservadora?",
+     "infer": true,
+     "options": [
+      "Que no entendió la gravedad del daño",
+      "Que priorizó la solución sobre el castigo",
+      "Que ya esperaba un error así de Bruno desde hacía tiempo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué ventaja tienen los pigmentos que usó?",
+     "options": [
+      "Secan en pocos minutos",
+      "Brillan bajo la luz ultravioleta del museo",
+      "Se pueden distinguir y retirar"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo redefine Bruno la humildad del restaurador?",
+     "infer": true,
+     "options": [
+      "Como transparencia",
+      "Como invisibilidad total",
+      "Como obediencia a la tradición"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo se repara la confianza después de un error profesional grave?",
+     "model": "Contándolo pronto y proponiendo una solución verificable."
+    },
+    {
+     "q": "¿Dónde pondrías el límite entre la discreción y la transparencia en tu oficio?",
+     "model": "En el punto en que callar perjudicaría a quien viene después."
+    },
+    {
+     "q": "¿Qué reacción de un superior te ha enseñado algo sobre cómo liderar?",
+     "model": "Una jefa que preguntó qué necesitaba antes de preguntar quién había fallado."
+    }
+   ],
+   "gaps": "la humildad no consiste en ser [invisible], sino en dejar [constancia] de dónde [terminó] el [maestro]",
+   "glossary": [
+    {
+     "word": "trampantojo",
+     "meaning": "pintura que engaña al ojo"
+    },
+    {
+     "word": "hisopo",
+     "meaning": "palito con algodón"
+    },
+    {
+     "word": "tartamudeando",
+     "meaning": "hablando con cortes y repeticiones"
+    },
+    {
+     "word": "reverso",
+     "meaning": "parte de atrás"
+    }
+   ]
+  },
+  {
+   "id": "pintor",
+   "title": "Una noche al año",
+   "place": "La cafetería",
+   "context": "Grabación para el archivo oral: un artista mayor confiesa una costumbre secreta y un descubrimiento reciente.",
+   "speakers": [
+    {
+     "name": "Ernesto",
+     "country": "Venezuela",
+     "voice": "es-VE-SebastianNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ernesto, sesenta y siete años, pintor, nacido en Cumaná, residente en Caracas y, una noche al año, espía en la cafetería de este museo. Me disfrazo con gorra y gafas oscuras y escucho lo que la gente dice de mi cuadro sin saber que estoy al lado. Es una forma de vanidad, lo reconozco, pero también de humildad: ninguna crítica es tan honesta como la de alguien que no sabe que lo oyes."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué ha oído esta noche?"
+    },
+    {
+     "s": 0,
+     "text": "De todo. Una señora decía que «Azul número 4» le recordaba el mar de su infancia. Un adolescente, que lo podría haber pintado su hermano de cinco años; me pareció un elogio involuntario, porque eso es exactamente lo que busco. Y luego, mirando el folleto, me enteré de que el cuadro lleva treinta y seis años colgado al revés. Lo divertido no es el error. Lo divertido es que yo mismo he defendido esa versión en tres entrevistas, con argumentos brillantes, sin enterarme. Eso dice mucho de los artistas y más aún de los críticos. Le he propuesto al museo que lo cuelgue un mes de cada manera y deje votar al público. Si gana el revés, lo firmaré otra vez, del otro lado."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo justifica su costumbre de ir de incógnito?",
+     "infer": true,
+     "options": [
+      "Busca opiniones sin filtro",
+      "Quiere evitar a los periodistas",
+      "Le gusta mucho el café del museo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué considera un elogio la frase del adolescente?",
+     "infer": true,
+     "options": [
+      "Porque persigue una sencillez casi infantil",
+      "Porque el chico era muy simpático",
+      "Porque su hermano pinta bien"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué descubrió mirando el folleto?",
+     "options": [
+      "Que su nombre estaba mal escrito en la portada",
+      "Que la obra estaba invertida",
+      "Que el cuadro había sido vendido en secreto"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿A quién dirige su ironía final?",
+     "infer": true,
+     "options": [
+      "Solo al personal del museo",
+      "Tanto a los artistas como a los críticos",
+      "A los visitantes que no saben de arte contemporáneo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué opinión sobre ti te gustaría escuchar sin que supieran que estás delante?",
+     "model": "Lo que piensan mis alumnos de mis clases de los lunes."
+    },
+    {
+     "q": "¿Cuándo un comentario aparentemente despectivo puede ser, en realidad, un elogio?",
+     "model": "Cuando señala justo la sencillez que uno buscaba."
+    },
+    {
+     "q": "¿Qué argumentos brillantes has defendido sin conocer bien los hechos?",
+     "model": "Una teoría sobre el origen de un refrán que resultó ser falsa."
+    }
+   ],
+   "gaps": "ninguna [crítica] es tan [honesta] como la de [alguien] que no sabe que lo [oyes].",
+   "glossary": [
+    {
+     "word": "espía",
+     "meaning": "persona que observa en secreto"
+    },
+    {
+     "word": "vanidad",
+     "meaning": "orgullo excesivo de uno mismo"
+    },
+    {
+     "word": "involuntario",
+     "meaning": "sin querer"
+    },
+    {
+     "word": "al revés",
+     "meaning": "en posición contraria"
+    }
+   ]
+  },
+  {
+   "id": "devolucion",
+   "title": "Verbos más suaves",
+   "place": "La tienda del museo",
+   "context": "Grabación para el archivo oral: un hombre de mediana edad reconoce lo que hizo en una excursión hace décadas.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "Bolivia",
+     "voice": "es-BO-MarceloNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Fermín, tengo cuarenta y siete años y he venido a devolver algo que robé a los dieciséis. Lo digo así, «robé», porque he pasado media vida buscando verbos más suaves: «me llevé», «cogí», «tomé prestado». En 1995, en una excursión del instituto, arranqué una tesela azul del mosaico de las aves. Mis amigos me aplaudieron en el autobús. Durante treinta y un años la guardé en un cajón, envuelta en un calcetín, y en cada mudanza la metía en la caja de las cosas importantes, junto a las fotos y los papeles del banco."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué ahora?"
+    },
+    {
+     "s": 0,
+     "text": "Por mi hija. Tiene quince años y se quedó con un libro de la biblioteca. Le solté un sermón sobre lo público, sobre lo que es de todos. Ella me escuchó muy seria y yo me vi como un farsante. Esa misma tarde se lo conté todo. Me miró un rato largo y dijo: «Pues vamos». Está ahí fuera, en la plaza, y el libro, por cierto, ya está devuelto. El restaurador me ha dicho que la pieza es el ojo de una garza. Treinta y un años ciega por mi culpa. Mañana vuelve a ver. Mi hija dice que también quiere verlo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué insiste en usar ese verbo concreto?",
+     "infer": true,
+     "options": [
+      "Porque su abogado se lo aconsejó",
+      "Porque no conoce otras palabras",
+      "Para no maquillar su acto"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué revela el lugar donde guardaba la pieza al mudarse?",
+     "infer": true,
+     "options": [
+      "Que la había olvidado por completo",
+      "Que, a su pesar, la consideraba valiosa",
+      "Que pensaba venderla en el futuro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo reaccionó la hija a la confesión?",
+     "options": [
+      "Se rió de él",
+      "Se enfadó y dejó de hablarle durante una semana",
+      "Lo animó a actuar"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué efecto busca la metáfora final?",
+     "infer": true,
+     "options": [
+      "Dar a la devolución un sentido reparador",
+      "Hacer reír al público del museo",
+      "Explicar cómo se restaura un mosaico romano antiguo"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué eufemismos usamos para no llamar por su nombre a nuestros propios errores?",
+     "model": "«Despiste» en lugar de descuido, o «malentendido» en lugar de mentira."
+    },
+    {
+     "q": "¿Cómo puede un hijo o una hija enseñar coherencia a sus padres?",
+     "model": "Tomándoles la palabra cuando dan lecciones."
+    },
+    {
+     "q": "¿Qué objeto has trasladado en todas tus mudanzas sin saber muy bien por qué?",
+     "model": "Una caja de cartas de un amor de juventud."
+    }
+   ],
+   "gaps": "Ella me [escuchó] muy [seria] y yo me [vi] como un [farsante].",
+   "glossary": [
+    {
+     "word": "tesela",
+     "meaning": "pieza pequeña de un mosaico"
+    },
+    {
+     "word": "mudanza",
+     "meaning": "cambio de casa"
+    },
+    {
+     "word": "farsante",
+     "meaning": "persona que finge lo que no es"
+    },
+    {
+     "word": "sermón",
+     "meaning": "charla larga para corregir a alguien"
+    }
+   ]
+  },
+  {
+   "id": "azotea",
+   "title": "Dos estatuas mal colocadas",
+   "place": "La azotea",
+   "context": "Grabación para el archivo oral: una mujer de treinta y tres años relata, con interrupciones, lo ocurrido en lo alto del edificio.",
+   "speakers": [
+    {
+     "name": "Lucía",
+     "country": "República Dominicana",
+     "voice": "es-DO-RamonaNeural"
+    },
+    {
+     "name": "Gabriel",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Para que conste: me llamo Lucía, soy piloto, y a medianoche, en la terraza de este museo, me arrodillé con un anillo en la mano. Lo tenía planeado desde marzo. Escogí este sitio porque aquí, hace cinco años, un cocinero que no sabía distinguir una estrella de un avión me dijo que la luz roja que se movía era Marte."
+    },
+    {
+     "s": 1,
+     "text": "Era un vuelo a Lisboa. Lo sé desde entonces."
+    },
+    {
+     "s": 0,
+     "text": "El caso es que, cuando me estaba arrodillando, él ya estaba de rodillas. Con otro anillo. Nos quedamos los dos así, frente a frente, como dos estatuas mal colocadas, y una paloma aprovechó el desconcierto para intentar llevarse el mío. La gente que estaba en la terraza pensó que era una performance y aplaudió."
+    },
+    {
+     "s": 1,
+     "text": "Yo pensé que me estaba rechazando con una contrapropuesta."
+    },
+    {
+     "s": 0,
+     "text": "Lo que me ha emocionado no es la coincidencia, sino lo que significa: que los dos llevábamos meses temiendo lo mismo, que el otro no estuviera seguro. Hemos pasado cinco años cuadrando turnos imposibles, sus cenas de madrugada y mis vuelos de cuatro días. Esta noche hemos descubierto que el miedo también era compartido. Y eso, curiosamente, tranquiliza más que cualquier respuesta. Y la paloma, por cierto, sigue sin devolver el estuche."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué revela la corrección de Gabriel sobre la luz roja?",
+     "infer": true,
+     "options": [
+      "Que ella le mintió aquella noche",
+      "Que ahora sabe que entonces se equivocó",
+      "Que él trabaja en el aeropuerto"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo interpretó el público la escena?",
+     "options": [
+      "Como una discusión de pareja",
+      "Como un accidente grave",
+      "Como un espectáculo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué temía Gabriel en ese momento?",
+     "infer": true,
+     "options": [
+      "Que lloviera",
+      "Que la paloma se llevara su anillo también",
+      "Una negativa disfrazada"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué la tranquiliza la coincidencia?",
+     "infer": true,
+     "options": [
+      "Porque prueba que la inseguridad era mutua",
+      "Porque ya no tendrá que buscar anillo",
+      "Porque así se ahorran una fiesta"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué miedo compartido con otra persona te ha resultado, paradójicamente, tranquilizador?",
+     "model": "Descubrir que mi socio también temía fracasar."
+    },
+    {
+     "q": "¿Cómo se organiza la vida en común cuando los turnos de trabajo casi nunca coinciden?",
+     "model": "Con rituales breves pero intocables, como un desayuno semanal."
+    },
+    {
+     "q": "¿Qué lugar escogerías para una declaración importante, y por qué ese y no otro?",
+     "model": "Un mirador modesto donde pasó algo que solo sabemos los dos."
+    }
+   ],
+   "gaps": "el [miedo] también era [compartido]. Y eso, [curiosamente], [tranquiliza]",
+   "glossary": [
+    {
+     "word": "arrodillé",
+     "meaning": "puse de rodillas"
+    },
+    {
+     "word": "desconcierto",
+     "meaning": "confusión"
+    },
+    {
+     "word": "contrapropuesta",
+     "meaning": "propuesta que responde a otra"
+    },
+    {
+     "word": "cuadrando",
+     "meaning": "haciendo encajar"
+    }
+   ]
+  },
+  {
+   "id": "dormido",
+   "title": "Cuarenta y tres perros",
+   "place": "La sala de los tapices",
+   "context": "Grabación para el archivo oral: un anciano cuenta con humor cómo pasó parte de la noche en un lugar inesperado.",
+   "speakers": [
+    {
+     "name": "Casimiro",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Casimiro, ochenta y un años, relojero jubilado. A las once y diez me senté en un banco de la sala de los tapices para contar los perros de una cacería flamenca. Hay cuarenta y tres. Al llegar al treinta, cerré los ojos «un segundo». Cuando volví a abrirlos, eran las doce y veinticinco, la sala estaba a oscuras y cerrada, y al otro lado de la puerta se oía la fiesta como se oye el mar desde una casa de verano."
+    },
+    {
+     "s": 1,
+     "text": "¿Pasó miedo?"
+    },
+    {
+     "s": 0,
+     "text": "Al principio pensé, con toda seriedad, que me había muerto y que el cielo era una sala de tapices. No me pareció mal sitio. Luego llegó el vigilante con su linterna y me devolvió a la vida, con bastante menos solemnidad. Lo mejor vino después: en la pared hay un reloj de péndulo parado en las cuatro y diez desde hace décadas. Solicité permiso, lo destapé con una horquilla y encontré una pluma de paloma atascada en el escape. A la una menos cuarto volvió a andar. Ese tictac, después de tanto silencio, sonó como un corazón que alguien reanima. A mi edad uno no espera ya ser útil en ningún sitio. Esta noche he sido útil en un museo, y además he dormido la mejor siesta de los últimos diez años."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué se sentó en el banco?",
+     "options": [
+      "Porque se mareó un poco",
+      "Para contar los animales del tapiz",
+      "Para esperar a su mujer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué tono usa al describir su despertar?",
+     "infer": true,
+     "options": [
+      "Angustia todavía viva",
+      "Indignación contra el museo",
+      "Ironía tranquila"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué impedía funcionar al reloj?",
+     "options": [
+      "Un muelle roto",
+      "La falta de cuerda desde hace años",
+      "Una pluma en el mecanismo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le ha dado la noche, además del descanso?",
+     "infer": true,
+     "options": [
+      "La sensación de seguir siendo útil",
+      "Una multa por quedarse dentro",
+      "Un trabajo fijo en el museo de la ciudad"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué sonido cotidiano te parecería, después de un largo silencio, una forma de vida?",
+     "model": "El de la cafetera por la mañana en una casa vacía."
+    },
+    {
+     "q": "¿Qué necesitan las personas mayores para seguir sintiéndose útiles?",
+     "model": "Que se les pida ayuda de verdad, no por compasión."
+    },
+    {
+     "q": "¿En qué lugar inesperado has descansado mejor que en tu propia cama?",
+     "model": "En un banco de una estación, esperando un tren nocturno."
+    }
+   ],
+   "gaps": "Ese [tictac], después de tanto [silencio], sonó como un [corazón] que alguien [reanima].",
+   "glossary": [
+    {
+     "word": "cacería",
+     "meaning": "escena de caza"
+    },
+    {
+     "word": "solemnidad",
+     "meaning": "seriedad ceremoniosa"
+    },
+    {
+     "word": "horquilla",
+     "meaning": "pinza para el pelo"
+    },
+    {
+     "word": "reanima",
+     "meaning": "devuelve a la vida"
+    }
+   ]
+  },
+  {
+   "id": "almacen",
+   "title": "Al otro lado del micrófono",
+   "place": "El almacén del sótano",
+   "context": "Grabación para el archivo oral: los papeles se invierten y quien suele hacer las preguntas pasa a responder.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ahora te toca a ti, Nuria. Siéntate al otro lado del micrófono."
+    },
+    {
+     "s": 1,
+     "text": "Qué raro. Me llamo Nuria, tengo veintiséis años y desde septiembre soy becaria del archivo. Trabajo en el sótano, entre cuarenta y un mil objetos de los que el público ve apenas el seis por ciento. Al principio me deprimía: me sentía guardiana de un cementerio ordenado. Luego empecé a abrir cajas que nadie había tocado en décadas, y el cementerio se convirtió en una conversación. Esta noche, a la una, encontré una carpeta escolar de 1973. Momias, caballeros, jarrones torcidos… y un tiranosaurio dibujado con una precisión ridícula para una niña. Lo firmaba «Inés S., 8 años»."
+    },
+    {
+     "s": 0,
+     "text": "Yo."
+    },
+    {
+     "s": 1,
+     "text": "Usted. La conservadora jefa. La misma que me contrató. Bajé corriendo a enseñárselo y la vi llorar por primera vez. Lo que más me impresiona no es la coincidencia, sino que alguien, hace cincuenta y tres años, decidiera que los dibujos de unos críos merecían guardarse. Ese gesto anónimo es la razón de que exista mi trabajo: alguien que conserva sin saber para qué. Hemos colgado el dibujo junto al esqueleto. Esta noche la niña y la conservadora están en la misma sala. Me gustaría pensar que algún día alguien encontrará también algo nuestro."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo cambió su percepción del sótano?",
+     "infer": true,
+     "options": [
+      "De sitio peligroso a refugio",
+      "De lugar muerto a fuente de diálogo",
+      "De almacén caótico a espacio perfectamente ordenado"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué llamaba la atención del dibujo del dinosaurio?",
+     "options": [
+      "Su exactitud",
+      "Su tamaño enorme",
+      "Sus colores tan vivos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué indica la respuesta de una sola palabra de Inés?",
+     "infer": true,
+     "options": [
+      "Que no le interesa la historia",
+      "Que está demasiado ocupada",
+      "Una emoción que no necesita más explicación"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué valor atribuye Nuria a aquel gesto anónimo?",
+     "infer": true,
+     "options": [
+      "Que los niños de antes dibujaban mejor",
+      "Que conservar sin un fin claro es la base de su oficio",
+      "Que alguien quiso humillar a su jefa"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué guardarías hoy sin saber para qué, pensando en alguien dentro de cincuenta años?",
+     "model": "Las listas de la compra de mi familia, que dicen mucho de una época."
+    },
+    {
+     "q": "¿Cómo cambia una relación profesional cuando descubres algo íntimo de la otra persona?",
+     "model": "Se vuelve más humana, aunque también más delicada."
+    },
+    {
+     "q": "¿Qué trabajo aparentemente aburrido esconde, en tu opinión, conversaciones fascinantes?",
+     "model": "El de los archiveros municipales."
+    }
+   ],
+   "gaps": "el [cementerio] se convirtió en una [conversación]. Esta noche, a la [una], [encontré]",
+   "glossary": [
+    {
+     "word": "becaria",
+     "meaning": "estudiante en prácticas con una ayuda económica"
+    },
+    {
+     "word": "guardiana",
+     "meaning": "persona que vigila y protege"
+    },
+    {
+     "word": "torcidos",
+     "meaning": "no rectos"
+    },
+    {
+     "word": "precisión",
+     "meaning": "exactitud"
+    }
+   ]
+  },
+  {
+   "id": "visitante",
+   "title": "Atajos entre salas",
+   "place": "El vestíbulo, el torniquete",
+   "context": "Grabación para el archivo oral: un conductor profesional explica cómo terminó recibiendo un premio inesperado.",
+   "speakers": [
+    {
+     "name": "Anselmo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Anselmo, soy taxista y llevo treinta años dejando turistas en la puerta de este museo sin haber pasado nunca del vestíbulo. Esta noche, a la una y veinticinco, entré por una razón muy poco cultural: necesitaba un baño. Crucé el torniquete y empezaron a sonar campanas, aplausos, confeti. Era el visitante diez mil. Me dieron un diploma, una cena con la directora y una foto para el periódico, en la que salgo con los ojos cerrados y cara de urgencia."
+    },
+    {
+     "s": 1,
+     "text": "¿Y por qué nunca había entrado antes?"
+    },
+    {
+     "s": 0,
+     "text": "Por vergüenza, supongo. Siempre pensé que esto era para gente que sabe de arte, que habla de pinceladas y de siglos. Yo sé de calles, de atajos y de semáforos. Pero la conservadora me dijo una cosa que me ha dado vueltas toda la noche: que un museo también es una ciudad, con plazas, cruces y gente que se pierde. Así que he hecho lo que sé hacer. He recorrido las salas como recorro Valdelira: buscando el camino más corto entre dos sitios que valen la pena. He descubierto tres. Y he invitado a la cena a un señor muy serio que protestaba por mi premio. Me parece justo: él sabe de arte y yo sé llevarle a casa."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Con qué intención menciona la razón de su entrada?",
+     "infer": true,
+     "options": [
+      "Para quejarse de los servicios",
+      "Para criticar el sistema de premios",
+      "Para reírse de sí mismo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le impedía entrar durante treinta años?",
+     "infer": true,
+     "options": [
+      "La sensación de no pertenecer a ese mundo",
+      "El precio de las entradas",
+      "Los horarios de su trabajo nocturno"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo recorrió las salas?",
+     "options": [
+      "Con un guía",
+      "Como si fueran calles",
+      "Siguiendo el plano del folleto oficial"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué reparto de papeles propone para la cena?",
+     "infer": true,
+     "options": [
+      "El notario paga y él conduce",
+      "Cada uno aporta lo que sabe hacer",
+      "Los dos escuchan a la directora"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué lugares de tu ciudad nunca has visitado por sentir que no eran para ti?",
+     "model": "La ópera; siempre me ha parecido un club cerrado."
+    },
+    {
+     "q": "¿Qué saber práctico tuyo te permite entender mejor un mundo que no conoces?",
+     "model": "Saber cocinar me ayuda a entender la química."
+    },
+    {
+     "q": "¿Qué atajos conoces que te han regalado más de lo que te ahorraron?",
+     "model": "Un callejón con una panadería que ya forma parte de mi rutina."
+    }
+   ],
+   "gaps": "Yo sé de [calles], de [atajos] y de [semáforos]. Pero la [conservadora]",
+   "glossary": [
+    {
+     "word": "torniquete",
+     "meaning": "barra giratoria en una entrada"
+    },
+    {
+     "word": "confeti",
+     "meaning": "papelitos de colores"
+    },
+    {
+     "word": "atajos",
+     "meaning": "caminos más cortos"
+    },
+    {
+     "word": "urgencia",
+     "meaning": "prisa por necesidad"
+    }
+   ]
+  },
+  {
+   "id": "copia",
+   "title": "La pesada oficial",
+   "place": "La sala de antigüedades, la vitrina central",
+   "context": "Grabación para el archivo oral: una mujer explica por qué lleva años insistiendo en lo mismo.",
+   "speakers": [
+    {
+     "name": "Herminia",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Herminia, setenta años, profesora de historia jubilada y, desde 2006, pesada oficial de este museo. Durante veinte años he venido a decir que la Cabeza de Valdelira de la vitrina central no es de mármol. Lo sabía por la luz: el mármol antiguo tiene unos cristalitos que brillan de lado como el azúcar, y aquella superficie era mate, lechosa, sin vida. Yeso. Me trataron con esa amabilidad que se reserva a las señoras mayores con manías."
+    },
+    {
+     "s": 1,
+     "text": "Y tenía razón."
+    },
+    {
+     "s": 0,
+     "text": "Tenía razón. Esta noche la conservadora me lo ha confirmado: en 1936, al empezar la guerra, el director escondió la original en el sótano, detrás de un muro falso. En 1939 pusieron la copia y, entre el miedo y el papeleo, nadie volvió a subirla. Ochenta y siete años de una mentira piadosa. No estoy enfadada; estoy fascinada. Porque esa copia, falsa y todo, ha emocionado a tres generaciones. Mis alumnos lloraron delante de ella. ¿Era falso su llanto? No lo creo. Pero creo que merecen ver por fin la verdadera, y comparar. La historia no consiste en elegir entre el original y la copia, sino en contar honradamente por qué existen las dos. Si me lo permiten, vendré a la inauguración con mis antiguos alumnos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué tono hay en «pesada oficial»?",
+     "infer": true,
+     "options": [
+      "Resentimiento hacia el museo",
+      "Humor sobre sí misma",
+      "Orgullo por un cargo real"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué critica en el trato que recibió?",
+     "infer": true,
+     "options": [
+      "Una mala educación evidente",
+      "Que nunca la dejaran entrar",
+      "Una condescendencia disfrazada de cortesía"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué no se recuperó la pieza tras la guerra?",
+     "options": [
+      "Porque estaba rota",
+      "Por miedo y trámites",
+      "Porque se perdió el plano del muro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué postura final defiende sobre las dos piezas?",
+     "infer": true,
+     "options": [
+      "Exponer ambas y explicar su historia",
+      "Destruir la copia cuanto antes",
+      "Esconder de nuevo el original"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué mentira piadosa de una institución te parece justificable?",
+     "model": "Ocultar una obra para protegerla durante una guerra."
+    },
+    {
+     "q": "¿Qué hace auténtica una emoción provocada por algo falso?",
+     "model": "Que la sintamos de verdad, aunque el objeto engañe."
+    },
+    {
+     "q": "¿En qué asunto has insistido durante años aunque te trataran con condescendencia?",
+     "model": "En que el barrio necesitaba un paso de peatones, y al final lo pusieron."
+    }
+   ],
+   "gaps": "La historia no consiste en [elegir] entre el [original] y la [copia], sino en contar [honradamente]",
+   "glossary": [
+    {
+     "word": "pesada",
+     "meaning": "persona que insiste demasiado"
+    },
+    {
+     "word": "lechosa",
+     "meaning": "con aspecto de leche"
+    },
+    {
+     "word": "piadosa",
+     "meaning": "que se dice por compasión"
+    },
+    {
+     "word": "papeleo",
+     "meaning": "trámites burocráticos"
+    }
+   ]
+  },
+  {
+   "id": "limpiadora",
+   "title": "La primera fila",
+   "place": "La sala de los dinosaurios, detrás del esqueleto",
+   "context": "Grabación para el archivo oral: una científica explica por qué una conferencia breve ha sido especial.",
+   "speakers": [
+    {
+     "name": "Carla",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Me llamo Carla Mora, soy paleontóloga y esta noche he dado la charla más importante de mi vida, aunque duró solo veinte minutos. La importancia no estaba en el tema, sino en el público. Diez minutos antes de empezar, vi a mi madre escondida detrás del diplodocus, con su uniforme de limpieza y su carrito. Lleva veinticinco años limpiando esta sala. No quería que mis colegas de la universidad la vieran. Se escondía, como si la sala no fuera también suya después de tantas noches."
+    },
+    {
+     "s": 1,
+     "text": "¿Cómo la convenció?"
+    },
+    {
+     "s": 0,
+     "text": "No la convencí yo; la convenció la verdad. Cuando yo era pequeña, ella no podía pagar a nadie que me cuidara y me traía aquí por las noches. Me sentaba en un banco con un bocadillo y, mientras fregaba, me iba leyendo en voz alta los carteles: fémur, tibia, vértebra, cráneo. No sabía lo que significaban. Yo tampoco. Pero las palabras se quedaron. Esta noche he empezado la charla presentándola. Ha habido un silencio y luego un aplauso que no era para mí. Y al final, cuando un niño preguntó cuántos huesos tiene el diplodocus, fue ella quien contestó antes que yo. Mis colegas todavía están comentándolo. Uno de ellos me ha pedido que la invite a su seminario."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde estaba, según Carla, lo importante de la charla?",
+     "infer": true,
+     "options": [
+      "En quién la escuchaba",
+      "En el tema elegido",
+      "En los colegas universitarios que la evaluaban"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué quiere decir con «la convenció la verdad»?",
+     "infer": true,
+     "options": [
+      "Que los hechos pesaron más que la vergüenza",
+      "Que su madre necesitaba dinero",
+      "Que el director se lo ordenó"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo aprendió Carla los nombres de los huesos?",
+     "options": [
+      "En libros de la biblioteca municipal",
+      "Con un profesor del museo",
+      "Oyendo leer a su madre"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué comentan sus colegas el final?",
+     "infer": true,
+     "options": [
+      "Por la respuesta inesperada de la madre",
+      "Por un error de Carla",
+      "Porque el niño era hijo de un catedrático"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué conocimientos tuyos empezaron como palabras que no entendías?",
+     "model": "Los nombres de las constelaciones que me recitaba mi abuelo."
+    },
+    {
+     "q": "¿Qué logro público te habría gustado dedicar a alguien de tu familia?",
+     "model": "Mi graduación, a una tía que me pagó los libros."
+    },
+    {
+     "q": "¿Por qué ciertos uniformes generan respeto y otros, en cambio, invisibilidad?",
+     "model": "Porque asociamos unos al poder y otros al servicio."
+    }
+   ],
+   "gaps": "No sabía lo que [significaban]. Yo [tampoco]. Pero las [palabras] se [quedaron].",
+   "glossary": [
+    {
+     "word": "paleontóloga",
+     "meaning": "científica que estudia fósiles"
+    },
+    {
+     "word": "carrito",
+     "meaning": "pequeño vehículo con ruedas para llevar cosas"
+    },
+    {
+     "word": "fregaba",
+     "meaning": "limpiaba el suelo con agua"
+    },
+    {
+     "word": "colegas",
+     "meaning": "personas de la misma profesión"
+    }
+   ]
+  },
+  {
+   "id": "queja",
+   "title": "Cuatro páginas numeradas",
+   "place": "El guardarropa",
+   "context": "Grabación para el archivo oral: un hombre de setenta y siete años formaliza, con mucha ceremonia, una costumbre muy suya.",
+   "speakers": [
+    {
+     "name": "Leopoldo",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Leopoldo, setenta y siete años, notario jubilado. Dejo constancia, ya que estamos ante un micrófono, de que acabo de presentar mi reclamación número veintiocho. Cuatro páginas, numeradas y firmadas. Primero, la cola a la intemperie, sin un solo asiento para mayores. Segundo, el ruido en las salas, que impide oír a los guías. Tercero, el baño de la planta baja, averiado desde las diez sin un mísero cartel."
+    },
+    {
+     "s": 1,
+     "text": "Y todas terminan igual."
+    },
+    {
+     "s": 0,
+     "text": "Todas. «No obstante lo anterior, volveré el año que viene». La frase no es mía; era de mi mujer. Veníamos juntos desde la primera edición, en 1999. Ella decía que yo me quejaba para tener una excusa para regresar, y como casi siempre, tenía razón. Murió al año siguiente. Desde entonces escribo yo solo, con su frase al final, como una firma compartida. Esta noche, por primera vez, la conservadora me ha respondido en persona. Me ha enseñado una carpeta azul con mis veintisiete cartas y me ha explicado que gracias a ellas hay bancos en la sala grande. He tardado veintisiete años en descubrir que mis quejas servían para algo. Reconozco que me ha desconcertado. Uno se acostumbra a protestar en el vacío. Supongo que el año que viene tendré que buscar otro motivo de queja."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué registro usa al principio?",
+     "infer": true,
+     "options": [
+      "Uno formal y jurídico",
+      "Uno coloquial y desenfadado",
+      "Uno poético"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuál es el tercer motivo de la reclamación?",
+     "options": [
+      "Un baño averiado",
+      "Las sillas de la cola",
+      "El ruido de las salas"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué función tiene la frase final de sus cartas?",
+     "infer": true,
+     "options": [
+      "Asustar al personal del museo",
+      "Mantener viva la presencia de su esposa",
+      "Cumplir un requisito legal"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le ha desconcertado esta noche?",
+     "infer": true,
+     "options": [
+      "Descubrir que sus quejas tenían efecto",
+      "Que la conservadora fuera tan joven",
+      "Que no le dejaran entrar en el guardarropa"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué costumbre mantienes para sentir cerca a alguien que ya no está?",
+     "model": "Cocino su receta de lentejas cada invierno."
+    },
+    {
+     "q": "¿Qué cambia cuando una queja que creías inútil resulta haber tenido efecto?",
+     "model": "Recuperas la confianza en que vale la pena participar."
+    },
+    {
+     "q": "¿Qué diferencia hay entre protestar por costumbre y protestar por compromiso?",
+     "model": "La segunda propone algo; la primera solo desahoga."
+    }
+   ],
+   "gaps": "Reconozco que me ha [desconcertado]. Uno se [acostumbra] a [protestar] en el [vacío].",
+   "glossary": [
+    {
+     "word": "intemperie",
+     "meaning": "al aire libre, sin protección"
+    },
+    {
+     "word": "averiado",
+     "meaning": "que no funciona"
+    },
+    {
+     "word": "mísero",
+     "meaning": "mínimo, miserable"
+    },
+    {
+     "word": "no obstante",
+     "meaning": "sin embargo"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "title": "Las cifras que no salen",
+   "place": "La puerta de bronce",
+   "context": "Grabación para el archivo oral: ya de madrugada, la responsable del museo hace su propio balance de la edición.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Son las tres y diez. La puerta de bronce está cerrada y Rogelio tiene la llave en la mano, como cada año, esperando a que yo termine de hablar. Esta noche han pasado por aquí doce mil cuatrocientas personas. Es la cifra que saldrá mañana en el periódico, y es la menos interesante de todas."
+    },
+    {
+     "s": 1,
+     "text": "Diga las otras."
+    },
+    {
+     "s": 0,
+     "text": "Un niño de siete años que daba conferencias. Una carta que esperó sesenta y ocho años dentro de una caja de música. Una mosca que se borró y volvió. Un cuadro que lleva media vida al revés. Una tesela que regresa en un calcetín. Un relojero que durmió entre tapices y despertó a un reloj. Dos anillos para una sola boda. Una cabeza de mármol que lleva ochenta y siete años escondida. Y un dibujo mío, de cuando tenía ocho años, que alguien guardó sin saber por qué. Cuando empecé aquí, creía que un museo conservaba objetos. Ahora sé que conserva el hilo que une a las personas con esos objetos. Los objetos aguantan solos. El hilo no: hay que tirar de él una noche al año, con la puerta abierta y la cola dando la vuelta a la manzana."
+    },
+    {
+     "s": 1,
+     "text": "¿Cierro ya?"
+    },
+    {
+     "s": 0,
+     "text": "Cierra. Y apaga la grabadora, que se me va a quebrar la voz."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué opina Inés del dato de asistencia?",
+     "infer": true,
+     "options": [
+      "Que es una cifra exagerada por la prensa",
+      "Que es un récord histórico absoluto",
+      "Que es lo que menos importa"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué recurso usa para el resumen?",
+     "options": [
+      "Una lista de cifras",
+      "Una enumeración de pequeñas historias",
+      "Un poema escrito por un visitante anónimo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué ha cambiado en su idea de un museo?",
+     "infer": true,
+     "options": [
+      "Que lo esencial es la seguridad",
+      "Que lo esencial es el vínculo entre la gente y las piezas",
+      "Que lo esencial son las grandes obras"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué pide apagar la grabadora?",
+     "infer": true,
+     "options": [
+      "Porque se ha acabado la batería",
+      "Porque la grabación es secreta",
+      "Para no mostrar su emoción"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cifra importante de tu vida te parece, en el fondo, la menos interesante?",
+     "model": "Mi sueldo; dice poco de lo que hago cada día."
+    },
+    {
+     "q": "¿Qué vínculos invisibles unen un lugar con las personas que lo frecuentan?",
+     "model": "Los recuerdos, las costumbres y hasta los olores compartidos."
+    },
+    {
+     "q": "¿Qué historia de esta noche recordarías dentro de diez años, y por qué esa?",
+     "model": "La del relojero, porque demuestra que nunca es tarde para ser útil."
+    }
+   ],
+   "gaps": "Los [objetos] aguantan [solos]. El [hilo] no: hay que [tirar] de él",
+   "glossary": [
+    {
+     "word": "cifra",
+     "meaning": "número"
+    },
+    {
+     "word": "hilo",
+     "meaning": "aquí, conexión"
+    },
+    {
+     "word": "quebrar",
+     "meaning": "romper"
+    },
+    {
+     "word": "grabadora",
+     "meaning": "aparato para grabar sonido"
+    },
+    {
+     "word": "aguantan",
+     "meaning": "resisten"
+    }
+   ]
+  }
+ ]
+}
