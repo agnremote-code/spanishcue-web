@@ -109,18 +109,11 @@ export const lesson: LiveLesson = {
             ],
             note: 'Quitar la preposición necesaria se llama **queísmo** («me di cuenta que»). Añadir una que no corresponde se llama **dequeísmo** («pienso de que»). Los dos se notan en un texto cuidado.' },
           { kind: 'tip', icon: '🔍', title: 'La prueba del «eso» · The “eso” test', text: 'Cambia la oración por **eso**. «Me di cuenta **de** eso» → me di cuenta **de que**. «Pienso eso» (no «pienso de eso») → pienso **que**. «Insisto **en** eso» → insisto **en que**.', en: 'Replace the clause with eso. If you would say “me di cuenta de eso”, write de que; if you would say “pienso eso”, write just que.' },
+          { kind: 'tip', icon: '🤝', title: 'La gramática aclara responsabilidades · Grammar assigns tasks', text: 'En un correo de trabajo, «insisto **en revisar**» y «insisto **en que revises**» asignan la tarea a personas distintas. Elegir bien el complemento evita malentendidos sobre quién hace qué.', en: 'In a work email, “insisto en revisar” and “insisto en que revises” give the task to different people. Choosing the right complement avoids misunderstandings about who does what.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué frase está bien construida?', options: ['Pienso de que el plan funciona.', 'Pienso que el plan funciona.', 'Pienso en que el plan funciona.'], answer: 1, why: '«Pienso eso» → pienso que. Sin «de».', en: 'Which sentence is well formed?' },
             { prompt: '¿Cuál es la forma cuidada?', options: ['Me acordé que tenía cita.', 'Me acordé de que tenía cita.'], answer: 1, why: '«Me acordé de eso» → me acordé de que.', en: 'Which is the careful form?' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Tres decisiones: preposición, tamaño y modo.', blocks: [
-          { kind: 'decide', title: 'Antes de escribir la frase, decide', steps: [
-            { q: '¿El verbo lleva preposición con un nombre? (Prueba con «eso».)', yes: 'next', no: 'Sin preposición: «Pienso **que**…», «Creo **que**…».' },
-            { q: '¿La acción la hace el mismo sujeto del verbo principal?', yes: 'Preposición + **infinitivo**: «Insisto [[en revisar|orange]] la muestra».', no: 'next' },
-            { q: '¿Pides algo o presentas una condición?', yes: 'Preposición + que + **subjuntivo**: «Insisto [[en que revises|violet]]…», «Depende [[de que haya|violet]] tiempo».', no: 'Preposición + que + **indicativo**: «Me di cuenta [[de que faltaba|violet]] una página».' },
-          ] },
-          { kind: 'tip', icon: '🤝', title: 'La gramática aclara responsabilidades · Grammar assigns tasks', text: 'En un correo de trabajo, «insisto **en revisar**» y «insisto **en que revises**» asignan la tarea a personas distintas. Elegir bien el complemento evita malentendidos sobre quién hace qué.', en: 'In a work email, “insisto en revisar” and “insisto en que revises” give the task to different people. Choosing the right complement avoids misunderstandings about who does what.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores se notan en un texto cuidado.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno aplica la prueba del «eso» antes de ver la corrección.', self: 'Lee cada frase, aplica la prueba del «eso» y después toca para ver la corrección.' } },

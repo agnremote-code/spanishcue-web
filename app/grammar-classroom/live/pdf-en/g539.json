@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {
+   "es": "siempre que",
+   "en": "provided that"
+  },
+  {
+   "es": "con tal de que",
+   "en": "as long as"
+  },
+  {
+   "es": "a condición de que",
+   "en": "on condition that"
+  },
+  {
+   "es": "solo si",
+   "en": "only if"
+  },
+  {
+   "es": "a no ser que",
+   "en": "unless"
+  },
+  {
+   "es": "a menos que",
+   "en": "unless"
+  },
+  {
+   "es": "salvo que",
+   "en": "unless"
+  },
+  {
+   "es": "excepto que",
+   "en": "except that"
+  },
+  {
+   "es": "en caso de que",
+   "en": "in case"
+  },
+  {
+   "es": "por si",
+   "en": "just in case"
+  },
+  {
+   "es": "como + subjuntivo",
+   "en": "if (warning)"
+  },
+  {
+   "es": "el requisito",
+   "en": "requirement"
+  },
+  {
+   "es": "la cláusula",
+   "en": "clause"
+  },
+  {
+   "es": "la amenaza",
+   "en": "threat"
+  },
+  {
+   "es": "negociar",
+   "en": "to negotiate"
+  },
+  {
+   "es": "el acuerdo",
+   "en": "agreement"
+  },
+  {
+   "es": "exponer",
+   "en": "to exhibit"
+  },
+  {
+   "es": "trato hecho",
+   "en": "it’s a deal"
+  }
+ ],
+ "en": {
+  "Condiciones con otros nexos": "Conditions with other linking words",
+  "Negociar y poner condiciones con siempre que, a no ser que, en caso de que o con tal de que, eligiendo el matiz y el registro.": "Negotiating and setting conditions with siempre que, a no ser que, en caso de que or con tal de que, choosing the nuance and the register.",
+  "SI · condición general": "SI · general condition",
+  "Condición abierta. Tras «si» va indicativo (o imperfecto de subjuntivo), nunca presente de subjuntivo.": "Open condition. After “si” comes the indicative (or the imperfect subjunctive), never the present subjunctive.",
+  "Sin esa condición no hay acuerdo: «solo si».": "Without that condition there’s no deal: “only if”.",
+  "Es el único caso en que no se cumple: «si no».": "It’s the only case in which it doesn’t hold: “if not”.",
+  "Una posibilidad prevista y lo que se hará entonces.": "A foreseen possibility and what will be done then.",
+  "La condición es **necesaria**: si no se cumple, no hay acuerdo. Equivalen a «solo si». Con este valor, **nunca** llevan indicativo ni futuro.": "The condition is **necessary**: if it isn’t met, there’s no deal. They’re equivalent to “only if”. With this meaning, they **never** take the indicative or the future.",
+  "Con el **mismo sujeto**, «con tal de» y «a condición de» van con infinitivo: «Clara acepta cualquier horario **con tal de exponer** en La Estación». También es correcta la variante «con tal que».": "With the **same subject**, “con tal de” and “a condición de” go with an infinitive: “Clara acepta cualquier horario **con tal de exponer** en La Estación”. The variant “con tal que” is also correct.",
+  "Los cuatro van con subjuntivo cuando expresan condición. Elige por el matiz: «con tal de que» suele mostrar flexibilidad («me da igual, con tal de que…»); «a condición de que» suena a cláusula.": "All four take the subjunctive when they express a condition. Choose by nuance: “con tal de que” often shows flexibility (“I don’t mind, as long as…”); “a condición de que” sounds like a contract clause.",
+  "Habla de una costumbre real: = cada vez que.": "It talks about a real habit: = every time.",
+  "Pone un requisito: = con tal de que.": "It sets a requirement: = as long as.",
+  "La oración principal se cumple **en todos los casos menos uno**: el que introduce el nexo. Equivalen a «si no». «Excepto que» es el menos frecuente de los cuatro.": "The main clause holds **in every case but one**: the one introduced by the linking word. They’re equivalent to “if not”. “Excepto que” is the least frequent of the four.",
+  "El nexo ya contiene la negación: «Iremos, a no ser que **llueva**» = «Iremos si **no** llueve». No añadas otro «no»: «a no ser que no llueva» diría lo contrario. Y la forma correcta es «a menos **que**», no «a menos de que».": "The linking word already contains the negation: “Iremos, a no ser que **llueva**” = “Iremos si **no** llueve”. Don’t add another “no”: “a no ser que no llueva” would say the opposite. And the correct form is “a menos **que**”, not “a menos de que”.",
+  "Una posibilidad que estropearía el plan: «unless».": "A possibility that would spoil the plan: “unless”.",
+  "Un hecho real que fue la excepción: «except that».": "A real fact that was the exception: “except that”.",
+  "EN CASO DE QUE + SUBJUNTIVO": "EN CASO DE QUE + SUBJUNCTIVE",
+  "Prevé una posibilidad y dice qué se hará entonces. Frecuente en normas y avisos.": "It foresees a possibility and says what will be done then. Common in rules and notices.",
+  "Hago algo ahora como precaución: «just in case».": "I do something now as a precaution: “just in case”.",
+  "Condición general, más neutra.": "General condition, more neutral.",
+  "COMO + SUBJUNTIVO · un aviso": "COMO + SUBJUNCTIVE · a warning",
+  "Es una condición con tono de **aviso** o **amenaza**, a menudo en broma. Es **coloquial** y su frecuencia varía según la zona; en un texto formal se usa «en caso de que» o «si». Con indicativo, «como» es **causal**: = porque, ya que.": "It’s a condition with the tone of a **warning** or **threat**, often jokingly. It’s **colloquial** and its frequency varies by region; in a formal text “en caso de que” or “si” is used. With the indicative, “como” is **causal**: = because, since.",
+  "Es la misma correlación que ya conoces (clase 130). Con un condicional que se refiere al futuro, a veces también se oye el presente («aceptaría siempre que me paguen»); en un texto formal, la opción más segura es el imperfecto.": "It’s the same sequence of tenses you already know (class 130). With a conditional referring to the future, the present is sometimes heard too (“aceptaría siempre que me paguen”); in a formal text, the safest option is the imperfect.",
+  "Trato hecho": "It’s a deal",
+  "Es un requisito, no una costumbre: «siempre que» condicional lleva subjuntivo. Con indicativo significaría «cada vez que me pagan».": "It’s a requirement, not a habit: conditional “siempre que” takes the subjunctive. With the indicative it would mean “every time they pay me”.",
+  "«En caso de que» siempre lleva subjuntivo. No lo confundas con «si llueve».": "“En caso de que” always takes the subjunctive. Don’t confuse it with “si llueve”.",
+  "La forma correcta es «a menos que», sin «de».": "The correct form is “a menos que”, without “de”.",
+  "El verbo principal es un pasado cerrado (aceptó): imperfecto de subjuntivo.": "The main verb is a closed past (aceptó): imperfect subjunctive.",
+  "Para avisar de lo que pasará, «como» va con subjuntivo. Con indicativo, «como» es causal y no encaja con «mañana».": "To warn of what will happen, “como” takes the subjunctive. With the indicative, “como” is causal and doesn’t fit with “mañana”.",
+  "«Por si» va con indicativo (o con imperfecto de subjuntivo: «por si fallara»), no con presente de subjuntivo.": "“Por si” takes the indicative (or the imperfect subjunctive: “por si fallara”), not the present subjunctive."
+ }
+}

@@ -16,6 +16,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, LIBRO_IDS, STUDIO, STORY, dayPhase, studioClock } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -216,26 +217,12 @@ export default function TatuajesGame() {
     {ready && !has3d && <div className="tb-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="tb-title" aria-labelledby="tb-title-h">
-      <div className="tb-title-card">
-        <p className="tb-kicker">{STUDIO.address} · un sábado</p>
-        <h1 id="tb-title-h">Tinta Brava: el estudio de tatuajes</h1>
-        <p className="tb-tagline">Hoy trabajas en la recepción de Tinta Brava, un estudio de tatuajes abierto desde 1991 en una gran ciudad. De las once de la mañana a las once de la noche entra gente con una historia en la piel o con ganas de escribirla. Yoli ha apostado una cena a que hoy no salen ni diez personas con un tatuaje nuevo.</p>
-        <p className="tb-lede">Un estudio entero: la acera con el Café Brújula enfrente, la sala de espera con la pared del flash, el mostrador, la sala del láser, cuatro puestos de tatuar, la cabina privada, la trastienda, el despacho de Mónica con La Vieja en su vitrina y el patio del limonero. Dieciocho círculos blancos con alguien que viene a decidir algo (una abuela que cumple ochenta, un marinero con nueve puertos en el brazo, un kanji que dice «pollo frito», una cirujana que se marea con las agujas) y diecisiete personas más. Cada respuesta escribe una línea del libro de reservas.</p>
-        <p className="tb-label">Elige el nivel</p>
-        <div className="tb-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="tb-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en el estudio (el mostrador, los puestos, la cabina, el patio), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="tb-enter" onClick={enter}>Abrir el estudio</button>
-        <p className="tb-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier persona.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/estudio-de-tatuajes/portada.webp" kicker="Estudio de tatuajes · Sábado" title="Tinta Brava"
+          hook="Hoy atiendes la recepción: de once a once entra gente con una historia en la piel."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Abrir el estudio" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier persona.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="tb-hud">

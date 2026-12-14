@@ -94,11 +94,6 @@ export const lesson: LiveLesson = {
             ['[[salvo que|violet]] falte poco para la siguiente dosis', 'tómela, [[a no ser que|violet]] ya casi toque la siguiente', 'tómela en cuanto se acuerde'],
             ['el origen [[podría estar|violet]] en el cuadro eléctrico', '[[parece que|violet]] fue el cuadro', 'fue el cuadro'],
           ], note: '«Frecuente» en un prospecto es un término técnico: significa «hasta 1 de cada 10 personas», no «muy a menudo». Y «no se ha demostrado que funcione» no equivale a «se ha demostrado que no funciona».' },
-          { kind: 'decide', title: 'Antes de dar por buena tu versión · Before you accept your version', steps: [
-            { q: '¿Has mantenido el grado de certeza (puede, podría, es probable, no se ha demostrado)?', yes: 'Bien. Sigue.', no: 'Recupéralo: «puede», «es posible que», «parece que».' },
-            { q: '¿Siguen las condiciones y excepciones (si, salvo que, siempre que, aunque)?', yes: 'Bien. Sigue.', no: 'Vuelve a ponerlas, aunque la frase sea más larga.' },
-            { q: '¿Queda claro quién hace o decide cada cosa, sin inventar a nadie?', yes: 'Tu versión es fiel.', no: 'Nombra el agente que da el original, o usa la tercera persona del plural si no se sabe.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«El consumo de alcohol puede potenciar el efecto sedante del medicamento». Mejor versión:', options: ['«Con alcohol, el medicamento le dormirá.»', '«Si bebe alcohol, el medicamento puede darle todavía más sueño.»', '«El alcohol no se puede tomar nunca.»'], answer: 1, why: 'Conserva el «puede» y explica «efecto sedante» como «darle sueño». «Le dormirá» lo convierte en certeza y «no se puede tomar nunca» inventa una prohibición.', en: 'Keep the hedge, explain the term, add nothing.' },
             { prompt: '¿Por qué es incorrecto pasar «no se ha demostrado su eficacia» a «no sirve»?', options: ['Porque hay que mantener el verbo «demostrar».', 'Porque «no sirve» es demasiado coloquial.', 'Porque falta de pruebas no es lo mismo que prueba de que no funciona.'], answer: 2, why: 'El original dice que no hay pruebas suficientes; «no sirve» afirma algo que nadie ha comprobado.', en: 'Absence of evidence is not evidence of absence.' },

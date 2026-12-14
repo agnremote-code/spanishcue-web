@@ -13556,6 +13556,36 @@
       "reason": "Clase de monedas por país (G249): el paso de Argentina y el mercado de San Telmo enseñan a reconocer el voseo rioplatense en compras reales; el alumno sigue hablando con tú o usted."
     },
     {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Una cafetería en Palermo, Buenos Aires. Lucía pide un café con leche y quiere pagar sin efectivo. El mozo habla de vos. (A café in Palermo, Buenos Aires. Lucía orders a white coffee and wants to pay without cash. The waiter uses vos.)",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Son [[seis mil quinientos|teal]]. ¿Cómo pagás?",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Sí. [[Escaneá este QR|violet]] con [[Mercado Pago|blue]]. O te paso el [[alias|blue]] y me hacés una [[transferencia|violet]].",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Pago **sin contacto** (NFC): el teléfono se acerca al lector. «Acercá» es la forma de vos de «acerca».",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "«Escaneá» es la forma de vos de «escanea». En España o México: «Escanea este QR».",
+      "category": "regional-pedagogy",
+      "reason": "Clase de monedas por país (G249), paso de pagos modernos (2026-12-02): el diálogo de la cafetería de Buenos Aires enseña a reconocer el voseo rioplatense al pagar con el celular, QR o transferencia; el alumno sigue hablando con tú o usted."
+    },
+    {
       "path": "app/clase-de-nivelacion/content.mjs",
       "text": "Se usa **vos**: «vos **tenés**», «vos **querés**», «vos **sos**».",
       "category": "regional-pedagogy",
@@ -15732,6 +15762,1920 @@
       "text": "O quedate el año por",
       "reason": "Fase 4 (Ale, 2026-12-01): texto literal del bloque A/B del conjugador dictado por Ale («Los textos van literales»), incluida su forma rioplatense.",
       "category": "neutral-context"
+    },
+    {
+      "path": "app/practicar-conjugacion/EntrenadorApp.tsx",
+      "text": "Vos",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/page.tsx",
+      "text": "Sí. En Ajustes eliges la variante: Latinoamérica (tú, ustedes), España (tú, vosotros), Río de la Plata (vos hablás, ustedes) o Chile. La variante decide las personas que salen; puedes sumar otras a mano.",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/srs.ts",
+      "text": "vos",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/practicar-conjugacion/srs.ts",
+      "text": "vos hablás · ustedes hablan",
+      "reason": "Entrenador de verbos v2: variante «Río de la Plata» (vos) como opción de práctica y tabla con vos; la interfaz sigue en tú. Pedido de Ale 2026-12-01/02: conjugaciones con vos y selector de variante.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/catalog.ts",
+      "text": "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/audio/clips.json",
+      "text": "Hola, Sofi, soy Nico. Me fui temprano a lo de mis viejos y vuelvo a la tarde. Tres cosas. Primero: hoy llega un paquete para mí. ¿Lo podés recibir vos? Dejámelo en mi cuarto, por favor. Segundo: las llaves que están en la mesa no son mías, son de Raúl, el portero. Dáselas cuando lo veas. Tercero: la planta del balcón. Siempre me olvido de regarla. ¿Me hacés el favor? Ah, y a la noche te invito unas empanadas. A mí me encantan las de carne; ¿a vos cuáles te gustan? Bueno, me voy, que se hace tarde. ¡Chau!",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "QUIÉN · yo, vos, a mí, conmigo (subject and after prepositions)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sofía es de Bogotá y hoy se muda a un departamento en Buenos Aires. Comparte el piso con Nico, un chico argentino que habla de **vos**. Entre cajas, llaves y regalos, los dos usan pronombres todo el tiempo: «¿Esta caja es **tuya**?», «**Te la** llevo yo», «**Me** voy a dormir», «Vení **conmigo**». Hoy juntas **todos los pronombres** que ya conoces y aprendes a elegir el correcto sin dudar.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[Yo|teal]] cargo las cajas y [[vos|teal]] abrís la puerta.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sujeto: yo, tú, vos, usted, él, ella… Casi siempre se omite.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Pronombre sujeto (yo, tú, vos, él…), pero casi siempre lo omites: «Cargo las cajas».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Pronombre tónico: mí, ti, vos, él, ella, nosotros… Con «con»: conmigo, contigo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[vos|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[vos|teal]] · [[con vos|teal]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mira las columnas del medio: en **yo, tú, vos, nosotros y vosotros** la forma es la misma para directo, indirecto y reflexivo (me, te, nos, os). Solo la **tercera persona** cambia: lo/la, le, se. Por eso los errores casi siempre están en la tercera persona. **Vos** usa los mismos pronombres que tú (te, el tuyo); solo cambia después de preposición: «a vos», «con vos».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos y sus pronombres · Vos and its pronouns",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con **vos** cambia el verbo, pero los pronombres son casi los de «tú»: «**Vos te** levantás temprano», «**Te** llamo mañana», «¿Este libro es **tuyo**?». La diferencia está después de preposición: «Esto es para **vos**», «Voy **con vos**», «**A vos te** gusta el mate». Nunca «a ti» con vos ni «contigo» en una frase con vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico habla de vos: «Este regalo es para ___».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos, después de preposición: para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Cuándo digo «yo», «vos» o «ella»?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "contraste → Yo cocino y vos lavás.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El verbo ya dice quién es la persona: **vivo** = yo, **vivís** = vos. Por eso el pronombre sujeto se **omite** casi siempre. Lo usas para **contrastar** dos personas, para **aclarar** cuando la forma del verbo sirve para dos personas (él / ella / usted) o para dar énfasis. Para cosas y animales no hay pronombre sujeto: «¿La mesa? **Es** nueva» (no «Ella es nueva», ni «Eso es nueva»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[Yo|teal]] pongo los platos y [[vos|teal]] ponés los vasos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "—¿Conocés a mi hermana? —Sí, [[la|orange]] conocí en tu cumpleaños.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**Lo** también reemplaza una idea completa: «¿Sabés que mañana hay paro de colectivos? —Sí, **lo** sé».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con un verbo conjugado, el pronombre va **antes** y separado: «**Te lo** explico». Con **infinitivo** (explicar), **gerundio** (explicando) e **imperativo afirmativo** (explica, explicá) va **después** y **pegado** formando una sola palabra: «explicártelo», «explicándotelo», «explícamelo». Con dos verbos («voy a explicar», «estoy explicando», «quiero explicar») puedes elegir: **antes del primero** o **pegado al segundo**. Nunca en el medio.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo con pronombres: tú, vos y usted · Imperative with pronouns",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "negativo (tú · vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[decime|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[contámelo|orange]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[sentate|violet]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "[[andate|violet]]",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El imperativo de **vos** lleva el acento en la última sílaba (contá, pasá, decí); con un pronombre pegado ese acento se mantiene: contá → **contámelo**, decí → **decime**. En negativo, vos usa la forma de tú: «No me lo cuentes».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico, a Sofía (vos): «¿La foto? ___».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mandámela",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Me la mandá",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mándamela vos no",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo afirmativo: pronombres pegados. Vos: mandá → mandámela.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos [[te|violet]] acostás tarde y [[me|orange]] despertás con la música.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El pronombre reflexivo siempre es de la **misma persona** que el verbo: yo → me, vos → te. «Yo se levanto» o «Nosotros se levantamos» son errores muy frecuentes.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Para mí, con vos, conmigo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "para · de · sin · a… + mí, ti, vos, él, ella, usted, nosotros…",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "con + yo → conmigo · con + tú → contigo · con + vos → con vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición solo cambian **yo → mí** y **tú → ti**; el resto es igual que el sujeto: para **él**, sin **nosotros**, de **ustedes**, para **vos**. Con «con» hay formas especiales: **conmigo** y **contigo** (con vos, en cambio, es regular). **Mí** lleva tilde (pronombre); **mi** sin tilde es posesivo: «**mi** casa». «Ti» nunca lleva tilde.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís [[conmigo|teal]] al supermercado? —Sí, voy [[con vos|teal]].",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**A mí me…, a ti te…, a vos te…**: con gustar y verbos parecidos es normal decir el pronombre tónico para contrastar: «**A mí me** encanta el barrio; **a vos te** gusta más Palermo». Pero el pronombre átono (me, te, le) **no puede faltar**: «A mí gusta» es un error.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Querés cenar ___ esta noche? (con + yo)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Qué es [[esto|blue]]? —Es un mate. ¿No conocés [[eso|blue]]?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos el posesivo es el de tú: «¿Es **tuyo**, Nico?». **El suyo** puede ser de él, de ella, de usted o de ellos: si no está claro, se dice «**el de él**», «**el de ella**».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Mi cuarto es chico; ___ es enorme. (de vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Sin nombre detrás: el tuyo (con vos también).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Los **relativos** unen dos frases y evitan repetir un nombre: «Tengo una vecina. La vecina es muy simpática» → «Tengo una vecina **que** es muy simpática». **Que** sirve para personas y cosas; **quien** solo para personas, sobre todo después de preposición (la amiga **con quien** vivo); **donde** para lugares (el barrio **donde** vivo). Los **interrogativos** preguntan y llevan tilde: **¿Qué** traés?, **¿Quién** llamó?, **¿Dónde** pongo esto?, **¿Cuál** es tu cuarto?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Algunos verbos cambian de significado con el pronombre. No son reflexivos de verdad (nadie se hace nada a sí mismo): el pronombre cambia **la idea** del verbo. «**Voy** al centro» dice adónde. «**Me voy**» dice que sales del lugar donde estás. «**Duermo** ocho horas» es el estado; «**Me dormí** en el sillón» es el momento de empezar. Esta es solo una introducción: en B1 verás muchos más.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Anoche [[dormí|teal]] mal y hoy [[me dormí|violet]] en el colectivo.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Duermo poco. · Me dormí en el sofá.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Acordamos el precio. · Me acuerdo de vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El pronombre sigue a la persona del verbo: me voy, te vas, vos te vas, se va, nos vamos, os vais, se van. Y se coloca como los demás: «Me voy a ir» = «Voy a irme».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "me dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El momento de empezar a dormir: me dormí (yo).",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico (vos): «¿Venís ___ a la feria?»",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Un departamento en Palermo, Buenos Aires. Sofía acaba de llegar con sus cajas. Nico, su compañero de piso, habla de vos. (A flat in Palermo, Buenos Aires. Sofía has just arrived with her boxes. Nico, her flatmate, uses vos.)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Dale. Yo [[te|orange]] ayudo. ¿[[Dónde|blue]] [[las|orange]] ponemos?",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Ese mismo. El [[mío|blue]] es el chico, al lado del baño. Tomá, estas son tus llaves. [[Te las|orange]] hice copiar ayer.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¡Gracias! Ah, traje algo para [[vos|teal]]: un café de Colombia.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Tranqui. Yo [[me voy|violet]] al súper un rato. ¿Querés venir [[conmigo|teal]] después?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Bueno. Si necesitás algo, [[decime|orange]]. Y la clave del wifi [[te la|orange]] escribo en la heladera.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Posesivo como pronombre: las cajas **de vos** → tuyas (femenino plural, como «cajas»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Objeto directo: ayudo **a vos** → te. Con vos el pronombre es el de tú.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + las (las llaves): primero la persona, después la cosa.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición, con vos: para **vos** (no «para ti»).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo de vos (decí) + me, pegado: **decime**. Con tú: dime.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + la (la clave): **te la** escribo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "«Traje algo para vos: un café de Colombia».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "**Yo** cocino y vos lavás.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta torta es para ___. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Con vos, tras preposición: para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís ___ al cine?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿La sal? ___, por favor. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Imperativo afirmativo de vos: pasá + me + la = pasámela.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para mi y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para mí y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para yo y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Esta llave es para me y esa es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + las (las tazas).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Te (a vos) + lo (a Raúl): te lo presento.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís conmigo al súper?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Vos te levantás temprano",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Explicale **las reglas** **a Sofía**. (vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Escribe el imperativo de vos con dos pronombres.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Explicáselas",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "«¿Lo podés recibir vos? Dejámelo en mi cuarto».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Hola, Sofi, soy Nico. [[Me fui|violet]] temprano a lo de mis viejos y vuelvo a la tarde. Tres cosas. Primero: hoy llega un paquete para [[mí|teal]]. ¿[[Lo|orange]] podés recibir [[vos|teal]]? [[Dejámelo|orange]] en mi cuarto, por favor. Segundo: las llaves [[que|blue]] están en la mesa no son [[mías|blue]], son de Raúl, el portero. [[Dáselas|orange]] cuando [[lo|orange]] veas. Tercero: la planta del balcón. Siempre [[me olvido|violet]] de [[regarla|orange]]. ¿[[Me|orange]] hacés el favor? Ah, y a la noche [[te|orange]] invito unas empanadas. [[A mí me|teal]] encantan las de carne; ¿a [[vos|teal]] cuáles [[te|orange]] gustan? Bueno, [[me|violet]] voy, que se hace tarde. ¡Chau!",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Una vez [[me dormí|violet]] en…",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Me voy de casa a las ocho. Una vez me dormí en el tren y me desperté en la última estación. Me acuerdo mucho de mi primera casa: tenía un jardín enorme.",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "para vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Después de preposición: para **mí**, para **ti** (o para **vos**).",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "yo · tú · vos · él… → casi siempre se omite · tras preposición: mí, ti, vos, conmigo, contigo",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Venís conmigo? Esto es para vos.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Cuando dudes, hazte las cuatro preguntas en orden: **¿quién lo hace?** (sujeto, casi siempre invisible), **¿va después de preposición?** (mí, ti, vos, conmigo), **¿vuelve a la misma persona?** (me, te, se), **¿qué o a quién?** (lo, la / le). Después coloca el pronombre: **antes** del verbo conjugado o **pegado** al infinitivo, al gerundio y al imperativo afirmativo.",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Esta campera es ___? (de vos)",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "la dormí",
+      "category": "neutral-context",
+      "reason": "Pretérito indefinido de primera persona (dormí, me dormí) o imperativo citado como forma de la tabla de vos (decí) en una clase que contrasta dormir/dormirse y el imperativo con pronombres; cambiarlo rompería la forma que se enseña."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Ya eliges cualquier pronombre con las cuatro preguntas: «Se la doy», «Venís conmigo», «Es la mía», «Me voy». La clase 072 retoma la ruta del curso: «Doble negación: nadie, nada, nunca».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250): por regla del propietario (2026-12-01) vos aparece en todas las tablas de pronombres, y Nico, compañero de piso argentino, habla de vos para que el alumno reconozca «te», «con vos», «a vos te» y el imperativo de vos con pronombres; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "sos",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "tenés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "La unidad presenta tú, vos, ustedes y vosotros. Decide desde el primer día qué formas necesitan tus alumnos para producir y cuáles solo para entender; la tabla de arriba incluye vos para que nadie se sorprenda si viaja al Río de la Plata o a Centroamérica.",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "hablás",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "comés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "vivís",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "preferís",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "(a ti, a vos)",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "ponés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/manuales/data.ts",
+      "text": "traés",
+      "category": "regional-pedagogy",
+      "reason": "Voseo row of a conjugation table on a coursebook unit page; owner rule 2026-12-01: include vos in every conjugation table."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "El género y el número los pone **la cosa**, no el dueño: Nico tiene dos llaves → son **suyas** (no «suyos»). Con **vos** se usa la misma forma que con tú: «Nico, ¿esta campera es **tuya**?».",
+      "category": "regional-pedagogy",
+      "reason": "Clase A2 de mix de pronombres (G250), tabla de posesivos tónicos pedida por el propietario el 2026-12-04: vos aparece en todas las tablas de pronombres (regla del 2026-12-01)."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "vos",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g551.ts",
+      "text": "¿Cuántos años **tenés**?",
+      "category": "regional-pedagogy",
+      "reason": "Clase A1 de números cardinales (G251): por regla del propietario (2026-12-01) la tabla de conjugación de «tener» para preguntar la edad muestra vos junto a tú y usted; las instrucciones siguen en tú."
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. La clase de indefinido e imperfecto se abre sin cuenta, así que la podés usar hoy con un alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Escribís a soporte desde el mail de tu cuenta y se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Sí. La progresión empieza desde cero y llega a C2. La clase inicial está pensada para la primera sesión de un principiante absoluto y las clases de nivel inicial tienen apoyo en inglés que activás solo si lo necesitás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "clases de español listas para abrir y enseñar. Está hecha para profesores de español como lengua extranjera que dan clase online o en el aula. Elegís una clase por nivel, la abrís en el navegador y empezás. Va desde el primer día de un principiante hasta C2.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Si das clases de español, ya conocés la cuenta. Una clase de una hora te pide otra hora de preparación, a veces dos. Buscás un tema, juntás ejemplos, armás diapositivas y pensás qué preguntar al final para que el alumno hable. Al día siguiente llega otro alumno, con otro nivel, y empezás de nuevo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Elegís por nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Abrís la clase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Se abre en el navegador. No hay que descargar nada ni preparar un PowerPoint aparte. Si das clase online, compartís esa pestaña; si estás en el aula, la proyectás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "La clase trae la secuencia completa. Vos guiás, corregís y decidís cuándo frenar o saltar una parte.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lunes, un alumno A2 que viene a hablar de su viaje: abrís una clase de pasados y la usás tal cual. Miércoles, una alumna B2 que prepara entrevistas de trabajo: elegís una clase de conectores para opinar y saltás la parte que ya domina. Viernes, un principiante absoluto: abrís la clase inicial y activás el apoyo en inglés. Tres niveles distintos, cero diapositivas nuevas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Lo que sí hacés vos es lo que ninguna biblioteca puede hacer: escuchar al alumno, notar dónde se traba y decidir qué viene después. SpanishCue te saca de encima la parte repetida del trabajo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Los mundos 3D merecen una aclaración. No son un juego aparte: son clases de conversación. El alumno entra, por ejemplo, a una recepción de hospital o a un refugio de montaña, y para avanzar tiene que preguntar, explicar o negociar en español. Vos lo acompañás desde tu pantalla. Funcionan en el navegador, sin anteojos de realidad virtual.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "No reemplaza tu criterio docente. Vos elegís qué clase sirve, qué parte saltear y cuándo volver atrás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Cómo pagás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Preparás cada clase desde cero y querés recuperar esas horas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Trabajás con alumnos de niveles distintos en la misma semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Querés que el alumno hable más y que vos expliques menos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Buscás un curso para aprender español sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Trabajás casi siempre con fichas en papel y sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Necesitás material de otra lengua que no sea el español.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue/page.tsx",
+      "text": "Probá una clase con tu próximo alumno",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Afirmativo y negativo (habla, hablá, no hables)",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "¿Por qué aparece «hablá» en el imperativo?",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Es el imperativo de vos, que se usa en Argentina, Uruguay, Paraguay y Centroamérica. SpanishCue muestra vos junto a tú en todas sus tablas de conjugación.",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/infografias/data.ts",
+      "text": "Conjugador de verbos con vos",
+      "reason": "Plan SEO non-stop 2026-12-08, infografía del sistema verbal: «vos» y «hablá» se nombran como variante pedagógica (el sitio muestra vos junto a tú en las conjugaciones, regla de Ale 2026-12-01).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guia-frescura.ts",
+      "text": "Llegué, abrí la puerta y vi el regalo.",
+      "reason": "«abrí» es la primera persona del pretérito indefinido (yo abrí), no un imperativo de vos: ejemplo de la tabla de indefinido e imperfecto.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Ejercicios que el alumno resuelve en la pantalla y ve corregidos al instante. Vos no necesitás tener la clave al lado.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "No. SpanishCue está pensado para que un profesor guíe la clase. El alumno ve la pantalla, responde y habla; vos corregís, preguntás y decidís el ritmo. Hay material para practicar entre clases, pero la biblioteca supone un profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Sí. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, escribiendo a soporte desde el mail de tu cuenta. Se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Sí. Las clases están ordenadas de principiantes absolutos a C2 y filtradas por nivel y por tema, así que en la misma semana podés dar una clase inicial con apoyo en inglés y una de conectores de C1 sin preparar ninguna de las dos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "clases de español listas para dar, de A1 a C2, para profesores de español como lengua extranjera. No es un banco de fichas ni un curso para estudiar solo: cada clase es una secuencia completa de unos 60 minutos que abrís en el navegador y compartís en pantalla, o proyectás en el aula.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "La mejor manera de entender qué es SpanishCue es mirar una clase por dentro. Las clases de gramática siguen siempre las mismas siete etapas, que ves como pestañas arriba de la pantalla. Cambian el tema, el nivel y los ejemplos, pero el recorrido es el mismo, así que después de la primera ya sabés dónde está cada cosa. En varias pantallas hay además una nota para el profesor, que el alumno no necesita leer, con una idea concreta para cerrar esa parte.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "El orden es una guía, no una obligación. Si tu alumno ya domina la teoría, saltás de Entender a Practicar. Si la conversación se pone buena, la estirás y dejás Escribir como tarea. La clase está dividida en etapas justamente para eso: vos ves dónde estás y decidís adónde ir. Una clase completa dura alrededor de una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Para verlo con un caso real, abrí la clase de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Desde tu cuenta creás a tus alumnos, les mandás tareas y ves su progreso, para que la clase siguiente arranque donde quedó la anterior.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Las apps están hechas para estudiar solo. SpanishCue supone que hay un profesor que escucha, corrige y conversa. Sin vos, la clase pierde la mitad de su valor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "No hay que seguir las clases en orden ni terminar un módulo para pasar al siguiente. Abrís la que necesitás para el alumno que tenés hoy.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Si querés la historia de por qué existe y quién lo hace, está en",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "al año, sin permanencia. Pagás con tarjeta o PayPal.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Tenés varios alumnos de niveles distintos y no te da el tiempo para preparar cada clase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Querés una estructura fija que te deje libertad para salirte de ella.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Empezás a dar clases y querés una secuencia probada mientras armás la tuya.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Buscás algo para aprender español solo, sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Trabajás sin pantalla y solo con papel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Miralo por dentro con una clase real",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/que-es-spanishcue/page.tsx",
+      "text": "Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre sin cuenta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail.ts",
+      "text": "Laura trabaja en turismo y quiere hablar mejor con clientes de España. En los primeros minutos le preguntas por su último viaje y por su trabajo. Habla con ganas, pero dice «ayer fui a la playa y hacía un día bonito y comí paella y era muy rica», mezclando bien y mal los pasados, y usa «tú» con todos los clientes.",
+      "reason": "«comí» es la primera persona del pretérito indefinido (yo comí), no un imperativo de vos: frase de alumna citada como ejemplo de pasados.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "**A2:** [la mañana del desastre](/material-ele/actividad/la-manana-del-desastre): narrar en pasado una mañana en la que todo salió mal (me dormí, no me duché, me fui sin desayunar).",
+      "reason": "«dormí» es la primera persona del pretérito indefinido (yo me dormí), no un imperativo de vos.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "**Regulares en -ar**, los más frecuentes: hablar, trabajar, estudiar, vivir llega después. La [ficha de presente de indicativo](/material-ele/ficha/presente-de-indicativo) tiene la tabla con vos incluido.",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "¿Incluyo vos y vosotros en la tabla?",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele/guias-longtail-ensenar.ts",
+      "text": "Muéstralos como variantes según el país del alumno. SpanishCue incluye vos en todas sus tablas de conjugación.",
+      "reason": "Guía para profesores: «vos» se nombra como variante pedagógica del sistema verbal (regla de Ale 2026-12-01: vos en todas las tablas de conjugación).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Todavía no hay reseñas públicas de profesores: SpanishCue es un proyecto de 2026 y preferimos no mostrar opiniones que no podamos respaldar. Lo que sí podés leer son las reseñas de los alumnos particulares de Ale, que hablan de las clases de las que sale la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Los pagos se procesan con tarjeta o PayPal a través de proveedores de pago conocidos; SpanishCue no guarda los datos de tu tarjeta. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Si trabajás sin pantalla, si das clase a niños o si buscás algo para que el alumno estudie solo. En esos tres casos SpanishCue no es la mejor opción, aunque las demás opiniones te convenzan.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Sí. Si usás SpanishCue con tus alumnos, escribinos desde el mail de tu cuenta con lo que te sirvió y lo que no. Las críticas concretas son las que más ayudan a mejorar la biblioteca.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Fijate en lo que se repite: estructura sin aburrimiento, mucho trabajo previo y una exigencia que acompaña el nivel del alumno. Eso es lo que la biblioteca te ahorra preparar. Lo que no te puede dar es la otra mitad de esas reseñas, el trato con el alumno, que sigue dependiendo de vos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "No es un ejercicio suelto que tenés que rodear con otra cosa. Cada clase va de la teoría al cierre oral, en orden, y dura alrededor de una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Podés usar una clase con un alumno real antes de decidir. Si no te convence, no perdiste nada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Un alumno solo puede practicar, pero la clase supone a alguien que guíe, corrija y converse. Si buscás un curso autónomo, hay opciones más adecuadas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "al año, sin permanencia, con tarjeta o PayPal. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Los planes completos están en",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Una forma de evaluarlo: pensá cuántas horas de preparación te lleva una clase nueva y cuánto vale tu hora. Si el plan mensual te ahorra una sola hora de preparación al mes, ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Tenés alumnos de varios niveles en la misma semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Querés que tus alumnos hablen más y que vos expliques menos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Trabajás sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": "Ninguna reseña, tampoco esta página, reemplaza dar una clase con tu próximo alumno. Abrí la de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/spanishcue-opiniones/page.tsx",
+      "text": ", que no pide cuenta, y usala tal cual. Si después de esa hora pensás que te ahorra trabajo, la",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 3): the /spanishcue-opiniones page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "El plan PRO mensual cuesta ${p.monthly} por mes. Si pagás el anual (${p.annual}), sale ${p.annualPerMonth} por mes.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. Escribís a soporte desde el mail de tu cuenta y se reintegra por el mismo medio, tarjeta o PayPal. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Los dos planes PRO abren exactamente lo mismo. La única diferencia es cada cuánto pagás y cuánto ahorrás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": ". Y no se gastan: una clase la podés dar con todos los alumnos que quieras, todas las veces que quieras.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Esta es la cuenta que más importa. Pensá cuánto tardás en armar una clase nueva desde cero: buscar el tema, juntar ejemplos, hacer las diapositivas, pensar las preguntas del final. Si son dos horas y cobrás tus clases a quince dólares, cada clase que no preparás te ahorra treinta. Con que SpanishCue te ahorre una sola preparación por mes, el plan mensual ya se pagó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Qué tenés gratis y qué abre PRO",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "conserva ese precio en cada renovación, aunque el anual nuevo cueste más. Si ya sabés que vas a usar SpanishCue todo el año, esa es la diferencia concreta entre entrar ahora o después.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cómo pagás.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago, sin explicar por qué. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Cancelás desde Mi cuenta. Se frenan las renovaciones y el acceso sigue hasta que termina el período que pagaste. Ojo con un detalle: el precio fundador se conserva mientras la suscripción siga activa; si cancelás y volvés más adelante, pagás el precio de ese momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "La biblioteca sale de las clases particulares de Ale, el profesor que hace SpanishCue. Estas opiniones son de sus alumnos y hablan de esas clases, no de la plataforma, pero describen lo que pagás con PRO: clases preparadas de antemano, que exigen sin aburrir.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Tenés alumnos de distintos niveles y temas a la vez.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Buscás un curso para que el alumno aprenda solo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "Probalo antes de pagar un dólar",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/cuanto-cuesta-spanishcue/page.tsx",
+      "text": "clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 4): the /cuanto-cuesta-spanishcue page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás para explicar, practicar, escuchar y hacer hablar, qué hace bueno a cada uno y qué tenés gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La tabla gigante que el alumno mira sin leer, o la explicación que solo funciona si vos la decís en voz alta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Con material para explicar, practicar, escuchar y hacer hablar ya podés dar una clase completa. Si das clase online, que todo se vea bien en pantalla compartida es tan importante como el contenido.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. En SpanishCue tenés ${fichasGratis.length} fichas completas con soluciones, un conjugador de más de 1.200 verbos y ${FREE_PLAN_CLASSES} clases enteras en la cuenta gratis, sin tarjeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Sí. Tenés 30 días desde tu primer pago para pedir la devolución completa de ese pago. La garantía cubre el primer pago de cada cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Materiales ELE para profesores: qué necesitás de verdad para una clase completa",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Hay miles de materiales ELE dando vueltas y la mayoría resuelve una sola parte de la clase. Esta guía ordena el kit por tareas: qué material necesitás para explicar, practicar, escuchar, hacer hablar, dejar tarea y repasar, qué hace bueno a cada uno y qué parte podés tener gratis.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Una clase de idiomas que funciona tiene seis momentos, aunque no siempre en el mismo orden. Para cada uno hay un tipo de material que ayuda y uno que estorba. Revisá tu carpeta con esta lista: lo que falte es lo que te hace preparar a último momento.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Qué materiales ELE tenés gratis en SpanishCue",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "La capa suelta la podés armar sin pagar nada. En SpanishCue está abierta para cualquier profesor:",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Tenés alumnos de varios niveles y necesitás material de A1 a C2 en el mismo lugar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "No son para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Preparás exámenes oficiales y necesitás su formato exacto.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Buscás un curso para que el alumno estudie sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Empezá por lo gratis",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/materiales-ele-para-profesores/page.tsx",
+      "text": "Bajá una ficha para tu próximo alumno y, si querés ver la capa completa, abrí una clase entera desde la cuenta gratis, que no pide tarjeta. Con esas dos cosas vas a saber qué te falta en tu carpeta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 5): the /materiales-ele-para-profesores page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Sabés antes de abrirla qué va a poder hacer el alumno al terminar, en una frase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Podés saltar una parte, volver atrás o estirar la conversación sin romper la clase.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una sesión completa, con objetivo, práctica corregida y cierre oral, que abrís y das sin preparar materiales aparte. Se diferencia de una ficha en que ya trae el orden de la clase y el momento de hablar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Solo si la leés de punta a punta sin mirar al alumno. Con cinco minutos de adaptación antes (elegir qué saltear, cambiar dos ejemplos, preparar una pregunta personal) la clase es tuya.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Usar una clase ya armada no es hacer trampa: es dejar de rehacer lo que ya existe para ocuparte de lo que solo vos podés hacer, que es escuchar al alumno. Esta guía explica qué tiene que traer una buena clase lista para enseñar y cómo adaptarla en cinco minutos para que no suene enlatada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una clase de español lista para enseñar es una sesión completa que abrís y das sin preparar materiales aparte. Trae un objetivo claro, una explicación corta, práctica que se corrige, un momento de escucha y un cierre donde el alumno habla. Se diferencia de una ficha en que ya tiene el orden de la clase: no tenés que decidir qué va primero ni rellenar los huecos con otra cosa.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Antes de confiarle una hora de clase a un material ajeno, revisá esto. Si falta alguna, vas a terminar preparando igual.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Una clase lista no se da a ciegas. Se recorre rápido antes, con tu alumno en la cabeza. Cinco minutos alcanzan si sabés qué buscar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 1: mirá el objetivo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "¿Es lo que tu alumno necesita hoy? Si no, buscá otra clase. Si sí, seguí.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 2: decidí qué saltear.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si el alumno ya maneja la regla, la teoría puede ser un repaso de un minuto. Si es nueva, quedate ahí todo lo que haga falta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 3: elegí dos ejemplos para cambiar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si tu alumno es enfermera, el ejemplo del restaurante puede pasar al hospital. Lo decís en voz alta, no hace falta editar nada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 4: prepará una pregunta personal.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Minuto 5: pensá la tarea.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Durante la clase: la pantalla guía, vos decidís",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "La ventaja de una clase armada es que no tenés que pensar qué viene después. Eso te libera para lo importante.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Mirá al alumno, no la pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "La clase ya sabe qué sigue; vos ocupate de notar dónde se traba.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Usá los ejercicios como excusa para hablar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Si una pregunta abre un tema que le interesa, quedate ahí. Es la mejor parte de la clase y no está en ningún guion.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Después: anotá una cosa",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Al terminar, anotá en una línea qué le costó al alumno y qué le gustó. La próxima clase lista que abras ya no es genérica: sabés qué estirar y qué saltear. Con SpanishCue podés además dejarle tarea y ver su progreso desde tu cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": ", y si buscás material suelto para complementar, tenés el",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Estas opiniones son de alumnos particulares de Ale, el profesor que hace SpanishCue, y hablan de sus clases, no de la plataforma. Las tres dicen lo mismo con otras palabras: lo que el alumno valora es que la clase se ajuste a él. Una clase lista para enseñar te da la base; el ajuste lo ponés vos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Querés una estructura que te deje improvisar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Trabajás solo con papel, sin pantalla.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Necesitás seguir al pie de la letra un libro o un examen oficial.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Probá la adaptación de cinco minutos hoy",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/clases-de-espanol-listas-para-dar/page.tsx",
+      "text": "Abrí la clase de indefinido e imperfecto, que no pide cuenta, y hacé el ejercicio de los cinco minutos pensando en tu próximo alumno. Después dala. Vas a ver cuánto de la clase es tuya aunque no la hayas armado.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 6): the /clases-de-espanol-listas-para-dar page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Cómo preparar una clase de español en 10 minutos: una hoja de plan para copiar, tres casos reales y qué hacer cuando no tenés ni 10 minutos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sí, si no empezás de cero. Los diez minutos son para decidir: el objetivo, la clase, qué saltear, la pregunta de entrada y el cierre. Si además tenés que buscar y armar el material, no alcanza ni una hora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Prepará una clase un nivel por debajo del que creés y tres preguntas de conversación. Si responde con soltura, subís en la misma clase. Tres respuestas te dicen más que un test.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sí. La hoja es la misma. Cambia el soporte: proyectás en vez de compartir pantalla, y si trabajás con papel, imprimís la ficha del tema.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "No. Funciona con cualquier material ya armado. Si querés probarlo con clases completas, la cuenta gratis de SpanishCue no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Abrí una clase de gramática completa y dala tal cual. Ya trae la secuencia, las preguntas y el cierre. Tu única decisión es el nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Diez minutos alcanzan para preparar una buena clase de español si dejás de fabricar material y te dedicás solo a decidir. Acá tenés una hoja de plan de diez preguntas cronometradas, tres casos reales y un plan para los días en que no tenés ni eso.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Si preparar te lleva una hora, casi seguro que no estás preparando: estás fabricando. Buscás un texto, armás diapositivas, inventás ejercicios y pensás preguntas desde cero. Eso no entra en diez minutos ni en treinta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Copiala en un papel o en una nota del teléfono y completala antes de cada clase. El ejemplo es de un alumno A2 que quiere hablar de su fin de semana.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Fijate que no hay ningún paso de «buscar» ni de «armar». Si en el minuto 2 no encontrás una clase que cubra el objetivo, el problema no es tu preparación: es que te falta material. Resolvelo una vez y no todos los días.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Es el caso más fácil. Ya sabés su nivel, qué le cuesta y de qué le gusta hablar. La hoja te lleva cinco minutos: elegís la clase siguiente en su recorrido, salteás lo que ya domina y preparás una pregunta sobre algo que te contó la semana pasada. Esa pregunta vale más que cualquier calentamiento genérico.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Elegí la clase por el nivel del alumno más flojo y prepará la conversación para el más fuerte. En el minuto 7 pensá una tarea con dos versiones: la simple («contá qué hiciste») y la exigente («contá qué hiciste y qué harías distinto»). Todos trabajan sobre lo mismo, cada uno a su altura.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "No prepares una clase de diagnóstico: prepará una clase normal un nivel por debajo de lo que te dijo y tres preguntas de conversación de dificultad creciente. En los primeros minutos escuchás cómo responde y decidís si subís. Así la primera clase ya es una clase de verdad, no un examen.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Cuando no tenés ni 10 minutos",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Probalo con la clase de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": ", que se abre sin cuenta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Si siempre te sobra la mitad, preparás el doble de lo necesario.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Sin las tres frases finales, el alumno no sabe qué aprendió y vos no sabés qué preparar la próxima vez.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "La hoja funciona con cualquier material ya armado. Si no tenés uno, SpanishCue es una biblioteca de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": ". Para el material suelto, tenés las",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Trabajás con adultos, online o con proyector.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Ya tenés material ordenado o estás dispuesto a tenerlo.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Querés crear todo tu material desde cero: eso lleva horas, y está bien que las lleve.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Seguís un libro de texto al pie de la letra: ahí la clase ya está decidida.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Probá la hoja con tu próxima clase",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
+      "text": "Copiá la hoja, abrí una clase ya armada y cronometrá los diez minutos. Si la clase de indefinido e imperfecto encaja con tu próximo alumno, empezá por ahí: no pide cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Un profesor realmente muy bueno, que se ajusta a lo que le pedís, pero para mí lo más importante es que sus clases se disfrutan y siempre siento que podemos tener conversaciones divertidas.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Conexión estable, auriculares con micrófono, una cámara y material que se lea bien en pantalla compartida. Con eso ya podés dar una clase completa; lo demás mejora la experiencia pero no es imprescindible.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Sí. En SpanishCue tenés fichas con soluciones, un conjugador y actividades sin registro, y la cuenta gratis, sin tarjeta, incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Menos explicación en pantalla y más preguntas abiertas que lleguen a su vida. Una buena regla: si vos hablás más de la mitad del tiempo, el material está haciendo poco.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Para dar clases de español online no hace falta un estudio ni diez programas abiertos. Hacen falta cinco capas bien resueltas: equipo, material para la pantalla, audio, interacción y seguimiento. Esta guía separa lo imprescindible de lo que podés sumar después.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Empezá por la columna de lo imprescindible. Cuando eso funciona sin pensar, sumá de la otra columna solo lo que te resuelva un problema concreto.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Si querés sumar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "La mayoría de los profes que pasan a dar clases online invierten primero en el micrófono y la cámara, y está bien. Pero el alumno pasa la hora mirando otra cosa: lo que vos compartís. Y ahí es donde más se nota la improvisación.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "abrís la clase en una pestaña, la recorrés en cinco minutos y anotás una pregunta personal para tu alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "charlan dos minutos con la cámara y sin compartir nada. Ahí escuchás cómo llega.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "compartís la pestaña. La pantalla lleva el orden; vos corregís, preguntás y decidís qué saltear.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "dejás de compartir y volvés a la cámara. El alumno te cuenta en tres frases qué puede decir ahora.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "mandás la tarea y anotás en una línea qué le costó.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Para verlo funcionando, abrí la clase de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Material que tenés que explicar.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "En una clase online el silencio incomoda, y la tentación es llenarlo. Dejá que el alumno lo llene.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "mundos 3D de conversación que el alumno recorre desde su navegador, y desde tu cuenta podés dejar tareas y ver el progreso de cada alumno.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": ". Y para material suelto, tenés las",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Empezás a dar clases de español online o querés ordenar cómo las das.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Trabajás con adultos, en clases particulares o grupos chicos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Sentís que preparás mucho y la clase igual sale improvisada.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Buscás una comparación de plataformas de videollamada: acá no las nombramos.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "Probá una clase hecha para la pantalla",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/recursos-para-dar-clases-de-espanol-online/page.tsx",
+      "text": "La mejor forma de ver si tu kit está completo es dar una clase con material pensado para compartir. La de indefinido e imperfecto no pide cuenta: compartila en tu próxima videollamada y fijate qué capa te falta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 9): the /recursos-para-dar-clases-de-espanol-online page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Usos estilísticos, cambios de registro, variedades del español (tú, vos, usted, ustedes, vosotros).",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Sí, con cuidado. Una clase de un nivel por debajo sirve para repasar o para un día de cansancio; una de un nivel por arriba sirve si la usás solo para la conversación. Lo que no conviene es saltar dos niveles.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "«Contar un viaje» define mejor la clase que «A2». Buscá material que lleve a ese objetivo dentro del nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "tenés además fichas, ejercicios y preguntas de conversación para cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Para ver cómo es una clase de nivel A2, abrí la de",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Querés elegir material con un criterio claro y no por intuición.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Empezás a dar clases y necesitás una referencia rápida de cada nivel.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "No es para vos si…",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Necesitás el temario exacto de un examen oficial.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Buscás un curso para aprender solo, sin profesor.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Empezá por el nivel de tu próximo alumno",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/material-ele-por-nivel/page.tsx",
+      "text": "Buscá en la tabla el nivel de la persona con la que tenés clase mañana, leé su fila y elegí el material con esa lista en la cabeza. Si es A2, la clase de indefinido e imperfecto ya está lista y no pide cuenta.",
+      "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
+      "category": "regional-pedagogy"
     }
   ]
 }

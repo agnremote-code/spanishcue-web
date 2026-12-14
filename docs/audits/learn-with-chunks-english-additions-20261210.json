@@ -1,0 +1,1406 @@
+{
+  "version": 1,
+  "authorization": "Approved by Ale on 2026-12-10 (decision card «¿Apruebo los 350 textos en inglés nuevos de Learn with Chunks?» → «Sí, aprobar todos», project thread cmsg_01HMg1CQrHTLCpoLTAdwuzHGYbXTsr6smU2B7BAjLVqohG). «Learn with Chunks» series, classes 1–3 (IDs 298–300): bilingual A1–B1 chunk lessons with English meanings and the EN toggle, plus the «Learn with Chunks» shelf in the library. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/Library.tsx",
+      "text": "CLASSICS · NEW SERIES"
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "Spanish in blocks, the way the brain learns it (lexical approach): listen to a real chat, notice the chunks, repeat them with native audio, build them, recall them from memory and use them. Included in PRO. ${series.length} ${series.length === 1 ? \"class\" : \"classes\"}, with PDF."
+    },
+    {
+      "path": "app/Library.tsx",
+      "text": "See the series (${series.length}) →"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Combinations that sound native"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "12 fixed verb + word pairs. If you translate, you pick the wrong verb."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "In English «make a decision», in Spanish «tomar una decisión». Every word has its own verb: learn the whole pair and you will not have to think."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "A Saturday that went wrong"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Valeria tells her colleague Julián about her weekend. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "So how was Saturday? Did you have a good time?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "In the end yes, but it started terribly. I was in a hurry and missed the bus."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Where were you going?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "To my cousin’s birthday. She was turning thirty. I arrived late and had to apologise to everyone."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Well, it is not serious."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Wait. Then, at the restaurant, we stood in line for an hour."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "An hour!"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "And when paying I realised I did not have my wallet. My cousin gave me a hand."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Ha ha. And then?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Then we took a walk along the river and there I made a decision: this year I learn to get organised!"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You are right. But pay attention to the bus, OK?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Ha ha. And you, do you want to ask me a question? I know which one…"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to make a decision"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "With «decisión» the verb is «tomar», not «hacer»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I have to make a decision today."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I made the decision to move."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "It is English «make» translated. In Spanish decisions are «taken»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to ask a question"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Questions are «made». «Preguntar» goes alone, without «una pregunta»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Can I ask you a question?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "The students ask a lot of questions."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "It says the same thing twice. Say «hacer una pregunta» or just «preguntar»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to be right"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "In Spanish you «have» reason, you do not «are» it."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You are right, sorry."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "In the end, my mother was right."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "For people say «tener razón». «Correcto» is for answers: «la respuesta es correcta»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to be in a hurry"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Another «tener» where English uses «to be»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Sorry, I am in a hurry."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Do not rush, there is time."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "It is «to be in a hurry» word by word. Say «tengo prisa» (in Latin America also «estoy apurado»)."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to give / lend a hand"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "To help, in everyday talk. Very common with «me»: «¿me echas una mano?»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Can you give me a hand with the move?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "My neighbour always gives me a hand."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to realise …"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "For when you suddenly understand something. «de» + something or «de que» + sentence comes after it."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I realised I did not have my keys."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Did you notice the mistake?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "«Realizar» means to carry out («realizar un proyecto»). For «to realise»: «darse cuenta»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I realised it was late."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I realised my mistake."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I realised nobody was listening."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to have a good time"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "To say you enjoyed yourself. Also «pasarlo mal» for a bad time."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "We had a great time at the party!"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Have a good time!"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "«Buen tiempo» in Spanish is the weather: «hace buen tiempo». For enjoying yourself: «pasarlo bien»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to go for a walk"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Walks are «given». It means walking slowly, for pleasure."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Shall we go for a walk in the park?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "After dinner I usually go for a walk."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "It is English «take a walk». In Spanish: «dar un paseo»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to queue / stand in line"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "To wait your turn behind other people. In Latin America people also say «hacer fila»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "We queued for half an hour to get in."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You have to stand in line at the bank."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to apologise / say sorry"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "To apologise seriously. Also «pedir disculpas»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I apologise for yesterday."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You have to say sorry to her."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "That word does not exist in Spanish. Say «pedir perdón» or «disculparse»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to turn … (years old)"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "For birthdays: years are «fulfilled». Put the number in the gap."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I turn thirty tomorrow."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "How old are you turning?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "It is understood, but sounds translated. The natural way: «Mañana cumplo treinta años»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to turn twenty"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to turn forty"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to turn a hundred"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "to pay attention"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Attention is «lent». Very common with teachers and in announcements."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Pay attention, it is important."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I did not pay attention to the time."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "«Pagar» is only for money. For attention: «prestar atención»."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I have to make a decision."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Can I ask you a question?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Sorry, I am in a hurry."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Can you give me a hand with this?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "I realised it was late."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "We had a great time at the party!"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You have been hesitating for weeks and you finally choose."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You want to ask the teacher something."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Your friend says something and you agree."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You went to a party and had a lot of fun."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You are late for an important meeting."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You notice you left your phone at home."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You need help to move a sofa."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "The teacher asks for concentration."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "My worst day"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Tell the story of a day when everything went wrong (real or invented). The teacher asks and you answer using the pairs."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "The new neighbour"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "The teacher is your new neighbour and needs help. Offer help, ask questions and suggest a plan for the weekend."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "The big decision"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "You must choose between two jobs in two countries. Explain your doubts; the teacher gives an opinion and you respond."
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Review these chunks tomorrow, in three days and in a week. More classes in the series are coming soon."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Talking about yourself"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "12 sentence frames: change the ending and tell your story."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "A frame like «Tengo ganas de ___» is worth a hundred sentences: the beginning never changes, you add the ending."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "First meeting at a language exchange"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Sara and Diego meet at a language exchange. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "So, Diego, what do you do at weekends?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually run in the park. I love the outdoors."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Not me. I find it hard to get up early."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Ha ha. And where are you from?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "From Lima. I have lived here since March and I miss my family."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "And are you going back soon?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Yes, I am thinking of going at Christmas. I am looking forward to seeing my nephews."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "How great! I have just come back from Colombia."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "And what do you like most about it?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is the music. Oh, and I do not drink coffee anymore: I quit there!"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Oops, I have to go. Shall we have a drink on Thursday or Friday?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I do not mind. You choose!"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I feel like … / I’m looking forward to …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "To say what you want to do or what you are looking forward to. An infinitive verb comes after it."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am looking forward to seeing my family."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I do not feel like cooking today."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "It is English «I feel like» word by word. In Spanish: «Tengo ganas de ir a la playa»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I feel like going to the beach."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I feel like travelling."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I feel like eating something tasty."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am looking forward to seeing you."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Stronger than «me gusta». With a plural: «me encantan los perros»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love dancing."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love mystery series."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "It works like «gustar»: the thing delights you. «Me encanta el chocolate»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love chocolate."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love cooking for my friends."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love live music."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I love this neighbourhood."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "To highlight your favourite. Very useful to answer «What do you like about…?»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is the food."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "About my job, what I like most is the people."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is the people."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is travelling alone."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is the weather."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I’m thinking of …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For a plan that is not certain yet. An infinitive comes after it."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am thinking of changing jobs."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am thinking of learning to swim."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am thinking of moving house."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am thinking of adopting a dog."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am thinking of studying something else."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I’ve just …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For something that happened very recently. An infinitive comes after it: «acabo de llegar»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just got home."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just seen your message."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For «I’ve just» Spanish has its own block: «Acabo de comer»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just eaten."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just woken up."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just finished work."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For your habits. It sounds much more natural than «usualmente»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually have breakfast at home."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "On Sundays I usually see my parents."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "«Usualmente» sounds translated. People say «Suelo comer a las dos»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually read before going to sleep."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually cycle to work."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually have dinner late."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For what you find difficult. An infinitive comes after it."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to understand native speakers."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it really hard to get up early."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to talk on the phone."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to remember names."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to say no."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For people, places or things you miss. With people add «a»: «echo de menos a mi madre»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss my city."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss my friends."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "«Perder» means to lose. For «to miss» say «Echo de menos a mi familia» (in Latin America also «Extraño a mi familia»)."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss the food from my country."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss my grandmother."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss the sea."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For obligations and to say goodbye: «tengo que irme». An infinitive comes after it."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to go, see you!"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to work tomorrow."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to go."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to study."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have to call my mother."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I’m about to …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For something that is going to happen right now."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am about to leave."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I was about to call you."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am about to leave home."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am about to start class."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am about to fall asleep."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Not anymore / I no longer …"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "For something you used to do and do not do now. «Ya no» goes before the verb."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I do not live with my parents anymore."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I no longer smoke."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "«No más» is English word by word. Say «Ya no fumo»."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I do not eat meat anymore."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I do not work there anymore."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am not afraid anymore."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I don’t mind. / Either is fine."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "When both options are fine with you. With a friendly tone it does not sound rude."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "—Pizza or pasta? —I do not mind."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Any day is fine, you choose."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I am looking forward to seeing my family."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I usually run in the park."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I find it hard to get up early."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I miss my friends."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "I have just come back from Colombia."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What I like most is the music."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "You want to say that you take the bus every day."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "You got home two minutes ago."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "You live far from your country and you miss its food."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "You used to smoke, now you do not."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Someone asks you: «Cinema or theatre?». Both are fine with you."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "It is Friday and you want to go to the beach."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Talking on the phone in Spanish is hard for you."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "You are leaving home right this moment."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Your life in six sentences"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Introduce yourself to the teacher with six different frames. Everything must be true."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Plans and wishes"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Talk about three plans for this year: one certain, one you are considering and one that is just a wish."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "True or false?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Say five sentences about yourself with the frames: four true and one false. The teacher guesses the lie. Then swap."
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Next class: «Chunks 3 · Combinations that sound native», the verbs that go with each word."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Learn with Chunks"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Small talk"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "12 blocks to start, keep going and close a chat like a local."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Nobody builds «¿Qué tal todo?» word by word: it comes out whole. Today you learn twelve blocks like that, and the chat stops getting stuck."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Two friends run into each other in the street"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Lucía and Andrés have not seen each other for months. Listen first without reading. Then again, with the chunks marked."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Andrés! Long time no see!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Lucía! How is everything?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "All good, and you? What is new with you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Well… I am getting married in June."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No way! Really?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Yes, yes. And we are going on a trip to Mexico."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How great! I am really happy for you."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Thanks. And your job?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I quit. Now I study design."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I see. By the way, do you still live downtown?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No, I moved. Oh, sorry, I am late for class."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No worries. Well, I will let you go. See you!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How is everything?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "To greet someone you know. Between friends it sounds more natural than «¿Cómo estás?»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Hi, Marta, how is everything?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How is everything at home?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "All good, and you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "The quick answer that bounces the question back. That way the chat goes on."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—How is it going? —All good, and you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "All good, and you? How is work?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Long time no see!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "When you see someone after a long time. You say it happily, almost shouting."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Carlos! Long time no see!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "It has been ages since I saw you!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "It is a word-for-word translation from English. In Spanish the block is a different one: «¡Cuánto tiempo!»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What is new? / Tell me everything"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "It invites the other person to talk about their life. It is an open question: it expects a story."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "So, what is new?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What can you tell me about your trip?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No way! / You don’t say!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You react to news that surprises you. Careful: it is not an order, nobody is asking you to be quiet."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—I am moving to Chile. —No way!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You don’t say! And when?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Really? / Seriously?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "To show surprise or ask for confirmation. Your voice goes up at the end."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Really? I did not know!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—I won the lottery. —Seriously?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "«¿Realmente?» sounds bookish. To react, people say «¿En serio?» or «¿De verdad?»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How …! / What a …!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "The most useful reaction in Spanish: «qué» plus one word. Change the word and you can react to anything."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—I am off tomorrow. —How great!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—My flight was cancelled. —What a shame!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How great!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What a shame!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How lucky!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How scary!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How tasty!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How strange!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I’m really happy for you."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "When someone tells you good news. With «por ti» it sounds even warmer."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You have a new job? I am really happy for you."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I am really happy for you."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I see."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You show that you understand and are listening. It is short and lets the other person talk."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—I did not come because I was ill. —I see."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I see… and what are you going to do now?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, …"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "To change the subject without cutting the chat. A question or a piece of news comes after it."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, how is your sister?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, there is a party at Ana’s tomorrow."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, how is your family?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, are you still in the same job?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, did you watch the game?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, I called you yesterday."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No worries. / It’s fine."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "When someone apologises, or to play down a small problem."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "—Sorry, I am late. —No worries."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "It is fine, we will go another day."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "«No problema» does not exist in Spanish. Say «No pasa nada» or «Sin problema»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Well, I’ll let you go."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "The polite way to end a chat. «Nos vemos» or «Hablamos» comes after it."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Well, I will let you go, I am in a hurry. See you!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Well, I will let you go. Talk soon!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Long time no see! How is everything?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "All good, and you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "No way! Really?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "How great! I am really happy for you."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "By the way, what can you tell me about your trip?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Well, I will let you go. See you!"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You see a friend you have not seen for a year."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Someone asks you: «How is everything?»"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Your friend says: «I have a new job!»"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Someone arrives late and says: «Sorry»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You are told something incredible and you cannot believe it."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You want to change the subject and ask about their brother."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Your friend says: «My flight was cancelled»."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You have to leave and want to end the chat politely."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "The surprise coffee"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You run into the teacher in a café after months. Say hello, ask about their life and react to every piece of news."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Crazy news"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "The teacher tells you five pieces of news (good, bad and strange). React to each one with a different chunk, without repeating."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "I have to go"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "You are chatting and you are in a hurry. Change the subject once and then close the chat politely."
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Next class: «Chunks 2 · Talking about yourself», sentence frames to tell your story."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Listen"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Notice & repeat"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Build"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Choose"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Recall"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Use it"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Block by block"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Read the English sentence and build the Spanish one by tapping the blocks in order. Each chunk moves as a whole."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "What do you say here?"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "One situation, three answers. Only one sounds natural."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "From memory, out loud"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "You see the meaning: say the chunk before you look. If it does not come, it comes back later. Recalling is what makes it stick."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Now in a real conversation"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "With the teacher or a classmate. Tick each chunk when you use it."
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Today's ${content.chunks.length} chunks"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Tap any of them to hear it. Review them with this plan: that is how they move into long-term memory."
+    }
+  ]
+}

@@ -172,7 +172,7 @@ export default async function ConversationLevelPage({ params }: LevelPageProps) 
           <CtaBand
             title={`Teach a complete ${level.code} conversation lesson today.`}
             copy="Open a free SpanishCue conversation world, share your screen and run it with the activities above. PRO unlocks every level of every world."
-            primary={{ href: lessons.find((lesson) => lesson.free)?.href ?? "/mexico", label: "Open a free conversation lesson" }}
+            primary={{ href: lessons.find((lesson) => lesson.free)?.href ?? "/demo/noche-abierta", label: "Open a free conversation lesson" }}
             secondary={{ href: "/pricing", label: "See Free and PRO" }}
           />
         </div>

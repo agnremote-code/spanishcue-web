@@ -79,11 +79,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'SIN EMBARGO · entre dos frases', sentence: 'Es caro. [[Sin embargo|orange]], me gusta.', idea: 'Después de punto o punto y coma, y con coma detrás. Más formal; muy frecuente por escrito.', en: 'It’s expensive. However, I like it. (more formal, typical in writing)' },
             { tone: 'orange', label: 'AUN ASÍ · incluso así', sentence: 'Es caro. [[Aun así|orange]], me gusta.', idea: 'Insiste: conoces el problema y no cambias de idea. Oral y escrito. Sin tilde.', en: 'It’s expensive. Even so, I like it. (stresses that you know and don’t care)' },
           ] },
-          { kind: 'decide', title: '¿Qué conector uso?', steps: [
-            { q: '¿La palabra va con el obstáculo (el problema)?', yes: 'Usa **aunque**: «Aunque es caro, …».', no: 'next' },
-            { q: '¿Unes las dos ideas en una sola frase, con coma?', yes: 'Usa **pero**: «Es caro, pero me gusta».', no: 'next' },
-            { q: '¿Empiezas una frase nueva después de punto (o de punto y coma)?', yes: 'Usa **sin embargo** (más formal) o **aun así** (insistes en tu decisión), con coma detrás.', no: 'Lee otra vez: ¿dónde está el obstáculo y dónde está el resultado?' },
-          ] },
           { kind: 'tip', icon: '🔑', title: 'Un solo conector · Only one connector', text: '«Aunque» y «pero» no van juntos en la misma frase: «Aunque es caro, me gusta» o «Es caro, pero me gusta». Con «pero» sí puedes añadir «aun así» para insistir: «Es caro, pero aun así me gusta».', en: '“Aunque” and “pero” don’t go together in the same sentence: choose one. With “pero” you can add “aun así” to insist: “It’s expensive, but even so I like it.”' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'La cocina es pequeña, ___ tiene horno y nevera nueva.', options: ['aun así', 'pero', 'sin embargo'], answer: 1, why: 'Una sola frase con coma y la idea del resultado: pero.', en: 'The kitchen is small, but it has an oven and a new fridge.' },

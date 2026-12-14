@@ -12,9 +12,10 @@ import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent a
 import { announcementsFor, FLOORS, FLOOR_LABEL, PORTALS, SCENES, SECTORS, TRAIN_ORDER, WALLS, floorById, isCar, sceneById } from './layout.mjs';
 import { LEVELS } from './levels-info.mjs';
 import type { Text } from './levels.d.mts';
-import { CAST, TRAIN, notebook, nightClock } from './story.mjs';
+import { CAST, notebook, nightClock } from './story.mjs';
 import { STORAGE_KEY, choose, closeScene, createState, doneFor, normaliseLevel, notebookEntries, openScene, pasajeroById, progress, resetLevel, restore, sceneView, serialise, setFloor, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -213,26 +214,12 @@ export default function TrenGame() {
     {ready && !has3d && <div className="et-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="et-title" aria-labelledby="et-title-h">
-      <div className="et-title-card">
-        <p className="et-kicker">{TRAIN.name} · {TRAIN.route}</p>
-        <h1 id="et-title-h">El tren de las 23:40</h1>
-        <p className="et-tagline">Una novelista de 79 años desaparece de su camarote a la una menos diez. En la almohada deja una nota: «Que investigue el pasajero del 8». El 8 eres tú.</p>
-        <p className="et-lede">Un tren nocturno cruza los Andes de Mendoza a Chile. Locomotora, furgón, dos coches cama, comedor, bar, mirador y dos andenes: dieciocho círculos blancos y diecisiete pasajeros más con su propia historia. Cada respuesta tuya queda escrita en tu cuaderno. Al amanecer, en la última estación, se cierra el caso.</p>
-        <p className="et-label">Elige el nivel</p>
-        <div className="et-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="et-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas una escena nueva de la misma noche (anuncios, rumores, llamadas), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="et-enter" onClick={enter}>Subir al tren</button>
-        <p className="et-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Las puertas al final de cada coche llevan al resto del tren y a los andenes.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/el-tren-de-las-2340/portada.webp" kicker="Tren nocturno · Mendoza–Chile" title="El tren de las 23:40"
+          hook="Una novelista desaparece del tren y su nota pide que investigue quien duerme en el 8: tú."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Subir al tren" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Las puertas al final de cada coche llevan al resto del tren.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="et-hud">

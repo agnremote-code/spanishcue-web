@@ -12,9 +12,9 @@ import { grammarLevels, grammarLessonsAtLevel } from '../growth/grammar';
 import styles from "../growth/growth.module.css";
 
 const PATH = "/spanish-teacher-resources";
-const title = "Spanish Teacher Resources: Interactive Lessons, Activities and Guides | SPANISHCUE";
+const title = "Spanish Teacher Resources | Free Worksheets and Interactive Lessons";
 const description =
-  `Spanish teacher resources in one place: ${catalogSummary.total} ready-to-teach interactive lessons from A1 to C2, conversation activities by level, ${conversationQuestions.length} graded questions and ${teachingGuides.length} teaching guides for teachers and online tutors.`;
+  `Find ready-to-teach Spanish lessons, free printable worksheets with answer keys and ${conversationQuestions.length} conversation questions with sample answers. Browse by level from A1 to C2.`;
 
 export const metadata: Metadata = {
   title,
@@ -31,7 +31,8 @@ export const metadata: Metadata = {
 const skillSections = [
   { name: "Spanish conversation activities", href: CONVERSATION_HUB_PATH, copy: `${catalogSummary.conversation} conversation worlds plus step-by-step activities, sentence frames and questions for every CEFR level.` },
   { name: "Spanish grammar lessons", href: "/spanish-grammar-lessons", copy: `${catalogSummary.grammar} teacher-led grammar classrooms with reading, audio, speaking and writing, organized by their actual teaching level.` },
-  { name: "Listening activities", href: "/resources", copy: `${catalogSummary.listening} listening worlds with audio, comprehension tasks and a speaking follow-up, two of them free.` },
+  { name: "Listening activities", href: "/material-ele/comprension-auditiva", copy: "Choose a listening task by level, play the audio, then use the transcript to check what your learner heard. Materials are in Spanish." },
+  { name: "Free printable Spanish worksheets", href: "/material-ele/fichas-gratis", copy: "Choose a topic or a level pack. Print the exercises and answer key, or save them as a PDF for your students." },
   { name: "Pronunciation and vocabulary", href: "/resources", copy: `${catalogSummary.pronunciation + catalogSummary.vocabulary} pronunciation and vocabulary lessons, including free sound and word-bank lessons for beginners.` },
 ];
 
@@ -77,7 +78,7 @@ export default function SpanishTeacherResourcesPage() {
             </div>
           </section>
 
-          <Section id="skills" title="Resources by skill" intro="Five collections, each with free lessons you can teach before creating an account.">
+          <Section id="skills" title="Resources by skill" intro="Choose a collection for the skill you want to practise or a worksheet to print for class.">
             <div className={styles.cardGrid}>
               {skillSections.map((section) => (
                 <Link className={styles.levelCard} href={section.href} key={section.name}>
@@ -107,7 +108,7 @@ export default function SpanishTeacherResourcesPage() {
               ))}
             </div>
             <p className={styles.footnote}>
-              Need a prompt right now? Open the <Link className={styles.textLink} href={CONVERSATION_QUESTIONS_PATH}>{conversationQuestions.length} graded conversation questions</Link>.
+              Need a prompt right now? Open the <Link className={styles.textLink} href={CONVERSATION_QUESTIONS_PATH}>{conversationQuestions.length} Spanish conversation questions with sample answers</Link>.
             </p>
           </Section>
 
@@ -133,16 +134,16 @@ export default function SpanishTeacherResourcesPage() {
             <div className={styles.twoCol}>
               <article className={styles.panel}><h3>Choose</h3><p className={styles.sectionIntro} style={{ marginBottom: 0 }}>Filter the library by level, collection and objective. Every card tells you what the learner will practise and how long it takes.</p></article>
               <article className={styles.panel}><h3>Open</h3><p className={styles.sectionIntro} style={{ marginBottom: 0 }}>Lessons run in the browser with large prompts, progressive screens and built-in speaking tasks. Nothing to print or rebuild.</p></article>
-              <article className={styles.panel}><h3>Teach</h3><p className={styles.sectionIntro} style={{ marginBottom: 0 }}>Share your screen online or project it in class. Free covers {catalogSummary.free} complete lessons; PRO unlocks the whole library for one monthly Founder price.</p></article>
+              <article className={styles.panel}><h3>Teach</h3><p className={styles.sectionIntro} style={{ marginBottom: 0 }}>Share your screen online or project it in class. Start with a free lesson or explore <Link className={styles.textLink} href="/academias">SpanishCue for language schools</Link> if several teachers need the library.</p></article>
             </div>
           </Section>
 
           <Section id="faq" title="Common questions from Spanish teachers">
             <Faq
               items={[
-                { question: "Are SpanishCue resources worksheets or slides?", answer: "Neither. Each lesson is an interactive web experience with explanation, guided practice and speaking in one sequence. You open it in the browser and teach from it; there is nothing to download." },
+                { question: "Can I print SpanishCue materials?", answer: "Yes. The free worksheets include exercises and answer keys you can print or save as a PDF. The interactive lessons open in a browser for screen sharing or projection." },
                 { question: "Which levels and skills are covered?", answer: `A1 to C2 across conversation, grammar, listening, pronunciation and vocabulary: ${catalogSummary.total} lessons today, with authored level versions inside the conversation worlds.` },
-                { question: "What is free and what is PRO?", answer: `${catalogSummary.free} complete lessons are free without a card, plus every guide, activity and question on this site. PRO unlocks the full library for a monthly Founder price shown on the pricing page.` },
+                { question: "What is free and what is PRO?", answer: `You can open ${catalogSummary.free} free lessons, the conversation question bank and the printable worksheet collection. PRO adds the full lesson library. The pricing page lists the current annual and monthly options.` },
               ]}
             />
           </Section>

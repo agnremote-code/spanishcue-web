@@ -105,12 +105,6 @@ export const lesson: LiveLesson = {
               { es: '[[Probablemente Pilar tiene|violet]] razón.', en: 'Pilar is probably right.' },
               { es: 'Elena [[llega, probablemente|violet]], a las doce.', en: 'Elena will probably arrive at twelve. (adverb after the verb: indicative)' },
             ] },
-          { kind: 'decide', title: '¿Indicativo o subjuntivo?', steps: [
-            { q: '¿Estás seguro? (seguro que, estoy seguro de que, está claro que, es evidente que)', yes: 'Usa el **indicativo**: «Seguro que viene».', no: 'next' },
-            { q: '¿Usas «a lo mejor»?', yes: 'Siempre **indicativo**: «A lo mejor viene».', no: 'next' },
-            { q: '¿Usas quizás, tal vez, probablemente o posiblemente delante del verbo?', yes: 'Los dos modos son correctos: «Quizás viene» / «Quizás venga» (más duda). Si el adverbio va detrás del verbo, indicativo.', no: 'next' },
-            { q: '¿Usas es posible que, es probable que, puede que, dudo que o no estoy seguro de que?', yes: 'Usa el **subjuntivo**: «Es posible que venga», «Dudo que venga».', no: 'Lee la frase otra vez: ¿estás seguro o no?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Quizás vienen» y «Quizás vengan»…', options: ['son correctas las dos; la segunda suena un poco más dudosa.', 'solo la primera es correcta.', 'solo la segunda es correcta.'], answer: 0, why: 'Con «quizás» delante del verbo, los dos modos son posibles. El subjuntivo suele marcar más duda.', en: '“Quizás vienen” and “Quizás vengan”…' },
             { prompt: 'Rodrigo ___, tal vez, con su hermana.', options: ['viene', 'venir', 'venga'], answer: 0, why: '«Tal vez» va después del verbo: solo indicativo, viene.', en: 'Rodrigo is coming with his sister, maybe.' },

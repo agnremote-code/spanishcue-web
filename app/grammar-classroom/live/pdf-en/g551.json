@@ -1,0 +1,25 @@
+{
+ "vocab": [
+  {"es": "el número cardinal", "en": "cardinal number"},
+  {"es": "cero", "en": "zero"},
+  {"es": "quince", "en": "fifteen"},
+  {"es": "veintiuno", "en": "twenty-one"},
+  {"es": "treinta y dos", "en": "thirty-two"},
+  {"es": "cien / ciento", "en": "one hundred"},
+  {"es": "quinientos", "en": "five hundred"},
+  {"es": "setecientos", "en": "seven hundred"},
+  {"es": "novecientos", "en": "nine hundred"},
+  {"es": "mil", "en": "one thousand"},
+  {"es": "un millón (de)", "en": "a million"},
+  {"es": "la edad", "en": "age"},
+  {"es": "el número de teléfono", "en": "phone number"},
+  {"es": "el precio", "en": "price"},
+  {"es": "el euro / el céntimo", "en": "euro / cent (Spain)"},
+  {"es": "el peso / el centavo", "en": "peso / cent (Latin America)"},
+  {"es": "¿Cuánto cuesta?", "en": "How much does it cost?"},
+  {"es": "¿Cuánto vale?", "en": "How much is it?"},
+  {"es": "¿Cuántos años tienes?", "en": "How old are you?"},
+  {"es": "contar", "en": "to count"}
+ ],
+ "en": {}
+}

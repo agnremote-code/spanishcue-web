@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "para",
+   "en": "to, in order to"
+  },
+  {
+   "es": "para que",
+   "en": "so that"
+  },
+  {
+   "es": "a fin de que",
+   "en": "so that (formal)"
+  },
+  {
+   "es": "con el fin de",
+   "en": "with the aim of"
+  },
+  {
+   "es": "de modo que",
+   "en": "so that"
+  },
+  {
+   "es": "de manera que",
+   "en": "so that"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim"
+  },
+  {
+   "es": "la finalidad",
+   "en": "purpose"
+  },
+  {
+   "es": "¿para qué?",
+   "en": "what for?"
+  },
+  {
+   "es": "regar",
+   "en": "to water"
+  },
+  {
+   "es": "gastar",
+   "en": "to spend"
+  },
+  {
+   "es": "ahorrar",
+   "en": "to save"
+  },
+  {
+   "es": "el cartel",
+   "en": "poster"
+  },
+  {
+   "es": "los vecinos",
+   "en": "neighbours"
+  },
+  {
+   "es": "la jornada",
+   "en": "day, event"
+  },
+  {
+   "es": "el huerto",
+   "en": "vegetable garden"
+  },
+  {
+   "es": "ayudar",
+   "en": "to help"
+  },
+  {
+   "es": "el movimiento",
+   "en": "movement"
+  }
+ ],
+ "en": {
+  "Finales: para que, a fin de que": "Purpose clauses: para que, a fin de que",
+  "Explicar para qué haces algo con «para» + infinitivo o «para que» + subjuntivo, y usar «a fin de que» en textos formales.": "Explaining why you do something with “para” + infinitive or “para que” + subjunctive, and using “a fin de que” in formal texts.",
+  "MISMO SUJETO · para + infinitivo": "SAME SUBJECT · para + infinitive",
+  "Marina riega y Marina gasta menos. Un solo sujeto: infinitivo.": "Marina waters and Marina spends less. One subject: infinitive.",
+  "OTRO SUJETO · para que + subjuntivo": "DIFFERENT SUBJECT · para que + subjunctive",
+  "Marina pone los carteles, pero los que saben son los vecinos. Dos sujetos: que + subjuntivo.": "Marina puts up the posters, but the ones who find out are the neighbours. Two subjects: que + subjunctive.",
+  "MISMO SUJETO · PARA + INFINITIVO": "SAME SUBJECT · PARA + INFINITIVE",
+  "Cuando el sujeto es **el mismo** en las dos partes, el objetivo va en **infinitivo**. Ya lo usas desde la clase 026: «Estudio para trabajar». Los pronombres van pegados al final: «para ayudarte».": "When the subject is **the same** in both parts, the aim goes in the **infinitive**. You’ve used it since class 026: “Estudio para trabajar”. Pronouns are attached at the end: “para ayudarte”.",
+  "OTRO SUJETO · PARA QUE + SUBJUNTIVO": "DIFFERENT SUBJECT · PARA QUE + SUBJUNCTIVE",
+  "Cuando el objetivo lo consigue **otro sujeto**, usa **para que + subjuntivo**. Es el mismo contraste de la clase 095 («quiero salir» / «quiero que salgas»). Después de «para que» **nunca** va el indicativo: el objetivo todavía no es un hecho.": "When the aim is achieved by **another subject**, use **para que + subjunctive**. It’s the same contrast as in class 095 (“quiero salir” / “quiero que salgas”). After “para que” the indicative **never** goes: the aim isn’t a fact yet.",
+  "Recuerda las formas (clase 088): saber → sepan, poder → puedan, ver → vean, tener → tengan, venir → vengan, ir → vayan.": "Remember the forms (class 088): saber → sepan, poder → puedan, ver → vean, tener → tengan, venir → vengan, ir → vayan.",
+  "¿PARA QUÉ…? + INDICATIVO": "¿PARA QUÉ…? + INDICATIVE",
+  "La pregunta **¿para qué…?** lleva el verbo en **indicativo**, como cualquier pregunta. El subjuntivo aparece solo en la **respuesta** con «para que».": "The question **¿para qué…?** has its verb in the **indicative**, like any question. The subjunctive only appears in the **answer** with “para que”.",
+  "MOVIMIENTO + A + INFINITIVO": "MOVEMENT + A + INFINITIVE",
+  "Con «ir», el contexto decide: «Voy a regar» puede ser futuro (I’m going to water) o movimiento + objetivo (I’m going over there to water). Y ojo: «volver a + infinitivo» significa repetir (clase 109).": "With “ir”, the context decides: “Voy a regar” can be future (I’m going to water) or movement + aim (I’m going over there to water). And careful: “volver a + infinitive” means repeating (class 109).",
+  "En textos formales, en lugar de «para» se usan estas expresiones. La regla es **la misma**: mismo sujeto, infinitivo; otro sujeto, **que + subjuntivo**. «De modo que» y «de manera que» con subjuntivo dicen **cómo** haces algo para conseguir un objetivo.": "In formal texts, these expressions are used instead of “para”. The rule is **the same**: same subject, infinitive; different subject, **que + subjunctive**. “De modo que” and “de manera que” with the subjunctive say **how** you do something to achieve an aim.",
+  "Siempre con «de»: a fin **de** que, con el fin **de** que. Sin «de» es un error frecuente.": "Always with “de”: a fin **de** que, con el fin **de** que. Without “de” is a common mistake.",
+  "Preparando la jornada": "Preparing the day",
+  "Yo ahorro y yo compro: mismo sujeto, infinitivo. «Para que compre» significa que lo compra otra persona.": "I save and I buy: same subject, infinitive. “Para que compre” means another person buys it.",
+  "Detrás de «que» no va el infinitivo. O «para + infinitivo» o «para que + subjuntivo».": "After “que” there’s no infinitive. Either “para + infinitive” or “para que + subjunctive”.",
+  "Con verbos de movimiento hace falta «a» (o «para»). En inglés no hay preposición: I come to help.": "Verbs of movement need “a” (or “para”). In English there’s no preposition: I come to help.",
+  "«Con el fin de que», «a fin de que»: la preposición «de» no se puede quitar.": "“Con el fin de que”, “a fin de que”: the preposition “de” can’t be dropped.",
+  "En la pregunta «¿para qué?» el verbo va en indicativo. El subjuntivo va en la respuesta con «para que».": "In the question “¿para qué?” the verb goes in the indicative. The subjunctive goes in the answer with “para que”."
+ }
+}

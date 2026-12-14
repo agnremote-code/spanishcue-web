@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the daily classic class Lo que el dinero no compra (302).",
+  "additions": [
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What money can't buy is only the starting point: free things, colours, breakfast, sport, family and films. Spin the wheel and talk about your life."
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Priceless things"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What free thing makes you happy every day?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which friend helps you without asking for anything?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Who makes you laugh without doing anything special?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Where do you watch the sunset for free in your city?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which song did a dear person give you?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "It makes me happy…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "My friend helps me with…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "A free place is…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Colours"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What colour is your favourite mug?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which colour is everywhere in your kitchen?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which colour do you choose for a new car?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which colour do you never wear?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What colour is the sky when you leave home?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "My colour is…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "I never wear…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "My new car is…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Breakfast"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What do you have for breakfast on a quiet Sunday?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Do you have breakfast at home or in a local café?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which typical breakfast from your country do you recommend?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which hotel breakfast do you remember?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which hot drink do you need to wake up?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "On Sundays I have…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "To wake up I drink…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Sport"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which big match did you watch in a bar?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which sport did you play at school?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which team is important in your home?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which sport is very popular in your city?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which team shirt do you have at home?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "I watched the match of…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "At school I played…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "In my city they play…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Family"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which uncle or aunt has a very different life?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which grandparent tells you stories?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What does your family do together on holidays?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Who calls first on birthdays in your family?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which family photo do you have at home?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "My aunt…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "On holidays…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "At home I have a photo of…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Films"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which film do you watch when you are sad?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which film made you cry at the cinema?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which actor or actress do you love?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "What do you eat when you watch a film?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "Which film did you watch many times as a child?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "When I am sad I watch…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "I love…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a0.mjs",
+      "text": "As a child I watched…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Six life topics: good free moments, neighbours, trips, games, the sea or the mountains and the night. Spin the wheel and tell."
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Free moments"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What was the best free moment of your week?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What do you do on a Saturday when you don't want to spend anything?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which small favour made you happy recently?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which park or square do you visit to rest?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which simple thing reminds you of your childhood?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "The best moment was…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "When I don't want to spend…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "It reminds me of…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Neighbours"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What do you know about your next-door neighbour's life?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which neighbour once gave you food?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What would you borrow from a neighbour?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "How do you greet the people in your building?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which neighbour from your childhood was very special?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "My neighbour is…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "He or she gave me…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I would ask for…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Trips"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which city surprised you on your last trip?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which train station or airport do you know well?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which night bus trip do you remember?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Who do you like to go on long trips with?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which country do you want to visit before sixty?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I was surprised by…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I know … well"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I want to visit…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Games"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which ball game did you play at break time?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which street game did you play with your friends?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "How do you react when you lose at cards?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which phone game takes a lot of your time?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which game would you like to teach a child?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "At break time I played…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "In the street we played…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "When I lose…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "The sea or the mountains"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which river or lake in your country do you find beautiful?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which mountain did you climb with your friends?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What food do you take on a trip to the countryside?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Where did you spend your best summer holidays?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "What clothes do you need for a day in the snow?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I remember…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "We climbed…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I take…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "The night"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which late-night bar or restaurant do you like?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which city is prettier at night than during the day?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which night sounds do you like?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which festival in your city lasts all night?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "Which special night of your life do you not forget?"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I like a bar…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "At night I like…"
+    },
+    {
+      "path": "app/lo-que-el-dinero-no-compra/content/a1.mjs",
+      "text": "I don't forget the night of…"
+    }
+  ]
+}

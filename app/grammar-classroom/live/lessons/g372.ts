@@ -84,10 +84,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'NO + VERBO + NUNCA', sentence: '[[No voy nunca|orange]] allí.', idea: 'La frase empieza con no; nunca va al final o después del verbo.', en: 'I never go there.' },
             { tone: 'blue', label: 'NUNCA + VERBO', sentence: '[[Nunca voy|blue]] allí.', idea: 'Nunca va primero y ya niega la frase: sin no.', en: 'I never go there.' },
           ] },
-          { kind: 'decide', title: '¿Pongo «no» o no? · Do I need “no”?', steps: [
-            { q: '¿Hay una palabra negativa (nadie, nada, nunca, ningún, tampoco) antes del verbo?', yes: 'No pongas **no**: «Nadie vino», «Nunca voy», «Lorena tampoco durmió».', no: 'next' },
-            { q: '¿La palabra negativa va después del verbo?', yes: 'Pon **no** antes del verbo: «No vino nadie», «No voy nunca».', no: 'Es una negación simple con no: «No voy».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ me abrió la puerta.', options: ['Nadie no', 'Nada', 'Nadie'], answer: 2, why: 'Nadie va antes del verbo: ya niega, el **no** sobra. «Nada» es para cosas, no para personas.', en: 'Nobody opened the door for me.' },
             { prompt: 'Federico nunca ___ los mensajes por la noche.', options: ['no lee', 'leen', 'lee'], answer: 2, why: 'Nunca va antes del verbo: **nunca lee**, sin no.', en: 'Federico never reads messages at night.' },

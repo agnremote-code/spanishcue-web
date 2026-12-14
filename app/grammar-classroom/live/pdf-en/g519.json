@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "la presuposición",
+   "en": "presupposition"
+  },
+  {
+   "es": "la estructura informativa",
+   "en": "information structure"
+  },
+  {
+   "es": "la afirmación",
+   "en": "assertion"
+  },
+  {
+   "es": "la pregunta cargada",
+   "en": "loaded question"
+  },
+  {
+   "es": "la oración escindida",
+   "en": "cleft sentence"
+  },
+  {
+   "es": "la partícula de foco",
+   "en": "focus particle"
+  },
+  {
+   "es": "el verbo factivo",
+   "en": "factive verb"
+  },
+  {
+   "es": "la alternativa",
+   "en": "alternative"
+  },
+  {
+   "es": "el alcance",
+   "en": "scope"
+  },
+  {
+   "es": "la verificación",
+   "en": "fact-checking"
+  },
+  {
+   "es": "la transcripción",
+   "en": "transcript"
+  },
+  {
+   "es": "las actas municipales",
+   "en": "council minutes"
+  },
+  {
+   "es": "la becaria",
+   "en": "intern (female)"
+  },
+  {
+   "es": "la oposición",
+   "en": "opposition"
+  },
+  {
+   "es": "dar por hecho",
+   "en": "to take for granted"
+  },
+  {
+   "es": "desmontar",
+   "en": "to take apart"
+  },
+  {
+   "es": "rechazar",
+   "en": "to reject"
+  }
+ ],
+ "en": {
+  "Foco, presuposición y estructura informativa": "Focus, presupposition and information structure",
+  "Detectar lo que un discurso da por hecho, desmontar preguntas cargadas y corregir con precisión con escindidas y partículas de foco.": "Detect what a speech takes for granted, take apart loaded questions and correct precisely with cleft sentences and focus particles.",
+  "Da por hecho que la oposición lo bloqueó y que ya lo había hecho antes.": "It takes for granted that the opposition blocked it and that it had already done so before.",
+  "Da por hecho que alguien lo propuso y afirma que fue él (y nadie más).": "It takes for granted that someone proposed it and asserts that it was him (and nobody else).",
+  "No pregunta si promete sin cumplir: lo da por supuesto y solo pregunta cuándo dejará de hacerlo.": "It does not ask whether he makes promises without keeping them: it takes it for granted and only asks when he will stop.",
+  "LA PRUEBA DE LA NEGACIÓN": "THE NEGATION TEST",
+  "La **afirmación** es lo que la frase propone como nuevo y discutible. La **presuposición** es lo que la frase **da por hecho** para tener sentido. La prueba clásica: **niega** la frase, conviértela en **pregunta** o añade «**quizá**». La afirmación cambia; la presuposición **sigue en pie**. Por eso las presuposiciones son tan eficaces en política y en publicidad: no se argumentan, y por eso cuesta más discutirlas.": "The **assertion** is what the sentence proposes as new and debatable. The **presupposition** is what the sentence **takes for granted** in order to make sense. The classic test: **negate** the sentence, turn it into a **question** or add «**quizá**» (maybe). The assertion changes; the presupposition **still stands**. That is why presuppositions are so effective in politics and advertising: they are not argued, so they are harder to dispute.",
+  "Para negar una presuposición no basta con negar la frase: hay que decirlo de forma explícita. «No he dejado de mentir: **nunca he mentido**».": "To deny a presupposition it is not enough to negate the sentence: you have to say it explicitly. «No he dejado de mentir: **nunca he mentido**» (I haven't stopped lying: I have never lied).",
+  "El subjuntivo de «lamento que…» no hace dudoso el hecho: con los factivos de sentimiento, el subjuntivo marca la **valoración** de un hecho que se da por cierto.": "The subjunctive in «lamento que…» does not make the fact doubtful: with emotive factive verbs, the subjunctive marks the **evaluation** of a fact taken as true.",
+  "Aun negado, «saber» deja en pie el hecho: el informe estaba manipulado.": "Even negated, «saber» leaves the fact standing: the report had been manipulated.",
+  "«Creer» no compromete a quien habla con el hecho: queda abierto.": "«Creer» does not commit the speaker to the fact: it stays open.",
+  "Una **pregunta cargada** mete una afirmación discutible en su presuposición. Cualquier respuesta directa la acepta: a «¿Cuándo dejó usted de engañar a los vecinos?» no se puede contestar ni «ayer» ni «todavía no» sin admitir el engaño. La defensa es **nombrar y rechazar la presuposición**.": "A **loaded question** slips a debatable assertion into its presupposition. Any direct answer accepts it: to «¿Cuándo dejó usted de engañar a los vecinos?» (When did you stop deceiving the residents?) you cannot answer either «yesterday» or «not yet» without admitting the deception. The defence is to **name and reject the presupposition**.",
+  "QUÉ AFIRMAN Y QUÉ PRESUPONEN": "WHAT THEY ASSERT AND WHAT THEY PRESUPPOSE",
+  "Las partículas de foco añaden presuposiciones sobre las **alternativas**. «**También**» da por hecho que otro lo hizo; «**tampoco**», que otro no lo hizo. «**Incluso**» y «**hasta**», que otros lo hicieron y que este era **el menos esperable**. «**Ni siquiera**» es el extremo negativo de la escala: **no se cumple ni lo mínimo**. «**Solo**» da por hecho lo dicho y afirma que **nada ni nadie más** está incluido. Su alcance depende de la posición y, al hablar, del acento.": "Focus particles add presuppositions about the **alternatives**. «**También**» (also) takes for granted that someone else did it; «**tampoco**» (neither), that someone else didn't. «**Incluso**» and «**hasta**» (even), that others did it and that this one was **the least expected**. «**Ni siquiera**» (not even) is the negative end of the scale: **not even the minimum is met**. «**Solo**» (only) takes what is said for granted and asserts that **nothing and nobody else** is included. Their scope depends on position and, in speech, on stress.",
+  "En la clase 184 viste cómo se construyen las escindidas. En C2 importa cómo **reparten el trabajo**: la relativa es **presupuesta** (alguien hizo la propuesta) y el foco, tras «ser», es lo **afirmado**, normalmente como **único** (Marta y nadie más). Por eso son ideales para **corregir un solo dato** sin tocar el resto. Y al negarlas, la presuposición sigue en pie: «**No fue Marta quien** hizo la propuesta» sigue diciendo que alguien la hizo.": "In class 184 you saw how cleft sentences are built. At C2 what matters is how they **divide the work**: the relative clause is **presupposed** (someone made the proposal) and the focus, after «ser», is what is **asserted**, normally as **unique** (Marta and nobody else). That is why they are ideal for **correcting a single detail** without touching the rest. And when negated, the presupposition still stands: «**No fue Marta quien** hizo la propuesta» (It wasn't Marta who made the proposal) still says that someone made it.",
+  "Recuerda la concordancia: «**Fueron** los vecinos **quienes** lo pidieron», «Lo que nos falta **son** dos semanas», «Es **con** Rafael **con** quien hay que hablar».": "Remember agreement: «**Fueron** los vecinos **quienes** lo pidieron» (It was the residents who asked for it), «Lo que nos falta **son** dos semanas» (What we're missing is two weeks), «Es **con** Rafael **con** quien hay que hablar» (It's Rafael we need to talk to).",
+  "«No lo que dijeron, sino lo que dieron por hecho»": "«Not what they said, but what they took for granted»",
+  "Radio Puerto Alba, nueve de la mañana. Irene Valcárcel prepara la sección de verificación con Hugo Morales y la becaria Carla Ruiz. Tienen la transcripción del debate y las actas municipales.": "Radio Puerto Alba, nine in the morning. Irene Valcárcel prepares the fact-checking segment with Hugo Morales and the intern Carla Ruiz. They have the debate transcript and the council minutes.",
+  "«Lamentar que» da el hecho por cierto, pero exige subjuntivo: valora, no informa.": "«Lamentar que» takes the fact as true, but requires the subjunctive: it evaluates, it does not inform.",
+  "Si el foco lleva preposición, la escindida la repite ante el relativo.": "If the focus has a preposition, the cleft sentence repeats it before the relative.",
+  "Con un foco plural, «ser» concuerda en plural.": "With a plural focus, «ser» agrees in the plural.",
+  "«Ni siquiera» detrás del verbo exige «no» delante; delante del verbo, no lo lleva.": "«Ni siquiera» after the verb requires «no» before it; before the verb, it does not take one.",
+  "Error de estrategia: «ya no miento» acepta la presuposición. Hay que rechazarla de forma explícita.": "Strategic error: «ya no miento» accepts the presupposition. It has to be rejected explicitly.",
+  "Con foco temporal, el registro culto general prefiere «cuando». El «que» es frecuente en algunas variedades americanas, pero se evita en textos cuidados.": "With a time focus, the general educated register prefers «cuando». «Que» is common in some Latin American varieties, but avoided in careful texts."
+ }
+}

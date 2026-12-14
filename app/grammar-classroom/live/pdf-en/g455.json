@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "cuanto más…, más…",
+   "en": "the more…, the more…"
+  },
+  {
+   "es": "cuanto menos…, menos…",
+   "en": "the less…, the less…"
+  },
+  {
+   "es": "cuanto antes, mejor",
+   "en": "the sooner, the better"
+  },
+  {
+   "es": "mientras más…, más…",
+   "en": "the more…, the more…"
+  },
+  {
+   "es": "cada vez más",
+   "en": "more and more"
+  },
+  {
+   "es": "cada vez menos",
+   "en": "less and less"
+  },
+  {
+   "es": "la proporción",
+   "en": "proportion"
+  },
+  {
+   "es": "la escala",
+   "en": "scale"
+  },
+  {
+   "es": "la progresión",
+   "en": "progression"
+  },
+  {
+   "es": "aumentar",
+   "en": "to increase"
+  },
+  {
+   "es": "disminuir",
+   "en": "to decrease"
+  },
+  {
+   "es": "fermentar",
+   "en": "to ferment"
+  },
+  {
+   "es": "la masa",
+   "en": "dough"
+  },
+  {
+   "es": "amasar",
+   "en": "to knead"
+  },
+  {
+   "es": "el sabor",
+   "en": "flavour"
+  },
+  {
+   "es": "el horno",
+   "en": "oven"
+  },
+  {
+   "es": "la panadería",
+   "en": "bakery"
+  },
+  {
+   "es": "cansarse",
+   "en": "to get tired"
+  }
+ ],
+ "en": {
+  "Comparativas proporcionales: cuanto más, más": "Proportional comparisons: cuanto más, más",
+  "Decir que dos cosas cambian juntas (cuanto más practicas, más aprendes) y elegir el modo: algo general o algo futuro.": "Saying that two things change together (cuanto más practicas, más aprendes) and choosing the mood: something general or something future.",
+  "Es correcta, pero solo une una condición y un resultado.": "It’s correct, but it only links a condition and a result.",
+  "PROPORCIÓN · cuanto más…, más…": "PROPORTION · cuanto más…, más…",
+  "Las dos cosas crecen juntas, paso a paso: es una escala.": "Both things grow together, step by step: it’s a scale.",
+  "CUANTO MÁS / MENOS…, MÁS / MENOS…": "CUANTO MÁS / MENOS…, MÁS / MENOS…",
+  "El primer miembro, con **cuanto**, presenta lo que cambia; el segundo, con **más**, **menos**, **mejor** o **peor**, dice cómo cambia lo otro. Ninguno lleva artículo, no hay «que» entre los dos y el sujeto suele ir **detrás del verbo**: «cuanto más fermenta **la masa**».": "The first part, with **cuanto**, presents what changes; the second, with **más**, **menos**, **mejor** or **peor**, says how the other thing changes. Neither takes an article, there’s no “que” between them and the subject usually goes **after the verb**: “cuanto más fermenta **la masa**”.",
+  "Con adjetivos y adverbios el orden es **cuanto más + adjetivo + verbo**: «cuanto más fría está la cocina». El segundo miembro puede empezar también por **antes**, **después**, **mayor** o **menor**: «cuanto más lejos vive, antes sale de casa».": "With adjectives and adverbs the order is **cuanto más + adjective + verb**: “cuanto más fría está la cocina”. The second part can also start with **antes**, **después**, **mayor** or **menor**: “cuanto más lejos vive, antes sale de casa”.",
+  "En el segundo miembro no se repite «cuanto»: «cuanto más practicas, **más** aprendes».": "In the second part “cuanto” isn’t repeated: “cuanto más practicas, **más** aprendes”.",
+  "CUANTO + MÁS / MENOS + NOMBRE": "CUANTO + MÁS / MENOS + NOUN",
+  "**Cuanto** concuerda con el nombre que va después de más o menos: **cuanta** más agua, **cuantos** más clientes, **cuantas** más horas. En el segundo miembro, en cambio, solo hay **más / menos + nombre**, sin cuanto.": "**Cuanto** agrees with the noun that comes after más or menos: **cuanta** más agua, **cuantos** más clientes, **cuantas** más horas. In the second part, on the other hand, there’s only **más / menos + noun**, without cuanto.",
+  "«Agua» lleva «el» delante, pero es femenina: **cuanta** más agua, **mucha** agua. En la conversación a veces se oye «cuanto más gente», pero la norma culta pide la concordancia: «**cuanta** más gente».": "“Agua” takes “el” in front, but it’s feminine: **cuanta** más agua, **mucha** agua. In conversation you sometimes hear “cuanto más gente”, but the educated standard requires agreement: “**cuanta** más gente”.",
+  "Es algo que pasa siempre o que ya has comprobado: indicativo.": "It’s something that always happens or that you’ve already checked: indicative.",
+  "Se refiere a algo futuro, todavía no realizado: presente de subjuntivo, igual que después de «cuando» (clase 98).": "It refers to something future, not yet done: present subjunctive, just as after “cuando” (class 98).",
+  "Si el primer miembro mira al **futuro** o plantea una **hipótesis**, va en **subjuntivo**, nunca en futuro: «cuanto antes **llegues**», no «cuanto antes llegarás». El segundo miembro suele ir en futuro o en presente.": "If the first part looks to the **future** or sets out a **hypothesis**, it goes in the **subjunctive**, never in the future: “cuanto antes **llegues**”, not “cuanto antes llegarás”. The second part usually goes in the future or the present.",
+  "En un marco pasado el subjuntivo pasa al imperfecto (clase 130): «Rosa nos dijo que cuanto antes **empezáramos**, mejor». Para hábitos del pasado, indicativo: «cuanto más **amasaba**, más se cansaba».": "In a past frame the subjunctive switches to the imperfect (class 130): “Rosa nos dijo que cuanto antes **empezáramos**, mejor”. For past habits, indicative: “cuanto más **amasaba**, más se cansaba”.",
+  "Mientras más…, más…": "Mientras más…, más…",
+  "Una cosa cambia porque cambia la otra.": "One thing changes because the other changes.",
+  "PROGRESIÓN · una cosa en el tiempo": "PROGRESSION · one thing over time",
+  "Una sola cosa aumenta o disminuye con el tiempo: cada vez más, cada vez menos, cada vez mejor.": "A single thing increases or decreases over time: cada vez más, cada vez menos, cada vez mejor.",
+  "Cuantas más horas, más sabor": "The more hours, the more flavour"
+ }
+}

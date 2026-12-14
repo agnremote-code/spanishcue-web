@@ -52,6 +52,7 @@ export function ExpresionCards({ items }: { items: Expresion[] }) {
 }
 
 export const GUIDE_LINKS = [
+  { href: "/material-interactivo-subjuntivo-b1-b2", label: "Material interactivo de subjuntivo B1-B2: clases listas para dar" },
   { href: `${MATERIAL_ELE_PATH}/indicativo-o-subjuntivo`, label: "Actividades de indicativo o subjuntivo" },
   { href: `${MATERIAL_ELE_PATH}/subjuntivo`, label: "Material para enseñar el subjuntivo" },
   { href: `${MATERIAL_ELE_PATH}/guia/como-ensenar-el-subjuntivo`, label: "Cómo enseñar el subjuntivo, de B1 a C2" },

@@ -126,18 +126,12 @@ export const lesson: LiveLesson = {
             ['¿**Cuándo** estudias?', 'Estudio [[hoy|teal]] y [[mañana|teal]].'],
             ['¿**Cómo** estudias?', 'Estudio [[despacio|violet]] y [[muy|orange]] [[bien|violet]].'],
           ], note: 'Las preguntas llevan tilde: **dónde**, **cuándo**, **cómo**.' },
+          { kind: 'tip', icon: '👀', title: 'Un truco rápido', text: 'Si puedes poner «**más**» delante de la palabra (más tranquilo, más cerca), usa **muy**. Si quieres decir «**cuánto**» (cuánto trabajas, cuánta gente), usa **mucho**.', en: 'very + quality · a lot of + quantity' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿___ empieza la clase? —A las nueve.', options: ['Cuándo', 'Dónde', 'Cómo'], answer: 0, why: '«A las nueve» es un momento: ¿Cuándo?' },
             { prompt: '¿___ está la salida? —Allí, al fondo.', options: ['Cuándo', 'Dónde', 'Cómo'], answer: 1, why: '«Allí, al fondo» es un lugar: ¿Dónde?' },
             { prompt: '¿___ habla tu profesora? —Muy despacio.', options: ['Cuándo', 'Dónde', 'Cómo'], answer: 2, why: '«Muy despacio» es una manera: ¿Cómo?' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Muy o mucho: mira la palabra de al lado.', blocks: [
-          { kind: 'decide', title: '¿Muy o mucho? Responde las preguntas', steps: [
-            { q: '¿La palabra de al lado es un adjetivo o un adverbio (tranquilo, cerca, bien)?', yes: 'Usa **muy** delante: «[[muy|orange]] tranquilo», «[[muy|orange]] cerca».', no: 'next' },
-            { q: '¿Va después de un verbo (trabajo, estudio, duermo)?', yes: 'Usa **mucho**, sin cambios: «Trabajo [[mucho|orange]]».', no: 'Va delante de un nombre: **mucho, mucha, muchos, muchas**, como el nombre: «[[mucha|orange]] gente», «[[muchos|orange]] libros».' },
-          ] },
-          { kind: 'tip', icon: '👀', title: 'Un truco rápido', text: 'Si puedes poner «**más**» delante de la palabra (más tranquilo, más cerca), usa **muy**. Si quieres decir «**cuánto**» (cuánto trabajas, cuánta gente), usa **mucho**.', en: 'very + quality · a lot of + quantity' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno encuentra el error antes de que muestres la corrección. Pregunta: «¿Qué palabra va al lado?».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },
@@ -287,7 +281,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
-            { tiles: ['está', 'La biblioteca', 'muy', 'lejos'], accept: ['La biblioteca está muy lejos'], en: 'The library is very far.' },
             { tiles: ['leo', 'Primero', 'y después', 'escribo'], accept: ['Primero leo y después escribo'], en: 'First I read and then I write.' },
             { tiles: ['trabajo', 'Hoy', 'mucho', 'no'], accept: ['Hoy no trabajo mucho', 'No trabajo mucho hoy'], en: 'I’m not working much today.' },
             { tiles: ['están', 'Los libros', 'allí', 'al fondo'], accept: ['Los libros están allí al fondo'], en: 'The books are over there, at the back.' },

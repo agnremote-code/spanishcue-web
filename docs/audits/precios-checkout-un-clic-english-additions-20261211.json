@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale 2026-12-11 (thread «Resolver la fuga de precios a pago con Venice»): fix the leak between seeing prices and opening the checkout. One-click plans on /acceso, trust and after-payment lines under the plan buttons, reassurance chips on /pricing. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Unlock all ${SITE_CLASS_COUNT} lessons"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Start PRO monthly"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "Secure payment with Paddle · 30-day guarantee"
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "PRO turns on in your account as soon as the payment is confirmed."
+    },
+    {
+      "path": "app/acceso/CheckoutButton.tsx",
+      "text": "After paying, sign in with the same email and PRO is active."
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "PRO ANNUAL · ${annual.saveUpper}"
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "/ year"
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "${usd(Math.round(annualCents / 12), \"en\")} a month · ${annual.perClass}. Instant access to the whole library, no lock-in."
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "Or month to month: ${priceLabel}/month, cancel anytime."
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "By paying you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies."
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "text": "How the guarantee works"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Guarantees"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "${SITE_CLASS_COUNT} ready-to-teach lessons"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "30-day guarantee"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "No lock-in: cancel online"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Secure payment with Paddle"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "By paying for any of these options you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies."
+    }
+  ]
+}

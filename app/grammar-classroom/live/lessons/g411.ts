@@ -83,11 +83,6 @@ export const lesson: LiveLesson = {
               { es: '[[Les mandé el calendario a los alumnos|orange]] el viernes.', en: 'I sent the students the calendar on Friday.' },
               { es: 'A Raúl le encanta organizar; a mí, no tanto.', en: 'Raúl loves organizing; I don’t, not so much.' },
             ], note: 'En la conversación se oye mucho «le» con un plural («le di el libro a mis padres»), pero la norma recomienda la concordancia: «**les** di el libro a mis padres».' },
-          { kind: 'decide', title: '¿Hace falta el pronombre? · Do you need the pronoun?', steps: [
-            { q: '¿El objeto (directo o indirecto) va delante del verbo?', yes: 'Sí, siempre: «Las facturas **las** pagué», «A Julia **le** escribí».', no: 'next' },
-            { q: '¿Es un pronombre tónico: a mí, a ti, a él, a ella, a usted, a nosotros…?', yes: 'Sí, siempre: «**Me** lo dijo a mí», «**La** vi a ella».', no: 'next' },
-            { q: '¿Es una persona que recibe algo (objeto indirecto), o va con gustar, encantar, doler…?', yes: 'Con gustar y similares, siempre. Con otros verbos, **le / les** es muy frecuente y recomendable: «**Le** di el regalo a Julia».', no: 'Objeto directo detrás del verbo: sin pronombre en la norma general. «Vi a Julia», «Pagué las facturas».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'A los profesores nuevos ___ expliqué el programa el lunes.', options: ['les', 'le', 'los'], answer: 0, why: 'Objeto indirecto plural y delante: les. «Los» sería objeto directo (explicar a los profesores, no el programa).', en: 'I explained the course programme to the new teachers on Monday.' },
             { prompt: '¿Qué frase es incorrecta?', options: ['A Julia le escribí ayer.', 'A Julia escribí ayer.', 'Le escribí ayer a Julia.'], answer: 1, why: 'Con «a Julia» delante del verbo, «le» es necesario: «A Julia le escribí ayer».', en: 'Which sentence is incorrect?' },

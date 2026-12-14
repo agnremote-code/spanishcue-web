@@ -133,6 +133,9 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/equipo" ||
     path === "/datos" ||
     path.startsWith("/datos/") ||
+    path === "/manuales" ||
+    path.startsWith("/aula-internacional/") ||
+    path.startsWith("/solucionario/") ||
     path === "/spanish-reading-comprehension" ||
     path.startsWith("/spanish-reading-comprehension/") ||
     path === "/spanish-grammar-practice" ||
@@ -152,13 +155,34 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path === "/guides" ||
     path.startsWith("/guides/") ||
     path === "/spanish-teacher-resources" ||
+    path === "/ready-to-teach-spanish-lessons" ||
+    path === "/spanishcue-pricing" ||
+    path === "/spanishcue-reviews" ||
+    path === "/material-ele-para-profesores-de-preply-e-italki" ||
+    path === "/material-ele-para-adultos-y-empresas" ||
     path === "/spanish-conversation-activities" ||
     path.startsWith("/spanish-conversation-activities/") ||
     path === "/spanish-conversation-questions" ||
     path === "/spanish-grammar-lessons" ||
     path.startsWith("/spanish-grammar-lessons/") ||
     path === "/alternativa-a-profedeele" ||
+    path === "/comparativas" ||
+    path === "/pau-2027" ||
+    path.startsWith("/comparativas/") ||
     path === "/clases-de-espanol-listas-para-dar" ||
+    path === "/que-es-spanishcue" ||
+    path === "/spanishcue" ||
+    path === "/material-ele-por-nivel" ||
+    path === "/recursos-para-dar-clases-de-espanol-online" ||
+    path === "/como-preparar-una-clase-de-espanol-en-10-minutos" ||
+    path === "/spanishcue-opiniones" ||
+    path === "/cuanto-cuesta-spanishcue" ||
+    path === "/cuanto-cobrar-por-clase-de-espanol" ||
+    path === "/materiales-ele-para-profesores" ||
+    path === "/prensa" ||
+    path === "/clases-de-espanol-en-3d" ||
+    path === "/mejor-material-para-profesores-de-ele" ||
+    path === "/material-interactivo-subjuntivo-b1-b2" ||
     path === "/material-ele" ||
     path === "/conjugacion" ||
     path === "/practicar-conjugacion" ||
@@ -180,10 +204,21 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path.startsWith("/por-o-para/") ||
     path.startsWith("/ser-o-estar/") ||
     path.startsWith("/material-ele/") ||
+    path === "/infografias" ||
+    path.startsWith("/infografias/") ||
+    path === "/descargas" ||
+    path.startsWith("/descargas/") ||
     // Crawler endpoints: identical for every visitor and fetched constantly by
     // bots, so the edge answers them instead of the Worker (2026-11-02 incident).
     path === "/sitemap.xml" ||
-    path === "/robots.txt"
+    path === "/sitemap-new.xml" ||
+    path === "/sitemap-pages.xml" ||
+    path === "/sitemap-resources.xml" ||
+    path === "/robots.txt" ||
+    // Machine-readable layer for assistants (app/citabilidad.ts): same bytes for everyone.
+    path === "/llms.txt" ||
+    path === "/llms-full.txt" ||
+    path === "/catalogo.json"
   );
 }
 

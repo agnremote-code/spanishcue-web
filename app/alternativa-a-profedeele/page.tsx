@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
 import { catalogSummary } from "../growth/lessons";
 import { faqPageSchema, webPageSchema } from "../growth/schema";
-import { EleBuyBand, EleLessonGrid, EleTopbar, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata } from "../material-ele/components";
+import { EleBuyBand, EleLessonGrid, EleTopbar, PRICE_LABEL, eleLessonCards, eleMetadata } from "../material-ele/components";
 import { MATERIAL_ELE_PATH } from "../material-ele/data";
 import { guiaPages } from "../material-ele/guias";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages } from "../material-ele/actividades";
@@ -20,13 +20,16 @@ export const metadata = eleMetadata(ALTERNATIVE_PATH, title, description);
 const CHECKED = "30 de octubre de 2026";
 const OTHER_PRICE_SOURCE = "https://profedeele.gumroad.com/l/individual";
 /** The other material sites a Spanish teacher meets in the same search, as their public pages described them on this day. No prices: they change. */
-const OTHERS_CHECKED = "2 de noviembre de 2026";
+const OTHERS_CHECKED = "2 de noviembre de 2026 (TodoELE, VideoELE y Ver-taal: 10 de diciembre de 2026)";
 const otherSites: { name: string; offers: string; bestFor: string }[] = [
   { name: "ProfeDeELE.es", offers: "Actividades interactivas por nivel, categoría y formato (dictados, canciones, escape rooms), descargables y formación. Parte gratis y membresía de pago.", bestFor: "Fichas y actividades sueltas para el aula, sobre todo presencial." },
   { name: "profe-de-espanol.de", offers: "Blog con recursos por destrezas, tipología y foco, muchos gratis, más membresía y cursos de formación para profesores.", bestFor: "Ideas y recursos para completar tu propio programa." },
   { name: "Lección-E", offers: "Tienda de materiales por unidad (guías de lectura, secuencias, ejercicios DELE) que se compran uno a uno, con algunos recursos gratuitos.", bestFor: "Comprar una unidad concreta cuando la necesitas." },
   { name: "DELE Ahora", offers: "Ejercicios autocorregibles por categoría, pensados para el alumno que prepara el examen más que para el profesor.", bestFor: "Deberes de preparación del DELE." },
   { name: "Lesson Here", offers: "Materiales interactivos para profes online con un plan gratis limitado y planes de pago.", bestFor: "Profesores online que quieren materiales interactivos sueltos." },
+  { name: "TodoELE", offers: "Portal hecho por y para profesores de ELE, en la red desde 2002: actividades por nivel del MCER con objetivos y plan de clase descargable, canciones, cine y noticias del sector.", bestFor: "Planes de clase gratuitos y estar al día del mundo ELE." },
+  { name: "VideoELE", offers: "Vídeos cortos (3 a 6 minutos) de A1 a B2, gratis, cada uno con transcripción y cuadernillos de actividades y soluciones en PDF.", bestFor: "Comprensión audiovisual por nivel para clase o para casa." },
+  { name: "Ver-taal", offers: "Ejercicios en línea para el alumno: canciones con huecos, gramática, vocabulario y tráileres de películas.", bestFor: "Práctica autónoma del alumno entre clases." },
   { name: "SpanishCue", offers: "Clases completas e interactivas para compartir en pantalla, de A1 a C2, con mundos 3D de conversación y comprensión auditiva; Material ELE gratis con fichas, ejercicios y preguntas.", bestFor: "Clases particulares online y grupos pequeños de adultos: elegir, abrir y enseñar." },
 ];
 const howYouTeach: { situation: string; pick: string }[] = [
@@ -40,7 +43,7 @@ const howYouTeach: { situation: string; pick: string }[] = [
 const rows: { feature: string; spanishcue: string; other: string }[] = [
   { feature: "Formato principal", spanishcue: "Clases interactivas para compartir en pantalla: teoría, práctica, audio, conversación y escritura en el mismo lugar.", other: "Materiales didácticos y actividades, muchos pensados para descargar e imprimir." },
   { feature: "Precio individual", spanishcue: `${PRICE_LABEL}, sin permanencia.`, other: `Membresía individual de 95,88 € al año en su página de pago (consultado el ${CHECKED}).` },
-  { feature: "Probar sin pagar", spanishcue: "Clases completas gratis en cada nivel, de A1 a C2, y actividades gratis en /material-ele.", other: "Publica materiales gratuitos en su web." },
+  { feature: "Probar sin pagar", spanishcue: "Tres clases gratis (Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído), vista previa del resto y actividades gratis en /material-ele.", other: "Publica materiales gratuitos en su web." },
   { feature: "Conversación", spanishcue: "Mundos 3D de conversación donde cada escena da un motivo para hablar, con modo de comprensión auditiva.", other: "Consulta su catálogo." },
   { feature: "Seguimiento de alumnos", spanishcue: "Eliges el alumno antes de la clase y su progreso queda guardado en tu cuenta.", other: "Consulta su web." },
   { feature: "Ideal para", spanishcue: "Clases particulares online y grupos pequeños de adultos.", other: "Profesores que buscan fichas y material para el aula." },
@@ -54,7 +57,7 @@ const faq = [
 ];
 
 export default function AlternativePage() {
-  const free = eleLessonCards([239, 40, 41, 332, 350, 358, 374, 389, 390, 402, 436, 439, 461, 468, 480, 481, 507, 515, 523]);
+  const free = eleLessonCards([239, 350, 28]);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -70,8 +73,25 @@ export default function AlternativePage() {
               ProfeDeELE es uno de los sitios de referencia del material ELE. Si das clases online y quieres dejar de preparar fichas, SpanishCue te da la clase entera en pantalla: {catalogSummary.grammar} clases de gramática, mundos 3D de conversación y comprensión auditiva, de A1 a C2.
             </p>
             <div className={styles.heroActions}>
-              <Link className={ele.buyButton} href={PRICING_PATH}>Suscribirse · {PRICE_LABEL}</Link>
+              <Link className={ele.buyButton} href="/pricing#anual">Suscribirse · {PRICE_LABEL}</Link>
               <Link className={styles.secondaryButton} href="#gratis">Probar una clase gratis</Link>
+            </div>
+          </section>
+
+          <section className={styles.section} id="en-pocas-palabras" aria-labelledby="en-pocas-palabras-title">
+            <h2 id="en-pocas-palabras-title">En pocas palabras</h2>
+            <div className={styles.panel}>
+              <p>
+                Las alternativas a ProfeDeELE que más se recomiendan son TodoELE (planes de clase gratis por nivel), VideoELE (vídeos con
+                actividades de A1 a B2), profe-de-espanol.de (blog de recursos) y Lección-E (unidades sueltas). Todas resuelven fichas y
+                actividades. Si das clases online y lo que quieres es la clase entera lista para compartir en pantalla, la alternativa es
+                SpanishCue: {catalogSummary.total} clases interactivas de A1 a C2, una herramienta para enseñar español, con 3 clases gratis
+                para probar.
+              </p>
+              <div className={styles.heroActions}>
+                <Link className={ele.buyButton} href="/pricing#anual">Ver el plan anual</Link>
+                <Link className={styles.secondaryButton} href="#gratis">Probar una clase gratis</Link>
+              </div>
             </div>
           </section>
 
@@ -86,7 +106,7 @@ export default function AlternativePage() {
                 </tbody>
               </table>
             </div>
-            <p className={styles.footnote}>Fuente del precio: <a className={styles.textLink} href={OTHER_PRICE_SOURCE} rel="nofollow noopener" target="_blank">página de la membresía individual</a>. SpanishCue no tiene relación con ProfeDeELE.</p>
+            <p className={styles.footnote}>Fuente del precio: <a className={styles.textLink} href={OTHER_PRICE_SOURCE} rel="nofollow noopener" target="_blank">página de la membresía individual</a>. SpanishCue no tiene relación con ProfeDeELE. Más comparaciones con otros sitios en <Link className={styles.textLink} href="/comparativas">comparativas de material ELE</Link>.</p>
           </Section>
 
           <Section title="Cuándo conviene cada uno">
@@ -137,7 +157,7 @@ export default function AlternativePage() {
             </p>
           </Section>
 
-          <Section id="gratis" title="Prueba una clase completa, gratis" intro="Una clase por nivel, sin tarjeta. Ábrela y compártela con tu alumno hoy.">
+          <Section id="gratis" title="Prueba una clase gratis" intro="Tres clases gratis, sin tarjeta. Ábrelas y compártelas con tu alumno hoy.">
             <EleLessonGrid lessons={free} />
           </Section>
 

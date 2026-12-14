@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la cohesión anafórica",
+   "en": "anaphoric cohesion"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "la cadena referencial",
+   "en": "reference chain"
+  },
+  {
+   "es": "el nombre pleno",
+   "en": "full noun"
+  },
+  {
+   "es": "el sujeto tácito",
+   "en": "implicit subject"
+  },
+  {
+   "es": "el hiperónimo",
+   "en": "hypernym (more general word)"
+  },
+  {
+   "es": "el encapsulador",
+   "en": "summarising noun"
+  },
+  {
+   "es": "la catáfora",
+   "en": "cataphora"
+  },
+  {
+   "es": "el metadiscurso",
+   "en": "metadiscourse"
+  },
+  {
+   "es": "el demostrativo",
+   "en": "demonstrative"
+  },
+  {
+   "es": "este último",
+   "en": "the latter"
+  },
+  {
+   "es": "la variación elegante",
+   "en": "elegant variation"
+  },
+  {
+   "es": "reintroducir",
+   "en": "to reintroduce"
+  },
+  {
+   "es": "el apartado",
+   "en": "section"
+  },
+  {
+   "es": "el bibliobús",
+   "en": "mobile library"
+  },
+  {
+   "es": "la bibliotecaria",
+   "en": "librarian (female)"
+  },
+  {
+   "es": "el sintagma nominal",
+   "en": "noun phrase"
+  },
+  {
+   "es": "el candidato",
+   "en": "candidate"
+  }
+ ],
+ "en": {
+  "Sintaxis textual: cohesión anafórica de largo alcance": "Text syntax: long-range anaphoric cohesion",
+  "Mantener claros los referentes a lo largo de capítulos enteros: retomar, encapsular, anunciar y reintroducir sin ambigüedad.": "Keep referents clear across whole chapters: pick up, summarise, announce and reintroduce without ambiguity.",
+  "VERSIÓN 1 · REFERENTE PERDIDO": "VERSION 1 · LOST REFERENT",
+  "Entre la primera mención y «Ella» han pasado dos párrafos y ha aparecido otra mujer. El pronombre no basta.": "Two paragraphs have passed between the first mention and «Ella», and another woman has appeared. The pronoun is not enough.",
+  "VERSIÓN 2 · REFERENTE RECUPERADO": "VERSION 2 · RECOVERED REFERENT",
+  "Nombre y función reintroducen el referente; a partir de aquí ya puede seguir con «ella» o con sujeto tácito.": "Name and role reintroduce the referent; from here on it can continue with «ella» or an implicit subject.",
+  "Un referente que recorre un texto largo forma una **cadena**: se presenta con un **nombre pleno** y se retoma con formas más ligeras: **sujeto tácito** o **pronombre**, **sinónimo** o **hiperónimo** (una palabra más general: el bibliobús → el servicio) y **encapsulador**, un nombre que resume un tramo entero. Un criterio práctico guía la elección: cuanto más cerca y más presente está el referente, más ligera puede ser la forma; cuanto **más lejos** queda o **más candidatos** compiten con él, más explícita tiene que ser. El sujeto tácito funciona mientras el tema no cambia; tras un párrafo nuevo, otro candidato o un cambio de tema, se vuelve al nombre.": "A referent that runs through a long text forms a **chain**: it is introduced with a **full noun** and picked up with lighter forms: **implicit subject** or **pronoun**, **synonym** or **hypernym** (a more general word: el bibliobús → el servicio = the mobile library → the service) and **summarising noun**, a noun that sums up a whole stretch. A practical criterion guides the choice: the closer and more present the referent is, the lighter the form can be; the **further away** it is or the **more candidates** compete with it, the more explicit it has to be. The implicit subject works while the topic does not change; after a new paragraph, another candidate or a change of topic, go back to the noun.",
+  "No es una regla mecánica, sino una escala: elige la forma más ligera que el lector pueda resolver sin dudar.": "It is not a mechanical rule, but a scale: choose the lightest form the reader can resolve without hesitation.",
+  "Un **encapsulador** (este fenómeno, esta decisión, dicha propuesta, tal situación) condensa una oración o un párrafo entero en un sintagma nominal, y la frase siguiente puede construir sobre él. El nombre, además, **clasifica** lo dicho: llamarlo «problema», «medida» u «objeción» ya es interpretarlo, así que elígelo con cuidado. «**Dicho / dicha**» es formal, propio de informes y textos administrativos; va delante del nombre y sin artículo («dicha propuesta») y, repetido, suena burocrático. «**Tal**» funciona como determinante sin artículo («tal situación», «tales medidas»). Los neutros **esto**, **eso** y **ello** retoman una idea, no un nombre.": "A **summarising noun** (este fenómeno, esta decisión, dicha propuesta, tal situación = this phenomenon, this decision, the said proposal, such a situation) condenses a whole sentence or paragraph into a noun phrase, and the next sentence can build on it. The noun also **classifies** what was said: calling it «problema», «medida» or «objeción» (problem, measure, objection) is already interpreting it, so choose it carefully. «**Dicho / dicha**» is formal, typical of reports and administrative texts; it goes before the noun without an article («dicha propuesta») and, repeated, it sounds bureaucratic. «**Tal**» works as a determiner without an article («tal situación», «tales medidas»). The neuter forms **esto**, **eso** and **ello** pick up an idea, not a noun.",
+  "La **catáfora** apunta hacia delante: el pronombre o el demostrativo va primero y su contenido llega después, casi siempre tras dos puntos: «**Lo diré claramente:** …», «Conviene recordar **lo siguiente:** …», «Las razones **son dos:** …». Crea expectativa y encaja en aperturas y conclusiones. El **metadiscurso** remite al propio texto y guía al lector a larga distancia: **hacia atrás** (como se ha visto, como se ha señalado en el apartado 2, según lo expuesto) o **hacia delante** (a continuación, más adelante, como se verá en el capítulo 5). En un informe largo, le ahorra al lector volver páginas atrás.": "**Cataphora** points forward: the pronoun or demonstrative comes first and its content arrives later, almost always after a colon: «**Lo diré claramente:** …» (I'll say it clearly: …), «Conviene recordar **lo siguiente:** …» (It is worth remembering the following: …), «Las razones **son dos:** …» (There are two reasons: …). It creates expectation and fits openings and conclusions. **Metadiscourse** refers to the text itself and guides the reader over long distances: **backwards** (como se ha visto, como se ha señalado en el apartado 2, según lo expuesto = as we have seen, as noted in section 2, according to the above) or **forwards** (a continuación, más adelante, como se verá en el capítulo 5 = below, later on, as will be seen in chapter 5). In a long report, it saves the reader from turning back pages.",
+  "En el texto, los demostrativos señalan posiciones. **Este** y **ese** retoman lo recién mencionado; **ese** es muy frecuente como anafórico neutro. **Aquel** señala lo más alejado en el texto o en el tiempo («en aquel momento», «aquel primer año»). Cuando se mencionan dos referentes juntos, **este** o **este último** apunta al más cercano, el último mencionado, y **aquel** al más lejano; **el primero… el segundo** sigue el orden de mención. Estas herramientas solo funcionan si el orden está fresco: tras un párrafo o una reordenación, vuelve a los nombres.": "In a text, demonstratives point to positions. **Este** and **ese** pick up what was just mentioned; **ese** is very common as a neutral anaphoric. **Aquel** points to what is furthest away in the text or in time («en aquel momento» = at that time, «aquel primer año» = that first year). When two referents are mentioned together, **este** or **este último** (the latter) points to the closest one, the last mentioned, and **aquel** to the furthest; **el primero… el segundo** (the former… the latter) follows the order of mention. These tools only work if the order is fresh: after a paragraph or a reordering, go back to the nouns.",
+  "Quien propone el club es la maestra.": "The one proposing the club is the teacher.",
+  "Con el orden invertido, quien propone el club es la bibliotecaria.": "With the order reversed, the one proposing the club is the librarian.",
+  "La tradición escolar enseña a evitar repeticiones, pero en un texto expositivo largo la **variación elegante** es arriesgada: si el bibliobús pasa a ser «el vehículo», «la unidad móvil» y «la furgoneta», el lector puede creer que aparece **un objeto nuevo**. En un informe, los **términos clave se repiten** a propósito. La variación funciona con un hiperónimo claro («el servicio») o con un sinónimo presentado una vez de forma explícita. Hay tres situaciones más que piden el nombre pleno: tras un **cambio de tema** o de apartado, el pronombre no puede saltar por encima del tema nuevo; tras una **ausencia larga**, el referente vuelve con un recordatorio («Rocío Andrade, la bibliotecaria»); y si **dos referentes comparten género y número**, se usan nombres o funciones, «la propuesta de Lidia» en lugar de «su propuesta», o se reorganiza la frase.": "School tradition teaches you to avoid repetition, but in a long expository text **elegant variation** is risky: if the mobile library becomes «el vehículo», «la unidad móvil» and «la furgoneta» (the vehicle, the mobile unit, the van), the reader may think **a new object** appears. In a report, **key terms are repeated** on purpose. Variation works with a clear hypernym («el servicio») or with a synonym introduced explicitly once. Three more situations call for the full noun: after a **change of topic** or section, the pronoun cannot jump over the new topic; after a **long absence**, the referent comes back with a reminder («Rocío Andrade, la bibliotecaria» = Rocío Andrade, the librarian); and if **two referents share gender and number**, use names or roles, «la propuesta de Lidia» (Lidia's proposal) instead of «su propuesta», or reorganise the sentence.",
+  "Videollamada. Inés Arriaga repasa con Mateo Quiroga el capítulo 3 del informe, «Resultados de lectura».": "Video call. Inés Arriaga goes over chapter 3 of the report, «Reading results», with Mateo Quiroga.",
+  "El DPD desaconseja «el mismo / la misma» como simple pronombre anafórico: usa un demostrativo, un pronombre o repite el nombre.": "The DPD advises against «el mismo / la misma» as a mere anaphoric pronoun: use a demonstrative, a pronoun or repeat the noun.",
+  "Tras un cambio de apartado y con dos candidatas, el pronombre no llega: hay que reintroducir con nombre y función.": "After a change of section and with two candidates, the pronoun cannot reach: reintroduce with name and role.",
+  "La variación, lejos de la primera mención, hace pensar en otro servicio. En un informe, el término clave se repite.": "The variation, far from the first mention, suggests another service. In a report, the key term is repeated.",
+  "Dos referentes del mismo género y número: «ellos» es ambiguo. «Estos últimos», o el nombre, lo resuelve.": "Two referents of the same gender and number: «ellos» is ambiguous. «Estos últimos», or the noun, resolves it.",
+  "La catáfora anuncia lo que viene y lo introduce con dos puntos, no con coma.": "Cataphora announces what comes next and introduces it with a colon, not a comma."
+ }
+}

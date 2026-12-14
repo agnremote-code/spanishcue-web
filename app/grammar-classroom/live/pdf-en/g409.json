@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "volver a + infinitivo",
+   "en": "to do again"
+  },
+  {
+   "es": "otra vez",
+   "en": "again"
+  },
+  {
+   "es": "de nuevo",
+   "en": "again"
+  },
+  {
+   "es": "nuevamente",
+   "en": "again"
+  },
+  {
+   "es": "repetir",
+   "en": "to repeat"
+  },
+  {
+   "es": "la repetición",
+   "en": "repetition"
+  },
+  {
+   "es": "nunca más",
+   "en": "never again"
+  },
+  {
+   "es": "prometer",
+   "en": "to promise"
+  },
+  {
+   "es": "la promesa",
+   "en": "promise"
+  },
+  {
+   "es": "advertir",
+   "en": "to warn"
+  },
+  {
+   "es": "regresar",
+   "en": "to return"
+  },
+  {
+   "es": "intentar",
+   "en": "to try"
+  },
+  {
+   "es": "la reparación",
+   "en": "repair"
+  },
+  {
+   "es": "el examen",
+   "en": "exam"
+  },
+  {
+   "es": "habitual",
+   "en": "habitual"
+  },
+  {
+   "es": "la costumbre",
+   "en": "habit"
+  },
+  {
+   "es": "la pausa",
+   "en": "break"
+  },
+  {
+   "es": "el técnico",
+   "en": "technician"
+  }
+ ],
+ "en": {
+  "Volver a + infinitivo y repetición": "Volver a + infinitive and repetition",
+  "Contar lo que se repite, prometer que algo no volverá a pasar y advertir con «no vuelvas a», en cualquier tiempo verbal.": "Telling what is repeated, promising that something won’t happen again and warning with “no vuelvas a”, in any tense.",
+  "Después de «a» viene un lugar: Lucía regresó.": "After “a” comes a place: Lucía went back.",
+  "Después de «a» viene un infinitivo: llamó otra vez.": "After “a” comes an infinitive: she called again.",
+  "NO VOLVER A · nunca más": "NO VOLVER A · never again",
+  "Una promesa: no pasará nunca más.": "A promise: it will never happen again.",
+  "Con **volver a** + infinitivo dices que una acción pasa **otra vez**: después de una pausa o como repetición. Solo conjugas **volver** (o → ue en el presente: vuelvo, vuelve); el infinitivo no cambia nunca. Funciona en todos los tiempos que ya conoces.": "With **volver a** + infinitive you say that an action happens **again**: after a break or as a repetition. You only conjugate **volver** (o → ue in the present: vuelvo, vuelve); the infinitive never changes. It works in all the tenses you already know.",
+  "El imperfecto (volvía a) cuenta una repetición **habitual** en el pasado; el indefinido (volví a), una repetición concreta. Es la misma diferencia de siempre entre los dos pasados.": "The imperfect (volvía a) tells a **habitual** repetition in the past; the preterite (volví a), a specific repetition. It’s the usual difference between the two past tenses.",
+  "Como con otras perífrasis (clase 065), el pronombre va **delante de volver** o **pegado al infinitivo**. Las dos posiciones son correctas y significan lo mismo. Lo que no puedes hacer es ponerlo dos veces.": "As with other periphrases (class 065), the pronoun goes **before volver** or **attached to the infinitive**. Both positions are correct and mean the same. What you can’t do is put it twice.",
+  "En el imperativo negativo también hay dos posiciones: «No **lo** vuelvas a hacer» = «No vuelvas a hacer**lo**». En el afirmativo, lo normal es pegarlo al infinitivo: «Vuelve a intentar**lo**».": "In the negative imperative there are also two positions: “No **lo** vuelvas a hacer” = “No vuelvas a hacer**lo**”. In the affirmative, the normal thing is to attach it to the infinitive: “Vuelve a intentar**lo**”.",
+  "OTRA VEZ · DE NUEVO": "OTRA VEZ · DE NUEVO",
+  "Adverbios: = volvió a venir. Van con cualquier verbo y se mueven en la frase.": "Adverbs: = volvió a venir. They go with any verb and move around the sentence.",
+  "Repetir va con un nombre (la reparación, la pregunta, el examen), no con «a» + infinitivo.": "Repetir goes with a noun (la reparación, la pregunta, el examen), not with “a” + infinitive.",
+  "Algunos verbos aceptan re- (= otra vez). No todos.": "Some verbs accept re- (= again). Not all of them.",
+  "Si no estás seguro de que un verbo con re- existe, usa **volver a** + infinitivo: funciona con todos los verbos.": "If you aren’t sure that a verb with re- exists, use **volver a** + infinitive: it works with all verbs.",
+  "Con «nunca» delante del verbo no hace falta «no»: «Nunca volví a llamar». Si «nunca» va detrás, sí: «No volví a llamar nunca» (doble negación, clase 072).": "With “nunca” before the verb you don’t need “no”: “Nunca volví a llamar”. If “nunca” goes after, you do: “No volví a llamar nunca” (double negation, class 072).",
+  "DEJAR DE · fin de un hábito (clase 108)": "DEJAR DE · end of a habit (class 108)",
+  "Era una costumbre, y la costumbre terminó.": "It was a habit, and the habit ended.",
+  "NO VOLVER A · no se repitió": "NO VOLVER A · it wasn’t repeated",
+  "Pasó una vez y después nunca más.": "It happened once and then never again.",
+  "Es la tercera vez": "It’s the third time",
+  "«Nuevamente» es muy frecuente en América, también en la conversación; en España se usa sobre todo en textos formales.": "“Nuevamente” is very common in Latin America, also in conversation; in Spain it’s used mainly in formal texts.",
+  "Volver + a + infinitivo… ¿o regresar para?": "Volver + a + infinitive… or regresar para?"
+ }
+}

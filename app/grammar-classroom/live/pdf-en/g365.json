@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "el pronombre",
+   "en": "pronoun"
+  },
+  {
+   "es": "el imperativo",
+   "en": "imperative"
+  },
+  {
+   "es": "el infinitivo",
+   "en": "infinitive"
+  },
+  {
+   "es": "el gerundio",
+   "en": "gerund"
+  },
+  {
+   "es": "la perífrasis",
+   "en": "verb phrase (two verbs)"
+  },
+  {
+   "es": "regar",
+   "en": "to water"
+  },
+  {
+   "es": "guardar",
+   "en": "to put away, to keep"
+  },
+  {
+   "es": "cuidar",
+   "en": "to look after"
+  },
+  {
+   "es": "dar / dame",
+   "en": "to give / give me"
+  },
+  {
+   "es": "decir / dime",
+   "en": "to say / tell me"
+  },
+  {
+   "es": "hacer / hazlo",
+   "en": "to do / do it"
+  },
+  {
+   "es": "las plantas",
+   "en": "plants"
+  },
+  {
+   "es": "el gato",
+   "en": "cat"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "antes de / después de",
+   "en": "before / after"
+  },
+  {
+   "es": "la sílaba",
+   "en": "syllable"
+  }
+ ],
+ "en": {
+  "Posición de pronombres con infinitivo e imperativo": "Pronoun position with infinitive and imperative",
+  "Dar instrucciones y hablar de planes con pronombres en su sitio: riégalas, no las riegues, las voy a regar o voy a regarlas.": "Giving instructions and talking about plans with pronouns in their place: riégalas, no las riegues, las voy a regar or voy a regarlas.",
+  "Imperativo afirmativo: el pronombre va detrás, pegado. Una sola palabra.": "Affirmative imperative: the pronoun goes after it, attached. One single word.",
+  "Con «no», el pronombre va antes del verbo, separado.": "With “no”, the pronoun goes before the verb, separate.",
+  "PERÍFRASIS · las dos": "Verb phrase · both",
+  "Dos verbos juntos: antes del primero o pegado al infinitivo.": "Two verbs together: before the first one or attached to the infinitive.",
+  "Con un verbo conjugado (presente, pasado, futuro) el pronombre va **antes**, separado: ya lo usas así desde la clase 042 («Lo tengo»). Con el **imperativo negativo** (clase 059) también: el orden es fijo, **no + pronombre + verbo**.": "With a conjugated verb (present, past, future) the pronoun goes before it, separate: you have used it like this since class 042 (“Lo tengo”). With the negative imperative (class 059) too: the order is fixed, no + pronoun + verb.",
+  "Con el **imperativo afirmativo** el pronombre va **detrás** y pegado: forma una sola palabra. También se pega al **infinitivo** cuando está solo, por ejemplo después de para, sin, antes de, después de.": "With the affirmative imperative the pronoun goes after it and attached: they form one word. It is also attached to the infinitive when it stands alone, for example after para, sin, antes de, después de.",
+  "Con dos pronombres (clase 064) el orden interno no cambia: primero me / te / se, después lo / la. **Dámelo** · **no me lo des** · **se lo doy**.": "With two pronouns (class 064) the inner order doesn’t change: first me / te / se, then lo / la. Dámelo · no me lo des · se lo doy.",
+  "Compara: «Mateo **las riega**» (una información) y «Mateo, **riégalas**» (una orden). El pronombre cambia de sitio porque cambia la forma del verbo.": "Compare: “Mateo las riega” (information) and “Mateo, riégalas” (an order). The pronoun changes place because the verb form changes.",
+  "Con una perífrasis (ir a, tener que, poder, querer + infinitivo; estar + gerundio) hay **dos posiciones correctas**, con el mismo significado: **antes del primer verbo**, separado, o **pegado al final**. Nunca en el medio y nunca dos veces.": "With a verb phrase (ir a, tener que, poder, querer + infinitive; estar + gerund) there are two correct positions, with the same meaning: before the first verb, separate, or attached at the end. Never in the middle and never twice.",
+  "Elige una posición, no las dos: «Lo voy a ver» o «Voy a verlo», nunca «Lo voy a verlo». Con dos pronombres, siempre juntos: **te lo voy a dar** o **voy a dártelo**.": "Choose one position, not both: “Lo voy a ver” or “Voy a verlo”, never “Lo voy a verlo”. With two pronouns, always together: te lo voy a dar or voy a dártelo.",
+  "Las dos columnas son igual de correctas y frecuentes, en España y en América.": "Both columns are equally correct and common, in Spain and in Latin America.",
+  "El acento no se mueve: está en la misma sílaba del verbo. Pero la palabra crece, y si la sílaba fuerte queda en la antepenúltima posición (o antes), la palabra es esdrújula: lleva tilde siempre.": "The stress doesn’t move: it stays on the same syllable of the verb. But the word grows, and if the stressed syllable ends up third from the end (or earlier), the word always needs a written accent.",
+  "Imperativo de una sílaba + un pronombre: dos sílabas, sin tilde (dime, hazlo, ponlo). Con dos pronombres: esdrújula, con tilde (dímelo, házmelo). Las formas de usted ya son llanas (diga, ponga): con un pronombre, tilde (dígame, póngalo).": "A one-syllable imperative + one pronoun: two syllables, no accent (dime, hazlo, ponlo). With two pronouns: written accent (dímelo, házmelo). The usted forms are already stressed on the second-to-last syllable (diga, ponga): with one pronoun, accent (dígame, póngalo).",
+  "Guárdalas bien": "Keep them safe",
+  "Es una petición a Mateo (tú): imperativo afirmativo, pronombre detrás y pegado. «Me llama» es una información (he calls me), no una orden.": "It’s a request to Mateo (tú): affirmative imperative, pronoun after it and attached. “Me llama” is information (he calls me), not an order.",
+  "Con «no», el imperativo cambia (riegues) y el pronombre va antes. (Negative: no + pronoun + verb.)": "With “no”, the imperative changes (riegues) and the pronoun goes before it.",
+  "Nunca en el medio: antes del primer verbo o pegado al infinitivo.": "Never in the middle: before the first verb or attached to the infinitive.",
+  "Un pronombre, una sola vez: elige una de las dos posiciones.": "One pronoun, only once: choose one of the two positions.",
+  "Gerundio + pronombre: ha-CIÉN-do-lo, esdrújula, tilde siempre.": "Gerund + pronoun: ha-CIÉN-do-lo, stressed third from the end, always with an accent.",
+  "Dime no lleva tilde, pero con dos pronombres sí: DÍ-me-lo.": "Dime has no accent, but with two pronouns it does: DÍ-me-lo."
+ }
+}

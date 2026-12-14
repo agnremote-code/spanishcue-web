@@ -1,0 +1,65 @@
+{
+ "vocab": [
+  {
+   "es": "para mí",
+   "en": "for me"
+  },
+  {
+   "es": "para ti",
+   "en": "for you"
+  },
+  {
+   "es": "con él / con ella",
+   "en": "with him / with her"
+  },
+  {
+   "es": "conmigo",
+   "en": "with me"
+  },
+  {
+   "es": "contigo",
+   "en": "with you"
+  },
+  {
+   "es": "la invitación",
+   "en": "invitation"
+  },
+  {
+   "es": "el regalo",
+   "en": "present"
+  },
+  {
+   "es": "la tarea",
+   "en": "task"
+  },
+  {
+   "es": "el sobre",
+   "en": "envelope"
+  },
+  {
+   "es": "la fiesta",
+   "en": "party"
+  },
+  {
+   "es": "el cumpleaños",
+   "en": "birthday"
+  },
+  {
+   "es": "repartir",
+   "en": "to hand out, to share out"
+  },
+  {
+   "es": "entre",
+   "en": "between"
+  },
+  {
+   "es": "sin",
+   "en": "without"
+  }
+ ],
+ "en": {
+  "ME · Carmen": "Me: Carmen",
+  "YOU · Diego": "You: Diego",
+  "HER · Nuria": "Her: Nuria"
+ }
+}

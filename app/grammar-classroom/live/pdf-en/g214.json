@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {
+   "es": "si",
+   "en": "if"
+  },
+  {
+   "es": "sí",
+   "en": "yes"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "la alternativa",
+   "en": "alternative"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "el acuerdo",
+   "en": "agreement"
+  },
+  {
+   "es": "hacer buen tiempo",
+   "en": "to be good weather"
+  },
+  {
+   "es": "llover",
+   "en": "to rain"
+  },
+  {
+   "es": "tomar el autobús",
+   "en": "to take the bus"
+  },
+  {
+   "es": "el mercado de libros",
+   "en": "book market"
+  },
+  {
+   "es": "la cafetería",
+   "en": "café"
+  },
+  {
+   "es": "lleno / llena",
+   "en": "full"
+  },
+  {
+   "es": "la mesa libre",
+   "en": "free table"
+  },
+  {
+   "es": "el sándwich",
+   "en": "sandwich"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  },
+  {
+   "es": "seguro",
+   "en": "surely, for sure"
+  }
+ ],
+ "en": {
+  "Si + presente": "Si + present",
+  "Hacer planes con alternativas y acordar qué hacer en cada caso.": "Making plans with alternatives and agreeing what to do in each case.",
+  "«Si» presenta una **condición posible**: puede pasar o no. La otra parte dice **qué hacemos** en ese caso. Los dos verbos van en **presente**.": "“Si” introduces a possible condition: it may or may not happen. The other part says what we do in that case. Both verbs are in the present.",
+  "En inglés, la consecuencia va muchas veces en futuro («I’ll call you»). En español, para planes y acuerdos, el presente es muy natural: «te llamo».": "In English the consequence is often in the future (“I’ll call you”). In Spanish, for plans and agreements, the present is very natural: “te llamo”.",
+  "Nunca futuro después de «si»": "Never the future after “si”",
+  "Puedes poner primero **lo que hacemos** y después la condición. El significado no cambia: «si» sigue marcando la condición.": "You can put what we do first and the condition afterwards. The meaning doesn’t change: “si” still marks the condition.",
+  "La misma idea, otro orden": "The same idea, another order",
+  "Con coma después de la condición.": "With a comma after the condition.",
+  "Normalmente sin coma.": "Normally without a comma.",
+  "**Si**, sin tilde, abre una condición. **Sí**, con tilde, responde «yes» o confirma. Muchas veces aparecen juntas en la misma respuesta.": "Si, without an accent, opens a condition. Sí, with an accent, answers “yes” or confirms. They often appear together in the same answer.",
+  "Escucha la diferencia": "Listen to the difference",
+  "En la frase hablada, **sí** tiene más fuerza y suele ir sola, con una pausa: «**Sí**, voy». **Si** se une a la condición: «si tengo tiempo».": "In speech, sí is stressed and usually stands alone, with a pause: “Sí, voy”. Si joins the condition: “si tengo tiempo”.",
+  "Tres formas de una frase": "Three forms of one sentence",
+  "¿Si o cuando?": "Si or cuando?",
+  "Es posible: no sabemos si va a llover.": "It’s possible: we don’t know whether it will rain.",
+  "Es una costumbre: llueve a veces y siempre hacemos eso.": "It’s a habit: it rains sometimes and we always do that.",
+  "Una llamada el viernes": "A phone call on Friday",
+  "Ana y Luis organizan su visita al mercado de libros del sábado.": "Ana and Luis plan their visit to Saturday’s book market.",
+  "Ana, ¿vamos temprano al mercado?": "Ana, shall we go to the market early?",
+  "[[Sí|orange]], salimos a las nueve [[si terminas|blue]] de trabajar a las ocho.": "Yes, we’ll leave at nine if you finish work at eight.",
+  "Termino a las ocho, seguro. ¿Y cómo vamos?": "I’ll finish at eight, for sure. And how shall we get there?",
+  "[[Si hace buen tiempo|blue]], caminamos desde la estación.": "If the weather is nice, we’ll walk from the station.",
+  "Pero dicen que va a llover…": "But they say it’s going to rain…",
+  "Bueno, [[si llueve|blue]], tomamos el autobús. Hay uno cada diez minutos.": "Well, if it rains, we’ll take the bus. There’s one every ten minutes.",
+  "¿Comemos allí?": "Shall we eat there?",
+  "[[Comemos en la cafetería si encontramos|teal]] una mesa libre. Siempre está muy llena.": "We’ll eat in the café if we find a free table. It’s always very full.",
+  "¿Y [[si no encontramos|blue]] mesa?": "And if we don’t find a table?",
+  "Compramos unos sándwiches y comemos en el parque.": "We’ll buy some sandwiches and eat in the park.",
+  "¡Perfecto! Yo llevo una bolsa grande [[si compro|blue]] muchos libros.": "Perfect! I’ll take a big bag in case I buy lots of books.",
+  "¡Seguro que compras muchos!": "I’m sure you’ll buy lots!",
+  "Dos reglas": "Two rules",
+  "Después de **si**, siempre **presente** (nunca futuro). Y **sí** con tilde solo cuando respondes o confirmas.": "After si, always the present (never the future). And sí with an accent only when you answer or confirm.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «si» no va futuro: presente.": "No future after “si”: use the present.",
+  "Es una condición: «si», sin tilde.": "It’s a condition: “si”, without an accent.",
+  "Es una respuesta afirmativa: «sí», con tilde.": "It’s a yes answer: “sí”, with an accent.",
+  "Después de «si» va un verbo conjugado.": "After “si” comes a conjugated verb.",
+  "Para una condición real, presente: «llueve».": "For a real condition, the present: “llueve”."
+ }
+}

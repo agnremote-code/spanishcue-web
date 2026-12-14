@@ -1,0 +1,2229 @@
+{
+ "game": "refugio",
+ "level": "B1",
+ "items": [
+  {
+   "id": "llegada",
+   "title": "Una casa de piedra de 1958",
+   "place": "La entrada del refugio",
+   "context": "Una presentadora de televisión hace preguntas a la guardiana mientras la gente deja las mochilas.",
+   "speakers": [
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Perdone, ¿este refugio es seguro? Yo vi el alud desde la ventana del autobús y todavía me tiemblan las piernas."
+    },
+    {
+     "s": 1,
+     "text": "Es la casa más segura del paso. La construyeron en 1958 con piedra de la montaña, y las paredes miden casi un metro."
+    },
+    {
+     "s": 0,
+     "text": "¿Y nunca le llegó una avalancha?"
+    },
+    {
+     "s": 1,
+     "text": "Una vez, en los años setenta, la nieve llegó hasta la terraza y se detuvo. Por eso la casa está aquí y no más abajo."
+    },
+    {
+     "s": 0,
+     "text": "Qué tranquilidad. ¿Hay luz toda la noche?"
+    },
+    {
+     "s": 1,
+     "text": "El generador funciona hasta medianoche. Después usamos velas y linternas, porque el combustible tiene que durar hasta mañana."
+    },
+    {
+     "s": 0,
+     "text": "Entonces voy a cargar el teléfono ahora mismo."
+    },
+    {
+     "s": 1,
+     "text": "Usted y otras treinta personas. Hay solo cuatro enchufes, así que haga cola."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué vio Margarita desde el autobús?",
+     "options": [
+      "Un cóndor sobre la carretera",
+      "Las luces del refugio",
+      "El alud"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿De qué material es la casa?",
+     "options": [
+      "De la roca del lugar",
+      "De madera y metal",
+      "De ladrillo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pasó en los años setenta?",
+     "options": [
+      "Se quemó la cocina del refugio",
+      "La nieve llegó hasta la terraza y se detuvo",
+      "Cerraron la casa todo el invierno"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Hasta cuándo funciona el generador?",
+     "options": [
+      "Hasta medianoche",
+      "Hasta las seis de la mañana",
+      "Toda la noche"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué edificio de tu ciudad te parece más seguro y por qué?",
+     "model": "La biblioteca vieja, porque tiene muros enormes de piedra."
+    },
+    {
+     "q": "¿Qué haces primero cuando sabes que se va a cortar la luz?",
+     "model": "Cargo el teléfono y busco las velas."
+    },
+    {
+     "q": "¿Cómo reaccionas cuando ves algo peligroso de cerca?",
+     "model": "Me quedo quieto unos segundos y después hablo sin parar."
+    }
+   ],
+   "gaps": "Hay solo [cuatro] [enchufes], así que [haga] [cola].",
+   "glossary": [
+    {
+     "word": "tiemblan",
+     "meaning": "se mueven sin control por el miedo o el frío"
+    },
+    {
+     "word": "combustible",
+     "meaning": "lo que usa una máquina para funcionar"
+    },
+    {
+     "word": "enchufes",
+     "meaning": "lugares de la pared donde se conecta un aparato"
+    },
+    {
+     "word": "haga cola",
+     "meaning": "espere su turno detrás de otras personas"
+    }
+   ]
+  },
+  {
+   "id": "perro",
+   "title": "Ladridos hacia el sendero",
+   "place": "La terraza",
+   "context": "Un niño y un instructor de esquí siguen a un perro que no deja de ladrar en la oscuridad.",
+   "speakers": [
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Joaquín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¡Joaquín, mira a Pisco! Lleva cinco minutos ladrando hacia la leñera y no quiere volver."
+    },
+    {
+     "s": 1,
+     "text": "Los perros oyen cosas que nosotros no oímos. Quizás hay un zorro, o alguien que necesita ayuda."
+    },
+    {
+     "s": 0,
+     "text": "¿Vamos a ver? Tengo la linterna de mi papá."
+    },
+    {
+     "s": 1,
+     "text": "Vamos, pero tú detrás de mí y sin soltar mi chaqueta."
+    },
+    {
+     "s": 0,
+     "text": "¡Allí, entre los troncos! Es una chancla rosada… y está llena de nieve."
+    },
+    {
+     "s": 1,
+     "text": "Es de la chica de Puerto Rico. Seguro que la perdió cuando vino a buscar leña. Pisco ha encontrado el primer objeto perdido de la noche."
+    },
+    {
+     "s": 0,
+     "text": "¿Le podemos dar un premio?"
+    },
+    {
+     "s": 1,
+     "text": "Pídele a Wilson un trozo de queso. Y después, a lavarse las manos, campeón."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Hacia dónde ladra Pisco?",
+     "options": [
+      "Hacia la carretera cerrada",
+      "Hacia la leñera",
+      "Hacia el cielo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué piensa Joaquín al principio?",
+     "options": [
+      "Que el perro tiene hambre",
+      "Que hay un ladrón",
+      "Que hay un zorro o alguien en peligro"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué encuentran entre los troncos?",
+     "options": [
+      "Un guante de esquí",
+      "Un teléfono roto",
+      "Una chancla rosada"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué premio propone Joaquín para el perro?",
+     "options": [
+      "Un trozo de queso",
+      "Un paseo más largo",
+      "Un hueso"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto perdiste en un viaje y dónde apareció?",
+     "model": "Las gafas aparecieron en la nevera del hotel."
+    },
+    {
+     "q": "¿Qué animal te parece más inteligente y por qué?",
+     "model": "El cuervo, porque resuelve problemas difíciles."
+    },
+    {
+     "q": "¿Qué haces cuando oyes un ruido extraño fuera de noche?",
+     "model": "Enciendo todas las luces y miro por la ventana."
+    }
+   ],
+   "gaps": "Los perros [oyen] [cosas] que [nosotros] no [oímos].",
+   "glossary": [
+    {
+     "word": "ladrando",
+     "meaning": "haciendo el sonido típico del perro"
+    },
+    {
+     "word": "zorro",
+     "meaning": "animal salvaje parecido a un perro pequeño"
+    },
+    {
+     "word": "soltar",
+     "meaning": "dejar de agarrar algo"
+    },
+    {
+     "word": "premio",
+     "meaning": "algo bueno que se da por hacer algo bien"
+    }
+   ]
+  },
+  {
+   "id": "tobillo",
+   "title": "Una llamada difícil",
+   "place": "El cuarto de las botas",
+   "context": "El instructor herido habla por radio con su futuro jefe desde el rincón de Don Óscar.",
+   "speakers": [
+    {
+     "name": "Joaquín",
+     "country": "España",
+     "voice": "es-ES-AlvaroNeural"
+    },
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Ya tienes la estación de esquí en línea, muchacho. Habla después del pitido."
+    },
+    {
+     "s": 0,
+     "text": "Buenas noches, señor Ibáñez. Soy Joaquín Ferrer, el instructor nuevo de Madrid. Estoy en el refugio de arriba, por el alud."
+    },
+    {
+     "s": 0,
+     "text": "Le llamo porque me torcí el tobillo al empujar un coche. La enfermera dice que necesito una semana de reposo."
+    },
+    {
+     "s": 1,
+     "text": "Dice que no te preocupes, que el puesto es tuyo. Que empiezas el lunes que viene en vez de mañana."
+    },
+    {
+     "s": 0,
+     "text": "¿De verdad? Pensaba que iba a perder el trabajo antes de empezar."
+    },
+    {
+     "s": 1,
+     "text": "Y dice algo más: que un instructor que empuja coches en una tormenta es justo el tipo de persona que quieren."
+    },
+    {
+     "s": 0,
+     "text": "Gracias, Don Óscar. Le debo una cena en Madrid."
+    },
+    {
+     "s": 1,
+     "text": "Con una sopa de maní me conformo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo se apellida el jefe?",
+     "options": [
+      "Ibáñez",
+      "Ferrer de Madrid",
+      "Menjívar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuánto reposo necesita Joaquín?",
+     "options": [
+      "Un mes entero",
+      "Una semana",
+      "Dos días"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué miedo tenía Joaquín?",
+     "options": [
+      "Perder el trabajo antes de empezar",
+      "Quedarse sin dinero",
+      "No volver a esquiar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuándo va a empezar a trabajar?",
+     "options": [
+      "Mañana a primera hora",
+      "El lunes que viene",
+      "En primavera"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo darías una mala noticia a un jefe nuevo?",
+     "model": "Le explicaría todo con calma y le propondría una solución."
+    },
+    {
+     "q": "¿Qué cualidad valora más una empresa, según tu experiencia?",
+     "model": "La responsabilidad, más que los títulos."
+    },
+    {
+     "q": "¿Cuándo te ayudó alguien a hacer una llamada importante?",
+     "model": "Mi hermana me ayudó a llamar al banco en inglés."
+    }
+   ],
+   "gaps": "Dice que no te [preocupes], que el [puesto] es [tuyo]. Que [empiezas] el lunes",
+   "glossary": [
+    {
+     "word": "me torcí",
+     "meaning": "me hice daño al girar mal una parte del cuerpo"
+    },
+    {
+     "word": "reposo",
+     "meaning": "descanso sin moverse"
+    },
+    {
+     "word": "puesto",
+     "meaning": "trabajo en una empresa"
+    },
+    {
+     "word": "me conformo",
+     "meaning": "acepto algo aunque sea poco"
+    }
+   ]
+  },
+  {
+   "id": "lunamiel",
+   "title": "Una discusión con final feliz",
+   "place": "El comedor, la mesa de la ventana",
+   "context": "Una pareja en luna de miel habla en la mesa de la ventana. Ella mira la nieve, él mira el suelo.",
+   "speakers": [
+    {
+     "name": "Vera",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Bruno",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Vera, ya te he pedido perdón tres veces por lo de las cadenas. ¿Me vas a hablar alguna vez?"
+    },
+    {
+     "s": 0,
+     "text": "Te estoy hablando. Solo digo que si las cadenas hubieran estado en el coche, ahora estaríamos en el hotel."
+    },
+    {
+     "s": 1,
+     "text": "Y el hotel también estaría detrás del alud. Nadie pasa esta noche."
+    },
+    {
+     "s": 0,
+     "text": "Ya lo sé. No es por las cadenas. Es que todo el viaje es para tu familia: tus montañas, tu esquí, tu hotel de siempre."
+    },
+    {
+     "s": 1,
+     "text": "Tienes razón. Planifiqué todo yo solo. Te propongo algo: la próxima vez, tú eliges el destino y yo no opino."
+    },
+    {
+     "s": 0,
+     "text": "¿Ni una palabra?"
+    },
+    {
+     "s": 1,
+     "text": "Ni una. Aunque elijas un crucero, y me mareo en los barcos."
+    },
+    {
+     "s": 0,
+     "text": "Trato hecho. Y ahora mira la ventana conmigo. Nunca vi nevar así."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuántas veces pidió perdón Bruno?",
+     "options": [
+      "Tres",
+      "Dos veces",
+      "Ninguna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le molesta de verdad a Vera?",
+     "options": [
+      "Que todo el viaje es para la familia de él",
+      "Que hace mucho frío en el comedor",
+      "Que no hay cobertura para llamar"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué propone Bruno?",
+     "options": [
+      "Volver a casa mañana mismo",
+      "Comprar cadenas nuevas",
+      "Que Vera elija el próximo destino"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le pasa a Bruno en los barcos?",
+     "options": [
+      "Tiene mucho miedo al agua",
+      "Se aburre",
+      "Se marea"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo arreglas una discusión con alguien que quieres?",
+     "model": "Espero un rato y después hablo sin levantar la voz."
+    },
+    {
+     "q": "¿Quién planifica los viajes en tu casa y qué opinas de eso?",
+     "model": "Mi pareja, y me parece bien porque es muy organizada."
+    },
+    {
+     "q": "¿Qué destino elegirías si nadie más pudiera opinar?",
+     "model": "Japón, para ver los templos en otoño."
+    }
+   ],
+   "gaps": "Te propongo algo: la [próxima] vez, tú [eliges] el [destino] y yo no [opino].",
+   "glossary": [
+    {
+     "word": "cadenas",
+     "meaning": "piezas de metal para las ruedas en la nieve"
+    },
+    {
+     "word": "planifiqué",
+     "meaning": "organicé con antelación"
+    },
+    {
+     "word": "crucero",
+     "meaning": "viaje largo en barco"
+    },
+    {
+     "word": "me mareo",
+     "meaning": "me siento mal por el movimiento"
+    }
+   ]
+  },
+  {
+   "id": "nieve",
+   "title": "Un muñeco con nombre",
+   "place": "La leñera",
+   "context": "Junto a la leñera, una chica caribeña y el niño del perro terminan algo con sus manos.",
+   "speakers": [
+    {
+     "name": "Lucía",
+     "country": "Puerto Rico",
+     "voice": "es-PR-KarinaNeural"
+    },
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Santi, ¿así se hace? Nunca hice uno. En mi isla solo hacemos castillos de arena."
+    },
+    {
+     "s": 1,
+     "text": "Primero una bola grande abajo, después una mediana y al final la cabeza. Tienes que empujarla por el suelo para que crezca."
+    },
+    {
+     "s": 0,
+     "text": "¡Pesa muchísimo! ¿Y los ojos?"
+    },
+    {
+     "s": 1,
+     "text": "Con dos piedras. Y los brazos son dos ramas de la leñera. Wilson nos dio una zanahoria para la nariz, pero me la he comido."
+    },
+    {
+     "s": 0,
+     "text": "Bueno, le ponemos un trozo de carbón de la estufa. ¿Cómo lo llamamos?"
+    },
+    {
+     "s": 1,
+     "text": "Don Alud. Porque gracias al alud estamos aquí."
+    },
+    {
+     "s": 0,
+     "text": "Me gusta. Voy a mandar una foto a mi abuela. Va a pensar que es mentira."
+    },
+    {
+     "s": 1,
+     "text": "No hay cobertura. Se la enseñas mañana."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace Lucía normalmente en su isla?",
+     "options": [
+      "Paseos en barco por la costa",
+      "Surf con su primo",
+      "Castillos de arena"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué pasó con la zanahoria?",
+     "options": [
+      "Santi se la comió",
+      "Se cayó en la nieve",
+      "Wilson no la dio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Con qué hacen la nariz al final?",
+     "options": [
+      "Con una piedra redonda del río",
+      "Con una rama",
+      "Con un trozo de carbón"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué no puede mandar la foto?",
+     "options": [
+      "Su teléfono está roto por el frío",
+      "No hay cobertura",
+      "Su abuela no tiene teléfono"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué juego de tu infancia depende del clima de tu país?",
+     "model": "Jugar con cometas en la playa en agosto."
+    },
+    {
+     "q": "¿A quién mandarías primero una foto de tu primera nevada?",
+     "model": "A mi abuela, que nunca salió de la costa."
+    },
+    {
+     "q": "¿Qué nombre gracioso le pusiste a algo que hiciste?",
+     "model": "Llamé «Lunes» a una planta que casi se muere."
+    }
+   ],
+   "gaps": "Primero una [bola] grande abajo, después una [mediana] y al [final] la [cabeza].",
+   "glossary": [
+    {
+     "word": "castillos",
+     "meaning": "construcciones grandes con torres"
+    },
+    {
+     "word": "ramas",
+     "meaning": "partes delgadas de un árbol"
+    },
+    {
+     "word": "carbón",
+     "meaning": "material negro que queda después del fuego"
+    },
+    {
+     "word": "mediana",
+     "meaning": "ni grande ni pequeña"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "title": "La bombona olvidada",
+   "place": "La cocina",
+   "context": "El cocinero ecuatoriano explica a la guardiana un problema serio en la cocina.",
+   "speakers": [
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Tina, malas noticias. La bombona de gas está vacía y la de reserva también. ¿Quién la cambió en otoño?"
+    },
+    {
+     "s": 1,
+     "text": "Nadie. El camión no pudo subir en mayo por la nieve, y después me olvidé. Es culpa mía."
+    },
+    {
+     "s": 0,
+     "text": "No pasa nada. Pensemos. Para treinta y cinco personas necesito fuego toda la noche."
+    },
+    {
+     "s": 1,
+     "text": "La estufa del comedor es de hierro. Arriba se puede cocinar, como hacía mi madre."
+    },
+    {
+     "s": 0,
+     "text": "¿Cuántas ollas caben?"
+    },
+    {
+     "s": 1,
+     "text": "Dos grandes o tres medianas. Y en el horno de la estufa caben pan y papas."
+    },
+    {
+     "s": 0,
+     "text": "Entonces hago un guiso en una olla y agua caliente en la otra, para té y para la bolsa de Joaquín."
+    },
+    {
+     "s": 1,
+     "text": "Y yo subo más leña. Esta noche la estufa es el corazón de la casa."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué no cambiaron la bombona en mayo?",
+     "options": [
+      "El camión no pudo subir",
+      "No tenían dinero",
+      "Nadie sabía que estaba vacía"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De qué material es la estufa?",
+     "options": [
+      "De hierro",
+      "De piedra del valle",
+      "De barro"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué cabe en el horno de la estufa?",
+     "options": [
+      "Un pollo entero con arroz",
+      "Pan y papas",
+      "Una olla pequeña"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Para qué es el agua de la segunda olla?",
+     "options": [
+      "Para té y para la bolsa de Joaquín",
+      "Para lavar los platos",
+      "Para la sopa de maní"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces cuando algo sale mal por tu culpa en el trabajo?",
+     "model": "Lo reconozco enseguida y busco cómo arreglarlo."
+    },
+    {
+     "q": "¿Qué aparato de tu casa sería imposible sustituir una noche?",
+     "model": "La nevera, porque no tengo otro sitio frío."
+    },
+    {
+     "q": "¿Qué plato puedes cocinar sin horno ni microondas?",
+     "model": "Unas lentejas en una sola olla."
+    }
+   ],
+   "gaps": "Dos [grandes] o tres [medianas]. Y en el [horno] de la estufa caben [pan] y papas.",
+   "glossary": [
+    {
+     "word": "bombona",
+     "meaning": "recipiente de metal con gas"
+    },
+    {
+     "word": "hierro",
+     "meaning": "metal duro y pesado"
+    },
+    {
+     "word": "guiso",
+     "meaning": "comida cocinada despacio con salsa"
+    },
+    {
+     "word": "corazón",
+     "meaning": "centro más importante de algo"
+    }
+   ]
+  },
+  {
+   "id": "olla",
+   "title": "Cincuenta años y cuarenta empanadas",
+   "place": "Las literas pequeñas",
+   "context": "En las literas pequeñas, una señora boliviana cuenta una historia familiar a una enfermera.",
+   "speakers": [
+    {
+     "name": "Rosa",
+     "country": "Bolivia",
+     "voice": "es-BO-SofiaNeural"
+    },
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mi hijo Rubén se fue a Mendoza con veinte años, a trabajar en las viñas. Ahora tiene una empresa de vinos."
+    },
+    {
+     "s": 1,
+     "text": "¿Y lo visita a menudo?"
+    },
+    {
+     "s": 0,
+     "text": "Nunca. Siempre dice que va a venir a La Paz, pero tiene mucho trabajo. La última vez que lo abracé fue en su boda, hace doce años."
+    },
+    {
+     "s": 1,
+     "text": "¿Él sabe que usted viene?"
+    },
+    {
+     "s": 0,
+     "text": "No. Es una sorpresa para su cumpleaños. Le traigo salteñas, como las que le hacía de niño los domingos."
+    },
+    {
+     "s": 1,
+     "text": "¿Y no tiene miedo de que se enfríen?"
+    },
+    {
+     "s": 0,
+     "text": "Ya están frías. Pero en la estufa se calientan. Lo importante no es la comida, es que yo las hice con mis manos."
+    },
+    {
+     "s": 1,
+     "text": "Seguro que va a llorar cuando la vea."
+    },
+    {
+     "s": 0,
+     "text": "Él no llora. Pero yo sí, por los dos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué se dedica Rubén ahora?",
+     "options": [
+      "Tiene una empresa de vinos",
+      "Trabaja en un banco",
+      "Es cocinero en un restaurante"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cuándo fue la última vez que lo abrazó?",
+     "options": [
+      "El año pasado",
+      "En la Navidad de hace dos años",
+      "En su boda"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuándo le hacía salteñas a su hijo?",
+     "options": [
+      "En los cumpleaños",
+      "Cuando estaba enfermo",
+      "Los domingos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué es lo importante según Doña Rosa?",
+     "options": [
+      "Que estén calientes",
+      "Que sean muchas",
+      "Que las hizo con sus manos"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué sabor te lleva de vuelta a la cocina de tu infancia?",
+     "model": "El arroz con leche de mi abuelo."
+    },
+    {
+     "q": "¿Qué visita familiar llevas años sin hacer?",
+     "model": "Hace cinco años que no voy a ver a mis primos."
+    },
+    {
+     "q": "¿Qué regalo hecho a mano recibiste y todavía guardas?",
+     "model": "Una bufanda que me tejió mi madre."
+    }
+   ],
+   "gaps": "Lo [importante] no es la [comida], es que yo las [hice] con mis [manos].",
+   "glossary": [
+    {
+     "word": "viñas",
+     "meaning": "campos donde crecen las uvas"
+    },
+    {
+     "word": "abracé",
+     "meaning": "rodeé a alguien con los brazos"
+    },
+    {
+     "word": "se enfríen",
+     "meaning": "pierdan el calor"
+    },
+    {
+     "word": "empresa",
+     "meaning": "negocio con trabajadores"
+    }
+   ]
+  },
+  {
+   "id": "senal",
+   "title": "Contenido sin conexión",
+   "place": "El mirador",
+   "context": "En el mirador, un joven colombiano graba un vídeo. La enfermera sube a buscarlo.",
+   "speakers": [
+    {
+     "name": "Gonzalo",
+     "country": "Colombia",
+     "voice": "es-CO-GonzaloNeural"
+    },
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Gonzalo, Tina te busca. Llevas media hora aquí arriba y hace un frío tremendo."
+    },
+    {
+     "s": 0,
+     "text": "Es que la señal va y viene. Quiero subir un vídeo del alud. Mis seguidores se van a volver locos."
+    },
+    {
+     "s": 1,
+     "text": "¿Y no es un poco raro? Hay gente que perdió su coche y tú lo conviertes en espectáculo."
+    },
+    {
+     "s": 0,
+     "text": "Bueno, visto así… Pero también puedo usar el vídeo para algo útil. Puedo decir que estamos todos bien."
+    },
+    {
+     "s": 1,
+     "text": "Eso sí me parece buena idea. Muchas familias no saben nada de los pasajeros."
+    },
+    {
+     "s": 0,
+     "text": "Voy a grabar un mensaje corto con los nombres. Si alguien lo ve abajo, puede avisar a las familias."
+    },
+    {
+     "s": 1,
+     "text": "Pero primero pregunta quién quiere salir. No todos quieren aparecer en internet."
+    },
+    {
+     "s": 0,
+     "text": "Tienes razón. Hoy pido permiso antes de grabar. Es la primera vez."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué quería subir Gonzalo al principio?",
+     "options": [
+      "Una foto con Santi",
+      "Unas imágenes del alud",
+      "Un mensaje de amor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le parece raro a Fátima?",
+     "options": [
+      "Convertir el problema de otros en espectáculo",
+      "Que lleve tanto rato sin guantes",
+      "Que no quiera bajar a cenar sopa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué mensaje va a grabar Gonzalo?",
+     "options": [
+      "Un baile en la nieve",
+      "Una receta de sopa de maní",
+      "Que todos están bien con sus nombres"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué tiene que hacer antes de grabar?",
+     "options": [
+      "Cargar la batería del teléfono",
+      "Ir a la cocina",
+      "Pedir permiso"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué cosas nunca publicarías de otras personas en redes?",
+     "model": "Fotos de niños sin permiso de sus padres."
+    },
+    {
+     "q": "¿Cómo usarías las redes sociales en una emergencia?",
+     "model": "Para avisar de que estoy bien y pedir información."
+    },
+    {
+     "q": "¿Qué opinas de los vídeos grabados durante un accidente?",
+     "model": "Me parecen una falta de respeto si no ayudan a nadie."
+    }
+   ],
+   "gaps": "Pero primero [pregunta] [quién] quiere [salir]. No todos quieren [aparecer] en internet.",
+   "glossary": [
+    {
+     "word": "seguidores",
+     "meaning": "personas que ven tus redes"
+    },
+    {
+     "word": "espectáculo",
+     "meaning": "algo que se mira para divertirse"
+    },
+    {
+     "word": "avisar",
+     "meaning": "dar una información a alguien"
+    },
+    {
+     "word": "permiso",
+     "meaning": "autorización para hacer algo"
+    }
+   ]
+  },
+  {
+   "id": "cumbres",
+   "title": "Un oso sin bosque",
+   "place": "El comedor, junto a la estufa",
+   "context": "Junto a la estufa, un niño y un señor mexicano hablan. Varias personas escuchan con una sonrisa.",
+   "speakers": [
+    {
+     "name": "Santi",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    },
+    {
+     "name": "Rodolfo",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "…y entonces, a seis mil metros, apareció un oso enorme detrás de una roca."
+    },
+    {
+     "s": 0,
+     "text": "Señor Rodolfo, en el Aconcagua no hay osos. Lo estudiamos en el colegio. En los Andes solo hay oso de anteojos, y vive mucho más al norte, en los bosques."
+    },
+    {
+     "s": 1,
+     "text": "Bueno… quizás era un oso perdido."
+    },
+    {
+     "s": 0,
+     "text": "¿Y qué comía a seis mil metros? Arriba no hay plantas."
+    },
+    {
+     "s": 1,
+     "text": "Ejem. A lo mejor era una roca con forma de oso. Había mucha nieve y yo estaba cansado."
+    },
+    {
+     "s": 0,
+     "text": "¿Y de verdad llegó a la cumbre?"
+    },
+    {
+     "s": 1,
+     "text": "Te voy a decir la verdad, porque eres muy listo. Llegué hasta el primer campamento. Y allí me dolía tanto la cabeza que volví."
+    },
+    {
+     "s": 0,
+     "text": "Eso también es valiente. Mi maestra dice que volver a tiempo es lo más difícil."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde dice Rodolfo que vio el oso?",
+     "options": [
+      "En un bosque del norte",
+      "A seis mil metros",
+      "En la carretera"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde vive el oso de anteojos según Santi?",
+     "options": [
+      "Más al norte en los bosques",
+      "En el Aconcagua",
+      "En la nieve de la cumbre"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Hasta dónde llegó Rodolfo de verdad?",
+     "options": [
+      "Hasta la cumbre",
+      "Hasta el refugio",
+      "Hasta el primer campamento"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué volvió Rodolfo?",
+     "options": [
+      "Vio un oso detrás",
+      "Le dolía mucho la cabeza",
+      "Perdió el camino de bajada"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuándo descubriste que una historia de un adulto era falsa?",
+     "model": "Cuando supe que mi tío nunca había estado en África."
+    },
+    {
+     "q": "¿Qué significa para ti ser valiente?",
+     "model": "Decir que no cuando todos dicen que sí."
+    },
+    {
+     "q": "¿En qué situación decidiste volver atrás a tiempo?",
+     "model": "En una excursión, cuando empezó una tormenta eléctrica."
+    }
+   ],
+   "gaps": "Mi [maestra] dice que [volver] a [tiempo] es lo más [difícil].",
+   "glossary": [
+    {
+     "word": "oso de anteojos",
+     "meaning": "oso de Sudamérica con manchas en la cara"
+    },
+    {
+     "word": "cumbre",
+     "meaning": "parte más alta de una montaña"
+    },
+    {
+     "word": "campamento",
+     "meaning": "lugar con tiendas donde se descansa"
+    },
+    {
+     "word": "listo",
+     "meaning": "inteligente"
+    }
+   ]
+  },
+  {
+   "id": "ronquidos",
+   "title": "Una solución para dieciséis",
+   "place": "Las literas grandes",
+   "context": "En el pasillo de las literas grandes, la guardiana reúne a las personas que se han quejado.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Vera",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Evaristo",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "A ver, escúchenme. Sé que Don Evaristo ronca muy fuerte. Pero no podemos sacarlo a la nieve."
+    },
+    {
+     "s": 1,
+     "text": "Nadie quiere eso. Pero llevo una hora con la almohada sobre la cabeza."
+    },
+    {
+     "s": 2,
+     "text": "Lo siento mucho, señora. Mi mujer me manda al sofá desde hace cuarenta años."
+    },
+    {
+     "s": 0,
+     "text": "Tengo tres propuestas. Primera: tapones para los oídos, tengo una caja en el botiquín. Segunda: Don Evaristo cambia su cama por el sillón de la radio. Tercera: los que quieran pueden irse a las colchonetas del comedor."
+    },
+    {
+     "s": 1,
+     "text": "Yo prefiero los tapones. Me da pena que un señor mayor duerma sentado."
+    },
+    {
+     "s": 2,
+     "text": "No se preocupe. En el sillón le hago compañía a Don Óscar. Y él tiene su radio, que hace más ruido que yo."
+    },
+    {
+     "s": 0,
+     "text": "Perfecto. Votamos y se acabó el problema."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo lleva Vera con la almohada en la cabeza?",
+     "options": [
+      "Diez minutos",
+      "Una hora",
+      "Toda la noche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde lo manda su mujer desde hace años?",
+     "options": [
+      "Al sofá",
+      "A la cocina de casa",
+      "Al jardín"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde están los tapones?",
+     "options": [
+      "En la cocina",
+      "En el botiquín",
+      "En el cuarto de las botas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué elige Vera?",
+     "options": [
+      "Las colchonetas del comedor",
+      "Los tapones",
+      "Cambiar de habitación con Bruno"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué hábito de un compañero de habitación te quita el sueño?",
+     "model": "Que escuche música sin auriculares a medianoche."
+    },
+    {
+     "q": "¿Cómo se toman las decisiones en tu grupo de amigos?",
+     "model": "Votamos por mensaje y gana la mayoría."
+    },
+    {
+     "q": "¿Qué propuesta harías tú para que nadie se enfade esta noche?",
+     "model": "Repartir tapones a todo el mundo."
+    }
+   ],
+   "gaps": "Tengo tres [propuestas]. Primera: [tapones] para los [oídos], tengo una [caja]",
+   "glossary": [
+    {
+     "word": "ronca",
+     "meaning": "hace ruido al respirar mientras duerme"
+    },
+    {
+     "word": "almohada",
+     "meaning": "cojín para la cabeza en la cama"
+    },
+    {
+     "word": "tapones",
+     "meaning": "objetos pequeños para cerrar los oídos"
+    },
+    {
+     "word": "botiquín",
+     "meaning": "caja con medicinas"
+    }
+   ]
+  },
+  {
+   "id": "dedos",
+   "title": "Un paciente con experiencia",
+   "place": "El cuarto de secado",
+   "context": "En el cuarto de secado, la enfermera y un chico con los dedos rojos hablan de animales y de hospitales.",
+   "speakers": [
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    },
+    {
+     "name": "Kevin",
+     "country": "Estados Unidos",
+     "voice": "es-US-AlonsoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Ya me pica menos. ¿Puedo sacar las manos del agua?"
+    },
+    {
+     "s": 0,
+     "text": "Cinco minutos más. ¿Cómo es eso de ser veterinario? Antes dijiste que eras médico."
+    },
+    {
+     "s": 1,
+     "text": "Es que la gente me trata mejor si digo médico. Pero yo trabajo con caballos en un rancho de Texas."
+    },
+    {
+     "s": 0,
+     "text": "Pues los caballos también son pacientes. Yo trabajé diez años en un hospital de Malabo y a veces los animales eran más fáciles que las personas."
+    },
+    {
+     "s": 1,
+     "text": "¿Por qué?"
+    },
+    {
+     "s": 0,
+     "text": "Porque un caballo no sale a la nieve sin guantes para grabar un vídeo."
+    },
+    {
+     "s": 1,
+     "text": "Me lo merezco. ¿Me va a quedar alguna marca?"
+    },
+    {
+     "s": 0,
+     "text": "Si llegas a quedarte veinte minutos más, sí. Esta vez solo vas a tener la piel sensible dos o tres días."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué dijo Kevin que era médico?",
+     "options": [
+      "La gente lo trata mejor",
+      "Quería ayudar a Fátima",
+      "Es la verdad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde trabaja Kevin?",
+     "options": [
+      "En un hospital de Malabo",
+      "En un zoo de Ohio",
+      "En un rancho de Texas"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántos años trabajó Fátima en el hospital?",
+     "options": [
+      "Diez",
+      "Veinte años",
+      "Tres"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Cómo va a tener la piel unos días?",
+     "options": [
+      "Sensible",
+      "Con marcas negras en los dedos",
+      "Roja"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué profesión exageran algunas personas para impresionar?",
+     "model": "Dicen que son empresarios cuando tienen una tienda pequeña."
+    },
+    {
+     "q": "¿Qué aprendiste de un error que cometiste por imprudente?",
+     "model": "Que la crema solar no es opcional en la montaña."
+    },
+    {
+     "q": "¿Qué te parece más difícil: cuidar animales o personas?",
+     "model": "Personas, porque discuten las indicaciones."
+    }
+   ],
+   "gaps": "Esta vez solo vas a tener la [piel] [sensible] dos o [tres] [días].",
+   "glossary": [
+    {
+     "word": "rancho",
+     "meaning": "granja grande con animales"
+    },
+    {
+     "word": "pacientes",
+     "meaning": "personas o animales que reciben cuidado médico"
+    },
+    {
+     "word": "me lo merezco",
+     "meaning": "es justo que me digas eso"
+    },
+    {
+     "word": "sensible",
+     "meaning": "que siente dolor fácilmente"
+    }
+   ]
+  },
+  {
+   "id": "cenizas",
+   "title": "Una promesa de juventud",
+   "place": "La capilla de la despensa",
+   "context": "Una señora venezolana habla con la presentadora del tiempo en la pequeña capilla.",
+   "speakers": [
+    {
+     "name": "Sofía",
+     "country": "Venezuela",
+     "voice": "es-VE-PaolaNeural"
+    },
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Perdone, no quería molestar. ¿Está rezando?"
+    },
+    {
+     "s": 0,
+     "text": "No, estoy hablando con mi marido. Está en este termo. Bueno, sus cenizas."
+    },
+    {
+     "s": 1,
+     "text": "Ay, lo siento. ¿Por qué lo trajo a la montaña?"
+    },
+    {
+     "s": 0,
+     "text": "En 1987, en un viaje a Chile, vimos esta cordillera desde el avión. Yo le dije: «algún día subimos». Él dijo: «si subes tú, te pago una cena en el mejor restaurante de Caracas»."
+    },
+    {
+     "s": 1,
+     "text": "¿Y nunca subieron?"
+    },
+    {
+     "s": 0,
+     "text": "Él odiaba el frío y siempre había una excusa. El trabajo, los niños, la espalda. Murió en marzo. Y yo he decidido cumplir la apuesta por los dos."
+    },
+    {
+     "s": 1,
+     "text": "¿Y la cena?"
+    },
+    {
+     "s": 0,
+     "text": "La pago yo, con mis hijos, cuando vuelva. Y le guardamos una silla vacía."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué hace Sofía en la capilla?",
+     "options": [
+      "Reza en silencio",
+      "Conversa con su marido",
+      "Lee un libro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Desde dónde vieron la cordillera en 1987?",
+     "options": [
+      "Desde un hotel de Santiago",
+      "Desde el tren",
+      "Desde el avión"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué ganaba Sofía si subía?",
+     "options": [
+      "Un viaje largo",
+      "Una cena en Caracas",
+      "Un anillo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué van a guardar en la cena?",
+     "options": [
+      "Una foto de Aníbal en la mesa",
+      "Una silla vacía",
+      "Una vela"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué apuesta hiciste con alguien y quién ganó?",
+     "model": "Aposté con mi primo un helado sobre un partido y gané yo."
+    },
+    {
+     "q": "¿Qué excusas usa la gente para no hacer un viaje soñado?",
+     "model": "El dinero, el trabajo y el miedo a volar."
+    },
+    {
+     "q": "¿Qué ritual tiene tu familia para honrar a sus muertos?",
+     "model": "Hacemos su comida favorita en su cumpleaños."
+    }
+   ],
+   "gaps": "Y yo he [decidido] [cumplir] la [apuesta] por los [dos].",
+   "glossary": [
+    {
+     "word": "rezando",
+     "meaning": "hablando con Dios"
+    },
+    {
+     "word": "termo",
+     "meaning": "botella que mantiene la temperatura"
+    },
+    {
+     "word": "cordillera",
+     "meaning": "grupo largo de montañas"
+    },
+    {
+     "word": "excusa",
+     "meaning": "razón para no hacer algo"
+    }
+   ]
+  },
+  {
+   "id": "cumple",
+   "title": "Una canción en el pasillo",
+   "place": "El comedor, la mesa larga",
+   "context": "Después de la medianoche, la chica del cumpleaños habla con la guardiana en la mesa larga.",
+   "speakers": [
+    {
+     "name": "Maite",
+     "country": "Honduras",
+     "voice": "es-HN-KarlaNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Tina, nunca nadie me cantó así. Treinta y cinco personas que no conozco, con velas y pan con dulce de leche."
+    },
+    {
+     "s": 1,
+     "text": "En este refugio celebramos todo. Una vez casamos a dos montañistas en la terraza, con nieve hasta las rodillas."
+    },
+    {
+     "s": 0,
+     "text": "Mi madre estaba muy triste por teléfono antes del alud. Organizó la fiesta durante meses."
+    },
+    {
+     "s": 1,
+     "text": "Las fiestas se pueden repetir. Lo que no se repite es un cumpleaños número dieciocho a tres mil metros."
+    },
+    {
+     "s": 0,
+     "text": "Es verdad. Y Don Evaristo me regaló su medalla de ronquidos. Dice que da suerte."
+    },
+    {
+     "s": 1,
+     "text": "¿Pediste un deseo?"
+    },
+    {
+     "s": 0,
+     "text": "Sí, pero no lo voy a decir, porque si no, no se cumple. Solo te digo que tiene que ver con este lugar."
+    },
+    {
+     "s": 1,
+     "text": "Entonces lo escribimos en el libro del refugio sin decir cuál es."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué celebraron una vez en la terraza?",
+     "options": [
+      "Un cumpleaños de Tina",
+      "Una boda de montañistas",
+      "La Navidad de 1990"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuánto tiempo organizó la madre la fiesta?",
+     "options": [
+      "Una semana entera",
+      "Durante meses",
+      "Un día"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le regaló Don Evaristo?",
+     "options": [
+      "Una bufanda de lana paraguaya",
+      "Su medalla",
+      "Un libro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Con qué tiene que ver el deseo?",
+     "options": [
+      "Con sus amigas de Honduras",
+      "Con un viaje en barco",
+      "Con el refugio"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuál fue el cumpleaños más raro que celebraste?",
+     "model": "Uno en un aeropuerto con un pastel de máquina."
+    },
+    {
+     "q": "¿Qué deseo pedirías a tres mil metros de altura?",
+     "model": "No, pero prefiero guardarlo por si acaso."
+    },
+    {
+     "q": "¿Qué objeto de la suerte tienes o te regalaron?",
+     "model": "Una moneda vieja que me dio mi abuelo."
+    }
+   ],
+   "gaps": "Lo que no se [repite] es un [cumpleaños] número [dieciocho] a tres mil [metros].",
+   "glossary": [
+    {
+     "word": "montañistas",
+     "meaning": "personas que suben montañas"
+    },
+    {
+     "word": "rodillas",
+     "meaning": "parte del medio de la pierna"
+    },
+    {
+     "word": "deseo",
+     "meaning": "algo que quieres que pase"
+    },
+    {
+     "word": "se cumple",
+     "meaning": "se hace realidad"
+    }
+   ]
+  },
+  {
+   "id": "conductor",
+   "title": "El hombre del autobús 14",
+   "place": "La carretera, junto al autobús",
+   "context": "Fuera, junto a la carretera, el conductor costarricense habla con un pasajero dominicano.",
+   "speakers": [
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    },
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Ramón, ¿cuánto tarda la máquina en abrir la carretera?"
+    },
+    {
+     "s": 0,
+     "text": "Abrirla de verdad, dos o tres días. El alud tiene veinte metros de ancho. Mañana solo llevan a la gente, el autobús se queda aquí."
+    },
+    {
+     "s": 1,
+     "text": "¿Y tú qué haces?"
+    },
+    {
+     "s": 0,
+     "text": "Me quedo con él. Es mi autobús desde hace doce años. Le cambié las ruedas, los asientos, todo. Mi mujer dice que lo quiero más que a ella."
+    },
+    {
+     "s": 1,
+     "text": "¿Y es verdad?"
+    },
+    {
+     "s": 0,
+     "text": "Ja. Digamos que lo veo más horas. Pero esta noche fue él quien nos salvó. Los frenos funcionaron perfectos."
+    },
+    {
+     "s": 1,
+     "text": "Y el conductor también. Yo iba sentado delante y vi tu cara. No cerraste los ojos."
+    },
+    {
+     "s": 0,
+     "text": "Cerrar los ojos es para los pasajeros. Uno conduce hasta el final."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo tardan en abrir la carretera?",
+     "options": [
+      "Una hora",
+      "Una semana y media",
+      "Dos o tres días"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué hace Ramón cuando se va la gente?",
+     "options": [
+      "Se queda con su vehículo",
+      "Baja con los pasajeros",
+      "Duerme en la cabina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le cambió Ramón al autobús?",
+     "options": [
+      "Las ruedas y los asientos",
+      "El motor viejo",
+      "El color de fuera"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde iba sentado Emilio?",
+     "options": [
+      "Al fondo del autobús",
+      "Delante",
+      "En el medio"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué objeto cuidas como si fuera una persona?",
+     "model": "Mi bicicleta, la limpio cada domingo."
+    },
+    {
+     "q": "¿Qué haces tú para mantener la calma en un momento de peligro?",
+     "model": "Respiro despacio y me concentro en una sola tarea."
+    },
+    {
+     "q": "¿Qué profesión exige más sangre fría, según tú?",
+     "model": "La de piloto de avión o la de cirujano."
+    }
+   ],
+   "gaps": "Es mi [autobús] desde hace [doce] años. Le [cambié] las [ruedas]",
+   "glossary": [
+    {
+     "word": "ancho",
+     "meaning": "medida de un lado a otro"
+    },
+    {
+     "word": "ruedas",
+     "meaning": "partes redondas que mueven un vehículo"
+    },
+    {
+     "word": "frenos",
+     "meaning": "sistema para parar un vehículo"
+    },
+    {
+     "word": "asientos",
+     "meaning": "lugares para sentarse"
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "title": "Prioridades por radio",
+   "place": "El rincón de la radio",
+   "context": "De madrugada, en el rincón de la radio, el radioaficionado y la enfermera preparan el primer viaje.",
+   "speakers": [
+    {
+     "name": "Óscar",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Fátima",
+     "country": "Guinea Ecuatorial",
+     "voice": "es-GQ-TeresaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "El rescate pregunta por los casos médicos. Necesitan saberlo antes de las cinco para organizar la ambulancia."
+    },
+    {
+     "s": 1,
+     "text": "Apunte: un instructor con el tobillo torcido, no puede apoyar el pie. Un chico con los dedos congelados, ya está mejor. Y Don Evaristo, que toma pastillas para el corazón."
+    },
+    {
+     "s": 0,
+     "text": "¿Cuántas pastillas le quedan?"
+    },
+    {
+     "s": 1,
+     "text": "Dos. Una ahora y otra a las ocho. Por eso tiene que ir en el primer viaje."
+    },
+    {
+     "s": 0,
+     "text": "También va Doña Rosa, que tiene ochenta años, y los tres niños con sus padres."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuántos son ya?"
+    },
+    {
+     "s": 0,
+     "text": "Diecinueve. Queda un sitio. ¿Lo dejamos para usted? Lleva toda la noche sin descansar."
+    },
+    {
+     "s": 1,
+     "text": "No, yo bajo en el segundo. Ese sitio es para Maite. Su madre la espera abajo desde ayer."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Antes de qué hora necesitan la información?",
+     "options": [
+      "Antes de las siete",
+      "Antes de las cinco",
+      "Antes de las ocho y media"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuántas pastillas le quedan a Don Evaristo?",
+     "options": [
+      "Ninguna",
+      "Una caja entera",
+      "Dos"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuántas personas hay en la lista al final?",
+     "options": [
+      "Veinte personas",
+      "Treinta y cinco",
+      "Diecinueve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Para quién es el último sitio?",
+     "options": [
+      "Para Maite",
+      "Para Fátima",
+      "Para el señor de la radio"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué criterio usarías para decidir quién sale primero de un lugar?",
+     "model": "La salud de cada persona y la edad."
+    },
+    {
+     "q": "¿Cuándo cediste tu sitio a otra persona y por qué?",
+     "model": "En el autobús, a una mujer con un niño pequeño."
+    },
+    {
+     "q": "¿Qué datos de salud debería conocer un grupo de viaje?",
+     "model": "Las alergias y las medicinas de cada uno."
+    }
+   ],
+   "gaps": "Dos. Una [ahora] y otra a las [ocho]. Por eso [tiene] que ir en el [primer] viaje.",
+   "glossary": [
+    {
+     "word": "apunte",
+     "meaning": "escriba"
+    },
+    {
+     "word": "apoyar",
+     "meaning": "poner peso sobre algo"
+    },
+    {
+     "word": "ambulancia",
+     "meaning": "vehículo para llevar enfermos"
+    },
+    {
+     "word": "sitio",
+     "meaning": "lugar"
+    }
+   ]
+  },
+  {
+   "id": "bajar",
+   "title": "Catorce kilómetros de noche",
+   "place": "El comienzo del sendero",
+   "context": "En el comienzo del sendero, la guardiana habla con un hombre que lleva la mochila puesta.",
+   "speakers": [
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    },
+    {
+     "name": "Emilio",
+     "country": "República Dominicana",
+     "voice": "es-DO-EmilioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Emilio, ¿adónde vas a las tres de la mañana con la mochila?"
+    },
+    {
+     "s": 1,
+     "text": "Bajo caminando. Tengo una reunión en Mendoza a las nueve. Si pierdo ese contrato, pierdo la empresa."
+    },
+    {
+     "s": 0,
+     "text": "Escúchame bien. Hace treinta años que vivo aquí. Esta noche hay catorce grados bajo cero, el sendero está debajo de un metro de nieve y el alud puede seguir moviéndose."
+    },
+    {
+     "s": 1,
+     "text": "Tengo GPS y una linterna buena."
+    },
+    {
+     "s": 0,
+     "text": "El GPS no te dice dónde hay hielo debajo de la nieve. En 2019 un chico con mejor equipo que tú tardó dos días en volver."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué hago con la reunión?"
+    },
+    {
+     "s": 0,
+     "text": "Don Óscar puede llamar a tu cliente por radio. Ningún contrato vale más que tu vida."
+    },
+    {
+     "s": 1,
+     "text": "Está bien. Pero si pierdo la empresa, vengo a trabajar de cocinero aquí."
+    },
+    {
+     "s": 0,
+     "text": "Wilson se jubila en dos años. Te guardo el puesto."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿A qué hora es la reunión de Emilio?",
+     "options": [
+      "A las siete",
+      "A mediodía",
+      "A las nueve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánta nieve hay sobre el sendero?",
+     "options": [
+      "Unos diez centímetros",
+      "Un metro",
+      "Dos metros"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué pasó en 2019?",
+     "options": [
+      "Hubo un alud enorme",
+      "Cerraron el refugio",
+      "Un chico tardó dos días en volver"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién se jubila en dos años?",
+     "options": [
+      "Tina la guardiana",
+      "Don Óscar",
+      "Wilson"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué riesgo tomarías por salvar tu trabajo?",
+     "model": "Viajar de noche, pero nunca caminar solo en la nieve."
+    },
+    {
+     "q": "¿En qué confías más en la naturaleza: en la tecnología o en la experiencia?",
+     "model": "En la experiencia de la gente del lugar."
+    },
+    {
+     "q": "¿Qué otro trabajo harías si perdieras el tuyo mañana?",
+     "model": "Abriría una panadería pequeña."
+    }
+   ],
+   "gaps": "El GPS no te [dice] [dónde] hay [hielo] debajo de la [nieve].",
+   "glossary": [
+    {
+     "word": "reunión",
+     "meaning": "encuentro de trabajo"
+    },
+    {
+     "word": "equipo",
+     "meaning": "ropa y objetos para una actividad"
+    },
+    {
+     "word": "hielo",
+     "meaning": "agua congelada"
+    },
+    {
+     "word": "se jubila",
+     "meaning": "deja de trabajar por la edad"
+    }
+   ]
+  },
+  {
+   "id": "pronostico",
+   "title": "El viento cambia de dirección",
+   "place": "La estación meteorológica",
+   "context": "Antes del amanecer, en la estación meteorológica, la presentadora panameña explica los datos al conductor.",
+   "speakers": [
+    {
+     "name": "Margarita",
+     "country": "Panamá",
+     "voice": "es-PA-MargaritaNeural"
+    },
+    {
+     "name": "Ramón",
+     "country": "Costa Rica",
+     "voice": "es-CR-JuanNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Usted que sabe, ¿la máquina va a poder subir a las siete?"
+    },
+    {
+     "s": 0,
+     "text": "Mire esta veleta. Toda la noche el viento venía del oeste, del Pacífico, con humedad. Por eso nevaba tanto."
+    },
+    {
+     "s": 1,
+     "text": "¿Y ahora?"
+    },
+    {
+     "s": 0,
+     "text": "Desde las cinco viene del norte. Es más seco. La presión está subiendo, ¿ve esta aguja? Eso significa cielo despejado en una hora."
+    },
+    {
+     "s": 1,
+     "text": "¿Está segura? En la tele siempre se equivocan."
+    },
+    {
+     "s": 0,
+     "text": "En la tele yo leo lo que me dan los meteorólogos. Aquí lo estoy viendo con mis ojos. Es diferente."
+    },
+    {
+     "s": 1,
+     "text": "Si acierta, le invito a un café en Mendoza."
+    },
+    {
+     "s": 0,
+     "text": "Acepto. Pero que sea un café caliente, por favor. Ya tengo suficiente frío para todo el año."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De dónde venía el viento por la noche?",
+     "options": [
+      "Del norte seco",
+      "Del oeste",
+      "Del este"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Desde cuándo viene el viento del norte?",
+     "options": [
+      "Desde ayer por la tarde",
+      "Desde las cinco",
+      "Desde medianoche"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué indica la aguja que sube?",
+     "options": [
+      "Más nieve fuerte",
+      "Cielo despejado pronto",
+      "Una tormenta"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le ofrece Ramón si acierta?",
+     "options": [
+      "Un café en Mendoza",
+      "Una cena rica",
+      "Un viaje gratis en su autobús"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué señales del cielo miras antes de salir de casa?",
+     "model": "Las nubes oscuras del lado de la montaña."
+    },
+    {
+     "q": "¿Qué diferencia hay entre leer una noticia y verla en persona?",
+     "model": "En persona notas los detalles y el ambiente."
+    },
+    {
+     "q": "¿Qué haces cuando pierdes una apuesta pequeña?",
+     "model": "Pago enseguida y me río de mí mismo."
+    }
+   ],
+   "gaps": "Es más [seco]. La [presión] está [subiendo], ¿ve esta [aguja]?",
+   "glossary": [
+    {
+     "word": "veleta",
+     "meaning": "aparato que indica de dónde viene el viento"
+    },
+    {
+     "word": "humedad",
+     "meaning": "agua en el aire"
+    },
+    {
+     "word": "despejado",
+     "meaning": "sin nubes"
+    },
+    {
+     "word": "meteorólogos",
+     "meaning": "expertos en el tiempo"
+    }
+   ]
+  },
+  {
+   "id": "amanecer",
+   "title": "La última página de Tina",
+   "place": "La pista de la máquina",
+   "context": "A las siete, en la pista, la guardiana y el cocinero ven salir el sol detrás de las cumbres.",
+   "speakers": [
+    {
+     "name": "Wilson",
+     "country": "Ecuador",
+     "voice": "es-EC-LuisNeural"
+    },
+    {
+     "name": "Tina",
+     "country": "Chile",
+     "voice": "es-CL-CatalinaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Ya se oye el motor. Vialidad cumple siempre."
+    },
+    {
+     "s": 1,
+     "text": "Margarita acertó. Ni una nube. Mira cómo brilla la cumbre."
+    },
+    {
+     "s": 0,
+     "text": "Tina, ¿es verdad que este es tu último invierno?"
+    },
+    {
+     "s": 1,
+     "text": "Sí. Treinta años son muchos. En primavera viene una guardiana joven de Bariloche. Le voy a dejar el libro del refugio con todas las páginas de esta noche."
+    },
+    {
+     "s": 0,
+     "text": "¿Qué vas a escribir?"
+    },
+    {
+     "s": 1,
+     "text": "Que treinta y cinco desconocidos pasaron la noche juntos sin gas, con un alud en la puerta, y nadie se peleó. Bueno, casi nadie."
+    },
+    {
+     "s": 0,
+     "text": "Los ronquidos de Don Evaristo no cuentan."
+    },
+    {
+     "s": 1,
+     "text": "Cuentan como música. Ahora ayúdame con la lista: primero los veinte del primer viaje."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué se oye al principio?",
+     "options": [
+      "El motor",
+      "Un helicóptero del rescate",
+      "La radio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿De dónde es la persona que va a cuidar el refugio en primavera?",
+     "options": [
+      "De Bariloche",
+      "De Mendoza",
+      "De Santiago de Chile"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué va a escribir Tina en el libro?",
+     "options": [
+      "Los nombres de todos",
+      "Una receta de sopa",
+      "Que nadie se peleó"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo cuenta Tina los ronquidos?",
+     "options": [
+      "Como un problema grave",
+      "Como una queja",
+      "Como música"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué le dejarías escrito a la persona que ocupe tu puesto?",
+     "model": "Dónde están las llaves y quién ayuda de verdad."
+    },
+    {
+     "q": "¿Qué momento de la noche en el refugio te parece el más bonito?",
+     "model": "El cumpleaños de medianoche con las velas."
+    },
+    {
+     "q": "¿Cómo te despedirías de un lugar después de treinta años?",
+     "model": "Con una fiesta pequeña y sin discursos."
+    }
+   ],
+   "gaps": "Ni una [nube]. Mira [cómo] [brilla] la [cumbre].",
+   "glossary": [
+    {
+     "word": "cumple",
+     "meaning": "hace lo que promete"
+    },
+    {
+     "word": "brilla",
+     "meaning": "da luz"
+    },
+    {
+     "word": "guardiana",
+     "meaning": "persona que cuida un refugio"
+    },
+    {
+     "word": "se peleó",
+     "meaning": "discutió con violencia"
+    }
+   ]
+  }
+ ]
+}

@@ -111,11 +111,6 @@ export const lesson: LiveLesson = {
               { es: 'Llévate el paraguas, [[no vaya a ser que|blue]] llueva.', en: 'Take your umbrella in case it rains: the same form as a genuine precaution.' },
             ],
             note: 'Recuerda: el futuro concesivo va en **indicativo** (será), y tras «no vaya a ser que» va el **subjuntivo** (llueva, respondan).' },
-          { kind: 'decide', title: '¿Hay ironía? · Is it ironic?', steps: [
-            { q: '¿Lo que se dice choca con lo que el contexto deja claro?', yes: 'Es probable que haya **ironía**: busca qué piensa de verdad quien habla.', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Se concede algo con futuro o condicional y sigue un «pero»?', yes: '**Concesión irónica o crítica**: lo importante va detrás de «pero».', no: 'Sigue.' },
-            { q: '¿La supuesta precaución evita algo deseable (que te contesten, que funcione)?', yes: '**Precaución irónica**: critica que eso no sea lo normal.', no: 'Probablemente es un **uso literal**: una predicción, una concesión o una precaución real.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«No le pidas opinión al técnico, no vaya a ser que te la dé». ¿Qué critica quien habla?', options: ['Que el técnico casi nunca ayuda.', 'Nada: es un consejo literal.', 'Que el técnico da demasiadas opiniones.'], answer: 0, why: 'Presenta como «riesgo» que el técnico te dé su opinión, algo que debería ser normal: la ironía critica que casi nunca ayude.', en: 'What is the speaker really complaining about?' },
             { prompt: 'Hablas del pasado: «___ muy moderno aquel sistema, pero nadie sabía usarlo».', options: ['Sería', 'Fuera', 'Sea'], answer: 0, why: 'La concesión sobre el pasado se expresa con el condicional (= quizá era muy moderno, pero…). El subjuntivo no tiene este valor aquí.', en: 'A concession about the past: it may have been modern, but…' },

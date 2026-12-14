@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "la puntuación",
+   "en": "punctuation"
+  },
+  {
+   "es": "el punto y coma",
+   "en": "semicolon"
+  },
+  {
+   "es": "los dos puntos",
+   "en": "colon"
+  },
+  {
+   "es": "el inciso",
+   "en": "aside, parenthetical"
+  },
+  {
+   "es": "la raya",
+   "en": "dash"
+  },
+  {
+   "es": "el paréntesis",
+   "en": "parentheses"
+  },
+  {
+   "es": "los corchetes",
+   "en": "square brackets"
+  },
+  {
+   "es": "las comillas angulares",
+   "en": "angle quotation marks (« »)"
+  },
+  {
+   "es": "las comillas inglesas",
+   "en": "double quotation marks (“ ”)"
+  },
+  {
+   "es": "las comillas simples",
+   "en": "single quotation marks (‘ ’)"
+  },
+  {
+   "es": "los puntos suspensivos",
+   "en": "ellipsis (…)"
+  },
+  {
+   "es": "la enumeración",
+   "en": "list"
+  },
+  {
+   "es": "la frontera",
+   "en": "boundary"
+  },
+  {
+   "es": "el texto corrido",
+   "en": "running text"
+  },
+  {
+   "es": "anidado",
+   "en": "nested"
+  },
+  {
+   "es": "la minúscula",
+   "en": "lowercase letter"
+  },
+  {
+   "es": "la mayúscula",
+   "en": "capital letter"
+  },
+  {
+   "es": "el saludo",
+   "en": "greeting (of a letter)"
+  }
+ ],
+ "en": {
+  "Puntuación avanzada: punto y coma, dos puntos e incisos": "Advanced punctuation: semicolon, colon and asides",
+  "Puntuar un texto académico complejo con punto y coma, dos puntos, incisos anidados, comillas y puntos suspensivos, y justificar cada signo.": "Punctuate a complex academic text with semicolons, colons, nested asides, quotation marks and ellipses, and justify each sign.",
+  "Con tantas comas, el lector no sabe dónde acaba la primera oración: la frontera principal se pierde entre las secundarias.": "With so many commas, the reader does not know where the first clause ends: the main boundary gets lost among the secondary ones.",
+  "Un signo de rango superior a la coma marca la frontera entre dos oraciones muy relacionadas que ya llevan comas dentro.": "A sign of higher rank than the comma marks the boundary between two closely related clauses that already contain commas.",
+  "También es correcto: separa más y presenta los dos hechos como enunciados independientes.": "It is also correct: it separates more and presents the two facts as independent statements.",
+  "El **punto y coma** marca una pausa mayor que la coma y menor que el punto. La Ortografía le da tres usos principales: **1)** separar oraciones sintácticamente independientes pero muy relacionadas por el sentido; **2)** separar los elementos de una **enumeración compleja**, cuando cada uno ya lleva comas (delante de la «y» final, lo habitual es la coma, como en los ejemplos de la Ortografía); **3)** ir delante de conectores como **sin embargo, no obstante, por tanto, por consiguiente, en cambio** cuando las oraciones que unen tienen cierta longitud; si son muy largas, es preferible el punto. También puede preceder a **pero** si los dos miembros son largos y llevan comas. Detrás va siempre **minúscula**.": "The **semicolon** marks a longer pause than a comma and a shorter one than a full stop. The Orthography gives it three main uses: **1)** separating syntactically independent clauses that are closely related in meaning; **2)** separating the items of a **complex list**, when each one already contains commas (before the final «y», the usual choice is a comma, as in the Orthography's examples); **3)** going before connectors like **sin embargo, no obstante, por tanto, por consiguiente, en cambio** (however, nevertheless, therefore, consequently, on the other hand) when the clauses they join are fairly long; if they are very long, a full stop is preferable. It can also precede **pero** if both parts are long and contain commas. It is always followed by a **lowercase** letter.",
+  "Entre punto y coma y punto decide en parte quien escribe: depende de cuánto quiera unir las dos ideas. Una coma sola entre dos oraciones largas e independientes, en cambio, no basta: el lector no ve la frontera.": "Choosing between semicolon and full stop is partly up to the writer: it depends on how closely they want to join the two ideas. A single comma between two long, independent clauses, however, is not enough: the reader cannot see the boundary.",
+  "Detrás del punto y coma no se escribe mayúscula, salvo que la palabra la lleve por sí misma (un nombre propio).": "After a semicolon you do not write a capital letter, unless the word has one in its own right (a proper noun).",
+  "Los **dos puntos** detienen el discurso para llamar la atención sobre lo que sigue. Anuncian una **enumeración** tras un elemento que la anticipa («tres», «los siguientes», «estos»), o la cierran cuando va delante («Actas, planos y contratos: eso es lo que…»). Entre oraciones sin nexo expresan **causa, consecuencia, conclusión o explicación**. Introducen **citas** en estilo directo y cierran el **saludo** de las cartas. En texto corrido, después va **minúscula**; con citas y tras el saludo, **mayúscula**. Y nunca separan el verbo de su complemento ni la preposición de su término.": "The **colon** stops the discourse to draw attention to what follows. It announces a **list** after an element that anticipates it («tres», «los siguientes», «estos» = three, the following, these), or closes it when the list comes first («Actas, planos y contratos: eso es lo que…» = Minutes, plans and contracts: that is what…). Between clauses without a linking word it expresses **cause, consequence, conclusion or explanation**. It introduces direct **quotations** and closes the **greeting** in letters. In running text it is followed by a **lowercase** letter; with quotations and after the greeting, a **capital**. And it never separates a verb from its complement or a preposition from its object.",
+  "PUNTO Y COMA · DOS HECHOS": "SEMICOLON · TWO FACTS",
+  "Dos hechos relacionados, uno junto al otro: no se dice cuál explica al otro.": "Two related facts, side by side: it does not say which explains the other.",
+  "DOS PUNTOS · UNO EXPLICA AL OTRO": "COLON · ONE EXPLAINS THE OTHER",
+  "La segunda oración se presenta como consecuencia de la primera: los dos puntos equivalen a «por eso».": "The second clause is presented as a consequence of the first: the colon is equivalent to «por eso» (that is why).",
+  "En la clase 197 viste comas, rayas y paréntesis para los incisos. Cuando un inciso **contiene otro**, se cambia de signo para que se vean los niveles: dentro de unas **rayas**, **paréntesis**; dentro de un **paréntesis**, **rayas**; y para una precisión dentro de algo que ya va entre paréntesis, **corchetes**. Los corchetes marcan también lo que añade quien cita dentro de una cita y, con puntos suspensivos dentro, lo que se omite: […]. La coma o el punto de la oración principal van **después** del signo de cierre.": "In class 197 you saw commas, dashes and parentheses for asides. When an aside **contains another**, you change sign so the levels can be seen: inside **dashes**, **parentheses**; inside **parentheses**, **dashes**; and for a clarification inside something already in parentheses, **square brackets**. Square brackets also mark what the person quoting adds inside a quotation and, with an ellipsis inside, what is left out: […]. The comma or full stop of the main sentence goes **after** the closing sign.",
+  "Las comillas también se anidan: primero « », después “ ” y, en tercer nivel, ‘ ’: «Escribió: “El agua ‘de todos’ es de nadie”».": "Quotation marks are also nested: first « », then “ ” and, at the third level, ‘ ’: «Escribió: “El agua ‘de todos’ es de nadie”» (He wrote: “Water ‘belonging to everyone’ belongs to no one”).",
+  "SIGNOS DOBLES Y LO QUE VA DETRÁS": "DOUBLE SIGNS AND WHAT COMES AFTER",
+  "En español se usan primero las comillas **angulares** « », después las **inglesas** “ ” y, por último, las **simples** ‘ ’. El punto, la coma, el punto y coma o los dos puntos del enunciado van **detrás** de las comillas de cierre. Si la cita termina con **?** o **!**, esos signos quedan dentro y el punto se escribe igualmente **fuera**, como en la fórmula de arriba. Los **puntos suspensivos** son tres, ni uno más: al final del enunciado no se añade otro punto, y tras «etc.» no se escriben nunca; detrás pueden ir coma, punto y coma o dos puntos. **¿ ¡** se abren donde empieza la pregunta o la exclamación; tras **? !** no va punto, y si el enunciado continúa (preguntas breves separadas por comas, por ejemplo), sigue **minúscula**.": "In Spanish you use first the **angle** quotation marks « », then the **double** ones “ ” and finally the **single** ones ‘ ’. The full stop, comma, semicolon or colon of the sentence goes **after** the closing quotation marks. If the quotation ends with **?** or **!**, those signs stay inside and the full stop is still written **outside**, as in the formula above. An **ellipsis** has three dots, no more: at the end of a sentence no extra full stop is added, and it is never written after «etc.»; it can be followed by a comma, semicolon or colon. **¿ ¡** open where the question or exclamation begins; after **? !** there is no full stop, and if the sentence continues (short questions separated by commas, for example), a **lowercase** letter follows.",
+  "Once capítulos, un solo estilo": "Eleven chapters, one style",
+  "COMILLAS, … Y ¿?": "QUOTATION MARKS, … AND ¿?",
+  "Sin elemento anunciador, los dos puntos separan el verbo de su complemento.": "Without an announcing element, the colon separates the verb from its complement.",
+  "Subordinada antepuesta y principal se separan con coma, no con punto y coma.": "A fronted subordinate clause and the main clause are separated with a comma, not a semicolon.",
+  "En una serie simple, sin comas internas, basta la coma. El punto y coma se reserva para series complejas.": "In a simple series, without internal commas, a comma is enough. The semicolon is kept for complex series.",
+  "En texto corrido, después de los dos puntos va minúscula. La mayúscula se reserva para las citas, el saludo de las cartas y unos pocos casos especiales.": "In running text, a lowercase letter follows the colon. Capitals are kept for quotations, the greeting in letters and a few special cases.",
+  "En estilo indirecto, con «que», no hay dos puntos.": "In indirect speech, with «que», there is no colon.",
+  "El punto del enunciado va detrás de las comillas de cierre, no dentro.": "The full stop of the sentence goes after the closing quotation marks, not inside.",
+  "«Etc.» no se combina con puntos suspensivos: los dos significan que la serie sigue.": "«Etc.» is not combined with an ellipsis: both mean that the series continues.",
+  "Un inciso dentro de unas rayas va entre paréntesis; con tres rayas no se sabe qué cierra qué.": "An aside inside dashes goes in parentheses; with three dashes you can't tell what closes what."
+ }
+}

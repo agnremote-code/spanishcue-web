@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness"
+  },
+  {
+   "es": "la distancia",
+   "en": "distance"
+  },
+  {
+   "es": "el mandato",
+   "en": "command"
+  },
+  {
+   "es": "el grado",
+   "en": "degree"
+  },
+  {
+   "es": "ordenar",
+   "en": "to order"
+  },
+  {
+   "es": "pedir",
+   "en": "to ask"
+  },
+  {
+   "es": "agradecer",
+   "en": "to be grateful"
+  },
+  {
+   "es": "importar",
+   "en": "to mind"
+  },
+  {
+   "es": "quisiera",
+   "en": "I would like"
+  },
+  {
+   "es": "se ruega",
+   "en": "please"
+  },
+  {
+   "es": "autoritario",
+   "en": "authoritarian"
+  },
+  {
+   "es": "grosero",
+   "en": "rude"
+  },
+  {
+   "es": "irónico",
+   "en": "ironic"
+  },
+  {
+   "es": "la impaciencia",
+   "en": "impatience"
+  },
+  {
+   "es": "haz el favor de",
+   "en": "kindly, please"
+  },
+  {
+   "es": "el voseo",
+   "en": "use of «vos»"
+  },
+  {
+   "es": "prestar",
+   "en": "to lend"
+  }
+ ],
+ "en": {
+  "Registro: cortesía, distancia y mandato": "Register: politeness, distance and commands",
+  "Pedir y mandar con el grado justo de cortesía: de «Cierra la puerta» a «Le agradecería que la cerrara» y «Se ruega cerrar».": "Asking and ordering with just the right degree of politeness: from “Cierra la puerta” to “Le agradecería que la cerrara” and “Se ruega cerrar”.",
+  "Imperativo: confianza y autoridad. En familia no es grosero.": "Imperative: familiarity and authority. In the family it isn’t rude.",
+  "Una pregunta en condicional: deja a la otra persona la opción de decir que no.": "A question in the conditional: it leaves the other person the option of saying no.",
+  "Usted, condicional e imperfecto de subjuntivo: máxima distancia.": "Usted, conditional and imperfect subjunctive: maximum distance.",
+  "Impersonal: no se dirige a nadie en concreto.": "Impersonal: it isn’t addressed to anyone in particular.",
+  "TRES MANERAS DE TOMAR DISTANCIA": "THREE WAYS OF TAKING DISTANCE",
+  "Hay tres recursos gramaticales: **preguntar** en lugar de ordenar, **alejar el verbo** del presente (condicional, imperfecto, imperfecto de subjuntivo) y **quitar la persona** (se, infinitivo). Cuantos más recursos combinas, más distancia creas.": "There are three grammatical devices: **asking** instead of ordering, **moving the verb away** from the present (conditional, imperfect, imperfect subjunctive) and **removing the person** (se, infinitive). The more devices you combine, the more distance you create.",
+  "Más distancia no siempre es mejor: a un amigo, en la cena, «Le agradecería que me pasara la sal» suena frío o irónico. Ser cortés es **ajustar** el grado a la relación y a lo que pides (no es lo mismo la sal que prestar el coche).": "More distance isn’t always better: to a friend, at dinner, “Le agradecería que me pasara la sal” sounds cold or ironic. Being polite means **adjusting** the degree to the relationship and to what you’re asking (the salt isn’t the same as lending the car).",
+  "CONDICIONAL + QUE + IMPERFECTO DE SUBJUNTIVO": "CONDITIONAL + QUE + IMPERFECT SUBJUNCTIVE",
+  "Con **importar**, el infinitivo significa que actúa la persona a quien hablas; **que + subjuntivo**, que actúa otra persona, muchas veces tú mismo. Después de un **condicional** (importaría, gustaría, agradecería) o de **quisiera**, el subjuntivo va en **imperfecto**: «Le agradecería que me **informara**».": "With **importar**, the infinitive means the person you’re speaking to acts; **que + subjunctive**, that another person acts, often you yourself. After a **conditional** (importaría, gustaría, agradecería) or **quisiera**, the subjunctive goes in the **imperfect**: “Le agradecería que me **informara**”.",
+  "En el habla de muchas zonas de América también se oye «me gustaría que **vengas**», con presente; en textos formales y en la norma más general se prefiere el imperfecto: «me gustaría que **vinieras**». Las formas en **-se** (enviase, informase) son equivalentes; son más frecuentes en España y en la escritura.": "In the speech of many parts of Latin America you also hear “me gustaría que **vengas**”, with the present; in formal texts and the most general standard the imperfect is preferred: “me gustaría que **vinieras**”. The **-se** forms (enviase, informase) are equivalent; they’re more frequent in Spain and in writing.",
+  "El **presente** con sujeto expreso suena autoritario («**Tú te vas** ahora mismo»); sin sujeto, da instrucciones neutras (indicaciones, recetas). El **infinitivo** es la forma de los carteles y las instrucciones escritas; **¡a + infinitivo!** es una orden coloquial a un niño o a un grupo. **¡Que + subjuntivo!** repite una orden que no se ha cumplido, con impaciencia. **Haz el favor de**… suele sonar impaciente.": "The **present** with an explicit subject sounds authoritarian (“**Tú te vas** ahora mismo”); without a subject, it gives neutral instructions (directions, recipes). The **infinitive** is the form of signs and written instructions; **¡a + infinitive!** is a colloquial order to a child or a group. **¡Que + subjunctive!** repeats an order that hasn’t been carried out, impatiently. **Haz el favor de**… usually sounds impatient.",
+  "Con sujeto y en un conflicto: no admite discusión.": "With a subject and in a conflict: it allows no discussion.",
+  "Sin sujeto y sin conflicto: una explicación neutra del camino.": "Without a subject and without conflict: a neutral explanation of the way.",
+  "En América, **ustedes** es el único plural: sirve igual para los hijos que para los clientes. El voseo (**cerrá**, **vení**, **decime**) es la forma de confianza en Argentina, Uruguay, Paraguay y gran parte de Centroamérica; aquí solo necesitas reconocerlo.": "In Latin America, **ustedes** is the only plural: it works for children and customers alike. Voseo (**cerrá**, **vení**, **decime**) is the familiar form in Argentina, Uruguay, Paraguay and much of Central America; here you only need to recognize it.",
+  "Primer punto: la puerta": "First item: the door",
+  "«Importar» no lleva preposición: el infinitivo es el sujeto del verbo.": "“Importar” takes no preposition: the infinitive is the subject of the verb.",
+  "«Importar que» pide subjuntivo; tras el condicional, imperfecto de subjuntivo.": "“Importar que” requires the subjunctive; after the conditional, imperfect subjunctive.",
+  "«Agradecería que» pide imperfecto de subjuntivo, nunca indicativo.": "“Agradecería que” requires the imperfect subjunctive, never the indicative.",
+  "«Rogar que» es un verbo de petición: subjuntivo.": "“Rogar que” is a verb of requesting: subjunctive.",
+  "Para repetir una orden se usa que + subjuntivo.": "To repeat an order, que + subjunctive is used.",
+  "La forma es correcta, pero es un imperativo seco para alguien a quien no mandas: en un correo formal se espera una petición a distancia.": "The form is correct, but it’s a curt imperative for someone you don’t give orders to: in a formal email a distanced request is expected."
+ }
+}

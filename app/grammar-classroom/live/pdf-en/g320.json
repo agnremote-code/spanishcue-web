@@ -1,0 +1,65 @@
+{
+ "vocab": [
+  {
+   "es": "querer",
+   "en": "to want"
+  },
+  {
+   "es": "poder",
+   "en": "to be able to, can"
+  },
+  {
+   "es": "pedir",
+   "en": "to order, to ask for"
+  },
+  {
+   "es": "pagar",
+   "en": "to pay"
+  },
+  {
+   "es": "el desayuno",
+   "en": "breakfast"
+  },
+  {
+   "es": "la playa",
+   "en": "beach"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "la excursión",
+   "en": "trip, excursion"
+  },
+  {
+   "es": "el barco",
+   "en": "boat"
+  },
+  {
+   "es": "el precio",
+   "en": "price"
+  },
+  {
+   "es": "la cuenta",
+   "en": "the bill"
+  },
+  {
+   "es": "caro / cara",
+   "en": "expensive"
+  },
+  {
+   "es": "barato / barata",
+   "en": "cheap"
+  },
+  {
+   "es": "el día libre",
+   "en": "day off"
+  }
+ ],
+ "en": {
+  "Nosotros está fuera de la bota: el golpe de voz va en -RE-, la raíz no cambia. (Nosotros: no stem change.)": "Nosotros is outside the boot: the stress falls on -RE-, so the stem doesn’t change.",
+  "Yo está dentro de la bota: la o cambia a ue, puedo. (Yo: o → ue.)": "Yo is inside the boot: the o changes to ue, puedo.",
+  "Después de querer o poder, el segundo verbo va en infinitivo. (Querer + infinitive.)": "After querer or poder, the second verb is in the infinitive."
+ }
+}

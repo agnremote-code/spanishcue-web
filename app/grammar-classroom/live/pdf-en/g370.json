@@ -1,0 +1,87 @@
+{
+ "vocab": [
+  {
+   "es": "algo",
+   "en": "something"
+  },
+  {
+   "es": "nada",
+   "en": "nothing"
+  },
+  {
+   "es": "alguien",
+   "en": "someone"
+  },
+  {
+   "es": "nadie",
+   "en": "nobody"
+  },
+  {
+   "es": "no … nada",
+   "en": "not … anything"
+  },
+  {
+   "es": "no … nadie",
+   "en": "not … anyone"
+  },
+  {
+   "es": "la caja",
+   "en": "box"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "llamar a la puerta",
+   "en": "to knock at the door"
+  },
+  {
+   "es": "dejar",
+   "en": "to leave"
+  },
+  {
+   "es": "ver",
+   "en": "to see"
+  },
+  {
+   "es": "oír",
+   "en": "to hear"
+  },
+  {
+   "es": "saber",
+   "en": "to know"
+  },
+  {
+   "es": "existir",
+   "en": "to exist"
+  },
+  {
+   "es": "cero",
+   "en": "zero"
+  },
+  {
+   "es": "nada de nada",
+   "en": "nothing at all"
+  }
+ ],
+ "en": {
+  "Cuantificadores algo, nada, alguien, nadie": "Quantifiers algo, nada, alguien, nadie",
+  "Preguntar y responder por cosas y personas con algo, nada, alguien y nadie: «No llamó nadie, pero alguien dejó algo».": "Asking and answering about things and people with algo, nada, alguien and nadie: “No llamó nadie, pero alguien dejó algo”.",
+  "Hay una persona y una cosa, pero no decimos cuáles.": "There is a person and a thing, but we don’t say which.",
+  "Cero personas, cero cosas.": "Zero people, zero things.",
+  "Usas **algo** y **alguien** cuando una cosa o una persona existe, pero no sabes cuál es o no lo quieres decir.": "You use algo and alguien when a thing or a person exists but you don’t know which, or don’t want to say.",
+  "Usas **nada** y **nadie** para decir que no hay cosas o personas: cero.": "You use nada and nadie to say there are no things or people: zero.",
+  "DESPUÉS DEL VERBO → no + verbo": "After the verb → no + verb",
+  "Nada o nadie van después del verbo: pon **no** antes del verbo.": "Nada or nadie go after the verb: put no before the verb.",
+  "ANTES DEL VERBO → sin «no»": "Before the verb → no “no”",
+  "Nadie va primero: la frase ya es negativa.": "Nadie comes first: the sentence is already negative.",
+  "Con **algo** y **nada** (cosas) no hay «a»: «Veo algo», «No veo nada». Y cuando alguien o nadie hacen la acción (el sujeto), tampoco: «Nadie vio la caja».": "With algo and nada (things) there is no “a”: “Veo algo”, “No veo nada”. And when alguien or nadie do the action (the subject), there isn’t either: “Nadie vio la caja”.",
+  "Una caja sin nombre": "A box with no name",
+  "SÍ · ALGO / ALGUIEN": "Yes · algo / alguien",
+  "NO · NADA / NADIE": "No · nada / nadie",
+  "«Nada» también es «not at all»": "“Nada” also means “not at all”",
+  "Con nadie antes del verbo, sobra el «no». Con nadie después del verbo, «no» va antes del verbo. (Nadie first: no “no”.)": "With nadie before the verb, the “no” isn’t needed. With nadie after the verb, “no” goes before the verb.",
+  "Alguien y nadie van con el verbo en **singular**. (Someone knocked: singular verb.)": "Alguien and nadie take a singular verb."
+ }
+}

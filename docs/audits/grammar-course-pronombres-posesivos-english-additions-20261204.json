@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "authorization": "Owner standing approval of 2026-12-04, relayed into the thread «Crear clase A2 de mix de pronombres» by the coordinator with the owner's own messages: «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ) and the request to add mío, tuyo, etc. to this class (cmsg_01Gr5R4j3t2Yet65UcmhcVhATc3vEf8VY1FvSVxSiHNodn). This manifest approves only the exact English support literals of the three new possessive checks in app/grammar-classroom/live/lessons/g550.ts; it cannot exempt any edit or deletion of existing English copy.",
+ "additions": [
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Sofía and Nico’s plates: “These plates are ours.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "Raúl is one of my friends: “Raúl is a friend of mine.”"
+  },
+  {
+   "path": "app/grammar-classroom/live/lessons/g550.ts",
+   "text": "“Is this backpack yours?” “No, it isn’t mine.”"
+  }
+ ]
+}

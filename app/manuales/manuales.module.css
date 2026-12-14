@@ -1,0 +1,24 @@
+.series { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 18px 0 0; }
+.cover { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 200px; padding: 20px; border-radius: 18px; color: #fff; overflow: hidden; box-shadow: 0 10px 30px rgba(3, 17, 45, .18); }
+.cover::before { content: ""; position: absolute; right: -40px; top: -40px; width: 170px; height: 170px; border-radius: 50%; background: rgba(255, 255, 255, .18); }
+.cover::after { content: ""; position: absolute; right: 30px; top: 60px; width: 70px; height: 70px; border-radius: 16px; transform: rotate(18deg); background: rgba(255, 255, 255, .22); }
+.cover b { position: relative; font-size: 26px; line-height: 1.1; letter-spacing: -.01em; }
+.cover span { position: relative; font-size: 14px; font-weight: 700; opacity: .92; }
+.cover small { position: relative; margin-top: 8px; font-size: 13px; line-height: 1.4; opacity: .9; }
+.units { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); list-style: none; padding: 0; margin: 14px 0 0; }
+.units a { display: block; height: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid #d8e0ec; background: #fff; color: var(--g-ink); text-decoration: none; line-height: 1.4; }
+.units a:hover { border-color: var(--g-blue); }
+.units b { display: block; }
+.units span { font-size: 14px; color: #4a5568; }
+.pending { color: #4a5568; font-size: 15px; }
+.facts { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 0 0 14px; }
+.facts > div { background: #fff; border: 1px solid #d8e0ec; border-radius: 14px; padding: 14px 16px; }
+.facts h3 { margin: 0 0 6px; font-size: 16px; }
+.facts ul { margin: 0; padding-left: 18px; line-height: 1.5; }
+.ficha span a { font-weight: 800; }
+.error { background: #fff4f0; border: 1px solid #ffd2c4; border-radius: 14px; padding: 14px 16px; line-height: 1.55; }
+.error p { margin: 0 0 6px; }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 32px 0 0; font-weight: 800; }
+.source { margin: 32px 0 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; border: 1px solid #d8e0ec; font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.source p { margin: 0 0 6px; }
+.level { margin: 22px 0 0; }

@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el marcador conversacional",
+   "en": "discourse marker"
+  },
+  {
+   "es": "la negociación",
+   "en": "negotiation"
+  },
+  {
+   "es": "discrepar",
+   "en": "to disagree"
+  },
+  {
+   "es": "la intervención",
+   "en": "turn, contribution"
+  },
+  {
+   "es": "el turno",
+   "en": "turn"
+  },
+  {
+   "es": "la postura",
+   "en": "position, stance"
+  },
+  {
+   "es": "la objeción",
+   "en": "objection"
+  },
+  {
+   "es": "la entonación suspendida",
+   "en": "trailing intonation"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "rebajar",
+   "en": "to tone down"
+  },
+  {
+   "es": "la incredulidad",
+   "en": "disbelief"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "reformular",
+   "en": "to rephrase"
+  },
+  {
+   "es": "la rotundidad",
+   "en": "forcefulness"
+  },
+  {
+   "es": "la resignación",
+   "en": "resignation"
+  },
+  {
+   "es": "interrumpir",
+   "en": "to interrupt"
+  },
+  {
+   "es": "de antemano",
+   "en": "in advance"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "budget"
+  }
+ ],
+ "en": {
+  "Marcadores conversacionales de negociación fina": "Conversation markers for fine negotiation",
+  "Discrepar sin romper, aceptar con condiciones y defender tu turno en una reunión con bueno, mira, eso sí, o sea o déjame terminar.": "Disagree without breaking off, accept with conditions and defend your turn in a meeting with bueno, mira, eso sí, o sea or déjame terminar.",
+  "Todo es verdad, pero suena a enfrentamiento: no deja espacio al otro.": "Everything is true, but it sounds confrontational: it leaves no room for the other person.",
+  "La misma postura, pero rebajada, compartida y con una condición clara.": "The same position, but toned down, shared and with a clear condition.",
+  "BUENO · HOMBRE / MUJER · MIRA / OYE · PUES · A VER · NO SÉ": "BUENO · HOMBRE / MUJER · MIRA / OYE · PUES · A VER · NO SÉ",
+  "Son marcadores que **abren** una intervención y dicen cómo tomar lo que viene. **Bueno**, con entonación suspendida, acepta **solo una parte** y anuncia una objeción: «—¿Te convence la portada? —**Bueno**… los colores sí». **Hombre** (y **mujer**, ante una mujer) **atenúa** un desacuerdo o un reproche: «**Hombre**, tanto como imposible…». **Mira** y **oye** llaman la atención y presentan lo que sigue como **postura personal**; con usted, **mire** y **oiga**. **Pues** al comienzo de una respuesta introduce algo **contrario a lo esperado** («**Pues** yo no lo veo así») o **obvio** («¡**Pues** claro!»). **A ver** pide orden antes de explicar. **No sé**, delante de una opinión, no expresa ignorancia: **rebaja** su fuerza (clase 191).": "These markers **open** a turn and say how to take what follows. **Bueno**, with trailing intonation, accepts **only part** and announces an objection: «—¿Te convence la portada? —**Bueno**… los colores sí» (Are you happy with the cover? Well… the colours, yes). **Hombre** (and **mujer**, to a woman) **softens** a disagreement or a reproach: «**Hombre**, tanto como imposible…» (Come on, I wouldn't say impossible…). **Mira** and **oye** call for attention and present what follows as a **personal position**; with usted, **mire** and **oiga**. **Pues** at the start of an answer introduces something **contrary to expectations** («**Pues** yo no lo veo así» = Well, I don't see it that way) or **obvious** («¡**Pues** claro!» = Well, of course!). **A ver** asks for order before explaining. **No sé**, before an opinion, does not express ignorance: it **tones down** its force (class 191).",
+  "Se combinan: «Bueno, mira, no sé…» acumula atenuación. Con prudencia: tres marcadores seguidos ante algo pequeño pueden sonar a inseguridad.": "They combine: «Bueno, mira, no sé…» piles up softening. Use caution: three markers in a row before something small can sound insecure.",
+  "DE ACUERDO · VALE · DALE · CLARO · POR SUPUESTO · YA · ESO SÍ": "DE ACUERDO · VALE · DALE · CLARO · POR SUPUESTO · YA · ESO SÍ",
+  "**De acuerdo** es la forma **general** y neutra; sirve también por escrito. **Vale** es característico de **España**; **dale** es muy frecuente en el **Río de la Plata** y en otras zonas de América. **Claro** acepta y presenta la idea como evidente; **por supuesto**, con más énfasis. **Ya** suele significar «te escucho, lo entiendo», **no** «estoy de acuerdo»: «**Ya, pero** el plazo sigue siendo corto» recibe y objeta. Repetido y con entonación descendente, «**ya, ya**» suele leerse como **incredulidad irónica**. **Eso sí**, tras un acuerdo, marca la **condición** que no se negocia (clases 156 y 190).": "**De acuerdo** is the **general**, neutral form; it also works in writing. **Vale** is typical of **Spain**; **dale** is very common in the **River Plate** region and other parts of Latin America. **Claro** accepts and presents the idea as obvious; **por supuesto**, with more emphasis. **Ya** usually means «I hear you, I understand», **not** «I agree»: «**Ya, pero** el plazo sigue siendo corto» (Sure, but the deadline is still short) acknowledges and objects. Repeated and with falling intonation, «**ya, ya**» is usually read as **ironic disbelief**. **Eso sí**, after an agreement, marks the **condition** that is not negotiable (classes 156 and 190).",
+  "Si no conoces la variedad de tu interlocutor o el registro es formal, «de acuerdo», «claro» o «perfecto» no fallan.": "If you don't know your interlocutor's variety or the register is formal, «de acuerdo», «claro» or «perfecto» never fail.",
+  "O SEA (QUE) · VAMOS (QUE) · EN FIN · DE TODAS FORMAS · BUENO": "O SEA (QUE) · VAMOS (QUE) · EN FIN · DE TODAS FORMAS · BUENO",
+  "**O sea (que)** y **vamos (que)** reformulan lo que se acaba de decir (clase 189). En una negociación, reformular al otro es un movimiento **delicado**: puede servir para **comprobar** («**¿O sea que** podríamos en abril?», con entonación de pregunta) o para **exagerar** su postura y debilitarla («**O sea, que** la mitad de la colección llega tarde»). **Vamos** suele presentar la conclusión con más rotundidad y es muy frecuente en España: «**Vamos, que** no hay presupuesto». **En fin** cierra, resume o expresa resignación. **De todas formas** indica que lo dicho no cambia lo esencial. Y **bueno**, al comienzo, puede **cambiar de tema** o **cerrar** uno: «**Bueno**, pasamos al presupuesto».": "**O sea (que)** and **vamos (que)** rephrase what has just been said (class 189). In a negotiation, rephrasing the other person is a **delicate** move: it can serve to **check** («**¿O sea que** podríamos en abril?» = So we could do it in April?, with question intonation) or to **exaggerate** their position and weaken it («**O sea, que** la mitad de la colección llega tarde» = So half the collection arrives late). **Vamos** usually presents the conclusion more forcefully and is very common in Spain: «**Vamos, que** no hay presupuesto» (Basically, there's no budget). **En fin** closes, sums up or expresses resignation. **De todas formas** (anyway) indicates that what was said does not change the essentials. And **bueno**, at the start, can **change the subject** or **close** one: «**Bueno**, pasamos al presupuesto» (Right, let's move on to the budget).",
+  "Pregunta, recoge bien la propuesta y deja que el otro confirme.": "It asks, picks up the proposal accurately and lets the other person confirm.",
+  "Afirma, exagera lo negativo y pone al otro a la defensiva.": "It asserts, exaggerates the negative and puts the other person on the defensive.",
+  "PERDONA QUE TE INTERRUMPA · SI ME PERMITES · DÉJAME TERMINAR · SIGUE, SIGUE": "PERDONA QUE TE INTERRUMPA · SI ME PERMITES · DÉJAME TERMINAR · SIGUE, SIGUE",
+  "Para **tomar** la palabra con cortesía, pide perdón de antemano: «**Perdona que te interrumpa**, pero…», con **subjuntivo**, porque «perdonar que» lo exige, como otros verbos de sentimiento y valoración. **Si me permites** (un apunte, una cosa…) pide permiso y deja la frase abierta. Para **conservarla**: «**Déjame terminar**» o «**Un momento, que no he terminado**»: firme, pero no hostil si el tono es tranquilo. Para **devolverla**: «**Sigue, sigue**», «**Te escucho**». Todo cambia con **tú**, **usted** y **ustedes**.": "To **take** the floor politely, apologise in advance: «**Perdona que te interrumpa**, pero…» (Sorry to interrupt, but…), with the **subjunctive**, because «perdonar que» requires it, like other verbs of feeling and evaluation. **Si me permites** (un apunte, una cosa… = if I may add a point…) asks permission and leaves the sentence open. To **keep** it: «**Déjame terminar**» (Let me finish) or «**Un momento, que no he terminado**» (Just a moment, I haven't finished): firm, but not hostile if the tone is calm. To **give it back**: «**Sigue, sigue**» (Go on, go on), «**Te escucho**» (I'm listening). Everything changes with **tú**, **usted** and **ustedes**.",
+  "En España es muy frecuente «le» con usted masculino («Perdone que le interrumpa»); la norma lo admite. «Disculpa / disculpe» funciona igual que «perdona / perdone».": "In Spain «le» with masculine usted is very common («Perdone que le interrumpa»); the norm accepts it. «Disculpa / disculpe» works the same as «perdona / perdone».",
+  "Videollamada, martes a las 16:00 en Valencia. Pilar Esteve dirige la reunión; Ignacio Robles se conecta desde Madrid, Valeria Ortiz desde Bogotá y Joaquín Barreiro desde Montevideo.": "Video call, Tuesday at 16:00 in Valencia. Pilar Esteve leads the meeting; Ignacio Robles connects from Madrid, Valeria Ortiz from Bogotá and Joaquín Barreiro from Montevideo.",
+  "«Perdonar que» va con subjuntivo.": "«Perdonar que» takes the subjunctive.",
+  "«Eso sí» introduce una condición o reserva, no repite el acuerdo.": "«Eso sí» introduces a condition or reservation; it does not repeat the agreement.",
+  "«Ya, ya» con entonación descendente suele leerse como incredulidad: el otro oye ironía.": "«Ya, ya» with falling intonation is usually read as disbelief: the other person hears irony.",
+  "Con usted, el marcador también concuerda: «perdone», «mire», «oiga», no «oye».": "With usted, the marker also agrees: «perdone», «mire», «oiga», not «oye».",
+  "«Dale» es coloquial y regional: en un correo formal, «de acuerdo».": "«Dale» is colloquial and regional: in a formal email, «de acuerdo».",
+  "Para comprobar, se pregunta y se recoge bien la propuesta; afirmar y exagerar suena a acusación.": "To check, you ask and pick up the proposal accurately; asserting and exaggerating sounds like an accusation."
+ }
+}

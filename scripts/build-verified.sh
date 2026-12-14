@@ -17,6 +17,9 @@ fi
 echo "Removing the previous generated build..."
 rm -rf -- "${SITES_PROJECT_ROOT}/dist"
 
+# /llms-full.txt is a static file built from source (runtime would pass the subrequest limit).
+node "${script_dir}/generate-llms-full.mjs"
+
 echo "Running bounded vinext build..."
 node "${script_dir}/run-bounded.mjs" "${vinext}" build
 

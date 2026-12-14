@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el pronombre",
+   "en": "pronoun"
+  },
+  {
+   "es": "el objeto directo",
+   "en": "direct object"
+  },
+  {
+   "es": "el objeto indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "el tema",
+   "en": "topic"
+  },
+  {
+   "es": "retomar",
+   "en": "to pick up again"
+  },
+  {
+   "es": "destacar",
+   "en": "to highlight"
+  },
+  {
+   "es": "contrastar",
+   "en": "to contrast"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree (grammar)"
+  },
+  {
+   "es": "obligatorio",
+   "en": "compulsory"
+  },
+  {
+   "es": "opcional",
+   "en": "optional"
+  },
+  {
+   "es": "átono",
+   "en": "unstressed"
+  },
+  {
+   "es": "tónico",
+   "en": "stressed"
+  },
+  {
+   "es": "el atributo",
+   "en": "attribute"
+  },
+  {
+   "es": "invariable",
+   "en": "invariable"
+  },
+  {
+   "es": "la factura",
+   "en": "bill"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "la llave",
+   "en": "key"
+  },
+  {
+   "es": "el aula",
+   "en": "classroom"
+  }
+ ],
+ "en": {
+  "Pronombres personales y doble mención temática": "Personal pronouns and topic doubling",
+  "Poner el tema delante y retomarlo con un pronombre (Las facturas las pagué), destacar con a mí, a ti y responder con «lo es».": "Putting the topic first and picking it up again with a pronoun (Las facturas las pagué), highlighting with a mí, a ti and answering with “lo es”.",
+  "Cuenta un hecho, sin destacar nada. El objeto va detrás y no hay pronombre.": "It reports a fact, without highlighting anything. The object goes after and there’s no pronoun.",
+  "Responde a «¿y las facturas?»: el objeto es el tema y el pronombre «las» lo retoma.": "It answers “what about the bills?”: the object is the topic and the pronoun “las” picks it up.",
+  "LO ATRIBUTO · una cualidad": "LO AS ATTRIBUTE · a quality",
+  "«Lo» retoma la cualidad «seria»: no es seria.": "“Lo” picks up the quality “serious”: she isn’t serious.",
+  "Ponemos el objeto **delante** cuando es el **tema**: algo de lo que ya se habla, o algo que contrastamos con otra cosa. Entonces el pronombre **lo, la, los, las** es **obligatorio** y concuerda con el objeto en género y número. Con personas, el objeto lleva «a»: «A Julia **la** conocí». Si el objeto va **detrás** del verbo, en la norma general no se repite: «Pagué las facturas», no «Las pagué las facturas».": "We put the object **first** when it’s the **topic**: something already being talked about, or something we contrast with something else. Then the pronoun **lo, la, los, las** is **compulsory** and agrees with the object in gender and number. With people, the object takes “a”: “A Julia **la** conocí”. If the object goes **after** the verb, by the general standard it isn’t repeated: “Pagué las facturas”, not “Las pagué las facturas”.",
+  "Con una perífrasis, el pronombre puede ir antes o después (clase 065): «Ese correo **lo** voy a mandar hoy» = «Ese correo voy a mandar**lo** hoy».": "With a periphrasis, the pronoun can go before or after (class 065): “Ese correo **lo** voy a mandar hoy” = “Ese correo voy a mandar**lo** hoy”.",
+  "El pronombre concuerda con el objeto: el informe → **lo**, la llave → **la**, los libros → **los**, las aulas → **las**.": "The pronoun agrees with the object: el informe → **lo**, la llave → **la**, los libros → **los**, las aulas → **las**.",
+  "LE / LES + A + PERSONA": "LE / LES + A + PERSON",
+  "Ya lo viste en la clase 063: con el objeto indirecto, el español dice muchas veces el pronombre **y** la persona. Con la persona **delante** del verbo, le / les es **necesario**: «A Julia **le** escribí ayer». Con la persona **detrás**, el pronombre es opcional, pero **muy frecuente**: «**Le** escribí ayer a Julia». Con gustar, encantar, interesar o doler está **siempre**: «A Raúl **le** encanta su trabajo». Y concuerda: una persona → **le**; varias → **les**.": "You saw it in class 063: with the indirect object, Spanish often says the pronoun **and** the person. With the person **before** the verb, le / les is **necessary**: “A Julia **le** escribí ayer”. With the person **after**, the pronoun is optional, but **very common**: “**Le** escribí ayer a Julia”. With gustar, encantar, interesar or doler it’s **always** there: “A Raúl **le** encanta su trabajo”. And it agrees: one person → **le**; several → **les**.",
+  "En la conversación se oye mucho «le» con un plural («le di el libro a mis padres»), pero la norma recomienda la concordancia: «**les** di el libro a mis padres».": "In conversation you often hear “le” with a plural (“le di el libro a mis padres”), but the standard recommends agreement: “**les** di el libro a mis padres”.",
+  "«A mí, a ti, a él, a ella, a usted…» destacan a la persona o la contrastan con otra. Como objeto, **nunca van solos**: siempre con el pronombre átono, delante o detrás del verbo. «**Me** lo dijo **a mí**, no a ti». «**A ti te** vi ayer en el parque». «**La** invité **a ella**». No se dice «Vio a mí» ni «Invité a ella».": "“A mí, a ti, a él, a ella, a usted…” highlight the person or contrast them with another. As objects, **they never go alone**: always with the unstressed pronoun, before or after the verb. “**Me** lo dijo **a mí**, no a ti”. “**A ti te** vi ayer en el parque”. “**La** invité **a ella**”. You don’t say “Vio a mí” or “Invité a ella”.",
+  "Con **ser, estar y parecer**, «lo» retoma un adjetivo o un nombre que dice cómo es alguien o algo. Es **invariable**: siempre **lo**, con hombre o mujer, singular o plural. Sirve para no repetir: «¿Julia es mexicana? —Sí, **lo es**». Y para contrastar apariencia y realidad: «Parece fácil, pero no **lo es**».": "With **ser, estar and parecer**, “lo” picks up an adjective or noun that says what someone or something is like. It’s **invariable**: always **lo**, with a man or a woman, singular or plural. It avoids repetition: “¿Julia es mexicana? —Sí, **lo es**”. And it contrasts appearance and reality: “Parece fácil, pero no **lo es**”.",
+  "Con un lugar no hay «lo»: «¿Sofía está en la oficina? —Sí, **está**» (o «Sí, está allí»). «Lo» solo retoma una cualidad.": "With a place there’s no “lo”: “¿Sofía está en la oficina? —Sí, **está**” (or “Sí, está allí”). “Lo” only picks up a quality.",
+  "¿Cómo va todo?": "How is everything going?",
+  "LE / LES… A + PERSONA": "LE / LES… A + PERSON",
+  "Persona delante como objeto directo: «la» es obligatorio.": "Person first as a direct object: “la” is compulsory.",
+  "«A mí» nunca va solo como objeto: me felicitó a mí. (Tonic + clitic.)": "“A mí” never goes alone as an object: me felicitó a mí.",
+  "Con gustar, el pronombre átono está siempre: a mí me gusta.": "With gustar, the unstressed pronoun is always there: a mí me gusta.",
+  "«Lo» atributo no cambia con el plural ni con el femenino: lo son.": "Attribute “lo” doesn’t change for plural or feminine: lo son.",
+  "Se oye mucho en la conversación, pero la norma pide concordancia: varios alumnos → les.": "It’s heard a lot in conversation, but the standard requires agreement: several students → les."
+ }
+}

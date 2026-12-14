@@ -1,0 +1,66 @@
+{
+ "vocab": [
+  {
+   "es": "gustar",
+   "en": "to like"
+  },
+  {
+   "es": "encantar",
+   "en": "to love"
+  },
+  {
+   "es": "me gusta / me gustan",
+   "en": "I like"
+  },
+  {
+   "es": "le gusta",
+   "en": "he / she likes"
+  },
+  {
+   "es": "a mí también",
+   "en": "me too"
+  },
+  {
+   "es": "a mí tampoco",
+   "en": "me neither"
+  },
+  {
+   "es": "el restaurante",
+   "en": "restaurant"
+  },
+  {
+   "es": "la comida",
+   "en": "food"
+  },
+  {
+   "es": "el pescado",
+   "en": "fish"
+  },
+  {
+   "es": "la carne",
+   "en": "meat"
+  },
+  {
+   "es": "picante",
+   "en": "spicy"
+  },
+  {
+   "es": "la terraza",
+   "en": "terrace"
+  },
+  {
+   "es": "el menú",
+   "en": "menu"
+  },
+  {
+   "es": "elegir",
+   "en": "to choose"
+  }
+ ],
+ "en": {
+  "La Huerta": "La Huerta (“The Vegetable Garden”)",
+  "El Puerto": "El Puerto (“The Harbour”)",
+  "Casa Rosa": "Casa Rosa (“The Pink House”)",
+  "ME · TE · LE · NOS": "Me · te · le · nos: to me, to you, to him / her, to us"
+ }
+}

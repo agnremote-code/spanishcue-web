@@ -113,17 +113,11 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'tip', icon: '🧩', title: 'Para reconocer: pronombres', text: 'En afirmativo, el pronombre va **pegado** al verbo: **dime**, **ábrelo**, **guárdalas**. En negativo, va **antes**: **no me digas**, **no lo abras**, **no las borres**.', en: 'Pronouns attach to affirmative commands and go before negative ones.' },
           { kind: 'tip', icon: '👥', title: 'Para reconocer: otras personas', text: 'Con **usted**: hable / no hable. Con **ustedes**: hablen / no hablen. Con **nosotros**: hablemos. En España, con **vosotros**: hablad / no habléis. Hoy practicamos solo **tú**.' },
+          { kind: 'tip', icon: '🔑', title: 'El truco', text: 'Afirmativo de -ar termina en **-a**; negativo, en **-es**. Afirmativo de -er / -ir termina en **-e**; negativo, en **-as**. ¡Las vocales se cruzan!', en: 'habla / no hables · come / no comas' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué petición suena más suave para un compañero nuevo?', options: ['¿Puedes guardar las notas, por favor?', 'Guarda las notas.'], answer: 0, why: 'La pregunta con «¿puedes…?» y «por favor» suaviza la petición.' },
             { prompt: 'Abre el documento, por favor. ___', options: ['No lo borres.', 'No borres lo.', 'Lo no borres.'], answer: 0, why: 'En negativo, el pronombre va antes del verbo: no lo borres.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Sí o no? ¿Con quién hablas?', blocks: [
-          { kind: 'decide', title: 'Vas a dar una instrucción a alguien con tú. Responde', steps: [
-            { q: '¿Quieres que la persona haga la acción?', yes: 'next', no: 'Usa el **negativo**: **no** + -es (verbos en -ar) o -as (en -er / -ir): «[[No cierres|orange]] la ventana».' },
-            { q: '¿Es uno de los ocho irregulares (venir, tener, poner, salir, hacer, decir, ir, ser)?', yes: 'Usa la forma corta: «[[Ven|blue]] conmigo» · «[[Haz|blue]] una lista».', no: 'Usa el presente de tú sin -s: «[[Abre|blue]] la puerta». Para un tono más suave, añade «[[por favor|teal]]».' },
-          ] },
-          { kind: 'tip', icon: '🔑', title: 'El truco', text: 'Afirmativo de -ar termina en **-a**; negativo, en **-es**. Afirmativo de -er / -ir termina en **-e**; negativo, en **-as**. ¡Las vocales se cruzan!', en: 'habla / no hables · come / no comas' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Mira la vocal del final.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

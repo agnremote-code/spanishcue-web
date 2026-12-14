@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el imperativo",
+   "en": "imperative"
+  },
+  {
+   "es": "la orden",
+   "en": "order, command"
+  },
+  {
+   "es": "la petición indirecta",
+   "en": "indirect request"
+  },
+  {
+   "es": "transmitir",
+   "en": "to pass on"
+  },
+  {
+   "es": "el recado",
+   "en": "message"
+  },
+  {
+   "es": "dile que",
+   "en": "tell him/her to"
+  },
+  {
+   "es": "pasar",
+   "en": "to come in"
+  },
+  {
+   "es": "llevar",
+   "en": "to take"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "el oyente",
+   "en": "listener"
+  },
+  {
+   "es": "afirmativo",
+   "en": "affirmative"
+  },
+  {
+   "es": "negativo",
+   "en": "negative"
+  },
+  {
+   "es": "las puertas",
+   "en": "doors"
+  },
+  {
+   "es": "abrir",
+   "en": "to open"
+  },
+  {
+   "es": "esperar",
+   "en": "to wait"
+  },
+  {
+   "es": "llamar",
+   "en": "to call"
+  },
+  {
+   "es": "la tilde",
+   "en": "written accent"
+  },
+  {
+   "es": "la noticia",
+   "en": "piece of news"
+  }
+ ],
+ "en": {
+  "Imperativo y peticiones indirectas con subjuntivo": "Imperative and indirect requests with the subjunctive",
+  "Dar órdenes con tú, usted y ustedes, y transmitir lo que otra persona pide: «dile que venga», «te pide que lo llames».": "Giving orders with tú, usted and ustedes, and passing on what another person asks: “dile que venga”, “te pide que lo llames”.",
+  "Forma propia del imperativo (clase 058).": "The imperative’s own form (class 058).",
+  "«Vengas» es el presente de subjuntivo de tú.": "“Vengas” is the present subjunctive for tú.",
+  "«Venga» es el presente de subjuntivo de usted.": "“Venga” is the present subjunctive for usted.",
+  "Solo la orden **afirmativa de tú** tiene una forma propia (clase 058). **Todas las demás** son el presente de subjuntivo (clase 088): la orden negativa de tú (**no vengas**), usted (**venga / no venga**) y ustedes (**vengan / no vengan**). Si sabes el subjuntivo, ya sabes casi todo el imperativo.": "Only the **affirmative tú** order has its own form (class 058). **All the others** are the present subjunctive (class 088): the negative tú order (**no vengas**), usted (**venga / no venga**) and ustedes (**vengan / no vengan**). If you know the subjunctive, you already know almost all of the imperative.",
+  "Con usted y ustedes, la forma es la misma en afirmativo y en negativo: solo se añade **no**.": "With usted and ustedes, the form is the same in the affirmative and the negative: you just add **no**.",
+  "Cuando una orden **pasa por otra persona**, el imperativo se convierte en **que + subjuntivo**: «Ven» → «Dile que **venga**». Ojo: al pasar la orden **cambian la persona del verbo y los pronombres**, porque ahora habla otra persona a otro oyente.": "When an order **goes through another person**, the imperative becomes **que + subjunctive**: “Ven” → “Dile que **venga**”. Careful: when the order is passed on, **the person of the verb and the pronouns change**, because now another person is speaking to another listener.",
+  "«Me» (Marisol) pasa a ser **la** o **le**: ahora ella es una tercera persona. «Tráeme» se cuenta con **llevar**: Iván va hacia ella.": "“Me” (Marisol) becomes **la** or **le**: now she’s a third person. “Tráeme” is reported with **llevar**: Iván goes towards her.",
+  "Dile que viene / dile que venga": "Dile que viene / dile que venga",
+  "Una noticia: Celia va a llegar a las seis.": "A piece of news: Celia is going to arrive at six.",
+  "Una orden: Lucas tiene que llegar a las seis.": "An order: Lucas has to arrive at six.",
+  "¡QUE + SUBJUNTIVO!": "QUE + SUBJUNCTIVE!",
+  "En la conversación, **que + subjuntivo** al principio de la frase es una orden o un deseo completos. Sirve para dar una orden a alguien **que no está hablando contigo** («Que pase»), para **repetir** una orden que el otro no oyó o para **pasar** un recado sin «dice». Y, como ya sabes, para desear algo: ¡Que te vaya bien!": "In conversation, **que + subjunctive** at the start of the sentence is a complete order or wish. It’s used to give an order to someone **who isn’t talking to you** (“Que pase”), to **repeat** an order the other person didn’t hear or to **pass on** a message without “dice”. And, as you know, to wish something: ¡Que te vaya bien!",
+  "En «Que pase», la persona que tiene que pasar no está en la conversación: la orden llega a través de otra persona.": "In “Que pase”, the person who has to come in isn’t in the conversation: the order reaches them through another person.",
+  "Al unir pronombres, la palabra se alarga y muchas veces necesita tilde: dímelo, dígamelo, díganmelo, dáselas. Pero: dile, dame.": "When pronouns are joined, the word gets longer and often needs an accent: dímelo, dígamelo, díganmelo, dáselas. But: dile, dame.",
+  "Antes de abrir las puertas": "Before opening the doors",
+  "NO… · USTED · USTEDES": "NO… · USTED · USTEDES",
+  "El negativo de tú es subjuntivo: no vengas. (Negative tú = subjunctive.)": "The negative of tú is subjunctive: no vengas.",
+  "Con usted, forma de subjuntivo: espere. (Usted = subjunctive form.)": "With usted, subjunctive form: espere.",
+  "Si Lucas tiene que hacerlo, es una orden: subjuntivo. «Que viene» solo informa. (Order → subjunctive.)": "If Lucas has to do it, it’s an order: subjunctive. “Que viene” only informs.",
+  "En negativo, los pronombres van delante y el verbo es subjuntivo. (Negative: pronouns first.)": "In the negative, the pronouns go first and the verb is subjunctive."
+ }
+}

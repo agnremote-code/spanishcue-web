@@ -22,6 +22,9 @@ export function availableLevels(lessons, category = 'Todas') {
   return ['A0','A1','A2','B1','B2','C1','C2'].filter(level => present.has(level));
 }
 
+export const SURVIVAL_COLLECTION = 'Supervivencia · Intensivo';
+export const CHUNKS_COLLECTION = 'Learn with Chunks';
+
 /** Return the exact lesson collection opened by a category/family action. */
 export function familyLessonsForCategory(
   lessons,
@@ -49,6 +52,19 @@ export function familyLessonsForCategory(
   if (conversationMode === 'worlds3d' || conversationMode === 'classic') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && Boolean(lesson.world3d) === (conversationMode === 'worlds3d') &&
       !(conversationMode === 'worlds3d' && lesson.countryCollection));
+  }
+  // «Supervivencia · Intensivo» (Ale 2026-12-08): the survival series has its own shelf inside
+  // Clásicas, in series order; its classes stay in the general Clásicas grid too.
+  // «Learn with Chunks» (Ale 2026-12-10): the lexical-approach series, same kind of shelf.
+  if (conversationMode === 'chunks') {
+    // A0 classes first (2026-12-10: the series starts from zero), then series order.
+    const rank = lesson => (lesson.level === 'A0' ? 0 : 1);
+    return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === CHUNKS_COLLECTION)
+      .sort((a,b) => rank(a) - rank(b) || a.id - b.id);
+  }
+  if (conversationMode === 'survival') {
+    return lessons.filter(lesson => lesson.category !== 'Gramática' && !lesson.world3d && lesson.collection === SURVIVAL_COLLECTION)
+      .sort((a,b) => a.id - b.id);
   }
   if (conversationMode === 'countries3d') {
     return lessons.filter(lesson => lesson.category !== 'Gramática' && lesson.world3d && lesson.countryCollection)
@@ -104,4 +120,22 @@ export function groupLessonsByLevel(lessons, levels = ['A0','A1','A2','B1','B2',
 
 export function levelForCategory(lessons, currentLevel, nextCategory) {
   return currentLevel === 'Todos' || availableLevels(lessons,nextCategory).includes(currentLevel) ? currentLevel : 'Todos';
+}
+
+/** Library sort: «recent»/«oldest» follow the catalog id (ids grow as classes are published); «level» goes A0→C2 keeping the curriculum order inside each level. */
+export const LIBRARY_SORTS = ['recent', 'oldest', 'level'];
+export function defaultLibrarySort(category) {
+  return category === 'Gramática' || category === 'Todas' ? 'level' : 'recent';
+}
+export function sortLessons(lessons, sort = 'level') {
+  const levels = ['A0','A1','A2','B1','B2','C1','C2'];
+  const levelIndex = lesson => {
+    const first = String(lesson.level || '').match(/[ABC][012]/)?.[0];
+    const index = first ? levels.indexOf(first) : -1;
+    return index === -1 ? levels.length : index;
+  };
+  const items = [...lessons];
+  if (sort === 'recent') return items.sort((a, b) => b.id - a.id);
+  if (sort === 'oldest') return items.sort((a, b) => a.id - b.id);
+  return items.sort((a, b) => levelIndex(a) - levelIndex(b));
 }

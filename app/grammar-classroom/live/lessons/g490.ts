@@ -131,10 +131,6 @@ export const lesson: LiveLesson = {
               { es: 'Los alquileres se duplicaron, [[de modo que|violet]] muchas familias se fueron.', en: 'Rents doubled, so many families left: a real result, indicative.' },
               { es: 'Hay que repartir las licencias [[de modo que|violet]] ningún edificio tenga más de dos pisos turísticos.', en: 'Licences must be shared out so that no building has more than two holiday flats: a purpose, subjunctive.' },
             ] },
-          { kind: 'decide', title: '¿Qué modo? · Which mood?', steps: [
-            { q: '¿Lo que sigue es un resultado que ya se da o ya se dio?', yes: 'de modo que + indicativo · o, más formal, de ahí que + subjuntivo.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Es el objetivo que se busca con la acción?', yes: 'de modo que / de manera que + subjuntivo (= para que).', no: 'Quizá no necesitas un conector de consecuencia: revisa la relación entre las ideas.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El registro es obligatorio desde enero, de modo que ya ___ datos fiables.', options: ['tenemos', 'tuviéramos', 'tengamos'], answer: 0, why: 'Resultado real: «de modo que» + indicativo, «tenemos».', en: 'Registration has been compulsory since January, so we now have reliable data.' },
             { prompt: 'Hay que publicar el registro de modo que cualquier vecino ___ consultarlo.', options: ['puede', 'podrá', 'pueda'], answer: 2, why: 'Es el objetivo de la acción (= para que): subjuntivo, «pueda».', en: 'The register must be published so that any resident can check it.' },

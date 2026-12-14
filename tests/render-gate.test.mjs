@@ -51,7 +51,9 @@ test('pages and payloads are gated; APIs and writes are not',()=>{
 });
 test('the Worker renders pages only through the gate',()=>{
  const worker=readFileSync('worker/index.ts','utf8');
- assert.equal(worker.match(/handler\.fetch\(/g).length,2);
+ // Gated page render, ungated non-page fallback, and the public block of a PRO class (citabilidad phase 3), also gated.
+ assert.equal(worker.match(/handler\.fetch\(/g).length,3);
+ assert.match(worker,/renderGate\.run\(\(\)=>handler\.fetch\(previewRequest,env,ctx\)\)/);
  assert.match(worker,/gatedRender\(request\.method, pathname\)\s*\? await renderGate\.run\(\(\) => handler\.fetch\(verifiedRequest, env, ctx\)\)/);
  assert.match(worker,/if \(!rendered\) \{\s*const busy = busyResponse\(\);/);
 });

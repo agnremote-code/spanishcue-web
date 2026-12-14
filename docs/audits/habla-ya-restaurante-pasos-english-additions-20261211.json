@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "authorization": "Ale approved these exact English literals on 2026-12-11 on a decision card in thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA5fd7caAvrdmaArHnV9C11U (option «Sí, aprobá todo ese inglés» to «¿Apruebo ya el inglés nuevo de Habla ya 2 (paso a paso) y de la clase 3?»). They are the EN-toggle translations of the new «Paso a paso» of «Habla ya 2 · En el restaurante». This manifest approves only the literals listed below.",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/habla-ya/HablaYa.tsx",
+      "text": "Now introduce yourself, all of it!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Now do the whole order, start to finish!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I arrive and sit down"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! How many of you?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Good evening. A table for ______, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A table for one, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A table for two, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "There are four of us."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I have a reservation."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you have a reservation?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, under the name ______. / No, we do not have a reservation."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "To say no, put «no» before the verb: No tenemos reserva (we do not have a reservation)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit ______?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Places"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit inside?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit on the terrace?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit by the window?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Shall I bring you the menu?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, the menu, please. Do you have a set menu of the day?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«La carta» is the list of dishes. «El menú del día» is a fixed price with a starter, a main and a dessert."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I order drinks and food"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What can I get you to drink?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, ______, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Drinks"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a sparkling water, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a glass of red wine, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a soft drink, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a coffee, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "With ice?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, with ice. / No, without ice, thank you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, with ice."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No, without ice, thank you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Nice and cold, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Room temperature, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Not yet. What do you recommend?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Not yet. One moment, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the house dish?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, we know."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What can I serve you?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a starter, ______. As a main, ______."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Dishes"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a starter, a soup."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a starter, a salad."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a main, the chicken."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a main, the fish."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "As a main, the meat."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is in this dish?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is in ______? Is it spicy?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Questions"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Does it come with anything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The meat ______, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How it is cooked"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The meat rare, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The meat medium, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Any allergies?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am allergic to ______. / I do not eat ______."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Allergies and diets"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I do not drink alcohol."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Gluten-free, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No allergies"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No, none. Thank you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Any changes?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring it to me without ______?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Changes"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring it without onion?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring it without the spice?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I swap the fries for salad?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Everything is delicious, thank you. / It is ______."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Everything is delicious, thank you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is really good!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is a bit cold."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is very salty."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is not very good."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you need anything else?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Could you bring us ______, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for something"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Could you bring us more bread, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Could you bring us another beer, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Could you bring me a napkin, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A fork is missing."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No, thanks. All good."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Shall I bring the dessert menu?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For dessert, ______. / Just a coffee."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Desserts"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For dessert, a flan."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For dessert, ice cream."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "An espresso, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The bill"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No, thank you. The bill, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it ______ pesos?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "100 is «cien»; from 101, «ciento…». Careful: quinientos (500), setecientos (700), novecientos (900)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How will you pay?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am paying ______."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Paying"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, ______ percent, please. / Keep the change."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Tip"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Thank you! Have a good night!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Thank you very much! Everything was delicious. See you later!"
+    }
+  ]
+}

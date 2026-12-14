@@ -110,12 +110,6 @@ export const lesson: LiveLesson = {
             ['inclinación (coloquial)', '[[estar por|orange]] + infinitivo', '**Estoy por llamar** a otra empresa. (I’m tempted to…)'],
             ['desenlace', '[[acabar|orange]] / terminar + gerundio · acabar / [[terminar por|orange]] + infinitivo', 'Ernesto **acabó reconociendo** el retraso. / **Terminó por reconocerlo**.'],
           ], note: 'Echarse a necesita un sujeto que actúa (una persona, un animal): no se dice «se echó a llover» (sino «se puso a llover» o «rompió a llover»). Y «estar por» con el sentido de «a punto de» es propio de muchas zonas de América: lo ves en la Ampliación.' },
-          { kind: 'decide', title: '¿Qué perífrasis uso? · Which one?', steps: [
-            { q: '¿Quieres decir cuánto tiempo lleva pasando algo (o sin pasar)?', yes: 'Usa **llevar** + tiempo + gerundio, o llevar + tiempo + sin + infinitivo: «Llevo un mes sin fumar».', no: 'next' },
-            { q: '¿El proceso avanza poco a poco?', yes: 'Usa **ir** + gerundio: «La obra va avanzando».', no: 'next' },
-            { q: '¿Viene de un punto del pasado, se repite hasta hoy y quizá te molesta?', yes: 'Usa **venir** + gerundio: «Lo vengo diciendo desde marzo».', no: 'next' },
-            { q: '¿Alguien hace algo por ahí, a ratos, y lo cuentas en tono coloquial?', yes: 'Usa **andar** + gerundio: «Anda diciendo que…».', no: 'Mira la fase: echarse a, volver a, estar a punto de, acabar + gerundio.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Al ver el tejado terminado, Marina ___ llorar de alegría.', options: ['se puso de', 'volvió de', 'rompió a'], answer: 2, why: 'Un inicio brusco e intenso: romper a + llorar (también «se echó a llorar»).', en: 'When she saw the finished roof, Marina burst into tears of joy.' },
             { prompt: 'El sábado ___ entrar agua por la misma grieta.', options: ['estuvo por', 'volvió a', 'acabó de'], answer: 1, why: 'Una repetición: volver a + infinitivo.', en: 'On Saturday water came in again through the same crack.' },

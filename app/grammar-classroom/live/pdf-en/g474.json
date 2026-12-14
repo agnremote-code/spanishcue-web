@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "la probabilidad retrospectiva",
+   "en": "retrospective probability"
+  },
+  {
+   "es": "el condicional compuesto",
+   "en": "conditional perfect"
+  },
+  {
+   "es": "la conjetura",
+   "en": "conjecture"
+  },
+  {
+   "es": "el punto de referencia",
+   "en": "point of reference"
+  },
+  {
+   "es": "irreal",
+   "en": "unreal"
+  },
+  {
+   "es": "el futuro del pasado",
+   "en": "future in the past"
+  },
+  {
+   "es": "la fecha límite",
+   "en": "deadline"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "con tacto",
+   "en": "tactfully"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "habría preferido que",
+   "en": "I would have preferred that"
+  },
+  {
+   "es": "el plazo",
+   "en": "deadline"
+  },
+  {
+   "es": "anoche",
+   "en": "last night"
+  },
+  {
+   "es": "irse",
+   "en": "to leave"
+  },
+  {
+   "es": "avisar",
+   "en": "to let know"
+  },
+  {
+   "es": "la comprensión",
+   "en": "understanding"
+  }
+ ],
+ "en": {
+  "Probabilidad retrospectiva y condicional compuesto": "Retrospective probability and the conditional perfect",
+  "Suponer qué había pasado antes, imaginar lo que no ocurrió, citar lo previsto y quejarte con tacto con «habría + participio».": "Guessing what had happened earlier, imagining what didn’t happen, quoting what was planned and complaining tactfully with “habría + participle”.",
+  "Pluscuamperfecto: un hecho anterior a otro hecho pasado.": "Pluperfect: an event earlier than another past event.",
+  "Condicional compuesto de conjetura: ‘probablemente ya se habían ido’.": "Conditional perfect of conjecture: ‘they had probably already left’.",
+  "Resultado irreal: no llegamos antes y no los vimos.": "Unreal result: we didn’t arrive earlier and didn’t see them.",
+  "La conjetura no cambia **de qué momento** hablas, solo **cuánto lo sabes**. El condicional compuesto mira a algo **anterior a otro momento pasado**: el punto de referencia («cuando llegamos», «a las once») está en el pasado.": "Conjecture doesn’t change **which moment** you’re talking about, only **how much you know** about it. The conditional perfect looks at something **earlier than another past moment**: the point of reference (“cuando llegamos”, “a las once”) is in the past.",
+  "Ojo con «habría» sin participio: «[[Habría|orange]] unas veinte personas» es el condicional simple de «haber» impersonal (= probablemente había), no un tiempo compuesto. Y los adverbios no mueven el tiempo: «**Seguramente** / **A lo mejor** ya se **habían** ido» dice lo mismo que «Ya se **habrían** ido».": "Watch out for “habría” without a participle: “Habría unas veinte personas” is the simple conditional of impersonal “haber” (= there were probably), not a compound tense. And adverbs don’t move the tense: “**Seguramente** / **A lo mejor** ya se **habían** ido” says the same as “Ya se **habrían** ido”.",
+  "La forma no basta: miras el **contexto**. ¿Hay un punto pasado y algo que no sabes? Conjetura. ¿Una condición que no se cumplió? Irreal. ¿Alguien anunció una fecha límite? Futuro del pasado. ¿Una queja suave? Cortesía. ¿Un «pero» detrás? Concesión.": "The form isn’t enough: you look at the **context**. Is there a past point and something you don’t know? Conjecture. A condition that wasn’t met? Unreal. Did someone announce a deadline? Future in the past. A gentle complaint? Politeness. A “pero” after it? Concession.",
+  "En el futuro del pasado no sabemos si se cumplió: «Dijo que para las seis **habría limpiado**» cuenta lo previsto. Lo que pasó después lo dice el contexto («…pero no pudo subir»).": "In the future in the past we don’t know whether it came true: “Dijo que para las seis **habría limpiado**” reports what was planned. What happened later is told by the context (“…pero no pudo subir”).",
+  "HUBIERA EN LA ORACIÓN PRINCIPAL": "HUBIERA IN THE MAIN CLAUSE",
+  "La alternancia **habría / hubiera** solo existe con valor **irreal** (y con la cortesía, que también imagina un pasado distinto). Las dos formas son correctas: no corrijas «hubiera» en esa posición. En la conjetura, el futuro del pasado y la concesión, solo **habría**.": "The alternation **habría / hubiera** only exists with **unreal** meaning (and with politeness, which also imagines a different past). Both forms are correct: don’t correct “hubiera” in that position. In conjecture, the future in the past and concession, only **habría**.",
+  "En la oración con «si», las dos formas del subjuntivo valen: «si **hubiera** / **hubiese** sabido». En la principal lo más frecuente es «habría» o «hubiera»; «hubiese» se oye menos ahí, así que en tus textos usa las dos primeras.": "In the clause with “si”, both subjunctive forms work: “si **hubiera** / **hubiese** sabido”. In the main clause the most common forms are “habría” or “hubiera”; “hubiese” is heard less there, so in your texts use the first two.",
+  "Reproche abierto: puede sonar duro con alguien a quien tratas de usted.": "Open reproach: it can sound harsh with someone you address as usted.",
+  "El condicional compuesto presenta la queja como un deseo no cumplido.": "The conditional perfect presents the complaint as an unfulfilled wish.",
+  "Añade comprensión: la queja casi desaparece.": "It adds understanding: the complaint almost disappears.",
+  "El hablante **concede** un hecho probable del pasado y lo deja sin fuerza con **pero**. No duda: argumenta.": "The speaker **concedes** a probable past fact and takes away its force with **pero**. They aren’t doubting: they’re arguing.",
+  "Con «habría preferido que…», el subjuntivo va en imperfecto o en pluscuamperfecto: «que nos **avisara**» o «que nos **hubiera avisado**». Nunca en presente: «*habría preferido que nos avise».": "With “habría preferido que…”, the subjunctive goes in the imperfect or pluperfect: “que nos **avisara**” or “que nos **hubiera avisado**”. Never in the present: “*habría preferido que nos avise”.",
+  "¿Qué pasó anoche?": "What happened last night?",
+  "Detrás del «si» condicional va subjuntivo, nunca condicional.": "After conditional “si” comes the subjunctive, never the conditional.",
+  "Para la conjetura solo sirve «habría». «Hubiera» sustituye a «habría» únicamente cuando el hecho es irreal.": "For conjecture only “habría” works. “Hubiera” replaces “habría” only when the event is unreal.",
+  "El punto de referencia es ahora: «ha salido» → «habrá salido». «Habría» necesita un momento pasado.": "The point of reference is now: “ha salido” → “habrá salido”. “Habría” needs a past moment.",
+  "La fecha límite ya pasó: el futuro compuesto pasa a condicional compuesto. «Habrá» solo se mantiene si el plazo sigue en el futuro («Me dijo que para el lunes habrá terminado», dicho hoy, jueves).": "The deadline has passed: the future perfect becomes the conditional perfect. “Habrá” only stays if the deadline is still in the future (“Me dijo que para el lunes habrá terminado”, said today, Thursday).",
+  "Con el condicional compuesto en la principal, el subjuntivo va en imperfecto o pluscuamperfecto.": "With the conditional perfect in the main clause, the subjunctive goes in the imperfect or pluperfect."
+ }
+}

@@ -64,12 +64,18 @@ import {
   availableLevels,
   familyLessonsForCategory,
   groupLessonsByLevel,
+  sortLessons,
+  defaultLibrarySort,
+  SURVIVAL_COLLECTION,
+  CHUNKS_COLLECTION,
 } from "./library-filters.mjs";
 
 type Category =
   "Gramática" | "Conversación" | "Escucha" | "Fonética" | "Vocabulario";
 export type CatalogItem = {
   grammarTopic?: string;
+  /** Public preview page of the class (/recursos/…): where a locked card leads a signed-out visitor. */
+  recursoHref?: string;
   news?:{addedAt:string;featured:boolean};
   familyId?: string;
   legacyLessonIds?: number[];
@@ -796,8 +802,14 @@ export default function Library({
   const [level, setLevel] = useState("Todos");
   // The home opens on the Gramática route (Ale, 2026-11-04); visitors can still switch to Conversación.
   const [category, setCategory] = useState<"Todas" | Category>("Gramática");
-  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic">("all");
+  const [conversationMode, setConversationMode] = useState<"all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival" | "chunks">("all");
   const [grammarTopic, setGrammarTopic] = useState("all");
+  // Sort chosen by the teacher; null = the section's default (Gramática by level, Conversación newest first).
+  // Kept per section: switching section falls back to that section's default.
+  const sortSection = `${category}:${conversationMode}`;
+  const [sortState, setSortState] = useState<{ section: string; value: "recent" | "oldest" | "level" } | null>(null);
+  const sortChoice = sortState?.section === sortSection ? sortState.value : null;
+  const setSortChoice = (value: "recent" | "oldest" | "level") => setSortState({ section: sortSection, value });
   const [query, setQuery] = useState("");
   const [catalogSearchActive, setCatalogSearchActive] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -827,9 +839,11 @@ export default function Library({
     selectedLevel?.focus();
   }, [level]);
   const conversationFamilyLabel = (
-    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic",
+    mode: "all" | "worlds" | "play" | "boards" | "countries" | "worlds3d" | "countries3d" | "classic" | "survival" | "chunks",
   ) => {
     if (mode === "all") return locale === "es" ? "TODAS" : "ALL";
+    if (mode === "survival") return locale === "es" ? "CLÁSICAS · SUPERVIVENCIA" : "CLASSICS · SURVIVAL";
+    if (mode === "chunks") return "LEARN WITH CHUNKS";
     if (mode === "worlds3d") return locale === "es" ? "MUNDOS 3D" : "3D WORLDS";
     if (mode === "countries3d") return locale === "es" ? "MUNDOS 3D · PAÍSES" : "3D WORLDS · COUNTRIES";
     if (mode === "classic") return locale === "es" ? "CLÁSICAS" : "CLASSICS";
@@ -859,8 +873,10 @@ export default function Library({
   const lessonPath = (lesson: Lesson, selectedLevel = level) =>
     phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) ||
     (lesson.special ? "/choose-conversation" : `/clase/${lesson.id}`);
+  // A signed-out visitor (and Google) goes to the class's public preview page, which shows the class and the
+  // paywall; signed-in teachers without access go straight to /acceso (SEO audit 2026-12-02).
   const lockedPath = (lesson: Lesson, selectedLevel = level) =>
-    `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
+    !signedIn && lesson.recursoHref ? lesson.recursoHref : `/acceso?returnTo=${encodeURIComponent(lessonPath(lesson, selectedLevel))}`;
   const lessonHref = (lesson: Lesson, selectedLevel = level) =>
     canOpen(lesson)
       ? phoneticsFamilyHref(lesson, selectedLevel) || conversationLessonHref(lesson, selectedLevel) || phoneticsHref(lesson.id) || (lesson.category === "Gramática" ? `/clase/${lesson.id}` : lesson.id === 38 ? "/clase/38" : null) || (lesson.special ? "/choose-conversation" : null)
@@ -908,6 +924,8 @@ export default function Library({
   const collectionBadgeFor = (lesson: Lesson) => {
     if (lesson.category === "Conversación") {
       if (lesson.countryCollection) return locale === "es" ? "PAÍSES" : "COUNTRIES";
+      if (lesson.collection === SURVIVAL_COLLECTION) return locale === "es" ? "SUPERVIVENCIA" : "SURVIVAL";
+      if (lesson.collection === CHUNKS_COLLECTION) return "CHUNKS";
       if (lesson.conversationMode === "play") return locale === "es" ? "MODO PLAY" : "PLAY MODE";
       if (lesson.conversationMode === "boards") return locale === "es" ? "TABLEROS" : "BOARDS";
       return locale === "es" ? "UNIVERSOS" : "WORLDS";
@@ -917,16 +935,17 @@ export default function Library({
     }
     return categoryLabel(lesson.category).toUpperCase();
   };
+  const sortOrder = sortChoice ?? defaultLibrarySort(category);
   const filtered = useMemo(
     () => {
       const source = view === "Biblioteca" ? familyLessonSource : lessons;
       const items=filterLessons(source, { level, category: view === "Biblioteca" ? filterCategory : category, query: catalogQuery }) as Lesson[];
       if (view !== "Biblioteca") return items;
-      if (category === "Todas") return items.filter((lesson) => !lesson.countryCollection);
-      if (conversationMode === "countries3d") return [...items].sort((a, b) => (a.countrySequence ?? Number.MAX_SAFE_INTEGER) - (b.countrySequence ?? Number.MAX_SAFE_INTEGER));
-      return items;
+      if (category === "Todas") return sortLessons(items.filter((lesson) => !lesson.countryCollection), sortOrder) as Lesson[];
+      if (conversationMode === "countries3d" && sortChoice === null) return [...items].sort((a, b) => (a.countrySequence ?? Number.MAX_SAFE_INTEGER) - (b.countrySequence ?? Number.MAX_SAFE_INTEGER));
+      return sortLessons(items, sortOrder) as Lesson[];
     },
-    [level, category, conversationMode, filterCategory, catalogQuery, familyLessonSource, lessons, view],
+    [level, category, conversationMode, filterCategory, catalogQuery, familyLessonSource, lessons, view, sortOrder, sortChoice],
   );
   const visibleLessons =
     view === "Favoritas"
@@ -1741,7 +1760,7 @@ export default function Library({
               aria-pressed={category === "Gramática"}
             >
               <span className="route-mascot">
-                <img src="/autoestudio/mascot/writing.webp" alt="" loading="lazy" decoding="async" />
+                <img src="/autoestudio/mascot/writing-sm.webp" alt="" width="111" height="320" loading="lazy" decoding="async" />
               </span>
               <div>
                 <small>{t("common.route", { number: "01" })}</small>
@@ -1756,7 +1775,7 @@ export default function Library({
               aria-pressed={category === "Conversación"}
             >
               <span className="route-mascot">
-                <img src="/brand/mascot/walking.webp" alt="" loading="lazy" decoding="async" />
+                <img src="/brand/mascot/walking-sm.webp" alt="" width="213" height="320" loading="lazy" decoding="async" />
               </span>
               <div>
                 <small>{t("common.route", { number: "02" })}</small>
@@ -1781,7 +1800,7 @@ export default function Library({
               const cover = value === "worlds3d"
                 ? (noche ? { ...noche, image: "/noche-abierta/preview.webp" } : items[0])
                 : { id: -2, title: locale === "es" ? "Clásicas" : "Classics", image: "/conversation-classics/ruta-clasicas.webp" };
-              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d");
+              const active = conversationMode === value || (value === "worlds3d" && conversationMode === "countries3d") || (value === "classic" && (conversationMode === "survival" || conversationMode === "chunks"));
               return (
                 <button
                   key={value}
@@ -1836,6 +1855,58 @@ export default function Library({
                 }}>{open
                   ? (locale === "es" ? "← Volver a todos los mundos 3D" : "← Back to all 3D worlds")
                   : (locale === "es" ? `Ver los ${countries.length} países →` : `See the ${countries.length} countries →`)}</button>
+              </div>
+            </section>
+          );
+        })()}
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "survival" || conversationMode === "chunks") && !catalogSearchActive && (() => {
+          const survival = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "survival" }) as Lesson[];
+          if (!survival.length || conversationMode === "chunks") return null;
+          const open = conversationMode === "survival";
+          return (
+            <section className={`countries3d-shelf survival-shelf${open ? " is-open" : ""}`} aria-labelledby="survival-title">
+              <img src={survival[0].image} alt="" loading="lazy" decoding="async" width="1200" height="800" />
+              <div>
+                <small>{locale === "es" ? "CLÁSICAS · SERIE" : "CLASSICS · SERIES"}</small>
+                <h3 id="survival-title">{locale === "es" ? "Supervivencia · Intensivo" : "Survival · Intensive"}</h3>
+                <p>{locale === "es"
+                  ? `Para viajeros y principiantes que quieren hablar ya: una misión real por clase (presentarte, comer fuera…), frases de la vida real, el alumno arma todo con sus propios datos y termina con un desafío. ${survival.length} ${survival.length === 1 ? "clase" : "clases"}, con PDF.`
+                  : `For travellers and beginners who want to speak now: one real mission per class (introduce yourself, eat out…), real-life phrases, students build everything with their own details and finish with a challenge. ${survival.length} ${survival.length === 1 ? "class" : "classes"}, with PDF.`}</p>
+                <ul aria-hidden="true">{survival.map((lesson) => <li key={lesson.id}><img src={lesson.image} alt="" loading="lazy" decoding="async" /></li>)}</ul>
+                <button type="button" aria-pressed={open} onClick={() => {
+                  trackMarketingEvent("filter_used", { filter: "conversation_mode", value: open ? "classic" : "survival" });
+                  setConversationMode(open ? "classic" : "survival");
+                  setLevel("Todos");
+                  scrollToResults();
+                }}>{open
+                  ? (locale === "es" ? "← Volver a todas las clásicas" : "← Back to all classics")
+                  : (locale === "es" ? `Ver la serie (${survival.length}) →` : `See the series (${survival.length}) →`)}</button>
+              </div>
+            </section>
+          );
+        })()}
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "classic" || conversationMode === "chunks") && !catalogSearchActive && (() => {
+          const series = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "chunks" }) as Lesson[];
+          if (!series.length) return null;
+          const open = conversationMode === "chunks";
+          return (
+            <section className={`countries3d-shelf survival-shelf chunks-shelf${open ? " is-open" : ""}`} aria-labelledby="chunks-title">
+              <img src={series[0].image} alt="" loading="lazy" decoding="async" width="1200" height="800" />
+              <div>
+                <small>{locale === "es" ? "CLÁSICAS · SERIE NUEVA" : "CLASSICS · NEW SERIES"}</small>
+                <h3 id="chunks-title">Learn with Chunks</h3>
+                <p>{locale === "es"
+                  ? `Español en bloques, como lo aprende el cerebro (método léxico): un chunk grande por pantalla, lo escuchas con audio nativo, lo repites y lo haces tuyo con tu propia palabra. Desde A0. Incluida en PRO. ${series.length} ${series.length === 1 ? "clase" : "clases"}, con PDF.`
+                  : `Spanish in blocks, the way the brain learns it (lexical approach): one big chunk per screen, hear it with native audio, repeat it and make it yours with your own word. From A0. Included in PRO. ${series.length} ${series.length === 1 ? "class" : "classes"}, with PDF.`}</p>
+                <ul aria-hidden="true">{series.map((lesson) => <li key={lesson.id}><img src={lesson.image} alt="" loading="lazy" decoding="async" /></li>)}</ul>
+                <button type="button" aria-pressed={open} onClick={() => {
+                  trackMarketingEvent("filter_used", { filter: "conversation_mode", value: open ? "classic" : "chunks" });
+                  setConversationMode(open ? "classic" : "chunks");
+                  setLevel("Todos");
+                  scrollToResults();
+                }}>{open
+                  ? (locale === "es" ? "← Volver a todas las clásicas" : "← Back to all classics")
+                  : (locale === "es" ? `Ver la serie (${series.length}) →` : `See the series (${series.length}) →`)}</button>
               </div>
             </section>
           );
@@ -1910,6 +1981,27 @@ export default function Library({
             <small>
               {lessons.length} {locale === "es" ? "clases totales" : "total lessons"}
             </small>
+            <div className="catalog-sort" role="group" aria-label={locale === "es" ? "Ordenar clases" : "Sort lessons"}>
+              <em>{locale === "es" ? "Ordenar:" : "Sort:"}</em>
+              {([
+                ["recent", locale === "es" ? "Más recientes" : "Newest"],
+                ["oldest", locale === "es" ? "Más antiguas" : "Oldest"],
+                ["level", locale === "es" ? "Por nivel" : "By level"],
+              ] as const).map(([value, label]) => (
+                <button
+                  key={value}
+                  type="button"
+                  data-sort={value}
+                  aria-pressed={sortOrder === value}
+                  onClick={() => {
+                    trackMarketingEvent("filter_used", { filter: "sort", value });
+                    setSortChoice(value);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
           </div>
         )}
         {view === "Plan" && plannedLessons.length > 0 && (
@@ -1938,7 +2030,7 @@ export default function Library({
             </div>
           </section>
         )}
-        {view === "Biblioteca" && category !== "Conversación" && level === "Todos" && !catalogSearchActive ? (
+        {view === "Biblioteca" && category !== "Conversación" && level === "Todos" && !catalogSearchActive && sortOrder === "level" ? (
           <section className="level-catalog-sections" aria-label={locale === "es" ? "Clases por nivel" : "Lessons by level"}>
             {pairedLessonGroups.map((group) => (
               <section className="level-catalog-section" key={group.key} aria-labelledby={`level-${group.key}-title`}>

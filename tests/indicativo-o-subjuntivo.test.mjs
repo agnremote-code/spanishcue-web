@@ -37,10 +37,18 @@ test('the engine produces the expected forms',()=>{
  assert.ok(answers.filter(a=>a===0).length>40&&answers.filter(a=>a===1).length>40,'right button is not always in the same place');
 });
 
-test('the hub is in the sitemap, the expression pages are noindex (lote N3), all edge-cached',()=>{
+test('the hub is in the sitemap, the expression pages are noindex (lote N3) except the 15 title-test pages, all edge-cached',()=>{
  const urls=new Set(m.sitemap().map(x=>x.url));
  assert.ok(urls.has('https://spanishcue.com/indicativo-o-subjuntivo'));
- for(const e of m.expresiones)assert.ok(!urls.has('https://spanishcue.com/indicativo-o-subjuntivo/'+e.slug),e.slug);
+ // Owner 2026-12-02: the 15 title-test expressions are back in the index until the 30/12 verdict.
+ for(const e of m.expresiones)assert.equal(urls.has('https://spanishcue.com/indicativo-o-subjuntivo/'+e.slug),m.MODO_TITLE_TEST.has(e.slug),e.slug);
  assert.ok(m.isEdgeCacheablePath('/indicativo-o-subjuntivo')&&m.isEdgeCacheablePath('/indicativo-o-subjuntivo/ojala'));
  assert.equal(m.mixedItems().length,12);
+});
+
+test('title test batch: 15 expressions get a doubt-shaped title and the answer first; the rest keep the old copy',()=>{
+ assert.equal(m.MODO_TITLE_TEST.size,15);
+ for(const slug of m.MODO_TITLE_TEST){const e=m.expresiones.find(x=>x.slug===slug);assert.ok(e,slug);const p=m.modoPage(e);
+  assert.match(p.title,/\?/,p.title);assert.match(p.description,e.mood==='depende'?/Depende\./:/\? Sí\./,p.description);}
+ const control=m.expresiones.find(x=>!m.MODO_TITLE_TEST.has(x.slug));assert.doesNotMatch(m.modoPage(control).title,/\?.*Regla y ejemplos|lleva .*\? Regla/);
 });

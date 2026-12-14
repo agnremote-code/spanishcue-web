@@ -94,12 +94,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Leer una cláusula: el método · How to read a clause', mascot: '/brand/mascot/standing.webp', coach: 'Verbo, sujeto, condiciones, plazos, remisiones. Verb, subject, conditions, deadlines, references.', blocks: [
-          { kind: 'decide', title: 'Cinco preguntas en orden · Five questions, in order', steps: [
-            { q: '¿Has encontrado el verbo principal (a menudo en futuro, en pasiva o con «se»: serán tenidos, se notificará, deberá)?', yes: 'next', no: 'Salta los incisos entre comas y las relativas: el verbo principal suele llegar tarde y no está dentro de un «que».' },
-            { q: '¿Sabes quién es el sujeto o a quién afecta la norma (los solicitantes que…, quien…, el arrendatario)?', yes: 'next', no: 'Busca el sujeto, a veces pospuesto: «Serán sancionados los titulares que…».' },
-            { q: '¿Has separado las condiciones y las excepciones (si, cuando, siempre que, salvo que, en su caso)?', yes: 'next', no: 'Subráyalas: son las que cambian a quién se aplica la norma.' },
-            { q: '¿Has marcado plazos, remisiones y reservas (diez días hábiles, a contar desde, a tenor del art., sin perjuicio de)?', yes: 'Ya puedes reescribir: condición → consecuencia → plazo → reservas.', no: 'Márcalos: en lenguaje claro no pueden desaparecer.' },
-          ] },
           { kind: 'concept', tone: 'teal', label: 'REESCRIBIR SIN CAMBIAR EL SENTIDO', question: '¿Qué puedo cambiar y qué no?', en: 'You may change word order, grammatical person (usted, nosotros), voice, empty formulas and nominal style. You may not change the modality (deberá = must, podrá = may), the deadline and how it is counted, the conditions and exceptions, or legal terms of art: «desistir» (withdraw the application) is not «renunciar» (give up the right).', formula: ['SE PUEDE CAMBIAR: orden, persona, voz, fórmulas vacías, estilo nominal', 'NO SE PUEDE CAMBIAR: deberá / podrá, plazos y su cómputo, condiciones, excepciones, términos jurídicos'],
             meaning: 'Escribir claro **no es escribir vago**. En derecho administrativo, **desistir** de una solicitud y **renunciar** a un derecho son figuras distintas: quien desiste retira su petición; quien renuncia abandona el derecho. «Diez días hábiles» no son «diez días». Y «podrá» no es «deberá».',
             examples: [

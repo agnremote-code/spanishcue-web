@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {
+   "es": "primero",
+   "en": "first"
+  },
+  {
+   "es": "luego",
+   "en": "then"
+  },
+  {
+   "es": "después",
+   "en": "afterwards"
+  },
+  {
+   "es": "entonces",
+   "en": "then, so"
+  },
+  {
+   "es": "por último",
+   "en": "finally, lastly"
+  },
+  {
+   "es": "al final",
+   "en": "in the end"
+  },
+  {
+   "es": "porque",
+   "en": "because"
+  },
+  {
+   "es": "como",
+   "en": "since, as"
+  },
+  {
+   "es": "por eso",
+   "en": "that’s why"
+  },
+  {
+   "es": "así que",
+   "en": "so"
+  },
+  {
+   "es": "es decir",
+   "en": "that is"
+  },
+  {
+   "es": "o sea",
+   "en": "I mean"
+  },
+  {
+   "es": "la mudanza",
+   "en": "move (house)"
+  },
+  {
+   "es": "el ascensor",
+   "en": "lift, elevator"
+  },
+  {
+   "es": "subir a pie",
+   "en": "to walk up"
+  },
+  {
+   "es": "la furgoneta",
+   "en": "van"
+  }
+ ],
+ "en": {
+  "Conectores de secuencia y explicación": "Connectors of sequence and explanation",
+  "Contar en orden lo que pasó y explicar por qué: «Primero llegó la furgoneta; como no había ascensor, subimos a pie».": "Telling in order what happened and explaining why: “Primero llegó la furgoneta; como no había ascensor, subimos a pie”.",
+  "Estas palabras **ordenan** las acciones de una historia, de un plan o de unas instrucciones. Normalmente van al principio de la frase y después va un verbo conjugado: «Luego **llegó** mi hermano».": "These words put the actions of a story, a plan or instructions in order. They normally go at the beginning of the sentence, followed by a conjugated verb: “Luego llegó mi hermano”.",
+  "**Luego** y **después** significan lo mismo aquí (then, after that): puedes alternarlos para no repetir.": "Luego and después mean the same here (then, after that): you can alternate them to avoid repetition.",
+  "POR ÚLTIMO · el último paso": "Por último · the last step",
+  "El último elemento de una lista: instrucciones, un plan, varias acciones en orden.": "The last item in a list: instructions, a plan, several actions in order.",
+  "AL FINAL · el resultado": "Al final · the result",
+  "Cómo terminó la historia, muchas veces después de problemas o de un cambio de plan.": "How the story ended, often after problems or a change of plan.",
+  "CAUSA · PORQUE Y COMO": "Cause · porque and como",
+  "Ya conoces **porque** (clase 026): presenta la razón y normalmente va **después** de la consecuencia. **Como** también presenta la razón, pero va **al principio** de la frase; después de la causa va una coma y la consecuencia.": "You already know porque (class 026): it introduces the reason and normally goes after the consequence. Como also introduces the reason, but it goes at the beginning of the sentence; after the cause comes a comma and the consequence.",
+  "«Como» tiene otros usos: «como siempre» (as always), «yo como pasta» (I eat). Es causa cuando va al principio y presenta la razón de lo que viene después.": "“Como” has other uses: “como siempre” (as always), “yo como pasta” (I eat). It expresses cause when it comes first and gives the reason for what follows.",
+  "CONSECUENCIA · POR ESO, ASÍ QUE": "Consequence · por eso, así que",
+  "Aquí el orden es al revés: primero dices **la causa** y después **el resultado**. «Por eso» puede empezar también una frase nueva: «Me duele la espalda. **Por eso** tomo café». «Así que» es muy frecuente en la conversación.": "Here the order is the other way round: first you say the cause and then the result. “Por eso” can also start a new sentence: “Me duele la espalda. Por eso tomo café”. “Así que” is very common in conversation.",
+  "Las cuatro frases cuentan lo mismo. Cambia el orden de las ideas: la causa primero (como, por eso, así que) o la consecuencia primero (porque).": "The four sentences tell the same thing. The order of ideas changes: cause first (como, por eso, así que) or consequence first (porque).",
+  "EXPLICACIÓN · ES DECIR, O SEA": "Explanation · es decir, o sea",
+  "Con «es decir» y «o sea» repites una idea **con otras palabras** para aclararla o dar un dato concreto. «O sea» es más **coloquial**: es muy frecuente al hablar. «Es decir» sirve al hablar y al escribir.": "With “es decir” and “o sea” you repeat an idea in other words to make it clearer or give a specific detail. “O sea” is more colloquial: it’s very common in speech. “Es decir” works in speech and in writing.",
+  "En una historia: en ese momento, a continuación.": "In a story: at that moment, next.",
+  "En una conversación: sacas una conclusión de lo que dice la otra persona.": "In a conversation: you draw a conclusion from what the other person says.",
+  "¿Qué tal la mudanza?": "How did the move go?",
+  "«Como» causal va al principio. Después de la consecuencia, usa «porque». (Causal como comes first.)": "Causal “como” comes first. After the consequence, use “porque”."
+ }
+}

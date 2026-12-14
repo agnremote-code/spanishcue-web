@@ -21,8 +21,8 @@ test('retired USA A1 landing redirects anonymous and forged-access requests to t
   assert.equal(location.searchParams.get('level'),'A2');
  }
 });
-test('free atlas and public resource family pages remain public',{skip:!origin},async()=>{
- for(const path of ['/estados-unidos-a2-b1?level=A2','/estados-unidos-a2-b1?level=B1','/mexico','/resources','/resources/spanish-conversation-activity-a2-red-flag-o-no-a2?level=B2','/resources/spanish-conversation-activity-b2-red-flag-o-no-b2']){
+test('public resource family pages remain public (the USA and México worlds are PRO since 2026-12-03)',{skip:!origin},async()=>{
+ for(const path of ['/resources','/resources/spanish-conversation-activity-a2-red-flag-o-no-a2?level=B2','/resources/spanish-conversation-activity-b2-red-flag-o-no-b2']){
   const r=await fetch(origin+path);assert.equal(r.status,200,path);
   const html=await r.text();
   if(path.includes('red-flag')){

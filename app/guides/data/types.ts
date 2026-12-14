@@ -2,6 +2,11 @@ export type GuideSection = {
   heading: string;
   paragraphs?: string[];
   bullets?: string[];
+  table?: {
+    caption: string;
+    columns: string[];
+    rows: { label: string; source: string; cells: string[] }[];
+  };
 };
 
 export type GuidePillar = "teach-spanish" | "tutor-business";
@@ -33,6 +38,10 @@ export type GuideOfficialSource = {
 };
 
 export type TeachingGuide = {
+  /** Formula 60 d step 5: a two-line answer shown above the body with an «On this page» index. */
+  shortAnswer?: string;
+  /** Show the tutor-side line (yearly plan price from app/site-facts.ts) under the short answer. */
+  tutorNote?: boolean;
   slug: string;
   title: string;
   description: string;

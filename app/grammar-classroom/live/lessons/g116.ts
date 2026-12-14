@@ -92,18 +92,11 @@ export const lesson: LiveLesson = {
             ['la crítica de la directora', 'la critican', 'la crítica [[a la directora|violet]] · las críticas [[contra la directora|violet]]'],
             ['el libro de Cortázar', 'tema', 'el libro [[sobre Cortázar|violet]]'],
           ], note: 'Combinar dos relaciones también es posible: «el retrato **de Marta realizado por Laura**» (Marta aparece; Laura es la autora).' },
+          { kind: 'tip', icon: '⚖', title: 'Precisión no es longitud · Precise is not the same as long', text: 'No añadas palabras por formalidad. Añádelas **solo donde el lector no puede recuperar la relación** con seguridad. Un texto preciso puede seguir siendo breve.', en: 'Don’t add words just to sound formal. Add them only where the reader cannot safely recover the relationship. A precise text can still be short.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Laura fotografió a Marta. ¿Qué pie de foto identifica a la autora y a la persona retratada?', options: ['Retrato de Marta realizado por Laura.', 'Retrato de Laura.', 'Retrato realizado por Marta.'], answer: 0, why: 'Marta es la persona representada; «realizado por» marca a la autora.', en: 'Laura photographed Marta. Which caption identifies both the photographer and the person portrayed?' },
             { prompt: 'La directora recibió muchas críticas. ¿Qué titular no es ambiguo?', options: ['Las críticas de la directora.', 'Las críticas a la directora.'], answer: 1, why: '«A la directora» marca que ella es quien recibe las críticas.', en: 'The director received a lot of criticism. Which headline is not ambiguous?' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Lee como lo haría alguien que no sabe nada.', blocks: [
-          { kind: 'decide', title: 'Antes de enviar tu texto, revisa cada grupo nominal', steps: [
-            { q: '¿Detrás de la elipsis hay más de un nombre posible del mismo género y número?', yes: '**Repite o especifica** el nombre: «revisen [[los informes|violet]] de las visitas».', no: 'next' },
-            { q: '¿El dato que añades se refiere a todo el grupo?', yes: 'Ponlo **entre comas**: «los voluntarios, [[que viven cerca|teal]], …».', no: 'next' },
-            { q: '¿Hay un «de» que podría significar autor, tema o dueño?', yes: '**Hazlo explícito**: «el retrato [[realizado por Laura|violet]]».', no: 'Tu grupo nominal es claro. Si el dato selecciona, déjalo **sin comas**: «los voluntarios [[que viven cerca|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '⚖', title: 'Precisión no es longitud · Precise is not the same as long', text: 'No añadas palabras por formalidad. Añádelas **solo donde el lector no puede recuperar la relación** con seguridad. Un texto preciso puede seguir siendo breve.', en: 'Don’t add words just to sound formal. Add them only where the reader cannot safely recover the relationship. A precise text can still be short.' },
         ] },
         { title: 'Género y plural: cuando la forma cambia el sentido', mascot: '/autoestudio/mascot/noting.webp', coach: 'Un artículo distinto puede ser otra palabra.', blocks: [
           { kind: 'lead', text: 'En la reunión de edición, Sofía corrige dos frases del boletín: «La orden del día» y «Dejaron dos paragua en la entrada». En el grupo nominal, el **artículo** y el **plural** también transmiten información: a veces el género distingue dos palabras distintas.', en: 'In the editing meeting, Sofía corrects two lines of the newsletter. Inside the noun phrase, the article and the plural ending carry meaning too: with some nouns, masculine and feminine are in fact two different words, and some compounds and loanwords have plurals that learners often get wrong.' },
@@ -263,7 +256,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases', blocks: [
           { kind: 'build', title: 'Ordena las palabras', items: [
             { tiles: ['Publicaremos', 'el', 'retrato', 'de', 'Marta', 'realizado', 'por', 'Laura'], accept: ['Publicaremos el retrato de Marta realizado por Laura'], en: 'We will publish the portrait of Marta taken by Laura.' },
-            { tiles: ['Los', 'voluntarios', 'que', 'trabajan', 'los', 'sábados', 'recibirán', 'una', 'copia'], accept: ['Los voluntarios que trabajan los sábados recibirán una copia'], en: 'Only the volunteers who work on Saturdays will get a copy.' },
             { tiles: ['Revisen', 'los', 'informes', 'de', 'las', 'visitas'], accept: ['Revisen los informes de las visitas'], en: 'Please review the visit reports.' },
             { tiles: ['Prefiero', 'los', 'productos', 'locales', 'a', 'los', 'importados'], accept: ['Prefiero los productos locales a los importados'], en: 'I prefer local products to imported ones.' },
           ] },

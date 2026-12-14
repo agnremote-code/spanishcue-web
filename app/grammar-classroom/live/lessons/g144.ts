@@ -102,17 +102,11 @@ export const lesson: LiveLesson = {
               { es: 'Si compartimos la información, [[trabajaremos|orange]] mejor.', en: 'If we share information, we’ll work better.' },
             ] },
           { kind: 'tip', icon: '⚠', title: 'Después de «si», presente', text: 'Después de **si** no va el futuro: «Si **salimos** temprano, llegaremos a tiempo», no «si saldremos».', en: 'Present after “si”, future in the result.' },
+          { kind: 'tip', icon: '🤔', title: 'Para reconocer: suposiciones de ahora', text: 'El futuro también sirve para **suponer** algo del presente: —¿Dónde está Marta? —No sé, **estará** en la entrada (= probablemente está). Hoy solo lo reconocemos.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Te prometo que ___ pronto.', options: ['volveré', 'volvía', 'haya vuelto'], answer: 0, why: 'Una promesa: futuro.' },
             { prompt: 'Si ___ cada día, hablarás mejor.', options: ['practicas', 'practicarás', 'practicaste'], answer: 0, why: 'Después de «si», presente: practicas.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Plan, predicción o promesa?', blocks: [
-          { kind: 'decide', title: 'Quieres hablar del futuro. Responde', steps: [
-            { q: '¿Es un plan ya decidido, con fecha (el sábado voy a…)?', yes: 'Lo más natural es **ir a + infinitivo**: «El sábado **voy a visitar** a mi madre». El futuro también es correcto, pero suena más formal.', no: 'next' },
-            { q: '¿Te comprometes a hacer algo?', yes: 'Es una **promesa**: «[[Enviaré|teal]] la dirección el viernes».', no: 'Es una **predicción** o una **consecuencia**: «Creo que [[lloverá|blue]]» · «Si practicas, [[mejorarás|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '🤔', title: 'Para reconocer: suposiciones de ahora', text: 'El futuro también sirve para **suponer** algo del presente: —¿Dónde está Marta? —No sé, **estará** en la entrada (= probablemente está). Hoy solo lo reconocemos.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Raíz irregular, terminación de siempre.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

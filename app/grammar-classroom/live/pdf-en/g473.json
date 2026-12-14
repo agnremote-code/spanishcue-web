@@ -1,0 +1,105 @@
+{
+ "vocab": [
+  {
+   "es": "la modalidad epistémica",
+   "en": "epistemic modality"
+  },
+  {
+   "es": "la evidencialidad",
+   "en": "evidentiality"
+  },
+  {
+   "es": "el grado de certeza",
+   "en": "degree of certainty"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "la inferencia",
+   "en": "inference"
+  },
+  {
+   "es": "deducir",
+   "en": "to deduce"
+  },
+  {
+   "es": "la pista",
+   "en": "clue"
+  },
+  {
+   "es": "se ve que",
+   "en": "apparently, it’s clear that"
+  },
+  {
+   "es": "por lo que veo",
+   "en": "from what I can see"
+  },
+  {
+   "es": "por lo visto",
+   "en": "apparently"
+  },
+  {
+   "es": "al parecer",
+   "en": "apparently"
+  },
+  {
+   "es": "según dicen",
+   "en": "so they say"
+  },
+  {
+   "es": "que yo sepa",
+   "en": "as far as I know"
+  },
+  {
+   "es": "parece mentira que",
+   "en": "it’s hard to believe that"
+  },
+  {
+   "es": "el condicional de rumor",
+   "en": "reporting conditional"
+  },
+  {
+   "es": "atribuir",
+   "en": "to attribute"
+  },
+  {
+   "es": "no confirmado",
+   "en": "unconfirmed"
+  },
+  {
+   "es": "la prensa local",
+   "en": "local press"
+  }
+ ],
+ "en": {
+  "Modalidad epistémica: evidencialidad y grados de certeza": "Epistemic modality: evidentiality and degrees of certainty",
+  "Graduar la certeza y señalar la fuente de lo que dices: lo sé, lo deduzco o me lo han contado, en la conversación y en la prensa.": "Grading certainty and signalling the source of what you say: I know it, I deduce it or I’ve been told, in conversation and in the press.",
+  "Gabriel lo ha visto con sus ojos: afirma sin marcas.": "Gabriel has seen it with his own eyes: he asserts without markers.",
+  "Saca una conclusión a partir de una pista que tiene delante.": "He draws a conclusion from a clue in front of him.",
+  "Transmite lo que dice otra persona, sin hacerse responsable.": "He passes on what someone else says, without taking responsibility.",
+  "La escala es orientativa: la entonación y el contexto también gradúan. Recuerda de B1 que **quizás / tal vez / posiblemente / probablemente** admiten los dos modos cuando van **delante** del verbo (el subjuntivo suele sonar más dudoso) y solo indicativo cuando van detrás: «Llama hoy, tal vez».": "The scale is a guide: intonation and context also grade. Remember from B1 that **quizás / tal vez / posiblemente / probablemente** allow both moods when they go **before** the verb (the subjunctive usually sounds more doubtful) and only the indicative when they go after: “Llama hoy, tal vez”.",
+  "FUENTE PROPIA: LA INFERENCIA": "OWN SOURCE: INFERENCE",
+  "Estas formas dicen **de dónde sale** tu conclusión: de una pista que tienes delante. Con **se ve que** y **por lo que veo** la pista es visible; con **tener que** la prueba es tan clara que casi no dudas.": "These forms say **where** your conclusion **comes from**: a clue you have in front of you. With **se ve que** and **por lo que veo** the clue is visible; with **tener que** the evidence is so clear you hardly doubt it.",
+  "La prueba no deja alternativa razonable.": "The evidence leaves no reasonable alternative.",
+  "Conclusión sólida, pero abierta a otra explicación.": "A solid conclusion, but open to another explanation.",
+  "Presenta la conclusión como evidente por lo que se ve.": "It presents the conclusion as evident from what can be seen.",
+  "FUENTE AJENA: LO REPORTADO": "SOMEONE ELSE’S SOURCE: REPORTED INFORMATION",
+  "El hablante **transmite** una información y deja claro que **no responde de ella**. Todos estos marcadores van con **indicativo**: el modo no cambia, cambia la fuente.": "The speaker **passes on** information and makes it clear they **aren’t vouching for it**. All these markers take the **indicative**: the mood doesn’t change, the source does.",
+  "**Que yo sepa** (‘as far as I know’) lleva siempre subjuntivo y limita tu propio conocimiento: «que sepamos», «que yo recuerde» funcionan igual.": "**Que yo sepa** (‘as far as I know’) always takes the subjunctive and limits your own knowledge: “que sepamos”, “que yo recuerde” work the same way.",
+  "«Parece mentira que» no informa de dónde sale el dato: lo da por cierto y lo **valora**, como «es increíble que». Por eso va con subjuntivo.": "“Parece mentira que” doesn’t say where the fact comes from: it takes it as true and **assesses** it, like “es increíble que”. That’s why it takes the subjunctive.",
+  "El periodista ni afirma ni supone: **atribuye** el dato a otra fuente y avisa de que **no está confirmado**. Casi siempre aparece con la fuente: «según fuentes de…», «según la prensa local».": "The journalist neither asserts nor guesses: they **attribute** the fact to another source and warn that it **isn’t confirmed**. It almost always appears with the source: “según fuentes de…”, “según la prensa local”.",
+  "Información de otros, no confirmada.": "Information from others, unconfirmed.",
+  "El propio hablante calcula: ‘probablemente eran’.": "The speaker is estimating: ‘they were probably’.",
+  "Una situación irreal.": "An unreal situation.",
+  "¿Qué tenemos del Olimpia?": "What do we have on the Olimpia?",
+  "«Lo más probable es que» pide subjuntivo, aunque la probabilidad sea alta. Compara: «Seguramente lo vende» (adverbio + indicativo).": "“Lo más probable es que” requires the subjunctive, even when the probability is high. Compare: “Seguramente lo vende” (adverb + indicative).",
+  "«A lo mejor» va con indicativo en la norma general.": "“A lo mejor” takes the indicative by the general standard.",
+  "La fórmula es fija y lleva subjuntivo: «que yo sepa», «que sepamos».": "The formula is fixed and takes the subjunctive: “que yo sepa”, “que sepamos”.",
+  "«Parece mentira que» valora un hecho y pide subjuntivo; solo «parece que», sin negación ni valoración, va con indicativo.": "“Parece mentira que” assesses a fact and requires the subjunctive; only “parece que”, without negation or assessment, takes the indicative.",
+  "«Se ve que» presenta una conclusión evidente y va con indicativo.": "“Se ve que” presents an obvious conclusion and takes the indicative.",
+  "«Deber» nunca lleva «que» delante del infinitivo: «debe de haber» o, también aceptado, «debe haber».": "“Deber” never takes “que” before the infinitive: “debe de haber” or, also accepted, “debe haber”.",
+  "No es un error de forma, sino de postura: si el dato está comprobado, el condicional de rumor crea una duda que no existe.": "It isn’t a mistake of form, but of stance: if the fact is confirmed, the reporting conditional creates a doubt that doesn’t exist."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "hacia",
+   "en": "towards"
+  },
+  {
+   "es": "hasta",
+   "en": "as far as, until"
+  },
+  {
+   "es": "desde",
+   "en": "from"
+  },
+  {
+   "es": "por",
+   "en": "through, along, around"
+  },
+  {
+   "es": "enfrente de",
+   "en": "opposite"
+  },
+  {
+   "es": "delante de",
+   "en": "in front of"
+  },
+  {
+   "es": "detrás de",
+   "en": "behind"
+  },
+  {
+   "es": "encima de",
+   "en": "on top of"
+  },
+  {
+   "es": "debajo de",
+   "en": "under"
+  },
+  {
+   "es": "al lado de",
+   "en": "next to"
+  },
+  {
+   "es": "entre",
+   "en": "between"
+  },
+  {
+   "es": "la ruta",
+   "en": "route"
+  },
+  {
+   "es": "el lago",
+   "en": "lake"
+  },
+  {
+   "es": "el puente",
+   "en": "bridge"
+  },
+  {
+   "es": "el pueblo",
+   "en": "village"
+  },
+  {
+   "es": "a pie",
+   "en": "on foot"
+  }
+ ],
+ "en": {
+  "Preposiciones de movimiento y ubicación": "Prepositions of movement and location",
+  "Explicar una ruta (desde dónde, hacia dónde, por dónde, hasta dónde) y decir con precisión dónde está cada cosa.": "Explaining a route (from where, towards where, which way, as far as where) and saying exactly where each thing is.",
+  "HACIA · la dirección": "Hacia · the direction",
+  "Movimiento: la dirección del camino.": "Movement: the direction of the way.",
+  "POR · el camino": "Por · the way",
+  "Movimiento: el lugar que atraviesas.": "Movement: the place you go through.",
+  "ENFRENTE DE · el lugar": "Enfrente de · the place",
+  "Sin movimiento: dónde está algo.": "No movement: where something is.",
+  "DESTINO · A · HACIA · HASTA": "Destination · a · hacia · hasta",
+  "Ya conoces **a** para el destino (clase 027): «Llegamos **a** San Miguel». **Hacia** solo dice la dirección: no dice si llegas. **Hasta** marca el final del recorrido: vas a ese punto y allí paras.": "You already know a for the destination (class 027): “Llegamos a San Miguel”. Hacia only gives the direction: it doesn’t say whether you arrive. Hasta marks the end of the route: you go to that point and stop there.",
+  "ORIGEN Y CAMINO · DE · DESDE · POR": "Origin and way · de · desde · por",
+  "**De** y **desde** marcan el punto de salida; **desde** insiste en el punto de inicio y va muy bien con **hasta**. **Por** dice el camino: el lugar que atraviesas o recorres (through, along, via).": "De and desde mark the starting point; desde stresses the starting point and goes very well with hasta. Por says the way: the place you go through or along (through, along, via).",
+  "Las dos parejas son normales: **de… a** (del pueblo al lago) y **desde… hasta** (desde la estación hasta el lago). Recuerda: de + el = **del**, a + el = **al** (clase 028).": "Both pairs are normal: de… a (del pueblo al lago) and desde… hasta (desde la estación hasta el lago). Remember: de + el = del, a + el = al (class 028).",
+  "UBICACIÓN · ESTAR + LUGAR": "Location · estar + place",
+  "Con **en** dices el lugar general (in, on, at). Para ser más preciso, usas una expresión de lugar. Casi todas terminan en **de**: delante **de**, detrás **de**, encima **de**. **Entre** va solo: entre A y B.": "With en you give the general place (in, on, at). To be more precise, you use an expression of place. Almost all of them end in de: delante de, detrás de, encima de. Entre goes alone: entre A y B.",
+  "Con el artículo «el»: detrás **del** bar, al lado **del** puente (de + el = del).": "With the article “el”: detrás del bar, al lado del puente (de + el = del).",
+  "A · el destino": "A · the destination",
+  "El lago es el destino: queremos llegar allí.": "The lake is the destination: we want to get there.",
+  "Vamos en esa dirección. No dice si llegamos.": "We’re going in that direction. It doesn’t say whether we arrive.",
+  "HASTA · el final": "Hasta · the end",
+  "El lago es el final: no vamos más lejos.": "The lake is the end: we don’t go any further.",
+  "La ruta del lago": "The lake route",
+  "**Por** también puede decir «cerca de, en esa zona»: «La camioneta está por aquí» (it’s somewhere around here). Y **desde… hasta** sirve también para el tiempo: «desde las nueve hasta las cinco».": "Por can also mean “near, in that area”: “La camioneta está por aquí” (it’s somewhere around here). And desde… hasta also works for time: “desde las nueve hasta las cinco”.",
+  "El lugar que atraviesas lleva **por** (through). «Para» no dice el camino.": "The place you go through takes por (through). “Para” doesn’t give the way.",
+  "Las expresiones de lugar necesitan **de** delante del lugar: detrás de, delante de, encima de.": "Expressions of place need de before the place: detrás de, delante de, encima de.",
+  "Estar + lugar, sin movimiento: **en**. «A» es para el destino.": "Estar + place, no movement: en. “A” is for the destination.",
+  "Transporte con **en**: en bicicleta, en tren. La excepción es «a pie».": "Transport with en: en bicicleta, en tren. The exception is “a pie”."
+ }
+}

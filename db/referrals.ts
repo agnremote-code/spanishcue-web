@@ -1,6 +1,8 @@
-// «Invitá a un colega»: a referred teacher who pays their first month gets the
-// second month free, and the referrer gets their next month free. Rewards are
-// queued here and applied to Paddle monthly subscriptions one at a time.
+// «Trae a un colega» (Ale, 2026-12-08): a referred teacher pays half of the first month and the
+// colleague who invited them earns 30 % of that first payment in cash, paid by PayPal after 30 days
+// (referral_commissions, drizzle/0023). Free-month rewards queued under the previous terms
+// («segundo mes gratis», 2026-10-31 to 2026-12-08) are still applied; no new ones are created.
+import { REFERRAL_COMMISSION_HOLD_DAYS, REFERRAL_COMMISSION_PERCENT } from "../app/promo-config";
 
 const now = () => Math.floor(Date.now() / 1000);
 const ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
@@ -22,6 +24,14 @@ export async function referralCodeForUser(db: D1Database, userId: string) {
   throw new Error("referral_code_unavailable");
 }
 
+/** The account that owns a referral code, or null (never throws: a referral problem must not block a checkout). */
+export async function referralCodeOwner(db: D1Database, code: string) {
+  try {
+    const row = await db.prepare("SELECT user_id AS userId FROM referral_codes WHERE code = ?").bind(code).first<{ userId: string }>();
+    return row?.userId ?? null;
+  } catch { return null; }
+}
+
 /** Links a paying account to the code it checked out with. Self-referrals and
  * second referrals of the same account are ignored. Returns the referrer. */
 export async function registerReferral(db: D1Database, code: string, referredUserId: string, subscriptionId: string) {
@@ -34,7 +44,13 @@ export async function registerReferral(db: D1Database, code: string, referredUse
   return owner.userId;
 }
 
-/** Once the referred account has a settled full-price payment, both sides get one free month. */
+/** The commission of a first payment: 30 % of what the referred teacher really paid, in cents. */
+export function referralCommissionCents(paymentCents: number) {
+  return Math.round(paymentCents * REFERRAL_COMMISSION_PERCENT / 100);
+}
+
+/** On the referred account's first settled Paddle payment (not a US$1 day pass), records the colleague's
+ * cash commission once: 30 % of that payment, payable after the 30-day guarantee window. */
 export async function qualifyReferral(db: D1Database, referredUserId: string) {
   const referral = await db.prepare(
     "SELECT id, referrer_user_id AS referrerUserId, qualified_at AS qualifiedAt FROM referrals WHERE referred_user_id = ?",
@@ -42,17 +58,17 @@ export async function qualifyReferral(db: D1Database, referredUserId: string) {
   if (!referral) return null;
   if (!referral.qualifiedAt) {
     const paid = await db.prepare(
-      `SELECT 1 AS found FROM billing_payments WHERE user_id = ? AND provider = 'paddle' AND status = 'COMPLETED' AND amount_cents >= 1000 LIMIT 1`,
-    ).bind(referredUserId).first<{ found: number }>();
+      `SELECT amount_cents AS amountCents FROM billing_payments
+       WHERE user_id = ? AND provider = 'paddle' AND status = 'COMPLETED' AND amount_cents > 100 ORDER BY id LIMIT 1`,
+    ).bind(referredUserId).first<{ amountCents: number }>();
     if (!paid) return null;
     const stamp = now();
     await db.prepare("UPDATE referrals SET qualified_at = COALESCE(qualified_at, ?) WHERE id = ?").bind(stamp, referral.id).run();
-    for (const [role, userId] of [["referred", referredUserId], ["referrer", referral.referrerUserId]] as const) {
-      await db.prepare(
-        `INSERT INTO referral_rewards (referral_id, user_id, role, status, created_at) VALUES (?, ?, ?, 'queued', ?)
-         ON CONFLICT(referral_id, role) DO NOTHING`,
-      ).bind(referral.id, userId, role, stamp).run();
-    }
+    await db.prepare(
+      `INSERT INTO referral_commissions (referral_id, referrer_user_id, referred_user_id, payment_cents, commission_cents, status, payable_at, created_at)
+       VALUES (?, ?, ?, ?, ?, 'pending', ?, ?) ON CONFLICT(referral_id) DO NOTHING`,
+    ).bind(referral.id, referral.referrerUserId, referredUserId, paid.amountCents, referralCommissionCents(paid.amountCents),
+      stamp + REFERRAL_COMMISSION_HOLD_DAYS * 86400, stamp).run();
   }
   return referral.referrerUserId;
 }
@@ -100,8 +116,51 @@ export async function referralSummary(db: D1Database, userId: string) {
   const counts = await db.prepare(
     `SELECT
        (SELECT count(*) FROM referrals WHERE referrer_user_id = ? AND qualified_at IS NOT NULL) AS qualified,
-       (SELECT count(*) FROM referral_rewards WHERE user_id = ? AND status IN ('queued','applied')) AS pending,
-       (SELECT count(*) FROM referral_rewards WHERE user_id = ? AND status = 'used') AS used`,
-  ).bind(userId, userId, userId).first<{ qualified: number; pending: number; used: number }>();
-  return { code, qualified: counts?.qualified ?? 0, pending: counts?.pending ?? 0, used: counts?.used ?? 0 };
+       (SELECT COALESCE(sum(commission_cents), 0) FROM referral_commissions WHERE referrer_user_id = ? AND status = 'pending') AS pendingCents,
+       (SELECT COALESCE(sum(commission_cents), 0) FROM referral_commissions WHERE referrer_user_id = ? AND status = 'paid') AS paidCents,
+       (SELECT paypal_email FROM referral_payout_accounts WHERE user_id = ?) AS paypalEmail`,
+  ).bind(userId, userId, userId, userId).first<{ qualified: number; pendingCents: number; paidCents: number; paypalEmail: string | null }>();
+  return { code, qualified: counts?.qualified ?? 0, pendingCents: counts?.pendingCents ?? 0, paidCents: counts?.paidCents ?? 0, paypalEmail: counts?.paypalEmail ?? null };
+}
+
+const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/;
+/** Where the colleague wants the commission (PayPal email). Returns false for an invalid address. */
+export async function setPayoutEmail(db: D1Database, userId: string, email: string) {
+  const clean = email.trim().toLowerCase();
+  if (clean.length > 254 || !EMAIL.test(clean)) return false;
+  await db.prepare(
+    `INSERT INTO referral_payout_accounts (user_id, paypal_email, updated_at) VALUES (?, ?, ?)
+     ON CONFLICT(user_id) DO UPDATE SET paypal_email = excluded.paypal_email, updated_at = excluded.updated_at`,
+  ).bind(userId, clean, now()).run();
+  return true;
+}
+
+export type CommissionRow = {
+  id: number; referrerUserId: string; referrerEmail: string | null; paypalEmail: string | null; referredEmail: string | null;
+  paymentCents: number; commissionCents: number; status: "pending" | "paid" | "void"; payableAt: number; paidAt: number | null;
+  paypalReference: string | null; createdAt: number;
+};
+
+/** Owner view: every commission, newest first, with the emails needed to pay it. */
+export async function commissionsForOwner(db: D1Database) {
+  const { results } = await db.prepare(
+    `SELECT c.id, c.referrer_user_id AS referrerUserId, r.email AS referrerEmail, p.paypal_email AS paypalEmail, d.email AS referredEmail,
+            c.payment_cents AS paymentCents, c.commission_cents AS commissionCents, c.status, c.payable_at AS payableAt, c.paid_at AS paidAt,
+            c.paypal_reference AS paypalReference, c.created_at AS createdAt
+     FROM referral_commissions c
+     LEFT JOIN users r ON r.id = c.referrer_user_id
+     LEFT JOIN users d ON d.id = c.referred_user_id
+     LEFT JOIN referral_payout_accounts p ON p.user_id = c.referrer_user_id
+     ORDER BY c.id DESC LIMIT 500`,
+  ).all<CommissionRow>();
+  return results ?? [];
+}
+
+/** Owner marks a commission paid (after sending it by PayPal) or void (refund or chargeback). */
+export async function settleCommission(db: D1Database, id: number, status: "paid" | "void", reference: string) {
+  const result = await db.prepare(
+    `UPDATE referral_commissions SET status = ?, paid_at = CASE WHEN ? = 'paid' THEN ? ELSE NULL END, paypal_reference = ?
+     WHERE id = ? AND status = 'pending'`,
+  ).bind(status, status, now(), reference.slice(0, 120) || null, id).run();
+  return (result.meta?.changes ?? 0) > 0;
 }

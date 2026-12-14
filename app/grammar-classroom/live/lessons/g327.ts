@@ -77,10 +77,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'A · movimiento', sentence: 'Voy [[a|blue]] Córdoba.', idea: 'Viajo hacia Córdoba.', en: 'I am going to Córdoba.' },
             { tone: 'orange', label: 'EN · sin movimiento', sentence: 'Estoy [[en|orange]] Córdoba.', idea: 'Ya estoy allí.', en: 'I am in Córdoba.' },
           ] },
-          { kind: 'decide', title: '¿A o en? Responde · A or en? Answer', steps: [
-            { q: '¿Hay movimiento hacia un lugar? (ir, llegar, venir) · Moving towards a place?', yes: 'Usa **a**: «Voy a la sucursal», «Llego a Córdoba».', no: 'next' },
-            { q: '¿Dices dónde está algo o alguien, sin movimiento? (estar, vivir, trabajar) · Saying where something is?', yes: 'Usa **en**: «Estoy en la oficina», «Vivo en Córdoba».', no: 'Mira las otras preposiciones: de, con, sin.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Mateo ___ Córdoba ahora. (He is there.)', options: ['está en', 'va en', 'está a'], answer: 0, why: 'Sin movimiento: estar en.', en: 'Mateo is in Córdoba now.' },
             { prompt: 'Carla llega ___ la oficina.', options: ['de', 'a', 'en'], answer: 1, why: 'Llegar = movimiento hacia un destino: a.', en: 'Carla arrives at the office.' },

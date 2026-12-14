@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "la pista",
+   "en": "clue"
+  },
+  {
+   "es": "el objeto",
+   "en": "object"
+  },
+  {
+   "es": "la carpeta",
+   "en": "folder"
+  },
+  {
+   "es": "el estante",
+   "en": "shelf"
+  },
+  {
+   "es": "el cajón",
+   "en": "drawer"
+  },
+  {
+   "es": "encima de",
+   "en": "on top of"
+  },
+  {
+   "es": "debajo de",
+   "en": "under"
+  },
+  {
+   "es": "al lado de",
+   "en": "next to"
+  },
+  {
+   "es": "azul",
+   "en": "blue"
+  },
+  {
+   "es": "pequeño / pequeña",
+   "en": "small"
+  },
+  {
+   "es": "grande",
+   "en": "big"
+  },
+  {
+   "es": "de plástico",
+   "en": "plastic"
+  },
+  {
+   "es": "el que / la que",
+   "en": "the one that"
+  },
+  {
+   "es": "encontrar",
+   "en": "to find"
+  }
+ ],
+ "en": {
+  "Para dónde está una cosa, **estar**. (Location → estar.)": "For where a thing is, use estar."
+ }
+}

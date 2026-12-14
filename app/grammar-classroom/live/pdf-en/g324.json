@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "no",
+   "en": "no, not"
+  },
+  {
+   "es": "nada",
+   "en": "nothing"
+  },
+  {
+   "es": "nunca",
+   "en": "never"
+  },
+  {
+   "es": "el tiempo",
+   "en": "time"
+  },
+  {
+   "es": "la hora",
+   "en": "hour"
+  },
+  {
+   "es": "la presentación",
+   "en": "presentation"
+  },
+  {
+   "es": "el cliente / la clienta",
+   "en": "client"
+  },
+  {
+   "es": "la agencia de viajes",
+   "en": "travel agency"
+  },
+  {
+   "es": "poder",
+   "en": "can"
+  },
+  {
+   "es": "trabajar",
+   "en": "to work"
+  },
+  {
+   "es": "tener tiempo",
+   "en": "to have time"
+  },
+  {
+   "es": "libre",
+   "en": "free"
+  },
+  {
+   "es": "ocupado / ocupada",
+   "en": "busy"
+  },
+  {
+   "es": "la reunión",
+   "en": "meeting"
+  }
+ ],
+ "en": {
+  "«No, puedo» ≠ «No, no puedo»": "“No, puedo” (No, I can) ≠ “No, no puedo” (No, I can’t)",
+  "«No» va entre el sujeto y el verbo: yo no trabajo. (Subject + no + verb.)": "“No” goes between the subject and the verb: yo no trabajo."
+ }
+}

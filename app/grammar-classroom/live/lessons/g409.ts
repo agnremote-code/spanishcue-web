@@ -264,8 +264,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['lavadora', 'La', 'perder', 'volvió', 'a', 'agua'], accept: ['La lavadora volvió a perder agua'], en: 'The washing machine leaked again.' },
             { tiles: ['volvió', 'Óscar', 'llamar', 'me', 'a', 'ayer'], accept: ['Óscar me volvió a llamar ayer', 'Ayer Óscar me volvió a llamar', 'Ayer me volvió a llamar Óscar'], en: 'Óscar called me again yesterday.' },
-            { tiles: ['va', 'Esto', 'volver', 'no', 'a', 'a', 'pasar'], accept: ['Esto no va a volver a pasar'], en: 'This is not going to happen again.' },
-            { tiles: ['usar', 'No', 'a', 'vuelva', 'la', 'lavadora'], accept: ['No vuelva a usar la lavadora'], en: 'Don’t use the washing machine again.' },
           ] },
         ] },
         { title: 'Dilo con volver a · Say it with volver a', blocks: [

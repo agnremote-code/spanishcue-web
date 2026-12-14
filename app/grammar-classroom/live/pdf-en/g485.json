@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "la anteposición",
+   "en": "fronting"
+  },
+  {
+   "es": "la dislocación a la izquierda",
+   "en": "left dislocation"
+  },
+  {
+   "es": "la dislocación a la derecha",
+   "en": "right dislocation"
+  },
+  {
+   "es": "el clítico duplicado",
+   "en": "doubled clitic"
+  },
+  {
+   "es": "el tema",
+   "en": "topic"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "la pausa",
+   "en": "pause"
+  },
+  {
+   "es": "retomar",
+   "en": "to pick up again"
+  },
+  {
+   "es": "lo neutro",
+   "en": "neuter «lo»"
+  },
+  {
+   "es": "el tema suelto",
+   "en": "hanging topic"
+  },
+  {
+   "es": "en cuanto a",
+   "en": "as for"
+  },
+  {
+   "es": "con respecto a",
+   "en": "with regard to"
+  },
+  {
+   "es": "en lo que se refiere a",
+   "en": "as far as… is concerned"
+  },
+  {
+   "es": "la aclaración",
+   "en": "afterthought"
+  },
+  {
+   "es": "las llaves del portal",
+   "en": "front-door keys"
+  },
+  {
+   "es": "la impresora",
+   "en": "printer"
+  },
+  {
+   "es": "el casero",
+   "en": "landlord"
+  },
+  {
+   "es": "la editorial",
+   "en": "publisher"
+  }
+ ],
+ "en": {
+  "Anteposición, dislocación y clíticos duplicados": "Fronting, dislocation and doubled clitics",
+  "Poner un tema delante o al final y retomarlo con el pronombre justo, o sin él: Las llaves, las tengo yo; De eso, no hablo.": "Putting a topic first or last and picking it up with the right pronoun, or without one: Las llaves, las tengo yo; De eso, no hablo.",
+  "NEUTRO · ¿Quién tiene qué?": "NEUTRAL · Who has what?",
+  "Todo es información nueva, sin nada destacado.": "Everything is new information, with nothing highlighted.",
+  "TEMA · ¿Y las llaves?": "TOPIC · And the keys?",
+  "Las llaves ya están en la conversación: van delante, con pausa, y «las» las retoma.": "The keys are already in the conversation: they go first, with a pause, and “las” picks them up.",
+  "FOCO · ¿Tienes las del portal?": "FOCUS · Have you got the ones for the front door?",
+  "Se destaca un elemento frente a otro: acento fuerte, sin pronombre y sujeto detrás.": "One element is highlighted against another: strong stress, no pronoun and subject after.",
+  "La **dislocación a la izquierda** coloca delante un elemento **conocido** como tema, seguido de una **pausa** (en la escritura, a menudo una coma). Si ese elemento es un complemento directo o indirecto, un **pronombre átono** que concuerda con él lo **retoma** dentro de la frase. Con un complemento directo definido, el pronombre es **obligatorio**: «Ese libro **lo** leí», nunca «*Ese libro leí» (salvo como foco, con acento fuerte). Una oración entera o un atributo se retoman con **lo neutro**. La «a» de persona se mantiene: «**A** Valeria, **la** llamo yo».": "**Left dislocation** puts a **known** element first as the topic, followed by a **pause** (in writing, often a comma). If that element is a direct or indirect object, an **unstressed pronoun** agreeing with it **picks it up** inside the sentence. With a definite direct object, the pronoun is **compulsory**: “Ese libro **lo** leí”, never “*Ese libro leí” (except as a focus, with strong stress). A whole clause or an attribute is picked up with **neuter lo**. The personal “a” stays: “**A** Valeria, **la** llamo yo”.",
+  "Con un complemento directo de persona masculino singular, en España también se acepta «le»: «A Diego, le vi ayer» (leísmo admitido; lo viste en la clase 181). En el español general, «lo».": "With a masculine singular personal direct object, “le” is also accepted in Spain: “A Diego, le vi ayer” (accepted leísmo; you saw it in class 181). In general Spanish, “lo”.",
+  "El español no tiene pronombre átono para la mayoría de los complementos con preposición (no hay un equivalente de «en» o «y» del francés, ni de «ne» o «ci» del italiano). Por eso, un tema con **de, con, en, para, por** va delante **sin pronombre**: «**De eso**, no quiero hablar», «**En Madrid**, trabajé diez años». Un **nombre sin artículo** tampoco suele retomarse: «**Cajas**, tenemos muchas». Solo la «**a**» del objeto directo de persona o del indirecto arrastra un pronombre.": "Spanish has no unstressed pronoun for most prepositional complements (no equivalent of French “en” or “y”, or Italian “ne” or “ci”). That’s why a topic with **de, con, en, para, por** goes first **without a pronoun**: “**De eso**, no quiero hablar”, “**En Madrid**, trabajé diez años”. A **bare noun** isn’t usually picked up either: “**Cajas**, tenemos muchas”. Only the “**a**” of a personal direct object or an indirect object brings a pronoun with it.",
+  "Se habla de esas llaves; entonación normal, pausa tras el tema.": "Those keys are being talked about; normal intonation, pause after the topic.",
+  "Se corrige: acento fuerte en «esas», sin pausa, sin «las», sujeto detrás.": "It corrects: strong stress on “esas”, no pause, no “las”, subject after.",
+  "«**En cuanto a**», «**respecto a / con respecto a**», «**por lo que respecta a**» y «**en lo que se refiere a**» anuncian un tema nuevo: son típicos de reuniones, correos e informes. Como presentan el tema desde fuera, la frase lleva **su propio** pronombre o preposición: «En cuanto a la editorial, no **le** digas nada». En la conversación, el tema también puede ir **suelto**, sin preposición, y unirse a la frase con un pronombre o una palabra que lo recoge: «**Mi jefe**, no me fío **de ese hombre**». Es el **tema suelto** (o tópico colgante): coloquial; en un texto cuidado, usa la preposición completa o «en cuanto a».": "“**En cuanto a**”, “**respecto a / con respecto a**”, “**por lo que respecta a**” and “**en lo que se refiere a**” announce a new topic: they’re typical of meetings, emails and reports. As they present the topic from outside, the sentence takes **its own** pronoun or preposition: “En cuanto a la editorial, no **le** digas nada”. In conversation, the topic can also go **loose**, with no preposition, and be linked to the sentence by a pronoun or a word that picks it up: “**Mi jefe**, no me fío **de ese hombre**”. This is the **hanging topic**: colloquial; in careful writing, use the full preposition or “en cuanto a”.",
+  "En la conversación, el tema también puede ir **al final**, tras una pausa, como **aclaración**: primero aparece el pronombre y después lo que retoma. «Ya **lo** sé, **lo de la reunión**». Un objeto al final **necesita** su pronombre delante («Ya **lo** hemos firmado, **el contrato**»); un **sujeto** al final no lo necesita, porque el verbo ya concuerda con él («Me lo dijo ayer, **tu padre**»). Es muy frecuente al hablar y poco habitual en textos formales.": "In conversation, the topic can also go **at the end**, after a pause, as an **afterthought**: first the pronoun appears and then what it picks up. “Ya **lo** sé, **lo de la reunión**”. An object at the end **needs** its pronoun in front (“Ya **lo** hemos firmado, **el contrato**”); a **subject** at the end doesn’t, because the verb already agrees with it (“Me lo dijo ayer, **tu padre**”). It’s very common in speech and rare in formal texts.",
+  "Las llaves, la impresora y el casero": "The keys, the printer and the landlord",
+  "Objeto directo definido delante como tema: el pronombre es obligatorio. Sin él, solo funciona como foco con acento fuerte («ESE informe terminé, no el otro»).": "Definite direct object in front as a topic: the pronoun is compulsory. Without it, it only works as a focus with strong stress (“ESE informe terminé, no el otro”).",
+  "«Hablar de algo»: un tema con «de» no se retoma con pronombre.": "“Hablar de algo”: a topic with “de” isn’t picked up with a pronoun.",
+  "Un complemento indirecto delante se retoma con «le».": "An indirect object in front is picked up with “le”.",
+  "Una oración se retoma con «lo» neutro, nunca con «la».": "A clause is picked up with neuter “lo”, never with “la”.",
+  "El pronombre concuerda con el tema: femenino plural, «las».": "The pronoun agrees with the topic: feminine plural, “las”.",
+  "Un lugar con «en» no tiene pronombre átono en español.": "A place with “en” has no unstressed pronoun in Spanish.",
+  "La editorial recibe el contrato: es complemento indirecto y se retoma con «le», no con «la» (laísmo, clase 181).": "The publisher receives the contract: it’s an indirect object and is picked up with “le”, not “la” (laísmo, class 181)."
+ }
+}

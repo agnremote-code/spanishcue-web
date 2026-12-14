@@ -132,11 +132,6 @@ export const lesson: LiveLesson = {
             ['[[el sillón|violet]]', 'armchair', 'una silla pequeña = una [[sillita|teal]]'],
             ['[[el cucharón|violet]]', 'ladle', 'una cuchara pequeña = una [[cucharita|teal]]'],
           ] },
-          { kind: 'decide', title: '¿Qué forma necesitas? · Which form do you need?', steps: [
-            { q: '¿Es una palabra con significado propio (bolsillo = pocket, cajón = drawer)?', yes: 'Úsala como una palabra normal: no significa «pequeño» ni «grande».', no: 'next' },
-            { q: '¿Hablas de algo pequeño, de alguien que quieres, o pides algo con amabilidad?', yes: 'Usa el **diminutivo**: una mesita, mi perrita, un momentito.', no: 'next' },
-            { q: '¿Es algo enorme, muy intenso o fantástico?', yes: 'Usa el **aumentativo**: un perrazo, un problemón, un exitazo.', no: '¿Es feo o de mala calidad? Entonces -ucho: un hotelucho. Si no, usa la palabra normal.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Bruno busca las llaves. Rosa: «Están en ___ de tu pantalón».', options: ['la bolsilla', 'el bolsito', 'el bolsillo'], answer: 2, why: 'Bolsillo = pocket. Un bolsito es un bolso pequeño.', en: 'Bruno is looking for the keys. Rosa: “They are in your trouser pocket”.' },
             { prompt: 'Hugo se sienta en ___ del rincón: es grande y cómodo.', options: ['el sillón', 'la sillona', 'la sillita'], answer: 0, why: 'El sillón (armchair) es masculino y es una palabra propia; «sillona» no existe.', en: 'Hugo sits in the armchair in the corner: it is big and comfortable.' },

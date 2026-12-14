@@ -39,3 +39,11 @@ test('a Homework topic opens for any valid pass of a teacher with full access an
  for(const t of topics.homeworkTopics){assert.equal(t.lessonId,lesson.id);assert.equal(t.title,lesson.title);
   const listen=lesson.stages.flatMap(s=>s.steps).flatMap(s=>s.blocks).find(b=>b.kind==='listen');assert.equal(listen.src,t.audio);}
 });
+test('students of the owner or a PRO teacher open every week of every level, and only Homework pages',()=>{
+ for(const path of ['/autoestudio/a1/semana-3','/autoestudio/b1/semana-3.rsc','/autoestudio/c2/semana-20/','/autoestudio/a2/semana-7'])assert.equal(boundary.shareAllowsPath(path,session,true),true,path);
+ for(const path of ['/cuenta','/admin','/api/students','/clase/30','/autoestudio/a2/semana-21','/autoestudio/b1/semana-0'])assert.equal(boundary.shareAllowsPath(path,session,true),false,path);
+ assert.equal(boundary.shareAllowsPath('/autoestudio/b1/semana-3',null,true),false);
+ const headers=new Headers({'x-autoestudio-all-levels':'1'});boundary.applyShareHeaders(headers,null,true);assert.equal(headers.get('x-autoestudio-all-levels'),null,'no pass, no flag');
+ const forged=new Headers({'x-autoestudio-all-levels':'1'});boundary.applyShareHeaders(forged,session,false);assert.equal(forged.get('x-autoestudio-all-levels'),null,'a forged flag is erased');
+ const full=new Headers();boundary.applyShareHeaders(full,session,true);assert.equal(full.get('x-autoestudio-all-levels'),'1');
+});

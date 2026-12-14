@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "el estilo indirecto",
+   "en": "reported speech"
+  },
+  {
+   "es": "transmitir",
+   "en": "to pass on"
+  },
+  {
+   "es": "el verbo introductor",
+   "en": "reporting verb"
+  },
+  {
+   "es": "desplazarse",
+   "en": "to shift"
+  },
+  {
+   "es": "vigente",
+   "en": "still valid"
+  },
+  {
+   "es": "la pregunta indirecta",
+   "en": "indirect question"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "la orden",
+   "en": "order"
+  },
+  {
+   "es": "la referencia",
+   "en": "reference"
+  },
+  {
+   "es": "el oyente",
+   "en": "listener"
+  },
+  {
+   "es": "explicar",
+   "en": "to explain"
+  },
+  {
+   "es": "advertir",
+   "en": "to warn"
+  },
+  {
+   "es": "recordar",
+   "en": "to remind"
+  },
+  {
+   "es": "aclarar",
+   "en": "to clarify"
+  },
+  {
+   "es": "la hora de salida",
+   "en": "departure time"
+  },
+  {
+   "es": "el compañero de apartamento",
+   "en": "flatmate"
+  },
+  {
+   "es": "la jefa",
+   "en": "boss"
+  },
+  {
+   "es": "la fecha concreta",
+   "en": "exact date"
+  }
+ ],
+ "en": {
+  "Estilo indirecto": "Reported speech",
+  "Transmitir lo que alguien dijo, preguntó o pidió, con los tiempos y las referencias que corresponden al momento en que lo cuentas.": "Passing on what someone said, asked or requested, with the tenses and references that fit the moment when you report it.",
+  "Lo que dijo Julia → lo que cuenta Marta": "What Julia said → what Marta reports",
+  "«Vendrá mañana» → vendría el martes. Marta habla el viernes: «mañana» ya no sirve.": "“Vendrá mañana” → vendría el martes. Marta is speaking on Friday: “mañana” no longer works.",
+  "«¿Puedes…?» → preguntó si podía. La pregunta se introduce con «si».": "“¿Puedes…?” → preguntó si podía. The question is introduced with “si”.",
+  "«Deja libre…» → pidió que dejara. La petición pasa al subjuntivo.": "“Deja libre…” → pidió que dejara. The request switches to the subjunctive.",
+  "Lo primero: la intención": "First things first: the intention",
+  "Con un verbo introductor en **pasado** (dijo, explicó), los tiempos suelen desplazarse hacia el pasado, porque cuentas desde un momento posterior: **presente → imperfecto**, **futuro → condicional**, **pretérito perfecto o indefinido → pluscuamperfecto**.": "With a reporting verb in the **past** (dijo, explicó), tenses usually shift towards the past, because you’re reporting from a later moment: **present → imperfect**, **future → conditional**, **present perfect or preterite → pluperfect**.",
+  "Los cambios más frecuentes": "The most frequent changes",
+  "Es una tendencia, no una regla mecánica. Si el verbo introductor está en presente («dice que…»), los tiempos no cambian: «Dice que **vendrá** el jueves».": "It’s a tendency, not a mechanical rule. If the reporting verb is in the present (“dice que…”), the tenses don’t change: “Dice que **vendrá** el jueves”.",
+  "¿Y si el dato sigue vigente?": "And if the fact is still valid?",
+  "Las preguntas de **sí o no** se introducen con **si**. Las demás conservan la **palabra interrogativa** con tilde (qué, cuándo, dónde). No se usan signos de interrogación, y los tiempos se desplazan igual que en las afirmaciones.": "**Yes/no** questions are introduced with **si**. The others keep the **question word** with its accent (qué, cuándo, dónde). No question marks are used, and the tenses shift just as in statements.",
+  "Las peticiones (imperativos, «¿puedes…?» como favor) se transmiten con **que + subjuntivo**. Desde un pasado, lo normal es el **imperfecto de subjuntivo** (dejara, enviara). Con «dijo que + subjuntivo», «decir» significa «pedir».": "Requests (imperatives, “¿puedes…?” as a favour) are passed on with **que + subjunctive**. From a past, the normal form is the **imperfect subjunctive** (dejara, enviara). With “dijo que + subjunctive”, “decir” means “to ask”.",
+  "«Dijo que» con indicativo o con subjuntivo": "“Dijo que” with indicative or subjunctive",
+  "Información: nuestra hora de salida era las ocho.": "Information: our departure time was eight.",
+  "Una orden: teníamos que salir a las ocho.": "An order: we had to leave at eight.",
+  "Palabras como **hoy, mañana, aquí, venir, te** dependen de quién habla, cuándo y dónde. Al transmitir, no las copies: comprueba **a qué se refieren** y usa la referencia que entiende tu oyente. Si lo cuentas el mismo día y en el mismo lugar, pueden mantenerse.": "Words like **hoy, mañana, aquí, venir, te** depend on who is speaking, when and where. When you report, don’t copy them: check **what they refer to** and use the reference your listener understands. If you report it the same day and in the same place, they can stay.",
+  "Referencias que suelen cambiar": "References that usually change",
+  "Muchas veces lo más claro es la fecha concreta: «el jueves» se entiende siempre.": "Often the clearest thing is the exact date: “el jueves” is always understood.",
+  "Elige un verbo preciso": "Choose a precise verb",
+  "En la cocina, el martes por la mañana": "In the kitchen, Tuesday morning",
+  "El lunes Julia llamó a Marta. El martes por la mañana volvió a llamar. Ahora Marta habla con Diego, su compañero de apartamento.": "On Monday Julia called Marta. On Tuesday morning she called again. Now Marta is talking to Diego, her flatmate.",
+  "Después de la reunión": "After the meeting",
+  "Lucas no pudo ir a la reunión del miércoles. El jueves, su compañera Inés le cuenta lo que dijo la jefa.": "Lucas couldn’t go to Wednesday’s meeting. On Thursday, his colleague Inés tells him what the boss said.",
+  "Tres preguntas": "Three questions",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "En la lengua cuidada, la pregunta indirecta se introduce solo con «si».": "In careful language, the indirect question is introduced only with “si”.",
+  "Pedir que + subjuntivo.": "Pedir que + subjunctive.",
+  "«Mañana» ya no se refiere al día correcto. Usa la fecha concreta.": "“Mañana” no longer refers to the right day. Use the exact date.",
+  "La pregunta indirecta no lleva signos de interrogación, pero «dónde» conserva la tilde.": "The indirect question has no question marks, but “dónde” keeps its accent.",
+  "Si era una instrucción («Llama a la oficina»), subjuntivo.": "If it was an instruction (“Llama a la oficina”), subjunctive.",
+  "Desde un pasado: pluscuamperfecto. Y «la semana pasada» cambia si lo cuentas otro día.": "From a past: pluperfect. And “la semana pasada” changes if you report it on another day."
+ }
+}

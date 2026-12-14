@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el uso no literal",
+   "en": "non-literal use"
+  },
+  {
+   "es": "el imperfecto de cortesía",
+   "en": "polite imperfect"
+  },
+  {
+   "es": "el imperfecto citativo",
+   "en": "quotative imperfect"
+  },
+  {
+   "es": "el imperfecto lúdico",
+   "en": "playful imperfect"
+  },
+  {
+   "es": "el imperfecto prospectivo",
+   "en": "prospective imperfect"
+  },
+  {
+   "es": "el presente histórico",
+   "en": "historical present"
+  },
+  {
+   "es": "el presente de mandato",
+   "en": "present for commands"
+  },
+  {
+   "es": "el futuro de mandato",
+   "en": "future for commands"
+  },
+  {
+   "es": "el futuro de sorpresa",
+   "en": "future of surprise"
+  },
+  {
+   "es": "el marcador temporal",
+   "en": "time marker"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "tajante",
+   "en": "blunt, categorical"
+  },
+  {
+   "es": "imponer",
+   "en": "to impose"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "vigente",
+   "en": "in force, current"
+  },
+  {
+   "es": "la ficción",
+   "en": "fiction, make-believe"
+  },
+  {
+   "es": "érase una vez",
+   "en": "once upon a time"
+  },
+  {
+   "es": "el sitio",
+   "en": "room, space"
+  }
+ ],
+ "en": {
+  "Uso no literal de tiempos verbales": "Non-literal use of verb tenses",
+  "Reconocer y usar tiempos fuera de su tiempo: pedir con tacto, imaginar, citar, contar con viveza, ordenar y mostrar sorpresa.": "Recognise and use tenses outside their time: ask tactfully, imagine, quote, narrate vividly, give orders and show surprise.",
+  "Uso literal: un deseo que duró en el pasado.": "Literal use: a wish that lasted in the past.",
+  "Imperfecto de cortesía: la petición es ahora; el pasado solo pone distancia.": "Polite imperfect: the request is now; the past only adds distance.",
+  "Imperfecto lúdico: crea la ficción de un juego o una improvisación.": "Playful imperfect: it creates the fiction of a game or an improvisation.",
+  "IMPERFECTO DE CORTESÍA Y CITATIVO": "POLITE AND QUOTATIVE IMPERFECT",
+  "En los dos casos hablas **de ahora**. La cortesía aleja la petición para no imponer; el **imperfecto citativo** marca que el dato ya se dijo antes: no preguntas desde cero, **pides que te lo recuerden**.": "In both cases you are talking **about now**. Politeness distances the request so as not to impose; the **quotative imperfect** shows that the information was already given: you are not asking from scratch, **you are asking to be reminded**.",
+  "Solo el **imperfecto** tiene este valor: «Quise pedirle un favor» cuenta un intento pasado y terminado («…, pero no me atreví»). Con el imperfecto de cortesía, lo normal es que la subordinada vaya en imperfecto de subjuntivo: «Necesitaba que me **firmara**».": "Only the **imperfect** has this value: «Quise pedirle un favor» narrates a past, finished attempt («…, pero no me atreví» = …but I didn't dare). With the polite imperfect, the subordinate clause normally goes in the imperfect subjunctive: «Necesitaba que me **firmara**» (I needed you to sign for me).",
+  "En el **juego** y el **sueño**, el imperfecto crea un mundo aparte, como el «érase una vez» de los cuentos. En el valor **prospectivo**, el plan se mira desde cuando estaba vigente; por eso casi siempre sigue un **pero** o se sobrentiende que algo cambió.": "In **games** and **dreams**, the imperfect creates a separate world, like the «érase una vez» (once upon a time) of fairy tales. In the **prospective** value, the plan is seen from when it was still valid; that is why a **pero** almost always follows or it is understood that something changed.",
+  "En el relato de un sueño también puedes usar el indefinido («y de repente se cayó el techo»). El imperfecto da ese tono irreal de escena que se mira desde dentro; no es obligatorio.": "When telling a dream you can also use the preterite («y de repente se cayó el techo» = and suddenly the ceiling fell in). The imperfect gives that unreal tone of a scene seen from inside; it is not compulsory.",
+  "PRESENTE HISTÓRICO, POR FUTURO Y DE MANDATO": "HISTORICAL PRESENT, PRESENT FOR FUTURE AND FOR COMMANDS",
+  "El presente **acerca**: trae el pasado a escena, da el futuro por seguro y convierte la descripción en orden. El contexto (un marcador de tiempo, la relación entre las personas) decide el valor.": "The present **brings things closer**: it brings the past onto the stage, treats the future as certain and turns a description into an order. Context (a time marker, the relationship between people) decides the value.",
+  "El presente por futuro es muy frecuente en todo el mundo hispánico y suele necesitar un marcador de tiempo («mañana», «el lunes»). El presente de mandato entre iguales suena tajante: «Tú te callas» es más fuerte que «Cállate».": "The present for the future is very common throughout the Spanish-speaking world and usually needs a time marker («mañana», «el lunes»). The present for commands between equals sounds blunt: «Tú te callas» (You keep quiet) is stronger than «Cállate» (Be quiet).",
+  "FUTURO DE MANDATO Y DE SORPRESA · CONDICIONAL DE CORTESÍA": "FUTURE FOR COMMANDS AND SURPRISE · POLITE CONDITIONAL",
+  "El futuro de mandato no predice: **impone** desde una autoridad. El de sorpresa no habla del mañana: **reacciona** ante algo presente. El condicional no imagina nada irreal: **suaviza** una petición o una opinión que sí tienes.": "The future for commands does not predict: it **imposes** from a position of authority. The future of surprise does not talk about tomorrow: it **reacts** to something present. The conditional does not imagine anything unreal: it **softens** a request or an opinion you really have.",
+  "El futuro de mandato es muy fuerte: úsalo con cuidado y solo desde una posición de autoridad (o en textos normativos). En una petición a alguien que decide, sustitúyelo por el condicional: «¿Podría…?».": "The future for commands is very strong: use it carefully and only from a position of authority (or in regulatory texts). In a request to someone who decides, replace it with the conditional: «¿Podría…?» (Could you…?).",
+  "¿Todavía hay sitio?": "Is there still room?",
+  "El indefinido no tiene valor de cortesía: «quise pedirle» cuenta un intento pasado y terminado.": "The preterite has no politeness value: «quise pedirle» narrates a past, finished attempt.",
+  "La cortesía no cambia la regla: detrás del «si» condicional no va condicional.": "Politeness does not change the rule: after conditional «si» there is no conditional.",
+  "El imperfecto prospectivo sugiere que el plan cambió o está en duda. Para confirmar, presente.": "The prospective imperfect suggests that the plan changed or is in doubt. To confirm, use the present.",
+  "El futuro de mandato impone. Con quien tiene que decidir, pide con el condicional.": "The future for commands imposes. With the person who has to decide, ask using the conditional.",
+  "En un texto escrito, si eliges el presente histórico, mantenlo: el cambio de tiempo sin motivo desorienta.": "In a written text, if you choose the historical present, keep it: changing tense for no reason is confusing."
+ }
+}

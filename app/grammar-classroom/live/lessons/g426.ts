@@ -130,12 +130,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Elegir la forma · Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: '¿Condición, hipótesis, posibilidad o comparación?', blocks: [
-          { kind: 'decide', title: '¿Qué quieres hacer con tu frase? · What do you want your sentence to do?', steps: [
-            { q: '¿Dices qué pasará si se cumple una condición real? (a real condition)', yes: 'Usa **si + presente** y, después, futuro, presente o imperativo: «Si aceptas, ganarás más».', no: 'next' },
-            { q: '¿Imaginas una opción o te pones en el lugar de otra persona? (imagining, advising)', yes: 'Usa el **condicional**: «Allí ganarías más», «Yo que tú, lo pensaría», «Sería mejor esperar».', no: 'next' },
-            { q: '¿Calculas si algo es posible o probable? (how likely)', yes: '**A lo mejor** + indicativo; **quizás** + los dos modos; **puede que**, **es probable que**, **lo más probable es que** + subjuntivo.', no: 'next' },
-            { q: '¿Pones dos opciones una al lado de la otra? (comparing)', yes: '**Es mejor X que Y**, **por un lado… por otro**, **lo bueno / lo malo es que**, **prefiero… porque…**', no: 'Vuelve a leer tu frase: ¿condición, hipótesis, posibilidad o comparación?' },
-          ] },
           { kind: 'mistakes', title: '¿Dónde está el error? · Where is the mistake?', items: [
             { wrong: 'Si aceptaría la oferta, ganaría más.', right: 'Si acepto la oferta, ganaré más. / Con esa oferta, ganaría más.', why: 'Después de «si» de condición nunca va condicional. Condición real: si + presente. (Never «si» + conditional.)' },
             { wrong: 'Si te quedes, tendrás más tiempo.', right: 'Si te quedas, tendrás más tiempo.', why: '«Si» de condición + presente de indicativo, no de subjuntivo: te quedas.' },

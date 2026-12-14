@@ -2,7 +2,7 @@
 // Short-video factory: script → native voices (Edge TTS) → 1080x1920 MP4 with captions,
 // a 3D-class background clip and the free page URL on screen.
 //
-//   node scripts/shorts/build.mjs --series ser-estar|por-para|pasado --out <dir> --clips <dir with 3D clips> [--only id,id] [--limit n]
+//   node scripts/shorts/build.mjs --series ser-estar|por-para|pasado|subjuntivo --out <dir> --clips <dir with 3D clips> [--only id,id] [--limit n]
 //
 // Needs: ffmpeg, `edge-tts` (pip), Playwright with Chromium. Writes <out>/<id>.mp4 and <out>/manifest.json
 // (title, description with UTM link, tags) for the uploader.
@@ -14,8 +14,10 @@ import { createRequire } from "node:module";
 import { serEstarShorts } from "./ser-estar.mjs";
 import { porParaShorts } from "./por-para.mjs";
 import { indefinidoShorts } from "./indefinido.mjs";
+import { subjuntivoShorts } from "./subjuntivo.mjs";
+import { toSrt, withTranscript } from "./captions.mjs";
 
-const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts };
+const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts };
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, "../..");
@@ -115,6 +117,7 @@ function buildOne(s, clip) {
   const parts = [];
   let t = 0;
   const overlays = [];
+  const cues = [];
   scenes(s).forEach(([card, lines, min], si) => {
     const start = t;
     t += 0.35;
@@ -123,6 +126,7 @@ function buildOne(s, clip) {
       const f = join(dir, `a${si}-${li}.mp3`);
       const d = tts(text, VOICES[v], f);
       parts.push({ f, at: t });
+      cues.push({ start: t, end: t + d });
       t += d + 0.15;
     });
     t = Math.max(t, start + min);
@@ -144,7 +148,9 @@ function buildOne(s, clip) {
   chain += `;${parts.map((_, i) => `[a${i}]`).join("")}amix=inputs=${parts.length}:normalize=0,apad,atrim=duration=${total.toFixed(2)},loudnorm=I=-14:TP=-1.5[a]`;
   const out = join(OUT, `${s.id}.mp4`);
   execFileSync("ffmpeg", ["-y", "-v", "error", ...inputs, "-filter_complex", chain, "-map", `[${last}]`, "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p", "-r", String(FPS), "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", "-t", total.toFixed(2), out]);
-  return { out, seconds: Math.round(total * 10) / 10 };
+  // Captions: each line stays up until shortly before the next one (max +1.5 s after the voice).
+  const timed = cues.map((c, i) => ({ start: c.start, end: i + 1 < cues.length ? Math.min(c.end + 1.5, cues[i + 1].start - 0.05) : total }));
+  return { out, seconds: Math.round(total * 10) / 10, cues: timed };
 }
 
 function meta(s) {
@@ -182,7 +188,9 @@ for (const s of list) {
   mkdirSync(dir, { recursive: true });
   await renderPngs(page, s, dir);
   const r = buildOne(s, clips[s.index % clips.length]);
-  manifest[s.id] = { ...meta(s), file: `${s.id}.mp4`, seconds: r.seconds };
+  writeFileSync(join(OUT, `${s.id}.srt`), toSrt(s, r.cues));
+  const m = meta(s);
+  manifest[s.id] = { ...m, description: withTranscript(m.description, s), file: `${s.id}.mp4`, captions: `${s.id}.srt`, seconds: r.seconds };
   writeFileSync(manifestFile, JSON.stringify(manifest, null, 2));
   console.log(`${s.id}: ${r.seconds}s`);
 }

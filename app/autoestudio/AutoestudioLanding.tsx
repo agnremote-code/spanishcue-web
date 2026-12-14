@@ -126,7 +126,7 @@ export default function AutoestudioLanding({ levels, fullAccess, session }: { se
                   </p>
                   <h3>{en ? level.outcomeEn : level.outcome}</h3>
                   {session?.level === level.id && <p className="ae-pass-badge">✓ Tu nivel · Acceso de tu profe</p>}
-                  {session && session.level !== level.id && <p className="ae-hint">🔒 Vista previa disponible</p>}
+                  {session && !fullAccess && session.level !== level.id && <p className="ae-hint">🔒 Vista previa disponible</p>}
                   <p className="ae-level-meta">
                     {level.modules.length} {en ? "weeks" : "semanas"} · {checkpoints} {en ? "checkpoints" : "checkpoints"}
                   </p>

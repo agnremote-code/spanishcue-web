@@ -1,0 +1,108 @@
+{
+ "vocab": [
+  {
+   "es": "el pluscuamperfecto",
+   "en": "pluperfect"
+  },
+  {
+   "es": "haber",
+   "en": "to have (auxiliary)"
+  },
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "antes de",
+   "en": "before"
+  },
+  {
+   "es": "después de",
+   "en": "after"
+  },
+  {
+   "es": "ya",
+   "en": "already"
+  },
+  {
+   "es": "todavía no",
+   "en": "not yet"
+  },
+  {
+   "es": "nunca",
+   "en": "never"
+  },
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "descubrir",
+   "en": "to discover"
+  },
+  {
+   "es": "el descubrimiento",
+   "en": "discovery"
+  },
+  {
+   "es": "darse cuenta",
+   "en": "to realize"
+  },
+  {
+   "es": "perderse",
+   "en": "to miss"
+  },
+  {
+   "es": "el taller",
+   "en": "workshop"
+  },
+  {
+   "es": "el programa",
+   "en": "programme"
+  },
+  {
+   "es": "la recepción",
+   "en": "reception"
+  },
+  {
+   "es": "el centro cultural",
+   "en": "cultural centre"
+  },
+  {
+   "es": "el cumpleaños",
+   "en": "birthday"
+  }
+ ],
+ "en": {
+  "Pluscuamperfecto": "Pluperfect",
+  "Explicar qué había pasado antes de un momento del pasado: ordenar hechos, dar causas y contar descubrimientos.": "Explaining what had happened before a moment in the past: ordering events, giving causes and telling discoveries.",
+  "Cuando llegamos al cine…": "When we got to the cinema…",
+  "Dos hechos seguidos: primero llegamos y después empezó la película. La vimos completa.": "Two events in a row: first we arrived and then the film started. We saw all of it.",
+  "La película empezó **antes** de la llegada. Nos perdimos el principio.": "The film started **before** our arrival. We missed the beginning.",
+  "Busca el segundo pasado": "Look for the second past",
+  "Se forma con el verbo **haber en imperfecto** y el **participio** del verbo principal. El participio no cambia nunca.": "It’s formed with the verb **haber in the imperfect** and the **past participle** of the main verb. The participle never changes.",
+  "Formas regulares": "Regular forms",
+  "Participio regular: **-ado** para los verbos en -ar; **-ido** para los verbos en -er e -ir.": "Regular participle: **-ado** for -ar verbs; **-ido** for -er and -ir verbs.",
+  "Participios irregulares frecuentes": "Common irregular participles",
+  "Un bloque que no se separa": "A block that doesn’t split",
+  "Presenta una acción **terminada antes** de otro momento del pasado. Con **ya** confirmamos que había pasado; con **todavía no**, que no había pasado aún.": "It presents an action **finished before** another moment in the past. With **ya** we confirm it had happened; with **todavía no**, that it hadn’t happened yet.",
+  "Con **nunca** + pluscuamperfecto contamos una experiencia nueva: «Nunca había visto la nieve **hasta ese invierno**».": "With **nunca** + pluperfect we tell a new experience: “Nunca había visto la nieve **hasta ese invierno**” (I had never seen snow until that winter).",
+  "Explica una situación del pasado con una **causa que ocurrió antes**. Es muy útil para justificar, disculparse o aclarar un problema.": "It explains a past situation with a **cause that happened earlier**. It’s very useful for justifying, apologizing or clearing up a problem.",
+  "Primero pasa algo; **después** alguien lo descubre. El descubrimiento va en indefinido y el hecho descubierto, que es anterior, va en pluscuamperfecto.": "First something happens; **then** someone discovers it. The discovery goes in the preterite and the discovered event, which is earlier, goes in the pluperfect.",
+  "Lo mismo con «dijo que»": "The same with “dijo que”",
+  "Tres finales para la misma frase": "Three endings for the same sentence",
+  "Si el orden ya está claro con «antes» o «después», en la conversación también se oye el indefinido: «Llegué después de que **cenaron**». El pluscuamperfecto hace el orden más claro.": "If the order is already clear with “antes” or “después”, in conversation you also hear the preterite: “Llegué después de que **cenaron**”. The pluperfect makes the order clearer.",
+  "En la recepción del centro cultural": "At the cultural centre’s reception",
+  "Es viernes por la mañana. Elena llega al centro cultural para dar un taller, pero su nombre no está en el programa.": "It’s Friday morning. Elena arrives at the cultural centre to give a workshop, but her name isn’t on the programme.",
+  "¿Qué pasó en tu cumpleaños?": "What happened on your birthday?",
+  "El lunes, Lucas le cuenta a su compañera Inés lo que pasó el sábado, el día de su cumpleaños.": "On Monday, Lucas tells his colleague Inés what happened on Saturday, his birthday.",
+  "Una pregunta para elegir": "A question to choose",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Con «ya», la salida es anterior a la llegada: pluscuamperfecto.": "With “ya”, the departure is earlier than the arrival: pluperfect.",
+  "Con «haber», el participio no cambia de género ni de número.": "With “haber”, the participle doesn’t change for gender or number.",
+  "No se pone nada entre «había» y el participio.": "Nothing goes between “había” and the participle.",
+  "El participio de «ver» es irregular: «visto».": "The participle of “ver” is irregular: “visto”.",
+  "«Ayer» es un momento cerrado: el descubrimiento va en indefinido.": "“Ayer” is a closed moment: the discovery goes in the preterite.",
+  "La causa es anterior a un estado pasado: pluscuamperfecto.": "The cause is earlier than a past state: pluperfect."
+ }
+}

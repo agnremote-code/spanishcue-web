@@ -111,10 +111,6 @@ export const lesson: LiveLesson = {
             ['El voluntario que **llegó** primero abrió la verja.', 'El voluntario que **llegue** primero abre la verja.'],
             ['Tengo un compañero que **habla** inglés.', 'Necesitamos un voluntario que **hable** inglés.'],
           ], note: 'La pregunta clave no es la palabra (donde, lo que, el que), sino si el hablante **identifica** el antecedente como algo real y conocido.' },
-          { kind: 'decide', title: '¿Indicativo o subjuntivo en la relativa?', steps: [
-            { q: '¿El hablante identifica a la persona, el lugar o la cosa, y sabe que existe?', yes: '**Indicativo**: «La chica que reparte las hojas es Lidia».', no: 'next' },
-            { q: '¿Es cualquiera, todavía no se sabe, se busca o no existe?', yes: '**Subjuntivo**: «Cualquiera que venga…», «donde diga Ignacio», «No hay nadie que sepa…».', no: 'Vuelve a leer la frase: ¿de quién o de qué habla exactamente?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'En la asociación no hay nadie que ___ podar encinas.', options: ['sepa', 'sabe', 'supo'], answer: 0, why: 'Antecedente negado («no hay nadie»): subjuntivo, sepa.', en: 'Nobody in the association knows how to prune holm oaks.' },
             { prompt: 'Ignacio todavía no ha decidido la zona. Mañana plantaremos donde nos ___.', options: ['diga', 'dice', 'dirá'], answer: 0, why: 'El lugar todavía no se conoce: donde + subjuntivo, diga. Con un lugar aún sin decidir, lo normal es el subjuntivo, no el futuro.', en: 'Ignacio hasn’t decided yet: tomorrow we will plant wherever he tells us.' },

@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "authorization": "Standing owner rule: English copy is always approved (Ale, 2026-12-04, project memory). Ale also typed «dale» on 2026-12-08 for this exact change (message cmsg_01Gr5R4j3t2Yet65UcmhcVhATCEo6UQ9xSQjU8sxhy4EWc). SEO run 2026-12-07: «spanish tutor cost» (288 impressions) and «spanish tutor pricing» (78) rank ~8.7 with 0 clicks, so only the guide title changes to name the query and show the answer.",
+ "additions": [
+  {
+   "path": "app/guides/data/pricing-business.ts",
+   "text": "Spanish Tutor Cost: US$17–25 per Lesson Online, Compared"
+  }
+ ]
+}

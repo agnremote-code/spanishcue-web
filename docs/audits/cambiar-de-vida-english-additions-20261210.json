@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the daily classic class Cambiar de vida (301).",
+  "additions": [
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Changing your life is only the starting point: small changes, food, clothes, music, your phone and weekends. Turn over a card and talk about your life."
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "A small change"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What new thing do you want to do every morning?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which habit of yours do you want to change before summer?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What time would you like to get up?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What would you change in your bedroom tomorrow?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which small fear do you want to lose this year?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "I want to start…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "I want to change…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "This year I want…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Food"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which dish does someone in your family cook really well?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which soup or stew cures you when you are ill?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which fruit from another country do you want to try one day?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Who do you like to have dinner with on Fridays?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which food did you hate as a child and like now?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "My favourite dish is…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "When I am ill I eat…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "As a child I didn't eat…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Clothes"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What clothes do you wear to be comfortable at home?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which old T-shirt holds a memory for you?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What do you wear for an important party?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Who chooses your clothes in the morning?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which shoes do you wear most during the week?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "At home I wear…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "That T-shirt is from…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "For a party I wear…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Music"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which song is playing in your head today?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which song makes you dance while you cook?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which instrument sound calms you down?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which singer from your country did your parents listen to?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which carol or lullaby do you remember from your family?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Today I have in my head…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "My parents listened to…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "… calms me down"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "My phone"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which app do you open first every day?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which short video do you watch many times?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which phone notification do you always mute?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Who appears most in the photos on your phone?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "How do you feel when you leave your phone in another room?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "First I open…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "… appears a lot in my photos"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Without my phone I feel…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "The weekend"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What do you have for breakfast on slow Saturdays?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What makes you sad on Sunday nights?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Who always calls you at weekends?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "Which cheap plan do you love for a Saturday?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "What did you do with your cousins during the holidays?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "On Saturday I have…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "On Sunday night…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a0.mjs",
+      "text": "A cheap plan is…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Turn over a card and talk about many topics: moving house, shopping, transport, cooking, parties and the weather. You answer and give an example."
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Moving house"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What is the hardest part of moving house?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What do you always take with you to a new home?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which old object do you never throw away when you move?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which city would you choose to live in for a whole year?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which window of an old home do you remember?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "The hardest part is…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I always take…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I would choose…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Shopping"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which cheap product feels like a small luxury to you?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which small thing did you buy with great excitement?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which small shop in your area do you not want to close?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What do you only buy in the sales?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which smell from a bakery or a market do you love?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "A small luxury is…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I was excited to buy…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I only buy … in the sales"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Transport"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What do you see from the bus or train window?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which car trip with friends do you remember well?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which transport do you prefer for a thousand-kilometre trip?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Do you like driving? Where do you go by car?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which means of transport scares you?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "From the window I see…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I prefer to go by…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I am scared of…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Cooking"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What can you cook with only three ingredients?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What do you cook to look after someone who is in bed?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which food have you ever burnt?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which seasoning do you put in almost all your dishes?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What does your family cook on a special date?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "With three ingredients I make…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Once I burnt…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "In my family we cook…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Parties"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Do you prefer big parties or dinners with a few friends?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which dance are you embarrassed to dance in public?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which costume did you wear to a party?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Who is the funniest person at your parties?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What time do you usually leave a party?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I am embarrassed to dance…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I usually leave…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "The weather"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "In which climate would you like to live forever?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Where do you take shelter when the sun is very strong?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "Which sound of the rain or the wind do you like?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "How does a grey sky change your mood?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "What do you do first when the winter cold arrives?"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "I would like to live…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "With a grey sky…"
+    },
+    {
+      "path": "app/cambiar-de-vida/content/a1.mjs",
+      "text": "In winter…"
+    }
+  ]
+}

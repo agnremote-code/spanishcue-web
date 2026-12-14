@@ -113,18 +113,11 @@ export const lesson: LiveLesson = {
             ],
             note: '«Dejar de» + infinitivo es como «ya no»: «Dejé de comer carne» = ya no como carne.' },
           { kind: 'tip', icon: '!', title: 'Cada verbo con su conexión', text: '**volver a** + infinitivo · **dejar de** + infinitivo · **soler** + infinitivo (sin preposición) · **seguir** + gerundio (sin preposición). La preposición forma parte del verbo: si la cambias o la quitas, la frase se rompe.', en: 'Each verb has its own link word: volver a + infinitive, dejar de + infinitive, soler + infinitive (no preposition), seguir + gerund (no preposition). The preposition is part of the verb: change it or drop it and the sentence breaks.' },
+          { kind: 'tip', icon: '⏳', title: 'Una historia completa', text: 'Las cuatro estructuras cuentan juntas una historia: «Antes [[solía correr|blue]]. En 2023 [[dejé de correr|violet]] por una lesión. Este año [[he vuelto a correr|orange]] y [[sigo corriendo|teal]] tres veces por semana».', en: 'The four structures tell a whole story together: a past habit, a stop because of an injury, a restart this year and an activity that is still going on.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'La acción terminó voluntariamente. ¿Qué dices?', options: ['Sigo tomando café.', 'Dejé de tomar café.', 'Volví tomar café.'], answer: 1, why: 'Dejar de + infinitivo marca que la actividad terminó.', en: 'The person chose to stop. What do you say?' },
             { prompt: 'Mi hermano dejó ___ jugar al fútbol.', options: ['a', 'de', 'en'], answer: 1, why: 'Dejar **de** + infinitivo.', en: 'My brother stopped ___ playing football.' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Piensa en la historia de la actividad.', blocks: [
-          { kind: 'decide', title: 'Piensa en una actividad de tu vida y responde', steps: [
-            { q: '¿Hablas de algo que haces (o hacías) normalmente, como costumbre?', yes: 'Usa **soler**: «[[Suelo caminar|blue]] por la tarde» · «Antes [[solía caminar|blue]] más».', no: 'next' },
-            { q: '¿La actividad terminó y ahora ya no la haces?', yes: 'Usa **dejar de**: «[[Dejé de fumar|violet]]».', no: 'next' },
-            { q: '¿Hubo una pausa y ahora la haces otra vez?', yes: 'Usa **volver a**: «[[Volví a nadar|orange]]».', no: 'Si nunca se interrumpió, usa **seguir** + gerundio: «[[Sigo nadando|teal]]».' },
-          ] },
-          { kind: 'tip', icon: '⏳', title: 'Una historia completa', text: 'Las cuatro estructuras cuentan juntas una historia: «Antes [[solía correr|blue]]. En 2023 [[dejé de correr|violet]] por una lesión. Este año [[he vuelto a correr|orange]] y [[sigo corriendo|teal]] tres veces por semana».', en: 'The four structures tell a whole story together: a past habit, a stop because of an injury, a restart this year and an activity that is still going on.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección. Pregunta siempre: «¿Qué conexión pide este verbo: a, de, nada o gerundio?».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

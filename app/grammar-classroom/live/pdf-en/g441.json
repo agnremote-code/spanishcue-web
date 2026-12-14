@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "la subordinada modal",
+   "en": "clause of manner"
+  },
+  {
+   "es": "la comparativa irreal",
+   "en": "unreal comparison"
+  },
+  {
+   "es": "como",
+   "en": "as, the way"
+  },
+  {
+   "es": "según",
+   "en": "according to, depending on"
+  },
+  {
+   "es": "sin que",
+   "en": "without"
+  },
+  {
+   "es": "de lo que",
+   "en": "than (+ clause)"
+  },
+  {
+   "es": "del que / de la que",
+   "en": "than (agreeing with a noun)"
+  },
+  {
+   "es": "igual que si",
+   "en": "just as if"
+  },
+  {
+   "es": "la manera",
+   "en": "way, manner"
+  },
+  {
+   "es": "el método",
+   "en": "method"
+  },
+  {
+   "es": "la expectativa",
+   "en": "expectation"
+  },
+  {
+   "es": "la cantidad",
+   "en": "amount"
+  },
+  {
+   "es": "de lo previsto",
+   "en": "than planned"
+  },
+  {
+   "es": "de lo esperado",
+   "en": "than expected"
+  },
+  {
+   "es": "calcular",
+   "en": "to estimate"
+  },
+  {
+   "es": "cortar el agua",
+   "en": "to cut off the water"
+  },
+  {
+   "es": "pintar",
+   "en": "to paint"
+  },
+  {
+   "es": "la puerta",
+   "en": "door"
+  }
+ ],
+ "en": {
+  "Subordinadas modales y comparativas irreales": "Clauses of manner and unreal comparisons",
+  "Decir cómo se hace algo (como me dijiste / como quieras) y comparar con lo esperado o lo imaginado: más de lo que pensaba, igual que si fuera.": "Saying how something is done (como me dijiste / como quieras) and comparing with what was expected or imagined: más de lo que pensaba, igual que si fuera.",
+  "La instrucción ya existe y se conoce: indicativo.": "The instruction already exists and is known: indicative.",
+  "La manera todavía no está decidida: cualquier manera que Marina elija. Subjuntivo.": "The way hasn’t been decided yet: any way Marina chooses. Subjunctive.",
+  "Si hablas de una manera **concreta y conocida** (una instrucción que ya se dio, un método que existe, una costumbre), el verbo va en **indicativo**.": "If you talk about a **specific, known** way (an instruction already given, a method that exists, a habit), the verb goes in the **indicative**.",
+  "Si la manera es **futura, no decidida o cualquiera**, el verbo va en **subjuntivo**. Es la misma lógica que en las relativas: «la casa que tengo» / «una casa que tenga» (clase 100).": "If the way is **future, undecided or any at all**, the verb goes in the **subjunctive**. It’s the same logic as in relative clauses: “la casa que tengo” / “una casa que tenga” (class 100).",
+  "En un marco pasado, el subjuntivo pasa al imperfecto (clase 130): «Rodrigo le dijo que pintara la puerta **como quisiera**».": "In a past frame, the subjunctive switches to the imperfect (class 130): “Rodrigo le dijo que pintara la puerta **como quisiera**”.",
+  "«Según» + indicativo suele presentar la fuente de una información (according to); «según» + subjuntivo significa «dependiendo de lo que…». «Sin que» ya lo viste en la clase 140: aquí dice cómo ocurre algo, siempre lleva subjuntivo y tiene otro sujeto; con el mismo sujeto, «sin» + infinitivo («la cambiaron sin cortar el agua»).": "“Según” + indicative usually presents the source of information (according to); “según” + subjunctive means “depending on what…”. You already saw “sin que” in class 140: here it says how something happens, always takes the subjunctive and has another subject; with the same subject, “sin” + infinitive (“la cambiaron sin cortar el agua”).",
+  "Cuando el segundo término es una **oración** (lo que pensabas, lo que te dijeron), no usas «que» sino **de lo que**. **Indicativo** si hablas de una expectativa o una cantidad real; **subjuntivo** si la cantidad es abierta, futura o imaginada.": "When the second term is a **clause** (lo que pensabas, lo que te dijeron), you don’t use “que” but **de lo que**. **Indicative** if you talk about a real expectation or amount; **subjunctive** if the amount is open, future or imagined.",
+  "Con un **nombre**, el artículo concuerda con él: «más dinero **del que** pensaba», «más horas **de las que** calculamos», «menos gente **de la que** esperábamos». También se oye «más problemas de lo que creía» (se compara la cantidad en general), pero la concordancia es la opción más clara.": "With a **noun**, the article agrees with it: “más dinero **del que** pensaba”, “más horas **de las que** calculamos”, “menos gente **de la que** esperábamos”. You also hear “más problemas de lo que creía” (the amount in general is compared), but agreement is the clearer option.",
+  "DOS ELEMENTOS · que": "TWO ELEMENTS · que",
+  "Comparas dos cosas, dos personas o dos datos: más… que.": "You compare two things, two people or two facts: más… que.",
+  "UNA IDEA CON VERBO · de lo que": "AN IDEA WITH A VERB · de lo que",
+  "Comparas con lo que alguien pensaba, decía o veía: más… de lo que + verbo.": "You compare with what someone thought, said or saw: más… de lo que + verb.",
+  "Muy frecuente en registro formal: de lo previsto, de lo esperado, de lo necesario.": "Very common in the formal register: de lo previsto, de lo esperado, de lo necesario.",
+  "En la última fila las dos son correctas: el subjuntivo generaliza («de lo que a cualquiera le pueda parecer») y es típico del registro cuidado.": "In the last row both are correct: the subjunctive generalizes (“de lo que a cualquiera le pueda parecer”) and is typical of careful usage.",
+  "El segundo término es **irreal**: algo que no pasa o no pasó. **Imperfecto** si lo imaginado es simultáneo; **pluscuamperfecto** si es anterior. Nunca indicativo ni condicional.": "The second term is **unreal**: something that doesn’t or didn’t happen. **Imperfect** if what is imagined is simultaneous; **pluperfect** if it’s earlier. Never indicative or conditional.",
+  "Más de lo que calculamos": "More than we estimated",
+  "Comparación irreal: imperfecto de subjuntivo, nunca condicional. (Unreal comparison: imperfect subjunctive.)": "Unreal comparison: imperfect subjunctive, never conditional."
+ }
+}

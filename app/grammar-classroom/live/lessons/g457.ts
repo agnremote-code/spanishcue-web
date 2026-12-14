@@ -99,11 +99,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Haber o un verbo de resultado? · Haber or a result verb?', mascot: '/brand/mascot/seated.webp', coach: 'Haber nunca concuerda. Haber never agrees.', blocks: [
-          { kind: 'decide', title: 'Antes de elegir, pregúntate', steps: [
-            { q: '¿Cuentas solo la acción realizada (una noticia, una experiencia)?', yes: 'Haber + participio invariable: «Hemos [[vendido|orange]] cuatrocientas entradas».', no: 'next' },
-            { q: '¿Presentas un resultado que tienes listo, o lo hecho hasta ahora en una tarea que sigue?', yes: 'Tener (listo) o llevar (hasta ahora, con cantidad), que concuerdan con el objeto: «Tengo [[firmados|violet]] los contratos», «Llevo [[firmados|violet]] diez».', no: 'next' },
-            { q: '¿Dices cómo dejó algo una persona, cómo terminó una situación o cómo va alguien?', yes: 'Dejar (concuerda con el objeto); quedar(se), ir, andar (concuerdan con el sujeto).', no: 'Para describir el estado sin más, estar + participio: «La sala está [[preparada|teal]]».' },
-          ] },
           { kind: 'tip', icon: '🔑', title: 'Tener no sustituye a haber · Tener is not another haber', text: '«**He leído** el contrato» cuenta la acción. «**Tengo leído** el contrato» presenta el resultado: lo conozco y puedo opinar. Y con verbos sin objeto directo, tener no funciona: «**He llegado**», nunca «*tengo llegado». En el español general, los tiempos compuestos se forman siempre con haber.', en: 'He leído reports the action; tengo leído presents the result you can use now (you know the contract). Tener also needs a direct object: with llegar, ir or dormir only haber is possible. Compound tenses in general Spanish are always built with haber.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'La directora ya ___ al hotel.', options: ['tiene llegado', 'ha llegado', 'lleva llegada'], answer: 1, why: 'Llegar no tiene objeto directo: solo haber + participio invariable.', en: 'The director has already arrived at the hotel.' },

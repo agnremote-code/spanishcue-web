@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la gramaticalidad",
+   "en": "grammaticality"
+  },
+  {
+   "es": "la aceptabilidad",
+   "en": "acceptability"
+  },
+  {
+   "es": "la variación",
+   "en": "variation"
+  },
+  {
+   "es": "la variante",
+   "en": "variant"
+  },
+  {
+   "es": "la norma culta",
+   "en": "educated standard"
+  },
+  {
+   "es": "agramatical",
+   "en": "ungrammatical"
+  },
+  {
+   "es": "no normativo",
+   "en": "non-standard"
+  },
+  {
+   "es": "inadecuado",
+   "en": "inappropriate"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "el corrector",
+   "en": "proofreader"
+  },
+  {
+   "es": "la concordancia",
+   "en": "agreement"
+  },
+  {
+   "es": "el leísmo",
+   "en": "leísmo (le as direct object)"
+  },
+  {
+   "es": "el régimen",
+   "en": "verb government (required preposition)"
+  },
+  {
+   "es": "desaconsejar",
+   "en": "to advise against"
+  },
+  {
+   "es": "vulgar",
+   "en": "vulgar, non-standard"
+  },
+  {
+   "es": "falsear",
+   "en": "to falsify"
+  },
+  {
+   "es": "las pruebas",
+   "en": "proofs"
+  },
+  {
+   "es": "en prácticas",
+   "en": "trainee, intern"
+  }
+ ],
+ "en": {
+  "Gramaticalidad, aceptabilidad y variación real": "Grammaticality, acceptability and real variation",
+  "Distinguir error, variante y norma, consultar las obras académicas y decidir qué forma conviene a cada texto y registro.": "Distinguish error, variant and norm, consult the academic reference works and decide which form suits each text and register.",
+  "Ninguna variedad del español la produce: rompe la concordancia del sistema.": "No variety of Spanish produces it: it breaks the agreement of the system.",
+  "La gramática es impecable; el registro no encaja con la situación.": "The grammar is flawless; the register does not fit the situation.",
+  "La dicen muchísimos hablantes con total naturalidad, pero la norma culta recomienda «había».": "Huge numbers of speakers say it completely naturally, but the educated standard recommends «había».",
+  "Frecuente en la lengua oral de muchas zonas; en un texto cuidado se prefiere «detrás de mí».": "Common in speech in many areas; in a careful text «detrás de mí» (behind me) is preferred.",
+  "GRAMATICALIDAD · ACEPTABILIDAD · NORMA · VARIACIÓN": "GRAMMATICALITY · ACCEPTABILITY · NORM · VARIATION",
+  "Decir «está mal» mezcla cuatro juicios. Una forma puede ser **gramatical** en la variedad de quien la usa y, a la vez, **no normativa**; puede ser **normativa** y resultar **inadecuada** en una situación concreta. El buen corrector no pregunta solo «¿es correcto?», sino **«¿es adecuado para este texto?»**.": "Saying «it's wrong» mixes four judgments. A form can be **grammatical** in the variety of the person using it and, at the same time, **non-standard**; it can be **standard** and still be **inappropriate** in a specific situation. A good proofreader does not only ask «is it correct?», but **«is it appropriate for this text?»**.",
+  "Usa el asterisco (*) solo para lo **agramatical**. Para lo no normativo, los lingüistas y las obras académicas hablan de usos que «se desaconsejan» o que «no se consideran correctos en la norma culta».": "Use the asterisk (*) only for what is **ungrammatical**. For non-standard uses, linguists and academic reference works talk about uses that «are advised against» or that «are not considered correct in the educated standard».",
+  "DPD = «Diccionario panhispánico de dudas» (RAE y ASALE). NGLE = «Nueva gramática de la lengua española» (RAE y ASALE). Cuando la norma admite dos formas («le vi» / «lo vi»; «dudo que» / «dudo de que»), las dos son correctas: no hay nada que corregir.": "DPD = «Diccionario panhispánico de dudas» (RAE and ASALE). NGLE = «Nueva gramática de la lengua española» (RAE and ASALE). When the norm accepts two forms («le vi» / «lo vi»; «dudo que» / «dudo de que»), both are correct: there is nothing to correct.",
+  "Aprende a leer la escala: «es válido / se admite» → «se prefiere / se recomienda» → «se desaconseja / debe evitarse» → «no se considera correcto en la norma culta» → «vulgar». No es lo mismo «se prefiere» que «es incorrecto».": "Learn to read the scale: «es válido / se admite» (it is valid / accepted) → «se prefiere / se recomienda» (preferred / recommended) → «se desaconseja / debe evitarse» (advised against / should be avoided) → «no se considera correcto en la norma culta» (not considered correct in the educated standard) → «vulgar» (non-standard, vulgar). «Se prefiere» is not the same as «es incorrecto».",
+  "Se mantiene: el autor construye al personaje con su habla. Corregirla sería falsear su voz.": "It is kept: the author builds the character through her speech. Correcting it would falsify her voice.",
+  "Se revisa: es la voz del autor en un texto formal publicado.": "It is revised: it is the author's voice in a published formal text.",
+  "«Si la corriges, deja de ser ella»": "«If you correct her, she stops being herself»",
+  "Martes por la mañana. Beatriz Lozano, editora, se reúne con Iván Soler, corrector en prácticas, y con el autor, Ramiro Cuesta, para revisar las pruebas de «El verano de las cigüeñas».": "Tuesday morning. Beatriz Lozano, editor, meets Iván Soler, trainee proofreader, and the author, Ramiro Cuesta, to review the proofs of «El verano de las cigüeñas» (The Summer of the Storks).",
+  "Es sistemática para muchos hablantes: interpretan «personas» como sujeto. No es agramatical; es no normativa.": "It is systematic for many speakers: they interpret «personas» as the subject. It is not ungrammatical; it is non-standard.",
+  "El leísmo de persona masculino singular está admitido por la norma.": "Masculine singular personal leísmo is accepted by the norm.",
+  "«Dudar» admite las dos construcciones. Antes de corregir, consulta el régimen del verbo.": "«Dudar» allows both constructions. Before correcting, check the verb's government.",
+  "Se admite con el sentido de edad; no como comparativo de «grande».": "It is accepted in the sense of age; not as the comparative of «grande».",
+  "La norma culta guía el texto formal del autor; el diálogo reproduce la voz del personaje.": "The educated standard guides the author's formal text; the dialogue reproduces the character's voice."
+ }
+}

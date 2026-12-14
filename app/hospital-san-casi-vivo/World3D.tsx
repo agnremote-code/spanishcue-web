@@ -93,7 +93,7 @@ export default function World3D(props: WorldProps) {
     let hospital: Hospital;
     let hero: ReturnType<typeof createHero>;
     // People with real bodies (skin, hair, clothes) on computers; phones keep the light drawn figures. ?real=0 turns it off.
-    enableRealPeople(!low && new URLSearchParams(window.location.search).get('real') !== '0');
+    enableRealPeople(new URLSearchParams(window.location.search).get('real') !== '0', undefined, low);
     try { hospital = buildHospital(scene, { low, shadows: !low, cries: CRIES, onCry: (cry, volume) => { if (live.current.paused || live.current.sceneId || live.current.personId) return; if (cry) shout(cry, volume); live.current.onCry(volume); } }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);

@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "el nombre",
+   "en": "name"
+  },
+  {
+   "es": "la profesión",
+   "en": "profession, job"
+  },
+  {
+   "es": "el origen",
+   "en": "origin"
+  },
+  {
+   "es": "la nacionalidad",
+   "en": "nationality"
+  },
+  {
+   "es": "el carácter",
+   "en": "personality"
+  },
+  {
+   "es": "el profesor / la profesora",
+   "en": "teacher"
+  },
+  {
+   "es": "el médico / la médica",
+   "en": "doctor"
+  },
+  {
+   "es": "el ingeniero / la ingeniera",
+   "en": "engineer"
+  },
+  {
+   "es": "colombiano / colombiana",
+   "en": "Colombian"
+  },
+  {
+   "es": "mexicano / mexicana",
+   "en": "Mexican"
+  },
+  {
+   "es": "amable",
+   "en": "kind"
+  },
+  {
+   "es": "tímido / tímida",
+   "en": "shy"
+  },
+  {
+   "es": "la grabación",
+   "en": "recording"
+  },
+  {
+   "es": "el invitado / la invitada",
+   "en": "guest"
+  }
+ ],
+ "en": {
+  "Gente nueva": "New people",
+  "De dónde eres es identidad: ser de. «Estoy» no dice tu origen. (Origin: soy de.)": "Where you are from is identity: ser de. “Estoy” doesn’t tell your origin."
+ }
+}

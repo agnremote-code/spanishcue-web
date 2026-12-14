@@ -119,11 +119,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Cambiar o mantener? · Shift or keep?', mascot: '/brand/mascot/seated.webp', coach: 'Mismo día, mismo lugar: no cambies. Same day, same place: keep.', blocks: [
-          { kind: 'decide', title: 'Antes de transmitir, pregúntate', steps: [
-            { q: '¿Lo cuentas el mismo día y «hoy», «mañana» o «esta tarde» siguen señalando el mismo momento?', yes: 'Mantén las palabras de tiempo: «Hace un rato dijo que [[mañana|teal]] llega a las diez».', no: 'next' },
-            { q: '¿Estás en el mismo lugar que la persona que habló (o en el lugar del que habló)?', yes: 'Mantén **aquí, este, venir, traer**: «Dijo que [[viniéramos|blue]] [[aquí|orange]] a las diez».', no: 'next' },
-            { q: '¿Puedes decir el día o el lugar exactos?', yes: 'Hazlo: es lo más claro. «Dijo que llegaba **el viernes**, **a la plaza**».', no: 'Usa expresiones que miren a aquel momento y a aquel lugar: **ese día, al día siguiente, allí / allá, ese / aquel, ir, llevar**.' },
-          ] },
           { kind: 'compare', title: 'Cambiar de más también es un error', columns: [
             { tone: 'teal', label: 'HACE UNA HORA, EN LA OFICINA', sentence: 'Sonia dijo que [[hoy|teal]] se queda [[aquí|orange]] hasta las ocho.', idea: 'Mismo día y mismo lugar: «ese día» y «allí» confundirían a tu oyente.', en: 'Same day, same place: keep hoy and aquí. Shifting them would sound as if Sonia meant another day and another place.' },
             { tone: 'orange', label: 'UN MES DESPUÉS, EN OTRA CIUDAD', sentence: 'Sonia dijo que [[ese día|teal]] se quedaba [[allí|orange]] hasta las ocho.', idea: 'Otro día y otro lugar: ahora sí hay que recalcular.', en: 'Different day, different place: now the shift is needed.' },

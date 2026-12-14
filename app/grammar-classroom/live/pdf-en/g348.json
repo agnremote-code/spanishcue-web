@@ -1,0 +1,91 @@
+{
+ "vocab": [
+  {
+   "es": "fui / fue",
+   "en": "I went, I was / he went, it was"
+  },
+  {
+   "es": "hice / hizo",
+   "en": "I did / he did"
+  },
+  {
+   "es": "tuve / tuvo",
+   "en": "I had / he had"
+  },
+  {
+   "es": "estuve / estuvo",
+   "en": "I was / he was"
+  },
+  {
+   "es": "pude / pudo",
+   "en": "I could / he could"
+  },
+  {
+   "es": "dije / dijo",
+   "en": "I said / he said"
+  },
+  {
+   "es": "ayer",
+   "en": "yesterday"
+  },
+  {
+   "es": "anoche",
+   "en": "last night"
+  },
+  {
+   "es": "el viernes",
+   "en": "on Friday"
+  },
+  {
+   "es": "el fin de semana pasado",
+   "en": "last weekend"
+  },
+  {
+   "es": "la visita",
+   "en": "visit"
+  },
+  {
+   "es": "el imprevisto",
+   "en": "unexpected problem"
+  },
+  {
+   "es": "un desastre",
+   "en": "a disaster"
+  },
+  {
+   "es": "pedir / pidió",
+   "en": "to ask for / he asked for"
+  },
+  {
+   "es": "dormir / durmió",
+   "en": "to sleep / he slept"
+  },
+  {
+   "es": "pagar / pagué",
+   "en": "to pay / I paid"
+  }
+ ],
+ "en": {
+  "Pretérito indefinido irregular de alta frecuencia": "High-frequency irregular preterites",
+  "Contar una visita terminada con fui, hice, tuve, estuve, pude y dije, sin confundirlas con el presente.": "Telling about a finished visit with fui, hice, tuve, estuve, pude and dije, without mixing them up with the present.",
+  "Ahora, hoy, lo normal.": "Now, today, what is normal.",
+  "INDEFINIDO · el viernes": "Preterite · on Friday",
+  "Una acción terminada, en un día del pasado.": "A finished action, on a day in the past.",
+  "Estos seis verbos son muy frecuentes y **no siguen la regla** de hablé, comí. Cambian la raíz: hac- → **hic-**, ten- → **tuv-**, est- → **estuv-**, pod- → **pud-**, dec- → **dij-**. Y yo termina en **-e**, él o ella en **-o**, sin tilde.": "These six verbs are very common and don’t follow the pattern of hablé, comí. They change their stem: hac- → hic-, ten- → tuv-, est- → estuv-, pod- → pud-, dec- → dij-. And yo ends in -e, él or ella in -o, without an accent.",
+  "Compara con un verbo regular: lleg**ué**, lleg**ó** llevan tilde; **tuve, tuvo** no llevan tilde.": "Compare with a regular verb: llegué, llegó have an accent; tuve, tuvo don’t.",
+  "Hoy practicas sobre todo **yo** y **él / ella**, y la pregunta con tú (¿qué hiciste?). Atención: dij**eron**, sin i. En España, vosotros: fuisteis, hicisteis, tuvisteis…": "Today you mainly practise yo and él / ella, and the question with tú (¿qué hiciste?). Careful: dijeron, without i. In Spain, vosotros: fuisteis, hicisteis, tuvisteis…",
+  "FUI · FUE = IR o SER": "Fui · fue = ir or ser",
+  "Ir y ser tienen **las mismas formas** en indefinido. Con **a + lugar** es ir (went). Con una opinión o una descripción del evento es ser (was): «fue largo», «fue un desastre».": "Ir and ser have the same forms in the preterite. With a + place it’s ir (went). With an opinion or a description of the event it’s ser (was): “fue largo”, “fue un desastre”.",
+  "«Fue» como ser sirve para **valorar algo terminado**: la visita, el viaje, el fin de semana.": "“Fue” as ser is used to judge something finished: the visit, the trip, the weekend.",
+  "Palabras de pasado terminado: **ayer, anoche, el viernes, el fin de semana pasado, la semana pasada**. Palabras de presente: **hoy, ahora, normalmente**.": "Words for finished past: ayer, anoche, el viernes, el fin de semana pasado, la semana pasada. Present words: hoy, ahora, normalmente.",
+  "Verbos en -ir: e → i, o → u (solo él / ellos)": "-ir verbs: e → i, o → u (only él / ellos)",
+  "Igual que pedir: **repetir** (repitió), **servir** (sirvió), **preferir** (prefirió). Igual que dormir: **morir** (murió). Con yo, tú, nosotros y vosotros no hay cambio de vocal (tú pediste, nosotros dormimos). Las terminaciones son regulares. Los verbos en **-ar** y **-er** no cambian: pensó, volvió, entendió.": "Like pedir: repetir (repitió), servir (sirvió), preferir (prefirió). Like dormir: morir (murió). With yo, tú, nosotros and vosotros the vowel doesn’t change (tú pediste, nosotros dormimos). The endings are regular. -ar and -er verbs don’t change: pensó, volvió, entendió.",
+  "Yo: -qué, -gué, -cé (solo cambia la letra)": "Yo: -qué, -gué, -cé (only the letter changes)",
+  "Igual: pagar → **pagué**, tocar → **toqué**, almorzar → **almorcé**. El sonido no cambia: solo la letra. Con él, ella y las otras personas, el verbo es regular: buscó, llegaste, empezamos.": "The same: pagar → pagué, tocar → toqué, almorzar → almorcé. The sound doesn’t change, only the letter. With él, ella and the other persons the verb is regular: buscó, llegaste, empezamos.",
+  "Un fin de semana con imprevistos": "A weekend full of surprises",
+  "Fui tiene una sola sílaba: no lleva tilde.": "Fui has one syllable: no accent.",
+  "Los irregulares de hoy no llevan tilde: estuvo.": "Today’s irregular verbs have no accent: estuvo.",
+  "Él / ella: hizo. Con z (hi-zo) y sin tilde.": "Él / ella: hizo. With z (hi-zo) and no accent.",
+  "Decir cambia la raíz a dij-: dijo, dije.": "Decir changes its stem to dij-: dijo, dije."
+ }
+}

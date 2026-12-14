@@ -98,10 +98,6 @@ export const lesson: LiveLesson = {
             ['A Óscar [[lo|blue]] vi en la entrada.', '[[Le|orange]] pregunté por la fiesta.'],
             ['A Marta [[la|blue]] llamo esta noche.', '[[Le|orange]] escribo un mensaje esta noche.'],
           ], note: 'Truco: si en la frase hay **una cosa** que pasa a la persona (un mensaje, la hora, un regalo), la persona es casi siempre **le / les**. Con preguntar, contestar y escribir también: «le pregunté», «le contesté», «le escribí».' },
-          { kind: 'decide', title: '¿Lo / la o le?', steps: [
-            { q: '¿La persona recibe algo? (un mensaje, una respuesta, un regalo: «algo a alguien»)', yes: 'Usa **le** (una persona) o **les** (varias): «Le mandé la foto».', no: 'next' },
-            { q: '¿La persona es directamente lo que ves, llamas, invitas o esperas?', yes: 'Usa **lo / la / los / las**: «La invité», «Los vi».', no: 'Mira el verbo: preguntar, contestar y escribir (a alguien) van con **le**: «Le contesté».' },
-          ] },
           { kind: 'tip', icon: '🇪🇸', title: '«Le vi» en España · “Le vi” in Spain', text: 'En muchas zonas de España se oye «[[le|orange]] vi» o «[[le|orange]] invité» cuando la persona es **un hombre**. Es el **leísmo**, y la RAE lo acepta en ese caso (un hombre, singular). Con una mujer o con cosas no se acepta: «la vi», «lo compré». En esta clase usamos **lo / la**, que es correcto en todas partes.', en: 'In many parts of Spain people say “le vi” or “le invité” when the person is a man. This is called leísmo, and the RAE accepts it in that case (one man). With a woman or with things it is not accepted: “la vi”, “lo compré”. In this class we use lo / la, which is correct everywhere.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía no sabe nada de la fiesta. Marta ___ llamó el lunes con una excusa.', options: ['le', 'la', 'les'], answer: 1, why: 'Llamar a alguien: la persona es el objeto directo. Lucía, mujer: la.', en: 'Marta called her on Monday with an excuse.' },

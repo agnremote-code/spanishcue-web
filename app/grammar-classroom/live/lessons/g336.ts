@@ -98,10 +98,6 @@ export const lesson: LiveLesson = {
             ['[[la roja|violet]]', '[[el rojo|violet]]', 'sin nombre: la = la carpeta, el = el cuaderno'],
             ['La carpeta [[es azul|teal]].', 'La carpeta [[está en el estante|orange]].', '**es** = cómo es · **está** = dónde está (clases 011–013)'],
           ] },
-          { kind: 'decide', title: 'Antes de responder · Before you answer', steps: [
-            { q: '¿La otra persona ya sabe qué tipo de objeto es? (Does the other person already know what kind of thing it is?)', yes: 'Respuesta corta: **la azul**, **el pequeño**, **la que está en la mesa**.', no: 'next' },
-            { q: '¿Hay varios objetos parecidos? (Are there several similar things?)', yes: 'Nombre + dos pistas: **la carpeta azul pequeña que está en el estante**.', no: 'Nombre + una pista basta: **el cuaderno rojo**.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Cuál es tu cuaderno? — ___.', options: ['Los rojos.', 'La roja.', 'El rojo.'], answer: 2, why: 'Cuaderno es masculino y singular: el rojo.', en: 'Which is your notebook? — The red one.' },
             { prompt: '¿Cuál es tu carpeta? — La que ___ en la mesa.', options: ['es', 'hay', 'está'], answer: 2, why: 'Para la ubicación de un objeto concreto usas «está».', en: 'Which is your folder? — The one that is on the desk.' },

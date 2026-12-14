@@ -1,3 +1,4 @@
+import { ejercicioExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Section } from "../../../growth/components";
 import { EleExerciseBlock, eleMetadata } from "../../components";
@@ -21,7 +22,7 @@ export default async function EjercicioPage({ params }: Props) {
   if (!page) notFound();
   const rewrite = pageRewrites.get(page.path);
   return (
-    <BancoFrame path={page.path} title={rewrite?.title ?? page.title} description={rewrite?.description ?? page.description} h1={rewrite?.h1 ?? page.h1} level={page.level} kicker="Ejercicio ELE con soluciones" parent={page.parent} faq={[...(rewrite?.faq ?? []), ...page.faq]} about={[page.exercise.title, page.parent.label, "ejercicio ELE", page.level]}>
+    <BancoFrame extract={ejercicioExtractable(page)} resource={{ type: "exercise", interactivity: "active", teaches: [page.exercise.title] }} path={page.path} title={rewrite?.title ?? page.title} description={rewrite?.description ?? page.description} h1={rewrite?.h1 ?? page.h1} level={page.level} kicker="Ejercicio ELE con soluciones" parent={page.parent} faq={[...(rewrite?.faq ?? []), ...page.faq]} about={[page.exercise.title, page.parent.label, "ejercicio ELE", page.level]}>
       <Section id="ejercicio" title={page.exercise.title} intro="Pulsa cada frase para ver la solución. El botón de PDF las abre todas antes de imprimir.">
         <EleExerciseBlock exercise={page.exercise} />
       </Section>

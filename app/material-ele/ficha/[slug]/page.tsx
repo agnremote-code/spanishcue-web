@@ -1,8 +1,13 @@
 import Link from "next/link";
+import { classAnchor } from "../../anchors";
 import { notFound } from "next/navigation";
+import { ListoParaClase, Respuesta } from "../../ListoParaClase";
+import { fichaExtractable } from "../../listo-para-clase";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../../../growth/schema";
-import { EleBuyBand, EleTopbar, eleMetadata } from "../../components";
+import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../../components";
+import { pageDates } from "../../indice";
+import { guiaForFicha } from "../../guia-fichas";
 import { MATERIAL_ELE_PATH } from "../../data";
 import { lessonCards } from "../../../growth/lessons";
 import { FICHAS_PATH, fichaBySlug, fichaPages } from "../../fichas";
@@ -36,6 +41,8 @@ export default async function FichaPage({ params }: Props) {
   const ejercicios = [...new Map(temaPages.filter((tema) => tema.group === "gramatica" && tema.lessonIds.includes(page.id) && tema.guide).map((tema) => ejercicioBySlug.get(tema.guide!)).filter((item) => item !== undefined).map((item) => [item.path, item])).values()].slice(0, 2);
   const lessonHref = lessonCards([page.id], "es")[0]?.href ?? page.lessonPath;
   const complete = fichaGratisById.get(page.id);
+  const guia = guiaForFicha(page.id);
+  const extract = fichaExtractable({ name: page.name, level: page.level, path: page.path, free: false }, content);
   const faq = [
     { question: "¿La ficha es gratis?", answer: "Sí. Se abre sin registro, se imprime o se guarda en PDF con el botón de la página y se puede proyectar en pantalla compartida." },
     page.sample
@@ -47,7 +54,7 @@ export default async function FichaPage({ params }: Props) {
     <>
       <main className={styles.page} lang="es">
         <div className={styles.shell}>
-          <JsonLd data={webPageSchema({ pathname: page.path, name: page.title, description: page.description, inLanguage: "es", educationalLevel: page.level, about: ["ficha ELE", page.name, page.level] })} />
+          <JsonLd data={webPageSchema({ pathname: page.path, name: page.title, description: page.description, inLanguage: "es", educationalLevel: page.level, dates: pageDates(page.path), about: ["ficha ELE", page.name, page.level] })} />
           <JsonLd data={learningResourceSchema({ pathname: page.path, name: page.title, description: page.description, learningResourceType: "worksheet", interactivityType: "mixed", educationalLevel: page.level, teaches: [page.name] })} />
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
@@ -56,9 +63,11 @@ export default async function FichaPage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.sample ? "Ficha ELE de muestra" : "Ficha ELE de gramática"} · {page.level}</p>
             <h1 className={styles.title}>{page.h1}</h1>
+            <Respuesta text={extract.answer} />
+            <ElePageDates dates={pageDates(page.path)} />
             <p className={styles.lead}>{content.subtitle}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
-              <PrintButton />
+              <PrintButton fileName={`ficha ELE ${page.level} ${page.name} SpanishCue`} />
               {complete ? <Link className={styles.primaryButton} href={complete.freePath}>Ficha completa gratis</Link> : null}
               <Link className={styles.secondaryButton} href={lessonHref}>{page.sample ? "Ver la clase completa" : "Abrir la clase interactiva gratis"}</Link>
             </div>
@@ -104,7 +113,7 @@ export default async function FichaPage({ params }: Props) {
           {page.sample ? (
             <div className={print.noPrint}>
               <Section id="clase-completa" title="El resto está en la clase completa" intro="Esta ficha es una muestra. La clase interactiva trae toda la práctica, el audio, la conversación guiada y la escritura con corrección, lista para compartir en pantalla.">
-                <Link className={styles.primaryButton} href={lessonHref}>Ver la clase completa</Link>
+                <Link className={styles.primaryButton} href={lessonHref}>{classAnchor(page.id, page.name, page.level)}</Link>
               </Section>
             </div>
           ) : null}
@@ -153,6 +162,8 @@ export default async function FichaPage({ params }: Props) {
               </Section>
             </div>
           ) : null}
+          {guia ? <p className={print.noPrint} data-ficha-guia>Cómo enseñarlo: <Link className={styles.textLink} href={guia.href}>{guia.anchor}</Link></p> : null}
+          <ListoParaClase lines={extract.listo} path={page.path} />
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={page.path} title={page.h1} description={page.description} /></Section></div>
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
           <div className={print.noPrint}><EleBuyBand /></div>

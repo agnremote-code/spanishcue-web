@@ -1,0 +1,104 @@
+{
+ "vocab": [
+  {
+   "es": "la hipótesis",
+   "en": "hypothesis"
+  },
+  {
+   "es": "la posibilidad",
+   "en": "possibility"
+  },
+  {
+   "es": "la opción",
+   "en": "option"
+  },
+  {
+   "es": "comparar",
+   "en": "to compare"
+  },
+  {
+   "es": "decidir",
+   "en": "to decide"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "yo que tú",
+   "en": "if I were you"
+  },
+  {
+   "es": "en tu lugar",
+   "en": "in your place"
+  },
+  {
+   "es": "sería mejor",
+   "en": "it would be better"
+  },
+  {
+   "es": "sería buena idea",
+   "en": "it would be a good idea"
+  },
+  {
+   "es": "lo más probable es que",
+   "en": "most likely"
+  },
+  {
+   "es": "por un lado… por otro",
+   "en": "on the one hand… on the other"
+  },
+  {
+   "es": "la ventaja",
+   "en": "advantage"
+  },
+  {
+   "es": "preferir",
+   "en": "to prefer"
+  },
+  {
+   "es": "aceptar",
+   "en": "to accept"
+  },
+  {
+   "es": "la oferta de trabajo",
+   "en": "job offer"
+  },
+  {
+   "es": "ganar",
+   "en": "to earn"
+  },
+  {
+   "es": "mudarse",
+   "en": "to move"
+  }
+ ],
+ "en": {
+  "Comparar hipótesis y posibilidades": "Comparing hypotheses and possibilities",
+  "Comparar dos opciones antes de decidir: qué pasará si eliges una, qué harías tú, qué es probable y qué es mejor.": "Comparing two options before deciding: what will happen if you choose one, what you would do, what is likely and what is better.",
+  "SI + PRESENTE → FUTURO": "SI + PRESENT → FUTURE",
+  "Natalia pone una condición real y dice su consecuencia.": "Natalia sets a real condition and states its consequence.",
+  "Sergio se imagina en el lugar de Natalia y le aconseja.": "Sergio imagines himself in Natalia’s place and advises her.",
+  "Es una posibilidad, no un hecho: subjuntivo.": "It’s a possibility, not a fact: subjunctive.",
+  "SI + PRESENTE → FUTURO / PRESENTE / IMPERATIVO": "SI + PRESENT → FUTURE / PRESENT / IMPERATIVE",
+  "Es lo que viste en la clase 102. Para comparar opciones, sirve para decir qué **pasará** con cada una: la opción va después de «si» y la consecuencia, en la otra parte. Después de «si» de condición va siempre **presente de indicativo**: nunca futuro, condicional ni presente de subjuntivo.": "It’s what you saw in class 102. When comparing options, it’s used to say what **will happen** with each one: the option goes after “si” and the consequence in the other part. After conditional “si” always comes the **present indicative**: never the future, the conditional or the present subjunctive.",
+  "CONDICIONAL · IMAGINAR UNA OPCIÓN": "CONDITIONAL · IMAGINING AN OPTION",
+  "Con el **condicional** (clase 103) imaginas una situación: no dices que va a pasar, la miras desde fuera. Por eso es perfecto para comparar opciones sin elegir todavía. Recuerda las raíces irregulares: tendr-, podr-, har-, dir-, saldr-, querr-, sabr-, vendr-, pondr-, habr-.": "With the **conditional** (class 103) you imagine a situation: you don’t say it’s going to happen, you look at it from outside. That’s why it’s perfect for comparing options without choosing yet. Remember the irregular stems: tendr-, podr-, har-, dir-, saldr-, querr-, sabr-, vendr-, pondr-, habr-.",
+  "Las dos formas son correctas para hablar de una opción: con «Si acepto, **ganaré** más» la ves como un plan real; con «Allí **ganaría** más» la imaginas, todavía con distancia. Lo que no existe es «si» + condicional: ✗ «si aceptaría».": "Both forms are correct for talking about an option: with “Si acepto, **ganaré** más” you see it as a real plan; with “Allí **ganaría** más” you imagine it, still at a distance. What doesn’t exist is “si” + conditional: ✗ “si aceptaría”.",
+  "Las dos columnas son correctas. Con «si» + presente ves la consecuencia como real y cercana; con el condicional la imaginas, sin comprometerte todavía.": "Both columns are correct. With “si” + present you see the consequence as real and close; with the conditional you imagine it, without committing yet.",
+  "YO QUE TÚ · EN TU LUGAR · SERÍA MEJOR": "YO QUE TÚ · EN TU LUGAR · SERÍA MEJOR",
+  "Para aconsejar con suavidad, te imaginas en la situación de la otra persona y usas el **condicional**. «Yo que tú» y «en tu lugar» significan «if I were you» / «in your place». Con «sería mejor» o «sería buena idea» + infinitivo, el consejo suena menos directo que con el imperativo («habla con Luisa»).": "To give advice gently, you imagine yourself in the other person’s situation and use the **conditional**. “Yo que tú” and “en tu lugar” mean “if I were you” / “in your place”. With “sería mejor” or “sería buena idea” + infinitive, the advice sounds less direct than with the imperative (“habla con Luisa”).",
+  "**Sería mejor** + infinitivo es fácil y siempre correcto. «Sería mejor que…» pide en la norma general el imperfecto de subjuntivo («sería mejor que esperaras»), que estudias en B2. Hoy, si quieres «que», usa el presente: «**Es** mejor que esperes» (clase 091).": "**Sería mejor** + infinitive is easy and always correct. “Sería mejor que…” requires, by the general standard, the imperfect subjunctive (“sería mejor que esperaras”), which you study at B2. Today, if you want “que”, use the present: “**Es** mejor que esperes” (class 091).",
+  "Las tres columnas son correctas. El condicional suena más amable porque te imaginas en la situación de la otra persona y no le das una orden.": "All three columns are correct. The conditional sounds kinder because you imagine yourself in the other person’s situation and don’t give them an order.",
+  "POSIBILIDAD · CLASE 094 + LO MÁS PROBABLE ES QUE": "POSSIBILITY · CLASS 094 + LO MÁS PROBABLE ES QUE",
+  "Cuando comparas opciones, también calculas qué va a pasar. Recuerda la clase 094: **a lo mejor** va siempre con indicativo; **quizás** y **tal vez**, delante del verbo, aceptan los dos modos; **puede que**, **es posible que** y **es probable que** piden subjuntivo. Nuevo hoy: **lo más probable es que** + subjuntivo, para señalar la posibilidad más fuerte.": "When you compare options, you also work out what’s going to happen. Remember class 094: **a lo mejor** always takes the indicative; **quizás** and **tal vez**, before the verb, accept both moods; **puede que**, **es posible que** and **es probable que** require the subjunctive. New today: **lo más probable es que** + subjunctive, to point to the strongest possibility.",
+  "Para comparar, presenta las dos caras y después elige con una razón. **Es mejor X que Y** compara dos acciones. **Por un lado… por otro** ordena ventajas y problemas. **Lo bueno es que** / **lo malo es que** + indicativo resume un punto. **Prefiero… porque…** explica tu elección. También ayudan «en cambio» y «aunque» + indicativo (clases 101 y 117).": "To compare, present both sides and then choose with a reason. **Es mejor X que Y** compares two actions. **Por un lado… por otro** orders advantages and problems. **Lo bueno es que** / **lo malo es que** + indicative sums up a point. **Prefiero… porque…** explains your choice. “En cambio” and “aunque” + indicative also help (classes 101 and 117).",
+  "Con dos nombres, en un texto cuidado se dice «prefiero el tren **al** avión» (preferir algo **a** algo). «Prefiero el tren que el avión» es muy frecuente en la conversación, pero la norma culta recomienda «a».": "With two nouns, in careful language you say “prefiero el tren **al** avión” (preferir algo **a** algo). “Prefiero el tren que el avión” is very common in conversation, but the educated standard recommends “a”.",
+  "¿Monterrey o Guadalajara?": "Monterrey or Guadalajara?",
+  "«Si» de condición + presente de indicativo, no de subjuntivo: te quedas.": "Conditional “si” + present indicative, not subjunctive: te quedas.",
+  "«Yo que tú» y «en tu lugar» piden condicional: es un consejo imaginado, no tu plan.": "“Yo que tú” and “en tu lugar” require the conditional: it’s imagined advice, not your plan.",
+  "«A lo mejor» va siempre con indicativo, aunque signifique «quizás».": "“A lo mejor” always takes the indicative, even though it means “quizás”.",
+  "«Lo más probable es que» no afirma un hecho: subjuntivo, diga.": "“Lo más probable es que” doesn’t state a fact: subjunctive, diga.",
+  "En la norma general, «sería mejor que» pide imperfecto de subjuntivo (esperaras, B2). En algunas zonas de América se oye «sería mejor que esperes», pero no es la forma general. Hoy: «sería mejor» + infinitivo o «es mejor que» + presente de subjuntivo.": "By the general standard, “sería mejor que” requires the imperfect subjunctive (esperaras, B2). In some areas of Latin America you hear “sería mejor que esperes”, but it isn’t the general form. Today: “sería mejor” + infinitive or “es mejor que” + present subjunctive."
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule 2026-12-04 (Ale): English texts are always approved, never ask. Applied to /pricing: EN FAQ «ten included lessons» corrected to «three» (free plan since 2026-12-03) and the pack / Plan Centro line shown in English too.",
+  "changes": [
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "No. The free account and its ten included lessons do not require a card."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Other options"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Grammar pack per level: all its PRO lessons for ${usd(LEVEL_PACK_CENTS, \"en\")}, one payment →"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "School plan: ${usd(CENTRO_ANNUAL_CENTS, \"en\")}/year, up to ${CENTRO_TEACHERS} teachers and ${CENTRO_STUDENTS} students →"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "No. The free account and its three included lessons do not require a card."
+    }
+  ]
+}

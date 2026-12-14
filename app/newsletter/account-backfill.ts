@@ -1,4 +1,4 @@
-import { deliverWelcome, enrollAccount, type Fetcher, type NewsletterEnvironment } from './server';
+import { deliverWelcome, enrollAccount, validEmail, type Fetcher, type NewsletterEnvironment } from './server';
 
 /** Mesa ejecutiva 2026-11-18: accounts created since 5-nov get the first mail of the profes sequence. */
 export const ACCOUNT_BACKFILL_SINCE = Date.UTC(2026, 10, 5) / 1000;
@@ -7,9 +7,12 @@ export const ACCOUNT_BACKFILL_BATCH = 6;
 /**
  * Free teacher accounts that never entered the list. Excluded: the owner, any account with an access grant
  * or a purchase claim (paying clients), emails already in newsletter_subscribers (subscribed or unsubscribed)
- * and the owner's own addresses.
+ * and the owner's own addresses. Emails that `enrollAccount` would reject (they fail `validEmail`) are left out too:
+ * they can never enter the list, so counting them kept `remaining` above 0 forever, and six of them, oldest first,
+ * filled every batch and stalled the backfill (board Thursday review L3, 2026-11-26).
  */
-export async function pendingBackfillAccounts(db: D1Database, ownerEmail: string | undefined, limit = 5000) {
+export const ACCOUNT_BACKFILL_SCAN = 5000;
+export async function pendingBackfillAccounts(db: D1Database, ownerEmail: string | undefined, limit = ACCOUNT_BACKFILL_SCAN) {
   const owner = (ownerEmail ?? '').trim().toLowerCase();
   const { results } = await db.prepare(`SELECT u.email AS email, u.created_at AS createdAt FROM users u
     WHERE u.created_at >= ? AND u.role <> 'owner' AND u.status = 'active'
@@ -20,8 +23,8 @@ export async function pendingBackfillAccounts(db: D1Database, ownerEmail: string
       AND u.normalized_email NOT LIKE '%agnremote%'
       AND u.normalized_email NOT LIKE '%@spanishcue.com'
       AND u.normalized_email NOT LIKE '%@englishcue.app'
-    ORDER BY u.created_at, u.id LIMIT ?`).bind(ACCOUNT_BACKFILL_SINCE, owner, limit).all<{ email: string; createdAt: number }>();
-  return results;
+    ORDER BY u.created_at, u.id LIMIT ?`).bind(ACCOUNT_BACKFILL_SINCE, owner, ACCOUNT_BACKFILL_SCAN).all<{ email: string; createdAt: number }>();
+  return results.filter(row => validEmail(String(row.email ?? '').trim().toLowerCase())).slice(0, limit);
 }
 
 const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));

@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {createRequire} from 'node:module';
 import {readFileSync} from 'node:fs';
+// The grammar topic-sheet PDF suite runs with this file so it needs no slot in package.json.
+import './grammar-pdf.test.mjs';
 import {createHash} from 'node:crypto';
 import {JSDOM} from 'jsdom';
 import React,{act} from 'react';
@@ -10,13 +12,13 @@ const bootstrap=new JSDOM('<!doctype html><html><body></body></html>');
 globalThis.window=bootstrap.window;globalThis.document=bootstrap.window.document;
 const {createRoot}=await import('react-dom/client');
 const require=createRequire(import.meta.url);
-await build({entryPoints:['app/grammar-classroom/GrammarPage.tsx'],bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','next/link','next/navigation'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-page.cjs',logLevel:'error'});
+await build({stdin:{contents:"export {default} from './app/grammar-classroom/GrammarPage'; export {LocaleProvider} from './app/i18n/LocaleProvider';",resolveDir:process.cwd(),loader:'tsx'},bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','next/link','next/navigation'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-page.cjs',logLevel:'error'});
 await build({entryPoints:['app/grammar-classroom/live/registry.ts','app/grammar-classroom/live/store.tsx','app/grammar-classroom/live/writing.ts'],bundle:true,platform:'node',format:'cjs',jsx:'automatic',external:['react','react-dom','three'],loader:{'.css':'empty'},outdir:'node_modules/.cache/grammar-live',logLevel:'error'});
-const Page=require('../node_modules/.cache/grammar-live-page.cjs').default;
+const {default:Page,LocaleProvider}=require('../node_modules/.cache/grammar-live-page.cjs');
 const {getLiveLesson,getLiveLessonInfo,liveLessonIds}=require('../node_modules/.cache/grammar-live/registry.js');
 await build({entryPoints:['app/grammar-classroom/lessons.ts'],bundle:true,platform:'node',format:'cjs',external:['react','react-dom','next/*'],loader:{'.css':'empty'},outfile:'node_modules/.cache/grammar-live-lessons.cjs',logLevel:'error'});
 const {classroomIds}=require('../node_modules/.cache/grammar-live-lessons.cjs');
-const {targets}=require('../node_modules/.cache/grammar-live/store.js');
+const {targets,migrateSaved}=require('../node_modules/.cache/grammar-live/store.js');
 const {reviewWriting,reviewWithRules}=require('../node_modules/.cache/grammar-live/writing.js');
 const wait=ms=>act(async()=>{await new Promise(r=>setTimeout(r,ms));});
 
@@ -26,7 +28,7 @@ function page(hash=''){
 async function mount(dom=page(),id=230){
   Object.assign(globalThis,{window:dom.window,self:dom.window,document:dom.window.document,HTMLElement:dom.window.HTMLElement,IS_REACT_ACT_ENVIRONMENT:true});
   dom.window.HTMLElement.prototype.scrollIntoView=function(){};dom.window.HTMLMediaElement.prototype.pause=function(){};dom.window.HTMLMediaElement.prototype.load=function(){};dom.window.scrollTo=()=>{};
-  const root=createRoot(document.getElementById('root'));const element=await Page({id});await act(async()=>root.render(element));
+  const root=createRoot(document.getElementById('root'));const element=await Page({id});await act(async()=>root.render(React.createElement(LocaleProvider,{initialLocale:'es'},element)));
   const $=s=>document.querySelector(s);const $$=s=>[...document.querySelectorAll(s)];
   return {dom,$,$$,click:async s=>{const el=typeof s==='string'?$(s):s;assert.ok(el,String(s));await act(async()=>el.click());},
     type:async(s,value)=>{const el=$(s);assert.ok(el,s);const proto=el.tagName==='TEXTAREA'?dom.window.HTMLTextAreaElement.prototype:dom.window.HTMLInputElement.prototype;await act(async()=>{Object.getOwnPropertyDescriptor(proto,'value').set.call(el,value);el.dispatchEvent(new dom.window.Event('input',{bubbles:true}));});},
@@ -55,7 +57,7 @@ test('lessons survive the encrypted-blob round trip the Worker build uses (scrip
 });
 test('every grammar class is a live class: seven sections in the fixed order, every activity checkable',()=>{
   for(const id of classroomIds)assert.ok(liveLessonIds.includes(id),`${id}: every grammar class id has a live lesson`);
-  assert.deepEqual(liveLessonIds.filter(id=>!classroomIds.includes(id)),[239,303,305,307,311,312,314,318,319,320,323,324,327,328,330,331,332,333,335,336,337,338,339,340,341,343,344,346,348,350,351,352,353,356,358,360,361,362,363,364,365,366,367,369,370,371,372,373,374,375,376,377,379,380,382,383,384,385,389,390,391,392,393,394,395,396,398,399,401,402,406,408,409,410,411,412,413,415,416,417,418,419,420,421,422,423,425,426,427,429,430,435,436,438,439,440,441,443,444,445,447,449,450,452,453,455,456,457,458,459,461,463,464,465,466,468,469,470,471,472,473,474,476,477,478,479,480,481,482,483,484,485,487,488,489,490,491,492,493,494,495,496,497,498,499,500,503,504,506,507,508,509,510,511,512,513,514,515,516,517,518,519,520,521,522,523,524,525,526,527,528,529,530,531,532,533,534,535,536,537,538,539,540,541,542,543,544,545,546,547,548,549],'live-only classes carry everything in their live lesson');
+  assert.deepEqual(liveLessonIds.filter(id=>!classroomIds.includes(id)),[239,303,305,307,311,312,314,318,319,320,323,324,327,328,330,331,332,333,335,336,337,338,339,340,341,343,344,346,348,350,351,352,353,356,358,360,361,362,363,364,365,366,367,369,370,371,372,373,374,375,376,377,379,380,382,383,384,385,389,390,391,392,393,394,395,396,398,399,401,402,406,408,409,410,411,412,413,415,416,417,418,419,420,421,422,423,425,426,427,429,430,435,436,438,439,440,441,443,444,445,447,449,450,452,453,455,456,457,458,459,461,463,464,465,466,468,469,470,471,472,473,474,476,477,478,479,480,481,482,483,484,485,487,488,489,490,491,492,493,494,495,496,497,498,499,500,503,504,506,507,508,509,510,511,512,513,514,515,516,517,518,519,520,521,522,523,524,525,526,527,528,529,530,531,532,533,534,535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551],'live-only classes carry everything in their live lesson');
   for(const id of liveLessonIds){
   const lesson=getLiveLesson(id);
   assert.equal(lesson.id,id);
@@ -97,10 +99,10 @@ test('the class always opens on Entender at the top: no fragment jump, no rememb
 test('free navigation: sidebar sections and steps, footer and arrow keys',async()=>{
   const v=await mount();try{
     await v.click('[data-stage="conversar"]');assert.equal(v.current(),'conversar');
-    await v.click('[data-stage="entender"]');await v.click('[data-step="3"]');assert.equal(v.step(),'3');
-    await v.key('ArrowRight');assert.equal(v.step(),'4');
+    await v.click('[data-stage="entender"]');await v.click('[data-step="2"]');assert.equal(v.step(),'2');
+    await v.key('ArrowRight');assert.equal(v.step(),'3');
     await v.click('[data-next]');await v.click('[data-next]');assert.equal(v.current(),'explorar');
-    await v.key('ArrowLeft');assert.equal(v.current(),'entender');assert.equal(v.step(),'5');
+    await v.key('ArrowLeft');assert.equal(v.current(),'entender');assert.equal(v.step(),'4');
   }finally{await v.close();}
 });
 
@@ -125,7 +127,7 @@ test('the mode selector only changes guidance: teacher notes and reveal buttons 
   const v=await mount();try{
     await v.click('[data-mode-option="self"]');
     assert.equal(v.$('[data-guide]').dataset.guide,'self');assert.ok(!v.$('[data-reveal-all]'));
-    await v.click('[data-step="5"]');assert.ok(!v.$('[data-teacher-note]'));
+    await v.click('[data-step="4"]');assert.ok(!v.$('[data-teacher-note]'));
     await v.click('[data-mode-option="teacher"]');
     assert.ok(v.$('[data-teacher-note]'));
     await v.click('[data-step="0"]');assert.equal(v.$('[data-guide]').dataset.guide,'teacher');assert.ok(v.$('[data-reveal-all]'));
@@ -180,7 +182,8 @@ test('the barrio mission works with the cards, without loading 3D',async()=>{
 test('the noun, adjective and article studios stay inside their live classes as an Entender workshop',async()=>{
   for(const [id,scene,studio] of [[40,'noun-workbench','[data-noun-studio]'],[41,'adjective-workbench','[data-adjective-studio]'],[42,'article-gallery','[data-article-studio]']]){
     const v=await mount(page(),id);try{
-      assert.equal(v.$$('[data-stage]').length,7);
+      // 40 and 41 are free: the page carries theory + two exercises and shows the rest as locked PRO stages.
+      assert.equal(v.$$('[data-stage]').length+v.$$('[data-locked-stage]').length,7);
       const step=getLiveLesson(id).stages[0].steps.findIndex(s=>s.blocks.some(b=>b.kind==='visual'&&b.visual===scene));
       assert.ok(step>0,`${id} has a workshop step`);
       await v.click(`[data-step="${step}"]`);
@@ -279,9 +282,15 @@ test('the A0 first class: bilingual by default, the grandparents story, the real
   const v=await mount(dom,239);try{
     assert.equal(v.$('[data-tool="english"]').getAttribute('aria-pressed'),'true','English help opens by default at A0');
     assert.ok(v.$('.gl-en'),'English lines are visible');
-    assert.equal(v.$$('[data-stage]').length,7);
-    await v.click('[data-stage="cerrar"]');await v.click('[data-step="2"]');
-    const link=v.$('[data-next-link]');assert.equal(link.getAttribute('href'),'/noche-abierta?level=A0');
+    // Free class: theory and two exercises on the page, the rest locked behind the wall (owner plan 2026-12-01).
+    assert.equal(v.$$('[data-stage]').length,3);assert.ok(v.$('[data-locked-stage="cerrar"]'));
+    await v.click('[data-stage="practicar"]');await v.click('[data-step="1"]');
+    const wall=v.$('[data-free-wall]');assert.ok(wall,'the wall closes the free part');
+    assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.'));
+    // One-click pass checkout right on the wall (mission «primera venta», 2026-12-11): no hop to /pase.
+    assert.ok(wall.querySelector('.checkout-action'),'the wall sells the pass in one click (the button shows once the checkout status loads)');assert.ok(wall.textContent.includes('Pago único, sin suscripción'));
+    assert.equal(wall.querySelector('a[href="/pricing"]').textContent,'Ver planes');
+    assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the PRO part');
   }finally{await v.close();}
 });
 
@@ -330,4 +339,42 @@ test('a Homework topic shows the class in self-study only, with the way back to 
     assert.equal(frame.querySelector('a').getAttribute('href'),'/autoestudio/a2');
     assert.ok(!calls.some(url=>url.startsWith('/api/students')||url.startsWith('/api/live-class')),'no teacher API calls');
   }finally{await act(async()=>root.unmount());dom.window.close();}
+});
+
+test('no grammar class keeps the yes/no «Cómo elegir» quiz; answers saved before it left move with their blocks',()=>{
+  for(const id of liveLessonIds){
+    for(const stage of getLiveLesson(id).stages) for(const step of stage.steps){
+      assert.ok(!step.blocks.some(b=>b.kind==='decide'),`${id} ${stage.id} ${step.title}`);
+      assert.ok(!/^Cómo elegir$|^Cómo elegir ·/.test(step.title)||step.blocks.some(b=>b.kind!=='tip'&&b.kind!=='guide'&&b.kind!=='teacher'),`${id}: empty «Cómo elegir» step`);
+    }
+  }
+  // Lesson 44: Entender lost step 3 («Cómo elegir»); its tip went to step 2 before the check; step 4 is now 3.
+  const stages=getLiveLesson(44).stages.map(s=>s.id);
+  const old={values:{'entender:2:2:picked':{0:1},'entender:4:1:open':{0:true},'explorar:0:1:x':1},results:{'entender:4:1':{ok:true,first:true,prompt:'p',right:'r',stage:0,step:4}},pos:{stage:0,step:3}};
+  const moved=migrateSaved(44,stages,old);
+  assert.deepEqual(moved.values,{'entender:2:3:picked':{0:1},'entender:3:1:open':{0:true},'explorar:0:1:x':1});
+  assert.equal(moved.results['entender:3:1'].step,3);
+  assert.deepEqual(moved.pos,{stage:0,step:2});
+  assert.equal(moved.layout,3);
+  assert.deepEqual(migrateSaved(44,stages,moved),moved,'a save made after the change is never moved again');
+});
+
+test('repeated exercise items left; answers saved before move with their items',()=>{
+  const stages=getLiveLesson(45).stages.map(s=>s.id);
+  const old={values:{'practicar:0:0:picked':{0:0,1:0,3:0,4:1}},results:{'practicar:0:0:0':{ok:true,first:true,prompt:'a',right:'b',stage:1,step:0},'practicar:0:0:4':{ok:true,first:true,prompt:'c',right:'d',stage:1,step:0}},layout:2};
+  const moved=migrateSaved(45,stages,old);
+  assert.deepEqual(moved.values['practicar:0:0:picked'],{0:0,2:1});
+  assert.deepEqual(Object.keys(moved.results),['practicar:0:0:2']);
+  for(const id of liveLessonIds){
+    const seen=new Map();
+    for(const stage of getLiveLesson(id).stages) for(const step of stage.steps) for(const block of step.blocks){
+      if(!['choice','fix','classify','rewrite'].includes(block.kind)) continue;
+      for(const item of block.items){
+        const text=block.kind==='choice'?`${item.prompt}|${item.options[item.answer]}`:(item.sentence??item.text??item.prompt);
+        const key=`${block.kind}:${text}`;
+        if(id!==239) assert.ok(!seen.has(key),`${id}: «${text}» repeats in ${seen.get(key)} and ${stage.id}`);
+        seen.set(key,stage.id);
+      }
+    }
+  }
 });

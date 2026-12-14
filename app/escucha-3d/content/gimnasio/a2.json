@@ -1,0 +1,1977 @@
+{
+  "game": "gimnasio",
+  "level": "A2",
+  "items": [
+    {
+      "id": "recepcion",
+      "title": "Una locura de lunes",
+      "place": "La recepción del gran reloj",
+      "context": "Paloma, de Radio Monteclaro, graba en recepción con la dueña.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Estamos en la antigua Estación del Norte con Inés Carrasco. Inés, ¿cómo empezó todo?"
+        },
+        {
+          "s": 1,
+          "text": "Yo corría los cuatrocientos metros vallas. Cuando dejé el atletismo, el banco me dio un préstamo y en 2015 el gimnasio abrió sus puertas aquí."
+        },
+        {
+          "s": 0,
+          "text": "¿Y su despacho?"
+        },
+        {
+          "s": 1,
+          "text": "Está en el altillo, en la antigua oficina del jefe de estación. Todavía tiene su mesa de madera."
+        },
+        {
+          "s": 0,
+          "text": "¿Cómo es hoy?"
+        },
+        {
+          "s": 1,
+          "text": "Una locura. Marcelo se rompió la pierna el día uno, esquiando. El sábado contraté a alguien para entrenamiento personal, y hoy es su primer día."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué deporte hacía Inés?",
+          "options": [
+            "Salto de altura",
+            "Cuatrocientos metros vallas",
+            "Natación en el mar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo consiguió el dinero para el gimnasio?",
+          "options": [
+            "Con un premio de atletismo",
+            "Con la ayuda de su padre",
+            "Con un préstamo del banco"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hay todavía en su despacho?",
+          "options": [
+            "Un tren pequeño",
+            "La mesa del jefe de estación",
+            "Fotos de sus carreras"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo contrató Inés a la persona de entrenamiento?",
+          "options": [
+            "El viernes por la tarde",
+            "El sábado",
+            "Hace un mes"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué sueño grande empezaste con muy poco dinero?",
+          "model": "Empecé un blog de viajes con un portátil viejo."
+        },
+        {
+          "q": "¿Qué mueble antiguo hay en tu casa y de dónde vino?",
+          "model": "Hay una mesa de mi bisabuela; vino de su pueblo."
+        },
+        {
+          "q": "¿Qué afición de tu adolescencia abandonaste y echas de menos?",
+          "model": "Dejé el baloncesto cuando cambié de ciudad."
+        }
+      ],
+      "gaps": "Está en el [altillo], en la antigua [oficina] del jefe de estación. Todavía tiene su [mesa] de [madera].",
+      "glossary": [
+        {
+          "word": "préstamo",
+          "meaning": "dinero que te deja un banco y tienes que devolver"
+        },
+        {
+          "word": "altillo",
+          "meaning": "piso pequeño entre el suelo y el techo"
+        },
+        {
+          "word": "locura",
+          "meaning": "algo muy desordenado o difícil"
+        }
+      ]
+    },
+    {
+      "id": "madrugadores",
+      "title": "El hombro de 1968",
+      "place": "El andén uno",
+      "context": "Marcelo llama a Don Aníbal antes del entrenamiento de los jubilados.",
+      "speakers": [
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Aníbal",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Aníbal, me dijo Yolanda que ayer no calentaste otra vez."
+        },
+        {
+          "s": 1,
+          "text": "Marcelo, yo en 1968 cargaba sacos de azúcar de sesenta kilos en el puerto. Nunca calenté y nunca me pasó nada."
+        },
+        {
+          "s": 0,
+          "text": "¿Nunca? ¿Y el hombro del año pasado? Estuviste tres meses sin levantar el brazo."
+        },
+        {
+          "s": 1,
+          "text": "Bueno, eso fue mala suerte."
+        },
+        {
+          "s": 0,
+          "text": "No fue mala suerte. Escúchame: no toques las pesas antes de las ocho menos veinte. Primero muévete, camina, sube los brazos. Diez minutos."
+        },
+        {
+          "s": 1,
+          "text": "Diez minutos son una eternidad a mi edad."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién le contó a Marcelo que Aníbal no calentó?",
+          "options": [
+            "Yolanda",
+            "Inés",
+            "Una vecina"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto pesaban los sacos de azúcar?",
+          "options": [
+            "Dieciséis kilos",
+            "Cien kilos",
+            "Sesenta kilos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto tiempo estuvo Aníbal sin levantar el brazo?",
+          "options": [
+            "Una semana",
+            "Todo el año pasado",
+            "Tres meses"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo explica Aníbal lo del hombro?",
+          "options": [
+            "Como un error suyo",
+            "Como culpa de Marcelo",
+            "Como mala suerte"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué trabajo pesado hiciste en tu juventud?",
+          "model": "Trabajé un verano en un almacén de frutas."
+        },
+        {
+          "q": "¿Qué lesión o dolor te duró más tiempo?",
+          "model": "Un dolor de tobillo me duró dos meses."
+        },
+        {
+          "q": "¿Qué consejo ignoras siempre aunque sabes que es bueno?",
+          "model": "Ignoro el consejo de cenar temprano."
+        }
+      ],
+      "gaps": "Primero [muévete], camina, sube los [brazos]. Diez [minutos]. Diez minutos son una [eternidad] a mi edad.",
+      "glossary": [
+        {
+          "word": "sacos",
+          "meaning": "bolsas grandes y fuertes"
+        },
+        {
+          "word": "hombro",
+          "meaning": "parte entre el brazo y el cuello"
+        },
+        {
+          "word": "eternidad",
+          "meaning": "tiempo que parece no terminar"
+        }
+      ]
+    },
+    {
+      "id": "sentadilla",
+      "title": "Después del turno doble",
+      "place": "Las jaulas de sentadilla",
+      "context": "Camila sube a la consulta del altillo antes de entrenar.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Camila",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Siéntate, Camila. ¿Cuándo empezó el dolor?"
+        },
+        {
+          "s": 1,
+          "text": "Hace dos semanas, después de un turno doble. Estuve dieciséis horas en el hospital y levanté a muchos pacientes."
+        },
+        {
+          "s": 0,
+          "text": "¿Y cuántas veces a la semana entrenas?"
+        },
+        {
+          "s": 1,
+          "text": "Cuatro. Siempre al salir del turno de noche, sin dormir."
+        },
+        {
+          "s": 0,
+          "text": "Ahí está el problema. Hoy, sentadillas sin peso. No dobles la espalda, no metas las rodillas hacia dentro y no bajes demasiado."
+        },
+        {
+          "s": 1,
+          "text": "¿Y para el dolor?"
+        },
+        {
+          "s": 0,
+          "text": "Calor por la noche y ocho horas de sueño. Ya sé: es difícil."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo empezó el dolor de Camila?",
+          "options": [
+            "Hace dos semanas",
+            "Ayer por la noche",
+            "Hace un año"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas horas trabajó en el turno doble?",
+          "options": [
+            "Dieciséis",
+            "Catorce",
+            "Veinticuatro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos días a la semana entrena?",
+          "options": [
+            "Dos",
+            "Cuatro",
+            "Todos los días"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le recomienda el doctor para el dolor?",
+          "options": [
+            "Pastillas fuertes",
+            "Correr más",
+            "Calor y dormir"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué jornada de trabajo o de estudio te dejó sin energía para una semana?",
+          "model": "Un día antes de un examen estudié catorce horas."
+        },
+        {
+          "q": "¿Qué hábito pierdes primero cuando tienes mucho estrés?",
+          "model": "Lo primero que pierdo es la hora de dormir."
+        },
+        {
+          "q": "¿Qué haces para cuidar tu espalda en el trabajo?",
+          "model": "Me levanto de la silla cada hora."
+        }
+      ],
+      "gaps": "Hoy, sentadillas sin [peso]. No [dobles] la espalda, no metas las [rodillas] hacia dentro y no bajes [demasiado].",
+      "glossary": [
+        {
+          "word": "turno doble",
+          "meaning": "dos turnos de trabajo seguidos"
+        },
+        {
+          "word": "pacientes",
+          "meaning": "personas enfermas que cuida un médico"
+        },
+        {
+          "word": "sueño",
+          "meaning": "el acto de dormir"
+        }
+      ]
+    },
+    {
+      "id": "cinta",
+      "title": "Perdón por el espectáculo",
+      "place": "Las cintas del tablero",
+      "context": "Óscar, sudando, se acerca a hablar con Inés.",
+      "speakers": [
+        {
+          "name": "Óscar",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        },
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Inés, perdón por el espectáculo de la cinta. Mi jefa me vio en la pantalla, rojísimo y sin aire."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué corrías durante la reunión?"
+        },
+        {
+          "s": 0,
+          "text": "Porque ayer me apunté y quería empezar fuerte. Y la reunión era a la misma hora. Pensé que podía hacer las dos cosas."
+        },
+        {
+          "s": 1,
+          "text": "No hagas eso nunca más. Siéntate en una silla, termina la reunión y corre después."
+        },
+        {
+          "s": 0,
+          "text": "Lo más raro es que mi jefa me escribió al final. Me preguntó cuánto cuesta el gimnasio."
+        },
+        {
+          "s": 1,
+          "text": "Pues dile que el primer mes es gratis."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién lo vio rojo en la pantalla?",
+          "options": [
+            "Su mujer",
+            "Su jefa",
+            "Sus hijos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo se apuntó Óscar al gimnasio?",
+          "options": [
+            "Hace un año",
+            "Esta mañana",
+            "Ayer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le preguntó su jefa al final?",
+          "options": [
+            "Por qué no trabaja",
+            "Cuánto cuesta el gimnasio",
+            "Si está enfermo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice Inés del primer mes?",
+          "options": [
+            "Que cuesta cincuenta euros",
+            "Que empieza el lunes",
+            "Que es gratis"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hiciste una vez en una videollamada y luego te dio vergüenza?",
+          "model": "Una vez me levanté y llevaba pijama."
+        },
+        {
+          "q": "¿Qué persona de tu trabajo o de tu clase te sorprendió este año?",
+          "model": "Mi profesora de inglés me sorprendió: corre maratones."
+        },
+        {
+          "q": "¿Qué cosa empezaste demasiado fuerte y luego dejaste?",
+          "model": "Empecé a correr todos los días y lo dejé en una semana."
+        }
+      ],
+      "gaps": "No hagas eso nunca [más]. Siéntate en una [silla], termina la [reunión] y corre [después].",
+      "glossary": [
+        {
+          "word": "espectáculo",
+          "meaning": "algo que mira mucha gente"
+        },
+        {
+          "word": "me apunté",
+          "meaning": "me hice socio"
+        },
+        {
+          "word": "pantalla",
+          "meaning": "parte del ordenador donde ves la imagen"
+        }
+      ]
+    },
+    {
+      "id": "banco",
+      "title": "La caída del mes pasado",
+      "place": "La zona de pesas",
+      "context": "Nerea ve a Bruno en el banco y deja la recepción un momento.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Bruno, ¿otra vez sin nadie? ¿Te acuerdas del mes pasado?"
+        },
+        {
+          "s": 1,
+          "text": "Sí, sí. La barra se me cayó sobre el pecho. Pero fue con cien kilos, no con ciento veinte."
+        },
+        {
+          "s": 0,
+          "text": "Peor me lo pones. Estuviste dos semanas con el pecho morado. Tu madre llamó a recepción tres veces."
+        },
+        {
+          "s": 1,
+          "text": "Ya, pero mis amigos esperan el vídeo esta noche."
+        },
+        {
+          "s": 0,
+          "text": "Pues que esperen. Nunca levantes sin observador. Pídele ayuda a alguien. Hay mucha gente aquí hoy."
+        },
+        {
+          "s": 1,
+          "text": "Está bien. Pero no se lo digas a mi madre."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le pasó a Bruno el mes pasado?",
+          "options": [
+            "Se rompió una pierna",
+            "Se le cayó la barra",
+            "Perdió el móvil"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Con cuántos kilos fue el accidente?",
+          "options": [
+            "Con ciento veinte",
+            "Con cien",
+            "Con ochenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas veces llamó su madre?",
+          "options": [
+            "Una vez",
+            "Ninguna",
+            "Tres veces"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le pide Bruno a Nerea al final?",
+          "options": [
+            "Que lo grabe con el móvil",
+            "Que no se lo cuente a su madre",
+            "Que le dé agua"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué accidente tonto tuviste en casa o en la calle?",
+          "model": "Me caí en la ducha y me hice daño en el codo."
+        },
+        {
+          "q": "¿A quién llamó tu familia alguna vez porque estaba preocupada por ti?",
+          "model": "Mi madre llamó a mi mejor amigo una noche."
+        },
+        {
+          "q": "¿Qué secreto pequeño le escondes a tu madre o a tu padre?",
+          "model": "No le digo a mi madre cuánto pagué por mis zapatillas."
+        }
+      ],
+      "gaps": "Pues que [esperen]. Nunca levantes sin [observador]. Pídele [ayuda] a alguien. Hay mucha [gente] aquí hoy.",
+      "glossary": [
+        {
+          "word": "pecho",
+          "meaning": "parte de delante del cuerpo, arriba"
+        },
+        {
+          "word": "morado",
+          "meaning": "de color entre azul y rojo"
+        },
+        {
+          "word": "observador",
+          "meaning": "persona que te ayuda con la barra"
+        }
+      ]
+    },
+    {
+      "id": "ramiro",
+      "title": "Dieciocho años de propósitos",
+      "place": "La puerta de los socios nuevos",
+      "context": "Paloma encuentra a Ramiro en la puerta y le pone el micrófono.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señor, ¿es su primer día en el gimnasio?"
+        },
+        {
+          "s": 1,
+          "text": "Mi primer día en un gimnasio en toda mi vida. Y tengo cuarenta y cinco años."
+        },
+        {
+          "s": 0,
+          "text": "¿Nunca lo intentó antes?"
+        },
+        {
+          "s": 1,
+          "text": "Muchas veces. En 2012 pagué un año entero y no vine ni un día. En 2018 compré unas zapatillas carísimas y se las regalé a mi primo."
+        },
+        {
+          "s": 0,
+          "text": "¿Y por qué hoy sí?"
+        },
+        {
+          "s": 1,
+          "text": "Porque en Nochevieja lo prometí delante de cincuenta personas, en una azotea. Y porque estoy cansado de escribir la misma lista."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hizo Ramiro en 2012?",
+          "options": [
+            "Pagó un año y no fue",
+            "Corrió un maratón",
+            "Se cambió de casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A quién le regaló las zapatillas?",
+          "options": [
+            "A su primo",
+            "A su hermano",
+            "A un vecino"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde hizo la promesa?",
+          "options": [
+            "En una azotea",
+            "En un restaurante",
+            "En el trabajo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Delante de cuántas personas lo prometió?",
+          "options": [
+            "Quince",
+            "Doscientas",
+            "Cincuenta"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué compraste con mucha ilusión y casi no usaste?",
+          "model": "Compré una guitarra y la toqué tres veces."
+        },
+        {
+          "q": "¿Qué promesa hiciste delante de mucha gente?",
+          "model": "Prometí en una boda aprender a bailar."
+        },
+        {
+          "q": "¿Qué intentaste muchas veces hasta que por fin lo conseguiste?",
+          "model": "Intenté dejar el café cinco veces."
+        }
+      ],
+      "gaps": "En 2018 compré unas [zapatillas] carísimas y se las [regalé] a mi [primo]. ¿Y por qué hoy [sí]?",
+      "glossary": [
+        {
+          "word": "intentó",
+          "meaning": "probó a hacer algo"
+        },
+        {
+          "word": "carísimas",
+          "meaning": "muy caras"
+        },
+        {
+          "word": "azotea",
+          "meaning": "parte de arriba de un edificio, plana"
+        }
+      ]
+    },
+    {
+      "id": "embarazo",
+      "title": "Mamá, no te preocupes",
+      "place": "La sala de suelo",
+      "context": "Lucía graba un audio largo para su madre en la sala de suelo.",
+      "speakers": [
+        {
+          "name": "Lucía",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mamá, ya sé que te preocupas, pero escúchame. Esta mañana hablé con el doctor Lagos y me dijo lo mismo que mi médica."
+        },
+        {
+          "s": 0,
+          "text": "Ejercicio moderado, tres veces por semana. Antes levantaba cuarenta kilos; ahora uso pesas de cinco. No hago abdominales y no me tumbo boca arriba mucho tiempo."
+        },
+        {
+          "s": 0,
+          "text": "La niña está bien. Ayer se movió tanto que no pude dormir."
+        },
+        {
+          "s": 0,
+          "text": "Y una idea: ¿por qué no caminamos juntas los jueves? Tú también tienes que moverte un poco. No me digas que no."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con quién habló Lucía esta mañana?",
+          "options": [
+            "Con su médica",
+            "Con el doctor Lagos",
+            "Con Marcelo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas veces por semana puede hacer ejercicio?",
+          "options": [
+            "Cinco",
+            "Una",
+            "Tres"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué no pudo dormir ayer?",
+          "options": [
+            "Le dolía la espalda",
+            "La niña se movió mucho",
+            "Hubo ruido en la calle"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le propone a su madre?",
+          "options": [
+            "Caminar juntas los jueves",
+            "Ir al cine el domingo",
+            "Comer en su casa"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué frase usas para tranquilizar a alguien que se preocupa por ti?",
+          "model": "Le digo: tranquila, sé lo que hago."
+        },
+        {
+          "q": "¿Qué actividad podrías hacer con tu madre, tu padre o tus abuelos cada semana?",
+          "model": "Podría ir al mercado con mi abuela los sábados."
+        },
+        {
+          "q": "¿Qué noche no pudiste dormir nada y por qué?",
+          "model": "No pude dormir la noche antes de mi boda."
+        }
+      ],
+      "gaps": "Ejercicio [moderado], tres veces por [semana]. Antes [levantaba] cuarenta kilos; ahora uso [pesas] de cinco.",
+      "glossary": [
+        {
+          "word": "te preocupas",
+          "meaning": "piensas mucho en un problema"
+        },
+        {
+          "word": "boca arriba",
+          "meaning": "con la espalda en el suelo"
+        },
+        {
+          "word": "moverte",
+          "meaning": "hacer actividad"
+        }
+      ]
+    },
+    {
+      "id": "rodilla",
+      "title": "Apóyate en la pierna buena",
+      "place": "El rincón de fisioterapia",
+      "context": "Facundo llega a la consulta del doctor Lagos con una bolsa de deporte.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Facundo",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Facundo, ¿cuándo te operaron exactamente?"
+        },
+        {
+          "s": 1,
+          "text": "El dos de septiembre. Hace cuatro meses. Y el equipo juega el catorce de febrero."
+        },
+        {
+          "s": 0,
+          "text": "¿Te duele cuando bajas escaleras?"
+        },
+        {
+          "s": 1,
+          "text": "A veces, por la mañana. Pero ayer fui a correr un poco al parque y no pasó nada."
+        },
+        {
+          "s": 0,
+          "text": "¿Corriste? Facundo, no corras sin permiso. Hoy apóyate en la pierna buena, súbete a la bici y pedalea sin peso."
+        },
+        {
+          "s": 1,
+          "text": "Mi entrenador del club dice que tengo que volver ya."
+        },
+        {
+          "s": 0,
+          "text": "Tu entrenador no tiene una rodilla operada. Tú sí."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo operaron a Facundo?",
+          "options": [
+            "El catorce de febrero",
+            "El dos de septiembre",
+            "El día de Navidad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo le duele la rodilla?",
+          "options": [
+            "Por la mañana",
+            "Por la noche",
+            "En ningún momento"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hizo ayer en el parque?",
+          "options": [
+            "Jugó un partido",
+            "Corrió un poco",
+            "Montó en bici"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién dice que tiene que volver ya?",
+          "options": [
+            "El entrenador del club",
+            "Su madre y su padre",
+            "El doctor Lagos"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hiciste alguna vez sin permiso y luego te arrepentiste?",
+          "model": "Usé el coche de mi padre sin permiso y lo rayé."
+        },
+        {
+          "q": "¿Qué fecha importante tienes marcada en el calendario de este año?",
+          "model": "Tengo marcada la boda de mi hermana en junio."
+        },
+        {
+          "q": "¿Quién te presiona más para hacer las cosas rápido?",
+          "model": "Mi jefe me presiona mucho con los plazos."
+        }
+      ],
+      "gaps": "Hoy [apóyate] en la pierna [buena], súbete a la [bici] y pedalea sin [peso].",
+      "glossary": [
+        {
+          "word": "operaron",
+          "meaning": "hicieron una operación"
+        },
+        {
+          "word": "escaleras",
+          "meaning": "escalones para subir o bajar"
+        },
+        {
+          "word": "apóyate",
+          "meaning": "pon tu peso sobre algo"
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "title": "Yoga sin palabras",
+      "place": "El estudio de yoga",
+      "context": "Paloma entra en el estudio de yoga con su grabadora.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Son las once y estoy en el estudio de yoga del Gimnasio La Estación. Hay veinticinco personas en sus esterillas y un silencio total."
+        },
+        {
+          "s": 0,
+          "text": "La profesora, Valentina Quispe, se despertó esta mañana sin voz. No canceló la clase: hace las posturas delante de todos y otra persona dice las instrucciones en voz alta."
+        },
+        {
+          "s": 0,
+          "text": "Una alumna me cuenta que viene desde 2015 y que nunca oyó la clase tan tranquila."
+        },
+        {
+          "s": 0,
+          "text": "Ahora todos respiran a la vez. Parece un tren muy lento entrando en la estación."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas personas hay en la clase?",
+          "options": [
+            "Quince",
+            "Cincuenta",
+            "Veinticinco"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hizo Valentina con la clase?",
+          "options": [
+            "La cambió a la tarde",
+            "La dio por internet",
+            "No la canceló"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Desde cuándo viene la alumna?",
+          "options": [
+            "Desde 2015",
+            "Desde el verano",
+            "Desde ayer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A qué se parece la respiración de todos?",
+          "options": [
+            "A un tren lento",
+            "Al ruido del mar",
+            "A una canción de cuna"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿En qué lugar oíste el silencio más total de tu vida?",
+          "model": "En un desierto de noche, sin viento."
+        },
+        {
+          "q": "¿Qué cosa sigues haciendo aunque tengas fiebre o un resfriado?",
+          "model": "Sigo yendo a trabajar con un resfriado."
+        },
+        {
+          "q": "¿Qué actividad haces desde hace muchos años sin dejarla?",
+          "model": "Leo antes de dormir desde los doce años."
+        }
+      ],
+      "gaps": "No canceló la [clase]: hace las [posturas] delante de todos y otra persona dice las [instrucciones] en voz [alta].",
+      "glossary": [
+        {
+          "word": "silencio",
+          "meaning": "cuando no hay ningún ruido"
+        },
+        {
+          "word": "canceló",
+          "meaning": "dijo que algo no se hace"
+        },
+        {
+          "word": "instrucciones",
+          "meaning": "explicaciones de cómo hacer algo"
+        }
+      ]
+    },
+    {
+      "id": "boxeo",
+      "title": "Rosa sale de la barra",
+      "place": "El ring de la antigua consigna",
+      "context": "Doña Rosa sale de la cafetería y va hacia el ring.",
+      "speakers": [
+        {
+          "name": "Rosa",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        },
+        {
+          "name": "Pilar",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Pilar, deje de pegarle al saco así. Mire sus manos, están rojas."
+        },
+        {
+          "s": 1,
+          "text": "Ay, Rosa. Treinta y ocho años de maestra, siempre tranquila, siempre paciente. Y en diciembre Ramón se fue con la profesora de bachata."
+        },
+        {
+          "s": 0,
+          "text": "Ya me lo contaron. Tome, póngase estas vendas. Y no golpee sin guantes nunca más."
+        },
+        {
+          "s": 1,
+          "text": "¿Sabe qué es lo peor? Que yo le regalé las clases de baile por su cumpleaños."
+        },
+        {
+          "s": 0,
+          "text": "Pues ahora apúntese usted a bachata. Hay clase los viernes, y el profesor es muy simpático."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo están las manos de Pilar?",
+          "options": [
+            "Frías",
+            "Bien",
+            "Rojas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le da Rosa?",
+          "options": [
+            "Unas vendas",
+            "Un té",
+            "Un pañuelo de papel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién le regaló las clases de baile a Ramón?",
+          "options": [
+            "Su hija",
+            "Un amigo del trabajo",
+            "Pilar"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué día hay clase de bachata?",
+          "options": [
+            "Los lunes",
+            "Los miércoles",
+            "Los viernes"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué regalo hiciste a alguien y después te arrepentiste?",
+          "model": "Regalé un perro a mi novio y luego nos separamos."
+        },
+        {
+          "q": "¿Qué haces para sacar la rabia cuando algo te parece injusto?",
+          "model": "Corro muy rápido por el parque."
+        },
+        {
+          "q": "¿Qué te dijo alguien mayor que te ayudó en un mal momento?",
+          "model": "Mi abuela me dijo que todo pasa."
+        }
+      ],
+      "gaps": "Tome, póngase estas [vendas]. Y no [golpee] sin [guantes] nunca [más].",
+      "glossary": [
+        {
+          "word": "vendas",
+          "meaning": "tiras de tela para proteger las manos"
+        },
+        {
+          "word": "paciente",
+          "meaning": "que sabe esperar con calma"
+        },
+        {
+          "word": "simpático",
+          "meaning": "agradable con la gente"
+        }
+      ]
+    },
+    {
+      "id": "ciclo",
+      "title": "A capela, por favor",
+      "place": "La sala de ciclo",
+      "context": "Kevin se sube a su bicicleta y habla muy fuerte a toda la sala.",
+      "speakers": [
+        {
+          "name": "Kevin",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Escúchenme todos! El altavoz se rompió hace cinco minutos, pero la clase sigue. No paren de pedalear. Y beban agua entre canción y canción."
+        },
+        {
+          "s": 0,
+          "text": "Hoy la música la hacemos nosotros. Yo cuento y ustedes repiten. Cuando diga «montaña», suban la resistencia. Cuando diga «llano», bájenla."
+        },
+        {
+          "s": 0,
+          "text": "Hace dos años me pasó lo mismo en otro gimnasio y fue la mejor clase del año. ¿Listos?"
+        },
+        {
+          "s": 0,
+          "text": "Uno, dos, tres, cuatro... ¡Montaña! ¡Más fuerte, que no los oigo!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo se rompió el altavoz?",
+          "options": [
+            "Ayer por la tarde",
+            "Hace una hora",
+            "Hace cinco minutos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hacen cuando Kevin dice «montaña»?",
+          "options": [
+            "Se levantan de la bici",
+            "Suben la resistencia",
+            "Beben agua"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde le pasó lo mismo antes?",
+          "options": [
+            "En este gimnasio",
+            "En otro gimnasio",
+            "En una fiesta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo fue aquella clase?",
+          "options": [
+            "Un desastre total",
+            "Muy corta",
+            "La mejor del año"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué canción cantarías en voz alta delante de treinta personas?",
+          "model": "Cantaría una canción de Juan Luis Guerra."
+        },
+        {
+          "q": "¿Qué problema de última hora se convirtió en un buen recuerdo para ti?",
+          "model": "Perdimos el tren y descubrimos un pueblo precioso."
+        },
+        {
+          "q": "¿Qué haces para animar a un grupo cuando todos están cansados?",
+          "model": "Pongo música y cuento un chiste."
+        }
+      ],
+      "gaps": "Yo cuento y ustedes [repiten]. Cuando diga «montaña», suban la [resistencia]. Cuando diga «[llano]», [bájenla].",
+      "glossary": [
+        {
+          "word": "pedalear",
+          "meaning": "mover los pedales"
+        },
+        {
+          "word": "resistencia",
+          "meaning": "fuerza que hace difícil pedalear"
+        },
+        {
+          "word": "llano",
+          "meaning": "sin subidas, plano"
+        }
+      ]
+    },
+    {
+      "id": "maraton",
+      "title": "El plan de Marcelo",
+      "place": "La pista de los andenes",
+      "context": "Marcelo llama a Amara desde el sofá cuando se entera del calambre.",
+      "speakers": [
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Amara",
+          "country": "Guinea Ecuatorial",
+          "voice": "es-GQ-TeresaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Amara, me contó Nerea lo del gemelo. ¿Cuántos kilómetros corriste esta semana?"
+        },
+        {
+          "s": 1,
+          "text": "Cincuenta. Quince el viernes, veinte el sábado y quince hoy."
+        },
+        {
+          "s": 0,
+          "text": "¿Tres días seguidos? No corras tanto. ¿Cuándo empezaste a correr?"
+        },
+        {
+          "s": 1,
+          "text": "En la primavera de 2025. Mi primera carrera fue de cinco kilómetros."
+        },
+        {
+          "s": 0,
+          "text": "Entonces escúchame: faltan nueve semanas para el maratón. Descansa los lunes, corre cuatro días y nunca dos días largos seguidos. Te mando un plan por correo."
+        },
+        {
+          "s": 1,
+          "text": "Gracias, Marcelo. ¿Y tú cómo estás?"
+        },
+        {
+          "s": 0,
+          "text": "Aburrido. Te escribo el plan a mano, para pasar el tiempo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos kilómetros corrió Amara esta semana?",
+          "options": [
+            "Quince",
+            "Veinte",
+            "Cincuenta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo empezó a correr?",
+          "options": [
+            "En el verano de 2020",
+            "En la primavera de 2025",
+            "El año pasado en otoño"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué día tiene que descansar?",
+          "options": [
+            "Los domingos",
+            "Los viernes",
+            "Los lunes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo le va a mandar Marcelo el plan?",
+          "options": [
+            "Por teléfono",
+            "Por correo",
+            "En persona"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuál fue tu primera carrera, competición o examen importante?",
+          "model": "Mi primer examen importante fue el de conducir."
+        },
+        {
+          "q": "¿Qué día de la semana descansas de verdad?",
+          "model": "Descanso los domingos por la tarde."
+        },
+        {
+          "q": "¿Qué cosa haces a mano en tus ratos libres?",
+          "model": "Dibujo en un cuaderno."
+        }
+      ],
+      "gaps": "Descansa los [lunes], corre cuatro [días] y nunca dos días [largos] [seguidos].",
+      "glossary": [
+        {
+          "word": "seguidos",
+          "meaning": "uno después de otro"
+        },
+        {
+          "word": "faltan",
+          "meaning": "quedan"
+        },
+        {
+          "word": "correo",
+          "meaning": "mensajes por internet"
+        }
+      ]
+    },
+    {
+      "id": "rocodromo",
+      "title": "Un banco en la vía cuatro",
+      "place": "La locomotora Rosalía",
+      "context": "Gerardo se sienta con Sofi en un banco de la vía cuatro.",
+      "speakers": [
+        {
+          "name": "Gerardo",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        },
+        {
+          "name": "Sofi",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Sofi, perdóname. No tenía que gritarte desde abajo."
+        },
+        {
+          "s": 1,
+          "text": "Me dijiste miedosa delante de todos, papá. Me puse a llorar con la cuerda en la mano."
+        },
+        {
+          "s": 0,
+          "text": "Lo sé. Mi padre me gritaba igual cuando yo escalaba volcanes en Guatemala, y yo lo odiaba."
+        },
+        {
+          "s": 1,
+          "text": "¿En serio? ¿Y qué hacías?"
+        },
+        {
+          "s": 0,
+          "text": "Bajaba y no subía más ese día. Así que no voy a gritar más. El sábado subimos juntos, despacio, y tú decides cuándo paramos."
+        },
+        {
+          "s": 1,
+          "text": "Vale. Pero tú también tienes que tener miedo un poco."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le pide Gerardo a Sofi?",
+          "options": [
+            "Perdón",
+            "Un abrazo",
+            "Que suba otra vez"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué escalaba Gerardo de joven?",
+          "options": [
+            "Edificios muy altos",
+            "Volcanes en Guatemala",
+            "Árboles del parque"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hacía Gerardo cuando su padre le gritaba?",
+          "options": [
+            "Bajaba y no subía más",
+            "Subía más rápido",
+            "Gritaba también"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuándo van a subir juntos?",
+          "options": [
+            "Mañana",
+            "Hoy por la tarde",
+            "El sábado"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué te decía tu padre o tu madre que no te gustaba nada?",
+          "model": "Mi madre me decía que tardaba mucho en todo."
+        },
+        {
+          "q": "¿Qué cosa te gustaría hacer con tus hijos, tus sobrinos o tus padres?",
+          "model": "Me gustaría viajar a la montaña con mis sobrinos."
+        },
+        {
+          "q": "¿A quién le debes todavía una disculpa?",
+          "model": "Le debo una disculpa a mi hermano por no ir a su fiesta."
+        }
+      ],
+      "gaps": "Bajaba y no [subía] más ese día. Así que no voy a [gritar] más. El sábado subimos [juntos], [despacio]",
+      "glossary": [
+        {
+          "word": "miedosa",
+          "meaning": "que tiene miedo con facilidad"
+        },
+        {
+          "word": "volcanes",
+          "meaning": "montañas con fuego dentro"
+        },
+        {
+          "word": "odiaba",
+          "meaning": "no me gustaba nada"
+        }
+      ]
+    },
+    {
+      "id": "batidos",
+      "title": "Una dieta de internet",
+      "place": "La cafetería de los batidos",
+      "context": "Daniela oye a Joaquín en la barra y se acerca con su batido.",
+      "speakers": [
+        {
+          "name": "Daniela",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        },
+        {
+          "name": "Joaquín",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Mira, la dieta está aquí, en el móvil. Seis semanas: pollo, huevos y tres batidos de proteínas al día. Nada más."
+        },
+        {
+          "s": 0,
+          "text": "Déjame ver... Ay, no. Esa dieta la anuncié yo hace dos años. Me pagaron mil dólares."
+        },
+        {
+          "s": 1,
+          "text": "¿Tú? ¿Y funciona?"
+        },
+        {
+          "s": 0,
+          "text": "No. Yo la probé tres semanas y me mareé en el gimnasio dos veces. Nadie gana músculo en seis semanas."
+        },
+        {
+          "s": 1,
+          "text": "Pero el viaje de fin de curso es en febrero."
+        },
+        {
+          "s": 0,
+          "text": "Pues come bien, duerme ocho horas y entrena tres días por semana. Y no creas todo lo que ves en internet. Ni siquiera a mí."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué come la dieta de Joaquín?",
+          "options": [
+            "Pollo y huevos con batidos",
+            "Solo fruta y verdura",
+            "Pasta y pescado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto le pagaron a Daniela?",
+          "options": [
+            "Cien dólares",
+            "Mil dólares",
+            "Diez mil dólares"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pasó a Daniela con la dieta?",
+          "options": [
+            "Ganó mucho músculo",
+            "Se mareó dos veces",
+            "Perdió muchos seguidores"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo es el viaje de Joaquín?",
+          "options": [
+            "En febrero",
+            "En junio",
+            "En Semana Santa"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué anuncio de internet creíste y luego te decepcionó?",
+          "model": "Compré una crema mágica y no hizo nada."
+        },
+        {
+          "q": "¿Qué excursión del colegio o del instituto no olvidarás nunca?",
+          "model": "Una excursión a la playa con mi clase."
+        },
+        {
+          "q": "¿Qué dieta o costumbre de comida probaste y dejaste?",
+          "model": "Probé no cenar y lo dejé en tres días."
+        }
+      ],
+      "gaps": "Pues come [bien], duerme ocho [horas] y entrena tres [días] por [semana].",
+      "glossary": [
+        {
+          "word": "anuncié",
+          "meaning": "hice publicidad"
+        },
+        {
+          "word": "me mareé",
+          "meaning": "noté que todo daba vueltas"
+        },
+        {
+          "word": "ni siquiera",
+          "meaning": "tampoco, y eso es sorprendente"
+        }
+      ]
+    },
+    {
+      "id": "influencer",
+      "title": "Un secreto delante del espejo",
+      "place": "El espejo grande",
+      "context": "Bruno ve a Daniela delante del espejo grande y se acerca.",
+      "speakers": [
+        {
+          "name": "Bruno",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        },
+        {
+          "name": "Daniela",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Daniela, ¿me haces una foto contigo? Veo todos tus vídeos."
+        },
+        {
+          "s": 1,
+          "text": "Claro. Pero te voy a contar algo que no sale en mis vídeos: me duele la rodilla desde el verano."
+        },
+        {
+          "s": 0,
+          "text": "¿Por qué?"
+        },
+        {
+          "s": 1,
+          "text": "Por hacer las sentadillas mal durante dos años. Rápido, con mucho peso y mirando el móvil. Así quedan mejor en cámara."
+        },
+        {
+          "s": 0,
+          "text": "Uy. Yo las hago igual que tú."
+        },
+        {
+          "s": 1,
+          "text": "Pues no las hagas así. Baja despacio y mira al frente, no a la cámara. Hoy quiero grabar un vídeo con la técnica correcta."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le pide Bruno a Daniela?",
+          "options": [
+            "Una foto",
+            "Su número de teléfono",
+            "Un consejo de dieta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Desde cuándo le duele la rodilla a Daniela?",
+          "options": [
+            "Desde el verano",
+            "Desde ayer",
+            "Desde Navidad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto tiempo hizo las sentadillas mal?",
+          "options": [
+            "Dos meses",
+            "Diez años",
+            "Dos años"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Adónde tiene que mirar Bruno?",
+          "options": [
+            "Al móvil",
+            "Al frente",
+            "Al suelo"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona famosa sigues desde hace años y por qué?",
+          "model": "Sigo a una cantante porque sus letras me ayudan."
+        },
+        {
+          "q": "¿Qué haces mal desde hace mucho tiempo y quieres corregir?",
+          "model": "Como muy rápido y quiero comer despacio."
+        },
+        {
+          "q": "¿Qué cosa haces de una manera porque queda mejor en fotos?",
+          "model": "Pongo la comida bonita para la foto."
+        }
+      ],
+      "gaps": "Pues no las [hagas] así. Baja [despacio] y mira al [frente], no a la [cámara].",
+      "glossary": [
+        {
+          "word": "técnica",
+          "meaning": "manera correcta de hacer algo"
+        },
+        {
+          "word": "cámara",
+          "meaning": "aparato para grabar"
+        },
+        {
+          "word": "correcta",
+          "meaning": "bien hecha"
+        }
+      ]
+    },
+    {
+      "id": "poleas",
+      "title": "Lo que nadie sabía",
+      "place": "La máquina de poleas",
+      "context": "Nerea sube a ver a Marcos a la zona de poleas.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Marcos",
+          "country": "Nicaragua",
+          "voice": "es-NI-FedericoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Marcos, lo siento. La empresa del ascensor viene el jueves. La máquina adaptada, no sé."
+        },
+        {
+          "s": 1,
+          "text": "No pasa nada, Nerea. Pero el año pasado me quedé encerrado en ese ascensor una hora entera."
+        },
+        {
+          "s": 0,
+          "text": "¿Una hora? No lo sabía."
+        },
+        {
+          "s": 1,
+          "text": "Nadie lo sabe. Llamé por teléfono y me sacaron los bomberos. Desde entonces subo al altillo solo si hay alguien abajo."
+        },
+        {
+          "s": 0,
+          "text": "Pues hoy hay mucha gente. Y tenemos bandas elásticas en recepción. Te las traigo ahora."
+        },
+        {
+          "s": 1,
+          "text": "Perfecto. Con bandas también puedo entrenar para la carrera de mayo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo viene la empresa del ascensor?",
+          "options": [
+            "Mañana",
+            "La semana que viene",
+            "El jueves"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto tiempo estuvo Marcos encerrado?",
+          "options": [
+            "Una hora",
+            "Diez minutos",
+            "Toda la tarde"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién lo sacó del ascensor?",
+          "options": [
+            "Los bomberos",
+            "La dueña",
+            "Un vecino"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le trae Nerea?",
+          "options": [
+            "Bandas elásticas",
+            "Agua fría",
+            "Unas llaves"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿En qué lugar te quedaste sin poder salir alguna vez?",
+          "model": "En el baño de un tren: la puerta no abría."
+        },
+        {
+          "q": "¿Qué cosa de tu barrio es difícil para una persona en silla de ruedas?",
+          "model": "Las aceras son muy estrechas."
+        },
+        {
+          "q": "¿Qué haces para entrenar o moverte cuando no tienes lo que necesitas?",
+          "model": "Uso botellas de agua como pesas."
+        }
+      ],
+      "gaps": "Pues hoy hay mucha [gente]. Y tenemos [bandas] elásticas en [recepción]. Te las [traigo] ahora.",
+      "glossary": [
+        {
+          "word": "encerrado",
+          "meaning": "sin poder salir"
+        },
+        {
+          "word": "bomberos",
+          "meaning": "personas que apagan fuegos y ayudan"
+        },
+        {
+          "word": "bandas elásticas",
+          "meaning": "cintas que se estiran para hacer ejercicio"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Sin báscula este mes",
+      "place": "Los vestuarios de la sala de espera",
+      "context": "El doctor Lagos baja del altillo y encuentra a Gloria en el vestuario.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Gloria",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Gloria, ¿qué te pasa? ¿Puedo ayudarte?"
+        },
+        {
+          "s": 1,
+          "text": "Hace tres meses mi médico me dijo que tengo riesgo de diabetes. Hoy por fin vine, y no me atrevo a subir a la báscula."
+        },
+        {
+          "s": 0,
+          "text": "Pues no te subas. Hoy no. La báscula no es lo importante."
+        },
+        {
+          "s": 1,
+          "text": "¿Entonces qué hago?"
+        },
+        {
+          "s": 0,
+          "text": "Camina treinta minutos al día, sube escaleras, bebe agua en vez de refrescos. Y vuelve el lunes que viene."
+        },
+        {
+          "s": 1,
+          "text": "Soy cocinera. Paso diez horas en la cocina y pruebo de todo."
+        },
+        {
+          "s": 0,
+          "text": "Entonces cocina para ti como cocinas para los demás: con cariño."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo le habló su médico del riesgo?",
+          "options": [
+            "Ayer por la mañana",
+            "Hace tres meses",
+            "Hace un año"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le dice el doctor sobre la báscula?",
+          "options": [
+            "Que se pese cada día",
+            "Que no se suba hoy",
+            "Que compre una"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tiene que beber en vez de refrescos?",
+          "options": [
+            "Agua",
+            "Zumo",
+            "Café"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas horas pasa Gloria en la cocina?",
+          "options": [
+            "Diez",
+            "Cuatro",
+            "Doce"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué noticia de un médico cambió algo en tu vida?",
+          "model": "Me dijeron que necesitaba gafas y empecé a leer más."
+        },
+        {
+          "q": "¿Qué cosa no te atreviste a hacer durante mucho tiempo?",
+          "model": "No me atreví a nadar en el mar hasta los veinte."
+        },
+        {
+          "q": "¿Para quién cocinas con más cariño?",
+          "model": "Cocino con mucho cariño para mi abuela."
+        }
+      ],
+      "gaps": "Camina [treinta] minutos al día, sube [escaleras], bebe agua en vez de [refrescos]. Y [vuelve] el lunes que viene.",
+      "glossary": [
+        {
+          "word": "riesgo",
+          "meaning": "posibilidad de algo malo"
+        },
+        {
+          "word": "me atrevo",
+          "meaning": "tengo valor para hacer algo"
+        },
+        {
+          "word": "refrescos",
+          "meaning": "bebidas dulces con gas"
+        }
+      ]
+    },
+    {
+      "id": "clasefinal",
+      "title": "Veinte sentadillas",
+      "place": "La gran nave, bajo el reloj",
+      "context": "Al terminar la clase de todos, Ramiro se sienta al lado de Don Aníbal.",
+      "speakers": [
+        {
+          "name": "Aníbal",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Son las nueve menos cuarto, muchacho, y todavía estás aquí. ¿Cuántas sentadillas hiciste?"
+        },
+        {
+          "s": 1,
+          "text": "Veinte. Bueno, dieciocho bien y dos muy mal. Me tiemblan las piernas."
+        },
+        {
+          "s": 0,
+          "text": "Yo empecé a entrenar con setenta años, cuando murió mi mujer. El primer día no pude levantar ni la barra vacía."
+        },
+        {
+          "s": 1,
+          "text": "¿En serio? ¿Y ahora?"
+        },
+        {
+          "s": 0,
+          "text": "Ahora soy capitán de los Madrugadores. Ven el lunes a las siete y media. No traigas esas zapatillas de vestir."
+        },
+        {
+          "s": 1,
+          "text": "Mañana compro unas de deporte. Lo prometo. Y esta vez lo voy a cumplir."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas sentadillas hizo bien Ramiro?",
+          "options": [
+            "Veinte",
+            "Dieciocho",
+            "Quince"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo empezó a entrenar Aníbal?",
+          "options": [
+            "Con veinte años",
+            "Con cincuenta años",
+            "Con setenta años"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué no pudo levantar Aníbal el primer día?",
+          "options": [
+            "Una silla",
+            "Su mochila",
+            "La barra vacía"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué va a comprar Ramiro mañana?",
+          "options": [
+            "Zapatillas de deporte",
+            "Una barra de pesas",
+            "Una libreta nueva"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué empezaste a hacer después de un cambio grande en tu vida?",
+          "model": "Empecé a pintar después de mudarme de país."
+        },
+        {
+          "q": "¿Qué promesa de este año vas a cumplir de verdad?",
+          "model": "Voy a llamar más a mis abuelos."
+        },
+        {
+          "q": "¿Qué persona de más de setenta años conoces que hace cosas sorprendentes?",
+          "model": "Mi vecina de ochenta años nada cada mañana."
+        }
+      ],
+      "gaps": "Veinte. Bueno, [dieciocho] bien y dos muy [mal]. Me [tiemblan] las [piernas].",
+      "glossary": [
+        {
+          "word": "tiemblan",
+          "meaning": "se mueven solas por cansancio o frío"
+        },
+        {
+          "word": "vacía",
+          "meaning": "sin nada dentro"
+        },
+        {
+          "word": "cumplir",
+          "meaning": "hacer lo que prometiste"
+        }
+      ]
+    }
+  ]
+}

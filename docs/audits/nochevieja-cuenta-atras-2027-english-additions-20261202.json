@@ -1,0 +1,3682 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-02): «Nochevieja: la cuenta atrás a 2027» (ID 289), a new A0–C2 3D conversation and listening class on New Year's Eve 2026, from the clock-tower square to a neighbours' rooftop party, whose A0 level is fully bilingual (conversation, neighbours, choices, the wish wall and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "The last night of 2026 in 3D, from the clock-tower square to the neighbours’ rooftop: traditions, wishes and farewells until the twelve chimes, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "In the square, the clockmaker looks at the tower."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Good evening. What is wrong with the clock?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "It has stopped. It shows thirteen to nine."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And the grapes at midnight?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Don’t worry. I have a new part in my workshop."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How is the clock?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What time does it show?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Ezequiel have in the workshop?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does everyone eat at midnight?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Is there a big clock on a tower or square in your city?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you have an old family clock at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What time does the New Year’s Eve dinner start in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "stopped"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "part"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "workshop"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Maite comes into the fruit shop in a hurry."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Félix, I need grapes. Lots."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Twelve per person. There are fifty of us."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Phew, six hundred. I have four hundred."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And mandarins?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Mandarins, yes. Lots."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many people are at the party?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many grapes does Félix have?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many grapes does one person eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What fruit does Félix also have?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What winter fruit do you eat in December: grapes, oranges or tangerines?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many grapes do you eat at midnight in your country?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you like green or black grapes?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I need"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "twelve"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "mandarins"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Don Lisandro is at the door of the building."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Don Lisandro, are you sweeping now? It is night."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Yes. I sweep from inside to outside. That way the bad luck goes out."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And tomorrow?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Tomorrow I do not work. I am retiring."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is Don Lisandro doing?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which way does he sweep?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What goes out of the door?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What happens tomorrow?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who sweeps or mops the floor at home before a party?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What do you do on the morning of 31 December?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you have a small lucky object in your bag or wallet?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I sweep"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "luck"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I retire"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Yesenia runs down the street."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Hi! I am running with a suitcase. It is a tradition."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "One lap round the block and, in the new year, I travel."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I want to go to Maracaibo. My mother lives there."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "But the suitcase has a broken wheel."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is Yesenia running with?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where does she want to go?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who lives there?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is broken?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What new city do you want to visit in 2027 with your suitcase?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Does your travel suitcase have wheels, a name or stickers?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What clothes do you pack for a winter trip?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "suitcase"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "city block"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "wheel"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Rocío is next to the ambulance."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Rocío, are you working at midnight?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Yes, from ten to eight. I am a nurse."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "It is in Asunción, very far. My mother sends me chipá."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is Rocío?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Until what time does she work?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where is her family?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does her mother send her?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who looks after sick people in your city on the night of the 31st?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What food does your family send you?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you know a nurse?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "nurse"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "far"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Paraguayan cheese bread"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Luna looks at a very big dummy on the corner."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Grandpa, who is it?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "It is the old year: the year 2026. It is made of paper and old clothes."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "It has Don Gregorio’s face!"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Oops… a little. At five past twelve, fire."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is the dummy made of?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which year is the dummy?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who does it look like?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What happens at five past twelve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What old T-shirt do you give for an end-of-year dummy?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you make things out of paper?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What December recipe do you cook with your grandparents or parents?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "grandfather"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "face"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "fire"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "At the bar, Marcela has a big bag."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you want lentils? They are for your pocket."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "In my pocket? Why?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "To have money and food all year."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "OK. Three lentils, please."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Marcela have?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where do the lentils go?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What are they for?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many lentils does Tito ask for?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What three things are in your pockets now?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you eat lentils in winter with your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What do you eat to have luck?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "lentils"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "pocket"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "money"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Tito looks at his computer."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Oh no! The laptop does not work."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And the music?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "There is no music. My songs are on the laptop."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I have a guitar at home."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is not working?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where are the songs?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Maite have at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who is Tito?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What song do you put on at one minute past twelve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What instrument do you play at your family parties?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What song from your childhood do you still dance to?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "laptop"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "works"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "songs"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Lupe opens a box on the table."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Look: yellow underwear. For luck."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "In my family it is red. For love."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And you? Luck or love?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Both, please."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What colour are Lupe’s clothes?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is yellow for?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What colour does Maite’s family use?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Maite want?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What colour do you wear on 31 December?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What new clothes do you wear for the first time on New Year’s Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What do you prefer for the new year, luck or love?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "underwear"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "love"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "family"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "An old lady is sitting next to the plants."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I am eighty-eight years old. I am from Cuba."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "My first New Year’s Eve is in 1950. I am twelve."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "There is music, dancing and a guava cake."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I have lived in this building since 1971."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How old is Doña Caridad?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where is she from?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What cake is there in 1950?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Since when has she lived in the building?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How old is the oldest neighbour in your building?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What cake do you eat at December parties?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Since what year have you lived in your current house or flat?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "New Year’s Eve"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "guava"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "building"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "A man comes up to the rooftop with a serious face."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Good evening. I live on the seventh floor. There is a lot of noise."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I am sorry, Don Gregorio. Do you want grapes?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "No… Well, yes. I am alone tonight."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Not here. There is a chair for you."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What floor does Don Gregorio live on?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What problem is there?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Maite offer him first?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How is Don Gregorio tonight?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Does your home have a lift or stairs?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Is there a lot of noise in your neighbourhood on 31 December?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you celebrate the new year with your neighbours?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "noise"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "seventh"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "chair"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Luna writes with a red pencil."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I write three wishes on a paper."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "One: a dog. Two: a trip to the beach."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Three… it is a secret."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "At midnight, we burn the paper with the dummy."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many wishes does Luna write?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is the first wish?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where does she want to travel?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What happens to the paper?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What do you wish for next year?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you have a secret wish?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you stick notes with wishes on the fridge or the wall?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "wishes"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "secret"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "we burn"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Ramiro reads an old notebook next to the water tank."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "My resolutions for 2027: gym, English and no sugar."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Are they new?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "No. They are the same since 2009."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Ramiro! Just one, please."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Ramiro not want to eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which language does he want to learn?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Since when has he had those resolutions?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Lupe suggest?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is your resolution for the new year?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What sport do you want to start in January 2027?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What sweet do you not want to eat in 2027?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "resolutions"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "the same"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "no … at all"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Marta looks for Canelo on the rooftop."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Canelo! Where are you?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is wrong, Marta?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "My dog is scared. There are bangers in the street."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Look, there, behind the washing machine."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who is Canelo?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Why is he scared?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where is the dog?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who sees the dog?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does a dog do when it hears a loud noise?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which colour of fireworks do you find prettiest?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where does an animal in your home hide when there is a storm?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "fear"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "bangers"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "washing machine"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Matías looks at Valeria from far away."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Hi, Valeria. Can we talk for a minute?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "One minute, Matías."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I am sorry. I am very sorry. Before 2027."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Thank you. I am sorry too."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How long does Matías want to talk?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Matías say?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Before which year?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What does Valeria answer?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you call or write to say sorry?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who do you send a message to on 31 December?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you say «I am sorry» in your language or in Spanish?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "I am sorry"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "minute"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "too"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Andrés talks on his phone at the long table."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Diego, son, what time is it in Sydney?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Half past nine in the morning. I am already in 2027!"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "And what is 2027 like?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "The same. But with lots of sun."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where does Diego live?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What part of the day is it in Sydney?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What year is Diego in?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is there in Sydney?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What time does the new year arrive in the country of your family or friends?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Is it sunny at midnight in your city?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Is it cold or hot in your city on the night of the 31st?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "son"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "morning"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Doña Ramona goes to the railing with a bucket."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "In my country, we throw water out of the window. Goodbye, bad things."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Doña Ramona, no! Below there are a lot of people."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Oh, that is true. And on the plant?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Yes, on the plant. Perfect."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What is in the bucket?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where do they throw the water in her country?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who is down below?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Where does the water go in the end?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which bad thing of the year do you say goodbye to?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you throw water out of the window or do another strange thing at midnight?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Are there many people in your square on New Year’s Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "plant"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "we throw"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "below"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Everyone goes up onto the rooftop stage."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Attention! Sixty seconds to go."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "One grape with each chime. Twelve."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Slowly, OK? No hurry."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Yes, no hurry, kids."
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Happy New Year! Happy 2027!"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many seconds are left?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How many grapes are eaten?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "How does Doña Caridad want to eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Which year begins?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Who do you eat the grapes with this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "Do you eat grapes on New Year’s Eve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "What do you say at twelve?"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "chime"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "there are … left"
+    },
+    {
+      "path": "app/escucha-3d/content/nochevieja/a0.json",
+      "text": "slowly"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Tourist; takes photos of the stopped tower"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I am from Bilbao. I am on holiday. I am taking photos of the tower. The clock does not work, but the tower is very beautiful."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What famous building do you like to photograph?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Waits for her son, who is coming by train"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I am waiting for my son. He is coming by train. He arrives at half past ten. I have his grapes in my bag."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Who do you usually eat with on the last day of the year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Sells party hats and blowers in the square"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I sell party hats. They cost two euros. This golden hat is the children’s favourite."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What colour are your favourite party clothes?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Carries grapes for his whole family"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I have two kilos of grapes. There are fourteen of us at home. My grandchildren eat the grapes very slowly."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "How many people are in your home at a big celebration?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Has lost her house keys"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I cannot find my keys. My house is on this street. My cat is inside and he is hungry."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What do you lose a lot at home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Baker; brings ring cakes for tomorrow"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I am a baker. Tomorrow I work at six. Tonight I eat the grapes and go to bed."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What do you have for breakfast the morning after a long party?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Has been dancing in front of the stage since nine"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I love dancing. I have been dancing since nine. There is no music, but I dance anyway."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What song always makes you dance?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Student; lives on the fifth floor with two flatmates"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I am a student. I live on the fifth floor. It is my first party on the roof."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "How many neighbours in your building do you know by name?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Neighbour from the first floor; the oldest after Caridad"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I have lived on the first floor since 1979. I know all the neighbours. Tonight I am wearing my pearl necklace."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What jewellery or accessory do you keep only for important nights?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Looks at the square from the railing, a little sad"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "This year I lost my job. But tomorrow I start a new one. I am sad and happy at the same time."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What new thing are you starting soon?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Made the tortilla on the long table"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I made three potato omelettes. One has onion and two do not. Try the one with onion."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What typical sweet from your country do you offer your guests?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "On a video call with his girlfriend, on another continent"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "My girlfriend lives in Canada. It is six in the evening there. We talk on the phone every day."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Who do you often talk to on video calls?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Points at the tower: she has seen a hand move"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Look at the tower. The hand is moving! I think the clock is working again."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What clock do you look at most during the day?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Films the party for his video channel"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I make videos for the internet. This party is perfect. Wave to the camera, please."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What video channel do you watch when you cannot sleep?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Teaches the neighbours to dance merengue"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "I am from Santo Domingo. I teach merengue. It is easy: one step, another step. Come on!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What dance from another country would you like to learn?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Sitting at the long table; tells bad jokes"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Do you know what one year says to another? «You and I never meet». Ha ha!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "Do you know a short joke in your language?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "She is pregnant; her daughter is due in February"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "My daughter is born in February. She does not have a name yet. Will you help me choose one?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/invitados.mjs",
+      "text": "What name from your family would you like a newborn to have?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The clock is not working"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is nine at night. It is 31 December. You are in the Plaza del Reloj. The tower clock has stopped."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Good evening. I am Ezequiel, the tower clockmaker."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Look: a small part is broken. It is the pin."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have another part in my workshop. But there are a hundred and twelve steps."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Ezequiel has the part. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have a torch. Shall I help you?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes, thank you. Light here, please. Like that."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You give light. He changes the pin. The clock works again."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who is Sara? Can she go up?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Sara is my apprentice. She is young and fast. Yes, she goes up."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Sara goes up with the part. Don Ezequiel watches and says: «Today you do it»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Is it your first New Year's Eve in the tower?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "No. It is the last one. My first New Year's Eve here is in 1979."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Ezequiel talks about 1979 and climbs slowly. The clock works."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What clock do you have in your kitchen?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you climb steps or use a lift to get to your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What tool do you have in a drawer?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What time does your family have dinner on the last night of December?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What famous tower or bell tower do you know?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the clock"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the tower"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the part"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the step"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the torch"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Six hundred grapes"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in Félix's fruit shop. The shop is open twenty-four hours. Maite has a problem."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have no grapes! We are fifty people at the party."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Twelve grapes per person… that is six hundred grapes."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have four hundred here. It is not enough."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Grapes are missing. What do you suggest?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Every neighbour brings grapes from home."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Good idea! I am writing in the building group."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The neighbours bring grapes. In the end, there are more than six hundred."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Félix, a special price for the party?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Half price. For a sweet year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Maite buys all of Félix's grapes. Félix smiles."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And twelve pieces of mandarin?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Mandarin? Hmm… it is different, but it is fruit."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "There are grapes and also mandarins. Each person chooses."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What fruit do you put on the table in winter?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many people are there at your ideal party?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What fruit do you take to your grandparents' house?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you eat grapes with the skin and seeds?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What fruit do people eat in your country on the last day of the year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the grape"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the fruit shop"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "half"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the mandarin"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the price"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The last broom"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in the doorway of the Aurora building. Don Lisandro sweeps the floor. He is the caretaker."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Hello. I sweep from inside to outside. That way bad luck goes out."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tomorrow I don't work. Tomorrow is my first day retired."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Thirty-one years in this doorway."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Lisandro has the broom. What do you do?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You sweep. I watch. It is your night."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Thank you. A little more… Done!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Lisandro sweeps for the last time. The neighbours applaud."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Can I sweep?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Here. From inside to outside. Now you sweep out the bad luck."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You sweep. Don Lisandro says: «Very good». He is happy."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A card for you, from all the neighbours."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "For me? Oh… I don't know what to say."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "All the neighbours write their name. Don Lisandro cries a little."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who cleans the entrance of your building?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What object do you carry in your bag for good luck?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "At what age do you want to stop working?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which part of your home do you clean on the last day of the year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who opens the door of your building in the mornings?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the broom"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to sweep"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the doorway"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "bad luck"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "retired"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A lap with a suitcase"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in the calle de la Luna. Yesenia has an old suitcase. The suitcase has a broken wheel."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is my grandmother's suitcase. It is a tradition from my country."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I go round the block with the suitcase. That way I travel in the new year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I want to see my mother in Maracaibo. Six years without seeing her."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yesenia looks at the street. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Let's go! One lap. With a broken wheel or without a wheel."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes! Clack, clack, clack… what a noise!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yesenia goes round the block. The suitcase makes a lot of noise."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The neighbours have suitcases too."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Everyone? How fun!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Many neighbours come out with suitcases. There is a parade in the street."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And a call to your mother?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Now? Yes! Mum, can you hear me? I'm on my way."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yesenia runs with the suitcase and the phone. Her mother laughs."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What suitcase do you use for a three-day trip?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What country do you want to travel to in 2027?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What old thing from your grandparents do you still use?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many times do you travel in a normal year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many shoes fit in your favourite suitcase?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the suitcase"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the wheel"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the block"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to travel"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the lap"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Far from Asunción"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are next to the ambulance. Rocío is a nurse. Tonight she works in the square."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I work from ten at night to eight in the morning."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My family is in Asunción, in Paraguay. It is my first New Year's Eve without them."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My mother sends me chipá. It is cheese bread."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Rocío is sad. What do you suggest?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "There are grapes on the roof. Twelve grapes for you."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "For me? Peeled, please. Thank you!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the roof there is a cup with twelve grapes and Rocío's name."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And the grapes here, with the ambulance radio?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes. The radio, the tower and me. It is perfect."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Rocío gets her grapes ready next to the radio."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is chipá? Is it tasty?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Try it! It is from my mother."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You eat chipá with Rocío. She talks about her mother and smiles."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What food does your family send you?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you know a nurse or a doctor?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What cheese bread do you like for breakfast?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "In what city does your mother or father live?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What food of your mother's do you miss?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the nurse"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the ambulance"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the cheese"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the radio"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the mother"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A very famous dummy"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are on the corner of the calle del Olmo. There is a big dummy. It is the old year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is made of paper and old clothes. It is two metres tall."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Grandpa, the face is the same as Don Gregorio's face."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The same? Hmm… a little, yes."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The dummy looks like a neighbour. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A wool moustache. That way it is different."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Ha! With a moustache it is not Gregorio."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The old year has a wool moustache. It is not like Don Gregorio any more."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is that paper in its hand?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is its will. Listen: «For Maite, my grapes»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Hernán reads the will. The whole corner laughs."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And what if Don Gregorio puts on his hat?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Gregorio? It is a crazy idea… but a good one."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Hernán invites Don Gregorio to put his hat on the dummy."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What old T-shirt do you never throw away?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you make with paper and scissors?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which brother or cousin has the same nose as you?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How tall is the biggest toy of your childhood?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What object in your home do you want to throw away before January?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the dummy"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the face"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the moustache"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the wool"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the will"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three lentils"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You go up to the roof. There is music and lights. Marcela is at the bar with a big sack."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "They are lentils. I have three kilos."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "In my family we put lentils in our pocket. That way money is never short."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you have a pocket?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Marcela has a lot of lentils. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three lentils for every neighbour."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "That's it! Fifty pockets, three lentils."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "All the neighbours have three lentils in their pocket."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My pocket is torn."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have a needle and golden thread. One moment."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Marcela sews a torn pocket with golden thread."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three kilos is a lot. And tomorrow?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tomorrow I am making a stew for the whole building."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the first of January there is lentil stew for everyone."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you keep in your coat pockets in winter?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you eat lentils at home in winter?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What stew does your family cook in winter?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you do to have money next year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who sews torn clothes in your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the lentil"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the pocket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the thread"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the stew"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the kilo"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A DJ without music"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the DJ booth. Tito is the party DJ. His laptop doesn't work."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My laptop is dead! I don't have my song list."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Two hundred and fourteen songs. Everything is on the laptop."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A party without music is very sad."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tito has no music. What do you suggest?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Each neighbour chooses a song from their country."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes! A song from each country. I love it!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Songs from many countries play. Everyone dances."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Caridad has old records."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Vinyl records? How lovely!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A bolero from 1950 plays. Doña Caridad sings."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you have a guitar?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes, at home. One minute."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tito plays the guitar. Everyone sings very badly and very happily."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What old song do your grandparents sing at parties?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What musical instrument does someone in your family have?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who puts on the music at your family parties?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What device in your home doesn't work well?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which band have you followed for years?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the song"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the laptop"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the record"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the guitar"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the list"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yellow or red"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the gift table. Lupe has a box of yellow underwear."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "In Honduras we wear yellow tonight. It is for luck."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "In my family it is red. Red is for love."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I have sixty. Yellow for everyone?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yellow or red. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Each person chooses their colour."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "OK. Yellow here, red there."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Each neighbour chooses a colour. There is no problem."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Lupe and Maite, a swap?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Me, red? Oh, how funny! OK."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Lupe has red and Maite has yellow. They laugh a lot."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And the ones left over?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the washing line. Like flags!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "There is yellow underwear on the washing line. It is very funny."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is your lucky colour?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What new clothes do you wear on a special day?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What small present do you give your neighbours in December?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What colour do you wear to start January with luck?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many clothes pegs are there in your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "yellow"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "red"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "luck"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "love"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the washing line"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Eighty-eight years"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in the flowerpot corner. Doña Caridad is on a chair. She is eighty-eight."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I am from Santiago de Cuba. I have lived in this building since 1971."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My first New Year's Eve is in 1950. I am twelve."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you want a story?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Caridad looks at you. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes, please. And I record it with my phone."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Record? Fine. For my grandchildren."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Caridad tells her story. You record it."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you dance?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Of course! Danzón. One step here, one step there."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Caridad teaches people to dance danzón. Many neighbours dance."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is your favourite spot here?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "This chair. From here I see the tower."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Caridad has the best chair. She looks at the tower, like every year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which older neighbour still dances at parties?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which neighbour has lived in your building for many years?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What dance from your country is easy to learn?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "From which chair in your home do you see the street?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who talks about the fifties in your family?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the chair"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the story"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the grandchild"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the flowerpot"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A lot of noise"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the roof door. Don Gregorio comes up. He lives on the seventh floor, below."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "There is a lot of noise! My flat is underneath."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "This year I am alone. My wife, Elvira, is not here."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is my first New Year's Eve without her."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Gregorio is sad and angry. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Why don't you stay? There are grapes for you."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Grapes? Well… only twelve."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Gregorio stays at the party for the grapes."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you have a photo of Elvira?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes, here, in my wallet. Look at her."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Don Gregorio puts Elvira's photo on the table, facing the tower."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tito, a bit less music?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "That's better. Hey, do you know a joke?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The music goes down. Don Gregorio tells a joke. Everyone laughs."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What loud music does your neighbour play on Saturdays?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who lives on the top floor of your building?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What photo of your family is in your living room?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who tells bad jokes in your family?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who lives above your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the noise"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the floor"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the wife"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the photo"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the joke"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three wishes"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the wall of wishes. There are papers on the washing line. Luna writes with a pencil."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I am writing three wishes. At twelve, the paper goes into the fire."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I am nine. Do you have wishes?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My grandpa is a bit sad today."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Luna has the paper. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three wishes. One secret?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes. Number three is a secret. Shhh!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Luna writes three wishes. One is a secret."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A wish for your grandpa?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes: «Grandpa, don't be sad»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Luna writes a wish for her grandpa. He reads it and smiles."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And what if you draw the wishes?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes! A plane, a house and a dog."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Luna draws her wishes. The paper is very pretty."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What wish do you have for your family in January?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What animal do you draw easily with a pencil?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What colour is the pen you use today?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What small wish fits on a small paper?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What wish is secret for you?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the wish"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the paper"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the pencil"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "secret"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to draw"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The same notebook"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are next to the water tank. Ramiro has an old notebook."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Look at my resolutions for the new year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "One: the gym. Two: English. Three: no sugar."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "They are the same resolutions since 2009. Every year, the same."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Ramiro looks at his notebook. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Only one this year. One is easy."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "One? OK. The gym. Only the gym."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Ramiro crosses out two resolutions. He keeps one."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And a new resolution? Your family?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My brother… yes. Call my brother more."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Ramiro writes a new resolution: call his brother."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the second I'm going to the gym. Are you coming?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the second? Deal!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Ramiro and you have a date: gym, 2 January."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is your resolution for the new year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What sport do you want to start in January?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What sweet do you eat without thinking after dinner?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many new Spanish words do you learn every week?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you have a notebook for your resolutions?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the resolution"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the notebook"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the gym"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "sugar"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the brother"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Where is Canelo?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in the laundry room. Marta is looking for her dog."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My dog is called Canelo. He is afraid of firecrackers."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "He is behind the washing machine. He doesn't want to come out."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "At twelve there are fireworks. A lot of noise!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Canelo is scared. What do you do?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A blanket and a soft song."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes… Canelo, come. Like that, slowly."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Canelo comes out from behind the washing machine. He is on the blanket."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You and Canelo here, with the radio."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Good idea. There isn't so much noise here."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Marta and Canelo spend midnight in the room, with the radio."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Firecrackers on the roof? No, please."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Thank you. I'll tell the neighbours."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The neighbours say: «No firecrackers on the roof»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is the name of your family's dog or cat?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you do to calm a nervous animal?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Do you watch fireworks from home or in the street?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Where is the washing machine in your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What soft song do you like before sleeping?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the dog"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "fear"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the firecracker"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the washing machine"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the blanket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Sorry"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the railing. Matías looks at a young woman. It is Valeria, his ex-girlfriend."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Valeria and I… we are not together any more. Since June."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "I want to say sorry before twelve."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Hi, Matías."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Matías is nervous. What do you say to him?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Say «sorry». Nothing more."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Valeria… sorry. Just that."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Valeria says: «Thank you, Matías». Both smile a little."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "First listen to Valeria."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "OK. Valeria, what do you think?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Valeria talks a lot. Matías listens. Afterwards, everything is calmer."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Not today. A toast, but each in their own spot."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are right. Better like this."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Matías and Valeria toast, each on one side of the roof."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What word do you use to say sorry to a childhood friend?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Which old friend do you want to write to today?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who do you want to talk to before the end of the year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you drink to make a toast?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you do when you talk to someone difficult?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "forgiveness"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the railing"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the toast"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the girlfriend"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to listen"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three different times"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are at the long table. Andrés is on the phone with two people."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My mother is in Mexico City. It is the afternoon there."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "My son, Diego, is in Sydney. There it is already the new year, in the morning."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Three different times at one table!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Andrés has the phone. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Diego, how is the new year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Like the old year, but with sun. Ha ha!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Diego talks about the new year from Sydney. Everyone laughs."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Madam, a grape with us?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Now, in the afternoon? Well, one grape!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Andrés's mother eats a grape in the afternoon, in Mexico."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And three clocks on the table?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes! Mexico, Monteclaro and Sydney."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Andrés puts three clocks on the table. He looks at all of them and smiles."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What time is it in your city when it is midday in Sydney?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many hours' difference is there between your country and Spain?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who do you phone on New Year's Day?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What very faraway city do you want to see one day?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many clocks are there in your home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the time"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the afternoon"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the morning"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the son"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the phone"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A bucket of water"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "You are in the north corner. Doña Ramona has a bucket of water."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "In my country we throw water out of the window. That way the bad of the year goes out."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Now I am throwing the water into the square."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What? Are there people below?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "There are a lot of people below. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "The water, in the flowerpot. It is for the lemon tree."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "On the lemon tree? Well… the bad also waters."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Ramona throws the water in a flowerpot. The lemon tree is happy."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Throw the bucket without water."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Empty? OK. Goodbye, bad things!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Ramona throws the empty bucket and shouts: «Out with the bad!»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Write the bad things on a paper."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A paper in the bucket. I like it."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Doña Ramona writes on a paper and puts it in the bucket."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What bad thing of the year do you want to forget?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What lemon or orange tree do you know on your street?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What strange tradition is there in your country?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What is there below your kitchen window?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you use a bucket for at home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the bucket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the water"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "to throw"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the window"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the bad"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Twelve chimes"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "It is one minute to twelve. Everyone is in front of the stage. Each person has twelve grapes."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Neighbours! One minute to the year 2027."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "One grape with each chime. Slowly."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Look at the tower! The clock is working."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "And here are the papers from the wall. What do we do?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "One minute is left. What do you say?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Maite, read the papers from the wall."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Yes! Everyone listen…"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Maite reads the wall. The chimes ring. Happy 2027!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "A toast to the people who are not here."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "For Elvira, for family far away… cheers!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Everyone toasts. Doña Caridad looks at the sky. The chimes ring."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Tito, music after the last grape."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Done! Guitar ready."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Twelve chimes, twelve grapes, fireworks over the tower. Tito plays and everyone dances."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How do you say «happy new year» in your language?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "How many grapes do you eat at midnight at home?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "Who do you hug first at midnight?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What Spanish word do you learn tonight?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "What do you do in the first minute of the year?"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the chime"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the stage"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the minute"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a0.mjs",
+      "text": "the wall"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the clockmaker"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the pin"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the staircase"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "narrow"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "upstairs"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the fruit shop"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the segment"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the residents' association president"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to be left over"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the fridge"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the caretaker"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to sweep"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "retired"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the broom"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to sign"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the wheel"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the block"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "brown"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the parade"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to run"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the ambulance"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the nurse"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "on duty"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the courtyard"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the dummy"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to burn"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to look like"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the will"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the lentil"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the pocket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the hole"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to sew"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the handful"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the laptop"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the screen"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to switch on"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the record player"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "live"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "underwear"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "yellow"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "luck"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the washing line"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the flag"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the corner"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the blanket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the memory"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the view"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the seventh floor"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the slippers"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "anger"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the wallet"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the wish"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the pencil"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the fire"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the drawing"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "secret"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the resolution"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the notebook"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to give up"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to cross out"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the wooden box"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the washing machine"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to tremble"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the firecracker"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "on one's knees"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the biscuit"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the railing"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the glass"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to apologise"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to break up"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the video call"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "still"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "at the same time"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the first of January"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "different"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the bucket"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to throw"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "to water"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the lemon tree"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "empty"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the chime"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the stage"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "out loud"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the hug"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/levels/a1.mjs",
+      "text": "the wall"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Someone held the torch and Don Ezequiel changed the pin: the clock ran again."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Sara, the apprentice, climbed the 112 steps with the part, and the master let her fix the clock."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Ezequiel told about his first New Year’s Eve in the tower, in 1979, while the clock started again."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Every neighbour brought grapes from home, and there were some left over."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Félix sold his last grapes at half price: «So the year starts sweet»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "For those without grapes there are twelve mandarin segments: tradition adapts too."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Lisandro swept the doorway for the last time, and the whole building applauded him."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Lisandro gave the broom to someone else: «Now you sweep out the bad luck»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The neighbours signed a card for Don Lisandro: thirty-one years on a single page."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Yesenia went round the block with her grandmother’s suitcase, broken wheel and all."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Yesenia and half the doorway went round the block with suitcases: this year the whole building travels."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Yesenia called her mother while she ran: «Mum, I’m on my way»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The rooftop kept twelve grapes for Rocío, peeled and seedless, in a cup with her name."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Rocío will eat the grapes with the ambulance radio and the tower in front of her."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Rocío shared her chipá with someone passing by, and she did not feel so far from Asunción."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The old year now wears a wool moustache: it no longer looks like Don Gregorio."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Hernán read the old year’s will and the whole corner laughed."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Hernán invited Don Gregorio to put his hat on the old year."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Fifty pockets carry three lentils: may there be bread in 2027."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Marcela sewed up a neighbour’s torn pocket with golden thread."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The leftover lentils will be a stew on the 1st for the whole building."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Without his laptop, Tito asked every neighbour for a song from their country, and the rooftop danced in twelve accents."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Caridad lent her vinyl records, and a bolero from 1950 played."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Tito played the guitar and everyone sang, out of tune and happy."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Yellow for luck, red for love: everyone chose their colour without arguing."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Lupe and Maite swapped a pair: Honduran luck and Monteclaro love."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The leftover pairs hang on the washing line like flags of luck."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Caridad told about her New Year’s Eve of 1950, and someone recorded it for her grandchildren."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Caridad taught a danzón to whoever wanted to learn."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Caridad chose the chair with the best view of the tower, as every year since 1971."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Gregorio came up to complain about the noise and stayed to eat the grapes."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Don Gregorio brought Elvira’s photo, and she is watching the tower tonight too."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The music went down a little and Don Gregorio told a joke nobody expected."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Luna wrote three wishes and one is a secret."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Luna wrote a wish for her grandfather: «That he is not sad when the dummy burns»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Luna drew her wishes, because some things do not fit in words."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Ramiro crossed out two resolutions and kept just one: this one he will keep."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Ramiro wrote a new resolution after seventeen years: call his brother more."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Ramiro and someone else promised each other to go to the gym together on 2 January."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Canelo came out from behind the washing machine with a blanket and a song."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Canelo will spend midnight with Marta in the laundry room, with the radio on."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "The neighbours agreed not to set off bangers on the rooftop: fireworks are better from far away."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Matías apologised without asking for anything else, and Valeria thanked him."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Valeria said what she never said in June, and both of them felt calmer."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Matías and Valeria will toast on different sides of the rooftop, and that is fine."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Diego, from Sydney, told what 2027 is like: «So far, the same as 2026, but sunny»."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Andrés’s mother ate a grape at half past four in the afternoon, out of solidarity."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Andrés put three clocks on the table: Mexico City, Monteclaro and Sydney."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Ramona threw the water into a flowerpot: the bad of the year watered a lemon tree."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Ramona threw the bucket… empty, and shouted the bad of the year out loud."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Doña Ramona wrote the bad of the year on a paper and put it in the bucket."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Happy New Year!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "To a 2027 full of conversations!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "A prosperous year!"
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Goodbye, 2026. Thank you for everything."
+    },
+    {
+      "path": "app/nochevieja-cuenta-atras-2027/story.mjs",
+      "text": "Thank you for this 2026, SpanishCue teachers and students. See you in 2027."
+    }
+  ]
+}

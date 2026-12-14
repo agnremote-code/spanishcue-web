@@ -14,8 +14,8 @@ export const homeworkTopics: readonly HomeworkTopic[] = [
     lessonId: 549,
     level: "a2",
     audio: "/audio/grammar-live/549.mp3",
-    title: "Números, dinero y monedas del mundo hispano",
-    canDo: "Puedo decir precios, pagar y pedir descuento en pesos, euros, soles y dólares, y entiendo cómo se habla de dinero en Argentina.",
+    title: "Las monedas del mundo hispano",
+    canDo: "Conozco la moneda de cada país hispano, sé cambiar dinero, preguntar precios y pagar en efectivo, con tarjeta o con QR, y entiendo cómo se habla de dinero en Argentina.",
     minutes: 60,
   },
 ];

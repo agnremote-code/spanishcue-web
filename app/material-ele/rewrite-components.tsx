@@ -24,13 +24,20 @@ function Block({ block }: { block: RewriteBlock }) {
   return <div className={styles.panel}>{block.type === "ol" ? <ol>{items}</ol> : <ul>{items}</ul>}</div>;
 }
 
+/** «Qué entiende…» → «¿Qué entiende…?» for sections that carry a direct answer. */
+export function asQuestion(title: string) {
+  const bare = title.replace(/^¿/, "").replace(/\?$/, "");
+  return `¿${bare}?`;
+}
+
 /** The hand-written sections of a rewritten page (SEO plan step 6), in brief order. */
 export function RewriteSections({ rewrite }: { rewrite: PageRewrite | undefined }) {
   if (!rewrite) return null;
   return (
     <>
       {rewrite.sections.map((section) => (
-        <Section key={section.id} id={section.id} title={section.title} intro={section.intro}>
+        <Section key={section.id} id={section.id} title={section.answer ? asQuestion(section.title) : section.title} intro={section.answer ?? section.intro}>
+          {section.answer && section.intro ? <p>{section.intro}</p> : null}
           {section.blocks.map((block, index) => <Block key={index} block={block} />)}
         </Section>
       ))}

@@ -44,8 +44,11 @@ export function subscriptionCtaFor(audience: MarketingAudience): MarketingCta {
   if (audience === "free") {
     return { href: "/acceso", labelKey: "nav.subscribe", event: "cta_click", intent: "subscribe" };
   }
+  // A visitor buys first and creates the account after paying (Paddle checkout without account + /pro/claim).
+  // Until 2026-12-11 this sent visitors to a mandatory sign-up before they could even see the checkout
+  // (ChatGPT code review, mission «primera venta»): now straight to the one-click plans, annual first.
   return {
-    href: `/ingresar?modo=registro&returnTo=${encodeURIComponent("/acceso")}`,
+    href: "/pricing#anual",
     labelKey: "nav.subscribe",
     event: "cta_click",
     intent: "subscribe",

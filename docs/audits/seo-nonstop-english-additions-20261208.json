@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Plan SEO non-stop 2026-12-08 (thread cmsg_01Gr5R4j3t2Yet65UcmhcVhADuKxKnAFYqw9r1LWe4snXY): citable catalog figure in the site footer. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/SpanishCueBrand.tsx",
+      "text": "SpanishCue in numbers: ${SITE_CLASS_COUNT} lessons · ${SITE_ROUTE_COUNT} tracks (grammar, conversation, listening, pronunciation and vocabulary) · A1 to C2."
+    }
+  ]
+}

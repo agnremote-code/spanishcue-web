@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "la alternancia",
+   "en": "alternation"
+  },
+  {
+   "es": "la postura",
+   "en": "stance"
+  },
+  {
+   "es": "comprometerse",
+   "en": "to commit oneself"
+  },
+  {
+   "es": "tomar partido",
+   "en": "to take sides"
+  },
+  {
+   "es": "la duda",
+   "en": "doubt"
+  },
+  {
+   "es": "el verbo factivo",
+   "en": "factive verb"
+  },
+  {
+   "es": "enterarse de",
+   "en": "to find out about"
+  },
+  {
+   "es": "darse cuenta de",
+   "en": "to realize"
+  },
+  {
+   "es": "temerse",
+   "en": "to fear"
+  },
+  {
+   "es": "me temo que",
+   "en": "I’m afraid that"
+  },
+  {
+   "es": "la empatía",
+   "en": "empathy"
+  },
+  {
+   "es": "matizar",
+   "en": "to qualify"
+  },
+  {
+   "es": "es evidente que",
+   "en": "it’s obvious that"
+  },
+  {
+   "es": "no significa que",
+   "en": "it doesn’t mean that"
+  },
+  {
+   "es": "seguramente",
+   "en": "probably"
+  },
+  {
+   "es": "el cierre",
+   "en": "closure"
+  },
+  {
+   "es": "la afirmación ajena",
+   "en": "someone else’s claim"
+  },
+  {
+   "es": "dar por cierto",
+   "en": "to take as true"
+  }
+ ],
+ "en": {
+  "Alternancia de indicativo y subjuntivo según postura": "Indicative and subjunctive alternating according to stance",
+  "Elegir indicativo o subjuntivo para mostrar si afirmas, dudas, informas de lo que dicen otros o valoras un hecho.": "Choosing the indicative or subjunctive to show whether you assert, doubt, report what others say or assess a fact.",
+  "Presenta el cierre como verdadero: es su opinión, la asume.": "She presents the closure as true: it’s her opinion, she owns it.",
+  "Mercedes no se compromete: el cierre queda en duda.": "Mercedes doesn’t commit herself: the closure remains in doubt.",
+  "Para ella el cierre es un hecho, pero no informa de él: reacciona.": "For her the closure is a fact, but she isn’t reporting it: she’s reacting.",
+  "En las preguntas con verbos de opinión, el **indicativo** es la opción más general: preguntas sin tomar partido. Con **subjuntivo**, la pregunta deja ver tu duda; este uso es especialmente frecuente en México y en otras zonas de América. «¿**No** crees que…?» no niega nada: es tu opinión disfrazada de pregunta, y por eso va con indicativo. En el imperativo negativo («no pienses que…») los dos modos son correctos.": "In questions with opinion verbs, the **indicative** is the most general option: you ask without taking sides. With the **subjunctive**, the question shows your doubt; this use is especially common in Mexico and other parts of Latin America. “¿**No** crees que…?” doesn’t deny anything: it’s your opinion disguised as a question, so it takes the indicative. In the negative imperative (“no pienses que…”) both moods are correct.",
+  "Con indicativo, «no pienses que…» suena a respuesta a lo que el otro está pensando de verdad; con subjuntivo, es una negación más general. Ninguna de las dos es un error.": "With the indicative, “no pienses que…” sounds like a reply to what the other person really thinks; with the subjunctive, it’s a more general denial. Neither is a mistake.",
+  "Con **saber**, **darse cuenta de**, **enterarse de**, **olvidar** o **recordar**, el contenido es un hecho que el hablante da por cierto. Aunque niegues el verbo, el hecho sigue en pie: «No sabía que el informe **era** público» = el informe es público y tú no lo sabías. En la lengua hablada también se oye «no sabía que fuera público», con un matiz de sorpresa o de menor compromiso. Con los verbos de **emoción** y con **el hecho de que** (clase 152) el hecho también es cierto, pero no lo informas: lo **valoras**, y va en subjuntivo.": "With **saber**, **darse cuenta de**, **enterarse de**, **olvidar** or **recordar**, the content is a fact the speaker takes as true. Even if you negate the verb, the fact stands: “No sabía que el informe **era** público” = the report is public and you didn’t know. In spoken language you also hear “no sabía que fuera público”, with a nuance of surprise or less commitment. With verbs of **emotion** and with **el hecho de que** (class 152) the fact is also true, but you don’t report it: you **assess** it, and it takes the subjunctive.",
+  "Pregunta clave: después de la frase, ¿el hablante sigue dando el contenido por cierto? Si sí, indicativo; si lo deja en el aire, subjuntivo.": "Key question: after the sentence, does the speaker still take the content as true? If so, indicative; if they leave it hanging, subjunctive.",
+  "En la clase 152 viste decir, sentir y entender. Aquí lo nuevo es **temer(se)** y, sobre todo, usar el contraste para matizar: «entiendo que» + indicativo resume o confirma una información; + subjuntivo muestra empatía. «Me temo que» suele ir con indicativo.": "In class 152 you saw decir, sentir and entender. What’s new here is **temer(se)** and, above all, using the contrast to add nuance: “entiendo que” + indicative sums up or confirms information; + subjunctive shows empathy. “Me temo que” usually takes the indicative.",
+  "Repites una afirmación ajena tal como se afirma. No dices si tú la crees.": "You repeat someone else’s claim as it is made. You don’t say whether you believe it.",
+  "La oración con «que» al principio se valora, y «no significa que» niega la conclusión.": "The clause with “que” at the start is being assessed, and “no significa que” denies the conclusion.",
+  "Con quizás, tal vez o probablemente **delante** del verbo, los dos modos son correctos: el subjuntivo suele marcar más distancia. Si el adverbio va **detrás**, indicativo: «Cierra, probablemente, en primavera». «Seguramente» significa «probablemente», no «con seguridad», y suele ir con indicativo.": "With quizás, tal vez or probablemente **before** the verb, both moods are correct: the subjunctive usually marks more distance. If the adverb goes **after**, indicative: “Cierra, probablemente, en primavera”. “Seguramente” means “probably”, not “certainly”, and usually takes the indicative.",
+  "Afirmas el dato y lo presentas como información.": "You assert the fact and present it as information.",
+  "Concedes el dato sin discutirlo: no es lo importante. Lo verás a fondo en la clase 170.": "You concede the fact without disputing it: it isn’t what matters. You’ll see it in depth in class 170.",
+  "¿Lo subimos?": "Shall we raise it?",
+  "Quieres confirmar un dato: «entender que» = me consta, con indicativo. Con subjuntivo dirías que te parece comprensible, y aquí no tiene sentido. (Confirming information: indicative.)": "You want to confirm a fact: “entender que” = I understand it’s the case, with the indicative. With the subjunctive you’d be saying it seems understandable to you, which makes no sense here.",
+  "«Es evidente que» afirma con total compromiso: indicativo. Con «no es evidente que» pasaría a subjuntivo.": "“Es evidente que” asserts with full commitment: indicative. With “no es evidente que” it would switch to the subjunctive.",
+  "«Puede que» presenta una posibilidad, no una afirmación: subjuntivo. (Possibility: subjunctive.)": "“Puede que” presents a possibility, not a statement: subjunctive."
+ }
+}

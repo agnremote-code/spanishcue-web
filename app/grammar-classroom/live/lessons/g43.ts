@@ -86,19 +86,12 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'SIN SUSTANTIVO', sentence: '¿Qué es [[esto|violet]]?', idea: 'No sabes qué es, o hablas de una idea.', en: 'this (thing)' },
           ] },
           { kind: 'tip', icon: '!', title: '«Esto» no tiene plural', text: 'Nunca digas «esto libro». Con un sustantivo, usa **este**: «este libro». Y «estos» no es el plural de «esto»: es el plural de «este».', en: 'esto never goes with a noun' },
+          { kind: 'tip', icon: '💡', title: 'En la vida real', text: 'En la conversación diaria, **este** y **ese** son los más frecuentes. **Aquel** es para cosas claramente lejanas.', en: 'este and ese are the most common.' },
+          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Los demostrativos también hablan del tiempo: «**esta** semana», «**este** año» (ahora) y «en **aquella** época» (hace mucho). No es necesario aprenderlo ahora.', en: 'this week · this year · in those days' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué es ___? No conozco este objeto.', options: ['esto', 'este', 'esta'], answer: 0, why: 'No sabes qué es: forma neutra, esto.' },
             { prompt: 'Tu profesor tiene algo raro en la mano. Preguntas: «¿Qué es ___?».', options: ['esto', 'eso', 'aquello'], answer: 1, why: 'Está cerca de la otra persona: eso.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Dos preguntas: ¿dónde está? ¿Sé qué es?', blocks: [
-          { kind: 'decide', title: 'Piensa en una cosa que ves', steps: [
-            { q: '¿Sabes qué es (tienes un sustantivo)?', yes: 'next', no: 'Usa **esto, eso** o **aquello**: «¿Qué es [[eso|violet]]?».' },
-            { q: '¿Está cerca de ti (aquí)?', yes: 'Usa **este, esta, estos, estas**: «[[este café|blue]]».', no: 'next' },
-            { q: '¿Está cerca de la otra persona o a media distancia (ahí)?', yes: 'Usa **ese, esa, esos, esas**: «[[esa silla|teal]]».', no: 'Está lejos de los dos: **aquel, aquella, aquellos, aquellas**: «[[aquel edificio|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '💡', title: 'En la vida real', text: 'En la conversación diaria, **este** y **ese** son los más frecuentes. **Aquel** es para cosas claramente lejanas.', en: 'este and ese are the most common.' },
-          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Los demostrativos también hablan del tiempo: «**esta** semana», «**este** año» (ahora) y «en **aquella** época» (hace mucho). No es necesario aprenderlo ahora.', en: 'this week · this year · in those days' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno encuentra el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },
@@ -313,7 +306,6 @@ export const lesson: LiveLesson = {
           { kind: 'choice', title: 'Cuatro frases, sin ayuda', items: [
             { prompt: '___ gafas que tengo aquí son nuevas.', options: ['Esas', 'Estas', 'Estos'], answer: 1, why: 'Cerca, femenino plural: estas.' },
             { prompt: '¿Ves ___ castillo en la montaña?', options: ['este', 'aquel', 'aquella'], answer: 1, why: 'Lejos, masculino singular: aquel.' },
-            { prompt: 'Tu amiga tiene algo raro en la mano. «¿Qué es ___?»', options: ['esto', 'eso', 'esa'], answer: 1, why: 'Cerca de la otra persona, sin sustantivo: eso.' },
             { prompt: '___ silla de ahí está libre.', options: ['Ese', 'Esa', 'Eso'], answer: 1, why: 'Media distancia, femenino: esa.' },
           ] },
         ] },

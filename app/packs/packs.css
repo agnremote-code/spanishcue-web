@@ -1,0 +1,16 @@
+.pase-page .pack-list{width:min(1050px,calc(100% - 40px));margin:24px auto 0;padding:clamp(24px,3.4vw,40px);border:1px solid #ffffff1d;border-radius:24px;background:#081b3cdb}
+.pase-page .pack-list h2{margin:0 0 16px;font-size:24px}
+.pase-page .pack-list ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:0;padding-left:22px;color:#d6e3f2;font-size:15px;line-height:1.45}
+.pase-page .pack-list a{color:#9de9ff;text-decoration:none}
+.pase-page .pack-list a:hover{text-decoration:underline}
+.pase-page .pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:min(1050px,calc(100% - 40px));margin:24px auto 0}
+.pase-page .pack-card{display:grid;gap:8px;padding:24px;border:1px solid #ffffff1d;border-radius:20px;background:#081b3cdb;color:#fff;text-decoration:none}
+.pase-page .pack-card strong{font-size:28px;font-family:Arial Black,Inter,sans-serif}
+.pase-page .pack-card span{color:#c6d7e8;font-size:15px}
+.pase-page .pack-card:hover{border-color:#54ceff8f}
+.pase-page .pack-buy{display:grid;gap:8px}
+@media(max-width:720px){.pase-page .pack-list ol,.pase-page .pack-grid{grid-template-columns:1fr}}
+.pase-page .pack-faq details{border-top:1px solid #ffffff1d;padding:14px 0}
+.pase-page .pack-faq details:first-of-type{border-top:0}
+.pase-page .pack-faq summary{cursor:pointer;color:#fff;font-weight:800;font-size:16px}
+.pase-page .pack-faq p{margin:10px 0 0;color:#d6e3f2;font-size:15px;line-height:1.55}

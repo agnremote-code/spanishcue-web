@@ -134,11 +134,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/kneeling.webp', coach: 'Petición pasada, hipótesis o deseo.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde', steps: [
-            { q: '¿Hay un verbo de petición, deseo, valoración o duda en pasado o en condicional + que?', yes: 'Usa el **imperfecto de subjuntivo**: «[[Pidió que|blue]] [[enviáramos|blue]]…» · «[[Me gustaría que|blue]] [[vinieras|blue]]».', no: 'next' },
-            { q: '¿Planteas una situación poco probable o contraria a la realidad con «si»?', yes: 'Usa **si + imperfecto de subjuntivo** y el condicional: «[[Si tuviera|teal]] tiempo, [[viajaría|teal]]».', no: 'next' },
-            { q: '¿Expresas con «ojalá» un deseo que ves difícil?', yes: 'Usa **ojalá + imperfecto de subjuntivo**: «[[Ojalá fuera|orange]] más fácil».', no: 'Probablemente necesitas el **presente de subjuntivo** («Quiero que vengas») o el **indicativo** («Si tengo tiempo, voy»).' },
-          ] },
           { kind: 'table', title: 'Tres frases con «enviaran»', head: ['frase', 'idea'], rows: [
             ['Elena [[quería que|blue]] [[enviaran|blue]] el texto el jueves.', 'Una petición del pasado.'],
             ['[[Si enviaran|teal]] el texto antes, la reunión [[sería|teal]] más corta.', 'Una hipótesis sobre el presente.'],

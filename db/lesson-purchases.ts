@@ -1,4 +1,5 @@
 import type { VerifiedLessonPurchase } from "../app/lesson-sale-server";
+import { packIdForLesson } from "../app/lesson-packs";
 
 /** Records a verified single-class purchase. Replaying the same transaction changes nothing except
  * filling user_id when the payment came from a signed-in account. */
@@ -16,16 +17,16 @@ export async function recordLessonPurchase(db: D1Database, purchase: VerifiedLes
     purchase.amountCents, purchase.paidAt, stamp, stamp).run();
 }
 
-/** True when this account bought this class: by account, or by the payment email of a purchase not
+/** True when this account bought this class (or the level pack that includes it): by account, or by the payment email of a purchase not
  * yet bound to any account (every SpanishCue account has a Firebase-verified email). An unbound
  * match is bound to the account on the spot, so the class stays with that account from then on. */
 export async function ownsLesson(db: D1Database, account: { userId: string; email: string | null }, lessonId: number) {
   const email = account.email?.trim().toLowerCase() || "";
   const row = await db.prepare(
     `SELECT provider_transaction_id AS id, user_id AS userId FROM lesson_purchases
-     WHERE lesson_id = ? AND status = 'paid' AND (user_id = ? OR (user_id IS NULL AND email = ?))
+     WHERE lesson_id IN (?, ?) AND status = 'paid' AND (user_id = ? OR (user_id IS NULL AND email = ?))
      ORDER BY CASE WHEN user_id = ? THEN 0 ELSE 1 END LIMIT 1`,
-  ).bind(lessonId, account.userId, email, account.userId).first<{ id: string; userId: string | null }>();
+  ).bind(lessonId, packIdForLesson(lessonId) ?? lessonId, account.userId, email, account.userId).first<{ id: string; userId: string | null }>();
   if (!row) return false;
   if (!row.userId) {
     await db.prepare("UPDATE lesson_purchases SET user_id = ?, updated_at = ? WHERE provider_transaction_id = ? AND user_id IS NULL")

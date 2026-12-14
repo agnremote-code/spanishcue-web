@@ -106,11 +106,6 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'MISMA PERSONA · infinitivo', sentence: '[[Estoy harto de lavar|violet]] la ropa a mano.', idea: 'Yo siento la emoción y yo lavo: infinitivo, sin «que». (Lo trabajas en la clase 095.)', en: 'I’m fed up with washing my clothes by hand.' },
             { tone: 'orange', label: 'INFORMACIÓN · porque + indicativo', sentence: 'Estoy enfadado [[porque la lavadora no funciona|orange]].', idea: 'Con «porque» das la causa como información: indicativo.', en: 'I’m annoyed because the washing machine isn’t working.' },
           ] },
-          { kind: 'decide', title: '¿Subjuntivo, infinitivo o indicativo?', steps: [
-            { q: '¿La persona que siente y la persona que hace la acción son la misma? (Me alegra… verte)', yes: 'Usa el **infinitivo**: «Me alegra verte», «Estoy harta de esperar».', no: 'next' },
-            { q: '¿Expresas una emoción ante lo que hace otra persona o ante lo que pasa? (alegra, molesta, da pena, harto de, qué bien…)', yes: 'Usa **que + subjuntivo**: «Me alegra que me veas», «¡Qué bien que llueva!».', no: 'next' },
-            { q: '¿Das la causa con «porque», o «siento que» significa «creo, noto» (I feel, I sense)?', yes: 'Usa el **indicativo**: «Estoy triste porque Bea se va», «Siento que no me escuchas».', no: 'Lee la frase otra vez: ¿quién siente y quién hace?' },
-          ] },
           { kind: 'tip', icon: '🔑', title: 'Dos «siento que» · Two kinds of «siento que»', text: '«**Siento que** no **puedas** venir» = lo lamento, me da pena (subjuntivo). «**Siento que** no me **escuchas**» = noto, tengo la impresión (indicativo). El contexto te dice cuál es.', en: '“Siento que no puedas venir” = I’m sorry you can’t come (subjunctive). “Siento que no me escuchas” = I feel you’re not listening to me (indicative). The context tells you which one it is.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Iván habla de su vida: «Me encanta ___ en Ciudad de México».', options: ['que viva', 'vivo', 'vivir'], answer: 2, why: 'Iván siente la emoción y él vive: misma persona, infinitivo.', en: 'Iván talks about his life: “I love living in Mexico City.”' },

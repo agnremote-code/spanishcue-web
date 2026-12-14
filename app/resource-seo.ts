@@ -160,6 +160,10 @@ export const immersiveWorldGameByLessonId: ReadonlyMap<number, string> = new Map
   [285, "taller"],
   [286, "tatuajes"],
   [287, "vendimia"],
+  [288, "navidad"],
+  [289, "nochevieja"],
+  [292, "gimnasio"],
+  [293, "refugio"],
 ]);
 
 export function isImmersiveWorld(lesson: Lesson): boolean {

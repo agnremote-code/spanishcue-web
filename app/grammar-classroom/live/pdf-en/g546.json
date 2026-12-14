@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "el infinitivo",
+   "en": "infinitive"
+  },
+  {
+   "es": "la forma nominal",
+   "en": "non-finite (nominal) form"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "el objeto",
+   "en": "object"
+  },
+  {
+   "es": "el determinante",
+   "en": "determiner"
+  },
+  {
+   "es": "el cartel",
+   "en": "sign"
+  },
+  {
+   "es": "la receta",
+   "en": "recipe"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "el eco",
+   "en": "echo"
+  },
+  {
+   "es": "la incredulidad",
+   "en": "disbelief"
+  },
+  {
+   "es": "la indignación",
+   "en": "indignation"
+  },
+  {
+   "es": "¡a comer!",
+   "en": "time to eat!"
+  },
+  {
+   "es": "¡a callar!",
+   "en": "quiet!"
+  },
+  {
+   "es": "¡haberlo dicho!",
+   "en": "you should have said so!"
+  },
+  {
+   "es": "mira que…",
+   "en": "fancy… / how could you…"
+  },
+  {
+   "es": "a saber",
+   "en": "who knows"
+  },
+  {
+   "es": "el refugio",
+   "en": "mountain hut, shelter"
+  },
+  {
+   "es": "el guarda",
+   "en": "warden"
+  }
+ ],
+ "en": {
+  "El infinitivo como nombre y como orden": "The infinitive as a noun and as a command",
+  "Usar el infinitivo fuera de las perífrasis: el caminar, no fumar, ¡a dormir!, ¿yo, quejarme?, ¡haberlo dicho!": "Use the infinitive outside verb periphrases: el caminar (walking), no fumar (no smoking), ¡a dormir! (off to bed!), ¿yo, quejarme? (me, complain?), ¡haberlo dicho! (you should have said so!)",
+  "Es el sujeto de la frase, como un nombre.": "It is the subject of the sentence, like a noun.",
+  "Cartel: una norma para cualquiera que lo lea.": "A sign: a rule for anyone who reads it.",
+  "A + infinitivo: orden enérgica y cordial a un grupo.": "A + infinitive: an energetic, friendly order to a group.",
+  "Reproche sobre algo que ya no tiene remedio.": "A reproach about something that can no longer be fixed.",
+  "El infinitivo es la **forma nominal del verbo**: puede ser sujeto, objeto o término de preposición, y conserva sus complementos verbales: «**Subir** esta montaña **sin guía** es una locura». Donde el inglés usa *-ing*, el español usa **infinitivo**, nunca gerundio. Con **el** delante se acerca más a un nombre y suena más **literario o abstracto**: «el vivir», «el querer». Compara: «Fumar perjudica» (norma general) y «El fumar tanto lo está matando» (ese hábito concreto).": "The infinitive is the **nominal form of the verb**: it can be a subject, an object or follow a preposition, and it keeps its verbal complements: «**Subir** esta montaña **sin guía** es una locura» (Climbing this mountain without a guide is madness). Where English uses *-ing*, Spanish uses the **infinitive**, never the gerund. With **el** in front it is closer to a noun and sounds more **literary or abstract**: «el vivir» (living), «el querer» (loving). Compare: «Fumar perjudica» (general rule: Smoking is harmful) and «El fumar tanto lo está matando» (that specific habit: All that smoking is killing him).",
+  "En la lengua cuidada, el infinitivo admite **determinantes y adjetivos**, y su sujeto aparece con **de**: «el dulce murmurar **del río**». Con demostrativos o *tanto* suele expresar **fastidio o insistencia**: «ese continuo protestar», «tanto ir y venir». Algunos infinitivos son ya **nombres plenos**, con plural y significado propio.": "In careful language, the infinitive allows **determiners and adjectives**, and its subject appears with **de**: «el dulce murmurar **del río**» (the sweet murmur of the river). With demonstratives or *tanto* it often expresses **annoyance or insistence**: «ese continuo protestar» (that constant complaining), «tanto ir y venir» (all this coming and going). Some infinitives are already **full nouns**, with a plural and their own meaning.",
+  "En **carteles, instrucciones y recetas** el infinitivo da una norma **impersonal**, dirigida a cualquiera. En cambio, cuando hablas con **personas concretas**, lo recomendado es el **imperativo**: a un grupo le dices «**Siéntense**, por favor», no «Sentarse, por favor». El infinitivo como orden directa se oye en la lengua coloquial, pero se evita en el uso cuidado.": "On **signs, instructions and recipes** the infinitive gives an **impersonal** rule, aimed at anyone. However, when you talk to **specific people**, the **imperative** is recommended: to a group you say «**Siéntense**, por favor» (Please sit down), not «Sentarse, por favor». The infinitive as a direct order is heard in colloquial language, but it is avoided in careful use.",
+  "**A + infinitivo** es una orden **oral, enérgica y colectiva**: quien la da suele incluirse o tiene autoridad familiar (padres, entrenadores, guardas con carácter). Puede ser cordial («¡A comer!») o tajante («¡A callar!»). En la narración coloquial expresa el **comienzo brusco** de una acción: «Sonó el trueno y todos, a correr».": "**A + infinitive** is an **oral, energetic and collective** order: whoever gives it usually includes themselves or has family-style authority (parents, coaches, wardens with character). It can be friendly («¡A comer!» = Time to eat!) or curt («¡A callar!» = Quiet!). In colloquial narration it expresses the **sudden start** of an action: «Sonó el trueno y todos, a correr» (The thunder cracked and everyone started running).",
+  "En el diálogo, el infinitivo puede aparecer **solo**. Como **respuesta**, nombra la acción sin conjugarla. Como **eco**, repite con incredulidad o indignación lo que otro ha dicho o insinuado: «¿Yo, mentir?». Con **haber + participio** expresa un **reproche** sobre algo que ya no se puede cambiar: «¡Haberlo pensado antes!» (= deberías haberlo pensado). **Mira que + infinitivo** reprocha con asombro: «¡Mira que olvidar el mapa!».": "In dialogue, the infinitive can appear **on its own**. As an **answer**, it names the action without conjugating it. As an **echo**, it repeats with disbelief or indignation what someone else said or implied: «¿Yo, mentir?» (Me, lie?). With **haber + participle** it expresses a **reproach** about something that can no longer be changed: «¡Haberlo pensado antes!» (= you should have thought of it before). **Mira que + infinitive** reproaches with astonishment: «¡Mira que olvidar el mapa!» (How could you forget the map!).",
+  "**A saber** = quién sabe: «A saber dónde dejó las llaves». **A ver** abre una petición o una duda: «A ver, ¿quién falta?».": "**A saber** = who knows: «A saber dónde dejó las llaves» (Who knows where he left the keys). **A ver** opens a request or a doubt: «A ver, ¿quién falta?» (Right, who's missing?).",
+  "Las nueve de la noche": "Nine o'clock at night",
+  "El comedor del refugio. Llueve fuera. Aurelio sirve sopa; Nuria y Beto se secan junto al fuego.": "The dining room of the mountain hut. It is raining outside. Aurelio serves soup; Nuria and Beto dry off by the fire.",
+  "Como nombre: infinitivo, nunca gerundio.": "As a noun: infinitive, never gerund.",
+  "Tras preposición: infinitivo.": "After a preposition: infinitive.",
+  "Reproche: haber + participio.": "Reproach: haber + participle.",
+  "A personas concretas, en uso cuidado: imperativo.": "To specific people, in careful use: imperative.",
+  "El objeto del infinitivo no lleva «de»: beber agua. «De» introduce el sujeto: el correr del agua.": "The object of the infinitive takes no «de»: beber agua (drinking water). «De» introduces the subject: el correr del agua (the flowing of the water)."
+ }
+}

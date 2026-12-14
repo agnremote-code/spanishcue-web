@@ -97,10 +97,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'NO + verbo + NUNCA', sentence: '[[No|orange]] voy al gimnasio [[nunca|orange]] los domingos.', idea: 'Nunca después del verbo: necesitas «no» antes.', en: 'I never go to the gym on Sundays.' },
           ] },
           { kind: 'lead', text: 'En inglés, una negación basta: «I never go». En español, si **nunca** va después del verbo, la frase necesita **no** antes del verbo: «No voy nunca». Es correcto y muy frecuente. Lo mismo con **casi nunca**: «Casi nunca entreno» = «No entreno casi nunca».', en: 'In English one negative is enough: “I never go”. In Spanish, if “nunca” comes after the verb, the sentence needs “no” before the verb: “No voy nunca”. It is correct and very common. The same with “casi nunca”.' },
-          { kind: 'decide', title: '¿Dónde pongo nunca? · Where does nunca go?', steps: [
-            { q: '¿Nunca va antes del verbo? (before the verb)', yes: 'Perfecto, sin «no»: **Nunca voy**.', no: 'next' },
-            { q: '¿Nunca va después del verbo? (after the verb)', yes: 'Pon **no** antes del verbo: **No voy nunca**.', no: 'Pon nunca antes del verbo: es lo más fácil.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Cuál es correcta?', options: ['Nunca no ceno tarde.', 'No ceno nunca tarde.', 'Ceno nunca tarde.'], answer: 1, why: 'Nunca después del verbo: no + verbo + nunca.', en: 'Which one is correct?' },
             { prompt: '¿Cuál es correcta?', options: ['No casi nunca entreno los viernes.', 'Casi nunca entreno los viernes.', 'Entreno casi nunca los viernes.'], answer: 1, why: 'Casi nunca antes del verbo, sin «no».', en: 'Which one is correct?' },

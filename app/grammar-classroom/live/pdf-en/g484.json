@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {
+   "es": "el orden de palabras",
+   "en": "word order"
+  },
+  {
+   "es": "la focalización",
+   "en": "focusing"
+  },
+  {
+   "es": "el tema",
+   "en": "theme"
+  },
+  {
+   "es": "el rema",
+   "en": "rheme"
+  },
+  {
+   "es": "lo conocido",
+   "en": "given information"
+  },
+  {
+   "es": "lo nuevo",
+   "en": "new information"
+  },
+  {
+   "es": "el acento principal",
+   "en": "main stress"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "la oración escindida",
+   "en": "cleft sentence"
+  },
+  {
+   "es": "la pseudoescindida",
+   "en": "pseudo-cleft sentence"
+  },
+  {
+   "es": "el verbo de presentación",
+   "en": "presentational verb"
+  },
+  {
+   "es": "la inversión",
+   "en": "inversion"
+  },
+  {
+   "es": "los adverbios de foco",
+   "en": "focusing adverbs"
+  },
+  {
+   "es": "precisamente",
+   "en": "precisely"
+  },
+  {
+   "es": "justamente",
+   "en": "exactly"
+  },
+  {
+   "es": "el puesto",
+   "en": "stall"
+  },
+  {
+   "es": "el fuego",
+   "en": "fire"
+  },
+  {
+   "es": "faltar",
+   "en": "to be missing"
+  }
+ ],
+ "en": {
+  "Cambios de orden y focalización: tema/rema": "Changes of order and focusing: theme/rheme",
+  "Ordenar la información de lo conocido a lo nuevo y destacar lo importante: Lo hizo Marta; POCO ganas tú; Lo que necesito es tiempo.": "Ordering information from known to new and highlighting what matters: Lo hizo Marta; POCO ganas tú; Lo que necesito es tiempo.",
+  "¿QUÉ PASÓ?": "WHAT HAPPENED?",
+  "Todo es nuevo: orden neutro, sujeto + verbo + objeto.": "Everything is new: neutral order, subject + verb + object.",
+  "¿QUIÉN LAS ENCONTRÓ?": "WHO FOUND THEM?",
+  "Las fotos ya son tema («las»); lo nuevo, Laura, va al final.": "The photos are already the topic (“las”); what’s new, Laura, goes at the end.",
+  "Se destaca a Laura frente a otra persona con «ser» + relativo.": "Laura is highlighted against another person with “ser” + relative.",
+  "En español el orden es flexible porque sigue a la **información**. El **tema** (de qué hablamos, lo ya conocido) suele ir **al principio**; el **rema** (lo nuevo) suele ir **al final**, donde cae el acento principal. Por eso, para responder «¿Quién lo hizo?», lo natural es «Lo hizo **Marta**». En un texto, el rema de una frase se convierte a menudo en el tema de la siguiente: así fluye un párrafo.": "In Spanish the order is flexible because it follows **information**. The **theme** (what we’re talking about, what’s already known) usually goes **at the start**; the **rheme** (what’s new) usually goes **at the end**, where the main stress falls. That’s why, to answer “¿Quién lo hizo?”, the natural thing is “Lo hizo **Marta**”. In a text, the rheme of one sentence often becomes the theme of the next: that’s how a paragraph flows.",
+  "Lo conocido se puede omitir o retomar con un pronombre: «—¿Quién abrió el primer puesto? —La abuela de Rafael» / «Lo abrió la abuela de Rafael».": "What’s known can be omitted or picked up with a pronoun: “—¿Quién abrió el primer puesto? —La abuela de Rafael” / “Lo abrió la abuela de Rafael”.",
+  "Con los verbos que **presentan** algo (llegar, aparecer, surgir, ocurrir, existir, faltar, sobrar, quedar) y cuando toda la frase es una **noticia**, el orden natural es **verbo + sujeto**: «Llegó el tren», «Faltan dos sillas», «Ha llamado tu madre». Con «gustar» y los verbos parecidos, el sujeto (lo que gusta) suele ir detrás. Si el sujeto ya es el tema, va delante: «El tren llegó tarde».": "With verbs that **introduce** something (llegar, aparecer, surgir, ocurrir, existir, faltar, sobrar, quedar) and when the whole sentence is **news**, the natural order is **verb + subject**: “Llegó el tren”, “Faltan dos sillas”, “Ha llamado tu madre”. With “gustar” and similar verbs, the subject (what is liked) usually goes after. If the subject is already the topic, it goes first: “El tren llegó tarde”.",
+  "Ya hablábamos de Rafael: decimos algo nuevo sobre él.": "We were already talking about Rafael: we say something new about him.",
+  "EL SUJETO ES LA NOVEDAD": "THE SUBJECT IS THE NEW INFORMATION",
+  "Se anuncia una llegada: todo es nuevo y el sujeto va detrás.": "An arrival is announced: everything is new and the subject goes after.",
+  "Tras un interrogativo o un exclamativo, el sujeto va detrás del verbo. Con «por qué» la inversión no es obligatoria.": "After a question word or exclamative, the subject goes after the verb. With “por qué” inversion isn’t compulsory.",
+  "Ya conoces el foco delante (clase 163: «ESO te dije yo»). En C1 lo usas para **corregir** o **contrastar**: lo destacado va al principio con **acento fuerte**, el verbo va **justo detrás** y el sujeto, si aparece, **después del verbo**. No hay pronombre que lo retome. Es muy expresivo: abunda en la conversación y se usa con moderación en los textos formales.": "You already know the focus in front (class 163: “ESO te dije yo”). At C1 you use it to **correct** or **contrast**: what is highlighted goes at the start with **strong stress**, the verb goes **right after** and the subject, if it appears, **after the verb**. No pronoun picks it up. It’s very expressive: it abounds in conversation and is used sparingly in formal texts.",
+  "«A Laura» y «eso» son temas conocidos, con pausa; «se» y «lo» los retoman. Lo verás a fondo en la clase 185.": "“A Laura” and “eso” are known topics, with a pause; “se” and “lo” pick them up. You’ll see it in depth in class 185.",
+  "«Eso» se destaca frente a otras cosas: acento fuerte, sin «lo», sujeto detrás.": "“Eso” is highlighted against other things: strong stress, no “lo”, subject after.",
+  "Estos adverbios señalan el foco: van **justo delante** de lo que destacan, y si cambias su posición, cambia el sentido. «**Solo**» (normalmente sin tilde) limita; «**incluso**» y «**hasta**» amplían a algo inesperado; «**precisamente**» y «**justamente**» indican que es exactamente eso; «**también**» añade. Si el adverbio y su foco van delante, el sujeto pasa detrás del verbo.": "These adverbs mark the focus: they go **right before** what they highlight, and if you move them, the meaning changes. “**Solo**” (normally without an accent) limits; “**incluso**” and “**hasta**” extend to something unexpected; “**precisamente**” and “**justamente**” indicate it’s exactly that; “**también**” adds. If the adverb and its focus go first, the subject moves after the verb.",
+  "Las **escindidas** dividen el mensaje en dos: una parte con relativo, que se presenta como sabida o supuesta (necesito algo), y el **foco**, unido con «**ser**». La **pseudoescindida** pone el foco al final, como un rema: «Lo que necesito **es tiempo**». La **escindida** lo pone justo después de «ser», con más contraste: «**Es tiempo** lo que necesito (no dinero)». El relativo depende del foco: **quien / el que** (personas), **donde** (lugar), **cuando** (tiempo), **como** (modo), **lo que** (cosas, ideas).": "**Cleft sentences** split the message in two: a part with a relative, presented as known or assumed (I need something), and the **focus**, joined with “**ser**”. The **pseudo-cleft** puts the focus at the end, as a rheme: “Lo que necesito **es tiempo**”. The **cleft** puts it right after “ser”, with more contrast: “**Es tiempo** lo que necesito (not money)”. The relative depends on the focus: **quien / el que** (people), **donde** (place), **cuando** (time), **como** (manner), **lo que** (things, ideas).",
+  "Con «yo, tú, nosotros», el verbo de la relativa puede ir en 3.ª persona o concordar con el pronombre: «Fui yo quien lo propuso» / «Fui yo quien lo propuse». Las dos son correctas.": "With “yo, tú, nosotros”, the verb in the relative clause can go in the 3rd person or agree with the pronoun: “Fui yo quien lo propuso” / “Fui yo quien lo propuse”. Both are correct.",
+  "El principio, el fuego y el final": "The beginning, the fire and the end",
+  "VERBO + SUJETO · FOCO DELANTE": "VERB + SUBJECT · FOCUS IN FRONT",
+  "Con un foco plural, «ser» va en plural.": "With a plural focus, “ser” goes in the plural.",
+  "Tras «qué», el sujeto va detrás del verbo. «¿Qué tú piensas?» es un rasgo del Caribe con pronombres, no con nombres.": "After “qué”, the subject goes after the verb. “¿Qué tú piensas?” is a Caribbean feature with pronouns, not with nouns.",
+  "Con un foco delante, el verbo va justo detrás y el sujeto, después.": "With a focus in front, the verb goes right after and the subject after that.",
+  "«Faltar» presenta algo nuevo: verbo + sujeto.": "“Faltar” introduces something new: verb + subject.",
+  "Con un foco de lugar, «donde». «Que» es muy frecuente al hablar en muchas zonas, sobre todo en América, pero la norma culta prefiere el relativo adecuado.": "With a place focus, “donde”. “Que” is very common in speech in many areas, especially in Latin America, but the educated standard prefers the appropriate relative.",
+  "«Ser» concuerda con el pronombre (yo → fui / soy) y con el tiempo del hecho.": "“Ser” agrees with the pronoun (yo → fui / soy) and with the tense of the event.",
+  "En una exclamación con «qué», el sujeto va detrás del verbo.": "In an exclamation with “qué”, the subject goes after the verb."
+ }
+}

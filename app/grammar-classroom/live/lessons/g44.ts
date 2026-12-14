@@ -90,18 +90,11 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'SU', sentence: 'Ana habla con Luis de [[su casa|orange]].', idea: '¿La casa de Ana o la casa de Luis? No está claro.', en: 'ambiguous' },
             { tone: 'orange', label: 'DE + PERSONA', sentence: 'Ana habla con Luis de [[la casa de Luis|orange]].', idea: 'Ahora está claro: la casa es de Luis.', en: 'clear' },
           ] },
+          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Hay otras formas que van **después** del sustantivo o solas: «Este libro es **mío**», «¿Es **tuyo**?», «un amigo **mío**». No es necesario aprenderlas ahora.', en: 'mine · yours · a friend of mine' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Hay tres personas en la sala. ¿Qué frase es más clara?', options: ['Es su mochila.', 'Es la mochila de Leo.'], answer: 1, why: '«De Leo» dice exactamente quién es el dueño.' },
             { prompt: 'Hablas con una señora. «¿Es ___ bolso?»', options: ['tu', 'su', 'nuestro'], answer: 1, why: 'Con usted, el posesivo es su.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Primero la persona, después la cosa.', blocks: [
-          { kind: 'decide', title: 'Piensa en una cosa y en su dueño', steps: [
-            { q: '¿El dueño es «nosotros» o «nosotras»?', yes: 'Usa **nuestro, nuestra, nuestros, nuestras** según la cosa: «[[nuestra sala|violet]]», «[[nuestros documentos|violet]]».', no: 'next' },
-            { q: '¿El dueño es yo o tú?', yes: 'Usa **mi / mis** o **tu / tus**: «[[mi carpeta|blue]]», «[[tus llaves|teal]]».', no: 'next' },
-            { q: '¿Está claro quién es el dueño?', yes: 'Usa **su / sus**: «Elena tiene [[su computadora|orange]]».', no: 'Usa **de + persona**: «[[la carpeta de Marta|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'Hay otras formas que van **después** del sustantivo o solas: «Este libro es **mío**», «¿Es **tuyo**?», «un amigo **mío**». No es necesario aprenderlas ahora.', en: 'mine · yours · a friend of mine' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno encuentra el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

@@ -66,11 +66,6 @@ export const lesson: LiveLesson = {
             ['Indirecto plural', 'A ellos **les** di el libro.', 'A ellas **les** di el libro.'],
             ['Neutro', 'Eso ya **lo** sé.', '—'],
           ], note: 'El indirecto no distingue género: «le» vale igual para Juan que para Ana. Justo ahí nacen el laísmo y el loísmo, que intentan marcar el género donde el sistema no lo marca.' },
-          { kind: 'decide', title: '¿Directo o indirecto? · Direct or indirect?', steps: [
-            { q: '¿Puedes poner la frase en pasiva? (Vieron a Juan → Juan fue visto)', yes: 'Es objeto directo: lo, la, los, las.', no: 'Sigue con la pregunta 2.' },
-            { q: '¿Hay ya otra cosa que se da, se dice, se pide o se regala?', yes: 'La persona es objeto indirecto: le, les (masculino y femenino).', no: 'Sigue con la pregunta 3.' },
-            { q: '¿Es «doler, gustar, preocupar, molestar» con una cosa como sujeto?', yes: 'La persona es indirecto: le duele, le preocupa.', no: 'Mira el verbo: algunos alternan (llamar, avisar), lo verás en el paso 5.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Sistema etimológico: «A Rosario ___ llamé ayer por teléfono».', options: ['la', 'lo', 'le'], answer: 0, why: 'Llamar por teléfono: Rosario es directo (Rosario fue llamada), femenino: la.', en: 'Etymological system: “I phoned Rosario yesterday.”' },
             { prompt: '«A mis tías ___ escribí una postal desde Segovia».', options: ['los', 'les', 'las'], answer: 1, why: 'Lo escrito es la postal (directo); las tías reciben: indirecto plural, les.', en: '“I wrote my aunts a postcard from Segovia.”' },
@@ -271,7 +266,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Paula deja un audio · Paula sends a voice note', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno anota cada pronombre citado y dice qué decide Paula con él. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra para los detalles: anota cada pronombre que cita Paula y qué decide. (Note each pronoun Paula quotes and her decision.)' } },
-          { kind: 'listen', title: 'Un audio de Paula', channel: 'NOTA DE VOZ · DE PAULA PARA CARMEN', src: '/audio/grammar-free/481.mp3',
+          { kind: 'listen', title: 'Un audio de Paula', channel: 'NOTA DE VOZ · DE PAULA PARA CARMEN', src: '/audio/grammar-live/481.mp3',
             before: 'Paula ha terminado de revisar el capítulo seis y le deja un audio a Carmen. ¿Qué crees que va a cambiar y qué va a respetar? (What do you think she will change and what will she keep?)',
             gist: { prompt: '¿Para qué deja Paula este audio? · Why does Paula send this voice note?', options: ['Para pedir más tiempo para la edición mexicana.', 'Para explicar sus cambios en el capítulo seis y hacer una consulta.', 'Para quejarse del estilo de Gonzalo.'], answer: 1, why: 'Explica qué cambia, qué respeta y pregunta por un caso para las dos ediciones.', en: 'She explains her changes, what she keeps and asks about one case.' },
             details: [

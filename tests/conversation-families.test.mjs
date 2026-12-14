@@ -33,10 +33,10 @@ if (existsSync(path)) {
   assert.equal(p.conversationLessonHref(l,'B2'),l.path+'?level=B2');
   assert.equal(p.conversationLessonHref(l,'C3'),l.path+'?level=A2');
  });
- test('free atlas never absorbs paid USA A1',()=>{
+ test('the USA atlas never absorbs USA A1 (both PRO since the three-class free plan, owner 2026-12-03)',()=>{
   const free=p.conversationFamilies.find(f=>f.legacyLessonIds.includes(36));
   const paid=p.conversationFamilies.find(f=>f.legacyLessonIds.includes(26));
-  assert.notEqual(free.id,paid.id); assert.equal(free.access,'free'); assert.equal(paid.access,'pro');
+  assert.notEqual(free.id,paid.id); assert.equal(free.access,'pro'); assert.equal(paid.access,'pro');
  });
 }
 test('shared level selector supports URL history without importing private content', async()=>{

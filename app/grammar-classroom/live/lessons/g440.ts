@@ -109,11 +109,6 @@ export const lesson: LiveLesson = {
               { es: 'Pásame la lista, [[que la revise|blue]] antes de imprimirla.', en: 'Hand me the list so I can check it before printing it.' },
               { es: 'Baja la voz, que Amparo **está** en la oficina.', en: 'Keep your voice down, Amparo is in the office: «que» + indicative gives the reason.' },
             ] },
-          { kind: 'decide', title: '¿Subjuntivo o no? · Subjunctive or not?', steps: [
-            { q: '¿Expresas un objetivo, algo que todavía no es un hecho (para que, de manera que, que tras imperativo)?', yes: 'Subjuntivo: presente si el marco es presente o futuro; imperfecto si es pasado.', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Cuentas un resultado real o una causa (de manera que = así que; que = porque)?', yes: 'Indicativo: «de manera que tuvimos que…», «que cierran a las ocho».', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Dices lo que no ocurre o lo que quieres evitar con otro sujeto (sin que, no vaya a ser que)?', yes: 'Siempre subjuntivo.', no: 'Si el sujeto es el mismo, usa el infinitivo: para / sin / con el fin de + infinitivo.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Coloca el micrófono en el centro, de modo que todos te ___.', options: ['oyeron', 'oyen', 'oigan'], answer: 2, why: 'Tras un imperativo, el resultado todavía es un objetivo: de modo que + subjuntivo, oigan.', en: 'Put the microphone in the middle so that everyone can hear you.' },
             { prompt: 'Se fue la luz durante el video, de manera que lo ___ dos veces.', options: ['pusiéramos', 'pongamos', 'pusimos'], answer: 2, why: 'Es una consecuencia real (= así que): indicativo, pusimos.', en: 'The power went out during the video, so we played it twice.' },

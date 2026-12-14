@@ -113,10 +113,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: '¿Qué palabra recibe la intensidad?', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde · Think about your sentence and answer', steps: [
-            { q: '¿Quieres expresar un grado o una cantidad intensa?', yes: 'next', no: 'Usa **así que** para unir el hecho y su consecuencia: «La sala estaba ocupada, [[así que|violet]] cambiamos el horario».' },
-            { q: '¿La intensidad cae sobre un nombre?', yes: 'Usa **tanto/a/os/as** y haz la concordancia: «[[tantas solicitudes que|teal]]…».', no: 'Si es un adjetivo o un adverbio, **tan**: «[[tan pequeña que|blue]]…». Si es un verbo, **tanto** después del verbo: «trabajamos [[tanto que|orange]]…».' },
-          ] },
           { kind: 'compare', title: 'Una situación, tres focos · One situation, three focuses', columns: [
             { tone: 'blue', label: 'CUALIDAD', sentence: 'La sala era [[tan pequeña que|blue]] salimos.', idea: 'El foco está en cómo era la sala.', en: 'The focus is on what the room was like.' },
             { tone: 'teal', label: 'CANTIDAD', sentence: 'Había [[tantas personas que|teal]] salimos.', idea: 'El foco está en cuánta gente había.', en: 'The focus is on how many people there were.' },

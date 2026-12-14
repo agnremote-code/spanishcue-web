@@ -42,11 +42,15 @@ export default function HowItWorksVideos() {
   const c = copy[locale === "es" ? "es" : "en"];
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
-    // Autoplay policies: muted inline video starts by itself, but some browsers pause it when the
-    // element is created off-screen. Nudge playback when the section scrolls into view.
+    // The clips sit below the fold: they load nothing (preload="none") until the section scrolls
+    // into view, then play muted. Keeps ~0.9 MB of video out of the first page load (PageSpeed).
     const section = ref.current;
-    if (!section || typeof IntersectionObserver === "undefined") return;
+    if (!section) return;
     const videos = Array.from(section.querySelectorAll("video"));
+    if (typeof IntersectionObserver === "undefined") {
+      videos.forEach((video) => video.play().catch(() => {}));
+      return;
+    }
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {
         const video = entry.target as HTMLVideoElement;
@@ -68,7 +72,7 @@ export default function HowItWorksVideos() {
         const [title, description] = c[clip.key];
         return <article key={clip.key} className={`mk-watch-card mk-watch-${clip.key}`}>
           <div className="mk-watch-screen">
-            <video src={clip.src} poster={clip.poster} autoPlay muted loop playsInline preload="metadata" aria-label={title} disablePictureInPicture />
+            <video src={clip.src} poster={clip.poster} muted loop playsInline preload="none" aria-label={title} disablePictureInPicture />
           </div>
           <div className="mk-watch-copy">
             <h3>{title}</h3>

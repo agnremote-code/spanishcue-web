@@ -1,0 +1,90 @@
+{
+ "vocab": [
+  {
+   "es": "durar",
+   "en": "to last"
+  },
+  {
+   "es": "durante",
+   "en": "for, during"
+  },
+  {
+   "es": "de … a",
+   "en": "from … to"
+  },
+  {
+   "es": "desde … hasta",
+   "en": "from … until"
+  },
+  {
+   "es": "hace + tiempo",
+   "en": "… ago"
+  },
+  {
+   "es": "con qué frecuencia",
+   "en": "how often"
+  },
+  {
+   "es": "a menudo",
+   "en": "often"
+  },
+  {
+   "es": "a veces",
+   "en": "sometimes"
+  },
+  {
+   "es": "tres veces por semana",
+   "en": "three times a week"
+  },
+  {
+   "es": "una vez al mes",
+   "en": "once a month"
+  },
+  {
+   "es": "cada día",
+   "en": "every day"
+  },
+  {
+   "es": "en total",
+   "en": "in total"
+  },
+  {
+   "es": "la experiencia",
+   "en": "experience"
+  },
+  {
+   "es": "el período",
+   "en": "period"
+  },
+  {
+   "es": "la entrevista",
+   "en": "interview"
+  },
+  {
+   "es": "entonces",
+   "en": "then, at that time"
+  }
+ ],
+ "en": {
+  "Expresar duración y frecuencia en pasado": "Expressing duration and frequency in the past",
+  "Contar tu experiencia: cuánto tiempo duró algo, con qué frecuencia lo hacías, cuántas veces pasó y cuándo, con hace.": "Telling about your experience: how long something lasted, how often you did it, how many times it happened and when, with hace.",
+  "Un período con principio y final. Ya terminó.": "A period with a beginning and an end. It’s over.",
+  "Una costumbre de esa época: se repetía.": "A habit from that period: it was repeated.",
+  "Cuánto tiempo pasó desde ese hecho hasta hoy.": "How long ago that event happened, counting back from today.",
+  "Para decir **cuánto duró** algo que ya terminó, usas el **indefinido**. No importa si el período es corto o largo (una hora, cinco años): tiene principio y final.": "To say how long something that is over lasted, you use the preterite. It doesn’t matter whether the period is short or long (an hour, five years): it has a beginning and an end.",
+  "Fíjate en las parejas: **de … a** o **desde … hasta**. Se oye «de 2019 hasta 2024», pero en un texto cuidado se combinan así.": "Look at the pairs: de … a or desde … hasta. You hear “de 2019 hasta 2024”, but in careful writing they are combined like this.",
+  "CON QUÉ FRECUENCIA · IMPERFECTO": "How often · imperfect",
+  "Para contar una **costumbre** de una época del pasado, usas el **imperfecto** (clase 049). No cuentas cuántas veces en total: dices que se repetía.": "To tell a habit from a past period, you use the imperfect (class 049). You don’t count how many times in total: you say it was repeated.",
+  "Si **cuentas** las veces, el total es un dato cerrado: usas el **indefinido**.": "If you count the times, the total is a closed fact: you use the preterite.",
+  "«Tres veces» → un total: indefinido. «Tres veces **por** semana / **al** día / **al** mes» → una frecuencia, un hábito: imperfecto.": "“Tres veces” → a total: preterite. “Tres veces por semana / al día / al mes” → a frequency, a habit: imperfect.",
+  "CUÁNDO · HACE + TIEMPO": "When · hace + time",
+  "**Hace + tiempo** dice cuánto tiempo pasó **desde ese momento hasta hoy** (= ago). «Hace» va **delante** de la cantidad: hace dos días, nunca «dos días hace».": "Hace + time says how much time has passed from that moment until today (= ago). “Hace” goes before the amount: hace dos días, never “dos días hace”.",
+  "¿CUÁNTO TIEMPO?": "How long?",
+  "La visita duró tres días.": "The visit lasted three days.",
+  "¿CUÁNDO?": "When?",
+  "La visita fue tres días antes de hoy.": "The visit was three days before today.",
+  "Hábleme de su experiencia": "Tell me about your experience",
+  "Cómo era su vida entonces: imperfecto.": "What his life was like then: imperfect.",
+  "Un período con límites, ya cerrado: indefinido también es correcto.": "A period with limits, already closed: the preterite is also correct."
+ }
+}

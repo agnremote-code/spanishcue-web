@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "el deseo",
+   "en": "wish"
+  },
+  {
+   "es": "querer que",
+   "en": "to want (someone) to"
+  },
+  {
+   "es": "esperar que",
+   "en": "to hope that"
+  },
+  {
+   "es": "desear",
+   "en": "to wish"
+  },
+  {
+   "es": "ojalá",
+   "en": "I hope, hopefully"
+  },
+  {
+   "es": "aprobar",
+   "en": "to pass (an exam)"
+  },
+  {
+   "es": "despedirse",
+   "en": "to say goodbye"
+  },
+  {
+   "es": "que te vaya bien",
+   "en": "all the best"
+  },
+  {
+   "es": "que te diviertas",
+   "en": "have fun"
+  },
+  {
+   "es": "que descanses",
+   "en": "rest well"
+  },
+  {
+   "es": "que tengas buen viaje",
+   "en": "have a good trip"
+  },
+  {
+   "es": "que te mejores",
+   "en": "get well soon"
+  },
+  {
+   "es": "felicidades",
+   "en": "congratulations"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "el árabe",
+   "en": "Arabic"
+  },
+  {
+   "es": "religioso",
+   "en": "religious"
+  },
+  {
+   "es": "la fiesta",
+   "en": "party"
+  },
+  {
+   "es": "tranquilo",
+   "en": "quiet, calm"
+  }
+ ],
+ "en": {
+  "Deseos: querer que, esperar que, ojalá": "Wishes: querer que, esperar que, ojalá",
+  "Expresar deseos para ti y para otras personas, y despedirte con buenos deseos: «quiero ir», «quiero que vengas», «ojalá llegues bien».": "Expressing wishes for yourself and for other people, and saying goodbye with good wishes: “quiero ir”, “quiero que vengas”, “ojalá llegues bien”.",
+  "Informa: la frase dice que pasa.": "It informs: the sentence says that it happens.",
+  "Un deseo de Valeria sobre otra persona: todavía no es un hecho.": "A wish of Valeria’s about another person: it isn’t a fact yet.",
+  "Un deseo fuerte, sin verbo principal.": "A strong wish, with no main verb.",
+  "QUERER · ESPERAR · DESEAR": "QUERER · ESPERAR · DESEAR",
+  "Si **la misma persona** desea y hace la acción, usas el **infinitivo**: «Quiero ir». Si **otra persona** (o una cosa) hace la acción, usas **que + subjuntivo**: «Quiero que vengas». **Desear** es más formal o más intenso que querer y esperar.": "If **the same person** wishes and does the action, you use the **infinitive**: “Quiero ir”. If **another person** (or a thing) does the action, you use **que + subjunctive**: “Quiero que vengas”. **Desear** is more formal or more intense than querer and esperar.",
+  "Con una cosa también hay otro sujeto: «Espero que **te guste** la ciudad» (lo que gusta es la ciudad). Recuerda las formas de la clase 088: tengo → tenga, vengo → venga, ir → vaya, ser → sea, estar → esté.": "With a thing there is also another subject: “Espero que **te guste** la ciudad” (what is liked is the city). Remember the forms from class 088: tengo → tenga, vengo → venga, ir → vaya, ser → sea, estar → esté.",
+  "**Ojalá** no es un verbo: no tiene persona y no cambia. Siempre va con **subjuntivo**, también cuando el deseo es para ti mismo: «Ojalá **apruebe**». Con «que» o sin «que», las dos formas son correctas. Sola, es una respuesta muy natural.": "**Ojalá** isn’t a verb: it has no person and doesn’t change. It always goes with the **subjunctive**, also when the wish is for yourself: “Ojalá **apruebe**”. With “que” or without “que”, both forms are correct. On its own, it’s a very natural answer.",
+  "«Ojalá» viene del árabe hispánico y significaba algo como «si Dios quiere». Hoy es una palabra de uso general, sin sentido religioso.": "“Ojalá” comes from Andalusian Arabic and meant something like “God willing”. Today it’s an everyday word, with no religious meaning.",
+  "Hay un verbo principal (quiero) con el mismo sujeto: infinitivo.": "There’s a main verb (quiero) with the same subject: infinitive.",
+  "No hay verbo principal: el verbo va en subjuntivo, con su persona (yo).": "There’s no main verb: the verb goes in the subjunctive, with its person (yo).",
+  "¡QUE + SUBJUNTIVO!": "QUE + SUBJUNCTIVE!",
+  "Para despedirte con un buen deseo, el español usa frases cortas con **que + subjuntivo**. Es la segunda parte de «Espero que…» o «Deseo que…»: el primer verbo no se dice.": "To say goodbye with a good wish, Spanish uses short phrases with **que + subjunctive**. It’s the second part of “Espero que…” or “Deseo que…”: the first verb isn’t said.",
+  "Una fiesta, pero tranquila": "A party, but a quiet one",
+  "¡QUE…!": "QUE…!",
+  "La misma persona quiere y habla: infinitivo. (Same subject: infinitive.)": "The same person wants and speaks: infinitive."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "gustar",
+   "en": "to like"
+  },
+  {
+   "es": "interesar",
+   "en": "to interest, to be interested in"
+  },
+  {
+   "es": "doler",
+   "en": "to hurt"
+  },
+  {
+   "es": "faltar",
+   "en": "to be missing, to lack"
+  },
+  {
+   "es": "molestar",
+   "en": "to bother"
+  },
+  {
+   "es": "me interesa",
+   "en": "I’m interested in"
+  },
+  {
+   "es": "me duele",
+   "en": "it hurts (me)"
+  },
+  {
+   "es": "me falta tiempo",
+   "en": "I don’t have enough time"
+  },
+  {
+   "es": "me molesta",
+   "en": "it bothers me"
+  },
+  {
+   "es": "el museo",
+   "en": "museum"
+  },
+  {
+   "es": "el arte",
+   "en": "art"
+  },
+  {
+   "es": "la iglesia",
+   "en": "church"
+  },
+  {
+   "es": "sentarse",
+   "en": "to sit down"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "los pies",
+   "en": "feet"
+  },
+  {
+   "es": "a mí también",
+   "en": "me too"
+  }
+ ],
+ "en": {
+  "Gustar, interesar, doler, faltar: concordancia": "Gustar, interesar, doler, faltar: agreement",
+  "Decir qué te interesa, qué te duele y qué te falta, y hablar de los gustos de otros con a + persona y le o les.": "Saying what interests you, what hurts and what you lack, and talking about other people’s likes with a + person and le or les.",
+  "Rosa": "Rosa",
+  "Quiere ver arte esta tarde.": "She wants to see art this afternoon.",
+  "Javier": "Javier",
+  "Está cansado: quiere sentarse.": "He’s tired: he wants to sit down.",
+  "Marcos": "Marcos",
+  "Quiere hacer muchas cosas y no puede.": "He wants to do lots of things and he can’t.",
+  "INTERESAR · DOLER · FALTAR · MOLESTAR": "Interesar · doler · faltar · molestar",
+  "Ya conoces «me gusta» (clase 032) y «me duele la cabeza» (clase 035). **Interesar, doler, faltar y molestar** funcionan igual: lo que interesa, duele, falta o molesta es el sujeto, y el verbo **concuerda con esa cosa**, no con la persona. La persona va con me, te, le, nos, os, les.": "You already know “me gusta” (class 032) and “me duele la cabeza” (class 035). Interesar, doler, faltar and molestar work the same way: what interests, hurts, is missing or bothers is the subject, and the verb agrees with that thing, not with the person. The person goes with me, te, le, nos, os, les.",
+  "Doler cambia la o por **ue**, como poder: d**ue**le, d**ue**len. Nunca «me duelo» ni «yo duelo»: la persona va con **me**.": "Doler changes o to ue, like poder: duele, duelen. Never “me duelo” or “yo duelo”: the person goes with me.",
+  "Con un infinitivo, el verbo va en singular aunque después haya un plural: «Me interesa **visitar** las iglesias». Lo que interesa es la acción (visitar), no las iglesias.": "With an infinitive the verb is singular even if a plural comes after it: “Me interesa visitar las iglesias”. What interests is the action (visiting), not the churches.",
+  "Ya conoces el indefinido (clases 047 y 048). Aquí solo cambia la terminación: **-ó** para una cosa, **-aron / -ieron** para varias.": "You already know the preterite (classes 047 and 048). Here only the ending changes: -ó for one thing, -aron / -ieron for several.",
+  "Con «ustedes» el pronombre es **les**: «¿Qué les interesa a ustedes?». Os y vosotros son de España; en América se usa ustedes también con amigos. Hoy usas me, te, le, nos, les como un bloque con estos verbos; en la clase 063 ves el sistema completo (objeto indirecto).": "With “ustedes” the pronoun is les: “¿Qué les interesa a ustedes?”. Os and vosotros are from Spain; in Latin America ustedes is used with friends too. Today you use me, te, le, nos, les as a block with these verbs; in class 063 you see the full system (indirect object).",
+  "Cada persona quiere una cosa diferente.": "Each person wants something different.",
+  "«Le duele»: ¿a él, a ella, a usted? Con «a Javier» queda claro.": "“Le duele”: him, her, you? With “a Javier” it’s clear.",
+  "Una «a» delante de cada persona, y les.": "An “a” before each person, and les.",
+  "Las dos columnas son correctas. Pero no se mezclan: «yo necesito», «me falta», nunca «yo falto tiempo» ni «yo duelo la espalda».": "Both columns are correct. But they don’t mix: “yo necesito”, “me falta”, never “yo falto tiempo” or “yo duelo la espalda”.",
+  "¿Qué les interesa?": "What are they interested in?",
+  "A + PERSONA + PRONOMBRE": "A + person + pronoun",
+  "PASADO · LA MISMA REGLA": "Past · the same rule",
+  "El tiempo no se cuenta: singular. (Uncountable: falta.)": "Time isn’t counted: singular, falta."
+ }
+}

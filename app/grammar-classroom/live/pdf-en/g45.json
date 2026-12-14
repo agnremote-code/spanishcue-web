@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "poco / poca",
+   "en": "little, not much"
+  },
+  {
+   "es": "mucho / mucha",
+   "en": "a lot of, much"
+  },
+  {
+   "es": "bastante",
+   "en": "quite a lot, enough"
+  },
+  {
+   "es": "todo el / toda la",
+   "en": "all the, the whole"
+  },
+  {
+   "es": "el kilo",
+   "en": "kilo"
+  },
+  {
+   "es": "medio kilo",
+   "en": "half a kilo"
+  },
+  {
+   "es": "la docena",
+   "en": "dozen"
+  },
+  {
+   "es": "el litro",
+   "en": "litre"
+  },
+  {
+   "es": "la botella",
+   "en": "bottle"
+  },
+  {
+   "es": "el paquete",
+   "en": "packet"
+  },
+  {
+   "es": "la lista de la compra",
+   "en": "shopping list"
+  },
+  {
+   "es": "el pan",
+   "en": "bread"
+  },
+  {
+   "es": "los huevos",
+   "en": "eggs"
+  },
+  {
+   "es": "la leche",
+   "en": "milk"
+  }
+ ],
+ "en": {}
+}

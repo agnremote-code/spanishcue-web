@@ -114,17 +114,11 @@ export const lesson: LiveLesson = {
             ['venir / traer', 'ir / llevar (según dónde estés)'],
             ['tú / te / tu', 'yo / me / mi, o él / le / su (según a quién)'],
           ], note: 'Muchas veces lo más claro es la fecha concreta: «el jueves» se entiende siempre.' },
+          { kind: 'tip', icon: '🗣', title: 'Elige un verbo preciso', text: '«Decir» sirve para todo, pero otros verbos transmiten mejor la intención: **explicó, confirmó, aclaró, prometió, aseguró, insistió en que, recomendó, me recordó que**. «Prometió que nos **avisaría**» dice más que «dijo».', en: 'Choose a precise verb. «Decir» works for everything, but other verbs convey the intention better: explicó (explained), confirmó, aclaró (clarified), prometió (promised), aseguró (assured), insistió en que, recomendó, me recordó que (reminded me). «Prometió que nos avisaría» says more than «dijo».' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { context: 'El martes, Ana dijo: «Hoy no puedo; iré el jueves». Lo cuentas el miércoles.', prompt: '¿Qué frase es más clara?', options: ['Ana dijo que el martes no podía y que iría el jueves.', 'Ana dijo que hoy no podía y que iría el jueves.', 'Ana dijo que hoy no puede y que irá mañana.'], answer: 0, why: '«Hoy» era el martes. Para tu oyente del miércoles, «el martes» es claro.', en: 'On Tuesday Ana said she couldn’t make it that day and would go on Thursday. You are reporting it on Wednesday.' },
             { context: 'Tu jefe te dijo en su oficina: «Ven aquí a las diez». Se lo cuentas a un compañero en la cafetería.', prompt: 'Me dijo que ___ a las diez.', options: ['fuera a su oficina', 'viniera aquí', 'iba aquí'], answer: 0, why: 'Desde la cafetería, «venir aquí» es «ir a su oficina»; y es una petición: subjuntivo.', en: 'In his office your boss told you to come there at ten. You tell a colleague in the cafeteria.' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas antes de transmitir.', blocks: [
-          { kind: 'decide', title: 'Piensa en el mensaje que vas a transmitir', steps: [
-            { q: '¿Era una pregunta?', yes: 'Usa **preguntó si** (sí / no) o **preguntó + qué / cuándo / dónde**: «[[Preguntó si podía|teal]] estar en casa».', no: 'next' },
-            { q: '¿Era una petición, una orden o un consejo?', yes: 'Usa **pidió / dijo que + subjuntivo**: «[[Pidió que dejara|orange]] libre la ventana».', no: 'Es una afirmación: **dijo / explicó que** + el tiempo desplazado («[[dijo que iría|blue]]»), o el presente si el dato sigue vigente («[[confirmó que la oficina abre|blue]] a las ocho»). Y revisa **hoy, mañana, aquí**.' },
-          ] },
-          { kind: 'tip', icon: '🗣', title: 'Elige un verbo preciso', text: '«Decir» sirve para todo, pero otros verbos transmiten mejor la intención: **explicó, confirmó, aclaró, prometió, aseguró, insistió en que, recomendó, me recordó que**. «Prometió que nos **avisaría**» dice más que «dijo».', en: 'Choose a precise verb. «Decir» works for everything, but other verbs convey the intention better: explicó (explained), confirmó, aclaró (clarified), prometió (promised), aseguró (assured), insistió en que, recomendó, me recordó que (reminded me). «Prometió que nos avisaría» says more than «dijo».' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Cuidado con copiar las palabras.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno dice primero la frase original (con comillas) y después corrige la versión indirecta.', self: 'Lee cada frase, imagina las palabras originales y después toca para ver la corrección.' } },

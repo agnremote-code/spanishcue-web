@@ -1,5 +1,7 @@
 # SPANISHCUE Teacher Library
 
+**[SpanishCue](https://spanishcue.com)**: clases de español listas para enseñar, de A1 a C2. Web: [spanishcue.com](https://spanishcue.com).
+
 SPANISHCUE's teacher-facing Spanish lesson library, running on
 [vinext](https://github.com/cloudflare/vinext) as a Cloudflare Worker with D1
 and Drizzle, currently hosted and released through OpenAI Sites.
@@ -75,8 +77,11 @@ The timeout defaults can be overridden for a controlled canary with `SITES_INSTA
 ## Social previews
 
 The default Open Graph and X card uses the 1200 × 630 promotional JPEG at
-`public/social/spanishcue-og-v2.jpg`. Its public URL is
-`https://spanishcue.com/social/spanishcue-og-v2.jpg`. When the creative changes,
+`public/social/spanishcue-og-v3.jpg`. Its public URL is
+`https://spanishcue.com/social/spanishcue-og-v3.jpg`. The Material ELE hub uses
+`spanishcue-og-material-ele-v1.jpg` and the free fichas use
+`spanishcue-og-fichas-ele-v1.jpg` (same design family, art made with ChatGPT;
+sources and the render template in `scripts/social-preview/`). When the creative changes,
 publish a new versioned filename and update `app/social-preview.ts` so social
 platforms request the new URL rather than showing a cached card. Pages with
 their own social images keep those overrides.

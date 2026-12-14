@@ -1,0 +1,1254 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. «Habla ya 2 · En el restaurante» (ID 295), second class of the «Supervivencia · Intensivo» survival-Spanish series (requested by Ale 2026-12-08, thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAJdhZF32f5tnH1ZqpTdnkUB), bilingual A0–A1 under the EN toggle. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Speak now"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "At the restaurant"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Eat and drink like a local, from the table to the tip."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "By the end of this class you go to a bar or restaurant on your own and do it all in Spanish: you ask for a table, call the waiter, order drinks and food the way you like, explain an allergy or a change, sort out a problem, understand the price, pay and tip. No textbook phrases: the way people really talk."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For travellers and for anyone starting from zero. After «Introduce yourself»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Walk in and ask for a table"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Call the waiter and ask for the menu"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order drinks like on the street, not like in the book"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order food and ask what is in it"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Explain allergies, diets and changes"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Sort out problems during the meal"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Understand prices up to 1000, pay and tip"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order at a taco stand, a tapas bar or to go"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order without knowing what it is called"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Walking in"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The first words at the door: how many you are, where you want to sit."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! A table for two?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you have a table for four?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "There are three of us."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I have a booking under Miller."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is there a long wait?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit outside? / On the terrace?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Inside, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "We are waiting for one more person."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is this table free?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For how many people: always «para»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«¿Puedo tener…?» is a translation of «Can I have…?»: nobody says it like that."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "At a bar in Spain you sit wherever you like. At a restaurant in Mexico or Colombia wait at the door: someone takes you to a table. «¡Buenas!» works at any time of day."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "You arrive. How many of you?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! A table for one, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! A table for two, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! Do you have a table for four?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hi! I have a booking."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Where do you want to sit?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we sit outside?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "At the bar is fine."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Anywhere, thanks."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Walk into the teacher’s restaurant and ask for a table for your usual group."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you prefer inside, outside or at the bar? Why?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How long do you wait for a table before leaving?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The waiter and the menu"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How to call whoever serves you without shouting, and how to ask for a recommendation."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, can you bring me the menu, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, can you bring us the menu? (Mexico)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you have a set lunch menu?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you have the menu in English?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What do you recommend?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the typical dish here?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the tastiest thing?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "One moment, I do not know yet."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«La carta» is the list of dishes. In Spain and parts of South America «el menú» is the set menu: fixed price with starter, main, dessert and a drink."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Hand up, eye contact and «disculpe» or «perdón». Shouting or snapping your fingers looks very rude."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The person who serves you has a different name in each country: mesero (Mexico, Colombia), camarero (Spain), mozo (Argentina, Peru, Uruguay), garzón (Chile). In Mexico people call him «joven» even if he is fifty."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, do you have a set menu?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, can you bring me the menu, please? (Mexico)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, do you have the menu in English?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for a recommendation"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the dish of the day?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Call the teacher as if they were the waiter: three different ways."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the typical dish of your city? Recommend it to the teacher."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you always order the same thing or do you try new things?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ordering drinks"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The first thing they ask: «¿Para tomar?». This is how it is done on the street."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a beer, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I get a small draught beer? (Spain)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have a lemonade? (Mexico)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have a mango juice? (Colombia)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A still water. / A sparkling water."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A glass of red wine."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A white coffee."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No ice, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Another one, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The same, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The copy of «Can I have…?» sounds odd. Most natural: the thing + please, or «¿me da…?»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is «un agua» (like «un arma»). And «quiero» is not rude, but with «por favor» it sounds much better."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«Me pones» and «caña» are from Spain. In Latin America you say «me da», «me trae» or «me regala»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Agua de la llave (Mexico) or del grifo (Spain) is tap water: it is almost always free in Spain, but in Mexico better ask for bottled water. Jugo in Latin America, zumo in Spain."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What are you drinking?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a still water, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have a lemonade, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A glass of red wine, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A white coffee, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "An orange juice, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A soft drink without ice, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is the waiter: order your favourite drink three ways (Spain, Mexico, Colombia)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Which drink is typical of your country? How do you explain it to someone from here?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Coffee or tea? How do you take it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ordering food"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«Do you know what you will order?»: you order your dish and ask what is in it."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, the tacos al pastor."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I would like the salad, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For the first course, the soup; for the main, the fish."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is in it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it spicy?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it for sharing?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The same for me."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "And some fries to share."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Nothing else, thanks."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Not yet, one moment."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A copy of «I will have the chicken». In Spanish: «para mí…» and that is it."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«Caliente» is temperature. Hot (spicy) = «picante»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "To say you cannot eat any more: «estoy lleno» or «estoy llena», with nothing else."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Papas in Latin America, patatas in Spain. And in Mexico, «¿pica?» is a trap: if they say «poquito», for you it is probably very spicy."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What are you ordering?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, the house salad."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I would like the chicken with rice, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a burger with fries."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, the dish of the day."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you ask anything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it big?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Anything else?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "And a salad to share."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Look at a real menu (on your phone) and order a full meal from the teacher."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is your favourite dish? Explain what is in it."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Which food would you never order? Why?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Your way: allergies and changes"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What can save your night: saying what you do not eat and asking for changes."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am vegetarian."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I do not eat meat."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am allergic to peanuts."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am coeliac: gluten-free, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Does it have meat? / Does it have milk?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No onion, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Not too spicy, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The sauce on the side, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The meat well done. / Medium."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Nuts in general are «frutos secos». Peanuts: «maní» (Latin America) or «cacahuete» (Spain)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "In many places «carne» means only red meat. If you eat nothing animal, say it all."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How the meat is cooked: «término medio» in Mexico, «al punto» in Spain; «tres cuartos» is almost well done. For serious allergies, also show it written on your phone."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How do you eat?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I eat everything."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I do not eat pork."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you ask for a change?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The meat well done, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is perfect as it is."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say which food you really do not like and order a dish without it."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Your friend has a serious allergy: explain it to the teacher-waiter."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Which food from another country surprised you? What was in it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "During the meal"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say it is tasty, ask for more things and complain politely."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Enjoy your meal!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is delicious!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring me more napkins, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring me another beer?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Where is the toilet?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, this is not what we ordered."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "One dish is missing."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is a bit cold. Can you heat it up for me?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you put it in a box to take away?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For what you are tasting right now: «está». «Es bueno» sounds like a general opinion."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Simple: «el baño». In Spain also «el aseo» or «los servicios»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "If someone walks past your table and says «¡provecho!», answer «¡gracias!». In Mexico it is very common, even between strangers."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How is the food?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Everything is very tasty, thanks."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you need anything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you bring me another one, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher brings you the wrong dish: sort it out politely."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you complain at a restaurant or do you prefer to say nothing?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Describe the best meal of your life: where, who with and what it was."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The bill and the tip"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for the bill, understand the price with numbers up to 1000 and pay the way it is done in each country."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The bill, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I pay, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How much is it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is three hundred and fifty pesos."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you take cards?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am paying cash."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can we pay separately?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is on me."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is service included?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Keep the change."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«Cheque» is a bank cheque. The check / the bill = «la cuenta»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "100 alone is «cien»; from 101 it is «ciento…»: ciento uno, ciento cincuenta."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Three hundreds are irregular: quinientos (500), setecientos (700), novecientos (900)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Tipping: in Mexico people leave 10 to 15%. In Colombia the bill usually includes a 10% «voluntary service» and they ask you if you want it. In Spain it is not compulsory: people round up or leave the change. Pretending to sign in the air means «the bill» everywhere."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "100 is «cien». From 101: ciento uno, ciento cincuenta, ciento noventa y nueve."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "200, 300, 400, 600 and 800 are regular: doscientos, trescientos, cuatrocientos…"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Three irregular ones: quinientos (500), setecientos (700) and novecientos (900)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "«Y» only between tens and units: trescientos cuarenta y cinco (never «trescientos y cuarenta»)."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "1000 is «mil», without «un»: mil pesos."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for the bill"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Excuse me, how much is it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "They tell you the price. Move the counter and confirm it."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it {n} pesos?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How do you pay?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I am paying by card."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "And the tip?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A ten percent tip, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher says five prices fast: write them down in numbers."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Now you: say three prices of things you bought this week."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How much do people tip in your country? Do you think it is fair?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "With friends, do you pay separately, split it equally or does one person pay?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Taco stands, tapas and take-away"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Where people really eat: the bar counter, the street stand and take-away."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have three al pastor with everything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "With everything? — Yes, with everything. / Without onion."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "To go, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "To eat here."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I get a small beer and a portion of tortilla? (Spain)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A big portion of patatas bravas to share."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What do you have to nibble on?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have an empanada? (Colombia)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How much do I owe you?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "In Spain: a tapa or pincho is small; media ración, medium; ración, to share."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "At a taco stand «con todo» means onion and coriander. You add the sauces yourself: try them first!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "In Granada and parts of Castilla y León the tapa comes free with your drink; in Madrid or Barcelona you usually pay for it. At a taco stand you pay at the end: you say how many you ate and they charge you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Where are you eating today?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have three al pastor tacos with everything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I get a small beer and a portion of tortilla?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I have an empanada and a black coffee?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Here or to go?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher runs a street food stand: order your food and pay."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is the best street food in your city? Sell it to the teacher."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you prefer a fancy restaurant or a street stand? Why?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "When you do not know what it is"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "You do not know the name of the dish: point, ask and order anyway."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What is this?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "This one, please. (pointing)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The same as her. / The same as him."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How do you eat it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can you show it to me on the menu?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Is it meat, chicken or fish?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "I want to try something typical."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I try a little?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Pointing at people looks rude; ask the waiter and look discreetly."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "At ice-cream shops and juice stands you can always ask «¿me da a probar?» (can I taste?). It is normal and nobody minds."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher shows you photos of dishes you do not know: ask questions and order one."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What strange dish did you try on a trip? Did you like it?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A taco stand at midnight in Mexico City"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is late, it is busy and the taquero is fast. You are hungry and have little cash."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is Don Beto, the taquero: he talks fast and calls everyone «joven»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order tacos: how many, what kind and with everything or without something."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask which sauce is the least spicy."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order a drink."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order two more tacos to go."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask how much you owe and pay cash."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A tapas bar in Seville"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The bar counter is packed, everyone talks loudly. No tables: you order standing at the bar."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is Manoli, the barmaid: quick, friendly, uses «tú»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Get her attention politely."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order a small beer or a soft drink."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask what they have to nibble on and order a tapa and a ración."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say it is delicious and order another drink."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask her to let you pay."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "A ceviche place in Lima with an allergy"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Lunch with your partner. You are allergic to shellfish, but the ceviche has everything."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is Julio, the waiter: proud of his kitchen, he wants you to try everything."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for a table and the menu."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Explain your allergy and ask what is in each dish."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order a safe dish with a change."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The dish arrives with prawns: sort it out politely."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for the bill and whether service is included."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Group dinner in Bogotá"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Eight friends, a long table and a big bill. Everyone ordered different things."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is Camila, the waitress: patient, but she has many tables."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for the bill for the whole group."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask if you can pay separately."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Confirm your share: «¿Son… pesos?»."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Decide whether to include the voluntary service."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Pay, say thank you and say goodbye."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Thank you very much, everything was delicious! See you."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "This is your meal, from the door to the tip"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Everything you chose, in the real order of a restaurant. Listen to it, read it out loud twice and then do it with the teacher without looking."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What the waiter says to you"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Spin the wheel: a real line from a waiter, a barman or a taquero plays. Answer fast, like in real life."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How many of you?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "There are two of us. / Just one."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Inside or outside?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Outside, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What can I bring you to drink?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For me, a lemonade, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Sparkling or still?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Still, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Do you know what you will order?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes: the chicken for me. / Not yet, one moment."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "What can I get you? (Spain)"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I get a small beer, please?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "With everything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, with everything. / Without onion, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How would you like the meat?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Medium. / Well done, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "How is everything?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Delicious, thanks!"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Can I bring you dessert? A coffee?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "No, thanks, I am full. / A coffee, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "For here or to go?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Cash or card?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "By card. / Cash."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Together or separately?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Separately, please."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Shall I add the tip?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Yes, ten percent. / No, thanks, I will leave it in cash."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "It is two hundred and seventy-five."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Two hundred and seventy-five? Here you are."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "We have run out of fish, can I bring you something else?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "May I have your card?"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Sure, here you are."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Final challenge: the whole meal"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "The teacher is the waiter. You walk in, eat and pay in three minutes, without looking at the screen. The teacher ticks each point and throws in a surprise."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say hello and ask for a table"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order the drink"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Order the food"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask what is in it or if it is spicy"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say an allergy or ask for a change"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Sort out the teacher’s surprise"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say it is tasty and ask for something else"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Ask for the bill and confirm the price"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Pay and tip"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Say goodbye"
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Now the other way round: you are the waiter and the teacher is a difficult customer. Use these phrases."
+    },
+    {
+      "path": "app/habla-ya-restaurante/content/index.mjs",
+      "text": "Next class in the series: Getting around the city (directions, transport, taxis)."
+    }
+  ]
+}

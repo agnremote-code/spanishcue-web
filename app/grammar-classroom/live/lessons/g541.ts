@@ -300,6 +300,7 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Tus errores y el siguiente paso · Your mistakes and the next step', blocks: [
           { kind: 'review' },
+          { kind: 'link', title: 'Extensión: Clase 250 · Todos los pronombres juntos: el gran mix', text: 'Antes de seguir, una clase de repaso con **todos los pronombres** juntos: sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío» y «que», con el porqué de cada confusión.', en: 'Before moving on, a review class with all the pronouns together: subject, direct and indirect object, reflexive, “se lo”, “conmigo”, “el mío” and “que”, with the reason behind each mix-up.', href: '/gramatica/mix-de-pronombres-todos-los-pronombres-juntos', label: 'Ir a la clase 250' },
           { kind: 'link', title: 'Siguiente: Clase 072 · Doble negación: nadie, nada, nunca', text: 'Ya dices de quién es cada cosa: «es mío», «la tuya», «un amigo nuestro». La clase 072 retoma la ruta del curso: «Doble negación: nadie, nada, nunca».', en: 'You can now say whose each thing is: “es mío”, “la tuya”, “un amigo nuestro”. Class 072 returns to the main route of the course: “Doble negación: nadie, nada, nunca”.', href: '/gramatica/doble-negacion-nadie-nada-nunca', label: 'Ir a la clase 072' },
           { kind: 'restart' },
           { kind: 'teacher', text: 'Pregunta de cierre: tu alumno resume en tres frases lo que se lleva de la clase y da un ejemplo propio de cada punto. Tarea: terminar o reescribir el texto de Escribir.' },

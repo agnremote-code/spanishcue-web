@@ -119,12 +119,6 @@ export const lesson: LiveLesson = {
               { es: 'Hugo vino a hacer prácticas y [[acabó trabajando|orange]] aquí.', en: 'Hugo came to do an internship and ended up working here.' },
               { es: 'Al principio no quería el puesto, pero [[acabó por aceptarlo|orange]].', en: 'At first he didn’t want the job, but he ended up accepting it.' },
             ], note: 'No confundas: **acabar de** + infinitivo (hace muy poco / terminar) y **acabar** + gerundio (el resultado final). «Acabo de trabajar» ≠ «Acabé trabajando aquí».' },
-          { kind: 'decide', title: '¿Qué perífrasis uso? · Which one?', steps: [
-            { q: '¿Pasó hace muy poco, justo antes de ahora o de otro momento pasado?', yes: 'Usa **acabar de** en presente o imperfecto: «Acabo de llegar», «Acababa de salir».', no: 'next' },
-            { q: '¿Completas una tarea que ya estaba empezada?', yes: 'Usa **terminar de** (o acabar de): «Termino de leer y salgo».', no: 'next' },
-            { q: '¿Una actividad o un hábito se interrumpe y ya no lo haces?', yes: 'Usa **dejar de** (o **parar de**, más coloquial): «Dejé de madrugar».', no: 'next' },
-            { q: '¿Es el punto máximo de un proceso o el resultado final de una historia?', yes: '**Llegar a** + infinitivo (punto máximo) o **acabar** + gerundio (resultado): «Llegó a ser directora», «Acabé quedándome».', no: 'Quizá no necesitas perífrasis: usa el verbo solo.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Raquel pensaba trabajar un año en la radio y ___ veinticinco.', options: ['acabó quedándose', 'acabó de quedarse', 'llegó quedándose'], answer: 0, why: 'Un resultado final no planeado: acabar + gerundio. «Acabó de quedarse» no tiene ese sentido.', en: 'Raquel planned to work at the station for a year and ended up staying twenty-five.' },
             { prompt: 'El programa fue tan popular que ___ salir en la televisión nacional.', options: ['dejó de', 'llegó a', 'acabó de'], answer: 1, why: 'Un punto máximo, algo sorprendente: llegar a + infinitivo.', en: 'The show was so popular that it even made it onto national television.' },

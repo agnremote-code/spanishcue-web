@@ -1,0 +1,1967 @@
+{
+  "game": "nochevieja",
+  "level": "A2",
+  "items": [
+    {
+      "id": "reloj",
+      "title": "Radio Monteclaro informa",
+      "place": "La puerta de la Torre del Reloj",
+      "context": "La radio de un taxi suena en la plaza mientras el relojero mira hacia arriba.",
+      "speakers": [
+        {
+          "name": "Nuria",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas noches, Monteclaro. Son las nueve y estamos en directo desde la Plaza del Reloj, con una noticia sorprendente."
+        },
+        {
+          "s": 0,
+          "text": "El reloj de la torre se ha parado esta tarde, a las nueve menos trece. Nadie sabe todavía por qué."
+        },
+        {
+          "s": 0,
+          "text": "Don Ezequiel Barrios, el relojero, ya está en la puerta de la torre. Lleva cuarenta y siete años cuidando este reloj y dice que tiene una solución."
+        },
+        {
+          "s": 0,
+          "text": "Miles de personas van a venir a comer las uvas aquí. Les recordamos que traigan abrigo: esta noche va a hacer frío."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué hora se paró el reloj?",
+          "options": [
+            "A las nueve menos trece",
+            "Justo a las nueve",
+            "A las ocho y media de la tarde"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos años lleva Ezequiel cuidando el reloj?",
+          "options": [
+            "Cuarenta y siete",
+            "Diecisiete",
+            "Más de sesenta años"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué dice el relojero?",
+          "options": [
+            "Que necesita una semana",
+            "Que no sabe qué hacer",
+            "Que tiene una solución"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué recomienda la radio?",
+          "options": [
+            "Quedarse en casa esta noche",
+            "Llevar abrigo",
+            "Ir en metro a la plaza"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué noticia sorprendente has oído este año?",
+          "model": "He oído que van a abrir un tren nuevo en mi ciudad."
+        },
+        {
+          "q": "¿Qué abrigo o bufanda has usado más este invierno?",
+          "model": "He usado una bufanda verde de mi abuela."
+        },
+        {
+          "q": "¿Qué objeto has cuidado durante muchos años?",
+          "model": "He cuidado la bicicleta de mi padre."
+        }
+      ],
+      "gaps": "Lleva cuarenta y siete [años] cuidando este reloj y dice que tiene una [solución]. Miles de [personas] van a venir a comer las [uvas] aquí.",
+      "glossary": [
+        {
+          "word": "en directo",
+          "meaning": "en el mismo momento, sin grabar"
+        },
+        {
+          "word": "sorprendente",
+          "meaning": "que no se espera"
+        },
+        {
+          "word": "abrigo",
+          "meaning": "ropa gruesa para el frío"
+        }
+      ]
+    },
+    {
+      "id": "uvas",
+      "title": "Una cola en la frutería",
+      "place": "La frutería de Félix",
+      "context": "Hay una cola en la frutería y Félix habla con todos a la vez.",
+      "speakers": [
+        {
+          "name": "Félix",
+          "country": "Bolivia",
+          "voice": "es-BO-MarceloNeural"
+        },
+        {
+          "name": "Julián",
+          "country": "Costa Rica",
+          "voice": "es-CR-JuanNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Félix, vengo a por uvas para mi abuela. ¿Te quedan?"
+        },
+        {
+          "s": 0,
+          "text": "Me quedan pocas, Julián. Esta tarde he vendido casi trescientos kilos. Y la señora Maite necesita seiscientas uvas para su fiesta."
+        },
+        {
+          "s": 1,
+          "text": "¿Seiscientas? ¿Y cómo lo va a hacer?"
+        },
+        {
+          "s": 0,
+          "text": "Le he dicho que pregunte a los vecinos. Mucha gente compra uvas y luego no se las come."
+        },
+        {
+          "s": 1,
+          "text": "Pues ponme medio kilo. Y unas mandarinas, por si acaso."
+        },
+        {
+          "s": 0,
+          "text": "Toma. Las mandarinas te las regalo. Feliz año."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Para quién compra Julián las uvas?",
+          "options": [
+            "Para su novia",
+            "Para los vecinos del cuarto",
+            "Para su abuela"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos kilos ha vendido Félix esta tarde?",
+          "options": [
+            "Unos treinta",
+            "Más de mil quinientos",
+            "Casi trescientos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le ha aconsejado Félix a Maite?",
+          "options": [
+            "Que vaya al supermercado",
+            "Que pregunte a los vecinos",
+            "Que compre pasas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le regala Félix a Julián?",
+          "options": [
+            "Medio kilo de uvas",
+            "Las mandarinas",
+            "Una botella"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué compras siempre a última hora?",
+          "model": "Siempre compro el pan a última hora."
+        },
+        {
+          "q": "¿Qué te ha regalado una tienda alguna vez?",
+          "model": "Una vez me regalaron un calendario en la farmacia."
+        },
+        {
+          "q": "¿Qué compras «por si acaso» cuando vas a una fiesta?",
+          "model": "Compro hielo, por si acaso."
+        }
+      ],
+      "gaps": "Le he dicho que pregunte a los [vecinos]. Mucha gente [compra] uvas y luego no se las [come]. Pues ponme medio [kilo].",
+      "glossary": [
+        {
+          "word": "quedan",
+          "meaning": "hay todavía"
+        },
+        {
+          "word": "por si acaso",
+          "meaning": "por si es necesario"
+        },
+        {
+          "word": "ponme",
+          "meaning": "dame, véndeme"
+        }
+      ]
+    },
+    {
+      "id": "barrer",
+      "title": "Treinta y un años de portal",
+      "place": "El portal del edificio Aurora",
+      "context": "En el portal, algunos vecinos bajan con una tarta y unas velas.",
+      "speakers": [
+        {
+          "name": "Lisandro",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Lisandro, ¿se acuerda de su primer día aquí?"
+        },
+        {
+          "s": 0,
+          "text": "Claro, Doña Caridad. Fue en marzo de 1995. Llegué de San Salvador con una maleta y sin conocer a nadie."
+        },
+        {
+          "s": 1,
+          "text": "Y ahora conoce a todo el mundo. Hasta sabe quién llega tarde."
+        },
+        {
+          "s": 0,
+          "text": "Ja, ja. Treinta y un años abriendo esta puerta. He visto nacer a niños que ahora tienen hijos."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué barre hoy, si ya no trabaja mañana?"
+        },
+        {
+          "s": 0,
+          "text": "Porque es la última vez. Quiero sacar la mala suerte de este edificio antes de irme. Lo bueno se queda con ustedes."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo empezó a trabajar Don Lisandro?",
+          "options": [
+            "En diciembre de 1999",
+            "Hace solo cinco años",
+            "En marzo de 1995"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo llegó a Monteclaro?",
+          "options": [
+            "Con toda su familia",
+            "Con una maleta y sin conocer a nadie",
+            "Con un trabajo de profesor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué ha visto en estos años?",
+          "options": [
+            "Muchos incendios",
+            "Tres edificios nuevos",
+            "Niños que ahora tienen hijos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué barre hoy?",
+          "options": [
+            "Para despedirse",
+            "Porque el portal está muy sucio",
+            "Porque se lo pide Maite"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona te ayudó en tu primera semana en un lugar nuevo?",
+          "model": "Un compañero me enseñó dónde estaba todo."
+        },
+        {
+          "q": "¿Qué portero o conserje de un edificio te ayudó alguna vez con algo importante?",
+          "model": "El portero de mi edificio me guardó un paquete urgente."
+        },
+        {
+          "q": "¿Qué quieres dejar fuera de tu casa en 2027?",
+          "model": "Quiero dejar fuera las prisas."
+        }
+      ],
+      "gaps": "Treinta y un años abriendo esta [puerta]. He visto [nacer] a niños que ahora tienen [hijos]. ¿Y por qué [barre] hoy",
+      "glossary": [
+        {
+          "word": "se acuerda",
+          "meaning": "recuerda"
+        },
+        {
+          "word": "nacer",
+          "meaning": "llegar al mundo"
+        },
+        {
+          "word": "se queda",
+          "meaning": "no se va"
+        }
+      ]
+    },
+    {
+      "id": "maleta",
+      "title": "Un ruido en la esquina",
+      "place": "La calle de la Luna",
+      "context": "En la esquina de la calle de la Luna, Yesenia hace un ruido terrible.",
+      "speakers": [
+        {
+          "name": "Yesenia",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        },
+        {
+          "name": "Rocío",
+          "country": "Paraguay",
+          "voice": "es-PY-TaniaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¿Estás bien? Desde la ambulancia he oído un golpe."
+        },
+        {
+          "s": 0,
+          "text": "Sí, sí. Es la maleta. Se le ha roto otra rueda en la esquina."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué corres con una maleta a estas horas?"
+        },
+        {
+          "s": 0,
+          "text": "En Venezuela decimos que, si das la vuelta a la manzana con una maleta el treinta y uno, viajas el año siguiente. Quiero ir a Maracaibo a ver a mi madre. Hace seis años que no nos vemos."
+        },
+        {
+          "s": 1,
+          "text": "Entonces no puedes parar. Te ayudo: yo la llevo por un lado y tú por el otro."
+        },
+        {
+          "s": 0,
+          "text": "¿De verdad? ¡Gracias! Pero rápido, que tienes que volver a tu trabajo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ha oído Rocío?",
+          "options": [
+            "Una canción en la plaza",
+            "Un grito de ayuda",
+            "Un golpe"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le ha pasado a la maleta?",
+          "options": [
+            "Se ha abierto en medio de la calle",
+            "Ha perdido el asa de plástico",
+            "Otra rueda rota"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasa si das la vuelta con una maleta?",
+          "options": [
+            "Viajas",
+            "Encuentras dinero",
+            "Te casas pronto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo ayuda Rocío?",
+          "options": [
+            "Le presta otra maleta nueva",
+            "Llama a un taxi",
+            "Lleva la maleta con ella"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Adónde has ido con maleta en 2026?",
+          "model": "He ido dos veces a la costa."
+        },
+        {
+          "q": "¿Qué reencuentro familiar esperas para 2027?",
+          "model": "Espero ver a mi prima de Canadá."
+        },
+        {
+          "q": "¿Qué tradición de tu país es divertida para los extranjeros?",
+          "model": "Comer doce uvas muy rápido."
+        }
+      ],
+      "gaps": "Entonces no puedes [parar]. Te ayudo: yo la [llevo] por un [lado] y tú por el [otro].",
+      "glossary": [
+        {
+          "word": "golpe",
+          "meaning": "ruido de algo que choca"
+        },
+        {
+          "word": "la manzana",
+          "meaning": "el grupo de edificios entre cuatro calles"
+        },
+        {
+          "word": "el año siguiente",
+          "meaning": "el año que viene"
+        }
+      ]
+    },
+    {
+      "id": "enfermera",
+      "title": "Instrucciones para medianoche",
+      "place": "La ambulancia de la plaza",
+      "context": "Rocío explica a un grupo de jóvenes lo que deben hacer si alguien se pone mal.",
+      "speakers": [
+        {
+          "name": "Rocío",
+          "country": "Paraguay",
+          "voice": "es-PY-TaniaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Escuchen un momento, por favor. Esta noche hay mucha gente en la plaza. Si alguien se marea, no lo levanten rápido: siéntenlo en el suelo y denle agua."
+        },
+        {
+          "s": 0,
+          "text": "Si un niño se pierde, vengan a la ambulancia. Estamos junto a la fuente, al lado de la torre."
+        },
+        {
+          "s": 0,
+          "text": "Y por favor, coman las uvas despacio. El año pasado atendimos a tres personas que casi se ahogan con una uva."
+        },
+        {
+          "s": 0,
+          "text": "Yo voy a estar aquí hasta las ocho de la mañana. ¡Feliz año a todos!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hay que hacer si alguien se marea?",
+          "options": [
+            "Levantarlo muy rápido",
+            "Sentarlo en el suelo y darle agua",
+            "Llevarlo a casa en taxi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde está la ambulancia?",
+          "options": [
+            "En la calle del Olmo",
+            "Dentro de la torre",
+            "Junto a la fuente"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasó el año pasado?",
+          "options": [
+            "Tres personas casi se ahogan",
+            "Se perdieron diez niños",
+            "Llovió toda la noche"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Hasta qué hora trabaja Rocío?",
+          "options": [
+            "Hasta la una de la madrugada",
+            "Hasta las ocho",
+            "Hasta medianoche"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces si alguien se marea cerca de ti?",
+          "model": "Le busco una silla y le doy agua."
+        },
+        {
+          "q": "¿Dónde se pierden los niños con más facilidad?",
+          "model": "En los centros comerciales."
+        },
+        {
+          "q": "¿Qué comida te parece peligrosa para comer rápido?",
+          "model": "Los caramelos duros."
+        }
+      ],
+      "gaps": "Si un niño se [pierde], vengan a la [ambulancia]. Estamos junto a la [fuente], al lado de la [torre].",
+      "glossary": [
+        {
+          "word": "se marea",
+          "meaning": "se siente mal y pierde el equilibrio"
+        },
+        {
+          "word": "se ahogan",
+          "meaning": "no pueden respirar"
+        },
+        {
+          "word": "atendimos",
+          "meaning": "ayudamos como médicos o enfermeras"
+        }
+      ]
+    },
+    {
+      "id": "anioviejo",
+      "title": "Treinta años de muñecos",
+      "place": "La esquina de la calle del Olmo",
+      "context": "Abril, la bombera, revisa el muñeco gigante de la esquina con una linterna.",
+      "speakers": [
+        {
+          "name": "Abril",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Hernán",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Hernán, ¿de qué es el muñeco? Tengo que revisarlo antes de la quema."
+        },
+        {
+          "s": 1,
+          "text": "De papel maché, ropa vieja y un poco de serrín. Nada de gasolina, se lo prometo."
+        },
+        {
+          "s": 0,
+          "text": "Perfecto. ¿Cuántos años lleva haciendo esto?"
+        },
+        {
+          "s": 1,
+          "text": "Treinta. Empecé en Guayaquil en 1996. Allí todas las familias hacen su año viejo y lo queman a medianoche."
+        },
+        {
+          "s": 0,
+          "text": "¿Y por qué tiene un cartel con un número?"
+        },
+        {
+          "s": 1,
+          "text": "Es el año 2026. Lo quemamos para despedir lo malo. Este año le he escrito un testamento muy divertido."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué habla Abril con Hernán?",
+          "options": [
+            "Porque quiere comprar uno",
+            "Porque busca a su hija",
+            "Para revisarlo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué NO lleva el muñeco?",
+          "options": [
+            "Ropa vieja",
+            "Papel maché",
+            "Gasolina"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde empezó Hernán a hacer muñecos?",
+          "options": [
+            "En Guayaquil",
+            "En Quito",
+            "En Monteclaro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Para qué queman el muñeco?",
+          "options": [
+            "Para calentar la calle",
+            "Para despedir lo malo",
+            "Para llamar a la suerte del amor"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tradición de fin de año repites desde tu infancia?",
+          "model": "Veo los fuegos desde el mismo balcón."
+        },
+        {
+          "q": "¿Qué hacen todas las familias en tu país el 31 de diciembre?",
+          "model": "Todas cenan juntas y ven la televisión."
+        },
+        {
+          "q": "¿Qué te gustaría despedir de este año?",
+          "model": "Me gustaría despedir los problemas del trabajo."
+        }
+      ],
+      "gaps": "De papel maché, [ropa] vieja y un poco de [serrín]. Nada de [gasolina], se lo [prometo].",
+      "glossary": [
+        {
+          "word": "papel maché",
+          "meaning": "pasta de papel y cola para hacer figuras"
+        },
+        {
+          "word": "serrín",
+          "meaning": "polvo de la madera"
+        },
+        {
+          "word": "quema",
+          "meaning": "el momento de quemar algo"
+        }
+      ]
+    },
+    {
+      "id": "lentejas",
+      "title": "Para que no falte el pan",
+      "place": "La barra de la azotea",
+      "context": "En la barra, Marcela explica su tradición a dos vecinos que no la conocen.",
+      "speakers": [
+        {
+          "name": "Marcela",
+          "country": "Perú",
+          "voice": "es-PE-CamilaNeural"
+        },
+        {
+          "name": "Gregorio",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Gregorio, ¿le pongo unas lentejas en el bolsillo?"
+        },
+        {
+          "s": 1,
+          "text": "¿Lentejas? Yo he comido lentejas toda la vida, pero en el plato."
+        },
+        {
+          "s": 0,
+          "text": "En Perú las llevamos en el bolsillo el treinta y uno, para que en el año nuevo no falte el dinero ni la comida."
+        },
+        {
+          "s": 1,
+          "text": "¿Y funciona?"
+        },
+        {
+          "s": 0,
+          "text": "Mire: en 2026 he llevado tres lentejas todo el año y no me ha faltado el trabajo. Y mañana, con las que sobran, voy a hacer un guiso para todo el edificio."
+        },
+        {
+          "s": 1,
+          "text": "Entonces póngame cuatro. Una más, para Elvira."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo ha comido Don Gregorio las lentejas toda su vida?",
+          "options": [
+            "En el bolsillo",
+            "Con arroz",
+            "En el plato"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué no falta, según la tradición?",
+          "options": [
+            "La salud de los abuelos",
+            "El dinero ni la comida",
+            "El amor de la familia"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué va a hacer Marcela mañana?",
+          "options": [
+            "Un guiso para el edificio",
+            "Un viaje a Perú",
+            "Una fiesta en su casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas lentejas pide Don Gregorio?",
+          "options": [
+            "Tres lentejas",
+            "Cuatro",
+            "Doce"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué plato de Año Nuevo se come en tu casa?",
+          "model": "En mi casa comemos cordero y ensalada."
+        },
+        {
+          "q": "¿Qué amuleto o costumbre usas para la suerte?",
+          "model": "Llevo siempre una moneda en la cartera."
+        },
+        {
+          "q": "¿Qué receta haces con lo que sobra de una cena de fiesta?",
+          "model": "Hago un arroz con lo que queda."
+        }
+      ],
+      "gaps": "En Perú las llevamos en el [bolsillo] el treinta y uno, para que en el año nuevo no [falte] el [dinero] ni la [comida].",
+      "glossary": [
+        {
+          "word": "falte",
+          "meaning": "no haya"
+        },
+        {
+          "word": "sobran",
+          "meaning": "quedan de más"
+        },
+        {
+          "word": "guiso",
+          "meaning": "comida cocinada despacio con salsa"
+        }
+      ]
+    },
+    {
+      "id": "dj",
+      "title": "Una caja de cartón",
+      "place": "La cabina del DJ",
+      "context": "Tito ha puesto una caja vacía al lado de su mesa.",
+      "speakers": [
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Vecinos! Mi portátil se ha apagado y he perdido mis doscientas catorce canciones. Así que vamos a hacer algo diferente."
+        },
+        {
+          "s": 1,
+          "text": "¿Qué vas a hacer, Tito?"
+        },
+        {
+          "s": 0,
+          "text": "Cada persona escribe en un papel el nombre de una canción de su país y lo pone en esta caja. Yo las busco en el móvil una por una."
+        },
+        {
+          "s": 1,
+          "text": "Yo pongo una punta de Honduras. ¡Vas a ver cómo baila Don Gregorio!"
+        },
+        {
+          "s": 0,
+          "text": "Y si alguien sabe tocar algo, tengo una guitarra. Esta noche la música la hacen ustedes."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le ha pasado a Tito?",
+          "options": [
+            "Ha perdido su móvil nuevo",
+            "Se ha roto un brazo bailando",
+            "Sin música"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tienen que escribir los vecinos?",
+          "options": [
+            "Un deseo para 2027",
+            "Una canción de su país",
+            "Su nombre y su piso"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo va a buscar Tito las canciones?",
+          "options": [
+            "En el móvil",
+            "En unos discos viejos",
+            "En la radio del coche"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué música propone Lupe?",
+          "options": [
+            "Un vals de Viena",
+            "Un tango argentino",
+            "Una punta"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué canción de tu país pondrías en una fiesta?",
+          "model": "Pondría una cumbia muy conocida."
+        },
+        {
+          "q": "¿Qué objeto importante se te ha roto este año?",
+          "model": "Se me ha roto el ordenador del trabajo."
+        },
+        {
+          "q": "¿Qué familiar sale primero a bailar en las fiestas?",
+          "model": "Mi tía, sin duda."
+        }
+      ],
+      "gaps": "Cada persona escribe en un [papel] el nombre de una canción de su [país] y lo pone en esta [caja]. Yo las busco en el [móvil]",
+      "glossary": [
+        {
+          "word": "vecinos",
+          "meaning": "personas que viven en el mismo edificio"
+        },
+        {
+          "word": "punta",
+          "meaning": "música y baile típico de Honduras"
+        },
+        {
+          "word": "una por una",
+          "meaning": "de una en una"
+        }
+      ]
+    },
+    {
+      "id": "amarillo",
+      "title": "La guerra de los colores",
+      "place": "La mesa de los regalos",
+      "context": "En la mesa de los regalos, Lupe y Maite discuten entre risas.",
+      "speakers": [
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Maite, he traído sesenta calzones amarillos, uno para cada vecino. El amarillo trae suerte."
+        },
+        {
+          "s": 1,
+          "text": "Pero aquí siempre hemos llevado ropa interior roja. El rojo es para el amor."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué es más importante, la suerte o el amor?"
+        },
+        {
+          "s": 1,
+          "text": "Este año he tenido poca suerte en el trabajo… y en el amor, nada."
+        },
+        {
+          "s": 0,
+          "text": "Entonces ponte las dos cosas: el amarillo debajo y el rojo encima."
+        },
+        {
+          "s": 1,
+          "text": "¡Lupe, por favor! Bueno… dame uno. Pero no se lo digas a nadie."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos calzones ha traído Lupe?",
+          "options": [
+            "Treinta y dos",
+            "Sesenta",
+            "Cincuenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Para qué es el rojo?",
+          "options": [
+            "Para el amor",
+            "Para el dinero",
+            "Para la salud"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo ha sido el año de Maite?",
+          "options": [
+            "Muy bueno en el trabajo",
+            "Con poca suerte",
+            "Lleno de amor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pide Maite a Lupe al final?",
+          "options": [
+            "Que se vaya a casa",
+            "Que no se lo diga a nadie",
+            "Que le dé dos"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué color llevas para tener suerte en un día importante?",
+          "model": "Llevo algo azul en los exámenes."
+        },
+        {
+          "q": "¿Cómo ha sido tu año en el trabajo o en los estudios?",
+          "model": "Ha sido duro, pero he aprendido mucho."
+        },
+        {
+          "q": "¿Qué superstición de Nochevieja sigues en secreto?",
+          "model": "Siempre entro en el año con el pie derecho."
+        }
+      ],
+      "gaps": "Entonces ponte las dos [cosas]: el [amarillo] debajo y el [rojo] [encima].",
+      "glossary": [
+        {
+          "word": "trae suerte",
+          "meaning": "da buena fortuna"
+        },
+        {
+          "word": "encima",
+          "meaning": "en la parte de arriba"
+        },
+        {
+          "word": "ropa interior",
+          "meaning": "ropa que va debajo"
+        }
+      ]
+    },
+    {
+      "id": "abuela",
+      "title": "Desde 1950",
+      "place": "El rincón de las macetas",
+      "context": "Doña Caridad se ha sentado en su silla de siempre, con una manta en las piernas.",
+      "speakers": [
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        },
+        {
+          "name": "Andrés",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Doña Caridad, ¿cuántas Nocheviejas recuerda?"
+        },
+        {
+          "s": 0,
+          "text": "Desde 1950, todas. Setenta y seis. Aquella primera fue en Santiago de Cuba: bailamos en la calle hasta el amanecer."
+        },
+        {
+          "s": 1,
+          "text": "¿Y cuál ha sido la más bonita?"
+        },
+        {
+          "s": 0,
+          "text": "La de 1971, mi primera en este edificio. Llegué de Cuba en octubre, sin abrigo y sin amigos. Esa noche los vecinos subieron una mesa a la azotea y me invitaron."
+        },
+        {
+          "s": 1,
+          "text": "¿Y comió las uvas?"
+        },
+        {
+          "s": 0,
+          "text": "Me atraganté con la tercera. Desde entonces las como peladas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas Nocheviejas recuerda Doña Caridad?",
+          "options": [
+            "Setenta y seis",
+            "Cincuenta y seis",
+            "Todas desde 1938"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Hasta cuándo bailó en 1950?",
+          "options": [
+            "Hasta medianoche",
+            "Hasta el amanecer",
+            "Hasta las diez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hicieron los vecinos en 1971?",
+          "options": [
+            "Le regalaron un abrigo",
+            "Le cantaron en cubano",
+            "La invitaron a la azotea"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le pasó con la tercera uva?",
+          "options": [
+            "La perdió",
+            "Se la dio a un vecino",
+            "Se atragantó"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuál ha sido la Nochevieja más bonita de tu vida?",
+          "model": "La de 2019, en la playa con mis amigos."
+        },
+        {
+          "q": "¿Quién te invitó a algo cuando eras nuevo en un lugar?",
+          "model": "Una compañera de clase me invitó a su casa."
+        },
+        {
+          "q": "¿Qué comes con cuidado?",
+          "model": "Como el pescado con mucho cuidado."
+        }
+      ],
+      "gaps": "Esa noche los [vecinos] subieron una [mesa] a la [azotea] y me [invitaron].",
+      "glossary": [
+        {
+          "word": "amanecer",
+          "meaning": "cuando sale el sol"
+        },
+        {
+          "word": "me atraganté",
+          "meaning": "la comida no pasó bien por la garganta"
+        },
+        {
+          "word": "peladas",
+          "meaning": "sin piel"
+        }
+      ]
+    },
+    {
+      "id": "vecino",
+      "title": "Un piso debajo de la fiesta",
+      "place": "La puerta de la azotea",
+      "context": "Don Gregorio llega a la puerta de la azotea con la foto de una mujer en la mano.",
+      "speakers": [
+        {
+          "name": "Gregorio",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señora presidenta, he subido a quejarme. Llevo una hora con el techo temblando."
+        },
+        {
+          "s": 1,
+          "text": "Tiene razón, Don Gregorio. Ahora mismo le decimos a Tito que baje la música."
+        },
+        {
+          "s": 0,
+          "text": "Gracias. Es que este año es distinto. Mi Elvira murió en marzo, y esta es mi primera Nochevieja solo en casa."
+        },
+        {
+          "s": 1,
+          "text": "Lo siento mucho. ¿Es ella, la de la foto?"
+        },
+        {
+          "s": 0,
+          "text": "Sí. Cuarenta y nueve años casados. A ella le encantaba esta fiesta."
+        },
+        {
+          "s": 1,
+          "text": "Pues entonces quédese, y que Elvira mire la torre con nosotros."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué ha subido Don Gregorio?",
+          "options": [
+            "Para bailar",
+            "Para buscar a su gato",
+            "Para quejarse"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto tiempo lleva con el techo temblando?",
+          "options": [
+            "Una hora",
+            "Toda la tarde",
+            "Diez minutos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos años estuvo casado?",
+          "options": [
+            "Treinta y uno",
+            "Sesenta y dos",
+            "Cuarenta y nueve"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué propone Maite al final?",
+          "options": [
+            "Que llame a sus hijos",
+            "Que baje a dormir un rato",
+            "Que se quede"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿De qué te has quejado últimamente?",
+          "model": "Me he quejado del ruido de las obras."
+        },
+        {
+          "q": "¿Qué fiesta le encantaba a alguien de tu familia?",
+          "model": "A mi abuelo le encantaba la Navidad."
+        },
+        {
+          "q": "¿Cómo ayudas a alguien que está triste en una fiesta?",
+          "model": "Me siento a su lado y le doy conversación."
+        }
+      ],
+      "gaps": "Mi Elvira [murió] en marzo, y esta es mi [primera] Nochevieja [solo] en [casa].",
+      "glossary": [
+        {
+          "word": "quejarme",
+          "meaning": "decir que algo está mal"
+        },
+        {
+          "word": "temblando",
+          "meaning": "moviéndose un poco"
+        },
+        {
+          "word": "casados",
+          "meaning": "unidos en matrimonio"
+        }
+      ]
+    },
+    {
+      "id": "deseos",
+      "title": "Un papel para el fuego",
+      "place": "El muro de los deseos",
+      "context": "Luna le enseña a Maite cómo se escriben los deseos en Ecuador.",
+      "speakers": [
+        {
+          "name": "Luna",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Maite, en Ecuador escribimos tres deseos en un papel y lo quemamos con el año viejo. ¿Quieres probar?"
+        },
+        {
+          "s": 1,
+          "text": "¡Claro! ¿Y qué has escrito tú?"
+        },
+        {
+          "s": 0,
+          "text": "El primero es tener un perro. El segundo, ver a mis primos en Guayaquil. El tercero no te lo digo, porque si lo dices no se cumple."
+        },
+        {
+          "s": 1,
+          "text": "Entonces yo tampoco te digo los míos."
+        },
+        {
+          "s": 0,
+          "text": "Pero tienes que escribirlos con buena letra, para que el año nuevo los pueda leer."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con qué queman los deseos en Ecuador?",
+          "options": [
+            "Con una vela del cumpleaños",
+            "En la chimenea",
+            "Con el año viejo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es el segundo deseo de Luna?",
+          "options": [
+            "Ver a sus primos en Guayaquil",
+            "Tener un perro",
+            "Ir a la playa con su abuelo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué no dice el tercero?",
+          "options": [
+            "Porque no se acuerda",
+            "Porque si lo dice no se cumple",
+            "Porque es para Maite"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo hay que escribir los deseos?",
+          "options": [
+            "Con lápiz rojo y azul",
+            "En inglés y en español",
+            "Con buena letra"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué deseo se ha cumplido en tu vida?",
+          "model": "Se cumplió mi deseo de vivir cerca del mar."
+        },
+        {
+          "q": "¿Alguna vez escribiste tus deseos en un papel y los guardaste o los quemaste?",
+          "model": "Sí, el año pasado los guardé en una caja."
+        },
+        {
+          "q": "¿Qué superstición conoces sobre los deseos?",
+          "model": "Si ves una estrella fugaz, pides un deseo."
+        }
+      ],
+      "gaps": "El tercero no te lo digo, porque si lo [dices] no se [cumple]. Entonces yo [tampoco] te digo los [míos].",
+      "glossary": [
+        {
+          "word": "quemamos",
+          "meaning": "ponemos en el fuego"
+        },
+        {
+          "word": "se cumple",
+          "meaning": "se hace realidad"
+        },
+        {
+          "word": "buena letra",
+          "meaning": "escritura clara"
+        }
+      ]
+    },
+    {
+      "id": "propositos",
+      "title": "Siempre lo mismo",
+      "place": "El depósito de agua",
+      "context": "Ramiro le lee a Lupe las páginas de una libreta de tapas azules.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Escucha: 2009, ir al gimnasio. 2010, ir al gimnasio. 2011… Diecisiete años con los mismos tres propósitos en esta libreta."
+        },
+        {
+          "s": 1,
+          "text": "¿Y alguno lo has cumplido?"
+        },
+        {
+          "s": 0,
+          "text": "En 2015 ya sabía decir en inglés «I am Ramiro». Y en 2019 estuve tres semanas sin azúcar."
+        },
+        {
+          "s": 1,
+          "text": "Ramiro, el problema no eres tú. Son los propósitos. Son demasiado grandes."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué hago?"
+        },
+        {
+          "s": 1,
+          "text": "Escribe solo uno, pequeño y concreto. Por ejemplo: caminar veinte minutos después de comer."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años lleva Ramiro con los mismos propósitos?",
+          "options": [
+            "Siete",
+            "Diecisiete",
+            "Veinte años"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hizo Ramiro en 2019?",
+          "options": [
+            "Dejó el azúcar",
+            "Fue al gimnasio un año entero",
+            "Aprendió inglés en una academia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es el problema, según Lupe?",
+          "options": [
+            "Ramiro es perezoso",
+            "Los propósitos son demasiado grandes",
+            "La libreta es vieja"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué ejemplo da Lupe?",
+          "options": [
+            "Caminar veinte minutos",
+            "Correr una maratón",
+            "Comer solo verduras"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué propósito pequeño y concreto vas a tener en 2027?",
+          "model": "Voy a beber dos litros de agua al día."
+        },
+        {
+          "q": "¿Qué cambio pequeño has mantenido más de un año?",
+          "model": "He mantenido la costumbre de caminar al trabajo."
+        },
+        {
+          "q": "¿Cuántos minutos caminas al día?",
+          "model": "Camino unos treinta minutos."
+        }
+      ],
+      "gaps": "Escribe solo uno, [pequeño] y [concreto]. Por ejemplo: [caminar] veinte minutos después de [comer].",
+      "glossary": [
+        {
+          "word": "propósitos",
+          "meaning": "planes para el año nuevo"
+        },
+        {
+          "word": "concreto",
+          "meaning": "claro y exacto"
+        },
+        {
+          "word": "libreta",
+          "meaning": "cuaderno pequeño"
+        }
+      ]
+    },
+    {
+      "id": "perro",
+      "title": "Detrás de la lavadora",
+      "place": "El cuarto de la lavadora",
+      "context": "En el cuarto de la lavadora, Marta habla en voz baja y Ramona escucha.",
+      "speakers": [
+        {
+          "name": "Marta",
+          "country": "Guatemala",
+          "voice": "es-GT-MartaNeural"
+        },
+        {
+          "name": "Ramona",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Ramona, Canelo lleva media hora detrás de la lavadora. Ha empezado a temblar con los primeros petardos."
+        },
+        {
+          "s": 1,
+          "text": "Pobrecito. Mi perro en Santo Domingo era igual. ¿Has probado con una manta?"
+        },
+        {
+          "s": 0,
+          "text": "Sí, pero no sale. Y a las doce va a ser peor, con los fuegos artificiales."
+        },
+        {
+          "s": 1,
+          "text": "Pues no lo saques. Déjalo ahí, que es su sitio seguro. Siéntate a su lado, pon la radio bajita y háblale con calma."
+        },
+        {
+          "s": 0,
+          "text": "Entonces me voy a quedar con él a medianoche."
+        },
+        {
+          "s": 1,
+          "text": "Te subo las uvas aquí. Doce para ti y una galleta para Canelo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo lleva Canelo detrás de la lavadora?",
+          "options": [
+            "Media hora",
+            "Toda la tarde",
+            "Diez minutos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le aconseja Ramona?",
+          "options": [
+            "Llevarlo al veterinario",
+            "Darle de comer",
+            "No sacarlo y quedarse a su lado"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde va a estar Marta a medianoche?",
+          "options": [
+            "En el escenario de la fiesta",
+            "En la plaza",
+            "Con Canelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué trae Ramona para Canelo?",
+          "options": [
+            "Una manta nueva",
+            "Una galleta",
+            "Agua fría"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo calmaste alguna vez a un animal asustado por los fuegos artificiales?",
+          "model": "Me senté con mi perro y le hablé bajito."
+        },
+        {
+          "q": "¿Cuál es tu sitio seguro en casa?",
+          "model": "Mi sofá, con una manta."
+        },
+        {
+          "q": "¿Qué piensas de los fuegos artificiales en las ciudades?",
+          "model": "Son bonitos, pero hacen mucho ruido."
+        }
+      ],
+      "gaps": "Siéntate a su [lado], pon la [radio] bajita y [háblale] con [calma].",
+      "glossary": [
+        {
+          "word": "temblar",
+          "meaning": "moverse por miedo o frío"
+        },
+        {
+          "word": "pobrecito",
+          "meaning": "expresión de pena"
+        },
+        {
+          "word": "sitio seguro",
+          "meaning": "lugar donde no hay peligro"
+        }
+      ]
+    },
+    {
+      "id": "ex",
+      "title": "Lo que no dije en junio",
+      "place": "La baranda de la plaza",
+      "context": "En la baranda, Valeria le cuenta algo a Lupe mientras mira a Matías de lejos.",
+      "speakers": [
+        {
+          "name": "Valeria",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Lupe",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Valeria, ¿ese no es Matías? Lleva toda la noche mirándote."
+        },
+        {
+          "s": 0,
+          "text": "Sí. Estuvimos cuatro años juntos. Lo dejamos en junio, por mensaje. Nunca hablamos de verdad."
+        },
+        {
+          "s": 1,
+          "text": "¿Y quieres hablar con él?"
+        },
+        {
+          "s": 0,
+          "text": "No sé. Me hizo daño, pero también fue cuatro años de mi vida. No quiero volver con él, pero tampoco quiero llevar esto a 2027."
+        },
+        {
+          "s": 1,
+          "text": "Pues habla con él antes de las doce. Cinco minutos. Después, a bailar."
+        },
+        {
+          "s": 0,
+          "text": "Vale. Pero si me pongo a llorar, tú me traes una servilleta."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo estuvieron juntos?",
+          "options": [
+            "Seis meses",
+            "Cuatro años",
+            "Diez años y medio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo lo dejaron?",
+          "options": [
+            "En persona en un café",
+            "Por carta",
+            "Por mensaje"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué quiere Valeria?",
+          "options": [
+            "Volver con Matías",
+            "Irse de la fiesta pronto",
+            "No llevar esto a 2027"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le pide Valeria a Lupe?",
+          "options": [
+            "Una servilleta si llora",
+            "Una copa de cava",
+            "Que hable ella con él"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué conversación pendiente quieres tener antes de 2027?",
+          "model": "Quiero hablar con un antiguo compañero de trabajo."
+        },
+        {
+          "q": "¿Qué noticia importante no darías nunca por mensaje?",
+          "model": "No daría nunca una mala noticia por mensaje."
+        },
+        {
+          "q": "¿Qué haces para sentirte mejor después de un día difícil?",
+          "model": "Me doy una ducha larga y escucho música."
+        }
+      ],
+      "gaps": "No quiero [volver] con él, pero [tampoco] quiero [llevar] esto a [2027].",
+      "glossary": [
+        {
+          "word": "lo dejamos",
+          "meaning": "terminamos la relación"
+        },
+        {
+          "word": "me hizo daño",
+          "meaning": "me hizo sufrir"
+        },
+        {
+          "word": "servilleta",
+          "meaning": "papel para limpiarse"
+        }
+      ]
+    },
+    {
+      "id": "husos",
+      "title": "Una uva a las cuatro y media",
+      "place": "La mesa larga",
+      "context": "Andrés habla con su madre por videollamada y le enseña la azotea.",
+      "speakers": [
+        {
+          "name": "Andrés",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        },
+        {
+          "name": "Diego",
+          "country": "Estados Unidos",
+          "voice": "es-US-AlonsoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Diego, ¿me oyes? Estoy en la azotea con los vecinos. La abuela está en la otra llamada, en Ciudad de México."
+        },
+        {
+          "s": 1,
+          "text": "¡Hola, papá! Aquí en Sídney ya ha amanecido. Hace un sol increíble y la playa está llena."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué tal ha empezado 2027?"
+        },
+        {
+          "s": 1,
+          "text": "De momento, igual que 2026, pero con calor. Anoche vimos los fuegos en el puerto. ¿Y la abuela?"
+        },
+        {
+          "s": 0,
+          "text": "Allí todavía es por la tarde. Dice que va a comer una uva conmigo a las doce de aquí, aunque para ella sea la hora de la merienda."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde está la abuela?",
+          "options": [
+            "En Sídney",
+            "En Ciudad de México",
+            "En la azotea"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tiempo hace en Sídney?",
+          "options": [
+            "Lluvia y viento",
+            "Mucho frío",
+            "Sol y calor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde vio Diego los fuegos?",
+          "options": [
+            "En el puerto",
+            "En la playa",
+            "Desde su casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué va a hacer la abuela?",
+          "options": [
+            "Comer una uva con su hijo",
+            "Irse a dormir pronto",
+            "Llamar a Diego"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué diferencia horaria hay entre tu ciudad y la ciudad de alguien que quieres?",
+          "model": "Hay seis horas con la ciudad de mi hermano."
+        },
+        {
+          "q": "¿A qué hora meriendas tú?",
+          "model": "Meriendo a las cinco, un café con galletas."
+        },
+        {
+          "q": "¿Cómo es el verano en diciembre para ti?",
+          "model": "No lo conozco: en mi país diciembre es frío."
+        }
+      ],
+      "gaps": "Aquí en [Sídney] ya ha [amanecido]. Hace un sol [increíble] y la [playa] está llena.",
+      "glossary": [
+        {
+          "word": "ha amanecido",
+          "meaning": "ha salido el sol"
+        },
+        {
+          "word": "merienda",
+          "meaning": "comida pequeña de la tarde"
+        },
+        {
+          "word": "puerto",
+          "meaning": "lugar del mar donde llegan los barcos"
+        }
+      ]
+    },
+    {
+      "id": "cubo",
+      "title": "El cubo de Doña Ramona",
+      "place": "La esquina del norte",
+      "context": "En la esquina norte, Matías ve a una señora con un cubo junto a la baranda.",
+      "speakers": [
+        {
+          "name": "Ramona",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Doña Ramona! ¿Qué va a hacer con ese cubo?"
+        },
+        {
+          "s": 0,
+          "text": "Lo que hacía mi madre en Santo Domingo: tirar agua por la ventana para echar lo malo del año."
+        },
+        {
+          "s": 1,
+          "text": "Pero abajo hay miles de personas esperando las campanadas. Les va a caer encima."
+        },
+        {
+          "s": 0,
+          "text": "Ay, mi madre vivía en una casa de una planta, con el patio vacío. Aquí no lo había pensado."
+        },
+        {
+          "s": 1,
+          "text": "¿Y si escribe lo malo del año en un papel y lo mete en el cubo?"
+        },
+        {
+          "s": 0,
+          "text": "Me gusta. Así lo malo se moja y no se moja nadie."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué hacía la madre de Ramona?",
+          "options": [
+            "Barría toda la casa",
+            "Quemaba un muñeco",
+            "Tiraba agua"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué no puede tirar el agua?",
+          "options": [
+            "Hace mucho frío",
+            "Abajo hay miles de personas",
+            "El cubo está roto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo era la casa de su madre?",
+          "options": [
+            "Muy alta",
+            "Grande",
+            "Baja"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué propone Matías?",
+          "options": [
+            "Escribir lo malo en un papel",
+            "Tirar el agua por la escalera",
+            "Vaciar el cubo"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué costumbre de tu madre o tu padre repites?",
+          "model": "Repito la costumbre de abrir las ventanas por la mañana."
+        },
+        {
+          "q": "¿Qué escribirías en el papel de lo malo de 2026?",
+          "model": "Escribiría «estrés» y «prisas»."
+        },
+        {
+          "q": "¿Qué costumbre tenía tu familia en la casa de tu infancia el 31?",
+          "model": "Abríamos todas las ventanas a las doce."
+        }
+      ],
+      "gaps": "Pero abajo hay [miles] de personas esperando las [campanadas]. Les va a [caer] [encima].",
+      "glossary": [
+        {
+          "word": "echar",
+          "meaning": "sacar fuera"
+        },
+        {
+          "word": "se moja",
+          "meaning": "recibe agua"
+        },
+        {
+          "word": "planta",
+          "meaning": "piso de una casa"
+        }
+      ]
+    },
+    {
+      "id": "campanadas",
+      "title": "El minuto más largo",
+      "place": "El escenario de la azotea",
+      "context": "En el escenario, Tito apaga la música y Doña Caridad toma el micrófono.",
+      "speakers": [
+        {
+          "name": "Caridad",
+          "country": "Cuba",
+          "voice": "es-CU-BelkysNeural"
+        },
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Tito",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Vecinos, falta un minuto. En setenta y seis años he aprendido una cosa: no se puede correr detrás de las uvas."
+        },
+        {
+          "s": 1,
+          "text": "Primero suenan los cuartos, que no cuentan. Después, las doce campanadas."
+        },
+        {
+          "s": 2,
+          "text": "Y cuando termine la última, gritamos todos: ¡Feliz 2027!"
+        },
+        {
+          "s": 0,
+          "text": "Y antes de la primera, piensen en una persona que este año no está con nosotros. Yo voy a pensar en mi hermana."
+        },
+        {
+          "s": 1,
+          "text": "Gracias, Doña Caridad. Todos con su vaso, ¡que ya empieza!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ha aprendido Doña Caridad?",
+          "options": [
+            "Que no se puede correr detrás de las uvas",
+            "Que las uvas verdes son mejores",
+            "Que hay que gritar mucho"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pasa con los cuartos?",
+          "options": [
+            "No cuentan",
+            "Son las primeras uvas",
+            "Suenan después"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué gritan después de la última campanada?",
+          "options": [
+            "¡Feliz 2027!",
+            "¡Adiós Monteclaro!",
+            "¡Viva la torre!"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿En quién va a pensar Doña Caridad?",
+          "options": [
+            "En su madre",
+            "En su hermana",
+            "En Don Ezequiel"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿En quién vas a pensar a las doce?",
+          "model": "Voy a pensar en mi abuelo."
+        },
+        {
+          "q": "¿Qué lección te llevas de 2026 a 2027?",
+          "model": "Me llevo la lección de pedir ayuda."
+        },
+        {
+          "q": "¿Qué gritas tú cuando empieza el año?",
+          "model": "Grito «¡Feliz año!» y abrazo a todos."
+        }
+      ],
+      "gaps": "Y antes de la [primera], piensen en una [persona] que este año no está con [nosotros]. Yo voy a pensar en mi [hermana].",
+      "glossary": [
+        {
+          "word": "falta",
+          "meaning": "queda para llegar"
+        },
+        {
+          "word": "los cuartos",
+          "meaning": "campanadas antes de las doce"
+        },
+        {
+          "word": "gritamos",
+          "meaning": "decimos muy alto"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la argumentación",
+   "en": "argumentation"
+  },
+  {
+   "es": "la toma de decisiones",
+   "en": "decision-making"
+  },
+  {
+   "es": "la propuesta",
+   "en": "proposal"
+  },
+  {
+   "es": "defender",
+   "en": "to defend"
+  },
+  {
+   "es": "razonar",
+   "en": "to reason"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "discrepar",
+   "en": "to disagree"
+  },
+  {
+   "es": "proponer",
+   "en": "to propose"
+  },
+  {
+   "es": "el argumento",
+   "en": "argument"
+  },
+  {
+   "es": "el desacuerdo",
+   "en": "disagreement"
+  },
+  {
+   "es": "tener razón",
+   "en": "to be right"
+  },
+  {
+   "es": "votar",
+   "en": "to vote"
+  },
+  {
+   "es": "el proyecto",
+   "en": "project"
+  },
+  {
+   "es": "el presupuesto",
+   "en": "budget"
+  },
+  {
+   "es": "interrumpir",
+   "en": "to interrupt"
+  },
+  {
+   "es": "el ataque",
+   "en": "attack"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "el grupo",
+   "en": "group"
+  }
+ ],
+ "en": {
+  "Argumentación y toma de decisiones B1": "Argumentation and decision-making B1",
+  "Defender una propuesta en una reunión y decidir en grupo: opinar con el modo correcto, razonar, conceder, discrepar y proponer.": "Defending a proposal in a meeting and deciding as a group: giving opinions in the right mood, reasoning, conceding, disagreeing and proposing.",
+  "Dices qué defiendes, al principio y con claridad.": "You say what you’re defending, at the start and clearly.",
+  "Das razones y las unes con conectores.": "You give reasons and link them with connectors.",
+  "Reconoces lo que dice el otro lado y respondes.": "You acknowledge what the other side says and respond.",
+  "Cierras con una propuesta clara.": "You close with a clear proposal.",
+  "Cuando **afirmas** tu opinión o un hecho, usas indicativo: lo presentas como verdad (clases 91 y 93). Cuando **niegas** una opinión, ya no afirmas nada: subjuntivo. Cuando **valoras** algo (es importante, es mejor, me parece bien), el verbo que sigue va en subjuntivo, también en frases afirmativas. Y si valoras en general, sin una persona concreta, usas infinitivo: «Es importante escuchar a todos».": "When you **assert** your opinion or a fact, you use the indicative: you present it as true (classes 91 and 93). When you **deny** an opinion, you no longer assert anything: subjunctive. When you **assess** something (es importante, es mejor, me parece bien), the following verb goes in the subjunctive, also in affirmative sentences. And if you assess in general, with no specific person, you use the infinitive: “Es importante escuchar a todos”.",
+  "En las preguntas, lo normal es el indicativo: «¿Crees que **es** buena idea?» (clase 93). Y ojo: «Creo que no» + indicativo también afirma: «Creo que no **hay** dinero para dos proyectos».": "In questions, the indicative is normal: “¿Crees que **es** buena idea?” (class 93). And careful: “Creo que no” + indicative also asserts: “Creo que no **hay** dinero para dos proyectos”.",
+  "**Como** presenta la causa y va siempre al principio de la frase. **Ya que** y **puesto que** presentan una causa conocida y son algo más formales que **porque** (clase 115). **Así que** y **por eso** sacan la consecuencia; **por lo tanto** es más formal (clase 116). **Además** suma otro argumento en la misma dirección e **incluso** destaca el caso más inesperado (clase 117).": "**Como** introduces the cause and always goes at the start of the sentence. **Ya que** and **puesto que** introduce a known cause and are somewhat more formal than **porque** (class 115). **Así que** and **por eso** draw the consequence; **por lo tanto** is more formal (class 116). **Además** adds another argument in the same direction and **incluso** highlights the most unexpected case (class 117).",
+  "Para discrepar con cortesía, primero **concedes**: reconoces la parte de verdad del otro con «aunque», «es verdad que» o «tienes razón en que» + indicativo, porque es un hecho que aceptas. Después das tu argumento, que pesa más. Con **en cambio** comparas dos opciones y con **no… sino** corriges una idea. Así tu desacuerdo no suena a ataque.": "To disagree politely, first you **concede**: you acknowledge the part of truth in the other view with “aunque”, “es verdad que” or “tienes razón en que” + indicative, because it’s a fact you accept. Then you give your argument, which carries more weight. With **en cambio** you compare two options and with **no… sino** you correct an idea. That way your disagreement doesn’t sound like an attack.",
+  "«Perdona que te interrumpa» lleva subjuntivo, como las reacciones de la clase 92 («me molesta que…»). Úsala como fórmula fija.": "“Perdona que te interrumpa” takes the subjunctive, like the reactions in class 92 (“me molesta que…”). Use it as a fixed formula.",
+  "Cuando propones que otra persona o el grupo haga algo, el verbo va en **subjuntivo**: «Propongo que votemos». Para mostrar las consecuencias de una opción real, usas **si + presente**, nunca si + futuro ni si + presente de subjuntivo. Y el **condicional** suaviza tu elección o tu propuesta: «yo elegiría», «podríamos empezar en enero».": "When you propose that another person or the group do something, the verb goes in the **subjunctive**: “Propongo que votemos”. To show the consequences of a real option, you use **si + present**, never si + future or si + present subjunctive. And the **conditional** softens your choice or your proposal: “yo elegiría”, “podríamos empezar en enero”.",
+  "¿Un proyecto para todos?": "A project for everyone?",
+  "La opinión negada no afirma nada: subjuntivo (clase 93).": "A denied opinion doesn’t assert anything: subjunctive (class 93).",
+  "Con «creo que» afirmas tu opinión: indicativo.": "With “creo que” you assert your opinion: indicative.",
+  "Las valoraciones con «que» y otra persona piden subjuntivo (clase 91).": "Assessments with “que” and another person require the subjunctive (class 91).",
+  "En la condición real, «si» va con presente; el futuro va en la otra parte (clase 102).": "In a real condition, “si” goes with the present; the future goes in the other part (class 102).",
+  "«Aunque» ya marca la concesión: no se añade «pero» (clase 101).": "“Aunque” already marks the concession: you don’t add “pero” (class 101).",
+  "Dos conectores para la misma relación: elige «como» o «así que», no los dos.": "Two connectors for the same relationship: choose “como” or “así que”, not both.",
+  "«Pensar» va sin «de» (piensas algo). «Estar seguro» sí lleva «de» (estás seguro de algo); en el registro cuidado se prefiere «estoy seguro de que».": "“Pensar” takes no “de” (you think something). “Estar seguro” does take “de” (you’re sure of something); in careful speech “estoy seguro de que” is preferred."
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "vocab": [
+  {
+   "es": "el imperativo",
+   "en": "imperative"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "abrir / abre",
+   "en": "to open / open!"
+  },
+  {
+   "es": "cerrar / cierra",
+   "en": "to close / close!"
+  },
+  {
+   "es": "encender",
+   "en": "to switch on"
+  },
+  {
+   "es": "apagar",
+   "en": "to switch off"
+  },
+  {
+   "es": "conectar",
+   "en": "to connect"
+  },
+  {
+   "es": "guardar",
+   "en": "to save, to put away"
+  },
+  {
+   "es": "los auriculares",
+   "en": "headphones"
+  },
+  {
+   "es": "la computadora",
+   "en": "computer"
+  },
+  {
+   "es": "el pasillo",
+   "en": "corridor"
+  },
+  {
+   "es": "la sala",
+   "en": "room"
+  },
+  {
+   "es": "tener paciencia",
+   "en": "to be patient"
+  },
+  {
+   "es": "ven / pon / sal / haz",
+   "en": "come / put / leave / do (imperative)"
+  },
+  {
+   "es": "di / ve / sé / ten",
+   "en": "say / go / be / have (imperative)"
+  },
+  {
+   "es": "por favor",
+   "en": "please"
+  }
+ ],
+ "en": {
+  "Imperativo": "Imperative",
+  "Dar instrucciones, pedir cosas y decir lo que alguien no debe hacer, con el tono adecuado.": "Giving instructions, asking for things and saying what someone must not do, with the right tone.",
+  "Para la mayoría de los verbos, el imperativo afirmativo de tú es **la forma de tú del presente sin la -s**.": "For most verbs, the affirmative tú imperative is the tú form of the present without the -s.",
+  "Si el presente cambia la vocal (enc**ie**ndes, c**ie**rras), el imperativo también: enc**ie**nde, c**ie**rra.": "If the present changes the vowel (enciendes, cierras), the imperative does too: enciende, cierra.",
+  "Imperativo afirmativo irregular (tú)": "Irregular affirmative imperative (tú)",
+  "Ocho verbos, ocho formas cortas. Apréndelas de memoria: ven, ten, pon, sal, haz, di, ve, sé.": "Eight verbs, eight short forms. Learn them by heart: ven, ten, pon, sal, haz, di, ve, sé.",
+  "Para prohibir o avisar, usamos **no** y **cambiamos la vocal**: los verbos en -ar toman **-es**; los verbos en -er e -ir toman **-as**.": "To forbid or warn, we use no and change the vowel: -ar verbs take -es; -er and -ir verbs take -as.",
+  "Afirmativo y negativo": "Affirmative and negative",
+  "Para el negativo, parte de la forma de **yo** del presente: hag**o** → no hag**as**, teng**o** → no teng**as**. Ir es especial: no vayas.": "For the negative, start from the yo form of the present: hago → no hagas, tengo → no tengas. Ir is special: no vayas.",
+  "Cambios de letra": "Spelling changes",
+  "El imperativo no es maleducado: en español es normal entre amigos y compañeros. Con **por favor**, una razón o una pregunta, suena más amable.": "The imperative isn’t rude: in Spanish it’s normal between friends and colleagues. With por favor, a reason or a question, it sounds friendlier.",
+  "Dos tonos": "Two tones",
+  "Con alguien de confianza o en una instrucción clara.": "With someone you know well, or in a clear instruction.",
+  "Con alguien nuevo o cuando pides un favor.": "With someone new, or when you ask a favour.",
+  "Para reconocer: pronombres": "To recognise: pronouns",
+  "Para reconocer: otras personas": "To recognise: other persons",
+  "Con **usted**: hable / no hable. Con **ustedes**: hablen / no hablen. Con **nosotros**: hablemos. En España, con **vosotros**: hablad / no habléis. Hoy practicamos solo **tú**.": "With usted: hable / no hable. With ustedes: hablen / no hablen. With nosotros: hablemos. In Spain, with vosotros: hablad / no habléis. Today we only practise tú.",
+  "El truco": "The trick",
+  "Antes de la videollamada": "Before the video call",
+  "Inés es nueva en la oficina. Llama a Marta porque tiene una videollamada en una sala que no conoce.": "Inés is new at the office. She calls Marta because she has a video call in a room she doesn’t know.",
+  "Hola, Marta. Ya estoy en el pasillo. ¿Cuál es la sala?": "Hi, Marta. I’m in the corridor now. Which room is it?",
+  "[[Abre|blue]] la puerta azul y [[entra|blue]] en la sala pequeña.": "Open the blue door and go into the small room.",
+  "Listo. ¿Y ahora?": "Done. And now?",
+  "[[Enciende|blue]] la computadora y [[conecta|blue]] los auriculares.": "Switch on the computer and plug in the headphones.",
+  "¿Uso la sala grande para la llamada? Hay más luz.": "Shall I use the big room for the call? There’s more light.",
+  "No, [[no uses|orange]] la sala grande, [[porque hay una reunión|teal]].": "No, don’t use the big room, because there’s a meeting.",
+  "De acuerdo. El programa ya está abierto. ¿Lo cierro?": "OK. The program is already open. Shall I close it?",
+  "¡[[No lo cierres|orange]]! Allí están los documentos.": "Don’t close it! The documents are there.",
+  "Perfecto. ¿Y si tengo una pregunta durante la llamada?": "Perfect. And if I have a question during the call?",
+  "[[Escribe|blue]] un mensaje al grupo. Y [[ten|blue]] paciencia: a veces la cámara tarda.": "Write a message to the group. And be patient: sometimes the camera takes a while.",
+  "Gracias. ¿Algo más?": "Thanks. Anything else?",
+  "Al terminar, [[guarda|blue]] tus notas y [[apaga|blue]] la luz, [[por favor|teal]].": "When you finish, save your notes and switch off the light, please.",
+  "Las vocales se cruzan": "The vowels swap",
+  "habl**a** → no habl**es** · com**e** → no com**as** · abr**e** → no abr**as**. Pronombres: **ábrelo** / **no lo abras**.": "habla → no hables · come → no comas · abre → no abras. Pronouns: ábrelo / no lo abras.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "En negativo, -ar cambia a -es: no cierres.": "In the negative, -ar changes to -es: no cierres.",
+  "«No abres» es presente. Para prohibir: no abras.": "“No abres” is the present. To forbid: no abras.",
+  "Hacer es irregular: haz.": "Hacer is irregular: haz.",
+  "«Vienes» describe. Para invitar o pedir: ven.": "“Vienes” describes. To invite or ask: ven.",
+  "Negativo de hacer: de «hago» → no hagas.": "Negative of hacer: from “hago” → no hagas.",
+  "En negativo, el pronombre va antes del verbo.": "In the negative, the pronoun goes before the verb."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "que",
+   "en": "that, who, which"
+  },
+  {
+   "es": "quien",
+   "en": "who"
+  },
+  {
+   "es": "el antecedente",
+   "en": "antecedent"
+  },
+  {
+   "es": "identificar",
+   "en": "to identify"
+  },
+  {
+   "es": "seleccionar",
+   "en": "to select"
+  },
+  {
+   "es": "añadir",
+   "en": "to add"
+  },
+  {
+   "es": "el dato",
+   "en": "piece of information"
+  },
+  {
+   "es": "la coma",
+   "en": "comma"
+  },
+  {
+   "es": "el paréntesis",
+   "en": "bracket"
+  },
+  {
+   "es": "la persona",
+   "en": "person"
+  },
+  {
+   "es": "la cosa",
+   "en": "thing"
+  },
+  {
+   "es": "el lugar",
+   "en": "place"
+  },
+  {
+   "es": "la sala",
+   "en": "room"
+  },
+  {
+   "es": "la cámara",
+   "en": "camera"
+  },
+  {
+   "es": "la estación",
+   "en": "station"
+  },
+  {
+   "es": "la pregunta indirecta",
+   "en": "indirect question"
+  },
+  {
+   "es": "el hermano",
+   "en": "brother"
+  },
+  {
+   "es": "la recepción",
+   "en": "reception"
+  }
+ ],
+ "en": {
+  "Que y quien": "Que and quien",
+  "Identificar a la persona, la cosa o el lugar que buscas y añadir información sobre alguien ya identificado.": "Identifying the person, thing or place you’re looking for and adding information about someone already identified.",
+  "«Que» une a una persona (el **antecedente**) con un dato que la **identifica**: entre varias personas posibles, selecciona a una. No lleva comas.": "“Que” links a person (the **antecedent**) with a detail that **identifies** them: among several possible people, it selects one. It takes no commas.",
+  "Sin el dato, la frase queda incompleta: «Necesito hablar con la persona…» ¿cuál?": "Without the detail, the sentence is incomplete: “Necesito hablar con la persona…” which one?",
+  "Aquí no va «quien»": "“Quien” doesn’t go here",
+  "COSA / LUGAR + QUE": "THING / PLACE + QUE",
+  "«Que» también identifica **cosas y lugares**. El antecedente tiene que aparecer: si no, el oyente no sabe de qué hablas. A veces el antecedente hace la acción (la sala **tiene**); otras veces la recibe (la sala que **vimos**).": "“Que” also identifies **things and places**. The antecedent has to appear: otherwise the listener doesn’t know what you’re talking about. Sometimes the antecedent does the action (la sala **tiene**); other times it receives it (la sala que **vimos**).",
+  "No repitas la cosa": "Don’t repeat the thing",
+  "Cuando la persona **ya está identificada** (por su nombre, por ejemplo), el dato no selecciona: solo **añade información**. Va entre **comas**, como un paréntesis. Aquí puedes usar **quien** o **que**; «quien» suena algo más formal.": "When the person **is already identified** (by their name, for example), the detail doesn’t select: it only **adds information**. It goes between **commas**, like a bracket. Here you can use **quien** or **que**; “quien” sounds a bit more formal.",
+  "Si quitas lo que va entre comas, la frase sigue clara: «Marta conoce bien a los grupos».": "If you remove what is between commas, the sentence is still clear: “Marta conoce bien a los grupos”.",
+  "Quien y quién": "Quien and quién",
+  "«Quien» nunca se refiere a cosas ni a lugares.": "“Quien” never refers to things or places.",
+  "Tengo varios hermanos: hablo del que vive en Lima.": "I have several brothers: I’m talking about the one who lives in Lima.",
+  "Tengo un solo hermano; el dato de Lima es información extra.": "I have only one brother; the detail about Lima is extra information.",
+  "Centro cultural, recepción": "Cultural centre, reception",
+  "Tres claves": "Three keys",
+  "El dato identifica a una persona entre varias: «que».": "The detail identifies one person among several: “que”.",
+  "«Quien» solo se refiere a personas.": "“Quien” only refers to people.",
+  "Falta el antecedente: ¿qué está junto a la estación?": "The antecedent is missing: what is next to the station?",
+  "Con «quien» sin preposición, el dato va entre comas.": "With “quien” without a preposition, the detail goes between commas.",
+  "«Que» ya representa la cámara: no repitas «la».": "“Que” already stands for the camera: don’t repeat “la”.",
+  "Es una pregunta indirecta: «quién», con tilde.": "It’s an indirect question: “quién”, with an accent."
+ }
+}

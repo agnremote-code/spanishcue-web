@@ -140,17 +140,11 @@ export const lesson: LiveLesson = {
               { es: '¿Qué [[harías|orange]] con un mes libre?', en: 'What would you do with a month off?' },
             ],
             note: '«Si pudiera» y «si tuviera» son formas del subjuntivo que vas a estudiar más adelante. Hoy úsalas como fórmula fija: la consecuencia va en **condicional**.' },
+          { kind: 'tip', icon: '🧭', title: 'Busca las pistas', text: '**¿Podrías…? / Me gustaría / Yo que tú** → cortesía y consejo. **Dijo que / Prometió que / Pensaba que** → futuro desde el pasado. **Si pudiera / Con más… / En otra vida** → imaginar.', en: 'Look for the clues: “Could you…? / I’d like / If I were you” → politeness and advice. “Said that / promised that / thought that” → future seen from the past. “If I could / With more… / In another life” → imagining.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Si pudiera elegir, ___ cerca del mar.', options: ['viviría', 'viviré', 'viva'], answer: 0, why: 'Una consecuencia imaginada: condicional.', en: 'If I could choose, I ___ (live) near the sea.' },
             { prompt: '«Con más dinero, compraría una casa.» ¿Tiene más dinero?', options: ['No, es una situación imaginada.', 'Sí, y va a comprar la casa.'], answer: 0, why: 'El condicional presenta una consecuencia que depende de una condición que no es real ahora.', en: '“Con más dinero, compraría una casa.” Does the person have more money?' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/standing.webp', coach: 'Misma forma, tres intenciones.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase con condicional y responde', steps: [
-            { q: '¿Le pides algo a alguien o le das un consejo?', yes: 'Es una **petición o un consejo**: «¿[[Podrías|blue]] ayudarme?» · «[[Deberías|blue]] descansar».', no: 'next' },
-            { q: '¿Cuentas lo que alguien dijo o pensaba en el pasado sobre algo posterior?', yes: 'Es el **futuro desde el pasado**: «Dijo que [[llegaría|teal]] tarde».', no: 'Es una **consecuencia imaginada**: «Con más tiempo, [[viajaría|orange]]».' },
-          ] },
-          { kind: 'tip', icon: '🧭', title: 'Busca las pistas', text: '**¿Podrías…? / Me gustaría / Yo que tú** → cortesía y consejo. **Dijo que / Prometió que / Pensaba que** → futuro desde el pasado. **Si pudiera / Con más… / En otra vida** → imaginar.', en: 'Look for the clues: “Could you…? / I’d like / If I were you” → politeness and advice. “Said that / promised that / thought that” → future seen from the past. “If I could / With more… / In another life” → imagining.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección y dice qué uso del condicional es.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

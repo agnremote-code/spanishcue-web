@@ -118,11 +118,6 @@ export const lesson: LiveLesson = {
               { es: '[[¡Qué vista tan bonita!|blue]] = [[¡Qué vista más bonita!|blue]]', en: 'What a beautiful view!' },
               { es: '[[¡Qué rico está el café!|blue]]', en: 'This coffee is so good!' },
             ] },
-          { kind: 'decide', title: '¿Qué estructura necesitas? · Which structure do you need?', steps: [
-            { q: '¿Comparas dos cosas? (la torre y la iglesia)', yes: 'Usa el **comparativo**: «La torre es más alta que la iglesia».', no: 'next' },
-            { q: '¿Dices que algo es el número uno de un grupo? (de la ciudad, del barrio)', yes: 'Usa el **superlativo relativo**: «Es el edificio más alto de la ciudad», «el mejor café del barrio».', no: 'next' },
-            { q: '¿Solo dices que algo es muy, muy…, sin grupo?', yes: 'Usa **-ísimo**: «Es altísima». Si es una reacción espontánea: «¡Qué alta!».', no: 'Lee la frase otra vez: ¿hay dos cosas, un grupo o ninguna comparación?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Irene ve la playa desde la torre. Dice: «___»', options: ['¡Qué playa tan bonito!', '¡Qué playa tan bonita!', '¡Que playa tan bonita!'], answer: 1, why: 'Qué con tilde, y bonita concuerda con «playa».', en: 'Irene sees the beach from the tower. She says: “What a beautiful beach!”' },
             { prompt: 'Sofía compara dos cafés: «El café de la plaza es ___ el café del puerto».', options: ['el más barato de', 'baratísimo que', 'más barato que'], answer: 2, why: 'Dos cosas: comparativo, más barato que. El superlativo es para un grupo.', en: 'Sofía compares two cafés: “The café on the square is cheaper than the one at the port”.' },
@@ -210,7 +205,6 @@ export const lesson: LiveLesson = {
         { title: 'La web de Sofía · Sofía’s website', blocks: [
           { kind: 'choice', items: [
             { context: 'Sofía escribe la página de sus paseos. (Sofía writes her tours page.)', prompt: 'La calle del Agua es ___ calle más estrecha de Puerto Alba.', options: ['una', 'el', 'la'], answer: 2, why: 'El superlativo relativo necesita el artículo definido, y concuerda con «calle»: la.', en: 'Calle del Agua is the narrowest street in Puerto Alba.' },
-            { context: 'Sofía escribe la página de sus paseos. (Sofía writes her tours page.)', prompt: 'El mercado de San Juan es el más antiguo ___ la ciudad.', options: ['como', 'de', 'que'], answer: 1, why: 'El grupo va con de: de la ciudad. Que y como son para comparar dos cosas.', en: 'The San Juan market is the oldest in the city.' },
             { context: 'Sobre la comida del barrio. (About the food in the area.)', prompt: 'Las empanadas de la plaza son ___ de la ciudad.', options: ['las mejores', 'las más mejores', 'los mejores'], answer: 0, why: 'Las empanadas: artículo femenino plural. Mejores, sin «más».', en: 'The empanadas on the square are the best in the city.' },
             { context: 'Marcos tiene 62 años; Irene, 25; Sofía, 34. (Ages in the group.)', prompt: 'Marcos es ___ del grupo.', options: ['el mayor', 'el menor', 'mayor que'], answer: 0, why: 'Tiene más años que todos: el mayor. «Mayor que» compara solo dos personas.', en: 'Marcos is the oldest in the group.' },
             { context: 'Irene prueba el flan del café. (Irene tries the café’s flan.)', prompt: '¡Prueba el flan! Está ___.', options: ['buenísimo', 'el más bueno', 'muy buenísimo'], answer: 0, why: 'No hay grupo: solo «muy, muy bueno». -ísimo, sin «muy».', en: 'Try the flan! It is really, really good.' },
@@ -256,8 +250,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['el', 'edificio', 'Es', 'más', 'alto', 'de', 'la', 'ciudad'], accept: ['Es el edificio más alto de la ciudad'], en: 'It is the tallest building in the city.' },
             { tiles: ['aquí', 'Las', 'empanadas', 'están', 'buenísimas'], accept: ['Las empanadas están buenísimas aquí', 'Aquí las empanadas están buenísimas', 'Las empanadas aquí están buenísimas'], en: 'The empanadas here are really good.' },
-            { tiles: ['tan', '¡Qué', 'bonita!', 'vista'], accept: ['¡Qué vista tan bonita!'], en: 'What a beautiful view!' },
-            { tiles: ['menor', 'Irene', 'es', 'la', 'de', 'tres', 'hermanas'], accept: ['Irene es la menor de tres hermanas'], en: 'Irene is the youngest of three sisters.' },
           ] },
         ] },
         { title: 'Transforma · Transform', blocks: [

@@ -117,11 +117,6 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: '¿CUÁNTO TIEMPO?', sentence: '[[Estuve|orange]] en Medellín [[tres días|orange]].', idea: 'La visita duró tres días.', en: 'I was in Medellín for three days. (how long it lasted)' },
             { tone: 'teal', label: '¿CUÁNDO?', sentence: '[[Estuve|orange]] en Medellín [[hace tres días|teal]].', idea: 'La visita fue tres días antes de hoy.', en: 'I was in Medellín three days ago. (when it was)' },
           ] },
-          { kind: 'decide', title: '¿Qué forma necesitas? · Which form do you need?', steps: [
-            { q: '¿Dices cuándo pasó algo, contando hacia atrás desde hoy? (When? — ago)', yes: 'Usa **hace + tiempo**: «Volví [[hace dos meses|teal]]».', no: 'next' },
-            { q: '¿Dices cuánto duró algo que ya terminó, o cuántas veces pasó en total?', yes: 'Usa el **indefinido**: «[[Trabajé|orange]] allí [[cinco años|orange]]», «[[Fui|violet]] [[tres veces|violet]]».', no: 'next' },
-            { q: '¿Describes una costumbre de una época? (siempre, a menudo, cada…, todos los…, dos veces por semana)', yes: 'Usa el **imperfecto**: «[[Cada sábado|blue]] [[organizaba|blue]] un paseo».', no: '¿La situación sigue hoy? Entonces usa presente + **desde hace** (clase 230): «Vivo aquí desde hace dos meses».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Conocí a Marta ___.', options: ['dos años hace', 'hace dos años', 'desde hace dos años'], answer: 1, why: 'Conocer a alguien es un hecho terminado: verbo en pasado + hace dos años. «Hace» va delante.', en: 'I met Marta two years ago.' },
             { prompt: '«Estuve en Bogotá hace una semana» significa…', options: ['La visita duró una semana.', 'Estoy en Bogotá desde hace una semana.', 'La visita fue una semana antes de hoy.'], answer: 2, why: '«Hace una semana» dice cuándo, no cuánto duró.', en: '“Estuve en Bogotá hace una semana” means…' },
@@ -263,7 +258,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['vivió', 'Julián', 'un', 'año', 'y', 'medio', 'en', 'Toronto'], accept: ['Julián vivió un año y medio en Toronto', 'Julián vivió en Toronto un año y medio'], en: 'Julián lived in Toronto for a year and a half.' },
-            { tiles: ['organizaba', 'Cada', 'sábado', 'un', 'paseo'], accept: ['Cada sábado organizaba un paseo', 'Organizaba un paseo cada sábado'], en: 'Every Saturday he organised a walk.' },
             { tiles: ['hace', 'Volví', 'a', 'Cartagena', 'dos', 'meses'], accept: ['Volví a Cartagena hace dos meses', 'Hace dos meses volví a Cartagena'], en: 'I came back to Cartagena two months ago.' },
             { tiles: ['fue', 'Marta', 'a', 'Lisboa', 'dos', 'veces'], accept: ['Marta fue a Lisboa dos veces', 'Marta fue dos veces a Lisboa'], en: 'Marta went to Lisbon twice.' },
           ] },

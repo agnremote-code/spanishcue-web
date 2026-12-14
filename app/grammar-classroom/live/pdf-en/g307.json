@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "el apartamento",
+   "en": "flat, apartment"
+  },
+  {
+   "es": "la cocina",
+   "en": "kitchen"
+  },
+  {
+   "es": "el salón",
+   "en": "living room"
+  },
+  {
+   "es": "el dormitorio",
+   "en": "bedroom"
+  },
+  {
+   "es": "el baño",
+   "en": "bathroom"
+  },
+  {
+   "es": "la terraza",
+   "en": "terrace"
+  },
+  {
+   "es": "luminoso / luminosa",
+   "en": "bright, full of light"
+  },
+  {
+   "es": "moderno / moderna",
+   "en": "modern"
+  },
+  {
+   "es": "gran",
+   "en": "great, big (before a noun)"
+  },
+  {
+   "es": "grande",
+   "en": "big"
+  },
+  {
+   "es": "viejo / vieja",
+   "en": "old"
+  },
+  {
+   "es": "único / única",
+   "en": "only, unique"
+  },
+  {
+   "es": "buen / bueno",
+   "en": "good"
+  },
+  {
+   "es": "la agencia",
+   "en": "agency"
+  }
+ ],
+ "en": {}
+}

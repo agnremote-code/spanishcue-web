@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "cuando",
+   "en": "when"
+  },
+  {
+   "es": "en cuanto",
+   "en": "as soon as"
+  },
+  {
+   "es": "hasta que",
+   "en": "until"
+  },
+  {
+   "es": "mientras",
+   "en": "while, as long as"
+  },
+  {
+   "es": "antes de que",
+   "en": "before"
+  },
+  {
+   "es": "después de que",
+   "en": "after"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "el plan",
+   "en": "plan"
+  },
+  {
+   "es": "el momento futuro",
+   "en": "future moment"
+  },
+  {
+   "es": "la costumbre",
+   "en": "habit"
+  },
+  {
+   "es": "las llaves",
+   "en": "keys"
+  },
+  {
+   "es": "la ventana",
+   "en": "window"
+  },
+  {
+   "es": "cerrar",
+   "en": "to close"
+  },
+  {
+   "es": "regar",
+   "en": "to water"
+  },
+  {
+   "es": "la planta",
+   "en": "plant"
+  },
+  {
+   "es": "el gato",
+   "en": "cat"
+  },
+  {
+   "es": "irse",
+   "en": "to leave"
+  },
+  {
+   "es": "volver",
+   "en": "to come back"
+  }
+ ],
+ "en": {
+  "Temporales futuras: cuando, en cuanto, hasta que": "Future time clauses: cuando, en cuanto, hasta que",
+  "Dar instrucciones y hacer planes para un momento futuro: «cuando llegues», «en cuanto sepa», «hasta que vuelvas», «antes de que llueva».": "Giving instructions and making plans for a future moment: “cuando llegues”, “en cuanto sepa”, “hasta que vuelvas”, “antes de que llueva”.",
+  "Pasa siempre: presente de indicativo.": "It always happens: present indicative.",
+  "Ya pasó: pasado de indicativo.": "It already happened: past indicative.",
+  "Todavía no es real: presente de subjuntivo.": "It isn’t real yet: present subjunctive.",
+  "Si «cuando» señala un momento **futuro**, que todavía no es real, su verbo va en **presente de subjuntivo**, nunca en futuro. El otro verbo de la frase sí habla del futuro con normalidad: presente, futuro, «ir a» o una orden (imperativo).": "If “cuando” points to a **future** moment that isn’t real yet, its verb goes in the **present subjunctive**, never in the future. The other verb in the sentence talks about the future normally: present, future, “ir a” or an order (imperative).",
+  "Las formas son las de la clase 088: llegar → llegue, volver → vuelva, tener → tenga, saber → sepa, ir → vaya, estar → esté.": "The forms are those of class 088: llegar → llegue, volver → vuelva, tener → tenga, saber → sepa, ir → vaya, estar → esté.",
+  "EN CUANTO · HASTA QUE · MIENTRAS": "EN CUANTO · HASTA QUE · MIENTRAS",
+  "Sí: con un momento **futuro** van con **subjuntivo**; con costumbres o con el pasado, con **indicativo**. **En cuanto** = inmediatamente después. **Hasta que** marca el final: «No te vayas hasta que…». **Mientras** = durante el mismo tiempo.": "Yes: with a **future** moment they take the **subjunctive**; with habits or with the past, the **indicative**. **En cuanto** = immediately after. **Hasta que** marks the end: “No te vayas hasta que…”. **Mientras** = during the same time.",
+  "«Mientras» + subjuntivo también puede significar una condición: «Mientras tenga agua, Tula está bien» (as long as). Lo ves con más detalle en B2.": "“Mientras” + subjunctive can also express a condition: “Mientras tenga agua, Tula está bien” (as long as). You’ll see it in more detail at B2.",
+  "ANTES DE QUE · DESPUÉS DE QUE": "ANTES DE QUE · DESPUÉS DE QUE",
+  "**Antes de que** va **siempre** con subjuntivo, también en las costumbres: lo que pasa después todavía no es real. **Después de que** con un momento futuro también lleva subjuntivo. Pero si el sujeto es **el mismo**, usas el **infinitivo**, como en la clase 213: «Antes de salir, cierro la ventana».": "**Antes de que** **always** takes the subjunctive, also with habits: what happens afterwards isn’t real yet. **Después de que** with a future moment also takes the subjunctive. But if the subject is **the same**, you use the **infinitive**, as in class 213: “Antes de salir, cierro la ventana”.",
+  "Yo me voy y yo te dejo las llaves.": "I leave and I leave you the keys.",
+  "OTRO SUJETO · QUE + SUBJUNTIVO": "DIFFERENT SUBJECT · QUE + SUBJUNCTIVE",
+  "Tú te vas; yo te doy el café.": "You leave; I give you the coffee.",
+  "Las instrucciones de Gabriel": "Gabriel’s instructions",
+  "Es un momento futuro: en cuanto + subjuntivo. Saber → sepa. (Future moment: subjunctive.)": "It’s a future moment: en cuanto + subjunctive. Saber → sepa.",
+  "Es pasado: «cuando» + indefinido. El subjuntivo es solo para el futuro. (Past: indicative.)": "It’s past: “cuando” + preterite. The subjunctive is only for the future."
+ }
+}

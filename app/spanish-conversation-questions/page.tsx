@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import InlineProOffer from "../marketing/InlineProOffer";
 import Link from "next/link";
 import { Breadcrumbs, CtaBand, GrowthFooter, GrowthTopbar, JsonLd, Section } from "../growth/components";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels } from "../growth/conversation-levels";
-import { conversationQuestions, questionCountByLevel, questionTopics } from "../growth/conversation-questions";
+import { conversationQuestions, questionCountByLevel, questionTopics, questionsForLevel } from "../growth/conversation-questions";
 import { webPageSchema } from "../growth/schema";
 import { canonicalUrl } from "../seo";
 import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
@@ -12,9 +13,9 @@ import { conversationQuestionsExtra } from "../growth/conversation-page-extras";
 import styles from "../growth/growth.module.css";
 
 const total = conversationQuestions.length;
-const title = `${total} Spanish Conversation Questions by Level (A1–C2)`;
+const title = `${total} Spanish Conversation Questions With Answers (A1–C2)`;
 const description =
-  `${total} Spanish conversation questions graded from A1 to C2, in the tú form with an English gloss, plus a model answer and a follow-up for each level.`;
+  `Practice with ${total} Spanish conversation questions from A1 to C2. Each has an English translation and a sample answer in Spanish. Filter by level or topic.`;
 
 export const metadata: Metadata = {
   title,
@@ -48,16 +49,44 @@ export default function ConversationQuestionsPage() {
           />
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Question bank · A1–C2</p>
-            <h1 className={styles.title}>{total} Spanish Conversation Questions by Level, From A1 to C2</h1>
+            <h1 className={styles.title}>{total} Spanish Conversation Questions With Sample Answers, A1 to C2</h1>
             <p className={styles.lead}>
-              Graded questions in the tú form, each with an English gloss for teachers. Beginners get concrete questions about routines and preferences;
-              advanced learners get hypotheses, nuance and language itself. Filter by level and topic, then copy the question into your lesson.
+              Pick a level or topic, ask the question in Spanish, then open a sample answer for comparison.
+              Each prompt includes an English translation. For a longer exchange, try the{" "}
+              <a className={styles.textLink} href="#model-answers">follow-up questions for each level</a>.
             </p>
             <ul className={styles.levelStrip} aria-label="Jump to a level">
               {conversationLevels.map((level) => (
                 <li key={level.slug}><a href={`#${level.slug}`}>{level.code} <small>{questionCountByLevel[level.code]}</small></a></li>
               ))}
             </ul>
+          </section>
+          <InlineProOffer locale="en" />
+
+          <section className={styles.panel} id="short-answer" aria-labelledby="short-answer-title">
+            <h2 id="short-answer-title">Short answer: three questions per level to start</h2>
+            <p>
+              This page has {total} Spanish conversation questions sorted by CEFR level and topic, each with an English gloss and a sample
+              answer. If you need one right now, start with these and ask «¿Por qué?» after every answer:
+            </p>
+            <ul>
+              {conversationLevels.map((level) => (
+                <li key={level.slug}><b>{level.code}:</b> {questionsForLevel(level.code).slice(0, 3).map((q) => `«${q.es}»`).join(" · ")}</li>
+              ))}
+            </ul>
+            <nav aria-label="On this page">
+              <p><b>On this page:</b>{" "}
+                <a className={styles.textLink} href="#question-topic">question bank and filters</a> ·{" "}
+                <a className={styles.textLink} href="#model-answers">follow-up questions</a> ·{" "}
+                <a className={styles.textLink} href="#how-to-use">how to use them in class</a> ·{" "}
+                <a className={styles.textLink} href="#by-level">full lessons by level</a>
+              </p>
+            </nav>
+            <p>
+              Teaching these questions to students? SpanishCue is a tool for teaching Spanish: ready-to-teach interactive lessons that turn one
+              question into a 45-minute class. <Link className={styles.textLink} href="/pricing#anual">See the yearly plan</Link> or{" "}
+              <Link className={styles.textLink} href="/mexico">open a free lesson</Link>.
+            </p>
           </section>
 
           <QuestionBank
@@ -91,7 +120,7 @@ export default function ConversationQuestionsPage() {
 
           <CtaBand
             title="Questions start the conversation. A visual world keeps it going."
-            copy="SpanishCue conversation lessons give learners scenarios, decisions and consequences to talk about, with authored versions for each level. Two of them are free."
+            copy="Give your learners a reason to keep talking. Open the free Mexico lesson and use the places on the map to ask where they would go and why."
             primary={{ href: "/mexico", label: "Open a free conversation lesson" }}
             secondary={{ href: CONVERSATION_HUB_PATH, label: "Browse activities by level" }}
           />

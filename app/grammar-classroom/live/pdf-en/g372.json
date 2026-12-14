@@ -1,0 +1,85 @@
+{
+ "vocab": [
+  {
+   "es": "nadie",
+   "en": "nobody"
+  },
+  {
+   "es": "nada",
+   "en": "nothing"
+  },
+  {
+   "es": "nunca",
+   "en": "never"
+  },
+  {
+   "es": "tampoco",
+   "en": "neither, not … either"
+  },
+  {
+   "es": "también",
+   "en": "too, also"
+  },
+  {
+   "es": "ni … ni",
+   "en": "neither … nor"
+  },
+  {
+   "es": "quejarse",
+   "en": "to complain"
+  },
+  {
+   "es": "funcionar",
+   "en": "to work (machines)"
+  },
+  {
+   "es": "fallar",
+   "en": "to fail, to go wrong"
+  },
+  {
+   "es": "el aire acondicionado",
+   "en": "air conditioning"
+  },
+  {
+   "es": "la toalla",
+   "en": "towel"
+  },
+  {
+   "es": "las sábanas",
+   "en": "sheets"
+  },
+  {
+   "es": "la habitación",
+   "en": "room"
+  },
+  {
+   "es": "la recepción",
+   "en": "reception"
+  },
+  {
+   "es": "cansado / cansada",
+   "en": "tired"
+  },
+  {
+   "es": "a mí tampoco",
+   "en": "me neither"
+  }
+ ],
+ "en": {
+  "Doble negación: nadie, nada, nunca": "Double negation: nadie, nada, nunca",
+  "Quejarte y contar qué falla con no… nadie, nada, nunca, ni… ni, y reaccionar con también o tampoco.": "Complaining and saying what’s wrong with no… nadie, nada, nunca, ni… ni, and reacting with también or tampoco.",
+  "Ya conoces casi todas estas palabras (clases 024, 025, 030, 070 y 071). Hoy ves cómo funcionan juntas en la frase.": "You already know almost all these words (classes 024, 025, 030, 070 and 071). Today you see how they work together in a sentence.",
+  "NO + VERBO + PALABRA NEGATIVA": "No + verb + negative word",
+  "Si la palabra negativa va **después** del verbo, necesitas **no** antes del verbo. En español, dos negaciones no se anulan: juntas hacen una frase negativa normal. En inglés dices «nobody came» o «I didn’t see anybody»; en español, «**no** vino **nadie**», «**no** vi **a nadie**».": "If the negative word goes after the verb, you need no before the verb. In Spanish two negatives don’t cancel each other out: together they make a normal negative sentence. In English you say “nobody came” or “I didn’t see anybody”; in Spanish, “no vino nadie”, “no vi a nadie”.",
+  "Con personas, **nadie** lleva **a** cuando es el objeto del verbo, como un nombre de persona: «Vi **a** Lorena» → «No vi **a nadie**», «No conozco **a nadie**».": "With people, nadie takes a when it is the object of the verb, like a person’s name: “Vi a Lorena” → “No vi a nadie”, “No conozco a nadie”.",
+  "Si la palabra negativa va **antes** del verbo, ella sola niega la frase: el **no** sobra. «**Nunca** voy allí» y «**No** voy **nunca** allí» dicen lo mismo. Con nunca, nadie y tampoco los dos órdenes son muy normales. Con **nada** es mucho más frecuente el orden con no: «No funciona nada».": "If the negative word goes before the verb, it makes the sentence negative on its own: no isn’t needed. “Nunca voy allí” and “No voy nunca allí” mean the same. With nunca, nadie and tampoco both orders are very normal. With nada the order with no is much more common: “No funciona nada”.",
+  "NO + VERBO + NUNCA": "No + verb + nunca",
+  "La frase empieza con no; nunca va al final o después del verbo.": "The sentence starts with no; nunca goes at the end or after the verb.",
+  "Nunca va primero y ya niega la frase: sin no.": "Nunca comes first and already makes the sentence negative: no no.",
+  "Para decir «yo, igual», mira la frase de la otra persona. Si es **positiva**, respondes **también**: «—Estoy cansada. —Yo **también**». Si es **negativa**, respondes **tampoco**: «—No estoy cansada. —Yo **tampoco**». Además, tampoco puede ir antes del verbo, como nunca, y entonces no lleva no: «El aire **tampoco** funciona».": "To say “me, the same”, look at the other person’s sentence. If it’s positive, answer también: “—Estoy cansada. —Yo también”. If it’s negative, answer tampoco: “—No estoy cansada. —Yo tampoco”. Tampoco can also go before the verb, like nunca, and then it has no no: “El aire tampoco funciona”.",
+  "Con gustar, encantar o interesar respondes con **a mí** (clase 032): «A mí tampoco», no «Yo tampoco».": "With gustar, encantar or interesar you answer with a mí (class 032): “A mí tampoco”, not “Yo tampoco”.",
+  "Ya conoces **ni** (clase 025): «No bebo café ni té». Con **ni… ni** niegas dos cosas con más fuerza. Después del verbo, el verbo lleva **no**: «No hay ni toallas ni sábanas». Antes del verbo, sin no: «Ni Marina ni Lorena durmieron». Con dos personas, el verbo va normalmente en plural.": "You already know ni (class 025): “No bebo café ni té”. With ni… ni you deny two things more strongly. After the verb, the verb takes no: “No hay ni toallas ni sábanas”. Before the verb, no no: “Ni Marina ni Lorena durmieron”. With two people, the verb is normally plural.",
+  "Nada funciona": "Nothing works",
+  "«No… nada» = not at all": "“No… nada” = not at all"
+ }
+}

@@ -108,11 +108,6 @@ export const lesson: LiveLesson = {
               { es: '[[Usted me ha engañado|violet]], señor Ortiz.', en: 'You have deceived me, Mr Ortiz: back to usted and the surname after weeks of tú, so it sounds cold and hurt.' },
               { es: 'Si no le importa, [[prefiero que sigamos de usted|violet]].', en: 'If you don’t mind, I’d rather we kept to usted (a polite refusal).' },
             ] },
-          { kind: 'decide', title: '¿Cómo interpreto el cambio? · How do I read a switch?', steps: [
-            { q: '¿El hablante usa usted también con su familia y sus amigos?', yes: 'Probablemente es **ustedeo de confianza**: no hay distancia. Mira el tono antes de interpretar nada.', no: 'next' },
-            { q: '¿Alguien propone dejar el usted y el otro acepta?', yes: '**Acercamiento pactado**: «[[¿Nos tuteamos?|violet]]» · «Claro, tutéame».', no: 'next' },
-            { q: '¿Vuelve al usted alguien que ya tuteaba o voseaba?', yes: '**Distancia buscada**: enfado, reproche, ironía o formalidad delante de otros. Fíjate en el tono y en si añade el apellido.', no: 'El trato no cambia: no hay mensaje extra.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía y su hijo se tutean siempre. Un día ella le dice: «Usted se va a su cuarto ahora mismo». ¿Qué comunica?', options: ['Enfado y autoridad: el usted rompe el trato habitual.', 'Más cariño del habitual.', 'Respeto porque el hijo ha crecido.'], answer: 0, why: 'Volver al usted dentro de una relación de tú marca distancia: aquí, enfado.', en: 'A mother who always uses tú suddenly says usted. What does it convey?' },
             { prompt: 'Una cliente nueva le dice a Elena: «¿Le importa si nos tuteamos?». Elena prefiere mantener el usted. ¿Qué respuesta es cortés?', options: ['«No, gracias.»', '«Tú no me tutees.»', '«Si no le importa, prefiero que sigamos de usted.»'], answer: 2, why: 'Rechaza con suavidad y mantiene el usted en la propia respuesta.', en: 'Which reply politely declines the switch to tú?' },
@@ -268,7 +263,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Un audio desde Rosario · An audio note from Rosario', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno anota cada forma de vos que oye y cada cambio de trato que Valeria comenta. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra para los detalles. Anota las formas de vos y los cambios de trato de la serie. (Note the vos forms and the switches she talks about.)' } },
-          { kind: 'listen', title: 'Audio de Valeria', channel: 'MENSAJE DE AUDIO · VALERIA SOSA', src: '/audio/grammar-free/515.mp3',
+          { kind: 'listen', title: 'Audio de Valeria', channel: 'MENSAJE DE AUDIO · VALERIA SOSA', src: '/audio/grammar-live/515.mp3',
             before: 'Valeria le manda a Marta un audio sobre su versión de la escena doce. Es argentina y habla con voseo. ¿Qué crees que va a comentar del trato entre Elena y Ramón? (What do you think she will say about how the characters address each other?)',
             gist: { prompt: '¿De qué trata el audio? · What is the audio note about?', options: ['De las vacaciones que va a tomar.', 'De cómo adaptó los cambios de trato de la serie en la versión rioplatense.', 'De un problema técnico con el sonido del doblaje.'], answer: 1, why: 'Explica qué trato usa en cada capítulo y por qué.', en: 'She explains which form of address she used in each episode and why.' },
             details: [

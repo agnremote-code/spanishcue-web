@@ -1,0 +1,65 @@
+{
+ "vocab": [
+  {
+   "es": "hacer",
+   "en": "to do, to make"
+  },
+  {
+   "es": "poner",
+   "en": "to put, to set (the table)"
+  },
+  {
+   "es": "salir",
+   "en": "to go out, to leave"
+  },
+  {
+   "es": "venir",
+   "en": "to come"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "la cena",
+   "en": "dinner"
+  },
+  {
+   "es": "la tarea",
+   "en": "task"
+  },
+  {
+   "es": "poner la mesa",
+   "en": "to set the table"
+  },
+  {
+   "es": "el postre",
+   "en": "dessert"
+  },
+  {
+   "es": "la bebida",
+   "en": "drink"
+  },
+  {
+   "es": "el grupo de chat",
+   "en": "group chat"
+  },
+  {
+   "es": "el sábado",
+   "en": "on Saturday"
+  },
+  {
+   "es": "de dónde",
+   "en": "where from"
+  },
+  {
+   "es": "a qué hora",
+   "en": "at what time"
+  }
+ ],
+ "en": {
+  "CUATRO VERBOS · FOUR VERBS": "Four verbs",
+  "«I’m coming!»": "“I’m coming!” = ¡Ya voy!",
+  "Salir con yo: salgo. (Salir → salgo.)": "Salir with yo: salgo."
+ }
+}

@@ -62,3 +62,15 @@ test('each category offers only its own levels, including multi-level lessons',(
   assert.equal(levelForCategory(all,'B2','Todas'),'B2');
   assert.deepEqual(availableLevels([], 'Conversación'),[]);
 });
+
+test('library sort: Gramática defaults to level, conversation to newest; recent/oldest follow publication id', async () => {
+  const { sortLessons, defaultLibrarySort } = await import('../app/library-filters.mjs');
+  assert.equal(defaultLibrarySort('Gramática'), 'level');
+  assert.equal(defaultLibrarySort('Todas'), 'level');
+  assert.equal(defaultLibrarySort('Conversación'), 'recent');
+  const items = [{ id: 10, level: 'B1' }, { id: 289, level: 'A0–C2' }, { id: 40, level: 'A1' }, { id: 5, level: 'A1' }];
+  assert.deepEqual(sortLessons(items, 'recent').map(l => l.id), [289, 40, 10, 5]);
+  assert.deepEqual(sortLessons(items, 'oldest').map(l => l.id), [5, 10, 40, 289]);
+  assert.deepEqual(sortLessons(items, 'level').map(l => l.id), [289, 40, 5, 10]);
+  assert.deepEqual(items.map(l => l.id), [10, 289, 40, 5], 'sorting must not mutate the catalog');
+});

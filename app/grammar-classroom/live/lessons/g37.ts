@@ -89,17 +89,11 @@ export const lesson: LiveLesson = {
             ] },
           { kind: 'tip', icon: '⚖', title: 'Cuándo cambia el tiempo · When the tense changes', text: 'El tiempo del subjuntivo solo cambia cuando cambia el **marco** o la **relación** que quieres expresar. No lo cambies para «sonar más formal» ni para mostrar duda: la duda se expresa con el verbo principal (dudo, no creo).', en: 'The subjunctive tense only changes when the frame or the relation you want to express changes. Don’t change it to sound more formal or to show doubt: doubt is expressed by the main verb (dudo, no creo).' },
           { kind: 'tip', icon: '🌎', title: 'Un matiz frecuente · A common nuance', text: 'Si lo pedido en el pasado **todavía está pendiente hoy**, muchos hablantes usan el presente de subjuntivo: «Ayer me pidió que lo **llame** mañana». «Que lo **llamara**» también es correcto. Con acciones ya cerradas, el marco pasado pide imperfecto. Y al revés: con un marco presente y un hecho fechado en el pasado, también se oye el imperfecto: «Me alegra que **vinieras** ayer». En esta clase practicamos «haya + participio», que es la opción más clara para la anterioridad desde hoy.', en: 'If something requested in the past is still pending today, many speakers use the present subjunctive; the imperfect is also correct. With actions already closed, a past frame requires the imperfect. Conversely, with a present frame and a dated past event, you also hear the imperfect. In this class we practise haya + participle, the clearest option for anteriority seen from today.' },
+          { kind: 'tip', icon: '📌', title: 'Como referencia · For reference', text: 'En las condiciones irreales y en textos históricos aparecen otras combinaciones («Si **hubiera** sabido…», «Quien **tuviere** dudas…»). Hoy no las trabajamos: el objetivo es reportar perspectivas con los cuatro tiempos actuales.', en: 'Unreal conditions and historical texts show other combinations. We are not working on them today: the goal is to report points of view with the four modern tenses.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Me alegraba que hubieran enviado sus preguntas.» ¿Las enviaron?', options: ['Sí: la reacción se apoya en un hecho conocido.', 'No: el subjuntivo lo niega.', 'No se puede saber nunca.'], answer: 0, why: 'El subjuntivo presenta el hecho a través de una valoración, sin negarlo.', en: 'Did they send the questions?' },
             { prompt: '¿Qué frase expresa duda sobre el hecho?', options: ['No creo que hayan enviado las preguntas.', 'Me alegra que hayan enviado las preguntas.'], answer: 0, why: 'La duda está en «no creo», no en el subjuntivo.', en: 'Which sentence expresses doubt about the fact?' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Marco primero, relación después.', blocks: [
-          { kind: 'decide', title: 'Antes de escribir el verbo después de «que» · Before writing the verb after «que»', steps: [
-            { q: '¿El verbo principal está en presente, futuro o imperativo (espero, quiero, me alegra, dile)?', yes: 'next', no: 'Marco pasado. ¿La acción es anterior a ese momento? Sí: [[hubiera + participio|violet]]. No: [[imperfecto de subjuntivo|orange]].' },
-            { q: '¿La acción ya estaba completada antes de ahora?', yes: 'Usa [[haya + participio|teal]]: «Me alegra que hayan llegado».', no: 'Usa el [[presente de subjuntivo|blue]]: «Espero que lleguen pronto».' },
-          ] },
-          { kind: 'tip', icon: '📌', title: 'Como referencia · For reference', text: 'En las condiciones irreales y en textos históricos aparecen otras combinaciones («Si **hubiera** sabido…», «Quien **tuviere** dudas…»). Hoy no las trabajamos: el objetivo es reportar perspectivas con los cuatro tiempos actuales.', en: 'Unreal conditions and historical texts show other combinations. We are not working on them today: the goal is to report points of view with the four modern tenses.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Errores típicos incluso en C1.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno identifica marco y relación en cada frase antes de corregirla.', self: 'Para cada frase, di cuál es el marco y la relación. Después busca el error y toca para comprobar.' } },
@@ -232,8 +226,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye y transforma · Build and transform', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['Esperaba', 'que', 'todos', 'pudieran', 'participar'], accept: ['Esperaba que todos pudieran participar'], en: 'I was hoping everyone would be able to take part.' },
-            { tiles: ['Me', 'alegra', 'que', 'hayamos', 'encontrado', 'una', 'solución'], accept: ['Me alegra que hayamos encontrado una solución'], en: 'I’m glad we’ve found a solution.' },
             { tiles: ['Me', 'molestó', 'que', 'no', 'me', 'hubieran', 'avisado'], accept: ['Me molestó que no me hubieran avisado'], en: 'It annoyed me that they hadn’t told me.' },
             { tiles: ['Quiero', 'que', 'el', 'equipo', 'pruebe', 'la', 'solución'], accept: ['Quiero que el equipo pruebe la solución'], en: 'I want the team to try out the solution.' },
           ] },

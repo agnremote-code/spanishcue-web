@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "al (a + el)",
+   "en": "to the"
+  },
+  {
+   "es": "del (de + el)",
+   "en": "of the, from the"
+  },
+  {
+   "es": "la recepción",
+   "en": "reception"
+  },
+  {
+   "es": "el hotel",
+   "en": "hotel"
+  },
+  {
+   "es": "el puerto",
+   "en": "port"
+  },
+  {
+   "es": "el museo",
+   "en": "museum"
+  },
+  {
+   "es": "el mirador",
+   "en": "viewpoint"
+  },
+  {
+   "es": "el trayecto",
+   "en": "route, journey"
+  },
+  {
+   "es": "el autobús",
+   "en": "bus"
+  },
+  {
+   "es": "caminar",
+   "en": "to walk"
+  },
+  {
+   "es": "cerca de",
+   "en": "near"
+  },
+  {
+   "es": "lejos de",
+   "en": "far from"
+  },
+  {
+   "es": "a la derecha",
+   "en": "on the right"
+  },
+  {
+   "es": "a la izquierda",
+   "en": "on the left"
+  }
+ ],
+ "en": {}
+}

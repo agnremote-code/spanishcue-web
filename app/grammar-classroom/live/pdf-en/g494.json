@@ -1,0 +1,104 @@
+{
+ "vocab": [
+  {
+   "es": "la cita directa",
+   "en": "direct quotation"
+  },
+  {
+   "es": "la cita indirecta",
+   "en": "indirect quotation"
+  },
+  {
+   "es": "el estilo indirecto",
+   "en": "reported speech"
+  },
+  {
+   "es": "las comillas",
+   "en": "quotation marks"
+  },
+  {
+   "es": "el fragmento integrado",
+   "en": "embedded fragment"
+  },
+  {
+   "es": "los dos puntos",
+   "en": "colon"
+  },
+  {
+   "es": "el verbo introductor",
+   "en": "reporting verb"
+  },
+  {
+   "es": "vigente",
+   "en": "still valid"
+  },
+  {
+   "es": "el distanciamiento",
+   "en": "distancing"
+  },
+  {
+   "es": "los corchetes",
+   "en": "square brackets"
+  },
+  {
+   "es": "los puntos suspensivos",
+   "en": "ellipsis (…)"
+  },
+  {
+   "es": "quiso saber",
+   "en": "wanted to know"
+  },
+  {
+   "es": "se preguntó",
+   "en": "wondered"
+  },
+  {
+   "es": "descartar que",
+   "en": "to rule out that"
+  },
+  {
+   "es": "advertir de",
+   "en": "to warn of"
+  },
+  {
+   "es": "la crónica",
+   "en": "news report"
+  },
+  {
+   "es": "la peatonalización",
+   "en": "pedestrianization"
+  },
+  {
+   "es": "la tesis",
+   "en": "thesis"
+  }
+ ],
+ "en": {
+  "Citas indirectas y distanciamiento en textos": "Indirect quotation and distancing in texts",
+  "Citar en un texto con precisión: comillas bien puntuadas, estilo indirecto, preguntas, peticiones, resúmenes y distancia.": "Quoting precisely in a text: well-punctuated quotation marks, reported speech, questions, requests, summaries and distance.",
+  "Robles: «La peatonalización no tiene vuelta atrás; es una decisión meditada».": "Robles: “Pedestrianization can’t be reversed; it’s a carefully considered decision”.",
+  "Palabras exactas: dos puntos, comillas y mayúscula. Habla Robles.": "Exact words: colon, quotation marks and a capital letter. Robles is speaking.",
+  "Tu voz cuenta lo que ella dijo: «que», sin comillas, tiempos ajustados.": "Your voice reports what she said: “que”, no quotation marks, tenses adjusted.",
+  "Tu frase, con un fragmento literal que encaja en ella.": "Your sentence, with a literal fragment that fits into it.",
+  "Cita literalmente cuando las palabras exactas importan. La cita completa va tras **dos puntos** y empieza con **mayúscula**. Con «**como señala X**», «**en palabras de X**» o «**según escribe X**», se usa **coma**. El fragmento integrado no lleva dos puntos ni mayúscula, y debe **encajar en tu frase**: misma persona, tiempo compatible. Si no encaja, pásalo a estilo indirecto.": "Quote literally when the exact words matter. The full quotation goes after a **colon** and starts with a **capital letter**. With “**como señala X**”, “**en palabras de X**” or “**según escribe X**”, a **comma** is used. The embedded fragment takes no colon or capital, and must **fit your sentence**: same person, compatible tense. If it doesn’t fit, switch to reported speech.",
+  "Orden de las comillas: « » primero, “ ” dentro y ‘ ’ en un tercer nivel. Los signos de interrogación o exclamación que pertenecen a la cita van dentro de las comillas. [sic] («así, tal cual») va justo detrás de la palabra errónea.": "Order of quotation marks: « » first, “ ” inside and ‘ ’ at a third level. Question or exclamation marks belonging to the quotation go inside the quotation marks. [sic] (“thus, as it is”) goes right after the incorrect word.",
+  "TIEMPOS EN EL ESTILO INDIRECTO": "TENSES IN REPORTED SPEECH",
+  "Con un verbo introductor en **presente** (sostiene, afirma, explica: lo normal al comentar un texto, que «sigue hablando»), los tiempos no cambian. Con un verbo en **pasado**, los tiempos suelen desplazarse. Pero si el dato **sigue vigente** y tú lo presentas como actual, puedes mantener el presente o el futuro: así te comprometes con su vigencia. La versión desplazada conserva la perspectiva del momento en que se dijo: es neutra en un relato y deja abierta la posibilidad de que algo haya cambiado.": "With a reporting verb in the **present** (sostiene, afirma, explica: normal when commenting on a text, which “keeps speaking”), tenses don’t change. With a verb in the **past**, tenses usually shift. But if the fact **is still valid** and you present it as current, you can keep the present or future: that way you commit to its validity. The shifted version keeps the perspective of the moment it was said: it’s neutral in a narrative and leaves open the possibility that something has changed.",
+  "Lo cuentas hoy y lo das por válido: tú también lo afirmas.": "You report it today and accept it as valid: you assert it too.",
+  "Mantienes la perspectiva de cuando lo dijo; no garantizas que siga así.": "You keep the perspective of when she said it; you don’t guarantee it’s still so.",
+  "Las preguntas de sí o no se transmiten con **si**; las demás conservan el **interrogativo con tilde** (qué, cuándo, cuánto, por qué). «**Quiso saber**» y «**se preguntó**» evitan repetir «preguntó». Las peticiones y órdenes llevan **subjuntivo** tras «que», normalmente en imperfecto de subjuntivo si el verbo está en pasado. «Ordenar», «prohibir» y «permitir» admiten también **infinitivo**.": "Yes/no questions are reported with **si**; the others keep the **question word with its accent** (qué, cuándo, cuánto, por qué). “**Quiso saber**” and “**se preguntó**” avoid repeating “preguntó”. Requests and orders take the **subjunctive** after “que”, normally the imperfect subjunctive if the verb is in the past. “Ordenar”, “prohibir” and “permitir” also allow the **infinitive**.",
+  "«Preguntó que si…» es muy frecuente al hablar y está bien en la conversación; en un texto escrito cuidado se prefiere «preguntó si…».": "“Preguntó que si…” is very common in speech and fine in conversation; in careful written text “preguntó si…” is preferred.",
+  "Para resumir, no encadenes «dijo que… dijo que…». Elige un **verbo que interprete** el acto (anunció, defendió, reconoció, admitió, descartó, advirtió de, reclamó) y condensa el contenido en un **sustantivo**: «el riesgo de perder clientes», «la ampliación de la zona». Ojo al modo: «**negar que**» y «**descartar que**» llevan normalmente subjuntivo; «reconocer que» y «admitir que», indicativo.": "To summarize, don’t chain “dijo que… dijo que…”. Choose a **verb that interprets** the act (anunció, defendió, reconoció, admitió, descartó, advirtió de, reclamó) and condense the content into a **noun**: “el riesgo de perder clientes”, “la ampliación de la zona”. Watch the mood: “**negar que**” and “**descartar que**” normally take the subjunctive; “reconocer que” and “admitir que”, the indicative.",
+  "«Sostiene», «afirma», «asegura»: la tesis es suya, no tuya. «Sería»: la medida aún no existe.": "“Sostiene”, “afirma”, “asegura”: the thesis is theirs, not yours. “Sería”: the measure doesn’t exist yet.",
+  "«Demuestra», «confirma», «revela»: tú aceptas que es verdad.": "“Demuestra”, “confirma”, “revela”: you accept that it’s true.",
+  "Condicional de distancia (clase 193): no lo das por seguro.": "Conditional of distance (class 193): you don’t take it as certain.",
+  "Las citas de la crónica": "The quotations in the report",
+  "Tras «que», el fragmento literal en 1.ª persona mezcla la voz de Robles con la del periodista. Cita entera o pasa a indirecto.": "After “que”, the literal fragment in the 1st person mixes Robles’s voice with the journalist’s. Quote it in full or switch to reported speech.",
+  "En español, el punto va después de las comillas de cierre.": "In Spanish, the full stop goes after the closing quotation marks.",
+  "«Que» y los dos puntos no se combinan: o estilo indirecto o cita directa.": "“Que” and a colon don’t combine: either reported speech or direct quotation.",
+  "«Preguntó que si» es normal al hablar; en un texto escrito cuidado, «preguntó si».": "“Preguntó que si” is normal in speech; in careful written text, “preguntó si”.",
+  "«Pedir que» introduce una petición: subjuntivo.": "“Pedir que” introduces a request: subjunctive.",
+  "«Negar que» lleva normalmente subjuntivo.": "“Negar que” normally takes the subjunctive.",
+  "Un corte tuyo se marca con puntos suspensivos entre corchetes; sin corchetes parece una pausa del original.": "A cut of yours is marked with an ellipsis in square brackets; without brackets it looks like a pause in the original."
+ }
+}

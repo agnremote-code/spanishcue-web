@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el adjetivo relacional",
+   "en": "relational adjective"
+  },
+  {
+   "es": "el adjetivo calificativo",
+   "en": "qualifying adjective"
+  },
+  {
+   "es": "clasificar",
+   "en": "to classify"
+  },
+  {
+   "es": "el ámbito",
+   "en": "field, domain"
+  },
+  {
+   "es": "el grado",
+   "en": "degree"
+  },
+  {
+   "es": "pospuesto",
+   "en": "placed after"
+  },
+  {
+   "es": "coordinar",
+   "en": "to coordinate"
+  },
+  {
+   "es": "el adverbio",
+   "en": "adverb"
+  },
+  {
+   "es": "invariable",
+   "en": "invariable"
+  },
+  {
+   "es": "el complemento predicativo",
+   "en": "predicative complement"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "hablar claro",
+   "en": "to speak plainly"
+  },
+  {
+   "es": "jugar limpio",
+   "en": "to play fair"
+  },
+  {
+   "es": "pisar fuerte",
+   "en": "to make a strong impact"
+  },
+  {
+   "es": "respirar hondo",
+   "en": "to breathe deeply"
+  },
+  {
+   "es": "la redacción",
+   "en": "newsroom"
+  },
+  {
+   "es": "el cierre",
+   "en": "deadline (closing time)"
+  },
+  {
+   "es": "la reportera",
+   "en": "reporter"
+  },
+  {
+   "es": "sanitario",
+   "en": "health (adj.)"
+  }
+ ],
+ "en": {
+  "Adjetivos de relación y adjetivos que funcionan como adverbios": "Relational adjectives and adjectives that work as adverbs",
+  "Escribir con precisión: crisis económica grave (no «grave y económica») y hablar claro, jugar limpio, pisar fuerte.": "Write precisely: crisis económica grave (a serious economic crisis; not «grave y económica») and hablar claro (speak plainly), jugar limpio (play fair), pisar fuerte (make a strong impact).",
+  "Expresa una cualidad. Admite grados: muy grave, gravísima.": "It expresses a quality. It allows degrees: muy grave, gravísima (very serious, extremely serious).",
+  "Clasifica: «de la economía». No admite grados.": "It classifies: «of the economy». It does not allow degrees.",
+  "El adjetivo relacional **clasifica**: indica el ámbito o el tipo (económico, municipal, sanitario, judicial, solar, lácteo). Por eso **no admite grados**, va **siempre detrás** del nombre y **no se coordina** con un calificativo: no se dice «una crisis grave y económica». Si hay los dos, el relacional va **pegado al nombre** y el calificativo, fuera: «una crisis **económica** grave» o «una grave crisis **económica**».": "The relational adjective **classifies**: it indicates the field or type (económico, municipal, sanitario, judicial, solar, lácteo = economic, municipal, health, judicial, solar, dairy). That is why it **does not allow degrees**, always goes **after** the noun and **is not coordinated** with a qualifying adjective: you do not say «una crisis grave y económica». If there are both, the relational adjective goes **right next to the noun** and the qualifying one outside: «una crisis **económica** grave» or «una grave crisis **económica**» (a serious economic crisis).",
+  "Dos relacionales pueden acumularse: el segundo clasifica al conjunto. «Política económica europea» = la política económica de Europa.": "Two relational adjectives can be stacked: the second one classifies the whole. «Política económica europea» = Europe's economic policy.",
+  "El asterisco (*) marca una secuencia que no es posible.": "The asterisk (*) marks a sequence that is not possible.",
+  "Sí. Muchos relacionales desarrollan un sentido **calificativo**, y entonces admiten grados y cambian de significado: una obra **teatral** (de teatro) / un gesto **muy teatral** (exagerado); el cuerpo **diplomático** / una respuesta **muy diplomática** (hábil, prudente); una empresa **familiar** / un trato **muy familiar** (cercano).": "Yes. Many relational adjectives develop a **qualifying** sense, and then they allow degrees and change meaning: una obra **teatral** (a theatre play) / un gesto **muy teatral** (a very theatrical, exaggerated gesture); el cuerpo **diplomático** (the diplomatic corps) / una respuesta **muy diplomática** (a very tactful answer); una empresa **familiar** (a family business) / un trato **muy familiar** (a very friendly, close manner).",
+  "Algunos adjetivos se usan como **adverbios**: modifican al **verbo**, no al sujeto, y por eso quedan en **masculino singular**, sea quien sea el sujeto: «Ellas **hablan claro**». Equivalen a un adverbio en -mente o a «de manera + adjetivo» (hablar claro = hablar claramente), pero suelen ser más **directos y expresivos**, y forman combinaciones bastante fijas con ciertos verbos.": "Some adjectives are used as **adverbs**: they modify the **verb**, not the subject, and so they stay in the **masculine singular**, whoever the subject is: «Ellas **hablan claro**» (They speak plainly). They are equivalent to an adverb in -mente or to «de manera + adjective» (hablar claro = hablar claramente), but they are usually more **direct and expressive**, and they form fairly fixed combinations with certain verbs.",
+  "Si el adjetivo describe **cómo está el sujeto** mientras ocurre la acción, es un **complemento predicativo** y **concuerda**: «Las reporteras llegaron **cansadas**». La diferencia se ve en pares: «Las niñas hablan **alto**» (el volumen de hablar) frente a «Las niñas son **altas**» o «crecen **altas**». A veces caben las dos lecturas: «Viven **tranquilos**» (ellos están tranquilos) / «Respira **tranquilo**» (dicho a un hombre) / «Respiren **hondo**» (manera de respirar, invariable).": "If the adjective describes **how the subject is** while the action happens, it is a **predicative complement** and it **agrees**: «Las reporteras llegaron **cansadas**» (The reporters arrived tired). The difference shows in pairs: «Las niñas hablan **alto**» (the volume of speaking: The girls speak loudly) versus «Las niñas son **altas**» (The girls are tall) or «crecen **altas**» (they grow tall). Sometimes both readings fit: «Viven **tranquilos**» (they are calm) / «Respira **tranquilo**» (said to a man: Breathe easy) / «Respiren **hondo**» (way of breathing, invariable: Breathe deeply).",
+  "Once y veinte de la noche": "Twenty past eleven at night",
+  "Redacción casi vacía. Carmen revisa en pantalla las páginas de Darío. Faltan cuarenta minutos para el cierre.": "An almost empty newsroom. Carmen checks Darío's pages on screen. There are forty minutes to the deadline.",
+  "El relacional va siempre pospuesto.": "The relational adjective always goes after the noun.",
+  "Calificativo y relacional no se coordinan.": "Qualifying and relational adjectives are not coordinated.",
+  "El relacional no admite grados; gradúa otro adjetivo.": "The relational adjective does not allow degrees; grade another adjective instead.",
+  "Modifica al verbo: invariable.": "It modifies the verb: invariable.",
+  "Describe al sujeto: concuerda.": "It describes the subject: it agrees."
+ }
+}

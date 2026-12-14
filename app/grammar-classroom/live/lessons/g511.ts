@@ -109,10 +109,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Conservar o reparar · Keep it or repair it', mascot: '/brand/mascot/seated.webp', coach: '¿De quién es la voz? Whose voice is it?', blocks: [
-          { kind: 'decide', title: '¿Conservo el anacoluto? · Do I keep it?', steps: [
-            { q: '¿Es una cita literal entre comillas o el diálogo de un personaje?', yes: 'Se conserva: es la voz de quien habla. Si hace falta, aclaras fuera de la cita, nunca dentro.', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Es un texto propio con registro formal: informe, artículo, correo profesional, resumen académico?', yes: 'Se repara: preposición, orden neutro, «en cuanto a», un verbo para el sujeto o estilo indirecto.', no: 'En un texto propio informal (un mensaje, un blog personal), un tema suelto breve puede quedarse si se entiende a la primera.' },
-          ] },
           { kind: 'table', title: 'Cinco reparaciones · Five repairs', head: ['Estrategia', 'Antes', 'Después'], rows: [
             ['dar la preposición', 'Mi madre, la contrataron con catorce años.', '[[A mi madre la contrataron|violet]] con catorce años.'],
             ['orden neutro', 'Los vecinos, el ayuntamiento no les contestó.', '[[El ayuntamiento no contestó a los vecinos.|violet]]'],

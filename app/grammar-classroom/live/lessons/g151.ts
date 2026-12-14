@@ -133,11 +133,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/kneeling.webp', coach: 'Reacción, condición irreal o lamento.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde', steps: [
-            { q: '¿Reaccionas, dudas o valoras en pasado algo que había ocurrido antes?', yes: 'Usa **que + hubiera + participio**: «[[Me sorprendió que|blue]] [[hubieran usado|blue]]…».', no: 'next' },
-            { q: '¿Imaginas una condición del pasado que no se cumplió?', yes: 'Usa **si + hubiera + participio** y **habría + participio**: «[[Si hubiera pedido|teal]]…, [[habría detectado|teal]]…».', no: 'next' },
-            { q: '¿Lamentas algo del pasado que ya no se puede cambiar?', yes: 'Usa **ojalá + hubiera + participio**: «[[Ojalá hubiéramos revisado|orange]]…».', no: 'Si la acción es presente o futura, usa el imperfecto de subjuntivo: «Si **tuviera** tiempo…», «Ojalá **fuera**…».' },
-          ] },
           { kind: 'table', title: 'Del presente al pasado', head: ['situación', 'hipótesis'], rows: [
             ['No tengo tiempo (ahora).', '**Si tuviera** tiempo, **iría**.'],
             ['No tuve tiempo (ayer).', '[[Si hubiera tenido|teal]] tiempo, [[habría ido|teal]].'],

@@ -101,11 +101,6 @@ export const lesson: LiveLesson = {
             examples: [
               { es: '[[Se afirma que|teal]] los hogares derrochan, pero los datos permiten matizarlo: el consumo por persona ha bajado un 8 % en cinco años.', en: 'The claim is not called false; a figure shows where it needs qualifying.' },
             ] },
-          { kind: 'decide', title: 'Antes de escribir la síntesis · Before writing the synthesis', steps: [
-            { q: '¿Has identificado en qué coinciden y en qué discrepan las fuentes? (Have you found the agreements and disagreements?)', yes: 'Organiza por esos ejes.', no: 'Vuelve a las fuentes y subraya diagnóstico, remedio y riesgos.' },
-            { q: '¿Cada afirmación conserva su fuente, su condición y su grado de certeza? (Does each claim keep its owner, condition and certainty?)', yes: 'Revisa los verbos de atribución y el modo.', no: 'Corrige: ni «habrá» por «es probable», ni «aplazó» por «habría aplazado».' },
-            { q: '¿Has incluido tu opinión? (Have you included your opinion?)', yes: 'Sepárala y señálala: «Mi postura…», «A mi juicio…».', no: 'Perfecto para una síntesis neutral; tu postura irá en el debate.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Como bien demuestra la asociación, la empresa gestiona fatal». ¿Por qué no sirve en una síntesis neutral?', options: ['Porque «demostrar» exige subjuntivo.', 'Porque atribuye a la fuente una valoración que es del autor y sube su compromiso.', 'Porque no se puede citar a una asociación.'], answer: 1, why: '«Como bien demuestra» y «fatal» son la voz del autor, no la de la fuente.', en: 'Como bien demuestra and fatal belong to the writer, not to the source: that is an editorial in disguise.' },
           ] },

@@ -1,5 +1,8 @@
+import InlineProOffer from "../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../PopularLinks";
+import { ListoParaClase, Respuesta } from "../ListoParaClase";
+import { eleExtractable } from "../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { courseSchema, faqPageSchema, webPageSchema } from "../../growth/schema";
@@ -64,6 +67,7 @@ export default async function ElePage({ params }: Props) {
   const freeLesson = lessons.find((lesson) => lesson.free);
   const featured = featuredGrammarLesson(page.lessonIds);
   const dates = pageDates(page.path);
+  const extract = eleExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
   const levelPages = temaLevelsForTopic(page.slug).filter((level) => !isPrunedPath(level.path));
   const ejercicio = ejercicioBySlug.get(page.slug);
@@ -87,6 +91,7 @@ export default async function ElePage({ params }: Props) {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.kicker}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
+            <Respuesta text={extract.answer} />
             <p className={styles.lead}>{fill(rewrite?.intro ?? page.intro)}</p>
             <div className={`${styles.heroActions} ${print.noPrint}`}>
               <Link className={styles.primaryButton} href="#actividades">Ver las actividades</Link>
@@ -96,6 +101,7 @@ export default async function ElePage({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          <InlineProOffer topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} />
           {page.kind === "level" ? <EleLevelNav current={page.slug} /> : null}
           {preview ? <div className={print.noPrint}><ElePreviewVideo lesson={preview} pathname={page.path} /></div> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
@@ -157,6 +163,8 @@ export default async function ElePage({ params }: Props) {
               </Section>
             </div>
           ) : null}
+
+          <ListoParaClase lines={extract.listo} path={page.path} />
 
           <Section title="Preguntas frecuentes">
             <Faq items={faq} />

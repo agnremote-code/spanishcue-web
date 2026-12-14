@@ -108,10 +108,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Pregunta: ¿qué es o quién recibe?', blocks: [
-          { kind: 'decide', title: '¿Lo / la o le? Responde las preguntas', steps: [
-            { q: '¿La persona **recibe** algo (le doy un libro, le mando una foto)?', yes: 'Usa **le** (una persona) o **les** (varias): «[[Le|orange]] doy el libro».', no: 'next' },
-            { q: '¿Es la cosa o la persona del verbo (tengo, llevo, veo, saludo)?', yes: 'Usa **lo, la, los, las**, como el artículo: «[[La|blue]] veo», «[[Los|blue]] llevo».', no: 'Lee otra vez la frase: ¿qué verbo hay? ¿Qué o a quién?' },
-          ] },
           { kind: 'compare', title: 'Elena con dos verbos', columns: [
             { tone: 'blue', label: 'VER A ALGUIEN', sentence: 'Veo a Elena: [[la|blue]] veo.', idea: 'Elena es la persona que veo.', en: 'I see her.' },
             { tone: 'orange', label: 'DAR ALGO A ALGUIEN', sentence: 'Doy un libro a Elena: [[le|orange]] doy un libro.', idea: 'Elena recibe el libro.', en: 'I give her a book.' },

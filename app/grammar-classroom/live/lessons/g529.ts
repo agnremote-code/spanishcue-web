@@ -141,12 +141,6 @@ export const lesson: LiveLesson = {
             { wrong: '«Es posible que el ruido influye en el sueño».', right: '«Es posible que el ruido influya en el sueño».', why: '«Es posible que» exige subjuntivo. Cambiar de estructura obliga a revisar el modo.' },
             { wrong: 'Ochoa: «Creemos que podría ser mayor» → «Ochoa dijo que sabían que sería mayor».', right: '«Ochoa dijo que creían que podría ser mayor».', why: 'Al pasar a estilo indirecto se cambian los tiempos, no la certeza: «creer» no es «saber».' },
           ] },
-          { kind: 'decide', title: 'Revisión línea a línea · Line-by-line check', steps: [
-            { q: '¿El verbo de atribución tiene la misma fuerza (plantea, sugiere, muestra, demuestra)?', yes: 'Sigue.', no: 'Vuelve al escalón del original.' },
-            { q: '¿Cada modalizador tiene un equivalente del mismo escalón, con el modo correcto?', yes: 'Sigue.', no: 'Recupéralo: posible, puede que, parece, probablemente…' },
-            { q: '¿Siguen los cuantificadores, las condiciones, las concesiones y el alcance de cada negación?', yes: 'Sigue.', no: 'Ponlos de nuevo, aunque la frase se alargue.' },
-            { q: '¿Queda claro quién afirma cada cosa, sin que parezca que lo afirmas tú?', yes: 'Tu paráfrasis es fiel.', no: 'Añade «según…», «los autores…» o el verbo de atribución adecuado.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«Algunos expertos creen que el puente podría necesitar refuerzos.» ¿Qué versión es fiel?', options: ['«Algunos expertos han demostrado que el puente necesita refuerzos.»', '«Los expertos creen que el puente necesita refuerzos.»', '«Según algunos expertos, es posible que el puente necesite refuerzos.»'], answer: 2, why: 'Conserva «algunos», la atribución («según») y la posibilidad («es posible que» + subjuntivo). La primera generaliza y quita el «podría»; la tercera sube el verbo.', en: 'Quantifier, attribution and hedge all survive.' },
             { prompt: '¿Qué paso de la revisión falla en «Está claro que el ruido empeora el sueño, según el estudio»?', options: ['El verbo de atribución y el modalizador: «está claro» sube a certeza.', 'El cuantificador.', 'La persona del verbo.'], answer: 0, why: '«Está claro que» es certeza; el original solo sugería una posible asociación.', en: 'The hedge has been replaced by certainty.' },

@@ -1,16 +1,18 @@
 export const PRO_PRODUCT_CODE = "spanishcue-pro";
 export const FOUNDER_PLAN_CODE = "spanishcue-founder-monthly";
 import { FOUNDER_LIMIT, MONTHLY_CENTS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
+import { LAUNCH_MONTHLY_CENTS } from "./promo-config";
 
 export const APPROVED_PRICE_CENTS = 1500;
-/** PayPal Live monthly plan at the current monthly price (app/site-facts.ts), created in PayPal Live on
- * 2026-12-01 on the owner's order. Empty keeps the legacy US$15 Founder plan from the environment. */
-export const PAYPAL_LIVE_MONTHLY_PLAN_ID = "P-3BD325196L6259056NMHLFBI";
+/** PayPal Live monthly plan at the current monthly price (app/site-facts.ts). Since 2026-12-03 (Ale: the base
+ * price is the regular monthly again) it is again the regular-price plan, the one Evelyn's subscription already uses. Empty keeps the
+ * legacy US$15 Founder plan from the environment. */
+export const PAYPAL_LIVE_MONTHLY_PLAN_ID = "P-6KF00654VL845614NNLVQQNY";
 export const PAYPAL_LIVE_PRICE_CENTS = MONTHLY_CENTS;
 /** Earlier PayPal Live monthly plans whose subscribers KEEP their price (owner, 2026-12-01: never change
  * an existing subscriber's price). Never offered again; their subscriptions and renewals stay valid at that amount. */
 export const PAYPAL_LIVE_PREVIOUS_PLANS = [
-  { id: "P-6KF00654VL845614NNLVQQNY", cents: REGULAR_MONTHLY_CENTS },
+  { id: "P-3BD325196L6259056NMHLFBI", cents: LAUNCH_MONTHLY_CENTS },
 ] as const;
 /** Amounts a PayPal payment may carry: the legacy US$15 Founder plan, the current plan and the earlier plans. */
 export const PAYPAL_ALLOWED_CENTS = [APPROVED_PRICE_CENTS, PAYPAL_LIVE_PRICE_CENTS, ...PAYPAL_LIVE_PREVIOUS_PLANS.map((plan) => plan.cents)] as const;

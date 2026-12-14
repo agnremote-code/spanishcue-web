@@ -130,11 +130,6 @@ export const lesson: LiveLesson = {
             { wrong: 'Gracias a la tormenta, nos quedamos sin luz.', right: 'Por culpa de la tormenta / A causa de la tormenta, nos quedamos sin luz.', why: 'El resultado es malo: «gracias a» suena a agradecimiento. Usa «por culpa de» (culpa) o «a causa de» (neutro).' },
             { wrong: 'Perdona por llegué tarde.', right: 'Perdona por llegar tarde.', why: 'Después de «por» va un nombre o un infinitivo, no un verbo conjugado. (Por + infinitive.)' },
           ] },
-          { kind: 'decide', title: '¿Qué conector uso? · Which connector?', steps: [
-            { q: '¿La causa es un nombre (la avería, el tráfico) o un infinitivo?', yes: 'Usa **por** (neutro), **a causa de** / **debido a** (formal), o **gracias a** / **por culpa de** si valoras el resultado.', no: 'next' },
-            { q: '¿Respondes a «¿por qué?» o pones la causa después de la consecuencia?', yes: 'Usa **porque** (o **es que** si das una excusa informal).', no: 'next' },
-            { q: '¿Empiezas la frase con la causa?', yes: 'En general, **como**. Si el texto es formal o la causa ya se conoce, **ya que**, **puesto que**, **dado que**.', no: 'Mira el registro: con amigos, «porque» o «es que»; en un texto formal, «ya que» o «puesto que».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué frase es correcta?', options: ['No salimos debido a la lluvia.', 'No salimos como llovía.', 'Debido a llovía, no salimos.'], answer: 0, why: '«Debido a» + nombre (la lluvia). Las otras: «debido a» con verbo y «como» detrás.', en: 'Which sentence is correct?' },
             { prompt: '___ el retraso del tren, perdimos la conexión.', options: ['Ya que', 'Gracias a', 'Por culpa de'], answer: 2, why: 'Resultado malo (perdimos la conexión) y causa con nombre: «por culpa de».', en: 'Because of the train delay, we missed our connection.' },

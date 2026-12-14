@@ -117,11 +117,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'POR + NOMBRE', sentence: 'No trabajo [[por la boda|blue]].', idea: 'Después de «por» viene un nombre: la boda, la lluvia, el tráfico.', en: 'I’m not working because of the wedding.' },
             { tone: 'neutral', label: 'PORQUE + VERBO', sentence: 'No trabajo **porque** mi hermana **se casa**.', idea: 'Después de «porque» viene un verbo conjugado: se casa, llueve, hay tráfico.', en: 'I’m not working because my sister is getting married.' },
           ] },
-          { kind: 'decide', title: '¿Por, para o porque?', steps: [
-            { q: '¿Después viene un verbo conjugado con la causa? (llueve, tengo, está…) · Is a conjugated verb coming next?', yes: 'Usa **porque**: «porque llueve», «porque tengo una boda».', no: 'next' },
-            { q: '¿Hablas del objetivo, del destino, de quién recibe algo o del plazo? · Goal, destination, recipient or deadline?', yes: 'Usa **para**: «[[para comprar|orange]]», «[[para Valencia|orange]]», «[[para Marta|violet]]», «[[para el jueves|violet]]».', no: 'next' },
-            { q: '¿Hablas de la causa, del camino, de una zona, de la parte del día o del precio? · Cause, route, area, time of day or price?', yes: 'Usa **por**: «[[por la lluvia|blue]]», «[[por el parque|teal]]», «[[por aquí|teal]]», «[[por la tarde|teal]]», «[[por diez euros|teal]]».', no: 'Quizá no necesitas ninguna: «Voy **a** casa», «Entrego el horario **el** jueves».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Pablo está nervioso ___ tiene que hablar en la boda.', options: ['por', 'porque', 'para'], answer: 1, why: 'Después viene un verbo conjugado (tiene): porque.', en: 'Pablo is nervous because he has to speak at the wedding.' },
             { prompt: 'Pablo está nervioso ___ la boda.', options: ['para', 'por', 'porque'], answer: 1, why: 'La boda es un nombre y es la causa: por.', en: 'Pablo is nervous because of the wedding.' },
@@ -277,7 +272,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Ana organiza la semana · Ana organises the week', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno dice «¡por!» o «¡para!» cada vez que oye una y después explica qué pregunta responde. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para los detalles. Anota cada «por» y cada «para» que oyes. (Listen once for the gist, once for the details.)' } },
-          { kind: 'listen', title: 'Un audio de Ana para Lucía', channel: 'MENSAJE DE VOZ · DE ANA PARA LUCÍA', src: '/audio/grammar-free/374.mp3',
+          { kind: 'listen', title: 'Un audio de Ana para Lucía', channel: 'MENSAJE DE VOZ · DE ANA PARA LUCÍA', src: '/audio/grammar-live/374.mp3',
             before: 'Ana, la dueña de La Espiga, manda un audio a Lucía el martes por la noche. ¿De qué crees que habla: del horario, del regalo, del sábado…? (Ana sends Lucía a voice message. What do you think she talks about?)',
             gist: { prompt: '¿Cuál es la idea general?', options: ['Ana da las gracias a Lucía y organiza el horario y el regalo.', 'Ana dice que la panadería cierra el sábado.', 'Ana pide a Lucía un viaje a Valencia.'], answer: 0, why: 'Ana da las gracias por el cambio, pide el horario, habla del sábado y del regalo para Marta.', en: 'What is the main idea?' },
             details: [

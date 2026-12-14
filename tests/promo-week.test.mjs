@@ -55,9 +55,9 @@ test('Paddle: the promo checkout sends a non-catalog price of the PRO product an
   assert.equal(promo.items[0].price.product_id, p.PADDLE_PRODUCT_ID);
   assert.equal(promo.items[0].price.tax_mode, 'internal');
   assert.equal(promo.custom_data.spanishcue_checkout_offer, 'promo');
-  // Since 2026-12-01 the regular monthly is the launch price, also non-catalog (app/site-facts.ts).
-  assert.equal(regular.items[0].price_id, undefined);
-  assert.deepEqual(regular.items[0].price.unit_price, { amount: '1290', currency_code: 'USD' });
+  // Since 2026-12-03 the monthly is the regular price again: the catalog price (app/site-facts.ts).
+  assert.equal(regular.items[0].price_id, 'pri_01m6k17xns79tsteephk45n7qq');
+  assert.equal(regular.items[0].price, undefined);
 });
 
 test('Paddle: the US$0.99 trial grants exactly ten days and the first month bills US$19.90', () => {
@@ -318,4 +318,45 @@ test('checkout states the renewal next to every promo button and keeps the regul
     const source = await readFile(route, 'utf8');
     assert.match(source, /promo_account_required/); assert.match(source, /promoWeekActive\(\)/); assert.match(source, /promoWeekEligible/);
   }
+});
+
+test('Paddle: the 3-month plan (2026-12-03) is a non-catalog quarterly price that grants one quarter, never a month or a trial', async () => {
+  const old = globalThis.fetch; const seen = [];
+  globalThis.fetch = async (_url, init) => { seen.push(JSON.parse(init.body)); return Response.json({ data: { id: 'txn_test' } }); };
+  try { await p.createPaddleCheckoutTransaction(cfg, { userId: 'teacher', offerCode: 'founder', offer: 'quarterly' }); } finally { globalThis.fetch = old; }
+  const item = seen[0].items[0];
+  assert.equal(item.price_id, undefined);
+  assert.deepEqual(item.price.unit_price, { amount: '3990', currency_code: 'USD' });
+  assert.deepEqual(item.price.billing_cycle, { interval: 'month', frequency: 3 });
+  assert.equal(item.price.trial_period, undefined);
+  assert.equal(seen[0].custom_data.spanishcue_checkout_offer, 'quarterly');
+  const price = { ...p.paddleQuarterlyPrice(), id: 'pri_01quarterlynoncatalog000000' };
+  const period = { starts_at: '2026-12-03T00:00:00Z', ends_at: '2027-03-03T00:00:00Z' };
+  const common = { customer_id: 'ctm_teacher', custom_data: { spanishcue_user_id: 'teacher' }, items: [{ quantity: 1, price }] };
+  const tx = { ...structuredClone(common), id: 'txn_q', status: 'completed', subscription_id: 'sub_q', currency_code: 'USD', billing_period: period, details: { totals: { total: '3990' } } };
+  const sub = { ...common, id: 'sub_q', status: 'active', current_billing_period: period };
+  assert.equal(p.paddleOffer(tx, cfg), 'quarterly');
+  assert.ok(p.validatePaddleSubscription(sub, cfg, 'teacher'));
+  const paid = p.paddleCompletedPayment(tx, sub, cfg);
+  assert.equal(paid.offer, 'quarterly'); assert.equal(paid.isTrial, false); assert.equal(paid.amountCents, 3990);
+  assert.equal(paid.paidThrough - paid.paidAt, 90 * 86400);
+  // A one-month period on the quarterly price is not a valid quarter.
+  const short = structuredClone(tx); short.billing_period = { starts_at: '2026-12-03T00:00:00Z', ends_at: '2027-01-03T00:00:00Z' };
+  assert.equal(p.paddleCompletedPayment(short, sub, cfg), null);
+  // A wrong amount on the same cycle is rejected.
+  const cheap = structuredClone(tx); cheap.items[0].price.unit_price.amount = '1990';
+  assert.equal(p.paddleOffer(cheap, cfg), null);
+  assert.ok(p.PADDLE_FULL_CHARGE_CENTS.includes(3990));
+});
+
+test('the founder close is real (Ale, 2026-12-03): new annual checkouts cost US$99 from 15/12, US$89 subscribers stay valid', () => {
+  const close = Date.parse('2026-12-15T00:00:00-03:00');
+  assert.equal(p.paddleAnnualPrice(close - 1000).unit_price.amount, '8900');
+  assert.equal(p.paddleAnnualPrice(close).unit_price.amount, '9900');
+  for (const amount of ['8900', '9900']) {
+    const price = { ...p.paddleAnnualPrice(), id: 'pri_01annualnoncatalog00000000', unit_price: { amount, currency_code: 'USD' } };
+    assert.equal(p.paddleOffer({ items: [{ quantity: 1, price }] }, cfg), 'annual', amount);
+  }
+  assert.ok(p.PADDLE_FULL_CHARGE_CENTS.includes(9900) && p.PADDLE_FULL_CHARGE_CENTS.includes(8900));
+  assert.ok(p.guestPaddleFirstCharge(9900));
 });

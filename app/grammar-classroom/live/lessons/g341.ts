@@ -93,10 +93,6 @@ export const lesson: LiveLesson = {
             ['Irene [[duerme|teal]] de día. (Irene sleeps during the day.)', 'Shh, Irene [[está durmiendo|orange]]. (Irene is sleeping.)'],
             ['Mario [[lee|teal]] mucho. (Mario reads a lot.)', 'Mario [[está leyendo|orange]] en el sofá. (Mario is reading on the sofa.)'],
           ], note: 'Palabras de hábito: **todos los días, normalmente, siempre, los sábados**. Palabras de ahora: **ahora, ahora mismo, en este momento**.' },
-          { kind: 'decide', title: '¿Presente o estar + gerundio?', steps: [
-            { q: '¿Hablas de una rutina, de lo normal? (todos los días, los sábados, siempre)', yes: 'Usa el **presente**: «Los sábados descanso».', no: 'next' },
-            { q: '¿La acción está pasando en este momento? (ahora, ahora mismo)', yes: 'Usa **estar + gerundio**: «Ahora estoy descansando».', no: 'Usa el presente para lo general: «Pablo vive en el centro».' },
-          ] },
           { kind: 'tip', icon: '🌎', title: 'También vas a oír el presente', text: 'A veces la gente usa el presente para ahora: «¿Qué haces?» — «Cocino». Es correcto. Pero para decir claramente que la acción **está en desarrollo**, se usa estar + gerundio: «Estoy cocinando».', en: 'Sometimes people use the present for now: “¿Qué haces?” — “Cocino”. That is correct. But to say clearly that the action is in progress, use estar + gerund: “Estoy cocinando”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Los sábados Pablo ___ en casa.', options: ['está descansando', 'descansando', 'descansa'], answer: 2, why: '«Los sábados» = hábito: presente, descansa.', en: 'On Saturdays Pablo rests at home.' },

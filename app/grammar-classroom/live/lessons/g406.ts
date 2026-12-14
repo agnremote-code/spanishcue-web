@@ -95,11 +95,6 @@ export const lesson: LiveLesson = {
               { es: 'Con la lluvia, los vecinos [[se echaron a correr|orange]] hacia el portal.', en: 'When the rain came, the neighbours broke into a run towards the doorway.' },
               { es: 'Elena leyó la última carta y [[se echó a llorar|orange]].', en: 'Elena read the last letter and burst into tears.' },
             ] },
-          { kind: 'decide', title: '¿Qué perífrasis uso? · Which one?', steps: [
-            { q: '¿Es un estado o un proceso lento? (entender, conocer, sentirse, hacer frío)', yes: 'Usa **empezar a** (o comenzar a): «Empecé a entender la obra».', no: 'next' },
-            { q: '¿Es reír, llorar, correr o temblar, y empieza de golpe, casi sin control?', yes: '**Echarse a** es lo más expresivo: «Se echó a reír». (Ponerse a y empezar a también son posibles.)', no: 'next' },
-            { q: '¿Es una actividad que empieza de repente, o alguien decide ponerse a trabajar en algo?', yes: 'Usa **ponerse a**: «Se puso a llover», «Me puse a estudiar».', no: 'Usa **empezar a**: es la opción neutra y siempre funciona.' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Ponerse nervioso no es ponerse a… · Two different “ponerse”', text: '**Ponerse + adjetivo** es un cambio de estado (clase 061): me puse nervioso, se puso roja. **Ponerse a + infinitivo** es el inicio de una acción: me puse a temblar. En una frase: «Rodrigo **se puso nervioso** y **se puso a hablar** muy rápido».', en: '“Ponerse” + adjective is a change of state (class 061): I got nervous, she went red. “Ponerse a” + infinitive is the start of an action: I started shaking. In one sentence: “Rodrigo got nervous and started talking very fast.”' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Cuando vio su nombre en el cartel, Elena ___ llorar de emoción.', options: ['se puso de', 'se echó a', 'se echó'], answer: 1, why: 'Llorar de emoción, de golpe: echarse a llorar.', en: 'When she saw her name on the poster, Elena burst into tears of joy.' },

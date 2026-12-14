@@ -7,7 +7,7 @@ import type { MessageKey } from "./i18n/messages";
 import { trackMarketingEvent } from "./marketing/analytics";
 import { CookieSettingsButton } from "./privacy/CookieConsent";
 import ArsPrice from "./marketing/ArsPrice";
-import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, usd } from "./site-facts";
+import { ANNUAL_CENTS, PRICE_LABELS, REGULAR_MONTHLY_CENTS, SITE_CLASS_COUNT, SITE_ROUTE_COUNT, usd } from "./site-facts";
 
 /** Where «Probar una clase gratis» goes: a free grammar class (ID 350), which asks for a free account after 30 s. The 3D demos stay one tap away. */
 const FREE_DEMO_PATH = "/gramatica/indefinido-e-imperfecto";
@@ -40,10 +40,10 @@ export const SPANISH_SPEAKING_COUNTRY_COUNT = countries.length;
 export type SpanishCueBrandVariant = "full" | "compact" | "micro";
 
 /** The official SC logo (blue SC with gold detail), used everywhere the brand mark appears. */
-export const SPANISHCUE_LOGO_SRC = "/brand/spanishcue-logo.png";
+export const SPANISHCUE_LOGO_SRC = "/brand/spanishcue-logo-96.webp";
 
 function SpanishCueMonogram({className=""}:{className?:string}) {
-  return <img className={`sc-monogram ${className}`} src={SPANISHCUE_LOGO_SRC} alt="" width="256" height="256" aria-hidden="true" />;
+  return <img className={`sc-monogram ${className}`} src={SPANISHCUE_LOGO_SRC} alt="" width="96" height="96" aria-hidden="true" />;
 }
 
 export function SpanishCueBrand({variant="full",tone="auto",context,className=""}:{variant?:SpanishCueBrandVariant;tone?:"auto"|"light"|"dark";context?:string;className?:string}) {
@@ -217,10 +217,11 @@ export function SpanishCueFooter() {
       <div className="sc-footer-brand"><SpanishCueWordmark compact /><p>{t("footer.tagline")}</p><small>CHOOSE. OPEN. TEACH.</small></div>
       <div className="sc-footer-links">
         <nav aria-label={es ? "Producto" : "Product"}><b>{es ? "Producto" : "Product"}</b><Link href="/#library-results">{es ? "Biblioteca" : "Library"}</Link><Link href="/#how-it-works">{es ? "Cómo funciona" : "How it works"}</Link><Link href="/para-profesores">{es ? "Para profesores" : "For teachers"}</Link><Link href="/aprender-espanol">{es ? "Aprender español" : "Learn Spanish"}</Link><Link href="/pricing">{es ? "Precios" : "Pricing"}</Link>{es && <Link href="/pase">Pase de un día · $1</Link>}<Link href="/cuenta">{es ? "Mi cuenta" : "My account"}</Link><Link href="/about">{es ? "Sobre SpanishCue" : "About SpanishCue"}</Link><Link href="/equipo">Equipo</Link>{es ? <Link href="/datos">Datos</Link> : <Link href="/spanish-reading-comprehension">Reading practice</Link>}<Link href="/partners">Partners</Link><Link href="/zeely">{es ? "Kit de marca" : "Brand kit"}</Link></nav>
-        <nav aria-label={es ? "Recursos" : "Resources"}><b>{es ? "Recursos" : "Resources"}</b><Link href="/material-ele">Material ELE</Link><Link href="/ele-recursos-profesores">{es ? "Recursos ELE" : "ELE resources"}</Link><Link href="/spanish-teacher-resources">{es ? "Recursos docentes" : "Teacher resources"}</Link><Link href="/spanish-conversation-activities">{es ? "Conversación" : "Conversation"}</Link><Link href="/spanish-conversation-questions">{es ? "Preguntas de conversación" : "Conversation questions"}</Link><Link href="/spanish-grammar-lessons">{es ? "Gramática" : "Grammar"}</Link><Link href={es ? "/recursos" : "/resources"}>{es ? "Biblioteca de clases" : "Lesson library"}</Link><Link href="/guides">{es ? "Guías para profes" : "Teaching guides"}</Link><Link href="/autoestudio">Autoestudio</Link></nav>
+        <nav aria-label={es ? "Recursos" : "Resources"}><b>{es ? "Recursos" : "Resources"}</b><Link href="/material-ele">Material ELE</Link><Link href="/ele-recursos-profesores">{es ? "Recursos ELE" : "ELE resources"}</Link><Link href="/spanish-teacher-resources">{es ? "Recursos docentes" : "Teacher resources"}</Link><Link href="/spanish-conversation-activities">{es ? "Conversación" : "Conversation"}</Link><Link href="/spanish-conversation-questions">{es ? "Preguntas de conversación" : "Conversation questions"}</Link><Link href="/spanish-grammar-lessons">{es ? "Gramática" : "Grammar"}</Link><Link href={es ? "/recursos" : "/resources"}>{es ? "Biblioteca de clases" : "Lesson library"}</Link><Link href="/guides">{es ? "Guías para profes" : "Teaching guides"}</Link>{es && <Link href="/infografias">Infografías CC BY</Link>}{es && <Link href="/descargas">Descargas gratis</Link>}<Link href="/autoestudio">Autoestudio</Link></nav>
         <nav aria-label={es ? "Cuenta" : "Account"}><b>{es ? "Cuenta" : "Account"}</b><Link href="/ingresar?modo=registro">{es ? "Crear cuenta gratis" : "Create free account"}</Link><Link href="/ingresar?modo=entrar">{es ? "Iniciar sesión" : "Sign in"}</Link><Link href="/cuenta">{es ? "Gestionar suscripción" : "Manage subscription"}</Link></nav>
         <nav aria-label={es ? "Legal y privacidad" : "Legal and privacy"}><b>{es ? "Legal y privacidad" : "Legal and privacy"}</b><Link href="/terms">{es ? "Términos" : "Terms"}</Link><Link href="/privacy">{es ? "Privacidad" : "Privacy"}</Link><Link href="/cookies">Cookies</Link><Link href="/contact">{es ? "Contacto / Soporte" : "Contact / Support"}</Link><Link href="/subscription-terms">{es ? "Suscripción" : "Subscription"}</Link><Link href="/refunds">{es ? "Reembolsos" : "Refunds"}</Link><Link href="/legal">{es ? "Aviso legal" : "Legal notice"}</Link><Link href="/refunds#arrepentimiento">{es ? "Botón de arrepentimiento" : "Revoke a purchase"}</Link><CookieSettingsButton /></nav>
       </div>
+      <p className="sc-footer-disclaimer sc-footer-fact">{es ? `SpanishCue en cifras: ${SITE_CLASS_COUNT} clases · ${SITE_ROUTE_COUNT} rutas (gramática, conversación, escucha, fonética y vocabulario) · de A1 a C2.` : `SpanishCue in numbers: ${SITE_CLASS_COUNT} lessons · ${SITE_ROUTE_COUNT} tracks (grammar, conversation, listening, pronunciation and vocabulary) · A1 to C2.`}</p>
       <p className="sc-footer-disclaimer">{es ? "SPANISHCUE utiliza el PCIC como referencia curricular. No está afiliado ni respaldado por el Instituto Cervantes." : "SPANISHCUE uses the PCIC as a curriculum reference. It is not affiliated with or endorsed by Instituto Cervantes."}</p>
       <div className="sc-footer-bottom"><span>{t("footer.copy")}</span><span>SPANISHCUE · {es ? "Clases visuales para profesores de español" : "Visual lessons for Spanish teachers"}</span></div>
     </footer>

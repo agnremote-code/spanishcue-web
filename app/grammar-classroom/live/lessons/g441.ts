@@ -118,10 +118,6 @@ export const lesson: LiveLesson = {
               { es: 'Al ver la cocina terminada, se emocionó [[más que si le hubieran regalado|violet]] un coche.', en: 'When she saw the finished kitchen, she was more moved than if someone had given her a car.' },
               { es: 'Rodrigo le contó lo de la tubería rota [[como si no hubiera pasado|violet]] nada.', en: 'Rodrigo told her about the burst pipe as if nothing had happened.' },
             ] },
-          { kind: 'decide', title: 'Manera, cantidad o irrealidad: ¿qué modo?', steps: [
-            { q: '¿Comparas con una situación imaginaria (como si, igual que si, tanto como si)?', yes: 'Imperfecto o pluscuamperfecto de subjuntivo: «igual que si **fuera** suya», «como si no **hubiera pasado** nada».', no: 'next' },
-            { q: '¿La manera o la cantidad ya existe, se conoce o se pensó (como me dijiste, de lo que pensaba)?', yes: '**Indicativo**: «tal como **estaba**», «más caro **de lo que pensaba**».', no: '**Subjuntivo**: manera o cantidad abierta, futura o cualquiera: «como **quieras**», «más **de lo que necesites**».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'La vecina da órdenes a los albañiles igual que si ___ la dueña.', options: ['fuera', 'sería', 'es'], answer: 0, why: 'Comparación irreal (no es la dueña), simultánea: imperfecto de subjuntivo, fuera.', en: 'The neighbour gives the builders orders just as if she were the owner.' },
             { prompt: 'Marina se alegró tanto como si le ___ la lotería.', options: ['habría tocado', 'hubiera tocado', 'había tocado'], answer: 1, why: 'Irreal y anterior a la alegría: pluscuamperfecto de subjuntivo. El indicativo y el condicional no van tras «como si».', en: 'Marina was as happy as if she had won the lottery.' },

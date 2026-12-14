@@ -106,18 +106,11 @@ export const lesson: LiveLesson = {
             { tone: 'orange', label: 'HECHO · INDEFINIDO', sentence: '…[[encontré|orange]] una nota.', idea: 'Lo que pasó en ese momento: una acción completa.', en: 'I found' },
           ] },
           { kind: 'tip', icon: '🎬', title: 'Hoy, solo el fondo', text: 'En esta clase practicamos el **imperfecto**. El indefinido aparece solo para el hecho que interrumpe. La relación completa entre los dos pasados se estudia en otra clase.' },
+          { kind: 'tip', icon: '📷', title: 'Una imagen para recordar', text: 'El imperfecto es como una **foto** o un video sin principio ni fin: describe la escena. El indefinido es la **noticia**: lo que pasó.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '«Mientras buscaba un libro, encontré una nota.» ¿Qué acción estaba en desarrollo?', options: ['Buscar un libro.', 'Encontrar una nota.'], answer: 0, why: '«Buscaba»: la acción en desarrollo. «Encontré»: el hecho.' },
             { prompt: 'Yo ___ la cena cuando sonó el teléfono.', options: ['preparaba', 'preparé', 'preparo'], answer: 0, why: 'La acción en desarrollo, el fondo: preparaba.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: '¿Foto o noticia?', blocks: [
-          { kind: 'decide', title: 'Hablas del pasado. Responde', steps: [
-            { q: '¿Describes cómo era algo (un lugar, una persona, la hora, la edad)?', yes: 'Usa el **imperfecto**: «La sala [[era|blue]] tranquila».', no: 'next' },
-            { q: '¿Es algo que se repetía en una etapa (antes, siempre, cada viernes)?', yes: 'Usa el **imperfecto**: «Antes [[iba|teal]] a la biblioteca».', no: 'next' },
-            { q: '¿Es una acción en desarrollo, el fondo de otra cosa (mientras…)?', yes: 'Usa el **imperfecto**: «Mientras [[buscaba|violet]] un libro…».', no: 'Probablemente es un **hecho** terminado: usa el indefinido: «Ayer [[encontré|orange]] una nota».' },
-          ] },
-          { kind: 'tip', icon: '📷', title: 'Una imagen para recordar', text: 'El imperfecto es como una **foto** o un video sin principio ni fin: describe la escena. El indefinido es la **noticia**: lo que pasó.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Descripción con imperfecto.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

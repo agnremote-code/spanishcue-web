@@ -88,10 +88,6 @@ export const lesson: LiveLesson = {
             ['dos cosas con «y»', 'Me duelen **la cabeza y la espalda**.', '[[-an|orange]]'],
             ['un número de dos o más: dos euros, diez minutos…', 'Nos faltan **dos euros**.', '[[-an|orange]]'],
           ], note: 'Con un infinitivo, el verbo va en singular aunque después haya un plural: «Me interesa **visitar** las iglesias». Lo que interesa es la acción (visitar), no las iglesias.' },
-          { kind: 'decide', title: '¿Interesa o interesan? · Choosing the form', steps: [
-            { q: '¿Después viene un infinitivo (ver, visitar, caminar)? (an action)', yes: 'Singular: «Me interesa **ver** las fotos».', no: 'next' },
-            { q: '¿Viene un plural, dos cosas con «y» o un número (los pies, la cabeza y la espalda, dos horas)?', yes: 'Plural: «Me **duelen** los pies», «Nos **faltan** dos horas».', no: 'Singular: una cosa o algo que no se cuenta: «Me **falta** tiempo».' },
-          ] },
           { kind: 'table', title: 'En el pasado, la misma regla · Same rule in the past', head: ['Presente', 'Indefinido (ayer, el sábado…)'], rows: [
             ['Me interesa el museo.', 'Me [[interesó|blue]] el museo.'],
             ['Me interesan los museos.', 'Me [[interesaron|orange]] los museos.'],

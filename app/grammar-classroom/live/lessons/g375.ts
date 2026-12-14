@@ -101,11 +101,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Cuál de los tres? · Which of the three?', mascot: '/brand/mascot/speaking.webp', coach: 'Piensa antes de describir. Think before you describe.', blocks: [
-          { kind: 'decide', title: '¿Ser, estar o llevar?', steps: [
-            { q: '¿Hablas de ropa, gafas, sombrero o cómo lleva el pelo? (clothes, glasses, hairstyle)', yes: 'Usa **llevar**: «Lleva una chaqueta verde», «Lleva el pelo corto».', no: 'next' },
-            { q: '¿Es un estado de ahora o un cambio que ves? (tired, nervous, slimmer, looks great today)', yes: 'Usa **estar**: «Está cansado», «Está más delgado».', no: 'next' },
-            { q: '¿Es una característica de la persona? (cuerpo, edad, carácter)', yes: 'Usa **ser**: «Es alto», «Es muy simpático».', no: 'Para los ojos y otras partes del cuerpo, usa **tener**: «Tiene los ojos verdes».' },
-          ] },
           { kind: 'compare', title: 'Ponerse y llevar · Put on and wear', columns: [
             { tone: 'neutral', label: 'PONERSE · la acción (clase 035)', sentence: 'Raúl se pone la chaqueta.', idea: 'Un momento: la chaqueta pasa a estar encima.', en: 'Raúl puts on his jacket.' },
             { tone: 'orange', label: 'LLEVAR · el resultado', sentence: 'Raúl [[lleva la chaqueta|orange]] en el tren.', idea: 'La chaqueta ya está encima: describes.', en: 'Raúl is wearing his jacket on the train.' },

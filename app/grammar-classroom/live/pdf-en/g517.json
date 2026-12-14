@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "el leísmo",
+   "en": "leísmo (le for direct object)"
+  },
+  {
+   "es": "el laísmo",
+   "en": "laísmo (la for indirect object)"
+  },
+  {
+   "es": "el loísmo",
+   "en": "loísmo (lo for indirect object)"
+  },
+  {
+   "es": "el régimen pronominal",
+   "en": "pronoun government"
+  },
+  {
+   "es": "el complemento directo",
+   "en": "direct object"
+  },
+  {
+   "es": "el complemento indirecto",
+   "en": "indirect object"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "el le de cortesía",
+   "en": "polite le (with usted)"
+  },
+  {
+   "es": "el sistema etimológico",
+   "en": "etymological system"
+  },
+  {
+   "es": "panhispánico",
+   "en": "pan-Hispanic"
+  },
+  {
+   "es": "el destinatario",
+   "en": "recipient"
+  },
+  {
+   "es": "la plantilla",
+   "en": "template"
+  },
+  {
+   "es": "el acta",
+   "en": "minutes"
+  },
+  {
+   "es": "informar de",
+   "en": "to inform about"
+  },
+  {
+   "es": "desaconsejar",
+   "en": "to advise against"
+  },
+  {
+   "es": "admitir",
+   "en": "to accept"
+  },
+  {
+   "es": "la escritura cuidada",
+   "en": "careful writing"
+  },
+  {
+   "es": "la variedad culta",
+   "en": "educated variety"
+  }
+ ],
+ "en": {
+  "Leísmo y régimen pronominal en variedades cultas": "Leísmo and pronoun government in educated varieties",
+  "Juzgar qué usos de le, la y lo acepta la norma culta, reconocer su variación regional y aplicarlos en textos formales.": "Judge which uses of le, la and lo the educated standard accepts, recognise their regional variation and apply them in formal texts.",
+  "«Lo» directo masculino: válido y natural en todo el mundo hispánico.": "Masculine direct «lo»: valid and natural throughout the Spanish-speaking world.",
+  "Leísmo de persona masculino singular: admitido, típico del centro y el norte de España.": "Masculine singular personal leísmo: accepted, typical of central and northern Spain.",
+  "EVITADO EN LA NORMA CULTA": "AVOIDED IN THE EDUCATED STANDARD",
+  "«Le» con un referente plural: muy frecuente al hablar, pero se evita al escribir con cuidado: les recordamos.": "«Le» with a plural referent: very common in speech, but avoided in careful writing: les recordamos (we remind you).",
+  "La norma no es un sí o un no, sino una **escala**. Se **admite** el leísmo de persona masculino singular y el **le de cortesía** con usted. Se **desaconseja** el leísmo plural. **No se aceptan** el leísmo de cosa ni el femenino, el **laísmo** ni el **loísmo**.": "The norm is not a yes or a no, but a **scale**. Masculine singular personal leísmo and the **polite le** with usted are **accepted**. Plural leísmo is **advised against**. Leísmo with things or feminine referents, **laísmo** and **loísmo** are **not accepted**.",
+  "Que la norma admita un uso no obliga a usarlo: el sistema etimológico (lo, la, le) es correcto en todas las variedades y por eso es la opción más general en un texto panhispánico.": "The fact that the norm accepts a use does not oblige you to use it: the etymological system (lo, la, le) is correct in all varieties and is therefore the most general option in a pan-Hispanic text.",
+  "**Le por les**: muy frecuente en España y en América, incluso en hablantes cultos, pero se evita en la escritura cuidada. **Se los** por **se lo** con destinatario plural: muy frecuente en la conversación de buena parte de América; el DPD recomienda evitarlo en la lengua escrita cuidada.": "**Le for les**: very common in Spain and Latin America, even among educated speakers, but avoided in careful writing. **Se los** for **se lo** with a plural recipient: very common in conversation in much of Latin America; the DPD recommends avoiding it in careful written language.",
+  "Con «se las» y «se los» hay que preguntarse siempre qué es plural: ¿lo enviado o los destinatarios? Solo lo primero justifica la -s en la escritura cuidada.": "With «se las» and «se los» always ask yourself what is plural: the thing sent or the recipients? Only the first justifies the -s in careful writing.",
+  "INFORMAR · AYUDAR · LLAMAR": "INFORMAR · AYUDAR · LLAMAR",
+  "En estos verbos el pronombre **no** depende de la zona, sino de la **construcción**. Con **informar**, la persona es directo si lleva **de** (la informamos de que) e indirecto si lo informado es el directo (le informamos que). Lo que no vale es mezclar: *la informamos que.": "With these verbs the pronoun does **not** depend on the region, but on the **construction**. With **informar**, the person is the direct object if it takes **de** (la informamos de que = we inform you that) and the indirect object if what is reported is the direct object (le informamos que). What does not work is mixing them: *la informamos que.",
+  "Las plantillas de la universidad": "The university templates",
+  "Con la persona como directo, «informar» pide «de». Sin «de», la construcción correcta es la del indirecto: le informamos que.": "With the person as direct object, «informar» requires «de». Without «de», the correct construction is the indirect one: le informamos que.",
+  "Leísmo de cosa, no aceptado. Y ojo: «acta» es femenino aunque lleve «el», así que el pronombre es «la».": "Leísmo with a thing, not accepted. And careful: «acta» is feminine even though it takes «el», so the pronoun is «la».",
+  "El indirecto es plural: les. «Le» por «les» se evita en la escritura cuidada.": "The indirect object is plural: les. «Le» for «les» is avoided in careful writing.",
+  "Lo mandado es singular: se lo. El plural ya está en «a ustedes».": "What was sent is singular: se lo. The plural is already in «a ustedes».",
+  "Leísmo femenino y plural: no aceptado. Directo femenino plural: las.": "Feminine and plural leísmo: not accepted. Feminine plural direct object: las."
+ }
+}

@@ -81,11 +81,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'CORTESÍA Y ATENUACIÓN', sentence: '[[¿Podría|blue]] confirmarnos la cifra? [[Yo diría|blue]] que no es exacta.', idea: 'Suaviza una petición o una opinión.', en: 'Softens a request or an opinion: “Could you…? I’d say…”.' },
             { tone: 'neutral', label: 'HIPÓTESIS', sentence: 'Con un control externo, el sobrecoste no [[habría pasado|blue]] inadvertido.', idea: 'Situación irreal.', en: 'An unreal situation: “would not have gone unnoticed”.' },
           ] },
-          { kind: 'decide', title: '¿Qué valor tiene? · Which value is it?', steps: [
-            { q: '¿El dato procede de otros y quien habla no lo garantiza?', yes: '**Rumor**: se puede añadir «según…» sin cambiar el sentido.', no: 'Sigue con la siguiente pregunta.' },
-            { q: '¿Es un cálculo de quien habla sobre el pasado?', yes: '**Probabilidad**: equivale a «probablemente» + imperfecto o pluscuamperfecto (serían = probablemente eran).', no: 'Sigue.' },
-            { q: '¿Suaviza una petición, un deseo o una opinión?', yes: '**Cortesía o atenuación**: ¿podría…?, me gustaría, yo diría que.', no: 'Probablemente es **hipótesis** (una condición irreal, expresa o implícita) o **futuro del pasado** («dijo que vendría»).' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'La trampa de «habría» · The «habría» trap', text: '«Cuando llegaron los agentes, el empresario ya **habría salido**» es una **inferencia propia** (= probablemente ya había salido). «Según los vecinos, el empresario **habría salido** de madrugada» es **rumor**. La forma es idéntica: decide **la fuente** del dato.', en: 'Same form, two values: with “cuando llegaron, ya habría salido” the speaker is inferring; with “según los vecinos, habría salido” the speaker is relaying an unconfirmed report. The source of the information decides.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«El testigo tendría unos sesenta años». La periodista lo ha visto, pero no sabe su edad. ¿Qué valor tiene?', options: ['Cortesía: suaviza la afirmación.', 'Rumor: otra persona lo afirma.', 'Probabilidad: es su propio cálculo.'], answer: 2, why: 'Es una estimación propia sobre el pasado: ‘probablemente tenía unos sesenta años’.', en: 'She is estimating the witness’s age herself.' },

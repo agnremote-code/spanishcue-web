@@ -1,0 +1,66 @@
+{
+ "vocab": [
+  {
+   "es": "¿qué hora es?",
+   "en": "what time is it?"
+  },
+  {
+   "es": "es la una",
+   "en": "it’s one o’clock"
+  },
+  {
+   "es": "son las dos",
+   "en": "it’s two o’clock"
+  },
+  {
+   "es": "y media",
+   "en": "half past"
+  },
+  {
+   "es": "y cuarto",
+   "en": "quarter past"
+  },
+  {
+   "es": "menos cuarto",
+   "en": "quarter to"
+  },
+  {
+   "es": "la fecha",
+   "en": "date"
+  },
+  {
+   "es": "el billete",
+   "en": "ticket"
+  },
+  {
+   "es": "la salida",
+   "en": "departure"
+  },
+  {
+   "es": "la llegada",
+   "en": "arrival"
+  },
+  {
+   "es": "el andén",
+   "en": "platform"
+  },
+  {
+   "es": "el martes",
+   "en": "on Tuesday"
+  },
+  {
+   "es": "los martes",
+   "en": "on Tuesdays"
+  },
+  {
+   "es": "a las ocho",
+   "en": "at eight"
+  }
+ ],
+ "en": {
+  "SINGULAR · la una": "Singular: la una (one o’clock)",
+  "PLURAL · las dos… las doce": "Plural: las dos… las doce (two to twelve o’clock)",
+  "A LA · A LAS": "A la · a las: at … o’clock",
+  "ES LA · SON LAS": "Es la · son las: it is … o’clock"
+ }
+}

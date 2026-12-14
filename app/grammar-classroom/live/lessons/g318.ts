@@ -106,12 +106,6 @@ export const lesson: LiveLesson = {
             ['Rosa [[va|orange]] a la sala.', 'Rosa [[está|teal]] en la sala.', 'Rosa is going to the room. · Rosa is in the room.'],
             ['[[Vamos|orange]] al banco.', '[[Estamos|teal]] en el banco.', 'We’re going to the bank. · We’re at the bank.'],
           ], note: 'Ir va con **a**. Estar va con **en**. Y tener es otra cosa: «[[Tengo|violet]] una reunión» (está en mi agenda) / «[[Estoy|teal]] en una reunión» (ahora, en la sala).' },
-          { kind: 'decide', title: 'Antes de elegir el verbo, responde · Before you choose the verb', steps: [
-            { q: '¿Dices quién es, qué es o de dónde es? ¿O qué día es? (who / what / origin / day)', yes: 'Usa **ser**: «Paula [[es|blue]] la coordinadora», «Hoy [[es|blue]] lunes».', no: 'next' },
-            { q: '¿Dices dónde está alguien o cómo está hoy? (where / how today)', yes: 'Usa **estar**: «Hugo [[está|teal]] en la oficina», «[[Estoy|teal]] cansada».', no: 'next' },
-            { q: '¿Alguien se mueve hacia un lugar? (going somewhere)', yes: 'Usa **ir a**: «[[Voy|orange]] al trabajo», «Rosa [[va|orange]] a la sala».', no: 'next' },
-            { q: '¿Dices qué tiene: una reunión, tiempo, una cosa, años? (have)', yes: 'Usa **tener**: «[[Tengo|violet]] dos reuniones», «Hugo [[tiene|violet]] treinta años».', no: 'Lee la frase otra vez con tu profesor: hoy casi todo es ser, estar, ir o tener.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Son las diez. Paula ya ___ en la sala.', options: ['es', 'va', 'está'], answer: 2, why: 'Ya está allí: estar en + lugar.', en: 'It’s ten o’clock. Paula is already in the room.' },
             { prompt: 'A las nueve menos diez, Hugo sale de casa: ___ a la oficina.', options: ['tiene', 'va', 'está'], answer: 1, why: 'Hay movimiento hacia la oficina: ir a.', en: 'At ten to nine, Hugo leaves home: he is going to the office.' },

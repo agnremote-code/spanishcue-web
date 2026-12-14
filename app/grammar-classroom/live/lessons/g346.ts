@@ -85,10 +85,6 @@ export const lesson: LiveLesson = {
             ['hacer (to do, to make)', '[[hecho|orange]]', 'Raúl ha hecho los carteles. (Raúl has made the posters.)'],
           ], note: 'Seis terminan en **-to** (abierto, escrito, puesto, visto, vuelto, roto) y dos en **-cho** (dicho, hecho).' },
           { kind: 'tip', icon: '💡', title: 'Familias de verbos · Verb families', text: 'Los verbos de la misma familia siguen el mismo modelo: describir → **descrito**, devolver → **devuelto**, deshacer → **deshecho**. Si conoces escrito, vuelto y hecho, ya conoces estos.', en: 'Verbs from the same family follow the same pattern: describir → descrito, devolver → devuelto, deshacer → deshecho. If you know escrito, vuelto and hecho, you already know these.' },
-          { kind: 'decide', title: '¿Qué participio? · Which participle?', steps: [
-            { q: '¿El verbo es abrir, decir, escribir, hacer, poner, ver, volver o romper (o de su familia)?', yes: 'Forma especial: **abierto, dicho, escrito, hecho, puesto, visto, vuelto, roto**.', no: 'next' },
-            { q: '¿El verbo termina en -ar?', yes: 'Usa **-ado**: limpiar → limpiado.', no: 'Verbos en -er / -ir: usa **-ido**: vender → vendido, salir → salido.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Poner → ___', options: ['puesto', 'pongo', 'ponido'], answer: 0, why: 'Poner es uno de los ocho: puesto.', en: 'to put → put' },
             { prompt: 'Volver → ___', options: ['vuelto', 'volvido', 'vuelvo'], answer: 0, why: 'Volver es irregular: vuelto. «Vuelvo» es presente.', en: 'to come back → come back' },

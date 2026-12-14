@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la exposición",
+   "en": "presentation"
+  },
+  {
+   "es": "la refutación",
+   "en": "refutation"
+  },
+  {
+   "es": "refutar",
+   "en": "to refute"
+  },
+  {
+   "es": "el conector",
+   "en": "connector"
+  },
+  {
+   "es": "asimismo",
+   "en": "likewise"
+  },
+  {
+   "es": "es más",
+   "en": "what’s more"
+  },
+  {
+   "es": "por un lado… por otro",
+   "en": "on the one hand… on the other"
+  },
+  {
+   "es": "es el caso de",
+   "en": "this is the case of"
+  },
+  {
+   "es": "pongamos por caso",
+   "en": "let’s say"
+  },
+  {
+   "es": "es decir",
+   "en": "that is"
+  },
+  {
+   "es": "mejor dicho",
+   "en": "or rather"
+  },
+  {
+   "es": "según",
+   "en": "according to"
+  },
+  {
+   "es": "por consiguiente",
+   "en": "consequently"
+  },
+  {
+   "es": "de ahí que",
+   "en": "hence"
+  },
+  {
+   "es": "en definitiva",
+   "en": "in short"
+  },
+  {
+   "es": "en conclusión",
+   "en": "in conclusion"
+  },
+  {
+   "es": "al contrario",
+   "en": "on the contrary"
+  },
+  {
+   "es": "lejos de",
+   "en": "far from"
+  }
+ ],
+ "en": {
+  "Conectores para exposición y refutación": "Connectors for presenting and refuting",
+  "Organizar una exposición o un discurso, apoyarlo con ejemplos y fuentes y refutar los argumentos contrarios con precisión.": "Organizing a presentation or a speech, supporting it with examples and sources, and refuting opposing arguments precisely.",
+  "Las ideas están, pero el oyente no sabe cuál es la causa, cuál la consecuencia ni adónde lleva el razonamiento.": "The ideas are there, but the listener doesn’t know which is the cause, which the consequence or where the reasoning leads.",
+  "Los conectores dicen qué lugar ocupa cada idea: primer argumento, consecuencia, conclusión.": "The connectors say what place each idea occupies: first argument, consequence, conclusion.",
+  "Se cita la idea contraria, se rechaza y se da un dato.": "The opposing idea is quoted, rejected and a fact is given.",
+  "Los conectores de **orden** dibujan el mapa del discurso: el jurado sabe cuántas ideas hay y cuándo terminas. **Por un lado… por otro** presenta dos aspectos o dos caras de un tema. Los de **adición** suman argumentos: **además** es neutro; **asimismo** es formal y escrito; **es más** anuncia un argumento todavía más fuerte; **incluso** señala el dato más sorprendente; **encima** es coloquial y suele añadir una queja.": "**Ordering** connectors draw the map of the speech: the jury knows how many ideas there are and when you finish. **Por un lado… por otro** presents two aspects or two sides of a topic. **Addition** connectors add arguments: **además** is neutral; **asimismo** is formal and written; **es más** announces an even stronger argument; **incluso** points to the most surprising fact; **encima** is colloquial and usually adds a complaint.",
+  "Puntuación: al principio de la oración, **coma detrás** («Asimismo, el museo…»); en medio, **entre comas** («El museo, además, cierra pronto»). **Incluso** no lleva coma: «Incluso los jubilados pagan».": "Punctuation: at the start of the sentence, **comma after** (“Asimismo, el museo…”); in the middle, **between commas** (“El museo, además, cierra pronto”). **Incluso** takes no comma: “Incluso los jubilados pagan”.",
+  "**Por ejemplo** introduce un caso; **es el caso de** + nombre señala un ejemplo real de lo que acabas de decir; **pongamos por caso** plantea un ejemplo imaginado. **Es decir** explica lo mismo con otras palabras; **o sea** hace lo mismo en la conversación; **en otras palabras** es más cuidado; **mejor dicho** **corrige** lo que acabas de decir. **Según**, **de acuerdo con** y **como señala** atribuyen una idea o un dato a una fuente.": "**Por ejemplo** introduces a case; **es el caso de** + noun points to a real example of what you’ve just said; **pongamos por caso** sets out an imagined example. **Es decir** explains the same thing in other words; **o sea** does the same in conversation; **en otras palabras** is more careful; **mejor dicho** **corrects** what you’ve just said. **Según**, **de acuerdo con** and **como señala** attribute an idea or a fact to a source.",
+  "Ya conoces **así que** y **por lo tanto** (clase 116); **por consiguiente** es su equivalente formal. **De ahí que** también introduce una consecuencia, pero la presenta como algo que **se explica** por lo anterior, y en la lengua cuidada va con **subjuntivo**: presente si el marco es presente, imperfecto si es pasado. **De ahí** + nombre es la forma breve: «De ahí su éxito». Para cerrar: **en resumen** resume; **en definitiva** da la valoración final; **en conclusión** es el cierre formal de un discurso o un ensayo; **total, que…** cierra una historia en la conversación.": "You already know **así que** and **por lo tanto** (class 116); **por consiguiente** is their formal equivalent. **De ahí que** also introduces a consequence, but presents it as something **explained** by what came before, and in careful language it takes the **subjunctive**: present if the frame is present, imperfect if it’s past. **De ahí** + noun is the short form: “De ahí su éxito”. To close: **en resumen** sums up; **en definitiva** gives the final assessment; **en conclusión** is the formal close of a speech or essay; **total, que…** wraps up a story in conversation.",
+  "POR LO TANTO + INDICATIVO": "POR LO TANTO + INDICATIVE",
+  "La consecuencia se afirma como información nueva.": "The consequence is asserted as new information.",
+  "DE AHÍ QUE + SUBJUNTIVO": "DE AHÍ QUE + SUBJUNCTIVE",
+  "La consecuencia se presenta como explicada por lo anterior: subjuntivo.": "The consequence is presented as explained by what came before: subjunctive.",
+  "**No es cierto / no es verdad que** niegan una afirmación concreta y llevan **subjuntivo** (compara: **es cierto que** + indicativo). **Al contrario** va **después de una idea negada** y afirma lo opuesto. **Más bien** sustituye una idea por otra más exacta, a menudo con prudencia. **Lejos de** + **infinitivo** dice que el resultado es el contrario del esperado; el infinitivo tiene el mismo sujeto que la oración principal. **En absoluto** significa «no, de ninguna manera». **Nada más lejos de la realidad** rechaza con énfasis una idea que acabas de citar.": "**No es cierto / no es verdad que** deny a specific statement and take the **subjunctive** (compare: **es cierto que** + indicative). **Al contrario** goes **after a denied idea** and asserts the opposite. **Más bien** replaces one idea with a more accurate one, often cautiously. **Lejos de** + **infinitive** says the result is the opposite of what was expected; the infinitive has the same subject as the main clause. **En absoluto** means “no, not at all”. **Nada más lejos de la realidad** emphatically rejects an idea you’ve just quoted.",
+  "Fíjate en el modo: **es cierto que** el precio **influye** (afirmas: indicativo) / **no es cierto que** el precio **influya** (niegas: subjuntivo), como «creo que» / «no creo que» (clase 093).": "Watch the mood: **es cierto que** el precio **influye** (you assert: indicative) / **no es cierto que** el precio **influya** (you deny: subjunctive), like “creo que” / “no creo que” (class 093).",
+  "Tres minutos, ni uno más": "Three minutes, not one more",
+  "«De ahí que» va con subjuntivo en la lengua cuidada.": "“De ahí que” takes the subjunctive in careful language.",
+  "Al negar la verdad de una afirmación, subjuntivo. Con «es cierto que» (sin «no»), indicativo.": "When denying the truth of a statement, subjunctive. With “es cierto que” (without “no”), indicative.",
+  "«Lejos de» es una preposición: va con infinitivo, y el infinitivo comparte sujeto con la oración principal.": "“Lejos de” is a preposition: it goes with an infinitive, and the infinitive shares its subject with the main clause.",
+  "Calco del inglés «on the other hand». En español: por otro lado, por otra parte.": "A calque of the English “on the other hand”. In Spanish: por otro lado, por otra parte.",
+  "«En absoluto» niega: significa «no, de ninguna manera», no «absolutely».": "“En absoluto” negates: it means “no, not at all”, not “absolutely”.",
+  "«Según» va con las formas «yo, tú»: según tú, según ella.": "“Según” goes with the forms “yo, tú”: según tú, según ella.",
+  "La expresión fija es «nada más lejos de la realidad».": "The fixed expression is “nada más lejos de la realidad”.",
+  "Entre dos oraciones, punto o punto y coma delante del conector y coma detrás.": "Between two sentences, a full stop or semicolon before the connector and a comma after."
+ }
+}

@@ -11,4 +11,18 @@ export const CLASES = [
   { id: 253, slug: 'el-billete-ganador', title: 'El billete ganador' },
   { id: 254, slug: 'un-dia-sin-pantallas', title: 'Un día sin pantallas' },
   { id: 255, slug: 'el-tribunal-de-las-cosas-pequenas', title: 'El tribunal de las cosas pequeñas' },
+  // Weekly new classics (from 2026-12-03), on the escenas engine.
+  { id: 290, slug: 'mi-mascota-manda', title: 'Lo que de verdad importa' },
+  { id: 291, slug: 'dormir-es-un-lujo', title: 'Dormir es un lujo' },
+  // Daily new classics (from 2026-12-08).
+  { id: 296, slug: 'vivir-en-la-ciudad', title: 'Vivir en la ciudad' },
+  { id: 297, slug: 'si-pudiera-volver-atras', title: 'Si pudiera volver atrás' },
+  { id: 301, slug: 'cambiar-de-vida', title: 'Cambiar de vida' },
+  { id: 302, slug: 'lo-que-el-dinero-no-compra', title: 'Lo que el dinero no compra' },
+  { id: 604, slug: 'lo-que-nadie-te-ensena', title: 'Lo que nadie te enseña' },
+  // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
+  { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
+  // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.
+  { id: 11, slug: 'advanced-conversation', title: 'Preguntas que dan ganas de hablar' },
+  { id: 17, slug: 'life-roulette', title: 'La ruleta de tu vida' },
 ];

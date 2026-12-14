@@ -17,6 +17,8 @@ export const RATE_LIMITED_POSTS: ReadonlySet<string> = new Set([
   "/api/academy-demo",
   "/api/billing/checkout",
   "/api/billing/paddle/checkout",
+  "/api/billing/paddle/lesson-checkout",
+  "/api/billing/paddle/pack-checkout",
   "/api/phonetics/speech-attempt",
   "/api/newsletter",
   "/api/partners/apply",

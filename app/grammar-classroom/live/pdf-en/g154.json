@@ -1,0 +1,93 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito anterior",
+   "en": "past anterior"
+  },
+  {
+   "es": "hubo + participio",
+   "en": "had done (literary)"
+  },
+  {
+   "es": "inmediatamente antes",
+   "en": "immediately before"
+  },
+  {
+   "es": "el conector de inmediatez",
+   "en": "connector of immediacy"
+  },
+  {
+   "es": "apenas",
+   "en": "as soon as, scarcely"
+  },
+  {
+   "es": "así que",
+   "en": "as soon as (literary)"
+  },
+  {
+   "es": "luego que",
+   "en": "as soon as (literary)"
+  },
+  {
+   "es": "en cuanto",
+   "en": "as soon as"
+  },
+  {
+   "es": "tan pronto como",
+   "en": "as soon as"
+  },
+  {
+   "es": "la secuencia",
+   "en": "sequence"
+  },
+  {
+   "es": "el texto histórico",
+   "en": "historical text"
+  },
+  {
+   "es": "arcaico",
+   "en": "archaic"
+  },
+  {
+   "es": "reformular",
+   "en": "to rephrase"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "el ritmo",
+   "en": "rhythm"
+  },
+  {
+   "es": "haber impersonal",
+   "en": "impersonal haber"
+  },
+  {
+   "es": "el intervalo",
+   "en": "interval"
+  },
+  {
+   "es": "sucesivo",
+   "en": "successive"
+  }
+ ],
+ "en": {
+  "Pretérito anterior": "Past anterior",
+  "Reconocer «hubo + participio» en textos formales e históricos, interpretar la secuencia que expresa y reformularla con precisión en español actual.": "Recognizing “hubo + participle” in formal and historical texts, interpreting the sequence it expresses and rephrasing it precisely in modern Spanish.",
+  "En los textos casi siempre aparecen la tercera persona («hubo», «hubieron») y, en relatos en primera persona, «hube». El participio es invariable; los irregulares se mantienen: «hubo dicho», «hubieron puesto», «hubo vuelto».": "In texts the third person (“hubo”, “hubieron”) almost always appears and, in first-person narratives, “hube”. The participle is invariable; irregular forms stay: “hubo dicho”, “hubieron puesto”, “hubo vuelto”.",
+  "Presenta una acción **completada inmediatamente antes** de otra acción pasada. Va casi siempre en una subordinada temporal introducida por un **conector de inmediatez**; la acción principal va en pretérito indefinido.": "It presents an action **completed immediately before** another past action. It almost always goes in a time clause introduced by a **connector of immediacy**; the main action goes in the preterite.",
+  "«Así que» y «luego que» tienen aquí sentido temporal (= en cuanto), no consecutivo.": "“Así que” and “luego que” have a temporal meaning here (= as soon as), not a consecutive one.",
+  "Presenta la existencia de algo: después va un nombre. Siempre en singular: «hubo dos reuniones».": "It presents the existence of something: a noun follows. Always singular: “hubo dos reuniones”.",
+  "Forma un tiempo compuesto: después va un participio. Concuerda con el sujeto: «hubieron revisado».": "It forms a compound tense: a participle follows. It agrees with the subject: “hubieron revisado”.",
+  "Es la reformulación más fiel al **ritmo** del original: mantiene el orden y la proximidad de las acciones con un tiempo actual.": "It’s the rephrasing most faithful to the **rhythm** of the original: it keeps the order and closeness of the actions with a modern tense.",
+  "Pone el foco en que la primera acción **ya estaba completa** al llegar la segunda. Es correcta, pero **cambia el foco**: se pierde la idea de «enseguida».": "It focuses on the first action **being already complete** when the second came. It’s correct, but **it changes the focus**: the idea of “immediately” is lost.",
+  "Es «haber» impersonal, no el auxiliar: siempre en singular.": "It’s impersonal “haber”, not the auxiliary: always singular.",
+  "En un mensaje actual, el pretérito anterior suena arcaico. Además, la acción principal debe ir en pasado.": "In a modern message, the past anterior sounds archaic. Also, the main action must be in the past.",
+  "El participio de los tiempos compuestos es invariable.": "The participle of compound tenses is invariable.",
+  "La fuente presenta acciones sucesivas, no simultáneas.": "The source presents successive actions, not simultaneous ones.",
+  "«Hubiera» es subjuntivo y no expresa un hecho cerrado: no confundas «hubo» con «hubiera».": "“Hubiera” is subjunctive and doesn’t express a closed fact: don’t confuse “hubo” with “hubiera”.",
+  "«Apenas» indica inmediatez: no añadas un intervalo largo.": "“Apenas” indicates immediacy: don’t add a long interval."
+ }
+}

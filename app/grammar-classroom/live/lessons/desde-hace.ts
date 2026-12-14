@@ -82,18 +82,12 @@ export const desdeHace: LiveLesson = {
             { tone: 'orange', label: 'PASADO + HACE', sentence: '**Me mudé** acá [[hace dos años|orange]].', idea: 'Un hecho terminado: la mudanza pasó hace dos años.', en: 'ago' },
           ] },
           { kind: 'tip', icon: '👀', title: 'El verbo decide', text: 'Con «hace», mira el verbo: en **presente**, la situación sigue; en **pasado**, el hecho terminó.' },
+          { kind: 'tip', icon: '🌎', title: 'Vas a escuchar también', text: 'En muchos países de América Latina se dice «Vivo acá [[hace dos años|teal]]», sin «desde»: significa lo mismo que «desde hace dos años». Y «**Llevo** dos años acá» también expresa la duración. Para empezar, usa «desde hace»: es la forma más clara.' },
+          { kind: 'tip', icon: '⏸', title: '¿Y «durante»?', text: '«Durante» mide un período que ya terminó: «Viví en Lima **durante** dos años». Para algo que sigue: «Vivo en Bogotá **desde hace** dos años».', en: 'durante = for a finished period' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Conocí a mi pareja ___ cinco años.', options: ['desde', 'desde hace', 'hace'], answer: 2, why: 'Conocer a alguien es un hecho terminado: pasado + hace.' },
             { prompt: '«Hace un año que trabajo acá.» ¿Sigo trabajando acá?', options: ['Sí, la situación sigue.', 'No, ya terminó.'], answer: 0, why: 'Hace + cantidad + que + presente: sigue hoy.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Dos preguntas y ya sabes cuál usar.', blocks: [
-          { kind: 'decide', title: 'Piensa en una frase sobre tu vida y responde', steps: [
-            { q: '¿La situación sigue hoy?', yes: 'next', no: 'Usa **verbo en pasado + hace + cantidad**: «Me mudé acá [[hace dos años|orange]]».' },
-            { q: '¿Quieres decir el momento en que empezó (una fecha, un mes)?', yes: 'Usa **desde + momento**: «Vivo acá [[desde octubre de 2024|blue]]».', no: 'Usa **desde hace + cantidad** o **hace… que**: «Vivo acá [[desde hace dos años|teal]]» · «[[Hace dos años que|teal]] vivo acá».' },
-          ] },
-          { kind: 'tip', icon: '🌎', title: 'Vas a escuchar también', text: 'En muchos países de América Latina se dice «Vivo acá [[hace dos años|teal]]», sin «desde»: significa lo mismo que «desde hace dos años». Y «**Llevo** dos años acá» también expresa la duración. Para empezar, usa «desde hace»: es la forma más clara.' },
-          { kind: 'tip', icon: '⏸', title: '¿Y «durante»?', text: '«Durante» mide un período que ya terminó: «Viví en Lima **durante** dos años». Para algo que sigue: «Vivo en Bogotá **desde hace** dos años».', en: 'durante = for a finished period' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

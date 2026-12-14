@@ -88,11 +88,6 @@ export const lesson: LiveLesson = {
             ['**FundéuRAE**', 'recomendaciones breves sobre dudas actuales, sobre todo de los medios', 'una duda reciente o de prensa'],
             ['**DLE** · Diccionario de la lengua española', 'marcas de uso: coloq., vulg., rur. y marcas de países', 'saber en qué registro o zona vive una palabra'],
           ], note: 'Aprende a leer la escala: «es válido / se admite» → «se prefiere / se recomienda» → «se desaconseja / debe evitarse» → «no se considera correcto en la norma culta» → «vulgar». No es lo mismo «se prefiere» que «es incorrecto».' },
-          { kind: 'decide', title: '¿Corrijo o no? · Do I correct it?', steps: [
-            { q: '¿Algún hablante nativo lo produce de forma sistemática?', yes: 'Es una **variante real**. Sigue con la siguiente pregunta.', no: 'Es **agramatical**: un lapsus o un error de aprendiz. Se corrige siempre.' },
-            { q: '¿La norma culta lo admite?', yes: 'Es **estándar**. Si hay dos formas admitidas, elige por registro o por coherencia; no corrijas.', no: 'Sigue con la última pregunta.' },
-            { q: '¿El texto reproduce la voz de alguien (diálogo, cita, entrevista) o es deliberadamente coloquial?', yes: 'Puede **mantenerse** como rasgo de su variedad: corregirlo falsearía la voz.', no: 'En un texto formal, **se revisa** y se sustituye por la forma normativa.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Una entrada dice: «se prefiere la forma X». ¿Qué significa para la forma alternativa?', options: ['Que es agramatical.', 'Que es menos recomendable en el uso cuidado, pero no se califica de incorrecta.', 'Que está prohibida en todos los registros.'], answer: 1, why: '«Se prefiere» marca una preferencia, no una condena. «No se considera correcto» es mucho más fuerte.', en: '“Preferred” expresses a preference, not a ban.' },
             { prompt: 'Quieres saber en qué zonas se usa la concordancia de «haber». ¿Dónde lo buscas primero?', options: ['En la Nueva gramática, que describe la variación.', 'En un diccionario bilingüe.', 'En el DLE, en la entrada «persona».'], answer: 0, why: 'La NGLE describe la distribución geográfica y social de las variantes; el DPD da la recomendación.', en: 'Distribution and variation are described in the academic grammar.' },

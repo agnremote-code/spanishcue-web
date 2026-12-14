@@ -87,10 +87,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SIN COMAS', sentence: 'Mi hermano [[que vive en Lima|blue]] es médico.', idea: 'Tengo varios hermanos: hablo del que vive en Lima.', en: 'No commas: I have several brothers, and I mean the one who lives in Lima.' },
             { tone: 'teal', label: 'ENTRE COMAS', sentence: 'Mi hermano, [[quien vive en Lima|teal]], es médico.', idea: 'Tengo un solo hermano; el dato de Lima es información extra.', en: 'Between commas: I have only one brother; Lima is just extra information.' },
           ] },
-          { kind: 'decide', title: 'Piensa en tu frase · Think about your sentence', steps: [
-            { q: '¿El dato sirve para saber de cuál de varios hablas?', yes: 'Usa **que**, sin comas: «la persona [[que coordina|blue]]».', no: 'next' },
-            { q: '¿El antecedente es una persona?', yes: 'Usa **quien** o **que**, entre comas: «Marta, [[quien trabaja aquí|teal]], …».', no: 'Usa **que**, entre comas: «El centro, [[que abrió hace poco|teal]], …».' },
-          ] },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección y dice si el dato identifica o añade información.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

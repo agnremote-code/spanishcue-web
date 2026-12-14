@@ -1,0 +1,104 @@
+{
+ "vocab": [
+  {
+   "es": "la mediación",
+   "en": "mediation"
+  },
+  {
+   "es": "la síntesis",
+   "en": "synthesis"
+  },
+  {
+   "es": "la postura",
+   "en": "position, stance"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "el compromiso",
+   "en": "commitment"
+  },
+  {
+   "es": "el grado de certeza",
+   "en": "degree of certainty"
+  },
+  {
+   "es": "el verbo de atribución",
+   "en": "reporting verb"
+  },
+  {
+   "es": "matizar",
+   "en": "to qualify, to nuance"
+  },
+  {
+   "es": "desmentir",
+   "en": "to deny, to refute"
+  },
+  {
+   "es": "acotar",
+   "en": "to limit"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "objetar",
+   "en": "to object"
+  },
+  {
+   "es": "calibrar",
+   "en": "to calibrate"
+  },
+  {
+   "es": "el malentendido",
+   "en": "misunderstanding"
+  },
+  {
+   "es": "las pérdidas en la red",
+   "en": "network leaks (water losses)"
+  },
+  {
+   "es": "el grifo",
+   "en": "tap"
+  },
+  {
+   "es": "el panel",
+   "en": "panel"
+  },
+  {
+   "es": "el centro cívico",
+   "en": "community centre"
+  }
+ ],
+ "en": {
+  "Proyecto C2: mediación, síntesis y defensa de posturas": "C2 project: mediation, synthesis and defending positions",
+  "Leer tres fuentes enfrentadas, mediarlas para un público, sintetizarlas sin traicionarlas y defender tu postura con tacto.": "Read three conflicting sources, mediate them for an audience, synthesise them without betraying them and defend your position tactfully.",
+  "Convierte una probabilidad en un hecho y borra la condición: el panel votará asustado.": "It turns a probability into a fact and erases the condition: the panel will vote frightened.",
+  "Mismo contenido, mismo grado de certeza, misma condición.": "Same content, same degree of certainty, same condition.",
+  "MEDIAR UN TEXTO PARA UN PÚBLICO": "MEDIATING A TEXT FOR AN AUDIENCE",
+  "El Volumen complementario del **MCER** (2020), que aquí usamos solo como referencia, describe la **mediación** como hacer accesible un texto o una conversación a otra persona: **transmitir información concreta**, **explicar datos**, **resumir** un texto y **facilitar la comunicación** cuando hay desacuerdo. Mediar **no es traducir palabra por palabra**: se **selecciona** lo que el público necesita, se **reorganiza**, se **explica** («pérdidas en la red del 38 %» → «casi cuatro de cada diez litros se pierden antes de llegar al grifo») y se **conserva** lo que no se puede tocar: cifras, condiciones, grado de certeza y quién dice qué. Tu opinión, fuera; o, si entra, **señalada como tuya** (clase 228).": "The **CEFR** Companion Volume (2020), which we use here only as a reference, describes **mediation** as making a text or conversation accessible to another person: **relaying specific information**, **explaining data**, **summarising** a text and **facilitating communication** when there is disagreement. Mediating **is not translating word for word**: you **select** what the audience needs, **reorganise** it, **explain** it («pérdidas en la red del 38 %» → «casi cuatro de cada diez litros se pierden antes de llegar al grifo» = 38% network losses → almost four out of every ten litres are lost before reaching the tap) and **preserve** what cannot be touched: figures, conditions, degree of certainty and who says what. Your opinion stays out; or, if it comes in, it is **marked as yours** (class 228).",
+  "En todos los casos se mantiene el compromiso de cada fuente: cambia la forma, no el grado de certeza.": "In all cases the commitment of each source is kept: the form changes, not the degree of certainty.",
+  "CONSERVAR EL COMPROMISO DE CADA FUENTE": "PRESERVING THE COMMITMENT OF EACH SOURCE",
+  "En una síntesis, cada afirmación conserva **su dueño** y **su fuerza** (clase 229). Lo probable sigue siendo probable; lo presunto, presunto; una exigencia, exigencia; un rumor, rumor (**condicional de rumor**, clase 208); y un dato documentado se da como **hecho**. El **verbo de atribución** se elige por la postura real de la fuente: **sostiene** o **considera** (posiciones), **advierte** (avisos), **reconoce** o **admite** (lo que la fuente concede en su contra), **exige** (demandas), **niega**. Y cada verbo trae su modo (clase 207): **no descarta que**, **niega que**, **exige que** + subjuntivo; **sostiene que**, **advierte de que** + indicativo.": "In a synthesis, each claim keeps **its owner** and **its strength** (class 229). What is probable stays probable; what is alleged, alleged; a demand, a demand; a rumour, a rumour (**reportive conditional**, class 208); and a documented fact is given as a **fact**. The **reporting verb** is chosen according to the source's real position: **sostiene** or **considera** (argues, considers: positions), **advierte** (warns), **reconoce** or **admite** (acknowledges, admits: what the source concedes against itself), **exige** (demands), **niega** (denies). And each verb brings its mood (class 207): **no descarta que**, **niega que**, **exige que** + subjunctive; **sostiene que**, **advierte de que** + indicative.",
+  "Los verbos valorativos (denuncia, admite, confiesa, insinúa) añaden tu lectura de la postura: úsalos solo si la fuente la expresa así.": "Evaluative verbs (denuncia, admite, confiesa, insinúa = denounces, admits, confesses, insinuates) add your reading of the position: use them only if the source expresses it that way.",
+  "Fiel, pero el lector tiene que hacer solo el trabajo de comparar.": "Faithful, but the reader has to do the work of comparing alone.",
+  "Organiza por coincidencias y diferencias, con cada postura atribuida.": "It is organised by similarities and differences, with each position attributed.",
+  "Mezcla tu voz con la de la fuente y sube su compromiso.": "It mixes your voice with the source's and raises its commitment.",
+  "MATIZAR UNA AFIRMACIÓN: SE AFIRMA QUE…, PERO LOS DATOS PERMITEN MATIZARLO": "QUALIFYING A CLAIM: IT IS CLAIMED THAT…, BUT THE DATA ALLOW IT TO BE QUALIFIED",
+  "**Matizar** no es desmentir: aceptas una parte de la idea y muestras **dónde la acotan los datos**. «**Se afirma que** el problema son las fugas y no los hogares, **pero los datos permiten matizarlo**: las reparaciones son imprescindibles, **si bien** llevarán años, y el riesgo de cortes es de este verano». El impersonal **se afirma** no señala a nadie (cortesía, clase 222) y deja que hablen los datos. En tu texto, este movimiento va **después** de la síntesis, como lectura propia.": "**Qualifying** is not refuting: you accept part of the idea and show **where the data limit it**. «**Se afirma que** el problema son las fugas y no los hogares, **pero los datos permiten matizarlo**: las reparaciones son imprescindibles, **si bien** llevarán años, y el riesgo de cortes es de este verano» (It is claimed that the problem is the leaks and not households, but the data allow this to be qualified: repairs are essential, although they will take years, and the risk of cuts is this summer). The impersonal **se afirma** points at nobody (politeness, class 222) and lets the data speak. In your text, this move comes **after** the synthesis, as your own reading.",
+  "CONCEDER · OBJETAR · PROPONER · CALIBRAR": "CONCEDE · OBJECT · PROPOSE · CALIBRATE",
+  "En el debate recuperas lo que viste en las clases 221, 222 y 224. Primero **concedes** («Entiendo su preocupación», «Tiene razón en que…»); después **objetas** con un conector («**Dicho eso**», «**Con todo**», «**Si bien**…»); luego **propones** con una forma atenuada («**No estaría de más** + infinitivo», «**Quizá convendría**…», «¿Y si…?»); y **calibras** tu certeza («todo indica que», «no es descartable que»). Si tienes que corregir, asumes tú el malentendido («**Quizá no me he explicado bien**») en lugar de acusar al otro de no entender.": "In the debate you bring back what you saw in classes 221, 222 and 224. First you **concede** («Entiendo su preocupación» = I understand your concern, «Tiene razón en que…» = You are right that…); then you **object** with a connector («**Dicho eso**» = That said, «**Con todo**» = All the same, «**Si bien**…» = Although…); then you **propose** with a softened form («**No estaría de más** + infinitive» = It wouldn't hurt to…, «**Quizá convendría**…» = Perhaps it would be advisable…, «¿Y si…?» = What if…?); and you **calibrate** your certainty («todo indica que» = everything suggests that, «no es descartable que» = it cannot be ruled out that). If you have to correct, you take the blame for the misunderstanding yourself («**Quizá no me he explicado bien**» = Perhaps I didn't explain myself well) instead of accusing the other person of not understanding.",
+  "Uno o dos por intervención bastan: acumularlos suena a discurso aprendido, no a argumento.": "One or two per turn are enough: piling them up sounds like a memorised speech, not an argument.",
+  "Lo que cada miembro del panel recibió por correo antes de la sesión: tres extractos breves.": "What each panel member received by email before the session: three short extracts.",
+  "Salón de actos del centro cívico, martes a las 19:00. Lucía Ferrer facilita; en el panel, Martín Ocaña y Camila Rojas; invitados, Gonzalo Medina (Aguas de Lomaverde) y Rosario Benítez (Asociación Vecinal Barrio Alto). En el panel todos se tratan de usted.": "The community centre assembly hall, Tuesday at 19:00. Lucía Ferrer facilitates; on the panel, Martín Ocaña and Camila Rojas; guests, Gonzalo Medina (Aguas de Lomaverde) and Rosario Benítez (Barrio Alto Residents' Association). On the panel everyone addresses each other as usted.",
+  "Sube el compromiso (probable → seguro) y borra la condición.": "It raises the commitment (probable → certain) and erases the condition.",
+  "«Negar que» rige subjuntivo (clase 207).": "«Negar que» takes the subjunctive (class 207).",
+  "Convierte un rumor en hecho y atribuye a la asociación una acusación que solo cita.": "It turns a rumour into a fact and attributes to the association an accusation it only quotes.",
+  "«De ahí que» va con subjuntivo.": "«De ahí que» takes the subjunctive.",
+  "Ella no demuestra ni habla de «la solución»: presume un efecto.": "She neither proves nor talks about «the solution»: she assumes an effect.",
+  "Amenaza la imagen del otro; asumir el malentendido corrige sin humillar (clase 222).": "It threatens the other person's face; taking the blame for the misunderstanding corrects without humiliating (class 222)."
+ }
+}

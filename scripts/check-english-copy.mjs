@@ -104,6 +104,30 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/habla-ya-ciudad-english-additions-20261211.json',
+  'docs/audits/habla-ya-claves-english-additions-20261211.json',
+  'docs/audits/habla-ya-restaurante-pasos-english-additions-20261211.json',
+  'docs/audits/oferta-inline-english-additions-20261211.json',
+  'docs/audits/cta-compra-english-additions-20261212.json',
+  'docs/audits/habla-ya-presentarte-calendario-english-additions-20261211.json',
+  'docs/audits/precios-checkout-un-clic-english-additions-20261211.json',
+  'docs/audits/formula60-dia1-english-additions-20261210.json',
+  'docs/audits/habla-ya-presentarte-negar-largo-english-additions-20261210.json',
+  'docs/audits/chunks-rehacer-english-additions-20261211.json',
+  'docs/audits/chunks-a0-english-additions-20261210.json',
+  'docs/audits/chunks-charla-english-additions-20261210.json',
+  'docs/audits/learn-with-chunks-english-additions-20261210.json',
+  'docs/audits/cta-no-suscriptos-english-additions-20261209.json',
+  'docs/audits/ordenar-biblioteca-english-additions-20261208.json',
+  'docs/audits/seo-tutor-cost-title-english-additions-20261207.json',
+  'docs/audits/verdad-general-g140-english-additions-20261207.json',
+  'docs/audits/monedas-solo-monedas-english-additions-20261202.json',
+  'docs/audits/entrenador-personal-english-additions-20261203.json',
+  'docs/audits/grammar-pdf-english-additions-20261203.json',
+  'docs/audits/precios-trimestral-20261203-english-additions.json',
+  'docs/audits/clasicas-preguntas-profundas-20261203-english-additions.json',
+  'docs/audits/clasicas-semana-20261203-english-additions.json',
+  'docs/audits/monedas-pagos-modernos-english-additions-20261202.json',
   'docs/audits/guias-ingles-fase7-english-additions-20261201.json',
   'docs/audits/fuente-unica-precios-english-20261201.json',
   'docs/audits/entrenador-verbos-voz-english-additions-20261201.json',
@@ -158,6 +182,9 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/grammar-course-english-additions-20261020.json',
   'docs/audits/grammar-course-extensions-english-additions-20261111.json',
   'docs/audits/grammar-course-monedas-english-additions-20261116.json',
+  'docs/audits/grammar-course-pronombres-english-additions-20261202.json',
+  'docs/audits/grammar-course-pronombres-posesivos-english-additions-20261204.json',
+  'docs/audits/grammar-course-numeros-cardinales-english-additions-20261204.json',
   'docs/audits/article-immersive-english-additions-20261009.json',
   'docs/audits/instagram-funnel-english-additions-20261009.json',
   'docs/audits/article-studio-english-additions-20261009.json',
@@ -205,6 +232,26 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/lluvia-de-estrellas-english-additions-20261123.json',
   'docs/audits/estudio-de-tatuajes-english-additions-20261130.json',
   'docs/audits/la-vendimia-english-additions-20261130.json',
+  'docs/audits/navidad-calle-de-la-estrella-english-additions-20261202.json',
+  'docs/audits/nochevieja-cuenta-atras-2027-english-additions-20261202.json',
+  'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
+  'docs/audits/refugio-de-montana-english-additions-20261207.json',
+  'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
+  'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
+  'docs/audits/habla-ya-presentarte-todo-junto-english-additions-20261209.json',
+  'docs/audits/vivir-en-la-ciudad-english-additions-20261208.json',
+  'docs/audits/si-pudiera-volver-atras-english-additions-20261209.json',
+  'docs/audits/cambiar-de-vida-english-additions-20261210.json',
+  'docs/audits/lo-que-el-dinero-no-compra-english-additions-20261211.json',
+  'docs/audits/lo-que-nadie-te-ensena-english-additions-20261212.json',
+  'docs/audits/en-toggle-completo-english-additions-20261204.json',
+  'docs/audits/seo-nonstop-english-additions-20261208.json',
+  'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
+  'docs/audits/lo-que-de-verdad-importa-english-additions-20261208.json',
+  'docs/audits/ruleta-de-tu-vida-english-additions-20261208.json',
+  'docs/audits/clasicas-temas-variados-english-additions-20261208.json',
+  'docs/audits/formula60-paso5-english-additions-20261210.json',
+  'docs/audits/clasicas-boton-en-english-additions-20261211.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
@@ -262,6 +309,18 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(legalReviewedPath))reviewed.push(...JSON.parse(readFileSync(legalReviewedPath,'utf8')).changes);
   const sourceOfTruthReviewedPath=resolve(root,'docs/audits/fuente-unica-precios-english-20261201.json');
   if(existsSync(sourceOfTruthReviewedPath))reviewed.push(...JSON.parse(readFileSync(sourceOfTruthReviewedPath,'utf8')).changes);
+  const pricingThreePlansReviewedPath=resolve(root,'docs/audits/pricing-3-planes-english-20261204.json');
+  if(existsSync(pricingThreePlansReviewedPath))reviewed.push(...JSON.parse(readFileSync(pricingThreePlansReviewedPath,'utf8')).changes);
+  const pricingEnCentroPath=resolve(root,'docs/audits/pricing-en-centro-faq-20261207.json');
+  if(existsSync(pricingEnCentroPath))reviewed.push(...JSON.parse(readFileSync(pricingEnCentroPath,'utf8')).changes);
+  const referralCashPath=resolve(root,'docs/audits/referidos-efectivo-english-20261208.json');
+  if(existsSync(referralCashPath))reviewed.push(...JSON.parse(readFileSync(referralCashPath,'utf8')).changes);
+  const pricingWhatsappPath=resolve(root,'docs/audits/pricing-whatsapp-english-20261208.json');
+  if(existsSync(pricingWhatsappPath))reviewed.push(...JSON.parse(readFileSync(pricingWhatsappPath,'utf8')).changes);
+  const pricingFaqPresentPath=resolve(root,'docs/audits/pricing-faq-presente-english-20261208.json');
+  if(existsSync(pricingFaqPresentPath))reviewed.push(...JSON.parse(readFileSync(pricingFaqPresentPath,'utf8')).changes);
+  const chatgptWave2Path=resolve(root,'docs/audits/chatgpt-ola2-english-20261208.json');
+  if(existsSync(chatgptWave2Path))reviewed.push(...JSON.parse(readFileSync(chatgptWave2Path,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

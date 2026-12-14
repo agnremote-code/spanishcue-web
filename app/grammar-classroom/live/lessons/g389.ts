@@ -116,12 +116,7 @@ export const lesson: LiveLesson = {
             { prompt: 'Tus amigos se van de vacaciones. Les dices (ustedes): «¡Que les ___ muy bien!»', options: ['va', 'vaya', 'vayan'], answer: 1, why: 'El sujeto de «ir» es la situación (singular): «que les vaya bien». «Ir» → vaya.', en: 'Your friends are going on holiday. You say: “Have a great time!”' },
           ] },
         ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', coach: 'Tres preguntas. Three questions.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu deseo y responde · Think about your wish', steps: [
-            { q: '¿Empiezas con «ojalá»? (Do you start with ojalá?)', yes: 'Subjuntivo, siempre: «[[Ojalá|orange]] [[encuentres|orange]] piso», «[[Ojalá|orange]] [[apruebe|orange]]».', no: 'next' },
-            { q: '¿Es un deseo corto de despedida con «que» al principio? (A short goodbye wish?)', yes: 'Subjuntivo: «[[¡Que te vaya bien!|teal]]», «[[¡Que descanses!|teal]]».', no: 'next' },
-            { q: '¿La persona que desea es la misma que hace la acción? (Same person?)', yes: 'Infinitivo: «[[Quiero ir|violet]]», «[[Espero verte|violet]]».', no: 'Que + subjuntivo: «[[Quiero que|blue]] [[vengas|blue]]», «[[Espero que|blue]] te [[guste|blue]]».' },
-          ] },
+        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', blocks: [
           { kind: 'tip', icon: '💡', title: 'Esperar: dos significados · Esperar: two meanings', text: '«**Te espero** en la puerta» = te espero allí, sin moverme. «**Espero que** llegues bien» = deseo que llegues bien. Con el significado de desear, «esperar que» siempre lleva subjuntivo, nunca futuro: «Espero que **llegues**», no «espero que llegarás».', en: '“Te espero en la puerta” means I’ll wait for you at the door. “Espero que llegues bien” means I hope you arrive safely. When esperar means hope, esperar que takes the subjunctive, never the future.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Espero que mi hermana ___ a verme en diciembre.', options: ['vendrá', 'venga', 'viene'], answer: 1, why: 'Esperar que + otro sujeto (mi hermana): subjuntivo. No el futuro. Venir → vengo → venga.', en: 'I hope my sister comes to see me in December.' },
@@ -276,7 +271,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'La hermana de Daniel · Daniel’s sister', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: solo la idea general. Segunda escucha: tu alumno levanta la mano con cada deseo para Daniel y dice si es «quiero que», «espero que», «ojalá» o «¡que…!». Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para los detalles. Cuenta los deseos de Paula: ¿con «quiero que», «espero que», «ojalá» o «¡que…!»? (Count Paula’s wishes.)' } },
-          { kind: 'listen', title: 'Un audio de Paula para la fiesta', channel: 'MENSAJE DE VOZ · DE PAULA PARA DANIEL', src: '/audio/grammar-free/389.mp3',
+          { kind: 'listen', title: 'Un audio de Paula para la fiesta', channel: 'MENSAJE DE VOZ · DE PAULA PARA DANIEL', src: '/audio/grammar-live/389.mp3',
             before: 'Paula, la hermana de Daniel, vive en Cali y no puede ir a la fiesta. Manda un audio para Daniel. ¿Qué crees que le desea? (Paula can’t come to the party, so she sends Daniel a voice message. What do you think she wishes him?)',
             gist: { prompt: '¿Cuál es la idea general? · What is the main idea?', options: ['Paula quiere que Daniel no se vaya a Montreal.', 'Paula no puede ir a la fiesta y le manda a Daniel buenos deseos para su nueva vida.', 'Paula le pide a Daniel dinero para el viaje.'], answer: 1, why: '«Como yo no puedo ir, te mando este audio», y después le desea muchas cosas para el viaje y la nueva vida.', en: 'What is the main idea?' },
             details: [

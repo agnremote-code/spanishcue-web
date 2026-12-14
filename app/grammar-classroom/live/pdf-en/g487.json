@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "la elipsis",
+   "en": "ellipsis"
+  },
+  {
+   "es": "la elipsis verbal",
+   "en": "verb ellipsis"
+  },
+  {
+   "es": "la elipsis nominal",
+   "en": "noun ellipsis"
+  },
+  {
+   "es": "la anáfora",
+   "en": "anaphora"
+  },
+  {
+   "es": "el determinante",
+   "en": "determiner"
+  },
+  {
+   "es": "la polaridad",
+   "en": "polarity"
+  },
+  {
+   "es": "también",
+   "en": "too"
+  },
+  {
+   "es": "tampoco",
+   "en": "neither"
+  },
+  {
+   "es": "sí que",
+   "en": "indeed"
+  },
+  {
+   "es": "que sí / que no",
+   "en": "so / not"
+  },
+  {
+   "es": "lo es",
+   "en": "it is (so)"
+  },
+  {
+   "es": "hacerlo",
+   "en": "to do so"
+  },
+  {
+   "es": "este último",
+   "en": "the latter"
+  },
+  {
+   "es": "aquel",
+   "en": "the former"
+  },
+  {
+   "es": "dicho",
+   "en": "said, aforementioned"
+  },
+  {
+   "es": "respectivamente",
+   "en": "respectively"
+  },
+  {
+   "es": "el hueco",
+   "en": "gap"
+  },
+  {
+   "es": "el acta",
+   "en": "minutes"
+  }
+ ],
+ "en": {
+  "Elipsis verbal, nominal y anafórica avanzadas": "Advanced verb, noun and anaphoric ellipsis",
+  "Evitar repeticiones sin perder claridad: el de Ana, uno nuevo, Yo tampoco, Creo que sí, Lo es, hacerlo, respectivamente.": "Avoiding repetition without losing clarity: el de Ana, uno nuevo, Yo tampoco, Creo que sí, Lo es, hacerlo, respectivamente.",
+  "Todo está claro, pero el texto pesa: «propone», «propuesta» y «maquetar» se repiten sin necesidad.": "Everything is clear, but the text is heavy: “propone”, “propuesta” and “maquetar” are repeated needlessly.",
+  "Las comas marcan verbos omitidos; «la segunda» y «la primera» ordenan las propuestas; «tampoco» recupera toda una oración negativa.": "The commas mark omitted verbs; “la segunda” and “la primera” order the proposals; “tampoco” recovers a whole negative clause.",
+  "DETERMINANTE + Ø + MODIFICADOR": "DETERMINER + Ø + MODIFIER",
+  "Ya omites el nombre con artículo + adjetivo, «de» o «que» (clase 124: la verde, la de Ana, el mío). En C1 importa lo que **cambia de forma** al desaparecer el nombre: **un, algún, ningún** pasan a **uno, alguno, ninguno**; **primer, tercer**, a **primero, tercero**; los posesivos breves, a la forma larga con artículo. Y el «el» de «el agua» vuelve a ser «**la**». Los demostrativos, los numerales y «otro» no cambian.": "You already omit the noun with article + adjective, “de” or “que” (class 124: la verde, la de Ana, el mío). At C1 what matters is what **changes form** when the noun disappears: **un, algún, ningún** become **uno, alguno, ninguno**; **primer, tercer**, become **primero, tercero**; short possessives, the long form with an article. And the “el” of “el agua” goes back to “**la**”. Demonstratives, numerals and “otro” don’t change.",
+  "«El» y «un» delante de «agua», «aula», «área», «acta»… son formas del artículo femenino que solo aparecen justo delante de un nombre que empieza por /a/ tónica. Los adjetivos siguen en femenino (el agua fría) y, si el nombre desaparece, vuelven «la» y «una»: «el área de ventas y **la** de producción».": "“El” and “un” before “agua”, “aula”, “área”, “acta”… are forms of the feminine article that only appear right before a noun starting with stressed /a/. Adjectives stay feminine (el agua fría) and, if the noun disappears, “la” and “una” come back: “el área de ventas y **la** de producción”.",
+  "Cuando dos oraciones comparten el verbo, la segunda puede quedarse en el sujeto y una palabra de polaridad: **también** (coincide con una afirmación), **tampoco** (coincide con una negación), **sí / no** (contrasta). **Sí que** refuerza un «sí» de contraste. Si quedan dos elementos y solo falta el verbo, una **coma** marca el hueco: «Ana estudia Derecho y Pablo, Medicina». El verbo se recupera con su propia concordancia: «Yo acepto la segunda; ella (acepta), la primera». Tras **poder** o **querer** se puede omitir el infinitivo, pero el español no tiene un «do» comodín ni se detiene en «haber»: «—¿Has terminado? —Sí (ya he terminado)», nunca «*Sí, he».": "When two clauses share the verb, the second can be reduced to the subject and a polarity word: **también** (agrees with an affirmative), **tampoco** (agrees with a negative), **sí / no** (contrasts). **Sí que** reinforces a contrastive “sí”. If two elements remain and only the verb is missing, a **comma** marks the gap: “Ana estudia Derecho y Pablo, Medicina”. The verb is recovered with its own agreement: “Yo acepto la segunda; ella (acepta), la primera”. After **poder** or **querer** the infinitive can be omitted, but Spanish has no all-purpose “do” and doesn’t stop at “haber”: “—¿Has terminado? —Sí (ya he terminado)”, never “*Sí, he”.",
+  "Con «gustar», «encantar», «convencer», «interesar»… la respuesta lleva «a»: «A mí también», no «Yo también». Para coincidir con una negación: «Yo tampoco» (en la conversación también «Ni yo»).": "With “gustar”, “encantar”, “convencer”, “interesar”… the answer takes “a”: “A mí también”, not “Yo también”. To agree with a negative: “Yo tampoco” (in conversation also “Ni yo”).",
+  "QUE SÍ · QUE NO": "QUE SÍ · QUE NO",
+  "«Que sí» y «que no» sustituyen a una oración completa que acaba de aparecer. Van con verbos de **opinión** (creer, pensar, suponer), de **deseo** y **temor** (esperar, temer), de **apariencia** (parecer) y de **lengua** (decir, contestar): «—¿Firmará el museo? —Creo que sí» (= creo que firmará). Sin «que», solo con adverbios: «Quizá sí», «A lo mejor no». También es muy frecuente «No creo».": "“Que sí” and “que no” replace a complete clause that has just appeared. They go with verbs of **opinion** (creer, pensar, suponer), **wishing** and **fearing** (esperar, temer), **appearance** (parecer) and **saying** (decir, contestar): “—¿Firmará el museo? —Creo que sí” (= I think it will). Without “que”, only with adverbs: “Quizá sí”, “A lo mejor no”. “No creo” is also very common.",
+  "**Lo** puede sustituir al atributo de **ser, estar y parecer**: un adjetivo, un nombre o una expresión. Es **neutro e invariable**, aunque el atributo sea femenino o plural: «—¿Estás cansada? —Sí, **lo** estoy». Suena enfático o algo formal; en la conversación también se responde «Sí, mucho». **Hacerlo** sustituye a una **acción** ya mencionada (el verbo con sus complementos), sobre todo en textos, en condicionales y en contrastes: «Quien quiera inscribirse puede **hacerlo** hasta el lunes». Solo sirve para acciones voluntarias, no para estados ni para verbos como saber, ser o gustar.": "**Lo** can replace the attribute of **ser, estar and parecer**: an adjective, a noun or an expression. It’s **neuter and invariable**, even if the attribute is feminine or plural: “—¿Estás cansada? —Sí, **lo** estoy”. It sounds emphatic or somewhat formal; in conversation people also answer “Sí, mucho”. **Hacerlo** replaces an **action** already mentioned (the verb with its complements), especially in texts, conditionals and contrasts: “Quien quiera inscribirse puede **hacerlo** hasta el lunes”. It only works for voluntary actions, not for states or verbs like saber, ser or gustar.",
+  "En un texto, **este / esta** señala lo **último** mencionado, lo más cercano; **aquel / aquella**, lo mencionado **antes**, más lejos (los demostrativos se escriben normalmente sin tilde). **El primero**, **el segundo**, **este último** son más claros que «este / aquel» cuando hay varios candidatos. **Dicho / dicha** (sin artículo) y **tal** + nombre son propios de textos administrativos, jurídicos y académicos. **Respectivamente** empareja en orden dos listas paralelas.": "In a text, **este / esta** points to the **last** thing mentioned, the closest; **aquel / aquella**, to what was mentioned **earlier**, further away (demonstratives are normally written without an accent). **El primero**, **el segundo**, **este último** are clearer than “este / aquel” when there are several candidates. **Dicho / dicha** (no article) and **tal** + noun belong to administrative, legal and academic texts. **Respectivamente** pairs two parallel lists in order.",
+  "¿Más de lo que Irene aprecia a Nuria? ¿O más de lo que Gonzalo aprecia a Irene? La elipsis deja dos huecos posibles.": "More than Irene appreciates Nuria? Or more than Gonzalo appreciates Irene? The ellipsis leaves two possible gaps.",
+  "La «a» deja claro que Irene es la persona apreciada.": "The “a” makes it clear that Irene is the person appreciated.",
+  "Se recupera el verbo: no queda ninguna duda.": "The verb is recovered: no doubt remains.",
+  "Quito, Valparaíso y el acta": "Quito, Valparaíso and the minutes",
+  "Sin nombre, «un» recupera su forma plena: uno.": "Without a noun, “un” recovers its full form: uno.",
+  "«Agua» es femenino; «el» solo va pegado al nombre. Sin él, «la».": "“Agua” is feminine; “el” only goes right next to the noun. Without it, “la”.",
+  "Con «encantar», la persona va con «a»: a mí también.": "With “encantar”, the person goes with “a”: a mí también.",
+  "Coincidir con una negación exige «tampoco».": "Agreeing with a negative requires “tampoco”.",
+  "El español no se detiene en «haber»: se repite el verbo o basta «sí».": "Spanish doesn’t stop at “haber”: the verb is repeated or “sí” is enough.",
+  "El atributo de «estar» se sustituye por «lo», invariable.": "The attribute of “estar” is replaced by “lo”, invariable.",
+  "«Hacerlo» solo sustituye acciones; «ser riguroso» es una cualidad.": "“Hacerlo” only replaces actions; “ser riguroso” is a quality.",
+  "El DPD desaconseja «el mismo» como pronombre: basta «lo».": "The DPD advises against “el mismo” as a pronoun: “lo” is enough."
+ }
+}

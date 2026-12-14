@@ -1,6 +1,7 @@
 // The covers of the classic (not 3D) conversation lessons, set like animated
 // film key art: a painted scene (scripts/covers/art/<art>.webp, made with
-// Canva's image generator) under a film-poster title. The levels of a family
+// ChatGPT image generation since 2026-12-08; recipe in docs/clases-3d/PLAYBOOK.md)
+// under a film-poster title. The levels of a family
 // share one scene and differ in the level badge.
 //   node scripts/covers/render.mjs clasicas [slug]
 // app/conversation-classic-covers.ts maps the lesson ids to these files.
@@ -9,7 +10,7 @@ const c = (slug, ids, title, kicker, art, focus = 'center') => ({ slug, ids, tit
 
 export const CLASSICS = [
   c('la-ciudad-no-duerme', [221], 'La ciudad no duerme', 'Modo Play', 'la-ciudad-no-duerme'),
-  c('entrenador-personal', [216], 'Entrenador personal', 'Modo Play', 'entrenador-personal'),
+  c('entrenador-personal', [216], 'Entrenador personal', 'Conversación', 'entrenador-personal'),
   c('vida-despues-de-los-30', [215], 'La vida después de los 30', 'Exploración visual', 'vida-despues-de-los-30'),
   c('de-eso-si-hablo', [205], 'De eso sí hablo', 'Tableros', 'de-eso-si-hablo'),
   c('no-es-tan-simple', [206], 'No es tan simple', 'Tableros', 'no-es-tan-simple'),
@@ -70,4 +71,27 @@ export const CLASSICS = [
   c('el-billete-ganador', [], 'El billete ganador', 'Conversación', 'el-billete-ganador'),
   c('un-dia-sin-pantallas', [], 'Un día sin pantallas', 'Conversación', 'un-dia-sin-pantallas'),
   c('el-tribunal-de-las-cosas-pequenas', [], 'El tribunal de las cosas pequeñas', 'Conversación', 'el-tribunal-de-las-cosas-pequenas'),
+  // 2026-12-03: weekly new classics (ids 290–291).
+  c('mi-mascota-manda', [], 'Lo que de verdad importa', 'Conversación', 'clasicas-ruta'),
+  c('dormir-es-un-lujo', [], 'Dormir es un lujo', 'Conversación', 'dormir-es-un-lujo'),
+  // 2026-12-08: daily new classics.
+  c('vivir-en-la-ciudad', [], 'Vivir en la ciudad', 'Conversación', 'vivir-en-la-ciudad'),
+  c('si-pudiera-volver-atras', [], 'Si pudiera volver atrás', 'Conversación', 'si-pudiera-volver-atras'),
+  c('cambiar-de-vida', [], 'Cambiar de vida', 'Conversación', 'cambiar-de-vida'),
+  c('lo-que-el-dinero-no-compra', [], 'Lo que el dinero no compra', 'Conversación', 'lo-que-el-dinero-no-compra'),
+  c('lo-que-nadie-te-ensena', [], 'Lo que nadie te enseña', 'Conversación', 'lo-que-nadie-te-ensena'),
+  // 2026-12-08: «Habla ya» series (id 294).
+  c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
+  c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),
+  c('habla-ya-ciudad', [], 'Habla ya: Moverte por la ciudad', 'Supervivencia', 'habla-ya-ciudad'),
+  // 2026-12-10: «Learn with Chunks» series (ids 298–300).
+  // Ale 2026-12-10: chunks covers much prettier than, and different from, the
+  // regular ones → own template scripts/covers/chunks.html (series logo, class
+  // number, title as snapping tiles) and their own candy-block ChatGPT scenes.
+  { ...c('chunks-a0-primeras-frases', [], 'Chunks A0: Primeras frases', 'Learn with Chunks', 'chunks-a0-primeras-frases'), template: 'chunks', num: 1, level: 'A0 · desde cero', tiles: ['Primeras', 'frases'] },
+  { ...c('chunks-a0-para-pedir', [], 'Chunks A0: Para pedir', 'Learn with Chunks', 'chunks-a0-para-pedir'), template: 'chunks', num: 2, level: 'A0 · desde cero', tiles: ['Para', 'pedir'] },
+  { ...c('chunks-a0-hablar-de-mi', [], 'Chunks A0: Hablar de mí', 'Learn with Chunks', 'chunks-a0-hablar-de-mi'), template: 'chunks', num: 3, level: 'A0 · desde cero', tiles: ['Hablar', 'de mí'] },
+  { ...c('chunks-para-charlar', [], 'Chunks: Para charlar', 'Learn with Chunks', 'chunks-para-charlar'), template: 'chunks', num: 1, level: 'A1–A2', tiles: ['Para', 'charlar'] },
+  { ...c('chunks-hablar-de-ti', [], 'Chunks: Para hablar de ti', 'Learn with Chunks', 'chunks-hablar-de-ti'), template: 'chunks', num: 2, level: 'A1–A2', tiles: ['Para hablar', 'de ti'] },
+  { ...c('chunks-combinaciones-nativas', [], 'Chunks: Combinaciones nativas', 'Learn with Chunks', 'chunks-combinaciones-nativas'), template: 'chunks', num: 3, level: 'A2–B1', tiles: ['Combinaciones', 'nativas'] },
 ];

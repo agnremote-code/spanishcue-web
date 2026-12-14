@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "la voz pasiva",
+   "en": "passive voice"
+  },
+  {
+   "es": "la estructura impersonal",
+   "en": "impersonal structure"
+  },
+  {
+   "es": "el foco discursivo",
+   "en": "discourse focus"
+  },
+  {
+   "es": "el tema",
+   "en": "topic, theme"
+  },
+  {
+   "es": "la novedad",
+   "en": "new information"
+  },
+  {
+   "es": "el agente",
+   "en": "agent"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "el calco",
+   "en": "calque"
+  },
+  {
+   "es": "se espera que",
+   "en": "it is expected that"
+  },
+  {
+   "es": "está previsto que",
+   "en": "it is planned that"
+  },
+  {
+   "es": "se requiere",
+   "en": "it is required"
+  },
+  {
+   "es": "el comunicado",
+   "en": "press release"
+  },
+  {
+   "es": "el pabellón",
+   "en": "wing, pavilion"
+  },
+  {
+   "es": "el traslado",
+   "en": "transfer"
+  },
+  {
+   "es": "los pacientes",
+   "en": "patients"
+  },
+  {
+   "es": "el cirujano",
+   "en": "surgeon"
+  },
+  {
+   "es": "el robot quirúrgico",
+   "en": "surgical robot"
+  },
+  {
+   "es": "asesinar",
+   "en": "to murder"
+  }
+ ],
+ "en": {
+  "Pasiva y estructuras impersonales con foco discursivo": "Passive and impersonal structures with discourse focus",
+  "Elegir activa, pasiva, se u otra impersonal según qué es tema y qué es novedad, y según el registro del texto.": "Choosing active, passive, se or another impersonal according to what is the topic and what is new, and according to the register of the text.",
+  "Cinco pasivas seguidas; un agente que no informa («por técnicos»); «es esperado que» es un calco.": "Five passives in a row; an agent that adds nothing (“por técnicos”); “es esperado que” is a calque.",
+  "El pabellón es el tema y sigue siendo el sujeto; la novedad va al final.": "The pavilion is the topic and stays as the subject; the new information goes at the end.",
+  "Una frase neutra empieza por lo que el lector ya sabe y termina con lo nuevo. Si tu texto habla del **pabellón**, el pabellón debe ser el sujeto: con la **activa** si el pabellón «hace» algo (abre, cuenta con), con la **pasiva con ser** si recibe la acción y quieres decir quién la hizo (**fue diseñado por**…), con **se** si el agente no importa (**se espera que**…).": "A neutral sentence starts with what the reader already knows and ends with what’s new. If your text is about the **pavilion**, the pavilion should be the subject: with the **active** if the pavilion “does” something (abre, cuenta con), with the **passive with ser** if it receives the action and you want to say who did it (**fue diseñado por**…), with **se** if the agent doesn’t matter (**se espera que**…).",
+  "El español también puede cambiar el orden sin cambiar la voz («Lo diseñó un equipo de la universidad»). Ese recurso es el tema de la clase 184.": "Spanish can also change the order without changing the voice (“Lo diseñó un equipo de la universidad”). That device is the topic of class 184.",
+  "Tres sujetos distintos: el lector tiene que reorganizar la información en cada frase.": "Three different subjects: the reader has to reorganize the information in each sentence.",
+  "El pabellón sigue siendo el sujeto (y no hace falta repetirlo); los agentes son la novedad.": "The pavilion stays as the subject (and there’s no need to repeat it); the agents are the new information.",
+  "POR + AGENTE: SOLO SI INFORMA": "POR + AGENT: ONLY IF IT INFORMS",
+  "La mayoría de las pasivas del español **no llevan agente**. «La operación fue realizada **por cirujanos**» no dice nada que el lector no sepa; «La operación fue realizada **por un robot quirúrgico**» sí. Si el agente es evidente, el espacio se aprovecha para otra información: «La operación **duró cuatro horas** y fue un éxito».": "Most Spanish passives **have no agent**. “La operación fue realizada **por cirujanos**” tells the reader nothing they don’t know; “La operación fue realizada **por un robot quirúrgico**” does. If the agent is obvious, the space is used for other information: “La operación **duró cuatro horas** y fue un éxito”.",
+  "«Llaman a la puerta» puede ser una sola persona; «dicen que» presenta un rumor sin fuente. «La gente» concuerda en singular: «la gente **está**», no «*están».": "“Llaman a la puerta” can be a single person; “dicen que” presents a rumour with no source. “La gente” agrees in the singular: “la gente **está**”, not “*están”.",
+  "Con personas, el **se** plural se lee casi siempre como **reflexivo** (a sí mismos) o **recíproco** (unos a otros): «Los candidatos **se presentaron**» = se presentaron ellos. Si quieres decir que alguien los presentó: «**Se presentó a** los candidatos» o «Los candidatos **fueron presentados**». En la prensa, «Dos jóvenes **se mataron** en la carretera» puede leerse como accidente (en el habla, *matarse* = morir en un accidente), como suicidio o como pelea entre ellos: por eso se escribe «**murieron**» o «**fueron asesinados**».": "With people, plural **se** is almost always read as **reflexive** (themselves) or **reciprocal** (each other): “Los candidatos **se presentaron**” = they introduced themselves. If you mean that someone introduced them: “**Se presentó a** los candidatos” or “Los candidatos **fueron presentados**”. In the press, “Dos jóvenes **se mataron** en la carretera” can be read as an accident (in speech, *matarse* = to die in an accident), as suicide or as a fight between them: that’s why “**murieron**” or “**fueron asesinados**” is written.",
+  "Media hora antes de enviar": "Half an hour before sending",
+  "Viernes, once de la mañana. Lorena y Rodrigo revisan el comunicado en la pantalla; la doctora Beatriz Ríos, que coordina el traslado de pacientes, entra a la oficina.": "Friday, eleven in the morning. Lorena and Rodrigo check the press release on screen; Dr Beatriz Ríos, who coordinates the patient transfer, comes into the office.",
+  "SER / ESTAR + PARTICIPIO": "SER / ESTAR + PARTICIPLE",
+  "Calco de «it is expected that». En español la construcción fija es «se espera que» (o «está previsto que»).": "A calque of “it is expected that”. In Spanish the fixed construction is “se espera que” (or “está previsto que”).",
+  "Calco de «is required». Para una obligación general: hay que, es necesario, se debe, se requiere.": "A calque of “is required”. For a general obligation: hay que, es necesario, se debe, se requiere.",
+  "Con personas, el se plural se entiende como «fueron ellos solos». Se + a o ser + participio eliminan la duda.": "With people, plural se is understood as “they did it themselves”. Se + a or ser + participle remove the doubt.",
+  "No se pueden juntar dos se. Con verbos pronominales se generaliza con uno / una.": "Two se can’t go together. With pronominal verbs, generalize with uno / una.",
+  "«La gente» es un sustantivo singular femenino: verbo y adjetivo concuerdan en singular.": "“La gente” is a feminine singular noun: verb and adjective agree in the singular.",
+  "El agente es evidente: no informa. Si no aporta nada, se omite y se dice algo útil.": "The agent is obvious: it adds nothing. If it contributes nothing, leave it out and say something useful."
+ }
+}

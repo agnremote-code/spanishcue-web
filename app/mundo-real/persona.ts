@@ -71,6 +71,8 @@ function fixMaterials(root: THREE.Object3D) {
     else { m.transparent = false; m.depthWrite = true; m.alphaTest = 0; }
     m.metalness = 0;
     if (/body|skin/.test(name)) m.roughness = 0.55;
+    // Teeth a little warm and not glassy (pure white wet teeth read as dentures).
+    if (/teeth/.test(name)) { m.roughness = 0.38; m.color.set('#efe4d6'); }
   });
 }
 
@@ -240,6 +242,103 @@ function dyed(base: THREE.MeshStandardMaterial, top: string, bottom: string) {
   });
 }
 
+// ------------------------------------------------------------ finishes
+// What keeps the cast from reading as mannequins: skin that lets light bleed
+// past the shadow line and has a soft sheen, wet eyes with a catchlight and a
+// real iris colour, and hair whose strands show instead of a solid shell.
+// Phones (`lowDevice` in enableRealPeople) get plain materials instead of
+// these heavier ones.
+
+/** Light that enters the skin comes out past the shadow line, reddened: a wrapped diffuse term on top of the physical one. */
+const SKIN_SCATTER = /* glsl */ `
+uniform vec3 uScatter;
+void RE_Direct_Skin( const in IncidentLight directLight, const in vec3 geometryPosition, const in vec3 geometryNormal, const in vec3 geometryViewDir, const in vec3 geometryClearcoatNormal, const in PhysicalMaterial material, inout ReflectedLight reflectedLight ) {
+  RE_Direct_Physical( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight );
+  float ndl = dot( geometryNormal, directLight.direction );
+  float wrap = clamp( ( ndl + 0.5 ) / 1.5, 0.0, 1.0 ) - saturate( ndl );
+  reflectedLight.directDiffuse += directLight.color * wrap * uScatter * BRDF_Lambert( material.diffuseColor );
+}
+#undef RE_Direct
+#define RE_Direct RE_Direct_Skin
+`;
+
+// Phones and narrow windows get the same bodies with plain materials: no scattering, sheen, clear coat or relief, and no shadows.
+let light = false;
+const PHYSICAL_ONLY = ['sheen', 'sheenRoughness', 'sheenColor', 'clearcoat', 'clearcoatRoughness', 'specularIntensity', 'bumpMap', 'bumpScale'];
+
+function physicalFrom(src: THREE.MeshStandardMaterial, extra: THREE.MeshPhysicalMaterialParameters): THREE.MeshStandardMaterial {
+  if (light) {
+    const plain: Record<string, unknown> = { ...extra };
+    for (const k of PHYSICAL_ONLY) delete plain[k];
+    return new THREE.MeshStandardMaterial({
+      name: src.name, map: src.map, color: src.color.clone(),
+      side: src.side, transparent: src.transparent, depthWrite: src.depthWrite, alphaTest: src.alphaTest, metalness: 0, ...plain,
+    } as THREE.MeshStandardMaterialParameters);
+  }
+  return new THREE.MeshPhysicalMaterial({
+    name: src.name, map: src.map, normalMap: src.normalMap, normalScale: src.normalScale.clone(), color: src.color.clone(),
+    side: src.side, transparent: src.transparent, depthWrite: src.depthWrite, alphaTest: src.alphaTest, metalness: 0, ...extra,
+  });
+}
+
+/** Photographed skin, toned to the person, with scattering, a soft sheen and the photo's own relief as fine bumps. */
+function skinFinish(src: THREE.MeshStandardMaterial, map: THREE.Texture, tone: THREE.Color, dark: boolean) {
+  const m = physicalFrom(src, {
+    map, color: tone, roughness: dark ? 0.5 : 0.52, specularIntensity: dark ? 0.5 : 0.6,
+    sheen: dark ? 0.2 : 0.35, sheenRoughness: 0.55, sheenColor: new THREE.Color(dark ? '#6e5a52' : '#ffd2c0'),
+    bumpMap: map, bumpScale: 0.9,
+  });
+  if (light) return m;
+  const scatter = new THREE.Color(dark ? '#3a1d14' : '#a8422a');
+  m.onBeforeCompile = shader => {
+    shader.uniforms.uScatter = { value: scatter };
+    shader.fragmentShader = shader.fragmentShader.replace('#include <lights_physical_pars_fragment>', `#include <lights_physical_pars_fragment>\n${SKIN_SCATTER}`);
+  };
+  m.customProgramCacheKey = () => 'piel-real';
+  return m;
+}
+
+// Iris colours: mostly browns, the lighter ones only for lighter skins.
+const IRIS_DARK = ['#3b2414', '#4a2c17', '#2e1c10', '#553420'];
+const IRIS_LIGHT = ['#4a2c17', '#5c3a1e', '#6b5a2e', '#4f6a3a', '#45657e', '#3b2414', '#5a6e7a'];
+
+/** Wet eyes: the photo's red iris recoloured to a real one, a clear coat, and a small catchlight that always faces the camera. */
+function eyeFinish(src: THREE.MeshStandardMaterial, iris: string) {
+  return variant(`ojos|${light ? 'l' : 'p'}|${src.uuid}|${iris}`, () => {
+    const m = physicalFrom(src, { roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.03, specularIntensity: 0.8 });
+    const uIris = { value: new THREE.Color(iris) };
+    m.onBeforeCompile = shader => {
+      shader.uniforms.uIris = uIris;
+      shader.fragmentShader = shader.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uIris;')
+        .replace('#include <map_fragment>', `#include <map_fragment>
+          vec3 eyeC = diffuseColor.rgb;
+          float eyeSat = max( eyeC.r, max( eyeC.g, eyeC.b ) ) - min( eyeC.r, min( eyeC.g, eyeC.b ) );
+          float eyeIris = smoothstep( 0.06, 0.2, eyeSat );
+          float eyeLum = dot( eyeC, vec3( 0.2126, 0.7152, 0.0722 ) );
+          diffuseColor.rgb = mix( mix( eyeC, vec3( eyeLum ), 0.6 ) * 1.08, uIris * clamp( eyeLum * 35.0, 1.5, 5.0 ), eyeIris );`)
+        .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+          vec3 eyeR = reflect( - normalize( vViewPosition ), normal );
+          totalEmissiveRadiance += vec3( smoothstep( 0.965, 0.985, dot( eyeR, normalize( vec3( -0.3, 0.45, 0.85 ) ) ) ) * 0.9 );`);
+    };
+    m.customProgramCacheKey = () => (light ? 'ojos-reales-l' : 'ojos-reales');
+    return m;
+  });
+}
+
+/** Hair in the person's colour, its strands in relief and a soft sheen, never a pitch-black shell. */
+function hairFinish(src: THREE.MeshStandardMaterial, hair: string) {
+  return variant(`pelo|${light ? 'l' : 'p'}|${src.uuid}|${hair}`, () => {
+    // Black hair is never pitch black: a floor keeps the strands of the photo visible.
+    const colour = new THREE.Color(hair).multiplyScalar(2.6);
+    const floor = 0.05 - Math.max(colour.r, colour.g, colour.b);
+    if (floor > 0) colour.addScalar(floor * 0.8);
+    return physicalFrom(src, {
+      color: colour, roughness: 0.5, specularIntensity: 0.55, bumpMap: src.map, bumpScale: 2,
+      sheen: 0.3, sheenRoughness: 0.4, sheenColor: new THREE.Color(hair).multiplyScalar(3).lerp(new THREE.Color('#d8c4a8'), 0.35),
+    });
+  });
+}
+
 const maskedGeometry = new Map<string, THREE.BufferGeometry>();
 /** The body without the skin its clothes cover (so it never pokes through them). Shares every vertex buffer with the original. */
 function uncovered(geometry: THREE.BufferGeometry, bits: number) {
@@ -283,10 +382,16 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   const mean = cat.pieles[w.skin] ?? cat.pieles[w.skin.replace(/^[a-z]+_/, 'young_')];
   const want = new THREE.Color(L.skin), have = new THREE.Color().setRGB(mean[0], mean[1], mean[2], THREE.SRGBColorSpace);
   const tone = new THREE.Color(clamp(want.r / have.r, 0.45, 1.25), clamp(want.g / have.g, 0.45, 1.25), clamp(want.b / have.b, 0.45, 1.25));
-  body.material = variant(`${w.body}|${w.skin}|${L.skin}`, () => {
-    const m = (body.material as THREE.MeshStandardMaterial).clone();
-    m.map = skinTexture(w.skin); m.color.copy(tone);
-    return m;
+  // Poster skin colours are more saturated than skin: keep their brightness, take only part of their hue (else faces turn orange).
+  const grey = (tone.r + tone.g + tone.b) / 3;
+  tone.setRGB(grey + (tone.r - grey) * 0.45, grey + (tone.g - grey) * 0.45, grey + (tone.b - grey) * 0.45);
+  const darkSkin = w.body.endsWith('afr');
+  body.material = variant(`${light ? 'l' : 'p'}|${w.body}|${w.skin}|${L.skin}`, () => skinFinish(body.material as THREE.MeshStandardMaterial, skinTexture(w.skin), tone, darkSkin));
+  // The person's own eye colour.
+  const iris = pick(darkSkin ? IRIS_DARK : IRIS_LIGHT, L.seed * 7 + 3);
+  model.traverse(o => {
+    const mesh = o as THREE.Mesh;
+    if (mesh.isMesh && /low-poly/i.test((mesh.material as THREE.Material).name)) mesh.material = eyeFinish(mesh.material as THREE.MeshStandardMaterial, iris);
   });
 
   // Clothes, shoes and hair ride the body's own skeleton.
@@ -305,7 +410,7 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   };
   wear(outfit, m => dyed(m, L.topColor, L.top === 'dress' ? L.topColor : L.bottomColor));
   wear(shoes, m => m);
-  if (hair) wear(hair, m => variant(`${m.uuid}|${L.hairColor}`, () => { const c = m.clone(); c.color.set(L.hairColor).multiplyScalar(2.6); return c; }));
+  if (hair) wear(hair, m => hairFinish(m, L.hairColor));
 
   const build = L.build === 'heavy' ? 1.16 : L.build === 'slim' ? 0.95 : L.build === 'athletic' ? 1.04 : 1;
   // A world may ask for its own finish (a soul made of light): it gets every material of the real body.
@@ -314,13 +419,38 @@ export async function makeReal(person: Person, original?: Set<THREE.Object3D>) {
   attachRealBody(person, template, model, build, original);
 }
 
-/** Every person the worlds create from now on gets a real body as soon as its files arrive. */
-export function enableRealPeople(on = true) {
+/** Phones: at most this many real bodies, given to the people the camera comes near (the rest stay drawn). */
+const PHONE_BODIES = 12;
+const PHONE_NEAR = 14;
+let phoneBodies = 0;
+const near = new THREE.Vector3();
+
+/** Every person the worlds create from now on gets a real body as soon as its files arrive.
+ *  `keepDrawn` names the people a world keeps drawn (children and the bride's gown at La boda,
+ *  the infected in Madrid): the real bodies are adults in everyday clothes. */
+export function enableRealPeople(on = true, keepDrawn?: (person: Person) => boolean, lowDevice = false) {
+  light = lowDevice;
+  phoneBodies = 0;
   personHooks.created = on ? person => {
+    if (keepDrawn?.(person)) return;
     // What the person is made of now; whatever its world puts on it afterwards (a cast, a dressing, a lanyard) is kept on the real body.
     const original = new Set<THREE.Object3D>();
     person.rig.body.traverse(o => { original.add(o); });
-    void makeReal(person, original).catch(error => console.warn("mundo-real", error));
+    const go = () => { void makeReal(person, original).catch(error => console.warn("mundo-real", error)); };
+    if (!lowDevice) { go(); return; }
+    // On a phone a body is built only when the camera first sees the person up close, up to PHONE_BODIES of them.
+    let watcher: THREE.Mesh | undefined;
+    person.rig.body.traverse(o => { if (!watcher && (o as THREE.Mesh).isMesh) watcher = o as THREE.Mesh; });
+    if (!watcher) return;
+    const mesh = watcher, before = mesh.onBeforeRender;
+    mesh.onBeforeRender = (renderer, scene, camera, geometry, material, group) => {
+      before.call(mesh, renderer, scene, camera, geometry, material, group);
+      if (phoneBodies >= PHONE_BODIES) { mesh.onBeforeRender = before; return; }
+      if (camera.position.distanceTo(person.root.getWorldPosition(near)) > PHONE_NEAR) return;
+      mesh.onBeforeRender = before;
+      phoneBodies++;
+      go();
+    };
   } : undefined;
 }
 
@@ -373,7 +503,7 @@ export function attachRealBody(person: Person, template: Template, model: THREE.
     const mesh = o as THREE.SkinnedMesh;
     if (!mesh.isMesh) return;
     const small = /teeth|tongue|eyebrow|eyelash|low-poly/i.test(mesh.name);
-    mesh.castShadow = !small; mesh.receiveShadow = false;
+    mesh.castShadow = !small && !light; mesh.receiveShadow = false;
     mesh.boundingSphere = bounds; mesh.frustumCulled = true;
     if (/teeth|tongue/i.test(mesh.name)) mouth.push(mesh);
   });

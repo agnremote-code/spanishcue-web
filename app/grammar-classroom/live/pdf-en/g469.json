@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "la relativa no específica",
+   "en": "non-specific relative clause"
+  },
+  {
+   "es": "la relativa genérica",
+   "en": "generic relative clause"
+  },
+  {
+   "es": "el referente",
+   "en": "referent"
+  },
+  {
+   "es": "identificado",
+   "en": "identified"
+  },
+  {
+   "es": "cualquiera",
+   "en": "anyone"
+  },
+  {
+   "es": "el superlativo",
+   "en": "superlative"
+  },
+  {
+   "es": "cuanto / cuantos",
+   "en": "all that, all those"
+  },
+  {
+   "es": "intemporal",
+   "en": "timeless"
+  },
+  {
+   "es": "el refrán",
+   "en": "proverb"
+  },
+  {
+   "es": "quien calla otorga",
+   "en": "silence gives consent"
+  },
+  {
+   "es": "la hipercorrección",
+   "en": "hypercorrection"
+  },
+  {
+   "es": "la invitación",
+   "en": "invitation"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "el relato",
+   "en": "short story"
+  },
+  {
+   "es": "el ganador",
+   "en": "winner"
+  },
+  {
+   "es": "la biblioteca",
+   "en": "library"
+  },
+  {
+   "es": "jamás",
+   "en": "never"
+  },
+  {
+   "es": "el certamen",
+   "en": "competition"
+  }
+ ],
+ "en": {
+  "Subjuntivo en relativas no específicas y genéricas": "Subjunctive in non-specific and generic relative clauses",
+  "Distinguir lo identificado de lo que solo es posible: los que llegaron / lleguen, el mejor que he leído / haya leído, quien calla otorga.": "Telling what is identified from what is only possible: los que llegaron / lleguen, el mejor que he leído / haya leído, quien calla otorga.",
+  "Son tres relatos concretos: Valeria los tiene en la mesa.": "They’re three specific stories: Valeria has them on the table.",
+  "Cualquier relato que, en el futuro, llegue tarde. Quizá no llegue ninguno.": "Any story that, in the future, arrives late. Maybe none will.",
+  "Describe una práctica real y conocida de la biblioteca, como un hecho.": "It describes a real, known practice of the library, as a fact.",
+  "Con artículo definido parece que hablamos de algo concreto, pero no siempre es así: «el que **gane**» no señala a nadie, porque todavía no hay ganador. El subjuntivo marca que el referente **no está identificado**: puede ser cualquiera, o puede no existir.": "With a definite article it seems we’re talking about something specific, but that isn’t always so: “el que **gane**” doesn’t point to anyone, because there’s no winner yet. The subjunctive marks that the referent **isn’t identified**: it can be anyone, or it may not exist.",
+  "«Cuanto / cuantos» equivale a «todo lo que / todos los que» y es propio del registro formal o escrito. En la conversación se dice «todo lo que digas».": "“Cuanto / cuantos” is equivalent to “todo lo que / todos los que” and belongs to the formal or written register. In conversation people say “todo lo que digas”.",
+  "Define un tipo de persona como verdad intemporal. Los refranes no cambian de modo.": "It defines a type of person as a timeless truth. Proverbs don’t change mood.",
+  "Las dos son correctas: el indicativo presenta una clase real de personas; el subjuntivo, a cualquiera que la conozca.": "Both are correct: the indicative presents a real class of people; the subjunctive, anyone who knows it.",
+  "Mira hacia delante: una invitación, una norma, un plan. Solo subjuntivo.": "It looks forward: an invitation, a rule, a plan. Only subjunctive.",
+  "Con un superlativo referido a tu experiencia pasada, **los dos modos son correctos**: el indicativo lo presenta como un dato; el subjuntivo subraya la valoración («de todo lo que pueda haber leído») y es frecuente con «nunca», «jamás», «en años». Con «la primera vez que» lo normal es el indicativo.": "With a superlative referring to your past experience, **both moods are correct**: the indicative presents it as a fact; the subjunctive stresses the assessment (“of everything I may have read”) and is common with “nunca”, “jamás”, “en años”. With “la primera vez que” the indicative is normal.",
+  "Niegas que exista un lugar así.": "You deny that such a place exists.",
+  "El relato existe y lo identificas; solo niegas que lo hayas leído.": "The story exists and you identify it; you only deny having read it.",
+  "La pregunta espera «nadie»: pone en duda que exista esa persona.": "The question expects “nobody”: it questions whether such a person exists.",
+  "Agua de marzo": "March water",
+  "Calco del inglés «that will arrive». Con un referente no identificado en un marco futuro, la relativa va en subjuntivo, no en futuro.": "A calque of the English “that will arrive”. With an unidentified referent in a future frame, the relative clause takes the subjunctive, not the future.",
+  "«No hay ningún…» niega que exista: subjuntivo.": "“No hay ningún…” denies existence: subjunctive.",
+  "Invitación hacia el futuro, con «que venga»: el referente es cualquiera → quiera.": "An invitation towards the future, with “que venga”: the referent is anyone → quiera.",
+  "Es un refrán: su forma es fija, en indicativo. Hipercorrección por pensar «el que» = subjuntivo.": "It’s a proverb: its form is fixed, in the indicative. Hypercorrection from thinking “el que” = subjunctive.",
+  "El libro está identificado (tú me lo pediste); el «no» niega «encontré», no la existencia del libro → indicativo.": "The book is identified (you asked me for it); the “no” negates “encontré”, not the book’s existence → indicative."
+ }
+}

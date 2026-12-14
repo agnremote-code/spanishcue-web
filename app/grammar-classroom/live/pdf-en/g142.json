@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {
+   "es": "el pretérito indefinido",
+   "en": "preterite (simple past)"
+  },
+  {
+   "es": "ayer",
+   "en": "yesterday"
+  },
+  {
+   "es": "anoche",
+   "en": "last night"
+  },
+  {
+   "es": "anteayer",
+   "en": "the day before yesterday"
+  },
+  {
+   "es": "la semana pasada",
+   "en": "last week"
+  },
+  {
+   "es": "el año pasado",
+   "en": "last year"
+  },
+  {
+   "es": "hace dos días",
+   "en": "two days ago"
+  },
+  {
+   "es": "primero",
+   "en": "first"
+  },
+  {
+   "es": "después",
+   "en": "then, afterwards"
+  },
+  {
+   "es": "al final",
+   "en": "in the end"
+  },
+  {
+   "es": "durar",
+   "en": "to last"
+  },
+  {
+   "es": "el fin de semana",
+   "en": "weekend"
+  },
+  {
+   "es": "el mercado",
+   "en": "market"
+  },
+  {
+   "es": "el regalo",
+   "en": "present"
+  },
+  {
+   "es": "volver",
+   "en": "to come back"
+  },
+  {
+   "es": "fui / fue",
+   "en": "I went, I was / he went, it was"
+  }
+ ],
+ "en": {
+  "Pretérito indefinido": "Preterite (simple past)",
+  "Contar qué pasó: acciones terminadas, en orden, en un tiempo que ya se cerró.": "Telling what happened: finished actions, in order, in a time that is already over.",
+  "Cuenta una acción **terminada** en un tiempo **cerrado**: ayer, anoche, el lunes pasado, en 2024.": "It tells a finished action in a closed time: yesterday, last night, last Monday, in 2024.",
+  "Palabras de tiempo cerrado: **ayer**, **anoche**, **anteayer**, **el lunes**, **la semana pasada**, **el año pasado**, **en 2020**, **hace dos días**.": "Words for a closed time: ayer, anoche, anteayer, el lunes, la semana pasada, el año pasado, en 2020, hace dos días.",
+  "Indefinido regular": "Regular preterite",
+  "**-er** e **-ir** tienen las mismas terminaciones. Vosotros se usa en España; en América Latina, ustedes.": "-er and -ir have the same endings. Vosotros is used in Spain; in Latin America, ustedes.",
+  "La tilde cambia todo": "The accent changes everything",
+  "Nosotros: igual que el presente": "Nosotros: the same as the present",
+  "Cambios de letra con yo": "Spelling changes with yo",
+  "Para mantener el sonido: lle**g**ar → lle**gu**é · bus**c**ar → bus**qu**é · empe**z**ar → empe**c**é. Solo cambia la forma de yo.": "To keep the sound: llegar → llegué · buscar → busqué · empezar → empecé. Only the yo form changes.",
+  "Irregulares del indefinido": "Irregular preterites",
+  "Ir y ser tienen las mismas formas: «**Fui** al cine» (ir) · «**Fue** un día bonito» (ser). El contexto decide.": "Ir and ser have the same forms: “Fui al cine” (ir) · “Fue un día bonito” (ser). The context decides.",
+  "Sin tilde": "No accent",
+  "Las formas irregulares fuertes no llevan tilde: tuve, tuvo, hice, puso. Tampoco fui, fue, vi, vio.": "Strong irregular forms have no written accent: tuve, tuvo, hice, puso. Neither do fui, fue, vi, vio.",
+  "Varias acciones en indefinido, una detrás de otra, **hacen avanzar la historia**.": "Several actions in the preterite, one after another, move the story forward.",
+  "Dice **cuánto duró** algo que **ya terminó**. Aunque fue largo, lo vemos completo, con principio y fin.": "It says how long something that is already over lasted. Even if it was long, we see it as complete, with a beginning and an end.",
+  "¿Sigue hoy?": "Is it still going on today?",
+  "«**Trabajé** tres años en un hotel»: ya no trabajo allí. Si sigues allí, usa el presente: «Trabajo en un hotel desde hace tres años».": "“Trabajé tres años en un hotel”: I don’t work there any more. If you still do, use the present: “Trabajo en un hotel desde hace tres años”.",
+  "Vas a escuchar también": "You will also hear",
+  "En gran parte de América Latina se usa el indefinido también con hoy: «Hoy **trabajé** mucho». En España se prefiere «Hoy **he trabajado** mucho». Las dos se entienden.": "In much of Latin America the preterite is also used with hoy: “Hoy trabajé mucho”. In Spain people prefer “Hoy he trabajado mucho”. Both are understood.",
+  "El lunes en la oficina": "Monday at the office",
+  "Lunes por la mañana. Sofía pregunta a Carla por su fin de semana.": "Monday morning. Sofía asks Carla about her weekend.",
+  "Hola, Carla. ¿Qué tal el fin de semana?": "Hi, Carla. How was the weekend?",
+  "¡Muy bien! [[El sábado fui|blue]] a Toledo con mi hermana.": "Very good! On Saturday I went to Toledo with my sister.",
+  "¡Qué bonito! ¿A qué hora salieron?": "How lovely! What time did you leave?",
+  "[[Salimos a las ocho|teal]] y [[llegamos antes de las diez|teal]].": "We left at eight and arrived before ten.",
+  "¿Y qué hicieron?": "And what did you do?",
+  "[[Primero compramos|teal]] un mapa y [[visitamos|teal]] el mercado. Mi hermana [[eligió|blue]] un regalo para nuestra madre.": "First we bought a map and visited the market. My sister chose a present for our mother.",
+  "¿Comieron allí?": "Did you eat there?",
+  "Sí, [[después comimos|teal]] en una plaza. Por la tarde [[entramos|teal]] en un museo pequeño.": "Yes, then we ate in a square. In the afternoon we went into a small museum.",
+  "¿Les gustó?": "Did you like it?",
+  "Mucho. [[Pasamos dos horas|orange]] allí. Al final [[volvimos|teal]] en el último autobús.": "A lot. We spent two hours there. In the end we came back on the last bus.",
+  "¿Solo un día? ¡Qué rápido!": "Only one day? That was quick!",
+  "Sí, [[el viaje duró un solo día|orange]], pero [[fue|blue]] perfecto.": "Yes, the trip lasted just one day, but it was perfect.",
+  "Formas": "Forms",
+  "-ar: **-é, -aste, -ó, -amos, -aron**. -er / -ir: **-í, -iste, -ió, -imos, -ieron**. Irregulares sin tilde: fui, tuve, estuve, hice, pude, puse, dije.": "-ar: -é, -aste, -ó, -amos, -aron. -er / -ir: -í, -iste, -ió, -imos, -ieron. Irregular, without accent: fui, tuve, estuve, hice, pude, puse, dije.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Sin tilde, «hablo» es presente con yo. Pasado de ella: habló.": "Without an accent, “hablo” is the present with yo. Past with ella: habló.",
+  "Los irregulares fuertes no llevan tilde.": "Strong irregular forms have no written accent.",
+  "Hacer es irregular: hice.": "Hacer is irregular: hice.",
+  "Con «ayer», un tiempo cerrado, se usa el indefinido.": "With “ayer”, a closed time, you use the preterite.",
+  "Llegar, yo: llegué, con u.": "Llegar, yo: llegué, with u.",
+  "Mis amigos = ellos: comieron.": "Mis amigos = ellos: comieron."
+ }
+}

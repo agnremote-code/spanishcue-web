@@ -1,0 +1,103 @@
+{
+ "vocab": [
+  {
+   "es": "tan… que",
+   "en": "so… that"
+  },
+  {
+   "es": "tanto… que",
+   "en": "so much… that"
+  },
+  {
+   "es": "tanto/a/os/as",
+   "en": "so much, so many"
+  },
+  {
+   "es": "así que",
+   "en": "so"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "la intensidad",
+   "en": "intensity"
+  },
+  {
+   "es": "el grado",
+   "en": "degree"
+  },
+  {
+   "es": "intensificar",
+   "en": "to intensify"
+  },
+  {
+   "es": "invariable",
+   "en": "invariable"
+  },
+  {
+   "es": "concordar",
+   "en": "to agree"
+  },
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "la finalidad",
+   "en": "purpose"
+  },
+  {
+   "es": "la solicitud",
+   "en": "application"
+  },
+  {
+   "es": "el taller de reparación",
+   "en": "repair workshop"
+  },
+  {
+   "es": "los voluntarios",
+   "en": "volunteers"
+  },
+  {
+   "es": "evaluar",
+   "en": "to assess"
+  },
+  {
+   "es": "deprisa",
+   "en": "quickly"
+  },
+  {
+   "es": "despacio",
+   "en": "slowly"
+  }
+ ],
+ "en": {
+  "Tan, tanto y así que": "Tan, tanto and así que",
+  "Explicar consecuencias ligadas a una intensidad o a un hecho con «tan… que», «tanto… que» y «así que», y distinguirlas de la causa y la finalidad.": "Explaining consequences linked to an intensity or a fact with “tan… que”, “tanto… que” and “así que”, and telling them apart from cause and purpose.",
+  "El número de solicitudes fue tan alto que produjo un resultado.": "The number of applications was so high that it produced a result.",
+  "El grado de una cualidad (pequeña) explica el resultado.": "The degree of a quality (small) explains the result.",
+  "Un hecho y su consecuencia, sin hablar de intensidad.": "A fact and its consequence, without talking about intensity.",
+  "**Tan** intensifica un **adjetivo** (pequeña, claras) o un **adverbio** (deprisa, despacio, bien). Presenta un grado suficiente para explicar el resultado. **Tan es invariable**: no cambia de género ni de número.": "**Tan** intensifies an **adjective** (pequeña, claras) or an **adverb** (deprisa, despacio, bien). It presents a degree high enough to explain the result. **Tan is invariable**: it doesn’t change for gender or number.",
+  "Con adverbios de manera, igual: «Lo explicó **tan bien** que todos lo entendieron».": "With adverbs of manner, the same: “Lo explicó **tan bien** que todos lo entendieron”.",
+  "Delante de un **nombre**, «tanto» funciona como un adjetivo: **concuerda** en género y número con el nombre.": "Before a **noun**, “tanto” works like an adjective: it **agrees** in gender and number with the noun.",
+  "Después de un **verbo**, «tanto» es **invariable**: siempre «tanto».": "After a **verb**, “tanto” is **invariable**: always “tanto”.",
+  "Nunca «tan» delante de un nombre: «tantas solicitudes», no «tan solicitudes».": "Never “tan” before a noun: “tantas solicitudes”, not “tan solicitudes”.",
+  "**Así que** une una situación y su **resultado**, sin expresar intensidad. Normalmente va después de una coma.": "**Así que** joins a situation and its **result**, without expressing intensity. It usually goes after a comma.",
+  "«Porque» dice por qué pasó.": "“Porque” says why it happened.",
+  "«Así que» dice qué pasó después, como resultado.": "“Así que” says what happened next, as a result.",
+  "«Para» dice qué queríamos conseguir.": "“Para” says what we wanted to achieve.",
+  "El foco está en cómo era la sala.": "The focus is on what the room was like.",
+  "El foco está en cuánta gente había.": "The focus is on how many people there were.",
+  "El foco está en la consecuencia, sin grado.": "The focus is on the consequence, with no degree.",
+  "En el centro cultural, la coordinadora, Beatriz, evalúa el taller de reparación con dos voluntarios, Joaquín y Silvia.": "At the cultural centre, the coordinator, Beatriz, assesses the repair workshop with two volunteers, Joaquín and Silvia.",
+  "Mariela le cuenta a su hermano cómo fue su día.": "Mariela tells her brother how her day went.",
+  "Delante de un nombre, «tanto/a/os/as», con concordancia.": "Before a noun, “tanto/a/os/as”, with agreement.",
+  "Delante de un adjetivo, «tan», invariable.": "Before an adjective, “tan”, invariable.",
+  "«Gente» es femenino singular: «tanta».": "“Gente” is feminine singular: “tanta”.",
+  "Después de un verbo, «tanto».": "After a verb, “tanto”.",
+  "«Así que» ya introduce la consecuencia: no hace falta «por eso».": "“Así que” already introduces the consequence: there’s no need for “por eso”.",
+  "«Así que» introduce la consecuencia, no la causa.": "“Así que” introduces the consequence, not the cause."
+ }
+}

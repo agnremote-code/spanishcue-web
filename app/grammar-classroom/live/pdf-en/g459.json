@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "llevar + gerundio",
+   "en": "to have been doing"
+  },
+  {
+   "es": "llevar sin + infinitivo",
+   "en": "to have gone without doing"
+  },
+  {
+   "es": "ir + gerundio",
+   "en": "to be gradually doing"
+  },
+  {
+   "es": "venir + gerundio",
+   "en": "to have been doing (for some time)"
+  },
+  {
+   "es": "andar + gerundio",
+   "en": "to go around doing"
+  },
+  {
+   "es": "acabar + gerundio",
+   "en": "to end up doing"
+  },
+  {
+   "es": "echarse a",
+   "en": "to burst into"
+  },
+  {
+   "es": "romper a",
+   "en": "to burst out"
+  },
+  {
+   "es": "el tiempo acumulado",
+   "en": "accumulated time"
+  },
+  {
+   "es": "gradual",
+   "en": "gradual"
+  },
+  {
+   "es": "poco a poco",
+   "en": "little by little"
+  },
+  {
+   "es": "a medida que",
+   "en": "as"
+  },
+  {
+   "es": "últimamente",
+   "en": "lately"
+  },
+  {
+   "es": "la queja",
+   "en": "complaint"
+  },
+  {
+   "es": "la obra",
+   "en": "building work"
+  },
+  {
+   "es": "el alojamiento rural",
+   "en": "rural guesthouse"
+  },
+  {
+   "es": "resfriado",
+   "en": "with a cold"
+  },
+  {
+   "es": "el desenlace",
+   "en": "outcome"
+  }
+ ],
+ "en": {
+  "Perífrasis aspectuales avanzadas": "Advanced aspectual periphrases",
+  "Contar un proyecto largo: cuánto tiempo llevas, cómo va avanzando, qué viene pasando desde hace meses y cómo acabó.": "Telling about a long project: how long you’ve been at it, how it’s progressing, what has been happening for months and how it ended.",
+  "Empezaron hace ocho meses y siguen: cuenta el tiempo hasta hoy.": "They started eight months ago and are still going: it counts the time up to today.",
+  "El proceso progresa paso a paso.": "The process progresses step by step.",
+  "Empezó en marzo, se repite y llega hasta hoy; suena a queja.": "It started in March, repeats and reaches today; it sounds like a complaint.",
+  "Lo dice por ahí, a unos y a otros; coloquial y con crítica.": "He goes around saying it, to all and sundry; colloquial and critical.",
+  "LLEVAR + GERUNDIO · LLEVAR SIN + INFINITIVO": "LLEVAR + GERUND · LLEVAR SIN + INFINITIVE",
+  "**Llevar + gerundio** mide el **tiempo acumulado** de una acción que empezó en el pasado y **sigue** ahora (have been doing). Necesita una expresión de tiempo: dos años, toda la mañana, desde las ocho. Para el tiempo que pasa **sin** hacer algo, usa **llevar + tiempo + sin + infinitivo**: «Llevo un mes sin fumar». Con un lugar o un estado, no hace falta gerundio: «Llevamos ocho meses aquí», «Daniel lleva dos días resfriado».": "**Llevar + gerund** measures the **accumulated time** of an action that started in the past and **is still going on** now (have been doing). It needs a time expression: dos años, toda la mañana, desde las ocho. For the time spent **without** doing something, use **llevar + time + sin + infinitive**: “Llevo un mes sin fumar”. With a place or a state, no gerund is needed: “Llevamos ocho meses aquí”, “Daniel lleva dos días resfriado”.",
+  "Las tres formas dicen lo mismo, pero llevar es la más natural en la conversación y subraya el esfuerzo acumulado: «Hace ocho meses que reformamos la casa» = «Reformamos la casa desde hace ocho meses» = «**Llevamos ocho meses reformando** la casa».": "The three forms say the same thing, but llevar is the most natural in conversation and stresses the accumulated effort: “Hace ocho meses que reformamos la casa” = “Reformamos la casa desde hace ocho meses” = “**Llevamos ocho meses reformando** la casa”.",
+  "Llevar + gerundio siempre mira hacia un punto (ahora, entonces, mañana) en el que la acción todavía no ha terminado. Por eso no funciona con una etapa cerrada: no se dice «llevé dos años viviendo».": "Llevar + gerund always looks towards a point (now, then, tomorrow) at which the action hasn’t finished yet. That’s why it doesn’t work with a closed stage: you don’t say “llevé dos años viviendo”.",
+  "IR + GERUNDIO · VENIR + GERUNDIO": "IR + GERUND · VENIR + GERUND",
+  "**Ir + gerundio** presenta un proceso **gradual**, paso a paso; va muy bien con poco a poco, cada vez más, a medida que (gradually). En imperativo invita a **empezar** algo mientras llega otra cosa: «Ve sacando los platos». **Venir + gerundio** mira desde un **punto del pasado** hasta ahora: la acción se repite o se acumula, y muchas veces suena a **queja o insistencia** (has been… for some time, and still is). Es muy frecuente con desde, desde hace, últimamente y en las noticias. Las dos funcionan también en pasado: «La obra **fue avanzando** despacio», «Los vecinos **venían pidiendo** un alojamiento rural desde hacía años».": "**Ir + gerund** presents a **gradual** process, step by step; it goes very well with poco a poco, cada vez más, a medida que (gradually). In the imperative it invites someone to **start** something while something else arrives: “Ve sacando los platos”. **Venir + gerund** looks from a **point in the past** up to now: the action repeats or builds up, and it often sounds like a **complaint or insistence** (has been… for some time, and still is). It’s very common with desde, desde hace, últimamente and in the news. Both also work in the past: “La obra **fue avanzando** despacio”, “Los vecinos **venían pidiendo** un alojamiento rural desde hacía años”.",
+  "No confundas: **voy mejorando** (avance gradual) / **voy a mejorar** (futuro) / **estoy mejorando** (en este momento). Y venir + gerundio no es venir a + infinitivo: «vengo diciendo» ≠ «vengo a decir».": "Don’t confuse: **voy mejorando** (gradual progress) / **voy a mejorar** (future) / **estoy mejorando** (at this moment). And venir + gerund isn’t venir a + infinitive: “vengo diciendo” ≠ “vengo a decir”.",
+  "**Andar + gerundio** es coloquial. Presenta una actividad **repetida o dispersa**, por ahí, a ratos. Con verbos como decir, contar, criticar o quejarse, suele llevar una **valoración negativa**: «anda diciendo mentiras». En México y en otras zonas de América es muy frecuente y muchas veces neutro: «Ando buscando trabajo».": "**Andar + gerund** is colloquial. It presents a **repeated or scattered** activity, here and there, on and off. With verbs like decir, contar, criticar or quejarse, it usually carries a **negative judgement**: “anda diciendo mentiras”. In Mexico and other parts of Latin America it’s very common and often neutral: “Ando buscando trabajo”.",
+  "Echarse a necesita un sujeto que actúa (una persona, un animal): no se dice «se echó a llover» (sino «se puso a llover» o «rompió a llover»). Y «estar por» con el sentido de «a punto de» es propio de muchas zonas de América: lo ves en la Ampliación.": "Echarse a needs a subject that acts (a person, an animal): you don’t say “se echó a llover” (but “se puso a llover” or “rompió a llover”). And “estar por” meaning “about to” belongs to many parts of Latin America: you see it in the Extension.",
+  "Las dos posiciones son correctas. Unido al gerundio, el pronombre obliga a poner tilde: esperándolo, diciéndotelo. Nunca en medio: no «vengo te lo diciendo».": "Both positions are correct. Attached to the gerund, the pronoun forces an accent: esperándolo, diciéndotelo. Never in the middle: not “vengo te lo diciendo”.",
+  "Ocho meses de obra": "Eight months of building work",
+  "Una etapa cerrada no va con llevar: estar + gerundio o el verbo en indefinido.": "A closed stage doesn’t go with llevar: estar + gerund or the verb in the preterite.",
+  "El tiempo sin hacer algo: llevar + tiempo + **sin** + infinitivo.": "The time without doing something: llevar + time + **sin** + infinitive.",
+  "Ir **a** + infinitivo es el futuro. Para un avance gradual, ir + gerundio, sin «a».": "Ir **a** + infinitive is the future. For gradual progress, ir + gerund, without “a”.",
+  "Desde un punto del pasado hasta hoy: venir + **gerundio**. Venir a + infinitivo es otra cosa.": "From a point in the past up to today: venir + **gerund**. Venir a + infinitive is something else.",
+  "Echarse a va con personas o animales: se echó a reír, a correr. Para la lluvia, ponerse a o romper a.": "Echarse a goes with people or animals: se echó a reír, a correr. For rain, ponerse a or romper a.",
+  "Para el desenlace (ended up), acabar + gerundio o acabar por + infinitivo. Acabar de es pasado reciente o terminar.": "For the outcome (ended up), acabar + gerund or acabar por + infinitive. Acabar de is recent past or finishing."
+ }
+}

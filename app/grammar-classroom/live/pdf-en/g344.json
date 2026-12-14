@@ -1,0 +1,64 @@
+{
+ "vocab": [
+  {
+   "es": "hay",
+   "en": "there is, there are"
+  },
+  {
+   "es": "estar",
+   "en": "to be (place)"
+  },
+  {
+   "es": "la casa",
+   "en": "house"
+  },
+  {
+   "es": "el salón",
+   "en": "living room"
+  },
+  {
+   "es": "la cocina",
+   "en": "kitchen"
+  },
+  {
+   "es": "el dormitorio",
+   "en": "bedroom"
+  },
+  {
+   "es": "el baño",
+   "en": "bathroom"
+  },
+  {
+   "es": "la silla",
+   "en": "chair"
+  },
+  {
+   "es": "el sofá",
+   "en": "sofa"
+  },
+  {
+   "es": "la ventana",
+   "en": "window"
+  },
+  {
+   "es": "encima de",
+   "en": "on top of"
+  },
+  {
+   "es": "al lado de",
+   "en": "next to"
+  },
+  {
+   "es": "¿dónde está…?",
+   "en": "where is…?"
+  },
+  {
+   "es": "¿qué hay…?",
+   "en": "what is there…?"
+  }
+ ],
+ "en": {
+  "HAY · qué hay": "Hay: what there is",
+  "ESTAR · dónde está": "Estar: where it is"
+ }
+}

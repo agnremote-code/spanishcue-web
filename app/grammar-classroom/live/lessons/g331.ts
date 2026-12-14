@@ -98,10 +98,6 @@ export const lesson: LiveLesson = {
             ['Lucía [[se acuesta|violet]] a las diez.', 'Raúl [[acuesta a Alba|orange]] a las nueve.', 'Lucía goes to bed / Raúl puts Alba to bed.'],
             ['Alba [[se viste|violet]] sola.', 'Raúl [[viste a Alba|orange]].', 'Alba gets dressed by herself / Raúl dresses Alba.'],
           ], note: 'Con otra persona, el verbo va sin «se» y con **a**: despierta **a** Alba.' },
-          { kind: 'decide', title: 'Antes de escribir, piensa · Before you write', steps: [
-            { q: '¿La acción vuelve a la misma persona que la hace? (Is the action done to yourself?)', yes: 'Usa **me, te, se, nos** + verbo: me lavo, se despierta.', no: 'next' },
-            { q: '¿La acción va a otra cosa o a otra persona? (Is it done to something or someone else?)', yes: 'Sin pronombre reflexivo: **lavo el coche**, **despierta a Alba**.', no: 'Mira otra vez: ¿quién recibe la acción?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Raúl ___ a Alba a las siete y media.', options: ['me despierto', 'se despierta', 'despierta'], answer: 2, why: 'La acción va a otra persona (Alba): despierta, sin «se».', en: 'Raúl wakes Alba up at half past seven.' },
             { prompt: 'Después de la ducha, Lucía ___ rápido.', options: ['nos vestimos', 'viste', 'se viste'], answer: 2, why: 'Lucía se pone la ropa ella misma: se viste.', en: 'After her shower, Lucía gets dressed quickly.' },
@@ -233,7 +229,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['me', 'No', 'levanto', 'temprano'], accept: ['No me levanto temprano'], en: 'I don’t get up early.' },
-            { tiles: ['se', 'Lucía', 'el uniforme', 'pone'], accept: ['Lucía se pone el uniforme'], en: 'Lucía puts on her uniform.' },
             { tiles: ['nos', 'a las diez', 'acostamos', 'Raúl y yo'], accept: ['Raúl y yo nos acostamos a las diez', 'A las diez Raúl y yo nos acostamos'], en: 'Raúl and I go to bed at ten.' },
           ] },
         ] },

@@ -17,7 +17,26 @@ const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright')
 const browser = await chromium.launch();
 
 // fit: 'cover16x10' crops the sides to 16:10 and scales to 1200×750 (the 3D covers' size).
-function webp(png, target, quality = 74, fit = '') {
+// Pillow when python3 has it, otherwise sharp (same sizes, same <118 KB quality loop).
+let pillow = true;
+try { execFileSync('python3', ['-I', '-c', 'import PIL'], { stdio: 'ignore' }); } catch { pillow = false; }
+async function webp(png, target, quality = 74, fit = '') {
+  if (!pillow) {
+    const sharp = (await import('sharp')).default;
+    const meta = await sharp(png).metadata();
+    let img;
+    if (fit && Math.abs(meta.width / meta.height - 1.6) < 0.02) img = sharp(png).resize(1200, 750, { fit: 'fill' });
+    else {
+      const base = await sharp(png).resize(1600, 900, { fit: 'fill' }).toBuffer();
+      img = fit ? sharp(base).extract({ left: 80, top: 0, width: 1440, height: 900 }).resize(1200, 750) : sharp(base);
+    }
+    const raw = await img.removeAlpha().toBuffer();
+    let q = quality, out;
+    for (;;) { out = await sharp(raw).webp({ quality: q, effort: 6 }).toBuffer(); if (out.length < 118000 || q <= 40) break; q -= 4; }
+    const { writeFile } = await import('node:fs/promises');
+    await writeFile(target, out);
+    return;
+  }
   execFileSync('python3', ['-I', '-c', 'import sys,io;from PIL import Image\nim=Image.open(io.BytesIO(sys.stdin.buffer.read())).convert("RGB")\nif sys.argv[3] and abs(im.width/im.height-1.6)<0.02:im=im.resize((1200,750),Image.LANCZOS)\nelse:\n im=im.resize((1600,900),Image.LANCZOS)\n if sys.argv[3]:im=im.crop((80,0,1520,900)).resize((1200,750),Image.LANCZOS)\nq=int(sys.argv[2])\nwhile True:\n b=io.BytesIO();im.save(b,"WEBP",quality=q,method=6)\n if b.tell()<118000 or q<=40:break\n q-=4\nopen(sys.argv[1],"wb").write(b.getvalue())', target, String(quality), fit], { input: png });
 }
 
@@ -38,6 +57,8 @@ const WORLDS = [
   ['lluvia-de-estrellas', 'public/lluvia-de-estrellas/portada.webp'],
   ['estudio-de-tatuajes', 'public/estudio-de-tatuajes/portada.webp'],
   ['la-vendimia', 'public/la-vendimia/portada.webp'],
+  ['nochevieja-cuenta-atras-2027', 'public/nochevieja-cuenta-atras-2027/portada.webp'],
+  ['gimnasio-la-estacion', 'public/gimnasio-la-estacion/portada.webp'],
   ['noche-abierta', 'public/noche-abierta/portada.webp', ''], // 16:9 kept (tests/noche-abierta)
   ['hospital-san-casi-vivo', 'public/hospital-san-casi-vivo/portada.webp'],
   ['madrid-infectada', 'public/madrid-infectada/portada.webp'],
@@ -45,12 +66,14 @@ const WORLDS = [
   ['reino', 'public/reino/portada.webp'],
   ['la-feria-de-villaluz', 'public/la-feria-de-villaluz/portada.webp'],
   ['el-taller-de-la-greda', 'public/el-taller-de-la-greda/portada.webp'],
+  ['navidad-calle-de-la-estrella', 'public/navidad-calle-de-la-estrella/portada.webp'],
+  ['refugio-de-montana', 'public/refugio-de-montana/portada.webp'],
 ];
 if (name === 'mas-alla' || name === 'mundos') {
   for (const [art, path, fit = 'cover16x10'] of WORLDS) {
     if (name === 'mas-alla' ? art !== 'mas-alla' : only && art !== only) continue;
     const target = resolve(repo, path);
-    webp(await readFile(resolve(repo, 'scripts/covers/art', `${art}.webp`)), target, fit ? 80 : 70, fit);
+    await webp(await readFile(resolve(repo, 'scripts/covers/art', `${art}.webp`)), target, fit ? 80 : 70, fit);
     console.log(target);
   }
 } else {
@@ -61,11 +84,11 @@ if (name === 'mas-alla' || name === 'mundos') {
     if (only && cover.slug !== only) continue;
     const fresh = await browser.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
     await fresh.addInitScript(k => { window.COVER = k; }, { ...cover, artUrl: art(cover.art) });
-    await fresh.goto(url);
+    await fresh.goto(cover.template ? pathToFileURL(resolve(repo, 'scripts/covers', `${cover.template}.html`)).href : url);
     await fresh.waitForFunction(() => document.title === 'ready');
     const png = await fresh.locator('#cover').screenshot();
     await fresh.close();
-    webp(png, resolve(out, `${cover.slug}.webp`));
+    await webp(png, resolve(out, `${cover.slug}.webp`));
     console.log(cover.slug);
   }
 }

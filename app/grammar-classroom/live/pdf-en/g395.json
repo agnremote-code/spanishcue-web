@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el mismo sujeto",
+   "en": "the same subject"
+  },
+  {
+   "es": "otro sujeto",
+   "en": "a different subject"
+  },
+  {
+   "es": "preferir",
+   "en": "to prefer"
+  },
+  {
+   "es": "necesitar",
+   "en": "to need"
+  },
+  {
+   "es": "permitir",
+   "en": "to allow"
+  },
+  {
+   "es": "prohibir",
+   "en": "to forbid"
+  },
+  {
+   "es": "dejar",
+   "en": "to let"
+  },
+  {
+   "es": "el permiso",
+   "en": "permission"
+  },
+  {
+   "es": "quedarse",
+   "en": "to stay"
+  },
+  {
+   "es": "cocinar",
+   "en": "to cook"
+  },
+  {
+   "es": "los invitados",
+   "en": "guests"
+  },
+  {
+   "es": "el video",
+   "en": "video"
+  },
+  {
+   "es": "las fotos",
+   "en": "photos"
+  },
+  {
+   "es": "poner música",
+   "en": "to put on music"
+  },
+  {
+   "es": "alegrarse de",
+   "en": "to be glad to"
+  },
+  {
+   "es": "la necesidad",
+   "en": "need"
+  },
+  {
+   "es": "la preferencia",
+   "en": "preference"
+  },
+  {
+   "es": "conjugado",
+   "en": "conjugated"
+  }
+ ],
+ "en": {
+  "Infinitivo o que + subjuntivo: mismo sujeto / otro": "Infinitive or que + subjunctive: same subject / different subject",
+  "Decidir entre «quiero ir» y «quiero que vayas» preguntándote quién quiere y quién hace, también con emociones, valoraciones y permisos.": "Choosing between “quiero ir” and “quiero que vayas” by asking yourself who wants and who does, also with emotions, assessments and permissions.",
+  "Mariana quiere y Mariana cocina: una sola persona.": "Mariana wants and Mariana cooks: just one person.",
+  "OTRO SUJETO · que + subjuntivo": "DIFFERENT SUBJECT · que + subjunctive",
+  "Mariana quiere, pero cocina Rodrigo: dos personas.": "Mariana wants, but Rodrigo cooks: two people.",
+  "MISMO SUJETO / OTRO SUJETO": "SAME SUBJECT / DIFFERENT SUBJECT",
+  "El primer verbo expresa un deseo, una preferencia, una necesidad o una emoción. Si la segunda acción la hace **la misma persona**, usamos el **infinitivo**. Si la hace **otra persona**, usamos **que + subjuntivo**: esa persona tiene su propio verbo conjugado.": "The first verb expresses a wish, a preference, a need or an emotion. If the second action is done by **the same person**, we use the **infinitive**. If it’s done by **another person**, we use **que + subjunctive**: that person has their own conjugated verb.",
+  "Con el infinitivo, el pronombre se une al final: «prefiero quedar**me**», «espero ver**te**». Con «que», va delante del verbo: «que **te** quedes».": "With the infinitive, the pronoun is attached at the end: “prefiero quedar**me**”, “espero ver**te**”. With “que”, it goes before the verb: “que **te** quedes”.",
+  "Con **creer** y **pensar** (clase 093) es distinto: «No creo que pueda ir» es normal aunque la persona sea la misma. Hoy trabajamos los verbos de deseo, emoción y valoración.": "With **creer** and **pensar** (class 093) it’s different: “No creo que pueda ir” is normal even if the person is the same. Today we work on verbs of wishing, emotion and assessment.",
+  "También existe **alegrarse de**: «Me alegro de verte» / «Me alegro de que vengas». La regla es la misma.": "There is also **alegrarse de**: “Me alegro de verte” / “Me alegro de que vengas”. The rule is the same.",
+  "QUERER · solo que + subjuntivo": "QUERER · only que + subjunctive",
+  "Con querer, esperar, preferir y necesitar, otra persona = siempre «que».": "With querer, esperar, preferir and necesitar, another person = always “que”.",
+  "DEJAR · infinitivo o que": "DEJAR · infinitive or que",
+  "El pronombre «nos» ya dice quién pone la música.": "The pronoun “nos” already says who puts on the music.",
+  "Con estos verbos alguien **permite**, **prohíbe** o **aconseja** una acción a otra persona. Esa persona aparece en el pronombre (te, le, nos), y por eso el infinitivo es claro. En la conversación, las dos formas son frecuentes.": "With these verbs someone **allows**, **forbids** or **advises** an action to another person. That person appears in the pronoun (te, le, nos), so the infinitive is clear. In conversation, both forms are common.",
+  "**Ojo**: «Te quiero ver» es correcto, pero significa «yo quiero verte» (mismo sujeto). Con **querer**, **esperar**, **preferir**, **necesitar** y **decir** (orden, clase 090) no hay infinitivo con otra persona: quiero **que vengas**, te digo **que vengas**.": "**Careful**: “Te quiero ver” is correct, but it means “I want to see you” (same subject). With **querer**, **esperar**, **preferir**, **necesitar** and **decir** (as an order, class 090) there’s no infinitive with another person: quiero **que vengas**, te digo **que vengas**.",
+  "PARA + infinitivo": "PARA + infinitive",
+  "Rodrigo lleva las fotos y Rodrigo hace el video.": "Rodrigo takes the photos and Rodrigo makes the video.",
+  "PARA QUE + subjuntivo": "PARA QUE + subjunctive",
+  "Rodrigo las lleva, pero las ven los invitados.": "Rodrigo takes them, but the guests see them.",
+  "Planes para el sábado 14": "Plans for Saturday the 14th",
+  "Yo quiero y yo voy: mismo sujeto, infinitivo. (Same person → infinitive.)": "I want and I go: same subject, infinitive.",
+  "Yo me alegro y yo estoy: infinitivo. (Same person.)": "I’m glad and I am: infinitive.",
+  "Prohibir y permitir van sin «de». (No preposition.)": "Prohibir and permitir take no “de”."
+ }
+}

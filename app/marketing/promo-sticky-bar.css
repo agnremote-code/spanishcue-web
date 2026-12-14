@@ -16,3 +16,7 @@
 }
 @media (max-width: 640px) { .promo-sticky-bar p span { display: none; } .promo-sticky-bar { justify-content: space-between; } }
 @media print { .promo-sticky-bar { display: none !important; } }
+.promo-sticky-bar p a.promo-sticky-secondary { all: unset; color: #ffc936; text-decoration: underline; cursor: pointer; font-weight: 800; }
+body.has-promo-bar { padding-bottom: 64px; }
+body.has-promo-bar .bauti { bottom: 80px; }
+@media (max-width: 640px) { body.has-promo-bar .bauti { bottom: 76px; } }

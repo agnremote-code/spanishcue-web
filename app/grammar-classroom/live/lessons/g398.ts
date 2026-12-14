@@ -108,13 +108,7 @@ export const lesson: LiveLesson = {
             { prompt: 'Antes de ___, Gabriel apaga todas las luces.', options: ['que sale', 'que salga', 'salir'], answer: 2, why: 'Gabriel sale y Gabriel apaga: el mismo sujeto, infinitivo.', en: 'Before leaving, Gabriel turns off all the lights.' },
           ] },
         ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', coach: 'Cuatro preguntas. Four questions.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase · Think about your sentence', steps: [
-            { q: '¿Es una pregunta con «¿cuándo?»? (Is it a question with cuándo?)', yes: 'Indicativo: «[[¿Cuándo vuelves?|teal]]», «¿Cuándo volverás?». No es un conector, es una pregunta.', no: 'next' },
-            { q: '¿Usas «antes de» o «después de» con el mismo sujeto? (Same subject?)', yes: 'Infinitivo: «[[Antes de salir|violet]], cierro la ventana».', no: 'next' },
-            { q: '¿Es «antes de que»? (Is it antes de que?)', yes: 'Subjuntivo, siempre: «[[antes de que llueva|orange]]».', no: 'next' },
-            { q: '¿El momento es futuro, todavía no es real? (Is it a future moment?)', yes: 'Subjuntivo: «[[cuando llegues|blue]]», «[[en cuanto sepa|blue]]», «[[hasta que vuelvas|blue]]».', no: 'Indicativo (costumbre o pasado): «[[cuando llego|teal]]», «[[cuando llegué|teal]]».' },
-          ] },
+        { title: 'Cómo elegir · How to choose', mascot: '/autoestudio/mascot/noting.webp', blocks: [
           { kind: 'tip', icon: '🔑', title: 'Cuando o cuándo · When or when?', text: '«Avísame **cuando vuelvas**» = avísame en el momento de volver (subjuntivo). «Avísame **cuándo vuelves**» = dime la fecha (pregunta indirecta, con tilde e indicativo). La tilde cambia el sentido.', en: '“Avísame cuando vuelvas” means let me know when you get back (at that moment). “Avísame cuándo vuelves” means tell me the date you’re coming back: an indirect question, with an accent and the indicative. The accent changes the meaning.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Nuria pregunta: «¿Cuándo ___ de Lima?»', options: ['vuelves', 'que vuelvas', 'vuelvas'], answer: 0, why: 'Es una pregunta con «¿cuándo?»: indicativo. «¿Cuándo vuelves?».', en: 'Nuria asks: “When are you coming back from Lima?”' },

@@ -101,18 +101,12 @@ export const lesson: LiveLesson = {
             ['singular', 'el local [[en el que|blue]] trabajamos', 'la oficina [[en la que|blue]] trabajamos'],
             ['plural', 'los locales [[en los que|blue]] trabajamos', 'las oficinas [[en las que|blue]] trabajamos'],
           ], note: 'La preposición «en» se mantiene en las cuatro: viene de «trabajar en».' },
+          { kind: 'tip', icon: '🔍', title: 'Un truco para encontrar la preposición · A trick to find the preposition', text: 'Vuelve a la frase original: «La autorización depende **del** informe». La preposición que aparece ahí («de») es la que necesitas: «el informe **del que** depende».', en: 'Go back to the original sentence: “La autorización depende del informe”. The preposition that appears there is the one you need in the relative clause.' },
+          { kind: 'tip', icon: '📚', title: 'Lo que viene después · What comes later', text: 'Existe también **cuyo / cuya** («el edificio **cuyo** propietario es Sergio»), que expresa posesión. Es más formal y lo trabajarás en B2.', en: 'There is also cuyo / cuya, which expresses possession (“the building whose owner is Sergio”). It is more formal and comes in a later unit.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Preguntamos por unos locales. → Son los locales ___ preguntamos.', options: ['por los que', 'por las que', 'por el que'], answer: 0, why: '«Locales»: masculino plural.', en: 'We asked about some premises. Pay attention to the gender and number of locales.' },
             { prompt: 'Vamos a un edificio. → Es el edificio ___ vamos.', options: ['al que', 'a el que', 'el que'], answer: 0, why: '«Ir a» + el → al que.', en: 'We are going to a building. Remember the contraction a + el.' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Tres pasos para una relativa precisa.', blocks: [
-          { kind: 'decide', title: 'Piensa en tu frase y responde · Think about your sentence and answer', steps: [
-            { q: '¿El verbo de la relativa necesita una preposición? (hablar con, confiar en, depender de…)', yes: 'next', no: 'Usa solo **que**: «el informe **que** leímos» (leer algo, sin preposición).' },
-            { q: '¿Hablas de una persona?', yes: 'Elige: **preposición + quien / quienes** o **preposición + el / la / los / las que**: «la persona [[en quien|teal]] confío» / «la persona [[en la que|blue]] confío».', no: 'Usa **preposición + el / la / los / las que**, con el artículo que concuerda: «el informe [[del que|blue]] depende la autorización».' },
-          ] },
-          { kind: 'tip', icon: '🔍', title: 'Un truco para encontrar la preposición · A trick to find the preposition', text: 'Vuelve a la frase original: «La autorización depende **del** informe». La preposición que aparece ahí («de») es la que necesitas: «el informe **del que** depende».', en: 'Go back to the original sentence: “La autorización depende del informe”. The preposition that appears there is the one you need in the relative clause.' },
-          { kind: 'tip', icon: '📚', title: 'Lo que viene después · What comes later', text: 'Existe también **cuyo / cuya** («el edificio **cuyo** propietario es Sergio»), que expresa posesión. Es más formal y lo trabajarás en B2.', en: 'There is also cuyo / cuya, which expresses possession (“the building whose owner is Sergio”). It is more formal and comes in a later unit.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'El error más común: perder la preposición.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno reconstruye la frase original («hablamos con…») antes de corregir.', self: 'Para cada frase, reconstruye la frase original con el verbo y su preposición. Después toca para ver la corrección.' } },

@@ -97,7 +97,8 @@ test("robots.txt blocks machine endpoints and abusive crawlers only, never a pag
   assert.equal(everyone.crawlDelay, undefined);
   const blocked = rules.find((rule) => Array.isArray(rule.userAgent));
   assert.equal(blocked.disallow, "/");
-  for (const bot of ["AhrefsBot", "SemrushBot", "GPTBot", "Bytespider"]) assert.ok(blocked.userAgent.includes(bot), bot);
+  for (const bot of ["AhrefsBot", "SemrushBot", "Bytespider"]) assert.ok(blocked.userAgent.includes(bot), bot);
+  for (const bot of ["GPTBot", "ClaudeBot", "Google-Extended"]) assert.ok(!blocked.userAgent.includes(bot), bot);
   // Google's AI-only tokens are fine (they never affect Search); no search crawler may ever be listed.
   const googleAiOnly = new Set(["Google-Extended", "Google-CloudVertexBot", "Google-NotebookLM"]);
   for (const bot of blocked.userAgent) if (!googleAiOnly.has(bot)) assert.doesNotMatch(bot, /google|bing|^applebot$|duckduck|yandex/i, bot);
@@ -177,7 +178,6 @@ test("every level page points at real catalog lessons of the right level and exi
     for (const slug of level.guideSlugs) assert.ok(guideSlugs.has(slug), `${level.code}: guide ${slug}`);
     assert.ok(level.guideSlugs.includes("spanish-conversation-activities-by-level"));
   }
-  assert.ok(mod.conversationLevels.some((level) => level.lessonIds.some((id) => mod.isFreeLesson(id))), "at least one level offers a free lesson");
 });
 
 test("the question bank is large, graded, unique and tagged with known topics", () => {
@@ -185,11 +185,13 @@ test("the question bank is large, graded, unique and tagged with known topics", 
   assert.ok(questions.length >= 150, `only ${questions.length} questions`);
   assert.equal(new Set(questions.map((question) => question.id)).size, questions.length);
   assert.equal(new Set(questions.map((question) => question.es)).size, questions.length, "duplicate Spanish questions");
+  assert.equal(new Set(questions.map((question) => question.answerEs)).size, questions.length, "each prompt has its own model answer");
   const topics = new Set(mod.questionTopics.map((topic) => topic.slug));
   for (const question of questions) {
     assert.ok(topics.has(question.topic), question.id);
     assert.ok(/[?.!]$/.test(question.es.trim()), question.es);
     assert.ok(question.en.trim().length > 10, question.id);
+    assert.ok(question.answerEs.trim().length > 10 && question.answerEs !== question.es, question.id);
     assert.doesNotMatch(question.es, /\b(?:vos|tenés|querés|podés|sos)\b/i, question.es);
   }
   for (const code of ["A1", "A2", "B1", "B2", "C1", "C2"]) assert.ok(mod.questionCountByLevel[code] >= 20, `${code}: ${mod.questionCountByLevel[code]}`);
@@ -220,7 +222,7 @@ test("the homepage never ships hidden text and carries site-wide Organization an
   assert.match(schema, /BRAND_ALTERNATE_NAMES = \["SpanishCue", "Spanish Cue", "spanishcue", "spanishcue.com"\]/);
   // Only profiles the owner runs: the LinkedIn company page, the SpanishCue YouTube channel and the
   // @spanishcue Pinterest account (SEO plan step 7). Personal or unused networks stay out.
-  assert.match(schema, /BRAND_PROFILES = \[\s*"https:\/\/www\.linkedin\.com\/company\/144023469",\s*"https:\/\/www\.youtube\.com\/channel\/UCCLhj6h2hmjGQZ3XVLyrpUg",\s*"https:\/\/www\.pinterest\.com\/spanishcue\/",\s*\]/);
+  assert.match(schema, /BRAND_PROFILES = \[\s*"https:\/\/www\.linkedin\.com\/company\/144023469",\s*"https:\/\/www\.youtube\.com\/channel\/UCCLhj6h2hmjGQZ3XVLyrpUg",\s*"https:\/\/www\.pinterest\.com\/spanishcue\/",\s*"https:\/\/issuu\.com\/spanishcue",\s*"https:\/\/spanishcue\.gumroad\.com\/",\s*"https:\/\/spanishcue-material-ele\.blogspot\.com\/",\s*\]/);
   assert.doesNotMatch(schema, /facebook|instagram|twitter|x\.com|tiktok/i, "only profiles the owner runs may be declared");
   assert.match(schema, /"@type": \["Organization", "EducationalOrganization"\]/);
 });

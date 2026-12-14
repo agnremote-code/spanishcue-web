@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "la reformulación",
+   "en": "rephrasing"
+  },
+  {
+   "es": "el tiempo histórico",
+   "en": "historical tense"
+  },
+  {
+   "es": "la crónica",
+   "en": "chronicle"
+  },
+  {
+   "es": "el pretérito anterior",
+   "en": "past anterior"
+  },
+  {
+   "es": "el pluscuamperfecto",
+   "en": "pluperfect"
+  },
+  {
+   "es": "el valor originario",
+   "en": "original value"
+  },
+  {
+   "es": "la oración de relativo",
+   "en": "relative clause"
+  },
+  {
+   "es": "el libro de estilo",
+   "en": "style guide"
+  },
+  {
+   "es": "el pronombre enclítico",
+   "en": "enclitic pronoun"
+  },
+  {
+   "es": "satisfacer una cuota",
+   "en": "to pay a fee"
+  },
+  {
+   "es": "reincidir",
+   "en": "to reoffend"
+  },
+  {
+   "es": "la inmediatez",
+   "en": "immediacy"
+  },
+  {
+   "es": "la glosa",
+   "en": "gloss"
+  },
+  {
+   "es": "arcaico",
+   "en": "archaic"
+  },
+  {
+   "es": "productivo",
+   "en": "productive (in grammar)"
+  },
+  {
+   "es": "la tilde",
+   "en": "written accent"
+  },
+  {
+   "es": "el anexo",
+   "en": "annex, appendix"
+  },
+  {
+   "es": "de antaño",
+   "en": "of yesteryear"
+  }
+ ],
+ "en": {
+  "Reformulación moderna de tiempos históricos": "Modern rephrasing of historical tenses",
+  "Reconocer formas antiguas en leyes, crónicas, novelas y prensa, y reformularlas con precisión en el español actual de España y América.": "Recognise old forms in laws, chronicles, novels and the press, and rephrase them precisely in present-day Spanish from Spain and Latin America.",
+  "No todo lo antiguo está en textos antiguos: la forma en -ra con valor de pasado de indicativo aparece hoy en periódicos y ensayos.": "Not everything old is in old texts: the -ra form with the value of a past indicative appears today in newspapers and essays.",
+  "DE -RE AL ESPAÑOL ACTUAL": "FROM -RE TO PRESENT-DAY SPANISH",
+  "La forma en -re no tiene un único equivalente: depende de lo que la introduce. Detrás de un **relativo** o de **cuando**, pasa a **presente de subjuntivo** («el que haga», «cuando llegue»). Detrás de **si** condicional, el español actual no admite presente de subjuntivo: pasa a **presente de indicativo** («si reincide»). La forma compuesta sigue el mismo reparto: **haya** + participio tras «quien» o «cuando»; **ha** + participio tras «si».": "The -re form has no single equivalent: it depends on what introduces it. After a **relative** or **cuando**, it becomes the **present subjunctive** («el que haga» = whoever does, «cuando llegue» = when he arrives). After conditional **si**, present-day Spanish does not allow the present subjunctive: it becomes the **present indicative** («si reincide» = if he reoffends). The compound form follows the same split: **haya** + participle after «quien» or «cuando»; **ha** + participle after «si».",
+  "En textos jurídicos, «satisfacer» una cuota o una deuda significa «pagarla». Al modernizar, vigila también el léxico, no solo el verbo.": "In legal texts, «satisfacer» a fee or a debt means «to pay it». When modernising, watch the vocabulary too, not just the verb.",
+  "Presenta una acción **terminada justo antes** de otra acción pasada. Hoy se limita a la prosa literaria o muy formal. El español actual expresa la misma inmediatez con el **pretérito indefinido** y un conector (apenas, en cuanto, tan pronto como) o con «después de» + infinitivo. «**Llegado que hubo**» es una variante aún más arcaica con el mismo sentido.": "It presents an action **finished just before** another past action. Today it is limited to literary or very formal prose. Present-day Spanish expresses the same immediacy with the **preterite** and a connector (apenas, en cuanto, tan pronto como = as soon as) or with «después de» + infinitive. «**Llegado que hubo**» is an even more archaic variant with the same meaning.",
+  "-RA CON VALOR DE INDICATIVO": "-RA WITH INDICATIVE VALUE",
+  "En la lengua escrita, sobre todo literaria y periodística, la forma en -ra conserva a veces su **valor originario de indicativo**: pluscuamperfecto («que había publicado») o, en la prensa, simple pasado («que publicó»). Aparece casi siempre en **oraciones de relativo**. Es un uso legítimo (es el valor histórico de la forma), pero varios libros de estilo recomiendan evitarlo en las noticias, sobre todo cuando equivale a un simple indefinido.": "In written language, especially literary and journalistic, the -ra form sometimes keeps its **original indicative value**: pluperfect («que había publicado» = who had published) or, in the press, simple past («que publicó» = who published). It almost always appears in **relative clauses**. It is a legitimate use (it is the historical value of the form), but several style guides recommend avoiding it in news reports, especially when it equals a simple preterite.",
+  "Cuenta un hecho: se puede sustituir por «inauguró» o «había inaugurado».": "It narrates a fact: it can be replaced by «inauguró» or «había inaugurado».",
+  "Lo exige «quería que»: no se puede sustituir por un indicativo.": "It is required by «quería que»: it cannot be replaced by an indicative.",
+  "PRONOMBRE DETRÁS DEL VERBO CONJUGADO": "PRONOUN AFTER THE CONJUGATED VERB",
+  "En los textos antiguos y en la prosa literaria hasta principios del siglo XX, el pronombre iba a menudo **pegado detrás del verbo conjugado**. Hoy, con formas de indicativo, va **delante y separado**: «le dijo», «se hizo». Detrás sigue siendo normal con infinitivo, gerundio, imperativo y subjuntivo con valor de mandato («**véase** el anexo», «**siéntese**»). Sobreviven algunas fórmulas: «érase una vez», «¡habrase visto!».": "In old texts and in literary prose until the early 20th century, the pronoun was often **attached after the conjugated verb**. Today, with indicative forms, it goes **in front and separate**: «le dijo» (he told him), «se hizo» (it became). After the verb is still normal with the infinitive, gerund, imperative and subjunctive used as a command («**véase** el anexo» = see the annex, «**siéntese**» = sit down). Some formulas survive: «érase una vez» (once upon a time), «¡habrase visto!» (the very idea!).",
+  "En América, «vosotros» puede aparecer en algunos registros solemnes heredados (textos religiosos, himnos), pero no en el habla. Una edición para lectores de los dos lados suele elegir «ustedes».": "In Latin America, «vosotros» may appear in some inherited solemn registers (religious texts, anthems), but not in speech. An edition for readers on both sides usually chooses «ustedes».",
+  "Estas fórmulas no se reformulan: se entienden y, si hace falta, se glosan. Eso no significa que las formas sean productivas: nadie dice hoy «si fueres a Madrid».": "These formulas are not rephrased: they are understood and, if necessary, glossed. That does not mean the forms are productive: nobody says «si fueres a Madrid» today.",
+  "Voces de antaño, segunda revisión": "Voices of yesteryear, second revision",
+  "Original: «si alguno no cumpliere». Tras «si» condicional, presente de indicativo, nunca presente de subjuntivo.": "Original: «si alguno no cumpliere». After conditional «si», present indicative, never present subjunctive.",
+  "Original: «quien no se presentare». La tilde importa: «-re» no es «-rá». Relativo eventual: presente de subjuntivo.": "Original: «quien no se presentare». The accent matters: «-re» is not «-rá». Possible relative: present subjunctive.",
+  "Original: «cuando lo hubiere firmado». Tras «cuando» con valor futuro: «haya» + participio.": "Original: «cuando lo hubiere firmado». After «cuando» with future value: «haya» + participle.",
+  "Original: «que publicara en 1990». Es un pasado de indicativo; el condicional lo convierte en un futuro visto desde el pasado.": "Original: «que publicara en 1990». It is a past indicative; the conditional turns it into a future seen from the past.",
+  "Original: «apenas hubo terminado». Es un pretérito, no un futuro perfecto de subjuntivo: «apenas terminó».": "Original: «apenas hubo terminado». It is a past anterior, not a future perfect subjunctive: «apenas terminó» (as soon as he finished).",
+  "Original: «díjole». Hoy el pronombre va delante del verbo conjugado, como palabra separada.": "Original: «díjole». Today the pronoun goes before the conjugated verb, as a separate word."
+ }
+}

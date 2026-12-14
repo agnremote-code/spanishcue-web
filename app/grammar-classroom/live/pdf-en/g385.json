@@ -1,0 +1,86 @@
+{
+ "vocab": [
+  {
+   "es": "la escena",
+   "en": "scene"
+  },
+  {
+   "es": "el hecho",
+   "en": "event"
+  },
+  {
+   "es": "la causa",
+   "en": "cause"
+  },
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "primero",
+   "en": "first"
+  },
+  {
+   "es": "luego",
+   "en": "then"
+  },
+  {
+   "es": "al final",
+   "en": "in the end"
+  },
+  {
+   "es": "porque",
+   "en": "because"
+  },
+  {
+   "es": "por eso",
+   "en": "that’s why"
+  },
+  {
+   "es": "así que",
+   "en": "so"
+  },
+  {
+   "es": "el mensaje",
+   "en": "message"
+  },
+  {
+   "es": "pedir",
+   "en": "to ask for"
+  },
+  {
+   "es": "agradecer",
+   "en": "to thank"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "el accidente",
+   "en": "accident"
+  },
+  {
+   "es": "el retraso",
+   "en": "delay"
+  }
+ ],
+ "en": {
+  "Revisión narrativa A2 y mensajes prácticos": "A2 narrative review and practical messages",
+  "Contar qué pasó con escena, hechos y causas, y escribir mensajes claros para pedir, dar instrucciones y agradecer.": "Telling what happened with scene, events and causes, and writing clear messages to ask, give instructions and thank.",
+  "Lo que pasó: un hecho completo.": "What happened: a complete event.",
+  "La situación que explica el hecho.": "The situation that explains the event.",
+  "Pedir algo hoy, con amabilidad.": "Asking for something today, kindly.",
+  "Recuerda tres claves (clases 050 y 084): la **hora** en una historia es escena (eran las ocho); un accidente **pasa** (hubo, no «era»); un período con límites es un hecho (estuvo **veinte minutos**).": "Remember three keys (classes 050 and 084): the time in a story is scene (eran las ocho); an accident happens (hubo, not “era”); a period with limits is an event (estuvo veinte minutos).",
+  "Elisa vive en España: para hoy usa el perfecto («hoy he hablado»). En gran parte de América es muy frecuente «hoy hablé»: las dos formas son correctas (clase 051). Con **ayer**, la norma general es el indefinido: «ayer hablé».": "Elisa lives in Spain: for today she uses the present perfect (“hoy he hablado”). In much of Latin America “hoy hablé” is very common: both forms are correct (class 051). With ayer, the general standard is the preterite: “ayer hablé”.",
+  "CONECTORES · ORDEN Y CAUSA": "Connectors · order and cause",
+  "Los conectores ordenan la historia y unen las causas y las consecuencias. **Porque** va delante de la causa; **por eso** y **así que** van delante de la consecuencia.": "Connectors put the story in order and join causes and consequences. Porque goes before the cause; por eso and así que go before the consequence.",
+  "PORQUE · la causa": "Porque · the cause",
+  "Después de porque: ¿por qué?": "After porque: why?",
+  "POR ESO · la consecuencia": "Por eso · the consequence",
+  "Después de por eso: ¿qué pasó entonces?": "After por eso: what happened then?",
+  "Con un pronombre al final, el imperativo suele llevar tilde: llama → **llámame**, envía → **envíamelas**, da → **dáselas** (clase 065). Le + lo/la/los/las → **se** lo/la/los/las (clase 064).": "With a pronoun at the end, the imperative usually takes an accent: llama → llámame, envía → envíamelas, da → dáselas (class 065). Le + lo/la/los/las → se lo/la/los/las (class 064).",
+  "¿Qué pasó ayer?": "What happened yesterday?",
+  "Le + las no es posible: le se cambia por se. (le las → se las.)": "Le + las isn’t possible: le changes to se."
+ }
+}

@@ -20,8 +20,8 @@ import ele from "./material-ele.module.css";
 
 export const metadata = eleMetadata(MATERIAL_ELE_PATH, hubTitle, hubDescription);
 
-/** Every free grammar classroom (three per level plus the Clase inicial) and the free conversation and listening entries. */
-const freeEntryIds = [239, 40, 41, 332, 350, 358, 374, 389, 390, 402, 436, 439, 461, 468, 480, 481, 507, 515, 523, 36, 28];
+/** The three free classes (owner, 2026-12-03): Clase inicial, Indefinido e imperfecto and Latinoamérica al Oído. */
+const freeEntryIds = [239, 350, 28];
 
 /** The newest classes of the catalog, with the day each went live. */
 const novedades = catalog.filter((lesson) => lesson.news?.addedAt).sort((a, b) => (a.news!.addedAt < b.news!.addedAt ? 1 : -1)).slice(0, 6);
@@ -103,7 +103,7 @@ export default function MaterialElePage() {
             <EleTopicCards />
           </Section>
 
-          <Section id="gratis" title="Clases interactivas gratis, tres por nivel" intro="Ábrelas sin pagar y úsalas con tu alumno hoy. Cada clase tiene teoría, práctica, audio, conversación y escritura, con una guía para el profesor.">
+          <Section id="gratis" title="Tres clases interactivas gratis" intro="Ábrelas sin pagar y úsalas con tu alumno hoy. Cada clase tiene teoría, práctica, audio, conversación y escritura, con una guía para el profesor.">
             <EleLessonGrid lessons={free} />
           </Section>
 
@@ -136,8 +136,13 @@ export default function MaterialElePage() {
 
           <nav className={styles.linkList} aria-label="Más recursos">
             <Link href="/recursos">Biblioteca de clases: todas, una por una</Link>
-            <Link href="/clases-de-espanol-listas-para-dar">Clases de español listas para dar: plataformas</Link>
+            <Link href="/clases-de-espanol-listas-para-dar">Clases de español listas para enseñar</Link>
+            <Link href="/mejor-material-para-profesores-de-ele">El mejor material ELE según cómo das clase</Link>
+            <Link href="/clases-de-espanol-en-3d">Clases de español en 3D</Link>
+            <Link href="/material-interactivo-subjuntivo-b1-b2">Material interactivo para el subjuntivo B1-B2</Link>
+            <Link href="/que-es-spanishcue">Qué es SpanishCue</Link>
             <Link href="/alternativa-a-profedeele">Alternativa a ProfeDeELE: comparación</Link>
+            <Link href="/comparativas">Comparativas: Twinkl, TpT, Wordwall y más</Link>
             <Link href="/autoestudio">Autoestudio para tus alumnos</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/a1">Comprensión auditiva A1</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/a2">Comprensión auditiva A2</Link>

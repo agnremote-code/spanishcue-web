@@ -86,11 +86,6 @@ export const lesson: LiveLesson = {
               { es: '[[Se busca a|blue]] los testigos del accidente de la calle Mayor.', en: 'Witnesses to the accident on Calle Mayor are being sought.' },
             ],
             note: '**Con infinitivo o con «que…»**, el verbo también va en singular: «**Se prohíbe** aparcar», «**Se ruega** no hacer ruido», «**Se dice que** el alquiler va a subir».' },
-          { kind: 'decide', title: '¿Singular o plural? · Singular or plural?', steps: [
-            { q: '¿Hay una cosa o un grupo de cosas sin «a» (pisos, la fruta, camareros)?', yes: '**Se pasivo**: el verbo concuerda con esa cosa. «Se venden pisos», «Se vende fruta».', no: 'next' },
-            { q: '¿Hay personas concretas con «a» (a los vecinos, a los dueños)?', yes: '**Singular**: «Se busca a los dueños», «Se atiende a los vecinos».', no: 'next' },
-            { q: '¿No hay cosa, o hay un infinitivo o «que…»?', yes: '**Singular**: «Se vive bien», «Se prohíbe fumar», «Se dice que…».', no: 'Revisa la frase: ¿quién o qué es el sujeto?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«En este bar ___ muy bien y muy barato».', options: ['se come', 'come se', 'se comen'], answer: 0, why: 'No hay ninguna cosa: solo cómo es la comida allí. Singular, se come.', en: '“You eat very well and very cheaply in this bar.”' },
             { prompt: '«En el centro de salud ___ a los pacientes sin cita hasta las diez».', options: ['atienden se', 'se atienden', 'se atiende'], answer: 2, why: '«A los pacientes» lleva «a»: no es el sujeto. Singular, se atiende.', en: '“At the health centre, patients without an appointment are seen until ten.”' },

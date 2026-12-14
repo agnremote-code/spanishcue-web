@@ -107,17 +107,11 @@ export const lesson: LiveLesson = {
               { es: 'El viaje [[duró un solo día|orange]].', en: 'The trip lasted just one day.' },
             ] },
           { kind: 'tip', icon: '⏹', title: '¿Sigue hoy?', text: '«**Trabajé** tres años en un hotel»: ya no trabajo allí. Si sigues allí, usa el presente: «Trabajo en un hotel desde hace tres años».' },
+          { kind: 'tip', icon: '🌎', title: 'Vas a escuchar también', text: 'En gran parte de América Latina se usa el indefinido también con hoy: «Hoy **trabajé** mucho». En España se prefiere «Hoy **he trabajado** mucho». Las dos se entienden.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Primero ___ el timbre y después entré.', options: ['toqué', 'tocaba cada día', 'he tocado mañana'], answer: 0, why: 'Una secuencia de acciones terminadas: toqué, entré.' },
             { prompt: '«Estuve dos años en Lima.» ¿Sigo en Lima?', options: ['Sí.', 'No, ese período terminó.'], answer: 1, why: 'Indefinido + duración: un período cerrado.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Mira cuándo pasó.', blocks: [
-          { kind: 'decide', title: 'Quieres contar algo del pasado. Responde', steps: [
-            { q: '¿La acción y el tiempo ya terminaron (ayer, el sábado, en 2024, de 2020 a 2023)?', yes: 'next', no: 'Si el tiempo incluye hoy (hoy, esta semana), puedes usar el perfecto: «Hoy **he trabajado** mucho». Si sigue, usa el presente.' },
-            { q: '¿Cuentas qué pasó, una acción tras otra o cuánto duró?', yes: 'Usa el **indefinido**: «[[Ayer trabajé|blue]] ocho horas» · «[[Primero compramos|teal]] un mapa» · «[[Pasamos dos horas|orange]] allí».', no: 'Si describes cómo era algo o un hábito del pasado, vas a necesitar el **imperfecto** (otra clase): «Antes trabajaba en un hotel».' },
-          ] },
-          { kind: 'tip', icon: '🌎', title: 'Vas a escuchar también', text: 'En gran parte de América Latina se usa el indefinido también con hoy: «Hoy **trabajé** mucho». En España se prefiere «Hoy **he trabajado** mucho». Las dos se entienden.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Ojo con la tilde.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error antes de que muestres la corrección.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },
@@ -194,7 +188,6 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Elige según el contexto', blocks: [
           { kind: 'choice', items: [
-            { context: 'Ana llegó a las siete de la mañana.', prompt: 'Ayer Ana ___ temprano.', options: ['llegó', 'llegaba siempre', 'ha llegado mañana'], answer: 0, why: '«Ayer»: tiempo cerrado. Ella → llegó.' },
             { context: 'Un viaje de tu familia.', prompt: 'Nosotros ___ a Chile en 2024.', options: ['viajamos', 'viajábamos ahora', 'hemos viajar'], answer: 0, why: '«En 2024» fija el pasado: viajamos.' },
             { context: 'Le preguntas a tu amigo por el sábado.', prompt: '¿Qué ___ el sábado?', options: ['hiciste', 'haciste', 'hizo'], answer: 0, why: 'Hacer, tú: hiciste.' },
             { context: 'Tus padres, el verano pasado.', prompt: 'Mis padres ___ en la playa dos semanas.', options: ['estuvieron', 'estuvimos', 'estuvió'], answer: 0, why: 'Ellos → estuvieron.' },

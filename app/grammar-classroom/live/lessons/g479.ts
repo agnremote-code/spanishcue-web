@@ -125,11 +125,6 @@ export const lesson: LiveLesson = {
             ['modo', 'la manera **en que / como** lo recuerdan', '—', '[[Fue así como|orange]] se salvó la fábrica.'],
             ['persona', 'la tejedora **que / a la que**…', 'Rosario, **que / quien**…', '[[Fue Leonor quien|orange]] abrió la escuela.'],
           ], note: 'En la norma culta, «donde» se reserva para lugares (también figurados): «*el año donde» se evita. «Cuando» con antecedente aparece sobre todo en explicativas; en especificativas se dice «el día (en) que».' },
-          { kind: 'decide', title: 'Construir una perífrasis de relativo · Building a cleft sentence', steps: [
-            { q: '¿Destacas a una persona o una cosa? (A person or thing?)', yes: 'Persona: **ser + persona + quien / el que** (concuerdan): «Fueron los obreros **quienes / los que** la reconstruyeron». Cosa: **el que / la que**: «Fue el incendio **el que** lo cambió todo». Nunca «*Fue Leonor que…».', no: 'next' },
-            { q: '¿Destacas un lugar? (A place?)', yes: '**ser + lugar + donde**: «Es aquí donde se guardan las cartas».', no: 'next' },
-            { q: '¿Destacas un momento? (A time?)', yes: '**ser + momento + cuando**: «Fue en 1932 cuando se quemó la nave».', no: 'Es un modo: **ser + así + como**: «Fue así como se salvó la fábrica». Lo habitual es que «ser» vaya en el mismo tiempo que el otro verbo y concuerde en número: «Fue**ron** los obreros…».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ las tejedoras quienes pidieron la escuela, no la dirección.', options: ['Era', 'Fueron', 'Fue'], answer: 1, why: '«Ser» concuerda con el elemento destacado, plural: fueron.', en: 'It was the weavers who asked for the school, not the management.' },
             { prompt: 'Fue en el antiguo almacén ___ Gabriel encontró el primer reglamento.', options: ['quien', 'donde', 'cuando'], answer: 1, why: 'Se destaca un lugar: donde.', en: 'It was in the old warehouse that Gabriel found the first rulebook.' },

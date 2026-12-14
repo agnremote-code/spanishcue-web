@@ -119,12 +119,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: '¿Fósil o fórmula viva? · Fossil or living formula?', mascot: '/autoestudio/mascot/noting.webp', coach: 'Antes de modernizar, comprueba si sigue viva. Check whether it is still alive.', blocks: [
-          { kind: 'decide', title: 'Encuentras una forma histórica · You find a historical form', steps: [
-            { q: '¿Es una fórmula fija que se usa hoy (sea lo que fuere, érase una vez, adonde fueres…)?', yes: 'Consérvala: es viva y da tono. Puedes explicarla en una nota.', no: 'Sigue: tienes que reformularla.' },
-            { q: '¿Es una forma en -re o «hubiere» + participio detrás de «si»?', yes: 'Presente de indicativo («si paga») o «ha» + participio («si ha pagado»).', no: 'Sigue.' },
-            { q: '¿Es una forma en -re o «hubiere» + participio detrás de un relativo o de «cuando»?', yes: 'Presente de subjuntivo («quien pague») o «haya» + participio («cuando haya pagado»).', no: 'Sigue.' },
-            { q: '¿Es «hubo» + participio, una forma en -ra que cuenta un hecho o un pronombre pegado al verbo?', yes: 'Indefinido con «en cuanto / apenas», «había» + participio o indefinido, y pronombre delante.', no: 'Mira el contexto y consulta una gramática.' },
-          ] },
           { kind: 'table', title: 'Fórmulas que siguen vivas · Formulas still in use', head: ['Fórmula', 'Sentido', 'Dónde se oye'], rows: [
             ['[[sea lo que fuere|orange]] · [[sea cual fuere|orange]]', 'sea lo que sea · sea cual sea', 'registro formal, escrito y oral'],
             ['[[adonde fueres, haz lo que vieres|orange]]', 'adáptate a las costumbres del lugar', 'refrán'],

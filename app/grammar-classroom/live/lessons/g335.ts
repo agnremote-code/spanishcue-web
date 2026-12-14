@@ -114,10 +114,6 @@ export const lesson: LiveLesson = {
             ['Me quito [[los zapatos|blue]].', '¿Dónde están [[mis zapatos|orange]]?', 'I take off my shoes. / Where are my shoes?'],
             ['Me pongo [[la bufanda|blue]]. (es mía)', 'Me pongo [[tu bufanda|orange]]. (es de otra persona)', 'I put on my scarf. / I put on your scarf.'],
           ], note: 'Si la ropa es de **otra persona**, dilo: tu bufanda, la bufanda **de Clara**. «Mi» con me pongo solo suena natural para contrastar: «me pongo **mi** abrigo, no el tuyo». (Someone else’s: say whose. Mi only for contrast.)' },
-          { kind: 'decide', title: 'Antes de decir la frase · Before you say it', steps: [
-            { q: '¿Hay me, te, se, le o nos antes del verbo, y la cosa es de esa persona? (me duele, me pongo, te lavas…)', yes: 'Usa **el, la, los, las**: me duele la garganta, me pongo el gorro.', no: 'next' },
-            { q: '¿Describes la cosa o dices dónde está, o es de otra persona? (es, está, son, someone else’s)', yes: 'Usa **mi, tu, su**: mi gorro es gris, ¿dónde está tu chaqueta?, me pongo tu bufanda.', no: 'Mira otra vez: ¿de quién es y qué verbo hay?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Sergio: «¿Dónde está ___ bufanda, Clara?»', options: ['ti', 'tu', 'te'], answer: 1, why: 'Sergio pregunta dónde está, y es de Clara: tu bufanda.', en: 'Sergio: “Where is your scarf, Clara?”' },
             { prompt: 'Me ___ la garganta.', options: ['duelo', 'duele', 'duelen'], answer: 1, why: 'Una parte (la garganta): me duele.', en: 'My throat hurts.' },
@@ -208,7 +204,6 @@ export const lesson: LiveLesson = {
             { context: 'Clara habla con la doctora. (Clara talks to the doctor.)', prompt: 'Doctora, me ___ la garganta desde hoy.', options: ['duelen', 'duele', 'duelo'], answer: 1, why: 'Una parte (la garganta): **duele**.', en: 'Doctor, my throat has hurt since today.' },
             { context: 'Clara explica otra molestia. (Another problem.)', prompt: 'También me ___ los ojos con la luz.', options: ['duelo', 'duelen', 'duele'], answer: 1, why: 'Los ojos son dos: **duelen**.', en: 'My eyes also hurt in the light.' },
             { context: 'Clara habla de Sergio. (Clara talks about Sergio.)', prompt: 'Con los zapatos nuevos, a Sergio le ___ los pies.', options: ['dueles', 'duelen', 'duele'], answer: 1, why: 'Los pies son dos: **le duelen**.', en: 'With his new shoes, Sergio’s feet hurt.' },
-            { context: 'Antes de cenar. (Before dinner.)', prompt: 'Clara se lava ___ manos.', options: ['los', 'las', 'sus'], answer: 1, why: '«Se lava» ya dice que son de Clara, y mano es femenina: **las** manos.', en: 'Clara washes her hands.' },
             { context: 'Sergio habla con Clara. (Sergio talks to Clara.)', prompt: 'Clara, ___ abrigo es muy bonito.', options: ['tu', 'ti', 'te'], answer: 0, why: 'Describe con «es» el abrigo de Clara: **tu** abrigo. «Te» va antes de un verbo.', en: 'Clara, your coat is very nice.' },
             { context: 'Sergio sale. Hace frío. (It’s cold.)', prompt: 'Yo ___ los guantes y el gorro.', options: ['me pongo', 'se pone', 'pongo'], answer: 0, why: 'Ponerse con yo: **me pongo**. Sin «me», no se dice dónde va la ropa.', en: 'I put on my gloves and my hat.' },
           ] },

@@ -130,11 +130,6 @@ export const lesson: LiveLesson = {
             ['A, **pero** B', 'A y B son verdad · both are true', 'Es caro, **pero** bueno.'],
             ['no A, **pero** B', 'A es falso y B es verdad, sin sustituir · no replacement', 'No es barato, **pero** es muy bueno.'],
           ], note: '**Sino** (una palabra) corrige. **Si no** (dos palabras) es una condición: «**Si no** llueve, vamos andando». Delante de sino, sino que y pero, normalmente hay coma.' },
-          { kind: 'decide', title: '¿Sino, sino que o pero?', steps: [
-            { q: '¿Las dos ideas son verdad a la vez? (la segunda solo pone un límite)', yes: 'Usa **pero**: «Es caro, pero bueno».', no: 'next' },
-            { q: '¿Corriges algo negado y después viene un verbo conjugado?', yes: 'Usa **sino que**: «No lo compró, sino que lo alquiló».', no: 'next' },
-            { q: '¿Corriges una palabra o un grupo sin verbo conjugado?', yes: 'Usa **sino**: «No es caro, sino barato».', no: 'Revisa la frase: con «sino» siempre hay un «no» antes.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'La reunión no es el martes, ___ el jueves.', options: ['sino que', 'pero', 'sino'], answer: 2, why: 'Corriges un dato (el martes → el jueves) sin verbo conjugado: «sino».', en: 'The meeting isn’t on Tuesday, but on Thursday.' },
             { prompt: 'Nuria no cerró la librería, ___ la trasladó a otra calle.', options: ['pero', 'sino que', 'sino'], answer: 1, why: 'Corriges la acción y viene un verbo conjugado (trasladó): «sino que».', en: 'Nuria didn’t close the bookshop; instead, she moved it to another street.' },

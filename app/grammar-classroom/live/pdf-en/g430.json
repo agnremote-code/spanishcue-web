@@ -1,0 +1,97 @@
+{
+ "vocab": [
+  {
+   "es": "la correlación temporal",
+   "en": "sequence of tenses"
+  },
+  {
+   "es": "el verbo principal",
+   "en": "main verb"
+  },
+  {
+   "es": "la subordinada",
+   "en": "subordinate clause"
+  },
+  {
+   "es": "el presente de subjuntivo",
+   "en": "present subjunctive"
+  },
+  {
+   "es": "el imperfecto de subjuntivo",
+   "en": "imperfect subjunctive"
+  },
+  {
+   "es": "el perfecto de subjuntivo",
+   "en": "present perfect subjunctive"
+  },
+  {
+   "es": "anterior",
+   "en": "earlier"
+  },
+  {
+   "es": "posterior",
+   "en": "later"
+  },
+  {
+   "es": "pendiente",
+   "en": "pending"
+  },
+  {
+   "es": "suponer",
+   "en": "to suppose"
+  },
+  {
+   "es": "la lengua cuidada",
+   "en": "careful language"
+  },
+  {
+   "es": "el habla coloquial",
+   "en": "colloquial speech"
+  },
+  {
+   "es": "la prensa",
+   "en": "press"
+  },
+  {
+   "es": "el tren",
+   "en": "train"
+  },
+  {
+   "es": "la llegada",
+   "en": "arrival"
+  },
+  {
+   "es": "revisar",
+   "en": "to check"
+  },
+  {
+   "es": "me gustaría que",
+   "en": "I’d like (someone) to"
+  },
+  {
+   "es": "faltar",
+   "en": "to be left"
+  }
+ ],
+ "en": {
+  "Correlación temporal: presente, pasado y futuro": "Sequence of tenses: present, past and future",
+  "Elegir venga, viniera o haya venido según el verbo principal y el momento de la acción, también tras cuando y para que.": "Choosing venga, viniera or haya venido according to the main verb and the moment of the action, also after cuando and para que.",
+  "El verbo principal está en presente: el subjuntivo va en presente.": "The main verb is in the present: the subjunctive goes in the present.",
+  "El verbo principal está en pasado: el subjuntivo pasa al imperfecto.": "The main verb is in the past: the subjunctive switches to the imperfect.",
+  "Si el verbo que pide, desea, valora o necesita está en **presente, futuro, imperativo o pretérito perfecto**, el verbo de la subordinada va en **presente de subjuntivo**.": "If the verb that asks, wishes, assesses or needs is in the **present, future, imperative or present perfect**, the subordinate verb goes in the **present subjunctive**.",
+  "Con el **pretérito perfecto** lo más frecuente es el presente de subjuntivo. También aparece el imperfecto («Le he pedido que lo revisara»), sobre todo cuando la acción pedida se ve ya como pasada; hoy practicas el presente, que es la opción general.": "With the **present perfect** the most common choice is the present subjunctive. The imperfect also appears (“Le he pedido que lo revisara”), especially when the requested action is already seen as past; today you practise the present, which is the general option.",
+  "Si el verbo principal está en un **tiempo del pasado** o en **condicional**, la subordinada va en **imperfecto de subjuntivo** (en -ra o en -se, clase 128).": "If the main verb is in a **past tense** or the **conditional**, the subordinate goes in the **imperfect subjunctive** (in -ra or -se, class 128).",
+  "«Viniera» y «viniese» son equivalentes. En la lengua oral domina la forma en -ra, sobre todo en América.": "“Viniera” and “viniese” are equivalent. In spoken language the -ra form dominates, especially in Latin America.",
+  "Héctor todavía está en el tren: la llegada es ahora o después.": "Héctor is still on the train: the arrival is now or later.",
+  "Nuria supone que Héctor ya ha llegado: la acción es anterior al momento en que habla.": "Nuria assumes Héctor has already arrived: the action is earlier than the moment she speaks.",
+  "El verbo principal está en presente, pero el hecho está en un pasado cerrado (ayer).": "The main verb is in the present, but the event is in a closed past (yesterday).",
+  "«Cuando» + subjuntivo solo si la acción es futura respecto al verbo principal. Si cuentas un hecho real del pasado, va en indicativo: «Me llamó **cuando llegó**».": "“Cuando” + subjunctive only if the action is future in relation to the main verb. If you report a real past event, it takes the indicative: “Me llamó **cuando llegó**”.",
+  "El subjuntivo sigue al verbo principal en pasado.": "The subjunctive follows the main verb in the past.",
+  "La petición sigue pendiente: el jueves todavía no ha llegado. Es muy frecuente en América y en la prensa, y también se usa en España.": "The request is still pending: Thursday hasn’t arrived yet. It’s very common in Latin America and in the press, and it’s also used in Spain.",
+  "Faltan cuatro días": "Four days to go",
+  "Tras condicional, imperfecto de subjuntivo. «Me gustaría que vengas» se oye en el habla coloquial de algunas zonas de América, pero la lengua cuidada usa «vinieras».": "After a conditional, imperfect subjunctive. “Me gustaría que vengas” is heard in colloquial speech in some parts of Latin America, but careful language uses “vinieras”.",
+  "«Quiero» (presente) + acción futura (mañana): presente de subjuntivo.": "“Quiero” (present) + future action (mañana): present subjunctive.",
+  "Es un hecho real del pasado: cuando + indicativo. «Cuando llegara» solo si la llegada es futura desde ese pasado: «Dijo que me llamaría cuando llegara».": "It’s a real past event: cuando + indicative. “Cuando llegara” only if the arrival is future from that past: “Dijo que me llamaría cuando llegara”.",
+  "«Esperar que» (deseo) pide subjuntivo; si la acción ya terminó, perfecto de subjuntivo.": "“Esperar que” (wish) requires the subjunctive; if the action has finished, present perfect subjunctive."
+ }
+}

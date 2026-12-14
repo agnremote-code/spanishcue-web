@@ -131,11 +131,6 @@ export const lesson: LiveLesson = {
             { wrong: 'La librería está cerrado hasta mañana.', right: 'La librería está cerrada hasta mañana.', why: 'Con estar, el participio concuerda: la librería (femenino) → cerrada.' },
             { wrong: 'Hemos abiertas las cajas.', right: 'Hemos abierto las cajas.', why: 'Con haber, el participio no cambia nunca: hemos abierto.' },
           ] },
-          { kind: 'decide', title: '¿Qué forma uso? · Which form do I use?', steps: [
-            { q: '¿Va después de una preposición (antes de, después de, para, sin, al) o de querer, poder, preferir, empezar a, acabar de, volver a?', yes: '**Infinitivo**: antes de salir, acabo de llegar, vuelvo a abrir.', no: 'next' },
-            { q: '¿Dices que una acción continúa o está en marcha (seguir, llevar, estar) o cómo se hace algo?', yes: '**Gerundio**: sigue pintando, lleva tres días pintando, llegó corriendo.', no: 'next' },
-            { q: '¿Describes un estado o un resultado, como un adjetivo?', yes: '**Participio** con estar, y concuerda: la puerta está cerrada, las cajas están abiertas.', no: 'Mira el verbo de antes: con haber, participio en -o: hemos abierto.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Después de ___, Marina y Gabriel cenan algo.', options: ['trabajando', 'trabajar', 'trabajado'], answer: 1, why: 'Después de la preposición: infinitivo, después de trabajar.', en: 'After working, Marina and Gabriel have something for dinner.' },
             { prompt: 'Las paredes ya están ___.', options: ['pintados', 'pintando', 'pintadas'], answer: 2, why: 'Un resultado con estar: el participio concuerda con «las paredes» (femenino plural).', en: 'The walls are already painted.' },

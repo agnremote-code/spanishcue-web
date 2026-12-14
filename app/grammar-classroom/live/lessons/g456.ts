@@ -114,10 +114,6 @@ export const lesson: LiveLesson = {
               { es: 'Hugo votó en contra, [[y eso que su hija va en bici a todas partes|violet]].', en: 'Hugo voted against it, and that’s even though his daughter cycles everywhere: colloquial, slightly surprised.' },
               { es: '[[Aun cuando los datos sean buenos|violet]], el municipio revisará la medida dentro de un año.', en: 'Even if the figures are good, the council will review the measure in a year’s time.' },
             ] },
-          { kind: 'decide', title: '¿Qué estructura elijo? · Which structure?', steps: [
-            { q: '¿Unes dos oraciones completas, con punto o punto y coma?', yes: 'Un conector: **sin embargo / no obstante** (contraste), **aun así / con todo** (el resultado se mantiene), **de todas formas** (sea como sea), **ahora bien / eso sí** (condición o reserva).', no: 'next' },
-            { q: '¿Quieres una sola oración con la concesión dentro?', yes: '**si bien, pese a (que), aun cuando** en registro formal; **aunque** en cualquier registro; **y eso que** + indicativo, detrás y en la conversación.', no: 'Estás respondiendo en un debate oral: «Ya, pero…», «Puede que sí, pero…», «Tienes razón en que…, pero…» (siguiente paso).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'No vino nadie del municipio, y eso que lo ___ por escrito.', options: ['pidamos', 'pidiéramos', 'pedimos'], answer: 2, why: '«Y eso que» va con indicativo: un hecho real que debería haber cambiado el resultado.', en: 'Nobody from the council came, even though we had asked in writing.' },
             { context: 'Titular de un periódico local.', prompt: '___ la lluvia, cientos de vecinos pasean por la calle del Mercado.', options: ['Y eso que', 'Sin embargo', 'Pese a'], answer: 2, why: 'Delante de un nombre («la lluvia») y en registro periodístico: «pese a». «Sin embargo» no va con un nombre, y «y eso que» pide un verbo y va detrás.', en: 'Despite the rain, hundreds of residents stroll along calle del Mercado.' },

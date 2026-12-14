@@ -108,10 +108,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'AHORA · now', sentence: '¿Qué hora es? [[Son las seis|blue]].', idea: 'El reloj, en este momento.', en: 'What time is it? It’s six.' },
             { tone: 'orange', label: 'UN EVENTO · an event', sentence: 'El tren sale [[a las seis|orange]].', idea: 'La hora de una acción.', en: 'The train leaves at six.' },
           ] },
-          { kind: 'decide', title: 'Antes de decir la hora, piensa · Before you say the time', steps: [
-            { q: '¿Dices la hora de este momento? (Is it the time right now?)', yes: 'Usa **es la una** o **son las** + hora.', no: 'next' },
-            { q: '¿Dices cuándo pasa algo: sale, llega, empieza, es la cena…? (When something happens?)', yes: 'Usa **a la una** o **a las** + hora.', no: 'Quizás es un día o una fecha: **el viernes**, **el 23 de octubre**.' },
-          ] },
           { kind: 'tip', icon: '🔊', title: 'En la pantalla, 18:30 · On the screen, 18:30', text: 'Los billetes y las pantallas usan el reloj de 24 horas: **18:30**. En una conversación normal decimos «las seis y media **de la tarde**». En los anuncios de la estación vas a oír «las dieciocho treinta».', en: 'Tickets and screens use the 24-hour clock: 18:30. In normal conversation we say “las seis y media de la tarde”. In station announcements you will hear “las dieciocho treinta”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El tren de Elena sale ___ seis y media.', options: ['son las', 'es las', 'a las'], answer: 2, why: 'Una salida: a las + hora.', en: 'Elena’s train leaves at half past six.' },
@@ -270,7 +266,6 @@ export const lesson: LiveLesson = {
         { title: 'De los números a las palabras · From numbers to words', mascot: '/autoestudio/mascot/writing.webp', coach: 'Escribe la hora y la fecha con palabras.', blocks: [
           { kind: 'rewrite', title: 'Escribe la frase · Write the sentence', items: [
             { prompt: 'Reloj: 13:00. ¿Qué hora es?', instruction: 'Escribe la hora con palabras. (Write the time in words.)', accept: ['Es la una', 'Es la una en punto', 'Es la una de la tarde', 'Es la una en punto de la tarde'] },
-            { prompt: 'Reloj: 9:45. ¿Qué hora es?', instruction: 'Escribe la hora con palabras. (Write the time in words.)', accept: ['Son las diez menos cuarto', 'Son las diez menos cuarto de la mañana', 'Son las diez menos quince', 'Son las diez menos quince de la mañana', 'Son las nueve y cuarenta y cinco', 'Son las nueve cuarenta y cinco', 'Faltan quince para las diez', 'Faltan quince minutos para las diez', 'Falta un cuarto para las diez', 'Es un cuarto para las diez', 'Son un cuarto para las diez', 'Son cuarto para las diez', 'Es cuarto para las diez', 'Son quince para las diez', 'Es quince para las diez'] },
             { prompt: 'Billete: Valencia → Madrid · domingo 25/10 · 17:00', instruction: 'Escribe cuándo sale el tren: día, fecha y hora. Empieza con «El tren sale». (Day, date and time.)', accept: ['El tren sale el domingo 25 de octubre a las cinco de la tarde', 'El tren sale el domingo 25 de octubre a las cinco', 'El tren sale a las cinco de la tarde el domingo 25 de octubre', 'El tren sale a las cinco el domingo 25 de octubre'] },
             { prompt: 'My birthday is on 3 May.', instruction: 'Escribe la frase en español. (birthday = cumpleaños)', accept: ['Mi cumpleaños es el 3 de mayo', 'Mi cumpleaños es el tres de mayo'] },
           ] },

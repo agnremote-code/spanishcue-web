@@ -111,12 +111,7 @@ export const lesson: LiveLesson = {
             { prompt: '¿Qué frase **informa**?', options: ['Lee la página diez.', 'Trabajamos por la mañana.', 'Espero que venga.'], answer: 1, why: '«Trabajamos por la mañana» dice una actividad: informa.' },
           ] },
         ] },
-        { title: 'Cómo leer un verbo', mascot: '/brand/mascot/seated.webp', coach: 'Tres preguntas para cada verbo.', blocks: [
-          { kind: 'decide', title: 'Elige un verbo de una frase y responde', steps: [
-            { q: '¿La frase pide algo a otra persona (abre, lee, escribe)?', yes: 'Es una **petición**: «[[Abre|orange]] el libro». Solo la reconoces.', no: 'next' },
-            { q: '¿Empieza con «espero que…» u otra palabra de deseo?', yes: 'Es un **deseo**: «[[Espero que|violet]] la clase [[sea|violet]] útil». Solo lo reconoces.', no: 'next' },
-            { q: 'La frase informa. ¿Qué terminación tiene el verbo y qué palabra de tiempo hay?', yes: 'La terminación da **la persona** (-amos = nosotros) y la palabra de tiempo dice **cuándo**: «[[Estudiamos|blue]] [[ahora|teal]]».', no: 'Si no hay palabra de tiempo, el contexto ayuda: «Trabajo en un banco» es algo habitual.' },
-          ] },
+        { title: 'Cómo leer un verbo', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'table', title: 'Ejemplo: «Estudiamos ahora»', head: ['Pregunta', 'Respuesta'], rows: [
             ['¿Infinitivo?', 'estudiar'],
             ['¿Persona?', '[[nosotros|blue]] (-amos)'],

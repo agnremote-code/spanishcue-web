@@ -15,6 +15,7 @@ import type { Text } from './levels.d.mts';
 import { CAST, TRIP, boardingPass, nightClock } from './story.mjs';
 import { STORAGE_KEY, choose, closeScene, createState, doneFor, normaliseLevel, openScene, pasajeroById, progress, resetLevel, restore, sceneView, serialise, setFloor, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode, type Mode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -206,26 +207,12 @@ export default function VueloGame() {
     {ready && !has3d && <div className="vc-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="vc-title" aria-labelledby="vc-title-h">
-      <div className="vc-title-card">
-        <p className="vc-kicker">Aeropuerto Internacional de Puerto Bruma · Tormenta</p>
-        <h1 id="vc-title-h">Vuelo cancelado</h1>
-        <p className="vc-tagline">Tu vuelo de las {TRIP.cancelled.time} no sale. El próximo, a las {TRIP.rebooked.time}. La noche es larga.</p>
-        <p className="vc-lede">Tres pisos de aeropuerto y dieciocho círculos blancos: el taxi, la cola, la seguridad, las maletas, la aduana, el free shop, la capilla y la puerta 12. En cada uno hay alguien con un problema. Tú decides qué decir y después conversas.</p>
-        <p className="vc-label">Elige el nivel</p>
-        <div className="vc-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="vc-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas una escena nueva de la misma historia, con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="vc-enter" onClick={enter}>Entrar al aeropuerto</button>
-        <p className="vc-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. El ascensor y la escalera mecánica llevan a Llegadas y a Embarque.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/vuelo-cancelado/portada.webp" kicker="Aeropuerto de Puerto Bruma · Tormenta" title="Vuelo cancelado"
+          hook={`Tu vuelo de las ${TRIP.cancelled.time} no sale y el próximo es a las ${TRIP.rebooked.time}: la noche es larga.`}
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar al aeropuerto" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} El ascensor y la escalera mecánica llevan a Llegadas y a Embarque.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="vc-hud">

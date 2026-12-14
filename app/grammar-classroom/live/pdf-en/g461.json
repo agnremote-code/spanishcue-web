@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el futuro de probabilidad",
+   "en": "future of probability"
+  },
+  {
+   "es": "el condicional de probabilidad",
+   "en": "conditional of probability"
+  },
+  {
+   "es": "la conjetura",
+   "en": "conjecture"
+  },
+  {
+   "es": "suponer",
+   "en": "to suppose"
+  },
+  {
+   "es": "la suposición",
+   "en": "supposition"
+  },
+  {
+   "es": "la seguridad",
+   "en": "certainty"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "seguramente",
+   "en": "probably"
+  },
+  {
+   "es": "probablemente",
+   "en": "probably"
+  },
+  {
+   "es": "debe de",
+   "en": "must (supposition)"
+  },
+  {
+   "es": "puede que",
+   "en": "maybe"
+  },
+  {
+   "es": "a lo mejor",
+   "en": "maybe"
+  },
+  {
+   "es": "el dato",
+   "en": "fact, piece of data"
+  },
+  {
+   "es": "la edad",
+   "en": "age"
+  },
+  {
+   "es": "la cantidad",
+   "en": "amount"
+  },
+  {
+   "es": "el mercadillo",
+   "en": "street market"
+  },
+  {
+   "es": "el reloj",
+   "en": "watch, clock"
+  },
+  {
+   "es": "listo",
+   "en": "clever"
+  }
+ ],
+ "en": {
+  "Futuro y condicional de probabilidad": "Future and conditional of probability",
+  "Suponer qué pasa, qué ha pasado y qué pasó con el futuro y el condicional, y conceder con «será…, pero».": "Guessing what is happening, what has happened and what happened with the future and the conditional, and conceding with “será…, pero”.",
+  "Héctor mira el reloj: lo sabe.": "Héctor looks at his watch: he knows.",
+  "Clara no tiene reloj: calcula. Es una suposición sobre el presente.": "Clara has no watch: she’s estimating. It’s a guess about the present.",
+  "El mismo significado, con presente y un adverbio.": "The same meaning, with the present and an adverb.",
+  "EL SISTEMA DE LA CONJETURA": "THE CONJECTURE SYSTEM",
+  "Piensa en la frase que dirías **si supieras el dato**. Para convertirla en suposición, mueve el verbo **un tiempo hacia delante**. El momento del que hablas no cambia: solo cambia tu seguridad.": "Think of the sentence you would say **if you knew the fact**. To turn it into a guess, move the verb **one tense forward**. The moment you’re talking about doesn’t change: only your certainty changes.",
+  "El condicional simple corresponde tanto al **imperfecto** (eran → serían) como al **indefinido** (se conocieron → se conocerían). El futuro compuesto corresponde a «ha salido» y, según el contexto, también a «salió»: «Lo **habrá comprado** en algún mercadillo».": "The simple conditional corresponds both to the **imperfect** (eran → serían) and to the **preterite** (se conocieron → se conocerían). The future perfect corresponds to “ha salido” and, depending on context, also to “salió”: “Lo **habrá comprado** en algún mercadillo”.",
+  "Además de hipótesis y cortesía (clase 103), el condicional sirve para **suponer sobre el pasado**. Es muy frecuente con horas, edades y cantidades, y con verbos como **ser, estar, tener, haber**.": "As well as hypotheses and politeness (class 103), the conditional is used to **guess about the past**. It’s very common with times, ages and amounts, and with verbs like **ser, estar, tener, haber**.",
+  "Ojo con el contexto: «[[Tendría|orange]] veinte años» (suposición sobre el pasado) no es lo mismo que «Yo **tendría** más paciencia» (hipótesis: si fuera tú).": "Watch the context: “Tendría veinte años” (a guess about the past) isn’t the same as “Yo **tendría** más paciencia” (hypothesis: if I were you).",
+  "Un hecho pasado (no comió) y una explicación probable.": "A past fact (he didn’t eat) and a probable explanation.",
+  "Una situación imaginada, no una suposición sobre lo que pasó.": "An imagined situation, not a guess about what happened.",
+  "En **preguntas**, el futuro y el condicional expresan duda: te preguntas algo sin esperar que nadie lo sepa. Con **pero**, conceden algo que no discutes para destacar lo contrario: «Será muy listo, pero no escucha» = aunque es muy listo…": "In **questions**, the future and the conditional express doubt: you wonder about something without expecting anyone to know. With **pero**, they concede something you don’t dispute in order to highlight the opposite: “Será muy listo, pero no escucha” = although he’s very clever…",
+  "Para lo que acaba de pasar: «debe de **haber salido**», «puede que **haya salido**», «a lo mejor **ha salido**». El futuro y el condicional se pueden combinar con un adverbio: «Seguramente **estará** en casa» es muy natural.": "For what has just happened: “debe de **haber salido**”, “puede que **haya salido**”, “a lo mejor **ha salido**”. The future and the conditional can be combined with an adverb: “Seguramente **estará** en casa” is very natural.",
+  "¿Quién sería R.?": "Who could R. be?",
+  "El futuro de probabilidad habla del presente. Para el pasado, condicional.": "The future of probability talks about the present. For the past, the conditional.",
+  "Algo que acaba de pasar y afecta al ahora: ha salido → habrá salido.": "Something that has just happened and affects now: ha salido → habrá salido.",
+  "«A lo mejor» va con indicativo.": "“A lo mejor” takes the indicative.",
+  "«Puede que» pide subjuntivo.": "“Puede que” requires the subjunctive.",
+  "Para una obligación, «deber» sin «de». «Deber de» se reserva para suponer.": "For an obligation, “deber” without “de”. “Deber de” is kept for supposing.",
+  "La hora se dice con «ser»: son las nueve → serán las nueve. «Habrá» corresponde a «hay»: habrá libros.": "Time is told with “ser”: son las nueve → serán las nueve. “Habrá” corresponds to “hay”: habrá libros."
+ }
+}

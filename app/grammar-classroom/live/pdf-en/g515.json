@@ -1,0 +1,98 @@
+{
+ "vocab": [
+  {
+   "es": "el voseo",
+   "en": "use of vos"
+  },
+  {
+   "es": "el tuteo",
+   "en": "use of tú"
+  },
+  {
+   "es": "el ustedeo",
+   "en": "use of usted"
+  },
+  {
+   "es": "el trato",
+   "en": "form of address"
+  },
+  {
+   "es": "la confianza",
+   "en": "familiarity, trust"
+  },
+  {
+   "es": "el registro",
+   "en": "register"
+  },
+  {
+   "es": "el diptongo",
+   "en": "diphthong"
+  },
+  {
+   "es": "rioplatense",
+   "en": "from the River Plate region"
+  },
+  {
+   "es": "el usted de confianza",
+   "en": "familiar usted"
+  },
+  {
+   "es": "el acercamiento",
+   "en": "getting closer"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "el enfado",
+   "en": "anger"
+  },
+  {
+   "es": "la ironía",
+   "en": "irony"
+  },
+  {
+   "es": "tutear",
+   "en": "to address as tú"
+  },
+  {
+   "es": "negociar",
+   "en": "to negotiate"
+  },
+  {
+   "es": "el descuido",
+   "en": "carelessness"
+  },
+  {
+   "es": "el turno",
+   "en": "turn (in conversation)"
+  },
+  {
+   "es": "la lengua culta",
+   "en": "educated language"
+  }
+ ],
+ "en": {
+  "Voseo, tuteo y ustedeo: cambios pragmáticos de registro": "Voseo, tuteo and ustedeo: pragmatic changes of register",
+  "Reconocer y usar tú, vos y usted según la región y la relación, e interpretar qué significa cambiar de trato a mitad de una conversación.": "Recognise and use tú, vos and usted according to region and relationship, and interpret what it means to change form of address in the middle of a conversation.",
+  "TÚ · versión de España y neutra": "TÚ · Spain and neutral version",
+  "Confianza. En España es el trato más extendido; en la versión neutra, el tú de confianza para toda América.": "Familiarity. In Spain it is the most widespread form of address; in the neutral version, the familiar tú for all of Latin America.",
+  "VOS · versión rioplatense": "VOS · River Plate version",
+  "La misma confianza con las formas del voseo, que en Argentina y Uruguay son las de la lengua culta.": "The same familiarity with voseo forms, which in Argentina and Uruguay belong to educated language.",
+  "USTED · al principio de la serie": "USTED · at the start of the series",
+  "Respeto o distancia profesional; en algunas zonas, también cariño.": "Respect or professional distance; in some areas, also affection.",
+  "Con **vos**, el presente de indicativo y el imperativo afirmativo tienen formas propias: acento en la última sílaba y **sin diptongo** (tenés, podés, querés, venís; ser → **sos**). El imperativo es el infinitivo sin -r, con acento final (tené, vení, decí, hacé); para «ir» se usa **andá**. En los demás tiempos las formas coinciden con las de tú: «dijiste», «tendrás». Los pronombres y posesivos son los de tú (**te**, **tu**, tuyo), pero con preposición se dice «a vos», «para vos», «**con vos**» (no «contigo»).": "With **vos**, the present indicative and affirmative imperative have their own forms: stress on the last syllable and **no diphthong** (tenés, podés, querés, venís; ser → **sos**). The imperative is the infinitive without -r, with final stress (tené, vení, decí, hacé); for «ir», **andá** is used. In the other tenses the forms are the same as for tú: «dijiste», «tendrás». The pronouns and possessives are those of tú (**te**, **tu**, tuyo), but with a preposition you say «a vos», «para vos», «**con vos**» (not «contigo»).",
+  "En el imperativo negativo y en el subjuntivo, el área rioplatense usa mucho las formas de tú: «no te preocupes», «quiero que vengas». Las formas con acento final («no te preocupés», «que vengás») también se oyen, sobre todo al hablar. Las dos conviven; si dudas, las formas de tú son las más extendidas.": "In the negative imperative and the subjunctive, the River Plate area often uses tú forms: «no te preocupes» (don't worry), «quiero que vengas» (I want you to come). The forms with final stress («no te preocupés», «que vengás») are also heard, especially in speech. Both coexist; if in doubt, the tú forms are the most widespread.",
+  "**Usted** suele marcar respeto o distancia social: con desconocidos, personas mayores, clientes o autoridades. Pero en algunas zonas, como partes de **Colombia** y **Costa Rica**, también se usa entre personas muy cercanas (padres e hijos, parejas, amigos): es el **usted de confianza** o **ustedeo**, y ahí no suena frío. En plural, **ustedes** es la única forma en América y Canarias (también en parte de Andalucía); en la mayor parte de España, **vosotros** es el plural de confianza y **ustedes**, el de respeto.": "**Usted** usually marks respect or social distance: with strangers, older people, clients or authorities. But in some areas, such as parts of **Colombia** and **Costa Rica**, it is also used between very close people (parents and children, couples, friends): this is **familiar usted** or **ustedeo**, and there it does not sound cold. In the plural, **ustedes** is the only form in Latin America and the Canary Islands (also in part of Andalusia); in most of Spain, **vosotros** is the familiar plural and **ustedes** the respectful one.",
+  "Es un mapa simplificado: dentro de cada país hay variación por zonas, edad y situación. En España el tuteo se ha extendido mucho, también con desconocidos en muchas situaciones; en buena parte de América el usted sigue siendo más frecuente con desconocidos y personas mayores.": "It is a simplified map: within each country there is variation by area, age and situation. In Spain tuteo has spread a lot, also with strangers in many situations; in much of Latin America usted is still more frequent with strangers and older people.",
+  "Pasar de **usted a tú** (o a vos) suele indicar **acercamiento**, y a menudo se negocia: «¿Nos tuteamos?», «Puede tutearme». **Volver al usted** con alguien a quien ya se tutea indica lo contrario: **enfado, reproche, ironía** o distancia buscada, muchas veces con el título y el apellido. Ojo: el cambio solo significa algo **frente al trato habitual** de cada hablante. Para quien usa usted con su familia, el usted no es una señal de enfado.": "Switching from **usted to tú** (or to vos) usually signals **getting closer**, and it is often negotiated: «¿Nos tuteamos?» (Shall we use tú?), «Puede tutearme» (You can call me tú). **Going back to usted** with someone you already address as tú signals the opposite: **anger, reproach, irony** or deliberate distance, often with title and surname. Careful: the change only means something **compared with each speaker's usual form of address**. For someone who uses usted with their family, usted is not a sign of anger.",
+  "La escena doce": "Scene twelve",
+  "Mezcla usted y tú en el mismo turno. Sin intención expresiva, suena a descuido: mantén un solo trato.": "It mixes usted and tú in the same turn. Without expressive intent, it sounds careless: keep one form of address.",
+  "Con vos, el posesivo es tu / tuyo y el pronombre, te. «Vuestro» corresponde a vosotros.": "With vos, the possessive is tu / tuyo and the pronoun te. «Vuestro» belongs to vosotros.",
+  "El pretérito de vos es igual que el de tú. «Dijistes» se oye, pero se evita en la lengua cuidada.": "The preterite of vos is the same as that of tú. «Dijistes» is heard, but it is avoided in careful language.",
+  "El voseo es norma culta en esas zonas: se usa en la prensa, la literatura y la enseñanza.": "Voseo is the educated standard in those areas: it is used in the press, literature and education.",
+  "Pasar de tú a usted dentro de una relación de confianza suele marcar distancia o enfado.": "Switching from tú to usted within a familiar relationship usually marks distance or anger.",
+  "En América el plural es ustedes, con los pronombres los / las / les, nunca os.": "In Latin America the plural is ustedes, with the pronouns los / las / les, never os."
+ }
+}

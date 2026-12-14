@@ -79,11 +79,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'COSTUMBRE · solía + infinitivo', sentence: '[[En esa época|violet]], Rafael [[solía abrir|blue]] la panadería a las seis.', idea: 'Algo que se repetía, muchas veces, durante años.', en: 'In those days, Rafael used to open the bakery at six.' },
             { tone: 'orange', label: 'UNA VEZ · indefinido', sentence: '[[Un día|violet]] de 1985 [[abrió|orange]] a las nueve porque había nieve.', idea: 'Un hecho concreto, en un día concreto.', en: 'One day in 1985 he opened at nine because there was snow.' },
           ] },
-          { kind: 'decide', title: '¿Solía, indefinido o imperfecto?', steps: [
-            { q: '¿Hablas de algo que se repetía en una época? (antes, de niño, en esa época, los domingos, cada verano)', yes: 'Usa **solía + infinitivo** (o el imperfecto): «Antes [[solía caminar|blue]] al trabajo».', no: 'next' },
-            { q: '¿Es un hecho de un momento concreto? (ayer, un día, en 2010, una vez, el sábado pasado)', yes: 'Usa el **indefinido**: «Un día [[caminé|orange]] dos horas».', no: 'next' },
-            { q: '¿Describes cómo era algo o alguien? (alto, pequeño, simpático, bonito)', yes: 'Usa el **imperfecto**, sin solía: «Mi abuelo **era** alto».', no: 'Lee la frase otra vez: ¿se repetía o pasó una vez?' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Solía habla de repetición · Solía is about repetition', text: 'Para describir cómo era una persona o un lugar, usa el imperfecto normal: «Mi abuelo **era** alto», «La plaza **era** pequeña». Con «solía» dices que algo **pasaba muchas veces**: «Los domingos, la plaza **solía estar** llena de niños».', en: 'To describe what a person or a place was like, use the plain imperfect: “Mi abuelo era alto”, “La plaza era pequeña”. With “solía” you say that something happened many times: “On Sundays, the square was usually full of children”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'De niña, Irene ___ al parque con su padre los sábados.', options: ['solía ir', 'fue', 'solía a ir'], answer: 0, why: '«Los sábados», en la infancia: una costumbre. Solía ir, sin preposición.', en: 'As a girl, Irene used to go to the park with her father on Saturdays.' },

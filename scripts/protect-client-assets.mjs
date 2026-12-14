@@ -64,6 +64,8 @@ const publicRoots = new Set([
   "app/newsletter/EmailGiftPopup.tsx",
   // «Descargar ficha en PDF» on the public /material-ele pages.
   "app/material-ele/PrintButton.tsx",
+  // «Copiar el bloque» of «Listo para clase» on public resource and topic pages (citability phase 2).
+  "app/material-ele/CopyBlock.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
   // «¿Indicativo o subjuntivo?» chooser (public mini-apps).
@@ -73,9 +75,19 @@ const publicRoots = new Set([
   // Entrenador de verbos (/practicar-conjugacion): the public conjugation engine
   // and its verb list (already on every /conjugacion page); PRO only unlocks options.
   "app/practicar-conjugacion/VerbTrainer.tsx",
+  // Entrenador v2 (Spanish page): same public engine plus the spaced-repetition logic (srs.ts).
+  "app/practicar-conjugacion/EntrenadorApp.tsx",
+  // /conjugacion/[verbo] (public SEO pages): the España / Río de la Plata table selector and the
+  // contextual class block (copy, links and a funnel beacon only). Missing here = error screen on
+  // every verb page (incident 2026-12-02).
+  "app/conjugacion/RegionTables.tsx",
+  "app/conjugacion/ClaseBlock.tsx",
   // Copy button of the embeddable conjugator page (public, no account data).
   "app/material-ele/EmbedSnippet.tsx",
   "app/newsletter/GiftSignup.tsx",
+  // Plan SEO 2026-12-08: copy button of the CC BY infographics and the email → PDF form of /descargas (public copy only).
+  "app/infografias/EmbedCode.tsx",
+  "app/descargas/DownloadSignup.tsx",
   "app/Library.tsx",
   // Public demo imports geometry/physics only; server allowlists every lesson payload.
   "app/immersive/ImmersiveLanding.tsx",
@@ -86,6 +98,7 @@ const publicRoots = new Set([
   "app/marketing/FreeVersionBar.tsx",
   // Fixed offer bar at the bottom of the public SEO pages: copy and a /pricing link only.
   "app/marketing/PromoStickyBar.tsx",
+  "app/marketing/SiteExitOffer.tsx",
   // Material ELE share card (copy HTML / link) on public topic and activity pages.
   "app/material-ele/ShareSnippet.tsx",
   "app/immersive/PremiumPanel.tsx",
@@ -133,6 +146,8 @@ const publicRoots = new Set([
   // «Clase suelta · US$4,90»: purchase block on the paywall and its thank-you page. No lesson content.
   "app/acceso/LessonPurchase.tsx",
   "app/clase-suelta/gracias/ThankYou.tsx",
+  // «Pack de gramática por nivel» buy button on the public /packs pages.
+  "app/packs/PackBuy.tsx",
   "app/auth/action/VerificationAction.tsx",
   "app/error.tsx",
   "app/ingresar/AuthForm.tsx",
@@ -537,7 +552,20 @@ for (const [id, body] of Object.entries(autoestudioBodies)) {
   if (deep.length === 80 && workerText.includes(deep)) throw new Error(`Autoestudio module ${id} body is still inside the Worker bundle`);
 }
 for (const [slug, body] of Object.entries(clasicasBodies)) {
-  for (const level of Object.values(JSON.parse(body))) {
+  const parsed = JSON.parse(body);
+  // «Habla ya» classes (app/clasicas-ui/habla-ya) carry one mission, not seven levels of questions.
+  if (Array.isArray(parsed.bloques) && !Array.isArray(parsed.chunks)) {
+    const probe = parsed.bloques[2].habla[0].es;
+    if (workerText.includes(probe)) throw new Error(`Habla ya ${slug} content is still inside the Worker bundle`);
+    continue;
+  }
+  // «Learn with Chunks» classes (app/clasicas-ui/chunks): one deck of chunks.
+  if (Array.isArray(parsed.chunks)) {
+    const probe = parsed.chunks[3].uso.es;
+    if (workerText.includes(probe)) throw new Error(`Chunks ${slug} content is still inside the Worker bundle`);
+    continue;
+  }
+  for (const level of Object.values(parsed)) {
     const question = level.categorias[2].questions[3];
     const probe = typeof question === "string" ? question : question.es;
     if (workerText.includes(probe)) throw new Error(`Classic conversation ${slug} questions are still inside the Worker bundle`);

@@ -48,7 +48,7 @@ export const landingConfigs = {
         benefitTitle: "Mira cómo funciona la clase antes de decidir.",
         benefits: [["Secuencia real de clase", "Pasa de una explicación o consigna clara a la práctica guiada y la conversación."], ["Cinco rutas de contenido", "Prueba gramática, conversación, escucha, fonética y vocabulario."], ["Lista en el navegador", "Abre la clase, comparte pantalla y enseña sin descargar archivos."]],
         methodTitle: "Elige. Abre. Enseña.",
-        methodSteps: [["Elige", "Escoge una clase gratis por nivel u objetivo."], ["Abre", "Experimenta la secuencia visual completa."], ["Enseña", "Úsala online o en persona con tu alumno."]],
+        methodSteps: [["Elige", "Escoge una clase por nivel u objetivo."], ["Abre", "Experimenta la secuencia visual completa."], ["Enseña", "Úsala online o en persona con tu alumno."]],
         finalTitle: "Empieza con una clase real, no con una promesa.",
         finalCopy: "Abre una ahora. Crea tu cuenta docente gratuita solo cuando quieras seguir explorando.",
       },

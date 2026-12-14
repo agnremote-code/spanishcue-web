@@ -1,0 +1,93 @@
+{
+ "vocab": [
+  {
+   "es": "la concordancia temporal",
+   "en": "sequence of tenses"
+  },
+  {
+   "es": "el marco",
+   "en": "frame"
+  },
+  {
+   "es": "la perspectiva",
+   "en": "perspective"
+  },
+  {
+   "es": "anterior",
+   "en": "earlier"
+  },
+  {
+   "es": "posterior",
+   "en": "later"
+  },
+  {
+   "es": "simultáneo",
+   "en": "simultaneous"
+  },
+  {
+   "es": "pendiente",
+   "en": "pending"
+  },
+  {
+   "es": "completado",
+   "en": "completed"
+  },
+  {
+   "es": "la valoración",
+   "en": "assessment"
+  },
+  {
+   "es": "la reacción",
+   "en": "reaction"
+  },
+  {
+   "es": "la expectativa",
+   "en": "expectation"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "desplazarse",
+   "en": "to shift"
+  },
+  {
+   "es": "el escalón",
+   "en": "step"
+  },
+  {
+   "es": "al día siguiente",
+   "en": "the next day"
+  },
+  {
+   "es": "convivir",
+   "en": "to coexist"
+  },
+  {
+   "es": "el hecho conocido",
+   "en": "known fact"
+  },
+  {
+   "es": "el modo",
+   "en": "mood"
+  }
+ ],
+ "en": {
+  "Subjuntivo y concordancia temporal": "Subjunctive and sequence of tenses",
+  "Cambiar de perspectiva al contar expectativas, reacciones y peticiones, eligiendo el tiempo del subjuntivo según el marco y la relación temporal.": "Shifting perspective when reporting expectations, reactions and requests, choosing the subjunctive tense according to the frame and the time relationship.",
+  "Dos decisiones: **¿desde qué momento hablo?** (marco) y **¿la acción es anterior a ese momento?** (relación). El tiempo del subjuntivo sale de las dos.": "Two decisions: **from what moment am I speaking?** (frame) and **is the action earlier than that moment?** (relationship). The subjunctive tense comes from both.",
+  "Desde el **presente**, una acción pendiente o simultánea va en **presente de subjuntivo**; una acción ya **completada** antes de ahora, en **perfecto de subjuntivo**. Las dos pueden convivir en la misma frase.": "From the **present**, a pending or simultaneous action goes in the **present subjunctive**; an action already **completed** before now, in the **present perfect subjunctive**. Both can coexist in the same sentence.",
+  "También es marco presente el imperativo y el futuro: «Dile que me **llame**», «Le pediré que **venga**».": "The imperative and the future are also present frames: “Dile que me **llame**”, “Le pediré que **venga**”.",
+  "Cuando el verbo principal pasa al **pasado**, todo se desplaza un escalón, pero las **relaciones se conservan**: lo que era posterior sigue siéndolo respecto de aquel momento; lo que era anterior, también.": "When the main verb moves to the **past**, everything shifts down a step, but the **relationships are kept**: what was later is still later with respect to that moment; what was earlier, too.",
+  "Venir: posterior. Preparar: anterior.": "Venir: later. Preparar: earlier.",
+  "Las mismas relaciones, vistas desde entonces. «Mañana» pasa a «al día siguiente».": "The same relationships, seen from then. “Mañana” becomes “al día siguiente”.",
+  "Después de una **valoración** o una **reacción**, el subjuntivo aparece aunque el hecho sea **conocido y verdadero**. El modo no dice que el hecho sea dudoso: lo presenta **a través de una perspectiva**.": "After an **assessment** or a **reaction**, the subjunctive appears even if the fact is **known and true**. The mood doesn’t say the fact is doubtful: it presents it **through a perspective**.",
+  "Marco pasado cerrado y acción posterior: imperfecto de subjuntivo.": "Closed past frame and later action: imperfect subjunctive.",
+  "La anterioridad respecto de un marco pasado va con «hubiera + participio».": "Anteriority with respect to a past frame goes with “hubiera + participle”.",
+  "Marco presente y acción anterior: perfecto de subjuntivo.": "Present frame and earlier action: present perfect subjunctive.",
+  "Después de «querer que» va el subjuntivo.": "After “querer que” comes the subjunctive.",
+  "El subjuntivo de valoración no niega el hecho.": "The subjunctive of assessment doesn’t deny the fact.",
+  "Si la acción ya está cerrada en el pasado, el marco pasado pide imperfecto.": "If the action is already closed in the past, the past frame requires the imperfect."
+ }
+}

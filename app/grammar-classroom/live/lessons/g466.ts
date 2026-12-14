@@ -109,12 +109,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Primero decide, después conjuga. Decide first, then conjugate.', blocks: [
-          { kind: 'decide', title: '¿Qué estructura necesitas? · Which structure do you need?', steps: [
-            { q: '¿Niegas una opinión o descartas una causa?', yes: 'no creo que / no es que + subjuntivo', no: 'Si la afirmas: creo que + indicativo.' },
-            { q: '¿Imaginas algo que no es o no fue verdad?', yes: 'si + imperfecto o pluscuamperfecto de subjuntivo, y condicional en la otra mitad', no: 'Condición real: si + presente.' },
-            { q: '¿El protagonista no importa?', yes: 'ser + participio (formal) o se + verbo que concuerda', no: 'Frase activa con sujeto.' },
-            { q: '¿Repites lo que otro dijo o pidió en el pasado?', yes: 'dijo que + tiempo retrocedido · pidió que + imperfecto de subjuntivo', no: '¿Lo supones? Futuro o condicional de probabilidad.' },
-          ] },
           { kind: 'mistakes', title: '¿Dónde está el error? · Where is the mistake?', items: [
             { wrong: 'No creo que la biblioteca es cara.', right: 'No creo que la biblioteca sea cara.', why: 'Opinión negada: subjuntivo.' },
             { wrong: 'Si se habría restaurado antes, hoy no estaría en ruinas.', right: 'Si se hubiera restaurado antes, hoy no estaría en ruinas.', why: 'Después de «si» nunca va condicional: pluscuamperfecto de subjuntivo.' },
@@ -245,7 +239,6 @@ export const lesson: LiveLesson = {
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['No', 'es', 'que', 'estemos', 'en', 'contra,', 'sino', 'que', 'faltan', 'datos.'], accept: ['No es que estemos en contra, sino que faltan datos.'], en: 'It’s not that we’re against it; it’s that there isn’t enough data.' },
             { tiles: ['Si', 'se', 'hubiera', 'restaurado', 'antes,', 'hoy', 'no', 'estaría', 'en', 'ruinas.'], accept: ['Si se hubiera restaurado antes, hoy no estaría en ruinas.'], en: 'If it had been restored earlier, it wouldn’t be in ruins today.' },
-            { tiles: ['Es', 'un', 'edificio', 'cuya', 'fachada', 'está', 'protegida'], accept: ['Es un edificio cuya fachada está protegida'], en: 'It’s a building whose façade is listed.' },
           ] },
         ] },
         { title: 'Reformula para el acta · Rephrase for the minutes', blocks: [

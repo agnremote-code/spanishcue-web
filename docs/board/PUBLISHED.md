@@ -17,6 +17,27 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-11 — «La casa del reality» A1 listening: open questions back to A1 (repair)
+- URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes the A1 Comprensión auditiva open questions only.
+- Level(s) / objectives: A1 only. 12 open-question pairs (question + model answer) no longer use the conditional (B1) or the imperfect subjunctive («cocinara», B2); they use the present, «querer/poder + infinitivo», «ir a» and «hay». No audio, dialogue, multiple-choice or gap item changed.
+- PR / merged SHA / production deploy run: PR #796 → `4e84127c873b1b089fb0537aea7adfec4b6e5941` (02:56:06Z). CI + Auto Merge 48698453244, Deploy Staging 48701992777 (staging smoke passed, promoted), Deploy Production 48702695996 (success).
+- Production smoke evidence: the workflow's "Production smoke" step passed (job 149705981384, 03:05:46–03:05:58Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com (HTTP 403).
+- Concept file / LQG review file: `docs/audits/la-casa-repair-a1-listening-20261211.md`. Strings: `docs/board/content/la-casa-a1-listening-repair-20261211.md`.
+- Built by / reviewed by: Martin (strings; 11 applied by him, 1 applied verbatim by the facilitator). G4: a fresh agent as Alejandro, APPROVE, 0 blockers.
+- Known limitations: the 8 remaining indefinido/imperfecto open items of the A1 listening (later repair); `veredicto` «Hago una foto» (Peninsular); `patrocinador` «aunque sea gratis» (present subjunctive as a chunk).
+
+## 2026-12-08 — Material ELE vocabulary topics: grammar classes only when they teach the topic's words (SEO/page, repair)
+- URL(s):
+  - the 19 `https://spanishcue.com/material-ele/vocabulario/<tema>` topic pages and their level pages. lessonIds changed on 72 vocabulary pages (the class-count H1 on 54); no title or path changed; no page outside the vocabulary group changed (generator diff, facilitator and Sofia separately).
+  - **Retired:** `/material-ele/vocabulario/numeros-horas-y-fechas/b2` now 308-redirects to `/material-ele/vocabulario/numeros-horas-y-fechas` (`retiredTemaLevelPaths`).
+  - Example: `/material-ele/vocabulario/emociones-y-sentimientos/b2` no longer lists grammar class 429.
+- Level(s) / objectives: no lesson content changed. [BOARD-DECISION-009](decisions/BOARD-DECISION-009-vocabulary-topic-fit.md) (Martin N4/N5): a grammar or phonetics class joins a vocabulary topic only through its allowlist (9 topics).
+- PR / merged SHA / production deploy run: PR #717 → `a529946a4cf8a58f5f4b940ad6fa9a63b7e51f05` (merged 02:52:03Z; tree identical to PR head `281fc6dc`). CI + Auto Merge [47971283647](https://github.com/agnremote-code/spanishcue-web/actions/runs/47971283647), Deploy Staging [47974272939](https://github.com/agnremote-code/spanishcue-web/actions/runs/47974272939) (staging smoke passed) and Deploy Production [47974877776](https://github.com/agnremote-code/spanishcue-web/actions/runs/47974877776): all succeeded.
+- Production smoke evidence: "Production smoke" passed (job 147169712460, step 03:01:17–03:01:33Z, `"passed": true` twice: production and lesson-reports smoke, origin https://spanishcue.com), and the rollback was skipped. **The changed URLs, including the new 308, were not smoked individually.** The sandbox proxy refuses spanishcue.com (`CONNECT tunnel failed, response 403`).
+- Concept file / LQG review file: not a lesson. Evidence: [evidence/2026-12-08-search-console.md](evidence/2026-12-08-search-console.md). Record: [transcripts/2026-12-08-tuesday-seo.md](transcripts/2026-12-08-tuesday-seo.md).
+- Built by / reviewed by: facilitator (code). Sofia: CODE APPROVE (0 blockers, notes applied). Martin: allowlist and DELTA APPROVE.
+- Known limitations: `familia` and `ropa-y-descripcion-fisica` no longer list a free class (accepted, §3.2a). About 10 vocabulary pages show fewer copied goals or prompts. Functions and culture topics are unchanged by design.
+
 ## 2026-12-01 — Material ELE level pages: no list-order claims, vocabulary intros that name grammar classes (SEO/page, repair)
 - URL(s):
   - every `https://spanishcue.com/material-ele/<grupo>/<tema>/<nivel>` page (352). Order line changed on 183 pages, FAQ on 304, intro on 58 vocabulary pages. Meta description changed only on the 80 grammar level pages. No URL, title, H1 or lessonIds changed (verified on Sofia's regeneration).
@@ -71,6 +92,24 @@ Entry format:
 - Known limitations: the generated `/material-ele` families still fail the Indexable Teacher Page standard (§3.2), and a board decision is pending. SEO defects 4 (lesson 26 A1 link) and 5 (long resource titles) are open.
 
 ## Published
+
+## 2026-12-04 — «HR Crisis» A1: no past tense required; listening option fixed (repair)
+- URL(s): https://spanishcue.com/hr-crisis (PRO; anonymous users → /acceso). Changes A1 missions 5–6 and the A1 listening for mission 6.
+- Level(s) / objectives: A1 only. HR1: m5-informe, m6-crisis and m6-mensaje no longer require the indefinido (an A2 objective); the past now earns a bonus. The m5 prompt asks for «Esta semana…». The m5 Portuguese help is level-neutral. HR5: the listening option «Que Carmen va con él» is now «Salir con Carmen». No audio changed.
+- PR / merged SHA / production deploy run: PR #701 → `5f0291d671c1cc808eb60736aead2cf89b80066a` (03:00:17Z). CI + Auto Merge 47253159982, Deploy Staging 47255878334 (staging smoke passed, promoted), Deploy Production 47256527536 (success).
+- Production smoke evidence: the workflow's "Production smoke" step passed (job 144785084999, 03:10:03–03:10:15Z, `"passed": true`, origin https://spanishcue.com), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com.
+- Concept file / LQG review file: `docs/audits/hr-crisis-repair-a1-past-20261204.md`. Strings: `docs/board/content/hr-crisis-a1-repair-20261202.md`.
+- Built by / reviewed by: Martin (strings, 12-02), facilitator (applied). G4: a fresh agent as Alejandro, APPROVE WITH CHANGES (2 blockers, applied), then DELTA APPROVE.
+- Known limitations: deferred evaluator notes (they affect every level): `dinero` misses «paga/cobran»; `numero` matches «una»; «pago» earns a false `pasado` bonus. Also open: the «Lucía» hint assumes the m1 hire; the m6 Portuguese help still says past; HR4 is inside `lines` and needs an audio rebuild.
+
+## 2026-11-27 — «Madrid infectada»: finale boat freed; a lost WebGL context falls back to 2D (repair; recorded late on 2026-12-04)
+- URL(s): https://spanishcue.com/madrid-infectada (PRO; anonymous users → /acceso).
+- Level(s) / objectives: unchanged. No lesson content changed.
+- PR / merged SHA / production deploy run: PR #598 → `f3d8c25dc57fadc497aeba513b0c36cd9973ace2` (2026-11-27 02:50Z). CI + Auto Merge 45929140123, Deploy Staging 45931325889 and Deploy Production 45931728881, all successful.
+- Production smoke evidence: the workflow's "Production smoke" step succeeded (job 140285655452), and the rollback was skipped. The facilitator read both on 2026-12-04, because the release had never been recorded (W49 assessment §4).
+- Concept file / LQG review file: `docs/audits/madrid-infectada-repair-boat-context-20261127.md`.
+- Built by / reviewed by: facilitator / Alejandro (a fresh agent; APPROVE, NB1 applied).
+- Known limitations: no real-device context-loss check; a harness flake on the 1280 px Metro-trip texture guard (it reproduces on main too).
 
 ## 2026-11-20 — «La boda» A1: back to the present tense (repair)
 - URL(s): https://spanishcue.com/la-boda, level A1 (PRO; anonymous users → /acceso). Also https://spanishcue.com/el-mundo-en-blanco, level A1, one talk question.

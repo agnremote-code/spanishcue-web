@@ -99,11 +99,6 @@ export const lesson: LiveLesson = {
               { es: 'El informe llegó en junio [[—con un mes de retraso—|orange]].', en: 'The closing dash stays even at the end of the sentence, before the full stop.' },
               { es: 'El programa, que nació en 2015 [[(con solo tres clubes)|orange]], llega hoy a cinco barrios.', en: 'The comma that closes the main aside goes after the closing bracket.' },
             ] },
-          { kind: 'decide', title: '¿Comas, rayas o paréntesis? · Which mark?', steps: [
-            { q: '¿El inciso es breve y está muy ligado a lo que dices (una aposición, un comentario corto)?', yes: 'Comas: «Valdeolmos, la capital de la comarca, …».', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Lleva comas dentro o quieres destacarlo como comentario aparte?', yes: 'Rayas: «Los socios —jubilados, estudiantes, familias— …».', no: 'Pasa a la siguiente pregunta.' },
-            { q: '¿Es un dato marginal: una fecha, una sigla, una cifra?', yes: 'Paréntesis: «la Fundación Casa del Puente (FCP)».', no: 'Quizá no es un inciso: intégralo en la oración, sin signos.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué versión tiene bien los espacios?', options: ['Los voluntarios —casi todos jubilados — dirigen los clubes.', 'Los voluntarios —casi todos jubilados— dirigen los clubes.', 'Los voluntarios — casi todos jubilados — dirigen los clubes.'], answer: 1, why: 'Las rayas van pegadas al inciso por dentro y separadas por fuera.', en: 'Dashes touch the aside on the inside and have a space on the outside.' },
             { prompt: 'Quieres añadir la sigla de la Biblioteca Pública Municipal:', options: ['la Biblioteca Pública Municipal: BPM', 'la Biblioteca Pública Municipal (BPM)', 'la Biblioteca Pública Municipal —BPM'], answer: 1, why: 'Una sigla es un dato marginal: paréntesis. Una raya sola, sin cierre, es incorrecta.', en: 'An acronym is marginal information, so it goes in brackets.' },

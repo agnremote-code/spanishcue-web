@@ -111,12 +111,6 @@ export const lesson: LiveLesson = {
               { es: 'Las aulas de la escuela son grandes.', en: 'The school classrooms are big.' },
             ],
             note: 'Si la a no es tónica, usamos «la»: [[la alarma|orange]] (a-**LAR**-ma), [[la ayuda|orange]] (a-**YU**-da).' },
-          { kind: 'decide', title: '¿El o la? Piensa en una palabra y responde · Think of a word', steps: [
-            { q: '¿Es una palabra trampa (problema, tema, idioma, día, mapa · mano, foto, moto)? (A tricky word?)', yes: 'Usa la forma de memoria: **el problema**, **la mano**.', no: 'next' },
-            { q: '¿Es femenina y empieza con a tónica (agua, aula, área)? (Feminine with a stressed a?)', yes: 'En singular, **el** o **un**: el agua fría. En plural, **las**: las aguas.', no: 'next' },
-            { q: '¿Termina en -ción, -sión, -dad o -tad? (These endings?)', yes: 'Femenina: **la** dirección, **la** ciudad.', no: 'next' },
-            { q: '¿Termina en -o, -or o -a? (Ends in -o, -or or -a?)', yes: '-o, -or: **el** libro, **el** color (¡pero la flor!). -a: **la** mesa.', no: 'Termina en -e o en otra consonante: no hay regla. Busca el artículo y apréndelo: el paquete, la llave.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ agua de la botella', options: ['el', 'la'], answer: 0, why: 'Agua es femenina, pero con a tónica: el agua.', en: 'the water in the bottle' },
             { prompt: 'El agua está ___.', options: ['frío', 'fría'], answer: 1, why: '«El» es solo por el sonido: agua es femenina, fría.', en: 'The water is cold.' },

@@ -1,0 +1,107 @@
+{
+ "vocab": [
+  {
+   "es": "el condicional compuesto",
+   "en": "conditional perfect"
+  },
+  {
+   "es": "habría + participio",
+   "en": "would have done"
+  },
+  {
+   "es": "la consecuencia pasada",
+   "en": "past consequence"
+  },
+  {
+   "es": "implícito",
+   "en": "implicit"
+  },
+  {
+   "es": "el punto de referencia",
+   "en": "point of reference"
+  },
+  {
+   "es": "el futuro compuesto",
+   "en": "future perfect"
+  },
+  {
+   "es": "la alternativa",
+   "en": "alternative"
+  },
+  {
+   "es": "el fallo",
+   "en": "failure, mistake"
+  },
+  {
+   "es": "el reproche",
+   "en": "reproach"
+  },
+  {
+   "es": "la acusación",
+   "en": "accusation"
+  },
+  {
+   "es": "despersonalizar",
+   "en": "to depersonalize"
+  },
+  {
+   "es": "la imprenta",
+   "en": "printer’s"
+  },
+  {
+   "es": "la entrega",
+   "en": "delivery"
+  },
+  {
+   "es": "tardío",
+   "en": "late"
+  },
+  {
+   "es": "el retraso",
+   "en": "delay"
+  },
+  {
+   "es": "el vuelo",
+   "en": "flight"
+  },
+  {
+   "es": "el vuelo de ida",
+   "en": "outbound flight"
+  },
+  {
+   "es": "reconocer un error",
+   "en": "to admit a mistake"
+  }
+ ],
+ "en": {
+  "Condicional compuesto": "Conditional perfect",
+  "Explicar lo que habría ocurrido con otras decisiones, lo que se esperaba tener terminado y lo que alguien habría podido hacer.": "Explaining what would have happened with other decisions, what was expected to be finished and what someone could have done.",
+  "Condicional de «haber» + participio": "Conditional of “haber” + participle",
+  "Solo cambia «haber». El participio (-ado / -ido) es **invariable**: no cambia con el género ni con el número.": "Only “haber” changes. The participle (-ado / -ido) is **invariable**: it doesn’t change for gender or number.",
+  "Participios irregulares frecuentes": "Common irregular participles",
+  "Los compuestos mantienen la irregularidad: «deshecho», «previsto», «propuesto», «descubierto».": "Compounds keep the irregularity: “deshecho”, “previsto”, “propuesto”, “descubierto”.",
+  "Presenta una **consecuencia pasada que no se produjo**. La condición tampoco se cumplió: por eso el resultado es imaginado. La condición puede ir con «si + hubiera» o con un complemento como «con más tiempo» o «sin tu ayuda».": "It presents a **past consequence that didn’t happen**. The condition wasn’t met either: that’s why the result is imagined. The condition can go with “si + hubiera” or with a phrase like “con más tiempo” or “sin tu ayuda”.",
+  "La condición también puede quedar implícita: «Yo habría elegido otra imprenta» = si hubiera decidido yo.": "The condition can also stay implicit: “Yo habría elegido otra imprenta” = if I had decided.",
+  "Desde un **momento pasado**, mira una acción que estaría **terminada** antes de un punto posterior. Es el futuro compuesto («habremos terminado») trasladado al pasado.": "From a **past moment**, it looks at an action that would be **finished** before a later point. It’s the future perfect (“habremos terminado”) moved into the past.",
+  "El mismo cálculo, otro punto de referencia": "The same calculation, a different point of reference",
+  "El cálculo se hace ahora: futuro compuesto.": "The calculation is made now: future perfect.",
+  "El cálculo se hizo antes: condicional compuesto.": "The calculation was made earlier: conditional perfect.",
+  "Presenta la **alternativa esperable** que no se hizo. Señala un fallo, pero con suavidad: describe una posibilidad en lugar de dar una orden imposible sobre el pasado.": "It presents the **expected alternative** that wasn’t done. It points out a failure, but gently: it describes a possibility instead of giving an impossible order about the past.",
+  "En primera persona, el mismo recurso sirve para **reconocer** un error propio sin dramatizar.": "In the first person, the same device is used to **admit** your own mistake without dramatizing.",
+  "Tres maneras de decir lo mismo": "Three ways of saying the same thing",
+  "Suena a acusación.": "It sounds like an accusation.",
+  "Señala la alternativa con cortesía.": "It points out the alternative politely.",
+  "Despersonaliza la crítica.": "It depersonalizes the criticism.",
+  "Un catálogo con dos días de retraso": "A catalogue two days late",
+  "Inés, la coordinadora, reúne a Julia y a Rodrigo para analizar la entrega tardía.": "Inés, the coordinator, meets Julia and Rodrigo to analyse the late delivery.",
+  "El vuelo perdido": "The missed flight",
+  "Marta y su hermano Diego vuelven de un viaje. Perdieron el vuelo de ida y tuvieron que cambiar los planes.": "Marta and her brother Diego are coming back from a trip. They missed the outbound flight and had to change their plans.",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «si» va «hubiera + participio», nunca el condicional.": "After “si” comes “hubiera + participle”, never the conditional.",
+  "Las dos partes se desplazan al pasado: la condición también.": "Both parts shift to the past: the condition too.",
+  "Con «haber», el participio es invariable.": "With “haber”, the participle is invariable.",
+  "El participio de «hacer» es irregular: «hecho».": "The participle of “hacer” is irregular: “hecho”.",
+  "Si el cálculo es pasado, el futuro compuesto pasa a condicional compuesto.": "If the calculation is past, the future perfect becomes the conditional perfect.",
+  "El reproche mira el pasado; lo que pides para el futuro va aparte.": "The reproach looks at the past; what you ask for the future goes separately."
+ }
+}

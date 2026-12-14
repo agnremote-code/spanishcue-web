@@ -108,10 +108,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'SER · quién es', sentence: 'Elena [[es médica|blue]]. [[Es tranquila|orange]].', idea: 'Profesión y carácter: no cambian mañana.', en: 'Elena is a doctor. She is calm.' },
             { tone: 'teal', label: 'ESTAR · cómo está hoy', sentence: 'Hoy Elena [[está cansada|teal]].', idea: 'Un estado de hoy: mañana, quizás no.', en: 'Today Elena is tired.' },
           ] },
-          { kind: 'decide', title: 'Tu frase dice «is / are…». Responde', steps: [
-            { q: '¿Dices nombre, profesión, origen, nacionalidad o carácter? (name, job, origin, personality)', yes: 'Usa **ser**: «Soy médica», «Es de Chile», «Son simpáticos».', no: 'next' },
-            { q: '¿Dices cómo se siente hoy? (how someone feels today)', yes: 'Usa **estar**: «Estoy cansada», «Ana está nerviosa».', no: 'Pregunta a tu profesor. Hoy trabajamos con ser.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Después de doce horas en el hospital: «___ cansada».', options: ['Estoy', 'Soy'], answer: 0, why: 'Cómo te sientes hoy: estoy.', en: 'After twelve hours at the hospital: “I am tired”.' },
             { prompt: 'Elena presenta su trabajo: «___ médica».', options: ['Estoy', 'Soy'], answer: 1, why: 'Profesión: soy.', en: 'Elena presents her job: “I am a doctor”.' },

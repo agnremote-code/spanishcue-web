@@ -16,6 +16,7 @@ import type { LevelContent, Text } from './levels.d.mts';
 import { CAST, SHIP, STORY, nightClock, stormPhase } from './story.mjs';
 import { FINAL, STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, logFor, normaliseLevel, openScene, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -221,26 +222,12 @@ export default function CruceroGame() {
     {ready && !has3d && <div className="uc-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="uc-title" aria-labelledby="uc-title-h">
-      <div className="uc-title-card">
-        <p className="uc-kicker">{SHIP.name} · {SHIP.from} → {SHIP.to}</p>
-        <h1 id="uc-title-h">Último crucero</h1>
-        <p className="uc-tagline">Es la última noche del Albatros. Mañana, a las siete, los pasajeros bajan en Cádiz y el barco sigue solo hacia el desguace. Hay tormenta, y el capitán te ha pedido que escribas la última página de su bitácora.</p>
-        <p className="uc-lede">Un barco de 1971 entero, de proa a popa: el puente, la radio, la sala de máquinas, la cocina, los camarotes, el salón de baile y las cubiertas de los botes. Dieciocho círculos blancos con alguien que se despide de algo (una viuda que espera para tirar unas cenizas, un polizón de ochenta y dos años, un pianista sin público, una pareja que quizá no vuelve junta) y diecisiete pasajeros más. Cada respuesta escribe una línea de la bitácora.</p>
-        <p className="uc-label">Elige el nivel</p>
-        <div className="uc-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="uc-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa a bordo (la radio, el puente, la cocina, los camarotes), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="uc-enter" onClick={enter}>Subir a bordo</button>
-        <p className="uc-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier pasajero.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/ultimo-crucero/portada.webp" kicker={`${SHIP.name} · Última noche`} title="Último crucero"
+          hook="Mañana el barco va al desguace y el capitán te pide escribir la última página de su bitácora."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Subir a bordo" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier pasajero.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="uc-hud">

@@ -1,0 +1,113 @@
+{
+ "vocab": [
+  {
+   "es": "el condicional",
+   "en": "conditional"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness"
+  },
+  {
+   "es": "pedir",
+   "en": "to ask for"
+  },
+  {
+   "es": "aconsejar",
+   "en": "to advise"
+  },
+  {
+   "es": "el consejo",
+   "en": "piece of advice"
+  },
+  {
+   "es": "deberías",
+   "en": "you should"
+  },
+  {
+   "es": "me gustaría",
+   "en": "I would like"
+  },
+  {
+   "es": "podrías",
+   "en": "could you"
+  },
+  {
+   "es": "la raíz",
+   "en": "stem"
+  },
+  {
+   "es": "la terminación",
+   "en": "ending"
+  },
+  {
+   "es": "suavizar",
+   "en": "to soften"
+  },
+  {
+   "es": "la petición",
+   "en": "request"
+  },
+  {
+   "es": "exigente",
+   "en": "demanding"
+  },
+  {
+   "es": "imaginario",
+   "en": "imaginary"
+  },
+  {
+   "es": "la condición",
+   "en": "condition"
+  },
+  {
+   "es": "la coordinación",
+   "en": "coordination office"
+  },
+  {
+   "es": "la presentación",
+   "en": "presentation"
+  },
+  {
+   "es": "nervioso",
+   "en": "nervous"
+  }
+ ],
+ "en": {
+  "Condicional simple": "Simple conditional",
+  "Pedir y aconsejar con cortesía, contar lo que alguien dijo que pasaría e imaginar situaciones posibles.": "Asking and advising politely, reporting what someone said would happen and imagining possible situations.",
+  "Formas regulares: infinitivo + terminación": "Regular forms: infinitive + ending",
+  "Se conserva **el infinitivo completo** y se añaden las mismas terminaciones para -ar, -er e -ir. Todas llevan tilde en la **í**.": "You keep **the whole infinitive** and add the same endings for -ar, -er and -ir. They all carry an accent on the **í**.",
+  "No lo confundas con el imperfecto": "Don’t confuse it with the imperfect",
+  "Unos pocos verbos muy frecuentes cambian la raíz, pero las terminaciones son **siempre las mismas**. Son los mismos irregulares del futuro: si sabes «tendré», sabes «tendría».": "A few very common verbs change the stem, but the endings are **always the same**. They are the same irregular verbs as in the future: if you know “tendré”, you know “tendría”.",
+  "Raíces irregulares": "Irregular stems",
+  "Tres grupos: una **d** en lugar de la vocal (tendr-, pondr-, saldr-, vendr-), la vocal desaparece (podr-, sabr-, querr-, habr-) y dos raíces especiales (har-, dir-).": "Three groups: a **d** instead of the vowel (tendr-, pondr-, saldr-, vendr-), the vowel disappears (podr-, sabr-, querr-, habr-) and two special stems (har-, dir-).",
+  "El condicional **suaviza** una petición o un deseo: la otra persona siente que tiene opción. Es muy común en correos de trabajo, en tiendas y con personas que no conocemos bien.": "The conditional **softens** a request or a wish: the other person feels they have a choice. It’s very common in work emails, in shops and with people we don’t know well.",
+  "La misma petición, dos tonos": "The same request, two tones",
+  "Correcto y claro. Entre amigos funciona bien; en un correo de trabajo puede sonar exigente.": "Correct and clear. Among friends it works well; in a work email it can sound demanding.",
+  "La misma información, pero con más distancia y amabilidad.": "The same information, but with more distance and kindness.",
+  "La cortesía no es solo gramática": "Politeness isn’t only grammar",
+  "Para dar un consejo sin imponer, nos ponemos en el lugar de la otra persona o presentamos la idea como una posibilidad.": "To give advice without imposing, we put ourselves in the other person’s place or present the idea as a possibility.",
+  "«Deberías» es más suave que «debes» o «tienes que».": "“Deberías” is softer than “debes” or “tienes que”.",
+  "Cuando contamos lo que alguien **dijo o pensaba en el pasado** sobre un momento **posterior**, ese futuro se expresa con el condicional.": "When we report what someone **said or thought in the past** about a **later** moment, that future is expressed with the conditional.",
+  "Desde hoy o desde el pasado": "From today or from the past",
+  "El verbo principal está en presente: el futuro se mira desde hoy.": "The main verb is in the present: the future is seen from today.",
+  "El verbo principal está en pasado: el futuro se mira desde ese momento.": "The main verb is in the past: the future is seen from that moment.",
+  "Un truco": "A trick",
+  "Presenta una acción **posible o imaginaria**, que depende de una condición. No es un plan real: es lo que pasaría en otra situación.": "It presents a **possible or imaginary** action that depends on a condition. It isn’t a real plan: it’s what would happen in another situation.",
+  "«Si pudiera» y «si tuviera» son formas del subjuntivo que vas a estudiar más adelante. Hoy úsalas como fórmula fija: la consecuencia va en **condicional**.": "“Si pudiera” and “si tuviera” are subjunctive forms you’ll study later. Today use them as a fixed formula: the consequence goes in the **conditional**.",
+  "Busca las pistas": "Look for the clues",
+  "Una llamada a la coordinación": "A call to the coordination office",
+  "Julia recibió una invitación con una hora distinta para su presentación. Llama a Ramiro, de coordinación.": "Julia got an invitation with a different time for her presentation. She calls Ramiro, from coordination.",
+  "Un consejo entre amigos": "Advice between friends",
+  "Por la noche, Julia le cuenta a su amigo Nico que está nerviosa por la presentación.": "At night, Julia tells her friend Nico that she’s nervous about the presentation.",
+  "La forma": "The form",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "«Poder» es irregular: la raíz es «podr-».": "“Poder” is irregular: the stem is “podr-”.",
+  "«Hacer» tiene la raíz especial «har-».": "“Hacer” has the special stem “har-”.",
+  "Con «dijo», el futuro visto desde el pasado va en condicional.": "With “dijo”, the future seen from the past goes in the conditional.",
+  "«Gustaba» es imperfecto (un gusto del pasado). Para pedir con cortesía: «me gustaría».": "“Gustaba” is imperfect (a past liking). To ask politely: “me gustaría”.",
+  "Una consecuencia imaginada va en condicional, no en futuro.": "An imagined consequence goes in the conditional, not in the future.",
+  "Para aconsejar, «deber» va directamente con el infinitivo, sin «de».": "To give advice, “deber” goes directly with the infinitive, without “de”."
+ }
+}

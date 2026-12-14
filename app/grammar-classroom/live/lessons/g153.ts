@@ -102,17 +102,11 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'CONJETURA', sentence: 'No responde; [[habrá terminado|violet]] ya.', idea: 'Una explicación probable de algo que ya pasó.', en: 'Guess: a likely explanation of something that has already happened (“it must have finished already”).' },
           ] },
           { kind: 'tip', icon: '⚠', title: 'Una suposición no es un dato', text: 'En el trabajo conviene **comprobar** una conjetura antes de actuar: «Habrá usado otro enlace, **pero voy a preguntarle**». Si quieres evitar la ambigüedad, puedes reformularla como pregunta: «¿Lo has compartido por otro canal?».', en: 'A guess is not a fact. At work it is wise to check a guess before acting on it: “He must have used another link, but I’ll ask him.” To avoid any ambiguity you can turn it into a question: “Did you share it another way?”' },
+          { kind: 'tip', icon: '🔭', title: 'Como extensión', text: 'En textos más complejos se combinan varios puntos: «Cuando ustedes lean este informe, el equipo ya **habrá cerrado** el presupuesto y **habrá empezado** la segunda fase». Basta con encontrar cada punto de referencia.', en: 'Going further. In longer texts several reference points are combined: “When you read this report, the team will already have closed the budget and started the second phase.” Just find each reference point.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Luis no ha llegado todavía. ___ el autobús.', options: ['Habrá perdido', 'Perderá', 'Habría perdido'], answer: 0, why: 'Conjetura sobre algo que acaba de ocurrir: «habrá + participio».', en: 'Luis hasn’t arrived yet. You guess why.' },
             { prompt: '«Habrá salido.» ¿Qué expresa sin ningún punto futuro?', options: ['Una suposición: probablemente ha salido.', 'Una salida prevista para mañana.', 'Una salida que no ocurrió.'], answer: 0, why: 'Sin punto de referencia futuro, se lee como conjetura.', en: 'With no future point at all, what does «Habrá salido» express?' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Busca el punto de referencia.', blocks: [
-          { kind: 'decide', title: 'Lee una frase con «habrá + participio» y responde', steps: [
-            { q: '¿Hay un momento futuro de referencia (para, cuando, antes de, a esta hora mañana)?', yes: 'next', no: 'Es una **conjetura** sobre algo que ya pasó: «No contesta; [[habrá salido|violet]]».' },
-            { q: '¿Se suma una cantidad acumulada hasta ese momento (años, visitantes, kilómetros)?', yes: 'Es un **balance**: «[[En diciembre|orange]] [[habremos vivido|blue]] un año aquí».', no: 'Es una **acción terminada antes** del punto: «[[Para el jueves|orange]] [[habré enviado|teal]] la lista».' },
-          ] },
-          { kind: 'tip', icon: '🔭', title: 'Como extensión', text: 'En textos más complejos se combinan varios puntos: «Cuando ustedes lean este informe, el equipo ya **habrá cerrado** el presupuesto y **habrá empezado** la segunda fase». Basta con encontrar cada punto de referencia.', en: 'Going further. In longer texts several reference points are combined: “When you read this report, the team will already have closed the budget and started the second phase.” Just find each reference point.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Errores típicos con el futuro compuesto.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno corrige cada frase en voz alta y dice qué regla se rompió.', self: 'Lee cada frase, encuentra el error y di la versión correcta antes de tocar.' } },

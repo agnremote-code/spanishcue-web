@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the daily classic class Si pudiera volver atrás (297).",
+  "additions": [
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Going back is only the starting point: your birthday, your home, nature, your childhood, the seasons and your favourite things. Short questions about your life."
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My birthday"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Who would you like to be at your next birthday?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which cake flavour do you ask for on your special day?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What do you do on the morning of your birthday?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "How does your family celebrate birthdays?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which age do you want to go back to for one day?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My birthday is in…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "For my birthday I want…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "The best age is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My home"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "In which corner of your home do you read or rest?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which piece of furniture in your home has a story?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What sound do you hear from your bed in the morning?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What do you change first in a new home?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "How many people live with you now?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My favourite room is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "In my home there is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "From the window I see…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Nature"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which green place in your city gives you peace?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What do you do first when you get to the sea?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which wild animal do you want to see one day?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which flower or fruit reminds you of your family?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which landscape do you want to see with your own eyes?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "A special place is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "I want to see…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "It reminds me of…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "As a child"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which toy do you want to have again?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which taste from your childhood do you still look for?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which cartoons did you love when you were little?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which job did you want as a child?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which school friend do you want to call?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "As a child I like…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "I want to eat … again"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My school friend is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Seasons"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which month of the year feels long to you?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What clothes do you wear in autumn?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What do you do on a winter Sunday at home?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "What do you like doing when spring arrives?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which season do you associate with your family?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My favourite month is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "In winter I…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "I don't like…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My favourites"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which colour do you paint your ideal bedroom?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which mug or glass do you always use?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which word in your language has no translation?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which piece of clothing do you never throw away?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "Which perfume or cream reminds you of someone?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "My favourite colour is…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "I always carry…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a0.mjs",
+      "text": "I like the word…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Roll the die and talk about many topics: photos and memories, housework, messages, talents, school and your summer plans. You answer and give an example."
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Photos and memories"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which song takes you back to a summer of your youth?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which moment of your life do you want to watch again on video?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Do you keep letters, tickets or travel tickets? Which ones?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which year of your life was very good for you?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "What memory do you have of your first home?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "In that photo I am with…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I keep…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "A very good year was…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Housework"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which housework do you do better than anyone?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which housework do you always leave for tomorrow?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Who taught you to iron or to sew?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Who does the shopping at home?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which housework relaxes you?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I always leave … for tomorrow"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "… relaxes me"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "At home, I…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Messages and calls"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Who do you send a photo of your food to?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Do you prefer a long voice note or a written message?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which emoji do you use all the time?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "How many chat groups do you have on your phone?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Who do you send a voice note to when you are bored?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "First I write to…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I use the … emoji a lot"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "With good news I call…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Talents"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which skill did you learn by watching videos?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which talent did you have as a child that you no longer practise?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which dance do you want to learn one day?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "What do you do better than your friends?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which practical household thing did you learn from your parents?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I can do…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I would like to know how to…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "My brother/sister can…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "School"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which school subject is useful for you today?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "What did you do at break time?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which school punishment do you still remember?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "What did you carry in your backpack every day?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which classmate made you laugh?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "At break time I…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "My favourite subject was…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "… made me laugh"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Summer plans"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which summer plan do you repeat every year?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which cool place do you look for when it is very hot?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which summer read do you remember?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Who would you like to go on a road trip with?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Which summer night do you not forget?"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "Every summer…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "This summer I want…"
+    },
+    {
+      "path": "app/si-pudiera-volver-atras/content/a1.mjs",
+      "text": "I would like to travel with…"
+    }
+  ]
+}

@@ -30,7 +30,7 @@ import { grantDayPass } from "../../../../../db/day-pass";
 import { deliverPaddleServerConversion } from "../../../../server-conversions";
 import { processReferrals } from "../../../../referrals-server";
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
-import { isPaddleLessonCheckout, verifiedPaddleLessonPurchase } from "../../../../lesson-sale-server";
+import { isPaddleLessonCheckout, isPaddlePackCheckout, verifiedPaddleLessonPurchase, verifiedPaddlePackPurchase } from "../../../../lesson-sale-server";
 import { recordLessonPurchase } from "../../../../../db/lesson-purchases";
 import { paidFunnelContext, recordFunnelEvent } from "../../../../../db/funnel-events";
 
@@ -118,6 +118,14 @@ export async function POST(request: Request) {
         // «Clase suelta · US$4,90»: one payment, one class, no subscription and no purchase claim.
         const purchase = verifiedPaddleLessonPurchase(remoteTransaction, paddle);
         if (!purchase) throw new Error("paddle_lesson_transaction_mismatch");
+        await recordLessonPurchase(env.DB, purchase);
+        await finishPaddleWebhook(env.DB, eventId, "processed");
+        return Response.json({ ok: true });
+      }
+      if (isPaddlePackCheckout(remoteTransaction)) {
+        // «Pack de gramática por nivel»: one payment, every PRO grammar class of one level, permanent.
+        const purchase = verifiedPaddlePackPurchase(remoteTransaction, paddle);
+        if (!purchase) throw new Error("paddle_pack_transaction_mismatch");
         await recordLessonPurchase(env.DB, purchase);
         await finishPaddleWebhook(env.DB, eventId, "processed");
         return Response.json({ ok: true });

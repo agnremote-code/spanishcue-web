@@ -21,6 +21,7 @@ import {
   serialise, serialiseSession, setRoute, stepDone, tally, tick, timeline, toggleCheck, type SceneState, type Session, type State,
 } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, Transcript, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { setShoutMuted } from '../escucha-3d/shout';
 import { BuscaPlan, FigureSvg } from './Busca2D';
 import { createAmbience, type Ambience } from './ambience';
@@ -326,29 +327,12 @@ export default function FeriaGame() {
     {ready && !use3d && <div className="fv-flatbg" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="fv-title" aria-labelledby="fv-title-h">
-      <div className="fv-title-card">
-        <p className="fv-kicker">Fiesta del pueblo · Esta noche</p>
-        <h1 id="fv-title-h">La feria de Villaluz</h1>
-        <p className="fv-tagline">Luces, churros, una noria y mucha gente. Alguien se ha perdido.</p>
-        <p className="fv-lede">Una feria de pueblo al atardecer con ocho círculos blancos. Describan y encuentren a personas entre la gente, pidan con cortesía, reclamen, comparen y cuenten la noche al final.</p>
-        <p className="fv-label">Nivel</p>
-        <div className="fv-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={next => { setMode(next); setState(s => setRoute(s, next)); }} />
-        <p className="fv-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchan una escena de la feria con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo leen la situación, eligen qué decir y conversan. En la información, el escenario y las fotos hay que encontrar a una persona entre la gente.'}</p>
-        <div className="fv-row">
-          <button type="button" className="fv-enter" onClick={enter}>Entrar en la feria</button>
-          {has3d && <button type="button" className="fv-secondary fv-on-dark" aria-pressed={flat} onClick={() => setFlat(f => !f)}>{flat ? 'Usar el 3D' : 'Mapa sin movimiento'}</button>}
-        </div>
-        <p className="fv-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. La lista del profesor abre cualquier círculo sin caminar.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/la-feria-de-villaluz/portada.webp" kicker="Fiesta del pueblo · Esta noche" title="La feria de Villaluz"
+          hook="Luces, churros, una noria y mucha gente: alguien se ha perdido y tienes que encontrarlo."
+          levels={LEVELS} level={state.level} onLevel={() => {}}
+          mode={<ModeSwitch mode={mode} onChange={next => { setMode(next); setState(s => setRoute(s, next)); }} />}
+          enterLabel="Entrar en la feria" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena de la feria con voces de distintos países.' : 'En cada círculo describes y encuentras a personas, pides, reclamas y comparas.'} La lista del profesor abre cualquier círculo sin caminar.</p>{has3d && <p><button type="button" className="p3d-link" aria-pressed={flat} onClick={() => setFlat(f => !f)}>{flat ? 'Usar el 3D' : 'Mapa sin movimiento'}</button></p>}<Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="fv-hud">

@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la elipsis",
+   "en": "ellipsis"
+  },
+  {
+   "es": "la recuperación inferencial",
+   "en": "inferential recovery"
+  },
+  {
+   "es": "el hueco",
+   "en": "gap"
+  },
+  {
+   "es": "el resto",
+   "en": "remnant"
+  },
+  {
+   "es": "la coordinación",
+   "en": "coordination"
+  },
+  {
+   "es": "la estructura paralela",
+   "en": "parallel structure"
+  },
+  {
+   "es": "la polaridad",
+   "en": "polarity"
+  },
+  {
+   "es": "la pregunta reducida",
+   "en": "reduced question (sluicing)"
+  },
+  {
+   "es": "la respuesta fragmentaria",
+   "en": "fragment answer"
+  },
+  {
+   "es": "la elipsis situacional",
+   "en": "situational ellipsis"
+  },
+  {
+   "es": "el conocimiento compartido",
+   "en": "shared knowledge"
+  },
+  {
+   "es": "el titular",
+   "en": "headline"
+  },
+  {
+   "es": "la implicatura",
+   "en": "implicature"
+  },
+  {
+   "es": "inferir",
+   "en": "to infer"
+  },
+  {
+   "es": "cancelar",
+   "en": "to cancel"
+  },
+  {
+   "es": "el subtítulo",
+   "en": "subtitle"
+  },
+  {
+   "es": "el guion",
+   "en": "script"
+  },
+  {
+   "es": "flojo",
+   "en": "weak"
+  }
+ ],
+ "en": {
+  "Elipsis compleja y recuperación inferencial": "Complex ellipsis and inferential recovery",
+  "Condensar sin perder sentido y recuperar lo que no se dice: Luis, Medicina; no sé quién; ¿Lo de siempre?; titulares; implicaturas.": "Condense without losing meaning and recover what is not said: Luis, Medicina; no sé quién (I don't know who); ¿Lo de siempre? (The usual?); headlines; implicatures.",
+  "Correcta, pero ocupa cuatro líneas y repite lo que el espectador ya tiene en la cabeza.": "Correct, but it takes up four lines and repeats what the viewer already has in mind.",
+  "La coma y «no» sustituyen a «quería seguir»; «quién» basta para recuperar «nos la hizo».": "The comma and «no» replace «quería seguir»; «quién» is enough to recover «nos la hizo».",
+  "En la clase 487 recuperabas lo que estaba a la vista («la de Ana», «Yo tampoco»). En C2 trabajas los casos en que hay que **reconstruir** el hueco, y los límites: cuándo la elipsis deja de ser gramatical o deja dos lecturas.": "In class 487 you recovered what was in plain sight («la de Ana», «Yo tampoco»). At C2 you work on cases where you have to **reconstruct** the gap, and on the limits: when ellipsis stops being grammatical or leaves two readings.",
+  "VERBO OMITIDO EN ORACIONES COORDINADAS": "VERB OMITTED IN COORDINATED CLAUSES",
+  "La elipsis del verbo en la segunda oración (en la gramática se llama a veces **gapping**) deja dos restos separados por una coma. Funciona en oraciones **coordinadas o yuxtapuestas** (y, ni, o, punto y coma) y en comparativas, con **estructura paralela**. El verbo copiado conserva **el tiempo y el modo**, pero toma **la persona y el número** de su nuevo sujeto. El hueco va **siempre después**: primero tiene que aparecer el verbo completo.": "Ellipsis of the verb in the second clause (sometimes called **gapping** in grammar) leaves two remnants separated by a comma. It works in **coordinated or juxtaposed** clauses (y, ni, o, semicolon) and in comparatives, with **parallel structure**. The copied verb keeps **its tense and mood**, but takes **the person and number** of its new subject. The gap **always comes after**: the full verb has to appear first.",
+  "En la pregunta reducida, una interrogativa indirecta se queda solo en el **interrogativo**: «Alguien dejó flores, pero nadie sabe quién (las dejó)». El antecedente suele ser un indefinido (alguien, algo, algún), pero puede ser **implícito**: en «Dice que volverá, pero no dice cuándo» nadie había mencionado un momento y aun así se recupera «cuándo volverá». Si el verbo pide preposición, en el uso cuidado **se conserva**: «no recuerda con cuál». Sin ella, «no sé quién» se entiende como «quién era», una opción más suelta y coloquial. El interrogativo lleva **tilde**.": "In a reduced question, an indirect question is left with only the **question word**: «Alguien dejó flores, pero nadie sabe quién (las dejó)» (Someone left flowers, but nobody knows who). The antecedent is usually an indefinite (alguien, algo, algún), but it can be **implicit**: in «Dice que volverá, pero no dice cuándo» (He says he'll come back, but he doesn't say when) nobody had mentioned a time and yet «cuándo volverá» is recovered. If the verb requires a preposition, in careful use **it is kept**: «no recuerda con cuál» (she doesn't remember which one with). Without it, «no sé quién» is understood as «quién era», a looser, more colloquial option. The question word takes an **accent**.",
+  "Una respuesta fragmentaria es un trozo de oración que completa la pregunta. Conserva **las marcas** que tendría en la oración completa: la preposición («—¿Con quién cerraste la caja? —Con Pilar»), la «a» de persona, la concordancia. La **elipsis situacional** no tiene antecedente: la situación lo pone todo («¿Mesa para dos?», «¿Lo de siempre?», «¡Ni una palabra!»). Es normal en el bar, en la tienda, en casa y en el trabajo, y depende del **conocimiento compartido**: fuera de esa situación, el mismo fragmento puede no entenderse.": "A fragment answer is a piece of a sentence that completes the question. It keeps **the markers** it would have in the full sentence: the preposition («—¿Con quién cerraste la caja? —Con Pilar» = Who did you close the till with? With Pilar), the personal «a», agreement. **Situational ellipsis** has no antecedent: the situation provides everything («¿Mesa para dos?» = Table for two?, «¿Lo de siempre?» = The usual?, «¡Ni una palabra!» = Not a word!). It is normal in bars, shops, at home and at work, and depends on **shared knowledge**: outside that situation, the same fragment may not be understood.",
+  "Los titulares de prensa y las notas internas omiten auxiliares, artículos y verbos copulativos. Son elipsis **por convención del género**: correctas en un titular o en una nota, extrañas en una carta o en un diálogo.": "Press headlines and internal notes leave out auxiliaries, articles and copular verbs. These are ellipses **by genre convention**: correct in a headline or a note, odd in a letter or a dialogue.",
+  "Una respuesta elíptica o desviada puede transmitir algo que nadie dice: una **implicatura**. Quien escucha supone que el otro coopera; si la respuesta no parece encajar con la pregunta, busca el motivo: «—¿Qué tal el examen? —Bueno, el profesor es simpático» sugiere que el examen fue mal. Lo que se recupera por elipsis forma parte de **lo dicho**; la implicatura **se infiere** y se puede **cancelar** sin contradecirse: «La fotografía, preciosa… y el guion, también» anula la sospecha de que el guion era flojo.": "An elliptical or evasive answer can convey something nobody says: an **implicature**. The listener assumes the other person is cooperating; if the answer does not seem to fit the question, they look for the reason: «—¿Qué tal el examen? —Bueno, el profesor es simpático» (How was the exam? Well, the teacher is nice) suggests the exam went badly. What is recovered by ellipsis is part of **what is said**; an implicature **is inferred** and can be **cancelled** without contradiction: «La fotografía, preciosa… y el guion, también» (The photography, beautiful… and the script too) cancels the suspicion that the script was weak.",
+  "Una frase sobre los nietos.": "A sentence about the grandchildren.",
+  "El complemento omitido sale de la pregunta: es parte de lo dicho.": "The omitted complement comes from the question: it is part of what is said.",
+  "LO QUE SE DA A ENTENDER": "WHAT IS IMPLIED",
+  "Nadie lo dice. Si el subtítulo lo escribe, deja de ser una inferencia del espectador.": "Nobody says it. If the subtitle writes it, it stops being the viewer's inference.",
+  "Cuando cambia la polaridad, tiene que quedar una palabra que la marque: «Ramón no quería cerrar, pero Pilar **sí**». Un resto sin marca («*pero Pilar») no basta. **Sí / no** pueden sustituir también a una subordinada entera: «Dice que no le da pena, pero yo creo **que sí**». La elipsis falla además cuando el verbo copiado necesitaría otro tiempo, cuando el hueco está dentro de una subordinada (porque, aunque, cuando), cuando va delante del verbo y cuando deja la polaridad en el aire.": "When polarity changes, a word must remain to mark it: «Ramón no quería cerrar, pero Pilar **sí**» (Ramón didn't want to close, but Pilar did). A remnant without a marker («*pero Pilar») is not enough. **Sí / no** can also replace a whole subordinate clause: «Dice que no le da pena, pero yo creo **que sí**» (She says she isn't sad, but I think she is). Ellipsis also fails when the copied verb would need a different tense, when the gap is inside a subordinate clause (porque, aunque, cuando), when it comes before the verb and when it leaves polarity up in the air.",
+  "En la conversación espontánea se oyen huecos más libres, pero en un texto cuidado (y en un subtítulo, que se lee una sola vez) conviene respetar estos límites.": "In spontaneous conversation you hear freer gaps, but in a careful text (and in a subtitle, which is read only once) it is best to respect these limits.",
+  "Sesenta años en cuarenta caracteres": "Sixty years in forty characters",
+  "El verbo copiado sería «revisó»: si cambia el tiempo, hay que escribirlo.": "The copied verb would be «revisó»: if the tense changes, you have to write it.",
+  "Con cambio de polaridad tiene que quedar «sí»; con «convencer», además, se mantiene «a».": "With a change of polarity «sí» must remain; with «convencer», «a» is also kept.",
+  "El participio del titular concuerda con el nombre: (ha sido) detenida.": "The participle in the headline agrees with the noun: (ha sido) detenida.",
+  "Es un interrogativo indirecto: lleva tilde aunque esté solo.": "It is an indirect question word: it takes an accent even when it stands alone.",
+  "El hueco va después del verbo completo, nunca antes.": "The gap goes after the full verb, never before.",
+  "«También» coincide con un sí; tras un «no» y con contraste, «sí».": "«También» agrees with a yes; after a «no» and with contrast, «sí»."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "el precio",
+   "en": "price"
+  },
+  {
+   "es": "¿cuánto cuesta?",
+   "en": "how much is it?"
+  },
+  {
+   "es": "¿cuánto es?",
+   "en": "how much is it (in total)?"
+  },
+  {
+   "es": "caro / cara",
+   "en": "expensive"
+  },
+  {
+   "es": "barato / barata",
+   "en": "cheap"
+  },
+  {
+   "es": "el descuento",
+   "en": "discount"
+  },
+  {
+   "es": "pagar en efectivo",
+   "en": "to pay cash"
+  },
+  {
+   "es": "pagar con tarjeta",
+   "en": "to pay by card"
+  },
+  {
+   "es": "la transferencia",
+   "en": "bank transfer"
+  },
+  {
+   "es": "el cambio / el vuelto",
+   "en": "change (money)"
+  },
+  {
+   "es": "la moneda",
+   "en": "coin, currency"
+  },
+  {
+   "es": "el billete",
+   "en": "banknote"
+  },
+  {
+   "es": "el tipo de cambio",
+   "en": "exchange rate"
+  },
+  {
+   "es": "la casa de cambio",
+   "en": "exchange office"
+  },
+  {
+   "es": "el cajero automático",
+   "en": "cashpoint (ATM)"
+  },
+  {
+   "es": "en cuotas / a plazos",
+   "en": "in instalments"
+  }
+ ],
+ "en": {
+  "Preguntar y decir cuánto cuesta algo.": "Asking and saying how much something costs.",
+  "Decir cómo pagas: en efectivo, con tarjeta.": "Saying how you pay: cash, by card.",
+  "El verbo **costar** concuerda con la cosa: «¿Cuánto **cuesta** la mochila?», «¿Cuánto **cuestan** los zapatos?». Para el total de toda la compra preguntas **¿Cuánto es?** y te responden **Son…** También oyes **¿Cuánto vale?** y **¿Qué precio tiene?**": "The verb costar agrees with the thing: “¿Cuánto cuesta la mochila?”, “¿Cuánto cuestan los zapatos?”. For the total of the whole purchase you ask ¿Cuánto es? and the answer is Son… You also hear ¿Cuánto vale? and ¿Qué precio tiene?",
+  "Los decimales se dicen con **con**: 2,50 € = dos euros **con** cincuenta. En la calle también oyes la forma corta: «dos cincuenta».": "Decimals are said with con: 2,50 € = dos euros con cincuenta. In the street you also hear the short form: “dos cincuenta”.",
+  "Caro y barato concuerdan con la cosa: la mochila es cara, los zapatos son baratos.": "Caro and barato agree with the thing: la mochila es cara, los zapatos son baratos.",
+  "Cada forma de pago tiene su preposición: **en** efectivo, **con** tarjeta, **por** transferencia. Para saber si puedes, preguntas **¿Aceptan tarjeta?** o **¿Se puede pagar con tarjeta?** El dinero que te devuelven es **el cambio**; en casi toda América se dice **el vuelto** y en España también **la vuelta**.": "Each way of paying has its preposition: en efectivo, con tarjeta, por transferencia. To check whether you can, ask ¿Aceptan tarjeta? or ¿Se puede pagar con tarjeta? The money you get back is el cambio; in most of Latin America it’s called el vuelto and in Spain also la vuelta.",
+  "**Cambio** también es el dinero en billetes pequeños y monedas: «¿Tiene cambio de mil pesos?» = ¿puede darme billetes más pequeños?": "Cambio is also money in small notes and coins: “¿Tiene cambio de mil pesos?” = can you give me smaller notes?",
+  "Con vendedores y camareros que no conoces, **usted** es la forma más segura: ¿Me hace…?, ¿Me cobra…?, ¿Tiene…?": "With sellers and waiters you don’t know, usted is the safest form: ¿Me hace…?, ¿Me cobra…?, ¿Tiene…?",
+  "Las preposiciones son las mismas de siempre: **con** el celular, **con** Apple Pay, **con** QR, **por** transferencia. El pago **sin contacto** (con tecnología NFC) es el que haces cuando **acercas** la tarjeta, el teléfono o el reloj al lector. Para saber si puedes, preguntas: **¿Puedo pagar con QR?**, **¿Aceptan Apple Pay?**, **¿Te hago una transferencia?**": "The prepositions are the usual ones: con el celular, con Apple Pay, con QR, por transferencia. Contactless payment (with NFC technology) is when you hold your card, phone or watch near the reader. To check, ask: ¿Puedo pagar con QR?, ¿Aceptan Apple Pay?, ¿Te hago una transferencia?",
+  "Si pagas una compra grande en partes, pagas **en cuotas**. En México se dice **a meses sin intereses** y en España, **a plazos**.": "If you pay for a big purchase in parts, you pay en cuotas. In Mexico it’s a meses sin intereses and in Spain, a plazos.",
+  "La máquina de la tarjeta cambia de nombre: **datáfono** en España y Colombia, **terminal** en México, **posnet** en Argentina, **POS** en Perú. Con un QR o una transferencia, al final dices: «Ya está, **ya te llegó el pago**».": "The card machine has different names: datáfono in Spain and Colombia, terminal in Mexico, posnet in Argentina, POS in Peru. With a QR code or a transfer, at the end you say: “Ya está, ya te llegó el pago” (Done, you’ve got the payment).",
+  "Algunas apps ya son verbos: en Perú **yapear** (pagar con Yape), en España **hacer un Bizum**. En Argentina el **alias** es un nombre fácil para tu cuenta: con el alias, cualquiera te transfiere.": "Some apps are already verbs: in Peru yapear (to pay with Yape), in Spain hacer un Bizum. In Argentina the alias is an easy name for your account: with the alias, anyone can transfer money to you.",
+  "En una cafetería de Buenos Aires": "In a café in Buenos Aires",
+  "En México y en otros países el símbolo **$** quiere decir pesos, no dólares. Para los dólares se escribe US$ o «dólares».": "In Mexico and other countries the symbol $ means pesos, not dollars. For dollars people write US$ or “dólares”.",
+  "**Peso** es el nombre de la moneda en siete países hispanos, pero cada peso tiene un valor distinto: por eso se dice «pesos mexicanos», «pesos chilenos», «pesos argentinos».": "Peso is the name of the currency in seven Spanish-speaking countries, but each peso has a different value: that’s why people say “pesos mexicanos”, “pesos chilenos”, “pesos argentinos”.",
+  "Estas palabras son coloquiales: se usan con amigos y en la calle. En un banco o en un texto formal se dice «dinero», «mil pesos», «un millón de pesos».": "These words are colloquial: they’re used with friends and in the street. In a bank or a formal text people say “dinero”, “mil pesos”, “un millón de pesos”.",
+  "Domingo en San Telmo": "Sunday in San Telmo",
+  "Las monedas del mundo hispano": "Currencies of the Spanish-speaking world",
+  "La moneda de cada país, cambiar dinero, preguntar precios y pagar en efectivo, con tarjeta, con QR o por transferencia, con una parada especial en Argentina.": "Each country’s currency, exchanging money, asking prices and paying in cash, by card, by QR or by bank transfer, with a special stop in Argentina.",
+  "Cada país tiene su moneda.": "Each country has its currency.",
+  "**Moneda** tiene dos sentidos: el dinero oficial de un país («La moneda de Perú es **el sol**») y las piezas de metal («No tengo monedas, solo billetes»). Las monedas de otros países son **divisas** o **moneda extranjera**. Cada moneda se divide en partes pequeñas: **céntimos** en España, **centavos** en América.": "“Moneda” has two meanings: a country’s official money (“La moneda de Perú es el sol”) and coins (“No tengo monedas, solo billetes”). Other countries’ currencies are “divisas” or “moneda extranjera” (foreign currency). Each currency is split into small units: “céntimos” in Spain, “centavos” in Latin America.",
+  "El nombre de la moneda va con **minúscula** y hace el plural como cualquier nombre: un sol → dos **soles**, un colón → dos **colones**, un dólar → dos **dólares**, un bolívar → dos **bolívares**, un quetzal → dos **quetzales**.": "Currency names are lowercase and make their plural like any noun: un sol → dos soles, un colón → dos colones, un dólar → dos dólares, un bolívar → dos bolívares, un quetzal → dos quetzales.",
+  "Para cambiar una moneda por otra vas a una **casa de cambio** o a un banco: «Quiero **cambiar** cien dólares **a** pesos». El valor de una moneda en otra es **el tipo de cambio** (en Argentina también **la cotización**), y por eso se pregunta **¿A cuánto está el dólar?** También puedes **sacar dinero** del **cajero automático** con tu tarjeta. Lo que te cobran por el servicio es **la comisión**.": "To change one currency for another you go to an exchange office (“casa de cambio”) or a bank: “Quiero cambiar cien dólares a pesos”. The value of one currency in another is the exchange rate (“el tipo de cambio”; in Argentina also “la cotización”), which is why people ask “¿A cuánto está el dólar?”. You can also take money out of a cashpoint (“sacar dinero del cajero automático”) with your card. What they charge you for the service is the fee (“la comisión”).",
+  "En México, Colombia y otros países también se dice **retirar dinero**. Atención: **el cambio** también es el dinero que te devuelven cuando pagas (en América, **el vuelto**).": "In Mexico, Colombia and other countries people also say “retirar dinero”. Careful: “el cambio” is also the money you get back when you pay (in Latin America, “el vuelto”).",
+  "En España el símbolo del euro va **detrás**: 2 €. En América el símbolo va **delante**: $ 200, S/ 8. Y en América **$** casi siempre quiere decir pesos, no dólares.": "In Spain the euro symbol goes after the amount: 2 €. In Latin America the symbol goes before it: $ 200, S/ 8. And in Latin America “$” almost always means pesos, not dollars."
+ }
+}

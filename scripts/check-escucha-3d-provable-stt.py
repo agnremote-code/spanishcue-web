@@ -26,14 +26,23 @@ unchanged. What BOARD-DECISION-006 §3.6 changes:
       passes. A run without --seeded can never be valid.
       Clips with two same-gender speakers or three or more speakers HOLD with
       "unproven" (§3.3): same-gender speaker discrimination was never shown.
+(iv)  BOARD-DECISION-008 Part B, condition 3.1(d): every real clip's
+      audio-manifest.json `hash` must equal the digest that the checked-out
+      generator computes for it (`GEN.clip_digest`: VERSION, RATE, speakers,
+      lines). A missing entry or a missing hash counts as a mismatch. Any
+      mismatch makes the run NOT VALID and the report lists the stale clips.
+      The checker never re-implements the digest.
 
 `--plan` builds the seed plan only (no audio, no models) and exits 1 when a
 seed or target is missing. Tests use it.
+`--manifest-only` runs condition 3.1(d) only (no audio, no models) and exits 1
+when any clip is stale. `--manifest FILE` reads another manifest (tests).
 
 Usage:
   python scripts/check-escucha-3d-provable-stt.py <game> <level> --seeded [--out DIR]
   python scripts/check-escucha-3d-provable-stt.py <game> <level> --plan
   python scripts/check-escucha-3d-provable-stt.py --content FILE --plan
+  python scripts/check-escucha-3d-provable-stt.py <game> <level> --manifest-only [--manifest FILE]
 Requires (full run): faster-whisper, resemblyzer, edge-tts, num2words, numpy, ffmpeg.
 """
 import argparse, asyncio, copy, difflib, importlib.util, json, os, pathlib, re, subprocess, sys, tempfile, unicodedata
@@ -499,6 +508,38 @@ def seed_plan(items):
     return seeds, missing
 
 
+def manifest_status(game, level, items, manifest_path=None):
+    """BOARD-DECISION-008 Part B, condition 3.1(d). Returns the stale clips:
+    every clip whose manifest entry is missing, has no hash, or has a hash that
+    differs from the digest the checked-out generator computes. Fails closed."""
+    path = pathlib.Path(manifest_path) if manifest_path else GEN.MANIFEST
+    try:
+        clips = json.loads(path.read_text()).get('clips', {})
+    except (OSError, ValueError, AttributeError) as err:
+        return [{'clip': item['id'], 'key': f"{game}/{level.lower()}-{item['id']}", 'reason': f'manifest unreadable: {err}'} for item in items] or \
+               [{'clip': None, 'key': None, 'reason': f'manifest unreadable: {err}'}]
+    if not isinstance(clips, dict):
+        clips = {}
+    stale = []
+    for item in items:
+        key = f"{game}/{level.lower()}-{item['id']}"
+        expected = GEN.clip_digest(level, item)
+        entry = clips.get(key)
+        got = entry.get('hash') if isinstance(entry, dict) else None
+        if entry is None:
+            reason = 'no manifest entry'
+        elif not got:
+            reason = 'manifest entry has no hash'
+        elif got != expected:
+            reason = f'manifest hash {got} != generator digest {expected}'
+        else:
+            continue
+        stale.append({'clip': item['id'], 'key': key, 'reason': reason})
+    if not items:
+        stale.append({'clip': None, 'key': None, 'reason': 'level has no clips'})
+    return stale
+
+
 def code_sha():
     if os.environ.get('GITHUB_SHA'):
         return os.environ['GITHUB_SHA']
@@ -515,15 +556,22 @@ def main():
     ap.add_argument('--content', help='content JSON file instead of app/escucha-3d/content/<game>/<level>.json')
     ap.add_argument('--seeded', action='store_true')
     ap.add_argument('--plan', action='store_true', help='print the seed plan only (no audio, no models)')
+    ap.add_argument('--manifest-only', action='store_true', help='check the manifest hashes only, BOARD-DECISION-008 Part B (no audio, no models)')
+    ap.add_argument('--manifest', help='audio-manifest.json to read instead of the generator\'s MANIFEST')
     ap.add_argument('--out', default=str(ROOT / 'docs/board/evidence/stt'))
     args = ap.parse_args()
     global PLAN_ONLY
-    PLAN_ONLY = args.plan
+    PLAN_ONLY = args.plan or args.manifest_only
     if not args.content and not (args.game and args.level):
         ap.error('give <game> <level> or --content FILE')
     path = pathlib.Path(args.content) if args.content else CONTENT / args.game / f'{args.level.lower()}.json'
     data = json.loads(path.read_text())
     game, level, items = data['game'], data['level'], data['items']
+    stale = manifest_status(game, level, items, args.manifest)
+    if args.manifest_only:
+        print(json.dumps({'game': game, 'level': level, 'rule': 'BOARD-DECISION-008 Part B, condition 3.1(d)',
+                          'ok': not stale, 'stale': stale}, ensure_ascii=False, indent=1))
+        return 1 if stale else 0
     seeds, missing = seed_plan(items)
 
     if args.plan:
@@ -541,7 +589,8 @@ def main():
     report = {'game': game, 'level': level, 'rule': 'BOARD-DECISION-006 (amends BOARD-DECISION-003 §3.1)', 'code_sha': code_sha(),
               'models': ['large-v3-turbo (faster-whisper, int8)', 'large-v3 (second model, findings only)', 'Resemblyzer VoiceEncoder'],
               'casting': 'scripts/generate-escucha-3d-audio.py casting(): Dalia (es-MX) for women, Jorge (es-MX) for men, per-clip pitch',
-              'margin': MARGIN, 'seeded': None, 'clips': []}
+              'margin': MARGIN, 'seeded': None, 'clips': [],
+              'manifest': {'rule': 'BOARD-DECISION-008 Part B, condition 3.1(d)', 'ok': not stale, 'stale': stale}}
 
     if args.seeded:
         tmp = pathlib.Path(tempfile.mkdtemp(prefix='stt-seeded-'))
@@ -572,7 +621,8 @@ def main():
         print(f"{item['id']}: {result['verdict']}", flush=True)
         report['clips'].append(result)
 
-    report['tool_valid'] = report['seeded']['valid'] if report['seeded'] else None
+    # BOARD-DECISION-008 Part B: a stale clip makes the run NOT VALID, whatever the seeds found.
+    report['tool_valid'] = (report['seeded']['valid'] and not stale) if report['seeded'] else None
     report['all_pass'] = bool(report['clips']) and all(c['verdict'] == 'PASS' for c in report['clips'])
     stem = f'{game}-{level.lower()}-provable'
     (out / f'{stem}.json').write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
@@ -596,6 +646,11 @@ def markdown(r):
         lines.append('')
     else:
         lines += ['## Seeded-defect test', '', '**Not run: without --seeded the check is never valid (BOARD-DECISION-006 §3.6 iii).**', '']
+    m = r['manifest']
+    lines += ['## Manifest hashes (BOARD-DECISION-008 Part B)', '',
+              f"**Current: {'YES' if m['ok'] else 'NO: the run is NOT VALID, these clips are stale'}.**", '']
+    lines += [f"- {x['key']}: {x['reason']}" for x in m['stale']]
+    lines.append('')
     lines += ['## Clips', '', '| Clip | Verdict | Gap words heard | Lines with uncleared word findings | Speaker mismatches, unresolved or unproven |', '|---|---|---|---|---|']
     for c in r['clips']:
         gaps = f"{sum(g['heard'] for g in c['gap_words'])}/{len(c['gap_words'])}" + (f" ({c['gap_note']})" if c['gap_note'] else '')

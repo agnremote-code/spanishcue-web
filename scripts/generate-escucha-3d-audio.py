@@ -51,6 +51,15 @@ def casting(speakers):
         used[g].add(shift)
         out.append((ENGINE[g], f'{shift:+d}Hz'))
     return out
+
+
+def clip_digest(level, item):
+    """The audio-manifest.json `hash` of one listening clip. The provable-gate
+    checker calls this too (BOARD-DECISION-008 Part B), so it must stay the only
+    place the clip digest is computed."""
+    return hashlib.sha256(json.dumps([VERSION, RATE[level], item['speakers'], item['lines']], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:20]
+
+
 sem = asyncio.Semaphore(4)
 
 
@@ -135,7 +144,7 @@ async def main():
             for a in data.get('announcements', [])]
         for item in items:
             key = f"{game}/{level.lower()}-{item['id']}"
-            digest = hashlib.sha256(json.dumps([VERSION, RATE[level], item['speakers'], item['lines']], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:20]
+            digest = clip_digest(level, item)
             dest = out_dir(game) / f"{game}-{level.lower()}-{item['id']}.mp3"
             if old.get(key, {}).get('hash') == digest and dest.exists():
                 keep[key] = old[key]

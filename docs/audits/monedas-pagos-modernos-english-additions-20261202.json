@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), chose «Apruebo» on the decision card «¿Aprobás las 20 frases nuevas en inglés de la clase de monedas?» on 2026-12-02 10:57Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhAYMGDCHWDDwp2SGtTE5taFJ) in the thread «Sumar pagos modernos a la clase de monedas»: English help for the new modern-payments step of lesson 549 (G249), shown only when EN is on.",
+  "additions": [
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Today, in many countries, hardly anyone takes out their wallet. People pay with their phone (Apple Pay, Google Pay), hold their card to the reader without inserting it, scan a QR code or send the money by bank transfer from their banking app. Each country also has its favourite app: Bizum in Spain, Yape in Peru, Nequi in Colombia, Mercado Pago in Argentina."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "How do I say I pay by phone, by QR or by bank transfer?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Can I pay with my phone? I have Apple Pay."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Hold your card to the reader, please."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I have no cash. Shall I send you a bank transfer?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "A white coffee and a croissant, please. How much is it?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "It’s six thousand five hundred. How are you paying?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Do you take Apple Pay? I have my card on my phone."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Sure. Hold your phone to the card machine."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Oops, it says “declined”. Can I pay by QR?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Yes. Scan this QR with Mercado Pago. Or I give you the alias and you send me a transfer."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "The QR is quicker. Done, that’s it."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "Perfect, the payment has come through. Thanks!"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "You hold your phone to the reader and pay without inserting the card. It is a… payment."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Lima your friend says: “Te yapeo”. It means…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "In Madrid you want to pay a friend by phone."
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "You have no cash, but the seller has a code. You ask:"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "“Lo pago en seis cuotas” means…"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "How did Lucía pay at the café?"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g549.ts",
+      "text": "I have no cash. Can I pay with my phone?"
+    }
+  ]
+}

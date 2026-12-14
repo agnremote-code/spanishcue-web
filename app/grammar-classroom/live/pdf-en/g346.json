@@ -1,0 +1,89 @@
+{
+ "vocab": [
+  {
+   "es": "el participio",
+   "en": "past participle"
+  },
+  {
+   "es": "limpiar / limpiado",
+   "en": "to clean / cleaned"
+  },
+  {
+   "es": "ir / ido",
+   "en": "to go / gone"
+  },
+  {
+   "es": "abrir / abierto",
+   "en": "to open / opened"
+  },
+  {
+   "es": "escribir / escrito",
+   "en": "to write / written"
+  },
+  {
+   "es": "poner / puesto",
+   "en": "to put / put"
+  },
+  {
+   "es": "ver / visto",
+   "en": "to see / seen"
+  },
+  {
+   "es": "volver / vuelto",
+   "en": "to come back / come back"
+  },
+  {
+   "es": "romper / roto",
+   "en": "to break / broken"
+  },
+  {
+   "es": "decir / dicho",
+   "en": "to say / said"
+  },
+  {
+   "es": "hacer / hecho",
+   "en": "to do, make / done, made"
+  },
+  {
+   "es": "la tarea",
+   "en": "task"
+  },
+  {
+   "es": "hoy",
+   "en": "today"
+  },
+  {
+   "es": "esta mañana",
+   "en": "this morning"
+  },
+  {
+   "es": "ya",
+   "en": "already"
+  },
+  {
+   "es": "todavía no",
+   "en": "not yet"
+  }
+ ],
+ "en": {
+  "Participios regulares e irregulares frecuentes": "Common regular and irregular participles",
+  "Contar qué tareas ya has hecho hoy con haber + participio, regular (-ado, -ido) o irregular (abierto, escrito, hecho…).": "Telling which tasks you have already done today with haber + participle, regular (-ado, -ido) or irregular (abierto, escrito, hecho…).",
+  "La regla normal: limpiar → limpiado.": "The normal rule: limpiar → limpiado.",
+  "Verbos muy frecuentes con una forma propia.": "Very common verbs with a form of their own.",
+  "Quitas -ar, -er o -ir y pones **-ado** (verbos en -ar) o **-ido** (verbos en -er y en -ir). Haber cambia con la persona; el participio, no.": "You take off -ar, -er or -ir and add -ado (-ar verbs) or -ido (-er and -ir verbs). Haber changes with the person; the participle doesn’t.",
+  "Ir también es regular aquí: **ido**. «Esta mañana he ido a la tienda».": "Ir is regular here too: ido. “Esta mañana he ido a la tienda”.",
+  "El participio no cambia con la persona: yo he limpiado, ellas han limpiado.": "The participle doesn’t change with the person: yo he limpiado, ellas han limpiado.",
+  "Seis terminan en **-to** (abierto, escrito, puesto, visto, vuelto, roto) y dos en **-cho** (dicho, hecho).": "Six end in -to (abierto, escrito, puesto, visto, vuelto, roto) and two in -cho (dicho, hecho).",
+  "Con **hoy, esta mañana, esta semana, ya, todavía no**: haber + participio. Lo viste en la clase 045.": "With hoy, esta mañana, esta semana, ya, todavía no: haber + participle. You saw it in class 045.",
+  "He escrito / Escribí": "He escrito / Escribí",
+  "Un tiempo que incluye ahora: hoy, esta semana, ya.": "A time that includes now: today, this week, already.",
+  "Un tiempo terminado: ayer. Hoy solo lo reconoces; lo practicas en la clase 047.": "A finished time: yesterday. Today you only recognise it; you practise it in class 047.",
+  "Vas a oír también «Hoy escribí»": "You will also hear “Hoy escribí”",
+  "«Está abierta» no es lo mismo": "“Está abierta” is not the same",
+  "¿Qué hemos hecho hoy?": "What have we done today?",
+  "INDEFINIDO (clase 047)": "Preterite (class 047)",
+  "Con haber, el participio **no cambia**: siempre -o, aunque la persona o la cosa sea femenina o plural.": "With haber, the participle doesn’t change: always -o, even if the person or thing is feminine or plural.",
+  "Poner es irregular: **puesto**.": "Poner is irregular: puesto.",
+  "Ver es irregular: **visto**.": "Ver is irregular: visto."
+ }
+}

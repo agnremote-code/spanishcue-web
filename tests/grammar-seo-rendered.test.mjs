@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {JSDOM} from 'jsdom';
+import {deniesPaidLesson} from './helpers/paywall.mjs';
 const origin=process.env.CHESPANISH_TEST_ORIGIN || 'http://127.0.0.1:8787';
 const paths=['/spanish-grammar-lessons',...['a1','a2','b1','b2','c1','por-vs-para-activities','conditional-tense-activities'].map(s=>'/spanish-grammar-lessons/'+s),'/guides/how-to-teach-ser-vs-estar','/guides/preterite-vs-imperfect-activities','/guides/spanish-subjunctive-lesson-plan','/guides/spanish-imperative-activities','/guides/spanish-direct-indirect-object-pronouns','/about'];
 for(const path of paths)test(`grammar resource serves usable HTML with the right robots rule: ${path}`,async()=>{
@@ -51,13 +52,13 @@ test('proof is clearly attributed to teaching practice rather than product ratin
 });
 test('private grammar classrooms and premium audio remain protected',async()=>{
  for(const path of ['/gramatica/por-para-razones-objetivos','/audio/grammar-classroom/231.mp3']){
-  const response=await fetch(origin+path,{redirect:'manual'});assert.ok([302,307,403].includes(response.status),`${path}: ${response.status}`);assert.match(response.headers.get('cache-control'),/no-store/);
+  const response=await fetch(origin+path,{redirect:'manual'});assert.ok([302,307,403].includes(response.status)||(path.startsWith('/gramatica/')&&deniesPaidLesson(response)),`${path}: ${response.status}`);assert.match(response.headers.get('cache-control'),/no-store/);
  }
  const free=await fetch(origin+'/audio/grammar-free/40.mp3');assert.equal(free.status,200);assert.match(free.headers.get('content-type'),/audio/);
 });
 
 // Free grammar classes are search landing pages: a title that says they are free, a description that fits the snippet and LearningResource data. PRO classes never get them.
-for(const [path,level] of [['/gramatica/gustar-y-encantar','A1'],['/gramatica/por-y-para-motivo-y-destino','A2'],['/la-fabrica-de-los-nombres','A1']])test(`free grammar class is a search landing page: ${path}`,async()=>{
+for(const [path,level] of [['/gramatica/clase-inicial','A1'],['/gramatica/indefinido-e-imperfecto','A2']])test(`free grammar class is a search landing page: ${path}`,async()=>{
  const response=await fetch(origin+path);assert.equal(response.status,200);
  const d=new JSDOM(await response.text()).window.document;
  assert.match(d.title,new RegExp(`· clase gratis ${level} \\| SPANISHCUE$`));

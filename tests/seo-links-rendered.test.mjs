@@ -17,3 +17,24 @@ for(const path of paths)test(`internal links skip consolidated URLs: ${path}`,as
  const redirected=[...new Set(hrefs.filter(h=>prunedRedirects.has(h)))];
  assert.deepEqual(redirected,[],`${path} links URLs that answer 301`);
 });
+
+test('the initial HTML pairs every speaking prompt with a Spanish answer', async () => {
+ const response = await fetch(origin + '/spanish-conversation-questions');
+ assert.equal(response.status, 200);
+ const document = new JSDOM(await response.text()).window.document;
+ const prompts = [...document.querySelectorAll('li:has(b[lang="es"])')];
+ assert.ok(prompts.length >= 150);
+ for (const prompt of prompts) assert.ok(prompt.querySelector('details p[lang="es"]')?.textContent.trim(), prompt.textContent);
+ assert.ok(document.querySelector('a[href="#model-answers"]') && document.getElementById('model-answers'));
+});
+
+test('the tutor cost comparison renders its sources and lesson lengths without JavaScript', async () => {
+ const response = await fetch(origin + '/guides/online-spanish-tutor-rates');
+ assert.equal(response.status, 200);
+ const document = new JSDOM(await response.text()).window.document;
+ const table = document.querySelector('article table');
+ assert.ok(table?.caption?.textContent.includes('USD'));
+ assert.equal(table.querySelectorAll('tbody th[scope="row"] a[href^="https://"]').length, 2);
+ assert.match(table.textContent, /US\$68 for 200 minutes/);
+ assert.match(table.textContent, /US\$100 for 240 minutes/);
+});

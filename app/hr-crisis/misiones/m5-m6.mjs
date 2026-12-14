@@ -6,11 +6,11 @@ export const M5_M6 = [
     id: 'm5-informe', mission: 5, title: '{nombre} informa a dirección',
     levels: {
       A1: {
-        line: 'Buenos días, {nombre}. ¿Qué pasó esta semana en Recursos Humanos?',
-        prompt: 'Cuenta a Olga tres cosas que pasaron esta semana. Usa el pasado.',
-        hints: ['El lunes hice dos entrevistas.', 'El martes hablé con Iván.', 'Ayer arreglé la nómina de Jimena.'],
-        write: { need: ['pasado'], extra: ['fecha', 'numero'], min: 12, model: 'El lunes hice dos entrevistas. El martes hablé con Iván y con Rafa. Ayer arreglé la nómina de Jimena.' },
-        good: 'Muy bien. Una semana intensa, ¿eh?', part: '¿Y qué más pasó? Cuéntame en pasado: «hice», «hablé»…',
+        line: 'Buenos días, {nombre}. ¿Cómo va todo en Recursos Humanos esta semana?',
+        prompt: 'Explica a Olga cómo está todo. Empieza con «Esta semana…» y di tres cosas y un número.',
+        hints: ['Esta semana tenemos una asistente nueva: Lucía.', 'Iván ya no toca la trompeta en la oficina.', 'La nómina de Jimena ya está bien: son 1.300 euros.'],
+        write: { need: ['fecha', 'numero'], extra: ['pasado'], min: 12, model: 'Esta semana tenemos una asistente nueva: Lucía. Iván ya no toca la trompeta en la oficina. Y la nómina de Jimena ya está bien: son 1.300 euros.' },
+        good: 'Muy bien. Una semana intensa, ¿eh?', part: '¿Y qué más? Dime tres cosas de esta semana y un número.',
       },
       A2: {
         line: 'Siéntate, {nombre}. El director quiere un resumen. ¿Qué ha pasado esta semana?',
@@ -132,8 +132,8 @@ export const M5_M6 = [
     levels: {
       A1: {
         line: '¡{nombre}! ¡Desastre! ¡Mira este mensaje! ¡Todo pasa a la vez!',
-        prompt: 'Lee el mensaje. Marca los problemas urgentes. Después, explica al director qué pasó.',
-        hints: ['El sistema pagó dos veces.', 'Bruno publicó un mensaje falso.', 'La impresora no funciona… (¡no es urgente!)'],
+        prompt: 'Lee el mensaje. Marca los problemas urgentes. Después, explica al director qué problemas hay.',
+        hints: ['Hay un error: todos tienen la nómina dos veces.', 'En internet hay un mensaje falso de Bruno.', 'La impresora no funciona… (¡no es urgente!)'],
         doc: { title: 'URGENTE · De: Álvaro', lines: [
           { t: 'El sistema pagó dos veces la nómina a todos.', err: true },
           { t: 'Bruno publicó en internet: «La empresa cierra».', err: true },
@@ -141,8 +141,8 @@ export const M5_M6 = [
           { t: 'Hay un cliente enfadado en recepción.', err: true },
           { t: 'Hoy es el cumpleaños del loro.' },
         ] },
-        write: { need: ['pasado', 'numero'], extra: ['negacion'], min: 12, model: 'Hay tres problemas. El sistema pagó dos veces la nómina. Bruno escribió un mensaje falso. Y hay un cliente enfadado en recepción.' },
-        good: 'Sí, sí, eso. ¡Tres problemas! ¿Y ahora qué hacemos?', part: '¿Qué pasó exactamente? ¡Explícamelo!',
+        write: { need: ['numero', 'dinero'], extra: ['negacion', 'pasado'], min: 12, model: 'Hay tres problemas urgentes. Hay un error en la nómina: todos la tienen dos veces. En internet hay un mensaje falso de Bruno. Y hay un cliente enfadado en recepción.' },
+        good: 'Sí, sí, eso. ¡Tres problemas! ¿Y ahora qué hacemos?', part: '¿Qué problemas hay exactamente? ¡Explícamelo!',
       },
       A2: {
         line: 'Esto es el fin. Lee esto. Leo esto y me tiemblan las manos.',
@@ -257,10 +257,10 @@ export const M5_M6 = [
     levels: {
       A1: {
         line: 'El micrófono de la empresa está encendido. Todos escuchan. Hasta el loro.',
-        prompt: 'Habla a toda la empresa: qué pasó, qué vamos a hacer y gracias al equipo.',
-        hints: ['Hola a todos.', 'Hoy el sistema pagó dos veces.', 'Vamos a… Gracias por su trabajo.'],
-        write: { need: ['anuncio', 'pasado', 'futuro'], extra: ['feedback'], min: 15, model: 'Hola a todos. Hoy el sistema pagó la nómina dos veces. La empresa no cierra. Vamos a hablar con cada persona. Gracias por su trabajo y por su paciencia.' },
-        good: 'Aplausos en toda la oficina. El loro grita: «¡Bravo!»', part: 'Silencio raro. Falta explicar qué pasó y qué vamos a hacer.',
+        prompt: 'Habla a toda la empresa: cuál es el problema, qué vamos a hacer y gracias al equipo.',
+        hints: ['Hola a todos.', 'Hoy hay un problema con la nómina: todos la tienen dos veces.', 'La empresa no cierra. Vamos a… Gracias por su trabajo.'],
+        write: { need: ['anuncio', 'dinero', 'futuro'], extra: ['feedback', 'negacion', 'pasado'], min: 15, model: 'Hola a todos. Hoy hay un problema con la nómina: todos la tienen dos veces. La empresa no cierra. Vamos a hablar con cada persona. Gracias por su trabajo y por su paciencia.' },
+        good: 'Aplausos en toda la oficina. El loro grita: «¡Bravo!»', part: 'Silencio raro. Falta explicar el problema y qué vamos a hacer.',
       },
       A2: {
         line: 'Micrófono encendido. Ciento veinte personas escuchan. Alguien dice: «Shhh, es {nombre}».',

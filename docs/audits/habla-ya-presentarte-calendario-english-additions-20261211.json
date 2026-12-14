@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "authorization": "Ale approved these exact English literals on 2026-12-11 on a decision card in thread cmsg_01Gr5R4j3t2Yet65UcmhcVhA5fd7caAvrdmaArHnV9C11U (option «Sí, registralas y publicá» to «¿Registro las 20 palabras en inglés nuevas (meses, días, un tip) para publicar?»). They are the EN-toggle translations of the calendar on the birthday step of «Habla ya 1 · Presentarte». This manifest approves only the literals listed below.",
+  "additions": [
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Day first, then the month: el doce de mayo (12 May). The 1st is «el primero» or «el uno»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "January"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "February"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "March"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "April"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "May"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "June"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "July"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "August"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "September"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "October"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "November"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "December"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Monday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Tuesday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Wednesday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Thursday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Friday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Saturday"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Sunday"
+    }
+  ]
+}

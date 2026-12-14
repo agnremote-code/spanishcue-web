@@ -108,11 +108,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'QUE · clase 066', sentence: 'Es el café [[que|blue]] abrió en 2010.', idea: 'El café abrió: «el café» hace la acción. Sin «en»: que.', en: 'It’s the café that opened in 2010.' },
             { tone: 'teal', label: 'DONDE · hoy', sentence: 'Es el café [[donde|teal]] nos conocimos.', idea: 'Nos conocimos **en** el café: donde o en el que.', en: 'It’s the café where we met.' },
           ] },
-          { kind: 'decide', title: '¿Qué palabra uso? · Which word do I use?', steps: [
-            { q: '¿Hay un nombre antes (el café, la calle, el día)?', yes: 'next', no: 'Usa **lo que**: «Lo que quiero es descansar».' },
-            { q: '¿Es un lugar, y la frase sin relativo lleva «en»? (Nos conocimos **en** el café.)', yes: 'Usa **donde** o **en el / la / los / las que**: «el café donde nos conocimos».', no: 'next' },
-            { q: '¿Es un momento? (2016, el verano, el día, el año)', yes: 'Con fecha o época, **cuando** entre comas: «En 2016, cuando…». Con día, año, momento: **que** o **en que**.', no: 'Usa **que** (clase 066): «el café que abrió en 2010», «la casa que compramos».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Es la casa ___ compraron mis padres.', options: ['donde', 'que', 'en la que'], answer: 1, why: 'Compraron **la casa** (sin «en»): que.', en: 'It’s the house that my parents bought.' },
             { prompt: 'Es la casa ___ nació mi padre.', options: ['que', 'lo que', 'donde'], answer: 2, why: 'Mi padre nació **en** la casa: donde (o en la que).', en: 'It’s the house where my father was born.' },

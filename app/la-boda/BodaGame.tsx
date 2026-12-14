@@ -15,6 +15,7 @@ import type { Text } from './levels.d.mts';
 import { CAST, STORY, WEDDING, nightClock, nightPhase, toastNotes } from './story.mjs';
 import { STORAGE_KEY, choose, closeScene, createState, doneFor, invitadoById, normaliseLevel, notesFor, openScene, picksFor, progress, resetLevel, restore, sceneView, serialise, setLevel, undo } from './engine.mjs';
 import { ListeningBadge, ListeningCard, ModeSwitch, useListeningDone, useListeningMode } from '../escucha-3d/Escucha';
+import Portada3D, { Controles3D } from '../escucha-3d/Portada3D';
 import { createAmbience, type Ambience } from './ambience';
 import { setShoutMuted } from '../escucha-3d/shout';
 import type { Pose } from './World3D';
@@ -196,26 +197,12 @@ export default function BodaGame() {
     {ready && !has3d && <div className="lb-flat" aria-hidden="true" />}
 
     {/* ------------------------------------------------ title */}
-    {!entered && <section className="lb-title" aria-labelledby="lb-title-h">
-      <div className="lb-title-card">
-        <p className="lb-kicker">{WEDDING.estancia} · {WEDDING.place}</p>
-        <h1 id="lb-title-h">La boda</h1>
-        <p className="lb-tagline">Valentina y Joaquín se casan hoy. El padrino desapareció con los anillos y el discurso. Nadie te conoce, y a medianoche el brindis lo das tú.</p>
-        <p className="lb-lede">Una estancia entera de la tarde al amanecer: la capilla, la casa, la parrilla, la carpa con la orquesta, el establo y la laguna. Dieciocho círculos blancos con alguien que tiene un problema (una ex de rojo, una abuela que no aprueba, una torta con el nombre equivocado, un caballo con hambre) y diecisiete invitados más. Cada respuesta escribe una línea de tu brindis.</p>
-        <p className="lb-label">Elige el nivel</p>
-        <div className="lb-levels" role="radiogroup" aria-label="Nivel">
-          {LEVELS.map(l => <button key={l.id} type="button" role="radio" aria-checked={state.level === l.id} className={state.level === l.id ? 'is-on' : undefined} onClick={() => setState(s => setLevel(s, l.id))}>
-            <b>{l.label}</b><small>{l.hint}</small>
-          </button>)}
-        </div>
-        <ModeSwitch mode={mode} onChange={setMode} />
-        <p className="lb-note">{mode === 'escucha'
-          ? 'Comprensión auditiva: en cada círculo escuchas lo que pasa en la boda (discursos, chismes de las mesas, audios), con voces de distintos países. Escuchar, elegir, responder, completar y leer.'
-          : 'Conversación: en cada círculo lees la situación, eliges qué decir, ves la consecuencia y después respondes cinco preguntas sobre tu vida.'}</p>
-        <button type="button" className="lb-enter" onClick={enter}>Entrar a la boda</button>
-        <p className="lb-help">Camina con las flechas o WASD. Espacio para saltar, Shift para correr, N para el nitro. Arrastra para mirar. Párate en un círculo blanco o pulsa E. Con E también hablas con cualquier invitado.</p>
-      </div>
-    </section>}
+    {!entered && <Portada3D cover="/la-boda/portada.webp" kicker="Estancia · Hasta el amanecer" title="La boda"
+          hook="El padrino desapareció con los anillos, nadie te conoce y a medianoche el brindis lo das tú."
+          levels={LEVELS} level={state.level} onLevel={id => setState(s => setLevel(s, id as typeof s.level))}
+          mode={<ModeSwitch mode={mode} onChange={setMode} />}
+          enterLabel="Entrar a la boda" onEnter={enter}
+          help={<><p>{mode === 'escucha' ? 'En cada círculo blanco escuchas una escena con voces de distintos países y respondes.' : 'En cada círculo blanco alguien tiene un problema: eliges qué decir, ves la consecuencia y hablas de tu vida.'} Con E también hablas con cualquier invitado.</p><Controles3D /></>} />}
 
     {/* ------------------------------------------------ HUD */}
     {entered && <header className="lb-hud">

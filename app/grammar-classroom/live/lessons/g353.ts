@@ -82,11 +82,6 @@ export const lesson: LiveLesson = {
             ['¿Pasó? (has it happened?)', '[[Ya|teal]] llegó. (already)', '[[Todavía no|teal]] llegó. (not yet)'],
             ['¿Sigue? (is it still true?)', '[[Todavía|violet]] vive aquí. (still)', '[[Ya no|violet]] vive aquí. (no longer)'],
           ], note: 'Mira la cruz: **ya** ↔ **todavía no** y **todavía** ↔ **ya no**. Al decir «no», las dos palabras cambian de lugar.' },
-          { kind: 'decide', title: '¿Qué palabra uso? · Which word?', steps: [
-            { q: '¿Dices o preguntas si una acción esperada pasó? (has it happened?)', yes: 'Sí pasó → **ya**. No pasó → **todavía no**: «Ya llegó Hugo», «Todavía no llegó Paula».', no: 'next' },
-            { q: '¿Hablas de una situación de antes: sigue o terminó? (still or no longer?)', yes: 'Sigue → **todavía**. Terminó → **ya no**: «Todavía vivo aquí», «Ya no vivo allí».', no: 'next' },
-            { q: '¿Hablas de un día terminado o de otra época? (a finished day or another period?)', yes: 'Un día terminado → **ayer**, anoche + indefinido. Otra época → **antes** + imperfecto (paso siguiente).', no: 'Lee la frase otra vez: ¿acción esperada, situación que sigue o momento del pasado?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Hugo vivía en Zapopan; ahora vive en el centro. Hugo ___ vive en Zapopan.', options: ['todavía no', 'todavía', 'ya no'], answer: 2, why: 'Antes sí, ahora no: **ya no**.', en: 'Hugo used to live in Zapopan; now he lives downtown. Hugo no longer lives in Zapopan.' },
             { prompt: 'Valeria empezó en el hotel en 2017 y hoy trabaja allí. Valeria ___ trabaja en el hotel.', options: ['ya', 'ya no', 'todavía'], answer: 2, why: 'La situación de antes continúa: **todavía** (still).', en: 'Valeria started at the hotel in 2017 and works there today. She still works at the hotel.' },
@@ -232,7 +227,6 @@ export const lesson: LiveLesson = {
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
             { tiles: ['Todavía', 'no', 'llegó', 'Paula'], accept: ['Todavía no llegó Paula', 'Paula todavía no llegó', 'Paula no llegó todavía'], en: 'Paula hasn’t arrived yet.' },
-            { tiles: ['ya', 'Hugo', 'no', 'vive', 'en', 'Zapopan'], accept: ['Hugo ya no vive en Zapopan'], en: 'Hugo no longer lives in Zapopan.' },
             { tiles: ['¿Ya', 'pusiste', 'los', 'vasos?'], accept: ['¿Ya pusiste los vasos?'], en: 'Have you put the glasses out yet?' },
             { tiles: ['Antes', 'cumbia', 'bailábamos', 'todos', 'los', 'sábados'], accept: ['Antes bailábamos cumbia todos los sábados', 'Antes todos los sábados bailábamos cumbia'], en: 'We used to dance cumbia every Saturday.' },
           ] },

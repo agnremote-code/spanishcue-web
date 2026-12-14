@@ -1,12 +1,13 @@
-import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
+import { ANNUAL_CENTS, MONTHLY_CENTS, annualCentsAt, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
+import { preload } from "react-dom";
 import Link from "next/link";
 import { isPrunedNoindexPath } from "../seo-prune";
 import { catalogLessons } from "../conversation-families/catalog";
 import { lessonCards, type LessonCardData } from "../growth/lessons";
 import { canonicalUrl, languageAlternates } from "../seo";
-import { socialPreviewImage, socialPreviewUrl } from "../social-preview";
+import { fichasPreviewImage, materialElePreviewImage } from "../social-preview";
 import { JsonLd } from "../growth/components";
 import { elePreviewLesson, formatDateEs, pageImage } from "./media";
 import ExerciseCheck from "./ExerciseCheck";
@@ -29,22 +30,24 @@ export const FREE_CLASS_PATH = "/gramatica/indefinido-e-imperfecto";
 
 /** Page metadata; `image` is the page's own featured class picture (the cover of its first class), so every page shares a different picture and Google can show it next to the result. */
 export function eleMetadata(path: string, title: string, description: string, image?: string): Metadata {
-  const ogImage = image ? { url: canonicalUrl(image), alt: title } : socialPreviewImage;
+  // Without a class cover: the premium Material ELE card, or the fichas card on worksheet pages (never the PDF render).
+  const fallback = /\/fichas?(-gratis|-para-profes)?(\/|$)/.test(path) ? fichasPreviewImage : materialElePreviewImage;
+  const ogImage = image ? { url: canonicalUrl(image), alt: title } : fallback;
   return {
     title,
     description,
     alternates: { canonical: canonicalUrl(path), ...(languageAlternates(path) ? { languages: languageAlternates(path) } : {}) },
-    robots: { index: !isPrunedNoindexPath(path), follow: true },
+    robots: { index: !isPrunedNoindexPath(path), follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: { title, description, url: canonicalUrl(path), type: "website", locale: "es_ES", images: [ogImage] },
-    twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : socialPreviewUrl] },
+    twitter: { card: "summary_large_image", title, description, images: [image ? canonicalUrl(image) : fallback.url] },
   };
 }
 
 /** Visible publication line: the same dates the WebPage schema and the sitemap carry. */
-export function ElePageDates({ dates }: { dates: PageDates }) {
+export function ElePageDates({ dates, byline = false }: { dates: PageDates; byline?: boolean }) {
   return (
     <p className={ele.dates}>
-      <span>SpanishCue</span>
+      {byline ? <span>Por <Link href="/equipo" rel="author">Ale</Link>, profesor de ELE</span> : <span>SpanishCue</span>}
       {" · "}Publicado el <time dateTime={dates.datePublished}>{formatDateEs(dates.datePublished)}</time>
       {dates.dateModified !== dates.datePublished ? <>{" · "}Actualizado el <time dateTime={dates.dateModified}>{formatDateEs(dates.dateModified)}</time></> : null}
     </p>
@@ -55,6 +58,8 @@ export function ElePageDates({ dates }: { dates: PageDates }) {
 export function ElePreviewVideo({ lesson, pathname }: { lesson: NonNullable<ReturnType<typeof elePreviewLesson>>; pathname: string }) {
   const name = `Así se ve la clase «${lesson.title}»`;
   const description = `${lesson.subtitle} Grabación de la clase interactiva de SpanishCue (${lesson.level}), tal como la ve el alumno en pantalla.`;
+  // The poster is usually the page's LCP: let the browser fetch it from the <head> with high priority.
+  preload(lesson.image, { as: "image", fetchPriority: "high" });
   return (
     <figure className={ele.preview}>
       <JsonLd data={videoObjectSchema({ name, description, thumbnail: lesson.image, contentPath: lesson.video, uploadDate: lesson.addedAt, pathname })} />
@@ -114,7 +119,7 @@ export function EleLessonGrid({ lessons, compact = false }: { lessons: LessonCar
     <div className={styles.lessonGrid}>
       {lessons.map((lesson) => (
         <Link className={styles.lessonCard} href={lesson.href} key={lesson.id}>
-          <Image src={lesson.image} alt={`Vista previa de la clase interactiva ${lesson.title}`} width={720} height={450} loading="lazy" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 45vw, 25vw" />
+          <Image src={lesson.image} alt={`Portada de la clase interactiva de español «${lesson.title}», ${lesson.category.toLowerCase()} de nivel ${lesson.level}`} width={720} height={450} loading="lazy" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 45vw, 25vw" />
           <div className={styles.lessonBody}>
             <div className={styles.lessonMeta}>
               <span className={lesson.free ? styles.badgeFree : styles.badgePro}>{lesson.free ? "GRATIS" : "PRO"}</span>
@@ -219,7 +224,7 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
   return (
     <section className={ele.featured} aria-label="Clase completa lista para dar">
       <Link href={lesson.href}>
-        <Image src={lesson.image} alt={`Vista previa de la clase ${lesson.title}`} width={720} height={450} sizes="(max-width: 760px) 92vw, 45vw" />
+        <Image src={lesson.image} alt={`Pantalla de la clase de español «${lesson.title}» (${lesson.level}) lista para compartir en videollamada`} width={720} height={450} sizes="(max-width: 760px) 92vw, 45vw" />
       </Link>
       <div>
         <span className={ele.featuredKicker}>Clase completa lista para dar · {lesson.level} · {lesson.free ? "GRATIS" : "PRO"}</span>
@@ -250,7 +255,15 @@ export function EleBuyBand() {
       <h2>{promo ? "Todas las clases, todos los niveles: tus primeros 10 días por US$0,99." : `Todas las clases, todos los niveles, ${PRICE_LABEL}.`}</h2>
       <p>Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno. {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
       <div className={styles.heroActions}>
-        <Link className={ele.buyButton} href={PRICING_PATH}>{promo ? `${PROMO_LABEL} →` : `Suscribirse · ${PRICE_LABEL}`}</Link>
+        {promo ? (
+          <Link className={ele.buyButton} href={PRICING_PATH}>{`${PROMO_LABEL} →`}</Link>
+        ) : (
+          <>
+            {/* Fórmula 60 d paso 9: the main button goes to the annual plan (featured plan); monthly stays one click away. */}
+            <Link className={ele.buyButton} href={`${PRICING_PATH}#anual`}>{`Plan anual · ${usd(annualCentsAt(), "es")} (${usd(Math.round(annualCentsAt() / 12), "es")}/mes)`}</Link>
+            <Link className={styles.secondaryButton} href={PRICING_PATH}>{`Mensual · ${PRICE_LABEL}`}</Link>
+          </>
+        )}
         <Link className={styles.secondaryButton} href={FREE_CLASS_PATH}>Probar una clase gratis</Link>
       </div>
     </section>

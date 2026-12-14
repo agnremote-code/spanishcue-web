@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), chose «Sí, aprobado» on the decision card «¿Aprobás el inglés A0/A1 de Entrenador personal (110 frases)?» on 2026-12-03 11:30Z (card cmsg_01Gr5R4j3t2Yet65UcmhcVhACdUV3T5WosEyoV2CPpN1WD) in the thread «Rehacer clásica Entrenador personal»: English support under every Spanish line of A0 and A1 (intro, topic titles, questions, sentence starters) of the rebuilt classic class Entrenador personal (216). Updated 2026-12-04 under Ale's standing rule (project chat 2026-12-04 03:00Z, message cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ: «basta con el OK del inglés, APROBÁ SIEMPRE, NO PREGUNTES»): eight A0/A1 lines rewritten to avoid repeats with newer classes.",
+  "additions": [
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Today the gym is your classroom. You talk about your sport, your body and your ideal trainer."
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My sport"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which sport makes you sweat most on Saturdays?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you play football, tennis or padel?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which big match do you watch on the sofa with your family?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you run in the street, in the park or on a treadmill?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you prefer climbing, swimming or dancing salsa?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "On Saturdays I sweat with…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I play…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My gym backpack"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which three things do you always put in your gym backpack?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What colour are your running shoes?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Is your water bottle big, medium or small?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which singer gives you energy to train?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What comfortable clothes do you put on to move?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "In my backpack I put…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My trainers are…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "… gives me energy"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My timetable"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you move more before work or after work?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "How many days a week do you move a lot?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which day do you prefer for doing no exercise at all?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "How many steps do you walk on a normal day?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What time do you go to the gym on a Monday?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I move more…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I do no exercise on…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I walk about … steps"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My body"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do your legs or your arms hurt the next day?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you prefer stretching in the morning or before bed?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "How many squats can you do without stopping?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What is stronger: your arms or your legs?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "How many seconds can you stand on one foot?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "The next day my … hurt"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I do … squats"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My … are stronger"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Eating and drinking"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you eat something sweet before a match?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you prefer cold water, water with lemon or juice after running?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What fruit do you eat after training?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you have a coffee before going to the gym?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "What food do you order when you are very hungry after sport?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Before a match I eat…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "After running I drink…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Afterwards I order…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My ideal trainer"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Do you have a personal trainer, an app or do you train alone?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Is your ideal trainer friendly or very serious?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which exercise do you hate: jumping, running or lifting weights?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Which exercise do you do happily with loud music?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "Who do you do sport with: friends, your partner or alone?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "My ideal trainer is…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I hate…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a0.mjs",
+      "text": "I do sport with…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "A week at the gym has classes, music, machines and a trainer who gives orders. You talk about your week or the week you want to have."
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "My first day"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which machine do you use first when you arrive at the gym?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "How much does the gym in your area cost per month?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you do if you do not know how to use a machine?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Where do you leave your things when you train?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you wear on the first day so you are not uncomfortable?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "First I use…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "It costs about…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I ask…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "My active week"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you do on Monday to start the week with energy?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "How many hours do you spend sitting on a work day?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Do you go up by the stairs or by the lift?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What exercise do you do at home when it rains?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which day of the week is hardest for you to move?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "On Monday…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I spend … hours sitting"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "The hardest day is…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Gym classes"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which class do you prefer: yoga, zumba, spinning or boxing?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Where do you stand in the class: at the front or at the back?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What song do you put on in a dance class?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Who do you go to your favourite gym class with?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which new class do you want to try with a friend?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I stand…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I want to try…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Watches and apps"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which app do you use to count your steps or kilometres?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Do you wear a smart watch when you do sport?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Do you watch exercise videos on your phone?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which number does your watch show you every day?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Do you send your friends a photo after running?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I use an app that…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "My watch counts…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I watch videos of…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Healthy food and cravings"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you have for breakfast on a gym day?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which healthy food do you really like?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which sweet do you eat even though you are on a diet?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Do you cook your food to take to work?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you drink after a hard class?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "On a gym day I have…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I really like…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Even on a diet…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "The trainer's orders"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What order does your trainer or app always give you?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What do you say when the trainer shouts \"one more!\"?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "Which easy exercise do you teach a friend?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "How many repetitions do you ask of your imaginary student?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "What is the perfect music for training hard like?"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "They always tell me…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I say…"
+    },
+    {
+      "path": "app/entrenador-personal/content/a1.mjs",
+      "text": "I teach how to do…"
+    }
+  ]
+}

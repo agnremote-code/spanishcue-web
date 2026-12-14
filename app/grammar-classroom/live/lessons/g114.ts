@@ -100,18 +100,11 @@ export const lesson: LiveLesson = {
             { tone: 'teal', label: 'CON COMAS · TODOS', sentence: 'Los estudiantes, [[que trabajaban|teal]], salieron.', idea: 'Salieron **todos** los estudiantes. El dato explica: todos trabajaban.', en: 'With commas, ALL the students left: the extra detail just adds that they were all working.' },
             { tone: 'orange', label: 'SIN COMAS · UNA PARTE', sentence: 'Los estudiantes [[que trabajaban|orange]] salieron.', idea: 'Salieron **solo** los que trabajaban. Los otros se quedaron.', en: 'Without commas, ONLY the students who were working left; the others stayed.' },
           ] },
+          { kind: 'tip', icon: '⚠', title: 'Omitir no siempre ayuda', text: 'Si en el mensaje hay **dos nombres posibles** del mismo género, la elipsis confunde: «Tengo el informe y el contrato de Marta. Te mando **el de** Daniel». ¿El informe o el contrato? Aquí es mejor repetir el nombre: «Te mando **el informe** de Daniel».', en: 'If the message mentions two possible nouns of the same gender, leaving the noun out creates confusion: the report or the contract? In that case, repeating the noun is clearer.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'De diez estudiantes, solo cuatro terminaron. ¿Qué frase lo dice?', options: ['Los estudiantes, que terminaron, pueden salir.', 'Los estudiantes que terminaron pueden salir.'], answer: 1, why: 'Sin comas: el dato selecciona una parte del grupo.', en: 'Out of ten students, only four finished. Which sentence says that?' },
             { prompt: 'Tienes dos hermanos. ¿Qué frase es correcta?', options: ['Mi hermano, que vive en Lima, es médico.', 'Mi hermano que vive en Lima es médico.'], answer: 1, why: 'Con dos hermanos, «que vive en Lima» dice cuál: selecciona, sin comas.', en: 'You have two brothers. Which sentence is correct?' },
           ] },
-        ] },
-        { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Piensa en quien lee: ¿sabe de qué hablas?', blocks: [
-          { kind: 'decide', title: 'Antes de escribir tu mensaje, responde', steps: [
-            { q: '¿El nombre ya apareció y no hay duda de cuál es?', yes: 'Puedes omitirlo: «[[la verde|blue]]», «[[la de Ana|blue]]», «[[el mío|blue]]».', no: 'next' },
-            { q: '¿Hay varios y necesitas decir cuál?', yes: 'Usa un **modificador sin comas**: «el diseñador [[que preparó el cartel|orange]]».', no: 'next' },
-            { q: '¿Ya sabemos quién es y quieres añadir un dato?', yes: 'Usa una **aposición entre comas**: «Marta, [[la fotógrafa|teal]], ya eligió las fotos».', no: 'Repite el nombre: a veces repetir es la opción más clara.' },
-          ] },
-          { kind: 'tip', icon: '⚠', title: 'Omitir no siempre ayuda', text: 'Si en el mensaje hay **dos nombres posibles** del mismo género, la elipsis confunde: «Tengo el informe y el contrato de Marta. Te mando **el de** Daniel». ¿El informe o el contrato? Aquí es mejor repetir el nombre: «Te mando **el informe** de Daniel».', en: 'If the message mentions two possible nouns of the same gender, leaving the noun out creates confusion: the report or the contract? In that case, repeating the noun is clearer.' },
         ] },
         { title: 'Errores frecuentes · Common mistakes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Estos errores son muy comunes.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno busca el error y explica qué tipo de problema es: concordancia, posesivo, comas o «de».', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

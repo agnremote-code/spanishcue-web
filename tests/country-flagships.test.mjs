@@ -27,9 +27,9 @@ const product = await import(
   `data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString("base64")}`
 );
 
-test("México and United States are the two free conversation flagships", () => {
-  assert.deepEqual(product.samplesByCategory.Conversación, [210, 36]);
-  assert.equal(product.freeLessonIds.length, 27);
+test("México and United States are the two conversation flagships (PRO since the three-class free plan, owner 2026-12-03)", () => {
+  assert.equal(product.samplesByCategory.Conversación, undefined);
+  assert.equal(product.freeLessonIds.length, 3);
 
   const mexico = product.lessons.find((lesson) => lesson.id === 210);
   const usa = product.lessons.find((lesson) => lesson.id === 36);

@@ -104,11 +104,6 @@ export const lesson: LiveLesson = {
             ['[[por eso|orange]]', 'causa, por eso + consecuencia', 'No había ascensor, **por eso** subimos a pie.'],
             ['[[así que|orange]]', 'causa, así que + consecuencia', 'No había ascensor, **así que** subimos a pie.'],
           ], note: 'Las cuatro frases cuentan lo mismo. Cambia el orden de las ideas: la causa primero (como, por eso, así que) o la consecuencia primero (porque).' },
-          { kind: 'decide', title: '¿Qué conector uso? · Which connector?', steps: [
-            { q: '¿Ya dijiste lo que pasó y ahora das la razón? (Did you say what happened, and now you give the reason?)', yes: 'Usa **porque**: «Subimos a pie porque no había ascensor».', no: 'next' },
-            { q: '¿Empiezas la frase con la razón? (Do you start with the reason?)', yes: 'Usa **como** + razón + coma: «Como no había ascensor, subimos a pie».', no: 'next' },
-            { q: '¿Ya dijiste la razón y ahora das el resultado? (Did you give the reason, and now the result?)', yes: 'Usa **por eso** o **así que**: «No había ascensor, así que subimos a pie».', no: 'Si dices la misma idea con otras palabras, usa **es decir** u **o sea** (siguiente paso).' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El ascensor no funcionaba, ___ subimos por la escalera.', options: ['porque', 'como', 'así que'], answer: 2, why: 'Primero la causa (no funcionaba), después el resultado: «así que».', en: 'The lift wasn’t working, so we went up the stairs.' },
             { prompt: 'Hoy estoy cansada. ___ tomo tanto café.', options: ['Por eso', 'Porque', 'Como'], answer: 0, why: 'La causa ya está en la frase anterior; ahora va el resultado: «Por eso».', en: 'I’m tired today. That’s why I’m drinking so much coffee.' },
@@ -238,7 +233,6 @@ export const lesson: LiveLesson = {
         { title: 'Encuentra el error · Find the mistake', blocks: [
           { kind: 'fix', items: [
             { sentence: 'Como la panadería estaba cerrada, compramos el pan en el supermercado.', ok: true, why: 'Correcta: «como» + causa al principio, coma, y el resultado.' },
-            { sentence: 'Compramos el pan en el supermercado como la panadería estaba cerrada.', ok: false, options: ['Compramos el pan en el supermercado porque la panadería estaba cerrada.', 'Compramos el pan en el supermercado, así que la panadería estaba cerrada.', 'Compramos el pan en el supermercado por eso la panadería estaba cerrada.'], answer: 0, why: 'La razón va después: «porque». «Como» causal solo va al principio; «así que» y «por eso» presentan el resultado, no la causa.' },
             { sentence: 'Hacía mucho calor, porque abrimos todas las ventanas.', ok: false, options: ['Hacía mucho calor, por eso abrimos todas las ventanas.', 'Hacía mucho calor, como abrimos todas las ventanas.', 'Porque hacía mucho calor, por eso abrimos todas las ventanas.'], answer: 0, why: 'El calor es la causa y abrir las ventanas es el resultado: «por eso». Un solo conector basta.' },
             { sentence: 'En el final, encontramos un taxi.', ok: false, options: ['En final, encontramos un taxi.', 'Al final, encontramos un taxi.', 'Por el final, encontramos un taxi.'], answer: 1, why: '«In the end» en español es «al final».' },
             { sentence: 'Después de, Mateo fue a comprar la cena.', ok: false, options: ['Después, Mateo fue a comprar la cena.', 'Después que, Mateo fue a comprar la cena.', 'Después de Mateo fue a comprar la cena.'], answer: 0, why: 'Solo, sin infinitivo ni nombre detrás: «después».' },
@@ -368,7 +362,6 @@ export const lesson: LiveLesson = {
           { kind: 'rewrite', title: 'La boda de Raúl · Raúl’s wedding day', items: [
             { prompt: 'Raúl perdió el tren. Llegó tarde a la boda.', instruction: 'Une las frases con «como». Empieza con «Como».', accept: ['Como Raúl perdió el tren, llegó tarde a la boda', 'Como perdió el tren, Raúl llegó tarde a la boda'] },
             { prompt: 'En la estación no había taxis. Raúl fue a pie.', instruction: 'Une las frases con «así que».', accept: ['En la estación no había taxis, así que Raúl fue a pie', 'No había taxis en la estación, así que Raúl fue a pie'] },
-            { prompt: 'Raúl fue a pie. En la estación no había taxis.', instruction: 'Une las frases con «porque». Empieza con «Raúl».', accept: ['Raúl fue a pie porque en la estación no había taxis', 'Raúl fue a pie porque no había taxis en la estación'] },
           ] },
         ] },
         { title: 'Ampliación: conectores formales y «es que» · Extension: formal connectors and “es que”', mascot: '/brand/mascot/portrait.webp', coach: 'Para textos formales y para disculparte. For formal texts and for excuses.', blocks: [

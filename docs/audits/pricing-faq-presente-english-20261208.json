@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale's 2026-12-08 request (thread «Convertir ChatGPT en canal de ventas»: «Corregí DIRECTAMENTE lo que puedas del embudo»). Two /pricing FAQ lines still spoke of PRO in the future although checkout is live; they now use the present tense, mirroring the Spanish.",
+  "changes": [
+    { "path": "app/pricing/page.tsx", "kind": "english-changed-or-deleted", "text": "When PRO becomes available, it will let you open any lesson while the subscription stays active." },
+    { "path": "app/pricing/page.tsx", "kind": "english-changed-or-deleted", "text": "How will cancellation work?" },
+    { "path": "app/pricing/page.tsx", "kind": "english-added", "text": "With PRO you can open any lesson in the library, with no usage limit, while your subscription is active." },
+    { "path": "app/pricing/page.tsx", "kind": "english-added", "text": "How do I cancel?" }
+  ]
+}

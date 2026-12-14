@@ -1,0 +1,101 @@
+{
+ "vocab": [
+  {
+   "es": "los deícticos",
+   "en": "deictic words"
+  },
+  {
+   "es": "aquí",
+   "en": "here"
+  },
+  {
+   "es": "allí, allá",
+   "en": "there"
+  },
+  {
+   "es": "hoy",
+   "en": "today"
+  },
+  {
+   "es": "ese día",
+   "en": "that day"
+  },
+  {
+   "es": "al día siguiente",
+   "en": "the next day"
+  },
+  {
+   "es": "el día anterior",
+   "en": "the day before"
+  },
+  {
+   "es": "este / ese / aquel",
+   "en": "this / that / that (far)"
+  },
+  {
+   "es": "venir",
+   "en": "to come"
+  },
+  {
+   "es": "ir",
+   "en": "to go"
+  },
+  {
+   "es": "traer",
+   "en": "to bring"
+  },
+  {
+   "es": "llevar",
+   "en": "to take"
+  },
+  {
+   "es": "recalcular",
+   "en": "to recalculate"
+  },
+  {
+   "es": "ambiguo",
+   "en": "ambiguous"
+  },
+  {
+   "es": "el rodaje",
+   "en": "filming"
+  },
+  {
+   "es": "las baterías",
+   "en": "batteries"
+  },
+  {
+   "es": "el destino",
+   "en": "destination"
+  },
+  {
+   "es": "transmitir",
+   "en": "to pass on"
+  }
+ ],
+ "en": {
+  "Cambio de deícticos: aquí/allí, hoy/ese día": "Shifting deictics: aquí/allí, hoy/ese día",
+  "Contar lo que alguien dijo en otro día y en otro lugar, ajustando hoy, aquí, este, venir y traer a tu momento y a tu lugar.": "Reporting what someone said on another day and in another place, adjusting hoy, aquí, este, venir and traer to your own time and place.",
+  "El mismo mensaje, otro día y otro lugar": "The same message, another day and another place",
+  "LUCÍA · MARTES, EN OAXACA": "LUCÍA · TUESDAY, IN OAXACA",
+  "Habla desde su día (martes) y su lugar (Oaxaca).": "She speaks from her day (Tuesday) and her place (Oaxaca).",
+  "PABLO · JUEVES, EN LA CIUDAD DE MÉXICO": "PABLO · THURSDAY, IN MEXICO CITY",
+  "El «mañana» del martes era el miércoles: para Pablo, ayer. El viernes, para él, es mañana.": "Tuesday’s “mañana” was Wednesday: for Pablo, yesterday. Friday, for him, is tomorrow.",
+  "**Hoy, mañana, ayer, ahora, esta semana** se calculan desde el momento en que alguien habla. Al transmitir, no las copies: vuelve a calcular desde **tu** momento. Si ha pasado tiempo, usa una expresión que mire al día de entonces (**ese día, al día siguiente, el día anterior**) o, mejor aún, el **día concreto**.": "**Hoy, mañana, ayer, ahora, esta semana** are calculated from the moment someone speaks. When you report, don’t copy them: recalculate from **your** moment. If time has passed, use an expression that looks at the day in question (**ese día, al día siguiente, el día anterior**) or, better still, the **exact day**.",
+  "**Aquí** es el lugar de quien habla y **este** señala algo cercano a quien habla. Si tú cuentas desde otro sitio, ese lugar ya está lejos de ti: **allí / allá**, **ese / aquel**. «Aquel» añade más distancia, en el espacio o en el tiempo, y es típico de los recuerdos.": "**Aquí** is the speaker’s place and **este** points to something near the speaker. If you report from somewhere else, that place is now far from you: **allí / allá**, **ese / aquel**. “Aquel” adds more distance, in space or time, and is typical of memories.",
+  "Los pronombres y los posesivos también apuntan a quien habla y a quien escucha. Ajusta cada uno a la nueva conversación. Si «su» resulta ambiguo, aclara: **la de ella**, **la de Raúl**.": "Pronouns and possessives also point to the speaker and the listener. Adjust each one to the new conversation. If “su” becomes ambiguous, clarify: **la de ella**, **la de Raúl**.",
+  "VENIR / IR · TRAER / LLEVAR": "VENIR / IR · TRAER / LLEVAR",
+  "En español, **venir** y **traer** expresan movimiento hacia el lugar donde está quien habla; **ir** y **llevar**, hacia otro lugar. Al transmitir, decide desde **tu** posición: si tú no estás en el destino, **ir / llevar**; si estás allí, **venir / traer**.": "In Spanish, **venir** and **traer** express movement towards where the speaker is; **ir** and **llevar**, towards another place. When you report, decide from **your** position: if you aren’t at the destination, **ir / llevar**; if you’re there, **venir / traer**.",
+  "Cambiar de más también es un error": "Changing too much is also a mistake",
+  "HACE UNA HORA, EN LA OFICINA": "AN HOUR AGO, IN THE OFFICE",
+  "Mismo día y mismo lugar: «ese día» y «allí» confundirían a tu oyente.": "Same day and same place: “ese día” and “allí” would confuse your listener.",
+  "UN MES DESPUÉS, EN OTRA CIUDAD": "A MONTH LATER, IN ANOTHER CITY",
+  "Otro día y otro lugar: ahora sí hay que recalcular.": "Another day and another place: now you do have to recalculate.",
+  "Noticias del rodaje": "News from the shoot",
+  "El «mañana» de hace un mes ya no es el tuyo: al día siguiente, o el día concreto.": "The “mañana” from a month ago is no longer yours: al día siguiente, or the exact day.",
+  "Las baterías van hacia Oaxaca, donde Pablo no está: llevar.": "The batteries are going to Oaxaca, where Pablo isn’t: llevar.",
+  "La idea es de Sonia y Pablo le habla a ella: tu. «Su» haría pensar en la idea de Lucía.": "The idea is Sonia’s and Pablo is talking to her: tu. “Su” would suggest Lucía’s idea.",
+  "Mismo día y mismo lugar: cambiar hoy y aquí confunde. No todo se desplaza.": "Same day and same place: changing hoy and aquí confuses. Not everything shifts.",
+  "Vas hacia el lugar de otra persona: ir. «Ya vengo» suele significar «vuelvo enseguida».": "You’re going to another person’s place: ir. “Ya vengo” usually means “I’ll be right back”."
+ }
+}

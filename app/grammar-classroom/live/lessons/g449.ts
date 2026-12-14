@@ -65,11 +65,6 @@ export const lesson: LiveLesson = {
               { es: 'Con el ascensor, [[se llega|violet]] al centro en diez minutos.', en: 'Impersonal se: anyone, people in general.' },
             ],
             note: 'Ocultar al agente a propósito, para no señalar a nadie («Se cometieron errores»), es otro uso: lo verás en la clase 150.' },
-          { kind: 'decide', title: '¿Qué forma elijo? · Which form do I choose?', steps: [
-            { q: '¿El agente es conocido y le importa al lector?', yes: 'Nómbralo. **Activa** («La municipalidad reabrió…») o, en noticia o informe, **ser + participio + por** («fue reabierto por…»).', no: 'next' },
-            { q: '¿Hay una cosa (o personas cualquiera, sin «a») que recibe la acción?', yes: '**Se pasivo**: el verbo concuerda con ella. «Se reabre el ascensor», «Se buscan fotografías», «Se necesitan guías».', no: 'next' },
-            { q: '¿No hay cosa, hay «a» + personas, un infinitivo o «que…»?', yes: '**Se impersonal**, siempre en singular: «Se vive bien», «Se entrevistó a cien vecinos», «Se recomienda llegar temprano», «Se espera que…».', no: 'En la conversación, la 3.ª plural también sirve: «Reabrieron el ascensor».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'En una receta: «___ el choclo con la albahaca».', options: ['Es molido', 'Se muele', 'La cocinera muele'], answer: 1, why: 'En una receta el agente no importa (es quien cocine): se pasivo, que concuerda con «el choclo».', en: 'In a recipe the doer is irrelevant, so passive se is the natural form.' },
             { prompt: 'Una noticia quiere destacar qué empresa hizo la obra:', options: ['Se hizo la obra por una constructora.', 'Se hizo la obra.', 'La obra fue realizada por una constructora de Quilpué.'], answer: 2, why: 'Si el agente es la información nueva, se nombra con ser + participio + por (o con la activa). Con se no se suele poner «por + agente».', en: 'When the doer is the news, name it: ser + participle + por, or the active.' },

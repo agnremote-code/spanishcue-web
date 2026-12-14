@@ -1,0 +1,2120 @@
+{
+  "game": "gimnasio",
+  "level": "A0",
+  "items": [
+    {
+      "id": "recepcion",
+      "title": "Buenos días por megafonía",
+      "place": "La recepción del gran reloj",
+      "context": "Nerea habla por los altavoces de la estación.",
+      "contextEn": "Nerea speaks over the station loudspeakers.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días, socios. Son las siete. El gimnasio ya está abierto.",
+          "en": "Good morning, members. It is seven o’clock. The gym is already open."
+        },
+        {
+          "s": 0,
+          "text": "Hoy es lunes, cuatro de enero. Hay ciento ochenta socios nuevos.",
+          "en": "Today is Monday, the fourth of January. There are one hundred and eighty new members."
+        },
+        {
+          "s": 0,
+          "text": "Las toallas y las llaves están en recepción. Hoy el agua es gratis.",
+          "en": "The towels and the keys are at reception. Today the water is free."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué día es hoy?",
+          "qEn": "What day is today?",
+          "options": [
+            "Sábado",
+            "Lunes",
+            "Domingo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos socios nuevos hay?",
+          "qEn": "How many new members are there?",
+          "options": [
+            "Dieciocho",
+            "Ochenta y uno",
+            "Ciento ochenta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde están las toallas?",
+          "qEn": "Where are the towels?",
+          "options": [
+            "En la ducha",
+            "En recepción",
+            "En el vestuario"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué es gratis hoy?",
+          "qEn": "What is free today?",
+          "options": [
+            "La fruta",
+            "El agua",
+            "Los batidos"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A qué hora suena tu despertador el primer día de la semana?",
+          "model": "Suena a las seis y media.",
+          "qEn": "What time does your alarm go off on the first day of the week?"
+        },
+        {
+          "q": "¿Qué cosas metes en la bolsa cuando vas a nadar o a correr?",
+          "model": "Meto una toalla, agua y una camiseta.",
+          "qEn": "What things do you put in your bag when you go swimming or running?"
+        },
+        {
+          "q": "¿Cuántas botellas de agua bebes en un día normal?",
+          "model": "Bebo dos botellas.",
+          "qEn": "How many bottles of water do you drink on a normal day?"
+        }
+      ],
+      "gaps": "Las [toallas] y las [llaves] están en [recepción]. Hoy el [agua] es gratis.",
+      "glossary": [
+        {
+          "word": "socios",
+          "meaning": "personas que pagan el gimnasio",
+          "en": "members"
+        },
+        {
+          "word": "toallas",
+          "meaning": "tela para secar el cuerpo",
+          "en": "towels"
+        },
+        {
+          "word": "llaves",
+          "meaning": "objetos para abrir una puerta",
+          "en": "keys"
+        }
+      ]
+    },
+    {
+      "id": "madrugadores",
+      "title": "Marcelo llama desde casa",
+      "place": "El andén uno",
+      "context": "Don Aníbal contesta el teléfono en el andén uno.",
+      "contextEn": "Don Aníbal answers the phone on platform one.",
+      "speakers": [
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Aníbal",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Aníbal. Soy Marcelo. ¿Cuántos Madrugadores hay hoy?",
+          "en": "Hello, Aníbal. It’s Marcelo. How many Early Birds are there today?"
+        },
+        {
+          "s": 1,
+          "text": "Doce. Todos aquí. ¿Y tu pierna?",
+          "en": "Twelve. All here. And your leg?"
+        },
+        {
+          "s": 0,
+          "text": "Mal. Oye, primero diez minutos de calentamiento.",
+          "en": "Bad. Listen, first ten minutes of warm-up."
+        },
+        {
+          "s": 1,
+          "text": "No, no. Hoy levanto pesas, como en 1968.",
+          "en": "No, no. Today I lift weights, like in 1968."
+        },
+        {
+          "s": 0,
+          "text": "¡Aníbal! Por favor.",
+          "en": "Aníbal! Please."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos Madrugadores hay hoy?",
+          "qEn": "How many Early Birds are there today?",
+          "options": [
+            "Doce",
+            "Veinte",
+            "Diez"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo está la pierna de Marcelo?",
+          "qEn": "How is Marcelo’s leg?",
+          "options": [
+            "Muy bien",
+            "Perfecta",
+            "Mal"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué quiere hacer Aníbal hoy?",
+          "qEn": "What does Aníbal want to do today?",
+          "options": [
+            "Dormir mucho",
+            "Nadar en el mar",
+            "Levantar pesas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pide Marcelo primero?",
+          "qEn": "What does Marcelo ask for first?",
+          "options": [
+            "Una foto bonita",
+            "Un café negro",
+            "Calentamiento"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona de tu familia te llama sin un motivo especial?",
+          "model": "Mi madre me llama sin motivo.",
+          "qEn": "Which person in your family calls you for no special reason?"
+        },
+        {
+          "q": "¿Con qué grupo de amigos o vecinos haces deporte?",
+          "model": "Juego al voleibol con mis vecinos.",
+          "qEn": "With which group of friends or neighbours do you do sport?"
+        },
+        {
+          "q": "¿Cuántos pasos das en un día de trabajo normal?",
+          "model": "Doy unos seis mil pasos.",
+          "qEn": "How many steps do you take on a normal work day?"
+        }
+      ],
+      "gaps": "Oye, primero diez [minutos] de [calentamiento]. No, no. Hoy [levanto] [pesas], como en 1968.",
+      "glossary": [
+        {
+          "word": "pierna",
+          "meaning": "parte del cuerpo para caminar",
+          "en": "leg"
+        },
+        {
+          "word": "calentamiento",
+          "meaning": "ejercicio suave antes de entrenar",
+          "en": "warm-up"
+        },
+        {
+          "word": "pesas",
+          "meaning": "objetos pesados para hacer fuerza",
+          "en": "weights"
+        }
+      ]
+    },
+    {
+      "id": "sentadilla",
+      "title": "El doctor pregunta",
+      "place": "Las jaulas de sentadilla",
+      "context": "El doctor Lagos saluda a Camila en las jaulas.",
+      "contextEn": "Doctor Lagos greets Camila at the racks.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Camila",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días, Camila. ¿Qué te pasa?",
+          "en": "Good morning, Camila. What is wrong?"
+        },
+        {
+          "s": 1,
+          "text": "Me duele la espalda. Aquí, abajo.",
+          "en": "My back hurts. Here, low down."
+        },
+        {
+          "s": 0,
+          "text": "¿Desde cuándo?",
+          "en": "Since when?"
+        },
+        {
+          "s": 1,
+          "text": "Desde el viernes. Trabajo de noche en el hospital.",
+          "en": "Since Friday. I work nights at the hospital."
+        },
+        {
+          "s": 0,
+          "text": "¿Y duermes bien?",
+          "en": "And do you sleep well?"
+        },
+        {
+          "s": 1,
+          "text": "No. Duermo cuatro horas.",
+          "en": "No. I sleep four hours."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le duele a Camila?",
+          "qEn": "What hurts Camila?",
+          "options": [
+            "La espalda",
+            "La cabeza",
+            "El brazo izquierdo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Desde cuándo le duele?",
+          "qEn": "Since when has it hurt?",
+          "options": [
+            "Desde el viernes",
+            "Desde ayer",
+            "Desde el domingo por la noche"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde trabaja Camila?",
+          "qEn": "Where does Camila work?",
+          "options": [
+            "En un colegio",
+            "En un hospital",
+            "En una tienda"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas horas duerme?",
+          "qEn": "How many hours does she sleep?",
+          "options": [
+            "Ocho",
+            "Seis o siete",
+            "Cuatro"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando te duele la espalda?",
+          "model": "Me tumbo en el suelo y descanso.",
+          "qEn": "What do you do when your back hurts?"
+        },
+        {
+          "q": "¿Qué lugar tranquilo de tu barrio prefieres para leer o pensar?",
+          "model": "Prefiero el parque de mi calle.",
+          "qEn": "Which quiet place in your neighbourhood do you prefer for reading or thinking?"
+        },
+        {
+          "q": "¿Qué persona de tu familia o de tu barrio trabaja cuando todos duermen?",
+          "model": "Mi tío es taxista de noche.",
+          "qEn": "Which person in your family or neighbourhood works while everyone sleeps?"
+        }
+      ],
+      "gaps": "Me duele la [espalda]. Aquí, [abajo]. ¿Desde [cuándo]? Desde el [viernes].",
+      "glossary": [
+        {
+          "word": "espalda",
+          "meaning": "parte de atrás del cuerpo",
+          "en": "back"
+        },
+        {
+          "word": "me duele",
+          "meaning": "siento dolor",
+          "en": "it hurts me"
+        },
+        {
+          "word": "de noche",
+          "meaning": "cuando no hay sol",
+          "en": "at night"
+        }
+      ]
+    },
+    {
+      "id": "cinta",
+      "title": "Una reunión corriendo",
+      "place": "Las cintas del tablero",
+      "context": "Óscar habla con su equipo por el móvil.",
+      "contextEn": "Óscar talks to his team on his phone.",
+      "speakers": [
+        {
+          "name": "Óscar",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días, equipo. Perdón, estoy en el gimnasio.",
+          "en": "Good morning, team. Sorry, I am at the gym."
+        },
+        {
+          "s": 0,
+          "text": "Sí, corro y hablo. Uf. Hoy hablamos de las ventas de enero.",
+          "en": "Yes, I run and I talk. Phew. Today we talk about the January sales."
+        },
+        {
+          "s": 0,
+          "text": "Un momento. No puedo respirar. Treinta personas me miran. ¡Agua, por favor!",
+          "en": "One moment. I can’t breathe. Thirty people are looking at me. Water, please!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde está Óscar?",
+          "qEn": "Where is Óscar?",
+          "options": [
+            "En la oficina",
+            "En el gimnasio",
+            "En el coche"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De qué habla el equipo hoy?",
+          "qEn": "What does the team talk about today?",
+          "options": [
+            "Del tiempo",
+            "De las vacaciones de verano",
+            "De las ventas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas personas lo miran?",
+          "qEn": "How many people are looking at him?",
+          "options": [
+            "Tres",
+            "Treinta",
+            "Trece"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pide Óscar al final?",
+          "qEn": "What does Óscar ask for at the end?",
+          "options": [
+            "Café",
+            "Una toalla",
+            "Agua"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué dos cosas haces a la vez casi todas las mañanas?",
+          "model": "Desayuno y leo las noticias.",
+          "qEn": "What two things do you do at the same time almost every morning?"
+        },
+        {
+          "q": "¿Qué reunión de tu semana es la más larga y aburrida?",
+          "model": "La reunión del martes.",
+          "qEn": "Which meeting of your week is the longest and most boring?"
+        },
+        {
+          "q": "¿Qué haces cuando no puedes respirar bien?",
+          "model": "Me siento y bebo agua.",
+          "qEn": "What do you do when you cannot breathe well?"
+        }
+      ],
+      "gaps": "Un momento. No puedo [respirar]. [Treinta] personas me [miran]. ¡[Agua], por favor!",
+      "glossary": [
+        {
+          "word": "equipo",
+          "meaning": "grupo de personas que trabajan juntas",
+          "en": "team"
+        },
+        {
+          "word": "ventas",
+          "meaning": "lo que una empresa vende",
+          "en": "sales"
+        },
+        {
+          "word": "respirar",
+          "meaning": "tomar aire",
+          "en": "to breathe"
+        }
+      ]
+    },
+    {
+      "id": "banco",
+      "title": "Un audio para los amigos",
+      "place": "La zona de pesas",
+      "context": "Bruno graba un mensaje para sus amigos en la zona de pesas.",
+      "contextEn": "Bruno records a message for his friends in the weights area.",
+      "speakers": [
+        {
+          "name": "Bruno",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, chicos. Estoy en el gimnasio. Mi récord es noventa kilos.",
+          "en": "Hi, guys. I am at the gym. My record is ninety kilos."
+        },
+        {
+          "s": 0,
+          "text": "Hoy quiero levantar ciento veinte. Sin ayuda.",
+          "en": "Today I want to lift one hundred and twenty. Without help."
+        },
+        {
+          "s": 0,
+          "text": "El móvil está en el suelo. Miren el vídeo esta noche. ¡Vamos!",
+          "en": "The phone is on the floor. Watch the video tonight. Let’s go!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuál es el récord de Bruno?",
+          "qEn": "What is Bruno’s record?",
+          "options": [
+            "Cien kilos",
+            "Noventa kilos",
+            "Ciento veinte kilos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos kilos quiere levantar hoy?",
+          "qEn": "How many kilos does he want to lift today?",
+          "options": [
+            "Noventa",
+            "Ciento veinte",
+            "Setenta y cinco"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde está el móvil?",
+          "qEn": "Where is the phone?",
+          "options": [
+            "En la mano",
+            "En la mochila negra",
+            "En el suelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo pueden ver el vídeo?",
+          "qEn": "When can they watch the video?",
+          "options": [
+            "Mañana por la tarde",
+            "Esta noche",
+            "El viernes"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué objeto pesado levantas en tu casa cada semana?",
+          "model": "Levanto las bolsas de la compra.",
+          "qEn": "What heavy object do you lift at home every week?"
+        },
+        {
+          "q": "¿A quién mandas audios por el móvil?",
+          "model": "Mando audios a mi hermana.",
+          "qEn": "Who do you send voice messages to?"
+        },
+        {
+          "q": "¿Qué haces bien sin ayuda de nadie?",
+          "model": "Cocino arroz sin ayuda.",
+          "qEn": "What do you do well without anyone’s help?"
+        }
+      ],
+      "gaps": "Hoy quiero [levantar] ciento [veinte]. Sin [ayuda]. El [móvil] está en el suelo.",
+      "glossary": [
+        {
+          "word": "récord",
+          "meaning": "el mejor resultado",
+          "en": "record"
+        },
+        {
+          "word": "levantar",
+          "meaning": "subir algo pesado",
+          "en": "to lift"
+        },
+        {
+          "word": "sin ayuda",
+          "meaning": "sin otra persona",
+          "en": "without help"
+        }
+      ]
+    },
+    {
+      "id": "ramiro",
+      "title": "La ficha de Ramiro",
+      "place": "La puerta de los socios nuevos",
+      "context": "Ramiro llega a la puerta y habla con Nerea.",
+      "contextEn": "Ramiro arrives at the door and talks to Nerea.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Me llamo Ramiro Ledesma. Quiero apuntarme.",
+          "en": "Hello. My name is Ramiro Ledesma. I want to sign up."
+        },
+        {
+          "s": 1,
+          "text": "Muy bien. ¿Cuántos años tiene?",
+          "en": "Very good. How old are you?"
+        },
+        {
+          "s": 0,
+          "text": "Cuarenta y cinco. Es mi primer día en un gimnasio.",
+          "en": "Forty-five. It is my first day in a gym."
+        },
+        {
+          "s": 1,
+          "text": "¿Y esas zapatillas?",
+          "en": "And those shoes?"
+        },
+        {
+          "s": 0,
+          "text": "Son de vestir. No tengo otras.",
+          "en": "They are dress shoes. I don’t have any others."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué quiere hacer Ramiro?",
+          "qEn": "What does Ramiro want to do?",
+          "options": [
+            "Apuntarse",
+            "Comprar agua",
+            "Ver a un amigo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos años tiene?",
+          "qEn": "How old is he?",
+          "options": [
+            "Cuarenta y cinco",
+            "Cincuenta",
+            "Treinta y ocho"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Es su primer gimnasio?",
+          "qEn": "Is it his first gym?",
+          "options": [
+            "Sí, es el primero",
+            "No, es el tercero",
+            "No, va cada semana"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo son sus zapatillas?",
+          "qEn": "What are his shoes like?",
+          "options": [
+            "Nuevas y blancas",
+            "De correr",
+            "De vestir"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ropa llevas para hacer deporte?",
+          "model": "Llevo un pantalón corto y una camiseta vieja.",
+          "qEn": "What clothes do you wear to do sport?"
+        },
+        {
+          "q": "¿Qué cosa nueva intentas este enero por primera vez en tu vida?",
+          "model": "Este enero aprendo a nadar.",
+          "qEn": "What new thing are you trying this January for the first time in your life?"
+        },
+        {
+          "q": "¿Cuántos pares de zapatillas tienes en casa?",
+          "model": "Tengo tres pares.",
+          "qEn": "How many pairs of trainers do you have at home?"
+        }
+      ],
+      "gaps": "Cuarenta y cinco. Es mi [primer] [día] en un [gimnasio]. ¿Y esas [zapatillas]?",
+      "glossary": [
+        {
+          "word": "apuntarme",
+          "meaning": "ser socio, poner mi nombre",
+          "en": "to sign up"
+        },
+        {
+          "word": "primer día",
+          "meaning": "el día número uno",
+          "en": "first day"
+        },
+        {
+          "word": "de vestir",
+          "meaning": "elegantes, para la oficina",
+          "en": "dress (shoes)"
+        }
+      ]
+    },
+    {
+      "id": "embarazo",
+      "title": "Pesas para dos",
+      "place": "La sala de suelo",
+      "context": "Lucía habla con el doctor Lagos en la sala de suelo.",
+      "contextEn": "Lucía talks to Doctor Lagos in the floor room.",
+      "speakers": [
+        {
+          "name": "Lucía",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doctor, estoy embarazada de seis meses. Es una niña.",
+          "en": "Doctor, I am six months pregnant. It is a girl."
+        },
+        {
+          "s": 1,
+          "text": "¡Felicidades! ¿Qué ejercicio haces?",
+          "en": "Congratulations! What exercise do you do?"
+        },
+        {
+          "s": 0,
+          "text": "Pesas. Antes, cuarenta kilos.",
+          "en": "Weights. Before, forty kilos."
+        },
+        {
+          "s": 1,
+          "text": "Ahora no. Pesas ligeras, de cinco kilos. Y mucha agua.",
+          "en": "Not now. Light weights, five kilos. And lots of water."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De cuántos meses está Lucía?",
+          "qEn": "How many months pregnant is Lucía?",
+          "options": [
+            "De tres",
+            "De seis",
+            "De nueve"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué va a tener Lucía?",
+          "qEn": "What is Lucía going to have?",
+          "options": [
+            "Un niño",
+            "Dos niños",
+            "Una niña"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos kilos levantaba antes?",
+          "qEn": "How many kilos did she lift before?",
+          "options": [
+            "Catorce",
+            "Cuarenta",
+            "Cincuenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pesas dice el doctor?",
+          "qEn": "What weights does the doctor say?",
+          "options": [
+            "De cinco kilos",
+            "De quince kilos",
+            "De veinte"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué persona de tu familia acaba de nacer o va a nacer pronto?",
+          "model": "Mi sobrina. Tiene dos meses.",
+          "qEn": "Who in your family has just been born or will be born soon?"
+        },
+        {
+          "q": "¿Qué consejo de un médico no sigues?",
+          "model": "No duermo ocho horas.",
+          "qEn": "What advice from a doctor do you not follow?"
+        },
+        {
+          "q": "¿Qué ejercicio suave te gusta?",
+          "model": "Me gusta caminar por el parque.",
+          "qEn": "What gentle exercise do you like?"
+        }
+      ],
+      "gaps": "Ahora no. Pesas [ligeras], de [cinco] kilos. Y [mucha] [agua].",
+      "glossary": [
+        {
+          "word": "embarazada",
+          "meaning": "que espera un hijo",
+          "en": "pregnant"
+        },
+        {
+          "word": "ligeras",
+          "meaning": "que no pesan mucho",
+          "en": "light"
+        },
+        {
+          "word": "felicidades",
+          "meaning": "palabra para una buena noticia",
+          "en": "congratulations"
+        }
+      ]
+    },
+    {
+      "id": "rodilla",
+      "title": "Marcelo llama otra vez",
+      "place": "El rincón de fisioterapia",
+      "context": "Marcelo llama a recepción desde el sofá.",
+      "contextEn": "Marcelo calls reception from the sofa.",
+      "speakers": [
+        {
+          "name": "Marcelo",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Nerea. Soy Marcelo. ¿Está el futbolista de la rodilla?",
+          "en": "Hi, Nerea. It’s Marcelo. Is the footballer with the knee here?"
+        },
+        {
+          "s": 1,
+          "text": "Sí, en fisioterapia. Quiere correr y saltar.",
+          "en": "Yes, in physiotherapy. He wants to run and jump."
+        },
+        {
+          "s": 0,
+          "text": "¡No! Hoy bici. Veinte minutos.",
+          "en": "No! Today bike. Twenty minutes."
+        },
+        {
+          "s": 1,
+          "text": "Él dice que la bici es aburrida.",
+          "en": "He says the bike is boring."
+        },
+        {
+          "s": 0,
+          "text": "Yo tengo la pierna rota. Él y yo, despacio.",
+          "en": "I have a broken leg. He and I, slowly."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde está el futbolista?",
+          "qEn": "Where is the footballer?",
+          "options": [
+            "En la piscina",
+            "En fisioterapia",
+            "En el campo de fútbol"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué quiere hacer?",
+          "qEn": "What does he want to do?",
+          "options": [
+            "Correr y saltar",
+            "Nadar un poco",
+            "Ir a casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos minutos de bici dice Marcelo?",
+          "qEn": "How many minutes of bike does Marcelo say?",
+          "options": [
+            "Diez",
+            "Veinte",
+            "Cuarenta y cinco"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo es la bici para el futbolista?",
+          "qEn": "What is the bike like for the footballer?",
+          "options": [
+            "Aburrida",
+            "Muy divertida",
+            "Difícil"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ejercicio te parece aburrido?",
+          "model": "La bici estática me parece aburrida.",
+          "qEn": "What exercise seems boring to you?"
+        },
+        {
+          "q": "¿Qué haces despacio y con mucho cuidado?",
+          "model": "Bajo las escaleras despacio.",
+          "qEn": "What do you do slowly and very carefully?"
+        },
+        {
+          "q": "¿Tienes una rodilla o un tobillo con problemas?",
+          "model": "Sí, el tobillo derecho.",
+          "qEn": "Do you have a knee or an ankle with problems?"
+        }
+      ],
+      "gaps": "¡No! Hoy [bici]. [Veinte] minutos. Él dice que la bici es [aburrida]. Yo tengo la [pierna] rota.",
+      "glossary": [
+        {
+          "word": "rodilla",
+          "meaning": "parte del medio de la pierna",
+          "en": "knee"
+        },
+        {
+          "word": "saltar",
+          "meaning": "subir del suelo con las piernas",
+          "en": "to jump"
+        },
+        {
+          "word": "despacio",
+          "meaning": "no rápido",
+          "en": "slowly"
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "title": "Yoga en silencio",
+      "place": "El estudio de yoga",
+      "context": "Nerea habla por los altavoces antes de la clase.",
+      "contextEn": "Nerea speaks over the loudspeakers before the class.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Atención, por favor. La clase de yoga empieza ahora.",
+          "en": "Attention, please. The yoga class starts now."
+        },
+        {
+          "s": 0,
+          "text": "Hoy Valentina no puede hablar. Le duele la garganta.",
+          "en": "Today Valentina cannot speak. Her throat hurts."
+        },
+        {
+          "s": 0,
+          "text": "Hay veinticinco personas. Lleven una esterilla y una botella de agua. Gracias.",
+          "en": "There are twenty-five people. Bring a mat and a bottle of water. Thank you."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo empieza la clase?",
+          "qEn": "When does the class start?",
+          "options": [
+            "Mañana",
+            "En una hora",
+            "Ahora"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le duele a Valentina?",
+          "qEn": "What hurts Valentina?",
+          "options": [
+            "El pie",
+            "La espalda",
+            "La garganta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas personas hay?",
+          "qEn": "How many people are there?",
+          "options": [
+            "Veinticinco",
+            "Treinta y cinco",
+            "Dieciocho"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué necesitan llevar?",
+          "qEn": "What do they need to bring?",
+          "options": [
+            "Una esterilla",
+            "Un libro",
+            "Unos guantes"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué bebida caliente tomas cuando tienes la garganta mal?",
+          "model": "Tomo té con miel.",
+          "qEn": "What hot drink do you have when your throat is bad?"
+        },
+        {
+          "q": "¿Qué cosa de tu vida necesita meses de paciencia?",
+          "model": "Aprender a tocar la guitarra.",
+          "qEn": "What thing in your life needs months of patience?"
+        },
+        {
+          "q": "¿Cuántos compañeros tienes en tu clase de español o en tu oficina?",
+          "model": "Tengo doce compañeros.",
+          "qEn": "How many classmates or colleagues do you have in your Spanish class or office?"
+        }
+      ],
+      "gaps": "Hoy Valentina no puede [hablar]. Le duele la [garganta]. Hay [veinticinco] personas. Lleven una [esterilla] y una botella de agua.",
+      "glossary": [
+        {
+          "word": "garganta",
+          "meaning": "parte del cuello por dentro",
+          "en": "throat"
+        },
+        {
+          "word": "esterilla",
+          "meaning": "alfombra pequeña para el suelo",
+          "en": "mat"
+        },
+        {
+          "word": "atención",
+          "meaning": "palabra para escuchar algo importante",
+          "en": "attention"
+        }
+      ]
+    },
+    {
+      "id": "boxeo",
+      "title": "Una visita en el ring",
+      "place": "El ring de la antigua consigna",
+      "context": "El doctor Lagos ve a Doña Pilar.",
+      "contextEn": "Doctor Lagos sees Doña Pilar.",
+      "speakers": [
+        {
+          "name": "Héctor",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Pilar",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Doña Pilar, ¿le duelen las manos?",
+          "en": "Doña Pilar, do your hands hurt?"
+        },
+        {
+          "s": 1,
+          "text": "Sí, las muñecas. Mucho.",
+          "en": "Yes, my wrists. A lot."
+        },
+        {
+          "s": 0,
+          "text": "¿Usa guantes?",
+          "en": "Do you use gloves?"
+        },
+        {
+          "s": 1,
+          "text": "No. Ni guantes ni vendas. Estoy muy enfadada, doctor.",
+          "en": "No. Neither gloves nor wraps. I am very angry, doctor."
+        },
+        {
+          "s": 0,
+          "text": "Hielo, ahora. Y mañana, con guantes.",
+          "en": "Ice, now. And tomorrow, with gloves."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le duele a Pilar?",
+          "qEn": "What hurts Pilar?",
+          "options": [
+            "Los pies",
+            "La cabeza",
+            "Las muñecas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué no usa Pilar?",
+          "qEn": "What does Pilar not use?",
+          "options": [
+            "Guantes ni vendas",
+            "Zapatillas",
+            "Una toalla"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo está Pilar?",
+          "qEn": "How is Pilar?",
+          "options": [
+            "Contenta",
+            "Cansada y triste",
+            "Muy enfadada"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué necesita ahora?",
+          "qEn": "What does she need now?",
+          "options": [
+            "Un café",
+            "Música",
+            "Hielo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando sientes mucha rabia?",
+          "model": "Salgo a caminar por el parque.",
+          "qEn": "What do you do when you feel a lot of rage?"
+        },
+        {
+          "q": "¿Qué deporte de contacto te gusta ver?",
+          "model": "Me gusta ver el judo.",
+          "qEn": "What contact sport do you like to watch?"
+        },
+        {
+          "q": "¿Dónde pones hielo cuando te haces daño?",
+          "model": "Pongo hielo en el tobillo.",
+          "qEn": "Where do you put ice when you hurt yourself?"
+        }
+      ],
+      "gaps": "No. Ni [guantes] ni [vendas]. Estoy muy [enfadada], doctor. [Hielo], ahora.",
+      "glossary": [
+        {
+          "word": "muñecas",
+          "meaning": "parte entre la mano y el brazo",
+          "en": "wrists"
+        },
+        {
+          "word": "guantes",
+          "meaning": "ropa para las manos",
+          "en": "gloves"
+        },
+        {
+          "word": "hielo",
+          "meaning": "agua muy fría y dura",
+          "en": "ice"
+        }
+      ]
+    },
+    {
+      "id": "ciclo",
+      "title": "Una llamada urgente",
+      "place": "La sala de ciclo",
+      "context": "Kevin llama a recepción desde la sala de ciclo.",
+      "contextEn": "Kevin calls reception from the cycling room.",
+      "speakers": [
+        {
+          "name": "Kevin",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Nerea",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Nerea, soy Kevin. El altavoz no funciona.",
+          "en": "Nerea, it’s Kevin. The speaker does not work."
+        },
+        {
+          "s": 1,
+          "text": "¡Uy! ¿Cuántas personas hay?",
+          "en": "Oh! How many people are there?"
+        },
+        {
+          "s": 0,
+          "text": "Treinta, en las bicis. ¿Tienes otro altavoz?",
+          "en": "Thirty, on the bikes. Do you have another speaker?"
+        },
+        {
+          "s": 1,
+          "text": "Tengo uno, pero es pequeño. Es de mi hijo.",
+          "en": "I have one, but it is small. It is my son’s."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué no funciona?",
+          "qEn": "What does not work?",
+          "options": [
+            "La pantalla",
+            "La bici",
+            "El altavoz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas personas hay en las bicis?",
+          "qEn": "How many people are on the bikes?",
+          "options": [
+            "Veinte",
+            "Treinta",
+            "Cuarenta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo es el altavoz de Nerea?",
+          "qEn": "What is Nerea’s speaker like?",
+          "options": [
+            "Muy grande",
+            "Pequeño",
+            "Nuevo y caro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De quién es?",
+          "qEn": "Whose is it?",
+          "options": [
+            "De Kevin",
+            "De la dueña del gimnasio",
+            "De su hijo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué música escuchas para hacer deporte?",
+          "model": "Escucho reguetón.",
+          "qEn": "What music do you listen to for sport?"
+        },
+        {
+          "q": "¿Qué electrodoméstico de tu cocina es muy viejo?",
+          "model": "La nevera. Tiene veinte años.",
+          "qEn": "Which appliance in your kitchen is very old?"
+        },
+        {
+          "q": "¿Qué objeto de otra persona usas a veces?",
+          "model": "Uso la bici de mi hermano.",
+          "qEn": "What object of another person do you sometimes use?"
+        }
+      ],
+      "gaps": "Treinta, en las [bicis]. ¿Tienes otro [altavoz]? Tengo uno, pero es [pequeño]. Es de mi [hijo].",
+      "glossary": [
+        {
+          "word": "altavoz",
+          "meaning": "aparato para escuchar música fuerte",
+          "en": "speaker"
+        },
+        {
+          "word": "no funciona",
+          "meaning": "está roto",
+          "en": "does not work"
+        },
+        {
+          "word": "pequeño",
+          "meaning": "no grande",
+          "en": "small"
+        }
+      ]
+    },
+    {
+      "id": "maraton",
+      "title": "Radio en la pista",
+      "place": "La pista de los andenes",
+      "context": "Paloma, de Radio Monteclaro, entrevista a Amara en la pista.",
+      "contextEn": "Paloma, from Radio Monteclaro, interviews Amara on the track.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Estados Unidos",
+          "voice": "es-US-PalomaNeural"
+        },
+        {
+          "name": "Amara",
+          "country": "Guinea Ecuatorial",
+          "voice": "es-GQ-TeresaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. ¿Cómo te llamas y de dónde eres?",
+          "en": "Hello. What is your name and where are you from?"
+        },
+        {
+          "s": 1,
+          "text": "Me llamo Amara. Soy de Malabo.",
+          "en": "My name is Amara. I am from Malabo."
+        },
+        {
+          "s": 0,
+          "text": "¿Cuál es tu propósito para este año?",
+          "en": "What is your resolution for this year?"
+        },
+        {
+          "s": 1,
+          "text": "Correr mi primer maratón, el siete de marzo.",
+          "en": "To run my first marathon, on the seventh of March."
+        },
+        {
+          "s": 0,
+          "text": "¿Y hoy cuántos kilómetros corres?",
+          "en": "And today how many kilometres do you run?"
+        },
+        {
+          "s": 1,
+          "text": "Quince. ¡Ay! ¡Mi pierna!",
+          "en": "Fifteen. Ouch! My leg!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De dónde es Amara?",
+          "qEn": "Where is Amara from?",
+          "options": [
+            "De Madrid",
+            "De Bogotá",
+            "De Malabo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo es el maratón?",
+          "qEn": "When is the marathon?",
+          "options": [
+            "El diez de mayo",
+            "El siete de marzo",
+            "En febrero"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos kilómetros corre hoy?",
+          "qEn": "How many kilometres does she run today?",
+          "options": [
+            "Cinco",
+            "Cuarenta y dos",
+            "Quince"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasa al final?",
+          "qEn": "What happens at the end?",
+          "options": [
+            "Gana una medalla",
+            "Le duele la pierna",
+            "Bebe agua"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuál es tu propósito más importante para este año?",
+          "model": "Mi propósito es leer un libro cada mes.",
+          "qEn": "What is your most important resolution for this year?"
+        },
+        {
+          "q": "¿Cuántos kilómetros recorres en una semana para ir a trabajar o a estudiar?",
+          "model": "Recorro unos ochenta kilómetros.",
+          "qEn": "How many kilometres do you travel in a week to go to work or study?"
+        },
+        {
+          "q": "¿Qué carrera popular hay en tu ciudad?",
+          "model": "Hay una carrera en octubre.",
+          "qEn": "What popular race is there in your city?"
+        }
+      ],
+      "gaps": "¿Cuál es tu [propósito] para este año? Correr mi primer [maratón], el [siete] de [marzo].",
+      "glossary": [
+        {
+          "word": "propósito",
+          "meaning": "algo que quieres hacer en el año nuevo",
+          "en": "resolution"
+        },
+        {
+          "word": "maratón",
+          "meaning": "carrera de cuarenta y dos kilómetros",
+          "en": "marathon"
+        },
+        {
+          "word": "kilómetros",
+          "meaning": "mil metros",
+          "en": "kilometres"
+        }
+      ]
+    },
+    {
+      "id": "rocodromo",
+      "title": "Papá, es muy alta",
+      "place": "La locomotora Rosalía",
+      "context": "Sofi y su padre miran la locomotora antes de subir.",
+      "contextEn": "Sofi and her father look at the locomotive before climbing.",
+      "speakers": [
+        {
+          "name": "Sofi",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Gerardo",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Papá, la locomotora es muy alta.",
+          "en": "Dad, the locomotive is very tall."
+        },
+        {
+          "s": 1,
+          "text": "Son seis metros, Sofi. Es fácil.",
+          "en": "It is six metres, Sofi. It is easy."
+        },
+        {
+          "s": 0,
+          "text": "Es mi primera vez. Tengo miedo.",
+          "en": "It is my first time. I am scared."
+        },
+        {
+          "s": 1,
+          "text": "Tienes arnés y cuerda. De joven, yo subía montañas.",
+          "en": "You have a harness and a rope. When I was young, I climbed mountains."
+        },
+        {
+          "s": 0,
+          "text": "Tú sí. Yo no.",
+          "en": "You do. I don’t."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto mide la locomotora?",
+          "qEn": "How tall is the locomotive?",
+          "options": [
+            "Seis metros",
+            "Dos metros",
+            "Diez metros y medio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Es la primera vez de Sofi?",
+          "qEn": "Is it Sofi’s first time?",
+          "options": [
+            "No, es la segunda",
+            "Sí, es la primera",
+            "No, sube cada sábado"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tiene Sofi para subir?",
+          "qEn": "What does Sofi have to climb?",
+          "options": [
+            "Arnés y cuerda",
+            "Un casco rojo",
+            "Guantes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué subía Gerardo de joven?",
+          "qEn": "What did Gerardo climb when he was young?",
+          "options": [
+            "Árboles",
+            "Torres",
+            "Montañas"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué animal o insecto te da mucho miedo?",
+          "model": "Las arañas me dan mucho miedo.",
+          "qEn": "What animal or insect scares you a lot?"
+        },
+        {
+          "q": "¿Qué haces bien gracias a tu padre o a tu madre?",
+          "model": "Nado bien gracias a mi padre.",
+          "qEn": "What do you do well thanks to your father or mother?"
+        },
+        {
+          "q": "¿Qué lugar alto te gusta mirar?",
+          "model": "Me gusta mirar la montaña de mi pueblo.",
+          "qEn": "What high place do you like to look at?"
+        }
+      ],
+      "gaps": "Es mi [primera] vez. Tengo [miedo]. Tienes [arnés] y [cuerda].",
+      "glossary": [
+        {
+          "word": "locomotora",
+          "meaning": "máquina que mueve un tren",
+          "en": "locomotive"
+        },
+        {
+          "word": "miedo",
+          "meaning": "lo que sientes delante de un peligro",
+          "en": "fear"
+        },
+        {
+          "word": "cuerda",
+          "meaning": "cosa larga para atar",
+          "en": "rope"
+        }
+      ]
+    },
+    {
+      "id": "batidos",
+      "title": "La barra de Doña Rosa",
+      "place": "La cafetería de los batidos",
+      "context": "Joaquín llega a la cafetería.",
+      "contextEn": "Joaquín arrives at the café.",
+      "speakers": [
+        {
+          "name": "Rosa",
+          "country": "Bolivia",
+          "voice": "es-BO-SofiaNeural"
+        },
+        {
+          "name": "Joaquín",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, Joaquín. ¿Un batido de fresa?",
+          "en": "Hi, Joaquín. A strawberry shake?"
+        },
+        {
+          "s": 1,
+          "text": "No, de proteínas. Doble, por favor.",
+          "en": "No, protein. Double, please."
+        },
+        {
+          "s": 0,
+          "text": "No tengo proteínas. Tengo plátano, leche y avena.",
+          "en": "I don’t have protein. I have banana, milk and oats."
+        },
+        {
+          "s": 1,
+          "text": "Pero quiero músculos en seis semanas.",
+          "en": "But I want muscles in six weeks."
+        },
+        {
+          "s": 0,
+          "text": "En seis semanas, no. Con paciencia, sí.",
+          "en": "In six weeks, no. With patience, yes."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué batido ofrece Rosa primero?",
+          "qEn": "What shake does Rosa offer first?",
+          "options": [
+            "De fresa",
+            "De chocolate",
+            "De mango"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pide Joaquín?",
+          "qEn": "What does Joaquín ask for?",
+          "options": [
+            "Un café con leche",
+            "Uno de proteínas",
+            "Un zumo de naranja"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tiene Rosa?",
+          "qEn": "What does Rosa have?",
+          "options": [
+            "Huevos y pan",
+            "Plátano y avena",
+            "Café con galletas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿En cuántas semanas quiere músculos?",
+          "qEn": "In how many weeks does he want muscles?",
+          "options": [
+            "En seis",
+            "En dos",
+            "En diez semanas"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuál es tu batido o zumo favorito?",
+          "model": "Mi zumo favorito es de naranja.",
+          "qEn": "What is your favourite shake or juice?"
+        },
+        {
+          "q": "¿Qué merienda comes al salir del gimnasio o del trabajo?",
+          "model": "Como un plátano y un yogur.",
+          "qEn": "What snack do you eat when you leave the gym or work?"
+        },
+        {
+          "q": "¿Qué receta de tu abuela o de tu madre sabes preparar?",
+          "model": "Sé preparar la sopa de mi abuela.",
+          "qEn": "Which recipe of your grandmother or mother can you make?"
+        }
+      ],
+      "gaps": "No tengo [proteínas]. Tengo [plátano], [leche] y [avena].",
+      "glossary": [
+        {
+          "word": "batido",
+          "meaning": "bebida de fruta y leche",
+          "en": "shake"
+        },
+        {
+          "word": "avena",
+          "meaning": "cereal para el desayuno",
+          "en": "oats"
+        },
+        {
+          "word": "paciencia",
+          "meaning": "saber esperar",
+          "en": "patience"
+        }
+      ]
+    },
+    {
+      "id": "influencer",
+      "title": "Hola, familia",
+      "place": "El espejo grande",
+      "context": "Daniela graba un vídeo delante del espejo grande.",
+      "contextEn": "Daniela records a video in front of the big mirror.",
+      "speakers": [
+        {
+          "name": "Daniela",
+          "country": "Honduras",
+          "voice": "es-HN-KarlaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola, familia! Soy Daniela. Hoy entreno en una estación de tren antigua.",
+          "en": "Hello, family! I am Daniela. Today I train in an old train station."
+        },
+        {
+          "s": 0,
+          "text": "Hago tres ejercicios en tres máquinas. Piernas, piernas y más piernas.",
+          "en": "I do three exercises on three machines. Legs, legs and more legs."
+        },
+        {
+          "s": 0,
+          "text": "Somos trescientos mil. ¡Pon me gusta y comenta!",
+          "en": "We are three hundred thousand. Hit like and comment!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde entrena Daniela hoy?",
+          "qEn": "Where does Daniela train today?",
+          "options": [
+            "En una estación",
+            "En un parque grande",
+            "En su casa nueva"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas máquinas usa?",
+          "qEn": "How many machines does she use?",
+          "options": [
+            "Tres",
+            "Una",
+            "Cinco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué parte del cuerpo entrena?",
+          "qEn": "What part of the body does she train?",
+          "options": [
+            "Los brazos",
+            "La espalda",
+            "Las piernas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos seguidores tiene?",
+          "qEn": "How many followers does she have?",
+          "options": [
+            "Tres mil",
+            "Trescientos mil",
+            "Treinta"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cuenta de vídeos de cocina o de deporte miras en el móvil?",
+          "model": "Miro una cuenta de cocina peruana.",
+          "qEn": "Which cooking or sports video account do you watch on your phone?"
+        },
+        {
+          "q": "¿Qué vídeos ves antes de dormir?",
+          "model": "Veo vídeos de perros.",
+          "qEn": "What videos do you watch before sleeping?"
+        },
+        {
+          "q": "¿Quién te hace las mejores fotos en las vacaciones?",
+          "model": "Mi hermana me hace las mejores fotos.",
+          "qEn": "Who takes the best photos of you on holiday?"
+        }
+      ],
+      "gaps": "Hago tres [ejercicios] en tres [máquinas]. [Piernas], piernas y más piernas. Somos [trescientos] mil.",
+      "glossary": [
+        {
+          "word": "entreno",
+          "meaning": "hago deporte",
+          "en": "I train"
+        },
+        {
+          "word": "máquinas",
+          "meaning": "aparatos del gimnasio",
+          "en": "machines"
+        },
+        {
+          "word": "comenta",
+          "meaning": "escribe tu opinión",
+          "en": "comment"
+        }
+      ]
+    },
+    {
+      "id": "poleas",
+      "title": "Lo siento, Marcos",
+      "place": "La máquina de poleas",
+      "context": "Marcos habla con Inés en la zona de poleas.",
+      "contextEn": "Marcos talks to Inés in the cable area.",
+      "speakers": [
+        {
+          "name": "Marcos",
+          "country": "Nicaragua",
+          "voice": "es-NI-FedericoNeural"
+        },
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Inés, la máquina adaptada está rota otra vez.",
+          "en": "Inés, the adapted machine is broken again."
+        },
+        {
+          "s": 1,
+          "text": "Lo sé, Marcos. Lo siento mucho. El técnico viene el jueves.",
+          "en": "I know, Marcos. I am very sorry. The technician comes on Thursday."
+        },
+        {
+          "s": 0,
+          "text": "¿Y el ascensor al altillo?",
+          "en": "And the lift to the gallery?"
+        },
+        {
+          "s": 1,
+          "text": "También está roto. Hoy es un día terrible.",
+          "en": "It is broken too. Today is a terrible day."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué está roto?",
+          "qEn": "What is broken?",
+          "options": [
+            "La silla de ruedas",
+            "La puerta de la calle",
+            "La máquina adaptada"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo viene el técnico?",
+          "qEn": "When does the technician come?",
+          "options": [
+            "El jueves",
+            "Hoy por la tarde",
+            "El lunes que viene"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué más está roto?",
+          "qEn": "What else is broken?",
+          "options": [
+            "El ascensor",
+            "La ducha",
+            "La luz"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo es el día para Inés?",
+          "qEn": "What is the day like for Inés?",
+          "options": [
+            "Terrible",
+            "Muy tranquilo",
+            "Fantástico"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuántos pisos subes a pie para llegar a tu casa?",
+          "model": "Subo tres pisos.",
+          "qEn": "How many floors do you climb on foot to get home?"
+        },
+        {
+          "q": "¿A quién llamas primero cuando se rompe el grifo o la luz?",
+          "model": "Llamo primero a mi padre.",
+          "qEn": "Who do you call first when the tap or the light breaks?"
+        },
+        {
+          "q": "¿Qué día de la semana tienes más trabajo y menos tiempo?",
+          "model": "El jueves tengo mucho trabajo.",
+          "qEn": "Which day of the week do you have more work and less time?"
+        }
+      ],
+      "gaps": "Lo sé, Marcos. Lo [siento] mucho. El [técnico] viene el [jueves]. ¿Y el [ascensor] al altillo?",
+      "glossary": [
+        {
+          "word": "adaptada",
+          "meaning": "preparada para una persona con silla de ruedas",
+          "en": "adapted"
+        },
+        {
+          "word": "técnico",
+          "meaning": "persona que arregla máquinas",
+          "en": "technician"
+        },
+        {
+          "word": "ascensor",
+          "meaning": "aparato para subir de piso",
+          "en": "lift"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Hoy empiezo",
+      "place": "Los vestuarios de la sala de espera",
+      "context": "Gloria graba un mensaje de voz.",
+      "contextEn": "Gloria records a voice message.",
+      "speakers": [
+        {
+          "name": "Gloria",
+          "country": "Ecuador",
+          "voice": "es-EC-AndreaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola, hija. Estoy en el gimnasio, en el vestuario.",
+          "en": "Hi, darling. I am at the gym, in the changing room."
+        },
+        {
+          "s": 0,
+          "text": "La báscula está aquí, pero no quiero mirar. Tengo vergüenza.",
+          "en": "The scales are here, but I don’t want to look. I feel embarrassed."
+        },
+        {
+          "s": 0,
+          "text": "Soy cocinera. Cocino todo el día y como mal. Hoy empiezo. Te quiero.",
+          "en": "I am a cook. I cook all day and I eat badly. Today I start. I love you."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde está Gloria?",
+          "qEn": "Where is Gloria?",
+          "options": [
+            "En la cocina",
+            "En el vestuario",
+            "En el coche"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no quiere mirar?",
+          "qEn": "What does she not want to look at?",
+          "options": [
+            "El espejo",
+            "La báscula",
+            "El móvil"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál es su trabajo?",
+          "qEn": "What is her job?",
+          "options": [
+            "Cocinera",
+            "Profesora de yoga",
+            "Médica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Para quién es el mensaje?",
+          "qEn": "Who is the message for?",
+          "options": [
+            "Para su hija",
+            "Para su médico",
+            "Para una amiga"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A quién le dices «te quiero» por teléfono?",
+          "model": "Se lo digo a mi abuela.",
+          "qEn": "Who do you say “I love you” to on the phone?"
+        },
+        {
+          "q": "¿Qué electrodoméstico de tu cocina usas más?",
+          "model": "Uso mucho el horno.",
+          "qEn": "Which kitchen appliance do you use the most?"
+        },
+        {
+          "q": "¿Qué cosa empiezas hoy o esta semana?",
+          "model": "Esta semana empiezo un curso de baile.",
+          "qEn": "What thing are you starting today or this week?"
+        }
+      ],
+      "gaps": "La báscula está aquí, pero no quiero [mirar]. Tengo [vergüenza]. Soy [cocinera]. [Cocino] todo el día y como mal.",
+      "glossary": [
+        {
+          "word": "báscula",
+          "meaning": "aparato para saber cuánto pesas",
+          "en": "scales"
+        },
+        {
+          "word": "vergüenza",
+          "meaning": "lo que sientes cuando no quieres que te miren",
+          "en": "embarrassment"
+        },
+        {
+          "word": "vestuario",
+          "meaning": "sala para cambiarse de ropa",
+          "en": "changing room"
+        }
+      ]
+    },
+    {
+      "id": "clasefinal",
+      "title": "La última clase",
+      "place": "La gran nave, bajo el reloj",
+      "context": "Inés y Ramiro están bajo el gran reloj.",
+      "contextEn": "Inés and Ramiro are under the big clock.",
+      "speakers": [
+        {
+          "name": "Inés",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Ramiro",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Ramiro, son las ocho y media. ¿Cómo estás?",
+          "en": "Ramiro, it is half past eight. How are you?"
+        },
+        {
+          "s": 1,
+          "text": "Cansado, pero contento. Me duelen las piernas.",
+          "en": "Tired, but happy. My legs hurt."
+        },
+        {
+          "s": 0,
+          "text": "¿Vienes el lunes?",
+          "en": "Are you coming on Monday?"
+        },
+        {
+          "s": 1,
+          "text": "Sí. Y el miércoles también. Mañana compro zapatillas de deporte.",
+          "en": "Yes. And Wednesday too. Tomorrow I buy trainers."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo está Ramiro?",
+          "qEn": "How is Ramiro?",
+          "options": [
+            "Muy triste",
+            "Contento",
+            "Enfadado"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le duele?",
+          "qEn": "What hurts him?",
+          "options": [
+            "La cabeza",
+            "El cuello",
+            "Las piernas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué días viene?",
+          "qEn": "Which days is he coming?",
+          "options": [
+            "Solo el sábado",
+            "Sábados y domingos",
+            "Lunes y miércoles"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué compra mañana?",
+          "qEn": "What does he buy tomorrow?",
+          "options": [
+            "Zapatillas de deporte",
+            "Una libreta nueva",
+            "Pan para la cena"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué días de la semana haces ejercicio?",
+          "model": "Hago ejercicio los martes y los jueves.",
+          "qEn": "Which days of the week do you exercise?"
+        },
+        {
+          "q": "¿Qué compras mañana o esta semana?",
+          "model": "Compro un regalo para mi hermano.",
+          "qEn": "What are you buying tomorrow or this week?"
+        },
+        {
+          "q": "¿Qué músculo te duele hoy después de tantas escaleras?",
+          "model": "Me duelen las piernas.",
+          "qEn": "Which muscle hurts today after so many stairs?"
+        }
+      ],
+      "gaps": "Cansado, pero [contento]. Me duelen las [piernas]. ¿Vienes el [lunes]? Sí. Y el [miércoles] también.",
+      "glossary": [
+        {
+          "word": "cansado",
+          "meaning": "sin energía",
+          "en": "tired"
+        },
+        {
+          "word": "contento",
+          "meaning": "feliz",
+          "en": "happy"
+        },
+        {
+          "word": "zapatillas de deporte",
+          "meaning": "calzado para correr",
+          "en": "trainers"
+        }
+      ]
+    }
+  ]
+}

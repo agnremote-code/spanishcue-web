@@ -122,11 +122,6 @@ export const lesson: LiveLesson = {
             ['[[Tengo frío|teal]].', '[[Estoy cansado|orange]].', 'nombre / adjetivo (noun / adjective)'],
             ['Leo [[tiene calor|teal]].', 'Leo [[está nervioso|orange]].', 'sensación / estado (feeling / state)'],
           ] },
-          { kind: 'decide', title: 'Tu frase en inglés dice «I am…». Responde', steps: [
-            { q: '¿Es la edad, un número + años? (age)', yes: 'Usa **tener**: «Tengo treinta años».', no: 'next' },
-            { q: '¿Es hambre, sed, sueño, frío o calor? (a noun)', yes: 'Usa **tener**: «Tengo frío», «Tengo mucha sed».', no: 'next' },
-            { q: '¿Es un adjetivo con -o / -a, como cansado, nervioso, contento? (an adjective)', yes: 'Usa **estar**: «Estoy cansada».', no: 'Origen, profesión o identidad: usa **ser**: «Soy de Argentina».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'No hay comida en casa: Leo ___ hambre.', options: ['está', 'tiene', 'es'], answer: 1, why: 'Hambre es un nombre: tener hambre.', en: 'There is no food at home: Leo is hungry.' },
             { prompt: 'Es una semana difícil: Paula ___ cansada.', options: ['está', 'tiene', 'es'], answer: 0, why: 'Cansada es un adjetivo: estar cansada.', en: 'It’s a hard week: Paula is tired.' },

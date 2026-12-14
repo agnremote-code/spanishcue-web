@@ -1,0 +1,110 @@
+{
+ "vocab": [
+  {
+   "es": "aunque",
+   "en": "although, even if"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "la concesión",
+   "en": "concession"
+  },
+  {
+   "es": "la objeción",
+   "en": "objection"
+  },
+  {
+   "es": "mantener la postura",
+   "en": "to stand your ground"
+  },
+  {
+   "es": "la postura",
+   "en": "position"
+  },
+  {
+   "es": "el foco",
+   "en": "focus"
+  },
+  {
+   "es": "en segundo plano",
+   "en": "in the background"
+  },
+  {
+   "es": "incluso si",
+   "en": "even if"
+  },
+  {
+   "es": "pase lo que pase",
+   "en": "whatever happens"
+  },
+  {
+   "es": "a pesar de que",
+   "en": "even though"
+  },
+  {
+   "es": "el pronóstico",
+   "en": "forecast"
+  },
+  {
+   "es": "la previsión",
+   "en": "forecast"
+  },
+  {
+   "es": "el aviso",
+   "en": "warning"
+  },
+  {
+   "es": "el mal tiempo",
+   "en": "bad weather"
+  },
+  {
+   "es": "mudarse",
+   "en": "to move house"
+  },
+  {
+   "es": "subir",
+   "en": "to go up"
+  },
+  {
+   "es": "la noticia",
+   "en": "news"
+  }
+ ],
+ "en": {
+  "Aunque: conceder y mantener tu postura": "Aunque: conceding and standing your ground",
+  "Aceptar una objeción con «aunque» y elegir el indicativo o el subjuntivo según lo que quieres comunicar.": "Accepting an objection with “aunque” and choosing the indicative or the subjunctive depending on what you want to communicate.",
+  "El mismo tema, tres intenciones": "The same topic, three intentions",
+  "Julia informa al grupo: el dato de la lluvia es parte del mensaje.": "Julia informs the group: the fact about the rain is part of the message.",
+  "Todos saben ya lo del pronóstico. Julia no lo repite como noticia: lo acepta y pone el foco en su respuesta.": "Everyone already knows about the forecast. Julia doesn’t repeat it as news: she accepts it and puts the focus on her response.",
+  "Nadie sabe cuánto va a llover. Pase lo que pase, el plan sigue.": "Nobody knows how much it’s going to rain. Whatever happens, the plan goes ahead.",
+  "No es «verdadero o falso»": "It isn’t “true or false”",
+  "El **indicativo** presenta el dato como información que el hablante **afirma** y añade a la conversación. La otra persona quizá no lo sabía. Después, el hablante mantiene su postura.": "The **indicative** presents the fact as information that the speaker **asserts** and adds to the conversation. The other person may not have known it. Then the speaker stands their ground.",
+  "Puedes usar cualquier tiempo del indicativo: presente, pasado, futuro. «Aunque **mañana hará** frío, saldremos» afirma la previsión.": "You can use any indicative tense: present, past, future. “Aunque **mañana hará** frío, saldremos” asserts the forecast.",
+  "El **subjuntivo** retoma una objeción que **todos conocen**, sin convertirla otra vez en la noticia. El dato no se niega: se acepta y pasa a segundo plano. El foco queda en la postura que sigue.": "The **subjunctive** picks up an objection that **everyone knows**, without turning it into the news again. The fact isn’t denied: it’s accepted and moves into the background. The focus stays on the position that follows.",
+  "Para un hecho pasado conocido, el perfecto de subjuntivo: «aunque **haya subido**». Para una situación actual: «aunque **sea**, **tenga**, **esté**».": "For a known past fact, the present perfect subjunctive: “aunque **haya subido**”. For a current situation: “aunque **sea**, **tenga**, **esté**”.",
+  "Las formas que más vas a usar": "The forms you’ll use most",
+  "El presente de subjuntivo cambia la vocal: **-ar → -e** (anuncie), **-er / -ir → -a** (llueva, suba). Los irregulares salen de la forma «yo» del presente: tengo → tenga.": "The present subjunctive changes the vowel: **-ar → -e** (anuncie), **-er / -ir → -a** (llueva, suba). Irregular forms come from the “yo” form of the present: tengo → tenga.",
+  "Saber el dato no obliga al subjuntivo": "Knowing the fact doesn’t force the subjunctive",
+  "El subjuntivo **no afirma** que el hecho vaya a ocurrir: lo **concede como posibilidad** y muestra que, incluso en ese caso, la decisión se mantiene. Equivale a «incluso si…».": "The subjunctive **doesn’t assert** that the event will happen: it **concedes it as a possibility** and shows that, even in that case, the decision stands. It’s equivalent to “even if…”.",
+  "Futuro afirmado o posibilidad": "Asserted future or possibility",
+  "Doy la lluvia por segura (lo dice el pronóstico). Es poco frecuente, pero correcto.": "I take the rain as certain (the forecast says so). It’s uncommon, but correct.",
+  "No sé si lloverá. En cualquier caso, salimos.": "I don’t know whether it will rain. Either way, we’re going.",
+  "Conceder no es aceptar todo": "Conceding isn’t accepting everything",
+  "Otras formas de conceder": "Other ways of conceding",
+  "La visita al museo": "The museum visit",
+  "El viernes el equipo va a una exposición. Esta mañana llegó un aviso de mal tiempo. Julia, Marcos y Sara hablan en la oficina.": "On Friday the team is going to an exhibition. This morning a bad-weather warning came in. Julia, Marcos and Sara talk in the office.",
+  "Un apartamento más lejos": "A flat further away",
+  "Raúl quiere mudarse a un apartamento más grande. Habla por teléfono con su hermana Clara.": "Raúl wants to move to a bigger flat. He talks on the phone with his sister Clara.",
+  "La pregunta clave": "The key question",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Si no sabes si pasará, no lo afirmes con el futuro: usa el subjuntivo.": "If you don’t know whether it will happen, don’t assert it with the future: use the subjunctive.",
+  "Es una noticia que comunicas ahora: indicativo.": "It’s news you’re communicating now: indicative.",
+  "El condicional no sirve para conceder un dato real con «aunque».": "The conditional can’t be used to concede a real fact with “aunque”.",
+  "Para un hecho pasado ya conocido, perfecto de subjuntivo («haya subido»), no presente.": "For a past fact already known, present perfect subjunctive (“haya subido”), not present.",
+  "«Aunque» ya introduce la concesión: no repitas «pero» en la otra parte.": "“Aunque” already introduces the concession: don’t repeat “pero” in the other part.",
+  "«A pesar de que» funciona como «aunque»: para una posibilidad, subjuntivo.": "“A pesar de que” works like “aunque”: for a possibility, subjunctive."
+ }
+}

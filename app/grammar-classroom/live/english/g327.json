@@ -83,11 +83,12 @@
  "Usa **en**: «Estoy en la oficina», «Vivo en Córdoba».": "Use **en**: «Estoy en la oficina», «Vivo en Córdoba».",
  "Mira las otras preposiciones: de, con, sin.": "Look at the other prepositions: de, con, sin.",
  "Mateo ___ Córdoba ahora. (He is there.)": "Mateo ___ Córdoba now. (He is there.)",
- "Carla llega ___ la oficina.": "No movement: estar en.",
- "de": "Carla arrives ___ the office.",
+ "Sin movimiento: estar en.": "No movement: estar en.",
+ "Carla llega ___ la oficina.": "Carla arrives ___ the office.",
  "Llegar = movimiento hacia un destino: a.": "Llegar = movement towards a destination: a.",
  "Lucía trabaja ___ la sucursal Centro.": "Lucía works ___ the Centro branch.",
- "De · From and whose": "Trabajar en + place: there's no journey.",
+ "Trabajar en + lugar: no hay viaje.": "Trabajar en + place: there's no journey.",
+ "De · From and whose": "From and whose",
  "De: el origen y el dueño.": "De: the origin and the owner.",
  "DE · ORIGEN Y POSESIÓN": "DE · ORIGIN AND POSSESSION",
  "¿De dónde vienes? ¿De quién es?": "Where are you coming from? Whose is it?",
@@ -393,5 +394,7 @@
  "Siguiente: Clase 028 · Contracciones al y del": "Next: Class 028 · The contractions al and del",
  "Hoy siempre dijiste «a **la** sucursal» y «de **la** oficina». Pero ¿qué pasa con un nombre masculino, como «el hotel» o «el centro»? **A + el** se une en **al**, y **de + el** se une en **del**: «Voy **al** centro», «Vengo **del** mercado». Es el paso natural después de hoy.": "Today you always said «a **la** sucursal» and «de **la** oficina». But what happens with a masculine noun, like «el hotel» or «el centro»? **A + el** joins into **al**, and **de + el** joins into **del**: «Voy **al** centro», «Vengo **del** mercado». It's the natural next step after today.",
  "Ir a la clase 028": "Go to class 028",
- "Pregunta de cierre: «¿De dónde vienes hoy, dónde estás y a dónde vas después?». Respuesta esperada: tres frases con de, en y a. Tarea: escribir el trayecto de un día real, con «con» y «sin» una vez cada una.": "Closing question: «Where are you coming from today, where are you and where are you going next?». Expected answer: three sentences with de, en and a. Homework: write the route of a real day, using «con» and «sin» once each."
+ "Pregunta de cierre: «¿De dónde vienes hoy, dónde estás y a dónde vas después?». Respuesta esperada: tres frases con de, en y a. Tarea: escribir el trayecto de un día real, con «con» y «sin» una vez cada una.": "Closing question: «Where are you coming from today, where are you and where are you going next?». Expected answer: three sentences with de, en and a. Homework: write the route of a real day, using «con» and «sin» once each.",
+ "yo / ir / Madrid / mi hermana": "I / go / Madrid / my sister",
+ "mi hermana / vivir / Madrid": "my sister / live / Madrid"
 }

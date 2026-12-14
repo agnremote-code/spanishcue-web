@@ -69,19 +69,13 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'PRESENTA', sentence: 'Cerca de mi casa hay [[una cafetería|blue]].', idea: 'La cafetería es nueva en la conversación.', en: 'a café' },
             { tone: 'teal', label: 'SEÑALA', sentence: '[[La cafetería|teal]] tiene una terraza.', idea: 'Ya sabemos qué cafetería es: la de antes.', en: 'the café' },
           ] },
+          { kind: 'tip', icon: '⭐', title: 'Con un adjetivo que describe', text: 'Para decir **cómo es** alguien o algo, usa un / una: «Es [[una profesora|blue]] muy creativa», «Es [[un lugar|blue]] tranquilo».', en: 'She is a very creative teacher.' },
+          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'A veces no hay artículo: «Soy profesora», «Tengo hermanos», «Bebo café». Y «de + el» = **del**, «a + el» = **al**: «la puerta **del** museo», «Voy **al** café». No es necesario aprenderlo ahora.', en: 'del = de + el · al = a + el' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: 'Veo una casa. ___ casa es azul.', options: ['Una', 'La', 'Un'], answer: 1, why: 'Es la segunda mención: ya sabemos qué casa es.' },
             { prompt: 'Los dos ven una ventana abierta. ¿Puedes cerrar ___ ventana?', options: ['la', 'una', 'unas'], answer: 0, why: 'Los dos saben qué ventana es: la que está abierta.' },
             { prompt: '___ luna está muy bonita esta noche.', options: ['Una', 'La'], answer: 1, why: 'La luna es única: la.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Una pregunta: ¿sabemos cuál es?', blocks: [
-          { kind: 'decide', title: 'Piensa en una cosa y responde', steps: [
-            { q: '¿Ya hablamos de esta cosa?', yes: 'Usa **el, la, los, las**: «Hay una mesa libre. [[La mesa|teal]] está junto a la puerta».', no: 'next' },
-            { q: '¿Es única o los dos la ven ahora (el sol, la puerta de esta sala)?', yes: 'Usa **el, la, los, las**: «¿Puedes abrir [[la ventana|teal]]?».', no: 'Usa **un, una, unos, unas**: «Hay [[una tienda|blue]] nueva en mi calle».' },
-          ] },
-          { kind: 'tip', icon: '⭐', title: 'Con un adjetivo que describe', text: 'Para decir **cómo es** alguien o algo, usa un / una: «Es [[una profesora|blue]] muy creativa», «Es [[un lugar|blue]] tranquilo».', en: 'She is a very creative teacher.' },
-          { kind: 'tip', icon: '📚', title: 'Para saber más', text: 'A veces no hay artículo: «Soy profesora», «Tengo hermanos», «Bebo café». Y «de + el» = **del**, «a + el» = **al**: «la puerta **del** museo», «Voy **al** café». No es necesario aprenderlo ahora.', en: 'del = de + el · al = a + el' },
         ] },
         { title: 'Taller: la galería', mascot: '/brand/mascot/walking.webp', coach: 'Recorre la galería y elige el artículo.', blocks: [
           { kind: 'guide', text: { teacher: 'Recorran la galería juntos. En cada obra, tu alumno explica por qué elige un artículo determinado o indeterminado.', self: 'Recorre la galería. En cada obra, elige el artículo y explica por qué en voz alta.' } },

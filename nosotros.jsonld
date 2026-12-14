@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "EducationalOrganization"],
+      "@id": "https://spanishcue.com/#organization",
+      "name": "SPANISHCUE",
+      "alternateName": ["SpanishCue", "Spanish Cue", "spanishcue", "spanishcue.com"],
+      "url": "https://spanishcue.com",
+      "logo": "https://spanishcue.com/brand/spanishcue-logo.png",
+      "slogan": "CHOOSE. OPEN. TEACH.",
+      "description": "SpanishCue es una biblioteca de clases de español interactivas y listas para dar, de A1 a C2, para profesores de español como lengua extranjera (ELE) y tutores online.",
+      "disambiguatingDescription": "Software educativo web para profesores de ELE: clases de gramática, conversación (incluidos mundos 3D), escucha, fonética y vocabulario que se comparten en pantalla.",
+      "founder": { "@id": "https://spanishcue.com/equipo#ale" },
+      "knowsLanguage": ["es", "en"],
+      "areaServed": "Worldwide",
+      "sameAs": [
+        "https://www.linkedin.com/company/144023469",
+        "https://www.youtube.com/channel/UCCLhj6h2hmjGQZ3XVLyrpUg",
+        "https://www.pinterest.com/spanishcue/",
+        "https://issuu.com/spanishcue",
+        "https://spanishcue.gumroad.com/",
+        "https://spanishcue-material-ele.blogspot.com/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://spanishcue.com/equipo#ale",
+      "name": "Ale",
+      "jobTitle": "Profesor de español y fundador de SpanishCue",
+      "url": "https://spanishcue.com/equipo",
+      "worksFor": { "@id": "https://spanishcue.com/#organization" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://spanishcue.com/#website",
+      "name": "SPANISHCUE",
+      "url": "https://spanishcue.com",
+      "inLanguage": ["es", "en"],
+      "publisher": { "@id": "https://spanishcue.com/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://spanishcue.com/#software",
+      "name": "SpanishCue",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "url": "https://spanishcue.com",
+      "inLanguage": ["es", "en"],
+      "publisher": { "@id": "https://spanishcue.com/#organization" },
+      "audience": { "@type": "EducationalAudience", "educationalRole": "teacher" }
+    }
+  ]
+}

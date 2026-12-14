@@ -46,6 +46,11 @@ const freeLessons = policy.lessons
   .map((lesson) => ({ id: lesson.id, path: policy.localLessonPath(lesson) }))
   .filter((lesson) => lesson.path);
 if (!freeLessons.length) throw new Error("No free lessons found; refusing to pass an empty check.");
+// Public SEO pages that are not lessons but render client components: a component missing from
+// publicRoots shows the error screen there too (2026-12-02: every /conjugacion/[verbo] page).
+for (const path of ["/conjugacion", "/conjugacion/tener", "/conjugacion/ser", "/practicar-conjugacion", "/spanish-conjugation-practice"]) {
+  freeLessons.push({ id: `public ${path}`, path });
+}
 
 let server;
 let state;

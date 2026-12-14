@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import InlineProOffer from "../marketing/InlineProOffer";
 import Link from "next/link";
 import { Breadcrumbs, CtaBand, Faq, GrowthFooter, GrowthTopbar, JsonLd, LessonGrid, LevelStrip, Section } from "../growth/components";
 import { CONVERSATION_HUB_PATH, CONVERSATION_QUESTIONS_PATH, conversationLevels } from "../growth/conversation-levels";
@@ -52,7 +53,9 @@ const principles = [
 ];
 
 export default function ConversationActivitiesHub() {
-  const freeLessons = lessonCards([210, 36]);
+  // MÉXICO and ESTADOS UNIDOS are PRO since the three-class free plan (owner 2026-12-03): their free blocks hide until
+  // the access ledger opens them again; the free conversation entry is the Noche abierta demo.
+  const freeLessons = lessonCards([210, 36]).filter((lesson) => lesson.free);
   const libraryLessons = lessonCards([223, 207, 137, 109, 125, 128, 136, 226]);
   const guides = guideSlugs.map((slug) => teachingGuideBySlug.get(slug)).filter((guide): guide is NonNullable<typeof guide> => Boolean(guide));
   const schema = collectionPageSchema({
@@ -83,10 +86,11 @@ export default function ConversationActivitiesHub() {
             </p>
             <LevelStrip />
             <div className={styles.heroActions}>
-              <Link className={styles.primaryButton} href="/mexico">Try a free conversation lesson</Link>
+              <Link className={styles.primaryButton} href="/demo/noche-abierta">Try a free conversation lesson</Link>
               <Link className={styles.secondaryButton} href={CONVERSATION_QUESTIONS_PATH}>Open the question bank</Link>
             </div>
           </section>
+          <InlineProOffer locale="en" />
 
           <Section id="levels" title="Choose the level" intro="Each level page has four complete activities with steps, the language they recycle, teacher tips, sentence frames, common mistakes and the SpanishCue lessons that fit that level.">
             <div className={styles.cardGrid}>
@@ -113,9 +117,9 @@ export default function ConversationActivitiesHub() {
 
           <ConversationExtra extra={conversationActivitiesExtra} />
 
-          <Section id="free" title="Free interactive conversation lessons" intro="Two complete conversation worlds are free, without a card. Open one, share your screen and teach it today.">
+          {freeLessons.length > 0 && <Section id="free" title="Free interactive conversation lessons" intro="Two complete conversation worlds are free, without a card. Open one, share your screen and teach it today.">
             <LessonGrid lessons={freeLessons} />
-          </Section>
+          </Section>}
 
           <Section id="library" title={`Conversation worlds in the SpanishCue library (${catalogSummary.conversation} in total)`} intro="Visual scenarios, choice games, negotiations, dilemmas and night-time cities, each with authored objectives per level. PRO lessons open a public preview page first.">
             <LessonGrid lessons={libraryLessons} />
@@ -163,12 +167,12 @@ export default function ConversationActivitiesHub() {
             />
           </Section>
 
-          <CtaBand
+          {freeLessons.length > 0 && <CtaBand
             title="Open a complete conversation lesson before you decide anything."
             copy="MÉXICO and ESTADOS UNIDOS are full interactive conversation worlds, free and without a card. PRO unlocks the whole library for one monthly Founder price."
             primary={{ href: "/mexico", label: "Open MÉXICO free" }}
             secondary={{ href: "/lp/spanish-teacher-resources", label: "Explore all PRO lessons" }}
-          />
+          />}
         </div>
       </main>
       <GrowthFooter />

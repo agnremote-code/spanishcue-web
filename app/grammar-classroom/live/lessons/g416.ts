@@ -100,11 +100,6 @@ export const lesson: LiveLesson = {
             ['No salimos [[porque|teal]] llovía.', 'Llovía. [[Por eso|orange]] no salimos.'],
             ['[[Ya que|teal]] no hubo servicio, solicitamos el reembolso.', 'No hubo servicio; [[por lo tanto|violet]], solicitamos el reembolso.'],
           ], note: 'Al pasar de causa a resultado, **cambia el orden** y **cambia el conector**: la causa va primero y el conector va delante del resultado. (Change the order and the connector.)' },
-          { kind: 'decide', title: '¿Qué conector necesitas? · Which connector do you need?', steps: [
-            { q: '¿Presentas la razón, el porqué? (the reason)', yes: 'Usa **como** (al principio), **porque**, **ya que** o **puesto que** (clase 115).', no: 'next' },
-            { q: '¿Presentas lo que pasó como resultado? (a real result)', yes: 'Usa **así que**, **por eso** o **entonces** al hablar; **por lo tanto** o **en consecuencia** en un texto formal; **de modo que** + indicativo en los dos.', no: 'next' },
-            { q: '¿Presentas un objetivo, algo que quieres conseguir? (an aim)', yes: 'Usa **para que** o **de modo que** + **subjuntivo** (clase 099).', no: 'Vuelve a leer tu frase: ¿razón, resultado u objetivo?' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El hotel estaba lejos de la feria, de modo que ___ un taxi cada mañana.', options: ['tomemos', 'tomamos', 'tomar'], answer: 1, why: 'Es un resultado real (lo que hicieron): «de modo que» + indicativo, tomamos.', en: 'The hotel was far from the fair, so we took a taxi every morning.' },
             { prompt: 'Habla más despacio, de modo que los niños te ___.', options: ['entender', 'entiendan', 'entienden'], answer: 1, why: 'Es un objetivo (una petición con imperativo): «de modo que» + subjuntivo, como «para que».', en: 'Speak more slowly, so that the children understand you.' },

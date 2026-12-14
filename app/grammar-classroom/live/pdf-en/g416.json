@@ -1,0 +1,92 @@
+{
+ "vocab": [
+  {
+   "es": "la consecuencia",
+   "en": "consequence"
+  },
+  {
+   "es": "el resultado",
+   "en": "result"
+  },
+  {
+   "es": "así que",
+   "en": "so"
+  },
+  {
+   "es": "por eso",
+   "en": "that’s why"
+  },
+  {
+   "es": "entonces",
+   "en": "so, then"
+  },
+  {
+   "es": "por lo tanto",
+   "en": "therefore"
+  },
+  {
+   "es": "por tanto",
+   "en": "therefore"
+  },
+  {
+   "es": "en consecuencia",
+   "en": "consequently"
+  },
+  {
+   "es": "de modo que",
+   "en": "so, so that"
+  },
+  {
+   "es": "de manera que",
+   "en": "so, so that"
+  },
+  {
+   "es": "la conclusión",
+   "en": "conclusion"
+  },
+  {
+   "es": "la reclamación",
+   "en": "complaint"
+  },
+  {
+   "es": "el retraso",
+   "en": "delay"
+  },
+  {
+   "es": "el tren",
+   "en": "train"
+  },
+  {
+   "es": "perder",
+   "en": "to miss"
+  },
+  {
+   "es": "el informe",
+   "en": "report"
+  },
+  {
+   "es": "la carta",
+   "en": "letter"
+  },
+  {
+   "es": "la puntuación",
+   "en": "punctuation"
+  }
+ ],
+ "en": {
+  "Consecutivas: así que, por eso, de modo que": "Consecutive clauses: así que, por eso, de modo que",
+  "Contar las consecuencias de un problema con así que, por eso o entonces, y escribir una reclamación con por lo tanto.": "Telling the consequences of a problem with así que, por eso or entonces, and writing a complaint with por lo tanto.",
+  "«Como» marca la causa. El resultado va después, sin conector.": "“Como” marks the cause. The result comes after, with no connector.",
+  "RESULTADO DESPUÉS · así que": "RESULT AFTER · así que",
+  "«Así que» marca el resultado. La causa va antes, sin conector.": "“Así que” marks the result. The cause comes first, with no connector.",
+  "**Así que** es el conector de resultado más frecuente: une dos partes en una sola frase. **Por eso** significa «por esa causa» (eso = lo que acabas de decir) y puede empezar una frase nueva. **Entonces**, además de «then» (clase 077), en la conversación también presenta un resultado o una conclusión.": "**Así que** is the most frequent result connector: it joins two parts in a single sentence. **Por eso** means “for that reason” (eso = what you just said) and can start a new sentence. **Entonces**, as well as “then” (class 077), also presents a result or a conclusion in conversation.",
+  "**Por lo tanto** (o **por tanto**) y **en consecuencia** son típicos de la lengua escrita y del registro formal: cartas, informes, avisos. **De modo que** y **de manera que** con **indicativo** dicen el resultado; son neutros y valen en la conversación y en la escritura.": "**Por lo tanto** (or **por tanto**) and **en consecuencia** are typical of written language and the formal register: letters, reports, notices. **De modo que** and **de manera que** with the **indicative** state the result; they are neutral and work in conversation and in writing.",
+  "Todos estos conectores van **después** de la causa. Ninguno puede presentar la causa.": "All these connectors go **after** the cause. None of them can present the cause.",
+  "Cuenta lo que pasó de verdad, como «así que».": "It tells what really happened, like “así que”.",
+  "Dice el objetivo, como «para que».": "It states the aim, like “para que”.",
+  "Lo del tren": "The thing with the train",
+  "DE MODO QUE + INDICATIVO": "DE MODO QUE + INDICATIVE",
+  "DE MODO QUE + SUBJUNTIVO": "DE MODO QUE + SUBJUNCTIVE",
+  "«Por lo tanto» necesita puntuación: punto y coma (o punto) antes y coma después. (Punctuation around «por lo tanto».)": "“Por lo tanto” needs punctuation: a semicolon (or full stop) before and a comma after."
+ }
+}

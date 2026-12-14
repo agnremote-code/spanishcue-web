@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "el verbo",
+   "en": "verb"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "el tiempo verbal",
+   "en": "tense"
+  },
+  {
+   "es": "el modo",
+   "en": "mood"
+  },
+  {
+   "es": "el presente",
+   "en": "present"
+  },
+  {
+   "es": "el pasado",
+   "en": "past"
+  },
+  {
+   "es": "el futuro",
+   "en": "future"
+  },
+  {
+   "es": "la persona",
+   "en": "person (grammar)"
+  },
+  {
+   "es": "la terminación",
+   "en": "ending"
+  },
+  {
+   "es": "informar",
+   "en": "to inform, to state"
+  },
+  {
+   "es": "pedir",
+   "en": "to ask for, to request"
+  },
+  {
+   "es": "desear",
+   "en": "to wish"
+  },
+  {
+   "es": "la orden",
+   "en": "order, command"
+  },
+  {
+   "es": "el deseo",
+   "en": "wish"
+  }
+ ],
+ "en": {}
+}

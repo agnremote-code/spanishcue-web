@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "authorization": "Approved under Ale's standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»), and Ale's 2026-12-10 order to finish «Learn with Chunks» (project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAHP73Eu2j3NUB9QbawHdnGL). Adds the step «7 · Charla» (deep, open, varied questions) to classes 298–300. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What was the hardest decision you made in the last few years?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What question would you like to ask someone famous, alive or dead?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "In what recent argument were you right but chose not to say it?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Do you live in a hurry or do you know how to slow down? What would you like to change?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "When did you realise you were already an adult?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Who do you have the best time with, and why?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Where do you like to go for a walk when you need to think?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What do you pay more attention to now than a few years ago?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What do you do when a friend asks you for a hand and you have no time?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What seems most important to you in a job: the salary, the schedule or the people?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "Which mistake taught you more than any success?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What is the longest queue you ever stood in? Was it worth it?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "If you could live for a year in another city, which would you choose and what would you do there?"
+    },
+    {
+      "path": "app/chunks-combinaciones-nativas/content/index.mjs",
+      "text": "What small habit improved your life more than you expected?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What do you feel like doing this year that you have never done?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What simple thing do you love that other people find boring?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What is your perfect Sunday usually like, from the moment you get up?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What is hardest for you day to day: getting up early, saying no or switching off your phone?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What do you miss from when you were a child?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What have you just discovered recently: a show, a place, a habit?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What did you use to do that you no longer do? Do you miss it?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Which person changed the way you see life?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What does being successful mean to you, and who taught you that idea?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What job would you do if money did not matter?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Which object in your home would you never throw away? Why?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "When was the last time you felt very proud of yourself?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "Which routine of someone you admire would you copy starting tomorrow?"
+    },
+    {
+      "path": "app/chunks-hablar-de-ti/content/index.mjs",
+      "text": "What would you say to the person you were five years ago?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Who would you like to have a coffee with today, even if you have not seen them for years?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What news from your life would you tell first to a friend you have not seen for a year?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What small thing puts you in a good mood on a Monday morning?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What seems harder to you: starting a conversation with a stranger or ending it?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What was the last piece of news that really surprised you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "If tomorrow you did not have to work or study, what would you do?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What do you do when someone arrives very late to meet you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What food from your childhood would you like to taste again?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Is there a place in your city you always take visitors to? Why that one?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What is a good weekend for you?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What conversation this week made you think?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "Do you prefer voice messages, text messages or calls? Why?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What would you like to learn this year that has nothing to do with your job?"
+    },
+    {
+      "path": "app/chunks-para-charlar/content/index.mjs",
+      "text": "What advice would you give someone arriving in your country for the first time?"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Talk"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Let’s really talk"
+    },
+    {
+      "path": "app/clasicas-ui/chunks/Chunks.tsx",
+      "text": "Open questions about life. There is no right answer: tell, explain and give examples. If one of today’s chunks comes out, even better."
+    }
+  ]
+}

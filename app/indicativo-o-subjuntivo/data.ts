@@ -64,17 +64,42 @@ function shortExpr(e: Expresion) {
   return e.expr.replace(/…/g, "...");
 }
 
+/**
+ * Title test (SEO routine, 2/12/2026): the 15 expressions with Google impressions sat at positions 4–16
+ * with 5 clicks in 28 days. They get a doubt-shaped title and the answer first in the description;
+ * the other expressions keep the old copy as control. Plan: docs/seo-plan/titulos-subjuntivo.md.
+ */
+export const MODO_TITLE_TEST = new Set(["aunque", "ojala", "tal-vez", "a-menos-que", "despues-de-que", "el-hecho-de-que", "en-cuanto", "es-importante-que", "es-necesario-que", "es-verdad-que", "espero-que", "estoy-seguro-de-que", "hasta-que", "me-alegra-que", "para-que"]);
+
 export function modoPage(e: Expresion): ModoPage {
   const playable = e.items.map(parseItem);
   const name = shortExpr(e);
   const named = e.expr.toLowerCase().includes(e.mood);
-  const title = e.mood === "depende"
+  let title = e.mood === "depende"
     ? `${name}: ¿indicativo o subjuntivo? Regla y ejercicio | SpanishCue`
     : `${named ? name : `${name} + ${e.mood}`}: regla y ejercicio interactivo | SpanishCue`;
   const h1 = e.mood === "depende" ? `${e.expr}: ¿indicativo o subjuntivo?` : named ? e.expr : `${e.expr} + ${e.mood}`;
   const lead = e.mood === "depende" ? `¿${e.expr} va con indicativo o con subjuntivo? Depende` : named ? `${e.expr}, cuándo se usa` : `¿Por qué «${e.expr.toLowerCase()}» lleva ${e.mood}?`;
   let description = `${lead}: la regla explicada en una frase y ${playable.length} frases para elegir la forma correcta, con corrección al instante. Nivel ${e.level}.`;
   if (description.length > 165) description = `${e.expr}: la regla de ${MOOD_TITLE[e.mood]} en una frase y ${playable.length} frases para elegir la forma correcta, con corrección al instante. Nivel ${e.level}.`;
+  if (MODO_TITLE_TEST.has(e.slug)) {
+    const ex = playable[0];
+    const exSentence = `${ex.before}${ex.options[ex.answer]}${ex.after}`.trim();
+    const answer = e.mood === "depende" ? "Depende" : `${e.mood === "subjuntivo" ? "Subjuntivo" : "Indicativo"}`;
+    const titles = e.mood === "depende"
+      ? [`${name}: ¿indicativo o subjuntivo? Regla y ejemplos | SpanishCue`]
+      : [`¿«${name}» lleva ${e.mood}? Regla, ejemplos y ejercicio | SpanishCue`, `¿«${name}» lleva ${e.mood}? Regla y ejemplos | SpanishCue`, `¿«${name}» lleva ${e.mood}? | SpanishCue`];
+    const t = titles.find((x) => x.length <= 78);
+    if (t) title = t;
+    const lead = e.mood === "depende" ? `¿${e.expr} va con indicativo o subjuntivo? Depende.` : `¿«${e.expr}» lleva ${e.mood}? Sí.`;
+    const options = [
+      `${lead} Ejemplo: «${exSentence}» Regla en una frase y ${playable.length} frases con corrección. Nivel ${e.level}.`,
+      `${lead} Ejemplo: «${exSentence}» Regla y ${playable.length} frases para practicar. ${e.level}.`,
+      `${answer}: ${e.rule}`.slice(0, 165),
+    ];
+    const d = options.find((x) => x.length >= 110 && x.length <= 165);
+    if (d) description = d;
+  }
   const verbs = [...new Set(playable.map((item) => item.verb))]
     .filter((verb) => verbBySlug.get(verbSlug(verb)) === verb)
     .map((verb) => ({ verb, href: verbPath(verb) }));

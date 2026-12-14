@@ -1,0 +1,95 @@
+{
+ "vocab": [
+  {
+   "es": "la síntesis",
+   "en": "synthesis"
+  },
+  {
+   "es": "el debate",
+   "en": "debate"
+  },
+  {
+   "es": "la intervención",
+   "en": "contribution"
+  },
+  {
+   "es": "conceder",
+   "en": "to concede"
+  },
+  {
+   "es": "imaginar",
+   "en": "to imagine"
+  },
+  {
+   "es": "informar",
+   "en": "to inform"
+  },
+  {
+   "es": "citar",
+   "en": "to quote"
+  },
+  {
+   "es": "descartar",
+   "en": "to rule out"
+  },
+  {
+   "es": "valorar",
+   "en": "to assess"
+  },
+  {
+   "es": "quitar importancia",
+   "en": "to play down"
+  },
+  {
+   "es": "la condicional mixta",
+   "en": "mixed conditional"
+  },
+  {
+   "es": "el protagonista",
+   "en": "main actor"
+  },
+  {
+   "es": "transmitir",
+   "en": "to pass on"
+  },
+  {
+   "es": "suponer",
+   "en": "to suppose"
+  },
+  {
+   "es": "el texto formal",
+   "en": "formal text"
+  },
+  {
+   "es": "el hotel",
+   "en": "hotel"
+  },
+  {
+   "es": "la biblioteca",
+   "en": "library"
+  },
+  {
+   "es": "el proyecto",
+   "en": "project"
+  }
+ ],
+ "en": {
+  "Síntesis B2: debate, explicación y texto formal": "B2 synthesis: debate, explanation and formal text",
+  "Debatir, conceder, imaginar, informar y citar en un mismo tema, eligiendo la estructura B2 adecuada en cada momento.": "Debating, conceding, imagining, informing and quoting on the same topic, choosing the right B2 structure at each moment.",
+  "En un debate real las herramientas se mezclan: una misma intervención puede conceder, imaginar y citar a la vez. Por eso hoy los ejercicios te obligan a **decidir** qué estructura necesitas.": "In a real debate the tools are mixed: a single contribution can concede, imagine and quote at the same time. That’s why today the exercises make you **decide** which structure you need.",
+  "Una sola idea organiza esta zona: si **afirmas** algo como verdadero, indicativo; si lo **niegas**, lo **descartas** como causa, lo **valoras** o le **quitas importancia**, subjuntivo.": "A single idea organizes this area: if you **assert** something as true, indicative; if you **deny** it, **rule it out** as a cause, **assess** it or **play it down**, subjunctive.",
+  "Das el dato como información: quizá el otro no lo sabía.": "You give the fact as information: perhaps the other person didn’t know it.",
+  "El dato es conocido o posible y no cambia tu conclusión.": "The fact is known or possible and doesn’t change your conclusion.",
+  "Decide **cada mitad por separado**: la condición puede ser del presente o del pasado, y el resultado también. Si una causa pasada tiene un efecto hoy, mezclas los tiempos: es una **condicional mixta**.": "Decide **each half separately**: the condition can be about the present or the past, and so can the result. If a past cause has an effect today, you mix the tenses: it’s a **mixed conditional**.",
+  "En un texto formal, el protagonista desaparece cuando no se conoce, es obvio o no importa. Y los relativos te dejan **unir ideas sin repetir**, con precisión.": "In a formal text, the actor disappears when unknown, obvious or unimportant. And relative pronouns let you **join ideas without repeating**, precisely.",
+  "Para **transmitir** en pasado, los tiempos retroceden y las peticiones pasan a subjuntivo. Para **suponer**, el verbo avanza un tiempo: lo que dirías si lo supieras, un paso hacia delante.": "To **report** in the past, tenses move back and requests switch to the subjunctive. To **guess**, the verb moves forward one tense: what you’d say if you knew it, one step forward.",
+  "¿Biblioteca u hotel?": "Library or hotel?",
+  "Opinión negada: subjuntivo.": "Denied opinion: subjunctive.",
+  "Después de «si» nunca va condicional: pluscuamperfecto de subjuntivo.": "After “si” the conditional never goes: pluperfect subjunctive.",
+  "Se pasivo: el verbo concuerda con «proyectos». Se oye en muchas zonas, pero la norma recomienda la concordancia.": "Passive se: the verb agrees with “proyectos”. The singular is heard in many areas, but the standard recommends agreement.",
+  "«Cuyo» concuerda con lo poseído (presidenta).": "“Cuyo” agrees with the thing possessed (presidenta).",
+  "Una petición transmitida lleva subjuntivo; en pasado, imperfecto de subjuntivo.": "A reported request takes the subjunctive; in the past, imperfect subjunctive.",
+  "«Confiar en»: la preposición va delante del relativo.": "“Confiar en”: the preposition goes before the relative.",
+  "«Sin embargo» ya marca el contraste: no se suma a «pero».": "“Sin embargo” already marks the contrast: it isn’t added to “pero”."
+ }
+}

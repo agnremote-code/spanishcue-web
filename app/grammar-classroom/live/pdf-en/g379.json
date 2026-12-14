@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "¿podrías…?",
+   "en": "could you…?"
+  },
+  {
+   "es": "¿podría…?",
+   "en": "could you…? (formal)"
+  },
+  {
+   "es": "¿te importaría…?",
+   "en": "would you mind…?"
+  },
+  {
+   "es": "¿le importaría…?",
+   "en": "would you mind…? (formal)"
+  },
+  {
+   "es": "¿me harías el favor de…?",
+   "en": "would you do me the favour of…?"
+  },
+  {
+   "es": "me gustaría",
+   "en": "I’d like"
+  },
+  {
+   "es": "quería pedirte",
+   "en": "I wanted to ask you"
+  },
+  {
+   "es": "venía a",
+   "en": "I’ve come to"
+  },
+  {
+   "es": "el favor",
+   "en": "favour"
+  },
+  {
+   "es": "el vecino / la vecina",
+   "en": "neighbour"
+  },
+  {
+   "es": "el portón",
+   "en": "main door (of a building)"
+  },
+  {
+   "es": "el paquete",
+   "en": "parcel"
+  },
+  {
+   "es": "recoger",
+   "en": "to collect"
+  },
+  {
+   "es": "regar",
+   "en": "to water"
+  },
+  {
+   "es": "prestar",
+   "en": "to lend"
+  },
+  {
+   "es": "la cortesía",
+   "en": "politeness"
+  }
+ ],
+ "en": {
+  "Preguntar sin imponer: podrías, te importaría": "Asking without imposing: podrías, te importaría",
+  "Pedir favores con suavidad a amigos y a desconocidos: «¿podrías…?», «¿le importaría…?», «me gustaría…», «quería pedirte…».": "Asking favours gently of friends and strangers: “¿podrías…?”, “¿le importaría…?”, “me gustaría…”, “quería pedirte…”.",
+  "Las cuatro son correctas. Eliges según la persona (amigo o desconocido) y el favor (pequeño o grande). El portón es la puerta grande del edificio.": "All four are correct. You choose depending on the person (friend or stranger) and the favour (small or big). El portón is the main door of the building.",
+  "¿PODRÍAS…? + INFINITIVO": "¿Podrías…? + infinitive",
+  "**¿Podrías…?** es un **¿puedes…?** más suave: no das una orden, preguntas si la otra persona puede. Con **usted**, sin -s: **¿podría…?** Con **ustedes**: **¿podrían…?** Después va siempre un **infinitivo**. Hoy aprendes estas formas como bloques fijos; el tiempo completo (el condicional) llega en la clase 103.": "¿Podrías…? is a softer ¿puedes…?: you don’t give an order, you ask whether the other person can. With usted, without -s: ¿podría…? With ustedes: ¿podrían…? It is always followed by an infinitive. Today you learn these forms as fixed blocks; the whole tense (the conditional) comes in class 103.",
+  "El pronombre va al final del infinitivo o delante de podrías (clase 065): «¿Podrías ayudar**me**?» = «¿**Me** podrías ayudar?».": "The pronoun goes at the end of the infinitive or before podrías (class 065): “¿Podrías ayudarme?” = “¿Me podrías ayudar?”.",
+  "¿TE / LE IMPORTARÍA + INFINITIVO?": "¿Te / le importaría + infinitive?",
+  "**¿Te importaría…?** pregunta: ¿es un problema para ti? Funciona como «gustar» (clase 032): **te** para tú, **le** para usted, **les** para ustedes, y el verbo siempre es **importaría** + infinitivo. **¿Me harías el favor de…?** pide un favor de forma clara y amable; lleva **de** antes del infinitivo.": "¿Te importaría…? asks: is it a problem for you? It works like “gustar” (class 032): te for tú, le for usted, les for ustedes, and the verb is always importaría + infinitive. ¿Me harías el favor de…? asks a favour clearly and kindly; it takes de before the infinitive.",
+  "DECIR LO QUE QUIERES · SIN IMPONER": "Saying what you want · without imposing",
+  "«Quiero…» puede sonar fuerte. Más suave: **me gustaría** + infinitivo o nombre. Con el **imperfecto** también suavizas: **quería** pedirte un favor, **venía a** recoger las llaves. Ojo: aquí el imperfecto no habla del pasado: es **ahora**. Es el imperfecto de cortesía.": "“Quiero…” can sound strong. Softer: me gustaría + infinitive or noun. With the imperfect you soften too: quería pedirte un favor, venía a recoger las llaves. Careful: here the imperfect isn’t about the past: it’s now. It’s the polite imperfect.",
+  "Con «gustar», la persona va con «me / te / le», nunca con «yo»: «**Me** gustaría», no «yo me gustaría» (clase 032).": "With “gustar”, the person goes with “me / te / le”, never with “yo”: “Me gustaría”, not “yo me gustaría” (class 032).",
+  "AHORA · cortesía": "Now · politeness",
+  "Daniela pregunta ahora, con suavidad.": "Daniela is asking now, gently.",
+  "Un deseo del pasado: ya no es así.": "A wish from the past: it’s no longer true.",
+  "«Me gusta» = un gusto general; «me gustaría» = un deseo ahora.": "“Me gusta” = a general liking; “me gustaría” = a wish right now.",
+  "DIRECTO · su hermano, algo pequeño": "Direct · her brother, something small",
+  "Familia y un favor mínimo: el imperativo es natural.": "Family and a tiny favour: the imperative is natural.",
+  "SUAVE · una vecina joven": "Soft · a young neighbour",
+  "Una persona nueva y un favor normal.": "A new person and a normal favour.",
+  "MUY SUAVE · un vecino mayor, un favor grande": "Very soft · an older neighbour, a big favour",
+  "Usted y un favor que molesta: máxima suavidad.": "Usted and a favour that is a bother: as gentle as possible.",
+  "Nueva en el edificio": "New in the building",
+  "¿PODRÍAS / PODRÍA…?": "¿Podrías / podría…?",
+  "¿TE / LE IMPORTARÍA…?": "¿Te / le importaría…?",
+  "ME GUSTARÍA · QUERÍA · VENÍA A": "Me gustaría · quería · venía a",
+  "Después de «importaría» va el infinitivo directamente, sin «a». (No preposition.)": "After “importaría” the infinitive comes straight away, without “a”."
+ }
+}

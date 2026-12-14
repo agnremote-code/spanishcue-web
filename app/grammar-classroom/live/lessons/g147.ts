@@ -125,10 +125,6 @@ export const lesson: LiveLesson = {
           ] },
         ] },
         { title: 'Cómo elegir · How to choose', mascot: '/brand/mascot/seated.webp', coach: 'Indefinido o pluscuamperfecto: el orden decide.', blocks: [
-          { kind: 'decide', title: 'Piensa en dos hechos pasados y responde', steps: [
-            { q: '¿Cuentas los hechos en el mismo orden en que pasaron?', yes: 'Usa el **indefinido** para los dos: «[[Llegué|blue]] y después **cené**».', no: 'next' },
-            { q: '¿Uno de los hechos ocurrió antes del otro y quieres volver atrás?', yes: 'Usa el **pluscuamperfecto** para el hecho anterior: «Cuando [[llegué|blue]], ya [[habían cenado|orange]]».', no: 'Si solo describes la situación de ese momento, usa el **imperfecto**: «Cuando llegué, **cenaban**».' },
-          ] },
           { kind: 'table', title: 'Tres finales para la misma frase', head: ['frase', '¿qué pasó?'], rows: [
             ['Cuando llegué, **cenaron**.', 'Llegué y después cenaron.'],
             ['Cuando llegué, **cenaban**.', 'Llegué en medio de la cena.'],

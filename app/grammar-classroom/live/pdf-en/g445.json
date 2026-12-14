@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "el antecedente desconocido",
+   "en": "unknown antecedent"
+  },
+  {
+   "es": "cualquiera que",
+   "en": "whoever, anyone who"
+  },
+  {
+   "es": "cualquier",
+   "en": "any"
+  },
+  {
+   "es": "quienquiera que",
+   "en": "whoever"
+  },
+  {
+   "es": "dondequiera que",
+   "en": "wherever"
+  },
+  {
+   "es": "comoquiera que",
+   "en": "however"
+  },
+  {
+   "es": "lo que sea",
+   "en": "whatever"
+  },
+  {
+   "es": "donde sea",
+   "en": "anywhere"
+  },
+  {
+   "es": "pase lo que pase",
+   "en": "whatever happens"
+  },
+  {
+   "es": "sea cual sea",
+   "en": "whatever it is"
+  },
+  {
+   "es": "la reduplicación",
+   "en": "reduplication"
+  },
+  {
+   "es": "identificar",
+   "en": "to identify"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "la instrucción",
+   "en": "instruction"
+  },
+  {
+   "es": "el voluntario",
+   "en": "volunteer"
+  },
+  {
+   "es": "reconocer",
+   "en": "to recognize"
+  },
+  {
+   "es": "el motivo",
+   "en": "reason"
+  },
+  {
+   "es": "hiciera el tiempo que hiciera",
+   "en": "whatever the weather"
+  }
+ ],
+ "en": {
+  "Antecedentes desconocidos: dondequiera que, cualquiera que": "Unknown antecedents: dondequiera que, cualquiera que",
+  "Hablar de personas, lugares y cosas sin identificar (cualquiera que venga, pase lo que pase) frente al indicativo de lo conocido.": "Talking about unidentified people, places and things (cualquiera que venga, pase lo que pase) as opposed to the indicative for what is known.",
+  "Rocío lo está viendo: es una persona identificada y real. Indicativo.": "Rocío is looking at him: he’s an identified, real person. Indicative.",
+  "No se sabe quién vendrá: es una persona cualquiera. Subjuntivo.": "Nobody knows who will come: it’s anyone at all. Subjunctive.",
+  "Estas palabras incluyen **todas las posibilidades**: cualquier persona, cualquier lugar, cualquier cosa. En normas, planes, instrucciones y posibilidades, el verbo va en **subjuntivo**, porque nadie sabe todavía quién, dónde o qué será.": "These words include **every possibility**: any person, any place, anything. In rules, plans, instructions and possibilities, the verb goes in the **subjunctive**, because nobody knows yet who, where or what it will be.",
+  "Con hechos reales y habituales del pasado también aparece el indicativo: «Dondequiera que **iba**, la gente la reconocía». Hoy practicas normas, planes e instrucciones, donde solo cabe el subjuntivo.": "With real, habitual past events the indicative also appears: “Dondequiera que **iba**, la gente la reconocía”. Today you practise rules, plans and instructions, where only the subjunctive fits.",
+  "Se escriben en una sola palabra y siempre llevan «que» detrás. «Cualquiera» pierde la -a delante de un nombre masculino o femenino: cualquier árbol, cualquier persona.": "They’re written as one word and always have “que” after them. “Cualquiera” loses the -a before a masculine or feminine noun: cualquier árbol, cualquier persona.",
+  "LO QUE SEA, DONDE SEA": "LO QUE SEA, DONDE SEA",
+  "En la lengua de todos los días, en lugar de «quienquiera» o «dondequiera», se dice **lo que sea**, **donde sea**, **cuando sea**, **quien sea**, **como sea**, o un relativo con subjuntivo: **donde quieras**, **lo que digas**.": "In everyday language, instead of “quienquiera” or “dondequiera”, people say **lo que sea**, **donde sea**, **cuando sea**, **quien sea**, **como sea**, or a relative with the subjunctive: **donde quieras**, **lo que digas**.",
+  "Se repite **el mismo verbo en subjuntivo** a los dos lados del relativo. Significa «no importa qué, dónde o cómo»: sea cual sea la opción, la frase principal se cumple.": "**The same subjunctive verb** is repeated on both sides of the relative. It means “no matter what, where or how”: whatever the option, the main clause holds.",
+  "En un marco pasado, los dos verbos pasan al imperfecto de subjuntivo: «**Hiciera** el tiempo que **hiciera**, Rocío siempre llegaba la primera».": "In a past frame, both verbs switch to the imperfect subjunctive: “**Hiciera** el tiempo que **hiciera**, Rocío siempre llegaba la primera”.",
+  "La persona existe y la identificas.": "The person exists and you identify them.",
+  "Buscas a una persona, pero no sabes si existe ni quién es.": "You’re looking for a person, but you don’t know whether they exist or who they are.",
+  "Niegas que exista esa persona.": "You deny that such a person exists.",
+  "La pregunta clave no es la palabra (donde, lo que, el que), sino si el hablante **identifica** el antecedente como algo real y conocido.": "The key question isn’t the word (donde, lo que, el que), but whether the speaker **identifies** the antecedent as something real and known.",
+  "El voluntario nuevo": "The new volunteer",
+  "Delante de un nombre, también femenino, se usa «cualquier».": "Before a noun, feminine too, “cualquier” is used.",
+  "Con un antecedente no identificado, la relativa va en subjuntivo, no en futuro.": "With an unidentified antecedent, the relative clause goes in the subjunctive, not the future.",
+  "En la reduplicación los dos verbos son iguales y están en subjuntivo.": "In reduplication both verbs are the same and in the subjunctive.",
+  "Antecedente negado: subjuntivo.": "Denied antecedent: subjunctive.",
+  "«Los motivos» es plural: el verbo y «cual» concuerdan, sean cuales sean.": "“Los motivos” is plural: the verb and “cual” agree, sean cuales sean.",
+  "Se escribe en una palabra. Separado, «donde quiera» significa «en el lugar que (él) quiera».": "It’s written as one word. Separated, “donde quiera” means “in the place (he) wants”."
+ }
+}

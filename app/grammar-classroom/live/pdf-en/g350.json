@@ -1,0 +1,88 @@
+{
+ "vocab": [
+  {
+   "es": "el incidente",
+   "en": "incident"
+  },
+  {
+   "es": "la escena",
+   "en": "scene"
+  },
+  {
+   "es": "el hecho",
+   "en": "event, fact"
+  },
+  {
+   "es": "el fondo",
+   "en": "background"
+  },
+  {
+   "es": "había",
+   "en": "there was (scene)"
+  },
+  {
+   "es": "hubo",
+   "en": "there was (event), there happened"
+  },
+  {
+   "es": "era",
+   "en": "it was (description, time)"
+  },
+  {
+   "es": "llover",
+   "en": "to rain"
+  },
+  {
+   "es": "caerse",
+   "en": "to fall"
+  },
+  {
+   "es": "la ambulancia",
+   "en": "ambulance"
+  },
+  {
+   "es": "el testigo / la testigo",
+   "en": "witness"
+  },
+  {
+   "es": "de repente",
+   "en": "suddenly"
+  },
+  {
+   "es": "en ese momento",
+   "en": "at that moment"
+  },
+  {
+   "es": "mientras",
+   "en": "while"
+  },
+  {
+   "es": "todo el día",
+   "en": "all day"
+  },
+  {
+   "es": "avanzar",
+   "en": "to move forward"
+  }
+ ],
+ "en": {
+  "Indefinido e imperfecto: evento y contexto": "Preterite and imperfect: event and context",
+  "Contar un incidente que viste: primero la escena con era, había y estaba, después los hechos con hubo, salió y llegó.": "Telling about an incident you saw: first the scene with era, había and estaba, then the events with hubo, salió and llegó.",
+  "La escena: qué pasaba en ese momento. No vemos el principio ni el final.": "The scene: what was happening at that moment. We don’t see the beginning or the end.",
+  "El hecho: algo pasa y la historia avanza.": "The event: something happens and the story moves on.",
+  "Con el **imperfecto** pintas el fondo de la historia: la hora, el tiempo, el lugar, las personas y lo que estaba pasando. Ya conoces las formas (clase 049): -aba, -ía, y era, iba.": "With the imperfect you paint the background of the story: the time, the weather, the place, the people and what was happening. You already know the forms (class 049): -aba, -ía, and era, iba.",
+  "Con el **indefinido** cuentas los hechos: cosas que pasaron, completas, y que hacen avanzar la historia. Ya conoces las formas (clases 047 y 048).": "With the preterite you tell the events: things that happened, complete, that move the story forward. You already know the forms (classes 047 and 048).",
+  "En la historia también lees **se cayó** (he fell, de caerse): solo tienes que entenderlo; hoy no lo necesitas usar.": "In the story you also read se cayó (he fell, from caerse): you only need to understand it; today you don’t need to use it.",
+  "No hay verbos «de imperfecto» y verbos «de indefinido»: casi todos los verbos tienen las dos formas. Tú decides: ¿fondo o hecho?": "There are no “imperfect verbs” and “preterite verbs”: almost every verb has both forms. You decide: background or event?",
+  "«Todo el día» es mucho tiempo, pero es un período **cerrado**: tiene principio y final. Por eso: «Ayer llovió todo el día». No es largo o corto: es **fondo abierto** o **hecho completo**.": "“Todo el día” is a long time, but it’s a closed period: it has a beginning and an end. So: “Ayer llovió todo el día”. It’s not about long or short: it’s open background or complete event.",
+  "Tres palabras para «there was» y «it was»": "Three words for “there was” and “it was”",
+  "HABÍA · la escena": "Había · the scene",
+  "Algo que ya estaba allí: describe.": "Something that was already there: it describes.",
+  "HUBO · el hecho": "Hubo · the event",
+  "Algo que pasó, ocurrió: cuenta.": "Something that happened, took place: it tells.",
+  "ERA · descripción y hora": "Era · description and time",
+  "Ser: la hora o cómo era algo.": "Ser: the time, or what something was like.",
+  "«Ayer era un accidente» no funciona": "“Ayer era un accidente” doesn’t work",
+  "Lo vi todo": "I saw it all"
+ }
+}

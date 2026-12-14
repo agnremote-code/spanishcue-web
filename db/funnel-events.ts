@@ -49,12 +49,18 @@ export async function recordFunnelEvent(db: D1Database, input: FunnelInput): Pro
   }
 }
 
-/** Paid events keep the variant that brought the buyer when checkout carried it (utm_content / utm_campaign). */
+/**
+ * Paid events keep the variant that brought the buyer when checkout carried it (utm_content / utm_campaign).
+ * Without a conjugator variant, the channel is kept as «src:<utm_source>» (e.g. src:chatgpt.com) so
+ * /admin/embudo can count sales per channel even when the buyer refused analytics cookies (2026-12-08).
+ */
 export function paidFunnelContext(attribution: { utm_campaign?: string; utm_content?: string; utm_source?: string } | null | undefined) {
   const campaign = attribution?.utm_campaign ?? "";
+  const source = (attribution?.utm_source ?? "").toLowerCase();
+  const channel = /^[a-z0-9][a-z0-9.-]{0,19}$/.test(source) ? `src:${source}` : null;
   return {
     sourcePage: null,
-    variant: attribution?.utm_content ?? (campaign.startsWith("conjugador") ? campaign : null),
+    variant: attribution?.utm_content ?? (campaign.startsWith("conjugador") ? campaign : channel),
     verbFamily: null,
   };
 }

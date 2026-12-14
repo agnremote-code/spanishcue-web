@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el queísmo",
+   "en": "dropping a required «de»"
+  },
+  {
+   "es": "el dequeísmo",
+   "en": "adding an unneeded «de»"
+  },
+  {
+   "es": "el régimen",
+   "en": "government (of a verb)"
+  },
+  {
+   "es": "la norma",
+   "en": "standard"
+  },
+  {
+   "es": "la preposición",
+   "en": "preposition"
+  },
+  {
+   "es": "pensar que",
+   "en": "to think that"
+  },
+  {
+   "es": "acordarse de que",
+   "en": "to remember that"
+  },
+  {
+   "es": "recordar que",
+   "en": "to remember that"
+  },
+  {
+   "es": "insistir en que",
+   "en": "to insist that"
+  },
+  {
+   "es": "alegrarse de que",
+   "en": "to be glad that"
+  },
+  {
+   "es": "me alegra que",
+   "en": "I’m glad that"
+  },
+  {
+   "es": "estar seguro de que",
+   "en": "to be sure that"
+  },
+  {
+   "es": "ser consciente de que",
+   "en": "to be aware that"
+  },
+  {
+   "es": "avisar (de) que",
+   "en": "to warn that"
+  },
+  {
+   "es": "resulta que",
+   "en": "it turns out that"
+  },
+  {
+   "es": "olvidarse de que",
+   "en": "to forget that"
+  },
+  {
+   "es": "se me olvidó que",
+   "en": "I forgot that"
+  },
+  {
+   "es": "el texto cuidado",
+   "en": "careful text"
+  }
+ ],
+ "en": {
+  "Queísmo y dequeísmo: régimen y norma": "Queísmo and dequeísmo: verb government and the standard",
+  "Decidir con criterio si un «que» necesita «de» (o «en») en un texto cuidado: pienso que, me acuerdo de que, insisto en que.": "Deciding with sound judgement whether a “que” needs “de” (or “en”) in a careful text: pienso que, me acuerdo de que, insisto en que.",
+  "Se piensa algo: «piensa eso». El verbo no pide preposición.": "You think something: “piensa eso”. The verb requires no preposition.",
+  "Uno se acuerda de algo: «se acuerda de eso». La preposición se mantiene delante de «que».": "You remember something (acordarse de): “se acuerda de eso”. The preposition stays before “que”.",
+  "«Avisar algo» y «avisar de algo» son correctas: con «que», también las dos.": "“Avisar algo” and “avisar de algo” are both correct: with “que”, both too.",
+  "La oración con «que» ocupa el lugar de un sustantivo o de «eso». Por eso conserva la preposición que pide la palabra de la que depende: si dices «me acuerdo **de** la fecha», dices «me acuerdo **de que** era martes». Añadir un «de» que el verbo no pide es **dequeísmo**; quitar el que sí pide es **queísmo**.": "The clause with “que” takes the place of a noun or of “eso”. That’s why it keeps the preposition required by the word it depends on: if you say “me acuerdo **de** la fecha”, you say “me acuerdo **de que** era martes”. Adding a “de” the verb doesn’t require is **dequeísmo**; dropping one it does require is **queísmo**.",
+  "No solo los verbos: también adjetivos (**seguro de**, **consciente de**) y sustantivos (**la idea de**, **el hecho de**) transmiten su preposición al «que».": "Not only verbs: adjectives (**seguro de**, **consciente de**) and nouns (**la idea de**, **el hecho de**) also pass their preposition on to “que”.",
+  "Si la pregunta natural empieza por **de qué** o **en qué**, la preposición va también delante de «que». Las pruebas fallan solo con los verbos que admiten dos construcciones (lo verás en el paso 5).": "If the natural question starts with **de qué** or **en qué**, the preposition also goes before “que”. The tests only fail with verbs that allow two constructions (you’ll see it in step 5).",
+  "Ojo con los pares: «**me alegra que** vengas» (sujeto: «que vengas» me alegra) frente a «**me alegro de que** vengas» (yo me alegro de algo). Los dos son correctos; lo incorrecto es mezclarlos.": "Watch the pairs: “**me alegra que** vengas” (subject: “que vengas” makes me glad) versus “**me alegro de que** vengas” (I’m glad about something). Both are correct; what’s wrong is mixing them.",
+  "Los pronominales engañan: **recordar** y **olvidar** van sin «de» (recuerdo que, olvidé que), pero **acordarse** y **olvidarse** lo piden (me acuerdo de que, me olvidé de que).": "Pronominal verbs are tricky: **recordar** and **olvidar** take no “de” (recuerdo que, olvidé que), but **acordarse** and **olvidarse** require it (me acuerdo de que, me olvidé de que).",
+  "Recordar algo; «que vengas» es el sujeto de «alegra»; «eso es seguro».": "Recordar algo; “que vengas” is the subject of “alegra”; “eso es seguro”.",
+  "Acordarse de algo, alegrarse de algo, estar seguro de algo.": "Acordarse de algo, alegrarse de algo, estar seguro de algo.",
+  "Con estos casos, no corrijas lo que está bien: «nos avisó que…» o «después que se fue» no son queísmo.": "In these cases, don’t correct what is right: “nos avisó que…” or “después que se fue” aren’t queísmo.",
+  "Martes, diez de la mañana": "Tuesday, ten in the morning",
+  "Dequeísmo: «pienso eso», no «pienso de eso».": "Dequeísmo: “pienso eso”, not “pienso de eso”.",
+  "Dequeísmo: la oración es el sujeto (eso es seguro).": "Dequeísmo: the clause is the subject (eso es seguro).",
+  "«Resulta que» (= ocurre que) no lleva «de».": "“Resulta que” (= it happens that) takes no “de”.",
+  "Queísmo: alegrarse de algo. (También vale «Me alegra que…».)": "Queísmo: alegrarse de algo. (“Me alegra que…” also works.)",
+  "Queísmo: acordarse de eso. (O «No recordaba que…».)": "Queísmo: acordarse de eso. (Or “No recordaba que…”.)",
+  "Queísmo: el adjetivo «consciente» pide «de».": "Queísmo: the adjective “consciente” requires “de”.",
+  "Dequeísmo: con «se me olvidó», la oración es el sujeto. (O «Me olvidé de que…».)": "Dequeísmo: with “se me olvidó”, the clause is the subject. (Or “Me olvidé de que…”.)"
+ }
+}

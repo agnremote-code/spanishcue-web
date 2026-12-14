@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "authorization": "Ale approved these exact English literals on 2026-12-10 on a decision card in thread cmsg_01HMg1CQrHTLCpoLTAdwuzHG8XC8E5RN684adJfx3r5CP7 (option «Sí, aprobalas y publicá» to «¿Apruebo las 111 traducciones al inglés nuevas de la clase Presentarte?»). They are the EN-toggle translations of the new «Habla ya 1 · Presentarte» content: ways to say no, every marital status and the four-paragraph introduction. This manifest approves only the literals listed below.",
+  "additions": [
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Who I am"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am ______, thank you."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am not very well."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My name is ______. My friends call me ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is spelt ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am from ______. I am ______ (nationality)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How long have you lived there?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have lived there for ______ years."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have lived there for a year."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have lived there for many years."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have always lived there."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have lived there for a short time."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your city like?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is ______ and ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Useful words"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is big."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is small."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is pretty."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is quiet."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is very expensive."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My city is not very pretty."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "When is your birthday?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My birthday is on the ______ of ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am ______ (married, single, divorced…). I have ______ children. / I do not have children."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "To say no, put «no» before the verb: No estoy casado (I am not married). No tengo hijos (I do not have children)."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Partner"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a girlfriend."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a boyfriend."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Children"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Saying no"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have a partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Who do you live with?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live with ______. / I live alone."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live with my family."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live with my parents."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I live with friends."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you have brothers or sisters?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have ______ brothers and sisters. / I do not have brothers or sisters."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a brother."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a sister."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have two brothers / siblings."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have brothers or sisters."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Where does your family live?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My parents live in ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your family like?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family is ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Useful words"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family is big."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family is small."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family is a lot of fun."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My family is not very big."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you have pets?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a ______ called ______. / I do not have pets."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a dog."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have a cat."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have two cats."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have pets."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My work and Spanish"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Other answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What hours do you work?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I work from ______ to ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you like your job?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I like my job because it is ______. / I do not like it much."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Yes, I like it a lot."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is very interesting."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "It is a bit boring."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not like it much."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "How long have you been studying Spanish?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I have been studying Spanish for ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Is Spanish difficult?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For me, Spanish is ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For me, Spanish is easy."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For me, Spanish is difficult."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For me, Spanish is very beautiful."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "For me, Spanish is not easy."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What I like and my trip"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "And what do you not like?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not like ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Do you play any sport?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I play ______. / I do not play sports."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I play soccer."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I play tennis."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I run."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I swim."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I go to the gym."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not play sports."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you do at the weekend?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "At the weekend I ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What is your favourite food?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "My favourite food is ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am here on holiday / for work."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Answers"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am here on holiday."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am not travelling yet."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am staying ______ days / weeks."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "What do you want to visit?"
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I want to visit ______ and ______."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "Nice to meet you! Thank you for the chat. See you later."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am separated."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am a widower. / I am a widow."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I am not married."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have a partner."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "«No» always goes before the verb. To answer: «No, no tengo hijos»."
+    },
+    {
+      "path": "app/habla-ya-presentarte/content/index.mjs",
+      "text": "I do not have a partner."
+    }
+  ]
+}

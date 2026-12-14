@@ -94,11 +94,6 @@ export const lesson: LiveLesson = {
             ['querer + infinitivo (want)', '[[te quiero invitar|teal]]', '[[quiero invitarte|teal]]'],
             ['estar + gerundio (…ing)', '[[la estoy haciendo|teal]]', '[[estoy haciéndola|teal]]'],
           ], note: 'Las dos columnas son igual de correctas y frecuentes, en España y en América.' },
-          { kind: 'decide', title: '¿Antes o pegado? · Before or attached?', steps: [
-            { q: '¿Es una orden afirmativa (imperativo sin «no»)?', yes: 'Pegado detrás: **cómpralo**, **llámame**.', no: 'next' },
-            { q: '¿Hay «no» + imperativo, o un solo verbo conjugado?', yes: 'Antes, separado: **no lo compres**, **lo compro**.', no: 'next' },
-            { q: '¿Hay dos verbos juntos (voy a, tengo que, puedo, quiero + infinitivo; estoy + gerundio)?', yes: 'Las dos posiciones: **lo voy a comprar** o **voy a comprarlo**. Nunca en el medio.', no: 'Infinitivo solo (para, sin, antes de…): pegado, **para comprarlo**.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Qué frase es correcta? (I have to call him.)', options: ['Tengo que lo llamar.', 'Lo tengo que llamar.', 'Tengo lo que llamar.'], answer: 1, why: 'Con tener que + infinitivo: antes del primer verbo (lo tengo que llamar) o pegado (tengo que llamarlo).', en: 'Which sentence is correct?' },
             { prompt: '«Voy a verla» significa lo mismo que…', options: ['Voy a la ver.', 'La voy a verla.', 'La voy a ver.'], answer: 2, why: 'Las dos posiciones de la perífrasis: la voy a ver = voy a verla.', en: '“Voy a verla” means the same as…' },

@@ -1,0 +1,96 @@
+{
+ "vocab": [
+  {
+   "es": "por",
+   "en": "because of, through, for (price)"
+  },
+  {
+   "es": "para",
+   "en": "for, in order to, by (deadline)"
+  },
+  {
+   "es": "el turno",
+   "en": "shift"
+  },
+  {
+   "es": "cambiar el turno",
+   "en": "to swap shifts"
+  },
+  {
+   "es": "el motivo",
+   "en": "reason"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim"
+  },
+  {
+   "es": "el destinatario",
+   "en": "recipient"
+  },
+  {
+   "es": "el plazo",
+   "en": "deadline"
+  },
+  {
+   "es": "la boda",
+   "en": "wedding"
+  },
+  {
+   "es": "la lluvia",
+   "en": "rain"
+  },
+  {
+   "es": "el tráfico",
+   "en": "traffic"
+  },
+  {
+   "es": "gracias por",
+   "en": "thanks for"
+  },
+  {
+   "es": "por la mañana",
+   "en": "in the morning"
+  },
+  {
+   "es": "para el jueves",
+   "en": "by Thursday"
+  },
+  {
+   "es": "por cien euros",
+   "en": "for a hundred euros"
+  },
+  {
+   "es": "el favor",
+   "en": "favour"
+  }
+ ],
+ "en": {
+  "Por y para: motivo y destino inicial": "Por and para: reason and first destination",
+  "Pedir y organizar un cambio de turno: decir por qué, para qué, para quién, para cuándo, por dónde y por cuánto.": "Asking for and arranging a shift swap: saying why, what for, for whom, by when, which way and for how much.",
+  "PARA · ¿para quién?": "Para · for whom?",
+  "Ana es su jefa: el trabajo de Pablo es para ella. Para mira hacia la persona que lo recibe.": "Ana is his boss: Pablo’s work is for her. Para looks towards the person who receives it.",
+  "POR · ¿por qué?": "Por · why?",
+  "Pablo es el motivo: Lucía cambia el turno porque él lo necesita.": "Pablo is the reason: Lucía swaps her shift because he needs it.",
+  "PARA · OBJETIVO Y DESTINO": "Para · aim and destination",
+  "Ya conoces **para + infinitivo** (clase 026): lo que quieres conseguir. Con un lugar, **para** dice hacia dónde vas: el final del viaje.": "You already know para + infinitive (class 026): what you want to achieve. With a place, para says where you are going: the end of the journey.",
+  "«Voy **a** Valencia» también es correcto. Con salir, tren, autobús o vuelo es muy frecuente «para»: el destino del viaje.": "“Voy a Valencia” is also correct. With salir, tren, autobús or vuelo “para” is very common: the destination of the trip.",
+  "PARA · DESTINATARIO Y PLAZO": "Para · recipient and deadline",
+  "Con una persona, **para** dice quién recibe algo. Con un día o una hora, dice cuándo tiene que estar listo: como muy tarde ese día.": "With a person, para says who receives something. With a day or a time, it says when it must be ready: that day at the latest.",
+  "POR · CAUSA Y MOTIVO": "Por · cause and reason",
+  "Con **por** dices qué causa la acción: algo que pasa antes. También la persona que te motiva («por ti»). Después de **gracias**, siempre **por**.": "With por you say what causes the action: something that happens first. Also the person who motivates you (“por ti”). After gracias, always por.",
+  "«Gracias **por** venir» lleva infinitivo, pero no es un objetivo: venir es la causa de las gracias.": "“Gracias por venir” takes an infinitive, but it isn’t an aim: coming is the cause of the thanks.",
+  "POR · CAMINO, ZONA, MOMENTO, PRECIO": "Por · way, area, moment, price",
+  "**Por** también dice el lugar por donde pasas (no el final), una zona sin decir el punto exacto, la parte del día y el precio: lo que das a cambio.": "Por also gives the place you pass through (not the end), an area without the exact point, the part of the day and the price: what you give in exchange.",
+  "En muchos países de América también se dice «**en** la mañana», «en la tarde»: las dos formas son correctas.": "In many Latin American countries people also say “en la mañana”, “en la tarde”: both forms are correct.",
+  "Por y para tienen más usos; en B1 (clase 105) vas a ver más. Hoy, estos ocho son los más frecuentes.": "Por and para have more uses; in B1 (class 105) you will see more. Today, these eight are the most common.",
+  "Después de «por» viene un nombre: la boda, la lluvia, el tráfico.": "After “por” comes a noun: la boda, la lluvia, el tráfico.",
+  "Después de «porque» viene un verbo conjugado: se casa, llueve, hay tráfico.": "After “porque” comes a conjugated verb: se casa, llueve, hay tráfico.",
+  "Un favor antes de abrir": "A favour before opening time",
+  "Trabajar en un hotel es el objetivo, lo que quieres conseguir: para + infinitivo.": "Working in a hotel is the aim, what you want to achieve: para + infinitive.",
+  "«Porque» necesita un verbo conjugado. Con un nombre solo, usa «por».": "“Porque” needs a conjugated verb. With just a noun, use “por”.",
+  "Marta recibe el pastel: para + persona.": "Marta receives the cake: para + person.",
+  "El jueves es el plazo, el último día posible: para.": "Thursday is the deadline, the last possible day: para.",
+  "El precio es lo que das a cambio: por.": "The price is what you give in exchange: por."
+ }
+}

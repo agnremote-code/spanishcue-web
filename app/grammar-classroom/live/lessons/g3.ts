@@ -101,17 +101,11 @@ export const lesson: LiveLesson = {
           ], note: 'Las otras personas son iguales en todos los países. En Argentina, para hablar con varias personas, se usa **ustedes**: «¿Ustedes viven cerca?».' },
           { kind: 'tip', icon: '🧩', title: 'Vos usa «te» y «tu»', text: 'Con vos, los pronombres y los posesivos son los mismos que con tú: «¿Vos vivís con **tu** familia?» · «¿Vos **te** levantás temprano?».', en: 'Vos uses te and tu, like tú.' },
           { kind: 'tip', icon: '👀', title: 'Para reconocer', text: 'Vas a escuchar también estas formas: «vos **sos**» (ser), «vos **tenés**» (tener), «vos **querés**» (querer), «vos **podés**» (poder). Con vos, el verbo no cambia la vocal de la raíz: tú qu**ie**res → vos qu**e**rés. Hoy solo las reconocemos.', en: 'Common forms to recognise: sos, tenés, querés, podés.' },
+          { kind: 'tip', icon: '⚠', title: 'No mezcles', text: '«Vos» va con la forma de vos y «tú» con la forma de tú. «Tú hablás» o «vos hablas» suenan mal. Elige una forma y úsala en toda la conversación.', en: 'Don’t mix tú with vos verb forms.' },
           { kind: 'choice', title: 'Comprueba', items: [
             { prompt: '¿Qué forma es de **vos**?', options: ['vivís', 'vives', 'viven'], answer: 0, why: 'Vivís termina en -ís: es la forma de vos.' },
             { prompt: 'Yo como en casa. ¿Y vos? ¿Dónde ___?', options: ['comés', 'comes', 'come'], answer: 0, why: 'La pregunta usa vos: comés.' },
           ] },
-        ] },
-        { title: 'Cómo elegir', mascot: '/brand/mascot/seated.webp', coach: 'Elige una forma y no la cambies.', blocks: [
-          { kind: 'decide', title: 'Vas a hablar con una persona. Responde', steps: [
-            { q: '¿Es una persona con confianza: un amigo, un compañero, alguien de tu edad?', yes: 'next', no: 'Usa **usted**: «¿Usted trabaja cerca?». Es igual en todos los países.' },
-            { q: '¿La persona es de Argentina o de Uruguay, o estás allí?', yes: 'Puedes usar **vos**: «¿Vos [[trabajás|blue]] cerca?». Si prefieres tú, también te entienden.', no: 'Usa **tú**: «¿[[Tú trabajas|orange]] cerca?».' },
-          ] },
-          { kind: 'tip', icon: '⚠', title: 'No mezcles', text: '«Vos» va con la forma de vos y «tú» con la forma de tú. «Tú hablás» o «vos hablas» suenan mal. Elige una forma y úsala en toda la conversación.', en: 'Don’t mix tú with vos verb forms.' },
         ] },
         { title: 'Errores frecuentes', mascot: '/brand/mascot/standing-crossed.webp', coach: 'Mira bien el final del verbo.', blocks: [
           { kind: 'guide', text: { teacher: 'Tu alumno encuentra el error antes de que muestres la corrección. Lee la frase correcta en voz alta con el acento final.', self: 'Lee cada frase, busca el error y después toca para ver la corrección.' } },

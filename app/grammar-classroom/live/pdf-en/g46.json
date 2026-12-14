@@ -1,0 +1,61 @@
+{
+ "vocab": [
+  {
+   "es": "yo",
+   "en": "I"
+  },
+  {
+   "es": "tú",
+   "en": "you"
+  },
+  {
+   "es": "él / ella",
+   "en": "he / she"
+  },
+  {
+   "es": "nosotros / nosotras",
+   "en": "we"
+  },
+  {
+   "es": "ellos / ellas",
+   "en": "they"
+  },
+  {
+   "es": "usted",
+   "en": "you (formal)"
+  },
+  {
+   "es": "levantarse",
+   "en": "to get up"
+  },
+  {
+   "es": "ducharse",
+   "en": "to shower"
+  },
+  {
+   "es": "vestirse",
+   "en": "to get dressed"
+  },
+  {
+   "es": "acostarse",
+   "en": "to go to bed"
+  },
+  {
+   "es": "llamarse",
+   "en": "to be called"
+  },
+  {
+   "es": "despertarse",
+   "en": "to wake up"
+  },
+  {
+   "es": "la rutina",
+   "en": "routine"
+  },
+  {
+   "es": "temprano",
+   "en": "early"
+  }
+ ],
+ "en": {}
+}

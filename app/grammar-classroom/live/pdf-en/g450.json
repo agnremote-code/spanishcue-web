@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "el se accidental",
+   "en": "accidental se"
+  },
+  {
+   "es": "el percance",
+   "en": "mishap"
+  },
+  {
+   "es": "sin querer",
+   "en": "by accident"
+  },
+  {
+   "es": "involuntario",
+   "en": "involuntary"
+  },
+  {
+   "es": "la responsabilidad",
+   "en": "responsibility"
+  },
+  {
+   "es": "atenuar",
+   "en": "to soften"
+  },
+  {
+   "es": "asumir",
+   "en": "to take on, to own"
+  },
+  {
+   "es": "la culpa",
+   "en": "blame"
+  },
+  {
+   "es": "la excusa",
+   "en": "excuse"
+  },
+  {
+   "es": "la disculpa",
+   "en": "apology"
+  },
+  {
+   "es": "evasivo",
+   "en": "evasive"
+  },
+  {
+   "es": "el descuido",
+   "en": "oversight"
+  },
+  {
+   "es": "romperse",
+   "en": "to break"
+  },
+  {
+   "es": "olvidarse",
+   "en": "to forget"
+  },
+  {
+   "es": "ocurrírsele",
+   "en": "to occur to"
+  },
+  {
+   "es": "mancharse",
+   "en": "to get stained"
+  },
+  {
+   "es": "la bandeja",
+   "en": "tray"
+  },
+  {
+   "es": "los cables",
+   "en": "cables"
+  }
+ ],
+ "en": {
+  "Se accidental y responsabilidad atenuada": "Accidental se and softened responsibility",
+  "Contar percances con «se me rompió, se le olvidaron» y decidir cuándo suavizar la culpa y cuándo asumirla con claridad.": "Telling about mishaps with “se me rompió, se le olvidaron” and deciding when to soften the blame and when to own it clearly.",
+  "La misma bandeja, tres versiones": "The same tray, three versions",
+  "Camilo es el sujeto: asume que él lo hizo.": "Camilo is the subject: he admits he did it.",
+  "La bandeja es el sujeto; Camilo es la persona afectada. Fue sin querer.": "The tray is the subject; Camilo is the person affected. It was an accident.",
+  "No aparece ninguna persona: solo el hecho.": "No person appears: only the event.",
+  "SE + PRONOMBRE + VERBO": "SE + PRONOUN + VERB",
+  "Funciona como **gustar**: la persona va en el pronombre (me, te, le…) y el verbo concuerda con **la cosa**. Si es una, singular: **se me rompió** el vaso. Si son varias, plural: **se me rompieron** las gafas. Con un infinitivo, singular: **se me olvidó llamar**. La persona puede aparecer también con **a**: **a Felipe se le** olvidaron los cables (el «le» no desaparece).": "It works like **gustar**: the person goes in the pronoun (me, te, le…) and the verb agrees with **the thing**. If it’s one, singular: **se me rompió** el vaso. If there are several, plural: **se me rompieron** las gafas. With an infinitive, singular: **se me olvidó llamar**. The person can also appear with **a**: **a Felipe se le** olvidaron los cables (the “le” doesn’t disappear).",
+  "El orden es siempre **se + me / te / le…**, nunca «me se» (clase 122). «Se le» puede ser a él, a ella o a usted: si hay duda, añade **a Camilo**, **a usted**.": "The order is always **se + me / te / le…**, never “me se” (class 122). “Se le” can be him, her or you (usted): if in doubt, add **a Camilo**, **a usted**.",
+  "**Ocurrírsele** algo a alguien no es un percance: es una idea que «llega sola». También funciona en presente para lo habitual: «Siempre [[se me olvidan|blue]] las gafas».": "**Ocurrírsele** something to someone isn’t a mishap: it’s an idea that “comes by itself”. It also works in the present for habits: “Siempre se me olvidan las gafas”.",
+  "LA POSESIÓN VA EN EL PRONOMBRE": "POSSESSION GOES IN THE PRONOUN",
+  "El pronombre ya dice de quién es la cosa, así que lo normal es el **artículo**: **se me rompió el celular**, no «se me rompió mi celular». Lo mismo pasa con la ropa y el cuerpo: **se le manchó la camisa**, **se me durmió la pierna**.": "The pronoun already says whose the thing is, so the normal choice is the **article**: **se me rompió el celular**, not “se me rompió mi celular”. The same happens with clothes and the body: **se le manchó la camisa**, **se me durmió la pierna**.",
+  "El se accidental presenta el hecho como **involuntario**: por eso suaviza excusas y disculpas («Perdona, se me olvidó tu mensaje»). Pero no borra la responsabilidad. Si el problema fue una **decisión** o un descuido evidente, o si la otra persona sufrió las consecuencias, suena **evasivo**. En el trabajo, lo que da confianza es la combinación: reconoces, te disculpas y propones una solución.": "Accidental se presents the event as **involuntary**: that’s why it softens excuses and apologies (“Perdona, se me olvidó tu mensaje”). But it doesn’t erase responsibility. If the problem was a **decision** or an obvious oversight, or if the other person suffered the consequences, it sounds **evasive**. At work, what builds trust is the combination: you admit it, apologize and propose a solution.",
+  "Yo soy el sujeto: suena más directo, casi una confesión.": "I’m the subject: it sounds more direct, almost a confession.",
+  "Yo sigo siendo el sujeto; es la forma más frecuente en la conversación. Fíjate en el «de».": "I’m still the subject; it’s the most frequent form in conversation. Notice the “de”.",
+  "Tu cumpleaños es el sujeto: «se me fue de la cabeza». Es la versión más suave.": "Your birthday is the subject: “se me fue de la cabeza”. It’s the softest version.",
+  "¿Qué falló el viernes?": "What went wrong on Friday?",
+  "El verbo concuerda con «las llaves» (plural), no con la persona.": "The verb agrees with “las llaves” (plural), not with the person.",
+  "El sujeto es el regalo: tercera persona. «Me» ya dice que te pasó a ti.": "The subject is the present: third person. “Me” already says it happened to you.",
+  "Con «a + persona», el pronombre «le» es obligatorio.": "With “a + person”, the pronoun “le” is compulsory.",
+  "La persona afectada es complemento indirecto: le, no lo.": "The affected person is an indirect object: le, not lo.",
+  "Con un infinitivo, el verbo va en singular.": "With an infinitive, the verb goes in the singular.",
+  "El pronombre ya indica de quién es: «mi» sobra.": "The pronoun already shows whose it is: “mi” is unnecessary.",
+  "«Se» siempre va primero (repaso de la clase 122).": "“Se” always goes first (review of class 122)."
+ }
+}

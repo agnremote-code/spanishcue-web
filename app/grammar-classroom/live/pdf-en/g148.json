@@ -1,0 +1,111 @@
+{
+ "vocab": [
+  {
+   "es": "el subjuntivo",
+   "en": "subjunctive"
+  },
+  {
+   "es": "el deseo",
+   "en": "wish"
+  },
+  {
+   "es": "recomendar",
+   "en": "to recommend"
+  },
+  {
+   "es": "la recomendación",
+   "en": "recommendation"
+  },
+  {
+   "es": "valorar",
+   "en": "to assess, to comment on"
+  },
+  {
+   "es": "para que",
+   "en": "so that"
+  },
+  {
+   "es": "querer que",
+   "en": "to want (someone) to"
+  },
+  {
+   "es": "esperar que",
+   "en": "to hope that"
+  },
+  {
+   "es": "ojalá",
+   "en": "I hope, hopefully"
+  },
+  {
+   "es": "alegrarse de que",
+   "en": "to be glad that"
+  },
+  {
+   "es": "molestar",
+   "en": "to bother"
+  },
+  {
+   "es": "es importante que",
+   "en": "it’s important that"
+  },
+  {
+   "es": "el objetivo",
+   "en": "aim"
+  },
+  {
+   "es": "el sujeto",
+   "en": "subject"
+  },
+  {
+   "es": "la planificación",
+   "en": "planning"
+  },
+  {
+   "es": "la coordinadora",
+   "en": "coordinator"
+  },
+  {
+   "es": "el taller",
+   "en": "workshop"
+  },
+  {
+   "es": "el médico",
+   "en": "doctor"
+  }
+ ],
+ "en": {
+  "Presente de subjuntivo": "Present subjunctive",
+  "Expresar deseos, dar recomendaciones, valorar lo que hacen otros y explicar para qué haces algo.": "Expressing wishes, giving recommendations, commenting on what others do and explaining why you do something.",
+  "La misma acción, dos miradas": "The same action, two views",
+  "Un hecho: la frase afirma que pasa.": "A fact: the sentence states that it happens.",
+  "Un deseo de Elena: todavía no sabemos si el equipo lo va a hacer.": "A wish of Elena’s: we don’t know yet whether the team is going to do it.",
+  "Dos señales": "Two signs",
+  "Parte de la forma **yo** del presente (hablo, como, vivo), quita la **-o** y añade la vocal «opuesta»: los verbos en **-ar** toman **e**; los verbos en **-er** e **-ir** toman **a**.": "Start from the **yo** form of the present (hablo, como, vivo), remove the **-o** and add the “opposite” vowel: **-ar** verbs take **e**; **-er** and **-ir** verbs take **a**.",
+  "Presente de subjuntivo regular": "Regular present subjunctive",
+  "La forma de «yo» y la de «él / ella / usted» son iguales. Ojo con la ortografía: buscar → busque, llegar → llegue, empezar → empiece.": "The “yo” form and the “él / ella / usted” form are the same. Watch the spelling: buscar → busque, llegar → llegue, empezar → empiece.",
+  "Irregulares en la forma «yo» del presente": "Irregular in the “yo” form of the present",
+  "La irregularidad de «yo» pasa a **todas** las personas: «que nosotros **tengamos**».": "The irregularity of “yo” passes to **all** persons: “que nosotros **tengamos**”.",
+  "Seis irregulares especiales": "Six special irregular verbs",
+  "Una persona proyecta una acción **sobre otra**: la desea, la pide o la recomienda. La acción todavía no es un hecho.": "One person projects an action **onto another**: they wish for it, ask for it or recommend it. The action isn’t a fact yet.",
+  "¿Una persona o dos?": "One person or two?",
+  "La persona que quiere y la que participa es la misma: infinitivo.": "The person who wants and the one who takes part are the same: infinitive.",
+  "OTRO SUJETO · QUE + SUBJUNTIVO": "ANOTHER SUBJECT · QUE + SUBJUNCTIVE",
+  "Yo quiero, pero participas tú: que + subjuntivo.": "I want, but you take part: que + subjunctive.",
+  "La acción pasa por el **filtro de una reacción** o una valoración: nos alegra, nos molesta, nos parece importante.": "The action goes through the **filter of a reaction** or an opinion: it makes us happy, it bothers us, it seems important to us.",
+  "En general, infinitivo": "In general, infinitive",
+  "Presenta el **objetivo** de una acción. Si el objetivo es para otra persona, usa **para que** + subjuntivo.": "It presents the **aim** of an action. If the aim is for another person, use **para que** + subjunctive.",
+  "Más adelante": "Later on",
+  "Una reunión de planificación": "A planning meeting",
+  "Elena y Raquel, la coordinadora, preparan un taller para un grupo de doce personas.": "Elena and Raquel, the coordinator, prepare a workshop for a group of twelve people.",
+  "Le recomiendo que…": "I recommend that you…",
+  "Elena está muy cansada antes del taller y va al médico.": "Elena is very tired before the workshop and goes to the doctor.",
+  "La forma": "The form",
+  "¿Dónde está el error?": "Where is the mistake?",
+  "Después de «quiero que» con otro sujeto: subjuntivo.": "After “quiero que” with another subject: subjunctive.",
+  "El mismo sujeto (yo quiero / yo aprendo): infinitivo.": "The same subject (yo quiero / yo aprendo): infinitive.",
+  "«Para que» siempre va con subjuntivo.": "“Para que” always goes with the subjunctive.",
+  "tengo → teng-: «tengas».": "tengo → teng-: “tengas”.",
+  "Una valoración: subjuntivo. «Estar» → «esté», con tilde.": "An opinion: subjunctive. “Estar” → “esté”, with an accent.",
+  "«Saber» es irregular: «sepa».": "“Saber” is irregular: “sepa”."
+ }
+}

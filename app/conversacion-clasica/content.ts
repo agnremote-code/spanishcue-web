@@ -14,6 +14,25 @@ import { CONTENT as resenasDeUnaEstrella } from '../resenas-de-una-estrella/cont
 import { CONTENT as elBilleteGanador } from '../el-billete-ganador/content/index.mjs';
 import { CONTENT as unDiaSinPantallas } from '../un-dia-sin-pantallas/content/index.mjs';
 import { CONTENT as elTribunalDeLasCosasPequenas } from '../el-tribunal-de-las-cosas-pequenas/content/index.mjs';
+import { CONTENT as miMascotaManda } from '../mi-mascota-manda/content/index.mjs';
+import { CONTENT as dormirEsUnLujo } from '../dormir-es-un-lujo/content/index.mjs';
+import { CONTENT as vivirEnLaCiudad } from '../vivir-en-la-ciudad/content/index.mjs';
+import { CONTENT as siPudieraVolverAtras } from '../si-pudiera-volver-atras/content/index.mjs';
+import { CONTENT as cambiarDeVida } from '../cambiar-de-vida/content/index.mjs';
+import { CONTENT as loQueElDineroNoCompra } from '../lo-que-el-dinero-no-compra/content/index.mjs';
+import { CONTENT as loQueNadieTeEnsena } from '../lo-que-nadie-te-ensena/content/index.mjs';
+import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
+import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
+import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
+import { CONTENT as hablaYaCiudad } from '../habla-ya-ciudad/content/index.mjs';
+import { CONTENT as chunksParaCharlar } from '../chunks-para-charlar/content/index.mjs';
+import { CONTENT as chunksHablarDeTi } from '../chunks-hablar-de-ti/content/index.mjs';
+import { CONTENT as chunksCombinacionesNativas } from '../chunks-combinaciones-nativas/content/index.mjs';
+import { CONTENT as chunksA0PrimerasFrases } from '../chunks-a0-primeras-frases/content/index.mjs';
+import { CONTENT as chunksA0ParaPedir } from '../chunks-a0-para-pedir/content/index.mjs';
+import { CONTENT as chunksA0HablarDeMi } from '../chunks-a0-hablar-de-mi/content/index.mjs';
+import { CONTENT as advancedConversation } from '../advanced-conversation/content/index.mjs';
+import { CONTENT as lifeRoulette } from '../life-roulette/content/index.mjs';
 
 const CONTENT: Record<string, ClassicContent> = {
   'speed-dating-de-personajes': speedDatingDePersonajes,
@@ -26,6 +45,27 @@ const CONTENT: Record<string, ClassicContent> = {
   'el-billete-ganador': elBilleteGanador,
   'un-dia-sin-pantallas': unDiaSinPantallas,
   'el-tribunal-de-las-cosas-pequenas': elTribunalDeLasCosasPequenas,
+  'mi-mascota-manda': miMascotaManda,
+  'dormir-es-un-lujo': dormirEsUnLujo,
+  'vivir-en-la-ciudad': vivirEnLaCiudad,
+  'si-pudiera-volver-atras': siPudieraVolverAtras,
+  'cambiar-de-vida': cambiarDeVida,
+  'lo-que-el-dinero-no-compra': loQueElDineroNoCompra,
+  'lo-que-nadie-te-ensena': loQueNadieTeEnsena,
+  'entrenador-personal': entrenadorPersonal,
+  // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
+  'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
+  'habla-ya-restaurante': hablaYaRestaurante as unknown as ClassicContent,
+  'habla-ya-ciudad': hablaYaCiudad as unknown as ClassicContent,
+  // «Learn with Chunks» series (2026-12-10): its own content shape, read by app/clasicas-ui/chunks.
+  'chunks-para-charlar': chunksParaCharlar as unknown as ClassicContent,
+  'chunks-hablar-de-ti': chunksHablarDeTi as unknown as ClassicContent,
+  'chunks-combinaciones-nativas': chunksCombinacionesNativas as unknown as ClassicContent,
+  'chunks-a0-primeras-frases': chunksA0PrimerasFrases as unknown as ClassicContent,
+  'chunks-a0-para-pedir': chunksA0ParaPedir as unknown as ClassicContent,
+  'chunks-a0-hablar-de-mi': chunksA0HablarDeMi as unknown as ClassicContent,
+  'advanced-conversation': advancedConversation,
+  'life-roulette': lifeRoulette,
 };
 
 export async function loadClassicContent(slug: string): Promise<ClassicContent | undefined> {

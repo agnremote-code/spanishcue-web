@@ -1,0 +1,63 @@
+{
+ "vocab": [
+  {
+   "es": "la cabeza",
+   "en": "head"
+  },
+  {
+   "es": "el pie / los pies",
+   "en": "foot / feet"
+  },
+  {
+   "es": "la espalda",
+   "en": "back"
+  },
+  {
+   "es": "el estómago",
+   "en": "stomach"
+  },
+  {
+   "es": "la garganta",
+   "en": "throat"
+  },
+  {
+   "es": "doler",
+   "en": "to hurt, to ache"
+  },
+  {
+   "es": "me duele / me duelen",
+   "en": "it hurts / they hurt"
+  },
+  {
+   "es": "ponerse",
+   "en": "to put on (clothes)"
+  },
+  {
+   "es": "quitarse",
+   "en": "to take off (clothes)"
+  },
+  {
+   "es": "el abrigo",
+   "en": "coat"
+  },
+  {
+   "es": "la bufanda",
+   "en": "scarf"
+  },
+  {
+   "es": "los zapatos",
+   "en": "shoes"
+  },
+  {
+   "es": "el gorro",
+   "en": "hat, woolly hat"
+  },
+  {
+   "es": "los guantes",
+   "en": "gloves"
+  }
+ ],
+ "en": {
+  "ARTÍCULO · with me, te, se…": "Article: with me, te, se…"
+ }
+}

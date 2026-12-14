@@ -5,10 +5,11 @@ import { TEAM_PATH, authorProfile, organizationNode } from "../growth/schema";
 import { EleTopbar } from "../material-ele/components";
 import { MATERIAL_ELE_PATH } from "../material-ele/data";
 import { canonicalUrl } from "../seo";
+import { teachingProof } from "../growth/teaching-proof";
 import styles from "../growth/growth.module.css";
 
 const title = "Quién hace SpanishCue: Ale, profesor de ELE";
-const description = "SpanishCue lo dirige Ale, profesor de español como lengua extranjera con más de diez años dando clases. Cómo se hace el material y qué referencias usa.";
+const description = "SpanishCue lo dirige Ale, profesor de español como lengua extranjera con más de diez años dando clases. Una herramienta para enseñar español: cómo se hace y con qué referencias.";
 
 export const metadata: Metadata = {
   title,
@@ -40,12 +41,25 @@ export default function EquipoPage() {
             <p className={styles.eyebrow}>Equipo SpanishCue</p>
             <h1 className={styles.title}>Ale, profesor de español como lengua extranjera</h1>
             <p className={styles.lead}>
-              SpanishCue lo dirige Ale, profesor de español con más de diez años dando clases. La idea de SpanishCue sale de esa
-              práctica: lo que funciona en una clase real de 45 minutos y los errores que se repiten alumno tras alumno.
+              SpanishCue lo dirige Ale, profesor de español con más de diez años dando clases. SpanishCue es una herramienta para
+              enseñar español, no un curso para aprender solo: sale de esa práctica, de lo que funciona en una clase real de 45 minutos
+              y de los errores que se repiten alumno tras alumno.
             </p>
           </section>
 
-          <Section title="Qué es SpanishCue" intro="Una biblioteca de clases interactivas de español para profesores y para quien estudia por su cuenta.">
+          <Section title="Dónde enseña Ale" intro="Las clases de SpanishCue se prueban primero en sus propias clases particulares.">
+            <div className={styles.prose}>
+              <p>
+                Ale da clases particulares online en Preply, donde tiene {teachingProof.lessonClaim} clases dadas, {teachingProof.rating} de 5
+                estrellas con {teachingProof.reviewCount} reseñas y las insignias {teachingProof.badges.join(" y ")} (datos revisados el 7 de
+                octubre de 2026 en su <a className={styles.textLink} href={teachingProof.source} rel="me noreferrer">perfil público</a>).
+                Lo que escriben sus alumnos está en <Link className={styles.textLink} href="/spanishcue-reviews">las reseñas de sus alumnos</Link>:
+                son alumnos que aprendieron con clases de SpanishCue, no profesores que opinan de la plataforma.
+              </p>
+            </div>
+          </Section>
+
+          <Section title="Qué es SpanishCue" intro="Una biblioteca de clases interactivas de español, listas para dar, para profesores de ELE y tutores online.">
             <div className={styles.prose}>
               <p>
                 Cada clase se abre en el navegador y se puede compartir en pantalla: tiene una explicación breve, práctica con corrección,
@@ -53,8 +67,9 @@ export default function EquipoPage() {
                 que corrigen al momento sin crear una cuenta.
               </p>
               <p>
-                Si eres profesor, empieza por <Link className={styles.textLink} href={MATERIAL_ELE_PATH}>Material ELE</Link>. Si estudias
-                solo, prueba los ejercicios de <Link className={styles.textLink} href="/ser-o-estar">ser o estar</Link> o de{" "}
+                Empieza por <Link className={styles.textLink} href={MATERIAL_ELE_PATH}>Material ELE</Link> o mira{" "}
+                <Link className={styles.textLink} href="/pricing#anual">qué incluye el plan anual</Link>. Si tus alumnos practican solos entre
+                clases, tienen ejercicios abiertos como <Link className={styles.textLink} href="/ser-o-estar">ser o estar</Link> o{" "}
                 <Link className={styles.textLink} href="/por-o-para">por o para</Link>.
               </p>
             </div>

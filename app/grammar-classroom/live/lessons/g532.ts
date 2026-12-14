@@ -86,11 +86,6 @@ export const lesson: LiveLesson = {
               { es: 'Firmaba con iniciales [[porque|blue]] temía la censura; ese es [[el porqué|blue]] del anonimato.', en: 'porque gives the cause; el porqué is a noun meaning “the reason”.' },
               { es: 'Esa es la razón [[por que|blue]] lo detuvieron. · Optaron [[por que|blue]] firmara su hijo.', en: 'por + relative que (= por la que), and por + conjunction que after optar por.' },
             ] },
-          { kind: 'decide', title: '¿Porque, por qué, porqué o por que? · Which one?', steps: [
-            { q: '¿Lleva artículo o determinante delante (el, un, su) y equivale a «motivo»?', yes: '**porqué**, sustantivo: «el porqué de su silencio».', no: 'Sigue.' },
-            { q: '¿Es una pregunta, directa o indirecta?', yes: '**por qué**: «No explicó por qué se fue».', no: 'Sigue.' },
-            { q: '¿Puedes poner «por el que / por la que», o lo pide el verbo (optar por, abogar por)?', yes: '**por que**: «la causa por que luchaba».', no: '**porque**, causal: «Se fue porque no le pagaban».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '«El artículo no aclara ___ dejó de firmar sus impresos.»', options: ['porqué', 'porque', 'por qué'], answer: 2, why: 'Es una pregunta indirecta: «¿Por qué dejó de firmar?». Dos palabras y tilde.', en: 'Indirect question: por qué.' },
             { prompt: '«Todavía ignoramos ___ de esa decisión.»', options: ['el porqué', 'el por qué', 'el porque'], answer: 0, why: 'Con artículo y con el sentido de «el motivo», es el sustantivo «porqué», una palabra con tilde.', en: 'With an article, meaning “the reason”: el porqué.' },

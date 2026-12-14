@@ -108,11 +108,6 @@ export const lesson: LiveLesson = {
               { es: '—¿Ana compra queso? —[[No|violet]], [[no|violet]] [[compra|teal]] queso.', en: '“Is Ana buying cheese?” “No, she isn’t buying cheese.”' },
             ],
             note: 'En «No, no compra queso», el primer **no** es la respuesta y el segundo niega el verbo. Sin verbo, «no» va solo: «¿El jueves? No».' },
-          { kind: 'decide', title: 'Antes de hablar · Before you speak', steps: [
-            { q: '¿Buscas una información: quién, qué, cuándo, dónde? (Are you asking for information?)', yes: 'La palabra de pregunta va primero y el verbo después: «¿Qué compra Ana?».', no: 'next' },
-            { q: '¿Esperas un sí o un no? (Do you expect yes or no?)', yes: 'Usa la frase normal con **¿ ?** y la voz arriba: «¿Ana compra pan?».', no: 'next' },
-            { q: '¿Dices que algo no es así? (Are you saying something is not so?)', yes: 'Pon **no** justo antes del verbo: «Ana no compra queso».', no: 'Es una afirmación: quién + verbo + qué + cuándo. «Ana compra pan hoy».' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Elena ___ esta semana.', options: ['no trabajan', 'no trabaja', 'trabaja no'], answer: 1, why: '«No» antes del verbo; Elena es una persona: no trabaja.', en: 'Elena is not working this week.' },
             { prompt: '¿El pan? Ana ___ mañana: lo compra hoy.', options: ['no compra lo', 'lo no compra', 'no lo compra'], answer: 2, why: 'No + lo + verbo: no lo compra.', en: 'The bread? Ana is not buying it tomorrow: she is buying it today.' },
@@ -184,7 +179,6 @@ export const lesson: LiveLesson = {
             { id: 'cuando', label: '¿CUÁNDO? · el momento', tone: 'orange' },
           ], items: [
             { text: '**Diego** llama al restaurante el miércoles.', answer: 'quien', why: 'Diego hace la acción: responde a ¿quién?' },
-            { text: 'Diego llama al restaurante **el miércoles**.', answer: 'cuando', why: 'El día: responde a ¿cuándo?' },
             { text: 'Lucía prepara **las bebidas**.', answer: 'que', why: 'La cosa que prepara: responde a ¿qué?' },
             { text: '**Marta** prepara la sala el jueves.', answer: 'quien', why: 'Marta hace la acción: responde a ¿quién?' },
             { text: 'Raúl compra **las flores**.', answer: 'que', why: 'La cosa que compra: responde a ¿qué?' },
@@ -215,10 +209,8 @@ export const lesson: LiveLesson = {
             { id: 'negacion', label: 'NEGACIÓN · negative', tone: 'violet' },
           ], items: [
             { text: 'Los clientes llegan a la una.', answer: 'afirmacion', why: 'Sin ¿ ? y sin «no»: da una información.' },
-            { text: '¿Los clientes llegan a la una?', answer: 'sino', why: 'Las mismas palabras con ¿ ?: se responde sí o no.' },
             { text: '¿A qué hora llegan los clientes?', answer: 'qu', why: 'Empieza con «a qué hora»: busca una información.' },
             { text: 'Los clientes no llegan a las doce.', answer: 'negacion', why: '«No» antes del verbo: niega.' },
-            { text: '¿Marta prepara la sala el jueves?', answer: 'sino', why: 'Orden normal con ¿ ?: la respuesta es sí o no.' },
             { text: '¿Dónde está la sala de reuniones?', answer: 'qu', why: 'Empieza con «dónde»: busca un lugar.' },
           ] },
         ] },
@@ -351,8 +343,6 @@ export const lesson: LiveLesson = {
           { kind: 'lead', text: 'Es sábado. En la nevera de Lucía hay una nota: «Mi hermano cocina el domingo». Sara, su compañera de piso, no entiende bien la nota y hace preguntas. Escribe las frases de Sara.', en: 'It is Saturday. On Lucía’s fridge there is a note: “My brother cooks on Sunday”. Sara, her flatmate, does not quite understand the note and asks questions. Write Sara’s sentences.' },
           { kind: 'rewrite', title: 'La nota de la nevera · The fridge note', items: [
             { prompt: 'Mi hermano cocina el domingo.', instruction: 'Sara pregunta por la persona (who). Empieza con «¿Quién».', accept: ['¿Quién cocina el domingo?'] },
-            { prompt: 'Mi hermano cocina el domingo.', instruction: 'Sara pregunta por el día (when). Empieza con «¿Cuándo».', accept: ['¿Cuándo cocina tu hermano?', '¿Cuándo cocina el hermano de Lucía?'] },
-            { prompt: 'Mi hermano cocina el domingo.', instruction: 'Sara hace una pregunta de sí / no a Lucía. (yes / no question, with «tu hermano»)', accept: ['¿Tu hermano cocina el domingo?', '¿Cocina tu hermano el domingo?', '¿Cocina el domingo tu hermano?', '¿El domingo cocina tu hermano?'] },
             { prompt: 'Mi hermano limpia la cocina.', instruction: 'Lucía dice que no es verdad. Escribe la frase en negativo.', accept: ['Mi hermano no limpia la cocina', 'No, mi hermano no limpia la cocina'] },
           ] },
         ] },

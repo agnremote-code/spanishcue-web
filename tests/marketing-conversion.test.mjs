@@ -32,7 +32,7 @@ test("conversion CTA state is centralized for visitor, free and pro audiences", 
   assert.equal(ctas.primaryCtaFor("free", demo).href, "/pricing");
   assert.equal(ctas.primaryCtaFor("pro", demo).href, "#library-results");
   assert.equal(ctas.secondaryCtaFor("visitor", demo).href, demo);
-  assert.match(ctas.subscriptionCtaFor("visitor").href, /returnTo=%2Facceso/);
+  assert.equal(ctas.subscriptionCtaFor("visitor").href, "/pricing#anual"); // pay first, account after (no sign-up wall)
 });
 
 test("free lessons prompt registration after thirty active seconds", () => {
@@ -99,7 +99,7 @@ test("marketing surfaces stay reusable and the free lesson close is global", asy
   assert.match(gate, /href="\/terms"/);
   assert.match(gate, /href="\/privacy"/);
   assert.match(checkout, /checkout_start/);
-  assert.match(checkout, /value: offer === "trial" \? 2 : offer === "annual" \? ANNUAL_CENTS \/ 100 : MONTHLY_CENTS \/ 100/);
+  assert.match(checkout, /value: offer === "trial" \? 2 : offer === "annual" \? annualNow\(founder\) \/ 100 : offer === "quarterly" \? QUARTERLY_CENTS \/ 100 : MONTHLY_CENTS \/ 100/);
   assert.match(checkout, /currency: "USD"/);
   assert.match(checkout, /founder-status/);
   assert.match(sections, /subscriptionCtaFor\(audience\)/);

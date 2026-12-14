@@ -131,13 +131,6 @@ export const lesson: LiveLesson = {
             { wrong: 'Como dice Carvajal: «una ciudad que solo se visita deja de ser una ciudad.» Y con esto termino.', right: 'Como advierte Carvajal, «una ciudad que solo se visita deja de ser una ciudad». La frase resume lo que está en juego: …', why: 'El punto va tras las comillas de cierre, y una cita no cierra el texto por ti: hay que comentarla.' },
             { wrong: 'En conclusión, como ya he dicho, limitar las visitas está justificado siempre que vaya unido a una política de vivienda.', right: 'Así las cosas, la disyuntiva entre turistas y vecinos resulta engañosa: la ciudad solo será atractiva si sigue siendo habitable.', why: 'La conclusión que copia la tesis no sintetiza. Debe mostrar qué ha cambiado al pasar por la objeción.' },
           ] },
-          { kind: 'decide', title: 'Lista de revisión en cinco pasadas · Five-pass checklist', steps: [
-            { q: '¿La tesis toma postura, con alcance y condición, en el primer párrafo?', yes: 'Pasa a la estructura.', no: 'Reescríbela: postura + hasta dónde + siempre que / en la medida en que.' },
-            { q: '¿Cada párrafo retoma lo anterior (esta pérdida, la segunda objeción) y avanza una sola idea?', yes: 'Pasa a la contraargumentación.', no: 'Ordena la progresión temática (clase 220) y usa encapsuladores de largo alcance (clase 233).' },
-            { q: '¿Aparece la objeción más sólida, concedida y refutada sin descalificar a nadie?', yes: 'Pasa a las fuentes.', no: 'Formúlala en su mejor versión: es cierto que…; no obstante, …; de ahí que + subj.' },
-            { q: '¿Cada paráfrasis conserva la certeza de la fuente, y cada cita está integrada, comentada y bien puntuada?', yes: 'Pasa al estilo.', no: 'Ajusta el verbo (sugiere, apunta a, sostiene) y pon el punto tras «».' },
-            { q: '¿Hay recursos acumulados, frases hechas, cambios de registro o afirmaciones sin respaldo?', yes: 'Deja un recurso por efecto, sustituye lo coloquial o pomposo y mide la modalidad (clases 221 y 225).', no: 'Comprueba la conclusión: ¿sintetiza? Entonces, el ensayo está listo.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿Por qué conviene revisar primero la tesis y la estructura, y al final la puntuación?', options: ['Porque si cambia la tesis, cambian párrafos enteros y la corrección fina se pierde.', 'Porque así se tarda menos en escribir.', 'Porque la puntuación no importa en un ensayo.'], answer: 0, why: 'Se revisa de lo grande a lo pequeño: pulir frases que luego desaparecen es trabajo perdido.', en: 'Why check thesis and structure first, punctuation last?' },
           ] },

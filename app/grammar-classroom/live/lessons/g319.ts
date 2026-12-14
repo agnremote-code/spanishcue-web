@@ -104,10 +104,6 @@ export const lesson: LiveLesson = {
             { tone: 'violet', label: 'VENGO DE · origen (from)', sentence: '[[Vengo del mercado|violet]]. Tengo el pan.', idea: 'Llegas aquí y dices de dónde: el mercado es el origen.', en: 'I’m coming from the market. I have the bread.' },
             { tone: 'violet', label: 'VOY A · destino (to)', sentence: '[[Voy al mercado|violet]]. ¿Necesitas algo?', idea: 'Sales de aquí hacia otro lugar: el mercado es el destino.', en: 'I’m going to the market. Do you need anything?' },
           ] },
-          { kind: 'decide', title: '¿Vengo de… o voy a…? · Which one?', steps: [
-            { q: '¿Dices de dónde llegas? (Do you say where you are coming from?)', yes: 'Usa **vengo de**: «Vengo del trabajo», «Vengo de la panadería».', no: 'next' },
-            { q: '¿Dices adónde vas ahora o después? (Do you say where you are going?)', yes: 'Usa **voy a** (clase 018): «Voy al mercado», «Voy a la panadería».', no: 'Para un horario de salida, usa **salgo de**: «Salgo de casa a las seis».' },
-          ] },
           { kind: 'table', title: 'Pares mínimos · Minimal pairs', head: ['A', 'B', 'La diferencia (the difference)'], rows: [
             ['[[Pongo|blue]] la mesa.', '[[Pones|teal]] la mesa.', 'yo / tú (I / you)'],
             ['[[Vengo|blue]] a las siete.', '[[Viene|orange]] a las siete.', 'yo / él (I / he)'],

@@ -101,10 +101,6 @@ export const lesson: LiveLesson = {
             { tone: 'blue', label: 'CON RAZÓN · with a reason', sentence: '—[[No, no puedo|blue]]. Tengo cita médica.', idea: 'La más amable: dices por qué.', en: '“No, I can’t. I have a doctor’s appointment.”' },
             { tone: 'teal', label: 'SÍ · yes', sentence: '—[[Sí, puedo|teal]].', idea: 'Con sí, solo un sí: «Sí, puedo».', en: '“Yes, I can.”' },
           ] },
-          { kind: 'decide', title: 'Respondes que no · You answer no', steps: [
-            { q: '¿Respondes solo con una palabra? (Just one word?)', yes: 'Di **No.** (mejor: «No, gracias» o «No, lo siento»).', no: 'next' },
-            { q: '¿Respondes con el verbo? (With the verb?)', yes: 'Dos «no»: **No, no puedo** · **No, no tengo tiempo** · **No, no trabajo**.', no: 'Usa la respuesta corta: «No».' },
-          ] },
           { kind: 'tip', icon: '🔑', title: '«No, puedo» ≠ «No, no puedo»', text: 'Con un solo «no», la frase **«No, puedo»** parece decir que **sí** puedes. Si quieres decir que no puedes, necesitas el segundo «no»: **No, no puedo**.', en: 'With only one “no”, “No, puedo” sounds as if you can. If you mean you can’t, you need the second “no”: No, no puedo.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '—¿Trabajas el martes? —No, ___', options: ['trabajo.', 'trabajo no.', 'no trabajo.'], answer: 2, why: 'Respuesta completa: No, no trabajo. El segundo «no» va antes del verbo.', en: '“Do you work on Tuesday?” “No, I don’t.”' },

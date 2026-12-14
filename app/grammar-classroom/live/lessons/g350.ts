@@ -88,11 +88,6 @@ export const lesson: LiveLesson = {
             ['[[Había|blue]] mucho tráfico en la calle. (There was a lot of traffic.)', '[[Hubo|orange]] un accidente en la esquina. (There was an accident on the corner.)'],
             ['El taxi [[estaba|blue]] en el garaje. (The taxi was in the garage.)', 'El taxi [[salió|orange]] del garaje. (The taxi came out of the garage.)'],
           ], note: '«Todo el día» es mucho tiempo, pero es un período **cerrado**: tiene principio y final. Por eso: «Ayer llovió todo el día». No es largo o corto: es **fondo abierto** o **hecho completo**.' },
-          { kind: 'decide', title: '¿Imperfecto o indefinido?', steps: [
-            { q: '¿Describes la escena en ese momento? (la hora, el tiempo, el lugar, cómo estaba alguien, qué estaba pasando)', yes: 'Usa el **imperfecto**: «Eran las ocho. Llovía».', no: 'next' },
-            { q: '¿Cuentas un hecho completo, o el siguiente hecho de la historia? (¿Y después?)', yes: 'Usa el **indefinido**: «Un taxi salió del garaje».', no: 'next' },
-            { q: '¿Hablas de un período con límites? (todo el día, dos horas, de ocho a diez)', yes: 'Usa el **indefinido**: «Ayer llovió todo el día».', no: 'Lee la frase otra vez y piensa: ¿es el fondo o es un hecho?' },
-          ] },
           { kind: 'tip', icon: '💡', title: '«Cuando» no decide · “Cuando” does not decide', text: 'Mira estas dos frases: «Cuando llegó la ambulancia, Diego **estaba** sentado» (así era la escena) y «Cuando llegó la ambulancia, Diego **se levantó**» (el siguiente hecho). Las dos son correctas. La palabra «cuando» no decide el tiempo: lo decide lo que quieres contar.', en: 'Look at these two sentences: “When the ambulance arrived, Diego was sitting down” (the scene) and “When the ambulance arrived, Diego stood up” (the next event). Both are correct. The word “cuando” does not choose the tense: what you want to say does.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'El sábado ___ toda la tarde y no salí de casa.', options: ['llueve', 'llovía', 'llovió'], answer: 2, why: '«Toda la tarde»: un período cerrado, con principio y final. Indefinido: llovió.', en: 'On Saturday it rained all afternoon and I didn’t leave the house.' },

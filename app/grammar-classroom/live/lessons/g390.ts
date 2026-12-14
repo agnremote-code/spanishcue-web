@@ -124,10 +124,6 @@ export const lesson: LiveLesson = {
             ['«No cambies dinero en el aeropuerto».', 'Carolina dice que no [[cambie|orange]] dinero en el aeropuerto.'],
             ['«Tu jefa es muy puntual».', 'Carolina dice que mi jefa [[es|violet]] muy puntual.'],
           ], note: 'Si la frase original es un **imperativo** (trae, no cambies), al contarla usamos **subjuntivo**. Si es una **información**, indicativo.' },
-          { kind: 'decide', title: 'Piensa en una frase con «dice que» · Think of a sentence with “dice que”', steps: [
-            { q: '¿Cuenta un hecho, una opinión o una noticia? (Is it a fact or news?)', yes: 'Indicativo: «dice que el metro **es** rápido».', no: 'next' },
-            { q: '¿Transmite lo que alguien tiene que hacer: un consejo, una orden, una petición? (Is it what someone should do?)', yes: 'Subjuntivo: «dice que **compre** una tarjeta».', no: 'Revisa la frase: con «decir que» siempre es una de las dos cosas.' },
-          ] },
           { kind: 'tip', icon: '💡', title: 'Pedir o preguntar · “Ask” has two verbs', text: '**Pedir** = quieres que alguien haga algo: «Le **pido** que me ayude». **Preguntar** = quieres una información: «Le **pregunto** si hay metro». En inglés las dos son «ask».', en: '“Pedir” = ask someone to do something. “Preguntar” = ask a question. In English both are “ask”.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'Lucía: «¿Qué dice Carolina del clima?» Rafael: «Dice que en la noche ___ frío».', options: ['hacer', 'hace', 'haga'], answer: 1, why: 'Es una información sobre el clima: indicativo, hace.', en: '“She says it’s cold at night.”' },
@@ -283,7 +279,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Carolina manda un mensaje de voz · Carolina sends a voice message', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha: la idea general. Segunda escucha: tu alumno levanta la mano cada vez que oye un consejo o una petición. Después, las preguntas.', self: 'Escucha una vez para la idea general y otra vez para los detalles. Cuenta los consejos y las peticiones. (Listen once for the gist, once for the details.)' } },
-          { kind: 'listen', title: 'Un audio de Carolina', channel: 'MENSAJE DE VOZ · CAROLINA, DESDE SANTIAGO', src: '/audio/grammar-free/390.mp3',
+          { kind: 'listen', title: 'Un audio de Carolina', channel: 'MENSAJE DE VOZ · CAROLINA, DESDE SANTIAGO', src: '/audio/grammar-live/390.mp3',
             before: 'Carolina responde a las preguntas de Rafael con un mensaje de voz. ¿Sobre qué temas crees que da consejos? (Carolina answers Rafael’s questions in a voice message. What topics do you think she gives advice on?)',
             gist: { prompt: '¿Para qué manda Carolina el audio?', options: ['Para decir que no puede ir al aeropuerto.', 'Para dar consejos sobre la mudanza y hacer una petición.', 'Para contar su fin de semana.'], answer: 1, why: 'Habla del departamento, del clima y del trabajo, y le pide la fecha del vuelo.', en: 'Why does Carolina send the message?' },
             details: [

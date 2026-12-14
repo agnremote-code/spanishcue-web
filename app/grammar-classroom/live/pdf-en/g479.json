@@ -1,0 +1,102 @@
+{
+ "vocab": [
+  {
+   "es": "la relativa compleja",
+   "en": "complex relative clause"
+  },
+  {
+   "es": "cuyo",
+   "en": "whose"
+  },
+  {
+   "es": "el cual",
+   "en": "which, who"
+  },
+  {
+   "es": "lo cual",
+   "en": "which"
+  },
+  {
+   "es": "según el cual",
+   "en": "according to which"
+  },
+  {
+   "es": "en cuya casa",
+   "en": "in whose house"
+  },
+  {
+   "es": "la mayoría de las cuales",
+   "en": "most of which"
+  },
+  {
+   "es": "fue entonces cuando",
+   "en": "it was then that"
+  },
+  {
+   "es": "la especificativa",
+   "en": "defining clause"
+  },
+  {
+   "es": "la explicativa",
+   "en": "non-defining clause"
+  },
+  {
+   "es": "el relativo reasuntivo",
+   "en": "resumptive pronoun"
+  },
+  {
+   "es": "el partitivo",
+   "en": "partitive"
+  },
+  {
+   "es": "la locución",
+   "en": "phrase"
+  },
+  {
+   "es": "el calco",
+   "en": "calque"
+  },
+  {
+   "es": "la tejedora",
+   "en": "weaver"
+  },
+  {
+   "es": "los obreros",
+   "en": "workers"
+  },
+  {
+   "es": "la fábrica",
+   "en": "factory"
+  },
+  {
+   "es": "la grabadora",
+   "en": "recorder"
+  }
+ ],
+ "en": {
+  "Relativas complejas: cuyo, el cual, lo cual": "Complex relative clauses: cuyo, el cual, lo cual",
+  "Escribir prosa cuidada con «según el cual», «en cuya casa», «la mayoría de las cuales» y «Fue entonces cuando», sin calcos del habla.": "Writing careful prose with “según el cual”, “en cuya casa”, “la mayoría de las cuales” and “Fue entonces cuando”, without calques from speech.",
+  "PREPOSICIÓN BREVE · el que": "SHORT PREPOSITION · el que",
+  "Con a, con, de, en, por, lo más natural es «el que»; «en la cual» sería más formal.": "With a, con, de, en, por, the most natural choice is “el que”; “en la cual” would be more formal.",
+  "PREPOSICIÓN LARGA · el cual": "LONG PREPOSITION · el cual",
+  "Con según, sobre, mediante, a raíz de, gracias a…, el registro cuidado prefiere «el cual».": "With según, sobre, mediante, a raíz de, gracias a…, careful usage prefers “el cual”.",
+  "Sin preposición, «el cual» solo va en una explicativa. Al hablar diríamos «que».": "Without a preposition, “el cual” only goes in a non-defining clause. In speech we’d say “que”.",
+  "PREPOSICIÓN + EL QUE / EL CUAL": "PREPOSITION + EL QUE / EL CUAL",
+  "La preposición es la que pide el verbo o la idea de la frase (firmar **sobre** la mesa, crecer **en torno a** la fábrica). Va delante del relativo y casi siempre con artículo. «Que» solo, sin artículo, aparece únicamente tras algunas preposiciones breves —sobre todo «en»: el año **en que**, la forma **en que**—, nunca tras «sobre», «según» o una locución.": "The preposition is the one required by the verb or the idea of the sentence (firmar **sobre** la mesa, crecer **en torno a** la fábrica). It goes before the relative and almost always with an article. “Que” alone, without an article, only appears after some short prepositions —especially “en”: el año **en que**, la forma **en que**— never after “sobre”, “según” or a prepositional phrase.",
+  "Son tendencias de uso: «la razón por la que» y «la razón por la cual» son igual de correctas. Lo que nunca es correcto es «*sobre que», «*según que» como relativo o «cual» sin artículo («*la razón por cual»).": "These are usage tendencies: “la razón por la que” and “la razón por la cual” are equally correct. What is never correct is “*sobre que”, “*según que” as a relative or “cual” without an article (“*la razón por cual”).",
+  "Solo algunos obreros: la relativa selecciona a los que vivían allí. Sin preposición, solo «que».": "Only some workers: the relative clause selects those who lived there. Without a preposition, only “que”.",
+  "Todos los obreros vivían allí: la relativa añade un dato. Admite que, quienes y los cuales.": "All the workers lived there: the relative clause adds a detail. It allows que, quienes and los cuales.",
+  "Con preposición, las dos clases admiten «el que» y «el cual»: «la tejedora con la cual hablé», «Rosario, con la cual hablé ayer, …».": "With a preposition, both kinds allow “el que” and “el cual”: “la tejedora con la cual hablé”, “Rosario, con la cual hablé ayer, …”.",
+  "CUYO CON PREPOSICIÓN · PARTITIVOS": "CUYO WITH A PREPOSITION · PARTITIVES",
+  "«Visité a Rosario. En su casa encontré cartas» → «Visité a Rosario, **en cuya casa** encontré cartas». «Doce familias; cuatro de ellas guardan telas» → «doce familias, **cuatro de las cuales** guardan telas».": "“Visité a Rosario. En su casa encontré cartas” → “Visité a Rosario, **en cuya casa** encontré cartas”. “Doce familias; cuatro de ellas guardan telas” → “doce familias, **cuatro de las cuales** guardan telas”.",
+  "En la columna izquierda, un pronombre o un posesivo repite el antecedente (relativo «reasuntivo»). Es muy común en la conversación espontánea de todo el mundo hispánico, pero no se acepta en la escritura cuidada: la preposición va delante del relativo y el pronombre sobra. Excepción: el «le» que duplica un complemento indirecto es normal («al que le dije»).": "In the left column, a pronoun or possessive repeats the antecedent (a “resumptive” relative). It’s very common in spontaneous conversation all over the Spanish-speaking world, but it isn’t accepted in careful writing: the preposition goes before the relative and the pronoun is unnecessary. Exception: the “le” doubling an indirect object is normal (“al que le dije”).",
+  "En la norma culta, «donde» se reserva para lugares (también figurados): «*el año donde» se evita. «Cuando» con antecedente aparece sobre todo en explicativas; en especificativas se dice «el día (en) que».": "In the educated standard, “donde” is kept for places (also figurative ones): “*el año donde” is avoided. “Cuando” with an antecedent appears mainly in non-defining clauses; in defining ones people say “el día (en) que”.",
+  "De la grabadora al papel": "From the recorder to the page",
+  "Tras «sobre», el relativo necesita artículo; el registro cuidado prefiere «la cual».": "After “sobre”, the relative needs an article; careful usage prefers “la cual”.",
+  "Especificativa sin preposición: solo «que». «El cual» sin preposición exige comas.": "Defining clause without a preposition: only “que”. “El cual” without a preposition requires commas.",
+  "Quesuismo: frecuente al hablar, rechazado por la norma. Poseedor + cuya + lo poseído.": "Quesuismo: common in speech, rejected by the standard. Possessor + cuya + thing possessed.",
+  "«Donde» es para lugares; con un antecedente de tiempo, «en que».": "“Donde” is for places; with a time antecedent, “en que”.",
+  "En la perífrasis, una persona destacada pide «quien» o «la que», no «que» solo.": "In the cleft sentence, a highlighted person requires “quien” or “la que”, not “que” alone.",
+  "«Ser» concuerda en número con el elemento destacado.": "“Ser” agrees in number with the highlighted element."
+ }
+}

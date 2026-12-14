@@ -116,11 +116,6 @@ export const lesson: LiveLesson = {
             ['singular · a', 'un reloj negro', 'una silla negra'],
             ['plural · some', '[[unos|violet]] relojes negros', '[[unas|violet]] sillas negras'],
           ], note: 'Colores de hoy: rojo (red), azul (blue), blanco (white), negro (black), verde (green), gris (grey). Tamaño: grande (big), pequeño (small). Nuevo (new), viejo (old).' },
-          { kind: 'decide', title: 'Tu grupo de palabras · Your noun group', steps: [
-            { q: '¿Es más de una cosa? (More than one thing?)', yes: 'next', no: 'Singular: un lápiz rojo, una carpeta azul.' },
-            { q: '¿El nombre termina en vocal? (Ends in a vowel?)', yes: 'Añade **-s**: carpeta → carpetas. Después, el artículo y el adjetivo en plural.', no: 'next' },
-            { q: '¿Termina en z? (Ends in z?)', yes: '**-ces**: lápiz → lápices. Y el grupo entero: los lápices rojos.', no: 'Añade **-es**: reloj → relojes. Y el grupo entero: unos relojes grandes.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '___ carpetas verdes', options: ['las', 'la', 'los'], answer: 0, why: 'Carpetas: femenino plural → las.', en: 'the green folders' },
             { prompt: 'unos relojes ___', options: ['grandos', 'grandes', 'grande'], answer: 1, why: 'Grande termina en vocal: + s → grandes.', en: 'some big clocks' },

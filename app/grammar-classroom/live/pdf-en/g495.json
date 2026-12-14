@@ -1,0 +1,100 @@
+{
+ "vocab": [
+  {
+   "es": "la concordancia especial",
+   "en": "special agreement"
+  },
+  {
+   "es": "el sujeto pospuesto",
+   "en": "postposed subject"
+  },
+  {
+   "es": "el colectivo",
+   "en": "collective noun"
+  },
+  {
+   "es": "el núcleo",
+   "en": "head noun"
+  },
+  {
+   "es": "el atributo",
+   "en": "attribute"
+  },
+  {
+   "es": "la mayoría",
+   "en": "majority"
+  },
+  {
+   "es": "la mitad",
+   "en": "half"
+  },
+  {
+   "es": "el resto",
+   "en": "the rest"
+  },
+  {
+   "es": "el sujeto neutro",
+   "en": "neuter subject"
+  },
+  {
+   "es": "el inciso",
+   "en": "parenthetical phrase"
+  },
+  {
+   "es": "junto con",
+   "en": "together with"
+  },
+  {
+   "es": "además de",
+   "en": "as well as"
+  },
+  {
+   "es": "tanto… como",
+   "en": "both… and"
+  },
+  {
+   "es": "haber impersonal",
+   "en": "impersonal haber"
+  },
+  {
+   "es": "hacer (tiempo)",
+   "en": "ago"
+  },
+  {
+   "es": "faltar",
+   "en": "to be missing"
+  },
+  {
+   "es": "la firma",
+   "en": "signature"
+  },
+  {
+   "es": "la crónica",
+   "en": "news report"
+  }
+ ],
+ "en": {
+  "Concordancia especial y sujetos pospuestos": "Special agreement and postposed subjects",
+  "Decidir la concordancia en textos cuidados: «la mayoría votó / votaron», «hubo quejas», «Lo que piden son autobuses».": "Deciding agreement in careful texts: “la mayoría votó / votaron”, “hubo quejas”, “Lo que piden son autobuses”.",
+  "«Gente» es un colectivo singular: aunque piense en muchas personas, el verbo va en singular.": "“Gente” is a singular collective: even if it brings many people to mind, the verb goes in the singular.",
+  "El núcleo es «mayoría» (singular), pero el sentido es plural: la norma acepta las dos.": "The head noun is “mayoría” (singular), but the meaning is plural: the standard accepts both.",
+  "Con un sujeto neutro y un atributo plural, «ser» concuerda con el atributo.": "With a neuter subject and a plural attribute, “ser” agrees with the attribute.",
+  "Un **colectivo solo** (gente, público, equipo, comunidad, familia) lleva el verbo en **singular**. Cuando un nombre de **cantidad o de grupo** va seguido de **de + plural** (la mayoría de, la mitad de, un grupo de, el resto de, el 30 % de), el verbo puede concordar con el núcleo singular o con el sentido plural: **las dos opciones son correctas** y el plural es muy frecuente. Si el verbo es «ser» o «estar» con un atributo referido a las personas, lo más natural es el **plural**.": "A **collective noun on its own** (gente, público, equipo, comunidad, familia) takes a **singular** verb. When a noun of **quantity or group** is followed by **de + plural** (la mayoría de, la mitad de, un grupo de, el resto de, el 30 % de), the verb can agree with the singular head or with the plural meaning: **both options are correct** and the plural is very common. If the verb is “ser” or “estar” with an attribute referring to the people, the **plural** is most natural.",
+  "En la lengua hablada es frecuente pasar al plural en una oración posterior («La gente llegó tarde y luego se quejaron»). En un texto cuidado, mantén el singular: «… y luego se quejó».": "In speech it’s common to switch to the plural in a later clause (“La gente llegó tarde y luego se quejaron”). In careful writing, keep the singular: “… y luego se quejó”.",
+  "Dos sujetos unidos por **y** llevan el verbo en **plural**. Si van **detrás del verbo**, también se documenta el singular con el primero («Me gusta el cine y el teatro»), sobre todo al hablar; en un texto cuidado, lo normal es el plural. Los **infinitivos u oraciones** coordinados llevan **singular**, y dos nombres vistos como **una sola idea** también pueden llevarlo. Con **ni… ni** delante del verbo, plural; detrás, las dos opciones. Con **o**, las dos: el singular subraya que solo actuará uno. **Tanto… como** lleva plural. Un inciso entre comas con **junto con, además de, al igual que, así como** no forma parte del sujeto: el verbo concuerda con el primero.": "Two subjects joined by **y** take a **plural** verb. If they go **after the verb**, the singular agreeing with the first is also found (“Me gusta el cine y el teatro”), especially in speech; in careful writing, the plural is normal. Coordinated **infinitives or clauses** take the **singular**, and two nouns seen as **a single idea** can too. With **ni… ni** before the verb, plural; after it, both options. With **o**, both: the singular stresses that only one will act. **Tanto… como** takes the plural. A parenthetical phrase between commas with **junto con, además de, al igual que, así como** isn’t part of the subject: the verb agrees with the first.",
+  "Sin comas, con «con» se documenta también el plural, sobre todo al hablar: «El director con su equipo llegaron temprano». En un texto formal, lo más seguro es el inciso entre comas con el verbo en singular.": "Without commas, with “con” the plural is also found, especially in speech: “El director con su equipo llegaron temprano”. In a formal text, the safest option is the parenthetical between commas with a singular verb.",
+  "Cuando «**ser**» une un sujeto **neutro** (eso, esto, todo, lo que…) o un nombre singular como «problema» o «causa» con un **atributo plural**, el verbo **concuerda con el plural**: «Eso **son** tonterías», «Todo **eran** risas», «El problema **son** los plazos». Ya viste «Lo que necesito son vacaciones» en la clase 184; aquí lo amplías a demostrativos, «todo» y nombres.": "When “**ser**” links a **neuter** subject (eso, esto, todo, lo que…) or a singular noun like “problema” or “causa” with a **plural attribute**, the verb **agrees with the plural**: “Eso **son** tonterías”, “Todo **eran** risas”, “El problema **son** los plazos”. You already saw “Lo que necesito son vacaciones” in class 184; here you extend it to demonstratives, “todo” and nouns.",
+  "«HABER» Y «HACER» SIN SUJETO": "“HABER” AND “HACER” WITH NO SUBJECT",
+  "«**Haber**» impersonal no tiene sujeto: lo que va detrás es su complemento directo. Por eso va en **singular** en todos los tiempos y en las perífrasis: hubo, había, habrá, ha habido, puede haber, va a haber. «Hubieron problemas» o «Habían muchas personas» son muy frecuentes en buena parte de América y en algunas zonas de España, pero **no se aceptan en la lengua cuidada**. «Existir», «faltar» o «quedar» sí tienen sujeto y concuerdan. «**Hacer**» con tiempo transcurrido también es invariable: «**Hace** dos años».": "Impersonal “**haber**” has no subject: what follows is its direct object. That’s why it’s **singular** in all tenses and periphrases: hubo, había, habrá, ha habido, puede haber, va a haber. “Hubieron problemas” or “Habían muchas personas” are very common in much of Latin America and some parts of Spain, but **aren’t accepted in careful usage**. “Existir”, “faltar” or “quedar” do have a subject and agree. “**Hacer**” for elapsed time is also invariable: “**Hace** dos años”.",
+  "Con verbos como «gustar» o «encantar», con verbos de falta y presencia (faltar, quedar, sobrar), con el «se» accidental (se me olvidaron) y con la pasiva con «se», el sujeto suele ir **detrás**, y ahí falla la concordancia: se empieza en singular antes de llegar al plural. Mira lo que va detrás: «Me **encantan** tus fotos», «**Faltan** dos firmas», «Se **venden** pisos». Con personas introducidas por **a**, el «se» es impersonal y va en singular: «Se **busca** a los dueños».": "With verbs like “gustar” or “encantar”, verbs of lack and presence (faltar, quedar, sobrar), accidental “se” (se me olvidaron) and passive “se”, the subject usually goes **after**, and that’s where agreement fails: people start in the singular before reaching the plural. Look at what comes after: “Me **encantan** tus fotos”, “**Faltan** dos firmas”, “Se **venden** pisos”. With people introduced by **a**, “se” is impersonal and singular: “Se **busca** a los dueños”.",
+  "«Los periodistas **sabemos**…» incluye a quien habla; «Los periodistas **saben**…» lo deja fuera. Las dos son correctas: cambian el sentido.": "“Los periodistas **sabemos**…” includes the speaker; “Los periodistas **saben**…” leaves them out. Both are correct: the meaning changes.",
+  "La crónica de La Ribera": "The La Ribera report",
+  "«Haber» impersonal no tiene sujeto: siempre en singular.": "Impersonal “haber” has no subject: always singular.",
+  "«Hacer» con tiempo transcurrido es invariable.": "“Hacer” for elapsed time is invariable.",
+  "En la perífrasis, el auxiliar hereda la impersonalidad de «haber»: singular.": "In the periphrasis, the auxiliary inherits the impersonality of “haber”: singular.",
+  "El sujeto, «tus fotos», va detrás pero manda: plural.": "The subject, “tus fotos”, goes after but it governs: plural.",
+  "Pasiva con «se»: «pisos» es el sujeto. «Se vende pisos» aparece en carteles, pero no es la forma normativa.": "Passive with “se”: “pisos” is the subject. “Se vende pisos” appears on signs, but it isn’t the standard form.",
+  "El sujeto es toda la oración «que lleguen tan tarde»: singular.": "The subject is the whole clause “que lleguen tan tarde”: singular.",
+  "El inciso entre comas no es sujeto: el verbo concuerda con «la directora».": "The parenthetical between commas isn’t the subject: the verb agrees with “la directora”."
+ }
+}

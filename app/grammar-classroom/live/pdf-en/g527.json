@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el titular",
+   "en": "headline"
+  },
+  {
+   "es": "la entradilla",
+   "en": "lead (of a news story)"
+  },
+  {
+   "es": "la cita directa",
+   "en": "direct quotation"
+  },
+  {
+   "es": "la cita indirecta",
+   "en": "indirect quotation"
+  },
+  {
+   "es": "el verbo de atribución",
+   "en": "attribution verb"
+  },
+  {
+   "es": "la fuente",
+   "en": "source"
+  },
+  {
+   "es": "la cifra",
+   "en": "figure"
+  },
+  {
+   "es": "el portavoz",
+   "en": "spokesperson"
+  },
+  {
+   "es": "la raya",
+   "en": "dash"
+  },
+  {
+   "es": "las comillas",
+   "en": "quotation marks"
+  },
+  {
+   "es": "presunto",
+   "en": "alleged"
+  },
+  {
+   "es": "supuesto",
+   "en": "supposed"
+  },
+  {
+   "es": "detentar",
+   "en": "to hold illegitimately"
+  },
+  {
+   "es": "infringir",
+   "en": "to break (a rule)"
+  },
+  {
+   "es": "infligir",
+   "en": "to inflict"
+  },
+  {
+   "es": "dimitir",
+   "en": "to resign"
+  },
+  {
+   "es": "destituir",
+   "en": "to dismiss"
+  },
+  {
+   "es": "el cierre",
+   "en": "deadline (press)"
+  }
+ ],
+ "en": {
+  "Discursos periodísticos: atribución y precisión": "Journalistic discourse: attribution and precision",
+  "Redactar una noticia neutral y exacta: titular, entradilla, citas bien puntuadas, verbos de atribución justos y cifras precisas.": "Write a neutral, accurate news story: headline, lead, properly punctuated quotations, fair attribution verbs and precise figures.",
+  "«Ceden» juzga; «cercanas» no dice a qué; «aseguraron» y «habría» se contradicen; la cifra es inventada.": "«Ceden» judges; «cercanas» doesn't say close to what; «aseguraron» and «habría» contradict each other; the figure is invented.",
+  "Hechos en indicativo, cada dato con su fuente concreta y la cifra tal como se dio.": "Facts in the indicative, each piece of information with its specific source and the figure exactly as given.",
+  "En la noticia, el tiempo para lo ocurrido hoy varía: en la prensa de España es frecuente el pretérito perfecto («ha firmado esta tarde»); en buena parte de América se prefiere el indefinido («firmó esta tarde»). Las dos opciones son correctas en su norma.": "In news reports, the tense for something that happened today varies: in the press in Spain the present perfect is common («ha firmado esta tarde» = signed this afternoon); in much of Latin America the preterite is preferred («firmó esta tarde»). Both options are correct in their norm.",
+  "La entradilla condensa la noticia: **qué** pasó, **quién** lo hizo, **cuándo** y **dónde**, y **cómo** o **por qué**. Si el lector deja de leer ahí, ya sabe lo importante.": "The lead condenses the news story: **what** happened, **who** did it, **when** and **where**, and **how** or **why**. If the reader stops reading there, they already know the important part.",
+  "Los titulares omiten a menudo el artículo («Empresa y comité firman…»), siempre que el sentido siga claro. Y no llevan **punto final**, como los títulos en general.": "Headlines often leave out the article («Empresa y comité firman…» = Company and committee sign…), as long as the meaning stays clear. And they take no **full stop**, like titles in general.",
+  "Informan de que alguien habló; no valoran lo dicho.": "They report that someone spoke; they do not evaluate what was said.",
+  "Añaden una interpretación: concesión, culpa o excusa.": "They add an interpretation: concession, blame or excuse.",
+  "No hay verbos prohibidos: hay verbos que **deben corresponder a lo que pasó**. Si el portavoz solo habló, «dijo» o «afirmó».": "There are no forbidden verbs: there are verbs that **must match what happened**. If the spokesperson only spoke, «dijo» (said) or «afirmó» (stated).",
+  "La **cita directa** reproduce palabras exactas entre comillas; la **indirecta** cuenta el contenido. Si el periodista intercala su comentario dentro de la cita, va entre **rayas**, sin cerrar las comillas.": "A **direct quotation** reproduces exact words in quotation marks; an **indirect** one reports the content. If the journalist inserts a comment inside the quotation, it goes between **dashes**, without closing the quotation marks.",
+  "La Ortografía escribe el símbolo separado de la cifra (**3,5 %**). El decimal se marca con coma o con punto según el país; las dos opciones se admiten.": "The Orthography writes the symbol separated from the figure (**3,5 %**). The decimal is marked with a comma or a point depending on the country; both options are accepted.",
+  "**Presunto** se reserva para quien está acusado de un delito y no ha sido condenado («el presunto autor»). **Supuesto** marca la duda sobre algo en general: «el supuesto acuerdo secreto», «la supuesta dimisión».": "**Presunto** (alleged) is reserved for someone accused of a crime who has not been convicted («el presunto autor» = the alleged perpetrator). **Supuesto** (supposed) marks doubt about something in general: «el supuesto acuerdo secreto» (the supposed secret agreement), «la supuesta dimisión» (the supposed resignation).",
+  "«¿Quién dice que ceden?»": "«Who says they're giving in?»",
+  "Jueves, once y cuarto de la noche. Julián Paredes ha vuelto a la redacción de «Diario del Valle». Beatriz Ocampo tiene su pieza abierta en la pantalla y quedan veinte minutos para el cierre.": "Thursday, quarter past eleven at night. Julián Paredes is back in the «Diario del Valle» newsroom. Beatriz Ocampo has his piece open on screen and there are twenty minutes to the deadline.",
+  "El DPD admite «a nivel de» cuando hay niveles o alturas reales («a nivel del mar», «una reunión a nivel de ministros»), no como comodín por «en cuanto a» o «en el ámbito de».": "The DPD accepts «a nivel de» when there are real levels or heights («a nivel del mar» = at sea level, «una reunión a nivel de ministros» = a meeting at ministerial level), not as a catch-all for «en cuanto a» or «en el ámbito de».",
+  "El DPD recomienda sustituir «en base a» por «sobre la base de», «basándose en», «según», «a partir de».": "The DPD recommends replacing «en base a» with «sobre la base de», «basándose en», «según», «a partir de».",
+  "«Detentar» significa retener o ejercer ilegítimamente un poder o un cargo. Para un cargo legítimo: ocupar, desempeñar, ostentar.": "«Detentar» means to retain or exercise a power or office illegitimately. For a legitimate office: ocupar, desempeñar, ostentar (to hold).",
+  "Se «infringe» una norma (se incumple); se «inflige» un castigo, un daño o una derrota.": "You «infringe» a rule (break it); you «inflige» a punishment, damage or a defeat.",
+  "«Dimitir» es intransitivo: dimite quien renuncia a su cargo. Si otro lo aparta, lo destituye.": "«Dimitir» is intransitive: whoever gives up their post resigns. If someone else removes them, they «destituye» (dismiss) them.",
+  "El DPD rechaza el infinitivo como verbo principal de una oración independiente («infinitivo radiofónico»): falta un verbo conjugado.": "The DPD rejects the infinitive as the main verb of an independent sentence («radio infinitive»): a conjugated verb is missing."
+ }
+}

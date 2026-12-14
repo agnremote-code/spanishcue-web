@@ -1,12 +1,13 @@
-import { TOP_VERBS, verbModel } from "./verbos";
+import { verbModel } from "./verbos";
 
 /**
  * Verb → class map (Ale, 2026-12-01, «Fase 3»). Every conjugated verb points at ONE class or topic
  * page, chosen automatically: first the owner's named verbs, then the semantic field, then the
  * irregularity group. A verb with no clear family goes to the 24-hour pass (/pase, variant C).
+ * The 30 «más buscados» verbs were reviewed on 2026-12-08 (jugar and seguir moved to the
+ * stem-changing present; ir stays in the owner's movement row) and no longer carry a review flag (Ale: publish without asking).
  * Destinations are checked by tests/clase-por-verbo.test.mjs against the real routes; no family may
- * send more than 150 verbs to one destination. Verbs from the conjugator's «más buscados» list carry
- * `revisar: true` until Ale approves them.
+ * send more than 150 verbs to one destination.
  */
 export type ClassDestination = { path: string; topic: string };
 
@@ -44,7 +45,7 @@ export const FAMILIES: { family: string; destination: DestinationKey; verbs: Set
   { family: "gustar", destination: "gustar", verbs: words("gustar encantar interesar molestar importar doler fascinar aburrir preocupar apetecer faltar sobrar disgustar agradar fastidiar emocionar sorprender asustar divertir quedar desagradar entusiasmar impresionar irritar cautivar deprimir cansar bastar extrañar ofender humillar") },
   { family: "saber-conocer", destination: "saberConocer", verbs: words("saber conocer") },
   { family: "hacer-poner-salir-venir-traer-decir", destination: "presente", verbs: words("hacer poner salir venir traer decir") },
-  { family: "cambio-vocalico-querer-poder-pedir-preferir", destination: "presenteVocalico", verbs: words("poder pedir preferir") },
+  { family: "cambio-vocalico-querer-poder-pedir-preferir", destination: "presenteVocalico", verbs: words("poder pedir preferir jugar seguir") },
   { family: "dar-recomendar", destination: "recomendaciones", verbs: words("dar preguntar aconsejar sugerir recomendar rogar proponer exigir ordenar mandar prohibir permitir invitar animar suplicar solicitar implorar prescribir persuadir motivar reclamar") },
   { family: "deseos", destination: "deseos", verbs: words("querer esperar desear anhelar") },
   { family: "movimiento", destination: "porPara", verbs: words("ir llegar volver viajar conducir manejar caminar correr andar subir bajar entrar cruzar pasear navegar volar regresar avanzar partir huir marchar mudar trasladar recorrer atravesar transportar aterrizar despegar circular acercar alejar abandonar zarpar escalar escapar emigrar inmigrar migrar galopar patinar remar trepar saltar empujar arrastrar rodear acompañar adelantar atrasar retroceder evacuar exiliar estacionar desfilar penetrar ingresar") },
@@ -80,13 +81,12 @@ const DEFECTIVE = words("llover nevar lloviznar granizar diluviar tronar amanece
 
 export type VerbClass = { verb: string; family: string; destination: DestinationKey; path: string; topic: string; revisar: boolean };
 
-const REVIEW = new Set(TOP_VERBS);
 
 export function classForVerb(verb: string): VerbClass {
   const named = FAMILIES.find((family) => family.verbs.has(verb));
   const chosen = named ?? (DEFECTIVE.has(verb) ? { family: "defectivos", destination: "presenteVocalico" as DestinationKey } : irregularityFamily(verb));
   const target = DESTINATIONS[chosen.destination];
-  return { verb, family: chosen.family, destination: chosen.destination, path: target.path, topic: target.topic, revisar: REVIEW.has(verb) };
+  return { verb, family: chosen.family, destination: chosen.destination, path: target.path, topic: target.topic, revisar: false };
 }
 
 /** 50/50 split of the mapped verbs, stable per page (cache- and SEO-safe): A or B; unmapped verbs get C. */

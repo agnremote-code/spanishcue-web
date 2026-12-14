@@ -1,7 +1,7 @@
 import { env } from "cloudflare:workers";
 import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-policy";
 import { loadLiveLesson } from "../../../../grammar-classroom/live/registry";
-import { lessonOnSale } from "../../../../lesson-sale";
+import { lessonPurchasable } from "../../../../lesson-packs";
 import { lessonPrintHtml } from "../../../../lesson-print";
 import { ownsLesson } from "../../../../../db/lesson-purchases";
 
@@ -13,7 +13,7 @@ export async function GET(request: Request) {
   const userId = accountIdFromHeaders(request.headers);
   const email = emailFromHeaders(request.headers);
   const headers = { "cache-control": "private, no-store", "x-robots-tag": "noindex, nofollow" };
-  if (!lessonOnSale(id)) return new Response("Clase no encontrada.", { status: 404, headers });
+  if (!lessonPurchasable(id)) return new Response("Clase no encontrada.", { status: 404, headers });
   if (!userId || !email || !(await ownsLesson(env.DB, { userId, email }, id))) {
     return new Response("Esta descarga es solo para quien compró la clase.", { status: 403, headers });
   }

@@ -64,3 +64,13 @@ test('noindexed families leave the sitemap and carry noindex, follow',async()=>{
  assert.equal(s.robotsHeaderFor('/spanish-grammar-lessons/b2'),'noindex, follow');
  assert.equal(s.robotsHeaderFor('/spanish-grammar-lessons/b1'),null);
 });
+
+test('title-test pages are back in the index and the sitemap; the rest of their families stay noindex (owner, 2026-12-02)',async()=>{
+ const r2=await build({stdin:{contents:'export {TITLE_TEST,verbPath} from "./app/conjugacion/verbos.ts"; export {MODO_TITLE_TEST,modoPath} from "./app/indicativo-o-subjuntivo/data.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm',logLevel:'error'});
+ const t=await import('data:text/javascript;base64,'+Buffer.from(r2.outputFiles[0].text).toString('base64'));
+ const expected=new Set([...[...t.MODO_TITLE_TEST].map(t.modoPath),...[...t.TITLE_TEST].map(t.verbPath)]);
+ assert.equal(expected.size,35);
+ assert.deepEqual([...m.TITLE_TEST_INDEXED_PATHS].sort(),[...expected].sort(),'TITLE_TEST_INDEXED_PATHS must match TITLE_TEST and MODO_TITLE_TEST');
+ for(const path of expected){assert.equal(m.isPrunedNoindexPath(path),false,path);assert.ok(sitemapPaths.has(path),`${path} missing from the sitemap`);}
+ for(const path of ['/conjugacion/tener','/indicativo-o-subjuntivo/no-creo-que','/spanish-verbs/mover'])assert.equal(m.isPrunedNoindexPath(path),true,path);
+});

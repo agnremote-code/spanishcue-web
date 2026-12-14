@@ -64,6 +64,9 @@ test('paid events count once per transaction and a missing table never throws', 
   assert.equal(summary.firsts.length, 3);
   assert.deepEqual(mod.paidFunnelContext({ utm_campaign: 'conjugador_a' }).variant, 'conjugador_a');
   assert.equal(mod.paidFunnelContext({ utm_campaign: 'google' }).variant, null);
+  assert.equal(mod.paidFunnelContext({ utm_source: 'chatgpt.com' }).variant, 'src:chatgpt.com');
+  assert.equal(mod.paidFunnelContext({ utm_source: 'chatgpt.com', utm_campaign: 'conjugador_b' }).variant, 'conjugador_b');
+  assert.equal(mod.paidFunnelContext({ utm_source: 'bad source!' }).variant, null);
 });
 
 test('events are wired where they happen, and the panel is owner-only', async () => {

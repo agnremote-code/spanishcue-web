@@ -109,10 +109,6 @@ export const lesson: LiveLesson = {
               { es: '¿[[Me puedes decir|violet]] [[cuánto|blue]] cuesta la lavandería?', en: 'Can you tell me how much the laundry room costs?' },
             ],
             note: 'Con preposición, la preposición va delante, como en la pregunta: «¿**Con quién** vive?» → «No sé **con quién** vive» (no «no sé quién vive con»).' },
-          { kind: 'decide', title: '¿Si o palabra interrogativa? · Si or a question word?', steps: [
-            { q: 'Piensa en la pregunta directa. ¿Empieza con una palabra interrogativa? (¿Dónde…?, ¿A qué hora…?, ¿Cuál…?)', yes: 'Usa **la misma palabra, con tilde**: «No sé **a qué hora** abre».', no: 'next' },
-            { q: '¿La respuesta es «sí» o «no»? (¿Hay ascensor? ¿Viene hoy?)', yes: 'Usa **si**, sin tilde: «No sé **si** viene hoy».', no: 'Vuelve a mirar la pregunta: siempre es una de las dos.' },
-          ] },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: '¿De dónde es Elena? → No sé ___ es Elena.', options: ['de donde', 'dónde', 'de dónde'], answer: 2, why: 'La preposición va delante, y «dónde» con tilde: de dónde.', en: 'Where is Elena from? → I don’t know where Elena is from.' },
             { prompt: 'Hay dos lavadoras. ¿Sabes ___ funciona?', options: ['qué', 'cuál', 'quién'], answer: 1, why: 'Elegir entre opciones conocidas: cuál.', en: 'There are two washing machines. Do you know which one works?' },
@@ -241,7 +237,6 @@ export const lesson: LiveLesson = {
         ] },
         { title: 'Construye frases · Build the sentences', mascot: '/brand/mascot/seated.webp', blocks: [
           { kind: 'build', title: 'Ordena las palabras · Put the words in order', items: [
-            { tiles: ['No', 'sé', 'dónde', 'está', 'la', 'farmacia.'], accept: ['No sé dónde está la farmacia.'], en: 'I don’t know where the pharmacy is.' },
             { tiles: ['¿Sabes', 'si', 'hay', 'ascensor?'], accept: ['¿Sabes si hay ascensor?'], en: 'Do you know if there is a lift?' },
             { tiles: ['Dime', 'qué', 'día', 'tienes', 'libre.'], accept: ['Dime qué día tienes libre.'], en: 'Tell me which day you are free.' },
             { tiles: ['¿Me', 'puede', 'decir', 'a', 'qué', 'hora', 'abre', 'el', 'banco?'], accept: ['¿Me puede decir a qué hora abre el banco?'], en: 'Can you tell me what time the bank opens?' },

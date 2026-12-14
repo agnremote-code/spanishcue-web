@@ -1,0 +1,91 @@
+{
+ "vocab": [
+  {
+   "es": "hay que",
+   "en": "you have to, one must"
+  },
+  {
+   "es": "tener que",
+   "en": "to have to"
+  },
+  {
+   "es": "deber",
+   "en": "must, should"
+  },
+  {
+   "es": "no hay que",
+   "en": "you don’t have to"
+  },
+  {
+   "es": "no tienes que",
+   "en": "you don’t have to"
+  },
+  {
+   "es": "no debes",
+   "en": "you mustn’t"
+  },
+  {
+   "es": "la obligación",
+   "en": "obligation"
+  },
+  {
+   "es": "la norma",
+   "en": "rule"
+  },
+  {
+   "es": "el consejo",
+   "en": "piece of advice"
+  },
+  {
+   "es": "el guía / la guía",
+   "en": "guide"
+  },
+  {
+   "es": "el visitante",
+   "en": "visitor"
+  },
+  {
+   "es": "la entrada",
+   "en": "ticket, entrance"
+  },
+  {
+   "es": "el sendero",
+   "en": "path, trail"
+  },
+  {
+   "es": "tirar basura",
+   "en": "to drop litter"
+  },
+  {
+   "es": "dar de comer",
+   "en": "to feed"
+  },
+  {
+   "es": "obligatorio / obligatoria",
+   "en": "compulsory"
+  }
+ ],
+ "en": {
+  "Formas de obligación: hay que, deber, tener que": "Ways of expressing obligation: hay que, deber, tener que",
+  "Explicar normas, obligaciones y consejos con hay que, tener que y deber, y distinguir «no tienes que» de «no debes».": "Explaining rules, obligations and advice with hay que, tener que and deber, and telling “no tienes que” from “no debes”.",
+  "HAY QUE · para todos": "Hay que · for everyone",
+  "Una norma general. No dice quién: es para todos.": "A general rule. It doesn’t say who: it’s for everyone.",
+  "TENER QUE · una persona": "Tener que · one person",
+  "Una obligación de una persona concreta: Rosa.": "An obligation of a specific person: Rosa.",
+  "Lo que está bien hacer: un consejo, una norma de buen guía.": "What is right to do: advice, a rule for a good guide.",
+  "**Hay que** presenta una obligación o una necesidad **general**: para todos, sin decir quién. Por eso no lleva sujeto y no cambia nunca: «hay que pagar», no «hayan que». Es muy frecuente en normas, instrucciones y consejos generales.": "Hay que presents a general obligation or need: for everyone, without saying who. That’s why it has no subject and never changes: “hay que pagar”, not “hayan que”. It’s very common in rules, instructions and general advice.",
+  "Con **tener que** dices **quién** tiene la obligación: yo, tú, Rosa, los visitantes. Ya lo conoces de la clase 040. Al hablar, es la forma más frecuente para las obligaciones personales.": "With tener que you say who has the obligation: yo, tú, Rosa, los visitantes. You know it from class 040. In speech it’s the most common form for personal obligations.",
+  "Con **deber** dices lo que es **correcto** o **recomendable**: consejos, normas de buen comportamiento y normas escritas formales («Los visitantes deben…»). En frases afirmativas, deber y tener que se parecen mucho: «Debes / Tienes que llegar a las ocho» son correctas las dos. Al hablar, «tener que» es más frecuente; «deber» suena a consejo o a norma.": "With deber you say what is right or advisable: advice, rules of good behaviour and formal written rules (“Los visitantes deben…”). In affirmative sentences, deber and tener que are very close: “Debes / Tienes que llegar a las ocho” are both correct. In speech, “tener que” is more common; “deber” sounds like advice or a rule.",
+  "Ojo: **deber de** + infinitivo es otra cosa, una suposición («Debe de estar en casa» = probablemente está en casa). Lo ves en la Ampliación del final.": "Careful: deber de + infinitive is something else, a guess (“Debe de estar en casa” = he’s probably at home). You see it in the Extension at the end.",
+  "NO HAY QUE · no es necesario": "No hay que · it isn’t necessary",
+  "Para nadie es necesario: siempre hay sitio.": "It isn’t necessary for anyone: there’s always room.",
+  "NO TIENES QUE · no es necesario": "No tienes que · it isn’t necessary",
+  "Para ti no es necesario. Puedes, pero no es obligatorio.": "It isn’t necessary for you. You can, but it isn’t compulsory.",
+  "NO DEBES · no está bien": "No debes · it isn’t right",
+  "No es correcto, es malo: es mejor no hacerlo.": "It isn’t right, it’s bad: better not to do it.",
+  "«No tienes que» no es «mustn’t»": "“No tienes que” is not “mustn’t”",
+  "Bienvenida al parque": "Welcome to the park",
+  "NO HAY QUE / NO TENER QUE ≠ NO DEBER": "No hay que / no tener que ≠ no deber",
+  "Deber va directamente con el infinitivo, sin «que». (Deber takes no que.)": "Deber goes straight with the infinitive, without “que”."
+ }
+}

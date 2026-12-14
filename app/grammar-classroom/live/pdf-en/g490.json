@@ -1,0 +1,99 @@
+{
+ "vocab": [
+  {
+   "es": "el conector contraargumentativo",
+   "en": "counter-argumentative connector"
+  },
+  {
+   "es": "el conector restrictivo",
+   "en": "restrictive connector"
+  },
+  {
+   "es": "sino",
+   "en": "but rather"
+  },
+  {
+   "es": "sino que",
+   "en": "but instead"
+  },
+  {
+   "es": "antes bien",
+   "en": "on the contrary (formal)"
+  },
+  {
+   "es": "en cambio",
+   "en": "on the other hand"
+  },
+  {
+   "es": "por el contrario",
+   "en": "on the contrary"
+  },
+  {
+   "es": "mientras que",
+   "en": "whereas"
+  },
+  {
+   "es": "frente a",
+   "en": "compared with"
+  },
+  {
+   "es": "salvo que",
+   "en": "except that, unless"
+  },
+  {
+   "es": "excepto",
+   "en": "except"
+  },
+  {
+   "es": "solo que",
+   "en": "only, except that"
+  },
+  {
+   "es": "lo que pasa es que",
+   "en": "the thing is"
+  },
+  {
+   "es": "el caso es que",
+   "en": "the fact is"
+  },
+  {
+   "es": "más que nada",
+   "en": "mainly"
+  },
+  {
+   "es": "si acaso",
+   "en": "if anything"
+  },
+  {
+   "es": "de modo que",
+   "en": "so, so that"
+  },
+  {
+   "es": "la columna de opinión",
+   "en": "opinion column"
+  }
+ ],
+ "en": {
+  "Conectores contraargumentativos y restrictivos": "Counter-argumentative and restrictive connectors",
+  "Sustituir, contraponer y restringir ideas con precisión en un texto de opinión, y sacar consecuencias con el modo adecuado.": "Replacing, contrasting and restricting ideas precisely in an opinion piece, and drawing consequences with the right mood.",
+  "Las dos ideas se mantienen: no es ilegal y, además, es injusta. «Pero» limita el alcance de la primera.": "Both ideas hold: it isn’t illegal and, besides, it’s unfair. “Pero” limits the scope of the first.",
+  "Se niega una idea y otra ocupa su lugar. «Sino» necesita una negación delante.": "One idea is denied and another takes its place. “Sino” needs a negation before it.",
+  "Se reconoce un hecho que no impide la afirmación principal.": "A fact is acknowledged that doesn’t prevent the main statement.",
+  "**Sino** va siempre después de una **negación** y sustituye el elemento negado por el correcto. Si lo que sustituye es una oración con **verbo conjugado**, se usa **sino que**. **Antes bien** es formal y sobre todo escrito: tras una afirmación negada, presenta lo que de verdad ocurre, a menudo lo contrario de lo esperado. **No solo… sino (que) también** no sustituye: suma.": "**Sino** always comes after a **negation** and replaces the denied element with the correct one. If what it replaces is a clause with a **conjugated verb**, **sino que** is used. **Antes bien** is formal and mainly written: after a denied statement, it presents what really happens, often the opposite of what was expected. **No solo… sino (que) también** doesn’t replace: it adds.",
+  "No confundas **sino** con **si no** (condición: «**Si no** hay control, la norma no sirve»). Truco: si puedes poner «en caso de que no», se escribe separado.": "Don’t confuse **sino** with **si no** (condition: “**Si no** hay control, la norma no sirve”). Trick: if you can put “en caso de que no”, it’s written separately.",
+  "**En cambio** contrapone dos realidades que son verdad a la vez; a diferencia de **sino**, no necesita negación. **Por el contrario** hace lo mismo con un tono más formal y, tras una negación, también puede corregir, como «al contrario». **Mientras que** une las dos realidades en una sola oración; **mientras** solo también puede ser contrastivo, pero puede leerse como tiempo, así que por escrito «mientras que» es más claro. **Frente a** + nombre: «en contraste con, comparado con».": "**En cambio** contrasts two realities that are true at the same time; unlike **sino**, it doesn’t need a negation. **Por el contrario** does the same in a more formal tone and, after a negation, can also correct, like “al contrario”. **Mientras que** joins the two realities in a single sentence; **mientras** alone can also be contrastive, but may be read as time, so in writing “mientras que” is clearer. **Frente a** + noun: “in contrast with, compared with”.",
+  "Un solo hecho, corregido: la primera versión es falsa.": "A single fact, corrected: the first version is false.",
+  "Dos hechos verdaderos que se oponen.": "Two true facts that are opposed.",
+  "**Salvo que / excepto que** + **indicativo** presentan la única excepción a lo que acabas de afirmar, como un hecho. Con **subjuntivo**, **salvo que** (como «a no ser que», clase 171) pone una **condición**. **Excepto, salvo, menos** + nombre funcionan como preposiciones, pero llevan **yo, tú**. **Solo que** añade una pega a algo que valoras (coloquial). **Lo que pasa es que** y **el caso es que** presentan el problema real. **Más que nada** señala la razón principal. **Si acaso** y **en todo caso** rebajan una propuesta: «como mucho, lo único aceptable sería…».": "**Salvo que / excepto que** + **indicative** present the only exception to what you’ve just stated, as a fact. With the **subjunctive**, **salvo que** (like “a no ser que”, class 171) sets a **condition**. **Excepto, salvo, menos** + noun work like prepositions, but take **yo, tú**. **Solo que** adds a drawback to something you value (colloquial). **Lo que pasa es que** and **el caso es que** present the real problem. **Más que nada** points to the main reason. **Si acaso** and **en todo caso** tone down a proposal: “at most, the only acceptable thing would be…”.",
+  "**De ahí que** (clase 165) presenta la consecuencia como explicada por lo anterior y va con **subjuntivo**. **De modo que / de manera que / de forma que** con **indicativo** dicen un **resultado** real; con **subjuntivo**, una **finalidad**, como «para que». El modo cambia el significado: en una columna, eso importa.": "**De ahí que** (class 165) presents the consequence as explained by what came before and takes the **subjunctive**. **De modo que / de manera que / de forma que** with the **indicative** state a real **result**; with the **subjunctive**, a **purpose**, like “para que”. The mood changes the meaning: in a column, that matters.",
+  "Te sobran doscientas palabras": "You’re two hundred words over",
+  "La segunda idea sustituye a la negada: «sino». «Pero» mantendría las dos.": "The second idea replaces the denied one: “sino”. “Pero” would keep both.",
+  "Si sustituyes con un verbo conjugado, «sino que».": "If you replace with a conjugated verb, “sino que”.",
+  "«Sino» necesita una negación delante. Para oponer dos hechos verdaderos: «en cambio» o «mientras que».": "“Sino” needs a negation before it. To oppose two true facts: “en cambio” or “mientras que”.",
+  "Sustitución, no condición: se escribe junto, «sino».": "Replacement, not a condition: it’s written as one word, “sino”.",
+  "«Excepto», «salvo» y «menos» van con «yo, tú»: excepto yo, salvo tú.": "“Excepto”, “salvo” and “menos” go with “yo, tú”: excepto yo, salvo tú.",
+  "Se dice «en contraste con» o, más breve, «frente a».": "You say “en contraste con” or, more briefly, “frente a”.",
+  "Es un resultado real: «de modo que» + indicativo. El subjuntivo lo convertiría en finalidad.": "It’s a real result: “de modo que” + indicative. The subjunctive would turn it into a purpose.",
+  "Para rebajar una propuesta («como mucho»): «si acaso». «Por si acaso» = como precaución.": "To tone down a proposal (“at most”): “si acaso”. “Por si acaso” = as a precaution."
+ }
+}
