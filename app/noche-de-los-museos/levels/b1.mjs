@@ -181,7 +181,7 @@ export default {
     title: "Treinta y seis años boca abajo",
     line: "Son las once y cuarto. En la cafetería no cabe nadie más. En una mesa del rincón, un señor venezolano de sesenta y siete años, con gorra y gafas oscuras, finge leer el periódico. En la mesa de al lado, dos estudiantes comentan, muy seguros, el cuadro abstracto más famoso de la sala moderna: «Azul número 4».",
     dialogue: [
-      ["ernesto", "Siéntate, rápido. ¿Has oído? Dicen que ese cuadro lo podría pintar un niño de cinco años. Me llamo Ernesto Lagos. Lo pinté yo, en 1988."],
+      ["ernesto", "Siéntate, rápido. Escucha lo que dicen en esa mesa: que ese cuadro lo podría pintar un niño de cinco años. Me llamo Ernesto Lagos. Lo pinté yo, en 1988."],
       ["ernesto", "Pero hay algo peor. Hacía años que no venía a verlo, y esta noche me he dado cuenta: está colgado al revés. Desde 1990. Treinta y seis años y nadie lo ha notado. Ni los críticos, ni el museo, ni yo."],
     ],
     ask: "Ernesto se baja aún más la gorra. ¿Qué le aconsejas?",

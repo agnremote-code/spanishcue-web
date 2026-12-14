@@ -114,7 +114,8 @@ export const WALLS = [
   ...alongZ(10, PALACIO.z0, -12, 'inner', [[-21, 1.6]]),
   ...alongZ(22, PALACIO.z0, -12, 'inner'),
   // The queue on the square: a line of bollards with a red rope, open at both ends.
-  ...alongX(COLA.z0, -24, 24, 'rail'),
+  // A gap in the rope east of the leaflet table: the staff lane to the door.
+  ...alongX(COLA.z0, -24, 24, 'rail', [[8.5, 2.4]]),
 ];
 export const DOORS = [
   { x: 0, z: PALACIO.z1, w: 2.6, label: 'MUSEO DE VALDELIRA', face: 'south' },
@@ -295,7 +296,7 @@ export const WALKERS = [
 
 // Short lines people say as you walk past (shown as bubbles near them).
 export const CHATTER = [
-  '¿Dónde están los dinosaurios?', 'Qué cola más larga.', '¿Has visto el folleto?', 'Esto es precioso.', '¿A qué hora cierran?',
+  '¿Dónde están los dinosaurios?', 'Qué cola más larga.', 'Mira el folleto, qué errata.', 'Esto es precioso.', '¿A qué hora cierran?',
   'Huele a chocolate caliente.', 'No se puede usar flash.', '¿Dónde está el baño?', 'Mira qué techo.', 'Me encanta este cuadro.',
   'Volvemos el año que viene.', '¿Quedan folletos?', 'Qué frío hace fuera.', '¿Subimos a la azotea?', 'Este cuadro me suena.',
 ];
@@ -309,7 +310,7 @@ export const ANNOUNCEMENTS = [
   'Se ha encontrado un paraguas azul en el guardarropa. Su dueño puede recogerlo en el mostrador.',
   'La cafetería sirve chocolate caliente y churros hasta las dos y media.',
   'El folleto de esta noche tiene una errata famosa. Lo sentimos… y gracias por reírse con nosotros.',
-  'Último aviso: el museo cierra a las tres. La puerta de bronce se cerrará puntualmente.',
+  'Les recordamos que el museo cierra a las tres. La puerta de bronce se cierra puntualmente.',
 ];
 
 // ------------------------------------------------------------------ colliders

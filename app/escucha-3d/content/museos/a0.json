@@ -879,9 +879,9 @@
      "model": "Regalo libros."
     },
     {
-     "q": "¿Dónde guardas tus cartas?",
-     "qEn": "Where do you keep your letters?",
-     "model": "En una caja azul."
+     "q": "¿Quién te escribe cartas de papel?",
+     "qEn": "Who writes you paper letters?",
+     "model": "Mi abuela."
     }
    ],
    "gaps": "Sí. Pero [dentro] hay una [carta]. ¿Una carta? ¿De [quién]? De Andrés, mi primer [novio].",
@@ -2174,9 +2174,9 @@
      "model": "Vuelvo a la playa."
     },
     {
-     "q": "¿Qué ruido hay en tu calle de noche?",
-     "qEn": "What noise is there in your street at night?",
-     "model": "Hay motos."
+     "q": "¿Qué oyes por la ventana a las once?",
+     "qEn": "What do you hear through the window at eleven?",
+     "model": "Oigo motos."
     }
    ],
    "gaps": "La [cola]: dos [horas]. Mucho [ruido]. Y el [baño].",

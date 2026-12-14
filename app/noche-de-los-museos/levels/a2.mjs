@@ -36,7 +36,7 @@ export default {
       { say: "Mire su nariz y la de ella: son exactamente iguales. Hágase una foto a su lado.", reply: "¡Es verdad! La misma nariz de los Ávalos. Esta foto es para mis hijos.", end: "Don Aurelio se hizo una foto con su bisabuela. Sus hijos ya no dudan.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué historia familiar contaba tu abuela o tu abuelo?",
+      "¿Qué anécdota de tus abuelos se repite en cada comida familiar?",
       "¿A qué persona de tu familia te pareces más?",
       "¿Qué objeto antiguo de tu familia te gustaría conservar?",
       "¿Qué viaje largo has hecho por un motivo familiar?",
@@ -149,8 +149,8 @@ export default {
     talk: [
       "¿Qué objeto has regalado y después has echado de menos?",
       "¿Qué carta o mensaje antiguo guardas sin leer otra vez?",
-      "¿Qué canción te recuerda a una persona de tu familia?",
-      "¿Qué cosa de tu infancia te gustaría recuperar?",
+      "¿Qué melodía tarareaba alguien mayor de tu familia?",
+      "¿Qué juguete de la infancia te gustaría tener otra vez en las manos?",
       "¿Cómo era tu primer amor, si quieres contarlo?",
     ],
     words: ["la vitrina", "las donaciones", "la bailarina", "el bastón", "el mecanismo", "la doné"],
@@ -258,7 +258,7 @@ export default {
     ],
     talk: [
       "¿En qué sitio raro has pasado una noche entera?",
-      "¿Qué haces cuando te quedas fuera de casa sin llaves?",
+      "¿Qué haces cuando la llave se rompe dentro de la cerradura?",
       "¿Qué aparato viejo sabes arreglar?",
       "¿Qué sitio público te parece perfecto para descansar un rato?",
       "¿Qué hacías los domingos por la tarde cuando eras pequeño?",
@@ -301,7 +301,7 @@ export default {
       { say: "Ya que está aquí, ¿por qué no ve una sala antes de irse?", reply: "Una sala… y luego llevo a casa a quien termine el turno. Gratis.", end: "Anselmo vio los dinosaurios y después llevó en su taxi a tres guías que terminaban el turno, gratis.", mood: "smile" },
     ],
     talk: [
-      "¿Qué premio has ganado alguna vez sin esperarlo?",
+      "¿Qué sorpresa buena te llegó cuando no la esperabas?",
       "¿Qué lugar famoso de tu ciudad no has visitado nunca?",
       "¿Qué harías con una cena gratis con una persona importante?",
       "¿Qué sabe un taxista de una ciudad que otros no saben?",
@@ -346,7 +346,7 @@ export default {
       { say: "Quédese aquí, pero escuche bien. Si su hija duda, usted la ayuda.", reply: "Seguro que no duda. Bueno… a veces confunde el fémur.", end: "Esperanza contestó desde atrás una pregunta del público que su hija no sabía.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué aprendiste de tu madre o de tu padre sin clases?",
+      "¿Qué habilidad te enseñó alguien de tu familia sin darse cuenta?",
       "¿Qué ropa te hace sentir fuera de lugar en una fiesta?",
       "¿Qué trabajo invisible hace posible un lugar público?",
       "¿Cuándo has sentido orgullo por alguien de tu familia?",

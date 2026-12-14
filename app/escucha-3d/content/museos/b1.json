@@ -387,7 +387,7 @@
    "lines": [
     {
      "s": 0,
-     "text": "Hola. ¿Estás bien? ¿Te has perdido?"
+     "text": "Hola. ¿Qué te pasa? ¿Dónde está tu familia?"
     },
     {
      "s": 1,
@@ -399,7 +399,7 @@
     },
     {
      "s": 1,
-     "text": "No. Conozco esta sala mejor que mi casa. Vengo todos los domingos con mi abuela Chela. ¿Sabes cuántos años tiene el tiranosaurio?"
+     "text": "No. Conozco esta sala mejor que mi casa. Vengo todos los domingos con mi abuela Chela. ¿Cuántos años crees que tiene el tiranosaurio?"
     },
     {
      "s": 0,
@@ -1589,7 +1589,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué hacías de pequeño o de pequeña para no tener miedo?",
+     "q": "¿Qué truco usabas en la infancia contra el miedo a la oscuridad?",
      "model": "Cantaba en voz baja."
     },
     {

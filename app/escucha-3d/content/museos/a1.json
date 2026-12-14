@@ -212,7 +212,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué foto antigua de tu familia te gusta?",
+     "q": "¿Quién sale en la foto más vieja de tu casa?",
      "model": "Una foto de mi abuelo joven."
     },
     {
@@ -803,7 +803,7 @@
    ],
    "open": [
     {
-     "q": "¿Qué objeto de tu familia te gustaría tener?",
+     "q": "¿Qué cosa de tus abuelos quieres guardar siempre?",
      "model": "El reloj de mi abuelo."
     },
     {
@@ -1287,7 +1287,7 @@
      "model": "Una camisa blanca."
     },
     {
-     "q": "¿Qué lugar alto de tu ciudad te gusta?",
+     "q": "¿Qué edificio de tu ciudad sale en todas las postales?",
      "model": "Un mirador cerca del río."
     }
    ],
@@ -1874,7 +1874,7 @@
      "model": "El trabajo de mi abuela, que era enfermera."
     },
     {
-     "q": "¿Qué te da vergüenza hacer en público?",
+     "q": "¿Qué situación te da vergüenza delante de mucha gente?",
      "model": "Cantar delante de otras personas."
     },
     {

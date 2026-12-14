@@ -37,9 +37,9 @@ export default {
       { say: "Mire la nariz del cuadro y mire su nariz. ¡Son iguales!", reply: "¡Es verdad! Hay que hacer una foto ahora.", end: "Aurelio hace una foto con su bisabuela. Tienen la misma nariz.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué historia cuentan siempre en tu familia?",
+      "¿Qué anécdota familiar te hace reír siempre?",
       "¿Qué rasgo físico tienes de tus abuelos?",
-      "¿Qué comida especial cocina alguien de tu familia?",
+      "¿Qué receta de tu familia no está escrita en ningún sitio?",
       "¿Qué retrato o foto antigua hay en casa de tus padres?",
       "¿Qué país te gustaría visitar para conocer tu historia familiar?",
     ],
@@ -82,7 +82,7 @@ export default {
       { say: "Vamos a decir el nombre de tu papá por los altavoces.", reply: "Se llama Ramiro. ¡Ramiro va a tener mucha vergüenza!", end: "Por los altavoces se oye: «Ramiro, tu hijo te espera junto al tiranosaurio».", mood: "surprised" },
     ],
     talk: [
-      "¿Qué te gusta hacer los domingos por la tarde?",
+      "¿Qué hace tu familia el domingo después de comer?",
       "¿Quién de tu familia sabe muchos datos curiosos?",
       "¿Qué haces si pierdes a alguien en un centro comercial?",
       "¿Cuántos dinosaurios puedes nombrar?",
@@ -149,7 +149,7 @@ export default {
     ],
     talk: [
       "¿Qué objeto de tu familia tiene una historia bonita?",
-      "¿Qué canción te recuerda a una persona especial?",
+      "¿Qué música suena en las fiestas de tu familia?",
       "¿A quién escribes cartas o tarjetas?",
       "¿Qué objeto viejo no puedes regalar a nadie?",
       "¿Qué ciudad de otro país te gusta mucho?",
@@ -237,7 +237,7 @@ export default {
     ],
     talk: [
       "¿Desde qué terraza de tu ciudad ves las mejores luces?",
-      "¿Qué sonido de tu ciudad te gusta por la noche?",
+      "¿Qué se oye en tu barrio a medianoche?",
       "¿Qué lugar alto de tu ciudad tiene buenas vistas?",
       "¿Qué haces en una boda: bailas, comes o hablas?",
       "¿Qué sorpresa preparas para una noche de cumpleaños?",
@@ -258,10 +258,10 @@ export default {
       { say: "Mire ese reloj de la pared: está parado. ¿Puede arreglarlo?", reply: "¡Claro! Cincuenta años de relojero. Deme un minuto.", end: "Don Casimiro arregla el reloj parado de la sala mientras llega la llave.", mood: "surprised" },
     ],
     talk: [
-      "¿Qué haces cuando una puerta de tu casa no abre?",
+      "¿Qué herramienta sabes usar bien?",
       "¿Qué cosa de tu casa cuentas sin querer?",
-      "¿Qué reloj antiguo hay en tu familia?",
-      "¿Qué lugar tranquilo de tu ciudad te gusta?",
+      "¿Qué regalo antiguo pasa de padres a hijos en tu familia?",
+      "¿Adónde vas en tu ciudad cuando quieres silencio?",
       "¿A quién llamas cuando pierdes las llaves?",
     ],
     words: [w("el tapiz", "the tapestry"), w("cerrada", "closed, locked"), w("la llave", "the key"), w("el relojero", "the watchmaker"), w("parado", "stopped")],
