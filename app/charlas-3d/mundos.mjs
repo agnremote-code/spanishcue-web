@@ -253,6 +253,21 @@ export const CASTS = {
     r('Una niña asomada a la ventana', 'Pega la nariz al cristal para ver caer la nieve.', ['infancia', 'naturaleza']),
     r('Un viajero con las botas mojadas', 'Pone los calcetines a secar: «Mañana, a la aventura otra vez».', ['aventura', 'supervivencia']),
   ],
+  // La Noche de los Museos: the visitors, staff and passers-by of the Museo de Valdelira without a scene of their own.
+  museos: [
+    r('Una estudiante de Bellas Artes con un cuaderno', 'Copia una escultura a lápiz: «Llevo tres horas con la misma mano».', ['arte', 'tiempo']),
+    r('Un señor que lee todas las cartelas', 'Lee cada cartela en voz baja, entera, antes de mirar la obra.', ['historia', 'persona']),
+    r('Una pareja de jubilados con la entrada guardada', 'Vienen cada año desde 1999: «Esta es nuestra edición veintiocho».', ['amor', 'tiempo']),
+    r('Un camarero de la cafetería', 'Lleva cuatro cafés en una mano: «Esta noche no paramos».', ['trabajo', 'comida']),
+    r('Una guía voluntaria con un paraguas cerrado', 'Levanta el paraguas para que su grupo no se pierda.', ['trabajo', 'viaje']),
+    r('Un chico que busca el mejor ángulo', 'Se agacha para fotografiar una estatua desde abajo.', ['tecnologia', 'arte']),
+    r('Una abuela con su nieto en brazos', 'Le enseña los dinosaurios: «Este es más viejo que yo».', ['familia', 'infancia']),
+    r('Un vigilante joven en su primera Noche', 'Se coloca bien la chapa: «Me han dicho que esta noche no se duerme».', ['trabajo', 'noche']),
+    r('Una turista con un mapa del museo', 'Gira el mapa tres veces: «¿Dónde están los tapices?».', ['viaje', 'calle']),
+    r('Un hombre que mira la cola desde la plaza', 'Calcula la cola con los dedos: «Dos horas, por lo menos».', ['calle', 'tiempo']),
+    r('Una niña que dibuja un esqueleto', 'Dibuja un tiranosaurio con los dientes muy grandes.', ['infancia', 'arte']),
+    r('Un músico callejero en la plaza', 'Toca un violín junto a la fuente para la gente de la cola.', ['arte', 'noche']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),
