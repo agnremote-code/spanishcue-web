@@ -3629,6 +3629,62 @@
     {
       "path": "app/noche-de-los-museos/story.mjs",
       "text": "Don Leopoldo added a new line to his complaint: a word of praise."
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What job did Remedios have?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "Where was the dad?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "What does Mateo explain to his dad?"
+    },
+    {
+      "path": "app/escucha-3d/content/museos/a0.json",
+      "text": "lost"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I have a marker. We change the word on every leaflet."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you know about your great-grandmother? Tell us, please."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "She was a cook, here, in the painter's house. She was strong and very nice."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "How many years have you been in your job or your studies?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "In the painting there was a painted fly. It is not there now. I erased it! It is a mistake."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you wear when you do not want to talk to anyone: cap, glasses, headphones?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "I am Herminia. I am a retired history teacher. Look at this head."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "What do you always buy original, never a copy?"
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "All of them? Ha! How serious I was in 1999."
+    },
+    {
+      "path": "app/noche-de-los-museos/levels/a0.mjs",
+      "text": "Me? Well… it is my last Night of the Museums!"
     }
   ]
 }
