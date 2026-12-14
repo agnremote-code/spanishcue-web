@@ -261,7 +261,7 @@ export default {
       "¿Qué herramienta sabes usar bien?",
       "¿Qué cosa de tu casa cuentas sin querer?",
       "¿Qué regalo antiguo pasa de padres a hijos en tu familia?",
-      "¿Adónde vas en tu ciudad cuando quieres silencio?",
+      "¿Qué rincón silencioso de tu ciudad recomiendas?",
       "¿A quién llamas cuando pierdes las llaves?",
     ],
     words: [w("el tapiz", "the tapestry"), w("cerrada", "closed, locked"), w("la llave", "the key"), w("el relojero", "the watchmaker"), w("parado", "stopped")],
