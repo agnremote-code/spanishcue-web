@@ -16,3 +16,8 @@ Regla: keyword con posición media ≤ 20 en 14 días → título v2 en el códi
 | /conjugacion/irregulares/imperfecto | 0 clics · 347 impr. · pos. 15,8 | Título cambiado el 4/12; menos de 14 días. Revisar el 18/12 |
 | /conjugacion/comenzar | 0 clics · 281 impr. · pos. 16,1 | Está en TITLE_TEST del conjugador (veredicto 30/12) |
 | Keywords de la cola del 8/12 (spanishcue, opiniones, materiales ELE, listas para enseñar, etc.) | < 10 impr. cada una con query visible | Sin volumen suficiente en GSC para leer un cambio de título |
+
+## 2026-12-14 (rutina SEO lun/mié/vie, fuera de la tarea de los viernes)
+| URL | Variante B (anterior) | Título nuevo | Dato 28 d | Lectura |
+|---|---|---|---|---|
+| /spanish-grammar-lessons | Spanish Grammar Activities for Teachers \| SPANISHCUE | Spanish Grammar Lessons by Level, A1 to C1 \| SPANISHCUE | «spanish grammar» 0 clics · 513 impr. · pos. 8,3 | 2026-12-28 (14 d). En prueba: la tarea de los viernes no la toca hasta entonces |
