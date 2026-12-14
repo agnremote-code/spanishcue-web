@@ -122,7 +122,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - `git diff --check`: clean. `tsc --noEmit`: not run.
   - **Production:** nothing deployed by this run's source work. This records PR is docs only.
   - **Release of the records PR #817 (VERIFIED, runs API):**
-    - Pipeline check at 02:26:36Z: no `automation/merge-lock`, no workflow run in progress or queued, main at `19c60e11`. Marked ready at 02:26:41Z, after a fresh agent as Alejandro checked the records (APPROVE).
+    - Pipeline check at 02:26:36Z: no `automation/merge-lock`, no workflow run in progress or queued, main at `19c60e11`. Marked ready at 02:26:40Z (timeline API), after a fresh agent as Alejandro checked the records (APPROVE).
     - Merged at 02:51:45Z as **`57dbaffc`**. CI + Auto Merge [49198458684](https://github.com/agnremote-code/spanishcue-web/actions/runs/49198458684) succeeded.
     - Staging [49201318892](https://github.com/agnremote-code/spanishcue-web/actions/runs/49201318892) succeeded.
     - Production [49201868049](https://github.com/agnremote-code/spanishcue-web/actions/runs/49201868049) succeeded (job 151361079921): the Worker was deployed 02:59:56–03:01:00Z, "Production smoke" passed 03:01:20–03:01:34Z, and the rollback was skipped.
