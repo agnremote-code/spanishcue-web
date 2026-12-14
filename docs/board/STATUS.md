@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
+_Last updated: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -32,7 +32,7 @@ Parallel streams: **3D = Sofia**, **technical SEO = Alejandro**, **QA/integratio
 |---|---|---|---|
 | 1 | LES-001 «La feria de Villaluz» A2 PRO 3D world (LESSON-DECISION-001 v5 + BOARD-DECISION-001 overlays) | Martin (content) → Sofia (build); G4 by Alejandro or a fresh agent; QA Martin | **Deployed 2026-10-21**: PR #251 → `6383b3b6`, production run 39549567404 (workflow smoke passed). The changed-URL smoke is still owed (see Current work). Open follow-ups: G5(b) real-device check (featured flag stays off until then), T5 fps on a real Android, the cover still shows the baile host in its old spot |
 | 2 | **NEW 2026-10-23: «El ascensor del cerro», B2 PRO 3D world, Valparaíso** ([concept](concepts/2026-10-23-valparaiso-ascensor-del-cerro.md); selected 3 of 3) | Martin (content, after his cultural check) → Sofia (build) → G4 Alejandro or a fresh agent | **HELD on R4 (§9.2 listening).** Draft #282, renumbered to catalog id **246** on 2026-11-02 (243 went to «Más allá»). The BOARD-DECISION-003 speech-to-text check was NOT VALID on its first run (missed a seeded gap-word -s pair), and it flagged cafe («Yaneth» misheard; line 8 not located in the first model's transcript). **2026-11-16:** its G1 ids no longer exist in the regenerated curriculum, so it needs a remap; BOARD-DECISION-006 does not release it |
-| 3 | **NEW 2026-11-16: «El taller de la greda», B1 PRO 3D world, Boyacá** ([concept](concepts/2026-11-16-boyaca-taller-de-la-greda.md); selected 2 of 3; first world under [BOARD-DECISION-006](decisions/BOARD-DECISION-006-provable-listening-gate.md)) | §3.6 checker PR (Sofia) → Martin (content) → Sofia (build) → G4 Alejandro or a fresh agent | **Built 11-25 in draft #510 (lesson 285). Refreshed 12-02: main merged, B1 applied, clips regenerated with Dalia/Jorge (head `f4e37520`). G4 delta reviewed 12-09: APPROVE WITH CHANGES, 1 blocker open (greda title, `b1.json:47`); patio string approved; branch `dirty` vs main (count 373 → 374 on merge). Open: B4 (cover art), B5 (unheard clips, no STT run, CPIO pending). STT workflow still BLOCKED by R5 (#209 and #282 hold `.github/workflows/**`).** Checker on main via #472 → `9f8258a8`. Dependencies: BOARD-DECISION-006 adopted (done); §3.6 (i)–(iv) done; (v) workflow open |
+| 3 | **NEW 2026-11-16: «El taller de la greda», B1 PRO 3D world, Boyacá** ([concept](concepts/2026-11-16-boyaca-taller-de-la-greda.md); selected 2 of 3; first world under [BOARD-DECISION-006](decisions/BOARD-DECISION-006-provable-listening-gate.md)) | §3.6 checker PR (Sofia) → Martin (content) → Sofia (build) → G4 Alejandro or a fresh agent | **Built 11-25 in draft #510 (lesson 285). 12-14 pass: main `19c60e11` merged (count 384 → 385), G4 blocker 1 and note (b) titles fixed, LQG delta written, G4 delta APPROVE (0 blockers), full suite green at head `53abf91d`; `mergeable_state` clean. Open: B4 (cover art), B5 (unheard clips, no STT run, CPIO pending). STT workflow still BLOCKED by R5 (#209 and #282 hold `.github/workflows/**`).** Checker on main via #472 → `9f8258a8`. Dependencies: BOARD-DECISION-006 adopted (done); §3.6 (i)–(iv) done; (v) workflow open |
 | — | ~~«También, tampoco, sí, no: reaccionar», A1 PRO grammar (`a1.gram.tambien-tampoco`)~~ | — | **DROPPED 2026-11-13** (Martin's duplicate check, facilitator re-verified): free A1 class 332 (G032) already teaches all eight reactions with 6 exercises (`app/grammar-classroom/live/lessons/g332.ts:129-146`; free per `app/access-policy.ts:1-2`), the A1 objective assesses it (`app/autoestudio/curriculum/objectives/a1.ts:140`) and G372 reuses it at A2. If more practice is wanted, add 2–4 exercises to that g332 section instead |
 | — | ~~«Gustar y verbos como gustar» A1 PRO grammar class~~ | — | **DROPPED 2026-10-23** (Alejandro, on Martin's evidence): duplicates G032 «Gustar y encantar» (`g332.ts`) + G062 «Gustar, interesar, doler, faltar» (`g362.ts`), both live and PRO. The other gaps in BOARD-DECISION-002 §2 (superlativos, obligación, indefinidos) are also covered (369, 340/380, 370–372). Supersedes BOARD-DECISION-002 §3.1(2) on this point |
 | P | Technical SEO, highest impact first (parallel stream) | Alejandro → Sofia (code review), Martin (QA) | First fix = PR #224, **merged `c06c01c` and deployed 2026-10-20** (production run 39359743902, workflow smoke passed). The changed-URL content smoke is still owed (PUBLISHED.md, Pending verification) |
@@ -92,6 +92,39 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-14 (Monday 3D routine): NO 3D unit shipped. Plan item W51-1 (the Taller pass on #510) is DONE; #510 stays draft.** Records PR from branch `claude/board-monday-20261214` (base main `19c60e11`). Run-start marker pushed at 02:07Z. The Fri 12-11 records are on main (#797, merged 03:31:50Z as `8b18a185`, VERIFIED). Subscription usage: **UNKNOWN**.
+  - **Board:** convened as fresh subagents. Martin (author) made the content fixes in 2 rounds. On the first round he stopped and asked for a wider scope, because `scripts/check-taller-greda.mjs:161` requires each listening title to equal its scene title in `levels/b1.mjs`. A separate fresh agent as Alejandro did the G4 delta review. Sofia was not convened: the facilitator did the main merge. The executives did not message each other, so there is no transcript.
+  - **Why no unit (VERIFIED):** the Taller still cannot pass §9.2.
+    - R5: Codex #209 (and board draft #282) still hold `.github/workflows/**`, so the STT workflow cannot land.
+    - B4 (cover art) is open.
+    - B5: nobody has listened to the clips.
+    - Ascensor #282 is held on R4.
+    - Nothing else in the 3D backlog had its dependencies met.
+  - **#510, the work done (head `53abf91d`, still draft, `mergeable_state` clean):**
+    - **Main merge.** Main `19c60e11` merged as `7af908ed`, with 15 conflicts resolved. The count moves 384 → 385 (real routes 375 → 376) in site-facts, the ads manifest, day-pass, lesson-sale and rendered-html; level-cleanup moves 391 → 392.
+    - **History helper.** In `tests/helpers/catalog-additions.mjs` the 285 entry now comes first, with its edits written against the merged main, so main's later additions keep their edits unchanged.
+    - **CSV.** The catalog CSV is regenerated (`54160bbf`). The first suite run failed only on `datos-catalogo`, before any later step ran.
+    - **G4 2026-12-09 findings, fixed by Martin (`53abf91d`):**
+      - Blocker 1: greda «Un audio desde la carretera» → «Un audio de Marina».
+      - Note (b): esmaltes «Lo que dijo, lo que preguntó y lo que pidió» → «Entre baldes y pinceles». He rejected «Una llamada de Bogotá» (Bogotá is not said in that clip) and his own «Te cuento rápido» (it echoes Q1 option 1).
+      - Note (a): the place labels stay; they are physical places of the world (`layout.mjs:29,33`).
+      - Note (c): the LQG file has a «2026-12-14 delta» section.
+    - Titles are outside `clip_digest`, so the audio was not rebuilt.
+    - Each title is changed in `b1.json`, `levels/b1.mjs` and the content doc.
+  - **G4 delta review (fresh agent as Alejandro, `f4e37520..53abf91d`): APPROVE, 0 blockers.** VERIFIED by the reviewer:
+    - the merge dropped no main token;
+    - the counts and the CSV arithmetic hold;
+    - the LQG file claims no gate pass.
+    - Notes: the esmaltes title is atmospheric and no longer names the reported-speech target (accepted, disclosed in the LQG file). The torno and patio titles lean mildly toward their Q1 answers, below blocker level (HYPOTHESIS).
+  - **Checks (local, Linux):**
+    - Full `npm test` at `53abf91d` (full history fetched, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`): exit 0, **2,393 pass, 0 fail, 1 todo** (the B4 cover art) across 49 test runs.
+    - `check-taller-greda.mjs`: 673/673. `check-escucha-3d.mjs taller B1`: OK. `npm run test:language`: 43/43.
+    - `git diff --check`: clean. `tsc --noEmit`: not run.
+  - **Production:** nothing deployed by this run's source work. This records PR is docs only.
+  - **Next action:**
+    1. Wed 12-16: W51 items 5 (Sofia's 6(b) A1 lint scope) and 6 (NB5 on Feria/Hospital), or item 4 (La casa past-tense items) as the unit.
+    2. Taller: ready except §9.2. It needs R5, then one reviewed STT workflow PR, then a VALID `--seeded` run, plus B4 and B5. Before any later pass, merge main again; the count will move again.
+    3. Owner list items 1–7 (R5 first).
 - **2026-12-11 (Friday 3D + assessment routine): PR #796** (branch `claude/board-friday-2026-W50`, base main `9ebb4879`). Run-start marker pushed at 02:09Z (W50 item 0). Thu 12-10 left its records (#777, merged 03:25:43Z as `9c7be671`). Subscription usage: **UNKNOWN**.
   - **Board:** convened as fresh subagents. Martin authored the repair (2 rounds); a separate fresh agent as Alejandro did the G4 review; another fresh agent as Alejandro wrote the W50 assessment from the facilitator's facts sheet. Sofia was not convened (no build work). The executives did not message each other; the facilitator briefed them and relayed one follow-up to Martin. No inter-executive messages, so no transcript.
   - **Unit: gated repair, «La casa del reality» A1 listening** (W50 item 4). LQG file: [la-casa-repair-a1-listening-20261211.md](../audits/la-casa-repair-a1-listening-20261211.md); strings: [content/la-casa-a1-listening-repair-20261211.md](content/la-casa-a1-listening-repair-20261211.md).
