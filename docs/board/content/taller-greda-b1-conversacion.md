@@ -105,7 +105,7 @@ Related ids used below, all VERIFIED: `b1.disc.w16-voces-y-procesos` (174), `b1.
 - **Teacher note:** «Antes de empezar, pregunta: ¿qué datos anotas cuando tomas un recado? (quién, qué, para qué, para cuándo, cómo contactarla). Después del círculo, cada pareja escribe el recado para Marina en tres líneas con el marco de la tarjeta. Es el primer recado del mundo: no corrijas todavía los tiempos del estilo indirecto, solo que esté completo.»
 - **Listening of this circle:** phone call Valentina + Gonzalo (stimulus for the whole world's order).
 
-## 2. `greda` · «Un audio desde la carretera»
+## 2. `greda` · «Un audio de Marina»
 
 - **Place:** la mesa de la greda, con sacos, una mesa de amasar y un rincón con piezas tapadas con plástico.
 - **Characters:** Paola (on stage); Marina by voice note.
@@ -314,7 +314,7 @@ Related ids used below, all VERIFIED: `b1.disc.w16-voces-y-procesos` (174), `b1.
 - **Teacher note:** «Organiza parejas: A cuenta, B es Emilio y lee las interrupciones. Después cambian. Escucha sobre todo si aclaran quién habló ("fue Valentina la que…"). El esmalte sin plomo es una cuestión real de seguridad en la cerámica para comida (HYPOTHESIS sobre la práctica en la región, ver §10); no lo presentes como algo exótico ni como un reproche al oficio.»
 - **Listening:** Emilio + Marina (cross-gender).
 
-## 6. `esmaltes` · «Lo que dijo, lo que preguntó y lo que pidió»
+## 6. `esmaltes` · «Entre baldes y pinceles»
 
 - **Place:** la mesa de los esmaltes, con baldes, pinceles y la jarra de prueba.
 - **Characters:** Paola, Emilio.

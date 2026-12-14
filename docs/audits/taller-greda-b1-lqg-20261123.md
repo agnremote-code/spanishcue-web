@@ -170,6 +170,48 @@ Attestation question: does the correct option differ from **both** distractors b
 - `origin/main` was merged into this branch (no rebase). Since 2026-11-25, main regenerated every escucha-3d clip with the es-MX voices Dalia (women) and Jorge (men), generator `VERSION = 3` (PR #529), and added worlds 286 and 287. The manifest keeps the Taller's old `taller/b1-*` entries with stale hashes on purpose, so the push re-runs the audio workflow and the 8 clips are regenerated with the current voices. **Until that bot commit lands, the Taller clips on this branch are the old Emma/Florian ones.** Where open items 3 and 6 below say Emma/Florian, read the current voices once the regeneration lands; nobody has listened to either set.
 - B1 applied (above). B4 and B5 stay OPEN. The CPIO column stays PENDING: this refresh made no row-by-row attestation.
 
+## 2026-12-14 delta (Martin, author; resolves the G4 delta review of 2026-12-09)
+Only titles changed. `lines`, `speakers`, gaps, questions and choices are untouched.
+
+**Why no audio rebuild is needed (VERIFIED, `scripts/generate-escucha-3d-audio.py:60`).** `clip_digest` hashes only `[VERSION, RATE[level], speakers, lines]`, so a title change does not change it.
+
+**Why the scene titles changed too (VERIFIED, `scripts/check-taller-greda.mjs:161`).** The checker requires each listening title to equal the title of its scene circle, so every title change was applied in three places:
+- `app/escucha-3d/content/taller/b1.json`;
+- `app/el-taller-de-la-greda/levels/b1.mjs`;
+- the matching heading in `docs/board/content/taller-greda-b1-conversacion.md`.
+
+**What changed**
+- **Blocker 1, greda.** «Un audio desde la carretera» → «Un audio de Marina» (`b1.json:47`, `levels/b1.mjs:122`, content doc §2).
+  - Why: `Escucha.tsx` shows the title before listening, and the old title gave away greda Q1 («Porque va por la carretera»).
+  - Why the new title is safe: the speaker list and the context already name Marina, it points to none of the Q1 options, and it is true to the clip.
+- **Note (b), esmaltes.** «Lo que dijo, lo que preguntó y lo que pidió» → «Entre baldes y pinceles» (`b1.json:197`, `levels/b1.mjs:443`, content doc §6).
+  - Why: the old title's «dijo» matched option 1 «Le cuenta qué dijo la del restaurante».
+  - Rejected «Una llamada de Bogotá»: Bogotá is never said in this clip, and «llamada» still points to option 1.
+  - Rejected «Te cuento rápido»: Note a (above) maps option 1's «cuenta» to the spoken «te cuento», so this title would show that word before listening.
+  - Why the new title is safe: the baldes and pinceles are part of the scene's own place description (`levels/b1.mjs:444`), and the title shares no word with any of the three options.
+  - Cost, accepted: the conversation-mode card no longer names the reported-speech target (dijo / preguntó / pidió). The task, the beats and the teacher note still carry it.
+- **Note (c), patio context.** The approved context string is in place at `b1.json:277`: «Roberto, el transportista, llega al patio del taller, donde Marina lo espera.»
+
+**Note (a): both place labels are kept; no distractors changed.**
+- «El secadero» and «El patio de despacho» are physical places of the 3D world (VERIFIED, `app/el-taller-de-la-greda/layout.mjs:29`, `:33`). `Escucha.tsx` shows them as the location line.
+- Both Q1s are gist items, and Q2–Q4 still need the audio.
+- The distractors stay plausible:
+  - secadero: esmalte, empacar un pedido;
+  - patio: «Del precio del transporte hasta Bogotá» is in the same delivery theme.
+- The candidate retunes would overlap the clip, so they were rejected:
+  - «arreglar una pieza con grietas» clashes with the reuse of cracked greda;
+  - «revisar las piezas» is literally said in the clip.
+
+**Reviewer observation (not changed).** Two other titles lean mildly toward their Q1 answer (HYPOTHESIS; left for G4 to judge):
+- torno «¿Qué dijo exactamente?» → «De la llamada de una clienta»;
+- patio «Todo listo para Bogotá» → «De la entrega de las cajas».
+
+**Still open: this delta does not pass the listening gate.**
+- The STT gate under BOARD-DECISION-006/008 has not run (blocked by owner item R5).
+- B4 cover art is open.
+- B5 is open: no person has listened to the clips.
+- The §9.2 status below stays NOT CLOSED.
+
 ## Disclosed open items (BOARD-DECISION-006 §3.5; never passes)
 1. **BOARD-DECISION-003 §2 partial and uncovered rows stay open** for every clip of this world: stress shifts mapped back to the right word; artefacts inside a TTS line; a wrong voice declared for a character.
 2. **Any single-phoneme mismatch between audio and transcript outside the items** (for example a swallowed -s in a line that carries no item) will be written here as an open item when a run exists, never as a pass.

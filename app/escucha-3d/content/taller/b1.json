@@ -44,7 +44,7 @@
     },
     {
       "id": "greda",
-      "title": "Un audio desde la carretera",
+      "title": "Un audio de Marina",
       "place": "La mesa de la greda",
       "context": "Marina le deja un mensaje de voz a Paola, la aprendiz del taller.",
       "speakers": [
@@ -194,7 +194,7 @@
     },
     {
       "id": "esmaltes",
-      "title": "Lo que dijo, lo que preguntó y lo que pidió",
+      "title": "Entre baldes y pinceles",
       "place": "La mesa de los esmaltes",
       "context": "Paola busca a Emilio en la mesa de los esmaltes.",
       "speakers": [

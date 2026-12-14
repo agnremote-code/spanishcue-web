@@ -119,7 +119,7 @@ export const CIRCLES = {
   },
 
   greda: {
-    title: 'Un audio desde la carretera',
+    title: 'Un audio de Marina',
     place: 'La mesa de la greda, con sacos, una mesa de amasar y un rincón con piezas tapadas con plástico',
     cast: ['paola'],
     objective: 'b1.voc.w16-taller-artesania',
@@ -440,7 +440,7 @@ export const CIRCLES = {
   },
 
   esmaltes: {
-    title: 'Lo que dijo, lo que preguntó y lo que pidió',
+    title: 'Entre baldes y pinceles',
     place: 'La mesa de los esmaltes, con baldes, pinceles y la jarra de prueba',
     cast: ['paola', 'emilio'],
     objective: 'b1.lis.w16-encargo-taller',
