@@ -121,6 +121,13 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - `check-taller-greda.mjs`: 673/673. `check-escucha-3d.mjs taller B1`: OK. `npm run test:language`: 43/43.
     - `git diff --check`: clean. `tsc --noEmit`: not run.
   - **Production:** nothing deployed by this run's source work. This records PR is docs only.
+  - **Release of the records PR #817 (VERIFIED, runs API):**
+    - Pipeline check at 02:26:36Z: no `automation/merge-lock`, no workflow run in progress or queued, main at `19c60e11`. Marked ready at 02:26:41Z, after a fresh agent as Alejandro checked the records (APPROVE).
+    - Merged at 02:51Z as **`57dbaffc`**. CI + Auto Merge [49198458684](https://github.com/agnremote-code/spanishcue-web/actions/runs/49198458684) succeeded.
+    - Staging [49201318892](https://github.com/agnremote-code/spanishcue-web/actions/runs/49201318892) succeeded.
+    - Production [49201868049](https://github.com/agnremote-code/spanishcue-web/actions/runs/49201868049) succeeded (job 151361079921): the Worker was deployed 02:59:56–03:01:00Z, "Production smoke" passed 03:01:20–03:01:34Z, and the rollback was skipped.
+    - Docs only, so no learner-facing URL changed and there is no PUBLISHED.md entry. #510 (the Taller) stays draft and was not deployed.
+    - These release facts are in follow-up docs PR `claude/board-monday-records-20261214`.
   - **Next action:**
     1. Wed 12-16: W51 items 5 (Sofia's 6(b) A1 lint scope) and 6 (NB5 on Feria/Hospital), or item 4 (La casa past-tense items) as the unit.
     2. Taller: ready except §9.2. It needs R5, then one reviewed STT workflow PR, then a VALID `--seeded` run, plus B4 and B5. Before any later pass, merge main again; the count will move again.
