@@ -333,7 +333,7 @@ export const GAMES = {
   },
   // La Noche de los Museos: every circle of the night in the Museo de
   // Valdelira, open and free from eight to three, has its own listening at
-  // each level, voiced by the same people who speak there. PRO lesson (ID 605).
+  // each level, voiced by the same people who speak there. PRO lesson (ID 606).
   museos: {
     title: 'La Noche de los Museos',
     levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],

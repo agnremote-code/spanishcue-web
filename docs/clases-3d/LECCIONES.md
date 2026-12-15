@@ -4,7 +4,7 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
-## Semana 7 · 2026-12-14 · La Noche de los Museos (605)
+## Semana 7 · 2026-12-14 · La Noche de los Museos (606)
 
 - **Infancia sin género**: «de niño», «de pequeña» en preguntas al alumno le dan género; usar «en tu infancia». Ahora lo frena el guard del check de la clase (`CHILD_YOU`).
 - **A0 con hechos pasados**: una bisabuela muerta «es cocinera», «¡la borro!» por algo ya hecho: el pasado va con fórmula fija y glosa («Era cocinera», «¡La borré yo!»).

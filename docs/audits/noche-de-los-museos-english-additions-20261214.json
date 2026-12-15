@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-14): «La Noche de los Museos» (ID 605), a new A0–C2 3D conversation and listening class on one November night when the Museo de Valdelira stays open free until three in the morning, whose A0 level is fully bilingual (conversation, people at the museum, choices, the visitors' book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-14): «La Noche de los Museos» (ID 606), a new A0–C2 3D conversation and listening class on one November night when the Museo de Valdelira stays open free until three in the morning, whose A0 level is fully bilingual (conversation, people at the museum, choices, the visitors' book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
   "additions": [
     {
       "path": "app/academias/page.tsx",

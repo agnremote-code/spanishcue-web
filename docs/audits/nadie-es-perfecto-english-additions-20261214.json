@@ -1,0 +1,1546 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Nadie es perfecto (605).",
+  "additions": [
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Nobody is perfect is only the starting point: your small flaws, your neighbourhood, fruit, your body, mornings and the things you lose. Pick a card and talk about your life."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "A small flaw"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What do you do badly that makes you laugh?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which Spanish word always comes out wrong for you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which dish always burns in your frying pan?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which song from your youth do you sing with made-up words?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What small flaw does your best friend have?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I don't know how to…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I'm always late for…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "My flaw is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Your neighbourhood"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which café in your neighbourhood has the best atmosphere?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What smell comes out of the kitchens in your street?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What new place opened in your neighbourhood this year?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which big tree is there in your street?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which corner of your neighbourhood brings back memories?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "In my street there is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Near my home…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "My neighbourhood is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Fruit and vegetables"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which fruit do you have at breakfast?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which vegetable have you hated since you were a child?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which strange fruit do you want to try one day?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which vegetable do you cook best?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which fruit reminds you of summer?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I love…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I don't eat…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "In my fridge there is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Your body"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which part of your body needs more rest?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which gentle sport is good for your back?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What hurts when the weather changes?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "How many times do you climb stairs in a day?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which cream or perfume do you use every day?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "My back…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "My … hurts."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "To feel good…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Mornings"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What clothes do you put on on Monday mornings?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which news do you read when you wake up?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What do you do quickly before going out?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What do you spread on your bread at breakfast?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which morning of the week is calm for you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I wake up at…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "In the morning…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Before going out…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "The things you lose"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What do you buy twice because you lose it?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Where do your lost keys turn up?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Which lost thing are you still looking for?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Who finds your things at home?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "What do you do when you lose your umbrella?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I always lose…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "I look for it in…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a0.mjs",
+      "text": "Luckily…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Six everyday topics: absent-mindedness, punctuality, the place where you were born, holidays, tidiness and gestures. Pick a card and tell your experience."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Absent-minded moments"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which absent-minded moment of yours makes your family laugh?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What do you forget to put in your suitcase?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Who do you call by the wrong name?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What do you do so you don't forget an appointment?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which person in your life is very absent-minded?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Once I forgot…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "To remember, I use…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "My family laughs because…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Punctuality"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "How long do you wait at the door before calling again?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which friend of yours is as punctual as a clock?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which watch or clock do you use to be on time?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which transport often makes you late?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which event starts late in your culture?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I arrive…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I wait more or less…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "It annoys me when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Where you were born"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which typical dish do people eat in your home town?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which place in your home town do you always visit?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What do you miss about your home town?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What are the people from your region like?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which festival does your home town celebrate?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I was born in…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "There, people…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "When I go back…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Holidays"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What do you do on the first morning of your holidays?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which quiet place do you choose for your holidays?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Who do you share your ideal holidays with?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which souvenir do you bring back from your holidays?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What do you never do on holiday?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "On holiday I prefer…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "My ideal place is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I never…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Tidiness and mess"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which corner of your home needs tidying?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Who in your family is very tidy?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which day do you tidy your wardrobe?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What things do you keep and never use?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "What is on your desk right now?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "My room is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I keep…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I tidy up when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Gestures"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "How do you greet a friend in your country?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which gesture do you use a lot when you talk?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which gesture from another country surprises you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Who do you hug when you are happy?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "Which gesture of affection do you like to receive?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "In my country…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "When I talk, I move…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a1.mjs",
+      "text": "I like it when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Six topics to tell things about your life: your quirks, first impressions, Sundays, family recipes, noise and the art of waiting."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Your quirks"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which quirk of yours seems strange to other people?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which quirk of someone else makes you nervous?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which quirk did you inherit from your parents without meaning to?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which small ritual do you have before an interview or a trip?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which quirk have you left behind over the years?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "I have the habit of…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "It makes me nervous when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "I used to always…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "First impressions"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which detail do you notice in a new person?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which neighbour or colleague seemed unfriendly to you and then didn't?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "What impression do you think you give on the first day at work?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which place disappointed you when you saw it in person?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "What clothes do you choose to make a good impression?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "First I look at…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "At first I thought that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "To make a good impression…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Sundays"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "What was a typical Sunday like in your home as a child?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which Sunday habit wouldn't you change for anything?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "How do you feel when the weekend ends?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Who sits at the table with you on Sundays?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "What would your perfect Sunday be like?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "On Sundays I usually…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "As a child, on Sundays…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "My ideal Sunday…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Family recipes"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which of your grandmother's dishes is still cooked in your family?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Who was the best cook in your family?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which dish comes out just like your mother's or grandmother's?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which secret ingredient do you put in your favourite dish?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which family recipe do you want to keep for the future?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "In my family we cook…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "The secret is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "I want to learn…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Noise"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which night-time sound in your home keeps you awake?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which sound relaxes you after work?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which quiet corner of your city do you know?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "How do you solve a noise problem with the neighbours?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which sound from when you were little do you miss?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "I can't stand…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "It relaxes me to hear…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "You used to hear…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Waiting"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "How do you pass the time at the doctor's before going in?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which news did you wait for very nervously?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "How many minutes can you stand in a queue before leaving?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "What, in your view, is worth waiting for?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "Which older person taught you to wait calmly?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "While I wait…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "It's worth waiting for…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/a2.mjs",
+      "text": "I get nervous when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Six topics to give opinions and share experiences: accepting your flaws, misunderstandings, colleagues, taking criticism, volunteering and caring for your parents."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Accepting your flaws"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which flaw of yours have you learned to accept over time?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which flaw of someone you love seems almost charming to you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which part of your character have you tried to change without success?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "How do you react when someone points out one of your flaws?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which flaw do you easily forgive in others but not in yourself?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Over the years I accepted that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I find it hard to forgive myself for…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What I find funny about…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Misunderstandings"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which misunderstanding with someone from another country still makes you laugh?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which written message was misread and caused a problem?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "How do you clear up a misunderstanding without offending the other person?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which word or expression of yours do people usually take the wrong way?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which friendship nearly broke because of a misunderstanding?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "In the end it turned out that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "To clear it up, I…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I thought it meant…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Colleagues"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which older colleague helped you in your first job?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What kind of colleague makes an office unbearable?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "How far do you mix friendship with work?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What do you do when a colleague takes the credit for your work?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which habit of your former team do you miss?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "The best colleague I had…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "At work I prefer…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "It would bother me if…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Taking criticism"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which criticism hurt at the time and later helped you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Whose criticism do you accept without getting angry?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "How do you like to be told that something went wrong?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What separates useful criticism from a simple attack?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "When do you prefer to keep quiet rather than criticise a friend?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "At first it hurt, but…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I accept criticism from…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I prefer to be told…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Volunteering"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which cause would you like to support with your free time?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What does a person learn when they help without being paid?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which volunteering experience do you know of that changed someone?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Why do you think many people find it hard to start helping?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Which skill of yours could be useful to an organisation?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I would like to help…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I think it's hard because…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I could contribute…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Caring for your parents"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What changes between parents and children when the parents grow old?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Who looks after older people in families in your country?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What do you do for your parents today that they used to do for you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What do you think of care homes for older people?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "What would you like your children or nephews and nieces to do for you when you're old?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "In my country usually…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "Now I'm the one who…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b1.mjs",
+      "text": "I would like…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Six topics to debate with nuance: perfectionism, stress at work, friendships that cool off, responsible consumption, remote work and superstitions."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Perfectionism"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "At what point does perfectionism stop being a virtue and become a brake?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which project of yours did you never finish because it never seemed good enough?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Why do you think some people can't bear handing in something with mistakes?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which area of your life deserves all your perfectionism and which none at all?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What would you say to someone who punishes themselves for every small mistake?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "For me it stops being healthy when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "It happened to me with…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "I'd tell them that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Stress at work"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which signs warn you that work is overwhelming you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "To what extent is a company responsible for its employees' stress?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What do you do to switch your mind off when you leave work?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Why is being busy seen as a status symbol in some cultures?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which concrete change would make your job much less stressful?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "I notice when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "The company should…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What helps me most is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Friendships that cool off"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which friendship faded little by little with no fights and no one to blame?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Is it worth trying to win back a friend you hardly talk to any more?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which changes of adult life drive friends apart the most?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "How do you tell a dormant friendship from one that is over?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What small gesture can rekindle a friendship?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "We drifted apart because…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "I think it's worth it if…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Sometimes all it takes is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Responsible consumption"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which consumer habit have you changed out of conviction, and which do you find hard to change?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Can the individual consumer change anything, or does it all depend on big companies?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which purchase you regret did you make on impulse?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Why has repairing things become more expensive than buying them new?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which brand would you stop buying if you knew how it treats its workers?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "For a while now I no longer…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Honestly, I think…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "I regret…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Remote work"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What did working without an office give you and take away from you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What kind of person performs better away from the office?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "How does the relationship with colleagues change when they only see each other on screen?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What effect does remote work have on neighbourhoods and city centres?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Where do you draw the line between home and work when they're the same place?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "The best thing was…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "I miss…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "My limit is…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Superstitions"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which superstition do you follow even though it seems absurd to you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Why do very rational people still knock on wood?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which superstition from your country seems strange to tourists?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Which lucky object or ritual comes with you at important moments?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "What role do superstitions play in a life full of uncertainty?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Although I don't believe it, I always…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "In my country they say that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/b2.mjs",
+      "text": "Maybe they help to…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Six topics to argue in depth: the right to be wrong, success, hypocrisy, utopias, beliefs and cancel culture."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "The right to be wrong"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Why do we forgive children's mistakes naturally and adults' mistakes so harshly?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which professions can't afford any mistake, and how do the people in them live with that pressure?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which public mistake by a well-known figure seemed human and understandable to you?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "To what extent does a culture that punishes mistakes hold back creativity?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which mistake of yours would you defend today as a necessary decision at the time?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "It seems unfair to me that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "In that line of work, the pressure…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Seen from a distance…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Success"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Who passed on your idea of success to you, and do you still agree with it?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which successful person do you admire who has neither money nor fame?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What personal price do many pay to achieve professional success?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Why does other people's success sometimes stir more discomfort than joy?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "How would you measure the success of a life at the end of the road?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "As a child I was taught that success…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "For me, a successful person…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "In the end, what counts…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Hypocrisy"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which small social hypocrisy seems necessary to you for living together?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "On which issue do you admit you don't always practise what you preach?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Why does other people's hypocrisy irritate us so much and our own so little?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which institution seems especially hypocritical about its own values?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which do you prefer: a kind hypocrite or a sincere but cruel person?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Without a certain hypocrisy…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "I admit that I…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "I'd go for…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Utopias"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which utopia of earlier generations came true without us noticing?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Why did so many utopias end up turning into nightmares?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What feature would the ideal society you imagine for your grandchildren have?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Does it still make sense to dream of a better world in such cynical times?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which small everyday utopia do you already practise at home or in your neighbourhood?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "A hundred years ago nobody imagined…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "The problem begins when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "I would dream of…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Beliefs"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which childhood belief did you abandon, and which do you keep even though you can't explain it?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What role does faith play in the most resilient people you know?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "How do people live together in a family with very different beliefs?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What now fills the place religion used to hold in many people's lives?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Which experience made you doubt something you took for granted?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "As a child I believed that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "In my family we live with…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Today that place is taken by…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Cancel culture"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Where is the line between holding someone to account and lynching a person online?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Should what someone said fifteen years ago have an expiry date?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "Can an artist's work be separated from their personal behaviour?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What effect does the fear of being cancelled have on public debate?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "What would it take for someone who has been called out to rebuild their life?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "The line lies in…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "It depends a lot on…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c1.mjs",
+      "text": "It would take…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Six topics to think out loud: the beauty of imperfection, the ego, moral ambiguity, the untranslatable, the power of fiction and the limits of tolerance."
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The beauty of imperfection"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Why can a crack, a wrinkle or a scar make an object or a face more valuable?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "What do we lose when filters and retouching erase every imperfection from images?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which work, song or place moves you precisely because of its flaws?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "To what extent is the pursuit of perfection a cultural trait rather than a human one?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which imperfection in your own story have you come to see as part of your identity?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Imperfection reminds us…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "It moves me precisely because…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Over time I have understood that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The ego"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "When does a strong ego drive great works, and when does it destroy everything it touches?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which argument did you lose purely out of pride, even knowing the other person was right?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which form of humility seems genuine to you, and which hides vanity?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "What does the kind of egos an era turns into celebrities reveal about it?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which experience took you down a peg and left you a lasting lesson?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The ego turns toxic when…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "I suspect all humility…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Life taught me that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Moral ambiguity"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Why do morally ambiguous characters fascinate us more than flawless heroes?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which real dilemma forced you to choose between two equally defensible things?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Do we need firm moral certainties to live, or can we dwell in permanent doubt?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which apparently reprehensible act seems justifiable to you depending on the circumstances?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "How will future generations judge something we now consider perfectly normal?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Ambiguity attracts us because…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Neither option was…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "I suspect that in a hundred years…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The untranslatable"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which word in your language has no equivalent, and what does that say about your culture?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Does speaking another language turn you into another person, or just give you another voice?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "What is inevitably lost when you read a translated poem?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which emotion do you often feel but can't name in any language?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "What will happen to the nuances of languages if machine translation becomes universal?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "In my language we say…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "When I speak another language…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "I'm afraid we'll lose…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The power of fiction"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which novel, series or film changed the way you see a group of people?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Why can an invented story teach us truths that data fails to convey?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which collective fictions, such as money or borders, hold our shared life together?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Does fiction have any moral responsibility, or should it be completely free?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which fictional character do you know better than some real people in your life?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "After watching it, I started to…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "A story reaches where…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "I think fiction should…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The limits of tolerance"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Should a tolerant society also tolerate those who want to put an end to tolerance?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "What is the difference between tolerating something and truly respecting it?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which foreign custom did you find hard to accept until you understood it from the inside?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Can tolerance turn into indifference disguised as virtue?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Which idea of others could you never tolerate, however well it's argued?"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "The paradox is that…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "Tolerating isn't the same as…"
+    },
+    {
+      "path": "app/nadie-es-perfecto/content/c2.mjs",
+      "text": "My limit is…"
+    }
+  ]
+}

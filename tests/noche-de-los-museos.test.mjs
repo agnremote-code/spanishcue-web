@@ -1,4 +1,4 @@
-// La Noche de los Museos (ID 605, /noche-de-los-museos): one Saturday night
+// La Noche de los Museos (ID 606, /noche-de-los-museos): one Saturday night
 // in November in Valdelira, an (invented) old city on the río Lira, when the
 // Museo de Valdelira, in the Palacio de Montalbo (1752), stays open and free
 // from eight in the evening to three in the morning and twelve thousand four
@@ -184,8 +184,8 @@ test('engine: choose, book line, undo, saved picks and the page read back at clo
 
 test('PRO by default: route, catalog, cover wiring, preview, shared engine, realistic look and no browser speech', () => {
   const catalog = readFileSync('app/lesson-catalog.ts', 'utf8');
-  assert.match(catalog, /\{id:605,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/noche-de-los-museos"/);
-  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b605\b|noche-de-los-museos/);
+  assert.match(catalog, /\{id:606,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/noche-de-los-museos"/);
+  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b606\b|noche-de-los-museos/);
   assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[605, "museos"\]/);
   assert.match(readFileSync('app/noche-de-los-museos/layout.tsx', 'utf8'), /canonical:"https:\/\/spanishcue\.com\/noche-de-los-museos"/);
   // The key art (image model) comes from the orchestrator: scripts/covers/art/noche-de-los-museos.webp,
@@ -197,8 +197,8 @@ test('PRO by default: route, catalog, cover wiring, preview, shared engine, real
     assert.ok(cover.length < 120_000, 'cover under 120 KB');
   }
   if (existsSync('scripts/covers/art/noche-de-los-museos.webp')) assert.match(readFileSync('scripts/covers/render.mjs', 'utf8'), /\['noche-de-los-museos', 'public\/noche-de-los-museos\/portada\.webp'\]/);
-  assert.ok(existsSync('public/conversation-previews/605.mp4'));
-  assert.ok(readFileSync('public/conversation-previews/605.mp4').length < 400_000);
+  assert.ok(existsSync('public/conversation-previews/606.mp4'));
+  assert.ok(readFileSync('public/conversation-previews/606.mp4').length < 400_000);
   const game = readFileSync('app/noche-de-los-museos/NocheMuseosGame.tsx', 'utf8');
   assert.match(game, /<ListeningCard game="museos"/);
   assert.match(game, /MusicVolume/, 'the shared music volume slider');
