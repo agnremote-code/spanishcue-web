@@ -331,6 +331,17 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // La Noche de los Museos: every circle of the night in the Museo de
+  // Valdelira, open and free from eight to three, has its own listening at
+  // each level, voiced by the same people who speak there. PRO lesson (ID 606).
+  museos: {
+    title: 'La Noche de los Museos',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['apertura', 'bisabuela', 'cita', 'perdido', 'vigilante', 'selfie', 'donacion', 'restaurador', 'pintor', 'devolucion',
+      'azotea', 'dormido', 'almacen', 'visitante', 'copia', 'limpiadora', 'queja', 'cierre'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.

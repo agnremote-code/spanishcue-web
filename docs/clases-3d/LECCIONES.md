@@ -4,6 +4,14 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
+## Semana 7 · 2026-12-14 · La Noche de los Museos (606)
+
+- **Infancia sin género**: «de niño», «de pequeña» en preguntas al alumno le dan género; usar «en tu infancia». Ahora lo frena el guard del check de la clase (`CHILD_YOU`).
+- **A0 con hechos pasados**: una bisabuela muerta «es cocinera», «¡la borro!» por algo ya hecho: el pasado va con fórmula fija y glosa («Era cocinera», «¡La borré yo!»).
+- **Escucha sin saber general**: nada que se conteste sin oír el audio (los tres cuernos del triceratops).
+- **`public/llms-full.txt` viejo**: es generado e ignorado; si quedó de un build anterior hace fallar neutral-spanish local. Borrarlo antes de `npm test`.
+- **Portada**: ChatGPT en Chrome de Ale; si `device_stage_files` corta por tiempo, convertir a webp 1600×900 en `device_bash` y traerlo en trozos base64.
+
 ## Semana 6 · 2026-12-07 · Refugio de montaña (293)
 
 Una sola clase por semana, una ronda de crítica (Ale, 2026-12-01). El crítico cazó: estrellas mientras nevaba (falta un check de clima contra la hora de cada círculo), pasado en presente en A0/A1 otra vez («Aníbal odia el frío» de un muerto), llamadas por teléfono sin cobertura (solo radio) y un C2 que era C1 con sinónimos. Ideas para checks: clima vs. `snowing()`, muertos o ausentes en presente en A0/A1, acciones de teléfono solo donde hay señal. Portada provisional otra vez.

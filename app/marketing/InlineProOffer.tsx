@@ -34,7 +34,7 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
       {cards.length ? <ul className="inline-pro-offer-covers">
         {cards.slice(0, 3).map((card) => <li key={card.id}>
           <Link href={card.href} data-placement={`${placement}_cover`}>
-            <Image src={card.image} alt={card.title} width={240} height={150} sizes="(max-width: 760px) 30vw, 160px" />
+            <Image src={card.image} alt={card.title} width={640} height={400} sizes="(max-width: 760px) 30vw, 170px" />
             <span>{card.title}</span>
           </Link>
         </li>)}

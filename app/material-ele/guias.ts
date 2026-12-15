@@ -470,6 +470,20 @@ export const guiaPages: GuiaPage[] = [
         ],
       },
       {
+        id: "clasicas",
+        title: "Una clase entera de conversación con temas de la vida adulta",
+        blocks: [
+          { type: "p", text: "Cuando quieres una hora completa de conversación y no solo diez minutos, las clases de conversación por categorías mezclan muchos temas de la vida en la misma clase. El título es solo el gancho: el alumno elige una carta o tira un dado, sale un tema y hay cinco preguntas abiertas en su nivel, de principiante a C2. Las más nuevas:" },
+          { type: "ul", items: [
+            "[Nadie es perfecto](/nadie-es-perfecto): del barrio, las mañanas y los despistes a las críticas, el éxito o el ego.",
+            "[Lo que nadie te enseña](/lo-que-nadie-te-ensena): del nombre propio y los mercados a los límites, la autoridad o la lealtad.",
+            "[Cambiar de vida](/cambiar-de-vida): de las mudanzas y los abuelos a la confianza, la identidad o envejecer.",
+            "[Si pudiera volver atrás](/si-pudiera-volver-atras): de la infancia y los talentos a la memoria, el riesgo o la gratitud.",
+            "[Vivir en la ciudad](/vivir-en-la-ciudad): del barrio y las fiestas al dinero, la pareja o la nostalgia.",
+          ] },
+        ],
+      },
+      {
         id: "por-gramatica",
         title: "Actividades de conversación para practicar cada tema de gramática",
         blocks: [

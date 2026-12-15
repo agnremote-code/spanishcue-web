@@ -39,6 +39,7 @@ visita 745 → landing_view 104 → pricing_view 59 · paywall_view 43 · signup
 | G1 (GEO nocturno) | Respuesta arriba nombra los audios gratis (4 por nivel, sin registro, con preguntas, respuestas y transcripción) + 3 enlaces A1/A2/B1 y FAQ en llms.txt | /material-ele/formatos/comprension-auditiva/a1, a2, b1 · /llms.txt | 13/12 | GEO 17/12 y 9/1 | consulta 14 o 14c presente en 2 de 3 corridas | GEO 10/12: 14 y 14c ausentes; la respuesta hablaba solo de las clases |
 | E15 | Bloque «Para llevarlo a la clase en vivo»: guía de Navidad + clases 3D 288 y 289 + guía de Reyes | /descargas/material-ele-de-navidad | 13/12 | 10/1 (28 d, estacional) | guía de Navidad aparece en GSC; clics a la clase 288; posición de la descarga estable ±1,5 | GSC 15/11–12/12: 82 clics / 329 impr. / pos. 5,96; guía de Navidad 0 impr. |
 | E16 | Enlace desde la página de tema de futuro a la guía de propósitos de año nuevo | /material-ele/futuro → /material-ele/guia/propositos-de-ano-nuevo-actividades-ele | 14/12 | 11/1 (28 d, estacional) | guía +15 % clics o +20 % impr. con posición ±1,5; futuro no cae más de 1,5 posiciones | 28 d: futuro 31 / 643 / pos. 8,16 · guía 11 / 121 / pos. 5,61 |
+| E17 | Sección con las 5 clásicas de conversación más nuevas | /material-ele/guia/actividades-de-conversacion-en-espanol-para-adultos | 15/12 | 12/1 (28 d) | guía +20 % impr. o +15 % clics con posición ±1,5; las 5 clásicas aparecen en GSC | 28 d: 19 clics / 213 impr. / pos. 10,0 |
 
 ## Fechas fijas
 - 16/12: lectura del test de títulos (día 7). No tocar títulos en prueba antes.
