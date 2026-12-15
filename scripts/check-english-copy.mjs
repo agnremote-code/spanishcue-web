@@ -248,6 +248,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/lo-que-el-dinero-no-compra-english-additions-20261211.json',
   'docs/audits/lo-que-nadie-te-ensena-english-additions-20261212.json',
   'docs/audits/nadie-es-perfecto-english-additions-20261214.json',
+  'docs/audits/lo-que-nos-da-miedo-english-additions-20261215.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
   'docs/audits/seo-nonstop-english-additions-20261208.json',
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
