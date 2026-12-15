@@ -35,6 +35,7 @@ const navidad = await import('../app/navidad-calle-de-la-estrella/layout.mjs');
 const nochevieja = await import('../app/nochevieja-cuenta-atras-2027/layout.mjs');
 const gimnasio = await import('../app/gimnasio-la-estacion/layout.mjs');
 const refugio = await import('../app/refugio-de-montana/layout.mjs');
+const museos = await import('../app/noche-de-los-museos/layout.mjs');
 const bosque = await import('../app/bosque-de-los-hongos-gigantes/engine.mjs');
 const { pushOut } = await import('../app/escucha-3d/bump.mjs');
 
@@ -432,7 +433,27 @@ function refugioWorld() {
   };
 }
 
-const WORLDS = [refugioWorld(), ...gimnasioFloors(), ...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
+// La Noche de los Museos: the Museo de Valdelira, from the queue on the
+// square to the roof terrace: the people of the 18 circles (Ernesto at his
+// café table and Don Casimiro on the tapestry bench seated at the front edge
+// of their seats), the 17 visitors who talk, the queue and the rest of the
+// visitors (seated at the café, the gallery benches and the rows of the talk)
+// and the three who walk. Cases, statues, skeletons, shelves, counters, the
+// turnstiles and the cars are solid. The mascot is put at the spawn, every
+// circle and every landmark circle.
+function museosWorld() {
+  const seated = (p, pose) => Boolean(p.seat || p.lying || /sit|lie|sleep/.test(pose ?? ''));
+  const scenePeople = museos.SCENES.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: seated(p, i === 0 ? s.pose : p.pose), lying: Boolean(p.lying) })));
+  const party = (list, tag) => list.map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: seated(c, c.pose), lying: /lie|fallen/.test(c.pose) }));
+  return {
+    id: 'museos', solids: museos.solidsFor().filter(b => !b.person), bounds: museos.BOUNDS, staticWalkers: true,
+    people: [...scenePeople, ...party(museos.CROWD, 'invitado'), ...party(museos.FILLERS, 'visitante')],
+    walkers: museos.WALKERS.map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(museos.walkerAt(w, t)); return { id: `walker-${i}`, r: w.carry ? 0.4 : BODY, points: pts }; }),
+    spots: [{ id: 'spawn', ...museos.SPAWN }, ...museos.SCENES.map(s => ({ id: s.id, ...s.spot })), ...museos.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
+  };
+}
+
+const WORLDS = [museosWorld(), refugioWorld(), ...gimnasioFloors(), ...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
 
 // ------------------------------------------------------------------ checks
 test('every world in the list has solids, people or walkers to check', () => {
