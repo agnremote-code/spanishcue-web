@@ -13,6 +13,7 @@ import {
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
   MONTHLY_CENTS,
+  FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -105,7 +106,7 @@ function priceCopy(nowMs: number) {
   const annual = usd(annualCentsAt(nowMs), "es");
   const founder = founderPriceOpen(nowMs)
     ? `Hasta el ${founderClosesLabel()}, o hasta completar ${FOUNDER_LIMIT.toLocaleString("es-AR")} suscripciones, el anual está a precio fundador. Después pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")} para las suscripciones nuevas; quien entró antes conserva su precio.`
-    : `El precio fundador de ${usd(ANNUAL_CENTS, "es")} cerró el ${founderClosesLabel()}; quienes se suscribieron antes lo conservan.`;
+    : `El precio fundador de ${usd(FOUNDER_ANNUAL_CENTS, "es")} cerró el ${founderClosesLabel()}; quienes se suscribieron antes lo conservan.`;
   return { annual, founder };
 }
 

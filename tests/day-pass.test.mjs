@@ -99,17 +99,17 @@ test('webhook, confirm, claim and bind all handle the day pass without a subscri
 test('pass pages carry the owner copy literally (amounts from app/site-facts.ts)', async () => {
   // The amounts render exactly as the owner wrote them: $1, $88 and $7,33.
   assert.equal(f.dollars(f.DAY_PASS_CENTS), '$1');
-  assert.equal(f.dollars(f.ANNUAL_CENTS - f.DAY_PASS_CENTS), '$88');
-  assert.equal(f.dollars(Math.floor((f.ANNUAL_CENTS - f.DAY_PASS_CENTS) / 12)), '$7,33');
+  assert.equal(f.dollars(f.FOUNDER_ANNUAL_CENTS - f.DAY_PASS_CENTS), '$88');
+  assert.equal(f.dollars(Math.floor((f.FOUNDER_ANNUAL_CENTS - f.DAY_PASS_CENTS) / 12)), '$7,33');
   const pase = await readFile('app/pase/page.tsx', 'utf8');
   for (const text of ['Un día entero. Todas las clases. {dollars(DAY_PASS_CENTS)}.', 'Empezar mis 24 horas · ${dollars(DAY_PASS_CENTS)}', 'Pago único. No se renueva. No hace falta cuenta hasta después.', 'Qué no es esto', 'La garantía de 30 días aplica a la suscripción anual, no al pase.']) assert.ok(pase.includes(text), text);
   assert.match(pase, /index: true/);
   const thanks = await readFile('app/pase/gracias/page.tsx', 'utf8');
-  for (const text of ['Tienes 24 horas. Empieza por aquí.', 'Quedarme el año por ${dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Solo quiero el día', 'Son {dollars(Math.floor((ANNUAL_CENTS - DAY_PASS_CENTS) / 12))} al mes. Menos de lo que cuesta un cuaderno.']) assert.ok(thanks.includes(text), text);
+  for (const text of ['Tienes 24 horas. Empieza por aquí.', 'Quedarme el año por ${dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Solo quiero el día', 'Son {dollars(Math.floor((FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS) / 12))} al mes. Menos de lo que cuesta un cuaderno.']) assert.ok(thanks.includes(text), text);
   const ended = await readFile('app/pase/terminado/page.tsx', 'utf8');
   for (const text of ['Tus 24 horas han terminado.', 'Recuperar el acceso', 'Solo las fichas gratis']) assert.ok(ended.includes(text), text);
   const banner = await readFile('app/pase/DayPassBanner.tsx', 'utf8');
-  for (const text of ['Pase de un día · quedan', 'Quedarme el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'de tu pase', 'Sigue con el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Te quedan 4 horas de pase.', 'Seguir por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Dejarlo', '@media print']) assert.ok(banner.includes(text), text);
+  for (const text of ['Pase de un día · quedan', 'Quedarme el año por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}', 'de tu pase', 'Sigue con el año por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Te quedan 4 horas de pase.', 'Seguir por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}', 'Dejarlo', '@media print']) assert.ok(banner.includes(text), text);
 });
 
 test('founder close (owner copy 2026-12-01): real counter and 15/12, no US$24,90 promise, Centro last on /pricing', async () => {

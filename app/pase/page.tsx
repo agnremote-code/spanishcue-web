@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../site-facts";
+import { FOUNDER_ANNUAL_CENTS, DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../site-facts";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import CheckoutButton from "../acceso/CheckoutButton";
@@ -50,7 +50,7 @@ export default async function PassPage() {
       </article>
     </section>
     <section className="pase-close">
-      <p>¿Y si me sirve? Entonces tienes una decisión de un solo paso: quedarte por {dollars(ANNUAL_CENTS)} al año y te descontamos el dólar que acabas de pagar. Si no, no haces nada.</p>
+      <p>¿Y si me sirve? Entonces tienes una decisión de un solo paso: quedarte por {dollars(FOUNDER_ANNUAL_CENTS)} al año y te descontamos el dólar que acabas de pagar. Si no, no haces nada.</p>
     </section>
     <p className="pase-legal">Pase de un día: acceso completo durante 24 horas desde la compra, pago único, sin renovación. La garantía de 30 días aplica a la suscripción anual, no al pase.</p>
   </PassShell>;
