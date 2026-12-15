@@ -6,7 +6,7 @@ import { temaLevelExtractable } from "../../../listo-para-clase";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../../growth/components";
 import { courseSchema, faqPageSchema, webPageSchema } from "../../../../growth/schema";
-import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, pageImage } from "../../../components";
+import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredLessonFor, pageImage } from "../../../components";
 import { pageDates } from "../../../indice";
 import { MATERIAL_ELE_PATH, eleLevels, elePageBySlug } from "../../../data";
 import ShareSnippet from "../../../ShareSnippet";
@@ -45,7 +45,7 @@ export default async function TemaLevelRoute({ params }: Props) {
   const faq = [...(rewrite?.faq ?? []), ...page.faq];
   const lessons = eleLessonCards(page.lessonIds);
   const freeLesson = lessons.find((lesson) => lesson.free);
-  const featured = featuredGrammarLesson(page.lessonIds);
+  const featured = featuredLessonFor(page.lessonIds, page.path);
   const levelGuide = eleLevels.find((level) => level.code === page.level);
   const otherLevels = temaLevelsOf(page.tema).filter((other) => other.level !== page.level && !isPrunedPath(other.path));
   const lower = page.name.toLowerCase();
@@ -79,7 +79,7 @@ export default async function TemaLevelRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer />
+          <InlineProOffer path={page.path} />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {audios.length ? <EleFreeAudios audios={audios} pathname={page.path} title={audios.length > 1 ? `${audios.length} audios gratis de comprensión auditiva ${page.level}` : `Audio gratis de comprensión auditiva ${page.level}`} intro="Para escuchar ahora, sin registro: el audio, las preguntas con sus respuestas, preguntas para conversar y la transcripción." /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
@@ -118,7 +118,7 @@ export default async function TemaLevelRoute({ params }: Props) {
             <TemaCards pages={temaLevelPages.filter((other) => other.level === page.level && other.slug !== page.slug).slice(0, 8).map((other) => other.tema)} />
             <TemaGroupCards current={page.group} />
           </Section>
-          <EleBuyBand />
+          <EleBuyBand path={page.path} />
         </div>
       </main>
       <GrowthFooter />

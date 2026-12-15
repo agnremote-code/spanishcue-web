@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "authorization": "Owner standing rule (project instructions, Ale 2026-12-04): every English text is always approved; recorded here as the approval. Ale 2026-12-15 (thread «Vender lo que más se busca»): «arreglemos esto… casi nadie que llega termina pagando… lo que más se pida». Demand-matched inline offer (listening, conversation, holidays) on the English conversation pages. This manifest approves only the exact English literals listed below.",
+  "additions": [
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, \"en\")}: one payment, no renewal."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, \"en\")}"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Looking for Spanish listening practice? ${count} lessons with listening, ready to screen-share."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Recorded audio with voices from different Spanish-speaking countries, comprehension questions with hidden answers and a conversation after, at every level."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Open the listening lessons · ${pass}"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Looking for Spanish conversation activities? ${count} conversation lessons ready to screen-share."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Open questions by level, role-plays, debates and 3D worlds that keep students talking the whole lesson, at every level."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Open the conversation lessons · ${pass}"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Your Christmas and New Year's lesson is ready."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Christmas Eve and New Year's Eve as 3D worlds, with listening and conversation questions at every level."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "text": "Open the holiday lessons · ${pass}"
+    }
+  ]
+}

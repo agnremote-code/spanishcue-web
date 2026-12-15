@@ -90,7 +90,7 @@ export default function ConversationActivitiesHub() {
               <Link className={styles.secondaryButton} href={CONVERSATION_QUESTIONS_PATH}>Open the question bank</Link>
             </div>
           </section>
-          <InlineProOffer locale="en" />
+          <InlineProOffer locale="en" path="/spanish-conversation-activities" />
 
           <Section id="levels" title="Choose the level" intro="Each level page has four complete activities with steps, the language they recycle, teacher tips, sentence frames, common mistakes and the SpanishCue lessons that fit that level.">
             <div className={styles.cardGrid}>
