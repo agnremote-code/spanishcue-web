@@ -186,7 +186,7 @@ test('PRO by default: route, catalog, cover wiring, preview, shared engine, real
   const catalog = readFileSync('app/lesson-catalog.ts', 'utf8');
   assert.match(catalog, /\{id:606,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/noche-de-los-museos"/);
   assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b606\b|noche-de-los-museos/);
-  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[605, "museos"\]/);
+  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[606, "museos"\]/);
   assert.match(readFileSync('app/noche-de-los-museos/layout.tsx', 'utf8'), /canonical:"https:\/\/spanishcue\.com\/noche-de-los-museos"/);
   // The key art (image model) comes from the orchestrator: scripts/covers/art/noche-de-los-museos.webp,
   // rendered to public/noche-de-los-museos/portada.webp (1200×750, < 120 KB). Until then the page points at it.
