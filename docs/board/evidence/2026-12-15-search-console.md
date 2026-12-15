@@ -30,7 +30,7 @@
 | 12-12 | 3 | 2,769 | 64% |
 | **12-06..12-12** | **26** | **23,422** | **59%** |
 
-- The verb pages still bring well over half the impressions and **3.5% of clicks** (26 of 748). 12-01..12-05 read identical to the 12-11 pull.
+- The verb pages still bring well over half the impressions and **3.5% of clicks** (26 of 748). 12-02..12-08 read identical to the 12-11 pull.
 
 ## 3. Generated /material-ele topic-level pages (BOARD-DECISION-007 §2 table, same method)
 Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic>/<level>`, summed by script from pull (2).
@@ -54,7 +54,7 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 ## 5. High impressions, 0 clicks (excluding `/conjugacion/`), notes for the non-board streams (AGENTS.md rule 3; recorded, not acted on)
 | Page | Impressions | Position | Note |
 |---|---|---|---|
-| `/spanish-grammar-lessons` | 1,116 | 16.8 | Non-board #818 changed its title on 12-14, after the last day in the data |
+| `/spanish-grammar-lessons` | 1,116 | 16.8 | Non-board #818 (its title change) merged 12-14, after the last day in the data |
 | `/guides/online-spanish-tutor-rates` | 895 | 9.9 | 0 clicks across the whole window, so also 0 in the 4 days after non-board #727's title (12-08). 12-11 pull: 654 impressions |
 | `/practicar-conjugacion?v=empezar` | 393 | 56.0 | A parameterized trainer URL reported as its own page. `page.tsx` sets the canonical through `eleMetadata(TRAINER_PATH, …)` and links `?v=<verb>`; HYPOTHESIS: Google picked the parameter URL. Low position, so low value |
 | `/spanish-verbs/ser` | 342 | 66.2 | — |
