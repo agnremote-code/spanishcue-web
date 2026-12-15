@@ -60,9 +60,9 @@ function scores(value: unknown, allowed: Set<string>) {
 export function cleanReview(input: unknown): YearReview {
   const value = obj(input);
   const name = text(value.name, 80);
-  if (!name) throw new ReviewError('Escribí tu nombre para que Ale sepa que sos vos.');
+  if (!name) throw new ReviewError('Escribe tu nombre para que Ale sepa que eres tú.');
   const email = text(value.email, 254).toLowerCase();
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new ReviewError('Revisá tu email (o dejalo vacío).');
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new ReviewError('Revisa tu email (o déjalo vacío).');
   const feels = keysOf(FEELS), wants = keysOf(WANTS);
   const classes: YearReview['classes'] = {};
   for (const type of CLASS_TYPES) {

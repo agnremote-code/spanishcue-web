@@ -14,6 +14,11 @@ for (const f of readdirSync(dir)) {
 }
 const missing = rows.filter(r => !subtitles.has(r.id));
 if (missing.length) console.error('Missing subtitle:', missing.map(r => `${r.code}/${r.id}`).join(' '));
-const topics = rows.map(r => ({ ...r, intro: subtitles.get(r.id) ?? '' }));
+// English for the EN switch: scripts/balance/en-*.json, keyed by course code → [title, intro].
+const english = Object.assign({}, ...readdirSync('scripts/balance').filter(f => /^en-\d+\.json$/.test(f)).sort()
+  .map(f => JSON.parse(readFileSync(`scripts/balance/${f}`, 'utf8'))));
+const noEnglish = rows.filter(r => !english[r.code]);
+if (noEnglish.length) { console.error('Missing English:', noEnglish.map(r => r.code).join(' ')); process.exitCode = 1; }
+const topics = rows.map(r => ({ ...r, intro: subtitles.get(r.id) ?? '', titleEn: english[r.code]?.[0] ?? '', introEn: english[r.code]?.[1] ?? '' }));
 writeFileSync('app/balance-2026/topics.json', JSON.stringify(topics, null, 0).replace(/\},\{/g, '},\n{') + '\n');
 console.log(`${topics.length} topics, ${topics.length - missing.length} with intro`);

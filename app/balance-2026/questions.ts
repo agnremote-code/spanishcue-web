@@ -84,7 +84,7 @@ export const WANTS: { key: string; emoji: string; label: Bi }[] = [
 
 /** How each student likes to learn: one choice per row. */
 export const STYLE: { key: string; label: Bi; options: { key: string; label: Bi }[] }[] = [
-  { key: 'corrections', label: { es: '¿Cómo preferís que te corrija?', en: 'How do you prefer to be corrected?' }, options: [
+  { key: 'corrections', label: { es: '¿Cómo prefieres que te corrija?', en: 'How do you prefer to be corrected?' }, options: [
     { key: 'instant', label: { es: 'En el momento', en: 'Right away' } },
     { key: 'end', label: { es: 'Al final, sin cortarme', en: "At the end, don't interrupt me" } },
     { key: 'written', label: { es: 'Por escrito después', en: 'In writing afterwards' } },

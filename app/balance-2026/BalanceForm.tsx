@@ -7,7 +7,7 @@ import {
   LEVEL_LABELS, MOODS, SKILLS, STYLE, TIME_WITH_ALE, WANTS, type Bi, type Level,
 } from './questions';
 
-type Topic = { code: string; level: Level; category: string; title: string; intro: string };
+type Topic = { code: string; level: Level; category: string; title: string; intro: string; titleEn: string; introEn: string };
 const topics = topicsData as Topic[];
 type Lang = 'es' | 'en';
 type Review = {
@@ -25,7 +25,7 @@ const DRAFT = 'spanishcue-balance-2026';
 
 const STEPS: { key: string; icon: string; label: Bi }[] = [
   { key: 'welcome', icon: '✨', label: { es: 'Bienvenida', en: 'Welcome' } },
-  { key: 'you', icon: '👋', label: { es: 'Vos', en: 'You' } },
+  { key: 'you', icon: '👋', label: { es: 'Tú', en: 'You' } },
   { key: 'year', icon: '🌟', label: { es: 'Tu año', en: 'Your year' } },
   { key: 'skills', icon: '📊', label: { es: 'Habilidades', en: 'Skills' } },
   { key: 'classes', icon: '🎮', label: { es: 'Las clases', en: 'Classes' } },
@@ -91,7 +91,7 @@ export default function BalanceForm() {
     setReview(current => ({ ...current, classes: { ...current.classes, [type]: { ...current.classes[type], [field]: current.classes[type]?.[field] === value ? undefined : value } } }));
 
   const go = (next: number) => {
-    if (next > 1 && !review.name.trim()) { setStep(1); setError(t({ es: 'Primero contame tu nombre 🙂', en: 'First tell me your name 🙂' })); return; }
+    if (next > 1 && !review.name.trim()) { setStep(1); setError(t({ es: 'Primero dime tu nombre 🙂', en: 'First tell me your name 🙂' })); return; }
     setError('');
     setStep(Math.max(0, Math.min(STEPS.length - 1, next)));
     requestAnimationFrame(() => top.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
@@ -109,7 +109,7 @@ export default function BalanceForm() {
       requestAnimationFrame(() => top.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
     } catch (failure) {
       setStatus('error');
-      setError(failure instanceof Error && failure.message !== 'error' ? failure.message : t({ es: 'No se pudo enviar. Probá de nuevo en un momento.', en: "Couldn't send it. Please try again in a moment." }));
+      setError(failure instanceof Error && failure.message !== 'error' ? failure.message : t({ es: 'No se pudo enviar. Prueba de nuevo en un momento.', en: "Couldn't send it. Please try again in a moment." }));
     }
   }
 
@@ -121,7 +121,7 @@ export default function BalanceForm() {
     <div className="bal-aurora" aria-hidden="true"><i /><i /><i /><i /></div>
     <div className="bal-stars" aria-hidden="true" />
     <header className="bal-top">
-      <div className="bal-brand"><span className="bal-logo">SC</span><span>Teacher Ale · <b>Balance 2026</b></span></div>
+      <div className="bal-brand"><span className="bal-logo">SC</span><span>Teacher Ale · <b>{lang === 'es' ? 'Balance 2026 → Tu curso 2027' : '2026 review → Your 2027 course'}</b></span></div>
       <div className="bal-lang" role="group" aria-label="Language">
         <button type="button" className={lang === 'es' ? 'is-on' : ''} onClick={() => setLang('es')}>ES</button>
         <button type="button" className={lang === 'en' ? 'is-on' : ''} onClick={() => setLang('en')}>EN</button>
@@ -139,16 +139,16 @@ export default function BalanceForm() {
       <main className="bal-stage" key={step}>
         {step === 0 && <Welcome lang={lang} onStart={() => go(1)} />}
 
-        {step === 1 && <Card kicker="01" title={{ es: '¡Hola! Empecemos por vos', en: "Hi! Let's start with you" }} lang={lang}>
+        {step === 1 && <Card kicker="01" title={{ es: '¡Hola! Empecemos por ti', en: "Hi! Let's start with you" }} lang={lang}>
           <label className="bal-field"><span>{t({ es: 'Tu nombre', en: 'Your name' })} *</span>
             <input autoFocus value={review.name} maxLength={80} onChange={event => set('name', event.target.value)} placeholder={t({ es: 'Como te llamo en clase', en: 'What I call you in class' })} /></label>
           <label className="bal-field"><span>{t({ es: 'Tu email (opcional)', en: 'Your email (optional)' })}</span>
             <input type="email" value={review.email} maxLength={254} onChange={event => set('email', event.target.value)} placeholder="nombre@email.com" /></label>
-          <Question lang={lang} label={{ es: '¿En qué nivel sentís que estás hoy?', en: 'What level do you feel you are at today?' }}>
+          <Question lang={lang} label={{ es: '¿En qué nivel sientes que estás hoy?', en: 'What level do you feel you are at today?' }}>
             <div className="bal-levels">{LEVELS.map(level => <button type="button" key={level} className={review.level === level ? 'is-on' : ''}
               onClick={() => { set('level', level); setGrammarLevel(level === 'A0' ? 'A1' : level); }}><b>{level}</b><small>{t(LEVEL_LABELS[level])}</small></button>)}</div>
           </Question>
-          <Question lang={lang} label={{ es: '¿Hace cuánto tomás clases conmigo?', en: 'How long have you been taking classes with me?' }}>
+          <Question lang={lang} label={{ es: '¿Desde cuándo tomas clases conmigo?', en: 'How long have you been taking classes with me?' }}>
             <Chips lang={lang} options={TIME_WITH_ALE} value={review.time} onPick={value => set('time', review.time === value ? '' : value)} />
           </Question>
         </Card>}
@@ -158,34 +158,34 @@ export default function BalanceForm() {
             <div className="bal-moods">{MOODS.map(mood => <button type="button" key={mood.value} className={review.mood === mood.value ? 'is-on' : ''} onClick={() => set('mood', mood.value)}>
               <span>{mood.emoji}</span><small>{t(mood.label)}</small></button>)}</div>
           </Question>
-          <Question lang={lang} label={{ es: '¿Cuánto sentís que avanzaste este año?', en: 'How much do you feel you progressed this year?' }}>
+          <Question lang={lang} label={{ es: '¿Cuánto sientes que avanzaste este año?', en: 'How much do you feel you progressed this year?' }}>
             <BigSlider lang={lang} value={review.progress} onChange={value => set('progress', value)} scale={[{ es: 'Poco', en: 'A little' }, { es: '¡Muchísimo!', en: 'A huge amount!' }]} />
           </Question>
           <Question lang={lang} label={{ es: 'Tu año en una sola palabra', en: 'Your year in one word' }}>
             <input className="bal-word" value={review.word} maxLength={40} onChange={event => set('word', event.target.value)} placeholder={t({ es: 'Ej.: crecimiento, aventura, desafío…', en: 'E.g.: growth, adventure, challenge…' })} />
           </Question>
-          <Question lang={lang} label={{ es: 'Los mejores momentos (elegí todos los que quieras)', en: 'Best moments (pick as many as you like)' }}>
+          <Question lang={lang} label={{ es: 'Los mejores momentos (elige todos los que quieras)', en: 'Best moments (pick as many as you like)' }}>
             <div className="bal-chips is-multi">{HIGHLIGHTS.map(item => <button type="button" key={item.key} className={review.highlights.includes(item.key) ? 'is-on' : ''} onClick={() => toggle('highlights', item.key)}>
               <span>{item.emoji}</span>{t(item.label)}</button>)}</div>
           </Question>
           <div className="bal-two">
             <label className="bal-field"><span>{t({ es: '🏅 ¿De qué estás orgulloso/a?', en: '🏅 What are you proud of?' })}</span>
-              <textarea rows={3} maxLength={1500} value={review.proud} onChange={event => set('proud', event.target.value)} placeholder={t({ es: 'Ese logro que nadie vio pero vos sí…', en: 'That win nobody saw but you did…' })} /></label>
+              <textarea rows={3} maxLength={1500} value={review.proud} onChange={event => set('proud', event.target.value)} placeholder={t({ es: 'Ese logro que nadie vio pero tú sí…', en: 'That win nobody saw but you did…' })} /></label>
             <label className="bal-field"><span>{t({ es: '🧗 ¿Qué fue lo más difícil?', en: '🧗 What was the hardest part?' })}</span>
               <textarea rows={3} maxLength={1500} value={review.hardest} onChange={event => set('hardest', event.target.value)} placeholder={t({ es: 'Sin filtro: me ayuda muchísimo', en: 'No filter: it helps me a lot' })} /></label>
           </div>
         </Card>}
 
-        {step === 3 && <Card kicker="03" title={{ es: '¿Cómo te sentís con cada habilidad?', en: 'How do you feel about each skill?' }} lang={lang}
-          lead={{ es: 'Arrastrá cada barra de 0 a 100 %. No hay respuestas incorrectas: es cómo te sentís HOY.', en: "Drag each bar from 0 to 100%. There are no wrong answers: it's how you feel TODAY." }}>
+        {step === 3 && <Card kicker="03" title={{ es: '¿Cómo te sientes con cada habilidad?', en: 'How do you feel about each skill?' }} lang={lang}
+          lead={{ es: 'Arrastra cada barra de 0 a 100 %. No hay respuestas incorrectas: es cómo te sientes HOY. Así sé desde dónde arranca tu curso 2027.', en: "Drag each bar from 0 to 100%. There are no wrong answers: it's how you feel TODAY. This tells me where your 2027 course starts." }}>
           <div className="bal-skill-grid">{SKILLS.map(skill => <div className="bal-skill" key={skill.key}>
             <p><span>{skill.emoji}</span>{t(skill.label)}</p>
             <MiniSlider lang={lang} value={review.skills[skill.key]} onChange={value => setIn('skills', skill.key, value)} />
           </div>)}</div>
         </Card>}
 
-        {step === 4 && <Card kicker="04" title={{ es: 'Las clases: ¿qué te gustó y qué querés en 2027?', en: 'Classes: what did you like and what do you want in 2027?' }} lang={lang}
-          lead={{ es: 'Cada alumno es un mundo: lo que a uno le encanta, a otro no le sirve. Contame lo tuyo y armo tus clases a tu medida.', en: 'Every student is a world of their own: what one loves, another doesn’t need. Tell me about you and I’ll tailor your classes.' }}>
+        {step === 4 && <Card kicker="04" title={{ es: 'Las clases: ¿qué te gustó y qué quieres en tu curso 2027?', en: 'Classes: what did you like and what do you want in your 2027 course?' }} lang={lang}
+          lead={{ es: 'Cada alumno es un mundo: lo que a uno le encanta, a otro no le sirve. Cuéntame lo tuyo y armo tu curso 2027 a tu medida.', en: 'Every student is a world of their own: what one loves, another doesn’t need. Tell me about you and I’ll tailor your 2027 course.' }}>
           <div className="bal-class-grid">{CLASS_TYPES.map(type => {
             const answer = review.classes[type.key] ?? {};
             return <article key={type.key} className={`bal-class${answer.feel === 'love' ? ' is-love' : ''}`}>
@@ -203,7 +203,7 @@ export default function BalanceForm() {
           })}</div>
         </Card>}
 
-        {step === 5 && <Card kicker="05" title={{ es: '¿Cómo aprendés mejor?', en: 'How do you learn best?' }} lang={lang}>
+        {step === 5 && <Card kicker="05" title={{ es: '¿Cómo aprendes mejor?', en: 'How do you learn best?' }} lang={lang}>
           <div className="bal-style">{STYLE.map(row => <Question key={row.key} lang={lang} label={row.label}>
             <Chips lang={lang} options={row.options} value={review.style[row.key] ?? ''} onPick={value => setIn('style', row.key, review.style[row.key] === value ? undefined : value)} />
           </Question>)}</div>
@@ -212,8 +212,8 @@ export default function BalanceForm() {
         {step === 6 && <Grammar lang={lang} review={review} level={grammarLevel} setLevel={setGrammarLevel}
           onRate={(code, value) => setIn('grammar', code, value)} rated={rated} />}
 
-        {step === 7 && <Card kicker="07" title={{ es: 'Tus objetivos para 2027', en: 'Your goals for 2027' }} lang={lang}>
-          <Question lang={lang} label={{ es: '¿Para qué querés tu español? (elegí todos)', en: 'What do you want your Spanish for? (pick all)' }}>
+        {step === 7 && <Card kicker="07" title={{ es: 'Las metas de tu curso 2027', en: 'Your 2027 course goals' }} lang={lang}>
+          <Question lang={lang} label={{ es: '¿Para qué quieres tu español? (elige todos)', en: 'What do you want your Spanish for? (pick all)' }}>
             <div className="bal-chips is-multi">{GOALS.map(goal => <button type="button" key={goal.key} className={review.goals.includes(goal.key) ? 'is-on' : ''} onClick={() => toggle('goals', goal.key)}>
               <span>{goal.emoji}</span>{t(goal.label)}</button>)}</div>
           </Question>
@@ -248,9 +248,9 @@ export default function BalanceForm() {
         {step === 9 && <Card kicker="09" title={{ es: 'Un mensaje para mí 💌', en: 'A message for me 💌' }} lang={lang}>
           <label className="bal-field"><span>{t({ es: 'Lo que quieras decirme: un deseo, una idea, un gracias, una crítica…', en: 'Anything you want to tell me: a wish, an idea, a thank-you, a critique…' })}</span>
             <textarea rows={5} maxLength={2000} value={review.message} onChange={event => set('message', event.target.value)} placeholder={t({ es: 'Lo leo con muchísimo cariño ❤️', en: 'I’ll read it with lots of love ❤️' })} /></label>
-          <Recap review={review} lang={lang} rated={rated} />
+          <CoursePreview review={review} lang={lang} />
           <button type="button" className="bal-send" disabled={status === 'sending'} onClick={send}>
-            {status === 'sending' ? t({ es: 'Enviando…', en: 'Sending…' }) : t({ es: `Enviar mi balance a Teacher Ale 🚀`, en: 'Send my review to Teacher Ale 🚀' })}
+            {status === 'sending' ? t({ es: 'Enviando…', en: 'Sending…' }) : t({ es: 'Enviar y crear mi curso 2027 🚀', en: 'Send and create my 2027 course 🚀' })}
           </button>
         </Card>}
 
@@ -271,21 +271,21 @@ function Welcome({ lang, onStart }: { lang: Lang; onStart: () => void }) {
   const plan: { icon: string; title: Bi; text: Bi }[] = [
     { icon: '🎯', title: { es: 'Tu plan, solo tuyo', en: 'Your plan, only yours' }, text: { es: 'Con tus respuestas armo un camino a tu medida para 2027.', en: 'With your answers I’ll build a path made for you in 2027.' } },
     { icon: '🎮', title: { es: 'Clases que sorprenden', en: 'Classes that surprise' }, text: { es: 'Mundos 3D, conversaciones profundas y acentos de todo el mundo hispano.', en: '3D worlds, deep conversations and accents from all over the Spanish-speaking world.' } },
-    { icon: '🧩', title: { es: 'Gramática sin miedo', en: 'Grammar without fear' }, text: { es: 'Repasamos justo lo que te cuesta, no lo que ya sabés.', en: 'We review exactly what’s hard for you, not what you already know.' } },
+    { icon: '🧩', title: { es: 'Gramática sin miedo', en: 'Grammar without fear' }, text: { es: 'Repasamos justo lo que te cuesta, no lo que ya sabes.', en: 'We review exactly what’s hard for you, not what you already know.' } },
     { icon: '📈', title: { es: 'Progreso que se ve', en: 'Progress you can see' }, text: { es: 'Metas claras para que sientas cuánto avanzás.', en: 'Clear goals so you can feel how far you’re going.' } },
   ];
   return <section className="bal-welcome">
     <div className="bal-hero">
       <div className="bal-hero-copy">
-        <p className="bal-kicker">✨ {t({ es: 'Tu balance 2026', en: 'Your 2026 review' })}</p>
+        <p className="bal-kicker">✨ {t({ es: 'Balance 2026 · Preparamos tu curso 2027', en: '2026 review · Building your 2027 course' })}</p>
         <h1>{t({ es: '¡Qué año hicimos juntos!', en: 'What a year we had together!' })}</h1>
         <div className="bal-letter">
-          <p>{t({ es: 'Este año hiciste algo que mucha gente nunca se anima a hacer: hablar en otro idioma, equivocarte, reírte y volver a intentarlo. Cada clase con vos fue un regalo para mí.', en: 'This year you did something many people never dare to do: speak another language, make mistakes, laugh and try again. Every class with you was a gift for me.' })}</p>
-          <p>{t({ es: 'Ahora quiero escucharte. Cada alumno es un mundo: lo que a uno le encanta, a otro no le sirve. Por eso intento adaptarme a vos, y con tus respuestas voy a preparar tus clases de 2027 a tu medida.', en: 'Now I want to hear from you. Every student is a world of their own: what one loves, another doesn’t need. That’s why I try to adapt to you, and with your answers I’ll tailor your 2027 classes.' })}</p>
+          <p>{t({ es: 'Este año hiciste algo que mucha gente nunca se anima a hacer: hablar en otro idioma, equivocarte, reírte y volver a intentarlo. Cada clase contigo fue un regalo para mí.', en: 'This year you did something many people never dare to do: speak another language, make mistakes, laugh and try again. Every class with you was a gift for me.' })}</p>
+          <p>{t({ es: 'Ahora quiero escucharte, porque vamos a preparar juntos tu curso 2027. Cada alumno es un mundo: lo que a uno le encanta, a otro no le sirve. Por eso intento adaptarme a ti, y con tus respuestas voy a diseñar un curso hecho solo para ti.', en: 'Now I want to hear from you, because we’re going to build your 2027 course together. Every student is a world of their own: what one loves, another doesn’t need. That’s why I try to adapt to you, and with your answers I’ll design a course made just for you.' })}</p>
           <p className="bal-sign">With love, <b>Teacher Ale</b> ❤️</p>
         </div>
-        <button type="button" className="bal-start" onClick={onStart}>{t({ es: 'Empezar mi balance', en: 'Start my review' })} <span>→</span></button>
-        <p className="bal-time">⏱️ {t({ es: '8–10 minutos · se guarda solo mientras respondés', en: '8–10 minutes · it saves itself as you go' })}</p>
+        <button type="button" className="bal-start" onClick={onStart}>{t({ es: 'Diseñar mi curso 2027', en: 'Design my 2027 course' })} <span>→</span></button>
+        <p className="bal-time">⏱️ {t({ es: '8–10 minutos · se guarda solo mientras respondes', en: '8–10 minutes · it saves itself as you go' })}</p>
       </div>
       <div className="bal-hero-art" aria-hidden="true">
         <div className="bal-orb" />
@@ -293,7 +293,7 @@ function Welcome({ lang, onStart }: { lang: Lang; onStart: () => void }) {
         <span className="bal-float f1">¡Olé! 💃</span><span className="bal-float f2">2027 🚀</span><span className="bal-float f3">¿Vamos? 🔥</span>
       </div>
     </div>
-    <h2 className="bal-plan-title">{t({ es: 'Cómo seguimos en 2027', en: 'How we’ll keep going in 2027' })}</h2>
+    <h2 className="bal-plan-title">{t({ es: 'Así va a ser tu curso 2027', en: 'What your 2027 course will look like' })}</h2>
     <div className="bal-plan">{plan.map(item => <article key={item.icon}><span>{item.icon}</span><h3>{t(item.title)}</h3><p>{t(item.text)}</p></article>)}</div>
   </section>;
 }
@@ -332,7 +332,7 @@ function MiniSlider({ value, onChange, lang }: { value: number | undefined; onCh
   const b = band(shown);
   return <div className={`bal-mini${set ? '' : ' is-unset'}`} style={{ ['--v' as string]: `${shown}%`, ['--h' as string]: b.hue }}>
     <input type="range" min={0} max={100} step={5} value={shown} onChange={event => onChange(Number(event.target.value))} onPointerDown={() => !set && onChange(shown)} aria-label="%" />
-    <span className="bal-mini-read">{set ? <>{b.emoji} <b>{value}%</b> <small>{b.label[lang]}</small></> : <small>{lang === 'es' ? 'Tocá la barra' : 'Tap the bar'}</small>}</span>
+    <span className="bal-mini-read">{set ? <>{b.emoji} <b>{value}%</b> <small>{b.label[lang]}</small></> : <small>{lang === 'es' ? 'Toca la barra' : 'Tap the bar'}</small>}</span>
   </div>;
 }
 
@@ -349,7 +349,7 @@ function Grammar({ lang, review, level, setLevel, onRate, rated }: { lang: Lang;
   return <section className="bal-card is-wide">
     <p className="bal-step-num">06</p>
     <h2>{t({ es: 'Todos los temas de gramática', en: 'Every grammar topic' })}</h2>
-    <p className="bal-lead">{t({ es: `Acá están los ${topics.length} temas de gramática del español, del A1 al C2, cada uno con una mini intro. Marcá los que vimos o conocés: arrastrá de 0 a 100 % según cómo te sentís. Los que no vimos, dejalos sin marcar. No hace falta hacer todos los niveles.`, en: `Here are all ${topics.length} Spanish grammar topics, from A1 to C2, each with a short intro. Rate the ones we covered or you know: drag from 0 to 100% depending on how you feel. Leave the ones we haven’t seen unmarked. You don’t need to do every level.` })}</p>
+    <p className="bal-lead">{t({ es: `Aquí están los ${topics.length} temas de gramática del español, del A1 al C2, cada uno con una mini intro. Marca los que vimos o conoces: arrastra de 0 a 100 % según cómo te sientes. Los que no vimos, déjalos sin marcar. Con esto elijo qué repasamos y qué temas nuevos entran en tu curso 2027. No hace falta hacer todos los niveles.`, en: `Here are all ${topics.length} Spanish grammar topics, from A1 to C2, each with a short intro. Rate the ones we covered or you know: drag from 0 to 100% depending on how you feel. Leave the ones we haven’t seen unmarked. This is how I pick what we review and which new topics go into your 2027 course. You don’t need to do every level.` })}</p>
     <div className="bal-g-legend">{FEEL_BANDS.map(item => <span key={item.max} style={{ ['--h' as string]: item.hue }}>{item.emoji} {t(item.label)}</span>)}</div>
     <div className="bal-g-tabs" role="tablist">{visible.map(item => {
       const count = inLevel(item).filter(topic => review.grammar[topic.code] !== undefined).length;
@@ -362,7 +362,7 @@ function Grammar({ lang, review, level, setLevel, onRate, rated }: { lang: Lang;
       <ul>{list.map(topic => {
         const value = review.grammar[topic.code];
         return <li key={topic.code} className={value === undefined ? '' : 'is-rated'}>
-          <div className="bal-g-text"><h4>{topic.title}</h4><p>{topic.intro}</p></div>
+          <div className="bal-g-text"><h4>{lang === 'en' ? topic.titleEn : topic.title}</h4><p>{lang === 'en' ? topic.introEn : topic.intro}</p>{lang === 'en' && <small className="bal-g-es">{topic.title}</small>}</div>
           <div className="bal-g-rate">
             <MiniSlider lang={lang} value={value} onChange={next => onRate(topic.code, next)} />
             {value !== undefined && <button type="button" className="bal-g-clear" onClick={() => onRate(topic.code, undefined)}>{t({ es: 'No lo vimos', en: 'Not covered' })}</button>}
@@ -389,6 +389,30 @@ function Recap({ review, lang, rated }: { review: Review; lang: Lang; rated: num
   </div>;
 }
 
+function CoursePreview({ review, lang }: { review: Review; lang: Lang }) {
+  const t = (value: Bi) => value[lang];
+  const more = CLASS_TYPES.filter(type => review.classes[type.key]?.want === 'more' || (review.classes[type.key]?.feel === 'love' && review.classes[type.key]?.want !== 'less'));
+  const focus = Object.entries(review.grammar).filter(([, score]) => score < 70).sort((a, b) => a[1] - b[1]).slice(0, 3)
+    .map(([code]) => topics.find(topic => topic.code === code)).filter((topic): topic is Topic => Boolean(topic));
+  const goals = GOALS.filter(goal => review.goals.includes(goal.key));
+  const skills = SKILLS.filter(skill => review.skills[skill.key] !== undefined).sort((a, b) => review.skills[b.key] - review.skills[a.key]);
+  const frequency = FREQUENCIES.find(item => item.key === review.frequency);
+  const rows: { icon: string; label: Bi; value: string }[] = [
+    { icon: '🎯', label: { es: 'Meta', en: 'Goal' }, value: [review.targetLevel ? `${review.level ? `${review.level} → ` : ''}${review.targetLevel}` : '', ...goals.map(goal => `${goal.emoji} ${t(goal.label)}`)].filter(Boolean).join(' · ') },
+    { icon: '🎮', label: { es: 'Más de', en: 'More of' }, value: more.map(type => `${type.emoji} ${t(type.label)}`).join(' · ') },
+    { icon: '🧩', label: { es: 'Primeros temas a reforzar', en: 'First topics to strengthen' }, value: focus.map(topic => lang === 'en' ? topic.titleEn : topic.title).join(' · ') },
+    { icon: '💪', label: { es: 'Tu punto fuerte', en: 'Your strength' }, value: skills[0] ? `${skills[0].emoji} ${t(skills[0].label)}` : '' },
+    { icon: '🗓️', label: { es: 'Ritmo', en: 'Pace' }, value: frequency ? t(frequency.label) : '' },
+  ].filter(row => row.value);
+  return <div className="bal-course">
+    <p className="bal-course-kicker">✨ {t({ es: 'Vista previa de tu curso 2027', en: 'Preview of your 2027 course' })}</p>
+    <h3>{t({ es: `Curso 2027 de ${review.name.trim().split(/\s+/)[0] || '…'}`, en: `${review.name.trim().split(/\s+/)[0] || '…'}'s 2027 course` })}</h3>
+    {rows.length ? <ul>{rows.map(row => <li key={row.icon}><span>{row.icon}</span><div><small>{t(row.label)}</small><b>{row.value}</b></div></li>)}</ul>
+      : <p>{t({ es: 'Responde las preguntas y tu curso se va armando aquí.', en: 'Answer the questions and your course takes shape here.' })}</p>}
+    <p className="bal-course-note">{t({ es: 'Teacher Ale lo termina de diseñar con tus respuestas.', en: 'Teacher Ale finishes designing it with your answers.' })}</p>
+  </div>;
+}
+
 function Thanks({ review, lang }: { review: Review; lang: Lang }) {
   const t = (value: Bi) => value[lang];
   const first = review.name.trim().split(/\s+/)[0];
@@ -400,8 +424,9 @@ function Thanks({ review, lang }: { review: Review; lang: Lang }) {
     <section className="bal-card bal-thanks">
       <img src="/brand/mascot/standing.webp" alt="" width={180} height={180} />
       <h2>{t({ es: `¡Gracias, ${first}! 🎉`, en: `Thank you, ${first}! 🎉` })}</h2>
-      <p className="bal-lead">{t({ es: 'Tu balance ya me llegó. Lo voy a leer con calma y vas a notar los cambios desde nuestra primera clase de 2027.', en: 'Your review has reached me. I’ll read it carefully, and you’ll notice the changes from our very first class of 2027.' })}</p>
+      <p className="bal-lead">{t({ es: 'Tu balance ya me llegó y tu curso 2027 ya está en marcha. Lo voy a preparar con calma y vas a notar los cambios desde nuestra primera clase de enero.', en: 'Your review has reached me and your 2027 course is already under way. I’ll prepare it carefully, and you’ll notice the changes from our very first class in January.' })}</p>
       <Recap review={review} lang={lang} rated={rated} />
+      <CoursePreview review={review} lang={lang} />
       <p className="bal-sign is-big">{t({ es: '¡Nos vemos en 2027!', en: 'See you in 2027!' })}<br />With love, <b>Teacher Ale</b> ❤️</p>
     </section>
   </main>;

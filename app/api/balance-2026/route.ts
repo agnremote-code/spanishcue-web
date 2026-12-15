@@ -11,6 +11,6 @@ export async function POST(request: Request) {
   } catch (error) {
     if (error instanceof ReviewError) return Response.json({ error: error.message }, { status: error.status, headers });
     console.error('balance-2026 save failed', error instanceof Error ? error.message : 'unknown');
-    return Response.json({ error: 'No se pudo enviar. Probá de nuevo en un momento.' }, { status: 503, headers });
+    return Response.json({ error: 'No se pudo enviar. Prueba de nuevo en un momento.' }, { status: 503, headers });
   }
 }

@@ -61,29 +61,29 @@ export function classMix(review: YearReview) {
 
 const STYLE_ADVICE: Record<string, Record<string, string>> = {
   corrections: {
-    instant: 'Corregile en el momento: lo pide. Corrección breve y que repita la frase bien.',
-    end: 'No lo cortes mientras habla: anotá los errores y dedicá los últimos 5 minutos a repasarlos.',
-    written: 'Mandale las correcciones por escrito después de cada clase (lista corta de 3–5 errores).',
+    instant: 'Corrígele en el momento: lo pide. Corrección breve y que repita la frase bien.',
+    end: 'No lo cortes mientras habla: anota los errores y dedica los últimos 5 minutos a repasarlos.',
+    written: 'Mándale las correcciones por escrito después de cada clase (lista corta de 3–5 errores).',
   },
   pace: {
-    slower: 'Bajá el ritmo: menos contenido por clase, más repetición y chequeos de comprensión.',
-    perfect: 'El ritmo le resulta perfecto: mantenelo.',
-    faster: 'Podés acelerar: más contenido por clase y menos repaso de lo que ya domina.',
+    slower: 'Baja el ritmo: menos contenido por clase, más repetición y chequeos de comprensión.',
+    perfect: 'El ritmo le resulta perfecto: mantenlo.',
+    faster: 'Puedes acelerar: más contenido por clase y menos repaso de lo que ya domina.',
   },
   english: {
     more: 'Necesita un poco más de inglés de apoyo (sobre todo para explicar gramática).',
     same: 'El equilibrio español/inglés está bien así.',
-    less: 'Quiere solo español: evitá el inglés, explicá con ejemplos y gestos.',
+    less: 'Quiere solo español: evita el inglés, explica con ejemplos y gestos.',
   },
   homework: {
     none: 'Sin tarea: todo el trabajo pasa en clase.',
     light: 'Tarea liviana: un ejercicio corto de Autoestudio por semana.',
-    lots: 'Quiere mucha tarea: asignale Autoestudio semanal y revisalo en clase.',
+    lots: 'Quiere mucha tarea: asígnale Autoestudio semanal y revísalo en clase.',
   },
   structure: {
-    planned: 'Prefiere clases planificadas con un tema claro: anunciale el plan al empezar.',
+    planned: 'Prefiere clases planificadas con un tema claro: anúnciale el plan al empezar.',
     mixed: 'Mitad plan, mitad charla espontánea.',
-    free: 'Prefiere clases espontáneas: partí de lo que le pasó en la semana.',
+    free: 'Prefiere clases espontáneas: parte de lo que le pasó en la semana.',
   },
 };
 
@@ -95,7 +95,7 @@ const SKILL_ACTIVITY: Record<string, { text: string; href?: string }> = {
   vocabulary: { text: 'Chunks y frases útiles de su vida real', href: '/chunks-para-charlar' },
   pronunciation: { text: 'Pronunciación: sonidos y entonación', href: '/the-sound-map' },
   grammar: { text: 'Gramática de su nivel, un tema por clase, con práctica oral' },
-  confidence: { text: 'Bajá la presión: roleplays y juegos donde equivocarse no importa', href: '/red-flag-o-no-a2' },
+  confidence: { text: 'Baja la presión: roleplays y juegos donde equivocarse no importa', href: '/red-flag-o-no-a2' },
 };
 
 const GOAL_ACTION: Record<string, { text: string; href?: string }> = {
@@ -140,9 +140,9 @@ export function studentPlan(review: YearReview): Plan {
   const headline = `${first}: ${parts.join(' · ')}`;
 
   const alerts: Item[] = [];
-  if (review.mood && review.mood <= 2) alerts.push({ tone: 'alert', text: `Su año fue ${mood?.label.es.toLowerCase()}: hablalo en privado al empezar la próxima clase.` });
-  if (review.recommend >= 0 && review.recommend <= 6) alerts.push({ tone: 'alert', text: `Te recomendaría ${review.recommend}/10: riesgo de que deje. Leé sus mejoras 🔥 y aplicá al menos una ya.` });
-  if (review.progress >= 0 && review.progress < 40) alerts.push({ tone: 'warn', text: `Siente poco progreso (${review.progress} %): mostrale avances concretos (antes/después) en enero.` });
+  if (review.mood && review.mood <= 2) alerts.push({ tone: 'alert', text: `Su año fue ${mood?.label.es.toLowerCase()}: háblalo en privado al empezar la próxima clase.` });
+  if (review.recommend >= 0 && review.recommend <= 6) alerts.push({ tone: 'alert', text: `Te recomendaría ${review.recommend}/10: riesgo de que deje. Lee sus mejoras 🔥 y aplica al menos una ya.` });
+  if (review.progress >= 0 && review.progress < 40) alerts.push({ tone: 'warn', text: `Siente poco progreso (${review.progress} %): muéstrale avances concretos (antes/después) en enero.` });
   if (review.style.pace === 'slower') alerts.push({ tone: 'warn', text: 'Siente que vas muy rápido.' });
 
   const mix = classMix(review);
@@ -154,7 +154,7 @@ export function studentPlan(review: YearReview): Plan {
     const answer = review.classes[type.key];
     if (!answer) continue;
     const link = CLASS_LINKS[type.key]?.[0];
-    if (answer.want === 'more' && answer.feel === 'never') approach.push({ tone: 'idea', text: `Quiere probar ${type.label.es}: estrenalo en enero${link ? ` (ej.: ${link.title})` : ''}.`, href: link?.href });
+    if (answer.want === 'more' && answer.feel === 'never') approach.push({ tone: 'idea', text: `Quiere probar ${type.label.es}: estrénalo en enero${link ? ` (ej.: ${link.title})` : ''}.`, href: link?.href });
     else if (answer.want === 'more') approach.push({ tone: 'good', text: `Más ${type.label.es}${link ? ` · ej.: ${link.title}` : ''}`, href: link?.href });
     else if (answer.want === 'less' || answer.feel === 'meh') approach.push({ tone: 'warn', text: `Menos ${type.label.es}${answer.feel === 'love' ? ' (aunque le encanta: quizás por tiempo)' : ''}.` });
   }
@@ -175,7 +175,7 @@ export function studentPlan(review: YearReview): Plan {
     for (const { topic, score } of middle) grammar.push({ tone: 'warn', text: `${score} % · ${topic.title} (${topic.level}): repaso corto`, href: topic.path });
     const cats = categoryAverages(review).filter(cat => cat.avg < 70).slice(0, 3);
     if (cats.length) grammar.push({ tone: 'idea', text: `Áreas más flojas: ${cats.map(cat => `${cat.label} (${cat.avg} %)`).join(', ')}` });
-    if (strong.length) grammar.push({ tone: 'good', text: `${strong.length} temas que siente dominados (≥ 85 %): no hace falta repetirlos, usalos en conversación.` });
+    if (strong.length) grammar.push({ tone: 'good', text: `${strong.length} temas que siente dominados (≥ 85 %): no hace falta repetirlos, úsalos en conversación.` });
     const avg = Math.round(rated.reduce((sum, row) => sum + row.score, 0) / rated.length);
     grammar.unshift({ text: `Marcó ${rated.length} temas · promedio de confianza ${avg} %.` });
     sections.push({ icon: '🧩', title: 'Gramática: por dónde empezar', items: grammar });
@@ -188,13 +188,13 @@ export function studentPlan(review: YearReview): Plan {
       tone: 'warn' as const, text: `${skill.emoji} ${skill.label.es} ${score} % → ${SKILL_ACTIVITY[skill.key].text}`, href: SKILL_ACTIVITY[skill.key].href,
     }));
     const best = skills[skills.length - 1];
-    items.push({ tone: 'good', text: `Su fuerte: ${best.skill.emoji} ${best.skill.label.es} (${best.score} %). Apoyate en eso para motivarlo.` });
+    items.push({ tone: 'good', text: `Su fuerte: ${best.skill.emoji} ${best.skill.label.es} (${best.score} %). Apóyate en eso para motivarlo.` });
     sections.push({ icon: '📊', title: 'Habilidades', items });
   }
 
   const goals: Item[] = review.goals.map(key => ({ tone: 'idea' as const, text: `${GOALS.find(goal => goal.key === key)?.emoji ?? ''} ${GOAL_ACTION[key]?.text ?? es(GOALS, key)}`, href: GOAL_ACTION[key]?.href }));
   if (review.goalText) goals.push({ text: `En sus palabras: «${review.goalText}»` });
-  if (review.targetLevel && review.level && review.targetLevel > review.level) goals.push({ tone: 'good', text: `Quiere pasar de ${review.level} a ${review.targetLevel}: armale un mapa de temas por mes.` });
+  if (review.targetLevel && review.level && review.targetLevel > review.level) goals.push({ tone: 'good', text: `Quiere pasar de ${review.level} a ${review.targetLevel}: ármale un mapa de temas por mes.` });
   if (goals.length) sections.push({ icon: '🎯', title: 'Sus objetivos y qué hacer', items: goals });
 
   const keyItems = IMPROVE.filter(item => review.improve[item.key] === 'key');
@@ -206,15 +206,15 @@ export function studentPlan(review: YearReview): Plan {
   ];
   if (okItems.length) improve.push({ tone: 'good', text: `✨ Perfecto así: ${okItems.map(item => item.label.es.toLowerCase()).join(', ')}` });
   if (review.improveText) improve.push({ text: `En sus palabras: «${review.improveText}»` });
-  if (improve.length) sections.push({ icon: '🔧', title: 'Qué podés mejorar vos con este alumno', items: improve });
+  if (improve.length) sections.push({ icon: '🔧', title: 'Qué puedes mejorar tú con este alumno', items: improve });
 
   const year: Item[] = [];
   if (review.word) year.push({ text: `Su año en una palabra: «${review.word}»` });
   if (review.highlights.length) year.push({ tone: 'good', text: `Lo mejor: ${review.highlights.map(key => es(HIGHLIGHTS, key).toLowerCase()).join(' · ')}` });
   if (review.proud) year.push({ tone: 'good', text: `Orgulloso/a de: «${review.proud}»` });
   if (review.hardest) year.push({ tone: 'warn', text: `Lo más difícil: «${review.hardest}»` });
-  if (review.time) year.push({ text: `Tiempo con vos: ${es(TIME_WITH_ALE, review.time)}.` });
-  if (review.message) year.push({ tone: 'idea', text: `Mensaje para vos: «${review.message}»` });
+  if (review.time) year.push({ text: `Tiempo contigo: ${es(TIME_WITH_ALE, review.time)}.` });
+  if (review.message) year.push({ tone: 'idea', text: `Mensaje para ti: «${review.message}»` });
   if (year.length) sections.push({ icon: '💛', title: 'Su año', items: year });
 
   return { headline, alerts, mix, firstClass: firstClass(review, mix, rated), sections };
@@ -229,7 +229,7 @@ function firstClass(review: YearReview, mix: ReturnType<typeof classMix>, rated:
   const top = mix.find(item => item.key !== 'grammar' && CLASS_LINKS[item.key]);
   if (top) {
     const link = CLASS_LINKS[top.key][0];
-    const extra = weakest && grammarOk ? ` y cerrá con 10 min de «${weakest.topic.title}»` : '';
+    const extra = weakest && grammarOk ? ` y cierra con 10 min de «${weakest.topic.title}»` : '';
     return { tone: 'good', text: `Primera clase de enero: ${top.emoji} ${link.title} (${top.label.toLowerCase()}, lo que más disfruta)${extra}.`, href: link.href };
   }
   if (weakest) return { tone: 'good', text: `Primera clase de enero: «${weakest.topic.title}» (${weakest.score} %).`, href: weakest.topic.path };

@@ -13,7 +13,7 @@ export const sampleReviews: YearReview[] = [
     style: { corrections: 'end', pace: 'perfect', english: 'less', homework: 'light', structure: 'mixed' },
     grammar: { G050: 40, G048: 55, G101: 30, G102: 35, G046: 90, G047: 88, G071: 62 },
     goals: ['fluency', 'travel', 'media'], goalText: 'Viajar por Sudamérica tres meses en 2027.', targetLevel: 'B2', frequency: '2',
-    improve: { 'speak-time': 'key', accents: 'better', corrections: 'ok', explanations: 'ok' }, improveText: 'Más audios con acentos distintos.', message: '¡Gracias por este año, sos el mejor profe!', recommend: 10 },
+    improve: { 'speak-time': 'key', accents: 'better', corrections: 'ok', explanations: 'ok' }, improveText: 'Más audios con acentos distintos.', message: '¡Gracias por este año, eres el mejor profe!', recommend: 10 },
   { ...base, name: 'Daniel (ejemplo)', level: 'A2', time: 'half', mood: 2, word: 'difícil', progress: 35,
     skills: { speaking: 30, listening: 40, reading: 60, writing: 50, vocabulary: 45, pronunciation: 55, grammar: 35, confidence: 25 },
     highlights: ['grammar-click'], hardest: 'Los verbos irregulares y hablar sin miedo.',

@@ -49,7 +49,7 @@ export default async function AdminBalance({ searchParams }: { searchParams: Pro
       </div>
     </header>
 
-    {!reviews.length ? <section className="ab-empty"><h2>Todavía no respondió nadie.</h2><p>Mandales el link <b>spanishcue.com/balance-2026</b> por Preply o WhatsApp. Mientras, mirá <Link href="/admin/balance?ejemplo=1">cómo se ve con 3 alumnos de ejemplo</Link>.</p></section> : <>
+    {!reviews.length ? <section className="ab-empty"><h2>Todavía no respondió nadie.</h2><p>Mandales el link <b>spanishcue.com/balance-2026</b> por Preply o WhatsApp. Mientras, mira <Link href="/admin/balance?ejemplo=1">cómo se ve con 3 alumnos de ejemplo</Link>.</p></section> : <>
       <section className="ab-kpis">
         <div><b>{all.n}</b><span>respuestas</span></div>
         <div><b>{moodEmoji} {all.mood ?? '—'}</b><span>ánimo del año (1–5)</span></div>
