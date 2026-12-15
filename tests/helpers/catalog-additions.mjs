@@ -14,6 +14,21 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-14: Nadie es perfecto (ID 605, A0–C2), daily new classic on the escenas engine (formato cartas), 42 different life topics, question banks like IDs 246–255.
+    id:605,path:'/nadie-es-perfecto',files:/^(?:app\/nadie-es-perfecto\/|public\/conversation-classics\/nadie-es-perfecto\.webp$|scripts\/covers\/art\/nadie-es-perfecto\.webp$|public\/conversation-previews\/605\.mp4$|docs\/audits\/nadie-es-perfecto-english-additions-20261214\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:605,')&&line.includes('path:"/nadie-es-perfecto"')?[i]:[]);
+        assert.equal(at.length,1,'one nadie-es-perfecto catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',600,601,602,603,604,605],',',600,601,602,603,604],']],
+      'app/conversation-preview-videos.ts':[[',602,603,604,605]);',',602,603,604]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/nadie-es-perfecto-english-additions-20261214.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 392);','assert.equal(lessons.length, 391);'],['296,297,301,302,216,11,17,600,601,602,603,604,605].includes(lesson.id)','296,297,301,302,216,11,17,600,601,602,603,604].includes(lesson.id)'],["l.levels?.includes('A0')).length,61);","l.levels?.includes('A0')).length,60);"],['assert.equal(a1Lessons.length, 141);','assert.equal(a1Lessons.length, 140);'],["relative.startsWith('app/nadie-es-perfecto/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/385(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/384(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-12: Lo que nadie te enseña (ID 604, A0–C2), daily new classic on the escenas engine (formato dado), 42 different life topics, question banks like IDs 246–255.
     id:604,path:'/lo-que-nadie-te-ensena',files:/^(?:app\/lo-que-nadie-te-ensena\/|public\/conversation-classics\/lo-que-nadie-te-ensena\.webp$|scripts\/covers\/art\/lo-que-nadie-te-ensena\.webp$|public\/conversation-previews\/604\.mp4$|docs\/audits\/lo-que-nadie-te-ensena-english-additions-20261212\.json$)/,
     edits:{
@@ -1167,7 +1182,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -1178,7 +1193,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==605&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

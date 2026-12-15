@@ -92,3 +92,6 @@ html[lang="en"] body.has-free-bar .end-pro-offer-es,html:not([lang="en"]) body.h
 .inline-pro-offer-covers a{display:grid;gap:5px;color:#14223d;text-decoration:none;font-size:12.5px;font-weight:750;line-height:1.25}
 .inline-pro-offer-covers img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid #e6d7ad}
 .inline-pro-offer-covers span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* A teacher's student (app/marketing/student-view.ts): nothing that leads to a payment, anywhere (Ale, 2026-12-15). */
+html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"]{display:none!important}

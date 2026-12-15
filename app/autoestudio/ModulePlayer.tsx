@@ -277,9 +277,14 @@ export default function ModulePlayer({ module, level, objectives, previous, next
                           {next.title}
                         </p>
                         <small>{next.canDo}</small>
-                        <Link className="ae-primary" href={nextLocked ? `/acceso?returnTo=${encodeURIComponent(`/autoestudio/${next.level}/${next.slug}`)}` : `/autoestudio/${next.level}/${next.slug}`}>
-                          {nextLocked ? `🔒 ${t.unlock}` : `${t.continue} →`}
-                        </Link>
+                        {/* A teacher's student never gets a payment link (Ale, 2026-12-15): the teacher opens the next level. */}
+                        {nextLocked && session ? (
+                          <p className="ae-hint">🔒 Pídele a tu profe que te abra {next.level.toUpperCase()}.</p>
+                        ) : (
+                          <Link className="ae-primary" href={nextLocked ? `/acceso?returnTo=${encodeURIComponent(`/autoestudio/${next.level}/${next.slug}`)}` : `/autoestudio/${next.level}/${next.slug}`}>
+                            {nextLocked ? `🔒 ${t.unlock}` : `${t.continue} →`}
+                          </Link>
+                        )}
                       </>
                     ) : (
                       <Link className="ae-primary" href="/autoestudio">
@@ -303,7 +308,7 @@ export default function ModulePlayer({ module, level, objectives, previous, next
                 )}
               </div>
             )}
-            <StudentUpsell module={module} section={section} catalog={recommendations} fullAccess={fullAccess} onOpen={(upsell) => errorLog.logEvent("opened", upsell.lesson.id, upsell.category)} />
+            <StudentUpsell module={module} section={section} catalog={recommendations} fullAccess={fullAccess || Boolean(session)} onOpen={(upsell) => errorLog.logEvent("opened", upsell.lesson.id, upsell.category)} />
           </div>
 
           <footer className="ae-stage-foot">
