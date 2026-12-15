@@ -34,6 +34,7 @@ import MarketingAttribution from "./marketing/MarketingAttribution";
 import GoogleAnalytics from "./marketing/GoogleAnalytics";
 import { FreeLessonConversionBar } from "./marketing/MarketingSections";
 import FreeVersionBar from "./marketing/FreeVersionBar";
+import { STUDENT_VIEW_BOOT } from "./marketing/student-view";
 import FreeLessonRegistrationGate from "./marketing/FreeLessonRegistrationGate";
 import { demoGateLesson } from "./marketing/demo-gate";
 import { audienceFromAccess, primaryCtaFor } from "./marketing/cta-state";
@@ -125,6 +126,8 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <body className={freeVersionBar ? "has-free-bar" : undefined}>
+        {/* A teacher's student never sees an offer to pay (Ale, 2026-12-15): app/marketing/student-view.ts. */}
+        <script dangerouslySetInnerHTML={{ __html: STUDENT_VIEW_BOOT }} />
         <LocaleProvider initialLocale={locale}>
           <AuthSessionSync serverSignedIn={signedIn} identityChecked={requestHeaders.get("x-spanishcue-identity-checked") === "1"} />
           <GoogleAnalytics />

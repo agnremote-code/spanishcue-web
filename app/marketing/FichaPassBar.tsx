@@ -1,5 +1,6 @@
 "use client";
 
+import { isStudentView } from "./student-view";
 import { useEffect, useState } from "react";
 import { trackMarketingEvent } from "./analytics";
 
@@ -14,6 +15,7 @@ export default function FichaPassBar() {
   const [exitOpen, setExitOpen] = useState(false);
 
   useEffect(() => {
+    if (isStudentView()) return;
     document.body.classList.add("has-ficha-pass-bar");
     const desktop = window.matchMedia?.("(min-width: 1024px) and (pointer: fine)").matches;
     let shown = false;
