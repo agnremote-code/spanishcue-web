@@ -61,7 +61,7 @@ export default function ConversationQuestionsPage() {
               ))}
             </ul>
           </section>
-          <InlineProOffer locale="en" />
+          <InlineProOffer locale="en" path="/spanish-conversation-questions" />
 
           <section className={styles.panel} id="short-answer" aria-labelledby="short-answer-title">
             <h2 id="short-answer-title">Short answer: three questions per level to start</h2>

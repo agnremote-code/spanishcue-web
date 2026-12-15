@@ -16,6 +16,7 @@ import { videoObjectSchema, type PageDates } from "../growth/schema";
 import { MATERIAL_ELE_PATH, eleLevels, eleTopics, elePageBySlug, type EleActivity, type EleExercise, type EleQuestionSet } from "./data";
 import { actividadPathByName } from "./actividades";
 import { promoWeekActive } from "../promo-config";
+import { demandForPath, demandLessons, type Demand } from "../marketing/demand";
 import styles from "../growth/growth.module.css";
 import grammar from "../growth/grammar.module.css";
 import ele from "./material-ele.module.css";
@@ -220,7 +221,23 @@ export function featuredGrammarLesson(ids: readonly number[]): LessonCardData | 
   return id === undefined ? undefined : eleLessonCards([id])[0];
 }
 
+/**
+ * 2026-12-15 («vender lo que más se busca»): on listening, conversation and seasonal pages the featured class is one
+ * of THAT kind (from the page's own classes when it has one, else the newest of the kind); grammar pages keep the
+ * page's first grammar class.
+ */
+export function featuredLessonFor(ids: readonly number[], path: string): LessonCardData | undefined {
+  const demand = demandForPath(path);
+  if (!demand) return featuredGrammarLesson(ids);
+  const own = ids.find((id) => categoryLabel.get(id) !== "Gramática");
+  const pool = own === undefined ? demandLessons(demand).map((lesson) => lesson.id) : [own];
+  return eleLessonCards(pool).find((card) => !card.free) ?? eleLessonCards(pool)[0];
+}
+
+const CONVERSATION_CLASS_STEPS = ["Situación", "Elegir qué decir", "Escuchar", "Conversar", "Cerrar"];
+
 export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
+  const grammarClass = categoryLabel.get(lesson.id) === "Gramática";
   return (
     <section className={ele.featured} aria-label="Clase completa lista para dar">
       <Link href={lesson.href}>
@@ -230,8 +247,8 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
         <span className={ele.featuredKicker}>Clase completa lista para dar · {lesson.level} · {lesson.free ? "GRATIS" : "PRO"}</span>
         <h2>{lesson.title}</h2>
         <p>{lesson.subtitle}</p>
-        <p>La compartes en pantalla y la das tal cual: teoría primero, práctica con respuestas ocultas, audio, conversación y escritura.</p>
-        <ol className={ele.steps}>{LIVE_CLASS_STEPS.map((step, index) => <li key={step}>{String(index + 1).padStart(2, "0")} {step}</li>)}</ol>
+        <p>{grammarClass ? "La compartes en pantalla y la das tal cual: teoría primero, práctica con respuestas ocultas, audio, conversación y escritura." : "La compartes en pantalla y la das tal cual: cada escena trae una situación, una escucha con voces de distintos países y preguntas abiertas para que el alumno hable."}</p>
+        <ol className={ele.steps}>{(grammarClass ? LIVE_CLASS_STEPS : CONVERSATION_CLASS_STEPS).map((step, index) => <li key={step}>{String(index + 1).padStart(2, "0")} {step}</li>)}</ol>
         <div className={styles.heroActions}>
           {lesson.free ? (
             <Link className={styles.primaryButton} href={lesson.href}>Abrir la clase gratis</Link>
@@ -248,12 +265,20 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
   );
 }
 
-export function EleBuyBand() {
+const BUY_BAND_LEAD: Record<Demand, string> = {
+  escucha: "Comprensión auditiva con audio grabado en cada nivel, mundos 3D con una escucha en cada escena, conversación y gramática de A1 a C2.",
+  conversacion: "Conversación para toda la clase: preguntas por nivel, roleplays, debates y mundos 3D, además de escucha y gramática de A1 a C2.",
+  fiestas: "Navidad y Nochevieja en 3D, conversación para todo el año, comprensión auditiva y gramática de A1 a C2.",
+};
+
+/** `path` (2026-12-15) leads the band with what the visitor searched for; without it the band stays as before. */
+export function EleBuyBand({ path }: { path?: string } = {}) {
   const promo = promoWeekActive();
+  const demand = path ? demandForPath(path) : undefined;
   return (
     <section className={styles.ctaBand} aria-label="Suscribirse a SpanishCue PRO">
       <h2>{promo ? "Todas las clases, todos los niveles: tus primeros 10 días por US$0,99." : `Todas las clases, todos los niveles, ${PRICE_LABEL}.`}</h2>
-      <p>Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno. {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
+      <p>{demand ? BUY_BAND_LEAD[demand] : "Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno."} {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
       <div className={styles.heroActions}>
         {promo ? (
           <Link className={ele.buyButton} href={PRICING_PATH}>{`${PROMO_LABEL} →`}</Link>

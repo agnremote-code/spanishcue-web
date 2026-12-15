@@ -1,4 +1,5 @@
 import InlineProOffer from "../../../marketing/InlineProOffer";
+import { demandForPath } from "../../../marketing/demand";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import { ListoParaClase, NivelesTabla, Respuesta } from "../../ListoParaClase";
@@ -6,7 +7,7 @@ import { temaExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema } from "../../../growth/schema";
-import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, EleFeaturedLesson, pageImage } from "../../components";
+import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, featuredLessonFor, EleFeaturedLesson, pageImage } from "../../components";
 import { pageDates } from "../../indice";
 import { MATERIAL_ELE_PATH, elePageBySlug } from "../../data";
 import { ejercicioBySlug } from "../../actividades";
@@ -41,7 +42,7 @@ export default async function TemaPageRoute({ params }: Props) {
   const group = temaGroupById.get(page.group)!;
   const lessons = eleLessonCards(page.lessonIds);
   const freeLesson = lessons.find((lesson) => lesson.free);
-  const featured = page.group === "gramatica" ? featuredGrammarLesson(page.lessonIds) : undefined;
+  const featured = page.group === "gramatica" ? featuredGrammarLesson(page.lessonIds) : demandForPath(page.path) ? featuredLessonFor(page.lessonIds, page.path) : undefined;
   const guide = page.guide ? elePageBySlug.get(page.guide) : undefined;
   const related = relatedTemas(page);
   const levelPages = temaLevelsOf(page);
@@ -74,7 +75,7 @@ export default async function TemaPageRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer />
+          <InlineProOffer path={page.path} />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
           <RewriteSections rewrite={rewrite} />
@@ -135,7 +136,7 @@ export default async function TemaPageRoute({ params }: Props) {
             <TemaGroupCards current={page.group} />
             <TemaLevelLinks />
           </Section>
-          <EleBuyBand />
+          <EleBuyBand path={page.path} />
         </div>
       </main>
       <GrowthFooter />

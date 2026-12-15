@@ -4,7 +4,7 @@ import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../growth/schema";
-import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredGrammarLesson } from "./components";
+import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredLessonFor } from "./components";
 import { pageDates } from "./indice";
 import { ACTIVIDADES_PATH, MATERIAL_ELE_PATH } from "./actividades";
 import type { ElePage } from "./data";
@@ -24,7 +24,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
   resource?: { type: string; interactivity: "active" | "expositive" | "mixed"; teaches: string[] };
 }) {
   const lessons = eleLessonCards(parent.lessonIds);
-  const featured = featuredGrammarLesson(parent.lessonIds);
+  const featured = featuredLessonFor(parent.lessonIds, path);
   const freeLesson = lessons.find((lesson) => lesson.free);
   return (
     <>
@@ -51,7 +51,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
           </section>
-          <InlineProOffer />
+          <InlineProOffer path={path} />
           {children}
           {featured ? <div className={print.noPrint}><EleFeaturedLesson lesson={featured} /></div> : null}
           {lessons.length ? (
@@ -63,7 +63,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
           {extract ? <ListoParaClase lines={extract.listo} path={path} /> : null}
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={path} title={h1} description={description} /></Section></div>
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
-          <div className={print.noPrint}><EleBuyBand /></div>
+          <div className={print.noPrint}><EleBuyBand path={path} /></div>
         </div>
       </main>
       <GrowthFooter />

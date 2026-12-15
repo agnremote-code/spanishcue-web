@@ -37,7 +37,7 @@ export function TemaGroupIndexPage({ group }: { group: TemaGroup }) {
             </div>
             <ElePageDates dates={pageDates(group.path)} />
           </section>
-          <InlineProOffer />
+          <InlineProOffer path={group.path} />
           <div id="indice" />
           <TemaIndex group={group.id} />
           <EleNewsletterInline source={group.path} />
@@ -46,7 +46,7 @@ export function TemaGroupIndexPage({ group }: { group: TemaGroup }) {
             <TemaGroupCards current={group.id} />
             <TemaLevelLinks />
           </Section>
-          <EleBuyBand />
+          <EleBuyBand path={group.path} />
         </div>
       </main>
       <GrowthFooter />

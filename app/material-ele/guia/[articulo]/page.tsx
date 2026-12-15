@@ -97,7 +97,7 @@ export default async function GuiaPage({ params }: Props) {
             <CatalogFact className={gd.lead} />
             </div>
           </section>
-          <InlineProOffer />
+          <InlineProOffer path={page.path} />
 
           {frescura ? (
             <section className={gd.card} id="resumen" aria-labelledby="resumen-title">
@@ -185,7 +185,7 @@ export default async function GuiaPage({ params }: Props) {
               <h2>Sigue con</h2>
               <EleTopicCards slugs={page.related} />
             </article>
-            <EleBuyBand />
+            <EleBuyBand path={page.path} />
           </div>
           </div>
           </div>
