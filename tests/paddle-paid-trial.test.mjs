@@ -184,7 +184,7 @@ test('annual plan stays off until the owner-created Paddle price ID is pinned',a
  for(const edit of [x=>x.unit_price.amount='12000',x=>x.billing_cycle.interval='month',x=>x.unit_price.currency_code='EUR',x=>x.tax_mode='external']){const [t2,s2]=[structuredClone(tx),structuredClone(sub)];edit(t2.items[0].price);edit(s2.items[0].price);assert.equal(p.paddleCompletedPayment(t2,s2,annualCfg),null)}
  const short=structuredClone(tx);short.billing_period.ends_at='2026-11-02T00:00:00Z';assert.equal(p.paddleCompletedPayment(short,sub,annualCfg),null);
  const old=globalThis.fetch;const seen=[];globalThis.fetch=async(_u,init)=>{seen.push(JSON.parse(init.body));return Response.json({data:{id:'txn_test'}})};
- try{await p.createPaddleCheckoutTransaction(annualCfg,{userId:'owner',offerCode:'founder',offer:'annual'});assert.equal(seen[0].items[0].price_id,undefined);assert.deepEqual(seen[0].items[0].price.unit_price,{amount:'8900',currency_code:'USD'});assert.deepEqual(seen[0].items[0].price.billing_cycle,{interval:'year',frequency:1})}finally{globalThis.fetch=old}
+ try{await p.createPaddleCheckoutTransaction(annualCfg,{userId:'owner',offerCode:'founder',offer:'annual'});assert.equal(seen[0].items[0].price_id,undefined);assert.deepEqual(seen[0].items[0].price.unit_price,{amount:Date.now()<Date.parse('2026-12-15T00:00:00-03:00')?'8900':'9900',currency_code:'USD'});assert.deepEqual(seen[0].items[0].price.billing_cycle,{interval:'year',frequency:1})}finally{globalThis.fetch=old}
 });
 test('annual checkout is server-gated and labelled as a yearly charge',async()=>{
  const route=await readFile('app/api/billing/paddle/checkout/route.ts','utf8');assert.match(route,/paddleAnnualReady/);

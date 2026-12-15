@@ -11,6 +11,7 @@ import {
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
   MONTHLY_CENTS,
+  FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -121,7 +122,7 @@ function buildFaq(p: ReturnType<typeof prices>) {
     },
     {
       question: "¿Si el precio sube, me cobran más en la renovación?",
-      answer: `No. El precio con el que te suscribís se mantiene en cada renovación mientras la suscripción siga activa. Por eso quien entra al anual a ${usd(ANNUAL_CENTS, "es")} antes del ${founderClosesLabel()} lo conserva aunque después el anual nuevo cueste ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")}.`,
+      answer: `No. El precio con el que te suscribís se mantiene en cada renovación mientras la suscripción siga activa. Por eso quien entra al anual a ${usd(FOUNDER_ANNUAL_CENTS, "es")} antes del ${founderClosesLabel()} lo conserva aunque después el anual nuevo cueste ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")}.`,
     },
   ];
 }
@@ -278,11 +279,11 @@ export default function CuantoCuestaSpanishCuePage() {
             <div className={styles.panel}>
               {p.open ? (
                 <>
-                  <p>Hoy el anual está a {usd(ANNUAL_CENTS, "es")}, precio fundador. Vale para las primeras {FOUNDER_LIMIT.toLocaleString("es-AR")} suscripciones y hasta el {founderClosesLabel()}, lo que llegue primero. Desde esa fecha, el anual nuevo pasa a {usd(POST_FOUNDER_ANNUAL_CENTS, "es")}.</p>
-                  <p>Quien se suscribe a {usd(ANNUAL_CENTS, "es")} conserva ese precio en cada renovación, aunque el anual nuevo cueste más. Si ya sabés que vas a usar SpanishCue todo el año, esa es la diferencia concreta entre entrar ahora o después.</p>
+                  <p>Hoy el anual está a {usd(FOUNDER_ANNUAL_CENTS, "es")}, precio fundador. Vale para las primeras {FOUNDER_LIMIT.toLocaleString("es-AR")} suscripciones y hasta el {founderClosesLabel()}, lo que llegue primero. Desde esa fecha, el anual nuevo pasa a {usd(POST_FOUNDER_ANNUAL_CENTS, "es")}.</p>
+                  <p>Quien se suscribe a {usd(FOUNDER_ANNUAL_CENTS, "es")} conserva ese precio en cada renovación, aunque el anual nuevo cueste más. Si ya sabés que vas a usar SpanishCue todo el año, esa es la diferencia concreta entre entrar ahora o después.</p>
                 </>
               ) : (
-                <p>El precio fundador de {usd(ANNUAL_CENTS, "es")} cerró el {founderClosesLabel()}. Hoy el anual cuesta {p.annual}. Quienes se suscribieron antes conservan su precio en cada renovación.</p>
+                <p>El precio fundador de {usd(FOUNDER_ANNUAL_CENTS, "es")} cerró el {founderClosesLabel()}. Hoy el anual cuesta {p.annual}. Quienes se suscribieron antes conservan su precio en cada renovación.</p>
               )}
             </div>
           </section>

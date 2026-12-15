@@ -12,12 +12,14 @@ const load = async (contents) => {
 };
 const f = await load('export * from "./app/site-facts"; export { catalogLessons } from "./app/conversation-families/catalog"; export * as promo from "./app/promo-config"; export * as billing from "./app/billing-config";');
 
-test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month plan): annual 89, pass 1, Centro 249 (5 teachers, 300 students), free 3 + one 3D world', () => {
+test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month plan): annual 99 since the founder close (89 kept valid), pass 1, Centro 249 (5 teachers, 300 students), free 3 + one 3D world', () => {
   assert.equal(f.MONTHLY_CENTS, 1990);
   assert.equal(f.QUARTERLY_CENTS, 3990);
   assert.ok(f.QUARTERLY_CENTS < 3 * f.MONTHLY_CENTS && f.QUARTERLY_CENTS > f.ANNUAL_CENTS / 4, 'the 3-month plan sits between the month and the year');
-  assert.equal(f.PRICE_LABELS.es.perClass, 'US$0,23 por clase');
-  assert.equal(f.ANNUAL_CENTS, 8900);
+  assert.equal(f.PRICE_LABELS.es.perClass, 'US$0,26 por clase');
+  assert.equal(f.ANNUAL_CENTS, 9900);
+  assert.equal(f.FOUNDER_ANNUAL_CENTS, 8900);
+  assert.equal(f.annualCentsAt(), 9900);
   assert.equal(f.DAY_PASS_CENTS, 100);
   assert.equal(f.DAY_PASS_HOURS, 24);
   assert.equal(f.CENTRO_ANNUAL_CENTS, 24900);
@@ -27,14 +29,14 @@ test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month pl
   assert.equal(f.FREE_PLAN_3D_WORLDS, 1);
   assert.equal(f.FEATURED_PLAN, 'annual');
   assert.equal(f.PRICE_LABELS.es.monthly, `US$${'19,90'}/mes`);
-  assert.equal(f.PRICE_LABELS.en.annual, 'US$89/year');
+  assert.equal(f.PRICE_LABELS.en.annual, 'US$99/year');
 });
 
 test('floors: the annual never goes below US$79, and no free trial month exists while the pass is on sale', () => {
   assert.ok(f.ANNUAL_CENTS >= f.ANNUAL_FLOOR_CENTS);
   assert.equal(f.ANNUAL_FLOOR_CENTS, 7900);
   assert.ok(f.promo.ANNUAL_PASS_CENTS >= f.ANNUAL_FLOOR_CENTS, 'the year after a pass stays above the floor');
-  assert.equal(f.promo.ANNUAL_PASS_THEN_CENTS, f.ANNUAL_CENTS);
+  assert.equal(f.promo.ANNUAL_PASS_THEN_CENTS, f.FOUNDER_ANNUAL_CENTS, 'the pass holder keeps the founder year; existing annual88 renewals stay recognised');
   assert.ok(!f.promo.TRIAL_CHARGE_CENTS.includes(0), 'no free trial');
   assert.equal(f.promo.DISCOUNT_10_OFFERED, false, 'the 10% month is retired while the cheaper launch monthly is on sale');
 });

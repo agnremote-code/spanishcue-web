@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, DAY_PASS_CENTS as DAY_PASS_CENTS_FACT, MONTHLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS } from "./site-facts";
+import { ANNUAL_CENTS, FOUNDER_ANNUAL_CENTS, DAY_PASS_CENTS as DAY_PASS_CENTS_FACT, MONTHLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, PREVIOUS_ANNUAL_CENTS, QUARTERLY_CENTS, REGULAR_MONTHLY_CENTS } from "./site-facts";
 
 /** Every non-catalog monthly price ever offered by card (launch monthly, 2026-12-01 to 2026-12-03). Kept so
  * those subscriptions stay valid: since 2026-12-03 new monthly checkouts use the catalog regular price again. */
@@ -53,20 +53,22 @@ export function promoWeekActive(nowSeconds = Math.floor(Date.now() / 1000)) {
 }
 
 /** Paddle first charges a buyer WITHOUT an account may pay and later bind (purchase claims). */
-export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, 1791, DAY_PASS_CENTS_FACT, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, REFERRAL_HALF_CENTS] as const;
+export const GUEST_PADDLE_FIRST_CHARGE_CENTS = [200, 1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, 1791, DAY_PASS_CENTS_FACT, LAUNCH_MONTHLY_CENTS, FOUNDER_ANNUAL_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS, REFERRAL_HALF_CENTS] as const;
 
 /** Every full (non-trial) Paddle charge a subscription may carry: legacy prices, the regular and the
  * launch monthly, the previous and the current annual. Never remove an amount: subscribers keep their price. */
-export const PADDLE_FULL_CHARGE_CENTS = [1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, LAUNCH_MONTHLY_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS] as const;
+export const PADDLE_FULL_CHARGE_CENTS = [1500, 1550, REGULAR_MONTHLY_CENTS, 12900, PREVIOUS_ANNUAL_CENTS, LAUNCH_MONTHLY_CENTS, FOUNDER_ANNUAL_CENTS, ANNUAL_CENTS, QUARTERLY_CENTS, POST_FOUNDER_ANNUAL_CENTS] as const;
 
 /** «Pase de un día · US$1» (owner, 2026-12-01): one payment, 24 hours of PRO, no renewal (app/day-pass.ts). */
 export const DAY_PASS_CODE = "pase-dia-1usd-20261201";
 export const DAY_PASS_CENTS = DAY_PASS_CENTS_FACT;
 export const DAY_PASS_SECONDS = 24 * 3600;
-/** After a day pass, the year once at US$88 (the dollar of the pass discounted), then US$89/year. */
+/** After a day pass, the year once at US$88 (the dollar of the pass discounted), then US$89/year. Since the founder
+ * price closed (15/12) this stays as is on purpose: the pass holder keeps the founder year (88, then 89), and the
+ * renewal amount must not change or existing «annual88» subscriptions stop being recognised (paddleOffer). */
 export const ANNUAL_PASS_CODE = "anual-88-desde-pase-20261201";
 export const ANNUAL_PASS_CENTS = 8800;
-export const ANNUAL_PASS_THEN_CENTS = ANNUAL_CENTS;
+export const ANNUAL_PASS_THEN_CENTS = FOUNDER_ANNUAL_CENTS;
 
 export function guestPaddleFirstCharge(amountCents: number | null | undefined) {
   return (GUEST_PADDLE_FIRST_CHARGE_CENTS as readonly number[]).includes(amountCents ?? -1);
