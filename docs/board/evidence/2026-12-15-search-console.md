@@ -1,6 +1,6 @@
 # Search Console pull, Tuesday SEO routine 2026-12-15
 
-- Source: Windsor.ai connector `searchconsole`, account `sc-domain:spanishcue.com`, pulled 2026-12-15 about 02:15–02:25Z by the facilitator. Latest day with data: **2026-12-12** (12-13 and 12-14 not yet available). `cache_age` was empty on every pull.
+- Source: Windsor.ai connector `searchconsole`, account `sc-domain:spanishcue.com`, pulled 2026-12-15 about 02:09–02:11Z by the facilitator (corrected 12-15 in the records follow-up: the first version said 02:15–02:25Z, an estimate written before checking the clock). Latest day with data: **2026-12-12** (12-13 and 12-14 not yet available). `cache_age` was empty on every pull.
 - Three pulls: (1) `date, clicks, impressions, position` for 11-10..12-14; (2) `page, clicks, impressions, position` for 11-15..12-14 (2,326 rows; data through 12-12); (3) `date, page, …` filtered `page contains /conjugacion/` for 12-01..12-14 (8,277 rows).
 - Every figure below was read from the connector in this run (VERIFIED) unless labelled otherwise. Weighted positions are impression-weighted means of per-row positions, computed by script by the facilitator. Page-level rows omit anonymized queries, so page sums (1,191 clicks / 79,219 impressions) differ slightly from the date totals.
 - Same method as 12-08 and 12-11 (28 days ending on the latest day with data). ISO W50 (12-07..12-13) has 6 of 7 days.
@@ -62,4 +62,4 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 | `/indicativo-o-subjuntivo/hasta-que`, `/estoy-seguro-de-que`, `/es-verdad-que` | 170, 161, 121 | 7.7, 7.9, 6.5 | Same pattern |
 
 ## 6. Owed production smokes
-Still not possible: the sandbox proxy refuses spanishcue.com (`connect_rejected, HTTP 403` for all three URLs, about 02:20Z). Owed: `/material-ele/formatos/comprension-auditiva/a1` (11-24 strings), `/material-ele/vocabulario/compras-y-dinero/a1` (12-01 strings), and the 308 of `/material-ele/vocabulario/numeros-horas-y-fechas/b2` (12-08).
+Still not possible: the sandbox proxy refuses spanishcue.com (`connect_rejected, HTTP 403` for all three URLs, about 02:10Z). Owed: `/material-ele/formatos/comprension-auditiva/a1` (11-24 strings), `/material-ele/vocabulario/compras-y-dinero/a1` (12-01 strings), and the 308 of `/material-ele/vocabulario/numeros-horas-y-fechas/b2` (12-08).
