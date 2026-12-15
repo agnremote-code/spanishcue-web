@@ -1,0 +1,1546 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Lo que nos da miedo (607).",
+  "additions": [
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What scares us is only the starting point: your small fears, water, animals, rain, your kitchen and Saturdays. Spin the wheel and talk about your life."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Small fears"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which bug in your house makes you scream?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which sound in your house scares you when you're alone?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which fairground ride looks dangerous to you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which fear from when you were little seems funny today?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What do you do when you see a big spider?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I'm scared of…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "When I was a child…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I scream when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Water"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Do you swim well or just a little?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Does your city have a river, a lake or just fountains?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which pool or beach do you visit when the heat is strong?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What do you drink instead of water?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Who taught you to swim?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I swim…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Near my city there is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I prefer water that is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Animals"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which zoo creature fascinates you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which strange animal seems beautiful to you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which animal is on the flag or coat of arms of your country?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which animal is like your personality?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which birds sing near your house in the morning?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I'd like to see…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I'm like…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "In my country there is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Rain"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What quiet plan do you do indoors when it pours?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Do you have an umbrella or do you always get wet?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Are there many downpours in your region in December?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Do you sleep better with the sound of raindrops?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What food do you feel like when it rains?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "When it rains…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "In my city…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I like…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Your kitchen"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which appliance could never be missing from your kitchen?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What is always in your fridge?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "What nice thing hangs on your kitchen wall?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Who does the dishes after dinner in your family?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which recipe do you make well from memory?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "In my fridge there is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "My kitchen is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I can cook…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Saturdays"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Do you wake up late or early on Saturdays?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Who do you spend Saturdays with?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which household chore do you leave for Saturday?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Which recent Saturday do you remember with a smile?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "Do you go out on Saturday nights or stay on the sofa?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "On Saturday I get up…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "I spend Saturday with…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a0.mjs",
+      "text": "In the afternoon…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Six life topics to talk about with simple sentences: flying, parks, songs, winter, guests at home and nerves."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Flying"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "How do you feel when the plane takes off?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What do you do on a long flight so you don't get bored?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What landscape do you look at through the plane window?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Where did you fly to for the first time, and with whom?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which moment at the airport stresses you most?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "When the plane takes off, I…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "The first time I went to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "At the airport what stresses me is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Parks"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which park in your city do you visit when you need some air?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What do you see from your favourite park bench?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What did children do in the park of your childhood?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which neighbour or friend goes walking in the park with you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What would you change about the park nearest your home?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "When I need some air, I go to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "From my bench I see…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "I would change…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Songs"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which song would you put on to clean the house with energy?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which song did your mother or father sing at home?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which song can't you stand hearing on the radio?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which song reminds you of a trip?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What language are the songs you listen to most in?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "To clean I put on…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "My mother used to sing…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "I can't stand…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Winter"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which coat or scarf have you kept for years?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What hot drink do you order on a freezing day?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What is winter like in the place where you grew up?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which habit of yours changes when the cold arrives?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Do you prefer a winter with snow or a mild winter?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "When it's cold, I…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Where I grew up, winter is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Guests at home"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What do you cook when guests come to your home?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Who was the last person who slept on your sofa?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which friend comes to your house without warning?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Do you tidy a lot before guests come, or don't you mind?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What little gift do you take to a house when you have dinner with friends?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "When friends come, I cook…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "The last person was…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "I always take…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Nerves"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What makes you nervous before an important appointment?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Which gesture of yours shows that you're restless?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What do you eat or drink to calm down?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "When was the last time your legs were shaking?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "Who calms you down when you're nervous?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "I get nervous when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "To calm down…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a1.mjs",
+      "text": "What calms me down is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Six topics to share experiences: scary films, small accidents, making new friends, public speaking, weddings and monthly spending."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Scary films"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which horror film did you watch that still gives you shivers?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Why do you think many people like being scared at the cinema?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Who did you watch scary films with when you were a teenager?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which film scene made you cover your eyes?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What ghost story did people tell in your neighbourhood or family?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "The film that scared me most was…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I think people like it because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "In my family they used to say that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Small accidents"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What small accident at home happened to you that makes you laugh now?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What did you break by accident in someone else's home?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "How did you react the last time you cut or burned yourself cooking?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What silly accident happened to someone in your family on holiday?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What do you do now to avoid falls or bumps that you didn't do before?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Once I dropped…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I cut myself when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Now I always…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Making new friends"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Where did you meet the last person who became your friend?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What do you find difficult when you want to make friends as an adult?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What activity would you recommend for meeting new people in a city?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What sign tells you that a new person could become your friend?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "How did your most recent friendship start?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I met her/him at…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I find it hard to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I would recommend…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Public speaking"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What do you feel in your body when you have to speak in front of an audience?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which public presentation do you remember, good or bad?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What advice would you give someone who has to give a speech?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Who around you speaks in public with a lot of confidence?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What do you do in the minutes before speaking in a meeting?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "When I speak in public, I feel…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I remember once when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I would tell them to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Weddings"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which wedding made you laugh from start to finish?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which wedding custom in your country seems strange to you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What detail can't be missing from a good wedding, in your opinion?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What happened at a wedding that nobody forgets?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Do you prefer a big wedding or a small one with few people?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "The funniest wedding was…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "In my country it's normal to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "For me there has to be…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Monthly spending"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What do you spend most money on each month without noticing?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What small expense gives you a lot of joy?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "How do you organise your spending: with an app, on paper or from memory?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "What did you buy last month and not use?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Which fixed expense would you like to remove from your life?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I spend a lot on…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "Buying … makes me happy"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/a2.mjs",
+      "text": "I'd like to stop paying for…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Six topics to tell stories and give opinions: leaving your comfort zone, job interviews, sharing a flat, dreams, scams and adult hobbies."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Leaving your comfort zone"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which recent decision took you out of your comfort zone?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What new thing would you like to try if you weren't afraid of looking silly?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What did you discover about yourself when you did something that scared you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Who once pushed you to dare to do something difficult?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What small risk would you take this year to grow as a person?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I dared to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "If I weren't afraid, I would try…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I realised that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Job interviews"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which job interview question left your mind blank?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "How do you prepare for an interview where a lot is at stake?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What impression do you think you give in the first five minutes of an interview?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What question would you ask a candidate to really get to know them?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which interview went badly but taught you something important?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "My mind went blank when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "To prepare, I usually…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I would ask them…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Sharing a flat"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What house rule would you set if you shared a flat with strangers?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What flat-sharing conflict did you live through or hear about that sounds like a comedy?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What bothers you most about living with someone else?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What are the advantages of sharing a flat beyond money?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What kind of flatmate would you be, honestly?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I would set a rule: …"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What bothers me most is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Honestly, I would be…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Dreams"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which dream from last night or long ago do you remember in detail?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What connection do you see between your dreams and your daytime worries?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which nightmare has kept coming back in your life for years?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which dream left you thinking all the next day?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Who do you tell your dreams to when you wake up?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I dreamed that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I think my dreams…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I tell them to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Scams"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What phone or internet scam did someone try on you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "How would you explain to an older person how to spot an online scam?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What makes you distrust an offer that's too good?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What scam story do you know that left you surprised?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Why do you think intelligent people also fall for scams?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Once someone called me to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I would tell them never to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I get suspicious when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Adult hobbies"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which hobby did you start as an adult that changed your week?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which childhood hobby would you like to take up again?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "How much time a week do you spend on something just for pleasure?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "Which of someone else's hobbies fascinates you even though you wouldn't do it?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What stops you starting a pastime that has interested you for a long time?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "I started … and now…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "As a child I loved…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b1.mjs",
+      "text": "What stops me is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Six topics to debate with nuance: fear of failure, commitment in a relationship, artificial intelligence, immigration, retiring and rumours."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Fear of failure"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which project did you stop trying because you were afraid of failing?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "How is failure talked about in your culture: as a shame or as a lesson?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Whose failure inspired you more than many successes?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "To what extent has the fear of failing protected you from serious mistakes?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What would you tell yourself ten years ago about making mistakes?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I gave it up because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "In my culture, failing…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I'd tell myself that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Commitment in a relationship"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What does truly committing to another person mean to you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Why do you think so many couples today find it hard to take the step of living together?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which sacrifice seems reasonable in a relationship and which would you never accept?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which couple you know seems a good model of living together?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What role should family play in a couple's decisions?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "For me, committing means…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I think they find it hard because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I would never accept…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Artificial intelligence"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which task at work would you hand over to an artificial intelligence without hesitation?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What worries you about machines writing, drawing or talking like people?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which human skill do you think no artificial intelligence will be able to imitate?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "How has the way you look for information changed since virtual assistants appeared?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Who should take the blame when an algorithm gets something seriously wrong?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I'd happily hand over…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "It worries me that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "No machine will be able to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Immigration"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What responsibility does a society have towards people who arrive looking for a better life?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What migration story is there in your family or close circle?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What makes a newcomer feel part of a place?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "How would you challenge a prejudice about immigrants that you often hear?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What do people from other countries bring to a city?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "In my family, …"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Someone feels they belong when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I would answer that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Retiring"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "How do you imagine your life the day after you retire?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What fear do many people have about retirement, apart from money?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Which retired person you know is living that stage with more energy than ever?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "At what age should a person be able to retire, in your view?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What would you do with your time if tomorrow you never had to work again?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "I imagine…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Many people fear…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "If I didn't have to work…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Rumours"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What rumour about you or someone close to you spread without being true?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Why do you think gossip about other people attracts us so much?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What do you do when someone tells you a rumour about a colleague?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What real harm can a comment do when it spreads by word of mouth?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "What difference do you see between sharing information and spreading a rumour?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Once people said that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "They attract us because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/b2.mjs",
+      "text": "Usually I…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Six topics to argue in depth: fear and power, housing, patriotism, adolescence, luxury and black humour."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Fear and power"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "How do governments or the media use fear to steer what we think?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which collective fear of your time seems exaggerated when you look back?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "When is it justified to alarm the population in order to protect it?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Where would you draw the line between sensible caution and panic that paralyses a country?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which political speech based on fear seems especially effective or dangerous to you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "They do it above all when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Looking back, …"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "The line would be at…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Housing"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What consequences does it have for a generation not to be able to own a home?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What matters more to you in housing: the right to a roof or the freedom of the market?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What do you think of holiday flats that transform whole neighbourhoods?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What would you sacrifice to live in the neighbourhood you really like?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "How does where you live influence your friendships and habits?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "One of the consequences is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "For me what matters more is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "I would be willing to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Patriotism"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What distinguishes love for your homeland from exclusionary nationalism?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which symbol of your country moves you and which makes you uncomfortable?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Why do sporting victories awaken such intense national pride?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "To what extent can you criticise your own country without being called a traitor?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which part of your identity has nothing to do with your nationality?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "… moves me, but…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "You can criticise as long as…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Adolescence"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which memory from your teenage years explains something about who you are today?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What pressures do today's teenagers face that you didn't?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What should adults understand about teenage rebellion?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which adult was key for you when you were fifteen?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "How does adolescence change when everything is recorded on social media?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "At fifteen…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Today teenagers have to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Adults should understand that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Luxury"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which luxury purchase seems justifiable to you and which pure show-off?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Why can an expensive bag or watch mean so much to someone?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which everyday luxury that costs no money do you value more than any brand?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What does the fascination with rich people's lives on social media say about a society?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "How has the idea of luxury changed since your grandparents' generation?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "It seems justifiable to me when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "For me, real luxury is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "It says that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Black humour"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What makes you laugh even though you know it shouldn't be funny?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which topics would you never joke about, not even among friends?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Why do you think black humour helps people cope with tragedy?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "Which joke seemed offensive to you in one context and funny in another?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "What role does humour play in the hardest jobs, such as hospitals or emergency services?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "It makes me laugh, even though…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "I would never joke about…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c1.mjs",
+      "text": "I think it helps because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Six topics to think aloud about: courage, collective memory, leisure, immortality, taboos and pride."
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Courage"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What is the difference between the courage of someone who feels no fear and that of someone who feels it and acts anyway?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which quiet act of courage, with no witnesses or applause, do you admire in someone?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "When does bravery turn into recklessness or vanity?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which form of cowardice do we tolerate socially without calling it by its name?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What would demand more courage from you: telling an uncomfortable truth or changing your mind in public?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "True courage consists in…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "I admire anyone who…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "It becomes recklessness when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Collective memory"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What should a country remember about its past even if it hurts?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Who has the right to decide which statues stay and which are removed?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What is lost when a society chooses to forget in order to live together?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which account of the past did you learn at school and later find was incomplete?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What responsibility do grandchildren have for what their grandparents did?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "A country should remember…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Forgetting has a price: …"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "At school I was told that…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Leisure"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Why do we find it so hard to rest without feeling we are wasting time?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What is the difference between leisure that fills you and entertainment that empties you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What would happen to our identity if work stopped being at the centre of life?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which useless activity, with no practical purpose, do you consider essential?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "How has free time become another form of performance?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "We find it hard because…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What fills me is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "For me … is essential"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Immortality"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Under what conditions would you agree to live forever?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What would give meaning to a life that never ended?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What new inequalities would arise if only the rich could extend their lives?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What does a person leave behind that makes them, in some way, immortal?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "How would love change if we knew we had centuries ahead of us?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "I'd only accept if…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What would give it meaning is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What outlives us is…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Taboos"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which taboo from your childhood has completely disappeared and which remains intact?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which topic is still impossible to discuss at a family dinner?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What function do taboos serve in holding a group together?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which topic considered normal today will be taboo in fifty years?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Who benefits when certain matters go unspoken?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "When I was a child nobody talked about…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "In my family nobody touches on…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "In fifty years…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Pride"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "When does pride protect us and when does it isolate us from others?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which apology did you never make out of pride that still weighs on you?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "What difference do you see between dignity and wounded self-esteem?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which achievement of yours makes you proud even though nobody else knows about it?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Which pride inherited from your family would you like to leave behind?"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "Pride protects me when…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "It was hard for me to apologise to…"
+    },
+    {
+      "path": "app/lo-que-nos-da-miedo/content/c2.mjs",
+      "text": "I'm proud of…"
+    }
+  ]
+}
