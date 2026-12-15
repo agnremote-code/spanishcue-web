@@ -104,7 +104,7 @@ export default {
     ],
     talk: [
       t("¿Qué tiene cien años en tu barrio?", "What is a hundred years old in your neighbourhood?"),
-      t("¿Cuántos años llevas en tu trabajo o en tus estudios?", "How many years have you been in your job or your studies?"),
+      t("¿Qué persona de tu trabajo o tu escuela conoces desde hace muchos años?", "Which person at your job or school have you known for many years?"),
       t("¿Qué miras en la calle?", "What do you look at in the street?"),
       t("¿Qué haces cada día a la misma hora?", "What do you do every day at the same time?"),
       t("¿Qué mes es bonito en tu país?", "Which month is beautiful in your country?"),
