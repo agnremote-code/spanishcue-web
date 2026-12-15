@@ -120,7 +120,7 @@ export default async function RootLayout({
   // Bauti stays out of lessons, 3D worlds and private tools, where the corner belongs to the class.
   // The free worksheets section carries nothing that leads to a payment (owner rule 2026-11-19), so no Bauti and no free-version bar there.
   const freeSection = /^\/material-ele\/fichas-gratis(\/|$)/.test(pathname);
-  const bautiRoute = !currentLesson && !freeSection && !/^\/(demo|admin|autoestudio|clase|gramatica|ingresar|jugar|pro\/claim)(\/|$)/.test(pathname);
+  const bautiRoute = !currentLesson && !freeSection && !/^\/(demo|admin|autoestudio|balance-2026|clase|gramatica|ingresar|jugar|pro\/claim)(\/|$)/.test(pathname);
   // The free-version bar follows Bauti's browsing pages, minus the pages that already are a checkout or a campaign.
   const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias|pase)(\/|$)/.test(pathname);
   return (

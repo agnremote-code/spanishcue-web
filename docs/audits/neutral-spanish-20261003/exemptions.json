@@ -17670,6 +17670,72 @@
       "text": "Buscá en la tabla el nivel de la persona con la que tenés clase mañana, leé su fila y elegí el material con esa lista en la cabeza. Si es A2, la clase de indefinido e imperfecto ya está lista y no pide cuenta.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 10): the /material-ele-por-nivel page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "El abecedario, yo / tú / vos, «soy» y «estoy»: lo justo para tu primera charla con tus abuelos argentinos.",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Variantes tú, vos, usted, ustedes y vosotros",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Entender y usar «vos» en presente para hablar de la rutina con personas de Argentina.",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Imperativo afirmativo: tú, vos, usted",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Dar instrucciones y pedir cosas con tú y con usted («ven», «venga»), y entender el imperativo de vos («vení»).",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Reconocer y usar tú, vos y usted según la región y la relación, e interpretar qué significa cambiar de trato a mitad de una conversación.",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/topics.json",
+      "text": "Sujeto, objeto directo e indirecto, reflexivos, «se lo», «conmigo», «el mío», «que» y «dónde» en una sola clase, con el porqué de cada confusión y vos en todas las tablas.",
+      "reason": "Exact title or subtitle of a grammar-course class that teaches vos as a regional form (copied by scripts/balance/build-topics.mjs for the Balance 2026 form).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/balance-2026/questions.ts",
+      "text": "Entendí a un nativo (o una serie)",
+      "reason": "First-person preterite: the student describes a moment of their own year; changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/balance-2026/questions.ts",
+      "text": "Un tema de gramática que por fin entendí",
+      "reason": "First-person preterite: the student describes a moment of their own year; changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/balance-2026/questions.ts",
+      "text": "Perdí el miedo a hablar",
+      "reason": "First-person preterite: the student describes a moment of their own year; changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/balance-2026/BalanceForm.tsx",
+      "text": "En general, este año me sentí…",
+      "reason": "First-person preterite: the student describes how they felt this year; changing the accent would change the tense.",
+      "category": "neutral-context"
     }
   ]
 }
