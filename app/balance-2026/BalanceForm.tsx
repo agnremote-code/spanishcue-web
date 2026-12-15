@@ -238,7 +238,7 @@ export default function BalanceForm() {
           </div>)}</div>
           <label className="bal-field"><span>{t({ es: '🪄 Si fueras yo, ¿qué cambiarías?', en: '🪄 If you were me, what would you change?' })}</span>
             <textarea rows={3} maxLength={2000} value={review.improveText} onChange={event => set('improveText', event.target.value)} placeholder={t({ es: 'Todo suma, aunque sea un detalle', en: 'Everything helps, even a small detail' })} /></label>
-          <Question lang={lang} label={{ es: '¿Qué tan probable es que me recomiendes a un amigo?', en: 'How likely are you to recommend me to a friend?' }}>
+          <Question lang={lang} label={{ es: '¿Qué tan probable es que me recomendés a un amigo?', en: 'How likely are you to recommend me to a friend?' }}>
             <div className="bal-nps">{Array.from({ length: 11 }, (_, value) => <button type="button" key={value} className={review.recommend === value ? 'is-on' : ''} style={{ ['--h' as string]: `${value * 12}` }}
               onClick={() => set('recommend', value)}>{value}</button>)}</div>
             <div className="bal-nps-legend"><span>{t({ es: 'Nada probable', en: 'Not likely' })}</span><span>{t({ es: '¡Seguro!', en: 'Definitely!' })}</span></div>
