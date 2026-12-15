@@ -62,10 +62,10 @@
     "featured": "annual",
     "annual": {
       "name": "Founder annual plan",
-      "amount": 89,
+      "amount": 99,
       "taxIncluded": true,
       "renews": "yearly",
-      "terms": "Card subscription: US$89 now and yearly until cancelled. Featured plan. Provider amounts must match checkout."
+      "terms": "Card subscription: US$99 now and yearly until cancelled. Featured plan. Provider amounts must match checkout."
     },
     "monthly": {
       "name": "Founder monthly plan",

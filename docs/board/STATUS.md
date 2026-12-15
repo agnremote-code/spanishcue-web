@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
+_Last updated: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -92,6 +92,19 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-15 (Tuesday SEO routine): records PR from branch `claude/seo-tuesday-20261215`** (base main `0693407a`). The Mon 12-14 records are on main (#819, merged 03:54:41Z as `04078ea1`, VERIFIED). No board PR was open and red. Subscription usage: **UNKNOWN**.
+  - **Board:** the facilitator did the data pull and analysis (Alejandro's lead role); one fresh agent as Martin reviewed the evidence file against the raw pulls: **APPROVE WITH CHANGES**, every number recomputed and matching; 1 wording blocker (the `/conjugacion/` cross-check window is 12-02..12-08) and the "#818 merged" wording, both applied. Sofia was not convened (no code). No inter-executive messages, so no transcript.
+  - **W51 item 7 DONE (measurement only, as planned: "No targets"):** [evidence/2026-12-15-search-console.md](evidence/2026-12-15-search-console.md), data through **12-12**.
+    - 28 days 11-15..12-12: **1,180 clicks / 78,711 impressions / position 17.44** (12-11 pull: 757 / 54,859 / 18.20). Rolling 7 days 12-06..12-12: 748 / 39,534 / 16.68. Daily clicks peaked at 156 on 12-09 and fell to 61 on 12-12 (a Saturday).
+    - `/conjugacion/` (non-board): 59% of 7-day impressions, 3.5% of clicks (26 of 748).
+    - Generated level pages (BD-007 table): **66 pages, 196 clicks, 1,842 impressions, position 8.59** (12-11: 63 / 155 / 1,455 / 8.77); 17% of site clicks.
+    - #717 (BD-009): only 4 post-release days in the data; no effect readable. The retired `numeros-horas-y-fechas/b2` gained no impressions after its 308.
+    - Notes for non-board streams, recorded and not acted on (rule 3): `/guides/online-spanish-tutor-rates` 895 impressions, still 0 clicks after #727's title; `/spanish-grammar-lessons` 1,116 / 0 (retitle #818 merged 12-14, after the data); `/practicar-conjugacion?v=empezar` 393 impressions at position 56 as a parameter URL (HYPOTHESIS: Google chose it over the canonical); several `/indicativo-o-subjuntivo/*` and one `/material-ele/ficha/*` page at position 6.5–7.9 with 0 clicks.
+    - Indexed count UNKNOWN (R1).
+  - **No implementation this slot.** Why: the W51 plan set item 7 as measurement with no targets, and every candidate found (tutor-rates snippet, trainer parameter URL, subjunctive snippets) is in files that non-board streams changed in the last week (#727, #818, the 12-08 `seo-nonstop` wave; rule 3). Between 12-08 and 12-14, 64 non-board PRs merged to main, 25 of them on SEO-named branches (`formula60-*`, `seo-*`, `geo-*`; VERIFIED from the first-parent merge log), so the board's SEO slot is now mostly a measurement slot unless it finds a gap no stream owns (HYPOTHESIS).
+  - **Owed smokes still pending:** proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, 02:20Z). Same three URLs as 12-08.
+  - **Checks:** docs only. `git diff --check` clean. No `npm test` needed (no code).
+  - **Next action:** (1) Wed 12-16: W51 items 5 and 6 (or 4) as planned. (2) Thu 12-17: BD-005 review and T1. (3) Fri 12-18: W51 assessment reuses this file's method. (4) Owner list items 1–7 (R5 first).
 - **2026-12-14 (Monday 3D routine): NO 3D unit shipped. Plan item W51-1 (the Taller pass on #510) is DONE; #510 stays draft.** Records PR from branch `claude/board-monday-20261214` (base main `19c60e11`). Run-start marker pushed at 02:07Z. The Fri 12-11 records are on main (#797, merged 03:31:50Z as `8b18a185`, VERIFIED). Subscription usage: **UNKNOWN**.
   - **Board:** convened as fresh subagents. Martin (author) made the content fixes in 2 rounds. On the first round he stopped and asked for a wider scope, because `scripts/check-taller-greda.mjs:161` requires each listening title to equal its scene title in `levels/b1.mjs`. A separate fresh agent as Alejandro did the G4 delta review. Sofia was not convened: the facilitator did the main merge. The executives did not message each other, so there is no transcript.
   - **Why no unit (VERIFIED):** the Taller still cannot pass §9.2.

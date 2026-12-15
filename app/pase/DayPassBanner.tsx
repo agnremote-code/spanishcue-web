@@ -1,5 +1,5 @@
 "use client";
-import { ANNUAL_CENTS, DAY_PASS_CENTS, dollars } from "../site-facts";
+import { FOUNDER_ANNUAL_CENTS, DAY_PASS_CENTS, dollars } from "../site-facts";
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -56,15 +56,15 @@ export default function DayPassBanner({ expiresAt, serverNow }: { expiresAt: num
     <style>{PRINT_BLOCK}</style>
     {started >= SHOW_AFTER && <div className="day-pass-banner" role="status">
       {lastHours
-        ? <span>Quedan <b>{clock(remaining)}</b> de tu pase · <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_banner", cta_type: "annual88" })}>Sigue con el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}</Link></span>
-        : <span>Pase de un día · quedan <b>{clock(remaining)}</b> · <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_banner", cta_type: "annual88" })}>Quedarme el año por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}</Link></span>}
+        ? <span>Quedan <b>{clock(remaining)}</b> de tu pase · <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_banner", cta_type: "annual88" })}>Sigue con el año por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}</Link></span>
+        : <span>Pase de un día · quedan <b>{clock(remaining)}</b> · <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_banner", cta_type: "annual88" })}>Quedarme el año por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}</Link></span>}
     </div>}
     {warning && <div className="day-pass-warning" role="dialog" aria-modal="true" aria-labelledby="day-pass-warning-title">
       <div>
         <h2 id="day-pass-warning-title">Te quedan 4 horas de pase.</h2>
-        <p>Si has abierto clases hoy, ya sabes lo que hay. El año entero son {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)} con el dólar descontado, y mañana abres otra sin pensarlo.</p>
+        <p>Si has abierto clases hoy, ya sabes lo que hay. El año entero son {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)} con el dólar descontado, y mañana abres otra sin pensarlo.</p>
         <p className="day-pass-warning-actions">
-          <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_warning", cta_type: "annual88" })}>Seguir por {dollars(ANNUAL_CENTS - DAY_PASS_CENTS)}</Link>
+          <Link href="/pase/gracias" onClick={() => trackMarketingEvent("cta_click", { placement: "day_pass_warning", cta_type: "annual88" })}>Seguir por {dollars(FOUNDER_ANNUAL_CENTS - DAY_PASS_CENTS)}</Link>
           <button type="button" onClick={() => setWarning(false)}>Dejarlo</button>
         </p>
       </div>

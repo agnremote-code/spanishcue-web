@@ -16,6 +16,7 @@ import {
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
   MONTHLY_CENTS,
+  FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -94,8 +95,8 @@ function priceCopy(nowMs: number) {
   const open = founderPriceOpen(nowMs);
   const annual = usd(annualCentsAt(nowMs), "es");
   const founder = open
-    ? `El anual cuesta ${annual} a precio fundador. Ese precio vale para las primeras ${FOUNDER_LIMIT.toLocaleString("es-AR")} suscripciones y hasta el ${founderClosesLabel()}. Desde esa fecha, el anual nuevo pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")}. Quien entra a ${usd(ANNUAL_CENTS, "es")} conserva ese precio en cada renovación.`
-    : `El anual cuesta ${annual}. El precio fundador de ${usd(ANNUAL_CENTS, "es")} cerró el ${founderClosesLabel()}: quienes se suscribieron antes lo conservan en cada renovación.`;
+    ? `El anual cuesta ${annual} a precio fundador. Ese precio vale para las primeras ${FOUNDER_LIMIT.toLocaleString("es-AR")} suscripciones y hasta el ${founderClosesLabel()}. Desde esa fecha, el anual nuevo pasa a ${usd(POST_FOUNDER_ANNUAL_CENTS, "es")}. Quien entra a ${usd(FOUNDER_ANNUAL_CENTS, "es")} conserva ese precio en cada renovación.`
+    : `El anual cuesta ${annual}. El precio fundador de ${usd(FOUNDER_ANNUAL_CENTS, "es")} cerró el ${founderClosesLabel()}: quienes se suscribieron antes lo conservan en cada renovación.`;
   return { open, annual, founder };
 }
 

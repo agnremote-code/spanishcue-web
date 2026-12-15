@@ -12,6 +12,7 @@ import {
   LEVEL_PACK_CENTS,
   MONTHLY_CENTS,
   QUARTERLY_CENTS,
+  FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -168,8 +169,8 @@ export default function SpanishCuePricingPage() {
           <Section title="Founder price">
             <div className={styles.panel}>
               {p.open
-                ? <p>The yearly plan is at the founder price of {usd(ANNUAL_CENTS, "en")}. On {FOUNDER_CLOSES_EN} new yearly plans go up to {usd(POST_FOUNDER_ANNUAL_CENTS, "en")}. If you subscribe at {usd(ANNUAL_CENTS, "en")}, you keep that price at every renewal.</p>
-                : <p>The founder price of {usd(ANNUAL_CENTS, "en")} closed on {FOUNDER_CLOSES_EN}. The yearly plan now costs {p.annual}; earlier subscribers keep their price.</p>}
+                ? <p>The yearly plan is at the founder price of {usd(FOUNDER_ANNUAL_CENTS, "en")}. On {FOUNDER_CLOSES_EN} new yearly plans go up to {usd(POST_FOUNDER_ANNUAL_CENTS, "en")}. If you subscribe at {usd(FOUNDER_ANNUAL_CENTS, "en")}, you keep that price at every renewal.</p>
+                : <p>The founder price of {usd(FOUNDER_ANNUAL_CENTS, "en")} closed on {FOUNDER_CLOSES_EN}. The yearly plan now costs {p.annual}; earlier subscribers keep their price.</p>}
             </div>
           </Section>
 
