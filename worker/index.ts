@@ -9,6 +9,7 @@ import {
 } from "../app/access-policy";
 import { verifyShareSession, redeem, privateHeaders, renewShareCookie, SHARE_COOKIE } from "../app/autoestudio/share/server";
 import { applyShareHeaders, shareAllowsPath } from "./autoestudio-access";
+import { STUDENT_VIEW_SET_COOKIE, hasStudentViewCookie } from "../app/marketing/student-view";
 import { applyStudentPassHeaders, isStudentAudioPath, isStudentWorldLesson, studentPassScope, studentWorldPass } from "../app/jugar/student-pass";
 import { lessons } from "../app/lesson-catalog";
 import { createLessonPathIndex } from "./lesson-path-index";
@@ -248,6 +249,8 @@ const app = {
         const safe=new Response(result.body,result);
         setSecurityHeaders(safe.headers,url,localeFromHeaders(request.headers));
         safe.headers.set('Referrer-Policy','no-referrer');
+        // A teacher's student never sees an offer to pay (app/marketing/student-view.ts).
+        if(!String(safe.headers.get('location')||'').includes('error='))safe.headers.append('Set-Cookie',STUDENT_VIEW_SET_COOKIE);
         return safe;
       } catch {
         return new Response('No pudimos abrir tu acceso en este momento. Vuelve a abrir el enlace de tu profe en unos minutos.',{status:503,headers:{...privateHeaders,'content-type':'text/plain; charset=utf-8'}});
@@ -563,6 +566,8 @@ const app = {
       const renewed = await renewShareCookie(request.headers.get('cookie'), env).catch(() => null);
       if (renewed) safeResponse.headers.append('Set-Cookie', renewed);
     }
+    // A verified student pass: readable marker so the browser hides every paid offer (app/marketing/student-view.ts).
+    if ((shareSession || studentPass) && request.method === 'GET' && !hasStudentViewCookie(request.headers.get('cookie'))) safeResponse.headers.append('Set-Cookie', STUDENT_VIEW_SET_COOKIE);
     if (requestedLocale) {
       safeResponse.headers.append(
         'Set-Cookie',
