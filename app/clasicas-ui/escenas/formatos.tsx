@@ -1,0 +1,756 @@
+'use client';
+
+// Seventeen more game formats for the classic classes (Ale 2026-12-15: «cada
+// clase clásica tiene que ser TOTALMENTE distinta… son todas iguales, tarjetas,
+// ruleta»). Rule: simple to use in a live class, very creative, and never the
+// same mechanic or the same question card twice. Each format shows the question
+// in its own object (a chat bubble, a metro sign, a polaroid caption, a news
+// headline, a letter…). Same data as always: six categories per level, five
+// questions and three starters each. Catalogue and «never repeat» rule in
+// /mnt/project-files/handoffs/clasicas.md.
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as RPointerEvent } from 'react';
+import type { Bi, Categoria, LevelId } from '../../conversacion-clasica/types';
+import { L, Text, es, rand, reduced, two, ui, type Deck } from './core';
+import './formatos.css';
+
+export type FormatoNuevo =
+  | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria';
+
+export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
+  metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
+  polaroid: { label: '📸 Polaroid', cta: 'Sacar una foto', ctaEn: 'Take a photo' },
+  puertas: { label: '🚪 Tres puertas', cta: 'Elegir una puerta', ctaEn: 'Choose a door' },
+  tragamonedas: { label: '🎰 Tragamonedas', cta: 'Tirar de la palanca', ctaEn: 'Pull the lever' },
+  chat: { label: '💬 Chat', cta: 'Abrir los mensajes', ctaEn: 'Open the messages' },
+  jenga: { label: '🧱 Torre', cta: 'Sacar un bloque', ctaEn: 'Pull out a block' },
+  linterna: { label: '🔦 Linterna', cta: 'Encender la linterna', ctaEn: 'Turn on the torch' },
+  playlist: { label: '🎧 Playlist', cta: 'Darle al play', ctaEn: 'Press play' },
+  bingo: { label: '🔢 Bingo', cta: 'Sacar una bolilla', ctaEn: 'Draw a ball' },
+  stories: { label: '📱 Historias', cta: 'Ver las historias', ctaEn: 'Watch the stories' },
+  rasca: { label: '🎟️ Rasca y habla', cta: 'Rascar el boleto', ctaEn: 'Scratch the ticket' },
+  buzon: { label: '📮 Buzón', cta: 'Abrir el buzón', ctaEn: 'Open the mailbox' },
+  noticias: { label: '📺 Noticiero', cta: 'Encender la tele', ctaEn: 'Turn on the TV' },
+  estrellas: { label: '⭐ Reseñas', cta: 'Escribir una reseña', ctaEn: 'Write a review' },
+  swipe: { label: '💘 Desliza', cta: 'Empezar a deslizar', ctaEn: 'Start swiping' },
+  pinata: { label: '🪅 Piñata', cta: 'Romper la piñata', ctaEn: 'Break the piñata' },
+  memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
+};
+
+type P = { cats: Categoria[]; deck: Deck; level: LevelId };
+const wait = (ms: number) => (reduced() ? 0 : ms);
+const shuffle = <T,>(list: T[]) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const seg = (i: number) => `es-seg-${i % 6}`;
+const colour = (i: number) => `var(--es-c${(i % 6) + 1})`;
+
+function Starters({ items, className = 'fx-starters' }: { items: Bi[]; className?: string }) {
+  return <ul className={className} aria-label="Para empezar">{items.map((s, i) => <li key={i}><Text value={s} /></li>)}</ul>;
+}
+
+function Hint({ icon, es: text, en: english }: { icon: string; es: string; en: string }) {
+  return <div className="fx-hint"><span aria-hidden="true">{icon}</span><b><L es={text} en={english} /></b></div>;
+}
+
+/* 🚇 Metro: a metro line with one station per topic. The train travels stop by stop; the platform sign shows the question. */
+function Metro({ cats, deck }: P) {
+  const [at, setAt] = useState<number | null>(null);
+  const go = (i: number) => { if (at !== null && at !== i) deck.next(at); setAt(i); };
+  const next = () => go(at === null ? 0 : (at + 1) % cats.length);
+  const pos = at === null ? -0.5 : at;
+  return <div className="es-game fx-metro">
+    <div className="fx-metro-line" style={{ '--n': cats.length } as CSSProperties}>
+      <span className="fx-metro-track" aria-hidden="true" />
+      <span className="fx-metro-train" style={{ left: `${((pos + 0.5) / cats.length) * 100}%` }} aria-hidden="true">🚇</span>
+      {cats.map((c, i) => <button key={i} type="button" className={`fx-metro-stop${at === i ? ' is-here' : ''}`} onClick={() => go(i)} style={{ '--stop': colour(i) } as CSSProperties}>
+        <i aria-hidden="true" /><span aria-hidden="true">{c.icon}</span><Text value={c.title} as="b" />
+      </button>)}
+    </div>
+    {at === null
+      ? <div className="fx-metro-board is-empty"><p className="fx-metro-head"><span>L1</span><L es="Próximo tren: ahora" en="Next train: now" /></p><button type="button" className="es-btn is-primary" onClick={next}>🚇 <L es="Subir al metro" en="Get on the metro" /></button></div>
+      : <div className="fx-metro-board" key={`${at}-${es(deck.question(at))}`}>
+        <p className="fx-metro-head"><span style={{ background: colour(at) }}>{two(at + 1)}</span><Text value={cats[at].title} /><em>{cats[at].icon}</em></p>
+        <Text value={deck.question(at)} as="h2" className="fx-metro-q" />
+        <Starters items={cats[at].starters} className="fx-metro-starters" />
+        <div className="fx-actions">
+          <button type="button" className="es-btn is-primary" onClick={next}><L es="Próxima estación ▶" en="Next stop" /></button>
+          <button type="button" className="es-btn" onClick={() => deck.next(at)}><L es="Otra pregunta aquí" en="Another question here" /></button>
+        </div>
+      </div>}
+  </div>;
+}
+
+/* 📸 Polaroid: an instant camera. Each photo develops slowly, the question is the handwritten caption; old photos hang on a string. */
+function Polaroid({ cats, deck }: P) {
+  const [shots, setShots] = useState<{ c: number; q: Bi; id: number }[]>([]);
+  const [busy, setBusy] = useState(false);
+  const snap = () => {
+    if (busy) return;
+    const c = rand(cats.length); const q = deck.question(c); deck.next(c);
+    setBusy(true); setShots((s) => [{ c, q, id: Date.now() }, ...s].slice(0, 7));
+    window.setTimeout(() => setBusy(false), wait(2400));
+  };
+  const front = shots[0];
+  return <div className="es-game fx-polaroid">
+    {shots.length > 1 && <div className="fx-pol-string" aria-label="Fotos anteriores">
+      {shots.slice(1).map((s, i) => <button key={s.id} type="button" className="fx-pol-mini" style={{ '--r': `${(i % 2 ? 1 : -1) * (3 + (i % 3) * 2)}deg` } as CSSProperties} onClick={() => setShots((all) => [s, ...all.filter((x) => x.id !== s.id)])} title={es(s.q)}>
+        <span className={seg(s.c)}>{cats[s.c].icon}</span>
+      </button>)}
+    </div>}
+    <div className="fx-pol-stage">
+      <div className="fx-pol-camera">
+        <span className="fx-pol-lens" aria-hidden="true" /><span className="fx-pol-flash" aria-hidden="true" />
+        <button type="button" className="es-btn is-primary" onClick={snap} disabled={busy}>📸 {front ? <L es="Otra foto" en="Another photo" /> : <L es="Sacar una foto" en="Take a photo" />}</button>
+      </div>
+      {front
+        ? <figure className="fx-pol-photo" key={front.id}>
+          <div className={`fx-pol-img ${seg(front.c)}`}><span aria-hidden="true">{cats[front.c].icon}</span><Text value={cats[front.c].title} as="b" /></div>
+          <figcaption><Text value={front.q} as="h2" /></figcaption>
+        </figure>
+        : <Hint icon="🎞️" es="La foto se revela sola… y trae una pregunta" en="The photo develops by itself… and brings a question" />}
+    </div>
+    {front && <Starters items={cats[front.c].starters} />}
+  </div>;
+}
+
+/* 🚪 Tres puertas: three closed doors, nobody knows what is behind them. Open one: the room behind is the topic. */
+function Puertas({ cats, deck }: P) {
+  const [open, setOpen] = useState<{ door: number; c: number } | null>(null);
+  const [round, setRound] = useState(1);
+  const pick = (door: number) => { if (!open) setOpen({ door, c: rand(cats.length) }); };
+  const again = () => { if (open) deck.next(open.c); setOpen(null); setRound((r) => r + 1); };
+  return <div className="es-game fx-puertas">
+    <p className="fx-puertas-round"><L es={`Ronda ${round}`} en={`Round ${round}`} /> · {open ? <L es="¡Puerta abierta!" en="Door open!" /> : <L es="Elige una puerta" en="Choose a door" />}</p>
+    <div className="fx-doors">
+      {[0, 1, 2].map((d) => {
+        const isOpen = open?.door === d;
+        return <button key={`${round}-${d}`} type="button" className={`fx-door${isOpen ? ' is-open' : ''}${open && !isOpen ? ' is-shut' : ''}`} onClick={() => pick(d)} disabled={Boolean(open)} aria-label={`Puerta ${d + 1}`}>
+          <span className={`fx-door-room ${isOpen ? seg(open.c) : ''}`}>{isOpen && <span aria-hidden="true">{cats[open.c].icon}</span>}</span>
+          <span className="fx-door-leaf"><b>{d + 1}</b><i aria-hidden="true" /></span>
+        </button>;
+      })}
+    </div>
+    {open && <div className="fx-puertas-q" key={es(deck.question(open.c))}>
+      <p className="fx-tag"><L es={`Detrás de la puerta ${open.door + 1}`} en={`Behind door ${open.door + 1}`} />: <Text value={cats[open.c].title} /></p>
+      <Text value={deck.question(open.c)} as="h2" />
+      <Starters items={cats[open.c].starters} />
+      <div className="fx-actions">
+        <button type="button" className="es-btn is-primary" onClick={again}>🚪 <L es="Otras tres puertas" en="Three new doors" /></button>
+        <button type="button" className="es-btn" onClick={() => deck.next(open.c)}><L es="Otra pregunta de esta sala" en="Another question from this room" /></button>
+      </div>
+    </div>}
+  </div>;
+}
+
+/* 🎰 Tragamonedas: three reels: the topic, who answers and a twist. Pull the lever and talk with the twist. */
+const QUIEN: Bi[] = [ui('Tú', 'You'), ui('Tu profe', 'Your teacher'), ui('Los dos', 'Both of you'), ui('Tú', 'You')];
+const RETO: Bi[] = [ui('Con un ejemplo real', 'With a real example'), ui('En 30 segundos', 'In 30 seconds'), ui('Con una historia', 'With a story'), ui('Sin decir «no sé»', 'Without saying “I don’t know”'), ui('Como si tuvieras 80 años', 'As if you were 80'), ui('En tres frases', 'In three sentences'), ui('Con mucho drama', 'With lots of drama'), ui('Primero lo bueno, luego lo malo', 'First the good, then the bad')];
+const LAPS = 24;
+function Reel({ items, at, ms, render }: { items: number; at: number; ms: number; render: (i: number) => React.ReactNode }) {
+  return <div className="fx-reel"><div className="fx-reel-strip" style={{ transform: `translateY(calc(${-at} * var(--fx-reel-h)))`, transitionDuration: `${ms}ms` }}>
+    {Array.from({ length: items * LAPS }, (_, k) => <div key={k} className="fx-reel-cell">{render(k % items)}</div>)}
+  </div></div>;
+}
+function Tragamonedas({ cats, deck }: P) {
+  const [pos, setPos] = useState<[number, number, number]>([0, 0, 0]);
+  const [anim, setAnim] = useState(true);
+  const [spinning, setSpinning] = useState(false);
+  const [done, setDone] = useState(false);
+  const sizes: [number, number, number] = [cats.length, QUIEN.length, RETO.length];
+  const result = pos.map((p, i) => p % sizes[i]) as [number, number, number];
+  const pull = () => {
+    if (spinning) return;
+    if (done) deck.next(result[0]);
+    const go = () => {
+      setAnim(true); setSpinning(true); setDone(false);
+      setPos((cur) => cur.map((p, i) => { const n = sizes[i]; const base = p % n; return base + n * (3 + i * 2) + rand(n); }) as [number, number, number]);
+      window.setTimeout(() => { setSpinning(false); setDone(true); }, wait(2500));
+    };
+    // Reels near the end of their strip jump back (invisible) before the next spin.
+    if (pos.some((p, i) => p > sizes[i] * (LAPS - 9))) {
+      setAnim(false); setPos((cur) => cur.map((p, i) => p % sizes[i]) as [number, number, number]);
+      window.requestAnimationFrame(() => window.requestAnimationFrame(go));
+    } else go();
+  };
+  const ms = (i: number) => (anim && !reduced() ? 1300 + i * 550 : 0);
+  return <div className={`es-game fx-slot${spinning ? ' is-spinning' : ''}`}>
+    <div className="fx-slot-machine">
+      <p className="fx-slot-title">★ <L es="HABLA Y GANA" en="TALK AND WIN" /> ★</p>
+      <div className="fx-slot-window">
+        <Reel items={cats.length} at={pos[0]} ms={ms(0)} render={(i) => <><span aria-hidden="true">{cats[i].icon}</span><small><Text value={cats[i].title} /></small></>} />
+        <Reel items={QUIEN.length} at={pos[1]} ms={ms(1)} render={(i) => <><span aria-hidden="true">{i === 1 ? '🧑‍🏫' : i === 2 ? '👥' : '🙋'}</span><small><Text value={QUIEN[i]} /></small></>} />
+        <Reel items={RETO.length} at={pos[2]} ms={ms(2)} render={(i) => <><span aria-hidden="true">{['🌍', '⏱️', '📖', '🚫', '👵', '3️⃣', '🎭', '⚖️'][i]}</span><small><Text value={RETO[i]} /></small></>} />
+      </div>
+      <button type="button" className="fx-slot-lever" onClick={pull} disabled={spinning} aria-label="Tirar de la palanca"><i aria-hidden="true" /></button>
+      <button type="button" className="es-btn is-primary fx-slot-btn" onClick={pull} disabled={spinning}>🎰 {spinning ? <L es="Girando…" en="Spinning…" /> : <L es="Tirar de la palanca" en="Pull the lever" />}</button>
+    </div>
+    <div className="fx-slot-ticket" aria-live="polite">
+      {done
+        ? <div key={pos.join('-')} className="fx-ticket-in">
+          <p className="fx-tag">{cats[result[0]].icon} <Text value={cats[result[0]].title} /></p>
+          <Text value={deck.question(result[0])} as="h2" />
+          <p className="fx-slot-rules"><b><Text value={QUIEN[result[1]]} /></b> · <Text value={RETO[result[2]]} /></p>
+          <Starters items={cats[result[0]].starters} />
+        </div>
+        : <Hint icon="🎰" es="Tres rodillos: tema, quién responde y un reto" en="Three reels: topic, who answers and a twist" />}
+    </div>
+  </div>;
+}
+
+/* 💬 Chat: a phone with six chats, one per topic. Each contact writes a question; answer out loud with a «voice note». */
+type ChatMsg = { me: boolean; q?: Bi; secs?: number };
+function Chat({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [log, setLog] = useState<Record<number, ChatMsg[]>>({});
+  const [typing, setTyping] = useState(false);
+  const scroller = useRef<HTMLDivElement>(null);
+  useEffect(() => { const el = scroller.current; if (el) el.scrollTop = el.scrollHeight; }, [log, typing, open]);
+  const receive = (c: number) => {
+    const q = deck.question(c); deck.next(c);
+    setTyping(true);
+    window.setTimeout(() => { setTyping(false); setLog((l) => ({ ...l, [c]: [...(l[c] ?? []), { me: false, q }] })); }, wait(1200));
+  };
+  const openChat = (c: number) => { setOpen(c); if (!log[c]?.length && !typing) receive(c); };
+  const answer = () => {
+    if (open === null || typing) return;
+    setLog((l) => ({ ...l, [open]: [...(l[open] ?? []), { me: true, secs: 15 + rand(70) }] }));
+    receive(open);
+  };
+  const msgs = open === null ? [] : log[open] ?? [];
+  const lastQ = msgs.map((m, i) => (m.me ? -1 : i)).filter((i) => i >= 0).pop();
+  return <div className={`es-game fx-chat${open !== null ? ' has-open' : ''}`}>
+    <div className="fx-phone">
+      <aside className="fx-chat-list">
+        <p className="fx-chat-list-head"><L es="Chats" en="Chats" /></p>
+        {cats.map((c, i) => {
+          const last = [...(log[i] ?? [])].reverse().find((m) => !m.me);
+          return <button key={i} type="button" className={`fx-chat-row${open === i ? ' is-open' : ''}`} onClick={() => openChat(i)}>
+            <span className={`fx-avatar ${seg(i)}`} aria-hidden="true">{c.icon}</span>
+            <span className="fx-chat-row-text"><Text value={c.title} as="b" /><small>{last?.q ? es(last.q) : <L es="Nuevo mensaje" en="New message" />}</small></span>
+            {!log[i]?.length && <em className="fx-unread">1</em>}
+          </button>;
+        })}
+      </aside>
+      <section className="fx-chat-room">
+        {open === null
+          ? <Hint icon="💬" es="Tienes 6 chats sin leer. Abre uno." en="You have 6 unread chats. Open one." />
+          : <>
+            <header className="fx-chat-head">
+              <button type="button" className="fx-chat-back" onClick={() => setOpen(null)} aria-label="Volver a los chats">‹</button>
+              <span className={`fx-avatar ${seg(open)}`} aria-hidden="true">{cats[open].icon}</span>
+              <span><Text value={cats[open].title} as="b" /><small>{typing ? <L es="escribiendo…" en="typing…" /> : <L es="en línea" en="online" />}</small></span>
+            </header>
+            <div className="fx-chat-msgs" ref={scroller}>
+              {msgs.map((m, i) => m.me
+                ? <p key={i} className="fx-bubble is-me"><span className="fx-voice" aria-hidden="true">▶ <i /></span><small>0:{two(m.secs ?? 30)} ✓✓</small></p>
+                : <div key={i} className={`fx-bubble${i === lastQ ? ' is-last' : ''}`}><Text value={m.q as Bi} /></div>)}
+              {typing && <p className="fx-bubble is-typing" aria-label="escribiendo"><i /><i /><i /></p>}
+            </div>
+            <Starters items={cats[open].starters} className="fx-chat-chips" />
+            <footer className="fx-chat-bar">
+              <span><L es="Responde en voz alta…" en="Answer out loud…" /></span>
+              <button type="button" className="fx-mic" onClick={answer} disabled={typing} aria-label="Enviar nota de voz y recibir otra pregunta">🎙️</button>
+            </footer>
+          </>}
+      </section>
+    </div>
+  </div>;
+}
+
+/* 🧱 Torre: pull a block, answer its question. Every block makes the tower shakier until it falls. */
+const ROWS = 9;
+function Jenga({ cats, deck }: P) {
+  const [tower, setTower] = useState(1);
+  const [out, setOut] = useState<number[]>([]);
+  const [current, setCurrent] = useState<number | null>(null);
+  const [fallen, setFallen] = useState<number | null>(null);
+  const blocks = Array.from({ length: ROWS }, (_, r) => (r % 2 ? [r * 3] : [r * 3, r * 3 + 1, r * 3 + 2])).flat();
+  const catOf = (b: number) => (b * 5 + Math.floor(b / 3)) % cats.length;
+  const pull = (b: number) => {
+    if (fallen !== null || out.includes(b)) return;
+    if (current !== null) deck.next(catOf(current));
+    const pulled = out.length + 1;
+    setOut((o) => [...o, b]); setCurrent(b);
+    if (pulled >= 3 && rand(100) < 6 * pulled) window.setTimeout(() => setFallen(rand(cats.length)), wait(700));
+  };
+  const rebuild = () => { if (fallen !== null) deck.next(fallen); setOut([]); setCurrent(null); setFallen(null); setTower((t) => t + 1); };
+  const c = fallen ?? (current !== null ? catOf(current) : null);
+  return <div className={`es-game fx-jenga${fallen !== null ? ' is-fallen' : ''}`}>
+    <div className="fx-tower-wrap">
+      <p className="fx-tower-count">🧱 <L es={`Bloques fuera: ${out.length}`} en={`Blocks out: ${out.length}`} /></p>
+      <div className="fx-tower" key={tower} style={{ '--wobble': `${Math.min(out.length, 10) * 0.35}deg` } as CSSProperties}>
+        {Array.from({ length: ROWS }, (_, r) => <div key={r} className={`fx-row${r % 2 ? ' is-long' : ''}`} style={{ '--fall': `${(r % 2 ? 1 : -1) * (20 + r * 9)}deg`, animationDelay: `${(ROWS - r) * 40}ms` } as CSSProperties}>
+          {blocks.filter((b) => Math.floor(b / 3) === r).map((b) => <button key={b} type="button" className={`fx-block${out.includes(b) ? ' is-out' : ''}${current === b ? ' is-current' : ''}`} style={{ '--blk': colour(catOf(b)) } as CSSProperties} onClick={() => pull(b)} disabled={out.includes(b) || fallen !== null} aria-label={`Bloque: ${es(cats[catOf(b)].title)}`}>
+            <span aria-hidden="true">{cats[catOf(b)].icon}</span>
+          </button>)}
+        </div>).reverse()}
+      </div>
+    </div>
+    <div className="fx-jenga-side" aria-live="polite">
+      {c === null
+        ? <Hint icon="🧱" es="Saca un bloque de la torre… con cuidado" en="Pull a block out of the tower… carefully" />
+        : <div className="fx-plank" key={`${fallen}-${current}-${es(deck.question(c))}`}>
+          {fallen !== null && <p className="fx-fall">💥 <L es="¡Se cayó la torre! Pregunta de castigo:" en="The tower fell! Penalty question:" /></p>}
+          <p className="fx-tag">{cats[c].icon} <Text value={cats[c].title} /></p>
+          <Text value={deck.question(c)} as="h2" />
+          <Starters items={cats[c].starters} />
+          {fallen !== null && <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={rebuild}>🧱 <L es="Armar otra torre" en="Build a new tower" /></button></div>}
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🔦 Linterna: a dark room. Move the torch, find the hidden objects, each one hides a topic. */
+const SPOTS: [number, number][] = [[14, 24], [48, 16], [82, 28], [22, 74], [58, 64], [86, 78], [36, 44], [70, 46]];
+function Linterna({ cats, deck }: P) {
+  const room = useRef<HTMLDivElement>(null);
+  const [spots, setSpots] = useState<[number, number][]>(() => cats.map((_, i) => SPOTS[i % SPOTS.length]));
+  const [found, setFound] = useState<number | null>(null);
+  const [seen, setSeen] = useState<number[]>([]);
+  const [light, setLight] = useState(false);
+  const jitter = (i: number): [number, number] => [8 + rand(84), 12 + rand(76) + (i % 2)];
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- hide the objects in new places only after hydration
+  useEffect(() => { setSpots(cats.map((_, i) => jitter(i))); }, [cats]);
+  const move = (e: RPointerEvent<HTMLDivElement>) => {
+    const el = room.current; if (!el) return;
+    const r = el.getBoundingClientRect();
+    el.style.setProperty('--x', `${e.clientX - r.left}px`); el.style.setProperty('--y', `${e.clientY - r.top}px`);
+  };
+  const find = (i: number) => { if (found !== null && found !== i) deck.next(found); setFound(i); setSeen((s) => (s.includes(i) ? s : [...s, i])); };
+  const hideAgain = () => { if (found === null) return; deck.next(found); setSpots((s) => s.map((p, i) => (i === found ? jitter(i) : p))); setFound(null); };
+  return <div className={`es-game fx-linterna${found !== null ? ' has-found' : ''}`}>
+    <div ref={room} className={`fx-room${light ? ' is-lit' : ''}`} onPointerMove={move} onPointerDown={move}>
+      {cats.map((c, i) => <button key={i} type="button" className={`fx-hidden${seen.includes(i) ? ' is-seen' : ''}${found === i ? ' is-found' : ''}`} style={{ left: `${spots[i][0]}%`, top: `${spots[i][1]}%` }} onClick={() => find(i)} aria-label={es(c.title)}>{c.icon}</button>)}
+      <span className="fx-dark" aria-hidden="true" />
+      <p className="fx-room-count">🔦 {seen.length} / {cats.length}</p>
+      <button type="button" className="fx-switch" aria-pressed={light} onClick={() => setLight(!light)}>{light ? '🌑' : '💡'} <L es={light ? 'Apagar la luz' : 'Encender la luz'} en={light ? 'Lights off' : 'Lights on'} /></button>
+    </div>
+    <div className="fx-case" aria-live="polite">
+      {found === null
+        ? <Hint icon="🔦" es="Mueve la linterna y encuentra los 6 objetos escondidos" en="Move the torch and find the 6 hidden objects" />
+        : <div key={es(deck.question(found))} className="fx-case-in">
+          <p className="fx-tag">{cats[found].icon} <Text value={cats[found].title} /></p>
+          <Text value={deck.question(found)} as="h2" />
+          <Starters items={cats[found].starters} />
+          <div className="fx-actions">
+            <button type="button" className="es-btn is-primary" onClick={hideAgain}>🌑 <L es="Volver a la oscuridad" en="Back into the dark" /></button>
+            <button type="button" className="es-btn" onClick={() => deck.next(found)}><L es="Otra pregunta" en="Another question" /></button>
+          </div>
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🎧 Playlist: each topic is a song. While it «plays», the question is the lyric and the song lasts two minutes of talking. */
+function Playlist({ cats, deck }: P) {
+  const [track, setTrack] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const [take, setTake] = useState(0);
+  const go = (t: number) => { deck.next(track); setTrack((t + cats.length) % cats.length); setTake((k) => k + 1); setPlaying(true); };
+  const again = () => { deck.next(track); setTake((k) => k + 1); setPlaying(true); };
+  return <div className={`es-game fx-playlist${playing ? ' is-playing' : ''}`}>
+    <div className="fx-player">
+      <div className={`fx-album ${seg(track)}`}><span aria-hidden="true">{cats[track].icon}</span><span className="fx-vinyl" aria-hidden="true" /></div>
+      <div className="fx-now">
+        <p className="fx-now-label"><span className="fx-eq" aria-hidden="true"><i /><i /><i /><i /></span><L es={playing ? 'Sonando ahora' : 'En pausa'} en={playing ? 'Now playing' : 'Paused'} /> · <Text value={cats[track].title} /></p>
+        <Text value={deck.question(track)} as="h2" className="fx-lyric" key={`${track}-${take}`} />
+        <Starters items={cats[track].starters} />
+        <div className="fx-progress" aria-hidden="true"><i key={`${track}-${take}`} /></div>
+        <p className="fx-times"><span>0:00</span><span>2:00</span></p>
+        <div className="fx-controls">
+          <button type="button" onClick={() => go(rand(cats.length))} aria-label="Aleatorio">🔀</button>
+          <button type="button" onClick={() => go(track - 1)} aria-label="Anterior">⏮</button>
+          <button type="button" className="fx-play" onClick={() => setPlaying(!playing)} aria-label={playing ? 'Pausa' : 'Reproducir'}>{playing ? '⏸' : '▶'}</button>
+          <button type="button" onClick={() => go(track + 1)} aria-label="Siguiente">⏭</button>
+          <button type="button" onClick={again} aria-label="Otra pregunta de este tema">🔁</button>
+        </div>
+      </div>
+    </div>
+    <ol className="fx-tracks">
+      {cats.map((c, i) => <li key={i}><button type="button" className={i === track ? 'is-on' : ''} onClick={() => go(i)}>
+        <span className="fx-track-n">{i === track && playing ? <span className="fx-eq" aria-hidden="true"><i /><i /><i /></span> : i + 1}</span>
+        <span aria-hidden="true">{c.icon}</span><Text value={c.title} as="b" /><small>2:00</small>
+      </button></li>)}
+    </ol>
+  </div>;
+}
+
+/* 🔢 Bingo: a card with every question. Draw a ball, answer, mark it. Line? Bingo? */
+function Bingo({ cats }: P) {
+  const rows = Math.min(...cats.map((c) => c.questions.length), 5);
+  const [marked, setMarked] = useState<number[]>([]);
+  const [called, setCalled] = useState<number | null>(null);
+  const [rolling, setRolling] = useState(false);
+  const cell = (c: number, r: number) => c * rows + r;
+  const total = cats.length * rows;
+  const draw = () => {
+    if (rolling) return;
+    const free = Array.from({ length: total }, (_, k) => k).filter((k) => !marked.includes(k) && k !== called);
+    if (!free.length) return;
+    setRolling(true); setCalled(null);
+    window.setTimeout(() => { setCalled(free[rand(free.length)]); setRolling(false); }, wait(900));
+  };
+  const mark = () => { if (called !== null && !marked.includes(called)) setMarked((m) => [...m, called]); };
+  const lines = Array.from({ length: rows }, (_, r) => cats.every((_, c) => marked.includes(cell(c, r)))).filter(Boolean).length
+    + cats.filter((_, c) => Array.from({ length: rows }, (_, r) => marked.includes(cell(c, r))).every(Boolean)).length;
+  const bingo = marked.length === total;
+  const cc = called === null ? null : Math.floor(called / rows); const rr = called === null ? 0 : called % rows;
+  return <div className="es-game fx-bingo">
+    <div className="fx-bingo-card" style={{ '--cols': cats.length } as CSSProperties}>
+      {cats.map((c, i) => <span key={`h${i}`} className={`fx-bingo-head ${seg(i)}`} title={es(c.title)}>{c.icon}</span>)}
+      {Array.from({ length: rows }, (_, r) => cats.map((_, c) => {
+        const k = cell(c, r);
+        return <button key={k} type="button" className={`fx-bingo-cell${marked.includes(k) ? ' is-marked' : ''}${called === k ? ' is-called' : ''}`} onClick={() => setCalled(k)}>{k + 1}</button>;
+      })).flat()}
+    </div>
+    <div className="fx-bingo-side" aria-live="polite">
+      <div className="fx-bingo-top">
+        <span className={`fx-ball${rolling ? ' is-rolling' : ''}`}>{rolling ? '?' : called !== null ? called + 1 : '★'}</span>
+        <button type="button" className="es-btn is-primary" onClick={draw} disabled={rolling || bingo}>🔢 <L es="Sacar bolilla" en="Draw a ball" /></button>
+        {lines > 0 && <span className="fx-lines">{bingo ? '🎉 ¡BINGO!' : <L es={`¡Línea! × ${lines}`} en={`Line! × ${lines}`} />}</span>}
+      </div>
+      {cc !== null
+        ? <div className="fx-bingo-q" key={called}>
+          <p className="fx-tag">{cats[cc].icon} <Text value={cats[cc].title} /></p>
+          <Text value={cats[cc].questions[rr]} as="h2" />
+          <Starters items={cats[cc].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={mark} disabled={marked.includes(called as number)}>✔ <L es="Marcar en el cartón" en="Mark it on the card" /></button></div>
+        </div>
+        : <Hint icon="🎱" es="Saca una bolilla: cada número es una pregunta" en="Draw a ball: every number is a question" />}
+    </div>
+  </div>;
+}
+
+/* 📱 Historias: stories like on a phone. Each topic is a circle; tap right for the next story, left to go back. */
+function Stories({ cats }: P) {
+  const [c, setC] = useState(0);
+  const [q, setQ] = useState(0);
+  const [likes, setLikes] = useState(0);
+  const [seen, setSeen] = useState<number[]>([0]);
+  const n = cats[c].questions.length;
+  const open = (k: number) => { setC(k); setQ(0); setSeen((s) => (s.includes(k) ? s : [...s, k])); };
+  const next = () => (q < n - 1 ? setQ(q + 1) : open((c + 1) % cats.length));
+  const prev = () => (q > 0 ? setQ(q - 1) : c > 0 ? (setC(c - 1), setQ(cats[c - 1].questions.length - 1)) : undefined);
+  return <div className="es-game fx-stories">
+    <div className="fx-rings">
+      {cats.map((k, i) => <button key={i} type="button" className={`fx-ring${seen.includes(i) && i !== c ? ' is-seen' : ''}${i === c ? ' is-on' : ''}`} onClick={() => open(i)}>
+        <span className={seg(i)} aria-hidden="true">{k.icon}</span><Text value={k.title} as="b" />
+      </button>)}
+    </div>
+    <div className={`fx-story ${seg(c)}`} key={`${c}-${q}`}>
+      <div className="fx-bars" aria-hidden="true">{cats[c].questions.map((_, i) => <i key={i} className={i < q ? 'is-done' : i === q ? 'is-now' : ''} />)}</div>
+      <p className="fx-story-head"><span aria-hidden="true">{cats[c].icon}</span><Text value={cats[c].title} as="b" /><small>{two(q + 1)}/{two(n)}</small></p>
+      <Text value={cats[c].questions[q]} as="h2" />
+      <Starters items={cats[c].starters} className="fx-stickers" />
+      <button type="button" className="fx-tap is-prev" onClick={prev} aria-label="Historia anterior" />
+      <button type="button" className="fx-tap is-next" onClick={next} aria-label="Historia siguiente" />
+      <footer className="fx-story-foot"><span><L es="Responde en voz alta…" en="Reply out loud…" /></span><button type="button" onClick={() => setLikes((l) => l + 1)} aria-label="Me gusta">❤️{likes > 0 && <b key={likes} className="fx-heart">❤️</b>}</button></footer>
+    </div>
+    <div className="fx-story-nav">
+      <button type="button" className="es-btn" onClick={prev}>‹ <L es="Anterior" en="Back" /></button>
+      <button type="button" className="es-btn is-primary" onClick={next}><L es="Siguiente ›" en="Next" /></button>
+    </div>
+  </div>;
+}
+
+/* 🎟️ Rasca y habla: a scratch card. Scratch the silver with the finger or the mouse: the question is underneath. */
+function Rasca({ cats, deck }: P) {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const [ticket, setTicket] = useState<{ c: number; id: number } | null>(null);
+  const [shown, setShown] = useState(false);
+  const moves = useRef(0);
+  useEffect(() => {
+    const cv = canvas.current; if (!cv || !ticket) return;
+    const r = cv.getBoundingClientRect(); const dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.max(1, r.width * dpr); cv.height = Math.max(1, r.height * dpr);
+    const ctx = cv.getContext('2d'); if (!ctx) return;
+    const g = ctx.createLinearGradient(0, 0, cv.width, cv.height);
+    g.addColorStop(0, '#c9ccd6'); g.addColorStop(0.45, '#f4f5f8'); g.addColorStop(0.55, '#b7bbc7'); g.addColorStop(1, '#dfe2ea');
+    ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = g; ctx.fillRect(0, 0, cv.width, cv.height);
+    ctx.fillStyle = 'rgba(70,74,92,.55)'; ctx.font = `800 ${22 * dpr}px system-ui, sans-serif`; ctx.textAlign = 'center';
+    for (let y = 40 * dpr; y < cv.height; y += 64 * dpr) for (let x = (y / (64 * dpr)) % 2 ? 90 * dpr : 40 * dpr; x < cv.width; x += 180 * dpr) ctx.fillText('RASCA ★', x, y);
+    moves.current = 0;
+  }, [ticket]);
+  const scratch = (e: RPointerEvent<HTMLCanvasElement>) => {
+    if (e.type === 'pointermove' && e.buttons === 0 && e.pointerType === 'mouse') return;
+    const cv = canvas.current; const ctx = cv?.getContext('2d'); if (!cv || !ctx || shown) return;
+    const r = cv.getBoundingClientRect(); const k = cv.width / r.width;
+    ctx.globalCompositeOperation = 'destination-out'; ctx.beginPath(); ctx.arc((e.clientX - r.left) * k, (e.clientY - r.top) * k, 30 * k, 0, Math.PI * 2); ctx.fill();
+    moves.current += 1;
+    if (moves.current % 12 === 0) {
+      const data = ctx.getImageData(0, 0, cv.width, cv.height).data; let clear = 0; let all = 0;
+      for (let i = 3; i < data.length; i += 4 * 61) { all += 1; if (data[i] === 0) clear += 1; }
+      if (clear / all > 0.48) setShown(true);
+    }
+  };
+  const newTicket = () => { if (ticket) deck.next(ticket.c); setShown(false); setTicket({ c: rand(cats.length), id: Date.now() }); };
+  return <div className="es-game fx-rasca">
+    {ticket
+      ? <div className="fx-ticket" key={ticket.id}>
+        <p className="fx-ticket-head"><span>🎟️ <L es="RASCA Y HABLA" en="SCRATCH AND TALK" /></span><span className={`fx-ticket-prize ${seg(ticket.c)}`}>{cats[ticket.c].icon} <Text value={cats[ticket.c].title} /></span></p>
+        <div className={`fx-scratch${shown ? ' is-shown' : ''}`}>
+          <Text value={deck.question(ticket.c)} as="h2" />
+          <canvas ref={canvas} onPointerDown={scratch} onPointerMove={scratch} aria-label="Zona para rascar" />
+        </div>
+        {shown && <Starters items={cats[ticket.c].starters} />}
+        <div className="fx-actions">
+          <button type="button" className="es-btn is-primary" onClick={newTicket}>🎟️ <L es="Otro boleto" en="Another ticket" /></button>
+          {!shown && <button type="button" className="es-btn" onClick={() => setShown(true)}><L es="Rascar todo" en="Scratch it all" /></button>}
+        </div>
+      </div>
+      : <div className="fx-ticket is-closed"><Hint icon="🎟️" es="Cada boleto esconde una pregunta" en="Every ticket hides a question" /><div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={newTicket}>🎟️ <L es="Comprar un boleto" en="Get a ticket" /></button></div></div>}
+  </div>;
+}
+
+/* 📮 Buzón: a red mailbox full of letters. Take one out, open the envelope, read the letter and answer it out loud. */
+function Buzon({ cats, deck }: P) {
+  const [stage, setStage] = useState<'buzon' | 'sobre' | 'carta'>('buzon');
+  const [c, setC] = useState(0);
+  const [read, setRead] = useState(0);
+  const take = () => { setC(rand(cats.length)); setStage('sobre'); };
+  const another = () => { deck.next(c); setRead((r) => r + 1); setStage('buzon'); };
+  return <div className={`es-game fx-buzon is-${stage}`}>
+    <div className="fx-mailbox-wrap">
+      <button type="button" className="fx-mailbox" onClick={take} disabled={stage !== 'buzon'} aria-label="Sacar una carta del buzón">
+        <span className="fx-mb-body"><span className="fx-mb-slot" /><b>CORREO</b></span><span className="fx-mb-flag" aria-hidden="true" /><span className="fx-mb-post" aria-hidden="true" />
+      </button>
+      <p className="fx-read">✉️ <L es={`Cartas leídas: ${read}`} en={`Letters read: ${read}`} /></p>
+    </div>
+    <div className="fx-desk" aria-live="polite">
+      {stage === 'buzon' && <Hint icon="📮" es="Toca el buzón y saca una carta" en="Tap the mailbox and take out a letter" />}
+      {stage === 'sobre' && <button type="button" className="fx-envelope" onClick={() => setStage('carta')}>
+        <span className="fx-env-flap" aria-hidden="true" />
+        <span className={`fx-stamp ${seg(c)}`} aria-hidden="true">{cats[c].icon}</span>
+        <span className="fx-env-to"><L es="Para: ti" en="To: you" /><br /><Text value={cats[c].title} as="b" /></span>
+        <em><L es="Abrir el sobre" en="Open the envelope" /></em>
+      </button>}
+      {stage === 'carta' && <article className="fx-letter" key={es(deck.question(c))}>
+        <p className="fx-letter-date">{cats[c].icon} <Text value={cats[c].title} /></p>
+        <p className="fx-letter-hi"><L es="Hola:" en="Hi there," /></p>
+        <Text value={deck.question(c)} as="h2" />
+        <p className="fx-letter-ps"><L es="P. D.: Puedes empezar así…" en="P.S. You can start like this…" /></p>
+        <Starters items={cats[c].starters} />
+        <p className="fx-letter-sign"><L es="Un abrazo, alguien que te escucha" en="Hugs, someone who listens" /></p>
+        <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={another}>📮 <L es="Otra carta" en="Another letter" /></button></div>
+      </article>}
+    </div>
+  </div>;
+}
+
+/* 📺 Noticiero: a TV news broadcast. Each channel is a topic; the headline is the question and you are the correspondent. */
+function Noticias({ cats, deck }: P) {
+  const [ch, setCh] = useState<number | null>(null);
+  const [noise, setNoise] = useState(false);
+  const zap = (to?: number) => {
+    if (ch !== null) deck.next(ch);
+    const pool = cats.map((_, i) => i).filter((i) => i !== ch);
+    setNoise(true);
+    window.setTimeout(() => { setCh(to ?? pool[rand(pool.length)]); setNoise(false); }, wait(550));
+  };
+  return <div className="es-game fx-tv">
+    <div className="fx-tv-set">
+      <div className={`fx-tv-screen${noise ? ' is-noise' : ''}${ch === null ? ' is-off' : ''}`}>
+        {ch === null
+          ? <button type="button" className="fx-tv-power" onClick={() => zap()}>⏻ <L es="Encender la tele" en="Turn on the TV" /></button>
+          : <div className={`fx-studio ${seg(ch)}`} key={`${ch}-${es(deck.question(ch))}`}>
+            <p className="fx-live"><b>● <L es="EN VIVO" en="LIVE" /></b><span>SC24 · <L es={`Canal ${ch + 1}`} en={`Channel ${ch + 1}`} /></span></p>
+            <span className="fx-studio-icon" aria-hidden="true">{cats[ch].icon}</span>
+            <div className="fx-lower">
+              <p className="fx-breaking"><L es="ÚLTIMO MOMENTO" en="BREAKING NEWS" /> · <Text value={cats[ch].title} /></p>
+              <Text value={deck.question(ch)} as="h2" />
+            </div>
+            <div className="fx-ticker" aria-hidden="true"><span>{[...cats, ...cats].map((k) => `${k.icon} ${es(k.title)}`).join('   ·   ')}</span></div>
+          </div>}
+      </div>
+      <div className="fx-remote">
+        {cats.map((k, i) => <button key={i} type="button" className={ch === i ? 'is-on' : ''} onClick={() => zap(i)} aria-label={`Canal ${i + 1}: ${es(k.title)}`}>{i + 1}</button>)}
+      </div>
+    </div>
+    {ch !== null && <div className="fx-tv-under">
+      <p className="fx-tag">🎤 <L es="Eres el corresponsal. Para empezar:" en="You are the correspondent. To start:" /></p>
+      <Starters items={cats[ch].starters} />
+      <div className="fx-actions">
+        <button type="button" className="es-btn is-primary" onClick={() => zap()}>📺 <L es="Cambiar de canal" en="Change the channel" /></button>
+        <button type="button" className="es-btn" onClick={() => deck.next(ch)}><L es="Siguiente noticia" en="Next story" /></button>
+      </div>
+    </div>}
+  </div>;
+}
+
+/* ⭐ Reseñas: rate the topic with stars first, then defend your review out loud. */
+function Estrellas({ cats, deck }: P) {
+  const [c, setC] = useState<number | null>(null);
+  const [stars, setStars] = useState(0);
+  const [log, setLog] = useState<{ c: number; s: number }[]>([]);
+  const nextReview = () => {
+    if (c !== null) { deck.next(c); if (stars) setLog((l) => [{ c, s: stars }, ...l].slice(0, 8)); }
+    setC(rand(cats.length)); setStars(0);
+  };
+  const avg = log.length ? (log.reduce((a, b) => a + b.s, 0) / log.length).toFixed(1) : null;
+  return <div className="es-game fx-reviews">
+    <div className="fx-review">
+      {c === null
+        ? <><Hint icon="⭐" es="Primero pones estrellas, después defiendes tu reseña" en="First you give stars, then you defend your review" /><div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={nextReview}>⭐ <L es="Empezar" en="Start" /></button></div></>
+        : <div key={es(deck.question(c))}>
+          <p className="fx-review-head"><span className={`fx-avatar ${seg(c)}`} aria-hidden="true">{cats[c].icon}</span><Text value={cats[c].title} as="b" /></p>
+          <Text value={deck.question(c)} as="h2" />
+          <p className="fx-review-ask"><L es="¿Cuánto te importa este tema? Ponle estrellas:" en="How much does this topic matter to you? Give it stars:" /></p>
+          <div className="fx-stars" role="radiogroup" aria-label="Estrellas">
+            {[1, 2, 3, 4, 5].map((s) => <button key={s} type="button" role="radio" aria-checked={stars === s} className={s <= stars ? 'is-on' : ''} onClick={() => setStars(s)} aria-label={`${s} estrellas`}>★</button>)}
+          </div>
+          {stars > 0 && <div className="fx-defend">
+            <p className="fx-review-ask is-big"><L es={`¿Por qué ${stars} ${stars === 1 ? 'estrella' : 'estrellas'}? ¡Defiende tu reseña!`} en={`Why ${stars} ${stars === 1 ? 'star' : 'stars'}? Defend your review!`} /></p>
+            <Starters items={cats[c].starters} />
+          </div>}
+          <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={nextReview}><L es="Siguiente reseña →" en="Next review" /></button></div>
+        </div>}
+    </div>
+    <aside className="fx-review-log">
+      <p><b><L es="Tus reseñas" en="Your reviews" /></b>{avg && <span>★ {avg}</span>}</p>
+      {log.length ? <ul>{log.map((r, i) => <li key={i}><span className="fx-mini-stars">{'★'.repeat(r.s)}<i>{'★'.repeat(5 - r.s)}</i></span> {cats[r.c].icon} <Text value={cats[r.c].title} /></li>)}</ul> : <small>…</small>}
+    </aside>
+  </div>;
+}
+
+/* 💘 Desliza: a stack of profiles. Swipe left to skip, right for a match: a match means you talk about it now. */
+function Swipe({ cats, deck }: P) {
+  const [queue, setQueue] = useState<number[]>(() => [0, 1, 2]);
+  const [dx, setDx] = useState(0);
+  const [drag, setDrag] = useState<number | null>(null);
+  const [leaving, setLeaving] = useState<'left' | 'right' | null>(null);
+  const [match, setMatch] = useState<number | null>(null);
+  const [matches, setMatches] = useState(0);
+  const top = queue[0];
+  const decide = (dir: 'left' | 'right') => {
+    if (leaving || match !== null) return;
+    setLeaving(dir); setDx(0);
+    window.setTimeout(() => {
+      setLeaving(null);
+      if (dir === 'right') { setMatch(top); setMatches((m) => m + 1); } else { deck.next(top); setQueue((q) => [...q.slice(1), rand(cats.length)]); }
+    }, wait(380));
+  };
+  const nextProfile = () => { if (match === null) return; deck.next(match); setMatch(null); setQueue((q) => [...q.slice(1), rand(cats.length)]); };
+  const down = (e: RPointerEvent<HTMLDivElement>) => { if (match !== null) return; setDrag(e.clientX); e.currentTarget.setPointerCapture(e.pointerId); };
+  const moveP = (e: RPointerEvent<HTMLDivElement>) => { if (drag !== null) setDx(e.clientX - drag); };
+  const up = () => { if (drag === null) return; setDrag(null); if (dx > 110) decide('right'); else if (dx < -110) decide('left'); else setDx(0); };
+  if (match !== null) return <div className="es-game fx-swipe">
+    <div className={`fx-match ${seg(match)}`} key={es(deck.question(match))}>
+      <p className="fx-match-title">💘 <L es="¡Es un match!" en="It's a match!" /></p>
+      <p className="fx-tag">{cats[match].icon} <Text value={cats[match].title} /></p>
+      <Text value={deck.question(match)} as="h2" />
+      <Starters items={cats[match].starters} />
+      <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={nextProfile}><L es="Siguiente perfil →" en="Next profile" /></button><button type="button" className="es-btn" onClick={() => deck.next(match)}><L es="Otra pregunta" en="Another question" /></button></div>
+    </div>
+  </div>;
+  return <div className="es-game fx-swipe">
+    <p className="fx-swipe-count">💘 <L es={`Matches: ${matches}`} en={`Matches: ${matches}`} /></p>
+    <div className="fx-stack">
+      {queue.slice(0, 3).map((c, i) => {
+        const isTop = i === 0;
+        const x = isTop ? (leaving === 'right' ? 700 : leaving === 'left' ? -700 : dx) : 0;
+        return <div key={`${i}-${c}-${queue.length}`} className={`fx-profile ${seg(c)}${isTop ? ' is-top' : ''}${isTop && drag !== null ? ' is-drag' : ''}`}
+          style={{ transform: isTop ? `translateX(${x}px) rotate(${x / 18}deg)` : `translateY(${i * 14}px) scale(${1 - i * 0.05})`, zIndex: 3 - i }}
+          onPointerDown={isTop ? down : undefined} onPointerMove={isTop ? moveP : undefined} onPointerUp={isTop ? up : undefined} onPointerCancel={isTop ? up : undefined}>
+          {isTop && <><span className="fx-stamp-no" style={{ opacity: Math.max(0, -dx / 110) }}>PASO</span><span className="fx-stamp-yes" style={{ opacity: Math.max(0, dx / 110) }}>¡HABLO!</span></>}
+          <span className="fx-profile-icon" aria-hidden="true">{cats[c].icon}</span>
+          <Text value={cats[c].title} as="b" />
+          {isTop && <Text value={deck.question(c)} as="h2" />}
+        </div>;
+      })}
+    </div>
+    <div className="fx-swipe-btns">
+      <button type="button" className="fx-round is-no" onClick={() => decide('left')} aria-label="Paso">✕</button>
+      <button type="button" className="fx-round is-yes" onClick={() => decide('right')} aria-label="Hablo de esto">♥</button>
+    </div>
+    <p className="fx-swipe-help"><L es="← Paso · Hablo de esto →" en="← Skip · I'll talk about this →" /></p>
+  </div>;
+}
+
+/* 🪅 Piñata: hit it until it breaks. One of the sweets that falls out carries the topic. */
+const CANDY = ['🍬', '🍭', '🍫', '🍬', '🧁', '🍭', '🍩', '🍬', '⭐', '🍭'];
+function Pinata({ cats, deck }: P) {
+  const [need, setNeed] = useState(4);
+  const [hits, setHits] = useState(0);
+  const [c, setC] = useState<number | null>(null);
+  const [round, setRound] = useState(0);
+  const hit = () => {
+    if (c !== null) return;
+    const h = hits + 1; setHits(h);
+    if (h >= need) setC(rand(cats.length));
+  };
+  const hang = () => { if (c !== null) deck.next(c); setC(null); setHits(0); setNeed(3 + rand(4)); setRound((r) => r + 1); };
+  return <div className={`es-game fx-pinata${c !== null ? ' is-broken' : ''}`}>
+    <div className="fx-pinata-sky">
+      <span className="fx-rope" aria-hidden="true" />
+      <button type="button" key={`${round}-${hits}`} className={`fx-pinata-body${hits ? ' is-hit' : ''}`} onClick={hit} disabled={c !== null} aria-label="Golpear la piñata">🪅</button>
+      {c !== null && <div className="fx-candies" aria-hidden="true">{CANDY.map((k, i) => <i key={i} style={{ '--dx': `${(i - 4.5) * 46}px`, '--dy': `${180 + (i % 3) * 60}px`, '--rot': `${(i % 2 ? 1 : -1) * (90 + i * 30)}deg` } as CSSProperties}>{k}</i>)}</div>}
+      <p className="fx-hits">{c === null ? <><L es="Golpes" en="Hits" /> {Array.from({ length: need }, (_, i) => <i key={i} className={i < hits ? 'is-on' : ''} />)}</> : <L es="¡Se rompió!" en="It broke!" />}</p>
+    </div>
+    <div className="fx-wrapper" aria-live="polite">
+      {c === null
+        ? <Hint icon="🪅" es="Golpea la piñata hasta romperla" en="Hit the piñata until it breaks" />
+        : <div className={`fx-candy-card ${seg(c)}`} key={es(deck.question(c))}>
+          <p className="fx-tag">🍬 {cats[c].icon} <Text value={cats[c].title} /></p>
+          <Text value={deck.question(c)} as="h2" />
+          <Starters items={cats[c].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={hang}>🪅 <L es="Colgar otra piñata" en="Hang another piñata" /></button><button type="button" className="es-btn" onClick={() => deck.next(c)}><L es="Otro caramelo" en="Another sweet" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🧠 Memoria: twelve tiles face down, two of each topic. Find a pair and you unlock its question. */
+function Memoria({ cats, deck }: P) {
+  const pairs = () => cats.flatMap((_, i) => [i, i]);
+  const [tiles, setTiles] = useState<number[]>(pairs);
+  const [up, setUp] = useState<number[]>([]);
+  const [done, setDone] = useState<number[]>([]);
+  const [prize, setPrize] = useState<number | null>(null);
+  const [tries, setTries] = useState(0);
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- shuffle only after hydration
+  useEffect(() => { setTiles(shuffle(cats.flatMap((_, i) => [i, i]))); }, [cats]);
+  const flip = (k: number) => {
+    if (up.length === 2 || up.includes(k) || done.includes(tiles[k])) return;
+    const next = [...up, k]; setUp(next);
+    if (next.length === 2) {
+      setTries((t) => t + 1);
+      if (tiles[next[0]] === tiles[next[1]]) { const c = tiles[k]; if (prize !== null) deck.next(prize); setDone((d) => [...d, c]); setPrize(c); setUp([]); }
+      else window.setTimeout(() => setUp([]), wait(950));
+    }
+  };
+  const reset = () => { if (prize !== null) deck.next(prize); setTiles(shuffle(pairs())); setUp([]); setDone([]); setPrize(null); setTries(0); };
+  const all = done.length === cats.length;
+  return <div className="es-game fx-memoria">
+    <div className="fx-tiles">
+      {tiles.map((c, k) => {
+        const face = up.includes(k) || done.includes(c);
+        return <button key={k} type="button" className={`fx-tile${face ? ' is-up' : ''}${done.includes(c) ? ' is-done' : ''}`} onClick={() => flip(k)} aria-label={face ? es(cats[c].title) : `Ficha ${k + 1}`}>
+          <span className="fx-tile-back" aria-hidden="true">?</span>
+          <span className={`fx-tile-face ${seg(c)}`}><span aria-hidden="true">{cats[c].icon}</span></span>
+        </button>;
+      })}
+    </div>
+    <div className="fx-memo-side" aria-live="polite">
+      <p className="fx-memo-score">🧠 <L es={`Parejas: ${done.length}/${cats.length} · Intentos: ${tries}`} en={`Pairs: ${done.length}/${cats.length} · Tries: ${tries}`} /></p>
+      {prize === null
+        ? <Hint icon="🧠" es="Encuentra dos fichas iguales para abrir una pregunta" en="Find two matching tiles to unlock a question" />
+        : <div className="fx-memo-q" key={es(deck.question(prize))}>
+          <p className="fx-tag">{cats[prize].icon} <Text value={cats[prize].title} /></p>
+          <Text value={deck.question(prize)} as="h2" />
+          <Starters items={cats[prize].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(prize)}><L es="Otra pregunta" en="Another question" /></button></div>
+        </div>}
+      {all && <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={reset}>🔀 <L es="¡Completo! Mezclar otra vez" en="Done! Shuffle again" /></button></div>}
+    </div>
+  </div>;
+}
+
+const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
+  metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
+  playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria,
+};
+
+export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {
+  const Game = GAMES[formato];
+  return <Game {...p} />;
+}

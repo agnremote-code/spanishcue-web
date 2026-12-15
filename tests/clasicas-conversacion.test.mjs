@@ -35,6 +35,7 @@ test('escenas classes hide their English behind an EN switch that starts off', (
   assert.match(engine, /aria-pressed=\{english\}/);
   assert.match(engine, /<EnContext\.Provider value=\{english\}>/);
   assert.doesNotMatch(engine, /localStorage[^\n]*(english|\ben\b)/i, 'the switch is not remembered: it starts off every time');
-  const text = engine.slice(engine.indexOf('function Text('), engine.indexOf('function L('));
+  const core = readFileSync('app/clasicas-ui/escenas/core.tsx', 'utf8');
+  const text = core.slice(core.indexOf('function Text('), core.indexOf('function L('));
   assert.match(text, /on \? en\(value\) : null/, 'English renders only when the switch is on');
 });
