@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04 «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», applied to his request of 2026-12-15 («cada clase clásica tiene que ser TOTALMENTE distinta… averigua formatos… modernos 2026 creativos»). English labels of the 17 new game formats of the escenas engine (app/clasicas-ui/escenas/formatos.tsx); they stay hidden until the teacher turns EN on.",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Get on the metro"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Take a photo"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Choose a door"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Pull the lever"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Open the messages"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Pull out a block"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Turn on the torch"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Press play"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Draw a ball"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Watch the stories"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Scratch the ticket"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Open the mailbox"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Turn on the TV"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Write a review"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Start swiping"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Break the piñata"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Turn over two tiles"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "You"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Your teacher"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Both of you"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "With a real example"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "In 30 seconds"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "With a story"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Without saying “I don’t know”"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "As if you were 80"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "In three sentences"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "With lots of drama"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "First the good, then the bad"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next train: now"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next stop"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another question here"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another photo"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "The photo develops by itself… and brings a question"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Door open!"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Three new doors"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another question from this room"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "TALK AND WIN"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Spinning…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Three reels: topic, who answers and a twist"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Chats"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "New message"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "You have 6 unread chats. Open one."
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "typing…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "online"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Answer out loud…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Pull a block out of the tower… carefully"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "The tower fell! Penalty question:"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Build a new tower"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Move the torch and find the 6 hidden objects"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Back into the dark"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another question"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Mark it on the card"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Draw a ball: every number is a question"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Reply out loud…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Back"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "SCRATCH AND TALK"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another ticket"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Scratch it all"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Every ticket hides a question"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Get a ticket"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Tap the mailbox and take out a letter"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "To: you"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Open the envelope"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Hi there,"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "P.S. You can start like this…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Hugs, someone who listens"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another letter"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "LIVE"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "BREAKING NEWS"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "You are the correspondent. To start:"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Change the channel"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next story"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "First you give stars, then you defend your review"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Start"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "How much does this topic matter to you? Give it stars:"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next review"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Your reviews"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "It's a match!"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Next profile"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "← Skip · I'll talk about this →"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Hits"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "It broke!"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Hit the piñata until it breaks"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Hang another piñata"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Another sweet"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Find two matching tiles to unlock a question"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Done! Shuffle again"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Round ${round}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Behind door ${open.door + 1}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Blocks out: ${out.length}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Line! × ${lines}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Letters read: ${read}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Channel ${ch + 1}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Why ${stars} ${stars === 1 ? 'star' : 'stars'}? Defend your review!"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Matches: ${matches}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Pairs: ${done.length}/${cats.length} · Tries: ${tries}"
+    }
+  ]
+}

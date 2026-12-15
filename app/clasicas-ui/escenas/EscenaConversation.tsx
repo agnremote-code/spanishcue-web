@@ -13,40 +13,25 @@
 //              every question answered is one rep, the board fills up;
 //  · timer   — «3 minutos»: one topic per screen and three minutes to talk
 //              (only for a couple of classes: Ale finds it slow as a default).
+// 2026-12-15 Ale: «son todas iguales, ruleta, tarjetas»: every classic must have
+// a TOTALLY different game, simple but very creative. Seventeen more formats
+// live in ./formatos.tsx (chat, swipe, metro, jenga, linterna, bingo…), each
+// with its own look for the question, and no two classes share a format
+// (tests/clasicas-formatos.test.mjs). Catalogue: handoffs/clasicas.md.
 // Only one question is ever on screen, big. The full bank stays one tap away
 // for the teacher at the bottom.
-import { createContext, useCallback, useContext, useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LEVEL_IDS, type Bi, type Categoria, type ClassicContent, type ClassicMeta, type LevelId } from '../../conversacion-clasica/types';
 import { ClassicTopBar } from '../TopBar';
 import { Escena, type EscenaId } from './Escena';
+import { EnContext, L, Text, es, reduced, two, ui, useDeck, type Deck } from './core';
+import { FORMATOS_NUEVOS, NuevoFormato, type FormatoNuevo } from './formatos';
 import '../clasicas.css';
 import './escenas.css';
 
-export type Formato = 'ruleta' | 'cartas' | 'dado' | 'circuito' | 'timer';
+export type Formato = 'ruleta' | 'cartas' | 'dado' | 'circuito' | 'timer' | FormatoNuevo;
 export type EscenaMeta = ClassicMeta & { escena: EscenaId; formato: Formato };
 const SECONDS = 180;
-const es = (v: Bi) => (typeof v === 'string' ? v : v.es);
-const en = (v: Bi) => (typeof v === 'string' ? null : v.en);
-const two = (n: number) => String(n).padStart(2, '0');
-const reduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
-
-// EN toggle (Ale 2026-12-11): every level, A0 to C2, carries its English, but
-// it only shows when the teacher turns «EN» on. Off by default, Spanish only.
-const EnContext = createContext(false);
-const ui = (es: string, en: string): Bi => ({ es, en });
-
-function Text({ value, as: Tag = 'span', className }: { value: Bi; as?: 'span' | 'p' | 'h2' | 'h3' | 'b'; className?: string }) {
-  const on = useContext(EnContext);
-  const english = on ? en(value) : null;
-  return <Tag className={className}>{es(value)}{english && <small className="es-en" lang="en">{english}</small>}</Tag>;
-}
-
-/** Button and label copy: Spanish, with the English underneath only when EN is on. */
-function L({ es: text, en: english }: { es: string; en: string }) {
-  const on = useContext(EnContext);
-  return <>{text}{on && <small className="es-en es-en-ui" lang="en">{english}</small>}</>;
-}
-
 function readLevel(storageKey: string): LevelId | null {
   const ok = (v: string | null | undefined): v is LevelId => Boolean(v && (LEVEL_IDS as readonly string[]).includes(v));
   try {
@@ -97,19 +82,6 @@ function useTimer(resetKey: string, sound: boolean) {
   return { left, running, start, pause, reset };
 }
 
-/** One question at a time per category, walking the bank from a random start so a class never opens the same way twice. */
-function useDeck(level: LevelId, cats: Categoria[]) {
-  const [seed, setSeed] = useState(0);
-  const [turns, setTurns] = useState<Record<number, number>>({});
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- random start only after hydration
-  useEffect(() => { setSeed(Math.floor(Math.random() * 1000)); }, []);
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- a new level starts a fresh deck
-  useEffect(() => { setTurns({}); }, [level]);
-  const question = (c: number) => { const qs = cats[c].questions; return qs[(seed + c + (turns[c] ?? 0)) % qs.length]; };
-  const next = (c: number) => setTurns((t) => ({ ...t, [c]: (t[c] ?? 0) + 1 }));
-  return { question, next };
-}
-
 function QuestionCard({ cat, n, total, question, starters, onNext, nextLabel, onBack, backLabel }: {
   cat: Categoria; n: number; total: number; question: Bi; starters: Bi[]; onNext: () => void; nextLabel: Bi; onBack?: () => void; backLabel?: Bi;
 }) {
@@ -126,7 +98,7 @@ function QuestionCard({ cat, n, total, question, starters, onNext, nextLabel, on
   </div>;
 }
 
-function Ruleta({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof useDeck> }) {
+function Ruleta({ cats, deck }: { cats: Categoria[]; deck: Deck }) {
   const [deg, setDeg] = useState(0);
   const [spinning, setSpinning] = useState(false);
   const [landed, setLanded] = useState<number | null>(null);
@@ -166,7 +138,7 @@ function Ruleta({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof use
 // Each face of the die turned to the front: [rotateX, rotateY].
 const FACE: [number, number][] = [[0, 0], [0, 180], [0, -90], [0, 90], [-90, 0], [90, 0]];
 
-function Dado({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof useDeck> }) {
+function Dado({ cats, deck }: { cats: Categoria[]; deck: Deck }) {
   const [rot, setRot] = useState<[number, number]>([-18, 24]);
   const [rolling, setRolling] = useState(false);
   const [landed, setLanded] = useState<number | null>(null);
@@ -195,7 +167,7 @@ function Dado({ cats, deck }: { cats: Categoria[]; deck: ReturnType<typeof useDe
   </div>;
 }
 
-function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typeof useDeck>; level: LevelId }) {
+function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: Deck; level: LevelId }) {
   const [open, setOpen] = useState<number | null>(null);
   const [seen, setSeen] = useState<number[]>([]);
   // eslint-disable-next-line react-hooks/set-state-in-effect -- a new level deals the cards again
@@ -217,7 +189,7 @@ function Cartas({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typ
 const REPS = 5;
 
 /** Circuito: a gym circuit board. Each station is a category; each question talked about is one rep. */
-function Circuito({ cats, deck, level }: { cats: Categoria[]; deck: ReturnType<typeof useDeck>; level: LevelId }) {
+function Circuito({ cats, deck, level }: { cats: Categoria[]; deck: Deck; level: LevelId }) {
   const [open, setOpen] = useState<number | null>(null);
   const [reps, setReps] = useState<number[]>(() => cats.map(() => 0));
   // eslint-disable-next-line react-hooks/set-state-in-effect -- a new level starts a fresh circuit
@@ -307,6 +279,7 @@ function Timer({ cats, level }: { cats: Categoria[]; level: LevelId }) {
 }
 
 const FORMATO: Record<Formato, { label: string; cta: string; ctaEn: string }> = {
+  ...FORMATOS_NUEVOS,
   ruleta: { label: '🎡 Ruleta', cta: 'Girar la ruleta', ctaEn: 'Spin the wheel' },
   cartas: { label: '🃏 Cartas', cta: 'Dar vuelta una carta', ctaEn: 'Turn over a card' },
   dado: { label: '🎲 Dado', cta: 'Tirar el dado', ctaEn: 'Roll the die' },
@@ -358,6 +331,7 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
       {meta.formato === 'dado' && <Dado key={level} cats={cats} deck={deck} />}
       {meta.formato === 'circuito' && <Circuito cats={cats} deck={deck} level={level} />}
       {meta.formato === 'timer' && <Timer cats={cats} level={level} />}
+      {meta.formato in FORMATOS_NUEVOS && <NuevoFormato key={level} formato={meta.formato as FormatoNuevo} cats={cats} deck={deck} level={level} />}
     </section>
 
     <section className="es-bank-wrap">
