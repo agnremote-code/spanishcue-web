@@ -127,6 +127,8 @@ const publicRoots = new Set([
   "app/jugar/StudentHub.tsx",
   // Anonymous institutional demo requests carry no educational lesson bodies.
   "app/academias/DemoForm.tsx",
+  // Teacher Ale's end-of-year student form (public, no account).
+  "app/balance-2026/BalanceForm.tsx",
   // Public Partners intake/calculator/product recordings contain no paid lesson bodies.
   "app/partners/ApplicationForm.tsx",
   "app/partners/Calculator.tsx",
