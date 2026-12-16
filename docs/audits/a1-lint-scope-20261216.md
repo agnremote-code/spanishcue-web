@@ -3,7 +3,7 @@
 - Author: Sofia (CPIO). W51 plan item 5 (docs/board/assessments/2026-W50.md:108, :155), owed since W49. Builds on Martin's scoping note, docs/audits/non-board-a1-sample-20261202.md §(b).
 - Read-only run on `claude/board-wednesday-20261216` at `8d1ae6b18`. I wrote only this file. Scratch scripts lived in the session scratchpad (`dryrun.mjs`, `gapcost.mjs`, `forced.mjs`, `other.mjs`); nothing under app/, scripts/, tests/ or package.json changed (`git status --short` → empty before this file).
 - Labels: **V** = VERIFIED (path:line or command output). **H** = HYPOTHESIS. Every number below came from a command I ran. Nothing is estimated unless it is marked H.
-- Curriculum anchor (V): A1 has no past tense or conditional objective. The time tools are «hoy, primero, después» (app/autoestudio/curriculum/objectives/a1.ts:123), «ir a + inf» (:169) and «querer/poder/tener que + inf» (:170). Past tenses start at A2 and the conditional at B1 (Martin's taxonomy table, audit lines 25–31).
+- Curriculum anchor (V): A1 has no past tense or conditional objective. The time tools are «hoy, primero, después» (app/autoestudio/curriculum/objectives/a1.ts:123), «ir a + inf» (:169) and «querer/poder/tener que + inf» (:170). Past tenses start at A2 and the conditional at B1 (Martin's taxonomy, non-board-a1-sample-20261202.md:22–35).
 
 ## 1. Inventory (V, `ls`/`glob` + dynamic import of each file)
 
@@ -23,7 +23,7 @@
   - **HR A1**: `line`, `prompt`, `hints[]`, `write.{need,extra,min,model}`, `good`, `part`, `options[].react`, `doc.lines[].t`.
   - **Countries**: `scene`, `opener`, `decide.ask`, `decide.options[].say/then`, `twist`, `questions[].q/help/follow`, `words`.
 - **Existing A1 tense guards (V, grep of scripts/ and tests/ for pastAtA1, A1 + past/pasado/conditional):**
-  1. **La boda, level file only.** `PAST_A1`/`pastAtA1` live at scripts/check-boda.mjs:64–78; the brief's ":66–80" is off by two. They are applied to A1 scene texts at :127–130 and tested at tests/la-boda.test.mjs:201–213. The boda **listening** A1 is not passed through it; :31–32 reads it only for duplicate questions.
+  1. **La boda, level file only.** `PAST_A1`/`pastAtA1` live at scripts/check-boda.mjs:64–78; the brief's ":66–80" is off by two. They are applied to A1 scene texts at :127–130 and tested at tests/la-boda.test.mjs:201–213. The boda **listening** A1 is not passed through it; :170–171 reads it only for duplicate open questions.
   2. **HR Crisis rubric.** tests/hr-crisis.test.mjs:210–216 checks that no A1 `write.need` contains `pasado`. This is the HR1 repair of 12-04.
   3. **La casa, A1 listening `open` q/model.** No -ría conditional and no imperfect subjunctive (tests/la-casa-del-reality.test.mjs:263–282, repair of 12-11). Its comment says past items are "a later repair".
   - No other world or country has an A1 tense guard. The `YOU` regexes in check-crucero/vendimia/refugio/objetos-perdidos (e.g. scripts/check-crucero.mjs:73) detect personal questions, not tense.
@@ -91,7 +91,7 @@ Method: `pastAtA1` imported unchanged from scripts/check-boda.mjs. Each string i
   - `scripts/a1-lint.mjs`: the walker, role maps and report. About 180–220 lines, based on the 70-line scratch `dryrun.mjs` plus per-shape role maps, budgets and CLI output.
   - `scripts/a1-past.mjs`: the shared regex. Move `PAST_A1`/`PAST_A1_OK` there, and have check-boda.mjs re-export `pastAtA1` so tests/la-boda.test.mjs:15 keeps working.
   - `tests/a1-lint.test.mjs`: about 60 lines.
-  - `tests/fixtures/a1-lint-baseline.json`: one entry per file with non-zero counts, about 90 entries.
+  - `tests/fixtures/a1-lint-baseline.json`: one entry per file with non-zero counts: 40 entries for Phase 1 (15 level, 23 listening, 2 HR); 86 if the 46 country files are also baselined for report-only tracking.
   - One-line change to package.json. In total that is 4 new files plus 2 edited, about 400 lines including the baseline.
 - **Wiring:** add the test to `test:language` (package.json:23) and not to scripts/test-worker.mjs. It needs no build and no Worker, it is G3's home (BOARD-DECISION-001 §3.1), and it runs in under 1 s (V, 689 ms dry run).
 - **Tiers:**
@@ -100,7 +100,7 @@ Method: `pastAtA1` imported unchanged from scripts/check-boda.mjs. Each string i
     - (b) any P-field token in a file **not in the baseline**, i.e. every new A1 file;
     - (c) any baselined file whose P count **rises above** its baseline.
   - **Warn** (printed, never fails):
-    - R-field counts above a per-file budget;
+    - R-field counts above the file's baselined R (the budget);
     - forced-present candidates (see §4);
     - gap-regex hits.
 - **Ratchet (the key point):**
@@ -109,15 +109,16 @@ Method: `pastAtA1` imported unchanged from scripts/check-boda.mjs. Each string i
   - Fixing content is never the lint's job.
   - R is baselined too, but only warns, because receptive past is pedagogically allowed in narration (Martin C3/U5).
 - **Allowlist:**
-  - Global: keep the boda set (check-boda.mjs:75) plus `gustaría`/`encantaría` as a tolerated chunk (Martin, audit line 32).
-  - Per-file: a `fixed` list, for example «se me perdió» and «murió». Each entry must cite the level-header line that permits it (objetos-perdidos/levels/a1.mjs:1–3).
+  - Global: keep the boda set (check-boda.mjs:75) minus «murió», which moves to La boda's per-file `fixed` list (it is a scene chunk, check-boda.mjs:67–68), plus `gustaría`/`encantaría` as a tolerated chunk (Martin, non-board-a1-sample-20261202.md:37).
+  - Per-file: a `fixed` list, for example «se me perdió» (objetos-perdidos) and «murió» (la-boda). Each entry must cite the level-header line that permits it (objetos-perdidos/levels/a1.mjs:1–3).
 - **Scope phases:**
   - **Phase 1**: level files + listening + HR (59 files).
   - **Countries (46 files, 512 P tokens) stay out of error tier** until the board decides whether country A1 follows the present-only rule. Every country file fails today, the collection is distinct (CLAUDE.md §6/§12), and the headers say "four levels each, written on its own" (e.g. cordoba.mjs:1–3). That makes this a product decision, not a lint setting. Report-only until then.
   - The other 30 files: phase 3, after someone writes per-shape role maps.
 - **Risk:** low runtime risk. It is read-only and adds no build step. Main risks:
   - the role maps drift when a world adds a new key: mitigate by failing on unknown keys in P-capable shapes, as a warning;
-  - the baseline becomes a rubber stamp: mitigate by reporting the baseline total in the weekly assessment.
+  - the baseline becomes a rubber stamp: mitigate by reporting the baseline total in the weekly assessment;
+  - parallel repairs edit the same baseline file: mitigate with one key per line, sorted.
 
 ## 4. Known gaps and what closing them costs (V, `gapcost.mjs`; all 105 files)
 
@@ -153,3 +154,7 @@ Method: `pastAtA1` imported unchanged from scripts/check-boda.mjs. Each string i
 - The 30 other-shape A1 files got only a raw-text token count.
 - I did not decide country A1 policy; that is for the board.
 - `tsc`/`npm test` were not run, because this change is docs only.
+
+## Review
+
+- Martin (CLRQO), 2026-12-16: **APPROVE WITH CHANGES** at `222a3c2a`. He re-ran `dryrun.mjs`, and every total and spot-checked row matched. The four required corrections (the boda listening line, the audit line cites, the baseline size, «murió» moved out of the global allowlist) and the two optional notes (the R budget wording, the baseline merge-contention risk) were applied by the facilitator.
