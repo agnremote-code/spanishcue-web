@@ -1,6 +1,6 @@
 'use client';
 
-// Seventeen more game formats for the classic classes (Ale 2026-12-15: «cada
+// Eighteen more game formats for the classic classes (Ale 2026-12-15: «cada
 // clase clásica tiene que ser TOTALMENTE distinta… son todas iguales, tarjetas,
 // ruleta»). Rule: simple to use in a live class, very creative, and never the
 // same mechanic or the same question card twice. Each format shows the question
@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -35,6 +35,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   swipe: { label: '💘 Desliza', cta: 'Empezar a deslizar', ctaEn: 'Start swiping' },
   pinata: { label: '🪅 Piñata', cta: 'Romper la piñata', ctaEn: 'Break the piñata' },
   memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
+  galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Break a cookie' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -744,10 +745,51 @@ function Memoria({ cats, deck }: P) {
   </div>;
 }
 
+/* 🥠 Galleta de la fortuna: a plate with a fortune cookie. Break it (or pick a flavour = topic) and the paper slip inside carries the question, with its lucky numbers. */
+function Galleta({ cats, deck }: P) {
+  const [c, setC] = useState<number | null>(null);
+  const [n, setN] = useState(0);
+  const [lucky, setLucky] = useState<number[]>([]);
+  const crack = (i?: number) => {
+    if (c !== null) deck.next(c);
+    setC(i ?? rand(cats.length)); setN((k) => k + 1);
+    setLucky([...new Set(Array.from({ length: 6 }, () => 1 + rand(49)))].slice(0, 5).sort((a, b) => a - b));
+  };
+  return <div className={`es-game fx-galleta${c !== null ? ' is-open' : ''}`}>
+    <div className="fx-plate">
+      <button type="button" key={n} className="fx-cookie" onClick={() => crack()} aria-label="Partir una galleta de la fortuna">
+        <span className="fx-cookie-half is-l" aria-hidden="true">🥠</span>
+        <span className="fx-cookie-half is-r" aria-hidden="true">🥠</span>
+        {c !== null && <span className="fx-crumbs" aria-hidden="true">{[0, 1, 2, 3, 4].map((k) => <i key={k} style={{ '--dx': `${(k - 2) * 34}px`, '--dy': `${70 + (k % 2) * 30}px` } as CSSProperties} />)}</span>}
+      </button>
+      <p className="fx-cookie-hint"><L es={c === null ? 'Toca la galleta o elige un sabor' : 'Otra galleta: tócala de nuevo'} en={c === null ? 'Tap the cookie or choose a flavour' : 'Another cookie: tap it again'} /></p>
+      <div className="fx-flavours">
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-flavour ${seg(i)}${c === i ? ' is-on' : ''}`} onClick={() => crack(i)}><span aria-hidden="true">{cat.icon}</span><Text value={cat.title} /></button>)}
+      </div>
+    </div>
+    <div className="fx-fortune-side" aria-live="polite">
+      {c === null
+        ? <Hint icon="🥠" es="Parte una galleta: dentro hay una pregunta para ti" en="Break a cookie: there's a question inside for you" />
+        : <>
+          <div className="fx-fortune" key={`${n}-${es(deck.question(c))}`}>
+            <p className="fx-fortune-head"><span>{cats[c].icon}</span><Text value={cats[c].title} /></p>
+            <Text value={deck.question(c)} as="h2" />
+            <p className="fx-lucky"><L es="Números de la suerte" en="Lucky numbers" /> <b>{lucky.join(' · ')}</b></p>
+          </div>
+          <Starters items={cats[c].starters} />
+          <div className="fx-actions">
+            <button type="button" className="es-btn is-primary" onClick={() => crack()}>🥠 <L es="Otra galleta" en="Another cookie" /></button>
+            <button type="button" className="es-btn" onClick={() => deck.next(c)}><L es="Otra fortuna de este tema" en="Another fortune on this topic" /></button>
+          </div>
+        </>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

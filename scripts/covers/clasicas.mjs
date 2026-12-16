@@ -82,6 +82,7 @@ export const CLASSICS = [
   c('lo-que-nadie-te-ensena', [], 'Lo que nadie te enseña', 'Conversación', 'lo-que-nadie-te-ensena'),
   c('nadie-es-perfecto', [], 'Nadie es perfecto', 'Conversación', 'nadie-es-perfecto'),
   c('lo-que-nos-da-miedo', [], 'Lo que nos da miedo', 'Conversación', 'lo-que-nos-da-miedo'),
+  c('cuestion-de-suerte', [], 'Cuestión de suerte', 'Conversación', 'cuestion-de-suerte'),
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),

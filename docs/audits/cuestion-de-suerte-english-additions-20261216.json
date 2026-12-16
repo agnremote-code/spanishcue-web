@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale): standing project rule of 2026-12-04, set in the SpanishCue project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE. Nunca pedir OK ni tarjetas por inglés. […] si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación», and repeated in his daily routine «Clásica nueva diaria (1 por día)» («Inglés: SIEMPRE aprobado (regla permanente de Ale). Registrá el manifiesto … sin pedir OK»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Cuestión de suerte (608), plus the button labels of its new game format (galleta de la fortuna).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Break a cookie"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Luck is only the starting point: your shoes, the night sky, lunch, TV and rainy Sundays. Open a fortune cookie and talk about your life."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Luck"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which number appears a lot in your life?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "What brings you bad luck, according to your grandmother?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "What do you do to have luck before a trip?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which card or dice game goes well for you?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which underwear or socks do you wear for luck?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "My number is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "My grandmother says that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I'm lucky when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Shoes"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which old shoes don't you want to throw away?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which shoes hurt but you love them?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you clean your shoes or leave them dirty?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which colour of shoes do you never wear?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Who in your family has the biggest feet?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I have some shoes…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I never wear…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "At home I…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "The night sky"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you find the moon beautiful or don't you care?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you sleep with the blind open or closed?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which star or planet can you find?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you prefer sunrise or a starry night?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which bird or animal do you hear when it gets dark?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "The moon…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "At night I hear…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Lunch"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which sandwich do you make really well?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you eat lunch in front of the computer?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which lunch dish reminds you of your mother?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you prefer a big lunch or a big dinner?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Where did you have lunch when you went to school?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I'm good at making…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I usually eat…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "As a child I had lunch…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "TV"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which cartoons did you watch on Saturdays?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you sleep with the TV on?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which TV game show do you like to watch?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you watch the news on TV or on your phone?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which TV series do you watch with your mother or father?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "As a child I watched…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I like watching…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I watch the news…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Rainy Sundays"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "What do you put on your feet on a rainy Sunday?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which soup do you make when it rains?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Which film do you watch on the sofa when it rains?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "Do you get wet without an umbrella or do you run?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "What noise does the rain make on your window?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "When it rains…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I make…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a0.mjs",
+      "text": "I stay in…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Six everyday topics: raffles and prizes, the way to work, packing, the phone, the walls of your home and desserts."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Raffles and prizes"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What did you win without expecting it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Do you buy lottery tickets at Christmas or on another date?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What would you do with a prize of a hundred euros?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which school contest did you win when you were little?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Who do you buy a ticket with, half each?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Once I won…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I buy it with…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I share it with…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Going to work"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What do you see through the window on the way to work?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What do you listen to on your headphones in the morning?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "How many minutes does it take from your door to your chair?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What do you buy on the way before you start?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Who do you always greet when you arrive?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Through the window I see…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "It takes me…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I always greet…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Packing"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Do you put your clothes in the suitcase folded or rolled?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What do you buy because you left it at home?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "How many pairs of shoes do you pack for a week away?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What strange thing did you once carry in your suitcase?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Who helps you close your full suitcase?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I pack…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Once I took…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I always take…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "The phone"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Do you prefer calling or sending a text message?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which long call do you make every week?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which birthdays do you remember without looking at your phone?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Do you answer when an unknown number calls?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "How long is your longest phone call?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I call…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Every week I call…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "The walls of your home"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which picture or poster do you have in your living room?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "What colour are your kitchen walls?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which family photo hangs on a wall?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which magnets or notes do you stick on the fridge?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Where do you put a clock in a new home?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "In the living room I have…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I would paint it…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "On the fridge there is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Desserts"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which dessert would you choose for your birthday?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which dessert can someone in your family make?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Do you eat fruit or something sweet after a meal?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which ice cream do you choose in summer?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "Which dessert from your country do you recommend to a tourist?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "For my birthday…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "My aunt makes…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Six topics for telling stories: a lucky day, shopping online, singing, plans that get cancelled, eating out and dressing for work."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "A lucky day"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "When did you arrive just in time by pure chance?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What lost thing turned up when you were no longer looking for it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which person appeared in your life at just the right moment?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How did you celebrate the last time something went brilliantly for you?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What small bit of luck from this week does nobody know about?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "It was by chance: …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Just when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "This week…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Shopping online"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which online purchase turned out very different from the photo?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What would you never buy without seeing it in a shop?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How many parcels do you receive in a normal month?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What do you do with the cardboard boxes from deliveries?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How do you choose between two almost identical products?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In the photo it looked…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "I would never buy…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "First I look at…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Singing"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In which corner of your home do you start singing without thinking?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which song lyrics have you known by heart for years?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which song do people ask you to sing at a party?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which singer do you imitate when you are in a good mood?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How do you feel when you sing in front of others?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "I know by heart…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "I start singing when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In front of others…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Cancelled plans"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which called-off plan left you, in the end, with a great afternoon?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which excuse do you use to cancel without looking bad?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How do you react when a friend cancels at the last minute?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What do you do with a free afternoon you didn't expect?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which trip couldn't you take that you still want to take?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In the end it was better because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "I usually say that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "It annoys me when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Eating out"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which bar or restaurant in your area is worth a visit?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "What does your group do when someone orders the most expensive thing?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which dish did you order by mistake and loved?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How much do you leave as a tip in your country?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which table do you choose: by the window or at the back?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "I always recommend…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In my group…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In my country the tip…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Dressing for work"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How do people dress at your work?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which clothes did you choose for your first interview?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which comfortable garment do you wear on video calls?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "How long do you spend choosing your clothes in the morning?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "Which uniform seems the nicest to you and which the ugliest?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "At my work…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "For the interview…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/a2.mjs",
+      "text": "In the morning it takes me…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Six topics for giving opinions and sharing experiences: coincidences, what you studied, travelling alone, unanswered messages, living with your parents as an adult and creativity."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Coincidences"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which coincidence in your life sounds made up when you tell it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which person you know did you bump into in the most unexpected place?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which small decision completely changed the course of a year?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What would your life be like if you had taken a different bus that day?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What do you think when someone says coincidences don't exist?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "It sounds unbelievable, but…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "If I hadn't…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I think that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What you studied"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Why did you choose your studies and who influenced that choice?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which subject did you hate that is useful to you today?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What would you study now if time and money didn't matter?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What did you learn during your studies that was never in any exam?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How do you remember the nights before final exams?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "My choice had to do with…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "At that time…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "If I could, I would study…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Travelling alone"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What did you discover about yourself the first time you travelled without company?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What is the advantage of eating alone in a restaurant in another country?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which destination would scare you to visit with nobody beside you?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How do you make friends when you are travelling far from home?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What advice would you give someone who has never travelled on their own?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I realised that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "The good thing is that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Unanswered messages"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How long do you wait for a reply before thinking something is wrong?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which message have you been meaning to answer for weeks?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What do you think of people who disappear without explanation?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How do you feel when you see the two blue ticks and nothing else?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which conversation did you end in silence that you would now like to pick up again?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I usually wait…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "It bothers me that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I still have to…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Living with your parents as an adult"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "At what age do young people leave home in your country and why?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which house rule of your parents would you still respect today?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What advantages and disadvantages do you see in sharing a home with your family?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How did your relationship with your parents change when you stopped living with them?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "What do you think of adults who move back to their parents' home?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "In my country…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "On the one hand…, on the other…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Since…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Creativity"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "In which part of your life are you most creative, even if it doesn't seem so?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which original idea did you have and never put into practice?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Where do you get your best ideas: in the shower, walking or at night?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Which creative activity did you give up as a child and would like to take up again?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "How do you react when someone criticises something you made with love?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "Even if it doesn't seem so…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "They come to me when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b1.mjs",
+      "text": "I'd like to go back to…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Six topics to debate with nuance: being born lucky, alcohol in social life, dating apps, voting, keeping work apart from private life and professional sport."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Being born lucky"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Which advantage of your family background did you take for granted until you saw other realities?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "To what extent does the postcode where you are born decide the opportunities you will have?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What should a society do to make up for those who start the race at a disadvantage?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How does the way people talk about success change when someone admits the luck they had?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Which opportunity did you get thanks to a contact and not only to your effort?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Until…, I didn't realise…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "To a large extent, …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "We would need to…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Alcohol in social life"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Why is it so hard to say no to a drink at a gathering of friends?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What role does alcohol play in the celebrations of your culture?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How do people who don't drink have fun in a setting where everyone else does?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What do you think of the trend for young people to drink less and less?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Where is the line between enjoying a drink and depending on it to relax?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "It's hard because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "In my culture…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "The line would be at…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Dating apps"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What has changed in the way people fall in love since dating apps appeared?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What does the photo someone chooses to introduce themselves to strangers say about them?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Why do so many people get tired of swiping profiles even though they keep doing it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Which love story that started on an app do you know first-hand?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How do you keep the surprise when an algorithm chooses who you meet?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Before…, now…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "I know a couple who…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What gets lost is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Voting"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What do you remember about the first time you went to vote?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What arguments would you give someone who thinks their vote is useless?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What do you think of compulsory voting, which exists in some countries?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "From what age should a person be able to vote and why?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How do your family and friends influence what you decide at the ballot box?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "The first time…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "It seems to me that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Work and private life"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What do you do to stop work invading your evenings and weekends?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Should it be illegal for a boss to write outside working hours?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What did you sacrifice from your personal life for a job that you wouldn't sacrifice again?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How can you tell that a company truly respects its people's free time?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Which part of your private life do you share with your colleagues and which do you keep to yourself?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "I try to…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Never again…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "You can tell when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Professional sport"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What do you think of the huge salaries of some athletes?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Why can a match unite or divide an entire country?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "Which athlete do you admire for the way they win and not just for winning?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "What price do children pay when they train to be professionals from a very young age?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "How does luck affect the result of a final, in your experience as a spectator?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "It seems excessive to me that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "I admire them because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/b2.mjs",
+      "text": "The problem is that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Six topics to argue in depth: what we don't choose, taxes, the classics, university, living between languages and what we eat."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What we don't choose"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which part of your personality do you put down to the chance of the family and era you were born into?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Why do we find it so hard to accept that a good result depended partly on luck?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which unforeseen event in your life forced you to rewrite your plans completely?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "To what extent is it fair to reward or punish someone for circumstances they didn't choose?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "How does your need for control coexist with the certainty that almost nothing can be controlled?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Without doubt, … had an influence"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "It's hard for us because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "It forced me to rethink…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Taxes"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which public service, in your view, justifies every euro you pay in taxes?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Why do people boast about not paying taxes in some countries while in others it is considered shameful?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What do you think of taxing large fortunes and huge inheritances more heavily?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "How would your relationship with the state change if you could decide where your taxes go?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which part of the informal economy around you do you tolerate without saying anything?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "In my view, …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "It depends a lot on trust in…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "I tolerate it because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "The classics"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which classic book did you read because you had to and reread years later with different eyes?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Who decides which works deserve to be called classics, and with what authority?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which work considered essential seems overrated to you, and why?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Does it make sense to adapt the classics so they don't offend today's sensitivities?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which film, series or song of today do you think will be studied in a hundred years?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "As a teenager…, but now…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What seems overrated to me is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "In a hundred years…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "University"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What is a university degree for today beyond getting a job?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What do you think of university being free for everyone, even for those who can afford it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What would a society lose if most people learned through online courses rather than in classrooms?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What pressure do young people around you feel to choose the right degree at eighteen?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which teacher from your student years taught you to think and not just to memorise?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Beyond…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What would be lost is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "I remember a teacher who…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Living between languages"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which trait of yours only shows up when you think or argue in a foreign language?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which emotion is easier for you to express in a language that isn't your own?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What is lost when a family stops passing its language on to the children?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What do you think of English having become the planet's common language?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which cultural misunderstanding did you experience by translating something too literally?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "When I speak…, I become…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What is lost is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Once I translated…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "What we eat"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which arguments about eating less meat convince you and which seem exaggerated?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Why has food become a marker of political and moral identity?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which eating habit from your childhood do you keep even though you know it isn't the healthiest?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "How does the price of food affect what each family actually puts on the table?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "Which traditional dish would you stop eating if you knew how it is produced?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "I'm convinced by the fact that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "I keep it because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c1.mjs",
+      "text": "In the end, the price…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Six topics for thinking aloud with precision: moral luck, rituals, borders, official history, authenticity and the limits of empathy."
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Moral luck"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Does the person who drives distracted and nothing happens deserve the same judgement as the one who, equally distracted, causes a tragedy?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "To what extent are we good people only because life never truly put us to the test?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "How would you judge your own conduct if you had been born in another century or on the wrong side of a war?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What place would you give to chance in a penal system that aims to be fair?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What merit do you grant a virtue that never had the chance to falter?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Intuitively I'd say…, but…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "It unsettles me to think that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Strictly speaking, …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Rituals"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which secular ritual in your daily life fulfils the role that religious rites used to have?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Why does a society that calls itself rational still need ceremonies to say goodbye, marry or celebrate?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What is lost when a collective ritual is emptied of meaning and only the form remains?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which ritual would you invent to mark a stage of life that today passes without ceremony?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "At what point does an inherited custom become a burden worth letting go of?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "In a way, …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The need for…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "I would mark…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Borders"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What legitimacy does a line drawn on a map have to decide the fate of those born on either side of it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which invisible borders, of class, language or neighbourhood, weigh more than those marked by passports?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What would a world without national borders be like, and who would lose out in it?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which experience of crossing a border revealed something uncomfortable about where you come from?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Why is the passport we got at birth still one of the greatest strokes of luck possible?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "From a historical point of view, …"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The paradox is that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The losers would be…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Official history"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which episode of your country's past is told in schools in too comfortable a way?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Who should have the last word on how a painful event is remembered: historians, victims or the state?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What do we gain and lose when statues are removed or street names are changed?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which version of family history is repeated in your home even though you know it has been embellished?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "How do you tell a rigorous historical account from a narrative designed to unite a people?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What tends to be left out is…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The last word…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "In my family the story goes that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Authenticity"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What does it mean to be authentic in an age when even spontaneity is planned for social media?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What is more honest: showing yourself as you are or looking after others by keeping certain truths to yourself?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Which part of your identity do you feel is a construction and which part is simply what you are?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Why do we value the handmade and the original so much in a world made of copies?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "In which situation did you discover that your most sincere self was not necessarily your best?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "For me, being authentic…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "It isn't that simple, because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "I realised it when…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The limits of empathy"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What leads us to donate when we see the photo of a single child and to walk past a report about millions?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Can empathy become unfair when it is directed only at those who resemble us?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "What risks does someone run who absorbs other people's suffering without setting any limits?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "With which person or group do you genuinely struggle to put yourself in their shoes, and why do you think that is?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Would reason be enough to act justly if one day we stopped feeling compassion?"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "Probably because…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "The risk is that…"
+    },
+    {
+      "path": "app/cuestion-de-suerte/content/c2.mjs",
+      "text": "I struggle with…, perhaps because…"
+    }
+  ]
+}
