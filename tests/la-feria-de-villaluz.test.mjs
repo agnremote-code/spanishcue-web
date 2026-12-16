@@ -361,3 +361,9 @@ test('unmount frees the GPU: label textures, cached low-mode host bakes and the 
   assert.match(dispose, /clearBusca\(\)/, 'the Busca label canvas textures');
   assert.match(dispose, /hostBakes\.values\(\)[\s\S]*geometry\.dispose\(\)[\s\S]*hostBakes\.clear\(\)/, 'every cached host bake, attached or not');
 });
+
+test('NB5: clear() also lets go of the touch nitro, and runs on pause, circle open and blur', () => {
+  assert.match(world, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a circle or pause');
+  assert.match(world, /if \(props\.paused \|\| props\.circleId\) api\.current\?\.clear\(\)/);
+  assert.match(world, /const onBlur = \(\) => clear\(\);/);
+});
