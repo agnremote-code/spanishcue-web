@@ -111,6 +111,7 @@ export function isSearchPrivatePath(pathname: string): boolean {
     path === "/autoestudio/claim" ||
     path.startsWith("/autoestudio/clase/") ||
     path === "/zeely" ||
+    path === "/balance-2026" ||
     path === "/newsletter" ||
     path.startsWith("/newsletter/") ||
     (isCampaignPath(path) && !isIndexablePurchaseLandingPath(path))

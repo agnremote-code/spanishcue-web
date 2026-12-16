@@ -1,5 +1,6 @@
 "use client";
 
+import { isStudentView } from "./student-view";
 import { useEffect, useState } from "react";
 import { DAY_PASS_CENTS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 import { trackMarketingEvent } from "./analytics";
@@ -21,6 +22,7 @@ export default function SiteExitOffer() {
 
   useEffect(() => {
     if (QUIET_PATHS.test(window.location.pathname)) return;
+    if (isStudentView()) return;
     try { if (window.sessionStorage.getItem(EXIT_KEY)) return; } catch { return; }
     const lang = document.querySelector("main[lang]")?.getAttribute("lang") || document.documentElement.lang || "es";
     const locale = lang.toLowerCase().startsWith("en") ? "en" : "es";

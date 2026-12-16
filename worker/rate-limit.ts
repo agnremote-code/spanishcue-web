@@ -15,6 +15,7 @@ export interface RateLimitBinding {
 export const RATE_LIMITED_POSTS: ReadonlySet<string> = new Set([
   "/api/founder-access",
   "/api/academy-demo",
+  "/api/balance-2026",
   "/api/billing/checkout",
   "/api/billing/paddle/checkout",
   "/api/billing/paddle/lesson-checkout",

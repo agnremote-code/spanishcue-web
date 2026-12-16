@@ -7,6 +7,7 @@ import { MATERIAL_ELE_PATH } from "../material-ele/data";
 import { FICHAS_GRATIS_PATH, fichasGratis } from "../material-ele/fichas-gratis";
 import { ACTIVIDADES_PATH } from "../material-ele/actividades";
 import { immersiveWorldGameByLessonId } from "../resource-seo";
+import { FREE_PLAN_CLASSES } from "../site-facts";
 import styles from "../growth/growth.module.css";
 import ele from "../material-ele/material-ele.module.css";
 
@@ -27,6 +28,9 @@ const description = "Qué material de español usar en cada caso: clases online 
 export const metadata = eleMetadata(MEJOR_MATERIAL_PATH, `${title} | SpanishCue`, description);
 
 const answer = `No hay un único «mejor» material de ELE: depende de cómo das clase. Para clases online por videollamada, lo que más tiempo ahorra son las clases interactivas completas que se comparten en pantalla (como SpanishCue, con ${catalogSummary.total} clases de A1 a C2 y ${WORLDS_3D} mundos 3D de conversación). Para clase presencial sobre papel, sirven más las bibliotecas de fichas descargables (como ProfeDeELE o profe-de-espanol.de). Para preparar el DELE, los ejercicios autocorregibles (como DELE Ahora). Y para empezar sin pagar, el Centro Virtual Cervantes, VideoELE y el Material ELE gratis de SpanishCue.`;
+
+// GEO nocturno 2026-12-15: the answer goes in the first paragraph (ChatGPT gap: formal query 4 and short 4c «mejor material para profes de español», absent on 10/12).
+const lead = `Respuesta corta: para clases de español online por videollamada, el mejor material es el que trae la clase entera lista para compartir pantalla (teoría, práctica con corrección, audio y conversación), como SpanishCue: ${catalogSummary.total} clases de A1 a C2, cuenta gratis sin tarjeta con ${FREE_PLAN_CLASSES} clases completas y PRO a ${PRICE_LABEL} o plan anual, sin permanencia. Para clase presencial sobre papel, conviene una biblioteca de fichas; para el DELE, ejercicios autocorregibles. Abajo, las opciones según cómo das clase.`;
 
 const bySituation: { situation: string; pick: string; examples: string }[] = [
   { situation: "Clases particulares online (Zoom, Meet, Preply, italki)", pick: "Clases interactivas completas para compartir en pantalla: teoría, práctica corregida y conversación en orden, sin preparar nada aparte.", examples: "SpanishCue, Lesson Here" },
@@ -66,7 +70,7 @@ export default function MejorMaterialPage() {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Para profesores de español</p>
             <h1 className={styles.title}>{title}</h1>
-            <p className={styles.lead}>La pregunta útil no es qué sitio tiene más material, sino cuál encaja con tu forma de enseñar. Esta página ordena las opciones por situación.</p>
+            <p className={styles.lead}>{lead}</p>
           </section>
 
           <section className={styles.section} id="en-pocas-palabras" aria-labelledby="en-pocas-palabras-title">

@@ -1,0 +1,2244 @@
+{
+ "game": "museos",
+ "level": "B1",
+ "items": [
+  {
+   "id": "apertura",
+   "title": "Papeles con sorpresa",
+   "place": "El vestíbulo, junto a la cola",
+   "context": "Con la puerta todavía cerrada, la conservadora jefa y el vigilante discuten qué hacer.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Rogelio, tenemos un problema serio. La imprenta trajo los folletos hace diez minutos y nadie los revisó."
+    },
+    {
+     "s": 1,
+     "text": "Déjeme ver… «Bienvenidos a la Noche de los Muertos». Bueno, una letra no es para tanto."
+    },
+    {
+     "s": 0,
+     "text": "Son cinco mil folletos. Y en la cola hay gente desde las cinco de la tarde. Si ven esto, van a pensar que somos unos desastres."
+    },
+    {
+     "s": 1,
+     "text": "O van a reírse. Yo llevo treinta años aquí, y le aseguro que la gente perdona un error si se lo cuentas con gracia."
+    },
+    {
+     "s": 0,
+     "text": "¿Y qué propones? ¿Que no digamos nada?"
+    },
+    {
+     "s": 1,
+     "text": "No. Que lo convirtamos en un juego. Quien encuentre un esqueleto en el museo, que lo marque en el folleto. Tenemos el tiranosaurio, las momias de la sala de antigüedades…"
+    },
+    {
+     "s": 0,
+     "text": "Y al final, un caramelo. Me gusta. Ve abriendo la puerta mientras busco una bolsa de caramelos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuándo trajeron los folletos?",
+     "options": [
+      "Ayer por la mañana",
+      "Hace diez minutos",
+      "Hace una semana entera"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Desde qué hora espera gente en la cola?",
+     "options": [
+      "Desde las cinco",
+      "Desde las siete y media",
+      "Desde el mediodía"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué piensa Rogelio que perdona la gente?",
+     "options": [
+      "Una cola larga",
+      "Un error contado con gracia",
+      "Nada, nunca perdona"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué recibirá quien encuentre un esqueleto?",
+     "options": [
+      "Una entrada gratis",
+      "Un folleto nuevo sin errores",
+      "Un caramelo"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo reaccionas cuando alguien se equivoca delante de ti?",
+     "model": "Intento quitarle importancia con una broma."
+    },
+    {
+     "q": "¿Qué error de trabajo terminó siendo divertido?",
+     "model": "Una vez mandé un correo a toda la empresa por error."
+    },
+    {
+     "q": "¿Qué juego inventarías para un lugar aburrido?",
+     "model": "Buscar el objeto más raro de la sala."
+    }
+   ],
+   "gaps": "Yo llevo treinta años aquí, y le [aseguro] que la gente [perdona] un [error] si se lo cuentas con [gracia].",
+   "glossary": [
+    {
+     "word": "imprenta",
+     "meaning": "empresa que imprime papeles"
+    },
+    {
+     "word": "revisó",
+     "meaning": "miró con atención para buscar errores"
+    },
+    {
+     "word": "desastres",
+     "meaning": "personas que lo hacen todo mal"
+    },
+    {
+     "word": "con gracia",
+     "meaning": "de forma divertida"
+    }
+   ]
+  },
+  {
+   "id": "bisabuela",
+   "title": "Lo que contaba la abuela",
+   "place": "La galería de pintura",
+   "context": "En la galería, un visitante mexicano le explica a la becaria del archivo por qué ha venido.",
+   "speakers": [
+    {
+     "name": "Aurelio",
+     "country": "México",
+     "voice": "es-MX-JorgeNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Señorita, yo no he venido por la noche gratis. He venido desde Guadalajara solo por este retrato."
+    },
+    {
+     "s": 1,
+     "text": "¿Por «Retrato de Remedios»? Es uno de los cuadros más tranquilos de la sala. Casi nadie se para."
+    },
+    {
+     "s": 0,
+     "text": "Pues yo llevo media hora aquí. Esa mujer es mi bisabuela. Trabajó de cocinera en casa del pintor hasta 1902, cuando emigró a México."
+    },
+    {
+     "s": 1,
+     "text": "¿Y cómo puede estar tan seguro?"
+    },
+    {
+     "s": 0,
+     "text": "Mi abuela me lo contaba cuando yo era niño. Decía que su madre había posado para un pintor famoso a cambio de un pañuelo de seda. Toda la familia pensaba que era una fantasía."
+    },
+    {
+     "s": 1,
+     "text": "Puedo buscar la ficha del cuadro en el archivo. A veces el primer director anotaba quién era la modelo."
+    },
+    {
+     "s": 0,
+     "text": "Hágalo, por favor. Y mientras tanto, mire la nariz. Es la nariz de los Ávalos. Mis hijos la tienen, mis nietos también."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué ha venido el señor?",
+     "options": [
+      "Por la entrada gratis",
+      "Para ver a su nieta",
+      "Por un retrato"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánto tiempo lleva delante del cuadro?",
+     "options": [
+      "Dos minutos",
+      "Desde que abrió el museo a las ocho",
+      "Media hora"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué recibió la bisabuela a cambio de posar?",
+     "options": [
+      "Un pañuelo de seda",
+      "Dinero en mano",
+      "Un viaje a México en barco"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pensaba la familia de la historia?",
+     "options": [
+      "Que era verdad",
+      "Que la abuela no la recordaba bien",
+      "Que era una fantasía"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué historia familiar te gustaría comprobar?",
+     "model": "Que un tatarabuelo mío fue marinero."
+    },
+    {
+     "q": "¿Qué rasgo físico se repite en tu familia?",
+     "model": "Los ojos verdes, en casi todos."
+    },
+    {
+     "q": "¿Por qué lugar harías un viaje muy largo?",
+     "model": "Por el pueblo de mis abuelos."
+    }
+   ],
+   "gaps": "Decía que su madre había [posado] para un pintor famoso a cambio de un [pañuelo] de [seda]. Toda la familia pensaba que era una [fantasía].",
+   "glossary": [
+    {
+     "word": "emigró",
+     "meaning": "se fue a vivir a otro país"
+    },
+    {
+     "word": "posado",
+     "meaning": "quedarse quieto para que te pinten"
+    },
+    {
+     "word": "seda",
+     "meaning": "tela fina y brillante"
+    },
+    {
+     "word": "fantasía",
+     "meaning": "algo inventado, no real"
+    }
+   ]
+  },
+  {
+   "id": "cita",
+   "title": "Opiniones contrarias",
+   "place": "La galería de pintura, al fondo",
+   "context": "Dos personas que se conocieron por una aplicación pasean por la galería en su primera cita.",
+   "speakers": [
+    {
+     "name": "Julia",
+     "country": "Argentina",
+     "voice": "es-AR-ElenaNeural"
+    },
+    {
+     "name": "Martín",
+     "country": "Chile",
+     "voice": "es-CL-LorenzoNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Este retrato me parece una maravilla. Fíjate en la luz de la ventana."
+    },
+    {
+     "s": 0,
+     "text": "A mí me parece frío. La mujer parece aburrida, como si esperara el autobús."
+    },
+    {
+     "s": 1,
+     "text": "Vale, ¿y el paisaje de al lado? Ese río tan tranquilo…"
+    },
+    {
+     "s": 0,
+     "text": "Demasiado tranquilo. Prefiero algo con más fuerza, como la tormenta del fondo."
+    },
+    {
+     "s": 1,
+     "text": "La tormenta me da dolor de cabeza. Llevamos once cuadros y no coincidimos en ninguno."
+    },
+    {
+     "s": 0,
+     "text": "Te voy a confesar algo: no me gustan mucho los museos. Propuse venir porque mi hermana me dijo que daba una imagen interesante."
+    },
+    {
+     "s": 1,
+     "text": "No me lo puedo creer. Yo acepté porque pensé que tú eras una experta en arte."
+    },
+    {
+     "s": 0,
+     "text": "¿Yo? Soy arquitecta. Me fijo en los edificios, no en los cuadros."
+    },
+    {
+     "s": 1,
+     "text": "Pues mira, ya coincidimos en algo. ¿Vamos a la cafetería a seguir sin estar de acuerdo?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué le parece a ella el retrato?",
+     "options": [
+      "Maravilloso",
+      "Lleno de luz y de vida",
+      "Frío"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué cuadro prefiere ella?",
+     "options": [
+      "El río tranquilo",
+      "El retrato de la ventana",
+      "La tormenta"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién le dijo que un museo daba buena imagen?",
+     "options": [
+      "Su madre",
+      "Una amiga del trabajo",
+      "Su hermana"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿En qué se fija ella como arquitecta?",
+     "options": [
+      "En los colores",
+      "En los edificios",
+      "En la luz de los cuadros"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué haces para dar una buena imagen en una primera cita?",
+     "model": "Elijo un sitio donde se pueda hablar."
+    },
+    {
+     "q": "¿Qué opinión tuya choca siempre con la de tus amigos?",
+     "model": "Que el invierno es mejor que el verano."
+    },
+    {
+     "q": "¿En qué detalles te fijas tú por tu trabajo o tus estudios?",
+     "model": "Como cocinero, me fijo en cómo huele todo."
+    }
+   ],
+   "gaps": "Te voy a [confesar] algo: no me gustan mucho los [museos]. Propuse venir porque mi [hermana] me dijo que daba una [imagen] interesante.",
+   "glossary": [
+    {
+     "word": "maravilla",
+     "meaning": "algo muy bonito"
+    },
+    {
+     "word": "coincidimos",
+     "meaning": "tenemos la misma opinión"
+    },
+    {
+     "word": "confesar",
+     "meaning": "decir algo que era secreto"
+    },
+    {
+     "word": "experta",
+     "meaning": "que sabe mucho de algo"
+    }
+   ]
+  },
+  {
+   "id": "perdido",
+   "title": "El niño que no estaba perdido",
+   "place": "La sala de los dinosaurios",
+   "context": "Nuria se acerca a un niño que está solo junto al esqueleto más grande del museo.",
+   "speakers": [
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Mateo",
+     "country": "Perú",
+     "voice": "es-PE-AlexNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Hola. ¿Qué te pasa? ¿Dónde está tu familia?"
+    },
+    {
+     "s": 1,
+     "text": "No, yo no. Mi papá sí. Fue a la cafetería hace veinte minutos y no ha vuelto."
+    },
+    {
+     "s": 0,
+     "text": "¿Y no te da miedo estar aquí solo con tanta gente?"
+    },
+    {
+     "s": 1,
+     "text": "No. Conozco esta sala mejor que mi casa. Vengo todos los domingos con mi abuela Chela. ¿Cuántos años crees que tiene el tiranosaurio?"
+    },
+    {
+     "s": 0,
+     "text": "Pues… ¿muchos?"
+    },
+    {
+     "s": 1,
+     "text": "Sesenta y seis millones. Y no es de verdad todo: el cráneo es una copia, porque el original pesa demasiado."
+    },
+    {
+     "s": 0,
+     "text": "Vaya, sabes más que yo. ¿Cómo se llama tu padre?"
+    },
+    {
+     "s": 1,
+     "text": "Ramiro. Lleva una chaqueta verde. Seguro que está en la cola de los churros. Siempre se distrae."
+    },
+    {
+     "s": 0,
+     "text": "Vamos a avisar por los altavoces. Mientras tanto, ¿me enseñas los otros dinosaurios?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Adónde fue el padre?",
+     "options": [
+      "Al baño",
+      "A buscar el coche al aparcamiento",
+      "A la cafetería"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con quién viene el niño los domingos?",
+     "options": [
+      "Con su abuela",
+      "Con su padre",
+      "Con sus amigos del barrio"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Por qué el cráneo es una copia?",
+     "options": [
+      "Se rompió en dos",
+      "El original pesa demasiado",
+      "Lo vendieron a otro museo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué lleva Ramiro?",
+     "options": [
+      "Una chaqueta verde",
+      "Una gorra",
+      "Una camisa de cuadros azules"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué lugar conoces mejor que tu propia casa?",
+     "model": "El parque donde corro cada mañana."
+    },
+    {
+     "q": "¿Qué sabías en tu infancia que sorprendía a los adultos?",
+     "model": "Me sabía las capitales de todos los países."
+    },
+    {
+     "q": "¿Qué te distrae con facilidad?",
+     "model": "El olor de la comida."
+    }
+   ],
+   "gaps": "Y no es de verdad todo: el [cráneo] es una [copia], porque el [original] pesa [demasiado].",
+   "glossary": [
+    {
+     "word": "cráneo",
+     "meaning": "los huesos de la cabeza"
+    },
+    {
+     "word": "altavoces",
+     "meaning": "aparatos para que todos oigan un aviso"
+    },
+    {
+     "word": "se distrae",
+     "meaning": "deja de prestar atención"
+    }
+   ]
+  },
+  {
+   "id": "vigilante",
+   "title": "Un caballito de dos mil años",
+   "place": "La sala de antigüedades",
+   "context": "La conservadora jefa invita al vigilante más veterano a acercarse a una vitrina pequeña.",
+   "speakers": [
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    },
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Rogelio, en marzo te jubilas y nunca te he oído hablar de una obra. ¿De verdad no tienes ninguna favorita?"
+    },
+    {
+     "s": 1,
+     "text": "Inés, a mí me pagan por mirar a la gente. Si miro los cuadros, alguien toca algo. En treinta años nunca se ha roto nada en mis salas."
+    },
+    {
+     "s": 0,
+     "text": "Lo sé, y te lo agradezco. Pero hoy hay muchos compañeros. Ven, solo un minuto."
+    },
+    {
+     "s": 1,
+     "text": "Un minuto. ¿Qué es esto? ¿Un caballo de barro?"
+    },
+    {
+     "s": 0,
+     "text": "Un juguete. Tiene dos mil años. Lo encontraron en la tumba de un niño. Mira la pata de atrás."
+    },
+    {
+     "s": 1,
+     "text": "Hay una marca… parece la huella de un dedo pequeño."
+    },
+    {
+     "s": 0,
+     "text": "Es la huella del niño que jugaba con él. O de quien lo hizo para él."
+    },
+    {
+     "s": 1,
+     "text": "Mi nieto tiene cinco años y hace caballos con plastilina igual de torcidos… Inés, creo que voy a pasar por aquí todas las mañanas hasta marzo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué no mira Rogelio las obras?",
+     "options": [
+      "Alguien podría tocar algo",
+      "No le gusta el arte",
+      "Tiene mala vista"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Dónde encontraron el caballito?",
+     "options": [
+      "En un mercado",
+      "En el río de la ciudad",
+      "En la tumba de un niño"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿En qué parte está la huella?",
+     "options": [
+      "En la cabeza",
+      "En la cola del caballo",
+      "En la pata de atrás"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Con qué hace caballos su nieto?",
+     "options": [
+      "Con papel",
+      "Con barro del jardín",
+      "Con plastilina"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué parte de tu trabajo no ve casi nadie?",
+     "model": "Las horas que paso preparando cada clase."
+    },
+    {
+     "q": "¿Qué juguete de tu infancia te gustaría ver en un museo?",
+     "model": "Mi primera bicicleta."
+    },
+    {
+     "q": "¿Qué pequeño ritual diario te gustaría empezar?",
+     "model": "Leer un poema antes de desayunar."
+    }
+   ],
+   "gaps": "Si miro los cuadros, alguien toca algo. En [treinta] años [nunca] se ha [roto] nada en mis [salas].",
+   "glossary": [
+    {
+     "word": "te jubilas",
+     "meaning": "dejas de trabajar por la edad"
+    },
+    {
+     "word": "tumba",
+     "meaning": "lugar donde se entierra a alguien"
+    },
+    {
+     "word": "huella",
+     "meaning": "marca de un dedo o un pie"
+    },
+    {
+     "word": "plastilina",
+     "meaning": "pasta blanda de colores para jugar"
+    }
+   ]
+  },
+  {
+   "id": "selfie",
+   "title": "Dibujar en el patio",
+   "place": "El patio de las esculturas",
+   "context": "Junto a una escultura de bronce, una joven muy conocida en las redes discute con la becaria.",
+   "speakers": [
+    {
+     "name": "Valeria",
+     "country": "Colombia",
+     "voice": "es-CO-SalomeNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Mira, no quiero ser antipática, pero necesito la foto con «El abrazo» ya. Tengo trescientos ochenta mil seguidores esperando."
+    },
+    {
+     "s": 1,
+     "text": "Te entiendo, de verdad. Pero esa cola de doscientas personas también espera la misma foto."
+    },
+    {
+     "s": 0,
+     "text": "Es que para mí es trabajo. Una marca de ropa me paga por esta publicación."
+    },
+    {
+     "s": 1,
+     "text": "Esta noche el museo es gratis para todos, y las reglas también son para todos."
+    },
+    {
+     "s": 0,
+     "text": "Vale, me pongo a la cola… No, no, no. Se me ha apagado el móvil. ¡Ni siquiera tengo batería para avisar a la marca!"
+    },
+    {
+     "s": 1,
+     "text": "Puedo dejarte una servilleta y un bolígrafo. Matilde Roca hizo cien dibujos de la pareja antes de fundir el bronce."
+    },
+    {
+     "s": 0,
+     "text": "¿Y qué hago yo con un dibujo? Mis seguidores quieren fotos."
+    },
+    {
+     "s": 1,
+     "text": "Quizás no. Quizás les guste ver algo que has mirado de verdad. Empieza por las manos de la mujer."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Quién le paga por la publicación?",
+     "options": [
+      "Una marca de ropa",
+      "El museo",
+      "Una revista de arte moderno"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le pasa al móvil?",
+     "options": [
+      "Se cayó al suelo",
+      "Se apagó",
+      "No tiene cobertura en el patio"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le ofrece la becaria?",
+     "options": [
+      "Saltarse la cola",
+      "Su cargador portátil",
+      "Una servilleta y un bolígrafo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué parte le recomienda dibujar primero?",
+     "options": [
+      "La cara del hombre",
+      "Las manos de la mujer",
+      "Los pies de él"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué diferencia notas entre mirar algo y fotografiarlo?",
+     "model": "Cuando miro, recuerdo más los detalles."
+    },
+    {
+     "q": "¿Qué regla te parece justa aunque te moleste?",
+     "model": "Hacer cola en el médico, aunque tenga prisa."
+    },
+    {
+     "q": "¿Qué publicarías de un día sin fotos?",
+     "model": "Una frase sobre lo mejor del día."
+    }
+   ],
+   "gaps": "Esta noche el museo es [gratis] para todos, y las [reglas] también son para [todos]. Vale, me pongo a la [cola]…",
+   "glossary": [
+    {
+     "word": "antipática",
+     "meaning": "desagradable con los demás"
+    },
+    {
+     "word": "publicación",
+     "meaning": "foto o texto en una red social"
+    },
+    {
+     "word": "fundir",
+     "meaning": "hacer líquido un metal para dar forma"
+    },
+    {
+     "word": "bronce",
+     "meaning": "metal de color dorado oscuro"
+    }
+   ]
+  },
+  {
+   "id": "donacion",
+   "title": "Detrás del mecanismo",
+   "place": "La sala de antigüedades, la vitrina de las donaciones",
+   "context": "Una señora de ochenta y seis años y la conservadora jefa abren una vitrina con permiso especial.",
+   "speakers": [
+    {
+     "name": "Pilar",
+     "country": "Uruguay",
+     "voice": "es-UY-ValentinaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Doña Pilar, he abierto la vitrina porque usted es la donante. Pero la caja de música pertenece al museo desde 1979."
+    },
+    {
+     "s": 0,
+     "text": "No vengo a llevármela, Inés. Era de mi madre y aquí está bien. Vengo por lo que escondí detrás del mecanismo."
+    },
+    {
+     "s": 1,
+     "text": "¿Escondió algo dentro de una pieza del museo?"
+    },
+    {
+     "s": 0,
+     "text": "Antes de que fuera del museo. En 1958, mi novio Andrés se fue a Buenos Aires. El día del barco me dio una carta. Yo tenía dieciocho años y mucho miedo."
+    },
+    {
+     "s": 1,
+     "text": "¿Miedo de qué?"
+    },
+    {
+     "s": 0,
+     "text": "De que dijera «ven conmigo». Mi madre estaba enferma y yo no podía irme. Así que la escondí sin abrirla. Después me casé, tuve hijos, y la carta se quedó ahí."
+    },
+    {
+     "s": 1,
+     "text": "Con estos guantes y estas pinzas podemos sacarla sin dañar nada."
+    },
+    {
+     "s": 0,
+     "text": "Hágalo usted. A mí me tiemblan las manos."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De quién era la caja al principio?",
+     "options": [
+      "De la madre de Pilar",
+      "De Andrés",
+      "De la abuela de Inés"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué edad tenía Pilar en 1958?",
+     "options": [
+      "Ocho años",
+      "Dieciocho años",
+      "Veintiocho"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué temía que dijera la carta?",
+     "options": [
+      "Que ya no la quería",
+      "Que volvía pronto a la ciudad",
+      "Que se fuera con él"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué no saca ella la carta?",
+     "options": [
+      "No tiene guantes",
+      "No puede ver bien",
+      "Le tiemblan las manos"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué noticia preferiste no conocer durante un tiempo?",
+     "model": "El resultado de un examen muy difícil."
+    },
+    {
+     "q": "¿Qué objeto heredado tiene más valor para ti que para un museo?",
+     "model": "Una taza rota de mi abuela."
+    },
+    {
+     "q": "¿Qué te habría gustado preguntar a alguien que ya no está?",
+     "model": "Por qué dejó su país."
+    }
+   ],
+   "gaps": "Así que la [escondí] sin [abrirla]. Después me [casé], tuve [hijos], y la carta se quedó ahí.",
+   "glossary": [
+    {
+     "word": "donante",
+     "meaning": "persona que regala algo a una institución"
+    },
+    {
+     "word": "mecanismo",
+     "meaning": "piezas que hacen funcionar un aparato"
+    },
+    {
+     "word": "pinzas",
+     "meaning": "herramienta pequeña para coger cosas finas"
+    },
+    {
+     "word": "tiemblan",
+     "meaning": "se mueven solas, sin control"
+    }
+   ]
+  },
+  {
+   "id": "restaurador",
+   "title": "La mosca que no era suciedad",
+   "place": "El taller de restauración",
+   "context": "En el taller, el restaurador le enseña un cuadro y unas fotos a la conservadora jefa.",
+   "speakers": [
+    {
+     "name": "Bruno",
+     "country": "Argentina",
+     "voice": "es-AR-TomasNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Inés, antes de que el bodegón vuelva a la sala, tengo que contarte algo. He cometido un error."
+    },
+    {
+     "s": 1,
+     "text": "¿Grave?"
+    },
+    {
+     "s": 0,
+     "text": "Depende. Ayer, al limpiar la granada de la izquierda, vi una mancha oscura y pequeña. Pensé que era suciedad de siglos y la quité."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué era?"
+    },
+    {
+     "s": 0,
+     "text": "Una mosca. Pintada por el propio pintor en 1652. Era un trampantojo: una mosca tan real que los visitantes intentaban espantarla con la mano. Era su firma secreta."
+    },
+    {
+     "s": 1,
+     "text": "Bruno… esa mosca sale en todas las guías del museo."
+    },
+    {
+     "s": 0,
+     "text": "Lo sé. Tengo fotos de alta resolución de antes de limpiar. Puedo pintarla otra vez con pigmentos reversibles, para que en el futuro se pueda quitar sin dañar el original."
+    },
+    {
+     "s": 1,
+     "text": "¿Cuánto tardas?"
+    },
+    {
+     "s": 0,
+     "text": "Una hora. El cuadro tiene que estar en la sala a las once y media."
+    },
+    {
+     "s": 1,
+     "text": "Entonces, ponte ya. Y gracias por decírmelo antes de que lo descubriera un visitante."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde estaba la mancha?",
+     "options": [
+      "En el marco",
+      "En una granada",
+      "En la firma del pintor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué hacían los visitantes con la mosca?",
+     "options": [
+      "La fotografiaban",
+      "Intentaban espantarla",
+      "No la veían nunca"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo serán los pigmentos?",
+     "options": [
+      "Más brillantes",
+      "Iguales a los de 1652",
+      "Reversibles"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Por qué le da las gracias Inés?",
+     "options": [
+      "Por decírselo antes",
+      "Por terminar pronto",
+      "Por las fotos de alta calidad"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cuándo es mejor confesar un error en el trabajo?",
+     "model": "Lo antes posible, aunque dé vergüenza."
+    },
+    {
+     "q": "¿Qué detalle escondido te gusta encontrar en libros o películas?",
+     "model": "Personajes de otras historias que aparecen de fondo."
+    },
+    {
+     "q": "¿Qué arreglas con paciencia en lugar de tirarlo?",
+     "model": "La ropa: coso botones y bolsillos."
+    }
+   ],
+   "gaps": "Era un [trampantojo]: una [mosca] tan [real] que los visitantes intentaban [espantarla] con la mano.",
+   "glossary": [
+    {
+     "word": "trampantojo",
+     "meaning": "pintura que engaña al ojo"
+    },
+    {
+     "word": "espantarla",
+     "meaning": "hacer que se vaya un animal"
+    },
+    {
+     "word": "reversibles",
+     "meaning": "que se pueden quitar después"
+    },
+    {
+     "word": "siglos",
+     "meaning": "periodos de cien años"
+    }
+   ]
+  },
+  {
+   "id": "pintor",
+   "title": "Un cuadro mirado al revés",
+   "place": "La cafetería",
+   "context": "En la cafetería, un pintor con gorra escucha las conversaciones y llama a la becaria.",
+   "speakers": [
+    {
+     "name": "Ernesto",
+     "country": "Venezuela",
+     "voice": "es-VE-SebastianNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Perdone, ¿usted no es Ernesto Lagos? He visto su foto en el catálogo."
+    },
+    {
+     "s": 0,
+     "text": "Shh, baja la voz. Esta noche soy un señor más tomando café. Vengo a escuchar lo que dicen de mi cuadro."
+    },
+    {
+     "s": 1,
+     "text": "¿Y qué ha oído?"
+    },
+    {
+     "s": 0,
+     "text": "De todo. Una señora le dijo a su marido que el azul le recordaba el mar de su infancia. Casi lloro. Y un adolescente dijo que eso lo pinta su hermano de cinco años."
+    },
+    {
+     "s": 1,
+     "text": "Siempre hay uno."
+    },
+    {
+     "s": 0,
+     "text": "No me molesta. Lo que me preocupa es otra cosa. Mira el folleto. En la foto, la mancha blanca está arriba. Yo la pinté abajo, como la espuma de una ola."
+    },
+    {
+     "s": 1,
+     "text": "¿Quiere decir que…?"
+    },
+    {
+     "s": 0,
+     "text": "Que lleva colgado al revés desde 1990. Treinta y seis años. Y yo he venido a verlo muchas veces y no me di cuenta."
+    },
+    {
+     "s": 1,
+     "text": "¿Quiere que se lo diga a Inés?"
+    },
+    {
+     "s": 0,
+     "text": "Todavía no. Déjame pensar si me gusta más así."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde vio la becaria la foto del pintor?",
+     "options": [
+      "En el catálogo",
+      "En la televisión",
+      "En un periódico de la mañana"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le recordaba el azul a la señora?",
+     "options": [
+      "El mar de su infancia",
+      "El cielo de verano",
+      "Un vestido de su madre"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué representa la mancha blanca?",
+     "options": [
+      "Una nube pequeña",
+      "La espuma de una ola",
+      "La luna llena"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué quiere hacer el pintor antes de hablar con Inés?",
+     "options": [
+      "Cambiar el cuadro",
+      "Pensar si le gusta más así",
+      "Irse a casa a dormir tranquilo"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué comentario sobre tu trabajo recuerdas todavía?",
+     "model": "Un cliente me dijo que le había cambiado el día."
+    },
+    {
+     "q": "¿Qué cosa de tu vida funciona mejor al revés de lo normal?",
+     "model": "Ceno temprano y desayuno mucho."
+    },
+    {
+     "q": "¿Qué obra de arte te recuerda tu infancia?",
+     "model": "Un mural de colores cerca de mi colegio."
+    }
+   ],
+   "gaps": "Yo la [pinté] [abajo], como la [espuma] de una [ola].",
+   "glossary": [
+    {
+     "word": "catálogo",
+     "meaning": "libro con las obras de una exposición"
+    },
+    {
+     "word": "adolescente",
+     "meaning": "chico o chica de entre doce y diecisiete años"
+    },
+    {
+     "word": "espuma",
+     "meaning": "parte blanca del agua del mar"
+    },
+    {
+     "word": "al revés",
+     "meaning": "con lo de arriba abajo"
+    }
+   ]
+  },
+  {
+   "id": "devolucion",
+   "title": "Un calcetín sobre el mostrador",
+   "place": "La tienda del museo",
+   "context": "Un hombre de unos cuarenta y cinco años se acerca a la caja de la tienda muy nervioso.",
+   "speakers": [
+    {
+     "name": "Fermín",
+     "country": "Bolivia",
+     "voice": "es-BO-MarceloNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Buenas noches. No vengo a comprar nada. Vengo a devolver algo que no pagué."
+    },
+    {
+     "s": 1,
+     "text": "¿Algo de la tienda?"
+    },
+    {
+     "s": 0,
+     "text": "No. Del museo. Está dentro de este calcetín. Perdone, no encontré nada mejor para envolverlo."
+    },
+    {
+     "s": 1,
+     "text": "Es una tesela azul. Por el color, del mosaico romano de las aves."
+    },
+    {
+     "s": 0,
+     "text": "Exacto. En 1995 vine de excursión con el instituto. Tenía dieciséis años. La tesela estaba un poco suelta y me la llevé como un trofeo. Mis amigos me aplaudieron."
+    },
+    {
+     "s": 1,
+     "text": "¿Y por qué la trae ahora, treinta y un años después?"
+    },
+    {
+     "s": 0,
+     "text": "Porque mi hija acaba de cumplir dieciséis. La semana pasada le dije que nunca hay que quedarse con lo que no es tuyo. Y me sentía un hipócrita."
+    },
+    {
+     "s": 1,
+     "text": "Muchas gracias, de verdad. Era el ojo del pájaro. Mañana nuestra restauradora la pondrá en su sitio."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué viene a hacer el hombre?",
+     "options": [
+      "A comprar un regalo",
+      "A pedir información",
+      "A devolver algo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cómo reaccionaron sus amigos en 1995?",
+     "options": [
+      "Se enfadaron",
+      "Le aplaudieron",
+      "No lo vieron hacerlo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le dijo a su hija la semana pasada?",
+     "options": [
+      "Que estudiara más historia",
+      "Que fuera al museo con su clase",
+      "Que no hay que quedarse con lo ajeno"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué parte del mosaico era la tesela?",
+     "options": [
+      "El ojo de un pájaro",
+      "Un ala del pájaro",
+      "El borde del mosaico"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué consejo das que a veces no cumples?",
+     "model": "Que hay que dormir ocho horas."
+    },
+    {
+     "q": "¿Qué hiciste de adolescente para impresionar a tus amigos?",
+     "model": "Me corté el pelo de una forma muy rara."
+    },
+    {
+     "q": "¿Cómo se repara una mala acción del pasado?",
+     "model": "Reconociéndola y haciendo algo por compensarla."
+    }
+   ],
+   "gaps": "La tesela estaba un poco [suelta] y me la llevé como un [trofeo]. Mis [amigos] me [aplaudieron].",
+   "glossary": [
+    {
+     "word": "envolverlo",
+     "meaning": "cubrirlo con algo"
+    },
+    {
+     "word": "tesela",
+     "meaning": "piedra pequeña de un mosaico"
+    },
+    {
+     "word": "trofeo",
+     "meaning": "premio que demuestra una victoria"
+    },
+    {
+     "word": "hipócrita",
+     "meaning": "persona que no hace lo que dice"
+    }
+   ]
+  },
+  {
+   "id": "azotea",
+   "title": "Las campanas de las doce",
+   "place": "La azotea",
+   "context": "En lo alto del museo, una pareja que lleva cinco años junta espera la medianoche.",
+   "speakers": [
+    {
+     "name": "Gabriel",
+     "country": "Puerto Rico",
+     "voice": "es-PR-VictorNeural"
+    },
+    {
+     "name": "Lucía",
+     "country": "República Dominicana",
+     "voice": "es-DO-RamonaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "Qué bonita está la ciudad desde aquí. Se ve el río y el puente iluminado."
+    },
+    {
+     "s": 0,
+     "text": "Hace cinco años, en esta misma azotea, me pediste fuego para una vela y yo te ofrecí un churro."
+    },
+    {
+     "s": 1,
+     "text": "Fue la peor respuesta posible, y la mejor. Me hizo reír tanto que me quedé toda la noche contigo."
+    },
+    {
+     "s": 0,
+     "text": "Lucía, por eso te he traído aquí. Dentro de un minuto suenan las campanas de la catedral y quiero decirte algo importante."
+    },
+    {
+     "s": 1,
+     "text": "Gabriel, espera. Yo también tengo algo que decirte a medianoche. Lo planeo desde el verano."
+    },
+    {
+     "s": 0,
+     "text": "¿Desde el verano? Yo desde septiembre…"
+    },
+    {
+     "s": 1,
+     "text": "Ya suenan. Gabriel Ortiz, ¿quieres casarte conmigo?"
+    },
+    {
+     "s": 0,
+     "text": "No puede ser. ¡Tengo un anillo en el bolsillo de la chaqueta!"
+    },
+    {
+     "s": 1,
+     "text": "Y yo en el bolso. Supongo que la respuesta es sí por partida doble."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué se ve desde la azotea?",
+     "options": [
+      "El mar al fondo",
+      "El río y el puente",
+      "Las montañas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué le ofreció Gabriel hace cinco años?",
+     "options": [
+      "Fuego",
+      "Una vela encendida",
+      "Un churro"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Desde cuándo planea Lucía su pregunta?",
+     "options": [
+      "Desde septiembre",
+      "Desde hace cinco años",
+      "Desde el verano"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué significa «por partida doble»?",
+     "options": [
+      "Dos veces",
+      "Que no",
+      "Que lo van a pensar con calma"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué respuesta torpe terminó saliendo bien en tu vida?",
+     "model": "Una vez contesté en otro idioma y nos reímos mucho."
+    },
+    {
+     "q": "¿Qué lugar de tu ciudad tiene un significado especial para ti?",
+     "model": "Un banco junto al río donde estudiaba."
+    },
+    {
+     "q": "¿Cómo te gusta que te den una buena noticia?",
+     "model": "En persona, mirándome a los ojos."
+    }
+   ],
+   "gaps": "Me hizo [reír] tanto que me [quedé] toda la [noche] [contigo].",
+   "glossary": [
+    {
+     "word": "azotea",
+     "meaning": "terraza en lo alto de un edificio"
+    },
+    {
+     "word": "iluminado",
+     "meaning": "con luces"
+    },
+    {
+     "word": "catedral",
+     "meaning": "iglesia principal de una ciudad"
+    },
+    {
+     "word": "por partida doble",
+     "meaning": "dos veces"
+    }
+   ]
+  },
+  {
+   "id": "dormido",
+   "title": "La mejor siesta en ochenta y un años",
+   "place": "La sala de los tapices",
+   "context": "Un vigilante abre una sala cerrada y encuentra a un señor muy tranquilo.",
+   "speakers": [
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    },
+    {
+     "name": "Casimiro",
+     "country": "Paraguay",
+     "voice": "es-PY-MarioNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Buenas noches, señor. Son las doce y media. ¿Se puede saber qué hace aquí dentro?"
+    },
+    {
+     "s": 1,
+     "text": "Pues mire, me senté en este banco a las once y diez para ver el tapiz de la cacería. Es tan grande que no sabía por dónde empezar, así que cerré los ojos un momento."
+    },
+    {
+     "s": 0,
+     "text": "Y se quedó dormido. Cerramos esta sala a las once y media porque había demasiada gente. No vimos a nadie."
+    },
+    {
+     "s": 1,
+     "text": "No se preocupe. Ha sido la mejor siesta de mis ochenta y un años. Con tanto silencio y estos caballos bordados…"
+    },
+    {
+     "s": 0,
+     "text": "¿No se asustó al despertar con la puerta cerrada?"
+    },
+    {
+     "s": 1,
+     "text": "Un poco. Pero después pensé: si tengo que pasar la noche en algún sitio, mejor aquí que en un ascensor."
+    },
+    {
+     "s": 0,
+     "text": "Venga, le acompaño a la salida."
+    },
+    {
+     "s": 1,
+     "text": "Un momento. ¿Ve ese reloj de la pared? Está parado a las cuatro y diez. Fui relojero toda mi vida. Si me deja cinco minutos, se lo arreglo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Por qué cerró los ojos el señor?",
+     "options": [
+      "Estaba enfermo",
+      "No sabía por dónde empezar",
+      "Le molestaba mucho la luz"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Por qué cerraron la sala?",
+     "options": [
+      "Para limpiarla",
+      "Por una avería eléctrica",
+      "Por exceso de gente"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde prefiere pasar la noche, si tiene que hacerlo?",
+     "options": [
+      "En su casa, tranquilo",
+      "En un hotel del centro",
+      "Allí, no en un ascensor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿A qué hora está parado el reloj?",
+     "options": [
+      "A las cuatro y diez",
+      "A las doce",
+      "A las once y media"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿En qué lugar inesperado has descansado de verdad?",
+     "model": "En una sala de espera de un aeropuerto."
+    },
+    {
+     "q": "¿Qué haces cuando una obra o un libro es demasiado grande para ti?",
+     "model": "Empiezo por un detalle pequeño."
+    },
+    {
+     "q": "¿Qué oficio antiguo te gustaría aprender?",
+     "model": "Encuadernar libros a mano."
+    }
+   ],
+   "gaps": "Un poco. Pero después [pensé]: si tengo que pasar la [noche] en algún [sitio], mejor aquí que en un [ascensor].",
+   "glossary": [
+    {
+     "word": "tapiz",
+     "meaning": "tela grande con dibujos para la pared"
+    },
+    {
+     "word": "cacería",
+     "meaning": "salida para cazar animales"
+    },
+    {
+     "word": "bordados",
+     "meaning": "hechos con hilo sobre una tela"
+    },
+    {
+     "word": "relojero",
+     "meaning": "persona que arregla relojes"
+    }
+   ]
+  },
+  {
+   "id": "almacen",
+   "title": "Un tiranosaurio de papel",
+   "place": "El almacén del sótano",
+   "context": "En el sótano, la becaria le enseña a la conservadora jefa una carpeta con dibujos infantiles.",
+   "speakers": [
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Inés, perdone que la haga bajar con lo ocupada que está. Pero tiene que ver esto."
+    },
+    {
+     "s": 1,
+     "text": "Nuria, en este almacén hay cuarenta y un mil objetos. Espero que sea importante."
+    },
+    {
+     "s": 0,
+     "text": "Es una caja de 1973. Dibujos de una excursión escolar. Casi todos son de momias y caballeros. Pero hay un tiranosaurio firmado: «Inés S., 8 años»."
+    },
+    {
+     "s": 1,
+     "text": "Déjame ver… Dios mío. Ese día me quedé atrás y el grupo se fue sin mí. Estuve una hora sola en la sala de los dinosaurios."
+    },
+    {
+     "s": 0,
+     "text": "¿Y qué hizo?"
+    },
+    {
+     "s": 1,
+     "text": "Primero lloré. Luego saqué mi cuaderno y dibujé el esqueleto, hueso a hueso, para no tener miedo. Una guía me encontró dibujando. Me dijo que tenía ojo de científica."
+    },
+    {
+     "s": 0,
+     "text": "¿Y por eso se dedicó a los museos?"
+    },
+    {
+     "s": 1,
+     "text": "No lo sé. Pero nunca olvidé esa sala. Ni a esa guía."
+    },
+    {
+     "s": 0,
+     "text": "¿Lo subimos esta noche y lo ponemos junto al tiranosaurio?"
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿De qué son casi todos los dibujos?",
+     "options": [
+      "De dinosaurios",
+      "De momias y caballeros",
+      "De casas y árboles"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cuánto tiempo estuvo Inés sola?",
+     "options": [
+      "Una hora",
+      "Diez minutos",
+      "Toda la tarde, hasta el cierre"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Para qué dibujó el esqueleto?",
+     "options": [
+      "Para un concurso",
+      "Porque se lo pidió la profesora",
+      "Para no tener miedo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué le dijo la guía?",
+     "options": [
+      "Que se fuera a casa",
+      "Que tenía ojo de científica",
+      "Que dibujaba muy mal"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué truco usabas en la infancia contra el miedo a la oscuridad?",
+     "model": "Cantaba en voz baja."
+    },
+    {
+     "q": "¿Qué persona desconocida te dijo algo que recuerdas todavía?",
+     "model": "Un taxista que me animó antes de un examen."
+    },
+    {
+     "q": "¿Qué día de tu infancia explica algo de tu vida adulta?",
+     "model": "El día que me regalaron una cámara."
+    }
+   ],
+   "gaps": "Luego saqué mi [cuaderno] y [dibujé] el [esqueleto], hueso a [hueso], para no tener miedo.",
+   "glossary": [
+    {
+     "word": "almacén",
+     "meaning": "lugar para guardar muchas cosas"
+    },
+    {
+     "word": "escolar",
+     "meaning": "del colegio"
+    },
+    {
+     "word": "firmado",
+     "meaning": "con el nombre de quien lo hizo"
+    },
+    {
+     "word": "se dedicó",
+     "meaning": "eligió como trabajo"
+    }
+   ]
+  },
+  {
+   "id": "visitante",
+   "title": "Un premio inesperado",
+   "place": "El vestíbulo, el torniquete",
+   "context": "Al pasar por la entrada, un taxista recibe confeti y aplausos.",
+   "speakers": [
+    {
+     "name": "Anselmo",
+     "country": "Guatemala",
+     "voice": "es-GT-AndresNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 1,
+     "text": "¡Enhorabuena! Acaba de entrar el visitante número diez mil de la noche. ¡Es usted!"
+    },
+    {
+     "s": 0,
+     "text": "¿Yo? Uy, no, no. Perdone, es un malentendido. Tengo el taxi en doble fila. Solo entré para usar el baño."
+    },
+    {
+     "s": 1,
+     "text": "Pues el baño está al fondo, junto a la escalera. Pero antes déjeme contarle el premio: una cena aquí, en el museo, con la directora, y una foto en el periódico de mañana."
+    },
+    {
+     "s": 0,
+     "text": "¿Una cena entre cuadros? Mi mujer no se lo va a creer. Llevo treinta años dejando turistas en esta puerta y nunca he entrado."
+    },
+    {
+     "s": 1,
+     "text": "¿En treinta años nunca?"
+    },
+    {
+     "s": 0,
+     "text": "Nunca. Siempre pensé que los museos eran para gente que sabe de arte. Yo sé de calles."
+    },
+    {
+     "s": 1,
+     "text": "Pues el museo también es una calle: entra la gente, mira, se pierde y vuelve a salir."
+    },
+    {
+     "s": 0,
+     "text": "Visto así… Bueno, acepto. Pero primero el baño, que es urgente de verdad."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Dónde ha dejado el taxi?",
+     "options": [
+      "En un garaje",
+      "En la parada",
+      "En doble fila"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Dónde está el baño?",
+     "options": [
+      "Junto a la escalera",
+      "En la entrada",
+      "Al lado de la cafetería"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué pensaba el taxista de los museos?",
+     "options": [
+      "Que eran demasiado caros",
+      "Que eran para gente que sabe de arte",
+      "Que eran aburridos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Con qué compara la becaria el museo?",
+     "options": [
+      "Con un taxi",
+      "Con una calle",
+      "Con una biblioteca muy grande"
+     ],
+     "answer": 1
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué lugar evitabas porque pensabas que no era para ti?",
+     "model": "Los restaurantes elegantes."
+    },
+    {
+     "q": "¿Qué sabes tú que no se aprende en los libros?",
+     "model": "Sé calmar a un niño pequeño que llora."
+    },
+    {
+     "q": "¿Qué cambiarías para que más gente entre en los museos?",
+     "model": "Abrir de noche y poner música."
+    }
+   ],
+   "gaps": "Siempre pensé que los museos eran para [gente] que sabe de [arte]. Yo sé de [calles]. Pues el museo también es una [calle]:",
+   "glossary": [
+    {
+     "word": "malentendido",
+     "meaning": "error al entender algo"
+    },
+    {
+     "word": "doble fila",
+     "meaning": "aparcado al lado de otro coche, en la calle"
+    },
+    {
+     "word": "urgente",
+     "meaning": "que no puede esperar"
+    }
+   ]
+  },
+  {
+   "id": "copia",
+   "title": "Un brillo que no está",
+   "place": "La sala de antigüedades, la vitrina central",
+   "context": "Una profesora de historia jubilada pide hablar con la conservadora frente a la vitrina central.",
+   "speakers": [
+    {
+     "name": "Herminia",
+     "country": "Costa Rica",
+     "voice": "es-CR-MariaNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Señora Sarmiento, llevo veinte años diciéndolo y nadie me hace caso. Esa Cabeza de Valdelira es una copia."
+    },
+    {
+     "s": 1,
+     "text": "Doña Herminia, ¿en qué se basa?"
+    },
+    {
+     "s": 0,
+     "text": "En el brillo. El mármol de esa época tiene cristales pequeños que brillan como azúcar cuando les da la luz. Esta superficie es mate y demasiado blanca. Es yeso, estoy segura."
+    },
+    {
+     "s": 1,
+     "text": "Tiene usted muy buen ojo. Es una copia de yeso."
+    },
+    {
+     "s": 0,
+     "text": "¡Lo sabía! ¿Y desde cuándo?"
+    },
+    {
+     "s": 1,
+     "text": "En 1936, cuando empezó la guerra, el director escondió el original en el sótano. En 1939 pusieron esta copia, y la original… se quedó abajo."
+    },
+    {
+     "s": 0,
+     "text": "¿Ochenta y siete años en un sótano? Eso es un escándalo. Mis alumnos se reían de mí cuando les hablaba de esto."
+    },
+    {
+     "s": 1,
+     "text": "Pues tenían una profesora excelente. Quizás ha llegado el momento de subirla."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cuánto tiempo lleva Herminia diciéndolo?",
+     "options": [
+      "Dos años",
+      "Veinte años",
+      "Desde hoy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo es la superficie del busto?",
+     "options": [
+      "Brillante y lisa",
+      "Muy oscura por el tiempo",
+      "Mate y demasiado blanca"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Quién escondió el original?",
+     "options": [
+      "Un soldado",
+      "El director",
+      "Una profesora de la ciudad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué opina Herminia de la situación?",
+     "options": [
+      "Que es un escándalo",
+      "Que es normal",
+      "Que no le importa demasiado"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué idea defendiste durante años hasta que te dieron la razón?",
+     "model": "Que en mi barrio hacía falta una biblioteca."
+    },
+    {
+     "q": "¿Cómo reaccionas cuando nadie te cree?",
+     "model": "Busco pruebas y espero."
+    },
+    {
+     "q": "¿Qué profesor o profesora te enseñó a mirar con atención?",
+     "model": "Mi profesor de biología, con el microscopio."
+    }
+   ],
+   "gaps": "El mármol de esa época tiene [cristales] pequeños que [brillan] como [azúcar] cuando les da la [luz].",
+   "glossary": [
+    {
+     "word": "mármol",
+     "meaning": "piedra dura y brillante"
+    },
+    {
+     "word": "mate",
+     "meaning": "sin brillo"
+    },
+    {
+     "word": "yeso",
+     "meaning": "material blanco y blando"
+    },
+    {
+     "word": "escándalo",
+     "meaning": "algo que indigna a la gente"
+    }
+   ]
+  },
+  {
+   "id": "limpiadora",
+   "title": "Detrás del esqueleto",
+   "place": "La sala de los dinosaurios, detrás del esqueleto",
+   "context": "Diez minutos antes de su charla, una paleontóloga encuentra a alguien escondido en la sala.",
+   "speakers": [
+    {
+     "name": "Carla",
+     "country": "Guatemala",
+     "voice": "es-GT-MartaNeural"
+    },
+    {
+     "name": "Esperanza",
+     "country": "Nicaragua",
+     "voice": "es-NI-YolandaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "¿Mamá? ¿Qué haces aquí detrás, escondida como un fósil?"
+    },
+    {
+     "s": 1,
+     "text": "Ay, hija, no grites. Llevo el uniforme y el carrito de la limpieza. No quiero que tus colegas piensen que…"
+    },
+    {
+     "s": 0,
+     "text": "¿Que qué? ¿Que mi madre trabaja? Mamá, tú limpiaste esta sala cada noche durante veinticinco años."
+    },
+    {
+     "s": 1,
+     "text": "Y tú venías conmigo cuando no tenía con quién dejarte. Te sentaba en el banco con un bocadillo."
+    },
+    {
+     "s": 0,
+     "text": "Y mientras fregabas, me decías los nombres de los huesos: fémur, tibia, vértebra, cráneo. Yo creía que lo sabías todo."
+    },
+    {
+     "s": 1,
+     "text": "Los leía en los carteles, hija. Para que no te aburrieras."
+    },
+    {
+     "s": 0,
+     "text": "Pues gracias a esos carteles hoy doy la charla de las dos y cuarto. Te guardé un sitio en la primera fila."
+    },
+    {
+     "s": 1,
+     "text": "¿Con el uniforme?"
+    },
+    {
+     "s": 0,
+     "text": "Con el uniforme. Es lo primero que voy a contar."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué lleva la madre además del uniforme?",
+     "options": [
+      "El carrito de la limpieza",
+      "Una bolsa de comida",
+      "Un abrigo de lana"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué le daba de comer a su hija?",
+     "options": [
+      "Un bocadillo",
+      "Una manzana",
+      "Churros de la cafetería"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué creía la hija de su madre?",
+     "options": [
+      "Que era científica",
+      "Que no le gustaba trabajar allí",
+      "Que lo sabía todo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Qué va a contar Carla primero en la charla?",
+     "options": [
+      "Lo del uniforme",
+      "La edad del tiranosaurio",
+      "Su viaje a Argentina"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Qué aprendiste en tu infancia acompañando a un adulto al trabajo?",
+     "model": "A tratar bien a los clientes."
+    },
+    {
+     "q": "¿Qué esfuerzo de tu familia valoras más ahora que antes?",
+     "model": "Que mi padre trabajara los fines de semana."
+    },
+    {
+     "q": "¿Qué te da vergüenza y no debería dártela?",
+     "model": "Hablar con mi acento."
+    }
+   ],
+   "gaps": "Y mientras [fregabas], me decías los [nombres] de los huesos: [fémur], tibia, [vértebra], cráneo.",
+   "glossary": [
+    {
+     "word": "fósil",
+     "meaning": "resto de un ser vivo muy antiguo"
+    },
+    {
+     "word": "colegas",
+     "meaning": "personas de la misma profesión"
+    },
+    {
+     "word": "carrito",
+     "meaning": "mueble pequeño con ruedas"
+    },
+    {
+     "word": "fregabas",
+     "meaning": "limpiabas el suelo con agua"
+    }
+   ]
+  },
+  {
+   "id": "queja",
+   "title": "Una tradición muy formal",
+   "place": "El guardarropa",
+   "context": "En el guardarropa, un señor elegante entrega un sobre grueso a la becaria.",
+   "speakers": [
+    {
+     "name": "Leopoldo",
+     "country": "El Salvador",
+     "voice": "es-SV-RodrigoNeural"
+    },
+    {
+     "name": "Nuria",
+     "country": "España",
+     "voice": "es-ES-XimenaNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Buenas noches, señorita. Le hago entrega de mi reclamación formal. Cuatro páginas, a mano, con copia para mí."
+    },
+    {
+     "s": 1,
+     "text": "Por supuesto, Don Leopoldo. ¿Me puede resumir el problema?"
+    },
+    {
+     "s": 0,
+     "text": "Con mucho gusto. Primero: dos horas de cola a la intemperie. Segundo: un ruido en las salas que impide oír a los guías. Tercero: el baño de la planta baja, averiado desde las diez."
+    },
+    {
+     "s": 1,
+     "text": "Tiene toda la razón en lo del baño. Mañana se lo paso a la directora."
+    },
+    {
+     "s": 0,
+     "text": "Se lo agradezco. Es mi reclamación número veintiocho. Escribo una cada año desde la primera Noche, en 1999."
+    },
+    {
+     "s": 1,
+     "text": "¿Veintiocho? Entonces… ¿por qué sigue viniendo?"
+    },
+    {
+     "s": 0,
+     "text": "Lea la última línea."
+    },
+    {
+     "s": 1,
+     "text": "«A pesar de todo lo anterior, volveré el año que viene». ¿Siempre termina así?"
+    },
+    {
+     "s": 0,
+     "text": "Siempre. Quejarse también es una forma de querer algo."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Cómo está escrita la reclamación?",
+     "options": [
+      "A mano",
+      "A ordenador",
+      "En el móvil, por correo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué impide el ruido?",
+     "options": [
+      "Oír a los guías",
+      "Ver los cuadros",
+      "Encontrar la salida del museo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "¿Qué número de reclamación es?",
+     "options": [
+      "La primera",
+      "La veintiocho",
+      "La número dieciocho"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Qué es quejarse, según él?",
+     "options": [
+      "Una forma de querer algo",
+      "Una pérdida de tiempo",
+      "Un derecho del ciudadano"
+     ],
+     "answer": 0
+    }
+   ],
+   "open": [
+    {
+     "q": "¿De qué te quejas aunque en el fondo te encanta?",
+     "model": "De mi barrio, que es ruidoso pero muy vivo."
+    },
+    {
+     "q": "¿Cómo te quejas de un mal servicio?",
+     "model": "Hablo con calma con la persona responsable."
+    },
+    {
+     "q": "¿Qué tradición personal repites cada año?",
+     "model": "Hacer una lista de deseos en enero."
+    }
+   ],
+   "gaps": "Primero: dos horas de [cola] a la [intemperie]. Segundo: un [ruido] en las salas que [impide] oír a los guías.",
+   "glossary": [
+    {
+     "word": "reclamación",
+     "meaning": "queja formal y por escrito"
+    },
+    {
+     "word": "intemperie",
+     "meaning": "al aire libre, sin techo"
+    },
+    {
+     "word": "averiado",
+     "meaning": "que no funciona"
+    },
+    {
+     "word": "a pesar de",
+     "meaning": "aunque"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "title": "Treinta años y una página",
+   "place": "La puerta de bronce",
+   "context": "Cuando sale el último visitante, la conservadora y el vigilante se quedan solos en el vestíbulo.",
+   "speakers": [
+    {
+     "name": "Rogelio",
+     "country": "Cuba",
+     "voice": "es-CU-ManuelNeural"
+    },
+    {
+     "name": "Inés",
+     "country": "España",
+     "voice": "es-ES-ElviraNeural"
+    }
+   ],
+   "lines": [
+    {
+     "s": 0,
+     "text": "Son las tres. El último ha sido un señor con una caja de churros y un dibujo en una servilleta. Ya no queda nadie."
+    },
+    {
+     "s": 1,
+     "text": "Doce mil cuatrocientas personas, Rogelio. Récord desde 1999."
+    },
+    {
+     "s": 0,
+     "text": "Y la noche más rara que recuerdo: un relojero dormido, una tesela en un calcetín, una pareja con dos anillos…"
+    },
+    {
+     "s": 1,
+     "text": "Y un vigilante delante del caballito de barro durante diez minutos. No digas que no, te vi."
+    },
+    {
+     "s": 0,
+     "text": "Bueno, bueno. Uno también tiene su corazón. ¿Cierro la puerta de bronce?"
+    },
+    {
+     "s": 1,
+     "text": "Todavía no. Quiero leer antes el libro de visitas. Cada año la primera página de la Noche la lee la conservadora en la puerta."
+    },
+    {
+     "s": 0,
+     "text": "¿Y si está vacía?"
+    },
+    {
+     "s": 1,
+     "text": "Esta noche no. Mira: está llena hasta el margen."
+    }
+   ],
+   "choice": [
+    {
+     "q": "¿Qué llevaba el último visitante?",
+     "options": [
+      "Un paraguas",
+      "Una caja de música",
+      "Churros y un dibujo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "¿Cuánto tiempo miró Rogelio el caballito?",
+     "options": [
+      "Un segundo",
+      "Diez minutos",
+      "Una hora entera"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Dónde lee la conservadora la página?",
+     "options": [
+      "En su despacho",
+      "En la puerta",
+      "En la cafetería del museo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "¿Cómo está la página esta noche?",
+     "options": [
+      "Vacía del todo",
+      "Rota por la mitad",
+      "Llena hasta el margen"
+     ],
+     "answer": 2
+    }
+   ],
+   "open": [
+    {
+     "q": "¿Cómo cierras un día que ha salido bien?",
+     "model": "Escribo tres cosas buenas en una libreta."
+    },
+    {
+     "q": "¿Qué tradición de cierre tiene tu trabajo o tu casa?",
+     "model": "Apagamos todas las luces juntos."
+    },
+    {
+     "q": "¿Qué momento te demostró que alguien tenía su corazón escondido?",
+     "model": "Cuando mi jefe lloró en una despedida."
+    }
+   ],
+   "gaps": "Quiero leer antes el [libro] de [visitas]. Cada año la [primera] página de la Noche la lee la [conservadora] en la puerta.",
+   "glossary": [
+    {
+     "word": "récord",
+     "meaning": "el mejor resultado de la historia"
+    },
+    {
+     "word": "tesela",
+     "meaning": "piedra pequeña de un mosaico"
+    },
+    {
+     "word": "bronce",
+     "meaning": "metal de color dorado oscuro"
+    },
+    {
+     "word": "margen",
+     "meaning": "borde blanco de una página"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2942 @@
+{
+ "version": 1,
+ "authorization": "Standing owner rule: English copy is always approved (Ale, 2026-12-04; project instructions «todo texto en inglés está APROBADO SIEMPRE»). Ale 2026-12-15 asked for the Balance 2026 student form to be fully bilingual («fijate bien que esté bilingüe») and approved publishing it («excelente, publicalo»).",
+ "additions": [
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Welcome"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "You"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your year"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Skills"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Classes"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your style"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Grammar"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Goals"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Improve"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Message"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "I'm lost"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "It's hard"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Pretty good"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "I master it"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "I could teach it!"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "First tell me your name 🙂"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Couldn't send it. Please try again in a moment."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "2026 review → Your 2027 course"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Progress"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Hi! Let's start with you"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your name"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What I call you in class"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your email (optional)"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What level do you feel you are at today?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How long have you been taking classes with me?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How was your 2026 in Spanish?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Overall, this year I felt…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How much do you feel you progressed this year?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "A little"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "A huge amount!"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your year in one word"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "E.g.: growth, adventure, challenge…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Best moments (pick as many as you like)"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "🏅 What are you proud of?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "That win nobody saw but you did…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "🧗 What was the hardest part?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "No filter: it helps me a lot"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How do you feel about each skill?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Drag each bar from 0 to 100%. There are no wrong answers: it's how you feel TODAY. This tells me where your 2027 course starts."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Classes: what did you like and what do you want in your 2027 course?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Every student is a world of their own: what one loves, another doesn’t need. Tell me about you and I’ll tailor your 2027 course."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "This year"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How do you learn best?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your 2027 course goals"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What do you want your Spanish for? (pick all)"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What level would you like to reach by the end of 2027?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How many classes would you like to take?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "✨ Your dream with Spanish, in your own words"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "E.g.: I want to order coffee in Madrid without thinking, or understand my mother-in-law…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What can I improve as your teacher?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Be 100% honest: I try to adapt to every student, and your answer really changes how I teach."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "🪄 If you were me, what would you change?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Everything helps, even a small detail"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "How likely are you to recommend me to a friend?"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Not likely"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Definitely!"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "A message for me 💌"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Anything you want to tell me: a wish, an idea, a thank-you, a critique…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "I’ll read it with lots of love ❤️"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Sending…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Send and create my 2027 course 🚀"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Back"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Let's go, ${first}!"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Next"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your plan, only yours"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "With your answers I’ll build a path made for you in 2027."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Classes that surprise"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "3D worlds, deep conversations and accents from all over the Spanish-speaking world."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Grammar without fear"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "We review exactly what’s hard for you, not what you already know."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Progress you can see"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Clear goals so you can feel how far you’re going."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "2026 review · Building your 2027 course"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What a year we had together!"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "This year you did something many people never dare to do: speak another language, make mistakes, laugh and try again. Every class with you was a gift for me."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Now I want to hear from you, because we’re going to build your 2027 course together. Every student is a world of their own: what one loves, another doesn’t need. That’s why I try to adapt to you, and with your answers I’ll design a course made just for you."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Design my 2027 course"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "8–10 minutes · it saves itself as you go"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "What your 2027 course will look like"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Tap the bar"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Every grammar topic"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Here are all ${topics.length} Spanish grammar topics, from A1 to C2, each with a short intro. Rate the ones we covered or you know: drag from 0 to 100% depending on how you feel. Leave the ones we haven’t seen unmarked. This is how I pick what we review and which new topics go into your 2027 course. You don’t need to do every level."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "topics"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "topics rated in total"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Not covered"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "See ${visible[visible.indexOf(level) + 1]} topics"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "your year"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "progress"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "your strength"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "topics rated"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "you love"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Goal"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "More of"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "First topics to strengthen"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your strength"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Pace"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Preview of your 2027 course"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "${review.name.trim().split(/\\s+/)[0] || '…'}'s 2027 course"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "…"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Answer the questions and your course takes shape here."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Teacher Ale finishes designing it with your answers."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Thank you, ${first}! 🎉"
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "Your review has reached me and your 2027 course is already under way. I’ll prepare it carefully, and you’ll notice the changes from our very first class in January."
+  },
+  {
+   "path": "app/balance-2026/BalanceForm.tsx",
+   "text": "See you in 2027!"
+  },
+  {
+   "path": "app/balance-2026/feedback.ts",
+   "text": "Necesita un poco más de inglés de apoyo (sobre todo para explicar gramática)."
+  },
+  {
+   "path": "app/balance-2026/feedback.ts",
+   "text": "El equilibrio español/inglés está bien así."
+  },
+  {
+   "path": "app/balance-2026/feedback.ts",
+   "text": "Quiere solo español: evita el inglés, explica con ejemplos y gestos."
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Total beginner"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Beginner"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Elementary"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Intermediate"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Upper intermediate"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Advanced"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Mastery"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Less than 3 months"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "3 to 6 months"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "6 to 12 months"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More than a year"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Tough"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Good"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Great"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Amazing!"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Speaking"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Listening"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Reading"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Writing"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Vocabulary"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Pronunciation"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Grammar overall"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Confidence to speak without fear"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "My first long conversation in Spanish"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I understood a native speaker (or a show)"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "A grammar topic that finally clicked"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I used my Spanish on a trip"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I used my Spanish at work"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "The classes in 3D worlds"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "The laughs and chats in class"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Learning about countries and culture"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Talking with family, partner or friends"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I lost my fear of speaking"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Grammar"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Explanation + practice of one topic"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Free conversation"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Talking about life, opinions, deep questions"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Classes in 3D worlds"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Night city, the gym, the cancelled flight…"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Listening practice"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Audio, accents, radio, dialogues"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Real situations: restaurant, doctor, work"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Countries and culture"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Mexico, Spain, Argentina and more"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Games and activities"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Red flag or not, dilemmas, roulettes"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Homework between classes"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Self-study and online exercises"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Verb practice"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Quick conjugation, the verb trainer"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Vocabulary and useful phrases"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Chunks, expressions, words for your life"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Love it"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Like it"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Not much"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Haven't tried"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Same"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Less"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "How do you prefer to be corrected?"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Right away"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "At the end, don't interrupt me"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "In writing afterwards"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "The pace of the classes was…"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Too fast, slow down"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Perfect"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Could go faster"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "English in class…"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I need a bit more"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "It's fine as it is"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Spanish only!"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Homework in 2027…"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "None, I don't have time"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "A little"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Give me lots!"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "I prefer classes that are…"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Planned, with a clear topic"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Half and half"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Spontaneous, depending on the day"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Speak fluently"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Travel"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Work and career"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Exam (DELE, SIELE, school)"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Move to a Spanish-speaking country"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Family, partner, friends"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Shows, music and books without subtitles"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Master grammar"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Keep my mind active"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Enjoy it and have fun"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "1 class a week"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "2 a week"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "3 or more"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Flexible"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Me talking more during class"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More corrections of my mistakes"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Clearer explanations"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Reviewing what we already covered"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More Spanish for my real life"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Seeing my progress more clearly"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More visual, interactive materials"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More variety from class to class"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More accents from different countries"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "More feedback on my homework"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Organization and punctuality"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Challenge me more"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "It's perfect"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Could improve"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Very important to me!"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Ser, estar and haber"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Nouns and agreement"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Articles and determiners"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Sentences and connectors"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Verb tenses"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Pronouns and relatives"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Place and time"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Comparison and quantity"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Verb phrases"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Prepositions"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Imperative"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Conditionals"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Passive and impersonal"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Subjunctive"
+  },
+  {
+   "path": "app/balance-2026/questions.ts",
+   "text": "Reported speech and discourse"
+  },
+  {
+   "path": "app/balance-2026/sample.ts",
+   "text": "less"
+  },
+  {
+   "path": "app/balance-2026/sample.ts",
+   "text": "more"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Your first «hola» and introducing yourself"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "The alphabet, yo / tú / vos, «soy» and «estoy»: just enough for your first chat with your Argentine grandparents."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Nouns: naming people, places and things"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Name people, places and things, know if they are masculine or feminine, and go from one to many."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Noun gender and common endings"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Know if a word is masculine or feminine, even when the ending fools you: el problema, la mano, el agua fría."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Definite and indefinite articles"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Introduce something new with un or una and mention it again with el or la."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Plural nouns and basic agreement"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Go from one to many: lápiz → lápices, reloj → relojes, and write an order like «dos carpetas azules»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Descriptive adjectives and agreement"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe people, places and things with adjectives that agree in gender and number."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Usual adjective position and basic meaning"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe a house with the adjective in its place and see when «gran», «viejo» or «único» change the meaning."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Demonstratives: este, ese, aquel"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Point at things near, a bit further and far away with este, ese and aquel, and ask «¿Qué es esto?»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Possessives: mi, tu, su, nuestro"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say whose each thing is with mi, tu, su and nuestro, and make the owner clear with «de + person»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subject pronouns and dropping the subject"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say who does what with yo, tú, él or ella, and tell your routine with me, te, se and nos."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ser for identity, job and origin"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Introduce yourself and others: name, job, origin, nationality and personality with every form of ser."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Estar for states and places"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say how and where you, your family and your things are with «estar», without mixing it up with «ser»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Hay vs. estar: existence and location"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe people and places: what something is, where it is, how it is today and what there is in a place."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tener for age and feelings"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say your age, how you feel (cold, hot, hungry, thirsty, sleepy) and what you have with «tener»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Agreement inside the noun phrase"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe things precisely: una mesa pequeña, una lámpara con luz blanca, una carpeta para documentos."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Mood and tense: getting your bearings before conjugating"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Look at a verb and know who does the action, when, and whether the sentence informs, asks or wishes."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Regular present: -ar, -er, -ir"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about your routine, what you are doing now and things that are always true."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Irregular present: ser, estar, ir, tener"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell your work week with ser, estar, ir and tener: who you are, where you are, where you go and what meetings you have."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Irregular present: hacer, poner, salir, venir"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Share out the jobs for a dinner and say what you do, what you bring, when you leave and where you come from."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Stem-changing present: querer, poder, pedir"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what you want, what you can pay and what you order on a trip with quiero, puedo, pido."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "tú, vos, usted, ustedes and vosotros"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Understand and use «vos» in the present to talk about routines with people from Argentina."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Yes/no questions and question marks"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Build full sentences to say yes, say no with «no» and ask about people and timetables."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Question words with accents: qué, quién, cuál, cuánto"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask specific questions at a museum (hours, price, address, people) with the right question word and accent."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Negative sentences and where «no» goes"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say you can't, have no time or don't work, with «no» before the verb, and answer «No, no puedo»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Basic connectors: y, e, o, u, pero, ni"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Join two ideas to add, give options, show a difficulty or deny two things."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Porque and para + infinitive: reason and purpose"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give a simple opinion, explain a reason and say what you do something for."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Basic prepositions a, de, en, con, sin"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say where you go, where you come from, where you are, who you go with and what you don't have."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Contractions al and del"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain routes around a city with «del … al …» and know when a and de don't join the article."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Adverbs of place, time and manner"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say where something is, when you do things and how they are, with aquí, ahí, hoy, después, muy and mucho."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Frequency and habits"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say how often you do something (siempre, a veces, nunca, los lunes) and agree on days to train with a friend."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Everyday reflexive verbs"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell your routine before an early shift with me levanto, te duchas, se viste, nos acostamos."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Gustar and encantar + noun / infinitive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what you like and love, and what someone else likes, to choose a restaurant together."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pronouns after prepositions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Share out invitations, chores and gifts with para mí, para ti, con ella, conmigo and contigo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Numbers, amounts and basic quantifiers"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Organize shopping with exact numbers, with poco, mucho and bastante, and with todo + el / la."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Articles with body parts and clothes"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what hurts and what you put on with the right article: me duele la cabeza, me pongo el abrigo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Identifying an object with several clues"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Find the right object with clues that agree: la carpeta azul pequeña, la que está en el estante."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Regular comparatives: más, menos, tan … como"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Compare hotel rooms by size, price and noise and choose one."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Time, day and date"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask and say the time, day and date to buy a train ticket and confirm departure and arrival."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ir a + infinitive: near plans"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell and agree on your Saturday plans with voy a, vas a, vamos a, and tell them apart from habits."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Querer, poder and tener que + infinitive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Plan a trip and negotiate limits: what you want, can and have to do."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Estar + gerund: actions in progress"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what you are doing right now and tell it apart from what you normally do."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Basic direct object: lo, la, los, las"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Avoid repeating names: lo, la, los, las for things and people, le, les for who receives something."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Simple sentences: order, statements and questions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say who does what and when, ask with qué, quién or cuándo and say no without losing the meaning."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "A1 practice: describing and asking for information"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe a house, say what there is and where things are, and ask the useful questions to find them."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Present perfect: experiences"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Share news from today or this week, talk about your experiences and explain results you can see now."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Common regular and irregular participles"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say which tasks you have already done today with haber + participle (abierto, escrito, hecho…)."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Regular preterite"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what happened: finished actions, in order, in a time that is over."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Common irregular preterites"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell about a finished visit with fui, hice, tuve, estuve, pude and dije."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Imperfect: past habits and descriptions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe how things used to be, tell past habits and show an action that was in progress."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Preterite vs. imperfect: event and background"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell an incident you saw: first the scene with era, había, estaba, then the events with hubo, salió, llegó."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Present perfect vs. preterite: regional variation"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what you did today with «he hablado» or «hablé», recognize both varieties and use the preterite with ayer."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Solía + infinitive and old customs"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell customs from another time with solía and compare them with one specific day and with now."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Time markers: ayer, antes, ya, todavía"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what already happened and what hasn't yet, what is still the same and what isn't anymore."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Antes de, después de and cuando + indicative"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Put the actions of your routine in order and say what you usually do in each situation."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Desde, desde hace, hace and llevar + gerund"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say when something started, how long it has lasted and how long ago something happened."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ir a + infinitive vs. simple future"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell decided plans with «voy a», and promise or imagine the future with «te llamaré»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Simple future: plans, promises and predictions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Make predictions, promise things and announce the consequences you expect."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Affirmative imperative: tú, vos, usted"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give instructions and ask for things with tú and usted (ven, venga), and understand vos (vení)."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Negative imperative (guided subjunctive)"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give instructions and say what someone shouldn't do, with the right tone."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Reflexive pronouns: routines and changes of state"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell a tough morning and how you felt: me desperté tarde, me puse nerviosa, me tranquilicé."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Basic change verbs: ponerse, quedarse"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell how people reacted at a special moment: se puso nerviosa, se quedó callada."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Gustar, interesar, doler, faltar: agreement"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what interests you, hurts or is missing, and talk about other people's tastes with le or les."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Indirect object: le, les, me, te, nos"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say who you give, send, tell or ask something to, and use «le… a Lucía» correctly."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Two pronouns: se lo, me lo, te la"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say who gives what to whom without repeating: «¿El álbum? Se lo di a Rosa»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pronoun position with infinitive and imperative"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give instructions and talk about plans with pronouns in place: riégalas, no las riegues, voy a regarlas."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Defining relative clauses with que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say which person or thing you mean in one sentence: busco a la mujer que vive aquí."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Relatives with donde, cuando and lo que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about the places, moments and things that matter in your life: el café donde…, lo que más me gusta…"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Comparisons: mejor, peor, mayor, menor"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe how things are, talk about groups with correct agreement and compare two options to choose."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Common superlatives"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Show off your city and react: el edificio más alto, el mejor café del barrio, bonitísima, ¡qué alto!"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Algo, nada, alguien, nadie"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask and answer about things and people: «No llamó nadie, pero alguien dejó algo»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Alguno, ninguno, mucho, poco, demasiado"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Organize a group dinner: say if there is any table or none, and if there is a lot, little or too much."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Double negation: nadie, nada, nunca"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Complain and say what goes wrong with no… nadie, nada, nunca, ni… ni, and react with también or tampoco."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Prepositions of movement and place"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain a route (from where, towards, through, up to) and say exactly where everything is."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Por and para: first uses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask for and organize a shift swap: why, what for, for whom, by when, through where and for how much."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ser, estar and llevar for describing people"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe someone as they are, how they are today and what they wear: es alto, está cansado, lleva gafas."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Impersonal se: instructions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain recipes, rules and signs without saying who: «se corta la cebolla», «aquí no se puede fumar»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Sequence and explanation connectors"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what happened in order and explain why: «Primero llegó la furgoneta; como no había ascensor…»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Si + present: real conditions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Make plans with alternatives and agree on what to do in each case."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Asking politely: podrías, te importaría"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask friends and strangers for favours gently: ¿podrías…?, ¿le importaría…?, me gustaría…"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Obligation: hay que, deber, tener que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain rules, duties and advice, and tell «no tienes que» apart from «no debes»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Word order and simple focus"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say when, where and how something happens, start with the most important information and offer two options."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Infinitive, gerund and participle constructions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what you have just done, what is still going on and how something is now."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "First indirect questions: no sé dónde"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask politely and say what you don't know: «¿Me puede decir dónde está…?», «No sé si viene»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Duration and frequency in the past"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell your experience: how long something lasted, how often you did it, how many times and when."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "A2 review: stories and practical messages"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what happened with scene, events and causes, and write clear messages to ask, instruct and thank."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Past tenses review: telling and describing with purpose"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell a past experience: describe the scene, narrate the events and sum up what has changed until today."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pluperfect: events before another past"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain what had happened before a past moment: order events, give causes and tell discoveries."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Present subjunctive: forms and key uses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Express wishes, give recommendations, judge what others do and explain what you do something for."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Wishes: querer que, esperar que, ojalá"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Express wishes for yourself and others, and say goodbye with good wishes: «ojalá llegues bien»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recommendations: sugerir que, aconsejar que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give advice and make requests with «te recomiendo que…», «te pido que…», and report what others tell you to do."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Value judgements: es importante que, es bueno que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Judge plans and facts with «es importante que» + subjunctive, speak in general with infinitive and state facts with «está claro que»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Emotions and reactions with que + subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "React to what others do and to news: «me alegra que…», «estoy harta de que…», «¡qué pena que…!»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Stating vs. denying an opinion"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give opinions with «creo que» + indicative, deny with «no creo que» + subjunctive and debate respectfully."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Doubt, possibility and certainty"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Grade your certainty, from «seguro que llueve» to «dudo que llueva», with a lo mejor, quizás, es posible que."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Infinitive or que + subjunctive: same or different subject"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose between «quiero ir» and «quiero que vayas» by asking who wants and who does."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Imperative and indirect requests with subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give orders with tú, usted and ustedes, and pass on requests: «dile que venga», «te pide que lo llames»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Perfect subjunctive: judging the past from now"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "React now to something that has happened, doubt a result and consider what may have occurred."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Future time clauses: cuando, en cuanto, hasta que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give instructions and make plans for a future moment: «cuando llegues», «en cuanto sepa», «hasta que vuelvas»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Purpose: para que, a fin de que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain what you do something for with «para» + infinitive or «para que» + subjunctive."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Relative clauses with a known or wanted antecedent"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Identify the person, thing or place you are looking for and add information about someone already known."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "First concessions: aunque + indicative"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Admit a real drawback and keep your decision: «Aunque es caro, me gusta», «a pesar del precio», «aun así»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Real conditions: si + present and future"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Leave clear instructions for when you're away: if something happens, what always happens, what will happen."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Simple conditional: advice, politeness and hypotheses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask and advise politely, report what someone said would happen and imagine possible situations."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Conditions and advice in real situations"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Set real conditions, agree on what to do in each case and give advice without imposing."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Por and para: cause, purpose, deadline, recipient"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain the reason, goal, recipient, deadline, route and price of an action with «por» and «para»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Starting verb phrases: empezar a, ponerse a"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell how something starts: neutrally, suddenly or just before, with empezar a, ponerse a, echarse a, estar a punto de."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Continuing verb phrases: seguir + gerund"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about habits, what continues, what you go back to and what you give up with soler, seguir, volver a, dejar de."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ending verb phrases: acabar de, dejar de"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about the end of an action: what you have just done, finish, stop doing and how a story ends."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Volver a + infinitive and repetition"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what happens again, promise something won't happen again and warn with «no vuelvas a»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Acostumbrarse a, tratar de, pensar en"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about changes, attempts, memories and plans with verbs that always take the same preposition."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Personal pronouns and repeating the topic"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Put the topic first and pick it up with a pronoun (Las facturas las pagué), stress with a mí, a ti."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Relatives quien, el que, el cual"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about people and things in a group with quien, el que, la que, and use commas for «some» vs. «all»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Lo que and lo de: talking about ideas"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Bring up topics, problems and opinions without repeating nouns: lo que me preocupa es…, lo de ayer."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Contrast connectors: ni… ni, aunque, sin embargo"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Nuance an opinion: rule out two problems, admit an advantage and add a counterweight."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Cause: ya que, puesto que, como"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain causes with the right connector for the register: es que, porque, como, ya que, debido a, gracias a."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Consequence: así que, por eso, de modo que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell the consequences of a problem with así que, por eso or entonces, and write a complaint with por lo tanto."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Argument connectors: además, incluso, en cambio"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Defend an opinion in a meeting: add arguments, highlight the unexpected, compare two views and correct a false idea."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "First reported speech: dijo que / pidió que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Report in the past what someone said, asked or requested: «Dijo que estaba cansada»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Passive se and impersonal se"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about what is done somewhere without saying who: «se venden pisos», «aquí se vive bien», «dicen que…»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Estar + participle for resulting states"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe how something is after an action: la puerta está cerrada, las maletas están hechas."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ser + participle vs. estar + participle"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what happened («fue construida en 1890») apart from the current state («está restaurada»)."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "More complex pronoun order"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Combine two pronouns in the right order and place with any verb form: te lo diría, no se lo digas, voy a dárselo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Agreement with collectives and quantities"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Report a vote or meeting with correct agreement: «la gente dice», «la mitad votó/votaron»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ellipsis and rephrasing: avoiding repetition"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Avoid repetition without losing clarity, explain who someone is and pick out one person or thing among several."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Telling anecdotes with markers"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell a personal anecdote with scene, events, surprise and ending, and react to someone else's."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Comparing hypotheses and possibilities"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Compare two options before deciding: what happens if you choose one, what you would do, what's likely and best."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "B1 arguing and decision-making"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Defend a proposal in a meeting and decide as a group: give opinions, reason, concede, disagree and propose."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Imperfect subjunctive: -ra and -se forms"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Report what someone asked for or wanted, make hypotheses about the present and express hard-to-reach wishes."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subjunctive after influence verbs in the past"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell what someone asked, wanted or felt in the past: «Me pidió que llamara», «Me alegró que vinieras»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Sequence of tenses: present, past and future"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose venga, viniera or haya venido depending on the main verb and when the action happens."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Si + imperfect subjunctive + conditional"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell a possible plan apart from an imagined one and negotiate with «si tuviera…, haría…»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Past conditions and alternative results"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Imagine other results for past decisions, separating what would have happened then from what would be different today."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pluperfect subjunctive: the past that didn't happen"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "React to what had happened, imagine the past with another decision and express regret."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Conditional perfect: hypotheses and reproaches"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain what would have happened with other decisions and what someone could have done."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Mixed conditionals: past and present result"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain how your life would be today with another past decision, also with reproaches and regrets."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Como si + imperfect / pluperfect subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Describe how someone acts by comparing it to something imagined: «como si fuera el jefe»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Concession: aunque + indicative / subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Accept an objection with «aunque» and choose indicative or subjunctive depending on what you mean."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "A pesar de que, por mucho que, por más que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Hold on to a decision under pressure with a pesar de que, por mucho que, por muy… que, si bien, aun cuando."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Time clauses with subjunctive for an uncertain future"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about what will happen when something uncertain occurs: «en cuanto llegara», «una vez que tengamos»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Purpose with subjunctive: con el fin de que, sin que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain what something was done for and what it aimed to avoid, with para que, sin que, no vaya a ser que."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Manner clauses and unreal comparisons"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say how something is done (como quieras) and compare with what was expected: más de lo que pensaba."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Relatives with prepositions: de quien, a quien, con el que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Identify people, places and documents precisely without dropping the preposition the verb needs."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Cuyo and possessive relatives"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Link a noun to what belongs to it in careful writing («la autora cuyos libros adoro») and rephrase it naturally when speaking."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Abstract references: lo cual, lo que, aquello que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Comment on whole facts, chain consequences and talk about ideas with lo que, lo cual, por lo que."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Unknown antecedents: dondequiera que, cualquiera que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about unidentified people and things (cualquiera que venga, pase lo que pase) vs. the known."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Reported speech: statements, questions, orders"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pass on what someone said, asked or requested with the right tenses and references for when you tell it."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Shifting references: aquí/allí, hoy/ese día"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Report what someone said on another day and place, adjusting hoy, aquí, este, venir and traer."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Passive with ser + participle"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose between active, passive with «ser» and «se» to write clear, useful notices."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Passive se, impersonal se and active compared"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose active, ser + participle, passive se or impersonal se depending on the text: news, recipe, notice, report."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Accidental se and softened responsibility"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell mishaps with «se me rompió, se le olvidaron» and decide when to soften the blame and when to own it."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Verbs with prepositions: confiar en, depender de"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Use depender de, darse cuenta de, insistir en and confiar en with a noun, infinitive or clause."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Complex noun clauses: el hecho de que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Comment on a fact at the start of the sentence and use «de que» well: «El hecho de que no llamara me preocupa»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Advanced causes: no porque + subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Deny a false cause and give the real one, soften a refusal with «no es que» and choose the cause connector."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Intensity consequences: tan, tanto, tal… que"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain consequences tied to intensity with «tan… que», «tanto… que» and «así que»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Proportional comparisons: cuanto más, más"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say two things change together (cuanto más practicas, más aprendes) and choose the mood."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Concession and objection connectors"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Concede and object in a debate or formal text with sin embargo, no obstante, aun así, ahora bien, eso sí."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Participles and resulting adjectives"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say what you have done, how far along you are and how you left things, with the participle agreeing when it should."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Obligation and inference verb phrases"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Plan a renovation and deduce what you can't see: «debe» vs. «debe de», haber de, hay que, venir a."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Advanced aspect verb phrases"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell a long project: how long you've been at it, how it's going, what has been happening for months and how it ended."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Future perfect: before a future moment and guesses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Predict what will be finished before a future moment, take stock up to a date and guess what already happened."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Future and conditional of probability"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Guess what is happening, has happened and happened with future and conditional, and concede with «será…, pero»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Nominalization and complex noun phrases"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write precisely: when to drop a noun, control what a relative clause refers to and what «de» expresses."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Pronouns: redundancy, doubling and focus"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Decide when the pronoun is required, advisable or impossible: A Ana la llamé; le di la llave a Luis."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Register: politeness, distance and orders"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask and order with just the right politeness: from «Cierra la puerta» to «Le agradecería que la cerrara»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Connectors for presenting and refuting"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Organize a talk, support it with examples and sources, and refute opposing arguments precisely."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "B2 synthesis: debate, explanation and formal text"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Debate, concede, imagine, inform and quote on one topic, choosing the right B2 structure each time."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subjunctive tense sequence in complex contexts"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Switch perspective when telling expectations, reactions and requests, choosing the subjunctive tense by context."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Indicative vs. subjunctive depending on stance"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Use the mood to show whether you assert, doubt, report what others say or judge a fact."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subjunctive in non-specific and generic relatives"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell the identified from the merely possible: los que llegaron / lleguen, el mejor que he leído / haya leído."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Concessions with pragmatic value"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Argue with concessions: inform, downplay a known fact, imagine the unlikely or rewrite the past without giving in."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Remote hypotheses and rhetorical counterfactuals"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Set conditions, plan for the unexpected and talk about the unlikely or what didn't happen, also to complain, warn or advise."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Conditions without si: de + infinitive / gerund"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Express conditions without «si» (de saberlo, siguiendo así, en caso de) and choose the form by subject and register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Degrees of certainty and source of information"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Grade certainty and show the source of what you say: I know it, I deduce it or I was told, in conversation and the press."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Past probability and conditional perfect"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Guess what had happened, imagine what didn't, quote what was expected and complain tactfully with «habría + participle»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Aspect: duration, phase and repetition"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Show how an action moves forward: gradual process, ongoing process, resulting state and accumulated progress."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Meanings of the gerund and participle"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read gerunds and participles in context (manner, cause, condition, concession) and avoid uses the norm advises against."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Absolute participles and shortened clauses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Condense «cuando se aprobó…» into «Aprobada la ley…» or «Tras la aprobación…» in formal texts, and know when you can't."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Dependent infinitives and implied subjects"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose between infinitive and «que» + conjugated verb by who does the action, and place earlier events with habiendo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Complex relatives: cuyo, el cual, lo cual"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write polished prose with «según el cual», «en cuya casa», «la mayoría de las cuales», «Fue entonces cuando»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Queísmo and dequeísmo"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Decide whether a «que» needs «de» (or «en») in careful writing: pienso que, me acuerdo de que, insisto en que."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Object pronouns: leísmo, laísmo, loísmo"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize the etymological system, accepted leísmo and rejected uses, and choose the pronoun by norm and variety."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "The many values of se"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Identify what each «se» adds (reflexive, reciprocal, middle, pronominal, aspectual, ethical) and use it precisely."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Passive and impersonal structures for focus"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose active, passive, se or another impersonal depending on what is the topic, what is new and the register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Word order and focus: topic and comment"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Order information from known to new and highlight what matters: Lo hizo Marta; Lo que necesito es tiempo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Fronting, dislocation and doubled pronouns"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Put a topic first or last and pick it up with the right pronoun, or none: Las llaves, las tengo yo; De eso, no hablo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Syntactic ambiguity and two readings"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Spot when a sentence has two plausible readings and rephrase it: dropped nouns, roles with «de», implied subjects."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Advanced verbal, nominal and anaphoric ellipsis"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Avoid repetition without losing clarity: el de Ana, uno nuevo, Yo tampoco, Creo que sí, Lo es, respectivamente."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Evaluative nominalizations and dense information"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Condense clauses into noun phrases, judge with opinion nouns and decide when the article is needed."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Reformulation connectors: es decir, a saber, mejor dicho"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain, correct, qualify and sum up what you just said with the exact connector for each function and register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Counter-argument and restrictive connectors"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Replace, contrast and restrict ideas precisely in an opinion piece, and draw conclusions with the right mood."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Softening: en cierto modo, hasta cierto punto"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Give a critical opinion without hurting: limit, tone down and distance yourself just enough to keep the relationship."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Intensifying and emphasis: ni siquiera, incluso, vaya si"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Raise the tone precisely: ni siquiera, incluso, lo bien que…, vaya si, de lo más, and pick the register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Attributing voices: según, supuestamente, se dice"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Assign each fact to its source and decide how much you commit to it: reconoce que, niega que, según ella."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Indirect quotes and distance in texts"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Quote precisely in writing: well-punctuated quotes, reported speech, questions, requests, summaries and distance."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Special agreement and postponed subjects"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose agreement in careful writing: «la mayoría votó / votaron», «hubo quejas», «Lo que piden son autobuses»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Rhetorical questions and complex exclamations"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Assert by asking and exclaim with nuance: ¿Quién no querría…?, ¿Acaso…?, ¡Cómo ha cambiado!, ¡Quién pudiera…!"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Punctuating asides, clarifications and connectors"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Punctuate appositions, vocatives, connectors and dashes or brackets in a formal text, without extra commas."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Formal style: impersonality, politeness and precision"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write formal emails, minutes and reports: impersonal forms with the right mood, consistent usted and exact words."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Colloquial style: expressive structures"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell and react like in real conversation (va y…, con lo… que, unfinished sentences) and know when not to."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Non-literal use of tenses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize and use tenses outside their time: polite requests, imagining, quoting, vivid storytelling, orders and surprise."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Past anterior: recognizing it in literature"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize «hubo + participle» in formal and historical texts, understand the sequence and rephrase it in today's Spanish."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Future subjunctive: legal and historical texts"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize -re forms in rules, laws, proverbs and old texts, and rephrase them in today's Spanish."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Restrictive vs. explanatory clauses and punctuation"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Punctuate relatives without ambiguity and choose the relative for careful writing: commas, para la que, lo cual, cuyo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "C1 argumentative review: coherence and nuance"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Revise a whole argumentative text: clear thesis, planned paragraphs, references without repetition and measured claims."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Future perfect subjunctive: historical recognition"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read «hubiere + participle» in old circulars, wills and regulations, tell it apart from «habrá» and «habría»."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Modern rewording of historical tenses"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize old forms in laws, chronicles, novels and the press, and rephrase them in today's Spanish of Spain and Latin America."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Fine choice of indicative and subjunctive"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Choose the mood when both are possible to decide what you assert, assume, judge or only imagine."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "The «rumour» conditional"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize and evaluate the conditional of rumour, tell it apart from other conditionals and attribute information responsibly."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Complex tense chains and shifts of perspective"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Chain subordinate clauses with consistent tenses, choose the time anchor and shift planes in a story only when you decide."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Multiple subordination without losing track"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write long sentences with several clauses without the reader losing the subject, verb or pronoun references."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Parenthetical constructions and controlled anacoluthon"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Place parenthetical comments with the right scope and decide when a broken structure stays or gets rewritten."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Complex ellipsis and inference"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Condense without losing meaning and recover what isn't said: Luis, Medicina; no sé quién; ¿Lo de siempre?; headlines."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Intentional vs. accidental ambiguity"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Spot and repair unwanted ambiguity, and create or explain double meanings on purpose."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Grammaticality, acceptability and real variation"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell error, variant and norm apart, check the academic references and decide what suits each text and register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Voseo, tuteo and ustedeo: switching register"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize and use tú, vos and usted by region and relationship, and understand what switching mid-conversation means."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Regional variation of the past and evidentiality"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize a text's variety by its past tenses, adapt it for Spain or Latin America and read Andean evidential nuances."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Leísmo and pronoun use in educated varieties"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Judge which uses of le, la and lo the educated norm accepts, recognize regional variation and apply them formally."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Verb phrases for irony and distance"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read and use phrases that judge, ironize or keep distance, and move from a neutral to an evaluative register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Focus, presupposition and information structure"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Spot what a speech takes for granted, take apart loaded questions and correct precisely with cleft sentences."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Topic, comment and marked order in complex texts"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Move a text from known to new, mark topic changes and use marked order only when it adds something."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subtle modality: certainty, reserve and hints"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Grade exactly how much you commit to what you say and suggest without stating: reservations, hints and irony."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Strategic politeness and saving face"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ask, refuse, disagree and criticize with the right dose of politeness, and repair a conversation that gets tense."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Irony, litotes and pragmatic negation"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read and use litotes, irony and nuanced negation, and decide when irony works and when to avoid it."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Conversation markers for fine negotiation"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Disagree without breaking, accept with conditions and hold your turn in a meeting with bueno, mira, eso sí, o sea."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Academic writing: methodological caution"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write abstracts, discussions and limitations with just the right caution: author presence, hedging and citation verbs."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Legal and administrative writing: dense syntax"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read a dense clause by finding verb, subject and conditions, and rewrite it in plain language without changing its legal effect."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "News writing: attribution and precision"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write a neutral, accurate news piece: headline, lead, well-punctuated quotes, fair attribution verbs and exact figures."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Switching between technical and everyday register"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Turn a specialist text into everyday language, and an informal account into a technical report, without losing or inventing information."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Advanced paraphrase keeping the same certainty"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Paraphrase and summarize others' texts with exactly the same certainty, attribution and scope as the original."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Rare connectors and specific meanings"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Use rare, learned connectors with their exact value and decide when they raise the register and when they sound pompous."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Advanced punctuation: semicolon, colon and asides"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Punctuate a complex academic text with semicolons, colons, nested asides, quotes and ellipsis, and justify each sign."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Academic spelling and accepted variants"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Correct an academic text by the 2010 Ortografía and choose consistently among accepted variants."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Text syntax: long-range cohesion"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Keep references clear across whole chapters: pick up, summarize, announce and reintroduce without ambiguity."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Critical analysis of syntactic bias"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read how syntax assigns responsibility, spot bias and presuppositions, and rewrite a text neutrally and accurately."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Writing and revising a C2 argumentative essay"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write and revise a full essay: nuanced thesis, fairly refuted objections, well-integrated sources and a synthesizing conclusion."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "C2 project: mediation, synthesis and defending a view"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Read three conflicting sources, mediate them for an audience, synthesize them faithfully and defend your view tactfully."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Ser and estar with adjectives that change meaning"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell «es listo» from «está listo» or «es aburrido» from «está aburrido» and choose the verb that says what you mean."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Verbs of change: hacerse, volverse, convertirse en, llegar a ser"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Tell how people and places have changed with hacerse, volverse, convertirse en, llegar a ser and pasar a ser."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Conditions with other linkers"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Negotiate and set conditions with siempre que, a no ser que, en caso de que or con tal de que, choosing nuance and register."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Diminutives, augmentatives and affection"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Speak warmly and politely, and exaggerate with style: un cafecito, un momentito, un exitazo, un perrazo."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Stressed possessives: mío, tuyo, suyo"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Say whose each thing is without repeating the word: es mío, la tuya, un amigo nuestro."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Adverbs in -mente: how something is done"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Explain how, how often and with what attitude something is done: lentamente, normalmente, afortunadamente."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Countable and uncountable nouns"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Talk about amounts without mistakes: mucho arroz, muchos huevos, un poco de sal, un vaso de agua."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Speaking in general: uno, generic tú and «dicen que»"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Share experiences and talk about what people do without naming anyone: uno se acostumbra, dicen que…"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Resultar, quedar, seguir: near-copular verbs"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Add nuance that «ser» and «estar» flatten: resultó decepcionante, permaneció callado, anda preocupado."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "The infinitive as a noun and as an order"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Use the infinitive outside verb phrases: el caminar, no fumar, ¡a dormir!, ¿yo, quejarme?, ¡haberlo dicho!"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Relational adjectives and adjectives as adverbs"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Write precisely: crisis económica grave, and speak plainly: hablar claro, jugar limpio, pisar fuerte."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Defective verbs: soler, atañer, concernir, abolir"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Recognize verbs with incomplete conjugation and know what to say when the form you need doesn't exist."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Currencies of the Spanish-speaking world"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Each country's currency, changing money, asking prices and paying cash, by card, QR or transfer, with a special stop in Argentina."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "All the pronouns together: the big mix"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Subject, direct and indirect object, reflexives, «se lo», «conmigo», «el mío», «que» and «dónde» in one class, with vos in every table."
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Cardinal numbers: from 0 to millions"
+  },
+  {
+   "path": "app/balance-2026/topics.json",
+   "text": "Count, say your age and phone number, read prices with cents and write every number correctly, from zero to a million."
+  }
+ ]
+}

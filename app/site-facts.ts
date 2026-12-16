@@ -15,7 +15,7 @@
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
  * (rutas de clase reales: 375). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 384;
+export const SITE_CLASS_COUNT: number = 387;
 /** Rutas (categorías) de la biblioteca con clases publicadas: gramática, conversación, escucha, fonética y vocabulario.
  * tests/catalog-fact.test.mjs la mantiene igual al catálogo. */
 export const SITE_ROUTE_COUNT: number = 5;
@@ -30,8 +30,11 @@ export const MONTHLY_CENTS: number = REGULAR_MONTHLY_CENTS;
 export const QUARTERLY_CENTS: number = 3990;
 export const QUARTERLY_MONTHS = 3;
 
-/** Anual: el plan destacado. */
-export const ANNUAL_CENTS: number = 8900;
+/** Anual: el plan destacado. Desde el cierre del precio fundador (15/12/2026) es US$99 (POST_FOUNDER_ANNUAL_CENTS). */
+export const ANNUAL_CENTS: number = 9900;
+/** Precio fundador del anual (2026-12-01 a 2026-12-14). Cerrado: solo para validar suscripciones ya creadas
+ * (conservan su precio) y para nombrarlo en los textos «el precio fundador de US$89 cerró». */
+export const FOUNDER_ANNUAL_CENTS: number = 8900;
 /** Suelo del anual: ninguna oferta lo deja por debajo de esto. */
 export const ANNUAL_FLOOR_CENTS: number = 7900;
 /** Anual anterior (2026-11-04 a 2026-12-01). Solo para validar suscripciones ya creadas. */
@@ -66,7 +69,7 @@ export function founderClosesLabel() {
   return `${day}/${month}`;
 }
 /** Anual después del cierre del precio fundador (Ale, 2026-12-03, tarjeta «El anual sube a US$99 el 15/12»):
- * desde FOUNDER_PRICE_CLOSES_AT_MS el anual NUEVO cuesta esto; quien se suscribió a ANNUAL_CENTS lo conserva. */
+ * desde FOUNDER_PRICE_CLOSES_AT_MS el anual NUEVO cuesta esto; quien se suscribió a FOUNDER_ANNUAL_CENTS lo conserva. */
 export const POST_FOUNDER_ANNUAL_CENTS: number = 9900;
 /** El anual que se cobra en un momento dado (reloj del servidor en el checkout): el cierre es automático. */
 /** True until the founder price closes (server clock). */
@@ -74,7 +77,7 @@ export function founderPriceOpen(nowMs: number = Date.now()) {
   return nowMs < FOUNDER_PRICE_CLOSES_AT_MS;
 }
 export function annualCentsAt(nowMs: number = Date.now()) {
-  return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : ANNUAL_CENTS;
+  return nowMs >= FOUNDER_PRICE_CLOSES_AT_MS ? POST_FOUNDER_ANNUAL_CENTS : FOUNDER_ANNUAL_CENTS;
 }
 /** Owner copy (2026-12-01): the founder counter, completed 2026-12-03 with what really changes on the close. */
 /** 2026-12-11 (thread «fuga de precios»): the remaining-places number left the copy. With ~1,000 places left it read
@@ -88,7 +91,7 @@ export function founderLastDayLabel() {
 }
 export function founderCountdownCopy(remaining?: number) {
   void remaining;
-  return { counter: `Precio fundador: ${usd(ANNUAL_CENTS)}/año para siempre, hasta el ${founderLastDayLabel()}. Desde el ${founderClosesLabel()} el anual cuesta ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
+  return { counter: `Precio fundador: ${usd(FOUNDER_ANNUAL_CENTS)}/año para siempre, hasta el ${founderLastDayLabel()}. Desde el ${founderClosesLabel()} el anual cuesta ${usd(POST_FOUNDER_ANNUAL_CENTS)}.` };
 }
 /** Annual labels at a given annual price (the checkout and /pricing use the price the server charges now). */
 export function annualLabels(cents: number, locale: Locale = "es") {

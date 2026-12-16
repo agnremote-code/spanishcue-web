@@ -1,4 +1,5 @@
 "use client";
+import { isStudentView } from "./student-view";
 import { DAY_PASS_CENTS, REGULAR_MONTHLY_CENTS, annualCentsAt, dollars, usd } from "../site-facts";
 
 import { useEffect, useState } from "react";
@@ -22,6 +23,7 @@ const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-p
 export default function PromoStickyBar() {
   const [locale, setLocale] = useState<"es" | "en" | null>(null);
   useEffect(() => {
+    if (isStudentView()) return;
     const path = window.location.pathname;
     if (QUIET_PATHS.some((quiet) => path.startsWith(quiet))) return;
     const lang = document.querySelector("main[lang]")?.getAttribute("lang") || document.documentElement.lang || "es";

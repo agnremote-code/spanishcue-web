@@ -20,6 +20,8 @@ export const CLASES = [
   { id: 301, slug: 'cambiar-de-vida', title: 'Cambiar de vida' },
   { id: 302, slug: 'lo-que-el-dinero-no-compra', title: 'Lo que el dinero no compra' },
   { id: 604, slug: 'lo-que-nadie-te-ensena', title: 'Lo que nadie te enseña' },
+  { id: 605, slug: 'nadie-es-perfecto', title: 'Nadie es perfecto' },
+  { id: 607, slug: 'lo-que-nos-da-miedo', title: 'Lo que nos da miedo' },
   // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
   // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.
