@@ -5,6 +5,7 @@ import type { ChoiceItem, ClassifyItem, ErrorItem, Exercise, GapItem, MatchPair,
 import type { AnswerEvent } from "../errors/model";
 import { Outcome } from "../errors/Recommendation";
 import type { Suggestion } from "../errors/useErrorLog";
+import { useSaved, type AnswerStore } from "../progress/answers";
 import type { Copy } from "./copy";
 import { En, Rich } from "./Rich";
 import { playClips, type AudioMap } from "./speech";
@@ -22,7 +23,14 @@ export type EngineContext = {
   report?: (event: AnswerEvent) => Suggestion | null;
   onOpenSuggestion?: (suggestion: Suggestion) => void;
   onDismissSuggestion?: (suggestion: Suggestion) => void;
+  /** Keeps answers when the learner leaves a section and comes back (or reloads). */
+  saved?: AnswerStore;
 };
+
+const indexIn = (length: number) => (value: unknown) => value === null || (Number.isInteger(value) && (value as number) >= 0 && (value as number) < length);
+const verdictOk = (value: unknown) => value === null || value === "correct" || value === "accent" || value === "wrong";
+const linksIn = (left: number, right: number) => (value: unknown) =>
+  Boolean(value) && typeof value === "object" && !Array.isArray(value) && Object.entries(value as Record<string, unknown>).every(([k, v]) => Number(k) >= 0 && Number(k) < left && Number.isInteger(v) && (v as number) >= 0 && (v as number) < right);
 
 /** Counts checks per item on this page load, so every retry is a new attempt. */
 function useAttempts() {
@@ -130,8 +138,8 @@ export function mechanicLabel(type: Exercise["type"]): string {
 
 // ---------------------------------------------------------------------------
 
-export function ChoiceQuestion({ item, ctx, id, onAnswer, exerciseId = id, itemIndex = 0, kind = "choice" }: { item: ChoiceItem; ctx: EngineContext; id: string; onAnswer?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number; kind?: string }) {
-  const [picked, setPicked] = useState<number | null>(null);
+export function ChoiceQuestion({ item, ctx, id, onAnswer, exerciseId = id, itemIndex = 0, kind = "choice", saveKey = `choice:${id}` }: { item: ChoiceItem; ctx: EngineContext; id: string; onAnswer?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number; kind?: string; saveKey?: string }) {
+  const [picked, setPicked] = useSaved<number | null>(ctx.saved, saveKey, null, indexIn(item.options.length));
   const [event, setEvent] = useState<AnswerEvent | null>(null);
   const attempt = useAttempts();
   // Three or more options are shown in a stable shuffled order, so the right
@@ -226,8 +234,8 @@ export function GapLine({ item, values, onChange, verdicts, ctx }: { item: GapIt
 }
 
 function GapExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: "gap" }>; ctx: EngineContext }) {
-  const [values, setValues] = useState<string[][]>(() => exercise.items.map((item) => item.answers.map(() => "")));
-  const [checked, setChecked] = useState(false);
+  const [values, setValues] = useSaved<string[][]>(ctx.saved, `gap:${exercise.id}:values`, () => exercise.items.map((item) => item.answers.map(() => "")));
+  const [checked, setChecked] = useSaved(ctx.saved, `gap:${exercise.id}:checked`, false);
   const [events, setEvents] = useState<(AnswerEvent | null)[]>(() => exercise.items.map(() => null));
   const attempt = useAttempts();
   const verdicts = exercise.items.map((item, itemIndex) => item.answers.map((accepted, gapIndex) => (checked ? checkAnswer(values[itemIndex][gapIndex] ?? "", accepted) : null)));
@@ -293,10 +301,10 @@ function GapExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: "g
 
 // ---------------------------------------------------------------------------
 
-export function OrderBuilder({ item, seed, ctx, onResult, exerciseId = seed, itemIndex = 0 }: { item: OrderItem; seed: string; ctx: EngineContext; onResult?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number }) {
+export function OrderBuilder({ item, seed, ctx, onResult, exerciseId = seed, itemIndex = 0, saveKey = `order:${seed}` }: { item: OrderItem; seed: string; ctx: EngineContext; onResult?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number; saveKey?: string }) {
   const shuffled = useMemo(() => seededShuffle(item.words.map((word, index) => ({ word, index })), seed), [item.words, seed]);
-  const [placed, setPlaced] = useState<number[]>([]);
-  const [verdict, setVerdict] = useState<Verdict | null>(null);
+  const [placed, setPlaced] = useSaved<number[]>(ctx.saved, `${saveKey}:placed`, [], (value) => Array.isArray(value) && value.length <= item.words.length && value.every((v) => Number.isInteger(v) && v >= 0 && v < item.words.length));
+  const [verdict, setVerdict] = useSaved<Verdict | null>(ctx.saved, `${saveKey}:verdict`, null, verdictOk);
   const [event, setEvent] = useState<AnswerEvent | null>(null);
   const attempt = useAttempts();
   const sentence = placed.map((position) => shuffled[position].word).join(" ");
@@ -358,8 +366,8 @@ function OrderExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: 
 function MatchExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: "match" }>; ctx: EngineContext }) {
   const rights = useMemo(() => seededShuffle(exercise.pairs.map((pair, index) => ({ ...pair, index })), exercise.id), [exercise.pairs, exercise.id]);
   const [active, setActive] = useState<number | null>(null);
-  const [links, setLinks] = useState<Record<number, number>>({});
-  const [checked, setChecked] = useState(false);
+  const [links, setLinks] = useSaved<Record<number, number>>(ctx.saved, `match:${exercise.id}:links`, {}, linksIn(exercise.pairs.length, exercise.pairs.length));
+  const [checked, setChecked] = useSaved(ctx.saved, `match:${exercise.id}:checked`, false);
   const pick = (rightIndex: number) => {
     if (active === null) return;
     setChecked(false);
@@ -444,8 +452,8 @@ function MatchExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: 
 function ClassifyExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: "classify" }>; ctx: EngineContext }) {
   const order = useMemo(() => seededShuffle(exercise.items.map((item, index) => ({ ...item, index })), exercise.id), [exercise.items, exercise.id]);
   const [selected, setSelected] = useState<number | null>(null);
-  const [placed, setPlaced] = useState<Record<number, number>>({});
-  const [checked, setChecked] = useState(false);
+  const [placed, setPlaced] = useSaved<Record<number, number>>(ctx.saved, `classify:${exercise.id}:placed`, {}, linksIn(exercise.items.length, exercise.categories.length));
+  const [checked, setChecked] = useSaved(ctx.saved, `classify:${exercise.id}:checked`, false);
   const wrong = order.filter((item) => placed[item.index] !== undefined && placed[item.index] !== item.cat);
   const [events, setEvents] = useState<AnswerEvent[]>([]);
   const attempt = useAttempts();
@@ -535,10 +543,10 @@ function ClassifyExercise({ exercise, ctx }: { exercise: Extract<Exercise, { typ
 
 // ---------------------------------------------------------------------------
 
-export function TextAnswer({ accepted, why, ctx, initial = "", label, multiline = false, onResult, exerciseId, itemIndex = 0, kind = "transform" }: { accepted: string[]; why?: string; ctx: EngineContext; initial?: string; label: string; multiline?: boolean; onResult?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number; kind?: string }) {
-  const [value, setValue] = useState(initial);
-  const [verdict, setVerdict] = useState<Verdict | null>(null);
-  const [reveal, setReveal] = useState(false);
+export function TextAnswer({ accepted, why, ctx, initial = "", label, multiline = false, onResult, exerciseId, itemIndex = 0, kind = "transform", saveKey = exerciseId ? `text:${exerciseId}:${itemIndex}` : undefined }: { accepted: string[]; why?: string; ctx: EngineContext; initial?: string; label: string; multiline?: boolean; onResult?: (correct: boolean) => void; exerciseId?: string; itemIndex?: number; kind?: string; saveKey?: string }) {
+  const [value, setValue] = useSaved(ctx.saved, saveKey && `${saveKey}:value`, initial);
+  const [verdict, setVerdict] = useSaved<Verdict | null>(ctx.saved, saveKey && `${saveKey}:verdict`, null, verdictOk);
+  const [reveal, setReveal] = useSaved(ctx.saved, saveKey && `${saveKey}:reveal`, false);
   const [event, setEvent] = useState<AnswerEvent | null>(null);
   const attempt = useAttempts();
   const check = () => {
@@ -607,9 +615,15 @@ function ErrorExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: 
 
 // ---------------------------------------------------------------------------
 
-export function OpenTask({ item, ctx }: { item: OpenItem; ctx: EngineContext }) {
-  const [value, setValue] = useState("");
-  const [showModel, setShowModel] = useState(false);
+/** A self-check tick that stays ticked when the learner comes back. */
+export function SavedCheckbox({ ctx, saveKey }: { ctx: EngineContext; saveKey?: string }) {
+  const [checked, setChecked] = useSaved(ctx.saved, saveKey, false);
+  return <input type="checkbox" checked={checked} onChange={(event) => setChecked(event.target.checked)} />;
+}
+
+export function OpenTask({ item, ctx, saveKey }: { item: OpenItem; ctx: EngineContext; saveKey?: string }) {
+  const [value, setValue] = useSaved(ctx.saved, saveKey && `${saveKey}:value`, "");
+  const [showModel, setShowModel] = useSaved(ctx.saved, saveKey && `${saveKey}:model`, false);
   return (
     <div className="ae-open">
       <p className="ae-question">
@@ -635,10 +649,10 @@ export function OpenTask({ item, ctx }: { item: OpenItem; ctx: EngineContext }) 
       )}
       {item.checklist && (
         <ul className="ae-checklist">
-          {item.checklist.map((line) => (
+          {item.checklist.map((line, index) => (
             <li key={line}>
               <label>
-                <input type="checkbox" /> <Rich text={line} />
+                <SavedCheckbox ctx={ctx} saveKey={saveKey && `${saveKey}:check:${index}`} /> <Rich text={line} />
                 <En text={line} ctx={ctx} />
               </label>
             </li>
@@ -653,7 +667,7 @@ function OpenExercise({ exercise, ctx }: { exercise: Extract<Exercise, { type: "
   return (
     <Shell exercise={exercise} ctx={ctx}>
       {exercise.items.map((item, index) => (
-        <OpenTask key={index} item={item} ctx={ctx} />
+        <OpenTask key={index} item={item} ctx={ctx} saveKey={`open:${exercise.id}:${index}`} />
       ))}
     </Shell>
   );
