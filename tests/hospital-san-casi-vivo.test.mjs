@@ -199,3 +199,10 @@ test('unmount frees the GPU: texture slots, shadow map, bloom targets, the PMREM
   const failure = world.slice(world.indexOf('catch (error)'), world.indexOf('live.current.onFail()', world.indexOf('catch (error)')));
   assert.match(failure, /renderer\.forceContextLoss\(\)/, 'the build-failure path loses its context too');
 });
+
+test('NB5: clear() also lets go of the touch nitro, and runs on pause, scene open and blur', () => {
+  const world = readFileSync('app/hospital-san-casi-vivo/World3D.tsx', 'utf8');
+  assert.match(world, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(world, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  assert.match(world, /const onBlur = \(\) => clear\(\);/);
+});

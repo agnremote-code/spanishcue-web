@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
+_Last updated: 2026-12-16 by the Wednesday 3D routine (scheduled cloud run; fresh subagents Sofia, Martin and one code reviewer). Previously: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -92,6 +92,31 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-16 (Wednesday 3D routine): NO new 3D world or level shipped. W51 items 6 (NB5) and 5 (A1 lint scope) are DONE in PR #836** (branch `claude/board-wednesday-20261216`, base main `2b235355`). Subscription usage: **UNKNOWN**.
+  - **First action (item 0):** Tuesday's records PR #824 was open and red. Its `verify` job failed at base `bdea9bf6` on `tests/paddle-paid-trial.test.mjs:174` (expected annual `8900`, got `9900`; this came from a non-board price change and is not a board defect; VERIFIED from job log, run 49452220524). Main moved 62 commits and later main CI passed. The branch was updated from main with `update-branch` (no force push), which gave head `3625bb02`. CI run 49699014800 passed and #824 **merged at 02:35:56Z as `8ca447d4`** (VERIFIED, pulls API). Its staging and production runs are recorded in the follow-up records.
+  - **Why no unit (VERIFIED):** every 3D backlog item is blocked. The Taller (#510) is held by R5, B4 and B5. The Ascensor (#282) is held by R4. W51 item 4 (La casa past-tense items) stays on its Friday 12-18 primary slot.
+  - **Board:** convened as fresh subagents. Sofia wrote item 5. Martin reviewed it. A separate fresh agent did the NB5 code review. The facilitator wrote the NB5 fix (a one-line port of `8a17cfa1`). The executives did not message each other, so there is no transcript.
+  - **Item 6, NB5 (code repair, not a content unit):** `clear()` in `app/la-feria-de-villaluz/World3D.tsx:177` and `app/hospital-san-casi-vivo/World3D.tsx:191` now also sets `touchNitro.on = false`.
+    - Bug path (VERIFIED by the reviewer): the Nitro button unmounts when a circle or scene opens (Feria `:439–447`, Hospital `:544–547`), so `pointerup` is lost and the player keeps sprinting after the circle or scene closes.
+    - Tests are appended to `tests/la-feria-de-villaluz.test.mjs` and `tests/hospital-san-casi-vivo.test.mjs`. They fail on main (2 fail) and pass here.
+    - Code review: **APPROVE**, 0 blockers.
+    - Note (a) (Busca) needs no change: Busca opens only from inside a scene, after `clear()` has run (`FeriaGame.tsx:405,421`).
+    - **Open note:** 21 other worlds have the same unfixed `clear()`: mundo-3d, el-tren-de-las-2340, ultimo-crucero, marketing-de-casinos, navidad-calle-de-la-estrella, la-casa-del-reality, madrid-infectada, estudio-de-tatuajes, lluvia-de-estrellas, la-boda, la-vendimia, gimnasio-la-estacion, el-mundo-en-blanco, nochevieja-cuenta-atras-2027, noche-de-los-museos, vuelo-cancelado, refugio-de-montana, objetos-perdidos, mas-alla, el-consorcio, hr-crisis (VERIFIED by grep). These are candidates for a later bounded repair, after the open-PR check of each file.
+  - **Item 5, Sofia's 6(b) A1 lint scope (report only; owed three weeks, now DONE):** [audits/a1-lint-scope-20261216.md](../audits/a1-lint-scope-20261216.md).
+    - Inventory: 105 A1 sources (21 level files, 35 listening, 3 HR, 46 country).
+    - `pastAtA1` dry run, production / receptive tokens: level 35 / 145, listening 91 / 378, HR 3 / 2, countries 512 / 303. Rubric violations: 0 (HR1 already repaired).
+    - Design: error and warn tiers, plus a baseline that can only go down (40 Phase-1 entries), so CI stays green.
+    - Country A1 files stay report-only until the board decides whether country A1 is present-only. **That decision is open for the board.**
+    - Martin: **APPROVE WITH CHANGES** (4 required, 2 optional, all applied in `ecb5d085`). He re-ran the dry run and the totals matched.
+  - **Checks (local, Linux, at `222a3c2a` code state):**
+    - Full `npm test` (full history, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`): exit 0, **2,402 pass, 0 fail, 0 todo** across 49 test runs.
+    - `git diff --check`: clean. `tsc --noEmit`: not run.
+  - **Production:** nothing is deployed until #836 merges. Release facts go in the follow-up records.
+  - **Next action:**
+    1. Thu 12-17: BD-005 review (W51 item 2) and T1 (item 3).
+    2. Fri 12-18: item 4 (La casa) as the unit, plus the W51 assessment. The assessment should say that 6(b) and NB5 landed in their own slot (the W50 slot-rule test).
+    3. A1 lint implementation (Phase 1, per the scope file): a future slot, Sofia → Alejandro.
+    4. Owner list items 1–7 (R5 first).
 - **2026-12-15 (Tuesday SEO routine): records PR from branch `claude/seo-tuesday-20261215`** (base main `0693407a`). The Mon 12-14 records are on main (#819, merged 03:54:41Z as `04078ea1`, VERIFIED). No board PR was open and red. Subscription usage: **UNKNOWN**.
   - **Board:** the facilitator did the data pull and analysis (Alejandro's lead role); one fresh agent as Martin reviewed the evidence file against the raw pulls: **APPROVE WITH CHANGES**, every number recomputed and matching; 1 wording blocker (the `/conjugacion/` cross-check window is 12-02..12-08) and the "#818 merged" wording, both applied. Sofia was not convened (no code). No inter-executive messages, so no transcript.
   - **W51 item 7 DONE (measurement only, as planned: "No targets"):** [evidence/2026-12-15-search-console.md](evidence/2026-12-15-search-console.md), data through **12-12**.
