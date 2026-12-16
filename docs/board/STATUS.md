@@ -111,7 +111,14 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
   - **Checks (local, Linux, at `222a3c2a` code state):**
     - Full `npm test` (full history, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`): exit 0, **2,402 pass, 0 fail, 0 todo** across 49 test runs.
     - `git diff --check`: clean. `tsc --noEmit`: not run.
-  - **Production:** nothing is deployed until #836 merges. Release facts go in the follow-up records.
+  - **Release of #836 (VERIFIED, runs API):**
+    - #824's chain finished first: staging 49702950878 and production [49703625463](https://github.com/agnremote-code/spanishcue-web/actions/runs/49703625463) both succeeded for `8ca447d4`.
+    - Pipeline check at 02:46Z: no `automation/merge-lock`, no run in progress or queued. #836 was marked ready at 02:46:30Z, after the full local suite and both reviews were resolved.
+    - CI + Auto Merge [49704402333](https://github.com/agnremote-code/spanishcue-web/actions/runs/49704402333): `verify` and `merge` succeeded. Merged at 03:14:09Z as **`3aa11960`** (main HEAD, VERIFIED).
+    - Staging [49708273241](https://github.com/agnremote-code/spanishcue-web/actions/runs/49708273241): the `staging` job succeeded.
+    - Production [49708989943](https://github.com/agnremote-code/spanishcue-web/actions/runs/49708989943) (job 153124569491) succeeded: the Worker was deployed 03:22:48–03:24:06Z, "Production smoke" passed 03:24:26–03:24:48Z, and the rollback was skipped.
+    - **Changed-URL smoke not done:** the proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, 03:25Z). The NB5 fix is a touch-input behaviour, so a page load would not show it anyway. It needs a real touch device (HYPOTHESIS).
+    - No PUBLISHED.md entry: this is a code repair and an audit doc, with no new lesson or level.
   - **Next action:**
     1. Thu 12-17: BD-005 review (W51 item 2) and T1 (item 3).
     2. Fri 12-18: item 4 (La casa) as the unit, plus the W51 assessment. The assessment should say that 6(b) and NB5 landed in their own slot (the W50 slot-rule test).
