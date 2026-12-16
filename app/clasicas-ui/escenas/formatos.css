@@ -417,8 +417,8 @@
 
 /* 🥠 Galleta de la fortuna (2026-12-16, Cuestión de suerte) */
 .fx-galleta{display:grid;grid-template-columns:minmax(260px,400px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
-.fx-plate{display:grid;justify-items:center;gap:14px;padding:clamp(22px,3vw,34px);border-radius:28px;background:radial-gradient(circle at 50% 34%,#fff 0 34%,#f6efe4 35% 44%,#fff 45%);border:1px solid rgba(14,21,37,.08);box-shadow:0 24px 50px -34px rgba(14,21,37,.45)}
-.es .fx-cookie{position:relative;width:clamp(170px,18vw,230px);aspect-ratio:1;padding:0;border:0;background:none;cursor:pointer;animation:fx-wobble 2.8s ease-in-out infinite}
+.fx-plate{display:grid;justify-items:center;gap:14px;padding:clamp(22px,3vw,34px);border-radius:28px;background:#fff;border:1px solid rgba(14,21,37,.08);box-shadow:0 24px 50px -34px rgba(14,21,37,.45)}
+.es .fx-cookie{position:relative;width:clamp(190px,20vw,260px);aspect-ratio:1;padding:0;border:0;border-radius:50%;background:radial-gradient(circle,#fffaf1 0 52%,#f1e4cf 53% 62%,#fffaf1 63% 66%,transparent 67%);cursor:pointer;animation:fx-wobble 2.8s ease-in-out infinite}
 .fx-cookie:hover{animation-duration:.9s}
 .fx-cookie-half{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(130px,14vw,180px);line-height:1;filter:drop-shadow(0 14px 12px rgba(120,70,10,.3))}
 .fx-cookie-half.is-l{clip-path:inset(0 50% 0 0)}
@@ -426,7 +426,7 @@
 .fx-galleta.is-open .fx-cookie{animation:none}
 .fx-galleta.is-open .fx-cookie-half.is-l{animation:fx-crack-l .6s cubic-bezier(.2,.8,.3,1) forwards}
 .fx-galleta.is-open .fx-cookie-half.is-r{animation:fx-crack-r .6s cubic-bezier(.2,.8,.3,1) forwards}
-@keyframes fx-wobble{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-4px)}}
+@keyframes fx-wobble{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 @keyframes fx-crack-l{to{transform:translate(-30px,6px) rotate(-22deg)}}
 @keyframes fx-crack-r{to{transform:translate(30px,6px) rotate(22deg)}}
 .fx-crumbs{position:absolute;left:50%;top:55%}
