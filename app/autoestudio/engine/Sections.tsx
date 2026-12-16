@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Example, Listening, Module, Pronunciation, QuizItem, Reading, Speaking, Table, Theory, UseInClass, Vocabulary, Writing } from "../curriculum/types";
-import { ChoiceQuestion, ExerciseView, GapLine, OpenTask, OrderBuilder, PlayButton, TextAnswer, type EngineContext } from "./Exercises";
+import { ChoiceQuestion, ExerciseView, GapLine, OpenTask, OrderBuilder, PlayButton, SavedCheckbox, TextAnswer, type EngineContext } from "./Exercises";
+import { useSaved } from "../progress/answers";
 import type { AnswerEvent } from "../errors/model";
 import { Outcome } from "../errors/Recommendation";
 import { Recorder, SpeakTimer } from "./Recorder";
@@ -278,12 +279,12 @@ export function PronunciationSection({ pronunciation, ctx }: { pronunciation: Pr
 
 // 06 ---------------------------------------------------------------------------
 export function ListeningSection({ listening, ctx }: { listening: Listening; ctx: EngineContext }) {
-  const [plays, setPlays] = useState(0);
+  const [plays, setPlays] = useSaved(ctx.saved, "listening:plays", 0);
   const [audioError, setAudioError] = useState(false);
   const request = useRef(0);
   const [playing, setPlaying] = useState(false);
-  const [unlocked, setUnlocked] = useState(1);
-  const [showTranscript, setShowTranscript] = useState(false);
+  const [unlocked, setUnlocked] = useSaved(ctx.saved, "listening:unlocked", 1, (value) => Number.isInteger(value) && (value as number) >= 1 && (value as number) <= listening.stages.length);
+  const [showTranscript, setShowTranscript] = useSaved(ctx.saved, "listening:transcript", false);
   useEffect(() => () => stopAudio(), []);
   const voices = Object.fromEntries(listening.speakers.map((speaker) => [speaker.id, speaker.voice]));
   const synthetic = listening.script.some(line => !ctx.audio?.[audioKey(line.text, voices[line.speaker])]);
@@ -389,7 +390,7 @@ export function ListeningSection({ listening, ctx }: { listening: Listening; ctx
 
 // 07 ---------------------------------------------------------------------------
 export function ReadingSection({ reading, ctx }: { reading: Reading; ctx: EngineContext }) {
-  const [revealed, setRevealed] = useState<number[]>([]);
+  const [revealed, setRevealed] = useSaved<number[]>(ctx.saved, "reading:noticing", []);
   return (
     <div className="ae-reading">
       <article className="ae-text">
@@ -443,7 +444,7 @@ export function ReadingSection({ reading, ctx }: { reading: Reading; ctx: Engine
 // 09 ---------------------------------------------------------------------------
 export function WritingSection({ writing, ctx, draft, onDraft }: { writing: Writing; ctx: EngineContext; draft: string; onDraft: (text: string) => void }) {
   const [text, setText] = useState(draft);
-  const [showModel, setShowModel] = useState(false);
+  const [showModel, setShowModel] = useSaved(ctx.saved, "writing:model", false);
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => setText(draft), [draft]);
   const words = countWords(text);
@@ -497,10 +498,10 @@ export function WritingSection({ writing, ctx, draft, onDraft }: { writing: Writ
       </label>
       <h5>{ctx.t.checklist}</h5>
       <ul className="ae-checklist">
-        {writing.checklist.map((line) => (
+        {writing.checklist.map((line, index) => (
           <li key={line}>
             <label>
-              <input type="checkbox" /> <Rich text={line} />
+              <SavedCheckbox ctx={ctx} saveKey={`writing:check:${index}`} /> <Rich text={line} />
               <En text={line} ctx={ctx} />
             </label>
           </li>
@@ -525,7 +526,7 @@ export function WritingSection({ writing, ctx, draft, onDraft }: { writing: Writ
 
 // 10 ---------------------------------------------------------------------------
 export function SpeakingSection({ speaking, ctx }: { speaking: Speaking; ctx: EngineContext }) {
-  const [models, setModels] = useState<number[]>([]);
+  const [models, setModels] = useSaved<number[]>(ctx.saved, "speaking:models", []);
   return (
     <div className="ae-speaking">
       {speaking.intro && (
@@ -574,10 +575,10 @@ export function SpeakingSection({ speaking, ctx }: { speaking: Speaking; ctx: En
           )}
           {task.selfCheck && (
             <ul className="ae-checklist">
-              {task.selfCheck.map((line) => (
+              {task.selfCheck.map((line, checkIndex) => (
                 <li key={line}>
                   <label>
-                    <input type="checkbox" /> <Rich text={line} />
+                    <SavedCheckbox ctx={ctx} saveKey={`speaking:${index}:check:${checkIndex}`} /> <Rich text={line} />
                     <En text={line} ctx={ctx} />
                   </label>
                 </li>
@@ -643,9 +644,9 @@ export function UseInClassSection({ use, ctx, title }: { use: UseInClass; ctx: E
 }
 
 // 12 ---------------------------------------------------------------------------
-function QuizGap({ item, ctx, onResult, exerciseId }: { item: Extract<QuizItem, { type: "gap" }>; ctx: EngineContext; onResult: (correct: boolean) => void; exerciseId: string }) {
-  const [values, setValues] = useState<string[]>(item.answers.map(() => ""));
-  const [verdicts, setVerdicts] = useState<(ReturnType<typeof checkAnswer> | null)[]>(item.answers.map(() => null));
+function QuizGap({ item, ctx, onResult, exerciseId, saveKey }: { item: Extract<QuizItem, { type: "gap" }>; ctx: EngineContext; onResult: (correct: boolean) => void; exerciseId: string; saveKey: string }) {
+  const [values, setValues] = useSaved<string[]>(ctx.saved, `${saveKey}:values`, () => item.answers.map(() => ""));
+  const [verdicts, setVerdicts] = useSaved<(ReturnType<typeof checkAnswer> | null)[]>(ctx.saved, `${saveKey}:verdicts`, () => item.answers.map(() => null));
   const [event, setEvent] = useState<AnswerEvent | null>(null);
   const checked = verdicts.some(Boolean);
   return (
@@ -677,11 +678,11 @@ function QuizGap({ item, ctx, onResult, exerciseId }: { item: Extract<QuizItem, 
   );
 }
 
-function QuizOpen({ item, ctx, onResult }: { item: Extract<QuizItem, { type: "open" }>; ctx: EngineContext; onResult: (correct: boolean) => void }) {
-  const [marked, setMarked] = useState<boolean | null>(null);
+function QuizOpen({ item, ctx, onResult, saveKey }: { item: Extract<QuizItem, { type: "open" }>; ctx: EngineContext; onResult: (correct: boolean) => void; saveKey: string }) {
+  const [marked, setMarked] = useSaved<boolean | null>(ctx.saved, `${saveKey}:marked`, null);
   return (
     <div>
-      <OpenTask item={item} ctx={ctx} />
+      <OpenTask item={item} ctx={ctx} saveKey={saveKey} />
       <div className="ae-row ae-selfmark">
         <small>{ctx.t.selfAssessedHint}</small>
         <button type="button" className={marked === true ? "active" : ""} disabled={marked !== null} onClick={() => { setMarked(true); onResult(true); }}>
@@ -696,9 +697,11 @@ function QuizOpen({ item, ctx, onResult }: { item: Extract<QuizItem, { type: "op
 }
 
 export function QuizSection({ items, ctx, onFinish, previous }: { items: QuizItem[]; ctx: EngineContext; onFinish: (score: number, total: number) => void; previous?: { score: number; total: number; best: number } }) {
-  const [round, setRound] = useState(0);
-  const [results, setResults] = useState<Record<number, boolean>>({});
-  const reported = useRef(false);
+  const [round, setRound] = useSaved(ctx.saved, "quiz:round", 0);
+  const [results, setResults] = useSaved<Record<number, boolean>>(ctx.saved, "quiz:results", {}, (value) =>
+    Boolean(value) && typeof value === "object" && !Array.isArray(value) && Object.entries(value as Record<string, unknown>).every(([key, v]) => Number(key) >= 0 && Number(key) < items.length && typeof v === "boolean"));
+  // A finished quiz restored from this browser was already scored: never count it twice.
+  const reported = useRef(Object.keys(results).length === items.length);
   const answered = Object.keys(results).length;
   const score = Object.values(results).filter(Boolean).length;
   const record = (index: number) => (correct: boolean) => setResults((current) => (index in current ? current : { ...current, [index]: correct }));
@@ -722,16 +725,16 @@ export function QuizSection({ items, ctx, onFinish, previous }: { items: QuizIte
             <span className="ae-mechanic">
               {String(index + 1).padStart(2, "0")} · {labels[item.type]}
             </span>
-            {(item.type === "choice" || item.type === "listen") && <ChoiceQuestion item={item} ctx={ctx} id={`quiz-${round}-${index}`} onAnswer={record(index)} exerciseId={`quiz:${index}`} kind={item.type} />}
-            {item.type === "gap" && <QuizGap item={item} ctx={ctx} onResult={record(index)} exerciseId={`quiz:${index}`} />}
-            {item.type === "order" && <OrderBuilder item={item} seed={`quiz-${index}`} ctx={ctx} onResult={record(index)} exerciseId={`quiz:${index}`} />}
+            {(item.type === "choice" || item.type === "listen") && <ChoiceQuestion item={item} ctx={ctx} id={`quiz-${round}-${index}`} onAnswer={record(index)} exerciseId={`quiz:${index}`} kind={item.type} saveKey={`quiz-${round}-${index}`} />}
+            {item.type === "gap" && <QuizGap item={item} ctx={ctx} onResult={record(index)} exerciseId={`quiz:${index}`} saveKey={`quiz-${round}-${index}`} />}
+            {item.type === "order" && <OrderBuilder item={item} seed={`quiz-${index}`} ctx={ctx} onResult={record(index)} exerciseId={`quiz:${index}`} saveKey={`quiz-${round}-${index}`} />}
             {item.type === "transform" && (
               <>
                 <p className="ae-source">
                   <Rich text={item.source} />
                 </p>
                 {item.instruction && <small className="ae-hint">{item.instruction}<En text={item.instruction} ctx={ctx} /></small>}
-                <TextAnswer accepted={item.answers} why={item.why} ctx={ctx} label={item.source} onResult={record(index)} exerciseId={`quiz:${index}`} kind="transform" />
+                <TextAnswer accepted={item.answers} why={item.why} ctx={ctx} label={item.source} onResult={record(index)} exerciseId={`quiz:${index}`} kind="transform" saveKey={`quiz-${round}-${index}`} />
               </>
             )}
             {item.type === "error" && (
@@ -739,10 +742,10 @@ export function QuizSection({ items, ctx, onFinish, previous }: { items: QuizIte
                 <p className="ae-source is-error">
                   <Rich text={item.sentence} />
                 </p>
-                <TextAnswer accepted={item.answers} why={item.why} ctx={ctx} initial={item.sentence} label={item.sentence} multiline onResult={record(index)} exerciseId={`quiz:${index}`} kind="error" />
+                <TextAnswer accepted={item.answers} why={item.why} ctx={ctx} initial={item.sentence} label={item.sentence} multiline onResult={record(index)} exerciseId={`quiz:${index}`} kind="error" saveKey={`quiz-${round}-${index}`} />
               </>
             )}
-            {item.type === "open" && <QuizOpen item={item} ctx={ctx} onResult={record(index)} />}
+            {item.type === "open" && <QuizOpen item={item} ctx={ctx} onResult={record(index)} saveKey={`quiz-${round}-${index}`} />}
           </li>
         ))}
       </ol>
@@ -759,6 +762,7 @@ export function QuizSection({ items, ctx, onFinish, previous }: { items: QuizIte
             className="ae-link"
             onClick={() => {
               reported.current = false;
+              ctx.saved?.clear(`quiz-${round}-`);
               setResults({});
               setRound((value) => value + 1);
             }}

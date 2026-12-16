@@ -27,6 +27,7 @@ import { completeSection, isModuleComplete, recordQuiz, saveDraft, startModule, 
 import type { ShareSession } from "./progress/server-adapter";
 import ProgressNotice from "./progress/ProgressNotice";
 import { useStudyProgress } from "./progress/useProgress";
+import { answersStorageKey, createAnswerStore } from "./progress/answers";
 import type { RecommendationCatalog } from "./errors/catalog";
 import { useErrorLog, type Suggestion } from "./errors/useErrorLog";
 
@@ -108,7 +109,14 @@ export default function ModulePlayer({ module, level, objectives, previous, next
   const errorLog = useErrorLog(session, module.id, objectiveIds, recommendations, fullAccess);
   const onOpenSuggestion = useCallback((suggestion: Suggestion) => errorLog.logEvent("opened", suggestion.lesson.id, suggestion.category), [errorLog]);
   const onDismissSuggestion = useCallback((suggestion: Suggestion) => errorLog.dismiss(suggestion.category), [errorLog]);
-  const ctx: EngineContext = useMemo(() => ({ t, audio, showEnglish: hasEnglish && showEnglish, english, section, report: errorLog.report, onOpenSuggestion, onDismissSuggestion }), [t, audio, showEnglish, hasEnglish, english, section, errorLog.report, onOpenSuggestion, onDismissSuggestion]);
+  // Answers of this learner in this week, kept when moving between sections and across reloads.
+  const learnerScope = session ? `${session.learnerId}.${session.level}` : "local";
+  const saved = useMemo(() => {
+    let storage: Storage | null = null;
+    try { storage = typeof window === "undefined" ? null : window.localStorage; } catch { storage = null; }
+    return createAnswerStore(storage, answersStorageKey(learnerScope, module.id));
+  }, [learnerScope, module.id]);
+  const ctx: EngineContext = useMemo(() => ({ t, audio, showEnglish: hasEnglish && showEnglish, english, section, report: errorLog.report, onOpenSuggestion, onDismissSuggestion, saved }), [t, audio, showEnglish, hasEnglish, english, section, errorLog.report, onOpenSuggestion, onDismissSuggestion, saved]);
   const onQuizFinish = useCallback((score: number, total: number) => update((current) => recordQuiz(current, module.id, score, total)), [module.id, update]);
   const onDraft = useCallback((text: string) => update((current) => saveDraft(current, module.id, text)), [module.id, update]);
 
