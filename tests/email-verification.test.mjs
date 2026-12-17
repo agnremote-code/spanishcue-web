@@ -13,7 +13,7 @@ test("explicit resends have an immediate double-click guard", async () => {
 
 test("resend copy tells teachers that only the newest email should be used", async () => {
   const messages = await readFile("app/i18n/messages.ts", "utf8");
-  assert.match(messages, /Usá siempre el mensaje más reciente/);
+  assert.match(messages, /Usa siempre el mensaje más reciente/);
   assert.match(messages, /Always use the most recent message/);
 });
 
