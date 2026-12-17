@@ -65,3 +65,24 @@
 | Alejandro | APPROVE WITH CHANGES | Defer the rewrite and keep the guard. The guard must also freeze importers of `authenticatedOwnerId` / `teacher()` (15 routes bypassed it). Step B needs an `owner_id` unique-collision pre-check. *Applied.* |
 | Sofia | APPROVE | Defer the D1 rewrite, ship the guard test now, and run steps A–C before any trigger in §4. |
 | Martin | APPROVE WITH CHANGES | Defer and ship the guard. Say plainly that students keep submitting to links the teacher can no longer see or revoke. Make the orphan count a recurring trigger, and cover the share-pass paths in step A. *Applied.* |
+
+## 6. Review 2026-12-17 (Thursday reliability routine; due per §3.4)
+
+Lead: a fresh agent as Alejandro, read-only. The facilitator checked the same paths separately and got the same result. Sofia and Martin were not convened for this review: no change was proposed, so there was no vote.
+
+| §4 trigger | Status | Evidence |
+|---|---|---|
+| Firebase account linking, multiple accounts per email, delete and re-signup, self-serve email change | NOT FIRED (code) | VERIFIED: commits since adoption on `app/firebase-session.ts` (`ee5d4b8f`, a day-pass header), `app/api/auth/**` (`e5e08ea1`, `ebe4014d`: signup mails, signup source), `server/**` (promo reminders, prices), `db/accounts.ts` (day-pass grant, `created` flag) and `app/ingresar` (copy, returnTo). A grep of the added lines for `updateEmail`, `deleteUser`, `linkWith`, `OAuthProvider`, `apple.com`, `auth_identities` and `DELETE FROM users` finds nothing. The Firebase console setting was not read (HYPOTHESIS: unchanged). |
+| Apple sign-in, or a second identity provider in `auth_identities` | NOT FIRED (code) / UNKNOWN (runtime) | VERIFIED: no added line touches `CHESPANISH_APPLE_AUTH_ENABLED` or `auth_identities`. The runtime value of the variable is not visible from the repo. |
+| A change of Firebase project, or a move away from Firebase | NOT FIRED | VERIFIED: no project-id change. |
+| Read-only counts (a) and (b) via R3 | **UNKNOWN** | R3 has never been answered. Agents do not run them. |
+| Support report of "students disappeared" or "can't revoke" | UNKNOWN | No support channel is visible from the repo. |
+| A support or admin step that deletes or recreates a Firebase user | NOT FIRED (code) | VERIFIED: no deletion or erasure code was added. Manual console actions are UNKNOWN. |
+| An academy feature that shares students across teachers | NOT FIRED | VERIFIED: no commits to `app/api/academy` or `db/institutions.ts` since 11-12. |
+
+Not triggers, but relevant (VERIFIED): the new tables `0021`–`0024` key by `users.id` or hold no teacher data, and `tests/uid-keyed-surface.test.mjs` passes (3/3). The UID-keyed group did grow through consumers the guard already lists: the teacher's-pass module (`d27941f4`, 11-16) and free Homework for non-PRO teachers (`2364160b`, 11-26). HYPOTHESIS: more teachers now hold UID-keyed students and passes, so an orphaning event would now hurt more people.
+
+**Outcome: the decision stays as is.** No D1 re-keying. The guard stays. The A/B/C plan stays.
+- Recommendation (Alejandro): schedule **step A** (the code-only `[accountId, uid]` read fallback, which is not migration-sensitive) as an ordinary `claude/*` PR in W52 or 2027-W01. It lowers the cost if a trigger fires later. Step B still needs a fired trigger and explicit owner authorization.
+- R3 stays a standing owner request. Trigger (a)/(b) has been UNKNOWN at every review.
+- **Next review: Thursday 2027-01-14,** or sooner if a §4 trigger fires or R3 is answered.
