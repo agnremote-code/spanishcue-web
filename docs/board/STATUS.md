@@ -126,8 +126,16 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - Full `npm test` at `9130f463` (full history fetched, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`): exit 0, **2,502 pass, 0 fail** across 50 test runs.
     - After the review changes (rename to `test:misc`, plus `wave2-listening`): `npm run test:misc` gives 111/111 pass. The rest of `package.json` is unchanged.
     - `git diff --check`: clean. `tsc --noEmit`, lint and `validate:artifact` were not run (test wiring and docs only).
+  - **Release of #840 (VERIFIED, runs and pulls API):**
+    - Pipeline check at 02:32Z: no `automation/merge-lock`, no run in progress or queued, main unchanged at `eb898350`, PR `clean`. Marked ready at 02:33:01Z (timeline API), after the full local suite and Alejandro's RESOLVED.
+    - CI + Auto Merge [49960222522](https://github.com/agnremote-code/spanishcue-web/actions/runs/49960222522): `verify` and `merge` succeeded. Merged at 02:58:16Z as **`a457c565`** (main HEAD).
+    - Staging [49963697546](https://github.com/agnremote-code/spanishcue-web/actions/runs/49963697546) succeeded.
+    - Production [49964384401](https://github.com/agnremote-code/spanishcue-web/actions/runs/49964384401) (job 154007121239) succeeded. "Deploy production Worker" finished at 03:08:08Z, "Production smoke" passed at 03:08:38Z (`"passed": true` twice), and the rollback was skipped. main = production = `a457c565`.
+    - No changed-URL smoke: the change is test wiring and docs only, with nothing served that changed.
+    - The production smoke still shows Paddle `lastEventAt` `1796996999` (2026-12-11 13:49:59Z), so the silence continues.
+    - Records: this docs-only PR #841 (`claude/thursday-review-records-20261217`). A fresh agent as Alejandro checked it against the API: APPROVE WITH CHANGES (ready time 02:33:02Z → 02:33:01Z), applied.
   - **Next action:**
-    1. #840: once CI is green, run the pipeline check (no merge-lock, no run in progress), mark it ready, then verify the merge SHA, staging, production and smoke. If this run ends first, the next run does it as its first action.
+    1. Done: #840 merged, deployed and smoked (above).
     2. Owner: the Paddle webhook silence since 12-11 (owner list item 3).
     3. F1 and F2 (Worker plus autoestudio), once #556 releases `worker/index.ts`, or after the owner decides on #556 (stale since 11-26). F3 in a later Thursday.
     4. BD-005 step A as an ordinary PR (W52 or 2027-W01); next BD-005 review Thu 2027-01-14.
