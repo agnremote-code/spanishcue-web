@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -35,6 +35,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   swipe: { label: '💘 Desliza', cta: 'Empezar a deslizar', ctaEn: 'Start swiping' },
   pinata: { label: '🪅 Piñata', cta: 'Romper la piñata', ctaEn: 'Break the piñata' },
   memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
+  galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Crack a cookie' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -744,10 +745,50 @@ function Memoria({ cats, deck }: P) {
   </div>;
 }
 
+/* 🥠 Galleta de la fortuna: a plate of six cookies, one per topic, wrapped so nobody knows which is which.
+   Crack one: the two halves fall apart and the paper slip inside unrolls with the question and lucky numbers. */
+function Galleta({ cats, deck }: P) {
+  const [order, setOrder] = useState<number[]>(() => cats.map((_, i) => i));
+  const [open, setOpen] = useState<number | null>(null);
+  const [eaten, setEaten] = useState<number[]>([]);
+  const [lucky, setLucky] = useState<number[]>([]);
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- shuffle only after hydration
+  useEffect(() => { setOrder(shuffle(cats.map((_, i) => i))); }, [cats]);
+  const crack = (c: number) => {
+    if (open !== null) deck.next(open);
+    setOpen(c); setEaten((e) => (e.includes(c) ? e : [...e, c]));
+    setLucky(Array.from({ length: 4 }, () => 1 + rand(49)));
+  };
+  const refill = () => { if (open !== null) deck.next(open); setOrder(shuffle(cats.map((_, i) => i))); setEaten([]); setOpen(null); };
+  return <div className={`es-game fx-galleta${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-plate">
+      <p className="fx-plate-title">🥠 <L es="Elige una galleta y pártela" en="Pick a cookie and crack it" /></p>
+      <div className="fx-cookies">
+        {order.map((c, k) => <button key={c} type="button" className={`fx-cookie${eaten.includes(c) ? ' is-eaten' : ''}${open === c ? ' is-cracked' : ''}`} onClick={() => crack(c)} aria-label={eaten.includes(c) ? es(cats[c].title) : `Galleta ${k + 1}`}>
+          <span className="fx-half is-l" aria-hidden="true" /><span className="fx-half is-r" aria-hidden="true" />
+          {eaten.includes(c) && <span className="fx-crumb" aria-hidden="true">{cats[c].icon}</span>}
+        </button>)}
+      </div>
+      {eaten.length === cats.length && <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={refill}>🥠 <L es="Traer más galletas" en="Bring more cookies" /></button></div>}
+    </div>
+    <div className="fx-fortune-wrap" aria-live="polite">
+      {open === null
+        ? <Hint icon="🥠" es="Cada galleta esconde un tema. Pártela y lee tu fortuna en voz alta." en="Each cookie hides a topic. Crack it and read your fortune aloud." />
+        : <div className="fx-fortune" key={es(deck.question(open))}>
+          <p className="fx-tag">{cats[open].icon} <Text value={cats[open].title} /></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <p className="fx-lucky"><L es="Números de la suerte" en="Lucky numbers" /> {lucky.map((n, i) => <b key={i}>{two(n)}</b>)}</p>
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(open)}><L es="Otra fortuna" en="Another fortune" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

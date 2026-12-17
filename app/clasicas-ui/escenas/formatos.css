@@ -414,3 +414,26 @@
 .fx-memo-q{display:grid;gap:14px;padding:clamp(22px,3vw,36px);border-radius:24px;background:#fff;border:1px solid rgba(14,21,37,.08);box-shadow:0 24px 50px -34px rgba(14,21,37,.4);animation:fx-in .4s both}
 .es .fx-memo-q h2{font-size:clamp(26px,3.2vw,46px);line-height:1.1;color:var(--es-screen-ink)}
 @media (max-width:900px){.fx-memoria{grid-template-columns:1fr}}
+
+/* 🥠 Galleta de la fortuna */
+.fx-galleta{display:grid;grid-template-columns:minmax(280px,440px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+.fx-plate{display:grid;gap:18px;justify-items:center;padding:clamp(22px,3vw,34px);border-radius:50%/38%;background:radial-gradient(ellipse at 50% 45%,#fff 0 58%,#f3ede4 59% 64%,#fff 65%);box-shadow:0 30px 60px -34px rgba(14,21,37,.45),inset 0 0 0 1px rgba(14,21,37,.06)}
+.fx-plate-title{margin:0;font:700 17px/1.2 var(--cx-body);color:var(--es-ink)}
+.fx-cookies{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,18px)}
+.es .fx-cookie{position:relative;width:clamp(78px,8vw,104px);aspect-ratio:1.25;padding:0;border:0;background:none;cursor:pointer;transition:transform .2s}
+.fx-cookie:hover{transform:translateY(-4px) rotate(-4deg)}
+.fx-half{position:absolute;top:12%;width:56%;height:76%;background:radial-gradient(circle at 40% 30%,#ffd98a,#e7a54a 60%,#c27d2a);box-shadow:inset -6px -8px 0 rgba(120,70,20,.22),0 8px 14px -8px rgba(90,50,10,.6);transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+.fx-half.is-l{left:4%;border-radius:80% 20% 30% 80%/70% 30% 70% 30%}
+.fx-half.is-r{right:4%;border-radius:20% 80% 80% 30%/30% 70% 30% 70%}
+.fx-cookie.is-cracked .fx-half.is-l{transform:translate(-14px,8px) rotate(-28deg)}
+.fx-cookie.is-cracked .fx-half.is-r{transform:translate(14px,8px) rotate(28deg)}
+.fx-cookie.is-eaten:not(.is-cracked) .fx-half{opacity:.28}
+.fx-crumb{position:absolute;inset:0;display:grid;place-items:center;font-size:30px;z-index:1}
+.fx-fortune{position:relative;display:grid;gap:14px;padding:clamp(24px,3vw,40px) clamp(24px,3.4vw,48px);background:#fffdf7;border-radius:6px;box-shadow:0 26px 50px -30px rgba(14,21,37,.5);transform-origin:left center;animation:fx-unroll .6s cubic-bezier(.2,.8,.3,1) both}
+.fx-fortune::before,.fx-fortune::after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(#fffdf7 0 8px,transparent 8px 12px)}
+.fx-fortune::before{left:-6px}.fx-fortune::after{right:-6px}
+.es .fx-fortune h2{font-size:clamp(26px,3.2vw,46px);line-height:1.12;color:var(--es-screen-ink,#0e1525)}
+.fx-lucky{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font:700 14px/1 var(--cx-body);color:#c0392b;text-transform:none}
+.fx-lucky b{padding:5px 8px;border:1.5px solid currentColor;border-radius:6px;font-variant-numeric:tabular-nums}
+@keyframes fx-unroll{from{transform:scaleX(.08);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:860px){.fx-galleta{grid-template-columns:1fr}.fx-plate{border-radius:32px}}
