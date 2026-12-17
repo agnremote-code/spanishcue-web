@@ -765,7 +765,7 @@ function Galleta({ cats, deck }: P) {
       <p className="fx-plate-title">🥠 <L es="Elige una galleta y pártela" en="Pick a cookie and crack it" /></p>
       <div className="fx-cookies">
         {order.map((c, k) => <button key={c} type="button" className={`fx-cookie${eaten.includes(c) ? ' is-eaten' : ''}${open === c ? ' is-cracked' : ''}`} onClick={() => crack(c)} aria-label={eaten.includes(c) ? es(cats[c].title) : `Galleta ${k + 1}`}>
-          <span className="fx-half is-l" aria-hidden="true" /><span className="fx-half is-r" aria-hidden="true" />
+          <span className="fx-half is-l" aria-hidden="true">🥠</span><span className="fx-half is-r" aria-hidden="true">🥠</span>
           {eaten.includes(c) && <span className="fx-crumb" aria-hidden="true">{cats[c].icon}</span>}
         </button>)}
       </div>

@@ -422,13 +422,13 @@
 .fx-cookies{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,18px)}
 .es .fx-cookie{position:relative;width:clamp(78px,8vw,104px);aspect-ratio:1.25;padding:0;border:0;background:none;cursor:pointer;transition:transform .2s}
 .fx-cookie:hover{transform:translateY(-4px) rotate(-4deg)}
-.fx-half{position:absolute;top:12%;width:56%;height:76%;background:radial-gradient(circle at 40% 30%,#ffd98a,#e7a54a 60%,#c27d2a);box-shadow:inset -6px -8px 0 rgba(120,70,20,.22),0 8px 14px -8px rgba(90,50,10,.6);transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .4s}
-.fx-half.is-l{left:4%;border-radius:80% 20% 30% 80%/70% 30% 70% 30%}
-.fx-half.is-r{right:4%;border-radius:20% 80% 80% 30%/30% 70% 30% 70%}
-.fx-cookie.is-cracked .fx-half.is-l{transform:translate(-14px,8px) rotate(-28deg)}
-.fx-cookie.is-cracked .fx-half.is-r{transform:translate(14px,8px) rotate(28deg)}
+.fx-half{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(58px,6vw,78px);line-height:1;filter:drop-shadow(0 8px 8px rgba(90,50,10,.28));transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+.fx-half.is-l{clip-path:inset(0 50% 0 0)}
+.fx-half.is-r{clip-path:inset(0 0 0 50%)}
+.fx-cookie.is-cracked .fx-half.is-l{transform:translate(-16px,6px) rotate(-24deg)}
+.fx-cookie.is-cracked .fx-half.is-r{transform:translate(16px,6px) rotate(24deg)}
 .fx-cookie.is-eaten:not(.is-cracked) .fx-half{opacity:.28}
-.fx-crumb{position:absolute;inset:0;display:grid;place-items:center;font-size:30px;z-index:1}
+.fx-crumb{position:absolute;inset:0;display:grid;place-items:center;font-size:28px;z-index:1;pointer-events:none}
 .fx-fortune{position:relative;display:grid;gap:14px;padding:clamp(24px,3vw,40px) clamp(24px,3.4vw,48px);background:#fffdf7;border-radius:6px;box-shadow:0 26px 50px -30px rgba(14,21,37,.5);transform-origin:left center;animation:fx-unroll .6s cubic-bezier(.2,.8,.3,1) both}
 .fx-fortune::before,.fx-fortune::after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(#fffdf7 0 8px,transparent 8px 12px)}
 .fx-fortune::before{left:-6px}.fx-fortune::after{right:-6px}
