@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -36,6 +36,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   pinata: { label: '🪅 Piñata', cta: 'Romper la piñata', ctaEn: 'Break the piñata' },
   memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
   galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Crack a cookie' },
+  chicles: { label: '🍬 Máquina de chicles', cta: 'Girar la manija', ctaEn: 'Turn the handle' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -785,10 +786,50 @@ function Galleta({ cats, deck }: P) {
   </div>;
 }
 
+/* 🍬 Máquina de chicles: a glass gumball machine with one coloured ball per topic. Turn the handle: the machine shakes,
+   one ball rolls down the chute and opens like a capsule with the question. Empty machine → refill. */
+function Chicles({ cats, deck }: P) {
+  const [left, setLeft] = useState<number[]>(() => cats.map((_, i) => i));
+  const [out, setOut] = useState<number | null>(null);
+  const [turning, setTurning] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const turn = () => {
+    if (turning) return;
+    const pool = left.length ? left : cats.map((_, i) => i);
+    const c = pool[rand(pool.length)];
+    if (out !== null) deck.next(out);
+    setTurning(true); setOut(null);
+    timer.current = setTimeout(() => { setLeft(pool.filter((x) => x !== c)); setOut(c); setTurning(false); }, wait(900));
+  };
+  return <div className={`es-game fx-chicles${turning ? ' is-turning' : ''}`}>
+    <div className="fx-gum-machine">
+      <div className="fx-gum-globe" aria-hidden="true">
+        {cats.map((_, i) => <span key={i} className={`fx-gum-ball${left.includes(i) && out !== i ? '' : ' is-gone'}`} style={{ '--ball': colour(i), '--bx': `${18 + ((i * 37) % 64)}%`, '--by': `${30 + ((i * 23) % 50)}%` } as CSSProperties} />)}
+      </div>
+      <div className="fx-gum-body">
+        <button type="button" className="fx-gum-handle" onClick={turn} disabled={turning} aria-label="Girar la manija"><span aria-hidden="true">⟳</span></button>
+        <span className="fx-gum-chute" aria-hidden="true">{out !== null && <i className="fx-gum-drop" style={{ background: colour(out) }} />}</span>
+      </div>
+      <button type="button" className="es-btn is-primary" onClick={turn} disabled={turning}>🍬 <L es={left.length ? 'Girar la manija' : 'Rellenar y girar'} en={left.length ? 'Turn the handle' : 'Refill and turn'} /></button>
+    </div>
+    <div className="fx-gum-wrap" aria-live="polite">
+      {out === null
+        ? <Hint icon="🍬" es="Cada bolita esconde un tema. Gira la manija y abre la que salga." en="Each gumball hides a topic. Turn the handle and open the one that comes out." />
+        : <div className="fx-gum-capsule" key={es(deck.question(out))} style={{ '--ball': colour(out) } as CSSProperties}>
+          <p className="fx-tag">{cats[out].icon} <Text value={cats[out].title} /></p>
+          <Text value={deck.question(out)} as="h2" />
+          <Starters items={cats[out].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(out)}><L es="Otra pregunta de este color" en="Another question in this colour" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

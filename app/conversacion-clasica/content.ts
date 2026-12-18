@@ -24,6 +24,7 @@ import { CONTENT as loQueNadieTeEnsena } from '../lo-que-nadie-te-ensena/content
 import { CONTENT as nadieEsPerfecto } from '../nadie-es-perfecto/content/index.mjs';
 import { CONTENT as loQueNosDaMiedo } from '../lo-que-nos-da-miedo/content/index.mjs';
 import { CONTENT as cuestionDeSuerte } from '../cuestion-de-suerte/content/index.mjs';
+import { CONTENT as pequenosPlaceres } from '../pequenos-placeres/content/index.mjs';
 import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
 import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
@@ -58,6 +59,7 @@ const CONTENT: Record<string, ClassicContent> = {
   'nadie-es-perfecto': nadieEsPerfecto,
   'lo-que-nos-da-miedo': loQueNosDaMiedo,
   'cuestion-de-suerte': cuestionDeSuerte,
+  'pequenos-placeres': pequenosPlaceres,
   'entrenador-personal': entrenadorPersonal,
   // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
   'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
