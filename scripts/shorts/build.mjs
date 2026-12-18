@@ -2,7 +2,7 @@
 // Short-video factory: script → native voices (Edge TTS) → 1080x1920 MP4 with captions,
 // a 3D-class background clip and the free page URL on screen.
 //
-//   node scripts/shorts/build.mjs --series ser-estar|por-para|pasado|subjuntivo --out <dir> --clips <dir with 3D clips> [--only id,id] [--limit n]
+//   node scripts/shorts/build.mjs --series ser-estar|por-para|pasado|subjuntivo|dudas --out <dir> --clips <dir with 3D clips> [--only id,id] [--limit n]
 //
 // Needs: ffmpeg, `edge-tts` (pip), Playwright with Chromium. Writes <out>/<id>.mp4 and <out>/manifest.json
 // (title, description with UTM link, tags) for the uploader.
@@ -15,9 +15,10 @@ import { serEstarShorts } from "./ser-estar.mjs";
 import { porParaShorts } from "./por-para.mjs";
 import { indefinidoShorts } from "./indefinido.mjs";
 import { subjuntivoShorts } from "./subjuntivo.mjs";
+import { dudasShorts } from "./dudas.mjs";
 import { toSrt, withTranscript } from "./captions.mjs";
 
-const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts };
+const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts, dudas: dudasShorts };
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, "../..");
