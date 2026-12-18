@@ -24,11 +24,17 @@
 ## Gates
 - **G1:** objectives unchanged; the A1 open prompts now elicit A1 production.
 - **G3:** `npm run test:language` exit 0 (Martin: 43/43; neutral-Spanish guard 0 findings across 3,602 files; English copy unchanged).
-- **G4** (author ≠ reviewer): G4_RESULT
+- **G4** (author ≠ reviewer): fresh agent as Alejandro, read-only, at `255847f8`: **APPROVE WITH CHANGES, 1 blocker.**
+  - Blocker 1: the new `veredicto` question «¿Qué programa de televisión ves todas las semanas?» added a site repeat: `node scripts/check-la-casa-del-reality.mjs A1` went from 6 problems on main to 7 («≈ «¿Qué programa de televisión ves?» (app/refugio-de-montana, 0.60)»), and it nearly duplicated `app/objetos-perdidos/levels/a1.mjs:279`. That checker is not in `npm test`. Fixed by Martin with the reviewer's wording: «¿Qué serie o programa esperas toda la semana?» / «Espero toda la semana un programa de cocina de los domingos.»
+  - N1 (applied by Martin): the second `veredicto` model now says what the news is: «Quiero recibir una oferta de trabajo por correo.»
+  - N2 (applied by the facilitator): the guard's not-past list (chiste, existe, consiste, insiste, resiste, persiste, asiste), a wider «hacer una foto» pattern, and a comment stating which forms the regexes do not catch.
+  - N3 (logged, not fixed): `patrocinador` «¿Qué canción de un anuncio se te queda en la cabeza?» uses a B1 idiom, and its model names an advert, not a song. With «aunque sea gratis», it goes to the next A1 repair. Also noted: `prueba` «aguantas haciendo» (gerund), possibly borderline (not checked against PCIC).
+  - **Follow-up at `aab85e97`: RESOLVED**, no blocker left. The checker is back to 6 (all older `talk` repeats in `levels/a1.mjs`); only `open[].q`/`model` differ from main (16 strings); 17/17 on the branch; with main's JSON tests 16 and 17 fail.
 - **G5:** not applicable (text only, no rendered layout change).
 - **G6:** A1 stays in the catalogue `levels`; no H-severity finding.
 
 ## Checks (local, Linux)
 - `node scripts/check-escucha-3d.mjs reality A1`: «Escucha 3D: all files OK (1 checked)» (Martin).
-- `node --test tests/la-casa-del-reality.test.mjs`: 17/17 on the branch; 2 fail with main's `a1.json` (facilitator, `git stash` of the JSON).
+- `node --test tests/la-casa-del-reality.test.mjs`: 17/17 on the branch; 2 fail with main's `a1.json` (facilitator, at `255847f8` and again at `aab85e97`).
+- `node scripts/check-la-casa-del-reality.mjs A1`: 6 problems, the same 6 as on main (Martin and G4, after round 2).
 - Full `npm test`: NPM_RESULT
