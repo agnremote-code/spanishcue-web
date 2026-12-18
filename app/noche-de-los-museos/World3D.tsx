@@ -83,6 +83,11 @@ export default function World3D(props: WorldProps) {
     renderer.domElement.tabIndex = 0;
     renderer.domElement.setAttribute('aria-label', 'El Museo de Valdelira en 3D, un palacio antiguo en la plaza de una ciudad, durante la Noche de los Museos: abre gratis de las ocho de la tarde a las tres de la madrugada. Flechas o WASD para caminar, arrastra para mirar, E para hablar, espacio para saltar, N para el nitro.');
     host.appendChild(renderer.domElement);
+    // If the browser takes the GPU away (too many tabs, screen recording, a driver reset) and does not
+    // give it back within a few seconds, fall back to the 2D class instead of a dark empty canvas.
+    let lostTimer = 0;
+    renderer.domElement.addEventListener('webglcontextlost', event => { event.preventDefault(); window.clearTimeout(lostTimer); lostTimer = window.setTimeout(() => { if (renderer.domElement.isConnected) live.current.onFail(); }, 3000); });
+    renderer.domElement.addEventListener('webglcontextrestored', () => window.clearTimeout(lostTimer));
 
     const scene = skipHiddenMatrices(new THREE.Scene());
     scene.background = new THREE.Color('#1d1826');

@@ -93,8 +93,8 @@
      "model": "Digo: «Hola, vengo a conocer gente»."
     },
     {
-     "q": "¿Qué error pequeño te hace reír cuando lo recuerdas?",
-     "model": "Una vez saludé a una persona que no conocía."
+     "q": "¿Qué error pequeño haces muchas veces y te hace reír?",
+     "model": "Muchas veces saludo a una persona que no conozco."
     },
     {
      "q": "¿Cómo te preparas antes de hablar delante de mucha gente?",
@@ -541,8 +541,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué documento firmaste sin leer con atención?",
-     "model": "Firmé el contrato del teléfono sin leerlo."
+     "q": "¿Qué documentos firmas sin leer con atención?",
+     "model": "Firmo los contratos del teléfono sin leerlos."
     },
     {
      "q": "¿Qué palabras tuyas no quieres ver en un anuncio?",
@@ -1108,8 +1108,8 @@
      "model": "Aguanto una hora, luego necesito descansar."
     },
     {
-     "q": "¿Qué prueba absurda viste en un programa de la tele?",
-     "model": "Vi a gente comiendo limones sin hacer caras."
+     "q": "¿Qué prueba absurda hay en los programas de la tele de tu país?",
+     "model": "Hay una prueba de comer limones sin hacer caras."
     }
    ],
    "gaps": "Me duele [todo]. Y tengo que ir al [baño]. Si sueltas el botón, pierdes el [coche]. Una [pregunta], Chelo.",
@@ -1544,8 +1544,8 @@
    ],
    "open": [
     {
-     "q": "¿Qué famoso de tu país desapareció de la tele?",
-     "model": "Un cantante de mi infancia ahora vende casas."
+     "q": "¿Qué famoso de tu país ya no sale en la tele? ¿Qué hace ahora?",
+     "model": "Un cantante de mi infancia ya no sale en la tele. Ahora vende casas."
     },
     {
      "q": "Ganas un premio grande en la tele. ¿Qué vas a hacer con el dinero?",
@@ -1663,8 +1663,8 @@
      "model": "Me invitan a comer y no preguntan nada."
     },
     {
-     "q": "¿Qué habilidad tuya compartiste con un compañero o una compañera?",
-     "model": "Le enseñé a nadar a un compañero de trabajo."
+     "q": "¿Qué puedes enseñar tú a un compañero o a una compañera?",
+     "model": "Puedo enseñarle a nadar a un compañero de trabajo."
     }
    ],
    "gaps": "La casa tiene [premios] de esta semana. Podemos [juntar] todo. ¿Harían eso por [mí]? Tú le enseñaste a [leer] a Toño en un mes.",
@@ -1878,7 +1878,7 @@
    "open": [
     {
      "q": "¿Qué secreto de familia sale en muchas películas?",
-     "model": "Sale mucho el hermano que nadie conocía."
+     "model": "Sale mucho un padre o un hermano que nadie conoce."
     },
     {
      "q": "¿Qué apellido de tu familia te gusta más?",
@@ -1994,15 +1994,15 @@
    "open": [
     {
      "q": "¿Cómo te despides de un lugar que quieres?",
-     "model": "Hago una foto y doy una vuelta despacio."
+     "model": "Tomo una foto y doy una vuelta despacio."
     },
     {
-     "q": "¿Qué programa de televisión querías ver siempre de pequeño o pequeña?",
-     "model": "Quería ver siempre los dibujos de la tarde."
+     "q": "¿Qué serie o programa esperas toda la semana?",
+     "model": "Espero toda la semana un programa de cocina de los domingos."
     },
     {
-     "q": "¿Qué noticia importante recibiste por correo o mensaje?",
-     "model": "Me llegó por correo mi primer trabajo."
+     "q": "¿Qué noticia importante quieres recibir por correo o por mensaje?",
+     "model": "Quiero recibir una oferta de trabajo por correo."
     }
    ],
    "gaps": "Siete años de [preguntas]… y termina así, con un [correo]. ¿Y los concursantes? Hoy salen [todos]. Por la puerta [grande].",

@@ -259,14 +259,15 @@ test('unmount frees the GPU: texture slots, shadow map, bloom targets, the PMREM
 
 // Board repair 2026-12-11 (W50 item 4; docs/audits/la-casa-repair-a1-listening-20261211.md).
 // A1 listening open questions and their model answers stay at A1: no conditional
-// (B1) and no imperfect subjunctive (B2). The 9 past-tense items are a later repair.
+// (B1) and no imperfect subjunctive (B2). The past-tense items were repaired on 2026-12-18
+// (W51 item 4; docs/audits/la-casa-repair-a1-listening-20261218.md), see the next test.
 test('A1 listening open questions and models use no conditional or imperfect subjunctive', () => {
   const a1 = JSON.parse(readFileSync(new URL('../app/escucha-3d/content/reality/a1.json', import.meta.url), 'utf8'));
   // Conditional endings (-ría, -rías, -ríamos, -rían) and the imperfect subjunctive
   // forms the audit found. Words that only look like a conditional are allowed:
-  // nouns/adjectives (fría, alegría…) and the imperfect of querer (a past-tense item, later repair).
+  // nouns/adjectives (fría, alegría…).
   const ending = /^[a-záéíóúñü]+r(?:ía|ías|íamos|ían)$/i;
-  const allowed = new Set(['fría', 'frías', 'alegría', 'tecnología', 'categoría', 'librería', 'panadería', 'cafetería', 'quería', 'querías', 'querían']);
+  const allowed = new Set(['fría', 'frías', 'alegría', 'tecnología', 'categoría', 'librería', 'panadería', 'cafetería']);
   const subjunctive = new Set(['cocinara', 'dijera', 'fuera', 'tuviera', 'hiciera', 'pudiera']);
   const found = [];
   for (const item of a1.items) {
@@ -274,6 +275,37 @@ test('A1 listening open questions and models use no conditional or imperfect sub
       for (const text of [o.q, o.model]) {
         for (const word of text.toLowerCase().match(/[a-záéíóúñü]+/g) ?? []) {
           if ((ending.test(word) && !allowed.has(word)) || subjunctive.has(word)) found.push(`${item.id}: ${word}: ${text}`);
+        }
+      }
+    }
+  }
+  assert.deepEqual(found, []);
+});
+
+// Board repair 2026-12-18 (W51 item 4; docs/audits/la-casa-repair-a1-listening-20261218.md).
+// A1 listening open questions and models use no indefinido or imperfecto (A2) and no
+// Peninsular «hacer una foto». The forms are the ones the 12-02 audit (C1, C4) found plus
+// the common irregular preterites; the stems list is exact words, so it cannot match nouns.
+// The regexes cover only -aste/-iste/-aron/-ieron and -aba(s/n); other regular -é/-ó/-ía forms
+// and compound perfects are caught only when listed (G4 2026-12-18, note N2).
+test('A1 listening open questions and models use no past tense or «hacer una foto»', () => {
+  const a1 = JSON.parse(readFileSync(new URL('../app/escucha-3d/content/reality/a1.json', import.meta.url), 'utf8'));
+  const past = new Set([
+    'saludé', 'conocía', 'conocían', 'firmaste', 'firmé', 'viste', 'vi', 'vio', 'desapareció',
+    'compartiste', 'compartí', 'enseñé', 'enseñaste', 'querías', 'quería', 'recibiste', 'recibí',
+    'llegó', 'dio', 'dijo', 'fui', 'fue', 'fuiste', 'hice', 'hiciste', 'hizo', 'tuve', 'tuviste',
+    'tuvo', 'puse', 'pusiste', 'estuve', 'estaba', 'era', 'eras', 'tenía', 'tenías', 'había',
+  ]);
+  const preterite = /^[a-záéíóúñü]{2,}(?:aste|iste|aron|ieron)$/i;
+  const imperfect = /^[a-záéíóúñü]{2,}(?:aba|abas|aban)$/i;
+  const notPast = new Set(['triste', 'tristes', 'chiste', 'chistes', 'existe', 'consiste', 'insiste', 'resiste', 'persiste', 'asiste']);
+  const found = [];
+  for (const item of a1.items) {
+    for (const o of item.open ?? []) {
+      for (const text of [o.q, o.model]) {
+        if (/\b(?:hago|haces|hace|hacemos|hacen|hacer|hacerte|hacerme|haz)\s+(?:una\s+)?fotos?\b/i.test(text)) found.push(`${item.id}: hacer una foto: ${text}`);
+        for (const word of text.toLowerCase().match(/[a-záéíóúñü]+/g) ?? []) {
+          if (!notPast.has(word) && (past.has(word) || preterite.test(word) || imperfect.test(word))) found.push(`${item.id}: ${word}: ${text}`);
         }
       }
     }
