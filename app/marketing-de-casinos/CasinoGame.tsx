@@ -120,7 +120,7 @@ export default function CasinoGame() {
   return <main className="gm" data-level={state.level} data-floor={state.floor}>
     {ready && has3d && <World3D level={state.level} floor={state.floor} sceneId={state.scene?.id ?? (listenAt && sceneById(listenAt) ? listenAt : null)} done={mode === 'escucha' ? heard : done} paused={!entered || elevator || list || listenAt !== undefined} intro={!entered}
       onSpot={open} onElevator={() => setElevator(true)} onNear={setNear} onFloorShown={() => undefined} onFail={() => setHas3d(false)} />}
-    {ready && !has3d && <div className="gm-flat" aria-hidden="true" />}
+    {ready && !has3d && <div className="gm-flat" style={{ backgroundImage: 'linear-gradient(rgba(5,7,15,.55), rgba(5,7,15,.85)), url("/marketing-de-casinos/portada.webp")', backgroundSize: 'cover', backgroundPosition: 'center' }}><p style={{ position: 'absolute', left: 0, right: 0, bottom: 14, margin: 0, padding: '0 1rem', textAlign: 'center', color: '#eef2f3', fontSize: '.85rem', opacity: .85 }}>Modo 2D: tu navegador no tiene el 3D activo. La clase funciona igual: elige una escena. Para ver el 3D, activa la aceleración por hardware (en Chrome: chrome://settings/system) y reinicia el navegador.</p></div>}
 
     {/* ------------------------------------------------ title */}
     {!entered && <Portada3D cover="/marketing-de-casinos/portada.webp" kicker="Las Vegas · Casino · Hotel" title="El Gran Meridiano"
