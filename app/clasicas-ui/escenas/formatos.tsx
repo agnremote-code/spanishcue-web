@@ -788,6 +788,7 @@ function Galleta({ cats, deck }: P) {
 
 /* 🍬 Máquina de chicles: a glass gumball machine with one coloured ball per topic. Turn the handle: the machine shakes,
    one ball rolls down the chute and opens like a capsule with the question. Empty machine → refill. */
+const GUM_PILE = [[28, 72], [52, 77], [75, 70], [39, 50], [64, 49], [51, 28]];
 function Chicles({ cats, deck }: P) {
   const [left, setLeft] = useState<number[]>(() => cats.map((_, i) => i));
   const [out, setOut] = useState<number | null>(null);
@@ -805,7 +806,7 @@ function Chicles({ cats, deck }: P) {
   return <div className={`es-game fx-chicles${turning ? ' is-turning' : ''}`}>
     <div className="fx-gum-machine">
       <div className="fx-gum-globe" aria-hidden="true">
-        {cats.map((_, i) => <span key={i} className={`fx-gum-ball${left.includes(i) && out !== i ? '' : ' is-gone'}`} style={{ '--ball': colour(i), '--bx': `${18 + ((i * 37) % 64)}%`, '--by': `${30 + ((i * 23) % 50)}%` } as CSSProperties} />)}
+        {cats.map((_, i) => <span key={i} className={`fx-gum-ball${left.includes(i) && out !== i ? '' : ' is-gone'}`} style={{ '--ball': colour(i), '--bx': `${GUM_PILE[i % 6][0]}%`, '--by': `${GUM_PILE[i % 6][1]}%` } as CSSProperties} />)}
       </div>
       <div className="fx-gum-body">
         <button type="button" className="fx-gum-handle" onClick={turn} disabled={turning} aria-label="Girar la manija"><span aria-hidden="true">⟳</span></button>
