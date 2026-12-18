@@ -37,4 +37,4 @@
 - `node scripts/check-escucha-3d.mjs reality A1`: «Escucha 3D: all files OK (1 checked)» (Martin).
 - `node --test tests/la-casa-del-reality.test.mjs`: 17/17 on the branch; 2 fail with main's `a1.json` (facilitator, at `255847f8` and again at `aab85e97`).
 - `node scripts/check-la-casa-del-reality.mjs A1`: 6 problems, the same 6 as on main (Martin and G4, after round 2).
-- Full `npm test`: NPM_RESULT
+- Full `npm test` (full history, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`), started at `255847f8`: exit 0, **2,518 pass, 0 fail, 0 todo** across 50 test runs. The G4 round-2 commit (`aab85e97`: 3 strings in `a1.json`, the guard's word lists) landed while it ran, so `tests/la-casa-del-reality.test.mjs` was re-run at the final head: 17/17; `check-escucha-3d.mjs reality A1` OK.
