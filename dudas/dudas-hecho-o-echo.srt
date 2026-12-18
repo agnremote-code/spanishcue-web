@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Hecho o echo?
+
+2
+00:00:02,950 --> 00:00:07,546
+Ya has hecho los deberes, ¿no?
+
+3
+00:00:08,150 --> 00:00:13,274
+Siempre le echo un poco de sal a la ensalada.
+
+4
+00:00:13,350 --> 00:00:16,722
+Es un ___ que el clima está cambiando.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Es un hecho que el clima está cambiando.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

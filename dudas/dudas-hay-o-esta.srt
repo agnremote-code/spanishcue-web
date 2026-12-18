@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Hay o está?
+
+2
+00:00:02,950 --> 00:00:07,162
+En mi calle hay una farmacia.
+
+3
+00:00:08,150 --> 00:00:12,746
+La farmacia está al lado del banco.
+
+4
+00:00:13,350 --> 00:00:16,722
+¿Dónde ___ mis llaves?
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+¿Dónde están mis llaves?
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

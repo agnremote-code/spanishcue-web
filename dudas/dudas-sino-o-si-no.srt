@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Sino o si no?
+
+2
+00:00:02,950 --> 00:00:07,594
+No es médico, sino enfermero.
+
+3
+00:00:08,150 --> 00:00:13,300
+Date prisa; si no, perdemos el tren.
+
+4
+00:00:13,350 --> 00:00:16,722
+No quiere té, ___ café.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+No quiere té, sino café.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

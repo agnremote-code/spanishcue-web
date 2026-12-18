@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Ir o venir?
+
+2
+00:00:02,950 --> 00:00:06,970
+Mañana voy al médico.
+
+3
+00:00:08,150 --> 00:00:12,866
+Oye, ¿vienes a mi casa el sábado?
+
+4
+00:00:13,350 --> 00:00:16,722
+Mis primos ___ a visitarnos en Navidad.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Mis primos vienen a visitarnos en Navidad.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

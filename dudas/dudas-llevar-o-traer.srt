@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Llevar o traer?
+
+2
+00:00:02,950 --> 00:00:07,690
+Mañana llevo a los niños al colegio.
+
+3
+00:00:08,150 --> 00:00:13,178
+Cuando vengas a mi casa, trae el postre.
+
+4
+00:00:13,350 --> 00:00:16,722
+¿Me ___ un vaso de agua, por favor?
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+¿Me traes un vaso de agua, por favor?
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

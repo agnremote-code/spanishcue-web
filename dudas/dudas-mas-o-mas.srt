@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Más o mas?
+
+2
+00:00:02,950 --> 00:00:07,330
+Quiero más café, por favor.
+
+3
+00:00:08,150 --> 00:00:12,962
+Lo intentó, mas no lo consiguió.
+
+4
+00:00:13,350 --> 00:00:16,722
+Mi hermano es ___ alto que yo.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Mi hermano es más alto que yo.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

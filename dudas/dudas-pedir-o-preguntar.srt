@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Pedir o preguntar?
+
+2
+00:00:02,950 --> 00:00:07,474
+Los niños siempre piden dulces.
+
+3
+00:00:08,150 --> 00:00:12,866
+Voy a preguntar la hora a ese señor.
+
+4
+00:00:13,350 --> 00:00:16,722
+Si no entiendes, ___ al profesor.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,850
+Si no entiendes, pregunta al profesor.
+
+6
+00:00:21,900 --> 00:00:25,550
+Practica gratis en SpanishCue.

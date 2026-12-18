@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Muy o mucho?
+
+2
+00:00:02,950 --> 00:00:07,426
+Este libro es muy interesante.
+
+3
+00:00:08,150 --> 00:00:11,978
+Hoy hace mucho calor.
+
+4
+00:00:13,350 --> 00:00:16,722
+Mi hermano trabaja ___.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Mi hermano trabaja mucho.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.

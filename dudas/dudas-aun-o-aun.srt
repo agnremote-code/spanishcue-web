@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Aún o aun?
+
+2
+00:00:02,950 --> 00:00:07,090
+El tren aún no ha llegado.
+
+3
+00:00:08,150 --> 00:00:12,530
+Ni aun así consiguió el trabajo.
+
+4
+00:00:13,350 --> 00:00:16,722
+Oye, ¿___ vives en Madrid?
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Oye, ¿aún vives en Madrid?
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.
