@@ -54,18 +54,24 @@ function Guide({ text }: { text: Extract<Block, { kind: 'guide' }>['text'] }) {
   return line ? <p className="gl-guide" data-guide={mode}><span aria-hidden="true">{mode === 'teacher' ? '🧑‍🏫' : '🎯'}</span><span className="gl-guide-text"><Rich text={line} /><English of={line} /></span></p> : null;
 }
 
+/** Option buttons show English only when EVERY option has it: translating just some (usually only the right one) gives the answer away. */
+const allEnglish = (en: ReturnType<typeof useEnglish>, options?: readonly string[]) => !!options?.length && options.every(option => !!en(option));
+
 /** Choose the right option; a wrong one explains itself and can be retried. */
 function ChoiceList({ items, where, title }: { items: ChoiceItem[]; where: Where; title?: string }) {
   const { optionNotes } = useLive();
   const [picked, setPicked] = useStored<Record<number, number>>(`${where.id}:picked`, {});
   const [shown, setShown] = useState(false);
   const save = useRecord(where);
+  const en = useEnglish();
+  const optionEnglish = items.map(item => allEnglish(en, item.options));
   return <Card kind="choice" title={title} actions={<TeacherReveal open={shown} set={setShown} />}>
     <ol className="gl-exercise-list">{items.map((item, i) => {
       const choice = shown ? item.answer : picked[i];
       const right = choice === item.answer;
       const parts = item.prompt.split('___');
       const wrongNote = choice !== undefined && !right ? optionNotes[item.options[choice]] : undefined;
+      const optionsEn = optionEnglish[i];
       return <li key={i} className="gl-choice-item" data-state={choice === undefined ? 'open' : right ? 'right' : 'wrong'}>
         {item.context && <p className="gl-context">{item.context}<English of={item.context} tight /></p>}
         <p className="gl-prompt"><Rich text={parts[0]} />{parts.length > 1 && <span className="gl-blank">{choice === undefined ? '_____' : item.options[choice]}</span>}<Rich text={parts.slice(1).join('___')} /></p>
@@ -74,7 +80,7 @@ function ChoiceList({ items, where, title }: { items: ChoiceItem[]; where: Where
           {item.options.map((option, o) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} className={choice === o ? (right ? 'is-right' : 'is-wrong') : ''} onClick={() => {
             setShown(false); setPicked(prev => ({ ...prev, [i]: o }));
             save(i, o === item.answer, plain(item.prompt).replace('___', '…'), item.options[item.answer]);
-          }}>{option}<English of={option} tight /></button>)}
+          }}>{option}{optionsEn && <English of={option} tight />}</button>)}
         </div>
         {choice !== undefined && (right ? <Feedback ok>{item.why}</Feedback> : <Feedback ok={false}>{wrongNote ?? 'Vuelve a leer la frase y prueba otra opción.'}</Feedback>)}
       </li>;
@@ -129,7 +135,8 @@ function Fix({ block, where }: { block: Extract<Block, { kind: 'fix' }>; where: 
         {judgedRight && item.ok && <Feedback ok>{item.why}</Feedback>}
         {needsFix && <>
           <p className="gl-step-label">¿Cómo se corrige?<English of="¿Cómo se corrige?" tight /></p>
-          <div className="gl-options gl-options-stack" role="group" aria-label={`Corrección ${i + 1}`}>{item.options?.map((option, o) => <button type="button" key={o} data-fix={o} aria-pressed={s.pick === o} className={s.pick === o ? (o === item.answer ? 'is-right' : 'is-wrong') : ''} onClick={() => { setState(prev => ({ ...prev, [i]: { judge: false, pick: o } })); finish(o === item.answer); }}>{option}<English of={option} tight /></button>)}</div>
+          <div className="gl-options gl-options-stack" role="group" aria-label={`Corrección ${i + 1}`}>{item.options?.map((option, o) => <button type="button" key={o} data-fix={o} aria-pressed={s.pick === o} className={s.pick === o ? (o === item.answer ? 'is-right' : 'is-wrong') : ''} onClick={() => { setState(prev => ({ ...prev, [i]: { judge: false, pick: o } })); finish(o === item.answer); }}>{option}</button>)}</div>
+          {fixed && <English of={right} />}
           {s.pick !== undefined && <Feedback ok={fixed}>{fixed ? item.why : 'Esa corrección no resuelve el problema. Prueba otra.'}</Feedback>}
         </>}
       </li>;
@@ -142,6 +149,7 @@ function ChatFill({ block, where }: { block: Extract<Block, { kind: 'chat-fill' 
   const [picked, setPicked] = useStored<Record<number, number>>(`${where.id}:picked`, {});
   const save = useRecord(where);
   const speakers = [...new Set(block.lines.map(line => line.who))];
+  const en = useEnglish();
   return <Card kind="chat-fill" title={block.title}>
     <div className="gl-chat">{block.lines.map((line, i) => {
       const choice = picked[i];
@@ -151,7 +159,7 @@ function ChatFill({ block, where }: { block: Extract<Block, { kind: 'chat-fill' 
         <b>{line.who}</b>
         <p>{parts[0]}{line.options && <span className={`gl-blank ${choice === undefined ? '' : right ? 'is-right' : 'is-wrong'}`}>{choice === undefined ? '_____' : line.options[choice]}</span>}{parts.slice(1).join('')}</p>
         <English of={line.text} />
-        {line.options && <div className="gl-options gl-options-small" role="group" aria-label={`Hueco ${i + 1}`}>{line.options.map((option, o) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} onClick={() => { setPicked(prev => ({ ...prev, [i]: o })); save(i, o === line.answer, line.text.replace('___', '…'), line.options![line.answer ?? 0]); }}>{option}<English of={option} tight /></button>)}</div>}
+        {line.options && <div className="gl-options gl-options-small" role="group" aria-label={`Hueco ${i + 1}`}>{line.options.map((option, o) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} onClick={() => { setPicked(prev => ({ ...prev, [i]: o })); save(i, o === line.answer, line.text.replace('___', '…'), line.options![line.answer ?? 0]); }}>{option}{allEnglish(en, line.options) && <English of={option} tight />}</button>)}</div>}
         {line.options && choice !== undefined && <Feedback ok={right}>{right ? line.why : 'Lee la respuesta completa: ¿momento, cantidad o hecho terminado?'}</Feedback>}
       </div>;
     })}</div>
@@ -192,6 +200,7 @@ function Machine({ block, where }: { block: Extract<Block, { kind: 'machine' }>;
   const [at, setAt] = useStored<number>(`${where.id}:at`, 0);
   const save = useRecord(where);
   const free = useModeText(block.free ?? {});
+  const en = useEnglish();
   const i = Math.max(0, Math.min(at, block.items.length - 1));
   const item = block.items[i];
   const pick = block.columns.map((_, c) => picks[i]?.[c] ?? null);
@@ -213,7 +222,7 @@ function Machine({ block, where }: { block: Extract<Block, { kind: 'machine' }>;
     <p className="gl-machine-sentence" data-state={!done ? 'open' : right ? 'right' : 'wrong'} aria-live="polite">{block.columns.map((column, c) => <span key={c} className={`gl-machine-slot gl-tone-${column.tone}`} data-filled={pick[c] !== null}>{pick[c] === null ? column.label : c === 0 ? sentence([column.options[pick[c] as number]]).slice(0, -1) : column.options[pick[c] as number]}</span>)}</p>
     <div className="gl-machine-columns">{block.columns.map((column, c) => <div key={c} className={`gl-machine-column gl-tone-${column.tone}`} role="group" aria-label={column.label}>
       <span className="gl-badge">{column.label}<English of={column.label} tight /></span>
-      {column.options.map((option, o) => <button type="button" key={o} data-column={c} data-option={o} aria-pressed={pick[c] === o} onClick={() => choose(c, o)}>{option}<English of={option} tight /></button>)}
+      {column.options.map((option, o) => <button type="button" key={o} data-column={c} data-option={o} aria-pressed={pick[c] === o} onClick={() => choose(c, o)}>{option}{allEnglish(en, column.options) && <English of={option} tight />}</button>)}
     </div>)}</div>
     {done && (right
       ? <Feedback ok>{sentence(item.answer)}</Feedback>
