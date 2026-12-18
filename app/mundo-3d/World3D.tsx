@@ -108,6 +108,11 @@ export default function World3D(props: WorldProps) {
     renderer.domElement.tabIndex = 0;
     renderer.domElement.setAttribute('aria-label', `${live.current.country.name.es} en 3D. Flechas o WASD para caminar, espacio para saltar, E para entrar o hablar.`);
     host.appendChild(renderer.domElement);
+    // If the browser takes the GPU away (too many tabs, screen recording, a driver reset) and does not
+    // give it back within a few seconds, fall back to the 2D class instead of a dark empty canvas.
+    let lostTimer = 0;
+    renderer.domElement.addEventListener('webglcontextlost', event => { event.preventDefault(); window.clearTimeout(lostTimer); lostTimer = window.setTimeout(() => { if (renderer.domElement.isConnected) live.current.onFail(); }, 3000); });
+    renderer.domElement.addEventListener('webglcontextrestored', () => window.clearTimeout(lostTimer));
 
     const scene = skipHiddenMatrices(new THREE.Scene());
     const camera = new THREE.PerspectiveCamera(58, 1, 0.1, 1600);

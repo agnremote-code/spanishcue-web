@@ -83,6 +83,11 @@ export default function World3D(props: WorldProps) {
     renderer.domElement.tabIndex = 0;
     renderer.domElement.setAttribute('aria-label', 'La Bodega Tres Lunas en 3D, el último día de la vendimia, con una tormenta acercándose desde la sierra. Flechas o WASD para caminar, arrastra para mirar, E para hablar, espacio para saltar, N para el nitro.');
     host.appendChild(renderer.domElement);
+    // If the browser takes the GPU away (too many tabs, screen recording, a driver reset) and does not
+    // give it back within a few seconds, fall back to the 2D class instead of a dark empty canvas.
+    let lostTimer = 0;
+    renderer.domElement.addEventListener('webglcontextlost', event => { event.preventDefault(); window.clearTimeout(lostTimer); lostTimer = window.setTimeout(() => { if (renderer.domElement.isConnected) live.current.onFail(); }, 3000); });
+    renderer.domElement.addEventListener('webglcontextrestored', () => window.clearTimeout(lostTimer));
 
     const scene = skipHiddenMatrices(new THREE.Scene());
     scene.background = new THREE.Color('#9fb4c8');
