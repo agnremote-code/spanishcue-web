@@ -17,6 +17,15 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-18 — «La casa del reality» A1 listening: past-tense open questions back to A1 (repair)
+- URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes the A1 Comprensión auditiva open questions only.
+- Level(s) / objectives: A1 only. 9 open-question pairs (question + model answer): 8 no longer use the indefinido or imperfecto (A2), including the `pasillo` tense mismatch; one model now says «Tomo una foto» instead of Peninsular «Hago una foto». They use the present, «hay» and «querer/poder + infinitivo». No audio, dialogue, multiple-choice or gap item changed.
+- PR / merged SHA / production deploy run: PR #842 → `61601cd419652a0fdc4245878ea4d86738697700` (02:48:40Z). CI + Auto Merge 50209470180, Deploy Staging 50212296844, Deploy Production 50212885508 (success).
+- Production smoke evidence: the workflow's "Production smoke" step passed (job 154861472746, 02:58:33–02:58:46Z, `"passed": true`), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com (HTTP 403).
+- Concept file / LQG review file: `docs/audits/la-casa-repair-a1-listening-20261218.md`. Strings: `docs/board/content/la-casa-a1-listening-repair-20261218.md`.
+- Built by / reviewed by: strings by Martin (fresh subagent, 2 rounds); G4 by a separate fresh agent as Alejandro (APPROVE WITH CHANGES, 1 blocker fixed, follow-up RESOLVED); facilitator wrote the regression guard.
+- Known limitations: `patrocinador` («se te queda», «aunque sea gratis») and the 12-02 audit's C2/C3 remain for a later A1 pass.
+
 ## 2026-12-11 — «La casa del reality» A1 listening: open questions back to A1 (repair)
 - URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes the A1 Comprensión auditiva open questions only.
 - Level(s) / objectives: A1 only. 12 open-question pairs (question + model answer) no longer use the conditional (B1) or the imperfect subjunctive («cocinara», B2); they use the present, «querer/poder + infinitivo», «ir a» and «hay». No audio, dialogue, multiple-choice or gap item changed.
