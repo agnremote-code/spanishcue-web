@@ -30,8 +30,8 @@
 | abandono | ¿Qué habilidad tuya compartiste con un compañero o una compañera? | Le enseñé a nadar a un compañero de trabajo. | ¿Qué puedes enseñar tú a un compañero o a una compañera? | Puedo enseñarle a nadar a un compañero de trabajo. | poder + inf. | Removes «compartiste/enseñé». It still links to Fela's «Tú le enseñaste a leer a Toño». |
 | secreto | ¿Qué secreto de familia sale en muchas películas? (unchanged) | Sale mucho el hermano que nadie conocía. | ¿Qué secreto de familia sale en muchas películas? (unchanged) | Sale mucho un padre o un hermano que nadie conoce. | present | The question was already in the present. The model's imperfect «conocía» is now «conoce». Adding «un padre» links it to Lucía's secret, since the presenter is her father. |
 | veredicto | ¿Cómo te despides de un lugar que quieres? (unchanged) | Hago una foto y doy una vuelta despacio. | ¿Cómo te despides de un lugar que quieres? (unchanged) | Tomo una foto y doy una vuelta despacio. | present | 12-02 C4: «hacer una foto» is Peninsular. «Tomar una foto» is neutral and also correct in Spain. |
-| veredicto | ¿Qué programa de televisión querías ver siempre de pequeño o pequeña? | Quería ver siempre los dibujos de la tarde. | ¿Qué programa de televisión ves todas las semanas? | Veo un programa de cocina todos los domingos. | present (habitual) | Removes the imperfect «querías/Quería». It still links to the scene: a weekly show (the Sunday gala) ends after seven years. |
-| veredicto | ¿Qué noticia importante recibiste por correo o mensaje? | Me llegó por correo mi primer trabajo. | ¿Qué noticia importante quieres recibir por correo o por mensaje? | Quiero recibir un correo con una oferta de trabajo. | querer + inf. | Removes «recibiste/llegó». It still links to the director's email that cancels the show. |
+| veredicto | ¿Qué programa de televisión querías ver siempre de pequeño o pequeña? | Quería ver siempre los dibujos de la tarde. | ¿Qué serie o programa esperas toda la semana? | Espero toda la semana un programa de cocina de los domingos. | present | Removes the imperfect «querías/Quería». It still links to the scene: a weekly show (the Sunday gala) ends after seven years. G4 round 2 changed the wording (see below). |
+| veredicto | ¿Qué noticia importante recibiste por correo o mensaje? | Me llegó por correo mi primer trabajo. | ¿Qué noticia importante quieres recibir por correo o por mensaje? | Quiero recibir una oferta de trabajo por correo. | querer + inf. | Removes «recibiste/llegó». It still links to the director's email that cancels the show. In G4 round 2 the model changed so that it names the news itself. |
 
 ## What I checked
 
@@ -55,3 +55,21 @@
   - `Neutral Spanish guard: 0 unresolved findings across 3602 source files.`;
   - `ENGLISH COPY: UNCHANGED (10882 strings in 126 files; base 43e4b3eb1dc76031481d2406a62b9210f0dd97e2)`.
 - `node_modules` was installed by the facilitator's `npm ci` during this run. My own `npm ci --ignore-scripts`, started at the same time, failed with ENOTEMPTY and installed nothing. All the checks above ran after the facilitator's install had finished.
+
+## G4 round 2 (same day)
+
+- **Review.** The G4 reviewer (a fresh agent acting as Alejandro) returned APPROVE WITH CHANGES, with 1 blocker. The facilitator relayed it to me.
+- **Blocker.** The first round's `veredicto` question «¿Qué programa de televisión ves todas las semanas?» tripped the site-repeat check:
+  - `node scripts/check-la-casa-del-reality.mjs A1` went from 6 problems to 7: «≈ «¿Qué programa de televisión ves?» (app/refugio-de-montana, 0.60)».
+  - It also nearly duplicated app/objetos-perdidos/levels/a1.mjs:279 «¿Qué programa de televisión ves los domingos?».
+- **Fix.** I used the reviewer's suggested wording:
+  - new question: «¿Qué serie o programa esperas toda la semana?»;
+  - new model: «Espero toda la semana un programa de cocina de los domingos.»
+  - It is in the present, it is still linked to the weekly show that ends, and it is distinct from the item's other two questions.
+- **N1, accepted.** The `veredicto` news model now says what the news is, not how it arrives: «Quiero recibir una oferta de trabajo por correo.»
+- **N3, logged only, not fixed.** In `patrocinador`, the question «¿Qué canción de un anuncio se te queda en la cabeza?» asks about a song, but its model names an advert, not a song.
+- **How I applied it.** The same format-preserving script (round-trip asserted, each pair matched exactly once, questions distinct) changed only these 2 q/model pairs. Comparing with `HEAD` (which already holds round 1), only `open[].q` and `open[].model` differ: 2 pairs. Every other field is identical.
+- **Checks after round 2.**
+  - `node scripts/check-la-casa-del-reality.mjs A1` → `6 problems`, exit 1. These are the same 6 that main reports, all site repeats in the `levels/a1.mjs` talk prompts, outside this file. The `veredicto` hit is gone.
+  - `node scripts/check-escucha-3d.mjs reality A1` → `Escucha 3D: all files OK (1 checked)`, exit 0.
+  - At the facilitator's request, I did not run the tests, `npm ci` or `npm test` again in this round.
