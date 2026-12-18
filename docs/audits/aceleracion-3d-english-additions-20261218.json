@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "authorization": "Ale approved these exact strings on 2026-12-18 by tapping «Sí, aprobar y publicar» on the card «¿Apruebo el texto en inglés del aviso de aceleración 3D para publicarlo?» (project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAQuBPHRRGdDbNpgLfqgwYsP), after asking for a small hardware-acceleration notice only in the 3D classes section. Also covered by his standing rule (2026-12-04) that English copy is always approved.",
+ "additions": [
+  {
+   "path": "app/Library.tsx",
+   "text": "3D world dark or without graphics? Turn on hardware acceleration in your browser."
+  },
+  {
+   "path": "app/Library.tsx",
+   "text": "type chrome://settings/system in the address bar, turn on “Use graphics acceleration when available” and click Relaunch."
+  },
+  {
+   "path": "app/Library.tsx",
+   "text": "type edge://settings/system, turn on “Use graphics acceleration when available” and restart Edge."
+  },
+  {
+   "path": "app/Library.tsx",
+   "text": "it is on by default; update macOS and reopen Safari."
+  },
+  {
+   "path": "app/Library.tsx",
+   "text": "Settings › General › Performance: untick “Use recommended performance settings”, tick “Use hardware acceleration when available” and restart Firefox."
+  },
+  {
+   "path": "app/Library.tsx",
+   "text": "If it still does not show, quit the browser completely and open it again. Without 3D the class opens in 2D mode with every scene."
+  }
+ ]
+}

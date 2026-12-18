@@ -220,7 +220,7 @@ export default function VendimiaGame() {
       done={heardHere} paused={!entered || list || map || listenAt !== undefined} intro={!entered}
       onSpot={open} onNear={setNear} onPose={setPose} onFail={() => setHas3d(false)} onThunder={onThunder}
       personId={personId} onPerson={meet} sky={sky} />}
-    {ready && !has3d && <div className="vd-flat" aria-hidden="true" />}
+    {ready && !has3d && <div className="vd-flat" style={{ backgroundImage: 'linear-gradient(rgba(5,7,15,.55), rgba(5,7,15,.85)), url("/la-vendimia/portada.webp")', backgroundSize: 'cover', backgroundPosition: 'center' }}><p style={{ position: 'absolute', left: 0, right: 0, bottom: 14, margin: 0, padding: '0 1rem', textAlign: 'center', color: '#eef2f3', fontSize: '.85rem', opacity: .85 }}>Modo 2D: tu navegador no tiene el 3D activo. La clase funciona igual: elige una escena. Para ver el 3D, activa la aceleración por hardware (en Chrome: chrome://settings/system) y reinicia el navegador.</p></div>}
 
     {/* ------------------------------------------------ title */}
     {!entered && <Portada3D cover="/la-vendimia/portada.webp" kicker="Bodega Tres Lunas · Último día" title="La vendimia"

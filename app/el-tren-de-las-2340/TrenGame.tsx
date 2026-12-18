@@ -211,7 +211,7 @@ export default function TrenGame() {
       done={heardHere} paused={!entered || panel || list || map || book || listenAt !== undefined} intro={!entered}
       onSpot={open} onPortal={() => setPanel(true)} onNear={setNear} onPose={setPose} onFail={() => setHas3d(false)}
       personId={personId} onPerson={meet} clock={clock} />}
-    {ready && !has3d && <div className="et-flat" aria-hidden="true" />}
+    {ready && !has3d && <div className="et-flat" style={{ backgroundImage: 'linear-gradient(rgba(5,7,15,.55), rgba(5,7,15,.85)), url("/el-tren-de-las-2340/portada.webp")', backgroundSize: 'cover', backgroundPosition: 'center' }}><p style={{ position: 'absolute', left: 0, right: 0, bottom: 14, margin: 0, padding: '0 1rem', textAlign: 'center', color: '#eef2f3', fontSize: '.85rem', opacity: .85 }}>Modo 2D: tu navegador no tiene el 3D activo. La clase funciona igual: elige una escena. Para ver el 3D, activa la aceleración por hardware (en Chrome: chrome://settings/system) y reinicia el navegador.</p></div>}
 
     {/* ------------------------------------------------ title */}
     {!entered && <Portada3D cover="/el-tren-de-las-2340/portada.webp" kicker="Tren nocturno · Mendoza–Chile" title="El tren de las 23:40"

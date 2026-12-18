@@ -1833,6 +1833,22 @@ export default function Library({
             })}
           </section>
         )}
+        {view === "Biblioteca" && category === "Conversación" && (conversationMode === "worlds3d" || conversationMode === "countries3d") && (
+          <details className="hw-accel-tip">
+            <summary>
+              {locale === "es"
+                ? "¿Un mundo 3D se ve en negro o sin gráficos? Activa la aceleración por hardware de tu navegador."
+                : "3D world dark or without graphics? Turn on hardware acceleration in your browser."}
+            </summary>
+            <ul>
+              <li><b>Chrome:</b> {locale === "es" ? "escribe chrome://settings/system en la barra, activa «Usar aceleración de gráficos cuando esté disponible» y pulsa Reiniciar." : "type chrome://settings/system in the address bar, turn on “Use graphics acceleration when available” and click Relaunch."}</li>
+              <li><b>Edge:</b> {locale === "es" ? "escribe edge://settings/system, activa «Usar aceleración de gráficos cuando esté disponible» y reinicia Edge." : "type edge://settings/system, turn on “Use graphics acceleration when available” and restart Edge."}</li>
+              <li><b>Safari (Mac):</b> {locale === "es" ? "viene activada; actualiza macOS y vuelve a abrir Safari." : "it is on by default; update macOS and reopen Safari."}</li>
+              <li><b>Firefox:</b> {locale === "es" ? "Ajustes › General › Rendimiento: desmarca «Usar la configuración de rendimiento recomendada» y marca «Usar aceleración por hardware cuando esté disponible». Reinicia Firefox." : "Settings › General › Performance: untick “Use recommended performance settings”, tick “Use hardware acceleration when available” and restart Firefox."}</li>
+            </ul>
+            <p>{locale === "es" ? "Si sigue sin verse, cierra el navegador del todo y ábrelo otra vez. Sin 3D, la clase se abre en modo 2D con todas las escenas." : "If it still does not show, quit the browser completely and open it again. Without 3D the class opens in 2D mode with every scene."}</p>
+          </details>
+        )}
         {view === "Biblioteca" && category === "Conversación" && (conversationMode === "worlds3d" || conversationMode === "countries3d") && !catalogSearchActive && (() => {
           const countries = familyLessonsForCategory(lessons, { category: "Conversación", conversationMode: "countries3d" }) as Lesson[];
           if (!countries.length) return null;
