@@ -92,6 +92,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-18 (Friday 3D + W51 assessment routine): IN PROGRESS** on branch `claude/board-friday-2026-W51` (base main `f1ed8a86`). Run-start marker pushed about 02:15Z. Thu 12-17 records are on main (#841, `f1ed8a86`). No board PR open and red. No `automation/merge-lock`. Subscription usage: **UNKNOWN**.
 - **2026-12-17 (Thursday reliability routine): PR #840** (branch `claude/thursday-review-20261217`, base main `eb898350`). Run-start marker pushed at 02:04Z. Wed 12-16 records are on main (#836, `3aa11960`). No board PR was open and red. Subscription usage: **UNKNOWN**.
   - **Board:** two fresh subagents. Sofia did the read-only audit of every backend surface changed since `88ffd142` (the last Thursday merge; 83 server-side files). A fresh agent as Alejandro did the independent code review of the T1 commit and led the BD-005 review. Martin was not convened, because no content changed. The executives did not message each other; the facilitator briefed them and read their reports. No inter-executive messages, so no transcript.
   - **W51 item 3, T1: DONE in #840.** 24 of the 39 orphaned `tests/*.test.mjs` files now run in `npm test` through the new `test:misc` script (111 tests), which runs before `npm run build`. 22 pass unchanged.
