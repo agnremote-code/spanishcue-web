@@ -107,3 +107,14 @@ test('a label gloss sits beside its pill, not under a dashed rule', () => {
   assert.match(rule, /border:0/);
   assert.match(rule, /margin:0/);
 });
+
+test('English never gives the answer away on option buttons (Ale 2026-12-18)', () => {
+  const blocks = readFileSync('app/grammar-classroom/live/Blocks.tsx', 'utf8');
+  // «¿Cómo se corrige?»: correction options carry no English; the right one is translated only once solved.
+  const fix = blocks.slice(blocks.indexOf('function Fix('), blocks.indexOf('function ChatFill('));
+  assert.match(fix, /data-fix=\{o\}[^\n]*>\{option\}<\/button>/);
+  assert.match(fix, /\{fixed && <English of=\{right\} \/>\}/);
+  // Choice, chat gaps and the machine translate options only when every option has English.
+  assert.doesNotMatch(blocks, />\{option\}<English of=\{option\} tight \/>/);
+  assert.equal((blocks.match(/\{option\}\{(optionsEn|allEnglish\([^)]*\)) && <English of=\{option\} tight \/>\}/g) || []).length, 3);
+});
