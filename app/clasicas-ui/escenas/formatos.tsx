@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -37,6 +37,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
   galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Crack a cookie' },
   chicles: { label: '🍬 Máquina de chicles', cta: 'Girar la manija', ctaEn: 'Turn the handle' },
+  globos: { label: '🎈 Globos', cta: 'Reventar un globo', ctaEn: 'Pop a balloon' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -827,10 +828,53 @@ function Chicles({ cats, deck }: P) {
   </div>;
 }
 
+/* 🎈 Globos: six balloons float up, one colour per topic. Tap one: it pops with confetti and the question is written on the
+   little card that was tied to its string. Popped balloons stay gone until the sky is empty → blow them up again. */
+function Globos({ cats, deck }: P) {
+  const [left, setLeft] = useState<number[]>(() => cats.map((_, i) => i));
+  const [out, setOut] = useState<number | null>(null);
+  const [popping, setPopping] = useState<number | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const pop = (c: number) => {
+    if (popping !== null) return;
+    if (out !== null) deck.next(out);
+    setPopping(c); setOut(null);
+    timer.current = setTimeout(() => { setLeft((l) => l.filter((x) => x !== c)); setOut(c); setPopping(null); }, wait(450));
+  };
+  const refill = () => { if (out !== null) deck.next(out); setLeft(cats.map((_, i) => i)); setOut(null); };
+  return <div className="es-game fx-globos">
+    <div className="fx-sky">
+      {cats.map((cat, i) => left.includes(i) || popping === i
+        ? <button key={i} type="button" className={`fx-balloon${popping === i ? ' is-popping' : ''}`} onClick={() => pop(i)} disabled={popping !== null}
+          style={{ '--ball': colour(i), '--d': `${(i * 0.37) % 1.6}s`, '--x': `${(i * 17) % 3}px` } as CSSProperties} aria-label={`Reventar el globo ${i + 1}`}>
+          <span className="fx-balloon-skin" aria-hidden="true"><b>{cat.icon}</b></span><span className="fx-balloon-string" aria-hidden="true" />
+          {popping === i && <span className="fx-confetti" aria-hidden="true">{Array.from({ length: 10 }, (_, k) => <i key={k} style={{ '--a': `${k * 36}deg` } as CSSProperties} />)}</span>}
+        </button>
+        : <span key={i} className="fx-balloon-gone" aria-hidden="true" />)}
+    </div>
+    <div className="fx-tagcard-wrap" aria-live="polite">
+      {out === null
+        ? left.length
+          ? <Hint icon="🎈" es="Cada globo lleva un tema atado al hilo. Revienta uno y habla." en="Each balloon has a topic tied to its string. Pop one and talk." />
+          : <button type="button" className="es-btn is-primary" onClick={refill}>🎈 <L es="Inflar otra vez" en="Blow them up again" /></button>
+        : <div className="fx-tagcard" key={es(deck.question(out))} style={{ '--ball': colour(out) } as CSSProperties}>
+          <p className="fx-tag">{cats[out].icon} <Text value={cats[out].title} /></p>
+          <Text value={deck.question(out)} as="h2" />
+          <Starters items={cats[out].starters} />
+          <div className="fx-actions">
+            <button type="button" className="es-btn" onClick={() => deck.next(out)}><L es="Otra pregunta de este globo" en="Another question from this balloon" /></button>
+            {!left.length && <button type="button" className="es-btn" onClick={refill}><L es="Inflar otra vez" en="Blow them up again" /></button>}
+          </div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {
