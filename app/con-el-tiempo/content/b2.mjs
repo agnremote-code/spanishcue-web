@@ -4,7 +4,7 @@ export default {
   intro: t("Seis temas para argumentar y matizar: la madurez, la intuición, el patrimonio, las segundas partes, el reloj biológico y la obediencia.", "Six topics to argue and nuance: maturity, intuition, heritage, sequels and remakes, the biological clock and obedience."),
   categorias: [
     {
-      icon: "🎈", title: t("La madurez", "Maturity"),
+      icon: "🕰️", title: t("La madurez", "Maturity"),
       questions: [
         t("¿Qué decisión te hizo sentir adulto de verdad, más allá de la edad?", "Which decision made you feel truly adult, beyond your age?"),
         t("¿Qué crítica que te molestó de joven hoy reconoces como justa?", "Which criticism that bothered you when young do you now recognise as fair?"),

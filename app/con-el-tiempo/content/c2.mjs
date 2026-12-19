@@ -4,7 +4,7 @@ export default {
   intro: t("Seis temas para pensar en voz alta: el tiempo vivido, la deuda entre generaciones, la conciencia, revolución o reforma, el lenguaje que cambia y la belleza efímera.", "Six topics to think aloud about: lived time, the debt between generations, consciousness, revolution or reform, changing language and fleeting beauty."),
   categorias: [
     {
-      icon: "🎈", title: t("El tiempo vivido", "Lived time"),
+      icon: "🕰️", title: t("El tiempo vivido", "Lived time"),
       questions: [
         t("¿Por qué los años parecen acelerarse a medida que envejecemos?", "Why do the years seem to speed up as we get older?"),
         t("¿Qué diferencia hay entre el tiempo del reloj y el tiempo que uno siente?", "What is the difference between clock time and the time one feels?"),

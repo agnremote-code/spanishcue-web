@@ -4,7 +4,7 @@ export default {
   intro: t("Seis temas para hablar de tu vida: antes y ahora, la televisión, el supermercado, los relojes, las plazas y los abrazos.", "Six topics to talk about your life: then and now, television, the supermarket, clocks, squares and hugs."),
   categorias: [
     {
-      icon: "🎈", title: t("Antes y ahora", "Then and now"),
+      icon: "🕰️", title: t("Antes y ahora", "Then and now"),
       questions: [
         t("¿Qué hacías los sábados a los diez años y qué haces ahora?", "What did you do on Saturdays at ten and what do you do now?"),
         t("¿Qué peinado llevabas en la foto de tu primer documento?", "Which hairstyle did you have in the photo on your first ID?"),

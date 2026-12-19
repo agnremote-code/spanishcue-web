@@ -37,7 +37,7 @@ export default {
       starters: [t("Cada mañana yo…", "Every morning I…"), t("En mi familia siempre…", "In my family we always…"), t("Me sorprendió que…", "It surprised me that…")],
     },
     {
-      icon: "🎈", title: t("Vivir el presente", "Living in the present"),
+      icon: "🕰️", title: t("Vivir el presente", "Living in the present"),
       questions: [
         t("¿En qué momentos del día te das cuenta de que estás pensando en el futuro?", "At what moments of the day do you notice you are thinking about the future?"),
         t("¿Qué conversación reciente se te pasó volando sin mirar el reloj?", "Which recent conversation flew by without you looking at the clock?"),

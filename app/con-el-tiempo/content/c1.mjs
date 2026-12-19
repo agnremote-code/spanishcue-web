@@ -4,7 +4,7 @@ export default {
   intro: t("Seis temas para debatir con matices: el olvido, la historia, la experiencia, la obsolescencia, la lentitud y los mitos.", "Six topics to debate with nuance: forgetting, history, experience, obsolescence, slowness and myths."),
   categorias: [
     {
-      icon: "🎈", title: t("El olvido", "Forgetting"),
+      icon: "🕰️", title: t("El olvido", "Forgetting"),
       questions: [
         t("¿Qué recuerdo doloroso agradeces que el tiempo haya ido borrando?", "Which painful memory are you grateful that time has gradually erased?"),
         t("¿Qué perdería una persona capaz de recordarlo absolutamente todo?", "What would a person able to remember absolutely everything lose?"),

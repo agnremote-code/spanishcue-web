@@ -4,7 +4,7 @@ export default {
   intro: t("Con el tiempo es solo el punto de partida: tus manos, la ventana, las llaves, el tren y el cielo. Toca un globo, explota y hablas de tu vida.", "Over time is only the starting point: your hands, the window, keys, the train and the sky. Tap a balloon, it pops and you talk about your life."),
   categorias: [
     {
-      icon: "🎈", title: t("Con el tiempo", "Over time"),
+      icon: "🕰️", title: t("Con el tiempo", "Over time"),
       questions: [
         t("¿Qué verdura odiabas a los ocho años y hoy comes con gusto?", "Which vegetable did you hate at eight and happily eat today?"),
         t("¿Qué ropa de hace diez años todavía usas?", "Which clothes from ten years ago do you still wear?"),
