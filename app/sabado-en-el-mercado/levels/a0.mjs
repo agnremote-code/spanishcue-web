@@ -59,7 +59,7 @@ export default {
       { say: t("Usted y Lucero pasean por el río.", "You and Lucero walk by the river."), reply: t("¿Ahora? Bueno, tengo veinte minutos.", "Now? Well, I have twenty minutes."), end: t("Wilson y Lucero pasean por el río. Lucero está muy contento.", "Wilson and Lucero walk by the river. Lucero is very happy."), mood: "love" },
     ],
     talk: [
-      t("¿Qué desayunas los sábados?", "What do you have for breakfast on Saturdays?"),
+      t("¿Quién da de comer a los animales de tu barrio?", "Who feeds the animals in your neighbourhood?"),
       t("¿Cuántas veces comes al día?", "How many times a day do you eat?"),
       t("¿Dónde paseas en tu ciudad?", "Where do you go for a walk in your city?"),
       t("¿Qué comida das a tus vecinos?", "What food do you give your neighbours?"),
