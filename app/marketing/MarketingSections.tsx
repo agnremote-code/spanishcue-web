@@ -7,7 +7,8 @@ import { subscriptionCtaFor, type MarketingAudience, type MarketingCta } from ".
 import { markFreeLessonCompleted, trackMarketingEvent, type MarketingEvent } from "./analytics";
 import { selectHomeFeatured, type FreeSampleLesson } from "./free-sample-selector";
 import ArsPrice from "./ArsPrice";
-import { ANNUAL_CENTS, MONTHLY_CENTS, PRICE_LABELS, usd } from "../site-facts";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, usd } from "../site-facts";
+import { ANNUAL_PASS_THEN_CENTS } from "../promo-config";
 
 type MarketingLesson = FreeSampleLesson & {
   title: string;
@@ -102,10 +103,10 @@ const copy = {
       ["¿Qué niveles hay?", "La biblioteca cubre la progresión A1–C2; cada tarjeta indica su nivel y objetivo."],
       ["¿Qué tipos de clases incluye?", "Gramática, conversación, escucha, fonética y vocabulario, además de recorridos visuales y formatos interactivos."],
       ["¿Necesito descargar algo?", "No. Las clases se abren en el navegador y están diseñadas para compartir en pantalla."],
-      ["¿Qué incluye la cuenta gratuita?", "Diez clases reales: dos de cada categoría. No necesitas tarjeta para crear la cuenta."],
+      ["¿Qué incluye la cuenta gratuita?", `${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin límite de tiempo. No necesitas tarjeta para crear la cuenta.`],
       ["¿Qué incluye PRO?", "Acceso a toda la biblioteca de gramática, conversación, escucha, fonética y vocabulario mientras tu suscripción esté vigente."],
-      ["¿Cómo funciona el Founder Price?", "Es una oferta limitada a las primeras 1.000 suscripciones con pago mensual confirmado. Los importes actuales se muestran en Precios."],
-      ["¿La suscripción se renueva automáticamente?", "Sí. La suscripción mensual se renueva hasta que canceles. La prueba de un día, cuando está disponible, se convierte después al precio mensual indicado."],
+      ["¿Cómo pruebo PRO antes de pagar una suscripción?", `Con el pase de un día: ${usd(DAY_PASS_CENTS, "es")}, 24 horas con toda la biblioteca, pago único y sin renovación. Si te sirve, te quedas con el anual a ${usd(ANNUAL_PASS_THEN_CENTS, "es")} (en lugar de ${usd(ANNUAL_CENTS, "es")}) y te descontamos el dólar del pase.`],
+      ["¿La suscripción se renueva automáticamente?", "Sí. La suscripción mensual o anual se renueva hasta que canceles. El pase de un día no se renueva: termina solo a las 24 horas."],
       ["¿Cómo funciona la cancelación?", "Puedes cancelar desde Mi cuenta. Consulta las condiciones del método de pago antes de suscribirte."],
       ["¿Y si PRO no me sirve?", "Tienes una garantía de 30 días: si no te sirve, escribe a soporte y te devolvemos tu primer pago."],
       ["¿Qué pasa con mi precio si cancelo y vuelvo?", "Al cancelar termina la garantía asociada a esa suscripción. Si vuelves, se aplicará la oferta disponible en ese momento."],
@@ -204,10 +205,10 @@ const copy = {
       ["Which levels are included?", "The library covers the full A1–C2 progression; every card shows its level and goal."],
       ["Which lesson types are included?", "Grammar, conversation, listening, pronunciation and vocabulary, plus visual paths and interactive formats."],
       ["Do I need to download anything?", "No. Lessons open in the browser and are designed for screen sharing."],
-      ["What does the free account include?", "Ten real lessons: two from every category. No card is required to create an account."],
+      ["What does the free account include?", `${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. No card is required to create an account.`],
       ["What does PRO include?", "Access to the complete grammar, conversation, listening, pronunciation and vocabulary library while your subscription is active."],
-      ["How does Founder Price work?", "The offer is limited to the first 1,000 subscriptions with a confirmed full monthly payment. Current amounts appear on Pricing."],
-      ["Does the subscription renew automatically?", "Yes. Monthly subscriptions renew until cancelled. The one-day trial, when available, converts afterward to the stated monthly price."],
+      ["How can I try PRO before paying for a subscription?", `With the day pass: ${usd(DAY_PASS_CENTS, "en")}, 24 hours with the whole library, one payment, no renewal. If it works for you, keep the yearly plan at ${usd(ANNUAL_PASS_THEN_CENTS, "en")} (instead of ${usd(ANNUAL_CENTS, "en")}) and we discount the pass dollar.`],
+      ["Does the subscription renew automatically?", "Yes. Monthly and yearly subscriptions renew until cancelled. The day pass does not renew: it simply ends after 24 hours."],
       ["How does cancellation work?", "You can cancel in My account. Review your chosen payment method terms before subscribing."],
       ["What if PRO isn’t right for me?", "You have a 30-day guarantee: if it isn’t right for you, email support and we refund your first payment."],
       ["What happens to my price if I cancel and return?", "Cancellation ends the guarantee tied to that subscription. If you return, the offer available at that time applies."],
