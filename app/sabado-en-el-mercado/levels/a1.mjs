@@ -62,7 +62,7 @@ export default {
       "¿Qué haces cuando comes demasiado?",
       "¿A quién das comida en tu barrio?",
       "¿Qué rutina de la mañana no cambias nunca?",
-      "¿Qué nota escribes para tu familia?",
+      "¿Qué mensaje dejas en la nevera de tu casa?",
       "¿Por dónde caminas antes de trabajar o estudiar?",
     ],
     words: [w("el muelle de carga", "the loading dock"), w("la barriga", "the belly"), w("el hueso", "the bone"), w("el collar", "the collar")],
@@ -150,7 +150,7 @@ export default {
     talk: [
       "¿Qué cosas fotografías cuando estás de viaje?",
       "¿Qué lugar quieres enseñar a tu madre o a tu padre?",
-      "¿Qué recuerdo compras para tu familia?",
+      "¿Qué producto típico de tu ciudad le enseñas a un turista?",
       "¿Qué haces por una persona mayor que no puede salir?",
       "¿Qué fruta tropical te gusta?",
     ],

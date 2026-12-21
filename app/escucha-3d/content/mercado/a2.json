@@ -883,7 +883,7 @@
           "model": "Una en la que llevo un sombrero enorme."
         },
         {
-          "q": "¿Qué comida no comes por tus ideas?",
+          "q": "¿Qué plato pruebas por respeto aunque no te guste?",
           "model": "No como carne de ternera."
         }
       ],
@@ -1101,7 +1101,7 @@
           "model": "En una frutería de mi barrio."
         },
         {
-          "q": "¿Qué planta se te muere siempre?",
+          "q": "¿Qué flor regalas en una ocasión especial?",
           "model": "La albahaca, siempre."
         }
       ],

@@ -1565,7 +1565,7 @@
       "lines": [
         {
           "s": 1,
-          "text": "Lidia, tu abuela me ha pedido que te diga una cosa antes de firmar. ¿Tienes un minuto?"
+          "text": "Lidia, tu abuela me ha pedido que te diga una cosa antes de firmar. Necesito un minuto."
         },
         {
           "s": 0,
@@ -1846,8 +1846,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué cambio en tu ciudad te parece modernizar y qué te parece destruir?",
-          "model": "Poner carriles bici es modernizar; quitar el mercado sería destruir."
+          "q": "¿Qué edificio antiguo de tu ciudad merece una segunda vida?",
+          "model": "La vieja estación de tren: podría ser una biblioteca con cafetería."
         },
         {
           "q": "¿Cuándo has defendido algo contra la opinión de tu jefe?",
@@ -1902,7 +1902,7 @@
         },
         {
           "s": 1,
-          "text": "Una pregunta antes de bajarla. El reloj vuelve a ir siete minutos adelantado. A las seis y media estaba en hora. ¿Sabes algo?"
+          "text": "Una pregunta antes de bajarla. El reloj vuelve a ir siete minutos adelantado. A las seis y media estaba en hora. ¿Qué sabes tú de esto?"
         },
         {
           "s": 0,

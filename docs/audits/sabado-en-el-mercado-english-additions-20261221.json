@@ -352,7 +352,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "What do you do with your grandmother or grandfather?"
+      "text": "Who chooses the fruit in your home?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -944,7 +944,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Who cooks well?"
+      "text": "Who makes Benito's fish?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -1008,7 +1008,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Which shop in your neighbourhood do you like?"
+      "text": "Which market stall do you like?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -2476,7 +2476,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
-      "text": "What song do you sing at birthdays in your country?"
+      "text": "Which flowers do you like for a birthday?"
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",

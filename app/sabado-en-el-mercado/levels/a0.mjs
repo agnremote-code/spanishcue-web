@@ -284,7 +284,7 @@ export default {
       t("¿Qué haces en tu cumpleaños?", "What do you do on your birthday?"),
       t("¿A quién compras flores?", "Who do you buy flowers for?"),
       t("¿Qué compras para ti un día especial?", "What do you buy for yourself on a special day?"),
-      t("¿Qué canción cantas en los cumpleaños de tu país?", "What song do you sing at birthdays in your country?"),
+      t("¿Qué flores te gustan para un cumpleaños?", "Which flowers do you like for a birthday?"),
     ],
     words: [t("las rosas", "the roses"), t("el ramo", "the bouquet"), t("el cumpleaños", "the birthday"), t("la flor", "the flower")],
   },

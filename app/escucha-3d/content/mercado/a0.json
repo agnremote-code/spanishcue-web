@@ -686,8 +686,8 @@
           "model": "Me gusta oler el café."
         },
         {
-          "q": "¿Qué haces con tu abuela o con tu abuelo?",
-          "qEn": "What do you do with your grandmother or grandfather?",
+          "q": "¿Quién elige la fruta en tu casa?",
+          "qEn": "Who chooses the fruit in your home?",
           "model": "Hablo con mi abuela por teléfono."
         }
       ],
@@ -1849,8 +1849,8 @@
           "answer": 2
         },
         {
-          "q": "¿Quién cocina bien?",
-          "qEn": "Who cooks well?",
+          "q": "¿Quién prepara el pescado de Benito?",
+          "qEn": "Who makes Benito's fish?",
           "options": [
             "Paco, el cocinero",
             "La mujer de Benito",
@@ -1979,8 +1979,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué tienda de tu barrio te gusta?",
-          "qEn": "Which shop in your neighbourhood do you like?",
+          "q": "¿Qué puesto del mercado te gusta?",
+          "qEn": "Which market stall do you like?",
           "model": "Me gusta la frutería."
         },
         {

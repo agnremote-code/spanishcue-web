@@ -308,7 +308,7 @@
         },
         {
           "s": 0,
-          "text": "Ninguna es igual a la de mi abuelo, pero todas vienen de ella. ¿Sabes lo que significa? Que la masa de 1946 no estaba en ese frasco que tiraste. Estaba repartida por todo el barrio. Yo tampoco lo sabía hasta hoy. Ahora te voy a pedir una cosa: vas a mezclar un poco de cada tarro y vas a empezar una masa nueva. La vas a cuidar tú. Y cuando alguien te pida un poco, se lo das sin pensarlo. Así funciona esto."
+          "text": "Ninguna es igual a la de mi abuelo, pero todas vienen de ella. ¿Y eso qué significa? Que la masa de 1946 no estaba en ese frasco que tiraste. Estaba repartida por todo el barrio. Yo tampoco lo sabía hasta hoy. Ahora te voy a pedir una cosa: vas a mezclar un poco de cada tarro y vas a empezar una masa nueva. La vas a cuidar tú. Y cuando alguien te pida un poco, se lo das sin pensarlo. Así funciona esto."
         }
       ],
       "choice": [
@@ -363,7 +363,7 @@
           "model": "Las ideas: cuando las cuentas, otros las mejoran."
         }
       ],
-      "gaps": "Ninguna es igual a la de mi [abuelo], pero todas [vienen] de ella. ¿Sabes lo que [significa]? Que la masa de [1946] no estaba en ese frasco",
+      "gaps": "Ninguna es igual a la de mi [abuelo], pero todas [vienen] de ella. ¿Y eso qué [significa]? Que la masa de [1946] no estaba en ese frasco",
       "glossary": [
         {
           "word": "tarros",
