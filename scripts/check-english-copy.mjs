@@ -264,6 +264,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/clasicas-boton-en-english-additions-20261211.json',
   'docs/audits/clasicas-formatos-english-additions-20261215.json',
   'docs/audits/legal-ofertas-vigentes-english-additions-20261221.json',
+  'docs/audits/pase-consentimiento-english-additions-20261221.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {

@@ -129,9 +129,16 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   function waiverBox() {
     if (variant === "plan" || inlineConsent) return null;
     const es = locale === "es";
+    // The day pass is a single payment outside the 30-day guarantee (/pase and /refunds say so): its consent line
+    // must not promise the guarantee, as the shared sentence did until 2026-12-21.
+    const pass = only === "daypass";
     return <label className={`checkout-waiver${waiverNudge && !waiver ? " checkout-waiver-nudge" : ""}`}>
       <input ref={waiverRef} type="checkbox" checked={waiver} onChange={(event) => { setWaiver(event.target.checked); if (event.target.checked) setWaiverNudge(false); }} />
-      <span>{es
+      <span>{pass
+        ? (es
+          ? <>Quiero acceso inmediato a SpanishCue PRO y acepto que, al empezar a usarlo, pierdo el derecho de desistimiento de 14 días. El pase es un pago único: no se renueva y no entra en la <Link href="/refunds">garantía de 30 días</Link> de las suscripciones.</>
+          : <>I want immediate access to SpanishCue PRO and I accept that, once it starts, I lose the 14-day right of withdrawal. The pass is a single payment: it does not renew and is not covered by the <Link href="/refunds">30-day guarantee</Link> for subscriptions.</>)
+        : es
         ? <>Quiero acceso inmediato a SpanishCue PRO y acepto que, al empezar a usarlo, pierdo el derecho de desistimiento de 14 días. La <Link href="/refunds">garantía de 30 días</Link> de mi primer pago sigue vigente.</>
         : <>I want immediate access to SpanishCue PRO and I accept that, once it starts, I lose the 14-day right of withdrawal. The <Link href="/refunds">30-day guarantee</Link> on my first payment still applies.</>}</span>
       {waiverNudge && !waiver && <small role="alert">{es ? "Marca la casilla para continuar con el pago." : "Tick the box to continue to payment."}</small>}
@@ -327,6 +334,13 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   // loads, so the purchase controls never push the rest of the page down.
   if (variant === "plan") return planCheckout(founder);
   if (variant === "landing" && founder === undefined) return landingCheckout(null);
+  // A single-offer button (day pass, annual after the pass) also renders its final layout, disabled, while the
+  // status loads. The server HTML then carries the real offer («Empezar mis 24 horas · $1») instead of
+  // «Comprobando disponibilidad…», which ChatGPT read on 2026-12-21 as «maybe the pass cannot be bought».
+  if (only && label && founder === undefined) return <div className="checkout-action checkout-only">
+    {waiverBox()}
+    <button className="checkout-promo-button" type="button" disabled>{label}</button>
+  </div>;
   if (founder === undefined) return <div className="checkout-action" aria-live="polite"><p>{locale === "es" ? "Comprobando disponibilidad…" : "Checking availability…"}</p></div>;
 
   if (!founder?.checkoutAvailable) return <div className="checkout-action">
