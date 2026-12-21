@@ -26,8 +26,11 @@ export default async function PassPage() {
       <h1 id="pase-title">Un día entero. Todas las clases. {dollars(DAY_PASS_CENTS)}.</h1>
       <p>24 horas para abrir las {SITE_CLASS_COUNT} clases de A1 a C2, incluidos los mundos 3D de conversación. Sin suscripción. Sin renovación. Cuando pasan las 24 horas, se apaga solo.</p>
       <div className="pase-cta">
-        <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" label={`Empezar mis 24 horas · ${dollars(DAY_PASS_CENTS)}`} />
+        <CheckoutButton signedIn={signedIn} returnTo="/pase/gracias" only="daypass" inlineConsent placement="pase_page" label={`Empezar mis 24 horas · ${dollars(DAY_PASS_CENTS)}`} />
         <p className="pase-micro">Pago único. No se renueva. No hace falta cuenta hasta después.</p>
+        {/* 2026-12-21: one click, no mandatory checkbox (8 of 15 abandoned Paddle checkouts were this pass).
+            Pressing the button is the express request for immediate access (EU 2011/83 art. 16(m)). */}
+        <p className="pase-consent">Al pagar pides acceso inmediato a las clases y aceptas que, una vez empezado el pase, no hay derecho de desistimiento de 14 días.</p>
       </div>
     </section>
     <section className="pase-blocks">
