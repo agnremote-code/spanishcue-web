@@ -342,6 +342,18 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Sábado en el mercado: every circle of the Saturday morning in the
+  // Mercado Central de Almadena, from the shutters at half past six to closing
+  // at two, has its own listening at each level, voiced by the same people
+  // who speak there. PRO lesson (ID 611).
+  mercado: {
+    title: 'Sábado en el mercado',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['apertura', 'pescado', 'muelle', 'pan', 'rivales', 'tomates', 'turista', 'vegana', 'queso', 'chef',
+      'loteria', 'bascula', 'flores', 'carnicero', 'aceitunas', 'bar', 'oficina', 'cierre'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.

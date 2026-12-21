@@ -276,6 +276,15 @@ export const LOADERS: Record<string, Record<string, Loader>> = (import.meta as u
     C1: () => import('./content/museos/c1.json'),
     C2: () => import('./content/museos/c2.json'),
   },
+  mercado: {
+    A0: () => import('./content/mercado/a0.json'),
+    A1: () => import('./content/mercado/a1.json'),
+    A2: () => import('./content/mercado/a2.json'),
+    B1: () => import('./content/mercado/b1.json'),
+    B2: () => import('./content/mercado/b2.json'),
+    C1: () => import('./content/mercado/c1.json'),
+    C2: () => import('./content/mercado/c2.json'),
+  },
   refugio: {
     A0: () => import('./content/refugio/a0.json'),
     A1: () => import('./content/refugio/a1.json'),
