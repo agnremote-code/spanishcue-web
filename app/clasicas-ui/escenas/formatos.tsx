@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -35,6 +35,9 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   swipe: { label: '💘 Desliza', cta: 'Empezar a deslizar', ctaEn: 'Start swiping' },
   pinata: { label: '🪅 Piñata', cta: 'Romper la piñata', ctaEn: 'Break the piñata' },
   memoria: { label: '🧠 Memoria', cta: 'Dar vuelta dos fichas', ctaEn: 'Turn over two tiles' },
+  galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Crack a cookie' },
+  chicles: { label: '🍬 Máquina de chicles', cta: 'Girar la manija', ctaEn: 'Turn the handle' },
+  globos: { label: '🎈 Globos', cta: 'Reventar un globo', ctaEn: 'Pop a balloon' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -744,10 +747,134 @@ function Memoria({ cats, deck }: P) {
   </div>;
 }
 
+/* 🥠 Galleta de la fortuna: a plate of six cookies, one per topic, wrapped so nobody knows which is which.
+   Crack one: the two halves fall apart and the paper slip inside unrolls with the question and lucky numbers. */
+function Galleta({ cats, deck }: P) {
+  const [order, setOrder] = useState<number[]>(() => cats.map((_, i) => i));
+  const [open, setOpen] = useState<number | null>(null);
+  const [eaten, setEaten] = useState<number[]>([]);
+  const [lucky, setLucky] = useState<number[]>([]);
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- shuffle only after hydration
+  useEffect(() => { setOrder(shuffle(cats.map((_, i) => i))); }, [cats]);
+  const crack = (c: number) => {
+    if (open !== null) deck.next(open);
+    setOpen(c); setEaten((e) => (e.includes(c) ? e : [...e, c]));
+    setLucky(Array.from({ length: 4 }, () => 1 + rand(49)));
+  };
+  const refill = () => { if (open !== null) deck.next(open); setOrder(shuffle(cats.map((_, i) => i))); setEaten([]); setOpen(null); };
+  return <div className={`es-game fx-galleta${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-plate">
+      <p className="fx-plate-title">🥠 <L es="Elige una galleta y pártela" en="Pick a cookie and crack it" /></p>
+      <div className="fx-cookies">
+        {order.map((c, k) => <button key={c} type="button" className={`fx-cookie${eaten.includes(c) ? ' is-eaten' : ''}${open === c ? ' is-cracked' : ''}`} onClick={() => crack(c)} aria-label={eaten.includes(c) ? es(cats[c].title) : `Galleta ${k + 1}`}>
+          <span className="fx-half is-l" aria-hidden="true">🥠</span><span className="fx-half is-r" aria-hidden="true">🥠</span>
+          {eaten.includes(c) && <span className="fx-crumb" aria-hidden="true">{cats[c].icon}</span>}
+        </button>)}
+      </div>
+      {eaten.length === cats.length && <div className="fx-actions"><button type="button" className="es-btn is-primary" onClick={refill}>🥠 <L es="Traer más galletas" en="Bring more cookies" /></button></div>}
+    </div>
+    <div className="fx-fortune-wrap" aria-live="polite">
+      {open === null
+        ? <Hint icon="🥠" es="Cada galleta esconde un tema. Pártela y lee tu fortuna en voz alta." en="Each cookie hides a topic. Crack it and read your fortune aloud." />
+        : <div className="fx-fortune" key={es(deck.question(open))}>
+          <p className="fx-tag">{cats[open].icon} <Text value={cats[open].title} /></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <p className="fx-lucky"><L es="Números de la suerte" en="Lucky numbers" /> {lucky.map((n, i) => <b key={i}>{two(n)}</b>)}</p>
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(open)}><L es="Otra fortuna" en="Another fortune" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🍬 Máquina de chicles: a glass gumball machine with one coloured ball per topic. Turn the handle: the machine shakes,
+   one ball rolls down the chute and opens like a capsule with the question. Empty machine → refill. */
+const GUM_PILE = [[28, 72], [52, 77], [75, 70], [39, 50], [64, 49], [51, 28]];
+function Chicles({ cats, deck }: P) {
+  const [left, setLeft] = useState<number[]>(() => cats.map((_, i) => i));
+  const [out, setOut] = useState<number | null>(null);
+  const [turning, setTurning] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const turn = () => {
+    if (turning) return;
+    const pool = left.length ? left : cats.map((_, i) => i);
+    const c = pool[rand(pool.length)];
+    if (out !== null) deck.next(out);
+    setTurning(true); setOut(null);
+    timer.current = setTimeout(() => { setLeft(pool.filter((x) => x !== c)); setOut(c); setTurning(false); }, wait(900));
+  };
+  return <div className={`es-game fx-chicles${turning ? ' is-turning' : ''}`}>
+    <div className="fx-gum-machine">
+      <div className="fx-gum-globe" aria-hidden="true">
+        {cats.map((_, i) => <span key={i} className={`fx-gum-ball${left.includes(i) && out !== i ? '' : ' is-gone'}`} style={{ '--ball': colour(i), '--bx': `${GUM_PILE[i % 6][0]}%`, '--by': `${GUM_PILE[i % 6][1]}%` } as CSSProperties} />)}
+      </div>
+      <div className="fx-gum-body">
+        <button type="button" className="fx-gum-handle" onClick={turn} disabled={turning} aria-label="Girar la manija"><span aria-hidden="true">⟳</span></button>
+        <span className="fx-gum-chute" aria-hidden="true">{out !== null && <i className="fx-gum-drop" style={{ background: colour(out) }} />}</span>
+      </div>
+      <button type="button" className="es-btn is-primary" onClick={turn} disabled={turning}>🍬 <L es={left.length ? 'Girar la manija' : 'Rellenar y girar'} en={left.length ? 'Turn the handle' : 'Refill and turn'} /></button>
+    </div>
+    <div className="fx-gum-wrap" aria-live="polite">
+      {out === null
+        ? <Hint icon="🍬" es="Cada bolita esconde un tema. Gira la manija y abre la que salga." en="Each gumball hides a topic. Turn the handle and open the one that comes out." />
+        : <div className="fx-gum-capsule" key={es(deck.question(out))} style={{ '--ball': colour(out) } as CSSProperties}>
+          <p className="fx-tag">{cats[out].icon} <Text value={cats[out].title} /></p>
+          <Text value={deck.question(out)} as="h2" />
+          <Starters items={cats[out].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(out)}><L es="Otra pregunta de este color" en="Another question in this colour" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🎈 Globos: six balloons float up, one colour per topic. Tap one: it pops with confetti and the question is written on the
+   little card that was tied to its string. Popped balloons stay gone until the sky is empty → blow them up again. */
+function Globos({ cats, deck }: P) {
+  const [left, setLeft] = useState<number[]>(() => cats.map((_, i) => i));
+  const [out, setOut] = useState<number | null>(null);
+  const [popping, setPopping] = useState<number | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const pop = (c: number) => {
+    if (popping !== null) return;
+    if (out !== null) deck.next(out);
+    setPopping(c); setOut(null);
+    timer.current = setTimeout(() => { setLeft((l) => l.filter((x) => x !== c)); setOut(c); setPopping(null); }, wait(450));
+  };
+  const refill = () => { if (out !== null) deck.next(out); setLeft(cats.map((_, i) => i)); setOut(null); };
+  return <div className="es-game fx-globos">
+    <div className="fx-sky">
+      {cats.map((cat, i) => left.includes(i) || popping === i
+        ? <button key={i} type="button" className={`fx-balloon${popping === i ? ' is-popping' : ''}`} onClick={() => pop(i)} disabled={popping !== null}
+          style={{ '--ball': colour(i), '--d': `${(i * 0.37) % 1.6}s`, '--x': `${(i * 17) % 3}px` } as CSSProperties} aria-label={`Reventar el globo ${i + 1}`}>
+          <span className="fx-balloon-skin" aria-hidden="true"><b>{cat.icon}</b></span><span className="fx-balloon-string" aria-hidden="true" />
+          {popping === i && <span className="fx-confetti" aria-hidden="true">{Array.from({ length: 10 }, (_, k) => <i key={k} style={{ '--a': `${k * 36}deg` } as CSSProperties} />)}</span>}
+        </button>
+        : <span key={i} className="fx-balloon-gone" aria-hidden="true" />)}
+    </div>
+    <div className="fx-tagcard-wrap" aria-live="polite">
+      {out === null
+        ? left.length
+          ? <Hint icon="🎈" es="Cada globo lleva un tema atado al hilo. Revienta uno y habla." en="Each balloon has a topic tied to its string. Pop one and talk." />
+          : <button type="button" className="es-btn is-primary" onClick={refill}>🎈 <L es="Inflar otra vez" en="Blow them up again" /></button>
+        : <div className="fx-tagcard" key={es(deck.question(out))} style={{ '--ball': colour(out) } as CSSProperties}>
+          <p className="fx-tag">{cats[out].icon} <Text value={cats[out].title} /></p>
+          <Text value={deck.question(out)} as="h2" />
+          <Starters items={cats[out].starters} />
+          <div className="fx-actions">
+            <button type="button" className="es-btn" onClick={() => deck.next(out)}><L es="Otra pregunta de este globo" en="Another question from this balloon" /></button>
+            {!left.length && <button type="button" className="es-btn" onClick={refill}><L es="Inflar otra vez" en="Blow them up again" /></button>}
+          </div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

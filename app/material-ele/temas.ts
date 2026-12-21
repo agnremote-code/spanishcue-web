@@ -410,8 +410,6 @@ export const retiredTemaLevelPaths: ReadonlyMap<string, string> = new Map([
   ["/material-ele/gramatica/registro-y-cortesia/b1", "/material-ele/gramatica/registro-y-cortesia"],
   ["/material-ele/gramatica/registro-y-cortesia/b2", "/material-ele/gramatica/registro-y-cortesia"],
   ["/material-ele/gramatica/ser-y-estar/b2", "/material-ele/gramatica/ser-y-estar"],
-  // BOARD-DECISION-009 (2026-12-08): grammar class 459 left the vocabulary topic, leaving one B2 class.
-  ["/material-ele/vocabulario/numeros-horas-y-fechas/b2", "/material-ele/vocabulario/numeros-horas-y-fechas"],
 ]);
 export const temaLevelsOf = (tema: TemaPage) => temaLevelPages.filter((page) => page.slug === tema.slug && page.group === tema.group);
 /** Level pages that share a slug with a Material ELE topic page
