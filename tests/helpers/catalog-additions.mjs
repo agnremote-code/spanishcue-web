@@ -14,6 +14,22 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-21: Sábado en el mercado (ID 611, A0–C2), a PRO 3D Saturday morning in a 120-year-old covered food market, where the student helps at the information desk, wired like La Noche de los Museos.
+    id:611,path:'/sabado-en-el-mercado',files:/^(?:app\/sabado-en-el-mercado\/|app\/escucha-3d\/content\/mercado\/|public\/sabado-en-el-mercado\/|public\/audio\/escucha-3d\/mercado-|tests\/sabado-en-el-mercado\.test\.mjs$|scripts\/check-sabado-en-el-mercado\.mjs$|scripts\/covers\/art\/sabado-en-el-mercado\.webp$|public\/conversation-previews\/611\.mp4$|docs\/audits\/sabado-en-el-mercado-english-additions-20261221\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:611,')&&line.includes('path:"/sabado-en-el-mercado"')?[i]:[]);
+        assert.equal(at.length,1,'one sabado-en-el-mercado catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',600,601,602,603,604,605,606,607,608,609,610,611],',',600,601,602,603,604,605,606,607,608,609,610],']],
+      'app/conversation-preview-videos.ts':[[',602,603,604,605,606,607,608,609,610,611]);',',602,603,604,605,606,607,608,609,610]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/sabado-en-el-mercado-english-additions-20261221.json',",'']],
+      'scripts/test-worker.mjs':[[" await run(['--test','tests/sabado-en-el-mercado.test.mjs']);\n",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 398);','assert.equal(lessons.length, 397);'],['296,297,301,302,216,11,17,600,601,602,603,604,605,606,607,608,609,610,611].includes(lesson.id)','296,297,301,302,216,11,17,600,601,602,603,604,605,606,607,608,609,610].includes(lesson.id)'],["l.levels?.includes('A0')).length,67);","l.levels?.includes('A0')).length,66);"],['assert.equal(a1Lessons.length, 147);','assert.equal(a1Lessons.length, 146);'],["relative.startsWith('app/sabado-en-el-mercado/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/391(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/390(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-19: Con el tiempo (ID 610, A0–C2), daily new classic on the escenas engine (formato globos), 42 different life topics, question banks like IDs 246–255.
     id:610,path:'/con-el-tiempo',files:/^(?:app\/con-el-tiempo\/|public\/conversation-classics\/con-el-tiempo\.webp$|scripts\/covers\/art\/con-el-tiempo\.webp$|public\/conversation-previews\/610\.mp4$|docs\/audits\/con-el-tiempo-english-additions-20261219\.json$)/,
     edits:{
