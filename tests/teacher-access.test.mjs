@@ -330,7 +330,7 @@ test('only allowlisted free audio collections are public; every other current pr
 test('home featured lessons: Noche abierta and hospital demos, the whole first class and a free listening',()=>{
  const catalog=p.lessons.map(lesson=>({...lesson,free:p.isFreeLesson(lesson.id),href:p.localLessonPath(lesson)||''}));
  const featured=p.selectHomeFeatured(catalog);
- assert.deepEqual(featured.map(({lesson})=>lesson.id),[223,240,239,28]);
+ assert.deepEqual(featured.map(({lesson})=>lesson.id),[239,28,223,240]);
  assert.deepEqual(featured.map(({lesson})=>lesson.href),['/demo/noche-abierta','/demo/hospital-san-casi-vivo','/gramatica/clase-inicial','/latinoamerica-al-oido']);
  assert.equal(p.isFreeLesson(223),false);assert.equal(p.isFreeLesson(240),false);
  for(const {lesson} of featured)assert.ok(lesson.image,lesson.title);

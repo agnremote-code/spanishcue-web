@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "authorization": "Ale's standing rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE») plus his request of 2026-12-21 in project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAKKJUvBB92eFk5VUeths31S («no quiero que se lea SpanishCue como clases 3D nada más»): the home leads with grammar and listening; the 3D worlds move to the end. This manifest approves only the exact English strings below.",
+ "additions": [
+  {"path": "app/SpanishCueBrand.tsx", "text": "Latinoamérica al Oído (listening)"},
+  {"path": "app/marketing/MarketingSections.tsx", "text": "One whole grammar lesson, one listening lesson with real voices and, if you like, two 3D worlds."},
+  {"path": "app/marketing/MarketingSections.tsx", "text": "Grammar, listening and conversation"},
+  {"path": "app/marketing/TrustStats.tsx", "text": "Listening with voices from across the Spanish-speaking world and conversation for every level"}
+ ]
+}

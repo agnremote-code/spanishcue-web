@@ -159,7 +159,7 @@ export function SpanishCueHero({ kicker, kickerInHeading = false, pricing = fals
         {pricing && !promo && (
           <p className="sc-hero-more">
             {locale === "es" ? "Prueba también gratis:" : "Also free to try:"}{" "}
-            <a href="/demo/hospital-san-casi-vivo" onClick={() => trackMarketingEvent("cta_click", { placement: "hero_more_hospital", cta_type: "view_lesson", destination: "/demo/hospital-san-casi-vivo" })}>Hospital San Casi Vivo (3D)</a>
+            <a href="/latinoamerica-al-oido" onClick={() => trackMarketingEvent("cta_click", { placement: "hero_more_escucha", cta_type: "view_lesson", destination: "/latinoamerica-al-oido" })}>{locale === "es" ? "Latinoamérica al Oído (escucha)" : "Latinoamérica al Oído (listening)"}</a>
             {" · "}
             <a href="/demo/noche-abierta" onClick={() => trackMarketingEvent("cta_click", { placement: "hero_more_noche", cta_type: "view_lesson", destination: "/demo/noche-abierta" })}>Noche abierta (3D)</a>
           </p>
